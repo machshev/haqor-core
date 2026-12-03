@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ימנ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "tags": [
     "body",
     "direction",
@@ -29,7 +29,8 @@
         "ar-yamin",
         "sab-ymn",
         "gez-yaman",
-        "arc-yammina"
+        "arc-yammina",
+        "egy-jmn"
       ],
       "gloss": "right hand; right side; south",
       "summary": "The right hand, and the side it is on; with a verb of turning, “to the right”; and, for one facing east, the south. Of a man, the hand that does the work, bears the sword and swears; of a king, the place beside him for the one he honours; of Yahweh, his power at work.",
@@ -727,7 +728,8 @@
         "akk-imnu",
         "uga-ymn",
         "ar-yamin",
-        "sab-ymn"
+        "sab-ymn",
+        "egy-jmn"
       ],
       "gloss": "right, on the right",
       "summary": "The adjective of יָמִין, always with the article: the right ear, thumb and toe of the priest’s consecration and the leper’s cleansing, the right side of the house, and Ezekiel’s right side. Of the temple, which faced east, the right side is the south.",
@@ -1601,6 +1603,21 @@
           "locator": "Aramaic תימנא, noun: south"
         }
       ]
+    },
+    {
+      "id": "egy-jmn",
+      "lang": "egy",
+      "form": "jmn",
+      "translit": "jmn",
+      "gloss": "right (hand); western",
+      "relation": "possible",
+      "note": "Afroasiatic kin, not a loan: a native Egyptian word, whose “right” is the west because Egyptians faced south, up the Nile, as Hebrew's right is the south because Israel faced east.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla26080, jmn “right (hand); western” (Wb 1, 85.11–14)"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -1713,5 +1730,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (תֵּימָנָה, Num 10:6); Leviticus 23 has no word of this root. Root key ימנ, as the database keys it. Words: יָמִין (j.bs.ab), יְמָנִי (j.bs.af), תֵּימָן (j.bs.aj), the hiphil יָמַן (j.bs.ae), with the Peshitta’s ܝܡܝܢܐ and ܬܝܡܢܐ (SEDRA root 827, lexemes 1389 and 1391; verses located in the BFBS word list). Not named: j.bs.ac, BDB’s adjective יְמִינִי “right”, the Kethiv of יְמָנִי (Ezk 4:6; 2Ch 3:17): the database files the same twelve יְמִינִי tokens under j.bs.ac, j.bs.ad and j.bs.ah, so only j.bs.ad is named, and its count includes three plain “my right hand” tokens (Psa 73:23; 137:5; Jer 22:24), which are cited under יָמִין. Left out, as names (the task named none and no people are added): יָמִין Jamin (j.bs.ag; Simeon’s son, Gen 46:10; also 1Ch 2:27 and the Levite of Neh 8:7), whose key the database also hangs on many plain יָמִין “right” tokens; the gentilic יָמִינִי Jaminite (j.bs.ah, Num 26:12); יִמְנָה Imnah (j.bs.ai, Asher’s son) and Imnite; תֵּימְנִי Temeni (j.bs.am, 1Ch 4:6); תֵּימָן Teman (j.bs.ak), Eliphaz’s son and an Edomite chief (Gen 36:11, 15, 42) and the Edomite region named from him (Jer 49:7, 20; Amo 1:12; Oba 1:9), a person and a place; and the gentilic תֵּימָנִי Temanite (j.bs.al; Eliphaz of Job). Zero-token cross-references a.dy.au, w.aj.an, w.an.ai and w.az.ag are not listed. Isa 30:21 תַאֲמִינוּ is entered under the hiphil “go right” for its pairing with תַשְׂמְאִילוּ, though the database also files it under אָמַן (a.dy.aa). Hab 3:3 is cited under “south” with a note that it may be Teman of Edom. The Peshitta’s verb ܝܡܢ “greet with the right hand” (SEDRA lexeme 1390) has no New Testament use and is not entered; Act 23:23 ܝܡܝܢܐ (for δεξιολάβοι, spearmen) is not cited. Not consulted: Dillmann and Leslau for Ge’ez yamān (entered from Anderson–Moser and Wiktionary only); Payne Smith and Brockelmann for Syriac (Wiktionary gives ܝܡܝܢܐ also “pledge, oath, compact”, which Gal 2:9 bears out); CAD for imnu and imittu; DULAT for Ugaritic; Krahmalkov for a Phoenician ymn (none found by search). The Segert page (188) is read from the OCR text between the page 187 and 189 running heads; check against the scan. Wiktionary’s Proto-Semitic page sets Egyptian jmn “right, west” beside *yamīn-; not entered (not Semitic, and no loan). The gentilic יְמִינִי “Benjamite” (j.bs.ad) has moved out of this entry to its own name entry, names/yemiyniy.json. Open questions: (2) whether the “honour, favour” sense should carry Arabic yumn “good fortune”, which is the Arabic root’s own development; (3) the doctrine “seated-at-the-right-hand” states the Christ’s distinctness from Yahweh and the “until” of his session from the verses; check the framing."
+  "note": "Drafted 2026-11-13 for Numbers 10 (תֵּימָנָה, Num 10:6); Leviticus 23 has no word of this root. Root key ימנ, as the database keys it. Words: יָמִין (j.bs.ab), יְמָנִי (j.bs.af), תֵּימָן (j.bs.aj), the hiphil יָמַן (j.bs.ae), with the Peshitta’s ܝܡܝܢܐ and ܬܝܡܢܐ (SEDRA root 827, lexemes 1389 and 1391; verses located in the BFBS word list). Not named: j.bs.ac, BDB’s adjective יְמִינִי “right”, the Kethiv of יְמָנִי (Ezk 4:6; 2Ch 3:17): the database files the same twelve יְמִינִי tokens under j.bs.ac, j.bs.ad and j.bs.ah, so only j.bs.ad is named, and its count includes three plain “my right hand” tokens (Psa 73:23; 137:5; Jer 22:24), which are cited under יָמִין. Left out, as names (the task named none and no people are added): יָמִין Jamin (j.bs.ag; Simeon’s son, Gen 46:10; also 1Ch 2:27 and the Levite of Neh 8:7), whose key the database also hangs on many plain יָמִין “right” tokens; the gentilic יָמִינִי Jaminite (j.bs.ah, Num 26:12); יִמְנָה Imnah (j.bs.ai, Asher’s son) and Imnite; תֵּימְנִי Temeni (j.bs.am, 1Ch 4:6); תֵּימָן Teman (j.bs.ak), Eliphaz’s son and an Edomite chief (Gen 36:11, 15, 42) and the Edomite region named from him (Jer 49:7, 20; Amo 1:12; Oba 1:9), a person and a place; and the gentilic תֵּימָנִי Temanite (j.bs.al; Eliphaz of Job). Zero-token cross-references a.dy.au, w.aj.an, w.an.ai and w.az.ag are not listed. Isa 30:21 תַאֲמִינוּ is entered under the hiphil “go right” for its pairing with תַשְׂמְאִילוּ, though the database also files it under אָמַן (a.dy.aa). Hab 3:3 is cited under “south” with a note that it may be Teman of Edom. The Peshitta’s verb ܝܡܢ “greet with the right hand” (SEDRA lexeme 1390) has no New Testament use and is not entered; Act 23:23 ܝܡܝܢܐ (for δεξιολάβοι, spearmen) is not cited. Not consulted: Dillmann and Leslau for Ge’ez yamān (entered from Anderson–Moser and Wiktionary only); Payne Smith and Brockelmann for Syriac (Wiktionary gives ܝܡܝܢܐ also “pledge, oath, compact”, which Gal 2:9 bears out); CAD for imnu and imittu; DULAT for Ugaritic; Krahmalkov for a Phoenician ymn (none found by search). The Segert page (188) is read from the OCR text between the page 187 and 189 running heads; check against the scan. Egyptian jmn “right, west” (TLA tla26080) is entered as possible Afroasiatic kin on יָמִין and יְמָנִי. The gentilic יְמִינִי “Benjamite” (j.bs.ad) has moved out of this entry to its own name entry, names/yemiyniy.json. Open questions: (2) whether the “honour, favour” sense should carry Arabic yumn “good fortune”, which is the Arabic root’s own development; (3) the doctrine “seated-at-the-right-hand” states the Christ’s distinctness from Yahweh and the “until” of his session from the verses; check the framing."
 }
