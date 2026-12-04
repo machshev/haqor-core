@@ -3,7 +3,7 @@
   "root": "תחש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "covering hide",
   "summary": "An animal named for the hides used as the tent's outer covering. The passage leaves the species uncertain.",
   "words": [
@@ -39,9 +39,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-dushu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-dushu",
+      "lang": "akk",
+      "form": "dušû",
+      "translit": "dušû",
+      "gloss": "a leather material, possibly with beadwork",
+      "relation": "possible",
+      "note": "Neo-Assyrian spellings include tuhšê and duhšî. Dalley compares the Akkadian material name with the Hebrew covering and footwear, proposing beadwork as their common feature. The comparison leaves the material’s precise identification open.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000014570, dušû [untanned leather] N",
+          "url": "https://oracc.museum.upenn.edu/atae/cbd/akk/x000014570.html"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
