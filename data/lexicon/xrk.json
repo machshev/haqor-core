@@ -3,7 +3,7 @@
   "root": "שרכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "remainder",
   "summary": "The others left after some members of a group have been singled out.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01992"
       ]
     },
     {
@@ -51,9 +54,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01992"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01992",
+      "lang": "arc",
+      "form": "שַׁרְכָּא",
+      "translit": "šarkā",
+      "gloss": "rest, remainder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁרְכָּא (U01992), Second Targum to Esther 9:16, Lagarde edition"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

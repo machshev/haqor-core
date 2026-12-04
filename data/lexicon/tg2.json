@@ -3,7 +3,7 @@
   "root": "תגא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "diadem, crown",
   "summary": "A Syriac noun for a diadem, the band of a king’s head-dress. The dragon wears seven diadems on his seven heads and the beast ten on its ten horns; the one called Faithful and True has many diadems on his head.",
   "words": [
@@ -38,10 +38,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-v00080"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00080",
+      "lang": "arc",
+      "form": "תָּגָא",
+      "translit": "tāgā",
+      "gloss": "crown",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תָּגָא (V00080), Targum to Song of Songs 3:11 and Second Targum to Esther 2:17, shared Iranian word"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1948, lexeme 3355 (crown, diadem); Greek διάδημα in all three verses, while στέφανος, the wreath of victory (4:4 and elsewhere), is rendered כְּלִילָא (kll). Payne Smith gives a diadem, the band or fillet beneath the crown, a Persian king’s head-dress (OCR, page not checked), and Wiktionary derives the word from Middle Persian tāg; keyed by SEDRA’s root. Gender m from SEDRA. Cognates not gathered."
 }

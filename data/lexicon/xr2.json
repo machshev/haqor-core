@@ -3,7 +3,7 @@
   "root": "שרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "paralytic, meal",
   "summary": "One word describes someone who cannot move freely. Another names the meal made ready for the wedding guests. Their connection is unclear.",
   "words": [
@@ -51,9 +51,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01071"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01071",
+      "lang": "arc",
+      "form": "שֵׁירוּתָא",
+      "translit": "šērūṯā",
+      "gloss": "meal, refreshment",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שֵׁירוּתָא ³ (U01071), Palestinian Targum to Genesis 29:22 and 18:5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

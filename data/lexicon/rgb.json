@@ -3,7 +3,7 @@
   "root": "רגב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "clod of earth",
   "summary": "A compact lump of soil. Clods cover the dead in the valley and stick together when the dust hardens.",
   "words": [
@@ -31,9 +31,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00157"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00157",
+      "lang": "arc",
+      "form": "רִגְבָּא",
+      "translit": "rigbā",
+      "gloss": "clod, boulder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִגְבָּא (T00157), Leviticus Rabbah 18 and Ecclesiastes Rabbah on 12:6, boulders of Tiberias"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

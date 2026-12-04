@@ -3,7 +3,7 @@
   "root": "תננא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "smoke",
   "summary": "The cloud that rises from burning. Peter quotes the prophecy that places smoke alongside blood and fire.",
   "words": [
@@ -25,9 +25,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-v00753"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00753",
+      "lang": "arc",
+      "form": "תְּנָן",
+      "translit": "tənān",
+      "gloss": "smoke, vapor",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּנָן (V00753), Targum Onkelos to Genesis 19:28 and Exodus 19:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

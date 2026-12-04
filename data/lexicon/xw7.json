@@ -3,7 +3,7 @@
   "root": "שוח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "bow down, sink; (Syriac) melt",
   "summary": "שׁוּחַ describes sinking or bowing down. Psalm 44 uses its form for the nation's soul bowed to the dust under oppression. The Syriac verb is also to melt: the elements will melt as they burn in the day of God.",
   "words": [
@@ -54,6 +54,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00368"
       ]
     },
     {
@@ -80,6 +83,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00368"
       ]
     },
     {
@@ -173,7 +179,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00368",
+      "lang": "arc",
+      "form": "שׁוּחָה",
+      "translit": "šūḥā",
+      "gloss": "pit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּחָה ² (U00368), Targum to Psalm 94:13, manuscript variant šaḥtā"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Psalm's שָׁחָה is kept under root שוח as keyed by the corpus. The Syriac שָח “melt” (2Pe 3:12, SEDRA lexeme 3145) was added 2026-12-01. SEDRA files it under a root of its own (1828 שח) apart from אַשִיח “dare” (1852 שוח), but Payne Smith (s.v. ܫܚ, ܫܘܚ) gives one verb: peal “melt, waste away”, aphel “melt, cause to waste” and “presume, defy”; so it is entered here beside אַשִיח, not as a root שח of its own. How melting joins the Hebrew sinking down is not established; Targumic שׁוּחַ “sink down” (Jastrow s.v. שׁוּחַ) is a lead."
 }

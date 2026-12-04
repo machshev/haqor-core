@@ -3,7 +3,7 @@
   "root": "זע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shake, disturb",
   "summary": "A person can be troubled inwardly, and the earth or sea can be violently shaken. The noun names the resulting disturbance.",
   "words": [
@@ -54,6 +54,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00388"
       ]
     },
     {
@@ -92,9 +95,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00388"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00388",
+      "lang": "arc",
+      "form": "זִיעַ",
+      "translit": "zīaʿ",
+      "gloss": "earthquake, trembling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זִיעַ (G00388), Targums to Amos 1:1 and Isaiah 21:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

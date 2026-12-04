@@ -3,7 +3,7 @@
   "root": "רוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "drunkard",
   "summary": "A person habitually given to excessive drinking.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00360"
       ]
     },
     {
@@ -49,6 +52,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00360"
       ]
     },
     {
@@ -68,9 +74,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00360"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00360",
+      "lang": "arc",
+      "form": "רַוֵּי",
+      "translit": "rawwē",
+      "gloss": "drunk, drunkard",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רַוֵּי (T00360), Targums to 1 Kings 16:9 and 1 Samuel 1:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

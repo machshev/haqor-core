@@ -3,7 +3,7 @@
   "root": "שטה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "acacia",
   "summary": "The tree supplying timber for the ark, its carrying poles and the dwelling's frames.",
   "words": [
@@ -39,9 +39,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00880"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00880",
+      "lang": "arc",
+      "form": "שִׁיטָּא",
+      "translit": "šīṭṭā",
+      "gloss": "acacia",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁיטָּא (U00880), Palestinian Targum to Exodus 25:10 and Bava Batra 80b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

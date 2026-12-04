@@ -3,7 +3,7 @@
   "root": "קש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "elder",
   "summary": "A senior member of the community, especially one exercising authority.",
   "words": [
@@ -72,6 +72,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s02251"
       ]
     },
     {
@@ -103,9 +106,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s02251"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s02251",
+      "lang": "arc",
+      "form": "קַשִּׁישׁ",
+      "translit": "qaššīš",
+      "gloss": "old, elder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַשִּׁישׁ (S02251), Targums to Job 3:18 and 1 Kings 2:22, Bava Metzia 60b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

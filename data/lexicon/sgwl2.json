@@ -3,7 +3,7 @@
   "root": "סגולא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "cluster of grapes",
   "summary": "A Syriac noun for a cluster of grapes. The angel from the altar calls to the one with the sharp sickle to gather the clusters of the vine of the earth, for its grapes are ripe.",
   "words": [
@@ -35,10 +35,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00110"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00110",
+      "lang": "arc",
+      "form": "סְגוֹל",
+      "translit": "səgōl",
+      "gloss": "cluster of grapes",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְגוֹל (O00110), Fragment Targum to Numbers 13:23 and Jerusalem Talmud Peah 7, 20b"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1234, lexeme 2069 (cluster), used once in the New Testament (Rev 14:18), keyed by SEDRA’s root. Its three letters would key it סגל, the root of סְגֻלָּה, treasured possession (sgl), but nothing ties a cluster to treasure; Wiktionary compares Hebrew אֶשְׁכּוֹל (2xkwl), whose letters do not answer to it (ס for שׁ, ג for כ). Left apart until a cognate settles it. Gender m from SEDRA. Cognates not gathered."
 }

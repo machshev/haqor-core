@@ -3,7 +3,7 @@
   "root": "רז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mystery, secret",
   "summary": "Something hidden that must be revealed. God makes the king's dream and its meaning known to Daniel in a night vision.",
   "words": [
@@ -56,9 +56,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00460"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00460",
+      "lang": "arc",
+      "form": "רָז",
+      "translit": "rāz",
+      "gloss": "secret",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רָז ² (T00460), Targums to Isaiah 24:16 and Amos 3:7, the Iranian noun in Jewish Aramaic"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

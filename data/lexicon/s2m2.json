@@ -3,7 +3,7 @@
   "root": "סאמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "silver",
   "summary": "The metal carried as money alongside gold and copper.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00683"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00683",
+      "lang": "arc",
+      "form": "סִימָא",
+      "translit": "sīmā",
+      "gloss": "silver",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִימָא I (O00683), Targums to Psalm 12:7 and Proverbs 10:20, Jastrow compares Persian sīm"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

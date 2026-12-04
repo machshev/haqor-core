@@ -3,7 +3,7 @@
   "root": "סגפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "afflicted",
   "summary": "Suffering a bodily impairment. Jesus includes the afflicted among those to be invited to a feast.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00164"
       ]
     },
     {
@@ -49,9 +52,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00164"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00164",
+      "lang": "arc",
+      "form": "סְגַף",
+      "translit": "səgap̄",
+      "gloss": "afflict",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְגַף (O00164), Palestinian Targum to Genesis 15:13 and Targum to Psalm 90:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

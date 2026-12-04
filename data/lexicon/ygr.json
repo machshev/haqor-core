@@ -3,7 +3,7 @@
   "root": "יגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "heap, afraid",
   "summary": "The first element of Laban’s Aramaic name for the heap of stones. Jacob gives it a Hebrew name that likewise calls it a heap of witness.",
   "words": [
@@ -27,6 +27,9 @@
       ],
       "bdb": [
         "xj.aa.ac"
+      ],
+      "cognate_ids": [
+        "arc-j00091"
       ]
     },
     {
@@ -90,6 +93,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-j00091",
+      "lang": "arc",
+      "form": "יְגָר",
+      "translit": "yəgār",
+      "gloss": "hill, heap of stones",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְגָר (J00091), Targum to Jeremiah 26:18, plural"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

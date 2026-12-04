@@ -3,7 +3,7 @@
   "root": "שגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "offspring; (Syriac) heat, kindle",
   "summary": "The young born to livestock, of which the first male belongs to Yahweh. A Syriac verb of the same spelling is to heat a furnace (Rev 9:2).",
   "words": [
@@ -58,10 +58,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00235"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00235",
+      "lang": "arc",
+      "form": "שְׁגַר",
+      "translit": "šəgar",
+      "gloss": "heat, kindle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁגַר II (U00235), Targum to Ezekiel 39:9 and Shabbat 109b, heating an oven"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: שגַֿר “kindled (be kindled)” (SEDRA lexeme 3119, root 1816 שגר; Rev 9:2). The Syriac שגַֿר “heat, kindle (a furnace)” shares only the spelling with the Hebrew שֶׁגֶר; no link is shown."
 }

@@ -3,7 +3,7 @@
   "root": "תפלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "phylacteries",
   "summary": "The devotional objects worn on the person that Jesus says some make conspicuously broad.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-v00835"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00835",
+      "lang": "arc",
+      "form": "תְּפִלֵּי",
+      "translit": "təpillē",
+      "gloss": "phylacteries",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּפִלֵּי (V00835), Jastrow on the Aramaic plural for phylacteries bound on the arm and head"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "קינ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "Kain, lament, spear",
   "summary": "Balaam addresses the Kenites as Kain. David sings a lament over the dead. In the account of Ishbi-benob the same consonants designate his spear. The relationship among these uses is uncertain.",
   "words": [
@@ -122,9 +122,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s01040"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s01040",
+      "lang": "arc",
+      "form": "קֵינַי",
+      "translit": "qēnay",
+      "gloss": "metalworker, silversmith",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קֵינַי (S01040), Targums to Jeremiah 10:9 and Judges 17:4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
