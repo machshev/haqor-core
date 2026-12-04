@@ -3,7 +3,7 @@
   "root": "ארשׂ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "be betrothed",
   "summary": "To be pledged in marriage. The law describes a young woman who has yet to be pledged to a man.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-erishu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-erishu",
+      "lang": "akk",
+      "form": "ērišu",
+      "translit": "ērišu",
+      "gloss": "bridegroom",
+      "relation": "possible",
+      "note": "The Akkadian noun names the man entering a marriage, while the Hebrew verb describes the pledge.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000090190, ērišu [bridegroom] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

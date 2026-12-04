@@ -3,7 +3,7 @@
   "root": "אנכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "plumb line",
   "summary": "Amos sees the Lord holding this object beside a wall. The wall suggests a plumb line, though the vision leaves the material and use of the object unstated.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-annaku"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-annaku",
+      "lang": "akk",
+      "form": "annaku",
+      "translit": "annaku",
+      "gloss": "tin, lead",
+      "relation": "possible",
+      "note": "A shared metal name could account for the Hebrew name of a plumb weight. Amos 7:7–8 does not specify the metal.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000020130, annaku [tin] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

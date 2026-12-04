@@ -3,7 +3,7 @@
   "root": "חשל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "lag behind, shatter",
   "summary": "To lag behind a traveling group. The participle identifies the weary people at Israel’s rear whom Amalek struck. In Aramaic the verb describes what iron does to other materials.",
   "words": [
@@ -60,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-hashalu"
       ]
     },
     {
@@ -106,7 +109,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-hashalu",
+      "lang": "akk",
+      "form": "ḫašālu",
+      "translit": "ḫašālu",
+      "gloss": "crush",
+      "relation": "cognate",
+      "note": "The verb compares with the crushing of the image's material in Daniel 2:40.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000023700, ḫašālu [crush] V"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Syriac verb of the root (SEDRA 1180) is glossed “forge”, unused in the New Testament; חֵשלתָּא “ornament” (1Pe 3:3) may be worked metal, beaten out as iron shatters in Dan 2:40. Not established."
 }

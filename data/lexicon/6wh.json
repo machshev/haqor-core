@@ -3,7 +3,7 @@
   "root": "טוה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "spin yarn",
   "summary": "Women spin fiber into thread for the dwelling. The noun designates the resulting yarn.",
   "words": [
@@ -36,6 +36,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tamu"
       ]
     },
     {
@@ -58,9 +61,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tamu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tamu",
+      "lang": "akk",
+      "form": "ṭamû",
+      "translit": "ṭamû",
+      "gloss": "spin",
+      "relation": "cognate",
+      "note": "The verb names the work that produces the Hebrew yarn.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000023460, ṭamû [spin] V"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

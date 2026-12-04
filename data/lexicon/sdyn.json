@@ -3,7 +3,7 @@
   "root": "סדינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "linen garment",
   "summary": "An item of clothing offered as a stake in Samson’s riddle, alongside a change of clothes.",
   "words": [
@@ -31,6 +31,9 @@
       ],
       "bdb": [
         "o.aj.ae"
+      ],
+      "cognate_ids": [
+        "akk-saddinu"
       ]
     },
     {
@@ -55,9 +58,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-saddinu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-saddinu",
+      "lang": "akk",
+      "form": "saddinu",
+      "translit": "saddinu",
+      "gloss": "a tunic",
+      "relation": "possible",
+      "note": "The two languages share a garment name. The direction of borrowing is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000036920, saddinu [(a tunic)] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

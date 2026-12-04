@@ -3,7 +3,7 @@
   "root": "מלצר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "steward",
   "summary": "The attendant put in charge of the four Judean youths. Daniel asks him to oversee a trial of their diet.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-massaru"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-massaru",
+      "lang": "akk",
+      "form": "maṣṣaru",
+      "translit": "maṣṣaru",
+      "gloss": "guard",
+      "relation": "possible",
+      "note": "The proposed loan suits the responsibility given to the attendant in Daniel 1:11.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000012810, maṣṣaru [guard] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

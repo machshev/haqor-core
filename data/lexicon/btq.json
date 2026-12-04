@@ -3,7 +3,7 @@
   "root": "בתק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cut down",
   "summary": "To cut or hack someone with a blade. The assembled attackers wield swords against Jerusalem.",
   "words": [
@@ -32,9 +32,27 @@
       ],
       "bdb": [
         "b.do.aa"
+      ],
+      "cognate_ids": [
+        "akk-bataqu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-bataqu",
+      "lang": "akk",
+      "form": "batāqu",
+      "translit": "batāqu",
+      "gloss": "cut off",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021690, batāqu [cut off] V"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

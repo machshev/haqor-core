@@ -3,7 +3,7 @@
   "root": "אחל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "amethyst stone",
   "summary": "The last stone in the breastpiece's third row, traditionally identified as amethyst.",
   "words": [
@@ -31,9 +31,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-khenmet"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-khenmet",
+      "lang": "egy",
+      "form": "ḫnm.t",
+      "translit": "ḫnm.t",
+      "gloss": "jasper, a red ornamental stone",
+      "relation": "loan",
+      "note": "Ayil proposes that the Hebrew borrowed this Egyptian gemstone name. This would identify the breastpiece stone as red jasper. Its traditional identification as amethyst follows the Greek rendering.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla118140, ḫnm.t, Wb 3, 294.4–8"
+        },
+        {
+          "source": "ayil-2024",
+          "locator": "chapter 11, ʾaḥlāmā—Red Jasper, §1 Phonology"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

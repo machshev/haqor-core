@@ -3,7 +3,7 @@
   "root": "אברכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "make way, bow the knee",
   "summary": "A public acclamation before Joseph’s chariot marking his new authority in Egypt. The precise wording of the cry is uncertain.",
   "words": [
@@ -26,9 +26,52 @@
       ],
       "bdb": [
         "a.ar.aa"
+      ],
+      "cognate_ids": [
+        "akk-abarakku",
+        "phn-hbrk"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-abarakku",
+      "lang": "akk",
+      "form": "abarakku",
+      "translit": "abarakku",
+      "gloss": "steward",
+      "relation": "possible",
+      "note": "If the cry before Joseph's chariot announces his office, the Akkadian title offers a parallel. Genesis 41:43 leaves the sense of the cry open.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000065300, abarakku [steward] N"
+        },
+        {
+          "source": "lipinski-abrek",
+          "locator": "pp. 273–278, Karatepe and Çineköy inscriptions and the comparison with Genesis 41:43"
+        }
+      ]
+    },
+    {
+      "id": "phn-hbrk",
+      "lang": "phn",
+      "form": "𐤄𐤁𐤓𐤊",
+      "translit": "hbrk",
+      "gloss": "steward (proposed reading)",
+      "relation": "possible",
+      "note": "The consonants occur in the opening titulary of Azatiwada at Karatepe. The reading as an office and the connection with the cry before Joseph are disputed.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "KAI 26 A I 1, ʾnk ʾztwd hbrk bʿl"
+        },
+        {
+          "source": "lipinski-abrek",
+          "locator": "pp. 273–278, Karatepe and Çineköy inscriptions and the comparison with Genesis 41:43"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

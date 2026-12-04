@@ -3,7 +3,7 @@
   "root": "חצב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalms",
     "creation",
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-hasabu"
       ]
     },
     {
@@ -61,10 +64,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-hasabu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-hasabu",
+      "lang": "akk",
+      "form": "haṣābu",
+      "translit": "haṣābu",
+      "gloss": "break off",
+      "relation": "cognate",
+      "note": "The Hebrew stoneworker cuts material away from the rock.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000061840, haṣābu [break off] V"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalms 21–30."
 }

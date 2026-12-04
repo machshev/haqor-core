@@ -3,7 +3,7 @@
   "root": "לפד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "torch",
   "summary": "A burning light. A flaming torch passes between the pieces of the animals Abram prepared.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "l.bv.ab"
+      ],
+      "cognate_ids": [
+        "akk-diparu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-diparu",
+      "lang": "akk",
+      "form": "dipāru",
+      "translit": "dipāru",
+      "gloss": "torch",
+      "relation": "possible",
+      "note": "Both nouns name a torch. A connection would require reordering the consonants and an interchange of r and l.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000041490, dipāru [torch] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "סגנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "official",
   "summary": "A person holding governing authority. The report to Ezra names officials among those implicated in intermarriage.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shaknu"
       ]
     },
     {
@@ -66,9 +69,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shaknu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-shaknu",
+      "lang": "akk",
+      "form": "šaknu",
+      "translit": "šaknu",
+      "gloss": "governor",
+      "relation": "loan",
+      "note": "The Akkadian title passed into Aramaic and Hebrew as a term for an appointed official.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000034490, šaknu [governor] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

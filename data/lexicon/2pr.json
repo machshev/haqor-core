@@ -3,7 +3,7 @@
   "root": "אפר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "ashes",
   "summary": "The fine residue left by burning. Abraham pairs ashes with dust when describing his lowly standing before the Lord.",
   "words": [
@@ -53,9 +53,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-aparu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-aparu",
+      "lang": "akk",
+      "form": "apāru",
+      "translit": "apāru",
+      "gloss": "cover the head, put on headgear",
+      "relation": "possible",
+      "note": "The Hebrew cloth covers the prophet's eyes in 1 Kings 20:38, 41.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000027090, apāru [cover the head] V"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

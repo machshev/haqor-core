@@ -3,7 +3,7 @@
   "root": "אוי",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "woe",
   "summary": "A cry over the calamity that has overtaken someone, here addressed to defeated Moab.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ua"
       ]
     },
     {
@@ -55,9 +58,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ua"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ua",
+      "lang": "akk",
+      "form": "ūʾa",
+      "translit": "ūʾa",
+      "gloss": "woe!",
+      "relation": "possible",
+      "note": "The cries express distress in both languages. Their expressive form leaves common descent uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017220, ūʾa [woe!] J"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
