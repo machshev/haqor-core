@@ -3,7 +3,7 @@
   "root": "ערס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "dough",
   "summary": "The prepared grain mixture from which a loaf is set apart as a first contribution.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-barley"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-barley",
+      "lang": "syc",
+      "form": "ܐܪܣܢܐ",
+      "translit": "ʾarsānā",
+      "gloss": "hulled barley",
+      "relation": "possible",
+      "note": "Klein compares a Syriac grain preparation. The initial Syriac consonant differs, and the meaning is closest to the interpretation of the Hebrew as coarse meal.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "עֲרִיסָה II, P01092"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "חשח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "need, requirement",
   "summary": "The priests and the temple have needs for which the royal treasury is to provide.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-need"
       ]
     },
     {
@@ -51,6 +54,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-need"
       ]
     },
     {
@@ -79,6 +85,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-need"
       ]
     },
     {
@@ -185,6 +194,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-need",
+      "lang": "akk",
+      "form": "hašāhu",
+      "translit": "hašāhu",
+      "gloss": "need, desire",
+      "relation": "cognate",
+      "note": "The Akkadian verb parallels the need expressed in Daniel and the two nouns for requirements in Ezra.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000046540, hašāhu; cf. BDB s.v. חֲשַׁח"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

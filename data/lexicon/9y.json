@@ -3,7 +3,7 @@
   "root": "צי",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "ship",
   "summary": "A seagoing vessel. The oracle pictures ships coming from the coast of Kittim.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-riverboat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-riverboat",
+      "lang": "egy",
+      "form": "ḏꜣ.y",
+      "translit": "ḏꜣy",
+      "gloss": "large riverboat",
+      "relation": "possible",
+      "note": "Noonan proposes that Hebrew borrowed the Egyptian boat name. The reading of Numbers 24:24 itself is disputed: an alternative interpretation derives the Hebrew word from יצא and understands a military expedition.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "181770, Wb 5, 515.6"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "p. 189, צִי"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
