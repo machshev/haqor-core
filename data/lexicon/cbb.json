@@ -3,7 +3,7 @@
   "root": "שׂבב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "flame",
   "summary": "The visible blaze of a fire. It kills the men who approach the furnace and figures in the vision of the fiery throne.",
   "words": [
@@ -32,9 +32,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shabba",
+        "akk-shababu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shabba",
+      "lang": "ar",
+      "form": "شَبَّ",
+      "translit": "šabba",
+      "gloss": "blaze, kindle a fire",
+      "relation": "cognate",
+      "note": "The fire sense of the Arabic verb corresponds to the Hebrew flame noun.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1492, root شب, شَبَّ (n21521)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shababu",
+      "lang": "akk",
+      "form": "šabābu",
+      "translit": "šabābu",
+      "gloss": "glow",
+      "relation": "possible",
+      "note": "Klein compares the Akkadian verb with the family of the Hebrew flame noun.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000123020, šabābu [glow]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "תפפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "timbrel, beat",
   "summary": "תֹּף is a hand drum or tambourine used with singing and dancing. The denominative verb תָּפַף means to beat or play the timbrel.",
   "words": [
@@ -34,6 +34,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-duff"
       ]
     },
     {
@@ -78,8 +81,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-duff"
       ]
     }
   ],
-  "note": "The zero-token spelling key w.bi.ah is a cross-reference for תֹּף. No unrelated cognate has been assigned."
+  "note": "The zero-token spelling key w.bi.ah is a cross-reference for תֹּף. No unrelated cognate has been assigned.",
+  "cognates": [
+    {
+      "id": "ar-duff",
+      "lang": "ar",
+      "form": "دُفٌّ",
+      "translit": "duff",
+      "gloss": "frame drum, tambourine",
+      "relation": "possible",
+      "note": "The similar drum names have also been explained as imitations of their sound.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 888, root دف, دُفٌّ (n12676)"
+        }
+      ]
+    }
+  ]
 }

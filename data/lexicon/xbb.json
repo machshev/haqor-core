@@ -3,7 +3,7 @@
   "root": "שבב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "flame, splinters",
   "summary": "Job speaks of a dying flame. Hosea uses the plural noun for the fragments of a broken idol. The connection between the words is uncertain.",
   "words": [
@@ -27,6 +27,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shabba",
+        "akk-shababu"
       ]
     },
     {
@@ -52,6 +56,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shabba",
+      "lang": "ar",
+      "form": "شَبَّ",
+      "translit": "šabba",
+      "gloss": "blaze, kindle a fire",
+      "relation": "cognate",
+      "note": "The comparison belongs to the word for flame.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1492, root شب, شَبَّ (n21521)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shababu",
+      "lang": "akk",
+      "form": "šabābu",
+      "translit": "šabābu",
+      "gloss": "glow",
+      "relation": "possible",
+      "note": "The comparison concerns the glowing flame.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000123020, šabābu [glow]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

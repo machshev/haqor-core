@@ -1,5 +1,24 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ghaytala",
+      "lang": "ar",
+      "form": "غَيْطَلَةٌ",
+      "translit": "ġayṭala",
+      "gloss": "thick darkness of night",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The sense is close, but the order of ṭ and l is reversed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2271, root غطل, غَيْطَلَةٌ (n32065)"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "darkness",
@@ -11,7 +30,7 @@
   "tags": [
     "darkness"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "words": [
     {
       "gender": "f",
@@ -37,7 +56,10 @@
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "cognate_ids": [
+        "ar-ghaytala"
+      ]
     }
   ]
 }

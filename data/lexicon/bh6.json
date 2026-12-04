@@ -3,7 +3,7 @@
   "root": "בהט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "decorative stone",
   "summary": "A costly material laid in the palace pavement among other ornamental stones. Its identification as porphyry is uncertain.",
   "words": [
@@ -27,9 +27,28 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-baht"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-baht",
+      "lang": "ar",
+      "form": "بَهْتٌ",
+      "translit": "baht",
+      "gloss": "a kind of stone",
+      "relation": "possible",
+      "note": "Lane gives a mineral sense without identifying the stone. Hebrew has final ṭ where Arabic has t.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 264, root بهت, بَهْتٌ (n3387)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אפדנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "palace, royal pavilion",
   "summary": "The royal residence is pictured as tents pitched between the seas and the holy mountain.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fadan"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-fadan",
+      "lang": "ar",
+      "form": "فَدَنٌ",
+      "translit": "fadan",
+      "gloss": "lofty pavilion, palace",
+      "relation": "loan",
+      "note": "Klein traces the Arabic word through Aramaic to the Iranian palace term.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2353, root فدن, فَدَنٌ (n33277)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "ישפה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "jasper stone",
   "summary": "The last stone of the breastpiece's fourth row, traditionally called jasper. The Syriac יַשפֵּה is the jasper of the throne and of the new Jerusalem (Rev 4:3; 21:11, 18–19).",
   "words": [
@@ -31,6 +31,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yashb",
+        "akk-yashpu"
       ]
     },
     {
@@ -77,10 +81,45 @@
             "jasper-stone"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yashb",
+        "akk-yashpu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-yashb",
+      "lang": "ar",
+      "form": "يَشْبٌ",
+      "translit": "yašb",
+      "gloss": "jasper",
+      "relation": "loan",
+      "note": "Lane reports Persian yašm as the immediate source of the Arabic form.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2978, root يشب, يَشْبٌ (n42482)"
+        }
+      ]
+    },
+    {
+      "id": "akk-yashpu",
+      "lang": "akk",
+      "form": "yašpû",
+      "translit": "yašpû",
+      "gloss": "jasper",
+      "relation": "loan",
+      "note": "The Akkadian forms attest the circulating stone name both with and without initial y.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000033590, yašpû [jasper], compare cmawro x000019070 ašpû"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: יַשפֵּה “jasper” (SEDRA lexeme 1435, root 855 ישפה; Rev 21:11, 21:18, 21:19, 4:3)."
 }

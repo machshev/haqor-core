@@ -3,7 +3,7 @@
   "root": "פשׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "spread",
   "summary": "To extend over a larger area. The priest compares an affected patch with its earlier appearance to see whether it has spread.",
   "words": [
@@ -100,9 +100,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fasha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-fasha",
+      "lang": "ar",
+      "form": "فَشَا",
+      "translit": "fašā",
+      "gloss": "spread, become widespread",
+      "relation": "cognate",
+      "note": "The Arabic verb applies to matters such as news becoming widely known. Hebrew applies it to the spread of a skin condition.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2402, root فشو, فَشَا (n33942)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
