@@ -3,7 +3,7 @@
   "root": "אולי",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "perhaps",
   "summary": "Marks a possibility. Abraham repeatedly asks whether the city might contain a smaller number of righteous people.",
   "words": [
@@ -70,9 +70,28 @@
       ],
       "bdb": [
         "a.by.aa"
+      ],
+      "cognate_ids": [
+        "arc-alwai"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-alwai",
+      "lang": "arc",
+      "form": "אַלְוַאי",
+      "translit": "ʾalway",
+      "gloss": "would that, if only",
+      "relation": "possible",
+      "note": "The Targum uses the wish particle where Moses voices a hope with אוּלַי in Exodus 32:30. The formation of the Hebrew particle is uncertain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַלְוַאי (A01796), Targum to Exodus 16:3 and 32:30"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

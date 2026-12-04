@@ -3,7 +3,7 @@
   "root": "טושׂ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "swoop",
   "summary": "An eagle’s swift downward rush toward its prey illustrates the speed with which Job’s days pass.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tus"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tus",
+      "lang": "arc",
+      "form": "טוּס",
+      "translit": "ṭūs",
+      "gloss": "fly",
+      "relation": "cognate",
+      "note": "Hebrew ś corresponds to Aramaic s in this verb of flight.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טוּס ² (I00190), Targum to Job 5:7 and 39:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

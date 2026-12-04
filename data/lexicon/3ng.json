@@ -3,7 +3,7 @@
   "root": "ענג",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "take delight",
   "summary": "To delight oneself, especially in Yahweh.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-anneg"
       ]
     },
     {
@@ -58,7 +61,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-anneg"
+      ]
     },
     {
       "lemma": "עָנֹג",
@@ -83,6 +89,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-anneg"
       ]
     },
     {
@@ -109,8 +118,28 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-anneg"
+      ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage.",
+  "cognates": [
+    {
+      "id": "arc-anneg",
+      "lang": "arc",
+      "form": "עַנֵּיג",
+      "translit": "ʿannēg",
+      "gloss": "enjoy comfort, take pleasure",
+      "relation": "cognate",
+      "note": "The Aramaic passage pictures someone enjoying rivers of balsam oil.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲנַג (P00949), pael עַנֵּיג, Taanit 25a"
+        }
+      ]
+    }
+  ]
 }

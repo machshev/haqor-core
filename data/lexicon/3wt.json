@@ -3,7 +3,7 @@
   "root": "עות",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pervert, sustain, injustice",
   "summary": "To bend justice out of its proper course or to wrong a person. Bildad asks whether God could distort what is right. The noun names the wrong for which a sufferer seeks judgment.",
   "words": [
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-awat"
       ]
     },
     {
@@ -89,9 +92,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-awat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-awat",
+      "lang": "arc",
+      "form": "עֲוַת",
+      "translit": "ʿăwaṯ",
+      "gloss": "wrong, oppress, act perversely",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲוַת (P00377), Targum to Psalm 119:78 and Berakhot 14b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "עצל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be sluggish, hang back, lazy, sluggard",
   "summary": "To delay taking action. The returning Danite scouts urge their brothers to stop holding back and go take possession of the land.",
   "words": [
@@ -32,6 +32,9 @@
       ],
       "bdb": [
         "p.ep.aa"
+      ],
+      "cognate_ids": [
+        "arc-atla"
       ]
     },
     {
@@ -105,6 +108,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-atla"
       ]
     },
     {
@@ -127,6 +133,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-atla"
       ]
     },
     {
@@ -149,9 +158,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-atla"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-atla",
+      "lang": "arc",
+      "form": "עַטְלָא",
+      "translit": "ʿaṭlā",
+      "gloss": "lazy, laggard",
+      "relation": "cognate",
+      "note": "Aramaic ṭ corresponds to Hebrew ṣ in the word for a sluggard.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עַטְלָא (P00458), Targum to Proverbs 10:26, 15:19 and 22:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

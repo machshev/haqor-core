@@ -3,7 +3,7 @@
   "root": "חרק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "tags": [
     "psalm-35"
   ],
@@ -43,6 +43,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-haraq"
       ]
     },
     {
@@ -82,6 +85,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-haraq"
       ]
     },
     {
@@ -107,10 +113,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-haraq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-haraq",
+      "lang": "arc",
+      "form": "חֲרַק",
+      "translit": "ḥăraq",
+      "gloss": "gnash the teeth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַק (H01761), Jerusalem Talmud, Kilayim 9, 32c"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 35 coverage."
 }
