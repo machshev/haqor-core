@@ -3,7 +3,7 @@
   "root": "קנצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "end, limit",
   "summary": "Bildad’s impatient opening concerns putting a limit to words. The noun is rare and its sense here is disputed.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qtsa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qtsa",
+      "lang": "arc",
+      "form": "קצא",
+      "translit": "qiṣṣā",
+      "gloss": "end",
+      "relation": "possible",
+      "note": "The comparison depends on understanding the difficult form as ends and explaining the nun as secondary. The snare interpretation has also been proposed.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "קנץ, Job 18:2, on dissimilation of the doubled consonant in קץ. Compare BDB p. 892, קצץ, Aramaic קצא."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

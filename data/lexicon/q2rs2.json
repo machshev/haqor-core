@@ -3,7 +3,7 @@
   "root": "קארסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "war",
   "summary": "Armed conflict, in the warning about hearing reports of wars.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-kairos"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-kairos",
+      "lang": "grc",
+      "form": "καιρός",
+      "translit": "kairós",
+      "gloss": "appointed time, occasion",
+      "relation": "loan",
+      "note": "Syriac uses the borrowed word for a critical occasion, danger, and conflict. The war sense in Matthew 24:6 belongs to Syriac.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܩܐܪܣܐ, etymology and senses 1–5, referring to CAL qyrs and Payne Smith."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
