@@ -3,7 +3,7 @@
   "root": "אות",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "consent",
   "summary": "To agree to another party’s terms. Jacob’s sons offer conditional agreement to intermarriage with the men of Shechem.",
   "words": [
@@ -40,9 +40,28 @@
       ],
       "bdb": [
         "a.ce.aa"
+      ],
+      "cognate_ids": [
+        "akk-ittu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ittu",
+      "lang": "akk",
+      "form": "ittu",
+      "translit": "ittu",
+      "gloss": "sign, agreed point",
+      "relation": "possible",
+      "note": "Dershowitz and Pat-El connect the Hebrew verb for reaching agreement with the noun for a pronouncement or sign and compare Akkadian ittu. The link depends on their account of the Hebrew verb.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005860, ittu[sign]N. Compare Dershowitz and Pat-El, The Forgotten Meaning of אות, sections 3 and 7, doi:10.1163/15685330-BJA10189."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
