@@ -3,7 +3,7 @@
   "root": "תרזה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "forest tree",
   "summary": "A tree cut for its wood, listed between the cedar and oak in the account of idol making. Its species is uncertain.",
   "words": [
@@ -27,10 +27,65 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-trzy",
+        "akk-turazu",
+        "arc-v00971"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-trzy",
+      "lang": "uga",
+      "form": "trzy",
+      "translit": "trzy",
+      "gloss": "place name, possibly from a hardwood tree",
+      "relation": "possible",
+      "note": "Watson compares the Ugaritic place name with the Hebrew timber tree. The proposed botanical interpretation is indirect, and the species is disputed.",
+      "evidence": [
+        {
+          "source": "watson-2004",
+          "locator": "s.v. trzy, KTU 4.643:10"
+        }
+      ]
+    },
+    {
+      "id": "akk-turazu",
+      "lang": "akk",
+      "form": "turʾazu",
+      "translit": "turʾazu",
+      "gloss": "a tree, possibly a nut tree",
+      "relation": "possible",
+      "note": "The t-initial Akkadian forms are the closest to the Hebrew timber name. Watson discusses a possible pistachio identification. Neither source fixes the species in Isaiah.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000116620, šerʾazu, attested forms turʾazu and tarʾazu"
+        },
+        {
+          "source": "watson-2004",
+          "locator": "s.v. trzy, discussion of Akkadian turʾazu and tarʾazu"
+        }
+      ]
+    },
+    {
+      "id": "arc-v00971",
+      "lang": "arc",
+      "form": "תְּרַז",
+      "translit": "təraz",
+      "gloss": "hardwood, wild oak",
+      "relation": "possible",
+      "note": "The Aramaic translator preserves the consonants of the Hebrew tree in the same passage. This may reflect direct dependence on the Hebrew text.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרַז (V00971), Targum Jonathan, Isaiah 44:14"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the attested word supply the filing key. Its historical root is uncertain."
 }

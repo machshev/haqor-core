@@ -3,7 +3,7 @@
   "root": "אקו",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "wild goat",
   "summary": "A wild animal listed among those that may be eaten. The verse supports a broad identification as game, while its exact species is uncertain.",
   "words": [
@@ -27,10 +27,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-aqw"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-aqw",
+      "lang": "phn",
+      "form": "ασκαουκου",
+      "translit": "askaoukou",
+      "gloss": "plant name, possibly containing a word for deer",
+      "relation": "possible",
+      "note": "The Greek transcription preserves a Phoenician plant name. One proposed division gives *ḥṣq *ʾqw, “desire of the deer”. The animal word is reconstructed within that name. Its comparison with Hebrew ʾaqqô depends on the division and does not identify the Hebrew species.",
+      "evidence": [
+        {
+          "source": "minunno-2022",
+          "locator": "p. 155, notes 222–223; Dioscorides, De materia medica 3.69"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants serve as a filing key. The derivation is uncertain."
 }

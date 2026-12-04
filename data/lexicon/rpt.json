@@ -3,7 +3,7 @@
   "root": "רפת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cattle stall",
   "summary": "Habakkuk pictures the stalls standing empty along with the sheepfold. The derivation of the noun is uncertain.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-raff"
       ]
     },
     {
@@ -55,6 +58,26 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-raff",
+      "lang": "ar",
+      "form": "رَفٌّ",
+      "translit": "raff",
+      "gloss": "enclosure for sheep or goats",
+      "relation": "possible",
+      "note": "Klein compares this Arabic name for a livestock pen with the Hebrew cattle stall. The Hebrew final t has no counterpart in the Arabic noun.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1116, root رف, رَفٌّ (n16069)"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "רֶפֶת (T01044)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
