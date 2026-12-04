@@ -3,7 +3,7 @@
   "root": "אסטרניא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "luxury, self-indulgence",
   "summary": "Indulgence in one's own pleasures. Paul describes a widow devoted to luxury as dead even while she lives.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-strenos"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-strenos",
+      "lang": "grc",
+      "form": "στρῆνος",
+      "translit": "strēnos",
+      "gloss": "luxury, self-indulgence",
+      "relation": "loan",
+      "note": "The Syriac noun has an initial vowel before the Greek consonant cluster. Greek itself uses στρῆνος in Revelation 18:3 and the verb σπαταλάω in the widow passage at 1 Timothy 5:6.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "s.v. ܐܣܛܪܢܝܐ, from στρῆνος. SEDRA lexeme 218"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

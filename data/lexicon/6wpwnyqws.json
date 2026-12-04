@@ -3,7 +3,7 @@
   "root": "טופוניקוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tempestuous",
   "summary": "Characterized by violent wind. The word describes the wind called Euroclydon.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-typhonikos"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-typhonikos",
+      "lang": "grc",
+      "form": "τυφωνικός",
+      "translit": "typhōnikos",
+      "gloss": "tempestuous, violent",
+      "relation": "loan",
+      "note": "Syriac retains the Greek adjective’s ending. It describes the force of the wind, which the following clause names separately.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. τυφωνικός, Acts 27:14. SEDRA lexeme 1216, ܛܘܦܘܢܝܟܘܣ"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אסוטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "excess",
   "summary": "Self-indulgence that dulls one's attention. Jesus warns against hearts weighed down by excess and drunkenness.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-asotos"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-asotos",
+      "lang": "grc",
+      "form": "ἄσωτος",
+      "translit": "asōtos",
+      "gloss": "profligate, given to excess",
+      "relation": "loan",
+      "note": "The base is the borrowed adjective. Syriac adds its abstract ending -ūṯā to name the excess against which Luke 21:34 warns.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "s.vv. ܐܣܘܛܐ and ܐܣܘܛܘܬܐ, Greek ἄσωτος. SEDRA lexeme 203"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

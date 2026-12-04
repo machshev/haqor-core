@@ -3,7 +3,7 @@
   "root": "ארמנונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sail, tackle",
   "summary": "Equipment used to control a ship under sail. The crew lowers it in the storm and hoists a sail when making for shore.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-armenon"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-armenon",
+      "lang": "grc",
+      "form": "ἄρμενον",
+      "translit": "armenon",
+      "gloss": "ship’s tackle, sail",
+      "relation": "loan",
+      "note": "Syriac uses the nautical loan both for the gear lowered during the storm and for the sail raised before landing. The Greek text of Acts 27:17 and 27:40 uses two different nouns, σκεῦος and ἀρτέμων.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "s.v. ܐܪܡܢܘܢ, Greek ἄρμενον. SEDRA lexeme 296"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

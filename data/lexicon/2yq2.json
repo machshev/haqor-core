@@ -3,7 +3,7 @@
   "root": "איקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "without cause",
   "summary": "Marks anger as having no adequate reason.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-eike"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-eike",
+      "lang": "grc",
+      "form": "εἰκῇ",
+      "translit": "eikē",
+      "gloss": "without cause, in vain",
+      "relation": "loan",
+      "note": "The adverb qualifies anger in the Syriac verse. Greek witnesses differ over its presence in this passage.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "s.v. ܐܝܩܐ, Greek εἰκῇ. Compare the variant reading at Matthew 5:22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

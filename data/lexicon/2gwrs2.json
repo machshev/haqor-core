@@ -3,7 +3,7 @@
   "root": "אגורסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "field",
   "summary": "A piece of land that can be bought and set aside for a particular use.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-agros"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-agros",
+      "lang": "grc",
+      "form": "ἀγρός",
+      "translit": "agros",
+      "gloss": "field, land",
+      "relation": "loan",
+      "note": "The priests buy the potter’s field. The Syriac noun retains the Greek s before its own final ā.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "s.v. ܐܓܘܪܣܐ, Greek ἀγρός. SEDRA lexeme 22. Matthew 27:7–8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "איו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "well done",
   "summary": "An expression of approval addressed to a faithful servant.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-eu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-eu",
+      "lang": "grc",
+      "form": "εὖ",
+      "translit": "eu",
+      "gloss": "well, well done",
+      "relation": "loan",
+      "note": "The master uses the same short acclamation twice when commending his servants.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "s.v. ܐܝܘ, Greek εὖ. SEDRA lexeme 75. Matthew 25:21, 23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
