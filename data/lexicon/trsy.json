@@ -3,7 +3,7 @@
   "root": "תרסי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "feed",
   "summary": "To supply living creatures with food.",
   "words": [
@@ -34,6 +34,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-tarse"
       ]
     },
     {
@@ -57,9 +60,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-tarse"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-tarse",
+      "lang": "sem",
+      "form": "ܬܲܪܣܹܐ",
+      "translit": "tarsē",
+      "gloss": "Sureth feed, nurture",
+      "relation": "cognate",
+      "note": "The later verb and noun preserve both feeding and the food supplied.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 35125, sense 1. Compare entry 8861 for the derived noun meaning nourishment."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

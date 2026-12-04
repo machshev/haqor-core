@@ -3,7 +3,7 @@
   "root": "טרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "beat against",
   "summary": "To strike something repeatedly, as the winds strike a house.",
   "words": [
@@ -34,9 +34,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-tare"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-tare",
+      "lang": "sem",
+      "form": "ܛܵܪܹܐ",
+      "translit": "ṭārē",
+      "gloss": "Sureth whip a horse, drive",
+      "relation": "cognate",
+      "note": "The horse-driving sense preserves the action of striking. The dictionary marks the more general beating sense as Classical.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 22674, Al Qosh and Eastern Syriac."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

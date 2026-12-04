@@ -3,7 +3,7 @@
   "root": "למ",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "they say, it is said",
   "summary": "Marks words as someone else’s statement. Paul uses it to introduce the prohibitions on touching, tasting, and handling.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-lm"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-lm",
+      "lang": "arc",
+      "form": "לם",
+      "translit": "lm",
+      "gloss": "emphatic discourse particle",
+      "relation": "cognate",
+      "note": "Egyptian Aramaic uses the particle both within and outside reported speech. Its precise discourse function is disputed.",
+      "evidence": [
+        {
+          "source": "tad-a",
+          "locator": "A6.13:2 and A6.2:21. See also Na'ama Pat-El, The Function and Etymology of the Aramaic Particle lm, pp. 123–137."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

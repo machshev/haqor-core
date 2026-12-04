@@ -3,7 +3,7 @@
   "root": "הר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "trouble, harm",
   "summary": "To cause distress or injury. Jesus challenges those troubling the woman who anointed him and speaks of poison doing no harm.",
   "words": [
@@ -41,9 +41,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-mahrana"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-mahrana",
+      "lang": "sem",
+      "form": "ܡܲܗܪܵܢܵܐ",
+      "translit": "mahrānā",
+      "gloss": "Sureth harmful",
+      "relation": "cognate",
+      "note": "The derived adjective preserves the meaning of causing harm.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 36126, citing Bailis Shamun."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

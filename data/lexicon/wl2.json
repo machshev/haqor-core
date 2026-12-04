@@ -3,7 +3,7 @@
   "root": "ולא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be fitting, be necessary",
   "summary": "Marks an action as proper or required.",
   "words": [
@@ -58,6 +58,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-walitha"
       ]
     },
     {
@@ -77,9 +80,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-walitha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-walitha",
+      "lang": "sem",
+      "form": "ܘܵܠܝܼܬܵܐ",
+      "translit": "wālīṯā",
+      "gloss": "Sureth duty, obligation",
+      "relation": "cognate",
+      "note": "The noun expresses what a person is obliged to do and corresponds to both the older verb and its nominal derivative.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 35157, Eastern and Classical Syriac."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
