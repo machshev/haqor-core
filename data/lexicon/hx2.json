@@ -3,7 +3,7 @@
   "root": "השא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "now",
   "summary": "At the present moment, as Jesus asks John to permit his baptism.",
   "words": [
@@ -72,9 +72,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-now"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-now",
+      "lang": "arc",
+      "form": "השתא",
+      "translit": "haštā",
+      "gloss": "now",
+      "relation": "cognate",
+      "note": "CAL explicitly compares the shorter Syriac form. Both adverbs mark the present point in time or in an argument.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "hštʾ adv., Babylonian Talmud Berakhot 13b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

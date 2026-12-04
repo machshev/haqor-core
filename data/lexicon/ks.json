@@ -3,7 +3,7 @@
   "root": "כס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "admonish",
   "summary": "To point out a wrong to the person who committed it.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-admonish"
       ]
     },
     {
@@ -58,9 +61,28 @@
             "syriac-admonish"
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-admonish"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-admonish",
+      "lang": "arc",
+      "form": "ࡀࡊࡉࡎ",
+      "translit": "akis",
+      "gloss": "admonish!",
+      "relation": "cognate",
+      "note": "The Mandaic imperative addresses someone who must admonish friends. The causative stem also supplies nouns for reproof and the person administering it.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "KSS II, Ginza right 40:19; akasta and makisana"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

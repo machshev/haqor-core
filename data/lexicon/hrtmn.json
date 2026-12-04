@@ -3,7 +3,7 @@
   "root": "הרתמנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "there, over there",
   "summary": "Points to a particular place. Jesus warns against believing someone who claims that the Messiah is here or there.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-over-there"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-over-there",
+      "lang": "arc",
+      "form": "התמן",
+      "translit": "hatammān",
+      "gloss": "there, over there",
+      "relation": "cognate",
+      "note": "The Targum uses the reinforced adverb for the place where the Messiah will appear. Syriac likewise reinforces tamān, with an additional r in the first element.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "hrtmn adv., Targum Pseudo-Jonathan Genesis 35:21; Peshitta Luke 17:21"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

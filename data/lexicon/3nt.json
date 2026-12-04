@@ -3,8 +3,8 @@
   "root": "ענת",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "Anathothite",
-  "summary": "A person from Anathoth. Abiezer bears this designation in David’s warrior list.",
+  "gloss": "perverse, wicked",
+  "summary": "The Syriac adjective describes people whose conduct is perverse. The Hebrew designation Anathothite has a separate name article.",
   "words": [
     {
       "lemma": "עַנָתָֿא",
@@ -27,10 +27,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-wrongdoer"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-wrongdoer",
+      "lang": "arc",
+      "form": "עַנְתָּא",
+      "translit": "ʿantā",
+      "gloss": "wrongdoer, oppressor",
+      "relation": "possible",
+      "note": "Jastrow compares the Syriac word but marks the Targumic reading as uncertain. The printed variant has different consonants.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "P01022, Targum Proverbs 16:33, with reference to Payne Smith col. 2935"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-12-01"
+  "updated": "2026-12-04"
 }
