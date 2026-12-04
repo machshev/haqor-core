@@ -3,7 +3,7 @@
   "root": "צחה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "parched",
   "summary": "Dried out for lack of water. The people's thirst matches the hunger of their leading men.",
   "words": [
@@ -26,9 +26,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsehi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsehi",
+      "lang": "arc",
+      "form": "צְחִי",
+      "translit": "ṣəḥī",
+      "gloss": "be dry, thirst",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְחִי (R00273), Targum Onkelos to Exodus 17:3 and Targum to Ruth 2:9"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "צהא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "thirst",
   "summary": "A thirsty person needs a drink. Jesus also uses thirst as an image of longing for righteousness.",
   "words": [
@@ -42,6 +42,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsahya"
       ]
     },
     {
@@ -61,6 +64,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsahya"
       ]
     },
     {
@@ -81,9 +87,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsahya"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsahya",
+      "lang": "arc",
+      "form": "צַחְיָא",
+      "translit": "ṣaḥyā",
+      "gloss": "dryness, thirst",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צַחְיָא (R00274), Targums to Jeremiah 48:18 and Job 24:19"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

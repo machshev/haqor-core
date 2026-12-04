@@ -3,7 +3,7 @@
   "root": "אסטומכא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "stomach",
   "summary": "The part of the body that receives food and drink. Paul mentions Timothy's stomach and his frequent ailments when advising him to drink a little wine.",
   "words": [
@@ -25,9 +25,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-istomkha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-istomkha",
+      "lang": "arc",
+      "form": "אִסְטוֹמְכָא",
+      "translit": "ʾisṭōmḵā",
+      "gloss": "stomach",
+      "relation": "loan",
+      "note": "The passage describes food passing from the gullet to the stomach. Both dialects use the Greek anatomical term στόμαχος.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִסְטוֹמְכָא (A02362), Leviticus Rabbah 4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

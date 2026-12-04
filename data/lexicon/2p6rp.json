@@ -3,7 +3,7 @@
   "root": "אפטרפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "guardian, trustee",
   "summary": "A guardian has charge of someone still under age. In Paul’s account of an inheritance, the father sets the time when the heir passes out of the guardians’ care.",
   "words": [
@@ -25,9 +25,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-epitropa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-epitropa",
+      "lang": "arc",
+      "form": "אֶפִּיטְרוֹפָּא",
+      "translit": "ʾeppīṭrōpā",
+      "gloss": "guardian, administrator",
+      "relation": "loan",
+      "note": "Jewish Aramaic also uses the borrowed Greek title ἐπίτροπος for a guardian.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֶפִּיטְרוֹפָּא (A02674), Bava Metzia 39a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

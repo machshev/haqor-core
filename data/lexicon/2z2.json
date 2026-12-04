@@ -3,7 +3,7 @@
   "root": "אזא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "heat",
   "summary": "To bring to a high temperature. The king orders the furnace heated far beyond its usual heat.",
   "words": [
@@ -37,9 +37,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-azi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-azi",
+      "lang": "arc",
+      "form": "אֲזִי",
+      "translit": "ʾăzī",
+      "gloss": "heat, make steam",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲזִי (A00968), Targum to Isaiah 33:4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

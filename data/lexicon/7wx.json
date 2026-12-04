@@ -3,7 +3,7 @@
   "root": "חוש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -88,6 +88,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hush"
       ]
     },
     {
@@ -112,7 +115,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hush",
+      "lang": "arc",
+      "form": "חוּשׁ",
+      "translit": "ḥūš",
+      "gloss": "feel, suffer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוּשׁ (H00488), Targum to Psalm 73:21 and Shabbat 140a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The verb associated with eating in Ecclesiastes 2:25 has been understood as “enjoy”. The language of haste in Psalm 22:20 is clear."
 }

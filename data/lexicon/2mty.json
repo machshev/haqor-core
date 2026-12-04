@@ -3,7 +3,7 @@
   "root": "אמתי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "when",
   "summary": "Introduces the time or circumstances in which an event occurs.",
   "words": [
@@ -68,9 +68,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-emat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-emat",
+      "lang": "arc",
+      "form": "אֵימַת",
+      "translit": "ʾēmaṯ",
+      "gloss": "when, whenever",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֵימַת (A01356), Targum Pseudo-Jonathan to Leviticus 23:42 and Avodah Zarah 53b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

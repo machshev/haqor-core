@@ -3,7 +3,7 @@
   "root": "אימ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "terror; dread",
   "summary": "אֵימָה is terror or dread that overwhelms the frightened person.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-emtan"
       ]
     },
     {
@@ -54,6 +57,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-emtan"
       ]
     },
     {
@@ -76,8 +82,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-emtan"
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage."
+  "note": "Drafted for Psalm 55 coverage.",
+  "cognates": [
+    {
+      "id": "arc-emtan",
+      "lang": "arc",
+      "form": "אֵימְתָן",
+      "translit": "ʾēməṯān",
+      "gloss": "inspiring fear, formidable",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֵימְתָן (A01359), Targums to Judges 3:30 and Habakkuk 1:7"
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "root": "עגמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "grieve",
   "summary": "Job recalls weeping for those in trouble and grieving inwardly for people in need.",
   "words": [
@@ -32,9 +32,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agam"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-agam",
+      "lang": "arc",
+      "form": "עֲגַם",
+      "translit": "ʿăgam",
+      "gloss": "grieve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲגַם (P00103), Targums to Job 30:25 and Ruth 1:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

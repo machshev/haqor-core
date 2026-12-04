@@ -3,7 +3,7 @@
   "root": "אסטלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "robe",
   "summary": "A long garment. The scribes enjoy walking about in robes, and the young man in the tomb wears a white one.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-istela"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-istela",
+      "lang": "arc",
+      "form": "אִסְטְלָא",
+      "translit": "ʾisṭəlā",
+      "gloss": "robe, garment",
+      "relation": "loan",
+      "note": "The Jewish Aramaic garment name corresponds to the Syriac form commonly derived from Greek στολή. Jastrow proposes an internal derivation.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִסְטְלָא (A02376), Targum Pseudo-Jonathan to Genesis 9:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

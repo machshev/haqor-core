@@ -3,7 +3,7 @@
   "root": "אסטרטיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "soldier",
   "summary": "A person under military command who carries out orders.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-istratiot"
       ]
     },
     {
@@ -85,6 +88,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-istratiot",
+      "lang": "arc",
+      "form": "אִסְטְרַטְיוֹט",
+      "translit": "ʾisṭəraṭyōṭ",
+      "gloss": "soldier, officer",
+      "relation": "loan",
+      "note": "Both forms preserve Greek στρατιώτης.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִסְטְרַטְיוֹט (A02416), Jerusalem Talmud, Shekalim 5, 49a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

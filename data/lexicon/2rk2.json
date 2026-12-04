@@ -3,7 +3,7 @@
   "root": "ארכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "ruler",
   "summary": "A man in a position of authority who appeals to Jesus for his daughter.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-arkhon"
       ]
     },
     {
@@ -63,6 +66,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-arkhon",
+      "lang": "arc",
+      "form": "אַרְכוֹן",
+      "translit": "ʾarḵōn",
+      "gloss": "ruler, elder",
+      "relation": "loan",
+      "note": "Both dialects use the Greek title ἄρχων.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַרְכוֹן (A03137), Targums to 1 Chronicles 11:2 and Job 21:28"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

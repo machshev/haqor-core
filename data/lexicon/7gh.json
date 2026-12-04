@@ -3,7 +3,7 @@
   "root": "חגה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rock cleft",
   "summary": "A recess in the rock that gives shelter. The dove hidden there is called to show its face.",
   "words": [
@@ -27,9 +27,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hagwa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hagwa",
+      "lang": "arc",
+      "form": "חַגְוָא",
+      "translit": "ḥagwā",
+      "gloss": "rock clefts",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חַגְוָא (H00141), Targum to Song 2:14"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

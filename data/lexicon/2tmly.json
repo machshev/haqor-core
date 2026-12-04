@@ -3,7 +3,7 @@
   "root": "אתמלי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "yesterday",
   "summary": "On the day before the speaker’s present day. The servants use it to date the hour when the fever left the boy.",
   "words": [
@@ -25,9 +25,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ittemal"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ittemal",
+      "lang": "arc",
+      "form": "אִיתְּמָל",
+      "translit": "ʾittəmāl",
+      "gloss": "yesterday",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיתְּמָל (A01654), Targum to Exodus 4:10 and Eruvin 15a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

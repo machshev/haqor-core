@@ -3,7 +3,7 @@
   "root": "צרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tear, split",
   "summary": "To break open, burst apart, or make a tear in fabric.",
   "words": [
@@ -81,9 +81,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsere"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsere",
+      "lang": "arc",
+      "form": "צְרֵי",
+      "translit": "ṣərē",
+      "gloss": "split, tear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְרֵי I (R00759), Second Targum to Esther 4:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
