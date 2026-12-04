@@ -3,7 +3,7 @@
   "root": "קמל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wither",
   "summary": "To lose freshness or shrivel. Reeds and rushes wither as Egypt's watercourses dry up.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-qmluta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-qmluta",
+      "lang": "syc",
+      "form": "ܩܡܘܠܘܬܐ",
+      "translit": "qāmōlūṯā",
+      "gloss": "mold, decay",
+      "relation": "possible",
+      "note": "Bar Bahlul defines the Syriac noun as mold that forms on a solid object as it begins to decay. The same radicals describe deterioration in Hebrew, where the subject is withering vegetation.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "Bar Bahlul 1799:19, quoted s.v. qmḥnw"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

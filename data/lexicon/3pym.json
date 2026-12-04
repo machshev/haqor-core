@@ -3,7 +3,7 @@
   "root": "עפימ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "branches, foliage",
   "summary": "The leafy growth from which birds call. The psalm locates their voices among the branches beside flowing water.",
   "words": [
@@ -27,9 +27,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-opyeh",
+        "syc-upya"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-opyeh",
+      "lang": "arc",
+      "form": "עָפְיֵהּ",
+      "translit": "ʿopyēh",
+      "gloss": "its foliage",
+      "relation": "cognate",
+      "note": "Daniel distinguishes the tree's foliage from its fruit and depicts the foliage being stripped. The initial three consonants match the Hebrew noun before its plural ending.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʿpy noun, Biblical Aramaic, Daniel 4:9, 11, 18 (Hebrew numbering)"
+        }
+      ]
+    },
+    {
+      "id": "syc-upya",
+      "lang": "syc",
+      "form": "ܥܘܦܝܐ",
+      "translit": "ʿupyā",
+      "gloss": "foliage, leafy growth",
+      "relation": "cognate",
+      "note": "Hebrews pictures a bitter root putting forth growth. The Syriac collective matches the botanical sense of the Hebrew plural.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʿpy noun, Peshitta Psalm 90:5 and Hebrews 12:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

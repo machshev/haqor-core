@@ -3,7 +3,7 @@
   "root": "יעא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sprout",
   "summary": "To appear above ground as a plant begins to grow.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yea"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-yea",
+      "lang": "arc",
+      "form": "יֲעָא",
+      "translit": "yəʿā",
+      "gloss": "sprout, bloom",
+      "relation": "cognate",
+      "note": "Onqelos describes Aaron's staff budding. The first-person verb in the Genesis Apocryphon extends the image to a person's development.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "yʿy verb, Genesis Apocryphon VI 1; Targum Onqelos Numbers 17:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

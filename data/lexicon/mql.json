@@ -3,7 +3,7 @@
   "root": "מקל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "rod, staff",
   "summary": "A stick cut from a tree or carried while traveling. Jacob peels rods for the troughs and recalls crossing the Jordan with his staff.",
   "words": [
@@ -43,9 +43,28 @@
       ],
       "bdb": [
         "m.df.ar"
+      ],
+      "cognate_ids": [
+        "egy-mqr"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-mqr",
+      "lang": "egy",
+      "form": "mqr",
+      "translit": "mqr",
+      "gloss": "staff, rod",
+      "relation": "loan",
+      "note": "Egyptian borrowed a Semitic word for a staff, rendering final l as r. The evidence identifies the loan family but does not distinguish Hebrew from another Semitic donor.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "lemma 76690, Wb 2, 159.3; Hoch, Semitic Words no. 217"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

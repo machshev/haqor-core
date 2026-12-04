@@ -3,7 +3,7 @@
   "root": "קורטבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "thistle",
   "summary": "A prickly plant from which people would not expect to gather figs.",
   "words": [
@@ -24,9 +24,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qutwa",
+        "ar-qutba"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qutwa",
+      "lang": "arc",
+      "form": "quṭwa",
+      "translit": "quṭwa",
+      "gloss": "small caltrops, puncturevine",
+      "relation": "cognate",
+      "note": "These Northeastern Neo-Aramaic names denote Tribulus terrestris. Mutzafi considers both loss and addition of r and favors an earlier form without r on the Arabic evidence.",
+      "evidence": [
+        {
+          "source": "mutzafi-2022",
+          "locator": "§6, Tisqopa quṭwa, Alqosh qəṭwa and Ṭyare qiṭwa"
+        }
+      ]
+    },
+    {
+      "id": "ar-qutba",
+      "lang": "ar",
+      "form": "قُطْبَة",
+      "translit": "quṭba",
+      "gloss": "a thorny plant, caltrop",
+      "relation": "cognate",
+      "note": "Lane describes a trailing plant with a spiny fruit. Mutzafi connects the Arabic name to the shorter Aramaic form underlying Syriac qurṭəbā.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 2541–2542, قُطْب, n35873, botanical sense and feminine قُطْبَة"
+        },
+        {
+          "source": "mutzafi-2022",
+          "locator": "§6, Arabic quṭbah and Syriac qurṭəbā"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

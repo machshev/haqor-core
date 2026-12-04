@@ -3,7 +3,7 @@
   "root": "סוה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "garment, robe, veil",
   "summary": "An item of clothing. Jacob’s saying about Judah pictures a robe washed in the blood of grapes, parallel to a garment washed in wine. Moses uses a veil to cover his face.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-swt"
       ]
     },
     {
@@ -57,6 +60,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-swt",
+      "lang": "phn",
+      "form": "𐤎𐤅𐤕",
+      "translit": "swt",
+      "gloss": "garment",
+      "relation": "cognate",
+      "note": "The Byblos inscription lists the garment worn by the queen mother alongside her headpiece. The consonants and sense directly parallel סוּת in Genesis 49:11.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "KAI 11, Batnoam sarcophagus, bswt, also cited in the dictionary s.v. b, predication"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

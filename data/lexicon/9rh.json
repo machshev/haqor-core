@@ -3,7 +3,7 @@
   "root": "צרה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "balm",
   "summary": "An aromatic substance transported as a valuable product. Balm travels with the caravan to Egypt and is among Jacob’s gifts for the Egyptian official.",
   "words": [
@@ -31,9 +31,44 @@
       ],
       "bdb": [
         "r.dt.ab"
+      ],
+      "cognate_ids": [
+        "uga-zrw",
+        "sem-drw"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-zrw",
+      "lang": "uga",
+      "form": "ẓrw",
+      "translit": "ẓrw",
+      "gloss": "aromatic resin, balsam",
+      "relation": "cognate",
+      "note": "The Ugaritic commodity is an aromatic resin, like the balm traded and applied in the Hebrew texts. The resin name also circulated in South Arabia; the route of transmission is uncertain.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "s.v. ẓrw, KTU 1.148:22 and 4.402:11"
+        }
+      ]
+    },
+    {
+      "id": "sem-drw",
+      "lang": "sem",
+      "form": "𐩳𐩧𐩥",
+      "translit": "ḍrw",
+      "gloss": "aromatic resin used as incense",
+      "relation": "cognate",
+      "note": "The name appears on an incense burner alongside other aromatic substances. The inscription supports the comparison without identifying the precise plant behind Hebrew צֳרִי.",
+      "evidence": [
+        {
+          "source": "maraqten-incense",
+          "locator": "South Arabian cuboid incense burner A-20-628, University of Ṣanʿāʾ collection, label ḍrw"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

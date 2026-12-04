@@ -3,7 +3,7 @@
   "root": "שדמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "cultivated field",
   "summary": "Land under cultivation. Here the fields of Gomorrah grow the vines whose grapes furnish the song’s image of poison.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-sdmt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-sdmt",
+      "lang": "uga",
+      "form": "šdmt",
+      "translit": "šdmt",
+      "gloss": "vineyard land or vine shoot",
+      "relation": "possible",
+      "note": "The Ugaritic noun occurs beside the vine in a pruning passage. Interpreters differ over whether it refers to cultivated ground or to the shoot itself. The first reading more closely matches the Hebrew field.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "s.v. šdmt, KTU 1.2 I 42 and 1.23:9–11"
+        },
+        {
+          "source": "wyatt-2007",
+          "locator": "ch. 1, “A New Look at Ugaritic ŠDMT”, discussion of KTU 1.23:9–11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
