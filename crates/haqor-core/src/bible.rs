@@ -1217,6 +1217,92 @@ pub struct ThematicVerse {
     pub references: Vec<ThematicReference>,
 }
 
+/// An Old Testament idiom: a literal expression the translation explains in
+/// the reader, with each place the review found it (see
+/// `doc/lexicon/ot-idioms.tsv`).
+#[derive(Debug, Clone, PartialEq)]
+pub struct Idiom {
+    pub id: u32,
+    pub expression: String,
+    /// Its places in canonical order; only those within the filter's book
+    /// when [`IdiomFilter::book`] is set.
+    pub occurrences: Vec<IdiomOccurrence>,
+}
+
+/// One place an [`Idiom`] is used.
+#[derive(Debug, Clone, PartialEq)]
+pub struct IdiomOccurrence {
+    pub verse: VerseRef,
+    /// The Hebrew words, pointed, as the verse has them.
+    pub hebrew: String,
+    /// What the expression means in this verse.
+    pub meaning: String,
+    /// The verse's source words it spans (`word.position`), in the order of
+    /// `hebrew`.
+    pub positions: Vec<u16>,
+}
+
+/// How [`Bible::idioms`] orders its idioms.
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
+pub enum IdiomOrder {
+    /// By expression, ignoring case and a leading article.
+    #[default]
+    Alphabetical,
+    /// Most places first, then alphabetically.
+    Frequency,
+}
+
+/// Which idioms [`Bible::idioms`] lists.
+#[derive(Debug, Clone, Default, PartialEq)]
+pub struct IdiomFilter {
+    /// Words to find in the expression, a meaning, or (spelled in Hebrew) the
+    /// Hebrew's letters, pointing ignored; empty for every idiom.
+    pub query: String,
+    /// Only idioms used in this book, and only their places in it.
+    pub book: Option<u8>,
+    pub order: IdiomOrder,
+}
+
+impl IdiomFilter {
+    /// The packed refs the filter spans, inclusive.
+    fn bounds(&self) -> (i64, i64) {
+        match self.book {
+            Some(book) => (pack_ref(book, 0, 0), pack_ref(book, 255, 255)),
+            None => (0, i64::MAX),
+        }
+    }
+
+    /// The query as a `LIKE` pattern over `idiom.search`.
+    fn pattern(&self) -> String {
+        let query = self.query.trim();
+        let folded = if query
+            .chars()
+            .any(|c| ('\u{05D0}'..='\u{05EA}').contains(&c))
+        {
+            query
+                .split(|c: char| c.is_whitespace() || c == '\u{05BE}')
+                .filter(|w| !w.is_empty())
+                .map(bare_letters)
+                .collect::<Vec<_>>()
+                .join(" ")
+        } else {
+            query.to_lowercase().replace('\u{2019}', "'")
+        };
+        let escaped = folded
+            .replace('\\', "\\\\")
+            .replace('%', "\\%")
+            .replace('_', "\\_");
+        format!("%{escaped}%")
+    }
+}
+
+/// The idioms with a place in `?2..=?3` whose search text is like `?1`, as
+/// `(id, places)`.
+const IDIOMS_MATCHING: &str = "SELECT i.id, COUNT(*) AS places \
+     FROM data.idiom i JOIN data.idiom_occurrence o ON o.idiom = i.id \
+     WHERE i.search LIKE ?1 ESCAPE '\\' AND o.ref BETWEEN ?2 AND ?3 \
+     GROUP BY i.id";
+
 /// A subject of Haqor's apologetics, like the resurrection or the kingdom of
 /// God, in the order a reader is shown them.
 #[derive(Debug, Clone, PartialEq)]
@@ -5980,6 +6066,77 @@ impl Bible {
         )
     }
 
+    /// The Old Testament idioms of `filter`, in its order, each with its
+    /// places. `limit` and `offset` page through them. Empty for a database
+    /// built before the tables existed.
+    pub fn idioms(
+        &self,
+        filter: &IdiomFilter,
+        limit: u32,
+        offset: u32,
+    ) -> rusqlite::Result<Vec<Idiom>> {
+        if !self.has_table("idiom")? {
+            return Ok(Vec::new());
+        }
+        let (low, high) = filter.bounds();
+        let order = match filter.order {
+            IdiomOrder::Alphabetical => "m.id",
+            IdiomOrder::Frequency => "m.places DESC, m.id",
+        };
+        let mut idioms = self
+            .db
+            .prepare_cached(&format!(
+                "SELECT m.id, i.expression FROM ({IDIOMS_MATCHING}) m \
+                 JOIN data.idiom i ON i.id = m.id ORDER BY {order} LIMIT ?4 OFFSET ?5"
+            ))?
+            .query_map(
+                rusqlite::params![filter.pattern(), low, high, limit, offset],
+                |row| {
+                    Ok(Idiom {
+                        id: row.get(0)?,
+                        expression: row.get(1)?,
+                        occurrences: Vec::new(),
+                    })
+                },
+            )?
+            .collect::<rusqlite::Result<Vec<_>>>()?;
+        let mut places = self.db.prepare_cached(
+            "SELECT ref, hebrew, meaning, positions FROM data.idiom_occurrence \
+             WHERE idiom = ?1 AND ref BETWEEN ?2 AND ?3 ORDER BY rowid",
+        )?;
+        for idiom in &mut idioms {
+            idiom.occurrences = places
+                .query_map(rusqlite::params![idiom.id, low, high], |row| {
+                    let positions: String = row.get(3)?;
+                    Ok(IdiomOccurrence {
+                        verse: VerseRef::unpack(row.get(0)?),
+                        hebrew: row.get(1)?,
+                        meaning: row.get(2)?,
+                        positions: positions
+                            .split_whitespace()
+                            .filter_map(|p| p.parse().ok())
+                            .collect(),
+                    })
+                })?
+                .collect::<rusqlite::Result<_>>()?;
+        }
+        Ok(idioms)
+    }
+
+    /// How many idioms [`Bible::idioms`] would list for `filter` without a
+    /// limit, for a caller paging through them.
+    pub fn idiom_count(&self, filter: &IdiomFilter) -> rusqlite::Result<u32> {
+        if !self.has_table("idiom")? {
+            return Ok(0);
+        }
+        let (low, high) = filter.bounds();
+        self.db.query_row(
+            &format!("SELECT COUNT(*) FROM ({IDIOMS_MATCHING})"),
+            rusqlite::params![filter.pattern(), low, high],
+            |row| row.get(0),
+        )
+    }
+
     /// The subjects of Haqor's apologetics, in order; empty for a database
     /// built without them.
     pub fn apologetic_subjects(&self) -> rusqlite::Result<Vec<ApologeticSubject>> {
@@ -9589,6 +9746,79 @@ mod tests {
                 .unwrap()
                 .values,
             vec!["David".to_string()]
+        );
+    }
+
+    #[test]
+    fn idioms_search_filter_and_page() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        let all = IdiomFilter::default();
+        let total = bible.idiom_count(&all).unwrap();
+        if total == 0 {
+            eprintln!("skipping: data/haqor.db has no idiom tables");
+            return;
+        }
+        // Paging covers every idiom once, in order.
+        let first = bible.idioms(&all, 10, 0).unwrap();
+        let next = bible.idioms(&all, 10, 10).unwrap();
+        assert_eq!(first.len(), 10);
+        assert!(first.last().unwrap().id < next[0].id);
+
+        // The commonest idiom comes first by frequency.
+        let common = bible
+            .idioms(
+                &IdiomFilter {
+                    order: IdiomOrder::Frequency,
+                    ..IdiomFilter::default()
+                },
+                2,
+                0,
+            )
+            .unwrap();
+        assert!(common[0].occurrences.len() >= common[1].occurrences.len());
+
+        // English finds expressions and meanings, either apostrophe.
+        let covenant = IdiomFilter {
+            query: "Cut a covenant".into(),
+            ..IdiomFilter::default()
+        };
+        let found = bible.idioms(&covenant, 50, 0).unwrap();
+        assert!(found.iter().any(|i| i.expression == "cut a covenant"));
+        for query in ["one's fathers", "one’s fathers"] {
+            let filter = IdiomFilter {
+                query: query.into(),
+                ..IdiomFilter::default()
+            };
+            assert!(bible.idiom_count(&filter).unwrap() > 0, "{query}");
+        }
+        // Hebrew matches the letters, pointed or not.
+        for query in ["כרת ברית", "כָּרַת"] {
+            let filter = IdiomFilter {
+                query: query.into(),
+                ..IdiomFilter::default()
+            };
+            let found = bible.idioms(&filter, 50, 0).unwrap();
+            assert!(
+                found.iter().any(|i| i.expression == "cut a covenant"),
+                "{query}"
+            );
+        }
+
+        // A book keeps only its idioms, and only their places in it.
+        let daniel = IdiomFilter {
+            book: Some(35),
+            ..IdiomFilter::default()
+        };
+        let count = bible.idiom_count(&daniel).unwrap();
+        let listed = bible.idioms(&daniel, 1000, 0).unwrap();
+        assert_eq!(listed.len() as u32, count);
+        assert!(count > 0 && count < total);
+        assert!(
+            listed
+                .iter()
+                .flat_map(|i| &i.occurrences)
+                .all(|o| o.verse.book == 35 && !o.positions.is_empty())
         );
     }
 

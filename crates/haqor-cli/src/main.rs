@@ -330,6 +330,16 @@ enum DbCommands {
         #[arg(short, long, default_value = "src_texts")]
         src_texts: PathBuf,
     },
+    /// Rebuild the idioms of a runtime haqor.db in place (gen-runtime also
+    /// builds them) from the translation review's idiom list.
+    GenIdioms {
+        /// Runtime database to update.
+        #[arg(short, long, default_value = "data/haqor.db")]
+        db: PathBuf,
+        /// The idiom list.
+        #[arg(short, long, default_value = "doc/lexicon/ot-idioms.tsv")]
+        idioms: PathBuf,
+    },
     /// Rebuild the archaeological finds of a runtime haqor.db in place
     /// (gen-runtime also builds them), from Haqor's data/artifacts.json.
     GenArtifacts {
@@ -853,6 +863,15 @@ fn main() -> Result<()> {
                     db.display(),
                     summary.unparsed,
                     summary.missing
+                );
+            }
+            DbCommands::GenIdioms { db, idioms } => {
+                let summary = haqor_db_gen::gen_idioms(&db, &idioms)?;
+                println!(
+                    "Wrote {} idioms in {} places to {}",
+                    summary.idioms,
+                    summary.occurrences,
+                    db.display()
                 );
             }
             DbCommands::GenArtifacts { db, artifacts } => {

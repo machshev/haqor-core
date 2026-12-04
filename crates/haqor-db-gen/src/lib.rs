@@ -16,6 +16,7 @@ mod greek_lexicon;
 mod haqor_lexicon;
 mod harness;
 mod hebrew_db;
+mod idioms;
 mod journeys;
 mod lane;
 mod lexicon_brief;
@@ -63,6 +64,7 @@ pub use hebrew_db::{
     book_name, book_number, generate_hebrew, generate_hebrew_with_sources, parse_passage,
     preview_missing, refresh_reader_glosses,
 };
+pub use idioms::{IDIOMS, IdiomsSummary, build_idioms, gen_idioms};
 pub use journeys::JOURNEYS;
 pub use lane::{LaneSummary, arabic_root_key, buckwalter_to_arabic, import_lane};
 pub use lexicon_brief::{lexicon_brief, lexicon_rank};

@@ -396,6 +396,10 @@ pub fn generate_runtime(
     let quotations = crate::quotations::build_quotations(&Connection::open(output)?)?;
     info!("Found {quotations} cross references (OT/NT quotations and parallels)");
     crate::tsk::build_thematic_references(&Connection::open(output)?, src_texts)?;
+    crate::idioms::build_idioms(
+        &Connection::open(output)?,
+        &data_dir.join(crate::idioms::IDIOMS),
+    )?;
     crate::syntax::build_syntax_trees(&Connection::open(output)?, src_texts)?;
     crate::names::build_names(
         &Connection::open(output)?,
