@@ -3,7 +3,7 @@
   "root": "שהר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "keep watch",
   "summary": "To remain awake and alert, as Jesus asks the disciples to do while he prays.",
   "words": [
@@ -34,6 +34,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sahira",
+        "arc-u00305",
+        "mt-shajra"
       ]
     },
     {
@@ -58,9 +63,62 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sahira",
+        "arc-u00305",
+        "mt-shajra"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sahira",
+      "lang": "ar",
+      "form": "سَهِرَ",
+      "translit": "sahira",
+      "gloss": "remain awake at night",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Both verbs describe spending the night awake.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1451, root سهر, سَهِرَ (n21041)"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00305",
+      "lang": "arc",
+      "form": "שְׁהַר",
+      "translit": "šəhar",
+      "gloss": "stay awake",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁהַר (U00305), Targum to Esther 6:1 and Jerusalem Talmud Shabbat 2, 4d"
+        }
+      ]
+    },
+    {
+      "id": "mt-shajra",
+      "lang": "sem",
+      "form": "shajra",
+      "translit": "shajra",
+      "gloss": "Maltese short watch",
+      "relation": "cognate",
+      "note": "The Maltese derivative names a period of keeping watch.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "shajra, root s-h-r, lexeme 560872f9d17c75430cd3838f"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

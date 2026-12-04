@@ -3,7 +3,7 @@
   "root": "שענ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "trust",
     "refuge"
@@ -53,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mt-ssieghen"
       ]
     },
     {
@@ -90,7 +93,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "mt-misghen"
+      ]
     },
     {
       "lemma": "מַשְׁעֵנָה",
@@ -112,7 +118,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "mt-misghen"
+      ]
     },
     {
       "lemma": "מִשְׁעֶנֶת",
@@ -140,10 +149,44 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "mt-misghen"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mt-ssieghen",
+      "lang": "sem",
+      "form": "ssiegħen",
+      "translit": "ssiegħen",
+      "gloss": "Maltese lean against something",
+      "relation": "possible",
+      "note": "The verb agrees in radicals and meaning. Ġabra records the Maltese form without specifying its transmission history.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ssiegħen, root s-għ-n, lexeme 5200a366e36f2379750012f8"
+        }
+      ]
+    },
+    {
+      "id": "mt-misghen",
+      "lang": "sem",
+      "form": "misgħen",
+      "translit": "misgħen",
+      "gloss": "Maltese support",
+      "relation": "possible",
+      "note": "The noun also shares the prefixed m of the Hebrew support nouns.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "misgħen, root s-għ-n, lexeme 56086aded17c75430cd38360"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The support nouns overlap in form, especially when inflected. Their objects clarify the sense: a walking stick in Exodus 21, food and water in Isaiah 3, and Yahweh himself in Psalm 18. The origin of the town name is uncertain."
 }
