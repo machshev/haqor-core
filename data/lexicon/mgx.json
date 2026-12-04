@@ -3,7 +3,7 @@
   "root": "מגש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Magus",
   "summary": "One of the Magi who come from the east seeking the newborn king of the Jews.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m00146"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m00146",
+      "lang": "arc",
+      "form": "מָגוֹשָׁא",
+      "translit": "māgōšā",
+      "gloss": "Magus, Magian priest",
+      "relation": "loan",
+      "note": "The Aramaic proverb speaks of the Magus reciting words. Both languages preserve the Iranian title.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מָגוֹשָׁא (M00146), Babylonian Talmud Sotah 22a and Yoma 35a, Munich manuscript"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

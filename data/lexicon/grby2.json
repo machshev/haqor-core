@@ -3,7 +3,7 @@
   "root": "גרביא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "north",
   "summary": "The direction opposite south. Jesus includes the north among the directions from which people come to the kingdom.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01237"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01237",
+      "lang": "arc",
+      "form": "גַּרְבִּיתָא",
+      "translit": "garbītā",
+      "gloss": "northern, of the north wind",
+      "relation": "cognate",
+      "note": "The Targum uses the feminine directional adjective with the word for wind. Syriac uses the corresponding noun for the compass direction.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גַּרְבִּיתָא (C01237), Targum Proverbs 25:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

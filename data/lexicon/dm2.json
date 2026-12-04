@@ -3,7 +3,7 @@
   "root": "דמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "price, value",
   "summary": "The amount a thing is worth or costs to buy.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00898"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00898",
+      "lang": "arc",
+      "form": "דָּמִין",
+      "translit": "dāmīn",
+      "gloss": "price, payment",
+      "relation": "cognate",
+      "note": "The Targum describes paying for water. The Talmudic speaker uses the same plural noun when offering compensation.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דָּמִין (D00898), Targum Lamentations 5:4 and Babylonian Talmud Bava Metzia 5b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "שאדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "demon",
   "summary": "A hostile spirit that can possess a person and be cast out.",
   "words": [
@@ -40,9 +40,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00252"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00252",
+      "lang": "arc",
+      "form": "שֵׁדָא",
+      "translit": "šēdā",
+      "gloss": "demon",
+      "relation": "cognate",
+      "note": "The first passage gives a formula against a demon. The second uses the noun for a particular named spirit.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שֵׁדָא (U00252), Babylonian Talmud Shabbat 67a and Pesahim 110a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

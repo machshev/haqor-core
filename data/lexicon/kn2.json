@@ -3,7 +3,7 @@
   "root": "כנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "surname, fellow",
   "summary": "One form indicates that a person has an additional name. Another identifies someone of the same standing, as in “fellow servant.” Their relationship is unclear.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kanne"
       ]
     },
     {
@@ -68,6 +71,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kanne",
+      "lang": "arc",
+      "form": "כַּנֵּי",
+      "translit": "kannē",
+      "gloss": "give a name, surname",
+      "relation": "cognate",
+      "note": "The Targum of Isaiah uses the passive of the naming verb. This supports the Syriac verb for bearing a surname.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כני (K00850), Targum Pseudo-Jonathan Genesis 4:26 and Targum Isaiah 1:4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

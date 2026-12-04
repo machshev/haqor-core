@@ -3,7 +3,7 @@
   "root": "טכס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "order",
   "summary": "An arranged sequence. Luke writes events in order, and Zachariah serves when the order of priestly service brings his turn.",
   "words": [
@@ -73,9 +73,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00696"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00696",
+      "lang": "arc",
+      "form": "טְקַס",
+      "translit": "ṭəqas",
+      "gloss": "put in order, array",
+      "relation": "loan",
+      "note": "The derived Aramaic verb describes arranging a camp or readying a chariot. It parallels the Syriac verb formed on the Greek τάξις family.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְקַס (I00696), Targum 1 Samuel 15:5 and Exodus 14:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

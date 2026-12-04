@@ -3,7 +3,7 @@
   "root": "עוקסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "goad",
   "summary": "A pointed stick for driving an animal. The risen Jesus compares Saul’s resistance to kicking against goads.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-uqsa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-uqsa",
+      "lang": "arc",
+      "form": "עוּקְצָא",
+      "translit": "ʿūqṣā",
+      "gloss": "sting, sharp point",
+      "relation": "possible",
+      "note": "A pointed implement in Syriac can be compared with the Jewish Aramaic sting. The latter noun writes ṣ where Syriac has s, though the related Jewish Aramaic verb also occurs with s.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּקְצָא (P00341), Numbers Rabbah 20, and עֲקַץ (P01212), variant with samekh in Bekhorot 31b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

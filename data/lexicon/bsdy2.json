@@ -3,7 +3,7 @@
   "root": "בסדיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cushion, pillow",
   "summary": "A support on which to rest the head. Jesus sleeps on one in the stern during the storm.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-be-sadya"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-be-sadya",
+      "lang": "arc",
+      "form": "בֵּי סַדְיָא",
+      "translit": "bē sadyā",
+      "gloss": "pillow, bolster",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic two-word expression preserves the elements of the Syriac cushion name.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַדְיָא (O00182), compound בֵּי סַדְיָא, Babylonian Talmud Berakhot 56a and Shabbat 118a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

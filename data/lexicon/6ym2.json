@@ -3,7 +3,7 @@
   "root": "טימא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "price",
   "summary": "The sum paid for something, here the money characterized as the price of blood.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00378"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00378",
+      "lang": "arc",
+      "form": "טִימִי",
+      "translit": "ṭīmī",
+      "gloss": "value, price",
+      "relation": "loan",
+      "note": "The Aramaic forms inflect the Greek loan τιμή. The Numbers passage describes paying for water.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טִימִי (I00378), Targum Pseudo-Jonathan Numbers 20:19 and Targum Esther 3:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
