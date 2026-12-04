@@ -3,7 +3,7 @@
   "root": "חרד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tremble, frighten",
   "summary": "The verb describes shaking with alarm or making someone afraid. Isaac trembles when he discovers whom he has blessed. In Micah, people sit in peace with no one to frighten them.",
   "words": [
@@ -27,6 +27,10 @@
       ],
       "bdb": [
         "h.fn.ae"
+      ],
+      "cognate_ids": [
+        "arc-hrd",
+        "syc-hrd"
       ]
     },
     {
@@ -79,6 +83,10 @@
       ],
       "bdb": [
         "h.fn.aa"
+      ],
+      "cognate_ids": [
+        "arc-hrd",
+        "syc-hrd"
       ]
     },
     {
@@ -100,9 +108,46 @@
       ],
       "bdb": [
         "h.fn.ab"
+      ],
+      "cognate_ids": [
+        "arc-hrd",
+        "syc-hrd"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hrd",
+      "lang": "arc",
+      "form": "חרד",
+      "translit": "ḥrd",
+      "gloss": "tremble, terrify",
+      "relation": "cognate",
+      "note": "The brothers tremble when they discover the silver. A Babylonian incantation bowl independently attests the intensive stem with the sense of causing terror.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ḥrd verb, Targum Neofiti Genesis 42:28 (G), Jewish Babylonian Aramaic bowl 9.1:7 (D)",
+          "url": "https://cal.huc.edu/oneentry.php?cits=all&lemma=xrd+V"
+        }
+      ]
+    },
+    {
+      "id": "syc-hrd",
+      "lang": "syc",
+      "form": "ܚܪܕ",
+      "translit": "ḥrd",
+      "gloss": "tremble",
+      "relation": "cognate",
+      "note": "The Syriac passage uses the simple stem for trembling and places it alongside another expression for being frightened.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ḥrd verb, G, AphDiatess1990 30:8",
+          "url": "https://cal.huc.edu/oneentry.php?cits=all&lemma=xrd+V"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

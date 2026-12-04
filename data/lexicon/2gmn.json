@@ -3,7 +3,7 @@
   "root": "אגמנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rush, reed rope",
   "summary": "A flexible marsh plant. Job speaks both of a cord put through an animal’s nose and of a reed giving off smoke.",
   "words": [
@@ -31,10 +31,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agmona"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-agmona",
+      "lang": "arc",
+      "form": "אגמונא",
+      "translit": "ʾaḡmōnā",
+      "gloss": "rush, reed cord",
+      "relation": "cognate",
+      "note": "The bent reed in Isaiah also appears in the Aramaic description in Esther. In Job the noun denotes the cord passed through an animal’s nose. The shared word is attested in both uses.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ˀgmwn, ˀgmwnˀ noun, Targum Isaiah 58:5, Second Targum Esther 1:2 and Targum Job 40:26",
+          "url": "https://cal.huc.edu/cal_entry_web.php?lemma=%29gmwn+N"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The root spelling is a filing key. Its historical derivation is uncertain."
 }
