@@ -31,6 +31,9 @@
       ],
       "bdb": [
         "j.ak.aa"
+      ],
+      "cognate_ids": [
+        "ar-jabba"
       ]
     },
     {
@@ -56,10 +59,29 @@
             "till-the-soil"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jabba"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-jabba",
+      "lang": "ar",
+      "form": "جبّ",
+      "translit": "jabba",
+      "gloss": "cut",
+      "relation": "possible",
+      "note": "The suggested relation is to work on the land. The Arabic verb is broader and HALOT marks the etymology as uncertain.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "יגב, citing Gesenius and Yeivin, Leshonenu 24, pp. 40ff."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

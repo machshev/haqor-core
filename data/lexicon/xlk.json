@@ -3,7 +3,7 @@
   "root": "שלכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "movement",
     "rejection"
@@ -93,6 +93,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-shlk"
       ]
     },
     {
@@ -144,7 +147,23 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-shlk",
+      "lang": "phn",
+      "form": "שלך",
+      "translit": "šlk",
+      "gloss": "element of personal names",
+      "relation": "possible",
+      "note": "The element is attested in Phoenician names. Those names do not independently establish the precise meaning of the verbal element.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "U01156, citing אשמנשלך, שלכבעל and שמששלך."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The gate bears the same form as the noun for felling. Chronicles gives no explanation of its name. Lane’s Arabic slk concerns following a road or threading, and does not establish the meaning throw or the older sound of shin here."
 }

@@ -3,7 +3,7 @@
   "root": "סנפיר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "fin",
   "summary": "A projecting part of a water creature used for swimming. For an aquatic creature to be permitted as food it must have fins as well as scales.",
   "words": [
@@ -35,9 +35,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sampora"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sampora",
+      "lang": "arc",
+      "form": "סמפורא",
+      "translit": "sampōrā",
+      "gloss": "point, nail",
+      "relation": "possible",
+      "note": "The proposed common feature is a projecting point. The Aramaic noun does not itself denote a fish fin.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "O00878, סנפיר, comparing Aramaic סמפורא. See also BDB, p. 703."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

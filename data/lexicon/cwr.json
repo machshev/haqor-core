@@ -3,7 +3,7 @@
   "root": "שׂור",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rule, exercise power, row",
   "summary": "To hold authority over a people. The narrator measures Abimelech’s rule over Israel in years.",
   "words": [
@@ -29,6 +29,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sharru"
       ]
     },
     {
@@ -54,6 +57,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sharru",
+      "lang": "akk",
+      "form": "šarru",
+      "translit": "šarru",
+      "gloss": "king",
+      "relation": "possible",
+      "note": "The Hebrew ruling verb is analyzed as derived from the title שׂר. Akkadian supports the title. HALOT questions whether a corresponding Akkadian ruling verb exists.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "שרר I, Judges 9:22, citing AHw 1190a."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
