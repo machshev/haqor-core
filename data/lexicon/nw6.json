@@ -3,7 +3,7 @@
   "root": "נוט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "quake, totter",
   "summary": "To sway or shake. When Yahweh takes his throne, the earth's movement answers the trembling of the peoples.",
   "words": [
@@ -32,9 +32,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n00346",
+        "ar-nata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00346",
+      "lang": "arc",
+      "form": "נוּט",
+      "translit": "nūṭ",
+      "gloss": "frighten, cause to tremble",
+      "relation": "possible",
+      "note": "Jastrow records a causative form for frightening someone. The Hebrew verse describes the movement of the earth itself; the Aramaic spelling also competes with נוד.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נוּט (N00346), Palestinian Targum to Leviticus 26:6, under נוט, cross-referenced to נוד"
+        }
+      ]
+    },
+    {
+      "id": "ar-nata",
+      "lang": "ar",
+      "form": "نَاطَ",
+      "translit": "nāṭa",
+      "gloss": "hang or suspend something",
+      "relation": "possible",
+      "note": "BDB compares the Arabic verb for hanging an object, such as a waterskin. A dangling object can sway; the Arabic example does not itself describe an earthquake.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2868, root نوط, نَاطَهُ (n40759)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

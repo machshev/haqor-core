@@ -3,7 +3,7 @@
   "root": "יפח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "speech",
     "breath"
@@ -36,6 +36,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-j00504"
       ]
     },
     {
@@ -73,7 +76,23 @@
       }
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-j00504",
+      "lang": "arc",
+      "form": "יַפַּח",
+      "translit": "yappaḥ",
+      "gloss": "puff of breath from the cheeks",
+      "relation": "possible",
+      "note": "The Aramaic saying describes a puff of breath strong enough to meet the wind. The opening consonant varies between witnesses, limiting the comparison with the Hebrew verb for gasping.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יַפַּח (J00504), Babylonian Talmud, Sanhedrin 18b; compare the Munich manuscript reading רפח"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Each word occurs once. Proverbs 6:19 has a closely similar expression with פוח, treated under puach. The spelling and parsing of the Psalm 27 form leave room for that analysis."
 }

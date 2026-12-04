@@ -3,7 +3,7 @@
   "root": "צפד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shrivel",
   "summary": "To draw tight as moisture is lost. In the famine the skin shrivels against the bones and becomes as dry as wood.",
   "words": [
@@ -32,9 +32,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-safada"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-safada",
+      "lang": "ar",
+      "form": "صَفَدَ",
+      "translit": "ṣafada",
+      "gloss": "bind fast, shackle",
+      "relation": "possible",
+      "note": "Klein compares the Arabic verb with the skin drawn tight against the bones in Lamentations 4:8. The Arabic action involves binding, while the Hebrew verse describes the effect of drying.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1696, root صفد, صَفَدَهُ (n24445)"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "צפד (R00632)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

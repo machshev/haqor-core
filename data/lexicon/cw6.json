@@ -3,7 +3,7 @@
   "root": "שׂוט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [],
   "gloss": "turn aside, swerve",
   "summary": "The psalm contrasts those who trust Yahweh with those who turn toward a lie. A related form describes those who deviate or the acts by which they turn aside.",
@@ -33,6 +33,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shatta"
       ]
     },
     {
@@ -58,10 +61,33 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shatta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shatta",
+      "lang": "ar",
+      "form": "شَطَّ",
+      "translit": "šaṭṭa",
+      "gloss": "go far away, exceed due bounds",
+      "relation": "possible",
+      "note": "Klein compares the Arabic geminate verb with the Hebrew root for swerving aside. The Arabic verb can describe excessive conduct as well as distance.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1548, root شط, شَطَّ (n22318)"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "שׂוט (U00405)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Psalm 101:3 noun has sin where the Hosea form has samekh. The syntax of Hosea 5:2 and the identification of its first two words are disputed. No independent cognate establishes the sense."
 }

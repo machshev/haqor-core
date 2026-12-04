@@ -3,7 +3,7 @@
   "root": "שאפ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "pant; desire",
   "summary": "שׁאף describes panting after or eagerly pursuing another person.",
   "words": [
@@ -36,8 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00044"
       ]
     }
   ],
-  "note": "Drafted for Psalm 56 coverage."
+  "note": "Drafted for Psalm 56 coverage.",
+  "cognates": [
+    {
+      "id": "arc-u00044",
+      "lang": "arc",
+      "form": "שְׁאַף",
+      "translit": "šəʾap̄",
+      "gloss": "pant or long for",
+      "relation": "possible",
+      "note": "The translator uses the verb of desiring shade. The object of pursuit in Psalm 56 is a person and the pursuit is hostile, so the Aramaic supports the desire sense more directly.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁאַף (U00044), Targum Job 7:2, the servant longing for shade"
+        }
+      ]
+    }
+  ]
 }

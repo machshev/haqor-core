@@ -3,7 +3,7 @@
   "root": "עוש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hurry",
   "summary": "Joel summons the surrounding nations to hurry and assemble. The commands that follow explain what they are being urged to do.",
   "words": [
@@ -32,9 +32,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00365",
+        "ar-aghatha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00365",
+      "lang": "arc",
+      "form": "עוּשׁ",
+      "translit": "ʿūš",
+      "gloss": "come to help, look after",
+      "relation": "possible",
+      "note": "The Aramaic imperative urges people to look after one another. A call to assist is one interpretation of the summons to the nations in Joel 4:11.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּשׁ (P00365), Babylonian Talmud, Bava Batra 9a, Munich manuscript"
+        }
+      ]
+    },
+    {
+      "id": "ar-aghatha",
+      "lang": "ar",
+      "form": "أَغَاثَ",
+      "translit": "ʾaġāṯa",
+      "gloss": "come to someone’s aid",
+      "relation": "possible",
+      "note": "The Arabic causative supplies the help sense proposed for Joel’s command. Arabic ġ and ṯ regularly correspond to Hebrew ʿ and š.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2306, root غوث, اغاثهُ (n32590)"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "עושׁ (P00304)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

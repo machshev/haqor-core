@@ -3,7 +3,7 @@
   "root": "ערג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [],
   "gloss": "long for, pant for",
   "summary": "A deer longs for streams, and the speaker longs for God in the same way. Joel describes the animals’ longing when fire has consumed the pasture and the streams have dried up. A related spelling names a garden bed.",
@@ -41,6 +41,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-arraja"
       ]
     },
     {
@@ -74,7 +77,27 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-arraja",
+      "lang": "ar",
+      "form": "عَرَّجَ",
+      "translit": "ʿarraja",
+      "gloss": "turn toward, linger over something",
+      "relation": "possible",
+      "note": "Lane records the intensive verb with ʿalā for a person turning toward something or remaining intent on it. This is the sense Klein compares with the longing verb in Psalm 42. The physical action alone does not establish the derivation.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1996, root عرج, عرّج (n28589)"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "ערג I (P01048)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "The relationship between a planted bed and longing remains uncertain. Lane’s Arabic عرج describes ascending or limping, and gives no direct support for longing. The name Arad ends in daleth."
+  "note": "The relationship between a planted bed and longing remains uncertain. Arabic form I describes ascending or limping. The comparison with longing rests on the different senses attested for form II. The name Arad ends in daleth."
 }

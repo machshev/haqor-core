@@ -3,7 +3,7 @@
   "root": "עלג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stammering",
   "summary": "Having difficulty speaking distinctly. The promise contrasts the stammerer's former speech with a tongue quick to speak clearly.",
   "words": [
@@ -26,9 +26,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-alga"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-alga",
+      "lang": "arc",
+      "form": "ࡀࡋࡂࡀ",
+      "translit": "alga",
+      "gloss": "stammerer, person with impaired speech",
+      "relation": "cognate",
+      "note": "Mandaic alga and its plural algia describe difficulty speaking. The Mandaic consonants occur in the same order as those in Hebrew ʿillēg.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. ALG and alga, Ginza of the Right 107:4; Mandaean Book of John 193:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

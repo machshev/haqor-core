@@ -3,7 +3,7 @@
   "root": "הדד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shout, cry of joy",
   "summary": "A loud cry associated with the harvest and the treading of grapes. The loss of Moab's vintage puts an end to the treader's call.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hadid"
       ]
     },
     {
@@ -53,9 +56,28 @@
       ],
       "bdb": [
         "e.an.ac"
+      ],
+      "cognate_ids": [
+        "ar-hadid"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hadid",
+      "lang": "ar",
+      "form": "هَدِيدٌ",
+      "translit": "hadīd",
+      "gloss": "voice, cry, noise",
+      "relation": "possible",
+      "note": "Lane attests an Arabic noun for a voice or noise. The repeated d recalls the Hebrew cries; independent imitation of sound is possible.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2883, root هد, هَدِيدٌ (n40974)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

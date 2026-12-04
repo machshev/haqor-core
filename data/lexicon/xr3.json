@@ -3,7 +3,7 @@
   "root": "שרע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "stumble; trespass",
   "summary": "To stumble, to trip and fall short; the noun is the wrong step itself. James says all stumble in many ways, and the trespass of one person has brought death to many.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u02000"
       ]
     },
     {
@@ -80,9 +83,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u02000"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u02000",
+      "lang": "arc",
+      "form": "שְׁרַע",
+      "translit": "šəraʿ",
+      "gloss": "slip, lose one’s footing",
+      "relation": "cognate",
+      "note": "The Aramaic accounts describe people slipping and a garment sliding from someone's shoulders. The Syriac verb and its derived offense noun extend a physical misstep to conduct.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרַע (U02000), Jerusalem Talmud, Beṣah 1, 60c; Berakhot 5, 9a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
