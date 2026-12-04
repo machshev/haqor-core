@@ -3,7 +3,7 @@
   "root": "משי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fine fabric, silk",
   "summary": "A costly fabric used to cover Jerusalem when she is clothed and adorned. Its precise fiber is uncertain.",
   "words": [
@@ -31,10 +31,45 @@
       ],
       "bdb": [
         "m.dt.aj"
+      ],
+      "cognate_ids": [
+        "akk-massiyannu",
+        "egy-msst"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-massiyannu",
+      "lang": "akk",
+      "form": "maššiyannu",
+      "translit": "maššiyannu",
+      "gloss": "a textile, possibly a sash",
+      "relation": "possible",
+      "note": "The Akkadian and Hittite terms both name articles of dress. Ezekiel 16:10, 13 describes a costly covering without identifying its fiber. The direction of transmission is uncertain.",
+      "evidence": [
+        {
+          "source": "watson-textiles-2018",
+          "locator": "s.v. mṭyn, pp. 365–366, citing CDA p. 203b and Hittite maššiya, CHD L–N pp. 205–206"
+        }
+      ]
+    },
+    {
+      "id": "egy-msst",
+      "lang": "egy",
+      "form": "mss.t",
+      "translit": "msst",
+      "gloss": "tunic",
+      "relation": "possible",
+      "note": "Egyptian attests a garment with a similar name. Watson discusses it alongside the Akkadian and Hittite terms and cites reservations about whether all descend from the same textile name.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "lemma 75820, Wb 2, 149.8. Watson, Ugaritic textile terminology, s.v. mṭyn, note 69"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The spelling משי serves as a filing key. The derivation is uncertain."
 }

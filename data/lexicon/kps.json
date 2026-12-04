@@ -3,7 +3,7 @@
   "root": "כפס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "beam, timber",
   "summary": "A piece of timber in a building. Habakkuk pairs it with a stone set in the wall.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kepas"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kepas",
+      "lang": "arc",
+      "form": "כְּפַס",
+      "translit": "kəpas",
+      "gloss": "tie, fasten",
+      "relation": "possible",
+      "note": "The verb could explain a timber that binds parts of a wall together. The Aramaic passage describes fastenings, while Habakkuk 2:11 names the timber itself.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "K01040, s.v. כְּפַס, Targum Esther 1:6. Compare K01018, כָּפִיס"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

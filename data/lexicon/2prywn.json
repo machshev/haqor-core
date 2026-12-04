@@ -3,7 +3,7 @@
   "root": "אפריונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "palanquin",
   "summary": "A conveyance with a seat for its rider. Solomon makes one from Lebanon timber and fits it with posts, a support and a purple seat.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pyrywm"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-pyrywm",
+      "lang": "arc",
+      "form": "פיריום",
+      "translit": "pyrywm",
+      "gloss": "bridal litter",
+      "relation": "possible",
+      "note": "The Aramaic noun supplies a close parallel for the wedding conveyance. Its initial and final consonants differ. The Greek φορεῖον of the Septuagint has also been proposed as the source of the Hebrew, but the initial aleph remains unexplained.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "pyrywm, noun, bridal litter. Compare Klein A01908 and Song of Songs 3:9–11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

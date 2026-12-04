@@ -3,7 +3,7 @@
   "root": "נפטירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lantern",
   "summary": "A portable light carried by those who come with Judas to seize Jesus.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-lampter"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-lampter",
+      "lang": "grc",
+      "form": "λαμπτήρ",
+      "translit": "lamptēr",
+      "gloss": "torch, lamp",
+      "relation": "loan",
+      "note": "The initial n is irregular. The Syriac lamp name preserves the rest of the Greek stem, including its ending -tēr. John 18:3 uses the Greek nouns φανός and λαμπάς.",
+      "evidence": [
+        {
+          "source": "brockelmann-1928",
+          "locator": "p. 436, s.v. ܢܦܛܝܪܐ. Aramaic Studies 14 (2016), p. 14, on Greek λ represented by Syriac n"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
