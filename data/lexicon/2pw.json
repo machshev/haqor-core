@@ -3,7 +3,7 @@
   "root": "אפו",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "then, in that case",
   "summary": "A particle pressing a question or drawing a conclusion. Isaac asks who, then, brought him game, and Jacob asks what can be done under the circumstances.",
   "words": [
@@ -34,9 +34,32 @@
       ],
       "bdb": [
         "a.fa.aa"
+      ],
+      "cognate_ids": [
+        "gez-efo"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-efo",
+      "lang": "gez",
+      "form": "እፎ",
+      "translit": "ʾəfo",
+      "gloss": "how?",
+      "relation": "possible",
+      "note": "Barth compared this interrogative with the Hebrew particle. Geʿez asks about manner, while Hebrew can press a question or introduce a conclusion.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እፎ, John 9:10, 26 and Luke 10:26"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "s.v. אֵפוֹא, A01770, citing Barth"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

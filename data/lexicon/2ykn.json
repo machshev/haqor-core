@@ -3,7 +3,7 @@
   "root": "איכנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "as, how",
   "summary": "Introduces a comparison or specifies the manner in which something happens.",
   "words": [
@@ -180,9 +180,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-haikin"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-haikin",
+      "lang": "arc",
+      "form": "ࡄࡀࡉࡊࡉࡍ",
+      "translit": "haikin",
+      "gloss": "even thus, like that",
+      "relation": "possible",
+      "note": "The Mandaic adverb introduces a comparison in an incantation. Its demonstrative use is closer to Syriac “as” than to interrogative “how?”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. haikin, p. 119, DC 26"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

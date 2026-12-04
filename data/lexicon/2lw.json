@@ -3,7 +3,7 @@
   "root": "אלו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "look, behold",
   "summary": "Introduces what comes into view in a dream. The king sees first a great statue and, in a later dream, a tree.",
   "words": [
@@ -39,9 +39,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-alu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-alu",
+      "lang": "arc",
+      "form": "אלו",
+      "translit": "ʾlw",
+      "gloss": "behold",
+      "relation": "possible",
+      "note": "Cook compares the fragmentary Qumran readings with the presentative in Daniel. Other readings of ואלו in 4Q531 include the conditional “if” and a verb meaning “they wailed”.",
+      "evidence": [
+        {
+          "source": "cook-qumran-2015",
+          "locator": "s.v. אלו, הלו, 4Q531 fragment 1 line 3 and 6Q26 fragment 1 line 3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

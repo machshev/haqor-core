@@ -3,7 +3,7 @@
   "root": "טכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "perhaps",
   "summary": "Marks an outcome as possible. Someone might venture to die for a good person.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tkh"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tkh",
+      "lang": "arc",
+      "form": "טכה",
+      "translit": "ṭkh",
+      "gloss": "perhaps",
+      "relation": "loan",
+      "note": "The Samaritan and Syriac particles both express possibility and reflect Greek τάχα.",
+      "evidence": [
+        {
+          "source": "stadel-shemesh-2018",
+          "locator": "item 24, Samaritan Targum Exodus 32:30, manuscripts V and B"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אכות",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "together",
   "summary": "In company or at the same time, as the weeds and wheat grow in one field.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-khdh"
       ]
     },
     {
@@ -51,6 +54,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-akuat",
+        "arc-kwt"
       ]
     },
     {
@@ -73,6 +80,52 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-khdh",
+      "lang": "arc",
+      "form": "כַחֲדָה",
+      "translit": "kaḥădāh",
+      "gloss": "together, as one",
+      "relation": "cognate",
+      "note": "Daniel describes the metals being crushed together. The Syriac and Jewish Aramaic adverbs both contain the numeral “one”.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "kḥdh adv., Daniel 2:35 and Targum Jonathan Isaiah 65:25"
+        }
+      ]
+    },
+    {
+      "id": "arc-akuat",
+      "lang": "arc",
+      "form": "ࡀࡊࡅࡀࡕ",
+      "translit": "akuat",
+      "gloss": "like, as",
+      "relation": "cognate",
+      "note": "The Mandaic preposition occurs with a pronominal suffix in the question asking who will be like the addressee.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. akuat, kuat, Right Ginza 88:4"
+        }
+      ]
+    },
+    {
+      "id": "arc-kwt",
+      "lang": "arc",
+      "form": "כות",
+      "translit": "kwt",
+      "gloss": "like, as",
+      "relation": "cognate",
+      "note": "Onqelos uses כותנא “like us”, preserving the comparative base also found in Syriac.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "kwt prep., Targum Onqelos Genesis 34:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

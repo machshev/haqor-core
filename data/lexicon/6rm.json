@@ -3,7 +3,7 @@
   "root": "טרמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [],
   "gloss": "before, not yet",
   "summary": "The adverb places one event earlier than another. It can also describe something that has yet to happen at the time in view.",
@@ -46,10 +46,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tarma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-tarma",
+      "lang": "ar",
+      "form": "طَرْمَة",
+      "translit": "ṭarma",
+      "gloss": "projection in the middle of the upper lip",
+      "relation": "possible",
+      "note": "Sjörs proposes a connection between the Arabic anatomical noun and the Hebrew temporal adverb. The comparison depends on a reconstructed semantic development.",
+      "evidence": [
+        {
+          "source": "sjors-2024-terem",
+          "locator": "pp. 9–14, discussion of Arabic ṭarma and Hebrew ṭɛrɛm"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "A deeper verbal derivation is uncertain. The brief pools some spatial forms of other words with this temporal adverb.\n\nRoot (2026-11-21): Kept under טרמ: no verb of it is in scripture, so the root is the adverb's own three consonants."
 }

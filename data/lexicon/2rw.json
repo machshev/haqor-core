@@ -3,7 +3,7 @@
   "root": "ארו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "look, behold",
   "summary": "Calls attention to a new sight. Daniel uses it as successive figures appear in his night visions.",
   "words": [
@@ -43,9 +43,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-aru"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-aru",
+      "lang": "arc",
+      "form": "ארו",
+      "translit": "ʾrw",
+      "gloss": "behold, then",
+      "relation": "cognate",
+      "note": "The Qumran text introduces a declaration with וארו, as Daniel introduces a vision with the corresponding particle.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʾrw conj./interj., 4Q534 fragment 7 line 4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
