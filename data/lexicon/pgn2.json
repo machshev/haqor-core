@@ -3,7 +3,7 @@
   "root": "פגנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rue",
   "summary": "An herb. Jesus names it among the garden plants on which the Pharisees pay tithes.",
   "words": [
@@ -24,9 +24,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fayjan"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-fayjan",
+      "lang": "ar",
+      "form": "فَيْجَنٌ",
+      "translit": "fayjan",
+      "gloss": "rue",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic plant name, ultimately from Greek πήγανον.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2343, root فجن, فَيْجَنٌ (n33090)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic فيجن (fayjan), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

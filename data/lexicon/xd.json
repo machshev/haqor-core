@@ -3,7 +3,7 @@
   "root": "שד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "demon",
   "summary": "A recipient of sacrifice in Israel’s worship of strange gods. The song describes these beings as newly encountered objects of worship.",
   "words": [
@@ -27,10 +27,33 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shedu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-shedu",
+      "lang": "akk",
+      "form": "šēdu",
+      "translit": "šēdu",
+      "gloss": "protective spirit or deity",
+      "relation": "possible",
+      "note": "Hebrew uses the related spirit name for beings receiving illicit sacrifices. The Akkadian figure could act as a guardian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000018600, šēdu [protective deity]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew שד, noun, demon"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants serve as a filing key. The derivation is uncertain."
 }

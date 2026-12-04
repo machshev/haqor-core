@@ -3,7 +3,7 @@
   "root": "נקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "ewe, be poured out",
   "summary": "Jesus calls the sheep entrusted to Cephas his ewes. Paul uses the verb of a drink offering being poured out. The connection between the two uses is unclear.",
   "words": [
@@ -53,9 +53,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-naqu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-naqu",
+      "lang": "akk",
+      "form": "naqû",
+      "translit": "naqû",
+      "gloss": "pour a libation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025000, naqû [pour (a libation)]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

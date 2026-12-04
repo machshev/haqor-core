@@ -3,7 +3,7 @@
   "root": "אתונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "furnace",
   "summary": "An enclosure heated with fire. The king orders the three men thrown into it and later calls them out.",
   "words": [
@@ -64,9 +64,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-utunu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-utunu",
+      "lang": "akk",
+      "form": "utūnu",
+      "translit": "utūnu",
+      "gloss": "kiln",
+      "relation": "loan",
+      "note": "Aramaic borrowed the furnace name from Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000018900, utūnu"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܐܬܘܢܐ, noun, oven or furnace"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

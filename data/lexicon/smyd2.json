@@ -3,7 +3,7 @@
   "root": "סמידא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "fine flour",
   "summary": "A Syriac noun for fine wheat flour. It is among the cargo of Babylon, beside wine and oil, that no one buys any more.",
   "words": [
@@ -30,10 +30,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-samidh"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-samidh",
+      "lang": "ar",
+      "form": "سميذ",
+      "translit": "samīḏ",
+      "gloss": "semolina",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic name for milled grain.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic سميذ (samīḏ), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1287, lexeme 2152 (flour), used once in the New Testament (Rev 18:13), where the Greek has σεμίδαλις, the Septuagint’s word for סֹלֶת (slt). The Syriac word may be Semitic, with σεμίδαλις borrowed from it, but no cognate has been checked; keyed by SEDRA’s root. Gender m from SEDRA."
 }

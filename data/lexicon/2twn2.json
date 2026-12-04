@@ -3,7 +3,7 @@
   "root": "אתונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "furnace",
   "summary": "An enclosed place of fierce heat into which things are thrown to burn.",
   "words": [
@@ -28,9 +28,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-attun",
+        "akk-utunu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-attun",
+      "lang": "ar",
+      "form": "أتون",
+      "translit": "ʔattūn",
+      "gloss": "oven or furnace",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic name for a furnace.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic أتون (ʔattūn), noun"
+        }
+      ]
+    },
+    {
+      "id": "akk-utunu",
+      "lang": "akk",
+      "form": "utūnu",
+      "translit": "utūnu",
+      "gloss": "kiln",
+      "relation": "loan",
+      "note": "Aramaic borrowed the furnace name from Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000018900, utūnu"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܐܬܘܢܐ, noun, oven or furnace"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

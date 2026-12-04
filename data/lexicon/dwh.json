@@ -2,7 +2,7 @@
   "id": "dwh",
   "root": "דוה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "be sick, languish, ink",
   "summary": "דוה describes sickness and languishing weakness.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-dawan"
       ]
     },
     {
@@ -228,5 +231,21 @@
   ],
   "doctrine": [],
   "note": "Psalm 41 describes a sickbed. Leviticus uses related forms for menstrual bleeding. The similarly indexed word for ink in Jeremiah 36:18 has no established connection with illness.",
-  "created": "2026-11-19"
+  "created": "2026-11-19",
+  "cognates": [
+    {
+      "id": "ar-dawan",
+      "lang": "ar",
+      "form": "دَوًى",
+      "translit": "dawan",
+      "gloss": "illness or wasting disease",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 940, root دوى, دَوًى (n13515)"
+        }
+      ]
+    }
+  ]
 }

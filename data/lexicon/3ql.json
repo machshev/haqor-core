@@ -3,7 +3,7 @@
   "root": "עקל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "winding, crooked",
   "summary": "Following a roundabout course. When the highways fell out of use, travellers took winding paths.",
   "words": [
@@ -26,6 +26,9 @@
       ],
       "bdb": [
         "p.ey.ab"
+      ],
+      "cognate_ids": [
+        "ar-aqul"
       ]
     },
     {
@@ -96,6 +99,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-aqul",
+      "lang": "ar",
+      "form": "عَاقُولٌ",
+      "translit": "ʿāqūl",
+      "gloss": "bend in a river or valley",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2115, root عقل, عَاقُولٌ (n29993)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

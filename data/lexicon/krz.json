@@ -3,7 +3,7 @@
   "root": "כרז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "herald, proclaim",
   "summary": "An officer who makes a public announcement. The herald calls aloud to the assembled peoples. The related verb describes the proclamation of Daniel’s rank.",
   "words": [
@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-karaza"
       ]
     },
     {
@@ -149,6 +152,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-karaza"
       ]
     },
     {
@@ -190,6 +196,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-karaza",
+      "lang": "ar",
+      "form": "كرز",
+      "translit": "karaza",
+      "gloss": "preach",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic verb for proclaiming a message.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic كرز (karaza), verb"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

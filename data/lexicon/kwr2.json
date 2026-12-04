@@ -3,7 +3,7 @@
   "root": "כורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "region, district",
   "summary": "An area of country. Mark describes people from the region of Judea going out to John.",
   "words": [
@@ -25,9 +25,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kura"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-kura",
+      "lang": "ar",
+      "form": "كُورَةٌ",
+      "translit": "kūra",
+      "gloss": "district or province",
+      "relation": "loan",
+      "note": "Arabic borrowed the Syriac term for a district, ultimately from Greek χώρα.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2637, root كور, كُورَةٌ (n37363)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic كورة (kūra), noun, administrative division"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

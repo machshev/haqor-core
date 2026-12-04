@@ -30,10 +30,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tartanu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tartanu",
+      "lang": "akk",
+      "form": "tartānu",
+      "translit": "tartānu",
+      "gloss": "Assyrian commander-in-chief",
+      "relation": "loan",
+      "note": "Hebrew retains the Assyrian officer’s title.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000030530, tartānu [second in command]"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

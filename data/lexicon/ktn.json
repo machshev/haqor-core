@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-ktn",
+      "lang": "uga",
+      "form": "𐎋𐎚𐎐",
+      "translit": "ktn",
+      "gloss": "a type of tunic",
+      "relation": "possible",
+      "note": "The textile name matches in form and use. Its route between languages is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000860, ktn[a type of tunic]N"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "tunic",
@@ -11,7 +27,7 @@
   "tags": [
     "clothing"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "words": [
     {
       "bdb": [
@@ -40,7 +56,10 @@
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "cognate_ids": [
+        "uga-ktn"
+      ]
     }
   ]
 }

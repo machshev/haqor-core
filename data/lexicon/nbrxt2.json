@@ -3,7 +3,7 @@
   "root": "נברשתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lampstand",
   "summary": "A fixture that holds a light. It stands opposite the wall on which the hand writes.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-nibras"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-nibras",
+      "lang": "ar",
+      "form": "نبراس",
+      "translit": "nibrās",
+      "gloss": "lamp or lantern",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic lighting term. The Arabic word can name the light itself.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic نبراس (nibrās), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

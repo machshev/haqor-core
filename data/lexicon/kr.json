@@ -30,6 +30,9 @@
       ],
       "bdb": [
         "k.cx.ag"
+      ],
+      "cognate_ids": [
+        "ar-kurr"
       ]
     },
     {
@@ -51,6 +54,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kurr"
       ]
     },
     {
@@ -77,7 +83,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-kurr",
+      "lang": "ar",
+      "form": "كر",
+      "translit": "kurr",
+      "gloss": "a large measure of dry capacity",
+      "relation": "loan",
+      "note": "Arabic borrowed the name of the Aramaic measure.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic كر (kurr), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

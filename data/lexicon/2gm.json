@@ -3,7 +3,7 @@
   "root": "אגמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "pool, dejected",
   "summary": "A body of standing water, listed with Egypt's rivers and canals.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-agammu"
       ]
     },
     {
@@ -56,6 +59,26 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-agammu",
+      "lang": "akk",
+      "form": "agammu",
+      "translit": "agammu",
+      "gloss": "marsh",
+      "relation": "loan",
+      "note": "West Semitic borrowed the wetland name from Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000083860, agammu"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew אגם (agám), noun, lake or swamp"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

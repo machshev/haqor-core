@@ -3,7 +3,7 @@
   "root": "הבנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "ebony",
   "summary": "A prized wood brought to Tyre by sea traders along with ivory.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "e.ag.ab"
+      ],
+      "cognate_ids": [
+        "uga-hbn"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-hbn",
+      "lang": "uga",
+      "form": "𐎅𐎁𐎐",
+      "translit": "hbn",
+      "gloss": "ebony",
+      "relation": "possible",
+      "note": "Both names designate the traded wood. The Ugaritic attestation leaves its route of transmission open.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000360, hbn[ebony]N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

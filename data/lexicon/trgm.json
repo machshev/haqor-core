@@ -3,7 +3,7 @@
   "root": "תרגמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "interpret, set out",
   "summary": "To render a writing intelligible in a language. The letter to Artaxerxes is described as set out in Aramaic.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tarjama"
       ]
     },
     {
@@ -57,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tarjama"
       ]
     },
     {
@@ -76,9 +82,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tarjama-noun"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-tarjama",
+      "lang": "ar",
+      "form": "تَرْجَمَهُ",
+      "translit": "tarjamahu",
+      "gloss": "interpret speech in another language",
+      "relation": "possible",
+      "note": "The Arabic and Aramaic verbs share the four consonants and the interpreting sense. Borrowing is possible.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 302, root ترجم, تَرْجَمَهُ (n3859)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tarjama-noun",
+      "lang": "ar",
+      "form": "تَرْجَمَةٌ",
+      "translit": "tarjama",
+      "gloss": "translation or interpretation",
+      "relation": "possible",
+      "note": "The noun belongs to the same family as the Arabic verb for interpreting.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 302, root ترجم, تَرْجَمَةٌ (n3860)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

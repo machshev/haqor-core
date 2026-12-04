@@ -3,7 +3,7 @@
   "root": "רמכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "breeding stock, broodmares",
   "summary": "The stock from which the royal couriers’ mounts are bred, in the expression בְּנֵי הָרַמָּכִים. The wording identifies the mounts by descent, but the precise kind of stock is uncertain.",
   "words": [
@@ -26,9 +26,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ramaka"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ramaka",
+      "lang": "ar",
+      "form": "رَمَكَةٌ",
+      "translit": "ramaka",
+      "gloss": "mare kept for breeding",
+      "relation": "possible",
+      "note": "Both words refer to breeding stock. Their forms do not establish whether one was borrowed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1158, root رمك, رَمَكَةٌ (n16692)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

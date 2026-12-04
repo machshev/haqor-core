@@ -3,7 +3,7 @@
   "root": "כסס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "reckon shares",
   "summary": "Households count the people who will share each Passover lamb. The allotted number depends on what each person eats.",
   "words": [
@@ -96,9 +96,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-miksu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-miksu",
+      "lang": "akk",
+      "form": "miksu",
+      "translit": "miksu",
+      "gloss": "tax, including a levy on produce",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000047840, miksu [tax (on produce)]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic مكس (maks), noun, etymology of the Akkadian and Aramaic tax name"
+        }
+      ],
+      "note": "The Akkadian tax name is the source of the Northwest Semitic levy term."
+    }
+  ],
   "doctrine": []
 }

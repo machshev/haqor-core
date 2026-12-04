@@ -3,7 +3,7 @@
   "root": "דינרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "denarius",
   "summary": "A coin used to reckon wages, debts, and prices.",
   "words": [
@@ -44,9 +44,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-dinar"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-dinar",
+      "lang": "ar",
+      "form": "دينار",
+      "translit": "dīnār",
+      "gloss": "dinar, a coin",
+      "relation": "loan",
+      "note": "Arabic received the Latin coin name through Greek and Aramaic.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic دينار (dīnār), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

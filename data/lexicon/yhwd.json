@@ -3,7 +3,7 @@
   "root": "יהוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Jew",
   "summary": "A member of the Jewish people, as in the title “king of the Jews.”",
   "words": [
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yahudi"
       ]
     },
     {
@@ -86,6 +89,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-yahudi",
+      "lang": "ar",
+      "form": "يهودي",
+      "translit": "yahūdiyy",
+      "gloss": "a Jew",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic designation.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic يهودي (yahūdiyy), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

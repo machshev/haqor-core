@@ -3,7 +3,7 @@
   "root": "קר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cold water",
   "summary": "A cool drink, even a single cup given to a disciple.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qarur"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qarur",
+      "lang": "ar",
+      "form": "قَرُورٌ",
+      "translit": "qarūr",
+      "gloss": "cold water for washing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2501, root قر, قَرُورٌ (n35351)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

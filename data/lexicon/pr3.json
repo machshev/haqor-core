@@ -3,7 +3,7 @@
   "root": "פרע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "let loose, Pirathonite",
   "summary": "To allow restraint to lapse. Aaron lets the people run loose, and Pharaoh accuses Moses and Aaron of drawing people away from work.",
   "words": [
@@ -109,6 +109,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-parau"
       ]
     },
     {
@@ -214,6 +217,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-parau",
+      "lang": "akk",
+      "form": "parāʾu",
+      "translit": "parāʾu",
+      "gloss": "sprout",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044120, parāʾu [sprout]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

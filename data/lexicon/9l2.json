@@ -3,7 +3,7 @@
   "root": "צלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pray",
   "summary": "To petition God on someone's behalf. The priests are to pray for the lives of the king and his sons.",
   "words": [
@@ -137,9 +137,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sulu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sulu",
+      "lang": "akk",
+      "form": "ṣulû",
+      "translit": "ṣulû",
+      "gloss": "prayer or supplication",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000059150, ṣulû [supplication]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

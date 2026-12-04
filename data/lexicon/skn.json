@@ -3,7 +3,7 @@
   "root": "סכנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "storage, be accustomed, be endangered, be impoverished",
   "summary": "Describes the cities built for Pharaoh to hold supplies. In Balaam’s account the verb describes habitual behavior. Its relation to the storage noun is uncertain. The woodcutter in Ecclesiastes faces the danger of injury.",
   "words": [
@@ -145,6 +145,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-miskin"
       ]
     },
     {
@@ -197,6 +200,26 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-miskin",
+      "lang": "ar",
+      "form": "مِسْكِينٌ",
+      "translit": "miskīn",
+      "gloss": "poor or needy",
+      "relation": "possible",
+      "note": "Arabic probably borrowed the adjective from Syriac.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1395, root سكن, مِسْكِينٌ (n20280)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic مسكين (miskīn), adjective"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "פחר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "potter",
   "summary": "A worker who shapes clay. The clay in the statue's feet is described as a potter's material.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-pakharu"
       ]
     },
     {
@@ -51,9 +54,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-pakharu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-pakharu",
+      "lang": "akk",
+      "form": "paḫāru",
+      "translit": "paḫāru",
+      "gloss": "potter",
+      "relation": "possible",
+      "note": "Both name the pottery worker. The form also circulated outside Semitic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000023770, paḫāru [potter]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "כתנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tunic, linen",
   "summary": "Matthew names the tunic as a garment someone might demand in court and linen as the material used to wrap a body.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-ktn"
       ]
     },
     {
@@ -50,6 +53,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-ktn",
+      "lang": "uga",
+      "form": "𐎋𐎚𐎐",
+      "translit": "ktn",
+      "gloss": "a type of tunic",
+      "relation": "possible",
+      "note": "The textile name matches in form and use. Its route between languages is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000860, ktn[a type of tunic]N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

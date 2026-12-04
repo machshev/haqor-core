@@ -3,7 +3,7 @@
   "root": "תותא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mulberry tree",
   "summary": "The tree Jesus tells the disciples their faith could command to be uprooted and planted in the sea.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tut"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-tut",
+      "lang": "ar",
+      "form": "تُوتٌ",
+      "translit": "tūt",
+      "gloss": "mulberry tree or its fruit",
+      "relation": "possible",
+      "note": "The plant name circulated across languages. An Iranian source has been proposed for the Arabic form.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 321, root توت, تُوتٌ (n4177)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

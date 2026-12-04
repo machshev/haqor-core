@@ -3,7 +3,7 @@
   "root": "זוג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "grape skin",
   "summary": "The outer covering of a grape, paired with the seed to express the full extent of the Nazirite’s abstinence.",
   "words": [
@@ -75,6 +75,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zawj"
       ]
     },
     {
@@ -101,6 +104,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-zawj",
+      "lang": "ar",
+      "form": "زوج",
+      "translit": "zawj",
+      "gloss": "one of a pair or a spouse",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic pair word, ultimately from Greek.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic زوج (zawj), noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

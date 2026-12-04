@@ -3,7 +3,7 @@
   "root": "אגרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "roof, housetop",
   "summary": "The top of a house, a place from which to proclaim a message. In the expression for a “son of the roof,” the whole phrase designates someone suffering seizures.",
   "words": [
@@ -41,11 +41,34 @@
               "ref": "Mat.24.17",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-ijjar"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ijjar",
+      "lang": "ar",
+      "form": "إِجَّارٌ",
+      "translit": "ʾijjār",
+      "gloss": "flat roof of a house",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic roof name.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 24, root اجر, إِجَّارٌ (n280)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic إجار (ʾijjār), noun, etymology 2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

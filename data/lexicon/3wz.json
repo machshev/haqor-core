@@ -2,7 +2,7 @@
   "id": "3wz",
   "root": "עוז",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "stronghold, refuge",
   "summary": "מָעוֹז is a place of strength and safety, used for fortresses and for Yahweh as the refuge of his people. David calls Yahweh his refuge, and the prophets use the word for both human fortresses and God's shelter.",
   "words": [
@@ -44,6 +44,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-maadh"
       ]
     },
     {
@@ -76,10 +79,52 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-adha"
       ]
     }
   ],
   "doctrine": [],
   "note": "Drafted from the lexicon brief. The proper-name and place-name keys under עוז remain separate lexical entities. Cognate evidence still needs review.",
-  "created": "2026-11-19"
+  "created": "2026-11-19",
+  "cognates": [
+    {
+      "id": "ar-maadh",
+      "lang": "ar",
+      "form": "مَعَاذٌ",
+      "translit": "maʿāḏ",
+      "gloss": "refuge, place of shelter",
+      "relation": "possible",
+      "note": "The Arabic noun matches the refuge sense. Hebrew מָעוֹז may also be understood from עזז, strength.",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2193, root عوذ, مَعَاذٌ (n30968)"
+        }
+      ]
+    },
+    {
+      "id": "ar-adha",
+      "lang": "ar",
+      "form": "عَاذَ بِهِ",
+      "translit": "ʿāḏa bihi",
+      "gloss": "seek someone's protection",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2192, root عوذ, عَاذَ بِهِ (n30958)"
+        }
+      ]
+    }
+  ]
 }

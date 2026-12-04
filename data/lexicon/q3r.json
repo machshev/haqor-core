@@ -3,7 +3,7 @@
   "root": "קער",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "dish, depression",
   "summary": "One of the gold vessels made to accompany the table. שְׁקַעֲרוּרָה describes a hollow below the surface of a wall.",
   "words": [
@@ -53,9 +53,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qar"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qar",
+      "lang": "ar",
+      "form": "قَعْرٌ",
+      "translit": "qaʿr",
+      "gloss": "hollow in the ground",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2548, root قعر, قَعْرٌ (n35979)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "מחח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "fatling, marrow",
   "summary": "The fattened animals in the psalm are brought as burnt offerings. Job locates marrow inside the bones, and Isaiah pictures a feast of rich, marrow-filled food.",
   "words": [
@@ -50,6 +50,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-mukhkh"
       ]
     },
     {
@@ -104,5 +107,24 @@
       ]
     }
   ],
-  "note": "מַחְמָאוֹת (m.bn.ay) means flattering words and belongs under חמאה, not מחח. Zero-token מֵחַ m.bj.ai and מָחָה m.bm.ac are cross-references."
+  "note": "מַחְמָאוֹת (m.bn.ay) means flattering words and belongs under חמאה, not מחח. Zero-token מֵחַ m.bj.ai and מָחָה m.bm.ac are cross-references.",
+  "cognates": [
+    {
+      "id": "ar-mukhkh",
+      "lang": "ar",
+      "form": "مُخٌّ",
+      "translit": "muḫḫ",
+      "gloss": "bone marrow",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2692, root مخ, مُخٌّ (n38268)"
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "root": "שׂיד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "plaster",
   "summary": "The noun names the coating spread over stones. The verb describes applying that coating before writing on them.",
   "words": [
@@ -36,6 +36,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shada"
       ]
     },
     {
@@ -62,9 +65,41 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shid"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shada",
+      "lang": "ar",
+      "form": "شَادَهُ",
+      "translit": "šādahu",
+      "gloss": "plaster a wall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1629, root شيد, شَادَهُ (n23489)"
+        }
+      ]
+    },
+    {
+      "id": "ar-shid",
+      "lang": "ar",
+      "form": "شِيدٌ",
+      "translit": "šīd",
+      "gloss": "gypsum or similar wall plaster",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1630, root شيد, شِيدٌ (n23493)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
