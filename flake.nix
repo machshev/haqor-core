@@ -37,6 +37,11 @@
               cargoLock.lockFile = ./Cargo.lock;
               cargoBuildFlags = ["-p" crate];
               cargoTestFlags = ["-p" crate];
+              # nixpkgs' cargo setup hook exports LIBSQLITE3_SYS_USE_PKG_CONFIG=1
+              # (from 26.11), which overrides rusqlite's `bundled` feature and
+              # links the system SQLite, so the package has to provide it.
+              nativeBuildInputs = [pkgs.pkg-config];
+              buildInputs = [pkgs.sqlite];
               # The workspace test profile deliberately exercises every
               # morphology paradigm and is too expensive for package builds.
               doCheck = false;
