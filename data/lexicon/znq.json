@@ -3,7 +3,7 @@
   "root": "זנק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "leap",
   "summary": "To spring forward. Moses likens Dan to a young lion leaping out of Bashan.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00386"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00386",
+      "lang": "arc",
+      "form": "זִינְקָא",
+      "translit": "zīnqā",
+      "gloss": "leap, spring",
+      "relation": "cognate",
+      "note": "The Hebrew verb describes a lion leaping. Jastrow identifies the Aramaic noun in a description of a well whose water springs up and records variant readings of the compound.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זִינְקָא (G00386), Babylonian Talmud, Shabbat 77b, compare B00356 בּוּרְזִינְקָא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
