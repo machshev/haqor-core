@@ -3,7 +3,7 @@
   "root": "להקה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "company",
   "summary": "A group acting together. Saul’s messengers encounter a company of prophets prophesying with Samuel standing over them.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-liq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-liq",
+      "lang": "gez",
+      "form": "ሊቅ",
+      "translit": "liq",
+      "gloss": "elder, dignitary",
+      "relation": "possible",
+      "note": "The fuller Geʿez form preserves the h. This proposal interprets the Hebrew company in 1 Samuel 19:20 as a body of senior figures. The Hebrew passage itself calls them prophets.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሊቅ, contracted from ልሂቅ, plural used of elders in Job 12:20. Compare HALOT, לַהֲקָה, on Ullendorff's proposal."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

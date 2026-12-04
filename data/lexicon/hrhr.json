@@ -3,7 +3,7 @@
   "root": "הרהר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "thought, mental image",
   "summary": "An impression that arises in the mind. The king describes the disturbing images that came to him on his bed.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hrara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-hrara",
+      "lang": "arc",
+      "form": "ࡄࡓࡀࡓࡀ",
+      "translit": "hrara",
+      "gloss": "Mandaic illusion, hallucination",
+      "relation": "cognate",
+      "note": "The Mandaic noun denotes the deceptive appearance itself. Daniel uses the corresponding noun of mental impressions that trouble the king in bed.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 152, hrara 1, Right Ginza 97:23 and 179:12, with explicit comparison to Biblical Aramaic."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "מלצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be sweet",
   "summary": "To taste pleasant. God's words are sweeter to the speaker's palate than honey is to his mouth.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-malisa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-malisa",
+      "lang": "ar",
+      "form": "مَلِصَ",
+      "translit": "maliṣa",
+      "gloss": "slip, glide free",
+      "relation": "possible",
+      "note": "A smooth or gliding sensation is a proposed reading of the Hebrew verb. The honey comparison supports the established contextual gloss “be sweet”; the Arabic verb concerns slipperiness.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "ملص, n38930 and n38934, on slipping out of the hand through smoothness. Compare HALOT, מלץ, and BDB m.cj.aa."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

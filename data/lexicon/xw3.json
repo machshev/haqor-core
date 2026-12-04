@@ -3,7 +3,7 @@
   "root": "שוע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "prayer",
     "distress",
@@ -46,6 +46,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ghawwitha"
       ]
     },
     {
@@ -68,7 +71,10 @@
           "id": "appeal"
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-ghawwitha"
+      ]
     },
     {
       "lemma": "שַׁוְעָה",
@@ -96,7 +102,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-ghawwitha"
+      ]
     },
     {
       "lemma": "שׁוֹעַ",
@@ -118,10 +127,29 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-ghawwitha"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ghawwitha",
+      "lang": "ar",
+      "form": "غَوَّثَ",
+      "translit": "ġawwaṯa",
+      "gloss": "cry for help",
+      "relation": "possible",
+      "note": "The Arabic verb denotes an appeal for rescue. The proposed comparison requires transposition of the outer consonants.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "غوث, n32589, form II, and n32592, form X. Compare HALOT, שוע I, and Kopf, Vetus Testamentum 8 (1958), p. 206f."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The index assigns the noun in Psalm 5:3 to the verb key. The shorter noun is represented separately here under v.bv.ab. The title noble in Isaiah 32:5 and the disputed riches in Job 36:19 are already in yasha. Shoa’s name has no established connection to a cry. The Aramaic words for plastering and for a magnate do not substantiate the Hebrew cry."
 }

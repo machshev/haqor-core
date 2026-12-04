@@ -3,7 +3,7 @@
   "root": "נבב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "hollow",
   "summary": "Describes the altar made of boards with an open interior.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ebbubu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ebbubu",
+      "lang": "akk",
+      "form": "ebbūbu",
+      "translit": "ebbūbu",
+      "gloss": "flute",
+      "relation": "possible",
+      "note": "The proposed relationship is through the hollow bore of a pipe. Akkadian attests the instrument name, while Hebrew describes hollow construction.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000066720, ebbūbu[flute]N. Compare HALOT, נבב, and Klein N00052."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
