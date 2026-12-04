@@ -3,7 +3,7 @@
   "root": "חלמש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "flint",
   "summary": "Hard stone. Moses recalls water brought from flint in the wilderness and speaks of oil from flinty rock.",
   "words": [
@@ -31,9 +31,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-khalnabus"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-khalnabus",
+      "lang": "ar",
+      "form": "خَلْنَبُوس",
+      "translit": "ḫalnabūs",
+      "gloss": "flint used to strike fire",
+      "relation": "possible",
+      "note": "Al-Azharī defines the Arabic stone by its use in striking fire. The meaning closely fits Hebrew, but the internal consonants differ and the route of transmission is uncertain.",
+      "evidence": [
+        {
+          "source": "ayil-2024",
+          "locator": "chapter 18, section 2.1, p. 167, Arabic ḫalnabūs",
+          "url": "https://brill.com/display/book/9789004678002/BP000018.pdf#page=7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

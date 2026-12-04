@@ -3,7 +3,7 @@
   "root": "אדרגזר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "counselor",
   "summary": "An official of the realm summoned with judges and governors to the dedication of Nebuchadnezzar's image.",
   "words": [
@@ -32,9 +32,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-handarz"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-handarz",
+      "lang": "arc",
+      "form": "הנדרז",
+      "translit": "hndrz",
+      "gloss": "instruction, directive",
+      "relation": "possible",
+      "note": "The letter preserves the Iranian noun for instruction, proposed as the first element of Daniel's compound title for a counsellor. It does not attest the full title.",
+      "evidence": [
+        {
+          "source": "tad-a",
+          "locator": "A6.13:3–4 and 6, Aršama's instructions concerning rent",
+          "url": "https://blogs.bodleian.ox.ac.uk/wp-content/uploads/sites/116/2013/10/Vol-2-texts1.pdf"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

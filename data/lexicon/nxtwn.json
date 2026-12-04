@@ -3,7 +3,7 @@
   "root": "נשתונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "letter",
   "summary": "A written communication. Ezra identifies both a letter sent to Artaxerxes and one he gave to Ezra.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nishtawana"
       ]
     },
     {
@@ -62,9 +65,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nishtawana"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nishtawana",
+      "lang": "arc",
+      "form": "נשתונא",
+      "translit": "nštwnʾ",
+      "gloss": "written response, rescript",
+      "relation": "loan",
+      "note": "The petitioners report that a written reply was given to them. Both the Hebrew and the Aramaic passages of Ezra use this Iranian administrative term.",
+      "evidence": [
+        {
+          "source": "tad-a",
+          "locator": "A6.1:3, petition addressed to Aršama, Elephantine object 308134",
+          "url": "https://elephantine.smb.museum/objects/object.php?o=308134"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
