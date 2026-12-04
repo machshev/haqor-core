@@ -3,7 +3,7 @@
   "root": "אבק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "wrestle, dust, fragrant powder",
   "summary": "To grapple bodily with another. Jacob and his opponent hold each other until daybreak. Kiln soot becomes fine dust over Egypt.",
   "words": [
@@ -59,6 +59,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-abaq"
       ]
     },
     {
@@ -84,6 +87,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-abaq",
+      "lang": "arc",
+      "form": "אָבָק",
+      "translit": "ʾāḇāq",
+      "gloss": "fine dust",
+      "relation": "cognate",
+      "note": "The dust in the Targum corresponds to Hebrew אָבָק in the plague of boils.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אָבָק ² (A00191), Targum to Exodus 9:9"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

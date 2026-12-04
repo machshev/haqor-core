@@ -3,7 +3,7 @@
   "root": "אגד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "bunch",
   "summary": "A bundle of hyssop that can be dipped in blood and used to touch the lintel and doorposts.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agad"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-agad",
+      "lang": "arc",
+      "form": "אֲגַד",
+      "translit": "ʾăgaḏ",
+      "gloss": "tie, bind",
+      "relation": "cognate",
+      "note": "The Aramaic verb names the act that makes the Hebrew bundle of hyssop.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲגַד I (A00240), Yevamot 39b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

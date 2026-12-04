@@ -3,7 +3,7 @@
   "root": "אנס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "compel",
   "summary": "To make someone act against their wishes. At the banquet no one is to compel a guest to drink, and the stewards must attend to each guest’s wishes.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-anas"
       ]
     },
     {
@@ -106,9 +109,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-anas"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-anas",
+      "lang": "arc",
+      "form": "אֲנַס",
+      "translit": "ʾănas",
+      "gloss": "use force, compel, take by force",
+      "relation": "cognate",
+      "note": "The Targum uses the verb of seizing a spear. Leviticus Rabbah uses it of compelling people to administer charity.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲנַס (A02260), Targum to 2 Samuel 23:21 and Leviticus Rabbah 34"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
