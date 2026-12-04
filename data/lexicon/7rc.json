@@ -3,7 +3,7 @@
   "root": "חרשׂ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -39,7 +39,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "phn-hrs-pottery"
+      ]
     },
     {
       "lemma": "חֶרֶס",
@@ -62,7 +65,10 @@
           ]
         }
       ],
-      "summary": "The relation of the skin affliction to earthenware is uncertain."
+      "summary": "The relation of the skin affliction to earthenware is uncertain.",
+      "cognate_ids": [
+        "arc-h01727"
+      ]
     },
     {
       "lemma": "חַרְסִית",
@@ -87,10 +93,44 @@
             "earthenware-potsherd"
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-hrs-pottery"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h01727",
+      "lang": "arc",
+      "form": "חֲרַס",
+      "translit": "ḥăras",
+      "gloss": "an itching skin eruption",
+      "relation": "cognate",
+      "note": "The Aramaic noun occurs in a list of bodily afflictions and supports the Hebrew skin condition recorded under this root.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַס (H01727), Targum Onkelos Deuteronomy 28:27"
+        }
+      ]
+    },
+    {
+      "id": "phn-hrs-pottery",
+      "lang": "phn",
+      "form": "𐤇𐤓𐤔",
+      "translit": "ḥrš",
+      "gloss": "pottery, potsherd",
+      "relation": "cognate",
+      "note": "The Phoenician record describes a delivery of pottery. The Punic dialogue uses the same noun for an individual shard.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 198, ḤRŠ I, Akko inscription lines 1–2a (IEJ 35, p. 83) and Plautus, Poenulus 947"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The sin in חֶרֶשׂ distinguishes the pottery word from חֶרֶשׁ with shin. The texts show both a whole vessel and a broken piece.\n\nRoot (2026-11-21): Kept under חרשׂ with sin: the sin keeps it apart from חרש with shin \"plough, engrave; be silent\" (7rx.json), and no verb of חרשׂ is attested."
 }

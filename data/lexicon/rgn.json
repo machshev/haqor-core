@@ -3,7 +3,7 @@
   "root": "רגנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "grumble, whisper about others",
   "summary": "To voice a resentful complaint. Israel grumbled in its tents, accusing Yahweh of bringing the people out of Egypt out of hatred. The same participle describes someone whose whispers divide friends.",
   "words": [
@@ -55,9 +55,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00216"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00216",
+      "lang": "arc",
+      "form": "רְגַן",
+      "translit": "rəgan",
+      "gloss": "voice discontent, murmur",
+      "relation": "cognate",
+      "note": "The Aramaic verb is used of the people's agitated complaint in their tents.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְגַן (T00216), Targum Pseudo-Jonathan Deuteronomy 1:27"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "זחוריתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "scarlet",
   "summary": "A bright red color, here that of the robe placed on Jesus.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00094"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00094",
+      "lang": "arc",
+      "form": "זְהוֹרִיתָא",
+      "translit": "zəhōrītā",
+      "gloss": "scarlet, crimson material",
+      "relation": "cognate",
+      "note": "Both Aramaic passages use the color word of thread. The Syriac passage uses it of a robe.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְהוֹרִיתָא (G00094), Targum Onkelos Genesis 38:28 and Babylonian Talmud Gittin 69b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

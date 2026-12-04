@@ -3,7 +3,7 @@
   "root": "שלב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fit together",
   "summary": "Describes the two projections of each frame arranged to fit alongside one another.",
   "words": [
@@ -36,6 +36,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01201"
       ]
     },
     {
@@ -62,9 +65,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01201"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01201",
+      "lang": "arc",
+      "form": "שְׁלַב",
+      "translit": "šəlaḇ",
+      "gloss": "join, fit together",
+      "relation": "cognate",
+      "note": "The participle describes how the projections of the tabernacle boards fit together.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁלַב (U01201), Targum Onkelos Exodus 26:17 and 36:22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

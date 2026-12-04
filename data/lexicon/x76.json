@@ -3,7 +3,7 @@
   "root": "שחט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "slaughter",
   "summary": "To kill a person or animal with a blade. Abraham takes the knife to slaughter his son, and Joseph’s brothers slaughter a goat.",
   "words": [
@@ -51,6 +51,9 @@
       ],
       "bdb": [
         "v.ci.aa"
+      ],
+      "cognate_ids": [
+        "arc-u00637"
       ]
     },
     {
@@ -73,6 +76,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00637"
       ]
     },
     {
@@ -95,6 +101,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00637"
       ]
     },
     {
@@ -117,6 +126,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00637",
+      "lang": "arc",
+      "form": "שְׁחַט",
+      "translit": "šəḥaṭ",
+      "gloss": "cut the throat, slaughter",
+      "relation": "cognate",
+      "note": "Hullin discusses cutting the gullet of an animal, and Megillah applies the verb to a person. These uses support the Hebrew slaughter words.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחַט (U00637), Babylonian Talmud Hullin 28a and Megillah 7b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
