@@ -3,7 +3,7 @@
   "root": "אכסניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stranger",
   "summary": "A person away from home who may need lodging or a place of burial.",
   "words": [
@@ -40,9 +40,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01739"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01739",
+      "lang": "arc",
+      "form": "אַכְסַנְיָא",
+      "translit": "ʾaḵsanyā",
+      "gloss": "transient guest, person in need of lodging",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַכְסַנְיָא (A01739), Targum to Job 31:32 and Jerusalem Talmud Berakhot 9, 13b, from the Greek ξένος family"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

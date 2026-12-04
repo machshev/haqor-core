@@ -3,7 +3,7 @@
   "root": "טוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "broiled",
   "summary": "Cooked over a fire. The disciples offer Jesus a piece of broiled fish.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00154"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00154",
+      "lang": "arc",
+      "form": "טְוִי",
+      "translit": "ṭəwī",
+      "gloss": "roast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְוִי II (I00154), Targum to Isaiah 44:16"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

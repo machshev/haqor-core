@@ -3,7 +3,7 @@
   "root": "טפסר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "marshal",
   "summary": "An officer appointed to direct troops. In the summons against Babylon, the nations muster and a marshal is appointed.",
   "words": [
@@ -32,10 +32,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00673",
+        "akk-tupsharru"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00673",
+      "lang": "arc",
+      "form": "טַפְסְרָא",
+      "translit": "ṭap̄sərā",
+      "gloss": "official, keeper of the keys",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טַפְסְרָא (I00673), Palestinian Targum to Deuteronomy 28:12, a Jewish Aramaic use of the borrowed title"
+        }
+      ]
+    },
+    {
+      "id": "akk-tupsharru",
+      "lang": "akk",
+      "form": "ṭupšarru",
+      "translit": "ṭupšarru",
+      "gloss": "scribe",
+      "relation": "loan",
+      "note": "The Hebrew title retains the Akkadian name of an office. Its biblical contexts place the official among military personnel.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000003000, ṭupšarru [scribe]"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the word supply the filing key. Its Hebrew derivation is uncertain."
 }

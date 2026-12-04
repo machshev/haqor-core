@@ -3,7 +3,7 @@
   "root": "טלמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "reject, defraud",
   "summary": "To deny something its due. Jesus speaks of setting aside God’s commandment and of cheating another person.",
   "words": [
@@ -37,6 +37,9 @@
                   "ref": "Mrk.10.19",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-i00512"
               ]
             }
           ]
@@ -44,6 +47,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00512",
+      "lang": "arc",
+      "form": "טְלַם",
+      "translit": "ṭəlam",
+      "gloss": "oppress, take unfair advantage",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְלַם (I00512), Targum to Psalm 119:122 and Leviticus Rabbah 12, overcharging someone"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

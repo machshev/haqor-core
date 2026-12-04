@@ -3,7 +3,7 @@
   "root": "עסס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tread down, fruit juice",
   "summary": "The verb describes treading something underfoot. The noun names the drink yielded by fruit, including the juice of a pomegranate.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p01044"
       ]
     },
     {
@@ -62,6 +65,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p01044",
+      "lang": "arc",
+      "form": "עָסִיס",
+      "translit": "ʿāsīs",
+      "gloss": "young wine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עָסִיס ² (P01044), Targum to Esther 1:7, in the expression חמר עסיס"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

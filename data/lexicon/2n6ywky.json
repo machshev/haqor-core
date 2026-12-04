@@ -3,7 +3,7 @@
   "root": "אנטיוכי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Antiochene",
   "summary": "From Antioch. Nicolas, one of the seven chosen in Jerusalem, is identified by his city of origin.",
   "words": [
@@ -25,9 +25,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a02164"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a02164",
+      "lang": "arc",
+      "form": "אַנְטוּכִי",
+      "translit": "ʾanṭūḵī",
+      "gloss": "native of Antioch",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַנְטוּכִי (A02164), Palestinian Targum to Genesis 10:18, Aramaic plural אנטוכאי"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

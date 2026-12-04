@@ -3,7 +3,7 @@
   "root": "טופסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "example, pattern",
   "summary": "An action given for others to imitate. Jesus asks the disciples to do for one another what he has done for them.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00209"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00209",
+      "lang": "arc",
+      "form": "טוּפְסָא",
+      "translit": "ṭūp̄sā",
+      "gloss": "mould, form",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טוּפְסָא (I00209), Palestinian Targum to Exodus 32:4, from the Greek τύπος family"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

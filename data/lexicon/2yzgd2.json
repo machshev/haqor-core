@@ -3,7 +3,7 @@
   "root": "איזגדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "envoy",
   "summary": "A representative sent to speak on behalf of others. A king sends envoys to seek peace, and citizens send a delegation to oppose a ruler.",
   "words": [
@@ -28,9 +28,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01190"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01190",
+      "lang": "arc",
+      "form": "אִיזְגַּד",
+      "translit": "ʾīzgad",
+      "gloss": "runner, messenger",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיזְגַּד (A01190), Targum to Isaiah 18:2 and Palestinian Targum to Genesis 49:21"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

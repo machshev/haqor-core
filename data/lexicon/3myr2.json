@@ -3,7 +3,7 @@
   "root": "עמירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "grass",
   "summary": "Vegetation in the field that grows briefly before being used as fuel.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00893"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00893",
+      "lang": "arc",
+      "form": "עָמִירָא",
+      "translit": "ʿāmīrā",
+      "gloss": "cut grass, sheaf",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עָמִירָא (P00893), Targum to Proverbs 27:25 for Hebrew חציר, also Targum to Amos 2:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

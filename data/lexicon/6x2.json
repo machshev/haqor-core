@@ -3,7 +3,7 @@
   "root": "טשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hide, conceal",
   "summary": "Something can escape notice or be deliberately hidden. Acting secretly keeps an action out of public view.",
   "words": [
@@ -59,6 +59,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00915"
       ]
     },
     {
@@ -82,6 +85,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00915"
       ]
     },
     {
@@ -101,9 +107,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00915"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00915",
+      "lang": "arc",
+      "form": "טְשֵׁי",
+      "translit": "ṭəšē",
+      "gloss": "hide, keep in reserve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְשֵׁי (I00915), Targums to Psalm 27:5 and Proverbs 2:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

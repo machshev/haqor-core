@@ -3,7 +3,7 @@
   "root": "עט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "gloss": "stylus, writing tool",
   "summary": "A scribe writes with a pen, and an iron stylus cuts a lasting inscription. In the wedding song the speaker compares his fluent tongue to a ready writer’s pen.",
   "words": [
@@ -39,10 +39,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00435"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00435",
+      "lang": "arc",
+      "form": "עֵט",
+      "translit": "ʿēṭ",
+      "gloss": "stylus",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֵט (P00435), Targum to Jeremiah 17:1, where the Aramaic retains the Hebrew term"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The writing implement is filed under its own consonants. Jastrow’s Aramaic עֵיטָא means counsel or advice. Its spelling supplies no evidence for the pen.\n\nRoot (2026-11-21): Kept under its own consonants עט (precedent לא): no verb of עטט or עיט with a sense of writing or cutting is found, and Aramaic עֵיטָא \"counsel\" is another word; not filed under עטה \"wrap\" (36h.json), whose spelling differs."
 }
