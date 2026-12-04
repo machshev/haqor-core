@@ -3,7 +3,7 @@
   "root": "שמד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "perish, destroy",
   "summary": "The verb describes perishing and the action of one who brings about destruction. In Micah, Yahweh names the cities he will destroy.",
   "words": [
@@ -49,6 +49,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01420"
       ]
     },
     {
@@ -77,8 +80,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01420"
       ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage.",
+  "cognates": [
+    {
+      "id": "arc-u01420",
+      "lang": "arc",
+      "form": "שְׁמַד",
+      "translit": "šəmaḏ",
+      "gloss": "persecute, force to apostasy",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic verb specializes in religious persecution. Biblical Hebrew and the Aramaic of Daniel use the root more broadly for destruction.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁמַד (U01420), Jerusalem Talmud, Sheviit 4, 35a, and Sanhedrin 3, 21b"
+        }
+      ]
+    }
+  ]
 }

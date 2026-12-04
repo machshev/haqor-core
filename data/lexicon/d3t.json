@@ -3,7 +3,7 @@
   "root": "דעת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sweat",
   "summary": "Moisture from the body. As Jesus prays in anguish, his sweat falls to the ground like drops of blood.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00673"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00673",
+      "lang": "arc",
+      "form": "דִּיעֲתָא",
+      "translit": "dīʿătā",
+      "gloss": "sweat",
+      "relation": "cognate",
+      "note": "The reading with initial d corresponds to the Syriac noun in Luke 22:44. Jastrow also records a reading with z, as in the Hebrew verse.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דִּיעֲתָא (D00673), Targum Onkelos to Genesis 3:19, variant cited by Berliner"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "הכיל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "therefore",
   "summary": "Introduces a conclusion or consequence.",
   "words": [
@@ -188,9 +188,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-e00379"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-e00379",
+      "lang": "arc",
+      "form": "הֵיכֵיל",
+      "translit": "hēḵēl",
+      "gloss": "therefore, now",
+      "relation": "possible",
+      "note": "The same connective appears in the Peshitta of this verse. The close textual relationship and the variant readings limit the value of this example for determining the particle’s origin.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הֵיכֵיל (E00379), Targum Proverbs 6:3, manuscript reading and Lagarde הכיל"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

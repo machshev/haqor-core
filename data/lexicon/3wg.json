@@ -3,7 +3,7 @@
   "root": "עוג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalm-35"
   ],
@@ -55,7 +55,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-p00191"
+      ]
     },
     {
       "lemma": "עוּג",
@@ -82,10 +85,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00191"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00191",
+      "lang": "arc",
+      "form": "עוּגָּא",
+      "translit": "ʿuggā",
+      "gloss": "cake",
+      "relation": "cognate",
+      "note": "The Aramaic version calls the cakes made from manna by this name. The comparable Hebrew noun names a cake, and its verb describes baking one.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּגָּא (P00191), Fragment Targum to Numbers 11:8, plural עוּגִּין"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 35 coverage."
 }

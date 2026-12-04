@@ -3,7 +3,7 @@
   "root": "חבנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "idle, lazy",
   "summary": "Unwilling to do the work entrusted to someone.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-h00072"
       ]
     },
     {
@@ -44,9 +47,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-h00072"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h00072",
+      "lang": "arc",
+      "form": "חֲבִינָנוּת",
+      "translit": "ḥăḇīnānūṯ",
+      "gloss": "idleness",
+      "relation": "cognate",
+      "note": "The abstract noun corresponds directly to the Syriac noun for idleness and shares the base of the adjective. Jastrow records variants in both passages.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲבִינָנוּת (H00072), Targum Proverbs 31:27 and 22:13, Lagarde readings"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

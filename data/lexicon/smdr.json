@@ -3,7 +3,7 @@
   "root": "סמדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "vine blossom",
   "summary": "The flowering growth of the grapevine. It scents the air, marks the stage at which foxes threaten the vineyards, and is sought as a sign of growth.",
   "words": [
@@ -35,9 +35,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01060"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01060",
+      "lang": "arc",
+      "form": "סְמָדָר",
+      "translit": "səmāḏār",
+      "gloss": "developing grape cluster",
+      "relation": "cognate",
+      "note": "The Aramaic noun occurs in the description of grapes ripening before harvest. The Hebrew word in the Song of Songs refers to the vine in bloom.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְמָדָר (O01060), Targum Jonathan to Isaiah 18:5, compare O01059"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

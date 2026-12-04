@@ -3,7 +3,7 @@
   "root": "שׂאר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "leaven",
   "summary": "Fermented material removed from houses during the days of unleavened bread.",
   "words": [
@@ -35,9 +35,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00519"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00519",
+      "lang": "arc",
+      "form": "סִיאוּרָא",
+      "translit": "sīʾūrā",
+      "gloss": "leaven, figuratively an evil disposition",
+      "relation": "cognate",
+      "note": "The Targum uses the figurative sense of the leaven word. Jastrow records a spelling without the first yod in Lagarde and a different word in other editions.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִיאוּרָא (O00519), Targum Psalms 85:9, variant reading, with O00518"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
