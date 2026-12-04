@@ -3,7 +3,7 @@
   "root": "כובע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "helmet",
   "summary": "Protective armor for the head. Goliath wears a bronze helmet along with his coat of scales.",
   "words": [
@@ -31,9 +31,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-k00194"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k00194",
+      "lang": "arc",
+      "form": "כּוֹבְעָא",
+      "translit": "kōḇəʿā",
+      "gloss": "headgear, priest's turban",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כּוֹבְעָא (K00194), Targum Onkelos to Exodus 28:40 and 39:28, headgear for priests"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

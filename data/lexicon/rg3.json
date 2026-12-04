@@ -3,7 +3,7 @@
   "root": "רגע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "rest",
     "time",
@@ -60,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00219"
       ]
     },
     {
@@ -255,7 +258,22 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00219",
+      "lang": "arc",
+      "form": "רִגְעָא",
+      "translit": "rigʿā",
+      "gloss": "instant, moment",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִגְעָא (T00219), Targum to Ecclesiastes 9:12"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The three verb indexes share their sixteen tokens. The noun and verb also overlap in spelling. Job 7:5 alone uses the word of skin, and the exact change is uncertain. Lane’s Arabic رجع is to return. Its relationship to the Hebrew senses of rest, suddenness and the moving sea is uncertain."
 }

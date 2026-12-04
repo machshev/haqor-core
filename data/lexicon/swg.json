@@ -3,7 +3,7 @@
   "root": "סוג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "tags": [
     "psalm-35"
   ],
@@ -155,6 +155,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00243"
       ]
     },
     {
@@ -177,7 +180,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00243",
+      "lang": "arc",
+      "form": "סוּג",
+      "translit": "sūg",
+      "gloss": "fence in",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּג (O00243), Targum to Hosea 2:8, variant omitted in Lagarde"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 35 coverage."
 }

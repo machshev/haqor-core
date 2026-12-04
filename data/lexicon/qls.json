@@ -3,7 +3,7 @@
   "root": "קלס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mockery",
   "summary": "The root is associated with mockery.",
   "words": [
@@ -102,6 +102,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qallasa"
       ]
     },
     {
@@ -123,10 +126,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s00968"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00968",
+      "lang": "arc",
+      "form": "קִילּוּסָא",
+      "translit": "qīllūsā",
+      "gloss": "praise, commendation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קִילּוּסָא (S00968), Jerusalem Talmud Kilayim 6, 31b, praises bestowed on Rabbi Johanan"
+        }
+      ]
+    },
+    {
+      "id": "arc-qallasa",
+      "lang": "arc",
+      "form": "קַלָּסָא",
+      "translit": "qallāsā",
+      "gloss": "shouting, derision",
+      "relation": "possible",
+      "note": "The manuscript supports the derision sense. The printed edition reads קלנא, a different word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַלָּסָא (S01381), Targum to Psalm 44:14, manuscript variant"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for coverage of Psa.44.14; cognate research remains open."
 }

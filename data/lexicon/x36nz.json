@@ -3,7 +3,7 @@
   "root": "שעטנז",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "mixed fabric",
   "summary": "Cloth made of two kinds of fiber. Leviticus forbids wearing such a garment, and Deuteronomy specifies wool and linen together.",
   "words": [
@@ -31,9 +31,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01651"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01651",
+      "lang": "arc",
+      "form": "שַׁעַטְנֵזָא",
+      "translit": "šaʿaṭnēzā",
+      "gloss": "cloth of mixed fibres",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁעַטְנֵזָא (U01651), Targum Onkelos to Leviticus 19:19 and Deuteronomy 22:11, adoption of the Hebrew legal term"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

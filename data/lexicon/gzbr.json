@@ -3,7 +3,7 @@
   "root": "גזבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "treasurer",
   "summary": "An officer entrusted with valuables. Mithredath counts out the temple vessels for Sheshbazzar.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00521"
       ]
     },
     {
@@ -50,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00521"
       ]
     },
     {
@@ -77,9 +83,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00521"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c00521",
+      "lang": "arc",
+      "form": "גִּזְבָּרָא",
+      "translit": "gizbārā",
+      "gloss": "administrator, senior officer",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּזְבָּרָא (C00521), Targum to Esther 10:3, title for a senior official, from the Iranian treasury title"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

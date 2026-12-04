@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01091"
       ]
     },
     {
@@ -48,7 +51,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-u01091"
+      ]
     },
     {
       "lemma": "שִישָא",
@@ -77,11 +83,29 @@
             "marble"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01091"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01091",
+      "lang": "arc",
+      "form": "שַׁיִשׁ",
+      "translit": "šayiš",
+      "gloss": "marble",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁיִשׁ ² (U01091), Second Targum to Esther 1:2 and Bava Batra 4a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "note": "Syriac added 2026-12-01 for Revelation: שִישָא “marble” (SEDRA lexeme 3189, root 1858 שישא; Rev 18:12)."
 }

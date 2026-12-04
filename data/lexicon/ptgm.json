@@ -3,7 +3,7 @@
   "root": "פתגמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "message, edict",
   "summary": "A formal communication, whether an answer to an inquiry or a royal pronouncement. Esther uses the Hebrew noun for the king’s decree.",
   "words": [
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q02124"
       ]
     },
     {
@@ -62,7 +65,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-q02124"
+      ]
     },
     {
       "lemma": "פֵּתֿגָֿמָא",
@@ -109,9 +115,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q02124"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q02124",
+      "lang": "arc",
+      "form": "פִּתְגָּם",
+      "translit": "piṯgām",
+      "gloss": "decree, word, affair",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּתְגָּם (Q02124), Targums to Numbers 21:24 and Isaiah 8:10, shared Iranian loan"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

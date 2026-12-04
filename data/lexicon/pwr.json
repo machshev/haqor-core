@@ -3,7 +3,7 @@
   "root": "פור",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "cooking pot, lot, winepress",
   "summary": "A vessel in which food is boiled, here used to prepare manna. Esther calls the lot cast before Haman Pur and derives the festival name Purim from it.",
   "words": [
@@ -81,7 +81,10 @@
         }
       ],
       "gender": "m",
-      "summary": "The connection of the lot with the cooking vessel of the same spelling is uncertain."
+      "summary": "The connection of the lot with the cooking vessel of the same spelling is uncertain.",
+      "cognate_ids": [
+        "arc-q00329"
+      ]
     },
     {
       "lemma": "פּוּרָה",
@@ -131,6 +134,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00329",
+      "lang": "arc",
+      "form": "פּוּרָא",
+      "translit": "pūrā",
+      "gloss": "lot",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוּרָא (Q00329), Targum to Esther 3:7 and Shabbat 149b, the borrowed term for casting lots"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "פחת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "eaten-away patch",
   "summary": "A damaged area in a garment. A patch that retains its appearance after washing can require the garment to be burned even if the patch has stayed the same size.",
   "words": [
@@ -53,9 +53,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00489"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00489",
+      "lang": "arc",
+      "form": "פַּחַת",
+      "translit": "paḥaṯ",
+      "gloss": "pit, hollow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פַּחַת ² (Q00489), Targum to Jeremiah 18:20 and 18:22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "מעל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "robe, breach of faith",
   "summary": "A garment worn beneath the ephod, woven with an opening for the head. The verb and its accompanying noun describe a betrayal of trust involving sacred property or a neighbor's goods. Their connection with the robe is uncertain.",
   "words": [
@@ -39,6 +39,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m02110"
       ]
     },
     {
@@ -107,6 +110,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m02110",
+      "lang": "arc",
+      "form": "מְעִיל",
+      "translit": "məʿīl",
+      "gloss": "robe, cloak",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְעִיל ² (M02110), Targums to 1 Samuel 2:19 and Ezekiel 26:16"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
