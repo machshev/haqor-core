@@ -3,7 +3,7 @@
   "root": "נזמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "ornamental ring",
   "summary": "A ring worn as jewelry. The servant puts a ring on Rebekah’s nose, and Jacob’s household gives up the rings in their ears.",
   "words": [
@@ -39,9 +39,32 @@
       ],
       "bdb": [
         "n.cm.ab"
+      ],
+      "cognate_ids": [
+        "ar-zimam"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-zimam",
+      "lang": "ar",
+      "form": "زِمَام",
+      "translit": "zimām",
+      "gloss": "nose rein",
+      "relation": "possible",
+      "note": "Klein compares the Arabic family for binding at the nose. Lane distinguishes the rein from the ring to which it attaches. The comparison concerns the use at the nose and leaves the Hebrew initial n unexplained.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1249, زِمَام, n18066"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "s.v. נֶזֶם, N00474"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

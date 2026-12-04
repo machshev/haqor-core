@@ -3,7 +3,7 @@
   "root": "המניכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "neck chain",
   "summary": "An ornament worn around the neck. A gold chain is promised to the interpreter of the writing and placed on Daniel.",
   "words": [
@@ -36,9 +36,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-himiana"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-himiana",
+      "lang": "arc",
+      "form": "ࡄࡉࡌࡉࡀࡍࡀ",
+      "translit": "himiana",
+      "gloss": "girdle, belt",
+      "relation": "loan",
+      "note": "Mandaic names a belt tied around the body. Noonan traces it to the unsuffixed Iranian word for a belt and Daniel's necklace to the related form with the suffix -ka.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 145, himiana, Book of John 41:4 and Right Ginza 320:13"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "p. 96, discussion of hamyāna- and hamyānaka-"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

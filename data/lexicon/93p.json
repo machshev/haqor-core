@@ -3,7 +3,7 @@
   "root": "צעפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "veil",
   "summary": "A covering drawn over the head or face. Rebekah takes her veil and covers herself when Isaac approaches.",
   "words": [
@@ -35,9 +35,32 @@
       ],
       "bdb": [
         "r.db.ab"
+      ],
+      "cognate_ids": [
+        "ar-daaf"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-daaf",
+      "lang": "ar",
+      "form": "ضَعَف",
+      "translit": "ḍaʿaf",
+      "gloss": "cloth folded double",
+      "relation": "possible",
+      "note": "Klein proposes that the Hebrew veil was named for folded material. Arabic preserves both the expected consonants and a textile noun with this meaning. Genesis describes the use of the veil without specifying how it was folded.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1792, ضَعَف, n25845, second sense"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "s.vv. צָעִיף and צעף I, R00609 and R00616"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

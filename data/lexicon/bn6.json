@@ -3,7 +3,7 @@
   "root": "בנט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "sash",
   "summary": "A woven band worn around the priest's body with the tunic.",
   "words": [
@@ -39,9 +39,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-bnd"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-bnd",
+      "lang": "egy",
+      "form": "bnd",
+      "translit": "bnd",
+      "gloss": "garment, possibly a belt",
+      "relation": "loan",
+      "note": "The Egyptian noun belongs to the family of the verb “wrap, clothe”. Noonan identifies the donor as Egyptian bndw. The narrower meaning “sash” is secure in the Hebrew descriptions of priestly dress.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "lemma 56240, bnd (noun), Meeks AL 77.1270 and 78.1335; compare verb 56220, Wb 1, 465.2–3"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "s.v. אַבְנֵט, proposed Egyptian bndw"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

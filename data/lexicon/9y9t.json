@@ -3,7 +3,7 @@
   "root": "ציצת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "tassel",
   "summary": "A fringe attached to the edge of a garment with a blue cord to remind the wearer of the commandments.",
   "words": [
@@ -31,9 +31,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sissiktu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sissiktu",
+      "lang": "akk",
+      "form": "sissiktu",
+      "translit": "sissiktu",
+      "gloss": "fringe or hem of a garment",
+      "relation": "possible",
+      "note": "Akkadian documents attest an edge or fringe of clothing. This term has been proposed as a source for the Hebrew name of the tassel, though the consonants differ and other derivations have been proposed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000016830, sissiktu; armep x000033810"
+        },
+        {
+          "source": "kosior-tassels",
+          "locator": "discussion of proposed Akkadian origins, manuscript p. 6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
