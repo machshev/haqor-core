@@ -3,7 +3,7 @@
   "root": "אגרטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "basin",
   "summary": "A vessel counted among the gold and silver objects returned from the temple treasury.",
   "words": [
@@ -27,9 +27,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qartalla",
+        "ar-qirtala"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qartalla",
+      "lang": "arc",
+      "form": "קַרְטַלָּא",
+      "translit": "qarṭallā",
+      "gloss": "basket",
+      "relation": "possible",
+      "note": "Klein proposes a connection between the basket name and the metal vessels in Ezra. The initial vowel and the first stop differ.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַרְטַלָּא, variant קרטילא, a kind of basket"
+        }
+      ]
+    },
+    {
+      "id": "ar-qirtala",
+      "lang": "ar",
+      "form": "قِرْطَالَةٌ",
+      "translit": "qirṭāla",
+      "gloss": "a donkey's pannier",
+      "relation": "possible",
+      "note": "The Arabic noun names one of a pair of baskets, close to the Aramaic basket form compared by Klein. Its relationship to the Hebrew basin is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2987, قِرْطَالَةٌ (n42604), root قرطل"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

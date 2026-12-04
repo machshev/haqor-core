@@ -3,7 +3,7 @@
   "root": "אלגביש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hailstone",
   "summary": "A stone of ice falling in a storm. Together with driving rain and wind, hailstones bring down the plastered wall.",
   "words": [
@@ -35,10 +35,29 @@
       ],
       "bdb": [
         "a.dg.ab"
+      ],
+      "cognate_ids": [
+        "akk-algamishu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-algamishu",
+      "lang": "akk",
+      "form": "algamišu",
+      "translit": "algamišu",
+      "gloss": "a kind of stone",
+      "relation": "possible",
+      "note": "Klein records the proposal that the Hebrew hailstone name is related to this stone name. The consonants differ at b and m, and the Akkadian occurrences do not identify hail.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000000040, algamišu [a kind of stone], also algamešu"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The spelling אלגביש serves as a filing key. The derivation is uncertain."
 }
