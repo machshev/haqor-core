@@ -3,7 +3,7 @@
   "root": "קרוסטלוס",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "crystal",
   "summary": "A Greek word (κρύσταλλος) taken into the Syriac for clear crystal. The light of the new Jerusalem is like a precious stone, like jasper, like the likeness of crystal.",
   "words": [
@@ -30,10 +30,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9551"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9551",
+      "lang": "egy",
+      "form": "ⲕⲣⲩⲥⲧⲁⲗⲗⲟⲛ",
+      "translit": "krystallon",
+      "gloss": "crystal, crystalline",
+      "relation": "loan",
+      "note": "This Coptic spelling is used attributively. The Syriac noun likewise evokes the appearance of crystal.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9551, ⲕⲣⲩⲥⲧⲁⲗⲗⲟⲛ, sense CS12187 (DDGLC), from Greek κρύσταλλος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9551"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1704, lexeme 2880, used once in the New Testament (Rev 21:11, where the Greek has the verb κρυσταλλίζοντι); a loan of Greek κρύσταλλος, keyed by SEDRA’s root. Where the Greek has κρύσταλλος (4:6; 22:1) the Peshitta has גּלִידָֿא, ice (gld). Gender m from SEDRA. Cognates not applicable."
 }

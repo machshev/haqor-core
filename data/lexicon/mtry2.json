@@ -3,7 +3,7 @@
   "root": "מתריא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "measure of oil",
   "summary": "A liquid measure used in reckoning a debt. The manager reduces the written debt from a hundred measures of oil to fifty.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9775"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9775",
+      "lang": "egy",
+      "form": "ⲙⲉⲧⲣⲏⲧⲏⲥ",
+      "translit": "metrētēs",
+      "gloss": "metretes, a liquid measure",
+      "relation": "loan",
+      "note": "Coptic preserves the name of the Greek unit. The Syriac passage uses the related term in measuring oil.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9775, ⲙⲉⲧⲣⲏⲧⲏⲥ, sense CS12674 (DDGLC), from Greek μετρητής",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9775"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

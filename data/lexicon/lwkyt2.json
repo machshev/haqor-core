@@ -3,7 +3,7 @@
   "root": "לוכיתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "spear",
   "summary": "A pointed weapon with which a soldier pierces Jesus’ side.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9652"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9652",
+      "lang": "egy",
+      "form": "ⲗⲟⲅⲭⲏ",
+      "translit": "lonchē",
+      "gloss": "spear used at the crucifixion",
+      "relation": "loan",
+      "note": "The Coptic dictionary distinguishes the spear in the crucifixion account from general uses of the Greek weapon name λόγχη.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9652, ⲗⲟⲅⲭⲏ, sense CS12395 (DDGLC), from Greek λόγχη",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9652"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אנתופטוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "proconsul",
   "summary": "A provincial governor. Sergius Paulus holds this office on Cyprus, and Gallio holds it in Achaia.",
   "words": [
@@ -40,9 +40,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c8283"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c8283",
+      "lang": "egy",
+      "form": "ⲁⲛⲑⲩⲡⲁⲧⲟⲥ",
+      "translit": "anthypatos",
+      "gloss": "proconsul",
+      "relation": "loan",
+      "note": "Coptic preserves the Greek administrative title also used in Syriac for a provincial governor.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8283, ⲁⲛⲑⲩⲡⲁⲧⲟⲥ, sense CS9450 (DDGLC), from Greek ἀνθύπατος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8283"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

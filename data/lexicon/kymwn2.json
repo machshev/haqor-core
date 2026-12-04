@@ -3,7 +3,7 @@
   "root": "כימונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "storm",
   "summary": "Violent weather at sea. In the storm the crew begins throwing cargo overboard.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c10962"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c10962",
+      "lang": "egy",
+      "form": "ⲭⲓⲙⲱⲛ",
+      "translit": "chimōn",
+      "gloss": "storm, winter weather",
+      "relation": "loan",
+      "note": "Coptic retains the storm sense of Greek χειμών, the sense used of rough weather at sea in Syriac.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10962, ⲭⲓⲙⲱⲛ, sense CS15190 (DDGLC), from Greek χειμών",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10962"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

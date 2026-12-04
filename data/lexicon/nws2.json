@@ -3,7 +3,7 @@
   "root": "נוסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shrine",
   "summary": "A representation of a sanctuary. Demetrius makes silver shrines of Artemis as a source of income.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9847"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9847",
+      "lang": "egy",
+      "form": "ⲛⲁⲟⲥ",
+      "translit": "naos",
+      "gloss": "temple, shrine",
+      "relation": "loan",
+      "note": "The Coptic noun represents Greek ναός. Syriac uses the borrowed term of a shrine.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9847, ⲛⲁⲟⲥ, sense CS12799 (DDGLC), from Greek ναός",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9847"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

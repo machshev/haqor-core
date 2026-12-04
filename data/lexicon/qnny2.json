@@ -3,7 +3,7 @@
   "root": "קנניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Cananaean",
   "summary": "The epithet used to distinguish Simon in the list of the Twelve.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9292"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9292",
+      "lang": "egy",
+      "form": "ⲕⲁⲛⲁⲛⲁⲓⲟⲥ",
+      "translit": "kananaios",
+      "gloss": "Cananaean, zealot",
+      "relation": "loan",
+      "note": "The Coptic epithet comes through Greek Καναναῖος and is recorded as a surname. Syriac preserves the corresponding Semitic designation of Simon.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9292, ⲕⲁⲛⲁⲛⲁⲓⲟⲥ, sense CS11634 (DDGLC), from Greek Καναναῖος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9292"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

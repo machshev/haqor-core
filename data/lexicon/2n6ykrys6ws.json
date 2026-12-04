@@ -3,7 +3,7 @@
   "root": "אנטיכריסטוס",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "antichrist, one against the Messiah",
   "summary": "A Greek word taken into the Syriac: one set against the Messiah. John calls whoever does not confess that Jesus the Messiah has come in the flesh the deceiver and the antichrist.",
   "words": [
@@ -35,10 +35,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c8305"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c8305",
+      "lang": "egy",
+      "form": "ⲁⲛⲧⲓⲭⲣⲓⲥⲧⲟⲥ",
+      "translit": "antichristos",
+      "gloss": "antichrist",
+      "relation": "loan",
+      "note": "The Coptic and Syriac forms independently attest the Greek designation for an opponent of Christ.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8305, ⲁⲛⲧⲓⲭⲣⲓⲥⲧⲟⲥ, sense CS9495 (DDGLC), from Greek ἀντίχριστος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8305"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 139, lexeme 188, used once in the New Testament (2Jn 1:7); a loan of Greek ἀντίχριστος, keyed here by SEDRA’s root. Where 1 John has the same Greek word (2:18, 2:22, 4:3) the Peshitta translates it instead with מְשִׁיחָא דַּגָּלָא “false Messiah” (משח, דגל), so the two books give one figure two names: the one who denies that Jesus the Messiah has come in the flesh. No Semitic root; cognates not applicable."
 }

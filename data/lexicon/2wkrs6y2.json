@@ -3,7 +3,7 @@
   "root": "אוכרסטיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "eucharistic bread",
   "summary": "The bread the assembled believers share in the breaking of bread. Acts describes this practice in Jerusalem and at Troas.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9101"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9101",
+      "lang": "egy",
+      "form": "ⲉⲩⲭⲁⲣⲓⲥⲧⲓⲁ",
+      "translit": "eucharistia",
+      "gloss": "Eucharist, communion",
+      "relation": "loan",
+      "note": "Coptic attests both giving thanks and the liturgical meal under this Greek loan. The liturgical sense is the comparison for the Syriac bread.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9101, ⲉⲩⲭⲁⲣⲓⲥⲧⲓⲁ, sense CS11232 (DDGLC), from Greek εὐχαριστία",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9101"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

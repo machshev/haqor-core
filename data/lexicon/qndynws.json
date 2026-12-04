@@ -3,7 +3,7 @@
   "root": "קנדינוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "peril",
   "summary": "Liability to harm or accusation. The Ephesian official warns that the assembly puts the city in danger.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9436"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9436",
+      "lang": "egy",
+      "form": "ⲕⲓⲛⲇⲩⲛⲟⲥ",
+      "translit": "kindynos",
+      "gloss": "danger, peril",
+      "relation": "loan",
+      "note": "The Syriac and Coptic forms both preserve Greek κίνδυνος with the sense of exposure to danger.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9436, ⲕⲓⲛⲇⲩⲛⲟⲥ, sense CS11948 (DDGLC), from Greek κίνδυνος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9436"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "גלוסקמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "money bag",
   "summary": "A container for money entrusted to Judas. His companions assume he might be sent to buy provisions or give to the poor.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c8680"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c8680",
+      "lang": "egy",
+      "form": "ⲅⲗⲱⲥⲥⲟⲕⲟⲙⲟⲛ",
+      "translit": "glōssokomon",
+      "gloss": "money box, purse",
+      "relation": "loan",
+      "note": "The Coptic dictionary records the specific use of the Greek container name for keeping money, as in the Syriac account of Judas.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8680, ⲅⲗⲱⲥⲥⲟⲕⲟⲙⲟⲛ, sense CS10289 (DDGLC), from Greek γλωσσόκομον",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8680"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

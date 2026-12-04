@@ -3,7 +3,7 @@
   "root": "למאנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "harbor",
   "summary": "Sheltered water where ships can lie. The travelers seek a harbor suitable for wintering.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9666"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9666",
+      "lang": "egy",
+      "form": "ⲗⲩⲙⲏⲛ",
+      "translit": "lymēn",
+      "gloss": "harbor, port",
+      "relation": "loan",
+      "note": "The Coptic example uses a harbor figuratively. Both languages preserve the Greek harbor word λιμήν.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9666, ⲗⲩⲙⲏⲛ, sense CS12423 (DDGLC), from Greek λιμήν (I)",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9666"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

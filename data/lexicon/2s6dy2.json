@@ -3,7 +3,7 @@
   "root": "אסטדיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stade, racecourse",
   "summary": "A unit of distance used to describe how far the boat is from land. In the racing image in 1 Corinthians the Syriac noun names the course itself.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c10527"
       ]
     },
     {
@@ -46,6 +49,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c10527",
+      "lang": "egy",
+      "form": "ⲥⲧⲁⲇⲓⲟⲛ",
+      "translit": "stadion",
+      "gloss": "stade, a measure of distance",
+      "relation": "loan",
+      "note": "The Coptic dictionary attests the length, corresponding to the first Syriac noun in this entry.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10527, ⲥⲧⲁⲇⲓⲟⲛ, sense CS14288 (DDGLC), from Greek στάδιον",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10527"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

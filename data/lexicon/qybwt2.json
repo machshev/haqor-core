@@ -3,7 +3,7 @@
   "root": "קיבותא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "ark",
   "summary": "A chest or vessel that encloses and preserves what is placed in it. Hebrews uses the word for the covenant chest and for the vessel Noah prepared.",
   "words": [
@@ -44,9 +44,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9428"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9428",
+      "lang": "egy",
+      "form": "ⲕⲓⲃⲱⲧⲟⲥ",
+      "translit": "kibōtos",
+      "gloss": "ark, vessel of Noah",
+      "relation": "loan",
+      "note": "The Coptic dictionary records the vessel of Noah under this sense and the ark of the covenant separately under the same Greek headword. Syriac uses the word in both contexts.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9428, ⲕⲓⲃⲱⲧⲟⲥ, sense CS11929 (DDGLC), from Greek κιβωτός",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9428"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

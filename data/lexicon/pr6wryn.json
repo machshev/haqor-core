@@ -3,7 +3,7 @@
   "root": "פרטורינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "praetorium",
   "summary": "The governor’s headquarters where the soldiers assemble around Jesus.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c10268"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c10268",
+      "lang": "egy",
+      "form": "ⲡⲣⲁⲓⲧⲱⲣⲓⲟⲛ",
+      "translit": "praitōrion",
+      "gloss": "praetorium",
+      "relation": "loan",
+      "note": "Greek and Coptic preserve the Roman administrative and military term praetorium, also borrowed in Syriac.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10268, ⲡⲣⲁⲓⲧⲱⲣⲓⲟⲛ, sense CS13753 (DDGLC), from Greek πραιτώριον",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10268"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

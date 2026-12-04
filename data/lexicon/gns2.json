@@ -3,7 +3,7 @@
   "root": "גנסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "kind",
   "summary": "A distinct sort within a larger catch of fish.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c8670"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c8670",
+      "lang": "egy",
+      "form": "ⲅⲉⲛⲟⲥ",
+      "translit": "genos",
+      "gloss": "kind, class",
+      "relation": "loan",
+      "note": "Coptic uses the borrowed Greek noun for a class of living beings. Syriac gives the noun an Aramaic ending.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8670, ⲅⲉⲛⲟⲥ, sense CS10263 (DDGLC), from Greek γένος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8670"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

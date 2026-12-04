@@ -3,7 +3,7 @@
   "root": "בימ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "judgment seat",
   "summary": "The place where a governor sits to hear a case.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c8609"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c8609",
+      "lang": "egy",
+      "form": "ⲃⲏⲙⲁ",
+      "translit": "bēma",
+      "gloss": "tribunal, judge's seat",
+      "relation": "loan",
+      "note": "The judicial use of the Greek loan is attested in Coptic. The dictionary distinguishes a specialized Manichaean religious use.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8609, ⲃⲏⲙⲁ, sense CS10150 (DDGLC), from Greek βῆμα",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8609"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
