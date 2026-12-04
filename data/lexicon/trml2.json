@@ -3,7 +3,7 @@
   "root": "תרמלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "travel bag",
   "summary": "A bag for provisions taken on a journey.",
   "words": [
@@ -25,9 +25,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-v01015"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-v01015",
+      "lang": "sem",
+      "form": "תַּרְמִיל",
+      "translit": "tarmīl",
+      "gloss": "Rabbinic Hebrew traveling bag",
+      "relation": "possible",
+      "note": "A traveler brings his staff and his bag. The same equipment name appears in Syriac with the emphatic ending.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּרְמִיל (V01015), Babylonian Talmud Shabbat 31a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

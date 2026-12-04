@@ -3,7 +3,7 @@
   "root": "שקצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -58,7 +58,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-u01888"
+      ]
     },
     {
       "lemma": "שִׁקּוּץ",
@@ -83,10 +86,29 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-u01888"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01888",
+      "lang": "arc",
+      "form": "שִׁקְצָא",
+      "translit": "šiqṣā",
+      "gloss": "unclean or detestable thing",
+      "relation": "cognate",
+      "note": "The Aramaic plural in Berakhot refers to unclean animals. The Targum uses the noun of the detestable object prohibited in a house.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁקְצָא (U01888), Babylonian Talmud Berakhot 56a and Palestinian Targum Deuteronomy 7.26"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The noun is used for idols and objects of forbidden worship. Psalm 22 denies that Yahweh treated the affliction of the lowly as detestable."
 }

@@ -3,7 +3,7 @@
   "root": "תרנוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "throne",
   "summary": "The seat of a ruler or judge.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-v00965"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-v00965",
+      "lang": "sem",
+      "form": "תְּרוֹנוֹס",
+      "translit": "tərōnōs",
+      "gloss": "Rabbinic Hebrew throne",
+      "relation": "loan",
+      "note": "The passage likens the world’s support to a throne with two legs. Both Hebrew and Syriac preserve Greek thronos.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרוֹנוֹס (V00965), Tanhuma Terumah 9"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "קלידא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "key",
   "summary": "A means of opening or closing, given to Peter in the image of the keys of the kingdom.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a02918"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a02918",
+      "lang": "arc",
+      "form": "אַקְלִידָא",
+      "translit": "ʾaqlīdā",
+      "gloss": "key",
+      "relation": "loan",
+      "note": "The first passage describes the tooth of a key. Jastrow also records an initial-vowelless variant and compares Greek kleis, genitive kleidos.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַקְלִידָא (A02918), Babylonian Talmud Shabbat 89b and Sanhedrin 113a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

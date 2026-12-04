@@ -3,7 +3,7 @@
   "root": "סיע",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "help, aid",
   "summary": "To help, to lend strength to another’s work. James says Abraham’s faith aided his works, and by the works his faith was made complete.",
   "words": [
@@ -30,10 +30,45 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00628",
+        "sem-o00767"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00628",
+      "lang": "arc",
+      "form": "סַיָּיעָא",
+      "translit": "sayyāʿā",
+      "gloss": "help",
+      "relation": "cognate",
+      "note": "The noun describes the help for which people waited. It corresponds to the Syriac verb for giving aid.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַיָּיעָא (O00628), Targum Lamentations 4.17"
+        }
+      ]
+    },
+    {
+      "id": "sem-o00767",
+      "lang": "sem",
+      "form": "סִיעַ",
+      "translit": "siyyēaʿ",
+      "gloss": "Rabbinic Hebrew assist",
+      "relation": "cognate",
+      "note": "The law on gleaning speaks of assisting one poor person at the expense of another.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִיעַ (O00767), Sifra Kedoshim, parashah 1, chapter 2"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Cognates not yet gathered."
 }

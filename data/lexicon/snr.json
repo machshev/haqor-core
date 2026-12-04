@@ -3,7 +3,7 @@
   "root": "סנר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "helmet",
   "summary": "A helmet protects the head. Paul uses it as an image of deliverance in Ephesians and of the hope of life in Thessalonians.",
   "words": [
@@ -29,9 +29,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01201"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01201",
+      "lang": "arc",
+      "form": "סַנְוַורְתָּא",
+      "translit": "sanwartā",
+      "gloss": "metal helmet",
+      "relation": "possible",
+      "note": "The Aramaic term explains a piece of protective headgear. Jastrow compares the Syriac armor word and records variation in the middle consonants.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַנְוַורְתָּא (O01201), Babylonian Talmud Shabbat 62a, including the Munich manuscript variant"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

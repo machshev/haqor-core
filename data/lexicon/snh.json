@@ -3,7 +3,7 @@
   "root": "סנה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "bush",
   "summary": "The plant Moses sees burning with fire while it remains unconsumed.",
   "words": [
@@ -35,6 +35,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01227"
       ]
     },
     {
@@ -56,9 +59,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01227"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01227",
+      "lang": "arc",
+      "form": "סַנְיָא",
+      "translit": "sanyā",
+      "gloss": "thornbush",
+      "relation": "cognate",
+      "note": "An Aramaic proverb speaks of a rose coming from a thornbush. The plant name corresponds to the Hebrew and Syriac nouns.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַנְיָא (O01227), Song of Songs Rabbah on 1.1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

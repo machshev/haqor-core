@@ -3,7 +3,7 @@
   "root": "תאטרונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "theater",
   "summary": "A place of public assembly or spectacle. The crowd at Ephesus rushes into the theater with Paul’s companions.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-v00404"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-v00404",
+      "lang": "sem",
+      "form": "תִּיאַטְרוֹן",
+      "translit": "tiʾaṭrōn",
+      "gloss": "Rabbinic Hebrew theater",
+      "relation": "loan",
+      "note": "The account describes collecting money to build a theater. Both the Hebrew and Syriac nouns adapt Greek theatron.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תִּיאַטְרוֹן (V00404), Exodus Rabbah 51, end"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

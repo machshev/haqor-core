@@ -3,7 +3,7 @@
   "root": "זלע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "draw out",
   "summary": "To take liquid from a container. Jesus tells the servants to draw some out and bring it to the master of the feast.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00481"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00481",
+      "lang": "arc",
+      "form": "זְלוּעַ",
+      "translit": "zəlūaʿ",
+      "gloss": "pitcher",
+      "relation": "possible",
+      "note": "The Targum names a vessel. Jastrow compares the Syriac verb for drawing water, which would explain the vessel name through its use.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְלוּעַ (G00481), Targum Jeremiah 19.1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

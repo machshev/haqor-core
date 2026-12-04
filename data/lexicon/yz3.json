@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00391",
+      "lang": "arc",
+      "form": "זִיעֲתָא",
+      "translit": "zīʿătā",
+      "gloss": "perspiration",
+      "relation": "cognate",
+      "note": "The midrash speaks of sweat from the living creatures. Onkelos uses the same noun for the sweat of a human face.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זִיעֲתָא (G00391), Genesis Rabbah 78, beginning, and Onkelos Genesis 3.19"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "sweat",
@@ -12,7 +28,7 @@
     "body",
     "work"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "words": [
     {
       "bdb": [
@@ -51,7 +67,10 @@
             "phrase": "בְּזֵעַת אַפֶּיךָ"
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "arc-g00391"
+      ]
     },
     {
       "lemma": "יֶזַע",
@@ -73,6 +92,9 @@
       ],
       "bdb": [
         "j.bd.ab"
+      ],
+      "cognate_ids": [
+        "arc-g00391"
       ]
     }
   ]
