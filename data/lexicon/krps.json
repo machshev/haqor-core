@@ -3,7 +3,7 @@
   "root": "כרפס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fine cloth, cotton",
   "summary": "A textile used in the hangings at the royal feast. The setting establishes its use as furnishing fabric, though the fiber is uncertain.",
   "words": [
@@ -27,9 +27,44 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-k01265",
+        "ar-kirbas"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k01265",
+      "lang": "arc",
+      "form": "כַּרְפְּסָא",
+      "translit": "karpəsā",
+      "gloss": "fine cloth",
+      "relation": "loan",
+      "note": "The Targum uses the textile name in its description of Mordecai’s royal dress, in a different verse from Hebrew Esther 1:6. Jastrow gives the identically spelled Aramaic plant name a separate entry.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּרְפְּסָא (K01265), Targum Esther 8:15, textile sense I"
+        }
+      ]
+    },
+    {
+      "id": "ar-kirbas",
+      "lang": "ar",
+      "form": "كِرْبَاسٌ",
+      "translit": "kirbās",
+      "gloss": "cotton cloth, garment",
+      "relation": "loan",
+      "note": "Lane identifies the Arabic textile term as a Persian loan. His sources describe either a coarse cloth or a white cotton fabric. The shared name alone does not establish the weave of the hanging in Esther.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2603, root كربس, كِرْبَاسٌ (n36834)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
