@@ -3,7 +3,7 @@
   "root": "מהה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "linger, delay",
   "summary": "To wait when action is called for. Lot lingers as the messengers press him to leave Sodom.",
   "words": [
@@ -36,9 +36,28 @@
       ],
       "bdb": [
         "m.ao.aa"
+      ],
+      "cognate_ids": [
+        "ar-slow-pace"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-slow-pace",
+      "lang": "ar",
+      "form": "مَهَه",
+      "translit": "mahah",
+      "gloss": "an unhurried pace",
+      "relation": "possible",
+      "note": "The Arabic noun describes a gentle pace of travel. The Hebrew reduplicated verb extends slowness to putting off an action.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "M00749, מההּ; al-Qāmūs al-muḥīṭ s.v. مهه"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

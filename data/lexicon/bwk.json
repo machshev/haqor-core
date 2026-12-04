@@ -3,7 +3,7 @@
   "root": "בוכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be bewildered",
   "summary": "To appear at a loss for a way out. Pharaoh thinks the wilderness has shut Israel in.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agitated"
       ]
     },
     {
@@ -54,9 +57,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agitated"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-agitated",
+      "lang": "arc",
+      "form": "בָּיֵיךְ",
+      "translit": "bāyēḵ",
+      "gloss": "agitated, running to and fro",
+      "relation": "possible",
+      "note": "The Aramaic participle conveys agitation, close to the Hebrew imagery of losing one's bearings. Jastrow records competing readings in the cited passages.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "B00242, Genesis Rabbah 87 opening and Jerusalem Talmud Taʿanit 2, 65b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
