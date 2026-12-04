@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "חוד",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "riddle",
   "summary": "חִידָה is a riddle or enigmatic saying presented for understanding with wisdom and a harp.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hud"
       ]
     },
     {
@@ -54,6 +57,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hud"
       ]
     },
     {
@@ -77,8 +83,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hud"
       ]
     }
   ],
-  "note": "Drafted from Psalm 49.5."
+  "note": "Drafted from Psalm 49.5.",
+  "cognates": [
+    {
+      "id": "arc-hud",
+      "lang": "arc",
+      "form": "חוּד",
+      "translit": "ḥūḏ",
+      "gloss": "compose a riddle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוּד (H00256), sense 2, Targums to Judges 14:12 and Ezekiel 17:2"
+        }
+      ]
+    }
+  ]
 }

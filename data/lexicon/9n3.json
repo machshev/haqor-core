@@ -3,7 +3,7 @@
   "root": "צנע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "modest, humble",
   "summary": "Unassuming in one's conduct. Wisdom is found among the modest, while pride brings disgrace.",
   "words": [
@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsenia"
       ]
     },
     {
@@ -53,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsenia"
       ]
     },
     {
@@ -101,6 +107,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsenia",
+      "lang": "arc",
+      "form": "צְנִיעַ",
+      "translit": "ṣənīaʿ",
+      "gloss": "reserved, modest in conduct",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְנַע (R00639), passive participle, Bava Batra 58a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

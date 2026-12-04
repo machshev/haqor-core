@@ -3,7 +3,7 @@
   "root": "חתכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be decreed",
   "summary": "To be determined or allotted. Seventy weeks are decreed concerning Daniel's people and the holy city.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hatak"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hatak",
+      "lang": "arc",
+      "form": "אִתְחַתַּךְ",
+      "translit": "ʾiṯḥattaḵ",
+      "gloss": "be cut, be decided",
+      "relation": "cognate",
+      "note": "A decision fixes the matter in the Aramaic usage, as the decree fixes the seventy weeks in Daniel 9:24.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲתַךְ (H01897), ithpaal, Targum to Esther 4:5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

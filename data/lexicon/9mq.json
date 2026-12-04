@@ -3,7 +3,7 @@
   "root": "צמק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "raisins",
   "summary": "Dried grapes carried as provisions. Abigail brings them with bread, wine and figs, and David’s men give some to the exhausted Egyptian.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsemaq"
       ]
     },
     {
@@ -62,9 +65,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsemaq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsemaq",
+      "lang": "arc",
+      "form": "צְמַק",
+      "translit": "ṣəmaq",
+      "gloss": "dry up, shrivel",
+      "relation": "cognate",
+      "note": "The participle in the Targum describes dried grapes.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְמַק (R00589), Targum Pseudo-Jonathan to Numbers 6:3 and Hullin 55b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

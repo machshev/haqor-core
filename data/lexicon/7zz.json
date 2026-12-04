@@ -3,7 +3,7 @@
   "root": "חזז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lightning flash",
   "summary": "A bolt of light associated with thunder. Job speaks of a path appointed for it as a channel is appointed for rain.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-haziza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-haziza",
+      "lang": "arc",
+      "form": "חֲזִיזָא",
+      "translit": "ḥăzīzā",
+      "gloss": "cloud",
+      "relation": "possible",
+      "note": "The Aramaic word names the cloud, while the Hebrew word names a flash associated with the storm.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲזִיזָא I (H00536), Targums to Song 2:9 and Job 28:26"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

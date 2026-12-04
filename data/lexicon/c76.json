@@ -3,7 +3,7 @@
   "root": "שׂחט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "squeeze",
   "summary": "To press liquid out of fruit. The cupbearer squeezes grapes directly into Pharaoh’s cup.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "u.au.aa"
+      ],
+      "cognate_ids": [
+        "arc-sehat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sehat",
+      "lang": "arc",
+      "form": "סְחַט",
+      "translit": "səḥaṭ",
+      "gloss": "wring out",
+      "relation": "cognate",
+      "note": "One manuscript describes wringing out the cloak. The other reading describes its absorption of scent.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְחַט (O00453), Bava Metzia 114b, manuscript F"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

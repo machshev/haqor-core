@@ -3,7 +3,7 @@
   "root": "צופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "food",
     "water"
@@ -81,6 +81,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tuf"
       ]
     },
     {
@@ -106,7 +109,22 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tuf",
+      "lang": "arc",
+      "form": "טוּף",
+      "translit": "ṭūf",
+      "gloss": "float, rise to the surface",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טוּף ² (I00195), Targum Pseudo-Jonathan to Deuteronomy 21:1"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The honeycomb and flotation passages establish distinct uses. Their historical relationship is uncertain."
 }

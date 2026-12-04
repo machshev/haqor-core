@@ -3,7 +3,7 @@
   "root": "בצצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "marsh, mire",
   "summary": "Wet ground in which reeds grow. Bildad asks whether papyrus could flourish without it.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bitstsa"
       ]
     },
     {
@@ -56,9 +59,27 @@
             "marsh"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bitstsa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-bitstsa",
+      "lang": "arc",
+      "form": "בִּצָּא",
+      "translit": "biṣṣā",
+      "gloss": "swamp, pond",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בִּצָּא (B01073), Targums to Job 8:11 and Isaiah 14:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

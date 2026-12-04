@@ -3,7 +3,7 @@
   "root": "צדה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lie in wait, lay waste",
   "summary": "To set oneself to attack someone. The law contrasts premeditation with an unforeseen killing. Another verb of the same spelling describes cities reduced to ruins.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsede"
       ]
     },
     {
@@ -58,6 +61,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsede"
       ]
     },
     {
@@ -85,6 +91,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsede-desolate"
       ]
     },
     {
@@ -105,9 +114,42 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsede-desolate"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsede",
+      "lang": "arc",
+      "form": "צְדֵי",
+      "translit": "ṣəḏē",
+      "gloss": "hunt, capture",
+      "relation": "cognate",
+      "note": "Capturing prey provides a parallel for lying in wait for a victim.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְדֵי (R00101), Targum to Proverbs 6:26 and Leviticus Rabbah 34"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsede-desolate",
+      "lang": "arc",
+      "form": "צְדֵי",
+      "translit": "ṣəḏē",
+      "gloss": "lay waste, become desolate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְדֵי ² (R00103), Targums to Psalm 9:7 and Leviticus 26:33"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
