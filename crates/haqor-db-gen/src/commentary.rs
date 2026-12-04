@@ -80,6 +80,7 @@ const KINDS: &[&str] = &[
     "sequence",
     "outline",
     "apologetics",
+    "idiom",
     "parallel",
     "commentary",
 ];

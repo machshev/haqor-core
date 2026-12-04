@@ -9,7 +9,7 @@
 //! order so a page of them is a range of ids) and `idiom_occurrence` (each
 //! occurrence, packed onto the verse it is in).
 
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, HashMap};
 use std::path::Path;
 
 use anyhow::{Context, Result, bail};
@@ -68,6 +68,42 @@ fn normalise(expression: &str) -> String {
         .split_whitespace()
         .collect::<Vec<_>>()
         .join(" ")
+}
+
+/// The key an idiom files under, and the app's element id for it: lower
+/// case, apostrophes dropped, its words joined by hyphens — the app's
+/// `elementSlug`, so a link to an idiom names this.
+pub fn idiom_key(expression: &str) -> String {
+    let mut key = String::new();
+    for c in expression.to_lowercase().chars() {
+        if c == '\'' || c == '’' {
+            continue;
+        }
+        if c.is_alphanumeric() {
+            key.push(c);
+        } else if !key.is_empty() && !key.ends_with('-') {
+            key.push('-');
+        }
+    }
+    key.trim_end_matches('-').to_owned()
+}
+
+/// The spelling most of an idiom's places give it; on a tie, the first in
+/// the list.
+fn commonest_spelling(occurrences: &[Occurrence]) -> String {
+    let mut counts: Vec<(&str, usize)> = Vec::new();
+    for o in occurrences {
+        match counts.iter_mut().find(|(s, _)| *s == o.expression) {
+            Some((_, n)) => *n += 1,
+            None => counts.push((&o.expression, 1)),
+        }
+    }
+    let most = counts.iter().map(|(_, n)| *n).max().unwrap_or(0);
+    counts
+        .into_iter()
+        .find(|(_, n)| *n == most)
+        .map(|(s, _)| s.to_owned())
+        .unwrap_or_default()
 }
 
 /// Read the idiom list, checking every row's shape.
@@ -196,12 +232,19 @@ fn check(db: &Connection, rows: &[Occurrence]) -> Result<()> {
 }
 
 fn write(db: &Connection, rows: Vec<Occurrence>) -> Result<IdiomsSummary> {
-    let mut grouped: BTreeMap<(String, String), Vec<Occurrence>> = BTreeMap::new();
+    // Spellings differing only in case, apostrophes or punctuation ("Who
+    // will give?", "who will give") are one idiom, filed under its key.
+    let mut by_key: HashMap<String, Vec<Occurrence>> = HashMap::new();
     for row in rows {
-        grouped
-            .entry((sort_key(&row.expression), row.expression.clone()))
+        by_key
+            .entry(idiom_key(&row.expression))
             .or_default()
             .push(row);
+    }
+    let mut grouped: BTreeMap<(String, String), Vec<Occurrence>> = BTreeMap::new();
+    for occurrences in by_key.into_values() {
+        let expression = commonest_spelling(&occurrences);
+        grouped.insert((sort_key(&expression), expression), occurrences);
     }
     let tx = db.unchecked_transaction()?;
     tx.execute_batch(SCHEMA)?;
@@ -327,6 +370,29 @@ mod tests {
             .query_row("SELECT search FROM idiom WHERE id = 2", [], |r| r.get(0))
             .unwrap();
         assert_eq!(search, "the hand of yahweh\nyahweh's power\nיד יהוה");
+    }
+
+    #[test]
+    fn spellings_of_one_idiom_merge_under_its_key() {
+        assert_eq!(idiom_key("one’s nose burns"), "ones-nose-burns");
+        assert_eq!(idiom_key("Who will give?"), "who-will-give");
+        assert_eq!(idiom_key("  a (fine) day's  "), "a-fine-days");
+        let db = db();
+        let list = LIST.replace("cut a covenant\tGenesis", "Cut a covenant?\tGenesis")
+            + "cut a covenant\t1 Kings 2:10\tכָּרַת\tmade a treaty\t10\t2\t10\t1\n\
+               cut a covenant\t1 Kings 11:43\tכָּרַת\tmade a treaty\t10\t11\t43\t1\n";
+        let summary = write(&db, read(&list).unwrap()).unwrap();
+        assert_eq!((summary.idioms, summary.occurrences), (3, 6));
+        // The commoner spelling names it.
+        let (expression, places): (String, i64) = db
+            .query_row(
+                "SELECT expression, (SELECT COUNT(*) FROM idiom_occurrence WHERE idiom = id) \
+                 FROM idiom WHERE id = 1",
+                [],
+                |r| Ok((r.get(0)?, r.get(1)?)),
+            )
+            .unwrap();
+        assert_eq!((expression.as_str(), places), ("cut a covenant", 3));
     }
 
     #[test]
