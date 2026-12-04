@@ -3,7 +3,7 @@
   "root": "למפאדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lamp",
   "summary": "A portable light for which oil must be kept ready.",
   "words": [
@@ -40,9 +40,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-laf1a9e0ea873446abdecfc63e6471a96"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-laf1a9e0ea873446abdecfc63e6471a96",
+      "lang": "gez",
+      "form": "ለንጳስ",
+      "translit": "lanṗās",
+      "gloss": "torch, lamp",
+      "relation": "loan",
+      "note": "Ethiopic reflects the nominative form of Greek λαμπάς. Syriac preserves the d heard in the oblique stem λαμπαδ-.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ለንጳስ, Exodus 20:18 and M.M., fol. 50 (TraCES Laf1a9e0ea873446abdecfc63e6471a96)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Laf1a9e0ea873446abdecfc63e6471a96"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

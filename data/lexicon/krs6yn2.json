@@ -3,7 +3,7 @@
   "root": "כרסטינא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Christian",
   "summary": "A designation for a disciple of Christ. Acts locates its first use for the disciples at Antioch.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-lab6ee57fc67e412a9ff884cf66ae18a8"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-lab6ee57fc67e412a9ff884cf66ae18a8",
+      "lang": "gez",
+      "form": "ክርስቲያን",
+      "translit": "kərstiyān",
+      "gloss": "Christians",
+      "relation": "loan",
+      "note": "Acts uses the plural for the disciples named Christians at Antioch. Dillmann distinguishes this collective form from the Ethiopic singular adjective.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ክርስቲያን, Acts 11:26 and Synaxarion, Nahase 5 (TraCES Lab6ee57fc67e412a9ff884cf66ae18a8)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lab6ee57fc67e412a9ff884cf66ae18a8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

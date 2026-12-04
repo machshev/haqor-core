@@ -3,7 +3,7 @@
   "root": "פרתויא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Parthian",
   "summary": "One of the peoples present in Jerusalem whose own language is heard at Pentecost.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-lbb2f3a67f4da4c0cb286adfaa790836e"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-lbb2f3a67f4da4c0cb286adfaa790836e",
+      "lang": "gez",
+      "form": "ጳርቴ",
+      "translit": "ṗārtē",
+      "gloss": "Parthians",
+      "relation": "loan",
+      "note": "Both traditions preserve the Iranian people's name. Dillmann documents two Ethiopic spellings.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጳርቴ, 1 Enoch 56:5 and Acts 2:9, variant ጰርጤ (TraCES Lbb2f3a67f4da4c0cb286adfaa790836e)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lbb2f3a67f4da4c0cb286adfaa790836e"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
