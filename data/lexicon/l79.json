@@ -3,7 +3,7 @@
   "root": "לחצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [],
   "gloss": "press, oppress",
   "summary": "Balaam’s donkey presses against a wall and crushes his foot against it. The same verb describes the pressure of forced labour or an enemy’s attack. In Psalms 42 and 43 the speaker asks why he must go mourning under such pressure.",
@@ -62,6 +62,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-lhs-v"
       ]
     },
     {
@@ -107,10 +110,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-lhs-n"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-lhs-v",
+      "lang": "arc",
+      "form": "לחץ",
+      "translit": "lḥṣ",
+      "gloss": "oppress",
+      "relation": "cognate",
+      "note": "The infinitive למלחץ describes oppression in the Aramaic Enoch fragment. CAL marks the restoration of its object as uncertain.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "lḥṣ V, 4QEnᵉ 4 ii 18"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM001177, ARM014239 and HEB003616"
+        }
+      ]
+    },
+    {
+      "id": "arc-lhs-n",
+      "lang": "arc",
+      "form": "לחץ",
+      "translit": "lḥṣ",
+      "gloss": "oppression, pressure",
+      "relation": "cognate",
+      "note": "The noun follows the preposition b- in the Old Aramaic treaty. The Samaritan passage uses both noun and verb for Egyptian oppression.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "Sefire II C 10, blḥṣ ʿlb, and Samaritan Targum Exodus 3:9"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Anderson–Moser’s lḥṣ set connects the Aramaic and Hebrew verbs. Arabic لحص in Lane, p. 2655, does not establish the meaning of the Hebrew. The physical image in Numbers 22:25 supplies both Hebrew stems."
 }

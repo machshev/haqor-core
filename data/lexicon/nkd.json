@@ -3,7 +3,7 @@
   "root": "נכד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "descendant",
   "summary": "A member of a later generation. Abimelech asks Abraham to deal faithfully with him, his offspring and his descendants.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "n.dj.ab"
+      ],
+      "cognate_ids": [
+        "gez-nagad"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-nagad",
+      "lang": "gez",
+      "form": "ነገድ",
+      "translit": "nagad",
+      "gloss": "offspring, family, tribe",
+      "relation": "possible",
+      "note": "Dillmann explicitly compares נֶכֶד. The Ethiopic noun can denote a woman’s children as well as a wider family. The medial g differs from Hebrew k.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "L5207cba4b318444285616d1ef826d308, Dan. apocr. 1:30 and Genesis 24:38"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

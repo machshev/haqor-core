@@ -3,7 +3,7 @@
   "root": "יוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "yod",
   "summary": "The small letter named alongside a single stroke in Jesus’ saying about the law.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-iota"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-iota",
+      "lang": "grc",
+      "form": "ἰῶτα",
+      "translit": "iōta",
+      "gloss": "iota, the letter corresponding to yod",
+      "relation": "loan",
+      "note": "Greek took over the Northwest Semitic letter name with the alphabet. In Matthew the name refers to the smallest Hebrew letter. Syriac preserves the Semitic name yūd.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ἰῶτα, Matthew 5:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

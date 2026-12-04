@@ -3,7 +3,7 @@
   "root": "פיס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "persuade",
   "summary": "To induce others by speaking to adopt a course of action.",
   "words": [
@@ -34,6 +34,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pys"
       ]
     },
     {
@@ -76,6 +79,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pys"
       ]
     },
     {
@@ -96,9 +102,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pys"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-pys",
+      "lang": "arc",
+      "form": "פייס",
+      "translit": "payyēs",
+      "gloss": "persuade, prevail upon",
+      "relation": "cognate",
+      "note": "A speaker asks someone to persuade Rabbi Yudan to write a letter of recommendation. This use directly supports the active verb and the Syriac nouns for persuasion.",
+      "evidence": [
+        {
+          "source": "sokoloff-djpa",
+          "locator": "pys V, paʿel 2, Jerusalem Talmud Ḥagigah 76d and Nedarim 42b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

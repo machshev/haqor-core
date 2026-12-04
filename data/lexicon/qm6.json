@@ -3,7 +3,7 @@
   "root": "קמט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shrivel, be swept away",
   "summary": "Job describes his own body shriveling. Eliphaz uses the passive form of people swept away before their time.",
   "words": [
@@ -49,6 +49,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qemat",
+        "ar-qamata"
       ]
     },
     {
@@ -69,9 +73,47 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qemat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qemat",
+      "lang": "arc",
+      "form": "קְמַט",
+      "translit": "qəmaṭ",
+      "gloss": "compress, double up, bind",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes pressing or binding a captive. Compression connects the body drawn tight in Job 16:8 with the Syriac noun for a fold in Ephesians 5:27.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S01461, Babylonian Talmud Sanhedrin 95a and Gittin 47a"
+        }
+      ]
+    },
+    {
+      "id": "ar-qamata",
+      "lang": "ar",
+      "form": "قَمَطَ",
+      "translit": "qamaṭa",
+      "gloss": "bind tightly",
+      "relation": "cognate",
+      "note": "Arabic uses the verb for binding a child in a cradle. Klein compares the verb with the Aramaic and Hebrew forms. The shared physical sense bears on Job 16:8.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2564, n36237, form I"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "S00909 קמט"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

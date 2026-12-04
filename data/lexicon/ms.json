@@ -3,7 +3,7 @@
   "root": "מס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "forced labor",
   "summary": "Labor owed as a burden of service. Jacob pictures Issachar bending his shoulder to carry and becoming subject to forced labor.",
   "words": [
@@ -27,9 +27,48 @@
       ],
       "bdb": [
         "m.cp.am"
+      ],
+      "cognate_ids": [
+        "can-massa",
+        "arc-missa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "can-massa",
+      "lang": "sem",
+      "form": "ma-as-sa",
+      "translit": "massa",
+      "gloss": "labor levy, conscripted laborers",
+      "relation": "cognate",
+      "note": "Canaanite term in the Akkadian correspondence of Biridiya of Megiddo. He reports that he supplies laborers to cultivate land at Shunama and complains that neighboring rulers fail to supply theirs.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "aemw/amarna P270877, EA 365:14, 23, 25"
+        }
+      ]
+    },
+    {
+      "id": "arc-missa",
+      "lang": "arc",
+      "form": "מִסָּא",
+      "translit": "missā",
+      "gloss": "levy, tribute",
+      "relation": "loan",
+      "note": "Klein proposes borrowing from Hebrew. The Aramaic discussion of Deuteronomy 4:28 speaks of serving by paying imposts. Its fiscal sense extends beyond the Hebrew labor levy.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M01824 and M01823, Leviticus Rabbah 33, end"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "M02670 מַס"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

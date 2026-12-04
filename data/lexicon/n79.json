@@ -3,7 +3,7 @@
   "root": "נחצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "press, urge",
   "summary": "To press for speed. David explains his lack of weapons by saying that the king’s business was urgent.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nehats"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nehats",
+      "lang": "arc",
+      "form": "נְחַץ",
+      "translit": "nəḥaṣ",
+      "gloss": "squeeze, strap tightly",
+      "relation": "possible",
+      "note": "Jastrow reads a participle describing something closely strapped and records a variant spelling. The physical pressure may underlie the urgency of the king’s business in 1 Samuel 21:9.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "N00514, Jerusalem Talmud Megillah 3, 74c"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
