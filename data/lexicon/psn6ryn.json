@@ -3,7 +3,7 @@
   "root": "פסנטרינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "harp",
   "summary": "A stringed instrument played in the ensemble that signals the people to bow before the image.",
   "words": [
@@ -40,9 +40,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sintir"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sintir",
+      "lang": "ar",
+      "form": "سِنْطِير",
+      "translit": "sinṭīr",
+      "gloss": "stringed instrument, dulcimer",
+      "relation": "possible",
+      "note": "The Arabic name denotes a struck stringed instrument. An Aramaic route from Greek ψαλτήριον has been proposed for the name. The Arabic instrument does not establish the construction of Daniel's instrument.",
+      "evidence": [
+        {
+          "source": "cairo-arabic-academy",
+          "locator": "al-Muʿjam al-Wasīṭ, s.vv. سِنْطِير and سُنْطُور"
+        },
+        {
+          "source": "ei2-mizaf",
+          "locator": "s.v. Miʿzaf, discussion of the dulcimer under santūr and sinṭīr"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
