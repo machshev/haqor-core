@@ -3,7 +3,7 @@
   "root": "רמז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "signal, beckon",
   "summary": "To communicate by a gesture. Zachariah signals while unable to speak, and fishermen beckon their partners to help.",
   "words": [
@@ -38,9 +38,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ramaza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ramaza",
+      "lang": "ar",
+      "form": "رَمَزَ",
+      "translit": "ramaza",
+      "gloss": "signal with the lips, eyes or eyebrow",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1155, root رمز, رَمَزَ (n16631)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

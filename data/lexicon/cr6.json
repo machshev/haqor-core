@@ -3,7 +3,7 @@
   "root": "שׂרט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cut the flesh",
   "summary": "The verb and its two related nouns describe making incisions in the skin. The laws address mourning for the dead and the conduct of priests.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sharata"
       ]
     },
     {
@@ -49,6 +52,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sharata"
       ]
     },
     {
@@ -93,9 +99,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sharata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sharata",
+      "lang": "ar",
+      "form": "شَرَطَ",
+      "translit": "šaraṭa",
+      "gloss": "make an incision, slit the ear of a camel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1532, root شرط, شَرَطَ عَلَيْهِ كَذَا (n22113)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

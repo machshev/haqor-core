@@ -3,7 +3,7 @@
   "root": "צוק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "distress",
     "oppression"
@@ -53,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-daqa"
       ]
     },
     {
@@ -81,7 +84,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-daqa"
+      ]
     },
     {
       "lemma": "מָצוֹק",
@@ -106,7 +112,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-daqa"
+      ]
     },
     {
       "lemma": "מוּצָק",
@@ -131,7 +140,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-daqa"
+      ]
     },
     {
       "lemma": "צוֹק",
@@ -153,7 +165,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-daqa"
+      ]
     },
     {
       "lemma": "צוּקָה",
@@ -178,7 +193,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-daqa"
+      ]
     },
     {
       "lemma": "צוּק",
@@ -233,7 +251,26 @@
       "gender": "m"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-daqa",
+      "lang": "ar",
+      "form": "ضَاقَ",
+      "translit": "ḍāqa",
+      "gloss": "be narrow or confined, be in distress",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic uses narrowness both of a place and of a person's capacity in distress.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1815, root ضيق, ضَاقَ (n26230)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal."
 }

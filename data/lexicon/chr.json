@@ -3,7 +3,7 @@
   "root": "שׂהר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "crescent ornament",
   "summary": "A crescent-shaped pendant. Gideon takes these ornaments from the necks of the captured kings’ camels.",
   "words": [
@@ -31,9 +31,28 @@
       ],
       "bdb": [
         "u.al.ab"
+      ],
+      "cognate_ids": [
+        "ar-shahr"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shahr",
+      "lang": "ar",
+      "form": "شَهْرٌ",
+      "translit": "šahr",
+      "gloss": "new moon, month",
+      "relation": "cognate",
+      "note": "The Hebrew diminutive names an ornament shaped like the new moon.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1612, root شهر, شَهْرٌ (n23208)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

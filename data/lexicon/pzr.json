@@ -3,7 +3,7 @@
   "root": "פזר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "scatter",
   "summary": "To scatter or disperse.",
   "words": [
@@ -38,8 +38,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fazara"
       ]
     }
   ],
-  "note": "Drafted for Psalm 53 coverage."
+  "note": "Drafted for Psalm 53 coverage.",
+  "cognates": [
+    {
+      "id": "ar-fazara",
+      "lang": "ar",
+      "form": "فَزَرَ",
+      "translit": "fazara",
+      "gloss": "split, separate, disperse",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2392, root فزر, فَزَرَ (n33785)"
+        }
+      ]
+    }
+  ]
 }

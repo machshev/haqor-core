@@ -3,7 +3,7 @@
   "root": "רעפ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "drip, rain down",
   "summary": "רעף describes liquid falling in drops, especially rain and dew, and Yahweh's abundant provision.",
   "words": [
@@ -55,8 +55,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ruuf"
       ]
     }
   ],
-  "note": "Arabic leads in the brief do not establish a cognate meaning for this entry."
+  "note": "Arabic leads in the brief do not establish a cognate meaning for this entry.",
+  "cognates": [
+    {
+      "id": "ar-ruuf",
+      "lang": "ar",
+      "form": "رُعُوفٌ",
+      "translit": "ruʿūf",
+      "gloss": "light rains",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1107, root رعف, رُعُوفٌ (n15915)"
+        }
+      ]
+    }
+  ]
 }

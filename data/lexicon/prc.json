@@ -3,7 +3,7 @@
   "root": "פרשׂ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "spread out",
   "summary": "The root is associated with spread out.",
   "words": [
@@ -49,6 +49,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-farasha"
       ]
     },
     {
@@ -71,6 +74,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-farasha"
       ]
     },
     {
@@ -101,7 +107,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-farasha",
+      "lang": "ar",
+      "form": "فَرَشَ",
+      "translit": "faraša",
+      "gloss": "spread out, extend",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2369, root فرش, فَرَشَهُ (n33527)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for coverage of Psa.44.21; cognate research remains open."
 }

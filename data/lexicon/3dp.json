@@ -3,7 +3,7 @@
   "root": "עדפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "be left over",
   "summary": "To remain beyond what is needed. Excess cloth hangs down at the sides of the tent.",
   "words": [
@@ -57,9 +57,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ghadafa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ghadafa",
+      "lang": "ar",
+      "form": "غَدَفَ",
+      "translit": "ġadafa",
+      "gloss": "give generously",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The proposed comparison connects abundance in giving with the excess that remains.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2233, root غدف, غَدَفَ لَهُ فِى العَطَآءِ (n31511)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "רכנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "decline",
   "summary": "To incline or draw toward an end. The travelers ask Jesus to stay because the day is declining into darkness.",
   "words": [
@@ -30,9 +30,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-rakana"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-rakana",
+      "lang": "ar",
+      "form": "رَكَنَ",
+      "translit": "rakana",
+      "gloss": "lean, incline toward",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1148, root ركن, رَكَنَ إِلَيْهِ (n16543)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

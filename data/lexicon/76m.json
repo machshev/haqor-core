@@ -3,7 +3,7 @@
   "root": "חטמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hold back",
   "summary": "To restrain an impulse. Yahweh holds back his anger and spares the people from being cut off.",
   "words": [
@@ -32,9 +32,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-khatama"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-khatama",
+      "lang": "ar",
+      "form": "خَطَمَ",
+      "translit": "ḫaṭama",
+      "gloss": "halter a camel at the nose",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The Arabic verb describes a means of restraint. In Isaiah 48:9 the speaker restrains his anger.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 767, root خطم, خَطَمَهُ (n11040)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

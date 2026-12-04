@@ -3,7 +3,7 @@
   "root": "סעפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cleft, bough, lop off branches",
   "summary": "A split or recess in a rock. Samson stays in the cleft of the rock of Etam. In Ezekiel’s picture of the cedar, the boughs spread wide enough for birds to nest in them.",
   "words": [
@@ -101,6 +101,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-saaf"
       ]
     },
     {
@@ -123,6 +126,9 @@
       ],
       "bdb": [
         "o.bz.ae"
+      ],
+      "cognate_ids": [
+        "ar-saaf"
       ]
     },
     {
@@ -149,9 +155,31 @@
       ],
       "bdb": [
         "o.bz.ac"
+      ],
+      "cognate_ids": [
+        "ar-saaf"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-saaf",
+      "lang": "ar",
+      "form": "سَعَفٌ",
+      "translit": "saʿaf",
+      "gloss": "leafy palm branches",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The Arabic collective names the kind of limb removed in lopping branches.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1365, root سعف, سَعَفٌ (n19841)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

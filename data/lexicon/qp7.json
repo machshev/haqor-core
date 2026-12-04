@@ -3,7 +3,7 @@
   "root": "קפח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "strike",
   "summary": "To beat someone, as in the abuse of Jesus after his hearing.",
   "words": [
@@ -30,9 +30,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qafakha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qafakha",
+      "lang": "ar",
+      "form": "قَفَخَ",
+      "translit": "qafaḫa",
+      "gloss": "strike on the head or on something hollow",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2549, root قفخ, قَفَخَهُ (n36021)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
