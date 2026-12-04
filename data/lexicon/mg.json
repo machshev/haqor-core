@@ -3,14 +3,14 @@
   "root": "מג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
-  "gloss": "magus",
-  "summary": "A Babylonian court title. Nergal-sharezer bears the compound title chief magus among the officials at Jerusalem's gate.",
+  "updated": "2026-12-04",
+  "gloss": "senior military official",
+  "summary": "In Jeremiah, מָג occurs in the Babylonian title רַב־מָג borne by Nergal-sharezer.",
   "words": [
     {
       "lemma": "מָג",
       "pos": "noun",
-      "gloss": "magus",
+      "gloss": "senior military official",
       "bdb": [
         "m.ai.ba"
       ],
@@ -18,8 +18,8 @@
       "senses": [
         {
           "id": "magus",
-          "gloss": "magus",
-          "definition": "A Babylonian court title. Nergal-sharezer bears the compound title chief magus among the officials at Jerusalem's gate.",
+          "gloss": "senior military official",
+          "definition": "Nergal-sharezer sits among the Babylonian officials at the gate and joins the officials who send for Jeremiah. His title corresponds to Akkadian rab mūgi.",
           "evidence": [
             {
               "ref": "Jer.39.3",
@@ -31,10 +31,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-rab-mugi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-rab-mugi",
+      "lang": "akk",
+      "form": "rab mūgi",
+      "translit": "rab mūgi",
+      "gloss": "chief strategist, senior military officer",
+      "relation": "loan",
+      "note": "The full Akkadian title corresponds to רַב־מָג in Jeremiah 39. Assyrian usage identifies a senior military office. It provides no independent evidence for interpreting מָג here as a magician.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "rab mūgi, armep x000151790 and saao x000052070"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "The consonants of the word supply the filing key. Its Hebrew derivation is uncertain."
+  "note": "The element מָג is attested here only within the compound title."
 }

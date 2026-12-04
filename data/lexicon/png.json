@@ -3,7 +3,7 @@
   "root": "פנג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pannag",
   "summary": "A commodity traded by Judah and Israel alongside wheat, honey, oil and balm. Its identification is uncertain.",
   "words": [
@@ -27,10 +27,33 @@
       ],
       "bdb": [
         "q.bt.ag"
+      ],
+      "cognate_ids": [
+        "akk-pannigu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-pannigu",
+      "lang": "akk",
+      "form": "pannigu",
+      "translit": "pannigu",
+      "gloss": "a traded product, usually identified as a cereal preparation",
+      "relation": "possible",
+      "note": "The names and trade context support comparison. Oracc identifies a cereal product. Eichler instead argues for a medicinal plant product and a common Greek source for the Hebrew and Akkadian names.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "s.v. pannigu, armep x000029540 and tcma x000016870"
+        },
+        {
+          "source": "eichler-pannag-2025",
+          "locator": "pp. 93–106, comparison of pannag and pinigu"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The spelling פנג serves as a filing key. The derivation is uncertain."
 }

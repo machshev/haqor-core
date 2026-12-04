@@ -3,7 +3,7 @@
   "root": "נבזבה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "reward, gift",
   "summary": "Something offered in return for a service. Daniel tells the king he may give his rewards to someone else.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nbazban"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nbazban",
+      "lang": "arc",
+      "form": "נבזבן",
+      "translit": "nbazbān",
+      "gloss": "gifts, supplies",
+      "relation": "cognate",
+      "note": "In the Targum the captain gives Jeremiah provisions before sending him away. The plural reading נבזבן corresponds to Daniel's reward term.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "nbzbh n.f., Targum Jonathan Jeremiah 40:5, variant נבזבן beside מניזבן"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
