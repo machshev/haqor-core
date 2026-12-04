@@ -3,7 +3,7 @@
   "root": "פיד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "misfortune",
   "summary": "A calamity that draws contempt from those who feel secure and a cry for help from the person it overtakes.",
   "words": [
@@ -35,10 +35,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fayd"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-fayd",
+      "lang": "ar",
+      "form": "فَيْد",
+      "translit": "fayd",
+      "gloss": "death, dying",
+      "relation": "possible",
+      "note": "The consonants match. Arabic names death, while Hebrew can describe a calamity suffered during life.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "فيد, الفيد الموت, with the verb فاد and causative أفاد in the citation of ʿAmr ibn Shaʾs. Compare Klein Q00502."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Job 12:5 can also be read as a single word for a torch. The reviewed reading divides the preposition from פִּיד."
 }

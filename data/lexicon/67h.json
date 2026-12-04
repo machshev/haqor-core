@@ -3,7 +3,7 @@
   "root": "טחה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "shoot a bow",
   "summary": "To discharge an arrow. The distance Hagar puts between herself and the boy is measured by a bowshot.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "i.ap.aa"
+      ],
+      "cognate_ids": [
+        "ar-taha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-taha",
+      "lang": "ar",
+      "form": "طَحَا",
+      "translit": "ṭaḥā",
+      "gloss": "go far, carry far",
+      "relation": "possible",
+      "note": "The Arabic verb supplies the notion of distance in Genesis 21:16. An archery sense for the Arabic verb is unverified.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "طحا, طحا به قلبه and Ibn Durayd on طحا يطحو طحوّا. Compare Klein I00155."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

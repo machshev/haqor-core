@@ -3,7 +3,7 @@
   "root": "מאר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "be destructive, malignant",
   "summary": "Describes an affliction that persists or spreads in fabric or in the walls of a house. The affected material is condemned when the priest recognizes this condition.",
   "words": [
@@ -40,9 +40,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-maira"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-maira",
+      "lang": "ar",
+      "form": "مَئِرَ",
+      "translit": "maʾira",
+      "gloss": "break open again, of a wound",
+      "relation": "possible",
+      "note": "The Arabic verb concerns a wound that reopens. The Hebrew describes a destructive affliction in cloth or masonry, so the shared idea would be persistence or worsening.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "M00150, מאר. Compare al-Fīrūzābādī, al-Qāmūs al-muḥīṭ, مأر, and al-Zabīdī, Tāj al-ʿarūs, مأر, quoting al-Ṣāghānī."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

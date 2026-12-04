@@ -3,7 +3,7 @@
   "root": "כשׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "grow sleek",
   "summary": "To grow well fed. The song places this verb after growing fat and stout in its description of Jeshurun.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kashia"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-kashia",
+      "lang": "ar",
+      "form": "كَشِئَ",
+      "translit": "kašiʾa",
+      "gloss": "become full from eating",
+      "relation": "possible",
+      "note": "Arabic describes the eater's fullness. The Hebrew describes the resulting well-fed condition in Deuteronomy 32:15. The final consonant differs.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "كشأ, construction كشئ من الطعام. Compare Klein K00902."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "כדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "battle onset",
   "summary": "The encounter for which a king stands ready. Eliphaz compares overwhelming distress to a king poised to attack.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-inkadara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-inkadara",
+      "lang": "ar",
+      "form": "اِنْكَدَرَ",
+      "translit": "inkadara",
+      "gloss": "swoop down, rush upon",
+      "relation": "possible",
+      "note": "The Arabic verb describes both a hawk's descent and people rushing on others in groups. The latter usage fits the proposed battle sense in Job 15:24.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "كدر, انكدر عليهم القوم, vol. 5 p. 135, and قضض on the descent of a hawk. Compare Klein K00333."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

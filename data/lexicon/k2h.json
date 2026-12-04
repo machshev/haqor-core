@@ -3,7 +3,7 @@
   "root": "כאה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "suffering",
     "courage"
@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-takaakaa"
       ]
     },
     {
@@ -84,10 +87,29 @@
             "downcast"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-takaakaa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-takaakaa",
+      "lang": "ar",
+      "form": "تَكَأْكَأَ",
+      "translit": "takaʾkaʾa",
+      "gloss": "shrink back in fear",
+      "relation": "possible",
+      "note": "Arabic describes losing one's nerve and drawing back. Its reduplicated stem makes the formal comparison tentative.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "كأكأ, form تكأكأ glossed جبن ونكص, vol. 1 p. 136. Compare Klein K00005."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Psalm 10:10 has a single written form חלכאים and the traditional two-word reading חֵיל כָּאִים. Only the latter establishes a separate adjective here. Its syntax is uncertain. The Arabic cross-reference in Lane at p. 2582 supplies no independent definition adequate to settle the Hebrew sense."
 }
