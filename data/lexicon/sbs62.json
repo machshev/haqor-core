@@ -3,7 +3,7 @@
   "root": "סבסטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Augustan",
   "summary": "A designation of the military unit to which Julius the centurion belongs.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-sbstws"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-sbstws",
+      "lang": "egy",
+      "form": "Sbstws",
+      "translit": "sbstws",
+      "gloss": "Sebastos, Augustus",
+      "relation": "loan",
+      "note": "The Demotic ostracon preserves the Greek imperial title in Egyptian spelling. The Syriac adjective in Acts 27:1 uses the same borrowed title for a military cohort.",
+      "evidence": [
+        {
+          "source": "chicago-demotic-s",
+          "locator": "s.v. Sbstws, Ostracon Medinet Habu 2550, line 5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "רהומא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "in Latin",
   "summary": "In the language of the Romans. Luke lists Latin among the languages of the inscription over Jesus.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-romayest"
       ]
     },
     {
@@ -43,6 +46,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-romaah",
+        "ar-rum",
+        "gez-romawi"
       ]
     },
     {
@@ -65,6 +73,67 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-romaah",
+      "lang": "arc",
+      "form": "רוֹמָאָה",
+      "translit": "rōmāʾā",
+      "gloss": "Roman",
+      "relation": "loan",
+      "note": "Jewish Aramaic and Syriac form an adjective for a person from Rome from the same borrowed name.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "T00381, Jerusalem Talmud Shabbat 6, 8c, plural רומאי"
+        }
+      ]
+    },
+    {
+      "id": "ar-rum",
+      "lang": "ar",
+      "form": "رُوم",
+      "translit": "Rūm",
+      "gloss": "the Eastern Romans",
+      "relation": "loan",
+      "note": "Arabic uses the collective name for the Eastern Romans. The Syriac adjective in John 11:48 refers to the Roman power of an earlier period.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1193, n17142, رُومٌ, and Qurʾān 30:2–4"
+        }
+      ]
+    },
+    {
+      "id": "gez-romayest",
+      "lang": "gez",
+      "form": "ሮማይስጥ",
+      "translit": "romāysṭ",
+      "gloss": "in Latin",
+      "relation": "loan",
+      "note": "The Ethiopic adverb borrows Greek ῥωμαϊστί. Syriac forms its own adverb from the same borrowed name. In both languages it identifies Latin in the inscription.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "Lbb45de0b3fd7405187cd42833c85f97c, John 19:20"
+        }
+      ]
+    },
+    {
+      "id": "gez-romawi",
+      "lang": "gez",
+      "form": "ሮማዊ",
+      "translit": "romāwi",
+      "gloss": "Roman",
+      "relation": "loan",
+      "note": "The adjective and the phrase ሰብአ፡ሮሜ designate Romans. Dillmann also records a Byzantine use of the adjective.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "Lce1c119ffb1d4325a4f3cf6f0de56457, ሮማዊ, and L2ba43ba8b7e9453a9a7a5fff8b034c21, ሮም"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

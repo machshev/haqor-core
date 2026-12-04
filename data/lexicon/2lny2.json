@@ -3,7 +3,7 @@
   "root": "אלניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Alan",
   "summary": "One of the peoples listed among those who heard the apostles speak in their own languages at Pentecost.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-al-lan"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-al-lan",
+      "lang": "ar",
+      "form": "اللان",
+      "translit": "al-Lān",
+      "gloss": "the Alans",
+      "relation": "loan",
+      "note": "Al-Masʿūdī names the kingdom of the Alans and the pass called the Gate of the Alans. Arabic and Syriac preserve the Iranian people’s name. The Arabic evidence is independent of the list in Acts.",
+      "evidence": [
+        {
+          "source": "masudi-muruj",
+          "locator": "vol. 1, p. 216, مملكة اللان and باب اللان"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

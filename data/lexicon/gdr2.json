@@ -3,7 +3,7 @@
   "root": "גדרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Gadarene",
   "summary": "Belonging to the people or territory of the Gadarenes.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-geder"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-geder",
+      "lang": "arc",
+      "form": "גדר",
+      "translit": "Geder",
+      "gloss": "Gadara",
+      "relation": "cognate",
+      "note": "The Palestinian Aramaic phrase locates the hot springs by Gadara. The Syriac adjective adds the ending for an inhabitant to the same place name.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "C00247, Jerusalem Talmud Kiddushin 3, 64d, חמתא דגדר"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

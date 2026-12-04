@@ -3,7 +3,7 @@
   "root": "יהד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "become a Jew",
   "summary": "To identify oneself with the Jewish people. Many among the peoples of the land do so when the royal decree arrives and fear of the Jews falls on them.",
   "words": [
@@ -32,9 +32,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-tayehda",
+        "ar-hada"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-tayehda",
+      "lang": "gez",
+      "form": "ተይህደ",
+      "translit": "tayəhda",
+      "gloss": "become Jewish, live as a Jew",
+      "relation": "loan",
+      "note": "Geʿez forms a verb from the Jewish name. Dillmann cites both adopting Jewish practice and becoming a Jew. The latter is the sense relevant to Esther 8:17.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "L4eaf3487dcb34cc7bfc85601bc7a9aea, Galatians 2:14 and Cyr. f. 108"
+        }
+      ]
+    },
+    {
+      "id": "ar-hada",
+      "lang": "ar",
+      "form": "هَادَ",
+      "translit": "hāda",
+      "gloss": "become a Jew",
+      "relation": "possible",
+      "note": "The Arabic verb denotes adopting Judaism. Its relationship to the Hebrew formation is less certain because Arabic also has a verb of the same form meaning to return or repent.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2905, n41399, form I, and Qurʾān 2:62, الذين هادوا"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
