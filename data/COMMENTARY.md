@@ -54,7 +54,7 @@ and hyphens), in the app's own commentary shape:
   a name. A text links one as `haqor:/name/<key>`.
 - An idiom (one of the OT idioms in `doc/lexicon/ot-idioms.tsv`) is the key
   of its expression: lower case, apostrophes dropped, words joined by
-  hyphens (`oneâs nose burns` is `ones-nose-burns`). A text links one as
+  hyphens (`one’s nose burns` is `ones-nose-burns`). A text links one as
   `haqor:/idiom/ones-nose-burns?l=one%E2%80%99s%20nose%20burns`.
 - A note has a title, is on at least one passage or element, and has text.
 
