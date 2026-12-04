@@ -3,7 +3,7 @@
   "root": "שנק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "torment, pain",
   "summary": "To torment someone is to cause severe suffering. The noun describes the affliction or punishment endured.",
   "words": [
@@ -47,6 +47,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01611"
       ]
     },
     {
@@ -70,6 +73,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01611"
       ]
     },
     {
@@ -102,9 +108,28 @@
             "syriac-torment-pain"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01611"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01611",
+      "lang": "arc",
+      "form": "שְׁנַק",
+      "translit": "šənaq",
+      "gloss": "choke, distress",
+      "relation": "cognate",
+      "note": "The word describes physical distress in the sea and, in the reflexive stem, a person in distress.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁנַק (U01611), Targum Onkelos Exodus 14.27 and Palestinian Targum Genesis 22.20"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

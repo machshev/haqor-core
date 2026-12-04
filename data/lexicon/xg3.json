@@ -3,7 +3,7 @@
   "root": "שגע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "madness, be driven mad",
   "summary": "The noun names madness among the curses. The verb describes someone losing their senses at what they see.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shegu"
       ]
     },
     {
@@ -54,9 +57,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shegu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-shegu",
+      "lang": "akk",
+      "form": "šegû",
+      "translit": "šegû",
+      "gloss": "become wild, become rabid",
+      "relation": "possible",
+      "note": "The Akkadian verb describes uncontrolled behavior. Its final weak consonant makes the relationship with Hebrew š-g-ʿ uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000080100, šegû [be(come) wild] V"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

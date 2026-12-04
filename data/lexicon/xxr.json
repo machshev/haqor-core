@@ -3,7 +3,7 @@
   "root": "ששר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "vermilion",
   "summary": "A red pigment used to decorate a building. The king finishes his spacious, cedar-paneled chambers with this paint.",
   "words": [
@@ -32,10 +32,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sharsherru"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sharsherru",
+      "lang": "akk",
+      "form": "šaršerru",
+      "translit": "šaršerru",
+      "gloss": "red paste",
+      "relation": "possible",
+      "note": "The Akkadian noun denotes a red material like the pigment in Jeremiah. The resemblance supports a possible loan and leaves the mineral composition open.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000018120, šaršerru [red paste] N"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the word supply the filing key. Its Hebrew derivation is uncertain."
 }

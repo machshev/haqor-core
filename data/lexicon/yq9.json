@@ -3,7 +3,7 @@
   "root": "יקצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "wake, awaken",
   "summary": "יקץ describes waking from sleep.",
   "words": [
@@ -32,10 +32,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ayqaza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ayqaza",
+      "lang": "ar",
+      "form": "أَيْقَظَ",
+      "translit": "ʾayqaẓa",
+      "gloss": "wake someone from sleep",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Lane gives the causative construction with the sleeper as object. Hebrew uses the root of the sleeper waking.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2979, root يقظ, ايقظهُ (n42490)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted from Psalm 78:65."
 }

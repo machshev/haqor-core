@@ -3,7 +3,7 @@
   "root": "שדפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be scorched, be blighted",
   "summary": "To be damaged and dried by the wind. The thin ears in Pharaoh’s dream are blighted by the east wind.",
   "words": [
@@ -40,6 +40,9 @@
       ],
       "bdb": [
         "v.bj.aa"
+      ],
+      "cognate_ids": [
+        "arc-u00280"
       ]
     },
     {
@@ -62,6 +65,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00280"
       ]
     },
     {
@@ -84,9 +90,28 @@
       ],
       "bdb": [
         "v.bj.ab"
+      ],
+      "cognate_ids": [
+        "arc-u00280"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u00280",
+      "lang": "arc",
+      "form": "שְׁדַף",
+      "translit": "šədap̄",
+      "gloss": "suffer crop blight",
+      "relation": "cognate",
+      "note": "The discussion distinguishes an individual farmer’s loss from blight striking most of a valley’s fields.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁדַף (U00280), Babylonian Talmud Bava Metzia 105b–106a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "יקב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "winepress",
   "summary": "A place where grapes are pressed and their juice collected. Its yield is paired with grain from the threshing floor.",
   "words": [
@@ -40,9 +40,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waqb"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-waqb",
+      "lang": "ar",
+      "form": "وَقْب",
+      "translit": "waqb",
+      "gloss": "hollow in rock that collects water",
+      "relation": "possible",
+      "note": "Lane describes a collecting hollow. The proposed comparison concerns the basin of a winepress.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2957, root وقب, وَقْبٌ (n42196)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

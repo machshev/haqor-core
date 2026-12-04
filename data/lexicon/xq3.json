@@ -3,7 +3,7 @@
   "root": "שקע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "subside, clear water",
   "summary": "To sink or die down. The fire abates when Moses intercedes for the people.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01878"
       ]
     },
     {
@@ -57,6 +60,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01878",
+      "lang": "arc",
+      "form": "שְׁקַע",
+      "translit": "šəqaʿ",
+      "gloss": "sink, subside",
+      "relation": "cognate",
+      "note": "The narrative describes the earth shaking and then sinking. The verb supplies a physical parallel to subsiding.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁקַע (U01878), Jerusalem Talmud Sanhedrin 10, 29a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

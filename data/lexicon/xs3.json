@@ -3,7 +3,7 @@
   "root": "שסע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "split, cleft",
   "summary": "A hoof parts into two, leaving a cleft. The verb also describes opening a bird at the wings for an offering.",
   "words": [
@@ -35,6 +35,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01621"
       ]
     },
     {
@@ -87,9 +90,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01621"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01621",
+      "lang": "arc",
+      "form": "שְׁסַע",
+      "translit": "šəsaʿ",
+      "gloss": "split, tear apart",
+      "relation": "cognate",
+      "note": "The Aramaic intensive verb describes someone being torn to pieces. The underlying Hebrew passage uses a different verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁסַע (U01621), Targum Lamentations 3.11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

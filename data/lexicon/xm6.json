@@ -3,7 +3,7 @@
   "root": "שמט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "let lie fallow",
   "summary": "To relinquish the use of the land in the seventh year, leaving its produce for the poor and the animals.",
   "words": [
@@ -91,9 +91,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01454"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01454",
+      "lang": "arc",
+      "form": "שְׁמַט",
+      "translit": "šəmaṭ",
+      "gloss": "loosen, pull away",
+      "relation": "cognate",
+      "note": "The Targum describes pulling stones out of a house, an instance of removing something from its place.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁמַט (U01454), Palestinian Targum Leviticus 14.40, 43"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
