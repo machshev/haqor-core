@@ -3,7 +3,7 @@
   "root": "פוג",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "grow numb, faint",
   "summary": "To grow numb, faint or fail.",
   "words": [
@@ -53,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pug"
       ]
     },
     {
@@ -100,5 +103,21 @@
       "gender": "f"
     }
   ],
-  "note": "Drafted for Psalm 38 coverage."
+  "note": "Drafted for Psalm 38 coverage.",
+  "cognates": [
+    {
+      "id": "arc-pug",
+      "lang": "arc",
+      "form": "פּוּג",
+      "translit": "pūg",
+      "gloss": "faint, lose strength",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוּג ² (Q00153), Targums to Psalm 38:9 and Habakkuk 1:4"
+        }
+      ]
+    }
+  ]
 }

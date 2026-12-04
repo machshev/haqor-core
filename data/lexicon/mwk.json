@@ -3,7 +3,7 @@
   "root": "מוכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "grow poor",
   "summary": "To lose one's means of support. The impoverished person may sell family land or enter service, and the law provides for aid and redemption.",
   "words": [
@@ -48,9 +48,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-muk"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-muk",
+      "lang": "arc",
+      "form": "מוּךְ",
+      "translit": "mūḵ",
+      "gloss": "sink, decline",
+      "relation": "possible",
+      "note": "The Aramaic describes physical sinking. Hebrew applies the decline to someone's means of livelihood.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוּךְ ² (M00471), Targum to Habakkuk 3:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "דפק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "drive hard",
   "summary": "To press animals beyond their pace. Jacob says that driving the nursing flocks hard for even one day would kill them.",
   "words": [
@@ -36,6 +36,9 @@
                   "ref": "Sng.5.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dappeq"
               ]
             }
           ]
@@ -46,6 +49,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dappeq",
+      "lang": "arc",
+      "form": "דַּפֵּק",
+      "translit": "dappēq",
+      "gloss": "knock at a door",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּפַק (D00973), pael, Leviticus Rabbah 5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

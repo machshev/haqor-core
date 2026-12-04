@@ -3,7 +3,7 @@
   "root": "לעז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "speak a foreign language",
   "summary": "To speak a language unfamiliar to the hearer. Israel's departure from Egypt is described as leaving a people whose speech was foreign to Jacob's household.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-laoza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-laoza",
+      "lang": "arc",
+      "form": "לָעוֹזָא",
+      "translit": "lāʿōzā",
+      "gloss": "speaker of a foreign language",
+      "relation": "cognate",
+      "note": "The people before Rava need an interpreter.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לָעוֹזָא (L00600), Makkot 6b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "גלח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "shave",
   "summary": "To remove hair with a blade. Joseph shaves and changes clothes before appearing before Pharaoh.",
   "words": [
@@ -32,9 +32,27 @@
       ],
       "bdb": [
         "c.cb.aa"
+      ],
+      "cognate_ids": [
+        "arc-gallah"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-gallah",
+      "lang": "arc",
+      "form": "גַּלַּח",
+      "translit": "gallaḥ",
+      "gloss": "shave, cut hair",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּלַח (C00922), pael, Targum Onkelos to Leviticus 13:33 and Moed Katan 17b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

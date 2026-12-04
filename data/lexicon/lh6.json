@@ -3,7 +3,7 @@
   "root": "להט",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "flame; burn",
   "summary": "להט describes a burning flame or blazing weapon.",
   "words": [
@@ -53,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-lehat"
       ]
     },
     {
@@ -76,10 +79,29 @@
             {
               "ref": "Exo.7.11"
             }
+          ],
+          "cognate_ids": [
+            "arc-lehat"
           ]
         }
       ]
     }
   ],
-  "note": "Drafted for Psalm 57 coverage."
+  "note": "Drafted for Psalm 57 coverage.",
+  "cognates": [
+    {
+      "id": "arc-lehat",
+      "lang": "arc",
+      "form": "לְהַט",
+      "translit": "ləhaṭ",
+      "gloss": "heat, burn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְהַט (L00161), Targum Yerushalmi II to Deuteronomy 32:22"
+        }
+      ]
+    }
+  ]
 }

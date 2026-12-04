@@ -3,7 +3,7 @@
   "root": "רזח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mourning feast, revelry",
   "summary": "A gathering at which mourners share food. Jeremiah must stay away from the house where people lament and take food in bereavement. Amos uses the word of revelers whose feasting will end in exile.",
   "words": [
@@ -38,9 +38,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-marzeha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-marzeha",
+      "lang": "arc",
+      "form": "מַרְזֵחָא",
+      "translit": "marzēḥā",
+      "gloss": "banquet, mourners’ meal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַרְזֵחָא (M02625), Targums to Jeremiah 16:5 and Amos 6:7, Ketubot 69a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

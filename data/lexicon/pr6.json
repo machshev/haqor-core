@@ -3,7 +3,7 @@
   "root": "פרט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fallen grapes",
   "summary": "Loose grapes left in the vineyard after gathering. The grower leaves them for the poor and the resident alien. In Amos the verb describes making music to a harp. Its connection with fallen grapes is uncertain.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-peret"
       ]
     },
     {
@@ -58,6 +61,21 @@
       "summary": "How the musical verb relates to the vineyard noun is uncertain."
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-peret",
+      "lang": "arc",
+      "form": "פֶּרֶט",
+      "translit": "pereṭ",
+      "gloss": "grapes left for gleaning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פֶּרֶט ² (Q01766), Targum Yerushalmi II to Leviticus 19:10"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

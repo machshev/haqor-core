@@ -3,7 +3,7 @@
   "root": "נסה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "tags": [
     "testing",
     "faith"
@@ -102,6 +102,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nesse"
       ]
     },
     {
@@ -127,7 +130,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-nesse"
+      ]
     },
     {
       "lemma": "נסא",
@@ -170,7 +176,10 @@
         }
       ],
       "lang": "syc",
-      "root": "נסא"
+      "root": "נסא",
+      "cognate_ids": [
+        "arc-nesse"
+      ]
     },
     {
       "lemma": "נסיונא",
@@ -194,7 +203,10 @@
       ],
       "gender": "m",
       "lang": "syc",
-      "root": "נסא"
+      "root": "נסא",
+      "cognate_ids": [
+        "arc-nesse"
+      ]
     },
     {
       "lemma": "נסינא",
@@ -215,7 +227,10 @@
       ],
       "gender": "m",
       "lang": "syc",
-      "root": "נסא"
+      "root": "נסא",
+      "cognate_ids": [
+        "arc-nesse"
+      ]
     },
     {
       "lemma": "מנַסיָנָא",
@@ -236,10 +251,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nesse"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nesse",
+      "lang": "arc",
+      "form": "נֵסֵּי",
+      "translit": "nēssē",
+      "gloss": "try, test",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְסֵי (N00927), pael sense 2, Targums to Exodus 16:4 and Esther 5:14, Sanhedrin 107a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Massah is explicitly explained from the verb. The ambiguous Job 9:23 noun can also be read with the family of melting and despair."
 }
