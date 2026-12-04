@@ -3,7 +3,7 @@
   "root": "נתח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "cut into portions",
   "summary": "The ram is cut up for sacrifice. The resulting portions are arranged for the offering.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n01365"
       ]
     },
     {
@@ -54,9 +57,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n01365"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n01365",
+      "lang": "arc",
+      "form": "נְתַח",
+      "translit": "nətaḥ",
+      "gloss": "tear away, pull apart",
+      "relation": "cognate",
+      "note": "The Aramaic passage describes young pigeons pulling away from one another. Hebrew uses the verb specifically of separating a carcass into portions.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְתַח (N01365), Babylonian Talmud Beitzah 10b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

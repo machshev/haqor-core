@@ -3,7 +3,7 @@
   "root": "מגר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "overthrow",
   "summary": "To bring down a ruler or people. Darius invokes God against anyone who tries to destroy the temple.",
   "words": [
@@ -33,6 +33,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m00207"
       ]
     },
     {
@@ -77,9 +80,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m00207"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m00207",
+      "lang": "arc",
+      "form": "מְגַר",
+      "translit": "məgar",
+      "gloss": "throw down, overthrow",
+      "relation": "cognate",
+      "note": "The Aramaic verb is used of throwing Jezebel down and of casting a throne to the ground.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְגַר (M00207), Targum 2 Kings 9.33 and Psalm 89.45"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

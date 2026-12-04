@@ -3,7 +3,7 @@
   "root": "מגנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "freely",
   "summary": "As a gift, without charging a price.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m00191"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m00191",
+      "lang": "arc",
+      "form": "מַגָּן",
+      "translit": "maggān",
+      "gloss": "freely, without payment",
+      "relation": "cognate",
+      "note": "Laban asks whether Jacob should work for him without wages, using maggān for working free of charge.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַגָּן (M00191), Targum Genesis 29.15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

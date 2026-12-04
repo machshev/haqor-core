@@ -3,7 +3,7 @@
   "root": "נדה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "exclude, gift, payment",
   "summary": "To put someone out of a community. The hearers are hated and excluded by their own kin for Yahweh's name.",
   "words": [
@@ -55,9 +55,28 @@
       ],
       "bdb": [
         "n.bg.ab"
+      ],
+      "cognate_ids": [
+        "akk-nidnu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nidnu",
+      "lang": "akk",
+      "form": "nidnu",
+      "translit": "nidnu",
+      "gloss": "gift",
+      "relation": "possible",
+      "note": "The Akkadian noun names something given. The comparison concerns the rare Hebrew payment noun in Ezekiel.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000014210, nidnu [gift] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

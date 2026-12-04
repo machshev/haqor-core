@@ -3,7 +3,7 @@
   "root": "נאק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "groaning",
   "summary": "The sound of people suffering under bondage, which God hears.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n00278"
       ]
     },
     {
@@ -58,9 +61,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n00278"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00278",
+      "lang": "arc",
+      "form": "נְהַק",
+      "translit": "nəhaq",
+      "gloss": "cry out, groan",
+      "relation": "possible",
+      "note": "The Aramaic verb alternates with a manuscript reading spelled with aleph. Both readings refer to an audible cry of distress.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְהַק (N00278), Targum Job 24.12 and 30.7, manuscript variant at 30.7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

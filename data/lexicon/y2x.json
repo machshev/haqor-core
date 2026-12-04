@@ -3,7 +3,7 @@
   "root": "יאש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "give up hope",
   "summary": "To abandon hope of achieving something. David expects Saul to give up searching for him once he escapes to Philistine territory.",
   "words": [
@@ -49,9 +49,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-yaiisa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-yaiisa",
+      "lang": "ar",
+      "form": "يَئِسَ",
+      "translit": "yaʾisa",
+      "gloss": "despair, give up hope",
+      "relation": "cognate",
+      "note": "The Arabic verb takes the object of lost hope with min. The Hebrew verb likewise describes abandoning hope of an outcome.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2973, root يأس, يَئِسَ (n42423)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

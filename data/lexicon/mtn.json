@@ -3,7 +3,7 @@
   "root": "מתנ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "loins, waist",
   "summary": "מתנ names the loins or waist, the body's middle around which garments and burdens are secured.",
   "words": [
@@ -30,8 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-matn"
       ]
     }
   ],
-  "note": "The root's relation to later Aramaic forms remains to be checked."
+  "note": "The root's relation to later Aramaic forms remains to be checked.",
+  "cognates": [
+    {
+      "id": "ar-matn",
+      "lang": "ar",
+      "form": "مَتْن",
+      "translit": "matn",
+      "gloss": "back, muscles alongside the spine",
+      "relation": "cognate",
+      "note": "Lane records the paired strips of flesh along the back. The Hebrew dual denotes the loins around which a belt is fastened.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3017, root متن, مَتْنُ الظَّهْرِ (n43492)"
+        }
+      ]
+    }
+  ]
 }
