@@ -3,7 +3,7 @@
   "root": "שחח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "movement",
     "humility"
@@ -119,6 +119,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ishtahahin"
       ]
     },
     {
@@ -144,7 +147,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ishtahahin",
+      "lang": "akk",
+      "form": "iš-ta-ḫa-ḫi-in",
+      "translit": "ištaḫaḫin",
+      "gloss": "I prostrate myself",
+      "relation": "possible",
+      "note": "The Ashkelon writer bows before the king. Klein compares the Amarna form with the Hebrew verb for bending low. Its extra final n and the existence of other Akkadian prostration formulas leave the derivation uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "aemw/amarna P270939, EA 324 obverse line 8. Klein U00623. Compare CAD Š/III p. 218"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Psalm 10:10 does not explicitly identify the subject. The movement is clear, though interpreters differ over whether the predator crouches or the victim sinks. The consonants resemble those of other verbs for bowing. No comparison with a foreign expression for prostration is needed to establish the Hebrew sense."
 }

@@ -3,7 +3,7 @@
   "root": "מחק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "crush, shatter",
   "summary": "To smash by a blow. Deborah’s song describes what Jael’s blow does to Sisera’s head.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "m.bp.aa"
+      ],
+      "cognate_ids": [
+        "ar-mahaqa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-mahaqa",
+      "lang": "ar",
+      "form": "مَحَقَ",
+      "translit": "maḥaqa",
+      "gloss": "obliterate, destroy completely",
+      "relation": "possible",
+      "note": "Judges 5:26 applies the verb to the destruction of Sisera’s head. Arabic expresses the completeness of the destruction. Klein instead connects the Hebrew internally with מחץ, which also occurs in the verse.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3018, n43520. Compare BDB s.v. מָחַק and Klein M01488"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

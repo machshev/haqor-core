@@ -3,7 +3,7 @@
   "root": "זעכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be extinguished",
   "summary": "Job pictures his days going out as he sees the grave ahead.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-deak"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-deak",
+      "lang": "arc",
+      "form": "דְּעַךְ",
+      "translit": "dəʿaḵ",
+      "gloss": "quench, extinguish",
+      "relation": "possible",
+      "note": "This comparison depends on reading the rare זעך in Job 17:1 as a variant of דעך, the usual Hebrew spelling of the extinguishing verb. The Aramaic form preserves initial d.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "D00946, Targum Proverbs 16:14. Klein G00404. Compare BDB s.v. זָעַךְ"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

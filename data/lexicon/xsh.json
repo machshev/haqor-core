@@ -3,7 +3,7 @@
   "root": "שסה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "plunder",
   "summary": "The root is associated with plunder.",
   "words": [
@@ -32,10 +32,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-shas"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-shas",
+      "lang": "egy",
+      "form": "šꜣs",
+      "translit": "šꜣs",
+      "gloss": "travel through, tread down",
+      "relation": "possible",
+      "note": "Helck proposed borrowing from the Egyptian verb for travelling. Its association with the people called Shasu motivated the comparison. The Egyptian verb itself does not specify taking booty.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "lemma 151900, Wb 4, 412.3–7. Helck, Vetus Testamentum 15 (1965), p. 46, discussed in HALOT s.v. שׁסה"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "Drafted for coverage of Psa.44.11; cognate research remains open."
+  "note": "Drafted for coverage of Psa.44.11."
 }

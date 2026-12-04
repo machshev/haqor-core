@@ -3,7 +3,7 @@
   "root": "נתצ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "tear down",
   "summary": "To tear down or demolish a structure.",
   "words": [
@@ -103,8 +103,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-natasha"
       ]
     }
   ],
-  "note": "Drafted for Psalm 52 coverage."
+  "note": "Drafted for Psalm 52 coverage.",
+  "cognates": [
+    {
+      "id": "ar-natasha",
+      "lang": "ar",
+      "form": "نَتَشَ",
+      "translit": "nataša",
+      "gloss": "pluck or pull out",
+      "relation": "possible",
+      "note": "The Arabic verb directly matches Hebrew נתש. Its bearing on נתץ depends on the proposed relationship of the two Hebrew roots. Pulling out teeth in Psalm 58:7 is closer to the Arabic action than demolishing a wall.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2762, n39301. Klein N01391 and HALOT s.v. נתץ on the comparison with נתש"
+        }
+      ]
+    }
+  ]
 }

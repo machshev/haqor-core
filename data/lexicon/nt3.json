@@ -3,7 +3,7 @@
   "root": "נתע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be broken out",
   "summary": "The young lions lose the teeth with which they would seize prey.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-nta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-nta",
+      "lang": "syc",
+      "form": "ܢܬܥ",
+      "translit": "ntʿ",
+      "gloss": "tear away",
+      "relation": "possible",
+      "note": "The rare Hebrew verb describes the young lions’ teeth coming loose in Job 4:10. HALOT tentatively compares the Syriac verb for pulling something away. The loss of teeth supplies the object in Hebrew.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "s.v. נתע, comparing Syriac ntʿ and Syrian Arabic nataʿa (Barthélemy p. 814)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
