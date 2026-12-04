@@ -3,7 +3,7 @@
   "root": "פתכ",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "mix, mingle",
   "summary": "A Syriac verb for mixing one thing with another, found in Revelation only in the passive participle: hail and fire mingled with water at the first trumpet, and a sea of glass mingled with fire.",
   "words": [
@@ -39,10 +39,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q02177"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q02177",
+      "lang": "arc",
+      "form": "פְּתַךְ",
+      "translit": "pəṯaḵ",
+      "gloss": "knead together, mix",
+      "relation": "cognate",
+      "note": "The Aramaic participle describes a priestly portion mixed into other material.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּתַךְ (Q02177), Babylonian Talmud Niddah 7a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1568, lexeme 2647 (mingle), used in the New Testament only at Rev 8:7 (דַּפֿתִֿיכִֿינ) and 15:2 (דַּפֿתִֿיכָֿא), both passive participles; the Greek has μεμιγμένα. At 8:7 the Peshitta has water where the Greek has blood. No Hebrew word of the root is known here. Payne Smith not consulted; cognates not gathered."
 }

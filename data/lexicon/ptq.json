@@ -3,7 +3,7 @@
   "root": "פתק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "inn, innkeeper",
   "summary": "The Samaritan takes the injured traveler to an inn. The innkeeper receives payment to continue caring for him.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00265"
       ]
     },
     {
@@ -43,9 +46,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00270"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00265",
+      "lang": "arc",
+      "form": "פּוּנְדְּקָא",
+      "translit": "pundəqā",
+      "gloss": "inn",
+      "relation": "loan",
+      "note": "The narrative places people outside an inn in the evening. Both Aramaic varieties borrowed the Greek lodging-house term.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוּנְדְּקָא (Q00265), Jerusalem Talmud Berakhot 3, 6d"
+        }
+      ]
+    },
+    {
+      "id": "arc-q00270",
+      "lang": "arc",
+      "form": "פּוּנְדְּקַי",
+      "translit": "pundəqay",
+      "gloss": "innkeeper",
+      "relation": "loan",
+      "note": "The narrative identifies a man in the south as an innkeeper. The occupational name belongs to the same Greek loanword family as the lodging place.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוּנְדְּקַי (Q00270), Genesis Rabbah 92"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

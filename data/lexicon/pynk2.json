@@ -3,7 +3,7 @@
   "root": "פינכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "platter",
   "summary": "A dish on which something is brought and presented.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00731"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00731",
+      "lang": "arc",
+      "form": "פִּינָךְ",
+      "translit": "pīnāḵ",
+      "gloss": "dish, plate",
+      "relation": "loan",
+      "note": "The Palestinian example describes a dish of fine flour. Jastrow records a form ending in -qā in the Arukh and identifies the Greek source as pinax.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּינָךְ (Q00731), Jerusalem Talmud Sanhedrin 11, 30c and Babylonian Talmud Hullin 111b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

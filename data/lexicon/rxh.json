@@ -3,7 +3,7 @@
   "root": "רשה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "authorization",
   "summary": "Permission to carry out a project. Cyrus's authorization allows the builders to obtain cedar.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t01081"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t01081",
+      "lang": "arc",
+      "form": "רְשׁוּתָא",
+      "translit": "rəšūtā",
+      "gloss": "permission, authorization",
+      "relation": "cognate",
+      "note": "The examples concern authority given to a scribe and a license granted to a teacher or judge.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְשׁוּתָא (T01081), Jerusalem Talmud Gittin 4, 50c and Babylonian Talmud Sanhedrin 5a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

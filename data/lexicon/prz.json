@@ -3,7 +3,7 @@
   "root": "פרז",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "open settlement, village life, villagers",
   "summary": "A settlement without fortifications. Moses contrasts these villages with cities secured by high walls, gates and bars. Esther uses פְּרָזָה of the unwalled towns whose inhabitants keep the feast on the fourteenth of Adar.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-baraz"
       ]
     },
     {
@@ -53,6 +56,9 @@
       ],
       "bdb": [
         "q.cw.ad"
+      ],
+      "cognate_ids": [
+        "ar-baraz"
       ]
     },
     {
@@ -79,7 +85,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-baraz"
+      ]
     },
     {
       "lemma": "פֶּרֶז",
@@ -105,6 +114,22 @@
       "summary": "The relation of this term for the attacking force to the words for open settlements is unclear."
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-baraz",
+      "lang": "ar",
+      "form": "بَرَاز",
+      "translit": "barāz",
+      "gloss": "open tract of land",
+      "relation": "possible",
+      "note": "The Arabic noun describes open country. Hebrew applies its word to unwalled settlements. The difference between initial p and b leaves the relationship uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 187, root برز, بَرَازٌ (n2258)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

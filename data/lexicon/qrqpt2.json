@@ -3,7 +3,7 @@
   "root": "קרקפתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "skull",
   "summary": "The bony head, used in the explanation of the place name Golgotha.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-skull"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-skull",
+      "lang": "arc",
+      "form": "קַרְקַפְתָּא",
+      "translit": "qarqap̄tā",
+      "gloss": "skull, head",
+      "relation": "cognate",
+      "note": "The Talmud uses the feminine form for the head on which the phylacteries are placed.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "Jastrow קַרְקַף (S02178), feminine form, Babylonian Talmud Rosh Hashanah 17a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

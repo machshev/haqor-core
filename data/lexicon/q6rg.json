@@ -3,7 +3,7 @@
   "root": "קטרג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "accuse",
   "summary": "To bring a charge against someone. Onlookers watch to see whether Jesus will heal on the Sabbath so they can accuse him.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-s00830"
       ]
     },
     {
@@ -61,6 +64,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-s00738"
       ]
     },
     {
@@ -83,6 +89,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-s00830",
+      "lang": "sem",
+      "form": "קִטְרֵג",
+      "translit": "qiṭrēg",
+      "gloss": "Rabbinic Hebrew bring charges",
+      "relation": "loan",
+      "note": "The Hebrew saying uses the verb for bringing a charge against someone in danger. Both verbs derive from the Greek terminology for accusation.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קִטְרֵג (S00830), Jerusalem Talmud Shabbat 2, 5b"
+        }
+      ]
+    },
+    {
+      "id": "sem-s00738",
+      "lang": "sem",
+      "form": "קָטֵיגוֹר",
+      "translit": "qāṭēgōr",
+      "gloss": "Mishnaic Hebrew accuser, prosecutor",
+      "relation": "loan",
+      "note": "The Mishnah contrasts the accuser acquired through wrongdoing with an advocate. The noun adapts Greek katēgoros.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קָטֵיגוֹר (S00738), Mishnah Avot 4.11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

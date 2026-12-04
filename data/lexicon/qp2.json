@@ -3,7 +3,7 @@
   "root": "קפא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "congeal, settle, frost",
   "summary": "To become firm or thick. The song depicts the depths of the sea setting in place. Zephaniah compares complacent men to wine that has settled on its lees.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "Exo.15.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-curdle"
               ]
             },
             {
@@ -68,6 +71,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-curdle",
+      "lang": "arc",
+      "form": "קְפֵי",
+      "translit": "qəp̄ē",
+      "gloss": "coagulate, congeal",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes blood coagulating, in contrast with its flowing freely.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "Jastrow קְפֵי (S01731), Babylonian Talmud Hullin 93b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
