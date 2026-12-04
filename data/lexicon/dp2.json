@@ -3,7 +3,7 @@
   "root": "דפא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tablet, board",
   "summary": "A board bearing an inscription. Many read the board written in three languages at the place of crucifixion.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00953"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00953",
+      "lang": "arc",
+      "form": "דַּפָּא",
+      "translit": "dappā",
+      "gloss": "board, writing surface",
+      "relation": "cognate",
+      "note": "Exodus uses the word for a wooden board. The Megillah discussion extends it to the surface bearing a column of writing.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּפָּא (D00953), Targum Onkelos Exodus 26:16 and Jerusalem Talmud Megillah 3, 74b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

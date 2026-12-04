@@ -3,7 +3,7 @@
   "root": "הדיוטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "ordinary",
   "summary": "Outside the ranks of the educated or trained. The council regards Peter and John as ordinary men.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-e00117"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-e00117",
+      "lang": "arc",
+      "form": "הֶדְיוֹט",
+      "translit": "hedyōṭ",
+      "gloss": "commoner, ordinary person",
+      "relation": "loan",
+      "note": "Both languages adapt Greek ἰδιώτης. The Targum of Samuel uses the word when David describes his low social standing.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הֶדְיוֹט (E00117), Targum 1 Samuel 18:23 and Job 30:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

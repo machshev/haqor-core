@@ -3,7 +3,7 @@
   "root": "דומסא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "structure, building",
   "summary": "A Syriac noun for a building or the built work of a wall. The structure of the new Jerusalem’s wall is jasper.",
   "words": [
@@ -30,10 +30,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00619"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00619",
+      "lang": "arc",
+      "form": "דִּימוֹסָא",
+      "translit": "dīmōsā",
+      "gloss": "course of masonry",
+      "relation": "loan",
+      "note": "The speaker counts the courses of masonry. The Syriac word refers to the construction of a wall.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דִּימוֹסָא (D00619), under דִּימוֹס I (D00617), Jerusalem Talmud Berakhot 2, 5a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 425, lexeme 669 (building), used once in the New Testament (Rev 21:18), where the Greek has ἐνδώμησις; the word is perhaps Greek δόμος, a building or a course of masonry, but that is not checked against a Syriac source. Keyed by SEDRA’s root. Gender f from SEDRA. Cognates not gathered."
 }

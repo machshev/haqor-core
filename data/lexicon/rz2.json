@@ -3,7 +3,7 @@
   "root": "רזא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mystery",
   "summary": "Something formerly hidden that is made known to the hearer, especially concerning the kingdom.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00460"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-t00460",
+      "lang": "arc",
+      "form": "רָז",
+      "translit": "rāz",
+      "gloss": "secret, mystery",
+      "relation": "loan",
+      "note": "The Targum uses the shared Iranian loan for a secret disclosed to prophets. Sanhedrin applies it to someone who reveals secrets.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רָז (T00460), Targum Amos 3:7 and Babylonian Talmud Sanhedrin 31a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

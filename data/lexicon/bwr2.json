@@ -3,7 +3,7 @@
   "root": "בורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "untrained, unskilled",
   "summary": "Lacking training in a particular activity. Paul allows that his speech may be unskilled while affirming his knowledge.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-b00335"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00335",
+      "lang": "arc",
+      "form": "בּוּרָא",
+      "translit": "būrā",
+      "gloss": "unlearned person",
+      "relation": "cognate",
+      "note": "Leviticus Rabbah contrasts the people so described with the learned. Paul uses the Syriac adjective of his skill in speaking.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בּוּרָא (B00335), Leviticus Rabbah 18, opening, and Targum Proverbs 30:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

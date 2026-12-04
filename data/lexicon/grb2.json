@@ -3,7 +3,7 @@
   "root": "גרבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pitcher",
   "summary": "A vessel for carrying liquid. The disciples are to follow a man carrying a pitcher of water.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01233"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01233",
+      "lang": "arc",
+      "form": "גְּרַב",
+      "translit": "gəraḇ",
+      "gloss": "bottle, liquid container",
+      "relation": "cognate",
+      "note": "The Targum uses the noun for a vessel holding wine. The Syriac passage specifies water.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּרַב (C01233), Targum Jeremiah 13:12 and 1 Samuel 25:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

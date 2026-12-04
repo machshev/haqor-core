@@ -3,7 +3,7 @@
   "root": "זוזא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "drachma",
   "summary": "A unit of money used to reckon the payment requested from Peter’s teacher.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00148"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-g00148",
+      "lang": "arc",
+      "form": "זוּזָא",
+      "translit": "zūzā",
+      "gloss": "silver coin, zuz",
+      "relation": "cognate",
+      "note": "The Targum uses it to express a payment. Shabbat refers to a new silver coin. Neither passage establishes a fixed exchange rate for the Syriac drachma.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוּזָא (G00148), Targum 1 Samuel 9:8 and Babylonian Talmud Shabbat 66b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

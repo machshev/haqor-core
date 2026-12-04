@@ -3,7 +3,7 @@
   "root": "גריצתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "loaf",
   "summary": "An individual portion of bread, counted among the provisions for the crowd.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01345"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01345",
+      "lang": "arc",
+      "form": "גְּרִיצְתָּא",
+      "translit": "gərīṣtā",
+      "gloss": "cake, loaf of bread",
+      "relation": "cognate",
+      "note": "The Targum uses the noun for an individual offering loaf and its plural for the cakes Sarah is asked to bake.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּרִיצְתָּא (C01345), Targum Onkelos Exodus 29:23 and Genesis 18:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
