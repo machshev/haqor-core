@@ -3,7 +3,7 @@
   "root": "שׂדד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "harrow",
   "summary": "To work the soil behind the plow. Yahweh asks Job whether a wild ox would follow him through the furrows.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-sadda"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-sadda",
+      "lang": "syc",
+      "form": "ܣܕܐ",
+      "translit": "saddā",
+      "gloss": "furrow",
+      "relation": "possible",
+      "note": "The Syriac noun and the Hebrew verb belong to field preparation. Job 39:10 places harrowing alongside the furrow. The evidence leaves the precise derivational relationship open.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "U00278, s.v. שׂדד, Syriac סַדָּא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

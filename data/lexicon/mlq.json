@@ -3,7 +3,7 @@
   "root": "מלק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "nip or wring at the neck",
   "summary": "To separate at the neck of a sacrificial bird. In the bird sin offering the priest acts at the back of the neck and leaves the head attached.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-melaq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-melaq",
+      "lang": "arc",
+      "form": "מְלַק",
+      "translit": "məlaq",
+      "gloss": "nip a bird at the neck",
+      "relation": "possible",
+      "note": "Onkelos uses the verb for the same sacrificial action as the Hebrew. The occurrence establishes Aramaic use, though a translation of this law cannot by itself distinguish inheritance from adoption of Hebrew ritual terminology.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M01614, s.v. מְלַק, Targum Onkelos Leviticus 1:15. Klein M02320"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "גהה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "healing, relief from a wound",
   "summary": "A cheerful heart brings healing. Hosea pictures the limits of Assyria’s power in the wound that will persist despite Ephraim’s appeal.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-aghi"
       ]
     },
     {
@@ -54,9 +57,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-aghi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-aghi",
+      "lang": "syc",
+      "form": "ܐܓܗܝ",
+      "translit": "ʾaghī",
+      "gloss": "release, bring relief from illness",
+      "relation": "possible",
+      "note": "The Syriac causative supplies the medical sense of bringing relief. Hosea uses the Hebrew verb of removing a wound. The noun in Proverbs 17:22 has also been interpreted differently.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "C00238 and C00241, s.vv. גהה and גֵּהָה"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

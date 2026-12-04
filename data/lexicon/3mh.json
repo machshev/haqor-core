@@ -3,7 +3,7 @@
   "root": "עמה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "alongside, fellow, neighbor",
   "summary": "Marks the corresponding position of two parts. The rings of the table lie close to its rim. עָמִית names the person with whom one deals in matters of property, justice or personal conduct.",
   "words": [
@@ -93,9 +93,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-amitha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-amitha",
+      "lang": "arc",
+      "form": "עֲמִיתָא",
+      "translit": "ʿămītā",
+      "gloss": "friend, associate",
+      "relation": "possible",
+      "note": "The Aramaic noun parallels the word for a fellow member of the community in Leviticus. Its relation to the separate Hebrew expression for position alongside something is uncertain.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "P00628, s.v. עָמִית"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "בשס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "trample on",
   "summary": "Amos uses the verb of the treatment of the poor. The grain levy in the same accusation shows what this trampling costs them.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shabashu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-shabashu",
+      "lang": "akk",
+      "form": "šabāšu",
+      "translit": "šabāšu",
+      "gloss": "gather, collect an agricultural levy",
+      "relation": "possible",
+      "note": "The grain payment in Amos 5:11 motivates the proposed loan. It requires both a change in consonant order and dissimilation. The traditional reading takes the Hebrew verb as trampling the poor.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000020090, šabāšu [gather]. Compare šibšu [agricultural tax], tsae x000037590. Paul, Amos, pp. 172–173"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

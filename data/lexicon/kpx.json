@@ -3,7 +3,7 @@
   "root": "כפש",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "press, bend",
   "summary": "To press or bend together. The pasture noun כַּר is kept under its own root because the connection is uncertain.",
   "words": [
@@ -31,8 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kabasu"
       ]
     }
   ],
-  "note": "The pasture noun כַּר is kept in the separate kar-pasture entry because its root connection is uncertain. Other sibling words and cognate support need review."
+  "note": "The pasture noun כַּר is kept in the separate kar-pasture entry because its root connection is uncertain. Other sibling words and cognate support need review.",
+  "cognates": [
+    {
+      "id": "akk-kabasu",
+      "lang": "akk",
+      "form": "kabāsu",
+      "translit": "kabāsu",
+      "gloss": "tread on",
+      "relation": "possible",
+      "note": "The proposal connects the rare Hebrew form with כבש. The Amarna spellings offer a parallel for the alternating labial consonants. Lamentations 3:16 describes forcing the speaker down into ashes.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000011760, kabāsu [tread]. Salters, Lamentations, p. 215, on Amarna kapašû and kabašû"
+        }
+      ]
+    }
+  ]
 }

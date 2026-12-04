@@ -3,7 +3,7 @@
   "root": "הלא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "farther away, beyond",
   "summary": "The adverb describes movement beyond a point. The verb describes those driven far from home.",
   "words": [
@@ -30,6 +30,9 @@
       ],
       "bdb": [
         "e.bj.aa"
+      ],
+      "cognate_ids": [
+        "arc-hala"
       ]
     },
     {
@@ -60,6 +63,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hala",
+      "lang": "arc",
+      "form": "הָלָא",
+      "translit": "hālā",
+      "gloss": "farther, onward",
+      "relation": "cognate",
+      "note": "The Aramaic phrase מן הכא ולהלא extends a starting point forward in time. Hebrew uses the adverb for both distance and time.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "E00532, s.v. הָלָא, Leviticus Rabbah 30 and Palestinian Talmud Rosh Hashanah 2, 58b. Klein E00776"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
