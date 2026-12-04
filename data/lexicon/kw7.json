@@ -3,7 +3,7 @@
   "root": "כוח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -39,7 +39,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-koha-strength"
+      ]
     },
     {
       "lemma": "כֹּחַ",
@@ -61,10 +64,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-koha-lizard"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-koha-strength",
+      "lang": "arc",
+      "form": "כוחא",
+      "translit": "kōḥā",
+      "gloss": "strength, power",
+      "relation": "cognate",
+      "note": "In Lamentations the people's strength is exhausted and they cannot flee. The Song Targum uses the noun for divine might.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "kwḥ noun 2, Targum Lamentations, Yemenite recension 1:6, and Targum Song 1:9"
+        }
+      ]
+    },
+    {
+      "id": "arc-koha-lizard",
+      "lang": "arc",
+      "form": "כּוֹחָא",
+      "translit": "kōḥā",
+      "gloss": "a kind of lizard",
+      "relation": "possible",
+      "note": "Both witnesses preserve the reptile name in the same dietary list as the Hebrew. They establish its Aramaic use but leave borrowing from the Hebrew wording and the species identification open.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "kḥ noun, Targum Onqelos and Targum Neofiti Leviticus 11:30"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "Leviticus 11:30 has a similarly spelled name in a list of animals. The descriptions of strength in these psalms involve power or capacity.\n\nRoot (2026-11-21): Filed under the hollow root כוח, written with ו as the full spelling כּוֹחַ (Dan 11:6) shows; scripture has no verb and no cognate is secure. The current key כחח has no evidence behind it."
+  "note": "The full spelling כּוֹחַ in Daniel 11:6 supports the filing key כוח. The Aramaic strength noun and reptile name are recorded separately."
 }

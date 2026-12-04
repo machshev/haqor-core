@@ -3,7 +3,7 @@
   "root": "צרע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hornet, skin affliction",
   "summary": "Yahweh promises to send the hornet before Israel. The verb describes the affliction of Moses’ hand. The relation between these uses is uncertain. The noun צָרַעַת also applies to an affliction in clothing and in the walls of a house.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-orai"
       ]
     },
     {
@@ -54,6 +57,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sirta"
       ]
     },
     {
@@ -180,9 +186,47 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sirta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-orai",
+      "lang": "arc",
+      "form": "אורעי",
+      "translit": "ʾwrʿy",
+      "gloss": "hornet",
+      "relation": "possible",
+      "note": "The Palestinian text names the hornet beside the bee. Klein compares an Aramaic form with an initial ayin to the Hebrew insect name; the Palestinian spelling here begins with aleph.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "dbwry noun, Palestinian Talmud Shabbat 3b:38[2]; compare Klein s.v. צִרְעָה"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "s.v. צִרְעָה, R00780"
+        }
+      ]
+    },
+    {
+      "id": "arc-sirta",
+      "lang": "arc",
+      "form": "צורעתה",
+      "translit": "ṣurʿtā",
+      "gloss": "skin affliction",
+      "relation": "cognate",
+      "note": "The Palestinian Aramaic examples describe an affliction of a person. The variant in Numbers applies it to Miriam's whitened skin.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ṣrʿh, ṣrʿtʾ noun; Targum Neofiti Numbers 12:10 variant and Pseudo-Jonathan Leviticus 14:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

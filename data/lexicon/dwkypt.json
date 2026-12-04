@@ -3,7 +3,7 @@
   "root": "דוכיפת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "hoopoe",
   "summary": "A bird included among those Israel may not eat. It occurs near the end of the list, between the heron kinds and the bat.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-qwwqwpt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-qwwqwpt",
+      "lang": "egy",
+      "form": "qwwqwp.t",
+      "translit": "qwwqwp.t",
+      "gloss": "hoopoe",
+      "relation": "possible",
+      "note": "Driver and Altmann propose an Egyptian source. Sahidic ⲕⲁⲕⲟⲩⲡⲁⲧ names the same bird. The different opening consonants and the possibility of independent imitation of its call leave the borrowing uncertain.",
+      "evidence": [
+        {
+          "source": "altmann-birds",
+          "locator": "§3.16, pp. 122–123, Egyptian qwwqwp.t/d and Coptic parallels"
+        },
+        {
+          "source": "coptic-lexicon",
+          "locator": "Sahidic ⲕⲁⲕⲟⲩⲡⲁⲧ, C1137 and C1138, Crum p. 102a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

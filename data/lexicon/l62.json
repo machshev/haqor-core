@@ -3,7 +3,7 @@
   "root": "לטא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "lizard",
   "summary": "One of the ground creatures whose carcasses make a person unclean. The passage groups it with other reptiles without describing the species.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-haltata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-haltata",
+      "lang": "arc",
+      "form": "חַלטָתָא",
+      "translit": "ḥalṭātā",
+      "gloss": "lizard",
+      "relation": "possible",
+      "note": "Onqelos distinguishes this lizard from the preceding כּוֹחָא. The initial syllable is absent in Biblical Hebrew, and this occurrence translates the Hebrew list.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "Targum Onqelos Leviticus 11:30, animal list under kḥ noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

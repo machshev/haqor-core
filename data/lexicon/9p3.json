@@ -3,7 +3,7 @@
   "root": "צפע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "viper, offspring, dung",
   "summary": "A venomous snake. Its sting illustrates the harm wine does in the end.",
   "words": [
@@ -95,9 +95,28 @@
       ],
       "bdb": [
         "r.dk.ab"
+      ],
+      "cognate_ids": [
+        "gez-dafe"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-dafe",
+      "lang": "gez",
+      "form": "ፅፍዕ",
+      "translit": "ḍəfʿ",
+      "gloss": "dung, excrement",
+      "relation": "cognate",
+      "note": "Ezekiel distinguishes cattle dung from human excrement with the same Geʿez noun. The correspondence is specific to Hebrew צָפִיעַ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፅፍዕ, lemma L2989d598a769472095a44da36fd849b7, Ezekiel 4:15 and Sirach 22:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "נעבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "raven",
   "summary": "A bird that finds food without sowing or storing a harvest. Jesus points to ravens as examples of God's provision.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-naaab"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-naaab",
+      "lang": "ar",
+      "form": "نَعَّاب",
+      "translit": "naʿʿāb",
+      "gloss": "young raven or crow, also an adult bird",
+      "relation": "cognate",
+      "note": "The Arabic bird name has the same three radicals as Syriac. In Arabic the related verb describes the call of a raven or crow.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2814, نَعَّاب, n40073; compare نَعَبَ, p. 2813, n40069"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "ערבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sheep",
   "summary": "A flock animal that needs a shepherd and can wander from the flock.",
   "words": [
@@ -56,9 +56,60 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-arba-sheep",
+        "mand-arba",
+        "phn-srb"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-arba-sheep",
+      "lang": "arc",
+      "form": "ארבא",
+      "translit": "ʾrbʾ",
+      "gloss": "lamb, sheep",
+      "relation": "cognate",
+      "note": "The Jewish Babylonian Aramaic comparison contrasts a lion with a lamb. Here the eastern spelling has aleph where Syriac preserves ayin.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʿrb noun 5, Babylonian Talmud Bava Metzia 101b(36)"
+        }
+      ]
+    },
+    {
+      "id": "mand-arba",
+      "lang": "arc",
+      "form": "ࡀࡓࡁࡀ",
+      "translit": "arba",
+      "gloss": "sheep, lamb",
+      "relation": "cognate",
+      "note": "In the Mandaic passage a speaker addresses someone figuratively as a lamb.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʿrb noun 5, Mandaean Book of John 129:13; Drower and Macuch p. 36a"
+        }
+      ]
+    },
+    {
+      "id": "phn-srb",
+      "lang": "phn",
+      "form": "𐤑𐤓𐤁",
+      "translit": "ṣrb",
+      "gloss": "young animal, possibly a young ram",
+      "relation": "possible",
+      "note": "Krahmalkov compares the Syriac sheep name. On the tariff the second word may denote a ram or a deer, leaving the species uncertain.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 421, Marseille sacrificial tariff, KAI 69 line 9, ṣrb ʾyl"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
