@@ -3,7 +3,7 @@
   "root": "נזק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cause harm, loss, injury",
   "summary": "To inflict loss or damage, especially on royal interests when a city resists taxation. Esther uses the Hebrew noun for the loss the king would suffer.",
   "words": [
@@ -43,7 +43,10 @@
           ]
         }
       ],
-      "summary": "The officials speak of damage to royal revenue. Ezra 4:22 uses a nominal form for the harm done to the kings."
+      "summary": "The officials speak of damage to royal revenue. Ezra 4:22 uses a nominal form for the harm done to the kings.",
+      "cognate_ids": [
+        "arc-n00460"
+      ]
     },
     {
       "lemma": "נֶזֶק",
@@ -65,9 +68,27 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-n00460"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00460",
+      "lang": "arc",
+      "form": "נְזַק",
+      "translit": "nəzaq",
+      "gloss": "harm, injure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְזַק (N00460), Targum Onkelos to Genesis 26:11 and Targum to Psalm 91:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

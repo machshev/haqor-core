@@ -3,7 +3,7 @@
   "root": "מהל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "dilute",
   "summary": "To weaken a drink by mixing in water. Watered wine stands alongside debased silver as a picture of the city's decline.",
   "words": [
@@ -32,9 +32,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m00368"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m00368",
+      "lang": "arc",
+      "form": "מְהַל",
+      "translit": "məhal",
+      "gloss": "dilute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְהַל II (M00368), aphel אַמְהֵיל, Pesiqta, Ekhah 122b, of watering wine"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

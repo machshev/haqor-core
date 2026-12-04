@@ -3,7 +3,7 @@
   "root": "גנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "bridal chamber",
   "summary": "The wedding chamber. Its “sons” are the companions of the bridegroom.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01107"
       ]
     },
     {
@@ -52,6 +55,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01107",
+      "lang": "arc",
+      "form": "גִּנּוּן",
+      "translit": "ginnūn",
+      "gloss": "bridal chamber, canopy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּנּוּן ² (C01107), Targum to Psalm 19:6 and Berakhot 16a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

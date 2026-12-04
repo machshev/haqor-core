@@ -3,7 +3,7 @@
   "root": "פטמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fattened",
   "summary": "Fed in preparation for slaughter and a feast.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00536"
       ]
     },
     {
@@ -51,9 +54,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00536"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00536",
+      "lang": "arc",
+      "form": "פְּטַם",
+      "translit": "pəṭam",
+      "gloss": "fatten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּטַם (Q00536), pael פַּטֵּם, sense 2, Targums to Isaiah 30:24 and Proverbs 15:17"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

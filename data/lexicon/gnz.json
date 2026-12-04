@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01123"
       ]
     },
     {
@@ -57,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01123"
       ]
     },
     {
@@ -83,7 +89,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-c01123"
+      ]
     },
     {
       "lemma": "גַּזָא",
@@ -108,6 +117,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c01123"
       ]
     },
     {
@@ -130,7 +142,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01123",
+      "lang": "arc",
+      "form": "גִּנְזָא",
+      "translit": "ginzā",
+      "gloss": "treasure, treasury",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּנְזָא (C01123), Targums to Psalm 104:13 and Hosea 13:15"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

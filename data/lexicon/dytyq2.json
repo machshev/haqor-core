@@ -3,7 +3,7 @@
   "root": "דיתיקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "covenant",
   "summary": "A binding relationship sealed with blood in Jesus’ words over the cup.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00459"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00459",
+      "lang": "arc",
+      "form": "דִּיאֲתִיקִי",
+      "translit": "dīʾăṯīqī",
+      "gloss": "will, testament, covenant",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דִּיאֲתִיקִי (D00459), Targum Pseudo-Jonathan to Genesis 24:10 and Bava Batra 152b, from Greek διαθήκη"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

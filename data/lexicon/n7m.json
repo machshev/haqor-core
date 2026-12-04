@@ -3,7 +3,7 @@
   "root": "נחמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -103,6 +103,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n00504"
       ]
     },
     {
@@ -125,7 +128,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-n00504"
+      ]
     },
     {
       "lemma": "תַּנְחוּם",
@@ -150,7 +156,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-n00504"
+      ]
     },
     {
       "lemma": "נִחוּם",
@@ -175,7 +184,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-n00504"
+      ]
     },
     {
       "lemma": "נֹחַם",
@@ -219,7 +231,22 @@
       "lang": "syc"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00504",
+      "lang": "arc",
+      "form": "נְחַם",
+      "translit": "nəḥam",
+      "gloss": "comfort, console",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְחַם (N00504), Targums to Genesis 50:21 and Isaiah 61:2"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "No Qal is needed for Exodus 32:14: וַיִּנָּחֶם is niphal. The Peshitta noun naming resurrection has a distinct use; the link to consolation is uncertain."
 }

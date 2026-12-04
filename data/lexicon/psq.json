@@ -3,7 +3,7 @@
   "root": "פסק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cut off",
   "summary": "To sever something from what supports it, whether a tree, a branch, or a part of the body.",
   "words": [
@@ -63,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01351"
       ]
     },
     {
@@ -121,9 +124,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01351"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01351",
+      "lang": "arc",
+      "form": "פְּסַק",
+      "translit": "pəsaq",
+      "gloss": "cut, sever",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּסַק (Q01351), Targums to Judges 16:9 and 2 Samuel 10:4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

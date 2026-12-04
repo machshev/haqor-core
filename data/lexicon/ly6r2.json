@@ -3,7 +3,7 @@
   "root": "ליטרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Roman pound",
   "summary": "A unit of weight. John gives the weight of the burial spices Nicodemus brings as about a hundred pounds.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-l00447"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-l00447",
+      "lang": "arc",
+      "form": "לִיטְרָא",
+      "translit": "līṭrā",
+      "gloss": "pound of weight",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לִיטְרָא (L00447), Jerusalem Talmud, Terumot 4, 43a, a pound of figs"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
