@@ -3,7 +3,7 @@
   "root": "שובא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "heat",
   "summary": "A Syriac noun for burning heat. Those who come out of the great tribulation will not hunger or thirst, and neither the sun nor any heat will fall on them.",
   "words": [
@@ -30,10 +30,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shawba"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-shawba",
+      "lang": "arc",
+      "form": "ܫܵܘܒܵܐ",
+      "translit": "šawbā",
+      "gloss": "heat",
+      "relation": "cognate",
+      "note": "The dictionary explicitly records the heat sense in the Western Neo-Aramaic of Maʿlula.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 14195, sense 1, Maʿlula and Classical Syriac."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1823, lexeme 3134 (heat), used once in the New Testament (Rev 7:16), where the Greek has καῦμα. Keyed by SEDRA’s root; whether the word belongs with Hebrew and Aramaic שְׁבִיב, flame (xbb), is not established. Gender m from SEDRA. Payne Smith not consulted; cognates not gathered."
 }

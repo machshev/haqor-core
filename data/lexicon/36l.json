@@ -3,7 +3,7 @@
   "root": "עטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "difficult",
   "summary": "Describes the difficulty a rich person faces in entering the kingdom.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-atla"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-atla",
+      "lang": "sem",
+      "form": "ܥܲܛܠܵܐ",
+      "translit": "ʿaṭlā",
+      "gloss": "Sureth difficult",
+      "relation": "cognate",
+      "note": "The adjective modifies an infinitive in the Sureth example, as it does in the Syriac saying about entering the kingdom.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 15959, Oraham, example ܥܲܛܠܵܐ ܠܸܬܪܵܥܵܐ, difficult to penetrate."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

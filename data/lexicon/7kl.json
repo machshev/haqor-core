@@ -3,7 +3,7 @@
   "root": "חכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "dark, ruddy, redness of the eyes",
   "summary": "Describes the color of Judah’s eyes in the image of wine, paired with the whiteness of teeth and milk.",
   "words": [
@@ -26,6 +26,9 @@
       ],
       "bdb": [
         "h.cf.ac"
+      ],
+      "cognate_ids": [
+        "akk-eklu"
       ]
     },
     {
@@ -52,9 +55,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-eklu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-eklu",
+      "lang": "akk",
+      "form": "eklu",
+      "translit": "eklu",
+      "gloss": "dark, dim",
+      "relation": "possible",
+      "note": "The proposed comparison would account for dark or dim eyes. It does not establish redness as the precise shade in the two Hebrew passages.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044700, eklu[dark]AJ. Compare Brown–Driver–Briggs, חכל, h.cf.aa."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

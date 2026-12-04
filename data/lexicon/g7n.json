@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-gehan",
+      "lang": "arc",
+      "form": "גְּחַן",
+      "translit": "gəḥan",
+      "gloss": "bend down, stoop",
+      "relation": "possible",
+      "note": "The proposed derivation connects the underside on which a creature crawls with a bent posture. The Aramaic verb describes the movement directly.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "C00596, Gittin 57b and Sotah 40a. Compare Brown–Driver–Briggs, גחן, c.bs.aa."
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "belly",
@@ -11,7 +27,7 @@
   "tags": [
     "body"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "words": [
     {
       "gender": "m",
@@ -42,7 +58,10 @@
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "cognate_ids": [
+        "arc-gehan"
+      ]
     }
   ]
 }
