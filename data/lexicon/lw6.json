@@ -3,7 +3,7 @@
   "root": "לוט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "secret arts, wrap, covering",
   "summary": "The techniques by which the Egyptian magicians try to reproduce the signs.",
   "words": [
@@ -79,6 +79,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-litu"
       ]
     },
     {
@@ -100,9 +103,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-litu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-litu",
+      "lang": "akk",
+      "form": "līṭu",
+      "translit": "līṭu",
+      "gloss": "a garment",
+      "relation": "possible",
+      "note": "Klein compares the Akkadian noun to Hebrew wrapping and calls it a curtain. The Akkadian gloss supports a garment, but the precise object and the derivation from the verb remain uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000027000 and tcma x000013420, līṭu [garment]. Klein L00220, s.v. לוט"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

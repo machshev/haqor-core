@@ -3,7 +3,7 @@
   "root": "תחרא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "protective collar",
   "summary": "A woven reinforcement like the neck opening of armor that keeps the robe from tearing.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-dhr"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-dhr",
+      "lang": "egy",
+      "form": "dḥr",
+      "translit": "dḥr",
+      "gloss": "leather, animal hide",
+      "relation": "possible",
+      "note": "The Egyptian noun names the material. Exodus 28:32 compares the opening of the robe to that of the Hebrew garment. The initial consonant and the Hebrew ending complicate the proposed borrowing.",
+      "evidence": [
+        {
+          "source": "noonan-2019",
+          "locator": "s.v. תַּחְרָא. See also Lambdin, Egyptian Loan Words in the Old Testament, p. 155"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

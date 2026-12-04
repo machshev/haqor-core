@@ -3,7 +3,7 @@
   "root": "חשנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "breastpiece",
   "summary": "The jeweled piece fastened over the ephod. Aaron bears the names of the sons of Israel on it.",
   "words": [
@@ -39,9 +39,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hushna"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hushna",
+      "lang": "arc",
+      "form": "חוּשְׁנָא",
+      "translit": "ḥūšnā",
+      "gloss": "high priest’s breastpiece",
+      "relation": "loan",
+      "note": "Onkelos uses the word for the same priestly object. Cook identifies it as a Hebrew loan into Aramaic.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ḥwšn, Tg. Onkelos Exodus 25:7 and 28:28. Cook, Glossary of Targum Onkelos, s.v. חושן"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

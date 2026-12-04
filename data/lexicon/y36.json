@@ -3,7 +3,7 @@
   "root": "יעט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wrap, envelop",
   "summary": "To clothe someone by drawing a garment around them. The speaker is wrapped in a robe of righteousness.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ghata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ghata",
+      "lang": "ar",
+      "form": "غَطَا",
+      "translit": "ġaṭā",
+      "gloss": "cover, conceal, envelop",
+      "relation": "possible",
+      "note": "The comparison depends on connecting the verb in Isaiah 61:10 with עטה. Klein treats יעט as a secondary form, while BDB considers a different vocalization of the Hebrew.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "s.v. غَطَا, p. 2272. Klein J00382, s.v. יעט. BDB s.v. עטה"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
