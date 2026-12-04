@@ -3,7 +3,7 @@
   "root": "שׂרג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "vine branch",
   "summary": "A shoot growing from a vine. The cupbearer sees three branches, which Joseph interprets as three days.",
   "words": [
@@ -31,6 +31,9 @@
       ],
       "bdb": [
         "u.cb.ab"
+      ],
+      "cognate_ids": [
+        "arc-serigta"
       ]
     },
     {
@@ -58,6 +61,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-serigta",
+        "ar-sharija"
       ]
     },
     {
@@ -80,9 +87,52 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-serigta",
+        "ar-sharija"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-serigta",
+      "lang": "arc",
+      "form": "סְרִיגְתָּא",
+      "translit": "sərīgṯā",
+      "gloss": "net, network",
+      "relation": "cognate",
+      "note": "The Targum uses the word for the mesh of a trap and for latticework. Interlacing connects these uses with the Hebrew verb and the Syriac basket. BDB and Klein explain the Hebrew vine tendril by the same image of intertwining.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O01605, Targum Job 18:8 and 1 Kings 7:18, 20"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "U01890 שָׂרִיג, interlacing vine shoots and Aramaic wickerwork"
+        }
+      ]
+    },
+    {
+      "id": "ar-sharija",
+      "lang": "ar",
+      "form": "شَرِيجَة",
+      "translit": "šarīja",
+      "gloss": "woven palm-leaf carrier",
+      "relation": "possible",
+      "note": "Lane describes a palm-leaf container for carrying melons. Klein compares the interwoven object with the Hebrew word family. The sibilant differs from the one expected for Hebrew ś in Arabic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1530, n22068; compare n22059 under شرج"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "U01890 שָׂרִיג"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

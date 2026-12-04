@@ -3,7 +3,7 @@
   "root": "דנג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -39,10 +39,33 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-danj"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-danj",
+      "lang": "ar",
+      "form": "دنج",
+      "translit": "danj",
+      "gloss": "waxy substance at a hive entrance",
+      "relation": "possible",
+      "note": "Fleischer’s comparison, reported by Klein, concerns a product of the hive. Riḍā marks the Arabic term as postclassical and describes a wax-like substance. Its history and its precise relationship to Hebrew wax remain uncertain.",
+      "evidence": [
+        {
+          "source": "rida-matn",
+          "locator": "s.v. دنج, hive sense marked مولد"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "D00264 דּוֹנַג"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "No independent cognate is recorded. Jastrow’s דּוֹנַג entry explicitly labels the form Biblical Hebrew, so it is not counted as Aramaic evidence. The four biblical contexts themselves establish the wax sense.\n\nRoot (2026-11-21): Filed under its own consonants דנג as a reconstructed root: no verb or securely related word is known in any Semitic language, and the word may be a loan."
+  "note": "The four biblical contexts establish the wax sense. Jastrow labels דּוֹנַג Biblical Hebrew. The Arabic hive term provides a possible comparison, but its late attestation leaves the origin of the Hebrew word open."
 }

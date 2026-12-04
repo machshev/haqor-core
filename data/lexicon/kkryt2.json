@@ -3,7 +3,7 @@
   "root": "ככריתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "honeycomb",
   "summary": "The comb in which honey is held. Honey in the comb accompanies the fish offered to Jesus.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kakkarita"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kakkarita",
+      "lang": "arc",
+      "form": "כַּכָּרִיתָא",
+      "translit": "kakkārīṯā",
+      "gloss": "honeycomb",
+      "relation": "possible",
+      "note": "The Targum describes honey dripping from lips, a different passage from Luke’s account of food. Jastrow flags the reading and records a spelling with d in place of r. The Targum’s close relationship with Syriac Proverbs leaves the direction of transmission open.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "K00666, Targum Proverbs 5:3, Lagarde edition"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "המס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "brushwood, kindling",
   "summary": "Small combustible material. Fire catching the brushwood illustrates the sudden effect of Yahweh's presence.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hashim"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hashim",
+      "lang": "ar",
+      "form": "هَشِيم",
+      "translit": "hašīm",
+      "gloss": "dry, broken vegetation",
+      "relation": "possible",
+      "note": "The Qurʾānic image is of dried vegetation scattered by wind. Klein compares the brushwood kindled in Isaiah, but the consonants corresponding to Hebrew m and s occur in the opposite order.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3043, n44302, cf. Qurʾān 18:45"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "E00917 הֱמֶס"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "כמז",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "ornament",
   "summary": "A piece of gold jewelry brought as an offering with brooches, rings and earrings.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kumza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-kumza",
+      "lang": "ar",
+      "form": "كُمْزَة",
+      "translit": "kumza",
+      "gloss": "small compact lump",
+      "relation": "possible",
+      "note": "The Arabic entry describes rolling moist material such as dough between the hands and gives dates as an example. Klein proposes a comparison based on shape. Exodus names the ornament among items of gold without describing its shape.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. كمز, Abū Ḥanīfa on a lump of dates"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "K00207 כּוּמָז"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
