@@ -3,7 +3,7 @@
   "root": "עסק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "difficult",
   "summary": "Hard to traverse. The prophecy of the prepared way describes difficult terrain becoming a plain.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mnd-asqa"
       ]
     },
     {
@@ -52,9 +55,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mnd-asqa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mnd-asqa",
+      "lang": "arc",
+      "form": "ࡀࡎࡒࡀ",
+      "translit": "asqa",
+      "gloss": "constraining, burdensome",
+      "relation": "possible",
+      "note": "The Mandaic adjective describes heavy bonds. Its root also expresses taking pains over a task. This supports comparison with the Syriac family for difficulty, though the adjective in Luke 3:5 describes rough terrain.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "asqa under ASQ, Drower Collection 31, and ASQ Pael, Drower Collection 8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

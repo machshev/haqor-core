@@ -3,7 +3,7 @@
   "root": "עק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be distressed",
   "summary": "To experience deep unease or grief in anticipation of suffering.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mnd-auq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mnd-auq",
+      "lang": "arc",
+      "form": "ࡀࡅࡒ",
+      "translit": "auq",
+      "gloss": "be anxious, distressed",
+      "relation": "cognate",
+      "note": "The Ginza uses the participle for people in distress. The dictionary also gives a noun from the same root for distress or grief.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "AUQ, HUQ I, Peal participle, Ginza Right 369:4, compare the derived noun aqa I"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

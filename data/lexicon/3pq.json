@@ -3,7 +3,7 @@
   "root": "עפק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "embrace",
   "summary": "To put one’s arms around someone. Paul embraces Eutychus after his fall, and the elders embrace Paul at his departure.",
   "words": [
@@ -34,9 +34,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mnd-apq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mnd-apq",
+      "lang": "arc",
+      "form": "ࡀࡐࡒ",
+      "translit": "apq",
+      "gloss": "embrace",
+      "relation": "cognate",
+      "note": "The Mandaic manuscript describes two people embracing each other. The dictionary reads the participle as mapqa. Mandaic writes initial a where the Syriac verb retains ʿayin.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "APQ, Pael participle, Drower Collection 46"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
