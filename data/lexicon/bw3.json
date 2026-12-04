@@ -3,7 +3,7 @@
   "root": "בוע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "blisters",
   "summary": "Eruptions that break out with the boils on people and animals.",
   "words": [
@@ -31,9 +31,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-bubutu",
+        "arc-buta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-bubutu",
+      "lang": "akk",
+      "form": "bubuʾtu",
+      "translit": "bubuʾtu",
+      "gloss": "pustule, boil",
+      "relation": "cognate",
+      "note": "The Akkadian word names a comparable skin lesion and preserves the repeated labial consonant.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "אבעבעת, Exodus 9:9–10. Compare G. del Olmo Lete, Aula Orientalis (2007), biconsonantal bases, under bʿ."
+        }
+      ]
+    },
+    {
+      "id": "arc-buta",
+      "lang": "arc",
+      "form": "בועתא",
+      "translit": "būʿtā",
+      "gloss": "swelling, abscess",
+      "relation": "cognate",
+      "note": "The Aramaic noun retains the pharyngeal consonant and the sense of a raised swelling.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "אבעבעת, Targumic בועתא. Compare del Olmo Lete under bʿ."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

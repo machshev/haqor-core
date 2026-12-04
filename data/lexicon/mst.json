@@ -3,7 +3,7 @@
   "root": "מסת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "measure of a contribution",
   "summary": "The amount of a freewill gift at the Feast of Weeks, determined according to the blessing the giver has received.",
   "words": [
@@ -27,10 +27,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-messta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-messta",
+      "lang": "syc",
+      "form": "ܡܣܬܐ",
+      "translit": "messtā",
+      "gloss": "sufficiency",
+      "relation": "cognate",
+      "note": "The contribution is measured according to what the giver can supply.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "מסה, construct מסת, Deuteronomy 16:10, Syriac messtā and Jewish Aramaic מסתא."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants serve as a filing key. The derivation is uncertain."
 }

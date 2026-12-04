@@ -3,7 +3,7 @@
   "root": "מוש",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "move away, remove, feel by touch",
   "summary": "Joshua stays in the tent when Moses leaves. The same verb describes something taken away, and by extension a practice that never ceases. To locate something by touch. Samson asks his guide to let him feel the pillars supporting the building.",
   "words": [
@@ -88,6 +88,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mandaic-mus"
       ]
     },
     {
@@ -118,9 +121,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mandaic-mus"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mandaic-mus",
+      "lang": "arc",
+      "form": "muš",
+      "translit": "muš",
+      "gloss": "Mandaic touch, feel, sound a depth",
+      "relation": "cognate",
+      "note": "Physical feeling and testing a depth explain the two tactile uses. The Hebrew motion verb has a separate history.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 263a, roots MŠŠ and MUŠ. Compare HALOT מושׁ I."
+        }
+      ]
+    }
+  ],
   "note": "Micah 2:4 uses both מוּר, exchange, and מוּשׁ, remove. Their proximity illustrates the difference. The former is in mur-exchange."
 }

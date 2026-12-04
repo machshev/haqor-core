@@ -2,7 +2,7 @@
   "id": "xy",
   "root": "שי",
   "status": "draft",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "gloss": "gift, tribute",
   "summary": "Kings or surrounding peoples bring a gift to God. Isaiah names Mount Zion as the place to which the gift is carried.",
   "words": [
@@ -34,11 +34,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shy"
       ]
     }
   ],
   "note": "The attested noun has two consonants. The dictionary places it beside שטר in its index, but the word contains neither ט nor ר. Later Hebrew also uses the word for tribute.\n\nRoot (2026-11-21): Kept under its own two consonants שי: the noun is biliteral and no verb or cognate gives it a root.",
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-shy",
+      "lang": "arc",
+      "form": "שי",
+      "translit": "šy",
+      "gloss": "gift, donation",
+      "relation": "possible",
+      "note": "The reading as a gift suits the Hebrew. The interpretation of the inscription is disputed.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "שי, Panammu inscription KAI 214:18. Compare Hoftijzer–Jongeling p. 1125 and Gibson, Syrian Semitic Inscriptions 2, pp. 66–67, 73."
+        }
+      ]
+    }
+  ],
   "created": "2026-11-19",
   "doctrine": []
 }
