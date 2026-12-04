@@ -3,7 +3,7 @@
   "root": "נצרת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Nazarene",
   "summary": "A person associated with Nazareth, used as a designation of Jesus.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-nazrawi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-nazrawi",
+      "lang": "gez",
+      "form": "ናዝራዊ",
+      "translit": "nāzrāwi",
+      "gloss": "Nazarene, Christian",
+      "relation": "loan",
+      "note": "The Gospel usage identifies Jesus with Nazareth. The same adjective is applied to his followers in Acts.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ናዝራዊ, sense 2, Mark 10:47 and Acts 24:5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

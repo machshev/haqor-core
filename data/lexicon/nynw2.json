@@ -3,7 +3,7 @@
   "root": "נינוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Ninevite",
   "summary": "An inhabitant of Nineveh, whose people repented when Jonah preached.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ninuaya"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ninuaya",
+      "lang": "akk",
+      "form": "Ninuaya",
+      "translit": "Ninuaya",
+      "gloss": "of Nineveh",
+      "relation": "cognate",
+      "note": "Both languages form an inhabitant name from Nineveh.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "asbp, qpn, Ninuaya [of Nineveh], ethnic name"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

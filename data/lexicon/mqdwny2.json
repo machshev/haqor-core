@@ -3,7 +3,7 @@
   "root": "מקדוניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Macedonian",
   "summary": "Of Macedonia or one of its inhabitants. Gaius and Aristarchus are identified as Macedonian companions of Paul.",
   "words": [
@@ -29,9 +29,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mwqdwn"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mwqdwn",
+      "lang": "arc",
+      "form": "מוקדון",
+      "translit": "mwqdwn",
+      "gloss": "the Macedonian",
+      "relation": "loan",
+      "note": "The Jewish Aramaic epithet identifies Alexander by his country.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲלֶכְסַנְדְּרוֹס (A01894), Targum to Song of Songs 6:8 and Second Targum to Esther 1:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

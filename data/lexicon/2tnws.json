@@ -3,7 +3,7 @@
   "root": "אתנוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Athenian",
   "summary": "An inhabitant of Athens. Paul addresses the Athenians when he speaks about their worship.",
   "words": [
@@ -29,9 +29,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-atenawi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-atenawi",
+      "lang": "gez",
+      "form": "አቴናዊ",
+      "translit": "ʾatēnāwi",
+      "gloss": "Athenian",
+      "relation": "loan",
+      "note": "Geʿez adds its own adjective ending to the name of Athens.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1418, index of names under Athenae, አቴናዊ Atheniensis"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

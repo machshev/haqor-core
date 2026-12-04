@@ -3,7 +3,7 @@
   "root": "צידונ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Sidonian",
   "summary": "A native or inhabitant of Sidon. The Sidonians are identified by their use of the name Sirion for Hermon.",
   "words": [
@@ -25,9 +25,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-sdnm"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-sdnm",
+      "lang": "phn",
+      "form": "𐤑𐤃𐤍𐤌",
+      "translit": "ṣdnm",
+      "gloss": "Sidonians",
+      "relation": "cognate",
+      "note": "The Phoenician kings at Sidon call themselves kings of the Sidonians.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "KAI 13:1–4, Tabnit inscription, mlk ṣdnm"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
