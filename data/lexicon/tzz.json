@@ -3,7 +3,7 @@
   "root": "תזז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cut away",
   "summary": "To sever growth from a plant. The spreading branches are cut off before the grapes ripen.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-netaz"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-netaz",
+      "lang": "arc",
+      "form": "נְתַז",
+      "translit": "nəṯaz",
+      "gloss": "splash, cause to fly off",
+      "relation": "possible",
+      "note": "The proposed variant root נתז gives the motion of a piece flying off. Isaiah applies the verb to removing shoots during pruning.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "N01361, Bava Kamma 19a on scattering pebbles, with the causative also in Targum 1 Chronicles 10:9. Compare HALOT, תזז."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

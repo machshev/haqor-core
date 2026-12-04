@@ -3,7 +3,7 @@
   "root": "חומ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "dark-colored",
   "summary": "Having a dark fleece. Jacob distinguishes the dark sheep when setting the terms of his wages.",
   "words": [
@@ -38,9 +38,28 @@
       ],
       "bdb": [
         "h.bh.ab"
+      ],
+      "cognate_ids": [
+        "ar-humma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-humma",
+      "lang": "ar",
+      "form": "حُمَّة",
+      "translit": "ḥumma",
+      "gloss": "blackness, dusky coloration",
+      "relation": "possible",
+      "note": "Arabic has a doubled m in the colour word. The comparison gives a dark hue without establishing the exact shade of Jacob's sheep.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "حم, n8998 and n9018. Compare HALOT, חוּם, for the alternative derivation from חמם."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

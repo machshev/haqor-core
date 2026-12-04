@@ -3,7 +3,7 @@
   "root": "רזמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "flash, signal with the eyes",
   "summary": "Eliphaz challenges Job about what his eyes express as his emotions carry him away. The particular movement is uncertain.",
   "words": [
@@ -32,9 +32,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ramaza",
+        "mand-rimza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ramaza",
+      "lang": "ar",
+      "form": "رَمَزَ",
+      "translit": "ramaza",
+      "gloss": "make a sign or gesture",
+      "relation": "possible",
+      "note": "The Hebrew verb has z before m. Arabic and Aramaic have m before z. The comparison requires metathesis.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "رمز, n16631. Compare HALOT, רזם, Job 15:12."
+        }
+      ]
+    },
+    {
+      "id": "mand-rimza",
+      "lang": "arc",
+      "form": "ࡓࡉࡌࡆࡀ",
+      "translit": "rimza",
+      "gloss": "Mandaic wink, furtive signal",
+      "relation": "possible",
+      "note": "The Mandaic example names the eye as the organ making the sign, as in Job. The final two root consonants occur in the reverse order.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 436, RMZ and rimza, citing the eye that winks in the Book of John 101:8."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

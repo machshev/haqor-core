@@ -3,7 +3,7 @@
   "root": "טחח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "plaster over",
   "summary": "To coat a surface so that it is closed. Plastered eyes picture the idol makers' inability to see.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tuah"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tuah",
+      "lang": "arc",
+      "form": "טוּחַ",
+      "translit": "ṭūaḥ",
+      "gloss": "plaster, smear",
+      "relation": "possible",
+      "note": "Aramaic supplies a literal plastering verb. HALOT treats the form in Isaiah as a variant of the hollow Hebrew root, so the comparison depends on that analysis.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "I00141, Pesahim 30a and Zevahim 95b. Compare HALOT, טחח, referring to טוח."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "רנה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rattle",
   "summary": "The sound of the quiver moving against a horse in battle.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ranna"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ranna",
+      "lang": "ar",
+      "form": "رَنَّ",
+      "translit": "ranna",
+      "gloss": "ring, resound",
+      "relation": "possible",
+      "note": "Arabic applies the root to a bow producing sound. The proposed relation assumes that the rare Hebrew verb for the quiver's rattle is a by-form of רנן.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "رن, n16749 and n16750, the latter with the bow as object. Compare HALOT, רנה I, and Klein T00827."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

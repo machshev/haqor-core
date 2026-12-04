@@ -3,7 +3,7 @@
   "root": "שחיפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wood-paneled",
   "summary": "Covered with fitted wood. The description traces the wood surface of the temple interior up to the windows.",
   "words": [
@@ -26,10 +26,29 @@
       ],
       "bdb": [
         "u.au.ab"
+      ],
+      "cognate_ids": [
+        "arc-sehaf"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sehaf",
+      "lang": "arc",
+      "form": "סְחַף",
+      "translit": "səḥap̄",
+      "gloss": "put on as a cover, invert over something",
+      "relation": "possible",
+      "note": "Aramaic describes putting a covering over an object. This comparison suits the interpretation of Ezekiel's architectural term as a wood overlay. The technical meaning is disputed.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O00463, Sanhedrin 104a and Shabbat 110a. Compare HALOT, שָׂחִיף, citing Driver and Zimmerli."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The spelling שחיפ serves as a filing key. The derivation is uncertain."
 }
