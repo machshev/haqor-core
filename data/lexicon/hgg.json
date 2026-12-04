@@ -3,7 +3,7 @@
   "root": "הגג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
     "prayer",
     "thought",
@@ -36,10 +36,33 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "syc-hgaga"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-hgaga",
+      "lang": "syc",
+      "form": "ܗܓܓܐ",
+      "translit": "həgāgā",
+      "gloss": "phantasm, something imagined",
+      "relation": "possible",
+      "note": "The Syriac word family preserves both g consonants and refers to forming an image in the mind. It supports the mental aspect of the psalmist’s musing without settling whether it was audible.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "hgg, hggʾ, noun and verbal noun under hgg, imagining"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "E00163 הגג"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "The two verses leave open how audible the musing is. The similar-sounding הגה can describe murmuring or meditation and has its own entry. No separately attested Hebrew verb or securely identified cognate is claimed for הגג.\n\nRoot (2026-11-21): Filed under the geminate root הגג: the doubled ג of הָגִיג (Psa 5:2, 39:4) and Syriac hegga 'imagination' keep both letters. Its sense lies close to הגה 'murmur, muse' (hgh.json), but the spelling is a separate root."
+  "note": "The two psalms leave open how audible the musing is. Syriac supplies a possible comparison preserving both g consonants. The similar-sounding הגה can also describe murmuring or meditation and has its own entry."
 }

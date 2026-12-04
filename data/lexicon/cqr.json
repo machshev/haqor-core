@@ -3,7 +3,7 @@
   "root": "שׂקר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "glance provocatively",
   "summary": "To make a conspicuous play of the eyes. The glance is part of the haughty bearing of Zion's daughters.",
   "words": [
@@ -32,9 +32,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-seqar"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-seqar",
+      "lang": "arc",
+      "form": "סְקַר",
+      "translit": "səqar",
+      "gloss": "look at, gaze",
+      "relation": "cognate",
+      "note": "The Aramaic narrative uses the verb for looking at a snake. It supports reading the motion of the eyes in Isaiah 3:16 as a glance. The provocative manner comes from the Hebrew scene.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O01498, Leviticus Rabbah 22 and Targum Job 28:7"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "U01804 שׂקר I, cf. alternative U01805"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

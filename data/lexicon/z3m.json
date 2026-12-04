@@ -3,7 +3,7 @@
   "root": "זעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "anger",
     "judgment",
@@ -44,7 +44,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "syc-zaam",
+        "ar-tazaghghama"
+      ]
     },
     {
       "lemma": "זָעַם",
@@ -112,10 +116,49 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-zaam",
+        "ar-tazaghghama"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-zaam",
+      "lang": "syc",
+      "form": "ܙܥܡ",
+      "translit": "zʿam",
+      "gloss": "reproach, scold",
+      "relation": "cognate",
+      "note": "The cited Syriac passage pairs the verb with accusation and specifies the vehemence of the rebuke. This connects angry speech with the Hebrew verb and its noun for indignation.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "zʿm V, ES1 523:47"
+        }
+      ]
+    },
+    {
+      "id": "ar-tazaghghama",
+      "lang": "ar",
+      "form": "تَزَغَّمَ",
+      "translit": "tazaġġama",
+      "gloss": "speak in anger",
+      "relation": "possible",
+      "note": "Ibn Manẓūr records anger expressed in words, sometimes indistinctly. Klein compares this stem with Hebrew זעם. Arabic has ġ where the Hebrew spelling has ʿayin.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. زغم, Abū ʿUbayd on التزغم"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "G00405 זעם"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "Arabic زَعَمَ in Lane p. 1232 is to assert or claim. That speech verb does not establish the specific meaning of angry denunciation. The proposed different comparison with تَزَغَّمَ lacks a verified own-language locator here. No assignment of the older sounds behind zayin and ayin rests on those comparisons."
+  "note": "Arabic زَعَمَ in Lane p. 1232 means to assert or claim. The comparison involving angry speech concerns a different root, زغم. The Syriac verb independently attests an angry rebuke."
 }

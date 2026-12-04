@@ -3,7 +3,7 @@
   "root": "שגג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "err unintentionally",
   "summary": "The verb and noun refer to a wrong committed in ignorance. The sacrificial laws distinguish the act from the later recognition of guilt.",
   "words": [
@@ -47,6 +47,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-shga"
       ]
     },
     {
@@ -74,9 +77,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-shga"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-shga",
+      "lang": "syc",
+      "form": "ܫܓܐ",
+      "translit": "šgā",
+      "gloss": "stray, go astray",
+      "relation": "possible",
+      "note": "In Syriac the writer describes people who have left the straight path. Klein takes the geminate Hebrew verb as a variant of שגה. That link accounts for the movement from straying to an inadvertent error in conduct.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "lexeme 3116 ŠGA, 2 Peter 2:15"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "U00214 שגג"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

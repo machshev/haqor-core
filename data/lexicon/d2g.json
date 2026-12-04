@@ -3,7 +3,7 @@
   "root": "דאג",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "be anxious",
   "summary": "To be anxious or worried.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-daig"
       ]
     },
     {
@@ -54,8 +57,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-daig"
       ]
     }
   ],
-  "note": "Drafted for Psalm 38 coverage."
+  "note": "Drafted for Psalm 38 coverage.",
+  "cognates": [
+    {
+      "id": "arc-daig",
+      "lang": "arc",
+      "form": "דָּאִיג",
+      "translit": "dāʾīg",
+      "gloss": "anxious, troubled",
+      "relation": "cognate",
+      "note": "The participle describes distress over a prediction and the rabbis’ distress over Rav Huna’s sudden death. Jastrow files the Aramaic forms under דוג. Klein compares them under Hebrew דאג.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "D00184, Babylonian Talmud Shabbat 156b and Moed Katan 28a"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "D00009 דאג"
+        }
+      ]
+    }
+  ]
 }

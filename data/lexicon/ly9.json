@@ -3,7 +3,7 @@
   "root": "ליצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "speech",
     "wisdom"
@@ -139,6 +139,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-mls"
       ]
     },
     {
@@ -247,7 +250,27 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-mls",
+      "lang": "phn",
+      "form": "𐤌𐤋𐤑",
+      "translit": "mlṣ",
+      "gloss": "interpreter",
+      "relation": "cognate",
+      "note": "Inscriptions from Kition give mlṣ as an official title. This supports the interpreter who stands between Joseph and his brothers in Genesis 42:23. The title supplies no evidence for the Hebrew verb’s separate use for scoffing.",
+      "evidence": [
+        {
+          "source": "pestarino-kition",
+          "locator": "chapter 4, §4.1, Kition inscriptions including CIS I 22"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "L00409 ליץ II"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The connection between speaking scornfully and interpreting for another person remains uncertain. Job 16:20 can be read of either advocacy or mockery. The Arabic verb in Lane at p. 2681 concerns glancing or turning aside, and Akkadian elēṣu in Oracc concerns rejoicing. Neither establishes the sense or older consonant of the Hebrew. The productive key l.bn.aa counts both verbs and nominal scoffers."
 }
