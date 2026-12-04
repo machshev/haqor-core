@@ -35,6 +35,9 @@ pub mod lexicon_review;
 /// Safe snapshot and merge support for synchronising learner progress.
 pub mod progress_sync;
 
+/// The reader's Bible reading plans, kept in the progress database so they sync.
+pub mod reading_plans;
+
 /// Learner-facing romanization of pointed Hebrew.
 pub mod romanize;
 

@@ -1035,6 +1035,7 @@ pub fn init_progress_schema(db: &Connection) -> rusqlite::Result<()> {
          );",
     )?;
     crate::memorise::init_memory_schema(db)?;
+    crate::reading_plans::ensure_reading_plan_tables(db, "progress")?;
 
     if !crate::progress_sync::has_column(db, "progress", "lexicon_reviews", "handled")? {
         db.execute_batch(

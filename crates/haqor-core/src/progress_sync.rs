@@ -260,6 +260,8 @@ fn merge_attached_snapshot(db: &Connection) -> rusqlite::Result<()> {
     ensure_commentary_notes(db, "sync")?;
     crate::memorise::ensure_memory_tables(db, "progress")?;
     crate::memorise::ensure_memory_tables(db, "sync")?;
+    crate::reading_plans::ensure_reading_plan_tables(db, "progress")?;
+    crate::reading_plans::ensure_reading_plan_tables(db, "sync")?;
     db.execute_batch("BEGIN IMMEDIATE")?;
     let result = (|| {
         apply_tutor_reset(db)?;
@@ -438,6 +440,7 @@ fn merge_attached_snapshot(db: &Connection) -> rusqlite::Result<()> {
                     AND excluded.deleted > progress.commentary_notes.deleted);",
         )?;
         crate::memorise::merge_memory(db)?;
+        crate::reading_plans::merge_reading_plans(db)?;
         Ok(())
     })();
     match result {
