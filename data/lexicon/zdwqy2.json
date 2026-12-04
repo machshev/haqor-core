@@ -3,7 +3,7 @@
   "root": "זדוקיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Sadducee",
   "summary": "A member of the group that questions Jesus about the resurrection.",
   "words": [
@@ -48,9 +48,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c10393"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c10393",
+      "lang": "egy",
+      "form": "ⲥⲁⲇⲇⲟⲩⲕⲁⲓⲟⲥ",
+      "translit": "saddoukaios",
+      "gloss": "Sadducee",
+      "relation": "loan",
+      "note": "Coptic borrowed the Greek form of the Jewish party name. The Bohairic text of Matthew 3:7 spells it ⲥⲁⲇⲇⲟⲩⲕⲉⲟⲥ. This comparison does not establish the origin of the party’s name.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10393, ⲥⲁⲇⲇⲟⲩⲕⲁⲓⲟⲥ, sense CS14026 (DDGLC), from Greek Σαδδουκαῖος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10393"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

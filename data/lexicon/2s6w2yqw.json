@@ -3,7 +3,7 @@
   "root": "אסטואיקו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Stoic",
   "summary": "An adherent of the philosophical school whose members dispute with Paul in Athens.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-stoichos"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-stoichos",
+      "lang": "egy",
+      "form": "ⲥⲧⲟⲓⲭⲟⲥ",
+      "translit": "stoikhos",
+      "gloss": "Stoic philosopher",
+      "relation": "loan",
+      "note": "Both versions borrow the Greek school name. Bohairic uses the native plural article before the borrowed noun.",
+      "evidence": [
+        {
+          "source": "coptic-scriptorium-bohairic",
+          "locator": "Acts 17:18, 05_Acts_17, ⲛⲓⲥⲧⲟⲓⲭⲟⲥ",
+          "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_CONLLU/05_Acts_17.conllu"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

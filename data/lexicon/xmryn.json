@@ -3,7 +3,7 @@
   "root": "שמרינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Samaritan",
   "summary": "A member of the people whose towns the disciples are told to avoid on their first mission.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c10401"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c10401",
+      "lang": "egy",
+      "form": "ⲥⲁⲙⲁⲣⲓⲧⲏⲥ",
+      "translit": "samaritēs",
+      "gloss": "Samaritan",
+      "relation": "loan",
+      "note": "Coptic borrowed the Greek gentilic. The Syriac and Coptic words refer to the same community, with different endings on the name of Samaria.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10401, ⲥⲁⲙⲁⲣⲓⲧⲏⲥ, sense CS14041 (DDGLC), from Greek Σαμαρίτης",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10401"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

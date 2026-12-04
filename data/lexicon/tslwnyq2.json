@@ -3,7 +3,7 @@
   "root": "תסלוניקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Thessalonian",
   "summary": "A person from Thessalonica. The word identifies the home city of men traveling with Paul.",
   "words": [
@@ -25,9 +25,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-remthessalonike"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-remthessalonike",
+      "lang": "egy",
+      "form": "ⲣⲉⲙⲑⲉⲥⲥⲁⲗⲟⲛⲓⲕⲏ",
+      "translit": "rem-thessalonikē",
+      "gloss": "inhabitant of Thessalonica",
+      "relation": "loan",
+      "note": "The Coptic compound names Aristarchus by his city of origin. The same borrowed city name underlies the Syriac gentilic in Acts 20:4.",
+      "evidence": [
+        {
+          "source": "coptic-scriptorium-bohairic",
+          "locator": "Acts 27:2, 05_Acts_27, ⲡⲓⲣⲉⲙⲑⲉⲥⲥⲁⲗⲟⲛⲓⲕⲏ, compare Acts 20:4",
+          "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_CONLLU/05_Acts_27.conllu"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

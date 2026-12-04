@@ -3,7 +3,7 @@
   "root": "אפסוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Ephesian",
   "summary": "Belonging to Ephesus or one of its inhabitants. The crowd acclaims Artemis as the goddess of the Ephesians.",
   "words": [
@@ -37,9 +37,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-remephesos"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-remephesos",
+      "lang": "egy",
+      "form": "ⲣⲉⲙⲉⲫⲉⲥⲟⲥ",
+      "translit": "rem-ephesos",
+      "gloss": "inhabitant of Ephesus",
+      "relation": "loan",
+      "note": "The shared element is the borrowed city name. Coptic prefixes its own word for an inhabitant, while Syriac adds a gentilic ending.",
+      "evidence": [
+        {
+          "source": "coptic-scriptorium-bohairic",
+          "locator": "Acts 19:35, 05_Acts_19, ⲛⲓⲣⲉⲙⲉⲫⲉⲥⲟⲥ",
+          "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_CONLLU/05_Acts_19.conllu"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

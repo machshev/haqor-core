@@ -3,7 +3,7 @@
   "root": "קורינא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Cyrenian",
   "summary": "A person from Cyrene, here Simon who is made to carry the cross.",
   "words": [
@@ -25,9 +25,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9569"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9569",
+      "lang": "egy",
+      "form": "ⲕⲩⲣⲏⲛⲁⲓⲟⲥ",
+      "translit": "kyrēnaios",
+      "gloss": "Cyrenian",
+      "relation": "loan",
+      "note": "Coptic preserves the Greek gentilic. Syriac uses its own ending for a person from Cyrene, as in the description of Simon in Matthew 27:32.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9569, ⲕⲩⲣⲏⲛⲁⲓⲟⲥ, sense CS12217 (DDGLC), from Greek Κυρηναῖος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9569"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
