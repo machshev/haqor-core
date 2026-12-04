@@ -3,7 +3,7 @@
   "root": "נטע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "planting"
   ],
@@ -58,6 +58,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-nt-plant"
       ]
     },
     {
@@ -83,6 +86,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-mt-planting"
       ]
     },
     {
@@ -108,6 +114,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-mt-planting"
       ]
     },
     {
@@ -130,10 +139,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-mt-planting"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-nt-plant",
+      "lang": "phn",
+      "form": "𐤍𐤈𐤏",
+      "translit": "nṭʿ",
+      "gloss": "plant",
+      "relation": "cognate",
+      "note": "After recording a grant of land, the inscription says that the recipient planted it. The object of the verb is a noun from the same root.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 328, N-Ṭ-ʿ, Cebel Ires Dağı inscription 1AB–2AB"
+        }
+      ]
+    },
+    {
+      "id": "phn-mt-planting",
+      "lang": "phn",
+      "form": "𐤌𐤈𐤏𐤌",
+      "translit": "mṭʿm",
+      "gloss": "plantings",
+      "relation": "cognate",
+      "note": "The plural names what the recipient planted on his land. Its prefixed m corresponds especially closely to Hebrew מַטָּע.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 279, MṬʿ, Cebel Ires Dağı inscription 1AB–2AB"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The place name נְטָעִים (Netaim, n.db.ac) is left for a name entry. The word מַטָּע under m.br.ad is a cross-reference with no tokens."
 }

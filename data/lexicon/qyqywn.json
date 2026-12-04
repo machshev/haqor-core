@@ -3,7 +3,7 @@
   "root": "קיקיונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shade plant",
   "summary": "God appoints the plant to shade Jonah. When it withers, Jonah grieves over a plant he neither tended nor made grow.",
   "words": [
@@ -39,10 +39,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kukkanitu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-kukkanitu",
+      "lang": "akk",
+      "form": "kukkānītu",
+      "translit": "kukkānītu",
+      "gloss": "a garden plant",
+      "relation": "possible",
+      "note": "The Akkadian plant name has been compared with the name of Jonah's shade plant. The doubled k and different ending leave the connection uncertain, and the Akkadian evidence does not identify the species.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000122320, kukkānītu [(a garden plant)] N"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the plant name supply the filing key. Its derivation is uncertain."
 }

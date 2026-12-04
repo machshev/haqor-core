@@ -30,6 +30,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-almg",
+        "akk-elammakku"
       ]
     },
     {
@@ -68,10 +72,45 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-almg",
+        "akk-elammakku"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-almg",
+      "lang": "uga",
+      "form": "𐎀𐎍𐎎𐎂",
+      "translit": "ʾalmg",
+      "gloss": "a valuable timber",
+      "relation": "loan",
+      "note": "The Ugaritic inventory preserves the order l-m-g also found in Kings. Chronicles has l-g-m. The species is uncertain.",
+      "evidence": [
+        {
+          "source": "watson-2004",
+          "locator": "p. 113, almg, KTU 4.91:8"
+        }
+      ]
+    },
+    {
+      "id": "akk-elammakku",
+      "lang": "akk",
+      "form": "elammakku",
+      "translit": "elammakku",
+      "gloss": "a tree yielding valuable wood",
+      "relation": "loan",
+      "note": "The Assyrian wood name belongs to the same group as Hebrew almug and Ugaritic ʾalmg. The assortment of proposed tree species remains uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "rinap x000030980, elammakku [(a tree)] N"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }
