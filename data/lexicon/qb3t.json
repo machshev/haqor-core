@@ -3,7 +3,7 @@
   "root": "קבעת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "goblet",
   "summary": "A drinking vessel. Jerusalem drains the goblet offered by Yahweh as an image of undergoing his wrath.",
   "words": [
@@ -31,10 +31,45 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-qbt",
+        "akk-qabutu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-qbt",
+      "lang": "uga",
+      "form": "𐎖𐎁𐎓𐎚",
+      "translit": "qbʿt",
+      "gloss": "goblet",
+      "relation": "cognate",
+      "note": "One passage describes holding the vessel in the right hand, and another associates it with pouring wine.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "p. 681, qbʿt, KTU 1.19 IV 54 and 1.6 IV 18"
+        }
+      ]
+    },
+    {
+      "id": "akk-qabutu",
+      "lang": "akk",
+      "form": "qabūtu",
+      "translit": "qabūtu",
+      "gloss": "bowl or cup",
+      "relation": "possible",
+      "note": "The Akkadian vessel name lacks the medial guttural preserved by the Hebrew and Ugaritic forms.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000027190, qabūtu [bowl] N"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the attested word supply the filing key. Its historical root is uncertain."
 }

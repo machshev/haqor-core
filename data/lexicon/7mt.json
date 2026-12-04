@@ -3,7 +3,7 @@
   "root": "חמת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "waterskin",
   "summary": "A skin container for carrying liquid. Hagar empties the skin and later fills it with water from the well.",
   "words": [
@@ -35,9 +35,44 @@
       ],
       "bdb": [
         "h.du.ab"
+      ],
+      "cognate_ids": [
+        "uga-hmt",
+        "akk-himtu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-hmt",
+      "lang": "uga",
+      "form": "𐎈𐎎𐎚",
+      "translit": "ḥmt",
+      "gloss": "wineskin",
+      "relation": "cognate",
+      "note": "The Ugaritic vessel holds wine and is mentioned as the supply runs out. The Hebrew vessel holds water.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "p. 360, ḥmt II, KTU 1.16 III 15"
+        }
+      ]
+    },
+    {
+      "id": "akk-himtu",
+      "lang": "akk",
+      "form": "himtu",
+      "translit": "himtu",
+      "gloss": "leather bag or skin",
+      "relation": "possible",
+      "note": "The Akkadian noun includes a leather pouch for money. The vessel material and consonants correspond, although its uses are broader.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000033300, himtu [leather skin] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

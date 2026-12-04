@@ -3,7 +3,7 @@
   "root": "חשׂפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "tags": [
     "psalms",
     "creation",
@@ -48,6 +48,9 @@
                   "role": "defining",
                   "note": "The person who comes to the wine vat to draw fifty measures finds only twenty."
                 }
+              ],
+              "cognate_ids": [
+                "uga-hsp"
               ]
             }
           ]
@@ -97,7 +100,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-hsp",
+      "lang": "uga",
+      "form": "𐎈𐎒𐎔",
+      "translit": "ḥsp",
+      "gloss": "draw off water",
+      "relation": "cognate",
+      "note": "In the Baal text water is drawn for washing. The corresponding Hebrew use describes drawing liquid from a vat.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "pp. 368–369, ḥ-s-p, KTU 1.3 II 38"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalms 21–30."
 }
