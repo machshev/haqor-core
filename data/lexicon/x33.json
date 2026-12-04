@@ -3,7 +3,7 @@
   "root": "שעע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "play, take delight, gladden, close the eyes",
   "summary": "A child plays beside a snake's hole and children are dandled on the knees. The same verb describes the pleasure a person takes in God's teaching and the comfort that teaching gives. The noun names a source of delight.",
   "words": [
@@ -85,6 +85,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-sha"
       ]
     },
     {
@@ -127,6 +130,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-sha"
       ]
     },
     {
@@ -188,9 +194,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shea"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-sha",
+      "lang": "syc",
+      "form": "ܫܥܐ",
+      "translit": "šʿā",
+      "gloss": "play, sport",
+      "relation": "cognate",
+      "note": "The Syriac verb parallels the child’s play in Isaiah 11:8 and helps explain the related Hebrew noun for something enjoyed.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "lexeme 3282, root 1912. Klein U01531"
+        }
+      ]
+    },
+    {
+      "id": "arc-shea",
+      "lang": "arc",
+      "form": "שְׁעַע",
+      "translit": "šəʿaʿ",
+      "gloss": "daub, plaster over",
+      "relation": "possible",
+      "note": "The Aramaic verb describes daubing a wall. It suggests the image of covering the eyes behind the Hebrew blinding sense in Isaiah.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "U01677, Targum Ezekiel 13:10–12. Klein U01530"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

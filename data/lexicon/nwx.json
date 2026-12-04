@@ -2,7 +2,7 @@
   "id": "nwx",
   "root": "נוש",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "be heartsick",
   "summary": "The speaker describes what reproach has done to him. His heart is broken, and he looks in vain for someone to comfort him.",
   "words": [
@@ -31,10 +31,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-eneshu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-eneshu",
+      "lang": "akk",
+      "form": "enēšu",
+      "translit": "enēšu",
+      "gloss": "become weak",
+      "relation": "possible",
+      "note": "The Akkadian verb bears directly on Hebrew אנש. Applying it to וָאָנוּשָׁה depends on deriving the psalm’s rare form from that root. A broken heart in the psalm supplies the sense of emotional distress.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "E p. 166, enēšu. Compare ORACC armep x000041930 and the traditional comparison of Psalm 69:21 with 2 Samuel 12:15 and Micah 1:9"
+        }
+      ]
+    }
+  ],
   "note": "The only attestation is וָאָנוּשָׁה. Compare אָנוּשׁ of a wound (Jer 15:18). Whether the two belong to one historical root is uncertain. Lane’s نَاسَ, to swing, provides no matching sense.",
   "created": "2026-11-19",
   "doctrine": []

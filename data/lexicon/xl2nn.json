@@ -3,7 +3,7 @@
   "root": "שלאננ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "at ease",
   "summary": "Describes someone who reaches death still enjoying health, quiet and security.",
   "words": [
@@ -26,10 +26,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-shayyen"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-shayyen",
+      "lang": "syc",
+      "form": "ܫܝܢ",
+      "translit": "šayyen",
+      "gloss": "pacify, reconcile",
+      "relation": "possible",
+      "note": "The comparison depends on Klein’s analysis of the rare adjective in Job 21:23 as an expanded form of שַׁאֲנָן. The Syriac verb parallels the state of peace but does not account for the Hebrew l.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "U01013 and U00036. SEDRA lexeme 3186, Acts 7:26"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The root spelling is a filing key. Its historical derivation is uncertain."
 }

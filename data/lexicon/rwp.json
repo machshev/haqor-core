@@ -3,7 +3,7 @@
   "root": "רופ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "healing",
   "summary": "The restoration of health. The riverside trees bear fruit for food and leaves for healing.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "t.bp.ab"
+      ],
+      "cognate_ids": [
+        "phn-rpa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-rpa",
+      "lang": "phn",
+      "form": "𐤓𐤐𐤀",
+      "translit": "rpʾ",
+      "gloss": "heal",
+      "relation": "possible",
+      "note": "The Punic inscription speaks of the god Eshmun healing someone. Its relevance to the healing leaves in Ezekiel 47:12 depends on taking רוף as a secondary form of רפא.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 446, R-P-ʾ I, KAI 66:2, Punic rpyʾ. Klein V01230"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

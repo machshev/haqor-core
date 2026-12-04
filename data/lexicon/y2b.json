@@ -3,7 +3,7 @@
   "root": "יאב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "long for",
   "summary": "To desire intensely. The speaker opens his mouth and pants in his longing for God's commandments.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-yeb"
       ]
     },
     {
@@ -60,6 +63,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-yeb",
+      "lang": "syc",
+      "form": "ܝܐܒ",
+      "translit": "yʾb",
+      "gloss": "long for, desire",
+      "relation": "possible",
+      "note": "The psalmist longs for the commandments and Lazarus longs to eat. BDB takes the Hebrew as an Aramaism. The shared verb and sense are clear, though the two verses alone do not establish borrowing.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "lexeme 1288, root 762, Luke 16:21. HALOT s.v. יאב. BDB s.v. יָאַב"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

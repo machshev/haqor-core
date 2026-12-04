@@ -3,7 +3,7 @@
   "root": "עלז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "joy",
     "worship"
@@ -46,6 +46,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-elesu"
       ]
     },
     {
@@ -70,6 +73,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-elesu"
       ]
     },
     {
@@ -91,10 +97,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-elesu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-elesu",
+      "lang": "akk",
+      "form": "elēṣu",
+      "translit": "elēṣu",
+      "gloss": "rejoice, make joyful",
+      "relation": "possible",
+      "note": "Klein treats עלז and עלץ as related Hebrew forms. Akkadian has ṣ, as in the latter form, while the verb and adjectives here have z. The vocabulary of rejoicing is shared.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000060880. Klein P00513 and P00576"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The noun עֲלָטָה in Genesis 15:17 names darkness; its different final consonant gives no basis for including it with עלז."
 }

@@ -3,7 +3,7 @@
   "root": "שׂיח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "complaint, speak",
   "summary": "שיח denotes a complaint as a noun and speaking as a verb.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-suah"
       ]
     },
     {
@@ -95,6 +98,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-suah"
       ]
     },
     {
@@ -116,6 +122,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shih"
       ]
     },
     {
@@ -138,6 +147,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-suah"
       ]
     },
     {
@@ -163,5 +175,37 @@
     }
   ],
   "doctrine": [],
-  "note": "The Psalm 64 noun and Psalm 69 verb are kept as separate words."
+  "note": "The Psalm 64 noun and Psalm 69 verb are kept as separate words.",
+  "cognates": [
+    {
+      "id": "arc-suah",
+      "lang": "arc",
+      "form": "סוּחַ",
+      "translit": "sūaḥ",
+      "gloss": "talk, recount",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes ordinary conversation in Ḥagigah and speech in distress in Job. These uses parallel the Hebrew vocabulary of speech and complaint.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O00278, Ḥagigah 5b and Targum Job 7:11. Klein U00822"
+        }
+      ]
+    },
+    {
+      "id": "ar-shih",
+      "lang": "ar",
+      "form": "شِيحٌ",
+      "translit": "šīḥ",
+      "gloss": "a species of artemisia",
+      "relation": "possible",
+      "note": "The Arabic name belongs to a particular aromatic plant. Genesis 2:5 uses the Hebrew word more broadly for a shrub of the field.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1628, n23468, botanical sense. Klein U00824"
+        }
+      ]
+    }
+  ]
 }

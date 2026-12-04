@@ -3,7 +3,7 @@
   "root": "שׂוח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "meditate",
   "summary": "An activity Isaac goes out to undertake in the field toward evening, traditionally understood as meditation. The brief scene leaves its precise character uncertain.",
   "words": [
@@ -29,9 +29,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-suah"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-suah",
+      "lang": "arc",
+      "form": "סוּחַ",
+      "translit": "sūaḥ",
+      "gloss": "speak, converse",
+      "relation": "possible",
+      "note": "The comparison depends on connecting Isaac’s activity in Genesis 24:63 with שׂיח, speaking or reflecting. The verse gives no content for his words or thoughts.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O00278, Ḥagigah 5b and Targum Job 7:11. Compare Klein U00397 and U00822"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

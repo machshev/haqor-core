@@ -3,7 +3,7 @@
   "root": "עלס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "delight, move exuberantly",
   "summary": "Zophar speaks of the enjoyment of wealth. The related description of the ostrich pictures its wing beating exuberantly.",
   "words": [
@@ -49,9 +49,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-elesu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-elesu",
+      "lang": "akk",
+      "form": "elēṣu",
+      "translit": "elēṣu",
+      "gloss": "rejoice, make joyful",
+      "relation": "possible",
+      "note": "The direct formal parallel is Hebrew עלץ. Klein groups עלס with that verb. The Akkadian sense fits the joy of the Hebrew verb more closely than the motion of wings in Job 39:13.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000060880. Klein P00559 and P00576"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
