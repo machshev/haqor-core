@@ -3,7 +3,7 @@
   "root": "רוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -78,6 +78,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
       ]
     },
     {
@@ -100,7 +103,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
+      ]
     },
     {
       "lemma": "רָוֶה",
@@ -124,6 +130,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
       ]
     },
     {
@@ -146,10 +155,29 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-l3d042fbbbd344f5aad6b1a14e947e636",
+      "lang": "gez",
+      "form": "ረወየ",
+      "translit": "rawaya",
+      "gloss": "drink one's fill, be watered",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ረወየ, stem I.1, Genesis 24:22, Haggai 1:6 and Amos 4:8 (TraCES L3d042fbbbd344f5aad6b1a14e947e636)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3d042fbbbd344f5aad6b1a14e947e636"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The psalm uses the noun רְוָיָה for abundant provision in the cup. Proverbs 31:2 has Aramaic bar “son” with a suffix, rather than the noun for moisture."
 }

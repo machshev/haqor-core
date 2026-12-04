@@ -3,7 +3,7 @@
   "root": "גיח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "tags": [
     "emerge",
     "birth"
@@ -39,6 +39,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l22ffcaa41b2045a4997c9cca6a6b1090"
       ]
     },
     {
@@ -70,7 +73,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-l22ffcaa41b2045a4997c9cca6a6b1090",
+      "lang": "gez",
+      "form": "ጎሐ",
+      "translit": "goḥa",
+      "gloss": "break forth, dawn",
+      "relation": "possible",
+      "note": "Dillmann compares the breaking forth of light with Hebrew גיח.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጎሐ, stem I.1, Isaiah 58:8 (TraCES L22ffcaa41b2045a4997c9cca6a6b1090)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L22ffcaa41b2045a4997c9cca6a6b1090"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": " Added both proper-name senses. Gihon names a river and a spring in the text. Place names remain as root words because the validator requires a people record for name entries."
 }

@@ -3,7 +3,7 @@
   "root": "מזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "person of excluded parentage, trap",
   "summary": "Deuteronomy uses מַמְזֵר for a person whose birth restricts entry to the assembly. In Obadiah, מָזוֹר is a trap laid by trusted companions. The connection between the two words is uncertain.",
   "words": [
@@ -38,6 +38,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l1b58d4bd658c44958817d2b4988aa3b4"
       ]
     },
     {
@@ -64,6 +67,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-l1b58d4bd658c44958817d2b4988aa3b4",
+      "lang": "gez",
+      "form": "መንዝር",
+      "translit": "manzər",
+      "gloss": "child of irregular birth",
+      "relation": "loan",
+      "note": "Dillmann identifies the word as borrowed and compares both Hebrew and Syriac.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "መንዝር, 1 Enoch 10:9, plural መንዝራን (TraCES L1b58d4bd658c44958817d2b4988aa3b4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1b58d4bd658c44958817d2b4988aa3b4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
