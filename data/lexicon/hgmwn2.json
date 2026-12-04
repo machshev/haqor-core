@@ -3,7 +3,7 @@
   "root": "הגמונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "governor",
   "summary": "A ruler before whom an accused person may stand.",
   "words": [
@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-e00074"
       ]
     },
     {
@@ -82,6 +85,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-e00074",
+      "lang": "arc",
+      "form": "הֶגְמוֹן",
+      "translit": "hegmōn",
+      "gloss": "ruler, military commander",
+      "relation": "loan",
+      "note": "The Targums use this title for an authority figure. Both languages borrow Greek ἡγεμών.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הֶגְמוֹן (E00074), Targum Isaiah 19:15 and Targum Sheni Esther 8:7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

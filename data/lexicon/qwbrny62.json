@@ -3,7 +3,7 @@
   "root": "קוברניטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shipmaster",
   "summary": "The officer responsible for directing a ship. The centurion listens to the shipmaster’s advice about sailing.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s00108"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00108",
+      "lang": "arc",
+      "form": "קְבַרְנִיטָא",
+      "translit": "qəḇarnīṭā",
+      "gloss": "helmsman, pilot",
+      "relation": "loan",
+      "note": "The Aramaic midrash describes the ship's pilot sitting high on the mast. Both titles reflect Greek κυβερνήτης.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְבַרְנִיטָא (S00108), Esther Rabbah, introduction to section 5, on Proverbs 23:34"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

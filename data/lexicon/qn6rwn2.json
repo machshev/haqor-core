@@ -3,7 +3,7 @@
   "root": "קנטרונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "centurion",
   "summary": "A military officer with soldiers under his command.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-kentyrion"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-kentyrion",
+      "lang": "grc",
+      "form": "κεντυρίων",
+      "translit": "kentyriōn",
+      "gloss": "centurion",
+      "relation": "loan",
+      "note": "Greek and Syriac share the Roman title. Rabbinic Hebrew also preserves the contracted plural קוּנְטְרִינִים in Sifre Deuteronomy 317.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "κεντυρίων, Mark 15:39, 44–45, from Latin centurio"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

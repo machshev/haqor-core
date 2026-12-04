@@ -3,7 +3,7 @@
   "root": "בולוטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "council member",
   "summary": "Someone who sits on a council. Mark identifies Joseph of Arimathea by this office when he asks Pilate for Jesus’ body.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-b00258"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00258",
+      "lang": "arc",
+      "form": "בּוּלֶבְטֵס",
+      "translit": "būleḇṭēs",
+      "gloss": "council member",
+      "relation": "loan",
+      "note": "The latter text names the councillors of Sepphoris. The Syriac and Jewish forms represent Greek βουλευτής.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בּוּלֶבְטֵס (B00258), Genesis Rabbah 76 and Jerusalem Talmud Peah 1, 16a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

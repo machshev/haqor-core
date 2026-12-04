@@ -3,7 +3,7 @@
   "root": "מקלונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "market, meat market",
   "summary": "A place where food is offered for sale. Paul tells his readers they may eat what is sold in the market without asking about its origin.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m02392"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m02392",
+      "lang": "arc",
+      "form": "מְקִילוֹן",
+      "translit": "məqīlōn",
+      "gloss": "meat market",
+      "relation": "loan",
+      "note": "The Aramaic passage speaks of buying meat at the market. The loan also appears in rabbinic Hebrew as מְקוּלִין.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְקִילוֹן (M02392), Jerusalem Talmud Hagigah 1, 76b, ממקילון"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

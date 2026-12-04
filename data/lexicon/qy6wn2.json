@@ -3,7 +3,7 @@
   "root": "קיטונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "chamberlain",
   "summary": "An officer of the royal household. The Tyrians and Sidonians approach Herod through Blastus.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s00898"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00898",
+      "lang": "arc",
+      "form": "קִיטוֹן",
+      "translit": "qīṭōn",
+      "gloss": "bedchamber",
+      "relation": "loan",
+      "note": "The Targums attest the borrowed room name from Greek κοιτών. Syriac uses the corresponding term in its designation of the royal officer in charge of the bedchamber.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קִיטוֹן (S00898), Targum Pseudo-Jonathan Genesis 43:30 and Targum Esther 1:9"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

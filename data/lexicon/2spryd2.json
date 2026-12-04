@@ -3,7 +3,7 @@
   "root": "אספרידא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "basket",
   "summary": "A container filled with pieces of bread left after the crowd eats.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l56da57c9d11947a99ce211a5d82fee70"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-l56da57c9d11947a99ce211a5d82fee70",
+      "lang": "gez",
+      "form": "አስፈሬዳ",
+      "translit": "ʾasfarēdā",
+      "gloss": "large basket",
+      "relation": "loan",
+      "note": "The Ethiopic and Syriac basket names preserve the d of the Greek oblique stem σπυριδ-. In Mark both versions use the word for baskets of leftover bread.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አስፈሬዳ, Matthew 15:37, Mark 8:8 and Acts 9:25 (TraCES L56da57c9d11947a99ce211a5d82fee70)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L56da57c9d11947a99ce211a5d82fee70"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

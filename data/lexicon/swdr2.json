@@ -3,7 +3,7 @@
   "root": "סודרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "headcloth",
   "summary": "A cloth wrapped around the face or head of the dead. Lazarus wears one, and Jesus’ is found folded in the tomb.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00265"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00265",
+      "lang": "arc",
+      "form": "סוּדָרָא",
+      "translit": "sūdārā",
+      "gloss": "scarf, headcloth",
+      "relation": "loan",
+      "note": "The Berakhot passage describes drawing the cloth over the head. Syriac also uses the cloth as a burial wrapping.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּדָרָא (O00265), Babylonian Talmud Berakhot 51a and Targum Ruth 3:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

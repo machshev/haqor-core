@@ -3,7 +3,7 @@
   "root": "הופרכיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "province",
   "summary": "An administrative territory. Felix asks from which province Paul comes.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01567"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01567",
+      "lang": "arc",
+      "form": "אִיפַּרְכָיוּתָא",
+      "translit": "ʾipparkāyūtā",
+      "gloss": "prefecture, province",
+      "relation": "loan",
+      "note": "The Targumic derivative designates the province. Genesis Rabbah 39 and 89 also preserve the shorter loan from Greek ἐπαρχία.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיפַּרְכָיוּתָא (A01567), Jastrow A01567–A01568, Targumic derivative with the suffix -ūtā"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אפסוניתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pay",
   "summary": "The compensation a soldier receives for service. John tells the soldiers to be content with their pay.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a02763"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a02763",
+      "lang": "arc",
+      "form": "אָפְסַנְיָא",
+      "translit": "ʾofsanyā",
+      "gloss": "stipend, soldiers’ pay",
+      "relation": "loan",
+      "note": "The discussion gives military pay as a reason for excluding the king from deliberations. Compare the Hebrew usage in Mishnah Sanhedrin 2:4.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אָפְסַנְיָא (A02763), Babylonian Talmud Sanhedrin 18b, מלך משום אפסניא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
