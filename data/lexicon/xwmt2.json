@@ -3,7 +3,7 @@
   "root": "שומתא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "wound",
   "summary": "A wound. Peter, quoting Isaiah 53:5, says the believers were healed by the Messiah’s wounds.",
   "words": [
@@ -30,10 +30,45 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-swmn",
+        "ar-shama"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-swmn",
+      "lang": "arc",
+      "form": "שומן",
+      "translit": "šwmn",
+      "gloss": "skin marks, moles",
+      "relation": "cognate",
+      "note": "The Qumran description uses the plural for small marks on the body. CAL distinguishes this widespread skin-mark sense from the Syriac extension to a wound.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "šwmh, šwmtʾ n.f., 4Q534 fragment 1 line 3"
+        }
+      ]
+    },
+    {
+      "id": "ar-shama",
+      "lang": "ar",
+      "form": "شَامَةٌ",
+      "translit": "šāma",
+      "gloss": "mole on the skin",
+      "relation": "possible",
+      "note": "The Arabic noun denotes a visible skin mark. Its meaning is closer to the Qumran Aramaic moles than to the injury in 1 Peter.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1634, root شيم, شَامَةٌ (n23564)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "SEDRA files ܫܘܡܬܐ under a root of its own spelling (1830, lexeme 3148), used only at 1Pe 2:24; the three-letter root behind it is not established (perhaps שומ, “mark, set”). Gender f assumed from the ending. Cognates not gathered; Payne Smith not consulted."
+  "note": "SEDRA files ܫܘܡܬܐ under a root of its own spelling (1830, lexeme 3148), used only at 1Pe 2:24; the three-letter root behind it is not established (perhaps שומ, “mark, set”). CAL lists the Aramaic noun as feminine."
 }

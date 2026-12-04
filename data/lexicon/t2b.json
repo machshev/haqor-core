@@ -3,7 +3,7 @@
   "root": "תאב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "long for, longing",
   "summary": "The verb expresses deep desire for Yahweh's precepts and his salvation. The noun names the longing that wears the speaker down.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-v00005"
       ]
     },
     {
@@ -58,9 +61,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-v00005"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00005",
+      "lang": "arc",
+      "form": "תְּאֵב",
+      "translit": "təʾēḇ",
+      "gloss": "long for, desire",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes longing for the temple courts, corresponding to Hebrew כסף in that passage. It independently illustrates the sense of תאב in Psalm 119.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּאֵב (V00005), Targum Psalms 84:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

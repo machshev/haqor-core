@@ -3,7 +3,7 @@
   "root": "שקיפא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "steep bank",
   "summary": "The steep drop down which the herd rushes toward the water.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01867"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01867",
+      "lang": "arc",
+      "form": "שְׁקִיפָא",
+      "translit": "šəqīpā",
+      "gloss": "crag, overhanging rock",
+      "relation": "cognate",
+      "note": "The Targum uses the word for the rock of Oreb and the crag of Etam. The Syriac Gospel uses it for the steep face above the water.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁקִיפָא (U01867), Targum Judges 7:25 and 15:8, 11; compare Jastrow שִׁקְפָא II (U01884)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

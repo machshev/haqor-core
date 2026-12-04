@@ -3,7 +3,7 @@
   "root": "תונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "room",
   "summary": "An inner space of a house to which one can withdraw.",
   "words": [
@@ -28,9 +28,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-twn",
+        "akk-tuanu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-twn",
+      "lang": "arc",
+      "form": "תון",
+      "translit": "twn",
+      "gloss": "chamber, room",
+      "relation": "cognate",
+      "note": "The Elephantine property document includes the chamber of a house. The Nabatean document mentions rooms inside a group of premises.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "twn, twnʾ n.m., TAD B3.5 recto 3; Nabatean Cave of Letters 10:3.12"
+        }
+      ]
+    },
+    {
+      "id": "akk-tuanu",
+      "lang": "akk",
+      "form": "tu-a-ni",
+      "translit": "tuani",
+      "gloss": "room, part of a house",
+      "relation": "loan",
+      "note": "The sale describes the room with its beams and doors. Fales identifies the Neo-Assyrian noun as a borrowing from Aramaic and suggests that this particular room served for washing.",
+      "evidence": [
+        {
+          "source": "fales-2003-tuanu",
+          "locator": "No. 103, Guzana property sale of 700 BCE, obverse lines 4–7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

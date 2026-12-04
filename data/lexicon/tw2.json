@@ -3,7 +3,7 @@
   "root": "תוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "change one’s mind",
   "summary": "To regret an earlier decision and act differently.",
   "words": [
@@ -38,6 +38,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-twy"
       ]
     },
     {
@@ -58,9 +61,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-v00166",
+        "arc-twy"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-v00166",
+      "lang": "arc",
+      "form": "תּוֹהוּ",
+      "translit": "tōhū",
+      "gloss": "regret",
+      "relation": "possible",
+      "note": "The Targum uses this noun of a change of intention. The medial h and different nominal ending make the formal comparison with Syriac tawāṯā less certain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תּוֹהוּ (V00166), Palestinian Targum, Exodus 32:12, 14"
+        }
+      ]
+    },
+    {
+      "id": "arc-twy",
+      "lang": "arc",
+      "form": "ܬܘܐ",
+      "translit": "twʾ",
+      "gloss": "regret, change one’s mind",
+      "relation": "cognate",
+      "note": "The Palestinian Gospel uses the verb when Judas regrets his action and returns the silver. CAL derives the Syriac noun for remorse from the same verb.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "twy G, Christian Palestinian Aramaic Matthew 27:3; compare Targum Proverbs 20:25"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

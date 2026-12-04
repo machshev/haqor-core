@@ -3,7 +3,7 @@
   "root": "שלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-02",
+  "updated": "2026-12-04",
   "gloss": "cease, become calm",
   "summary": "The wind ceases, leaving the lake calm. Matthew uses the noun for the stillness after the storm.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01293"
       ]
     },
     {
@@ -95,7 +98,10 @@
           }
         ]
       },
-      "summary": "Stillness, quiet. Out of quiet (מֵנ שֵליָא) or under it (תּחֵיתֿ שֵליָא) is the Peshitta's \"suddenly\": what breaks in on a calm."
+      "summary": "Stillness, quiet. Out of quiet (מֵנ שֵליָא) or under it (תּחֵיתֿ שֵליָא) is the Peshitta's \"suddenly\": what breaks in on a calm.",
+      "cognate_ids": [
+        "arc-u01295"
+      ]
     },
     {
       "lemma": "שַלוָא",
@@ -133,9 +139,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01295"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-u01293",
+      "lang": "arc",
+      "form": "שְׁלֵי",
+      "translit": "šəlē",
+      "gloss": "be quiet, be at ease",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes coming to rest. In Syriac the wind is the subject of the corresponding verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁלֵי (U01293), Targum Job 3:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-u01295",
+      "lang": "arc",
+      "form": "שִׁלְיָא",
+      "translit": "šilyā",
+      "gloss": "quiet, stillness",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic noun corresponds to the Syriac noun for stillness and shares the root of the Syriac adjective meaning quiet.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁלְיָא (U01295), Targum 2 Samuel 3:27"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
