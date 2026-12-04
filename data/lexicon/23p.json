@@ -3,7 +3,7 @@
   "root": "אעפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "twice",
   "summary": "Marks a twofold measure in comparing the convert with those who won him.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-apipa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-apipa",
+      "lang": "sem",
+      "form": "ܥܦܝܼܦܵܐ",
+      "translit": "ʿpīpā",
+      "gloss": "Sureth double, twice as many",
+      "relation": "possible",
+      "note": "The Sureth adjective shares the ʿ and p and the twofold measure of the Syriac noun. Its second p belongs to a different formation.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 10422, ܥܦܝܼܦܵܐ, sense 1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

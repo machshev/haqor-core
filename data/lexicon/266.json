@@ -3,7 +3,7 @@
   "root": "אטט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "gentleness, slow pace, diviner",
   "summary": "A measured pace suited to the company traveling. Jacob proposes to move slowly enough for the livestock and children.",
   "words": [
@@ -50,9 +50,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-etemmu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-etemmu",
+      "lang": "akk",
+      "form": "eṭemmu",
+      "translit": "eṭemmu",
+      "gloss": "spirit of a dead person",
+      "relation": "possible",
+      "note": "On the proposed borrowing, Isaiah's אִטִּים names the spirits consulted in 19:3. The final m of the Akkadian noun would have been understood as part of the Hebrew plural ending.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000005000, eṭemmu [ghost] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

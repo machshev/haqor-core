@@ -3,7 +3,7 @@
   "root": "אאר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "air",
   "summary": "The open space through which a blow or a sound passes. The boxer who strikes air misses his target, and speech no one understands is spoken into the air.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-awera"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-awera",
+      "lang": "arc",
+      "form": "אָוֵירָא",
+      "translit": "ʾāwērā",
+      "gloss": "air, empty space",
+      "relation": "loan",
+      "note": "Jewish Aramaic and Syriac both use forms of Greek ἀήρ for the space around an object.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אָוֵירָא (A00635), Targum Pseudo-Jonathan to Exodus 19:17"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

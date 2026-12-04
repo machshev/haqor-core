@@ -3,7 +3,7 @@
   "root": "אחשדרפנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "satrap",
   "summary": "A royal provincial officer. The returning party delivers the king's decrees to the satraps and governors.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-satrap"
       ]
     },
     {
@@ -82,9 +85,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-satrap"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-satrap",
+      "lang": "egy",
+      "form": "ḫšdrpn",
+      "translit": "ḫšdrpn",
+      "gloss": "satrap",
+      "relation": "loan",
+      "note": "Egyptian, Hebrew and Aramaic preserve forms of the Iranian provincial title.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla121180, ḫšdrpn, Wb 3, 339.8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
