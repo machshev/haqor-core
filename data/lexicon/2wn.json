@@ -3,7 +3,7 @@
   "root": "אונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "tags": [
     "conduct",
     "trouble",
@@ -97,7 +97,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "uga-awn"
+      ]
     },
     {
       "lemma": "תְּאֻנִים",
@@ -141,7 +144,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-awn",
+      "lang": "uga",
+      "form": "awn",
+      "translit": "ʾwn",
+      "gloss": "strength, proposed Ugaritic comparison",
+      "relation": "possible",
+      "note": "HALOT proposes the comparison for vigour. It gives no independent basis for extending it to the Hebrew words for wrongdoing or toil.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "*און, citing Aistleitner 292 with a question mark."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The historical relationship of trouble and vigour is uncertain. Ben-oni is discussed under Benjamin. Egyptian On, Ophir and Uphaz have no demonstrated derivation from this Hebrew family. The Syriac exclamation does not establish a cognate for either noun."
 }

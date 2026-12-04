@@ -3,7 +3,7 @@
   "root": "ישמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "desert",
   "summary": "יְשִׁימוֹן denotes a desolate wilderness. The related יְשִׁימָה names a desolate place.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wathim"
       ]
     },
     {
@@ -50,6 +53,9 @@
       ],
       "bdb": [
         "j.dw.ab"
+      ],
+      "cognate_ids": [
+        "ar-wathim"
       ]
     },
     {
@@ -80,8 +86,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wathim"
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage. The separate spelling formerly occupying shamem.json is kept here under ישמ."
+  "note": "Drafted for Psalm 68 coverage. The separate spelling formerly occupying shamem.json is kept here under ישמ.",
+  "cognates": [
+    {
+      "id": "ar-wathim",
+      "lang": "ar",
+      "form": "وثم",
+      "translit": "waṯim",
+      "gloss": "poor in quality, of soil",
+      "relation": "possible",
+      "note": "The Arabic describes unproductive soil, a narrower sense than the Hebrew description of a desolate region.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "*ישם, Arabic waṯim and Old South Arabian wṯmt, citing ZAW 75:310."
+        }
+      ]
+    }
+  ]
 }

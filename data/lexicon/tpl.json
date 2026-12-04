@@ -3,7 +3,7 @@
   "root": "תפל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "impropriety, tasteless, plaster, whitewash",
   "summary": "Job speaks of food so bland that it needs salt. The noun describes something out of keeping with what is right, including the fault Job might have charged against God.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tpl"
       ]
     },
     {
@@ -93,6 +96,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tpl",
+      "lang": "arc",
+      "form": "תפל",
+      "translit": "tĕpal",
+      "gloss": "speak foolishly",
+      "relation": "cognate",
+      "note": "The speech verb corresponds to the noun for impropriety in Job. Plaster is a separate lexical question.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "תפל I, Jewish Aramaic. Compare Klein V01056."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

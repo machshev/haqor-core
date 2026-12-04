@@ -3,7 +3,7 @@
   "root": "נשׂג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "movement",
     "pursuit"
@@ -105,10 +105,29 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "ar-nashaja"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-nashaja",
+      "lang": "ar",
+      "form": "نشج",
+      "translit": "našaja",
+      "gloss": "hunt and find",
+      "relation": "possible",
+      "note": "The comparison concerns successful pursuit and reaching the quarry. Hebrew also uses the verb of sufficient means.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "נשׂג, citing Guillaume 2:26."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Moving a boundary in Job 24:2 belongs with the boundary prohibition in Deuteronomy 19:14 and the verb נסג. The consonants of the Arabic lead نشج do not establish a related meaning."
 }

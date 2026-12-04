@@ -3,7 +3,7 @@
   "root": "דהר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "galloping, forest tree",
   "summary": "The pounding movement of horses at speed. The song repeats the noun as it describes the sound of their hooves.",
   "words": [
@@ -27,6 +27,9 @@
       ],
       "bdb": [
         "d.aq.ab"
+      ],
+      "cognate_ids": [
+        "ar-indahara"
       ]
     },
     {
@@ -81,9 +84,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-indahara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-indahara",
+      "lang": "ar",
+      "form": "اندهر",
+      "translit": "indahara",
+      "gloss": "hurry, rush",
+      "relation": "cognate",
+      "note": "The Arabic form VII verb describes rapid movement. The Hebrew verb and action noun refer to a galloping horse.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "דהר, citing Vergleichende Grammatik 1 §516c. Compare Klein D00184."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

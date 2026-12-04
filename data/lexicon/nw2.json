@@ -3,7 +3,7 @@
   "root": "נוא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "frustrate, thwart",
   "summary": "נוא means to frustrate or thwart a plan.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-neu"
       ]
     },
     {
@@ -62,5 +65,22 @@
     }
   ],
   "doctrine": [],
-  "note": "Separate from נוע, the movement root in nua.json."
+  "note": "Separate from נוע, the movement root in nua.json.",
+  "cognates": [
+    {
+      "id": "akk-neu",
+      "lang": "akk",
+      "form": "nêʾu",
+      "translit": "nêʾu",
+      "gloss": "turn around",
+      "relation": "possible",
+      "note": "The proposed connection is between turning and causing someone to turn away from an intended action.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "נוא, citing von Soden, Grundriss §106w and AHw 783f."
+        }
+      ]
+    }
+  ]
 }

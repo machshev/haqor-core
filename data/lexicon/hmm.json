@@ -3,7 +3,7 @@
   "root": "הממ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "distress",
     "confusion"
@@ -48,10 +48,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hmm"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hmm",
+      "lang": "arc",
+      "form": "המם",
+      "translit": "hmm",
+      "gloss": "confound, sweep away",
+      "relation": "cognate",
+      "note": "The Aramaic preserves the confusion or dispersal of those attacked.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "המם I, Jewish Aramaic Targumic usage."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Jewish Aramaic verb הֲמַם for sweeping (Jastrow, Targum Isaiah 14:23) supplies little evidence for the Hebrew military sense. The Persian personal name Haman has a different final consonant."
 }

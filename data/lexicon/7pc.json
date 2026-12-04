@@ -3,7 +3,7 @@
   "root": "חפשׂ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "search",
   "summary": "חפשׂ describes searching or investigation.",
   "words": [
@@ -70,6 +70,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hps"
       ]
     },
     {
@@ -91,9 +94,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hps"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 64 coverage."
+  "note": "Drafted for Psalm 64 coverage.",
+  "cognates": [
+    {
+      "id": "arc-hps",
+      "lang": "arc",
+      "form": "חפס",
+      "translit": "ḥps",
+      "gloss": "dig, search",
+      "relation": "cognate",
+      "note": "Digging is the concrete action. HALOT also records the sense of searching in Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "חפשׂ, Jewish Aramaic and Christian Palestinian Aramaic. Compare Klein H01133."
+        }
+      ]
+    }
+  ]
 }
