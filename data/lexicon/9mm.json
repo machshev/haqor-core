@@ -3,7 +3,7 @@
   "root": "צממ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "snare, thirsty ones, veil",
   "summary": "Bildad names a device that holds a man fast by the heel. In Eliphaz’s speech the same form stands beside the hungry and may describe people thirsting for wealth.",
   "words": [
@@ -69,9 +69,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-samma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-samma",
+      "lang": "ar",
+      "form": "صَمَّ",
+      "translit": "ṣamma",
+      "gloss": "bind a wound",
+      "relation": "possible",
+      "note": "Klein compares the binding of a wound. An interpretation of the Song describes tying up the hair. Both supply a possible action behind the Hebrew noun, but neither establishes that the Arabic word named a veil.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "R00504 s.v. צמם, R00469 s.v. צַמָּה. Compare Jastrow R00583 on Song of Songs 4:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

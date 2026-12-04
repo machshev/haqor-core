@@ -3,7 +3,7 @@
   "root": "זקר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "woven",
   "summary": "Made by weaving. John describes Jesus’ seamless tunic as woven throughout from the top.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-zqora"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-zqora",
+      "lang": "sem",
+      "form": "ܙܩܘܿܪܵܐ",
+      "translit": "zqōrā",
+      "gloss": "Sureth woven or knitted fabric",
+      "relation": "cognate",
+      "note": "The modern Aramaic noun preserves the textile sense of the Syriac verb behind the adjective “woven” in John 19:23. Jewish Babylonian Aramaic also has a verb spelled זקר meaning “leap.”",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 3942, Maclean and Oraham. Compare Cambridge NENA Database, recording 95, description of a loom and knitted shoes"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
