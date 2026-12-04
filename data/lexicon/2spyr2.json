@@ -3,7 +3,7 @@
   "root": "אספירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cohort",
   "summary": "A body of soldiers assembled at the governor’s headquarters.",
   "words": [
@@ -24,9 +24,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-lff6759c8b92543ae8c8625d293d681a7"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-lff6759c8b92543ae8c8625d293d681a7",
+      "lang": "gez",
+      "form": "ስጲራ",
+      "translit": "səṗirā",
+      "gloss": "cohort, detachment",
+      "relation": "loan",
+      "note": "Greek σπεῖρα supplies the military term in both languages.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ስጲራ, Mark 15:16 and John 18:3 (TraCES Lff6759c8b92543ae8c8625d293d681a7)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lff6759c8b92543ae8c8625d293d681a7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

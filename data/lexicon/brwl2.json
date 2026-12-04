@@ -3,7 +3,7 @@
   "root": "ברולא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "beryl",
   "summary": "A Greek word (βήρυλλος) taken into the Syriac for a precious stone. It is the eighth foundation of the wall of the new Jerusalem.",
   "words": [
@@ -35,10 +35,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-la53ae4ab019042419b6c31bf571fec08"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-la53ae4ab019042419b6c31bf571fec08",
+      "lang": "gez",
+      "form": "ቢረሌ",
+      "translit": "biralē",
+      "gloss": "beryl",
+      "relation": "loan",
+      "note": "Dillmann identifies the gem name with Greek βηρύλλιον and βήρυλλος.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቢረሌ, Exodus 28:20 and Tobit 13:17 (TraCES La53ae4ab019042419b6c31bf571fec08)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La53ae4ab019042419b6c31bf571fec08"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 319, lexeme 477, used once in the New Testament (Rev 21:20); a loan of Greek βήρυλλος, keyed by SEDRA’s root. The Septuagint has βηρύλλιον for שֹׁהַם at Exo 28:20 (xhm): a lead only. Gender m from SEDRA. No Semitic root; cognates not applicable."
 }

@@ -3,7 +3,7 @@
   "root": "אמותסטוס",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "amethyst",
   "summary": "A Greek word (ἀμέθυστος) taken into the Syriac for a precious stone. It is the twelfth foundation of the wall of the new Jerusalem.",
   "words": [
@@ -34,10 +34,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l53f8439b73b84a7fbd5dcac20326a4f7"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-l53f8439b73b84a7fbd5dcac20326a4f7",
+      "lang": "gez",
+      "form": "አሜቴስጢኖስ",
+      "translit": "ʾamētēsṭinos",
+      "gloss": "amethyst",
+      "relation": "loan",
+      "note": "Dillmann gives several Ethiopic spellings of the Greek gem name ἀμέθυστος.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አሜቴስጢኖስ, Exodus 28:19 and Ezekiel 28:13 (TraCES L53f8439b73b84a7fbd5dcac20326a4f7)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L53f8439b73b84a7fbd5dcac20326a4f7"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 120, lexeme 161 (SEDRA also spells it אַמֻותִֿסטָוס), used once in the New Testament (Rev 21:20); a loan of Greek ἀμέθυστος, keyed by SEDRA’s root. The Septuagint renders אַחְלָמָה (Exo 28:19; 39:12) and a stone of Ezk 28:13 by ἀμέθυστος (Abbott-Smith): a lead to the breastpiece stone (27l) only, since the Greek word is not formed from the Hebrew one, so the Syriac word stays apart. No gender given: SEDRA marks it common. No Semitic root; cognates not applicable."
 }

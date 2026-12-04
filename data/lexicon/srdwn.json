@@ -3,7 +3,7 @@
   "root": "סרדונ",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "sardius",
   "summary": "A Greek word (σάρδιον) taken into the Syriac for a red precious stone. The one sitting on the throne is like jasper and sardius to look on, and the stone stands twice among the foundations of the new Jerusalem.",
   "words": [
@@ -34,10 +34,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-lf230ba1d2234434cbf9e46c29508b2d2"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-lf230ba1d2234434cbf9e46c29508b2d2",
+      "lang": "gez",
+      "form": "ሰርድዮን",
+      "translit": "sardəyon",
+      "gloss": "sardius, a red gemstone",
+      "relation": "loan",
+      "note": "Dillmann identifies the Ethiopic stone name with Greek σάρδιον.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሰርድዮን, Exodus 28:17 and Revelation 21:20 (TraCES Lf230ba1d2234434cbf9e46c29508b2d2)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf230ba1d2234434cbf9e46c29508b2d2"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 1317, lexeme 2202, used in the New Testament at Rev 4:3 and twice at 21:20; a loan of Greek σάρδιον, keyed by SEDRA’s root. At 21:20 the Peshitta renders the fifth stone, σαρδόνυξ, as סָרדָֿונ and טֵפֿרָא, sardius and onyx, so the word stands twice in the verse. The Septuagint renders אֹדֶם (Exo 28:17; 2dm) by σάρδιον (Abbott-Smith): a lead only. Gender m from SEDRA. Cognates not applicable."
 }
