@@ -3,7 +3,7 @@
   "root": "דאב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "anguish",
   "summary": "A wasting grief of the spirit, paired with a trembling heart and failing eyes in the description of exile.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-languish"
       ]
     },
     {
@@ -80,9 +83,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-languish"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-languish",
+      "lang": "arc",
+      "form": "ࡌࡉࡃࡀࡁࡉࡍ",
+      "translit": "midabin",
+      "gloss": "languishing, pining away",
+      "relation": "possible",
+      "note": "The dictionary compares Hebrew דאב but cites the same Mandaic participle under both DAB and DUB. The wasting sense is clear, while the underlying middle consonant is uncertain.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "DAB and DUB, CP 455:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

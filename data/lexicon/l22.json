@@ -3,7 +3,7 @@
   "root": "לאא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "labor, weariness",
   "summary": "Toil leaves a person weary. Jesus invites those worn down by their burdens to come to him.",
   "words": [
@@ -51,6 +51,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-grow-weary"
       ]
     },
     {
@@ -70,6 +73,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-grow-weary"
       ]
     },
     {
@@ -98,9 +104,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-grow-weary"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-grow-weary",
+      "lang": "arc",
+      "form": "לְאִי",
+      "translit": "ləʾī",
+      "gloss": "toil, grow weary",
+      "relation": "cognate",
+      "note": "Joshua speaks of the work spent on land. In Genesis the searchers exhaust themselves looking for a door. These uses parallel both exertion and its effect in Syriac.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "L00015, Targum Joshua 24:13 and Onkelos Genesis 19:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

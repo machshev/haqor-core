@@ -3,7 +3,7 @@
   "root": "להה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "languish",
   "summary": "To lose strength under hardship. Egypt and Canaan languish as the famine grows severe.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "l.ao.aa"
+      ],
+      "cognate_ids": [
+        "arc-tire"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tire",
+      "lang": "arc",
+      "form": "לְהִי",
+      "translit": "ləhī",
+      "gloss": "grow tired",
+      "relation": "possible",
+      "note": "BDB compares the Targumic verb with the land languishing in Genesis 47:13. The Aramaic verb has variant spellings in the manuscripts and editions.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "L00165, Targum Isaiah 42:4 and 65:23; cf. BDB s.v. לָהָה"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
