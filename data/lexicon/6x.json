@@ -3,7 +3,7 @@
   "root": "טש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "smear, become defiled",
   "summary": "Jesus spreads clay on a man’s eyes. In the reflexive stem the verb describes incurring ritual impurity before Passover.",
   "words": [
@@ -51,9 +51,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-5105"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-5105",
+      "lang": "sem",
+      "form": "ܛܝܵܫܵܐ",
+      "translit": "ṭyāšā",
+      "gloss": "Sureth smear, soil",
+      "relation": "cognate",
+      "note": "The verb covers both spreading a sticky substance and soiling something, matching the two uses of the Syriac verb.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 5105, Eastern Syriac."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

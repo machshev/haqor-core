@@ -3,7 +3,7 @@
   "root": "גסר",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "roar",
   "summary": "A Syriac verb for a lion’s roar. The mighty angel cries out with a loud voice as a lion roars, and the seven thunders speak.",
   "words": [
@@ -40,10 +40,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-2479"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-2479",
+      "lang": "sem",
+      "form": "ܓܣܵܪܵܐ",
+      "translit": "gsārā",
+      "gloss": "Sureth roar, bellow",
+      "relation": "cognate",
+      "note": "The later verb denotes the same loud animal cry.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 2479, Urmiah."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "SEDRA root 392, lexeme 613 (roar), used once in the New Testament (Rev 10:3, the active participle דּגָֿסַר), where the Greek has μυκᾶται. No Hebrew word of the root is known here. Payne Smith not consulted; cognates not gathered."
 }

@@ -3,7 +3,7 @@
   "root": "צחוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fair weather",
   "summary": "A favorable state of the weather inferred from the evening sky.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-11866"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-11866",
+      "lang": "sem",
+      "form": "ܨܲܚܘܵܐ",
+      "translit": "ṣaḥwā",
+      "gloss": "Sureth fine weather, clear sky",
+      "relation": "cognate",
+      "note": "The dictionary also records a derived weather verb for the sky clearing, entry 11865.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 11866, Eastern Syriac."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
