@@ -3,7 +3,7 @@
   "root": "צרב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "scorch, scar",
   "summary": "A mark left after a boil or burn. When the mark stays in place, the priest can recognize it as the trace of the earlier injury.",
   "words": [
@@ -52,6 +52,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tserab"
       ]
     },
     {
@@ -79,9 +82,28 @@
       ],
       "bdb": [
         "r.ds.aa"
+      ],
+      "cognate_ids": [
+        "arc-tserab"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tserab",
+      "lang": "arc",
+      "form": "צְרַב",
+      "translit": "ṣərab",
+      "gloss": "shrink or harden under heat",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes the effect of heat. Its action noun צְרָבָא describes reduction in smelting, with a variant reading in the Targum.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "R00731 and R00732, Targum Isaiah 6:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

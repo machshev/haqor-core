@@ -3,7 +3,7 @@
   "root": "צל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "strain out",
   "summary": "To remove a small object by filtering, as in the image of removing a gnat.",
   "words": [
@@ -30,9 +30,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-selal"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-selal",
+      "lang": "arc",
+      "form": "צְלַל",
+      "translit": "ṣəlal",
+      "gloss": "clarify a liquid",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic verb describes making liquid clear. The Syriac verb specifies straining something out of it in Matthew 23:24. Jastrow records a variant verbal reading in Shabbat.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "R00520, sense 2, Shabbat 75a and Targum Pseudo-Jonathan Exodus 7:24"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "R00415 צלל I"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

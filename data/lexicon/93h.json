@@ -3,7 +3,7 @@
   "root": "צעה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "bend, incline",
   "summary": "To hold the body bent or move it with a marked inclination. Isaiah describes a captive bowed down and a figure advancing in strength.",
   "words": [
@@ -43,9 +43,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sagha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sagha",
+      "lang": "ar",
+      "form": "صَغَا",
+      "translit": "ṣaġā",
+      "gloss": "lean, incline toward",
+      "relation": "cognate",
+      "note": "Arabic preserves ġ where Hebrew has ʿ. The verb supports the bent posture in Isaiah 51:14. The interpretation of the figure’s gait in Isaiah 63:1 rests on the Hebrew context.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1692, n24392, صَغَا, form I"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "R00605 צעה"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

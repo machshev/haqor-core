@@ -3,7 +3,7 @@
   "root": "צפח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wafer",
   "summary": "A food made with honey used to describe the taste of manna.",
   "words": [
@@ -61,6 +61,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sahfa"
       ]
     },
     {
@@ -108,6 +111,26 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sahfa",
+      "lang": "ar",
+      "form": "صَحْفَة",
+      "translit": "ṣaḥfa",
+      "gloss": "wide serving bowl",
+      "relation": "possible",
+      "note": "Klein compares the Hebrew jug with the Arabic bowl by transposition of the last two root consonants. The vessels also differ in shape and use.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1655, n23814, صَحْفَةٌ"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "R00654 צַפַּחַת"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

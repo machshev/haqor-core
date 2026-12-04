@@ -3,7 +3,7 @@
   "root": "צהר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "noonday brightness",
   "summary": "Brightness like the light of noon.",
   "words": [
@@ -26,6 +26,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zuhr",
+        "arc-tihara"
       ]
     },
     {
@@ -104,5 +108,37 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage.",
+  "cognates": [
+    {
+      "id": "ar-zuhr",
+      "lang": "ar",
+      "form": "ظُهْر",
+      "translit": "ẓuhr",
+      "gloss": "noon",
+      "relation": "cognate",
+      "note": "The Arabic noun marks the sun’s passage through the meridian. Hebrew ṣ, Arabic ẓ and Aramaic ṭ show the expected correspondence in the words for noon.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1929, n27719, ظُهْرٌ"
+        }
+      ]
+    },
+    {
+      "id": "arc-tihara",
+      "lang": "arc",
+      "form": "טִיהֲרָא",
+      "translit": "ṭihărā",
+      "gloss": "noon",
+      "relation": "cognate",
+      "note": "The saying about lighting a lamp at noon supplies an independent use for the time of day.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "I00318, sense 3, Babylonian Talmud Shabbat 63a"
+        }
+      ]
+    }
+  ]
 }

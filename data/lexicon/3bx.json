@@ -3,7 +3,7 @@
   "root": "עבש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shrivel",
   "summary": "Joel describes seeds shriveling beneath the soil. The dried grain and ruined granaries place the verb in an account of crop failure.",
   "words": [
@@ -32,9 +32,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-abisa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-abisa",
+      "lang": "ar",
+      "form": "عَبِسَ",
+      "translit": "ʿabisa",
+      "gloss": "dry and cake on a surface",
+      "relation": "possible",
+      "note": "Lane records dirt drying on the hand or arm. Klein compares the Arabic verb with the shrivelling in Joel 1:17. The subjects differ and the Hebrew verb occurs only here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1939, n27849, عَبِسَ الوَسَخُ"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "P00076 עבשׁ"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
