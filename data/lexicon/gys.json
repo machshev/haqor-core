@@ -3,7 +3,7 @@
   "root": "גיס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "bandit",
   "summary": "A robber against whom armed force might be sent.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00709"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c00709",
+      "lang": "arc",
+      "form": "גַּיָּיסָא",
+      "translit": "gayyāsā",
+      "gloss": "raiding band, troop",
+      "relation": "cognate",
+      "note": "The Aramaic interpretation of Gad’s blessing speaks of an approaching troop of raiders. Syriac uses the related noun of an individual robber.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גַּיָּיסָא (C00709), Jerusalem Talmud Sotah 8, 23a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

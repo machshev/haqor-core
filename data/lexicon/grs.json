@@ -3,7 +3,7 @@
   "root": "גרס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "crushed grain, groats",
   "summary": "Grain broken into coarse pieces. The firstfruits offering uses crushed fresh grain roasted over the fire.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jarasha"
       ]
     },
     {
@@ -78,6 +81,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-jarasha",
+      "lang": "ar",
+      "form": "جَرَشَ",
+      "translit": "jaraša",
+      "gloss": "grind grain coarsely",
+      "relation": "cognate",
+      "note": "Lane distinguishes coarse grinding from fine milling. The Hebrew noun names the resulting crushed grain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 410, root جرش, جَرَشَهُ (n5538)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

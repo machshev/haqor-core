@@ -3,7 +3,7 @@
   "root": "כבה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "go out",
   "summary": "Of a fire, to cease burning. The priest adds wood to the altar each morning so that its fire will continue.",
   "words": [
@@ -53,9 +53,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-k00048"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k00048",
+      "lang": "arc",
+      "form": "כְּבִי",
+      "translit": "kəḇī",
+      "gloss": "extinguish",
+      "relation": "cognate",
+      "note": "The Aramaic narrative describes a wind putting out a lamp.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּבִי (K00048), Babylonian Talmud Berakhot 60b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

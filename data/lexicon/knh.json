@@ -3,7 +3,7 @@
   "root": "כנה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "give a flattering title",
   "summary": "Elihu refuses to address people with honorifics meant to win their favor.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kunya"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-kunya",
+      "lang": "ar",
+      "form": "كُنْيَة",
+      "translit": "kunya",
+      "gloss": "a surname expressing relationship",
+      "relation": "cognate",
+      "note": "The Arabic noun names a title identifying someone by a family relationship. Hebrew uses the verb for bestowing a title.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3004, root كنى, كُنْيَةٌ (n43146)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "כשר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "prosperity",
   "summary": "כּוֹשָׁרוֹת names prosperity or good fortune, contrasted with the barren place of the rebellious.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kasharu"
       ]
     },
     {
@@ -48,6 +51,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kasharu"
       ]
     },
     {
@@ -75,6 +81,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kasharu"
       ]
     },
     {
@@ -100,5 +109,22 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage. The precise derivation is uncertain."
+  "note": "Drafted for Psalm 68 coverage. The precise derivation is uncertain.",
+  "cognates": [
+    {
+      "id": "akk-kasharu",
+      "lang": "akk",
+      "form": "kašāru",
+      "translit": "kašāru",
+      "gloss": "succeed, accomplish",
+      "relation": "cognate",
+      "note": "The Akkadian verb includes succeeding and bringing something to a satisfactory outcome among its attested meanings.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000043900, kašāru [restore] V"
+        }
+      ]
+    }
+  ]
 }

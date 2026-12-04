@@ -3,7 +3,7 @@
   "root": "הדפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "push",
   "summary": "To thrust a person away. The homicide law distinguishes a fatal shove given in hatred from one given suddenly without hostility.",
   "words": [
@@ -51,9 +51,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-e00143"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-e00143",
+      "lang": "arc",
+      "form": "הֲדַף",
+      "translit": "hădap̄",
+      "gloss": "thrust, push away",
+      "relation": "cognate",
+      "note": "The Job passage uses this verb for driving a man from light into darkness.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הֲדַף (E00143), Targum Job 18.18 and Palestinian Targum Numbers 35.20, 22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

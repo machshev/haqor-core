@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00458"
       ]
     },
     {
@@ -53,10 +56,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00456"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c00458",
+      "lang": "arc",
+      "form": "גּוּפָא",
+      "translit": "gūp̄ā",
+      "gloss": "body, dead body",
+      "relation": "cognate",
+      "note": "The Aramaic noun denotes Saul’s body after his death.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוּפָא (C00458), Targum 1 Samuel 31.10, 12"
+        }
+      ]
+    },
+    {
+      "id": "arc-c00456",
+      "lang": "arc",
+      "form": "גּוּף",
+      "translit": "gūp̄",
+      "gloss": "shut, close",
+      "relation": "cognate",
+      "note": "The verb describes shutting a door and blocking part of an opening.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוּף (C00456), Targum 2 Samuel 13.17–18 and Babylonian Talmud Bava Kamma 105a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

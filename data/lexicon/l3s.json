@@ -3,7 +3,7 @@
   "root": "לעס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "eat",
   "summary": "To take food, including eating at table in someone’s company.",
   "words": [
@@ -46,9 +46,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-l00623"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-l00623",
+      "lang": "sem",
+      "form": "לָעַס",
+      "translit": "lāʿas",
+      "gloss": "Mishnaic Hebrew chew",
+      "relation": "cognate",
+      "note": "The Mishnah gives the concrete example of chewing cumin with the teeth. Syriac uses the verb more broadly for eating.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לָעַס (L00623), Mishnah Shabbat 19.2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

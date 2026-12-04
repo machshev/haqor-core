@@ -3,7 +3,7 @@
   "root": "כדנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "yoke, subject to a yoke",
   "summary": "To bring under a yoke. Paul pictures a return to bondage as taking the yoke again after being set free.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-k00142"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-k00142",
+      "lang": "sem",
+      "form": "כָּדַן",
+      "translit": "kādan",
+      "gloss": "Rabbinic Hebrew yoke, put to work",
+      "relation": "cognate",
+      "note": "The Hebrew example uses the verb for setting a person to work at the mill. Syriac also extends yoking to human subjection.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כָּדַן (K00142), Jerusalem Talmud Kiddushin 1, 61b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

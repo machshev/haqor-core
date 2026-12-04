@@ -3,7 +3,7 @@
   "root": "כפה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "subdue, appease",
   "summary": "To bring anger under control. A discreetly offered gift can quiet fierce wrath.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-k01008"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-k01008",
+      "lang": "arc",
+      "form": "כְּפִי",
+      "translit": "kəp̄ī",
+      "gloss": "bend, force someone to yield",
+      "relation": "cognate",
+      "note": "Aramaic uses this verb of compelling someone to yield. The Hebrew proverb applies the idea of subduing to anger.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּפִי (K01008), Jerusalem Talmud Gittin 1, 43b and Babylonian Talmud Berakhot 56a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

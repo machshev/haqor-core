@@ -3,7 +3,7 @@
   "root": "לאה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "weary",
   "summary": "לאה describes becoming weary or exhausted.",
   "words": [
@@ -72,6 +72,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-l00015"
       ]
     },
     {
@@ -100,8 +103,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-l00015"
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage."
+  "note": "Drafted for Psalm 68 coverage.",
+  "cognates": [
+    {
+      "id": "arc-l00015",
+      "lang": "arc",
+      "form": "לְאִי",
+      "translit": "ləʾī",
+      "gloss": "toil, grow weary",
+      "relation": "cognate",
+      "note": "Joshua speaks of labor spent on land, and Genesis of people exhausting themselves searching for a door.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְאִי (L00015), Targum Joshua 24.13 and Onkelos Genesis 19.11"
+        }
+      ]
+    }
+  ]
 }
