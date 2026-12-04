@@ -3,7 +3,7 @@
   "root": "גבש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "precious crystal",
   "summary": "A valuable stone named alongside coral in the comparison with wisdom. The precise mineral is uncertain.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-gapsu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-gapsu",
+      "lang": "akk",
+      "form": "gapšu",
+      "translit": "gapšu",
+      "gloss": "thick, massive",
+      "relation": "possible",
+      "note": "Klein connects the mineral name with density or mass. The Akkadian word describes a property and does not identify the mineral in Job.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "C00145, גבשׁ."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

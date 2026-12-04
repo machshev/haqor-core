@@ -3,7 +3,7 @@
   "root": "הומ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "roar; tumult",
   "summary": "הום is to roar, resound or become agitated, and מְהוּמָה is the tumult or confusion that results.",
   "words": [
@@ -55,6 +55,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hama"
       ]
     },
     {
@@ -83,6 +86,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hama"
       ]
     },
     {
@@ -109,8 +115,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hama"
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage."
+  "note": "Drafted for Psalm 55 coverage.",
+  "cognates": [
+    {
+      "id": "ar-hama",
+      "lang": "ar",
+      "form": "هام",
+      "translit": "hāma",
+      "gloss": "wander distracted, be frantic",
+      "relation": "possible",
+      "note": "The parallel concerns agitation and disorientation. The Hebrew family also includes the audible tumult of a crowd.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "הום, Arabic hym. Compare Klein E00387."
+        }
+      ]
+    }
+  ]
 }

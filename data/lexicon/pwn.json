@@ -3,7 +3,7 @@
   "root": "פונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be distraught",
   "summary": "A rare description of the sufferer's response to bearing God's terrors since youth. The setting suggests helpless distress, though the precise force of the verb is uncertain.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-afina"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-afina",
+      "lang": "ar",
+      "form": "أفن",
+      "translit": "ʾafina",
+      "gloss": "be helpless, perplexed",
+      "relation": "possible",
+      "note": "The Hebrew form and meaning are uncertain. The comparison presupposes the interpretation of the speaker as distraught.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "Q00220, פון, Psalm 88:16."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

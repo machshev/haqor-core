@@ -3,7 +3,7 @@
   "root": "הות",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "destroy",
   "summary": "הות describes ruinous destruction.",
   "words": [
@@ -32,9 +32,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hawwata"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 62 coverage."
+  "note": "Drafted for Psalm 62 coverage.",
+  "cognates": [
+    {
+      "id": "ar-hawwata",
+      "lang": "ar",
+      "form": "هوّت",
+      "translit": "hawwata",
+      "gloss": "shout at, threaten",
+      "relation": "possible",
+      "note": "Threatening an opponent fits the interpretation of an attack in the psalm. The proposed Arabic sense does not itself entail destruction.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "E00449, הות. Compare HALOT הות, Psalm 62:4."
+        }
+      ]
+    }
+  ]
 }
