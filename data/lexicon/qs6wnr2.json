@@ -3,7 +3,7 @@
   "root": "קסטונרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "guard",
   "summary": "A body of soldiers assigned to secure the tomb.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-kouaistionarios"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-kouaistionarios",
+      "lang": "grc",
+      "form": "κουαιστιωνάριος",
+      "translit": "kouaistiōnarios",
+      "gloss": "official who questions prisoners under torture",
+      "relation": "loan",
+      "note": "The title is independently attested in Syriac. Its use for the tomb guard in Matthew may reflect confusion with the word for a guard detail, as Brock proposes.",
+      "evidence": [
+        {
+          "source": "butts-latin-syriac",
+          "locator": "p. 140, Latin quaestionarius via Greek κουαιστιωνάριος, citing Aphrahat and the Peshitta of Matthew 27–28"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

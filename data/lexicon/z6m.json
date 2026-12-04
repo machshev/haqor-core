@@ -3,7 +3,7 @@
   "root": "זטמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "disputed question",
   "summary": "A matter raised for inquiry or debate. Roman officials use the term of disputes about Jewish teaching and practice.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-zetema"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-zetema",
+      "lang": "grc",
+      "form": "ζήτημα",
+      "translit": "zētēma",
+      "gloss": "question under discussion, matter of dispute",
+      "relation": "loan",
+      "note": "Syriac retains the Greek noun in these proceedings over Jewish law and custom. The word names the disputed issue itself.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ζήτημα, Acts 18:15, 23:29, 25:19 and 26:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

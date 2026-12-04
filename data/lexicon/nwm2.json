@@ -3,7 +3,7 @@
   "root": "נומא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "hold, spread of disease",
   "summary": "The hold a spreading disease gains. With the verb “take,” it describes how destructive teaching will take hold of many people, as gangrene spreads.",
   "words": [
@@ -25,9 +25,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-nome"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-nome",
+      "lang": "grc",
+      "form": "νομή",
+      "translit": "nomē",
+      "gloss": "spread of a destructive process",
+      "relation": "loan",
+      "note": "The Greek phrase νομὴν ἕξει describes how gangrene advances. Syriac takes over the noun for that spread in its own verbal expression.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. νομή, 2 Timothy 2:17. Costaz, Syriac Dictionary, p. 200a, s.v. ܢܘܡܐ"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

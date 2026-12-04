@@ -3,7 +3,7 @@
   "root": "סומפוניה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pipes",
   "summary": "A musical instrument in the ensemble that signals worship of the image. The passage gives no description of its construction.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-symphonia"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-symphonia",
+      "lang": "grc",
+      "form": "συμφωνία",
+      "translit": "symphōnia",
+      "gloss": "concord of sound, music",
+      "relation": "loan",
+      "note": "The Aramaic list uses the Greek musical term. The meaning of the Greek word allows an ensemble or its combined sound. The etymology alone does not identify a particular instrument.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "O00292, s.v. סוּמְפּוֹנְיָה. Compare the Greek musical terminology in Daniel 3:5, 10, 15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
