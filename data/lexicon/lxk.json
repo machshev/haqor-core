@@ -3,7 +3,7 @@
   "root": "לשכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "chamber",
   "summary": "A room in a larger establishment. Samuel brings Saul and his servant into the chamber and seats them at the head of the invited guests.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nskh"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nskh",
+      "lang": "arc",
+      "form": "נשכה",
+      "translit": "nškh",
+      "gloss": "hall, chamber",
+      "relation": "loan",
+      "note": "The Aramaic chamber name agrees most closely with the n-initial Hebrew variant in Nehemiah 13:7. Noonan discusses the forms as a loanword of uncertain ultimate origin. The papyrus itself does not establish that the chamber belonged to a temple.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "nškh, nšktʾ n.f., Imperial Aramaic, Wadi Daliyeh Samaria Papyrus 14"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "pp. 142–143"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

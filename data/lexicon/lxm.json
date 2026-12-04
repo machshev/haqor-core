@@ -3,7 +3,7 @@
   "root": "לשמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "jacinth stone",
   "summary": "The first stone of the breastpiece's third row, traditionally called jacinth. Its mineral identity is uncertain.",
   "words": [
@@ -31,9 +31,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-nsmt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-nsmt",
+      "lang": "egy",
+      "form": "nšm.t",
+      "translit": "nšm.t",
+      "gloss": "green feldspar",
+      "relation": "loan",
+      "note": "Noonan proposes that the Hebrew breastpiece stone takes its name from Egyptian green feldspar, probably amazonite. The precise mineral meant in Exodus is disputed.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "Lemma 88700, Wb 2, 339.19–340.4"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "pp. 143–144"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

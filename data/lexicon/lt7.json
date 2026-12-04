@@ -26,10 +26,33 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mastaku"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-mastaku",
+      "lang": "akk",
+      "form": "maštaku",
+      "translit": "maštaku",
+      "gloss": "chamber",
+      "relation": "possible",
+      "note": "Klein proposes the Akkadian chamber name as a possible source for the wardrobe in 2 Kings 10:22. Neither the medial consonants nor the narrower Hebrew sense match exactly.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000047330, maštaku [chamber] N"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "מֶלְתָּחָה (M02341)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

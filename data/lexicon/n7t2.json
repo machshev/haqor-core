@@ -3,7 +3,7 @@
   "root": "נחתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "garment",
   "summary": "An item of clothing worn on the body.",
   "words": [
@@ -48,9 +48,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nhty"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-nhty",
+      "lang": "arc",
+      "form": "נחתיא",
+      "translit": "nḥtyʾ",
+      "gloss": "garments",
+      "relation": "cognate",
+      "note": "The Palmyrene tariff uses this plural for the wares of clothing sellers. It corresponds to the Syriac garment noun.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "nḥt n.m. clothing, Palmyra Tariff 2.2.57"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

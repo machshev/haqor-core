@@ -3,7 +3,7 @@
   "root": "שבס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "headband, ornament",
   "summary": "An article of finery worn by Zion's daughters, listed between anklets and crescent ornaments. Its exact shape is uncertain.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sbisa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sbisa",
+      "lang": "arc",
+      "form": "שְׁבִיסָא",
+      "translit": "šəbīsā",
+      "gloss": "headband",
+      "relation": "possible",
+      "note": "The Aramaic translator uses the corresponding noun for the Hebrew ornament in the same verse. Dependence on the Hebrew wording is possible.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁבִיסָא (U00125), Targum Jonathan, Isaiah 3:18, plural שביסיא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

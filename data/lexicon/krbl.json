@@ -54,10 +54,33 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-karballatu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-karballatu",
+      "lang": "akk",
+      "form": "karballatu",
+      "translit": "karballatu",
+      "gloss": "pointed cap",
+      "relation": "loan",
+      "note": "Noonan compares the cap in Daniel with the Akkadian term attested in Persian-period records and proposes that both reflect a Scythian garment name.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000056870, karballatu [(pointed) hat] N"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "p. 130"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }
