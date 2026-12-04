@@ -3,7 +3,7 @@
   "root": "תפינימ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "baked portions",
   "summary": "Pieces of a prepared grain offering. The priest brings the portions of the griddle offering in pieces to Yahweh.",
   "words": [
@@ -27,9 +27,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tappinnu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tappinnu",
+      "lang": "akk",
+      "form": "tappinnu",
+      "translit": "tappinnu",
+      "gloss": "a kind of flour or bread",
+      "relation": "loan",
+      "note": "The Akkadian record includes the variant tuppinnu, with the same first vowel as the Hebrew term. The comparison concerns the cereal preparation used in the offering. It does not identify a particular baking method.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000034020, tappinnu [(a kind of flour)] N"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "pp. 223–224, תֻּפִינִים, Akkadian tuppinnu, Šurpu VII 54–55"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

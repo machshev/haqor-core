@@ -3,7 +3,7 @@
   "root": "נפכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "breastpiece gemstone",
   "summary": "The first stone of the breastpiece's second row, traditionally rendered emerald. Its mineral identity is uncertain.",
   "words": [
@@ -31,9 +31,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-mfkat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-mfkat",
+      "lang": "egy",
+      "form": "mfkꜣ.t",
+      "translit": "mfkꜣ.t",
+      "gloss": "turquoise",
+      "relation": "loan",
+      "note": "Noonan compares the later Egyptian form mfk.t. A Neo-Assyrian transcription of an Egyptian place name containing the mineral name also has n rather than m. The identification as turquoise follows this etymology.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "lemma 69410, Wb 2, 56.1–13, the mineral"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "pp. 153–154, נֹפֶךְ, Egyptian mfkꜢ.t"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

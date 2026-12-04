@@ -3,7 +3,7 @@
   "root": "פטש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "garment, trousers",
   "summary": "One of the garments worn by the men thrown into the furnace. The list gives little detail about its cut.",
   "words": [
@@ -28,9 +28,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-petsha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-petsha",
+      "lang": "syc",
+      "form": "ܦܛܫܐ",
+      "translit": "peṭšā",
+      "gloss": "leggings",
+      "relation": "loan",
+      "note": "Ishodad of Merv identifies the garment in Daniel 3:21 as a Persian leg covering. The Syriac usage supports an article of dress worn on the legs, although the precise cut of the biblical garment is uncertain.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 443, ܦܛܫܐ"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "pp. 175–176, Daniel 3:21, Ishodad of Merv on the leg covering"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

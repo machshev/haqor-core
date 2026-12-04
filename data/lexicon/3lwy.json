@@ -3,7 +3,7 @@
   "root": "עלוי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "aloes",
   "summary": "An aromatic substance brought with myrrh by Nicodemus for Jesus’ burial.",
   "words": [
@@ -24,9 +24,61 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mnd-luaia",
+        "gez-l136bbbc1e57c417eb2fd4000cdab21ed",
+        "arc-a01794"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mnd-luaia",
+      "lang": "arc",
+      "form": "ʿluaia",
+      "translit": "ʿluaia",
+      "gloss": "aloe",
+      "relation": "loan",
+      "note": "The Mandaic example describes aloe falling into honey and spoiling it. It attests the circulating plant name but leaves open whether the substance was the same preparation used in John.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 351, ʿluaia, Ginza Right 216:15"
+        }
+      ]
+    },
+    {
+      "id": "gez-l136bbbc1e57c417eb2fd4000cdab21ed",
+      "lang": "gez",
+      "form": "ዐልዋ",
+      "translit": "ʿalwā",
+      "gloss": "aloes",
+      "relation": "loan",
+      "note": "Dillmann compares Syriac ܥܠܘܝ directly and records several Geʿez spellings. John uses the name for the aromatic substance brought with myrrh.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ዐልዋ, Song 4:14 and John 19:39 (TraCES L136bbbc1e57c417eb2fd4000cdab21ed)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L136bbbc1e57c417eb2fd4000cdab21ed"
+        }
+      ]
+    },
+    {
+      "id": "arc-a01794",
+      "lang": "arc",
+      "form": "אַלְוָא",
+      "translit": "ʾalwā",
+      "gloss": "concentrated aloe juice",
+      "relation": "loan",
+      "note": "The Aramaic medical recipe uses the name for a purgative. The shared loanword extends to preparations with different uses and does not establish botanical identity with the aromatic material in John.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַלְוָא (A01794), Babylonian Talmud, Gittin 69b, Arukh reading, printed אילווא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
