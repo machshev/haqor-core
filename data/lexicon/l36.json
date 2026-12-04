@@ -3,7 +3,7 @@
   "root": "לעט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "gulp down",
   "summary": "To swallow food eagerly. Exhausted Esau asks Jacob to feed him some of the red stew.",
   "words": [
@@ -32,9 +32,32 @@
       ],
       "bdb": [
         "l.bu.aa"
+      ],
+      "cognate_ids": [
+        "akk-laatu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-laatu",
+      "lang": "akk",
+      "form": "laʾātu",
+      "translit": "laʾātu",
+      "gloss": "swallow up",
+      "relation": "possible",
+      "note": "Klein compares the Hebrew verb for gulping food with an Akkadian verb for swallowing. ORACC normalizes the final consonant as t, while Klein prints ṭ. That difference limits the certainty of the comparison.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000008750 and dcclt x0058798, laʾātu"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "L00544 לעט"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

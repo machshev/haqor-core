@@ -3,7 +3,7 @@
   "root": "רצא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "run, dart",
   "summary": "To move swiftly. The living beings run out and return with the speed of a flash.",
   "words": [
@@ -32,9 +32,32 @@
       ],
       "bdb": [
         "t.ec.aa"
+      ],
+      "cognate_ids": [
+        "gez-rosa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-rosa",
+      "lang": "gez",
+      "form": "ሮጸ",
+      "translit": "roṣa",
+      "gloss": "run, speed along",
+      "relation": "possible",
+      "note": "Dillmann records the motion of a runner and of lightning, and compares Hebrew רוץ. The link to Ezekiel 1:14 depends on Klein’s analysis of רצא as a variant of רוץ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "L8b029e261c0542679b909ed92715f547, 2 Samuel 18:19–25 and Sirach 35:10"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "T01050 רצא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

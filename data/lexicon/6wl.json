@@ -3,7 +3,7 @@
   "root": "טול",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "cast, throw",
   "summary": "To be cast down or thrown.",
   "words": [
@@ -74,6 +74,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-taltel"
       ]
     },
     {
@@ -96,8 +99,28 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-taltel"
+      ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage.",
+  "cognates": [
+    {
+      "id": "arc-taltel",
+      "lang": "arc",
+      "form": "טַלְטֵל",
+      "translit": "ṭalṭēl",
+      "gloss": "move away, shake, displace",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes moving a lamp, and its noun can denote displacement from home. The comparison is closest to the reduplicated Hebrew forms in Isaiah 22:17. Hebrew also uses the shorter verb for hurling.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "I00491, Babylonian Talmud Shabbat 45a; I00487, Targum Psalm 56:9"
+        }
+      ]
+    }
+  ]
 }

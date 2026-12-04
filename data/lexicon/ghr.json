@@ -31,10 +31,33 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-ghen"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-ghen",
+      "lang": "syc",
+      "form": "ܓܗܢ",
+      "translit": "ghen",
+      "gloss": "stoop, bend down",
+      "relation": "possible",
+      "note": "In the Syriac account Jesus bends down to write on the ground. Klein compares the action with Elijah bending toward the ground. The verbs differ in their final consonant, Syriac n and Hebrew r.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "lexeme 524 GHN, English gloss 864, ethpeel in John 8:8"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "C00258 גהר"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

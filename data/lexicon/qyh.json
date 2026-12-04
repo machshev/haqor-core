@@ -3,7 +3,7 @@
   "root": "קיה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "vomit",
   "summary": "To bring up what one has drunk or eaten. The nations must drink from the cup until they vomit and collapse.",
   "words": [
@@ -32,9 +32,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qaa",
+        "gez-qea"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qaa",
+      "lang": "ar",
+      "form": "قَاءَ",
+      "translit": "qāʾa",
+      "gloss": "vomit",
+      "relation": "cognate",
+      "note": "Jeremiah 25:27 pictures drinkers vomiting. The Arabic verb describes bringing up what one has eaten. Klein identifies Hebrew קיה as a variant of קיא, which accounts for the differing written ending.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2575, n36423, form I; imperfect yaqīʾu"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "S00654 קיה"
+        }
+      ]
+    },
+    {
+      "id": "gez-qea",
+      "lang": "gez",
+      "form": "ቄአ",
+      "translit": "qēʾa",
+      "gloss": "vomit, bring up",
+      "relation": "cognate",
+      "note": "Dillmann compares Hebrew and Arabic and cites the Ethiopic verb both for vomiting food and for bringing up blood.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "L0049ec355d764da5ba40a8a8c4cfbaa1, Proverbs 25:16 and Jsp. p. 302"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

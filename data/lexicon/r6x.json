@@ -48,10 +48,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-retash"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-retash",
+      "lang": "arc",
+      "form": "רְטַשׁ",
+      "translit": "rəṭaš",
+      "gloss": "scatter, dash to pieces",
+      "relation": "cognate",
+      "note": "The Aramaic translator uses the verb where the Hebrew psalm has נפץ for dashing against a rock. This supplies the precise action expressed by רטש in 2 Kings 8:12.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "T00576, intensive stem, Targum Psalm 137:9"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }
