@@ -3,7 +3,7 @@
   "root": "קפדוקיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Cappadocian",
   "summary": "A person from Cappadocia. Cappadocians are among those who hear their own language at Pentecost.",
   "words": [
@@ -25,9 +25,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s01710"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s01710",
+      "lang": "arc",
+      "form": "קַפּוּדְקָיָא",
+      "translit": "qappūḏqāyā",
+      "gloss": "Cappadocian",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַפּוּדְקָיָא (S01710), Jerusalem Talmud Peah 1, 16c and Targum to Genesis 10:14"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

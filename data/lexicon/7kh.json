@@ -3,7 +3,7 @@
   "root": "חכה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "wait, await",
   "summary": "חכה is to wait for someone or something expected.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-h00916"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted from Psalms 32–33 audit."
+  "note": "Drafted from Psalms 32–33 audit.",
+  "cognates": [
+    {
+      "id": "arc-h00916",
+      "lang": "arc",
+      "form": "חכי",
+      "translit": "ḥky",
+      "gloss": "wait",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חכי (H00916), Pesikta, Vezot, p. 196a, the Aramaic image of a hunter waiting for prey"
+        }
+      ]
+    }
+  ]
 }

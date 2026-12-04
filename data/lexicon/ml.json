@@ -3,7 +3,7 @@
   "root": "מל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "speech",
   "summary": "The words a person utters, including the manner of speaking that identifies Peter.",
   "words": [
@@ -28,9 +28,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m01175"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m01175",
+      "lang": "arc",
+      "form": "מִילּוּל",
+      "translit": "millūl",
+      "gloss": "speech",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִילּוּל (M01175), Targum Onkelos to Exodus 4:10 and Targum to Isaiah 6:4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

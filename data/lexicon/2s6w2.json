@@ -3,7 +3,7 @@
   "root": "אסטוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "portico",
   "summary": "A covered walkway, such as the five at Bethesda or Solomon’s portico where Jesus walks in the temple.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01411"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01411",
+      "lang": "arc",
+      "form": "אִיסְטְבָא",
+      "translit": "ʾisṭəḇā",
+      "gloss": "colonnade, portico",
+      "relation": "possible",
+      "note": "The parallel is close in form and function. Jastrow also records the variant איסטוה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיסְטְבָא (A01411), Shabbat 7a, a covered area in front of columns, and Jerusalem Talmud Shabbat 1, 2d"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

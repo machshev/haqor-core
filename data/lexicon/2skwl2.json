@@ -3,7 +3,7 @@
   "root": "אסכולא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lecture hall",
   "summary": "A place used for instruction or discussion. Paul teaches daily in the school of Tyrannus.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-a02450"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-a02450",
+      "lang": "sem",
+      "form": "אִסְכּוֹלִי",
+      "translit": "ʾiskōlī",
+      "gloss": "school",
+      "relation": "loan",
+      "note": "The rabbinic term and the Syriac lecture hall share Greek σχολή.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִסְכּוֹלִי (A02450), Pesikta de-Rav Kahana, Baḥodesh, p. 101b, and Song of Songs Rabbah on 2:5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

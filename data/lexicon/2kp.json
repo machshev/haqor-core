@@ -3,7 +3,7 @@
   "root": "אכפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pressure, urge on",
   "summary": "A burden one person lays on another. Elihu assures Job that his demands will not weigh heavily on him.",
   "words": [
@@ -27,6 +27,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01746",
+        "arc-a01748"
       ]
     },
     {
@@ -76,6 +80,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01746",
+      "lang": "arc",
+      "form": "אַכְפָּא",
+      "translit": "ʾaḵpā",
+      "gloss": "load, weight",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic word denotes the weight exerting pressure.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַכְפָּא (A01746), Bava Batra 69a, stones used to hold sheaves down"
+        }
+      ]
+    },
+    {
+      "id": "arc-a01748",
+      "lang": "arc",
+      "form": "אִכְפַּת",
+      "translit": "ʾiḵpat",
+      "gloss": "burden, care",
+      "relation": "cognate",
+      "note": "Jastrow explicitly compares Hebrew אֶכֶף.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִכְפַּת (A01748), Targum to 1 Chronicles 21:13 and Jerusalem Talmud Sotah 5, 20b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

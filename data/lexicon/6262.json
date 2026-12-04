@@ -3,7 +3,7 @@
   "root": "טאטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sweep away, broom",
   "summary": "Yahweh pictures the destruction of Babylon as sweeping it away. The verb for sweeping and the noun for the broom occur together.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00006"
       ]
     },
     {
@@ -54,9 +57,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00006"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00006",
+      "lang": "arc",
+      "form": "טַאטֵא",
+      "translit": "ṭaʾṭē",
+      "gloss": "sweep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טַאטֵא (I00006), Rosh Hashanah 26b and Megillah 18a, an Aramaic instruction to take the broom and sweep the house"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

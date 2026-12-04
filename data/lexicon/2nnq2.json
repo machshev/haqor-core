@@ -3,7 +3,7 @@
   "root": "אננקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "necessity",
   "summary": "What must happen, as Jesus says of occasions for stumbling.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-a02257"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-a02257",
+      "lang": "sem",
+      "form": "אֲנַנְקֵי",
+      "translit": "ʾănannəkē",
+      "gloss": "of necessity, perforce",
+      "relation": "loan",
+      "note": "The rabbinic adverb preserves a Greek case form of ἀνάγκη, the source of the Syriac noun.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲנַנְקֵי (A02257), Genesis Rabbah 12 and Jerusalem Talmud Berakhot 1, 2d"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "אכלוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "crowd",
   "summary": "A large gathering of people. At Lystra the apostles rush into the crowd to stop the sacrifice.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a00647"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a00647",
+      "lang": "arc",
+      "form": "אוֹכְלוֹזא",
+      "translit": "ʾōḵəlōzā",
+      "gloss": "assembled body of people, levy",
+      "relation": "possible",
+      "note": "Jastrow records the variant אוֹכְלוֹסָא alongside the spelling with z. The latter form complicates the usual comparison to Greek ὄχλος.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹכְלוֹזא (A00647), Bava Batra 8a, Bava Metzia 108a and Targum to 1 Chronicles 12:22"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

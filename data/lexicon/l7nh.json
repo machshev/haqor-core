@@ -3,7 +3,7 @@
   "root": "לחנה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "concubine",
   "summary": "A woman of the royal household distinguished from the king's wives. Both groups drink with him at the feast.",
   "words": [
@@ -36,9 +36,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-l00351"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-l00351",
+      "lang": "arc",
+      "form": "לְחֵינְתָא",
+      "translit": "ləḥēnṯā",
+      "gloss": "concubine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְחֵינְתָא (L00351), Targum Onkelos to Genesis 35:22 and Targum to Judges 8:31"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

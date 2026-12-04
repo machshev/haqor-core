@@ -3,7 +3,7 @@
   "root": "מרח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "spread on, apply",
   "summary": "To smear a substance over a surface. A cake of figs is applied to Hezekiah's boil.",
   "words": [
@@ -76,6 +76,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m02632"
       ]
     },
     {
@@ -99,9 +102,27 @@
             "syriac-boldly"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m02632"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m02632",
+      "lang": "arc",
+      "form": "מְרַח",
+      "translit": "məraḥ",
+      "gloss": "be presumptuous, haughty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַח (M02632), Targum to Proverbs 14:13, variant participle מָרִיחַ"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

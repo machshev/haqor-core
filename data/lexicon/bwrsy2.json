@@ -3,7 +3,7 @@
   "root": "בורסיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tanner",
   "summary": "Someone who works animal hides. Simon the tanner hosts Peter at Joppa.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-b00382"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-b00382",
+      "lang": "sem",
+      "form": "בּוּרְסִי",
+      "translit": "būrsī",
+      "gloss": "rabbinic term for a tanner",
+      "relation": "loan",
+      "note": "Both terms name the occupation expressed by Greek βυρσεύς.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בּוּרְסִי (B00382), Ketubot 77a and Tosefta Kiddushin 2:2, variant בורסי"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

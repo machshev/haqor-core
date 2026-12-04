@@ -3,7 +3,7 @@
   "root": "אספוקלטרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "executioner",
   "summary": "An officer sent to carry out a death sentence. Herod sends him to the prison with orders to bring back John’s head.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01484"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01484",
+      "lang": "arc",
+      "form": "אִיסְפִּקְלָטוֹר",
+      "translit": "ʾispiqlāṭōr",
+      "gloss": "executioner, imperial guardsman",
+      "relation": "loan",
+      "note": "The Roman title passed into both Aramaic traditions and was used for an executioner.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיסְפִּקְלָטוֹר (A01484), Shabbat 108a, the Roman title speculator"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

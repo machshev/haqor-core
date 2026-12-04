@@ -3,7 +3,7 @@
   "root": "לדיקיא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "Laodicean",
   "summary": "Belonging to Laodicea. Paul calls its inhabitants the Laodiceans when he asks that his letter be read in their assembly.",
   "words": [
@@ -24,9 +24,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-l00147"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-l00147",
+      "lang": "sem",
+      "form": "לְדִיקִי",
+      "translit": "ləḏīqī",
+      "gloss": "Mishnaic Hebrew Laodicean",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְדִיקִי (L00147), Mishnah Kelim 26:1, a sandal of Laodicean manufacture"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

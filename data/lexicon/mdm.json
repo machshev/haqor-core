@@ -3,7 +3,7 @@
   "root": "מדמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "something, anything",
   "summary": "Refers to a thing or matter whose identity is unspecified or supplied by the clause that follows.",
   "words": [
@@ -220,9 +220,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-m01096"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-m01096",
+      "lang": "arc",
+      "form": "מֵידַם",
+      "translit": "mēḏam",
+      "gloss": "anything",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מֵידַם (M01096), Targum to Proverbs 27:7, anything bitter"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
