@@ -3,7 +3,7 @@
   "root": "קעד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "kneel",
   "summary": "To lower oneself onto one’s knees, especially in prayer. Peter kneels beside Tabitha before addressing her.",
   "words": [
@@ -38,9 +38,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qaada"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qaada",
+      "lang": "ar",
+      "form": "قَعَدَ",
+      "translit": "qaʿada",
+      "gloss": "sit down, take a seated posture",
+      "relation": "cognate",
+      "note": "Lane records the act of sitting down after standing. The Syriac verb has the narrower sense of lowering oneself onto one's knees.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2544, root قعد, قَعَدَ (n35940)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
