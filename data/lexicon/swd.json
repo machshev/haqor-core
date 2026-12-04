@@ -3,7 +3,7 @@
   "root": "סוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "tags": [
     "speech",
     "assembly"
@@ -70,10 +70,29 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "uga-sd"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-sd",
+      "lang": "uga",
+      "form": "𐎒𐎄",
+      "translit": "sd",
+      "gloss": "possibly a council",
+      "relation": "possible",
+      "note": "The context is fragmentary. The proposed interpretation would correspond to the group of people denoted by Hebrew sōd.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "p. 742, sd, KTU 1.20 I 4"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Psalm 25:14 can emphasize either intimate fellowship or the counsel communicated within it. The covenant made known in the second line supports the latter.\n\nRoot (2026-11-21): Filed under the hollow root סוד: Arabic سَاوَدْتُهُ 'I spoke secretly with him' is under s-w-d (Lane p. 1461), the confidential talk of Psa 25:14 and Pro 11:13. The niphal 'take counsel together' (Psa 2:2 נוֹסְדוּ, Psa 31:14 בְּהִוָּסְדָם), now in ysd.json, may belong here rather than to יסד 'found'."
 }

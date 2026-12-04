@@ -3,7 +3,7 @@
   "root": "סריס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "royal officer",
   "summary": "An officer serving in a royal household. Potiphar is an officer of Pharaoh, as are the cupbearer and baker in the prison narrative.",
   "words": [
@@ -39,9 +39,28 @@
       ],
       "bdb": [
         "o.cn.ad"
+      ],
+      "cognate_ids": [
+        "akk-sha-reshi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-sha-reshi",
+      "lang": "akk",
+      "form": "ša rēši",
+      "translit": "ša rēši",
+      "gloss": "eunuch, court official",
+      "relation": "loan",
+      "note": "The Hebrew court title is generally traced to this Akkadian designation. The title alone does not establish the physical status of an individual official.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000152410, ša rēši [eunuch] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
