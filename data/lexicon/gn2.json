@@ -3,7 +3,7 @@
   "root": "גנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "withdraw, slip away",
   "summary": "To leave without attracting notice. The healed man cannot identify Jesus because Jesus has withdrawn among the crowd.",
   "words": [
@@ -53,9 +53,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-blame"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-blame",
+      "lang": "arc",
+      "form": "ࡂࡅࡍࡉࡀࡍ",
+      "translit": "gunian",
+      "gloss": "blame, scorn",
+      "relation": "cognate",
+      "note": "The Mandaic expression describes casting blame on people. It parallels the Syriac noun for disparaging speech in 2 Corinthians 6:8.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "gunian, Ginza right 259:3, 6 and 277:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

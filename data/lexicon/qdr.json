@@ -3,7 +3,7 @@
   "root": "קדר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalm-35"
   ],
@@ -81,6 +81,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-dark"
       ]
     },
     {
@@ -103,7 +106,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "mand-dark"
+      ]
     },
     {
       "lemma": "קְדֹרַנִּית",
@@ -127,7 +133,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-dark",
+      "lang": "arc",
+      "form": "ࡌࡒࡀࡍࡃࡓࡀࡍ",
+      "translit": "mqandran",
+      "gloss": "dark, black",
+      "relation": "possible",
+      "note": "The Mandaic participle describes dark eyes. It supports comparison with the Hebrew color sense, though its precise meaning is marked uncertain under the participle.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "QDR, panʿel; mqandran, AM 89:4; Par. xxvi 109:1"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 35 coverage."
 }

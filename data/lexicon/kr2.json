@@ -3,7 +3,7 @@
   "root": "כרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be distressed",
   "summary": "To be inwardly troubled. Daniel describes his spirit's response to the visions he has seen.",
   "words": [
@@ -33,6 +33,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-grieve"
       ]
     },
     {
@@ -91,6 +94,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-grieve"
       ]
     },
     {
@@ -110,6 +116,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-grieve"
       ]
     },
     {
@@ -133,9 +142,59 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-grief",
+        "akk-grief"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-grieve",
+      "lang": "arc",
+      "form": "ࡊࡓࡀ",
+      "translit": "kra",
+      "gloss": "grieve, be distressed",
+      "relation": "cognate",
+      "note": "Mandaic uses the verb both of distressing someone and of feeling troubled. This parallels the grief sense of the Aramaic and Syriac verbs.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "KRA I, Ginza right 106:9 and left 43:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-grief",
+      "lang": "arc",
+      "form": "ࡊࡀࡓࡉࡅࡕࡀ",
+      "translit": "kariuta",
+      "gloss": "sorrow, distress",
+      "relation": "cognate",
+      "note": "Both dialects derive an abstract noun in -uta from the verb. The Mandaic text speaks of grief over one's children.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "kariuta, AM 2:20 and 193:7"
+        }
+      ]
+    },
+    {
+      "id": "akk-grief",
+      "lang": "akk",
+      "form": "kūru",
+      "translit": "kūru",
+      "gloss": "grief, depression",
+      "relation": "possible",
+      "note": "Drower and Macuch compare this Akkadian noun with the Aramaic root. The Mandaic noun is a closer parallel to the form of the Syriac abstract.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000069060; Drower and Macuch, KRA I"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

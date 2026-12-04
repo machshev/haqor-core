@@ -3,7 +3,7 @@
   "root": "בזק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lightning flash",
   "summary": "A sudden flash of light. The living beings dart to and fro like lightning.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "b.bb.ab"
+      ],
+      "cognate_ids": [
+        "mand-flash"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-flash",
+      "lang": "arc",
+      "form": "ࡁࡆࡒ",
+      "translit": "bzq",
+      "gloss": "flash forth",
+      "relation": "possible",
+      "note": "The dictionary gives a reflexive use for a flash alongside forms for scattering. Ezekiel's noun occurs only once, and its resemblance to ברק has also been explained as a textual variant.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "BZQ I, ethpeʿel, CP 389:4; cf. Klein B00341"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
