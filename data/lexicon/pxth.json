@@ -3,7 +3,7 @@
   "root": "פשתה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "flax",
   "summary": "A fiber crop damaged by the hail because its stalks had already developed.",
   "words": [
@@ -27,9 +27,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-ptht"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-ptht",
+      "lang": "uga",
+      "form": "𐎔𐎘𐎚",
+      "translit": "pṯt",
+      "gloss": "linen",
+      "relation": "cognate",
+      "note": "Ugaritic names the cloth made from the flax plant.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎔𐎘𐎚, noun (pṯt)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

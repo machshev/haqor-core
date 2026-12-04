@@ -3,7 +3,7 @@
   "root": "חויא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "serpent",
   "summary": "A snake, contrasted with a fish as something a father would give his child.",
   "words": [
@@ -32,9 +32,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hayya"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hayya",
+      "lang": "ar",
+      "form": "حية",
+      "translit": "ḥayya",
+      "gloss": "snake",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic حية, noun (ḥayya)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

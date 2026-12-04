@@ -3,7 +3,7 @@
   "root": "חרדלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mustard",
   "summary": "The plant whose small seed grows large enough to shelter birds.",
   "words": [
@@ -28,9 +28,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-khardal"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-khardal",
+      "lang": "ar",
+      "form": "خردل",
+      "translit": "ḵardal",
+      "gloss": "mustard",
+      "relation": "possible",
+      "note": "The mustard name is shared across Arabic and Aramaic. Its origin is uncertain.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic خردل, noun (ḵardal)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

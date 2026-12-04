@@ -3,7 +3,7 @@
   "root": "טירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "sheepfold; birds",
   "summary": "An enclosure for a flock, entered through a door. Jesus also speaks of bringing sheep from outside this fold. The Syriac טַירָא of the same spelling is the birds, which gorge on the flesh of the slain (Rev 19:21).",
   "words": [
@@ -56,10 +56,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tayr"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-tayr",
+      "lang": "ar",
+      "form": "طير",
+      "translit": "ṭayr",
+      "gloss": "birds collectively",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic طير, noun (ṭayr)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܛܝܪܐ, name"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: טַירָא “bird, fowl” (SEDRA lexeme 1230, root 729 טירא; Rev 19:21). SEDRA files the sheepfold (root 728) and the birds (root 729) under two roots spelled טירא; they share an entry by spelling only, and no link is shown. Arabic ṭayr “birds” (ṭāra “fly”) is a lead for the birds, not checked in Lane."
 }

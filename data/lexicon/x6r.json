@@ -3,7 +3,7 @@
   "root": "שטר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "overseer",
   "summary": "An officer responsible for the work crew. The Israelite overseers answer to Pharaoh's taskmasters for the brick quota.",
   "words": [
@@ -80,9 +80,36 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shatarum"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-shatarum",
+      "lang": "akk",
+      "form": "šaṭārum",
+      "translit": "šaṭārum",
+      "gloss": "written text or inscription",
+      "relation": "loan",
+      "note": "The Syriac document name derives from Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005650, šaṭāru [written document]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian šaṭārum, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܫܛܪܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

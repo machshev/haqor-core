@@ -3,7 +3,7 @@
   "root": "עתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "entreat, answer prayer, be profuse, abundance, fragrance",
   "summary": "To appeal earnestly to God. Isaac pleads with Yahweh on behalf of Rebekah, who has borne no children. A second verb of this spelling describes the profusion of an enemy’s kisses.",
   "words": [
@@ -124,6 +124,9 @@
       ],
       "bdb": [
         "p.go.ab"
+      ],
+      "cognate_ids": [
+        "ar-itr"
       ]
     },
     {
@@ -149,6 +152,29 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-itr",
+      "lang": "ar",
+      "form": "عطر",
+      "translit": "ʕiṭr",
+      "gloss": "perfume",
+      "relation": "possible",
+      "note": "The fragrance sense agrees, but Hebrew has ת where Arabic ṭ would normally correspond to ט.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic عطر, noun (ʕiṭr)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew עתר, noun (atár)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

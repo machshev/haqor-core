@@ -3,7 +3,7 @@
   "root": "אתנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "donkey",
   "summary": "A beast of burden, here the animal named in the prophecy of the king’s entry.",
   "words": [
@@ -24,9 +24,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-atan"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-atan",
+      "lang": "ar",
+      "form": "أتان",
+      "translit": "ʔatān",
+      "gloss": "female donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic أتان, noun (ʔatān)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܐܬܢܐ, noun (ʾăṯānā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "עאדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "festival",
   "summary": "Both forms designate a festival. Matthew speaks of the festival as a time when crowds gather and the governor releases a prisoner.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-id"
       ]
     },
     {
@@ -46,6 +49,28 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-id",
+      "lang": "ar",
+      "form": "عيد",
+      "translit": "ʕīd",
+      "gloss": "festival or feast",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic عيد, noun (ʕīd)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܥܐܕܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

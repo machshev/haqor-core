@@ -3,7 +3,7 @@
   "root": "גבע",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "hill, hill country",
   "summary": "גבעה is a hill or elevated ground. Psalm 65 pictures the hills clothed with flocks and valleys covered with grain.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-gba"
       ]
     },
     {
@@ -99,5 +102,24 @@
       ]
     }
   ],
-  "note": "Proper place spellings גִּבְעָה, גִּבְעוֹן and גֶּבַע, and personal/place name גִּבְעָא, remain omitted from words. The names database marks these records as places, while lexicon name entries accept people, so they require place-name support rather than fabricated person records."
+  "note": "Proper place spellings גִּבְעָה, גִּבְעוֹן and גֶּבַע, and personal/place name גִּבְעָא, remain omitted from words. The names database marks these records as places, while lexicon name entries accept people, so they require place-name support rather than fabricated person records.",
+  "cognates": [
+    {
+      "id": "uga-gba",
+      "lang": "uga",
+      "form": "𐎂𐎁𐎓",
+      "translit": "gbʿ",
+      "gloss": "hill",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎂𐎁𐎓, noun (gbʿ)"
+        }
+      ]
+    }
+  ]
 }

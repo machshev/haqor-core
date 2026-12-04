@@ -3,7 +3,7 @@
   "root": "ערוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wild donkey",
   "summary": "A free-ranging donkey. Yahweh asks who released it from its bonds.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-arda"
       ]
     },
     {
@@ -53,7 +56,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-arda",
+      "lang": "syc",
+      "form": "ܥܪܕܐ",
+      "translit": "ʿardā",
+      "gloss": "wild ass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܥܪܕܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The root spelling is a filing key. Its historical derivation is uncertain."
 }

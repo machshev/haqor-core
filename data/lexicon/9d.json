@@ -3,7 +3,7 @@
   "root": "צד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "catch; gaze at",
   "summary": "Fishermen use nets to catch fish. Jesus’ opponents try to catch him in his words. A Syriac verb of the same spelling is to gaze at (Rev 11:12).",
   "words": [
@@ -63,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-misyada"
       ]
     },
     {
@@ -87,6 +90,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sayyad"
       ]
     },
     {
@@ -141,7 +147,50 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-misyada",
+      "lang": "ar",
+      "form": "مصيدة",
+      "translit": "miṣyada",
+      "gloss": "fishing or hunting net",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic مصيدة, noun (miṣyada)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܡܨܝܕܬܐ, noun (məṣīḏtā)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sayyad",
+      "lang": "ar",
+      "form": "صياد",
+      "translit": "ṣayyād",
+      "gloss": "hunter or fisherman",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic صياد, noun (ṣayyād)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܨܝܕܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: צַדֿ “look at, behold” (SEDRA lexeme 2661, root 1576 צד; Rev 11:12). SEDRA files צָדֿ “catch” and its nouns under root 1590 and the aphel “gaze at” (lexeme 2661) under root 1576, both spelled צד; one entry by spelling, the link not shown."
 }

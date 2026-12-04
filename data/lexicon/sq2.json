@@ -3,7 +3,7 @@
   "root": "סקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sackcloth",
   "summary": "Coarse clothing worn as a sign of mourning or repentance.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-saqq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-saqq",
+      "lang": "gez",
+      "form": "ሠቅ",
+      "translit": "śäḳḳ",
+      "gloss": "sackcloth",
+      "relation": "loan",
+      "note": "The Geʿez word is an early borrowing from Aramaic.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Geʿez ሠቅ, noun (śäḳḳ)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

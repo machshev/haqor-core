@@ -3,7 +3,7 @@
   "root": "זרק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "toss, splash",
   "summary": "Moses throws soot into the air and splashes blood on the people. A related noun names a basin among the altar utensils.",
   "words": [
@@ -44,6 +44,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-zaraqum"
       ]
     },
     {
@@ -73,6 +76,29 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-zaraqum",
+      "lang": "akk",
+      "form": "zarāqum",
+      "translit": "zarāqum",
+      "gloss": "scatter or sprinkle liquid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044440, zarāqu [sprinkle]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian zarāqum, verb"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew זרק, verb (zarák)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

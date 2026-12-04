@@ -3,7 +3,7 @@
   "root": "תחומא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "territory, border",
   "summary": "The district surrounding a place or the limit that marks its extent.",
   "words": [
@@ -48,9 +48,34 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tukhm"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-tukhm",
+      "lang": "ar",
+      "form": "تخم",
+      "translit": "tuḵm",
+      "gloss": "frontier or boundary",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic تخم, noun (tuḵm)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܬܚܘܡܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

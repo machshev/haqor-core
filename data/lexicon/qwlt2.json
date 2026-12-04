@@ -3,7 +3,7 @@
   "root": "קולתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "water jar",
   "summary": "A container for carrying water. The Samaritan woman leaves hers behind when she goes into the city.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qulla"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qulla",
+      "lang": "ar",
+      "form": "قلة",
+      "translit": "qulla",
+      "gloss": "water jug",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic vessel name.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic قلة, noun (qulla)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

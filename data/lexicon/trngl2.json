@@ -3,7 +3,7 @@
   "root": "תרנגלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hen, rooster",
   "summary": "The hen shelters her chicks under her wings. The rooster’s crow marks the time of Peter’s denial.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tarlugallum"
       ]
     },
     {
@@ -51,9 +54,36 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tarlugallum"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tarlugallum",
+      "lang": "akk",
+      "form": "tarlugallum",
+      "translit": "tarlugallum",
+      "gloss": "hen or rooster",
+      "relation": "loan",
+      "note": "Aramaic borrowed the poultry name from Akkadian, which in turn took it from Sumerian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000128780, tarlugallu [rooster]; armep x000052580, tarlugallu [hen]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian tarlugallum, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܬܪܢܓܠܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

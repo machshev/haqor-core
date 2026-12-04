@@ -3,7 +3,7 @@
   "root": "קשׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "libation vessel, writing case",
   "summary": "A gold vessel used with the table for pouring a drink offering.",
   "words": [
@@ -62,9 +62,32 @@
       ],
       "bdb": [
         "s.dn.ac"
+      ],
+      "cognate_ids": [
+        "egy-gstj"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-gstj",
+      "lang": "egy",
+      "form": "gstj",
+      "translit": "gstj",
+      "gloss": "scribe’s palette",
+      "relation": "possible",
+      "note": "The Egyptian palette and the Hebrew writing case are both scribal equipment. Borrowing has been proposed.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Egyptian gstj, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew קסת, noun (késet)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "ידד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "beloved",
   "summary": "ידיד describes one who is beloved. Psalm 60 asks Yahweh to save his beloved ones.",
   "words": [
@@ -27,6 +27,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wadud",
+        "syc-yaddida"
       ]
     },
     {
@@ -82,7 +86,36 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-wadud",
+      "lang": "ar",
+      "form": "ودود",
+      "translit": "wadūd",
+      "gloss": "affectionate or loving",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic ودود, adj (wadūd)"
+        }
+      ]
+    },
+    {
+      "id": "syc-yaddida",
+      "lang": "syc",
+      "form": "ܝܕܝܕܐ",
+      "translit": "yaddīḏā",
+      "gloss": "beloved or dear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܝܕܝܕܐ, adj (yaddīḏā)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for coverage of Psa.45.1; cognate research remains open."
 }

@@ -3,7 +3,7 @@
   "root": "נגל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "sickle",
   "summary": "A curved cutting tool held by a reaper. The one wielding it at harvest is paired with the sower in Babylon. The Syriac מַגַּלתָֿא is the sickle of the harvest of the earth (Rev 14:14–19).",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-minjal"
       ]
     },
     {
@@ -107,7 +110,27 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-minjal",
+      "lang": "ar",
+      "form": "منجل",
+      "translit": "minjal",
+      "gloss": "sickle",
+      "relation": "possible",
+      "note": "The terms agree in form and use. Borrowing into Arabic from Aramaic has also been proposed.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic منجل, noun (minjal)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew מגל, noun (magál)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: מַגַּלתָֿא “sickle” (SEDRA lexeme 3537, root 1018 מגלא; Rev 14:14, 14:15, 14:16, 14:17, 14:18, 14:19). Two Syriac forms are entered: מַגּלָא (Gospels) and מַגַּלתָֿא (Revelation), SEDRA lexemes of their own."
 }

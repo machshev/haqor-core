@@ -3,7 +3,7 @@
   "root": "אבובא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pipe, flute",
   "summary": "A wind instrument that sounds when blown. Paul pairs the flute with a plucked instrument to illustrate the need for distinct notes.",
   "words": [
@@ -24,9 +24,36 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ebbu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ebbu",
+      "lang": "akk",
+      "form": "ebbūbum",
+      "translit": "ebbūbum",
+      "gloss": "flute or reed pipe",
+      "relation": "loan",
+      "note": "Aramaic borrowed the Akkadian name of the instrument.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000066720, ebbūbu [flute]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian ebbūbum, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܐܒܘܒܐ, noun (ʾabbūḇā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

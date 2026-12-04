@@ -3,7 +3,7 @@
   "root": "אשפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "quiver, enchanter",
   "summary": "The case that holds a warrior’s arrows. It rattles against the warhorse as the rider goes into battle. Hebrew אַשָּׁף and Aramaic אָשַׁף name court specialists in Daniel. The verses give no clear connection between their title and the quiver.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-uthpt"
       ]
     },
     {
@@ -99,6 +102,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-uthpt",
+      "lang": "uga",
+      "form": "𐎜𐎘𐎔𐎚",
+      "translit": "ủṯpt",
+      "gloss": "arrow quiver",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎜𐎘𐎔𐎚, noun (ủṯpt)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

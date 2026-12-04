@@ -3,7 +3,7 @@
   "root": "צהב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "yellow",
   "summary": "The color of hair growing in a lesion of the scalp or beard. The priest looks for thin yellow hair when he examines the affected area.",
   "words": [
@@ -34,6 +34,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ashab"
       ]
     },
     {
@@ -64,6 +67,24 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ashab",
+      "lang": "ar",
+      "form": "أصهب",
+      "translit": "ʔaṣhab",
+      "gloss": "yellowish or reddish in colour",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic أصهب, adj (ʔaṣhab)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

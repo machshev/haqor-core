@@ -3,7 +3,7 @@
   "root": "פתורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "table",
   "summary": "A raised surface for food or for the business of exchanging money.",
   "words": [
@@ -36,9 +36,36 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-pashshurum"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-pashshurum",
+      "lang": "akk",
+      "form": "paššūrum",
+      "translit": "paššūrum",
+      "gloss": "dining or offering table",
+      "relation": "loan",
+      "note": "The Aramaic table name comes through Akkadian from Sumerian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000013980, paššūru [table]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian paššūrum, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܦܬܘܪܐ, noun (pāṯūrā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

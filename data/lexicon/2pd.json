@@ -3,7 +3,7 @@
   "root": "אפד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "ephod and its fastening",
   "summary": "The ephod is fitted to the priest with its woven band. The verb describes fastening it on Aaron. In the Syriac of Revelation the one like a son of man is clothed in an ephod.",
   "words": [
@@ -65,6 +65,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-ipd"
       ]
     },
     {
@@ -122,10 +125,29 @@
             "ephod"
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-ipd"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-ipd",
+      "lang": "uga",
+      "form": "𐎛𐎔𐎄",
+      "translit": "ỉpd",
+      "gloss": "garment, possibly a tunic",
+      "relation": "possible",
+      "note": "The Ugaritic word names a garment. Its precise cut and function are uncertain.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎛𐎔𐎄, noun (ỉpd)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: אַפֻֿודָֿא “ephod” (SEDRA lexeme 246, root 183 אפודא; Rev 1:13). The Greek of Rev 1:13 has ποδήρης, the full-length robe, which the Septuagint uses for אֵפוֹד in Exo 25:7 and 35:9 and for מְעִיל in Exo 28:4; the Syriac names the ephod."
 }

@@ -3,7 +3,7 @@
   "root": "סרנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "Philistine lord",
   "summary": "The ruler of a Philistine city. Joshua counts five such rulers and identifies each by his city.",
   "words": [
@@ -46,9 +46,27 @@
       ],
       "bdb": [
         "o.cn.af"
+      ],
+      "cognate_ids": [
+        "syc-sarna"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-sarna",
+      "lang": "syc",
+      "form": "ܣܪܢܐ",
+      "translit": "sarnā",
+      "gloss": "axle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܣܪܢܐ, noun (sarnā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

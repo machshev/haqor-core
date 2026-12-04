@@ -3,7 +3,7 @@
   "root": "קדח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fever, gemstone",
   "summary": "A feverish illness. In the covenant warning it accompanies wasting disease in a description of failing eyesight and ebbing life.",
   "words": [
@@ -54,6 +54,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qadaha"
       ]
     },
     {
@@ -79,6 +82,28 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qadaha",
+      "lang": "ar",
+      "form": "قدح",
+      "translit": "qadaḥa",
+      "gloss": "kindle a fire or strike a spark",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic قدح, verb (qadaḥa)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew קדח, verb (kadákh)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

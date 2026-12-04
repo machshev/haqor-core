@@ -3,7 +3,7 @@
   "root": "עסב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "plant",
   "summary": "The young growth that appears above the soil after sowing.",
   "words": [
@@ -24,9 +24,34 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ushb"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ushb",
+      "lang": "ar",
+      "form": "عشب",
+      "translit": "ʕušb",
+      "gloss": "fresh herbage",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic عشب, noun (ʕušb)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܥܣܒܐ, noun (ʕesbā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

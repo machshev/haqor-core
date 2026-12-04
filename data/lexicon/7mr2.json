@@ -3,7 +3,7 @@
   "root": "חמרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "leaven",
   "summary": "A fermenting agent mixed into dough. Jesus also uses it as an image of an influence that spreads.",
   "words": [
@@ -37,9 +37,34 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-khamira"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-khamira",
+      "lang": "ar",
+      "form": "خميرة",
+      "translit": "ḵamīra",
+      "gloss": "yeast or leaven",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic خميرة, noun (ḵamīra)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܚܡܝܪܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "שישלתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "chain",
   "summary": "A restraint made of linked pieces. Even the chains used on the man among the tombs cannot hold him.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-silsila"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-silsila",
+      "lang": "ar",
+      "form": "سلسلة",
+      "translit": "silsila",
+      "gloss": "chain",
+      "relation": "loan",
+      "note": "Arabic borrowed the Aramaic chain name.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic سلسلة, noun (silsila)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

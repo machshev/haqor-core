@@ -3,7 +3,7 @@
   "root": "גזע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stump",
   "summary": "The stock of a tree left in the soil. Even when it appears dead, water may bring forth new shoots.",
   "words": [
@@ -27,9 +27,46 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jidh",
+        "syc-guza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-jidh",
+      "lang": "ar",
+      "form": "جذع",
+      "translit": "jiḏʕ",
+      "gloss": "trunk or stock of a tree",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ",
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic جذع, noun (jiḏʕ)"
+        }
+      ]
+    },
+    {
+      "id": "syc-guza",
+      "lang": "syc",
+      "form": "ܓܘܙܥܐ",
+      "translit": "gūzʿā",
+      "gloss": "tree trunk or stump",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܓܘܙܥܐ, noun (gūzʿā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

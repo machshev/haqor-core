@@ -3,7 +3,7 @@
   "root": "זקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wineskin",
   "summary": "A skin container for wine that may burst if old and filled with new wine.",
   "words": [
@@ -24,9 +24,35 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ziqq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ziqq",
+      "lang": "ar",
+      "form": "زق",
+      "translit": "ziqq",
+      "gloss": "wineskin",
+      "relation": "loan",
+      "note": "Arabic received the wineskin name from Aramaic.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic زق, noun (ziqq)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܙܩܐ, noun (zeqqā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

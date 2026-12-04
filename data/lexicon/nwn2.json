@@ -3,7 +3,7 @@
   "root": "נונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fish",
   "summary": "An animal caught in the water and eaten as food.",
   "words": [
@@ -48,9 +48,36 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nunum"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-nunum",
+      "lang": "akk",
+      "form": "nūnum",
+      "translit": "nūnum",
+      "gloss": "fish",
+      "relation": "possible",
+      "note": "Akkadian is a proposed source of the Aramaic fish name. The direction of transmission is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000001430, nūnu [fish]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian nūnum, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܢܘܢܐ, name (nūnē)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

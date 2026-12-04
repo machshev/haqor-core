@@ -3,7 +3,7 @@
   "root": "צמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fasting",
   "summary": "The practice of going without food, paired with prayer.",
   "words": [
@@ -24,9 +24,34 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sawm"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sawm",
+      "lang": "ar",
+      "form": "صوم",
+      "translit": "ṣawm",
+      "gloss": "fasting",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic صوم, noun (ṣawm)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܨܘܡܐ, noun (ṣawmā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

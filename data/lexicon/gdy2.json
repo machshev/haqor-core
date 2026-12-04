@@ -3,7 +3,7 @@
   "root": "גדיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "goat",
   "summary": "An animal separated from the sheep by a shepherd in the picture of judgment.",
   "words": [
@@ -28,9 +28,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jady"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-jady",
+      "lang": "ar",
+      "form": "جدي",
+      "translit": "jady",
+      "gloss": "young male goat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic جدي, noun (jady)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܓܕܝܐ, name (gaḏyā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

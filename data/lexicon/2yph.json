@@ -3,7 +3,7 @@
   "root": "איפה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "where?, ephah measure",
   "summary": "Asks for a location. Joseph asks where his brothers are tending the flock. The similarly spelled ephah is a measure of dry goods.",
   "words": [
@@ -48,9 +48,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-jpt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-jpt",
+      "lang": "egy",
+      "form": "jpt",
+      "translit": "jpt",
+      "gloss": "unit of dry capacity",
+      "relation": "loan",
+      "note": "Egyptian supplies the name of the Hebrew dry measure.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Egyptian jpt, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew איפה, noun (efá)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

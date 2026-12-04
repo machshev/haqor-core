@@ -3,7 +3,7 @@
   "root": "שבתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "dill",
   "summary": "An herb mentioned alongside mint and cumin in the payment of tithes.",
   "words": [
@@ -25,9 +25,35 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shibithth"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shibithth",
+      "lang": "ar",
+      "form": "شبث",
+      "translit": "šibiṯṯ",
+      "gloss": "dill",
+      "relation": "loan",
+      "note": "Arabic received the herb name through Aramaic.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic شبث, noun (šibiṯṯ)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܫܒܬܐ, noun (šəḇettā)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

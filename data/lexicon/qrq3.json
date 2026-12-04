@@ -3,7 +3,7 @@
   "root": "קרקע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "floor",
   "summary": "The ground surface inside a building. The priest takes dust from the floor of the tabernacle.",
   "words": [
@@ -27,9 +27,35 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-qaqqarum"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-qaqqarum",
+      "lang": "akk",
+      "form": "qaqqarum",
+      "translit": "qaqqarum",
+      "gloss": "earth or ground",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000002540, qaqqaru [ground]"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Akkadian qaqqarum, noun"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew קרקע, noun (karká)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

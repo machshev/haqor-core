@@ -3,7 +3,7 @@
   "root": "פרוגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "chick",
   "summary": "A young bird gathered beneath its mother’s wings.",
   "words": [
@@ -24,9 +24,31 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-farruj"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-farruj",
+      "lang": "ar",
+      "form": "فروج",
+      "translit": "farrūj",
+      "gloss": "chick",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Arabic فروج, noun (farrūj)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Classical Syriac ܦܪܘܓܐ, noun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
