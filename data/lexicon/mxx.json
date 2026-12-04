@@ -3,7 +3,7 @@
   "root": "משש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "feel, search by touch",
   "summary": "To identify someone by touch. Isaac feels Jacob’s arms when he doubts the identity of the son standing before him.",
   "words": [
@@ -57,9 +57,28 @@
       ],
       "bdb": [
         "m.dz.aa"
+      ],
+      "cognate_ids": [
+        "ar-massa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-massa",
+      "lang": "ar",
+      "form": "مَسَّ",
+      "translit": "massa",
+      "gloss": "touch, feel with the hand",
+      "relation": "cognate",
+      "note": "Lane identifies physical contact with the hand, as in Isaac's examination of Jacob's arms.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2711, root مس, مَسَّهُ (n38541)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

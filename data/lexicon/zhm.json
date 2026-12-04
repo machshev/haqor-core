@@ -3,7 +3,7 @@
   "root": "זהמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "find loathsome",
   "summary": "To cause something to be repulsive. Job describes a sick man whose life finds bread loathsome, even food he once desired.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zaham"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-zaham",
+      "lang": "ar",
+      "form": "زَهَمٌ",
+      "translit": "zaham",
+      "gloss": "foul odor of a carcass",
+      "relation": "possible",
+      "note": "The Arabic noun supplies a concrete source of revulsion. In Job the sick man finds food repulsive without any statement about its smell.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1263, root زهم, زَهَمٌ (n18331)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

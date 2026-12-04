@@ -3,7 +3,7 @@
   "root": "שאג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "roar",
     "speech"
@@ -39,6 +39,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-thaaja"
       ]
     },
     {
@@ -64,10 +67,29 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-thaaja"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-thaaja",
+      "lang": "ar",
+      "form": "ثَأَجَ",
+      "translit": "ṯaʾaja",
+      "gloss": "cry out, bleat (of sheep)",
+      "relation": "cognate",
+      "note": "The consonants correspond across the two languages, including Arabic ṯ alongside Hebrew š. Each language applies the word to the cry of an animal, though the animals differ.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "ثأج, with the verbal noun ثُؤَاج for a sheep's cry"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": ""
 }

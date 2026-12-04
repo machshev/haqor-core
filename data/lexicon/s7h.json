@@ -3,7 +3,7 @@
   "root": "סחה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "offscouring, scrape away",
   "summary": "Filth swept away as waste. Paired with refuse, the word describes what the people have been made in the eyes of other nations.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-saha-scrape"
       ]
     },
     {
@@ -54,9 +57,28 @@
       ],
       "bdb": [
         "o.ax.aa"
+      ],
+      "cognate_ids": [
+        "ar-saha-scrape"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-saha-scrape",
+      "lang": "ar",
+      "form": "سَحَا",
+      "translit": "saḥā",
+      "gloss": "scrape off, clear away",
+      "relation": "cognate",
+      "note": "Lane gives the example of scraping clay from the ground. The Hebrew noun denotes what is left as scrapings or refuse.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1322, root سحو َند سحى, سَحَا الطِّينَ (n19169)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "הזה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "dream, doze",
   "summary": "To lie in a state of drowsy inattention. The watchmen are pictured as dogs that love sleep and fail to raise the alarm.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hadha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hadha",
+      "lang": "ar",
+      "form": "هَذَى",
+      "translit": "haḏā",
+      "gloss": "rave, talk deliriously",
+      "relation": "possible",
+      "note": "The Arabic verb concerns disordered speech, sometimes during illness. In Isaiah the Hebrew describes inattentive watchmen lying down. The proposed kinship does not establish that they are speaking.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3042, root هذى, هَذَى (n44272)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

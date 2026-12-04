@@ -3,7 +3,7 @@
   "root": "נשל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "take off",
   "summary": "To remove something worn. Moses is told to take his sandals off his feet on holy ground.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-nasala"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-nasala",
+      "lang": "ar",
+      "form": "نَسَلَ",
+      "translit": "nasala",
+      "gloss": "fall away, shed hair or feathers",
+      "relation": "cognate",
+      "note": "Arabic attests both the material coming off and the action of shedding it. Hebrew uses the verb for removing a sandal or an iron head coming off its handle.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "نسل, on wool, hair and feathers falling off and being shed"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

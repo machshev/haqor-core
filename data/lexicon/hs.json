@@ -3,7 +3,7 @@
   "root": "הס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "hush",
   "summary": "To quiet a crowd. Caleb stills the people before addressing them.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hus"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hus",
+      "lang": "ar",
+      "form": "هُسْ",
+      "translit": "hus",
+      "gloss": "hush, be quiet!",
+      "relation": "possible",
+      "note": "Both interjections command silence. Their imitative form also permits independent development.",
+      "evidence": [
+        {
+          "source": "cairo-arabic-academy",
+          "locator": "هُسْ, command addressed to someone to be silent"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

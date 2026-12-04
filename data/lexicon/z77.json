@@ -3,7 +3,7 @@
   "root": "זחח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "come loose",
   "summary": "To slip out of position. The blue cord keeps the breastpiece from pulling away from the ephod.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zahha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-zahha",
+      "lang": "ar",
+      "form": "زَحَّ",
+      "translit": "zaḥḥa",
+      "gloss": "move away, push out of place",
+      "relation": "cognate",
+      "note": "The Arabic transitive verb describes displacing an object. Exodus uses the Hebrew verb for the breastpiece coming out of position.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1218, root زح, زَحَّهُ (n17512)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

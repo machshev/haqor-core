@@ -3,7 +3,7 @@
   "root": "וזר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "guilty",
   "summary": "Responsible for wrongdoing. A guilty person's twisted path is set beside the upright conduct of the innocent.",
   "words": [
@@ -26,9 +26,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wazir-bearer"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-wazir-bearer",
+      "lang": "ar",
+      "form": "وَازِرٌ",
+      "translit": "wāzir",
+      "gloss": "one who bears guilt",
+      "relation": "possible",
+      "note": "The participle describes someone bearing a burden of sin. It offers a parallel to the rare Hebrew adjective in Proverbs 21:8.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2939, root وزر, وَازِرٌ (n41908)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
