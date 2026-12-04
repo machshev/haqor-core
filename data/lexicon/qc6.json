@@ -3,7 +3,7 @@
   "root": "קשׂט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "kesitah, unit of payment",
   "summary": "A unit in which a purchase price is reckoned. Jacob pays one hundred kesitahs for the parcel where he pitches his tent.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "s.do.ab"
+      ],
+      "cognate_ids": [
+        "ar-qist"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qist",
+      "lang": "ar",
+      "form": "قِسْط",
+      "translit": "qisṭ",
+      "gloss": "assigned share, measure",
+      "relation": "possible",
+      "note": "Arabic uses the word for a share and for a measure. A measured quantity is a possible basis for the Hebrew payment term. The Arabic measure gives no conversion for the biblical unit.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "قسط, n35637. Compare HALOT, קְשִׂיטָה, on Levy's proposal."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

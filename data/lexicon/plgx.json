@@ -3,7 +3,7 @@
   "root": "פלגש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "concubine",
   "summary": "A woman who is a man’s partner with a status distinct from that of his principal wife. Timna is called Eliphaz’s concubine and bears his son Amalek.",
   "words": [
@@ -39,9 +39,28 @@
       ],
       "bdb": [
         "q.bl.ag"
+      ],
+      "cognate_ids": [
+        "grc-pallakis"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-pallakis",
+      "lang": "grc",
+      "form": "παλλακίς",
+      "translit": "pallakís",
+      "gloss": "concubine",
+      "relation": "loan",
+      "note": "The words denote the same relationship and have been compared as borrowings. The source language and the path into Hebrew remain disputed.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "פִּילֶגֶשׁ, comparing Greek πάλλαξ and παλλακίς and Latin pellex, with discussion by Rabin, JJS 25 (1974), pp. 353–364."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

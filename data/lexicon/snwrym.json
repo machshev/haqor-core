@@ -3,7 +3,7 @@
   "root": "סנורימ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "blinding, blindness",
   "summary": "A loss of sight that prevents someone from finding the way. The men struck outside Lot’s house exhaust themselves looking for the door.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "o.bw.ai"
+      ],
+      "cognate_ids": [
+        "arc-sanwer"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sanwer",
+      "lang": "arc",
+      "form": "סַנְוֵור",
+      "translit": "sanwēr",
+      "gloss": "dazzle, blind",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes blinding people in a passage whose Hebrew uses a different expression. This supports the sense independently of Genesis 19.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O01200, Targum Pseudo-Jonathan Numbers 16:14. Compare HALOT, סַנְוֵרִים."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

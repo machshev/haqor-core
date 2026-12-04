@@ -3,7 +3,7 @@
   "root": "טטפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "frontlets",
   "summary": "Something worn between the eyes, an image paired with a sign on the hand to recall the departure from Egypt.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-totaphta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-totaphta",
+      "lang": "arc",
+      "form": "טוֹטֶפְתָּא",
+      "translit": "ṭōṭep̄tāʾ",
+      "gloss": "ornament, bracelet, phylactery",
+      "relation": "cognate",
+      "note": "The Aramaic term translates different Hebrew words for Saul's arm ornament and Ezekiel's headwear. Its application to something worn on the body extends beyond translations of the command in Exodus.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "I00150, Targum Jonathan 2 Samuel 1:10 and Ezekiel 24:17, 23. Compare HALOT, טוֹטָפוֹת."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "נולו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "refuse heap",
   "summary": "A place for rubbish. Under the decree an offender's house is to be reduced to such a heap.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-newalita"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-newalita",
+      "lang": "arc",
+      "form": "נְוָלִיתָא",
+      "translit": "nəwālīṯāʾ",
+      "gloss": "dunghill, refuse heap",
+      "relation": "cognate",
+      "note": "Jewish Aramaic has an expanded noun for the same kind of refuse heap. The source of the Biblical Aramaic form remains uncertain.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "Biblical Aramaic נְוָלוּ, citing Dalman, Wörterbuch p. 266b and Beyer, Aramäische Texte p. 634 for Jewish Aramaic נווליתא."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
