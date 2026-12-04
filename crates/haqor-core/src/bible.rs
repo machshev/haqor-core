@@ -1242,6 +1242,14 @@ pub struct IdiomOccurrence {
     pub positions: Vec<u16>,
 }
 
+/// One [`Idiom`] used in a verse of a chapter, as the reader marks it.
+#[derive(Debug, Clone, PartialEq)]
+pub struct VerseIdiom {
+    pub idiom_id: u32,
+    pub expression: String,
+    pub occurrence: IdiomOccurrence,
+}
+
 /// How [`Bible::idioms`] orders its idioms.
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq)]
 pub enum IdiomOrder {
@@ -6123,6 +6131,41 @@ impl Bible {
         Ok(idioms)
     }
 
+    /// The idioms used in one chapter, verse by verse in reading order, for
+    /// the reader to mark. Empty for a chapter without any, and for a
+    /// database built before the tables existed.
+    pub fn chapter_idioms(&self, book: u8, chapter: u8) -> rusqlite::Result<Vec<VerseIdiom>> {
+        if !self.has_table("idiom")? {
+            return Ok(Vec::new());
+        }
+        self.db
+            .prepare_cached(
+                "SELECT o.idiom, i.expression, o.ref, o.hebrew, o.meaning, o.positions \
+                 FROM data.idiom_occurrence o JOIN data.idiom i ON i.id = o.idiom \
+                 WHERE o.ref BETWEEN ?1 AND ?2 ORDER BY o.ref, o.rowid",
+            )?
+            .query_map(
+                [pack_ref(book, chapter, 0), pack_ref(book, chapter, 255)],
+                |row| {
+                    let positions: String = row.get(5)?;
+                    Ok(VerseIdiom {
+                        idiom_id: row.get(0)?,
+                        expression: row.get(1)?,
+                        occurrence: IdiomOccurrence {
+                            verse: VerseRef::unpack(row.get(2)?),
+                            hebrew: row.get(3)?,
+                            meaning: row.get(4)?,
+                            positions: positions
+                                .split_whitespace()
+                                .filter_map(|p| p.parse().ok())
+                                .collect(),
+                        },
+                    })
+                },
+            )?
+            .collect()
+    }
+
     /// How many idioms [`Bible::idioms`] would list for `filter` without a
     /// limit, for a caller paging through them.
     pub fn idiom_count(&self, filter: &IdiomFilter) -> rusqlite::Result<u32> {
@@ -9820,6 +9863,21 @@ mod tests {
                 .flat_map(|i| &i.occurrences)
                 .all(|o| o.verse.book == 35 && !o.positions.is_empty())
         );
+
+        // A chapter's idioms come verse by verse, each with its words.
+        let chapter = bible.chapter_idioms(35, 11).unwrap();
+        assert!(
+            chapter
+                .windows(2)
+                .all(|w| w[0].occurrence.verse.verse <= w[1].occurrence.verse.verse)
+        );
+        let forces = chapter
+            .iter()
+            .find(|i| i.expression == "arms from a ruler")
+            .unwrap();
+        assert_eq!(forces.occurrence.verse.verse, 31);
+        assert_eq!(forces.occurrence.positions, [0, 1]);
+        assert!(bible.chapter_idioms(40, 1).unwrap().is_empty());
     }
 
     #[test]
