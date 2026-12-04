@@ -3,7 +3,7 @@
   "root": "ספרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shore",
   "summary": "The edge of the water where people stand or a boat comes to land.",
   "words": [
@@ -29,9 +29,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-separ"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-separ",
+      "lang": "arc",
+      "form": "סְפַר",
+      "translit": "səp̄ar",
+      "gloss": "border, shore",
+      "relation": "cognate",
+      "note": "The phrase for the seashore gives a direct parallel for the Syriac noun.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O01420, Targum Onkelos Genesis 49:13, ספר ימא."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

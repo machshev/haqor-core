@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-ka",
+      "lang": "arc",
+      "form": "כָּא",
+      "translit": "kāʾ",
+      "gloss": "here, now",
+      "relation": "cognate",
+      "note": "The Aramaic adverb preserves the spatial sense seen in Biblical Aramaic “thus far”. Hebrew uses the corresponding demonstrative for manner.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "K00003, Targum Onkelos Genesis 22:5 and Targum Job 38:11. Compare Klein K00131."
+        }
+      ]
+    }
+  ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "thus, like this",
@@ -10,7 +26,7 @@
   "tags": [
     "comparison"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "words": [
     {
       "gloss": "thus, like this",
@@ -29,6 +45,9 @@
           "gloss": "thus, like this",
           "id": "like-this"
         }
+      ],
+      "cognate_ids": [
+        "arc-ka"
       ]
     },
     {
@@ -51,6 +70,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ka"
       ]
     }
   ],

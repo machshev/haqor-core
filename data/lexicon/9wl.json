@@ -2,7 +2,7 @@
   "id": "9wl",
   "root": "צול",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "depth, hollow",
   "summary": "The sea’s depths cover Pharaoh’s forces and engulf the speaker in Psalm 69. Zechariah uses a related form for the low ground where myrtle trees grow.",
   "words": [
@@ -42,6 +42,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mesulta"
       ]
     },
     {
@@ -64,6 +67,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mesulta"
       ]
     },
     {
@@ -86,11 +92,30 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mesulta"
       ]
     }
   ],
   "note": "The spelling varies between the water passages. The separate key r.bb.ad distinguishes the landform in Zechariah. A direct equivalent for both settings has yet to be established.",
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mesulta",
+      "lang": "arc",
+      "form": "מְצוּלְתָּא",
+      "translit": "məṣūltā",
+      "gloss": "depth, glen",
+      "relation": "cognate",
+      "note": "The Aramaic noun includes both water depths and depressions in the landscape.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M02291, Targum Job 41:23, Exodus 15:5 and Psalms 88:7."
+        }
+      ]
+    }
+  ],
   "created": "2026-11-19",
   "doctrine": []
 }

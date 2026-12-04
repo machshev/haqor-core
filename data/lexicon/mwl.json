@@ -3,7 +3,7 @@
   "root": "מול",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "circumcise, be circumcised, opposite",
   "summary": "To remove the foreskin. Abraham circumcises the males of his household as commanded. As a preposition מוּל describes a facing position.",
   "words": [
@@ -97,6 +97,9 @@
       ],
       "bdb": [
         "m.az.aa"
+      ],
+      "cognate_ids": [
+        "arc-mehal"
       ]
     },
     {
@@ -153,9 +156,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mehal"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mehal",
+      "lang": "arc",
+      "form": "מְהַל",
+      "translit": "məhal",
+      "gloss": "circumcise",
+      "relation": "cognate",
+      "note": "Jewish Aramaic has medial h in the verb. The comparison concerns circumcision.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M00367, Yebamot 71b and 72a. Compare Klein M00906."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

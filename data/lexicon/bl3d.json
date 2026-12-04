@@ -3,7 +3,7 @@
   "root": "בלעד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "apart from",
   "summary": "Marks the person or thing whose involvement is essential or excepted.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-blad"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-blad",
+      "lang": "arc",
+      "form": "בלעד",
+      "translit": "blʿd",
+      "gloss": "except, without",
+      "relation": "cognate",
+      "note": "The Nabataean burial inscription uses the preposition to introduce an exception conditional on producing a document.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "blʿd, preposition, Nabataean Tomb Inscription 16:9."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

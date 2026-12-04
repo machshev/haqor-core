@@ -3,7 +3,7 @@
   "root": "שפה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "bare height",
   "summary": "An exposed rise to which Balaam goes in expectation of meeting Yahweh.",
   "words": [
@@ -76,9 +76,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shepe"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-shepe",
+      "lang": "arc",
+      "form": "שְׁפֵי",
+      "translit": "šəp̄ē",
+      "gloss": "rub, grind, plane smooth",
+      "relation": "possible",
+      "note": "The Targum uses the verb in the same verse as Hebrew. Independent Aramaic usage describes trimming a surface, a possible connection with the exposure of bone.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "U01735, Targum Job 33:21 and Yebamot 75b."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
