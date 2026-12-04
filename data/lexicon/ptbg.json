@@ -3,7 +3,7 @@
   "root": "פתבג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "royal food allowance",
   "summary": "Food allotted from the king's table. Daniel asks for vegetables in place of his portion.",
   "words": [
@@ -47,9 +47,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-ptbg"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-ptbg",
+      "lang": "syc",
+      "form": "ܦܛܒܓܐ",
+      "translit": "pṭbgā",
+      "gloss": "royal delicacy",
+      "relation": "loan",
+      "note": "The Syriac poet describes someone accepting ordinary bread as a royal delicacy. The two languages preserve the Iranian food term with different spellings of its medial dental.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "pṭbg, pṭbgˀ, Jacob of Serugh, Bedjan IV 912:12 (JSB4)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

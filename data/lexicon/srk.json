@@ -3,7 +3,7 @@
   "root": "סרכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "administrator",
   "summary": "One of the three senior officials set over the satraps to protect the king's interests.",
   "words": [
@@ -44,9 +44,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01638"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01638",
+      "lang": "arc",
+      "form": "סָרְכָא",
+      "translit": "sārəḵā",
+      "gloss": "manager, commander",
+      "relation": "possible",
+      "note": "Jastrow records the word for officers appointed over the people. Noonan connects it with the Iranian title in Daniel. Jastrow instead proposes an Aramaic derivation, so the common origin remains qualified.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סָרְכָא (O01638), Targum Deuteronomy 1:15 and 20:5, Targum Proverbs 6:7"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "entry סרך, Jewish Aramaic סרך, after Sokoloff DJPA p. 389"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "תפתיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "magistrate",
   "summary": "One of the officials who attend the dedication of the image alongside judges and treasurers.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-typt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-typt",
+      "lang": "arc",
+      "form": "תיפתיא",
+      "translit": "typtyʾ",
+      "gloss": "officials",
+      "relation": "loan",
+      "note": "The Elephantine petition lists these officials directly after the judges. The administrative setting and the plural title match Daniel. The letter does not define their precise duties.",
+      "evidence": [
+        {
+          "source": "tad-a",
+          "locator": "A4.5:9, Cowley 27, תיפתיא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

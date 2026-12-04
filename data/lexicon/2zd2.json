@@ -3,7 +3,7 @@
   "root": "אזדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "firm, settled",
   "summary": "Describes the king's word as fixed. He repeats his demand and holds the wise men to the threatened penalty.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-azd"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-azd",
+      "lang": "arc",
+      "form": "אזד",
+      "translit": "ʾzd",
+      "gloss": "known, made known",
+      "relation": "possible",
+      "note": "The word occurs with a verb of making in two administrative texts. These uses support an Iranian loan related to public knowledge. The precise force of the king’s declaration in Daniel remains disputed.",
+      "evidence": [
+        {
+          "source": "folmer-elephantine-2024",
+          "locator": "p. 109 and n. 105, Saqqara court record TAD B8.11:4 and Bactrian letter B1:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
