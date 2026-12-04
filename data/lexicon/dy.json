@@ -3,7 +3,7 @@
   "root": "די",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "sufficiency",
   "summary": "The amount needed for a task. The people's offerings supply enough for the work and leave a surplus.",
   "words": [
@@ -31,9 +31,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-dy"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-dy",
+      "lang": "uga",
+      "form": "𐎄𐎊",
+      "translit": "dy",
+      "gloss": "enough",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "aemw/ugarit, dy[enough]AJ, x000000270"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "בז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "plunder",
   "summary": "To seize and carry off another person’s belongings.",
   "words": [
@@ -30,9 +30,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bezaz"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-bezaz",
+      "lang": "arc",
+      "form": "בְּזַז",
+      "translit": "bəzaz",
+      "gloss": "plunder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּזַז I (B00430), Targum to Hosea 7:9 and 10:2"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "גל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wave, speck of straw",
   "summary": "One noun describes the waves covering a boat. The other names the small speck someone sees in a brother’s eye. Their relationship is unclear.",
   "words": [
@@ -29,6 +29,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-galla"
       ]
     },
     {
@@ -60,6 +63,21 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-galla",
+      "lang": "arc",
+      "form": "גַּלָּא",
+      "translit": "gallā",
+      "gloss": "wave",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גַּלָּא (C00849), Targums to Zechariah 10:11 and Psalm 42:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

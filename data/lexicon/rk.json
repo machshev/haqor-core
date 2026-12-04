@@ -3,7 +3,7 @@
   "root": "רכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "soft, tender",
   "summary": "A branch becomes tender as it puts out leaves. Clothing can be soft to the touch.",
   "words": [
@@ -30,6 +30,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rkk",
+        "arc-rakkek"
       ]
     },
     {
@@ -49,9 +53,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rkk",
+        "arc-rakkek"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-rkk",
+      "lang": "arc",
+      "form": "ࡓࡊࡊ",
+      "translit": "rkk",
+      "gloss": "be soft, tender",
+      "relation": "cognate",
+      "note": "The Mandaic verb shares the sense of physical softness.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. RKK"
+        }
+      ]
+    },
+    {
+      "id": "arc-rakkek",
+      "lang": "arc",
+      "form": "רַכֵּיךְ",
+      "translit": "rakkēḵ",
+      "gloss": "make soft",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְכַךְ (T00767), pael, Targum Yerushalmi II to Genesis 44:19"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "רב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "steward, teacher, ten thousand, uproar",
   "summary": "Matthew uses these forms for a household manager, a teacher addressed as rabbi, a unit of ten thousand, and a public uproar. The connection among all four uses is unclear.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-rb"
       ]
     },
     {
@@ -45,6 +48,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-rbt",
+        "ar-rubba"
       ]
     },
     {
@@ -81,6 +88,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-rb"
       ]
     },
     {
@@ -121,6 +131,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-rb"
       ]
     },
     {
@@ -177,9 +190,56 @@
           ]
         }
       ],
-      "summary": "A compound of the title for a chief and the word for a priest."
+      "summary": "A compound of the title for a chief and the word for a priest.",
+      "cognate_ids": [
+        "uga-rb"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-rb",
+      "lang": "uga",
+      "form": "𐎗𐎁",
+      "translit": "rb",
+      "gloss": "chief",
+      "relation": "cognate",
+      "note": "The Syriac compounds name the head of a household or priesthood. The title for a teacher likewise addresses a master.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "aemw/ugarit, rb[chief]N, x000002410"
+        }
+      ]
+    },
+    {
+      "id": "uga-rbt",
+      "lang": "uga",
+      "form": "𐎗𐎁𐎚",
+      "translit": "rbt",
+      "gloss": "ten thousand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§53.3, cardinal numerals, rbt and dual rbtm"
+        }
+      ]
+    },
+    {
+      "id": "ar-rubba",
+      "lang": "ar",
+      "form": "رُبَّةٌ",
+      "translit": "rubba",
+      "gloss": "a large company, ten thousand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1005, root رب, رُبَّةٌ (n14372)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

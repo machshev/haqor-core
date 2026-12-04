@@ -3,7 +3,7 @@
   "root": "אשכב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sleep in death",
   "summary": "To lie in the sleep of death, as the saints whose bodies rise from the tombs.",
   "words": [
@@ -30,9 +30,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-sakaba",
+        "uga-shkb"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-sakaba",
+      "lang": "gez",
+      "form": "ሰከበ",
+      "translit": "sakaba",
+      "gloss": "lie down, sleep, fall asleep in death",
+      "relation": "cognate",
+      "note": "Geʿez uses the image of lying down for dying, as Syriac does of the saints in Matthew 27:52.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 380–381, ሰከበ, sense 1c, Job 3:13"
+        }
+      ]
+    },
+    {
+      "id": "uga-shkb",
+      "lang": "uga",
+      "form": "𐎌𐎋𐎁",
+      "translit": "škb",
+      "gloss": "lie down, stay the night",
+      "relation": "cognate",
+      "note": "The Ugaritic verb has the underlying physical sense.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "aemw/ugarit, škb[lie down]V, x000003230"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
