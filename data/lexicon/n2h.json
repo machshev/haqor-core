@@ -3,7 +3,7 @@
   "root": "נאה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "beautiful, fitting",
   "summary": "נָאוֶה describes what is beautiful and fitting for praise.",
   "words": [
@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yae"
       ]
     },
     {
@@ -73,9 +76,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yae"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 33 coverage."
+  "note": "Drafted for Psalm 33 coverage.",
+  "cognates": [
+    {
+      "id": "arc-yae",
+      "lang": "arc",
+      "form": "יָאֵי",
+      "translit": "yāʾē",
+      "gloss": "fitting, becoming, handsome",
+      "relation": "possible",
+      "note": "Jewish Aramaic applies the adjective both to conduct befitting a king and to a person's appearance. The difference in the initial consonant leaves the historical connection uncertain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "J00013, Tamid 32a and Bava Batra 111a. Compare Klein N00012."
+        }
+      ]
+    }
+  ]
 }

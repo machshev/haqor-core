@@ -3,7 +3,7 @@
   "root": "פגל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "unacceptable sacrificial flesh",
   "summary": "Sacrificial meat rendered unfit for eating. Eating the well-being offering on the third day brings guilt and invalidates the offering.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-piggel"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-piggel",
+      "lang": "arc",
+      "form": "פַּגֵּל",
+      "translit": "paggēl",
+      "gloss": "render a sacrifice unacceptable",
+      "relation": "loan",
+      "note": "The Aramaic verb is built from the sacrificial term piggūlā, probably borrowed from Hebrew. Menahot asks whether the blood or the flesh can acquire this status.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "Q00069, Menahot 13b–14a. Compare Klein Q00029 and Q00049."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

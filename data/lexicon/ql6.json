@@ -3,7 +3,7 @@
   "root": "קלט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "have a stunted limb, refuge",
   "summary": "To have a bodily part that is too short. The law pairs the participle with its opposite in describing an ox or sheep acceptable as a freewill offering but ineligible for a vow. The noun for refuge designates cities of asylum. Its relation to the bodily description is uncertain.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qelat"
       ]
     },
     {
@@ -94,9 +97,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qelat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qelat",
+      "lang": "arc",
+      "form": "קְלַט",
+      "translit": "qəlaṭ",
+      "gloss": "close, take in, give asylum",
+      "relation": "cognate",
+      "note": "The bodily use describes closure. The asylum use describes receiving someone into protection, which accounts for the Hebrew place noun.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S01308, Targum Pseudo-Jonathan Leviticus 21:20 and Numbers 35:6, Hullin 65a."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "נטש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "movement",
     "abandonment"
@@ -90,6 +90,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-netash"
       ]
     },
     {
@@ -118,7 +121,23 @@
       "gender": "f"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-netash",
+      "lang": "arc",
+      "form": "נְטַשׁ",
+      "translit": "nəṭaš",
+      "gloss": "release, let go",
+      "relation": "cognate",
+      "note": "In the Shekalim reading the speakers ask that someone be released. This supports the Hebrew release sense directly.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "N00592, Targum Psalms 94:14 and the manuscript reading of Jerusalem Talmud Shekalim V, 48d."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The niphal can describe troops spreading out as well as a plant. The passages share an image of extension but do not explain its historical relation to abandonment."
 }

@@ -3,7 +3,7 @@
   "root": "קשח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "treat harshly",
   "summary": "The ostrich behaves toward her young as though they belonged to someone else.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qasaha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qasaha",
+      "lang": "ar",
+      "form": "قَسَحَ",
+      "translit": "qasaḥa",
+      "gloss": "be hard or tough",
+      "relation": "cognate",
+      "note": "The Arabic derived verb applies hardness to the treatment of another person, closely matching the Hebrew use.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "قسح, n35620 and form III n35621. Compare Klein S01522."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

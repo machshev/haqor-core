@@ -3,7 +3,7 @@
   "root": "סלפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "distort, crookedness, duplicity",
   "summary": "To turn a matter away from what is right. A bribe distorts the words of the righteous.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-selaf"
       ]
     },
     {
@@ -58,9 +61,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-selaf"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-selaf",
+      "lang": "arc",
+      "form": "סְלַף",
+      "translit": "səlap̄",
+      "gloss": "twist, distort",
+      "relation": "cognate",
+      "note": "The Aramaic passive describes distortion, the same image that Hebrew applies to crooked speech and conduct.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O01021, Targum Sheni Esther 6:10 and the manuscript reading of Targum Proverbs 10:10."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
