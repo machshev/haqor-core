@@ -3,7 +3,7 @@
   "root": "קרקורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "ship’s boat",
   "summary": "A small craft carried or towed by a larger vessel. The crew struggles to secure it in the storm.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qurqur"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qurqur",
+      "lang": "ar",
+      "form": "قُرْقُور",
+      "translit": "qurqūr",
+      "gloss": "long or large ship",
+      "relation": "possible",
+      "note": "The Arabic name designates a large vessel, while Acts uses the Syriac form for a ship’s tender. Greek κέρκουρος also belongs to the discussion. The route by which the nautical name spread is uncertain.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. قرر, vol. 5 p. 90, quotation from al-Nābiġa"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

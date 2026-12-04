@@ -3,7 +3,7 @@
   "root": "טחר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "swellings",
   "summary": "A bodily affliction named among boils and skin complaints. This is the read form in the list of curses. The exact diagnosis is uncertain.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-swellings"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-swellings",
+      "lang": "arc",
+      "form": "טְחוֹרַיָּא",
+      "translit": "ṭəḥōrayyā",
+      "gloss": "hemorrhoids",
+      "relation": "possible",
+      "note": "The Psalm Targum uses the Aramaic noun to specify the affliction where the Hebrew verse says only “behind.” Biblical influence on the Aramaic term is possible.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "I00262, Targum Deuteronomy 28:27 and Targum Psalms 78:66"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "רזה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lean, deficient",
   "summary": "Land can be lean and people can waste away. Micah applies the same language to a trader’s measure that holds too little.",
   "words": [
@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waste-away"
       ]
     },
     {
@@ -70,6 +73,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waste-away"
       ]
     },
     {
@@ -92,6 +98,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waste-away"
       ]
     },
     {
@@ -129,9 +138,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waste-away"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-waste-away",
+      "lang": "ar",
+      "form": "رَذِيَ",
+      "translit": "raḏiya",
+      "gloss": "grow thin and weak",
+      "relation": "cognate",
+      "note": "Arabic describes the wasting of a camel. Both the physical sense and the correspondence of Arabic ḏ with Hebrew z support the comparison.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "רזה, T00486; compare al-Zamakhsharī, Asās al-balāġa, s.v. رذي"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

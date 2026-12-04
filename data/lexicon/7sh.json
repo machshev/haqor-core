@@ -3,7 +3,7 @@
   "root": "חסה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "shelter",
     "trust"
@@ -77,6 +77,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-cover",
+        "gez-cover"
       ]
     },
     {
@@ -109,7 +113,11 @@
           "id": "shelter"
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-cover",
+        "gez-cover"
+      ]
     },
     {
       "lemma": "חָסוּת",
@@ -132,10 +140,45 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-cover",
+        "gez-cover"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-cover",
+      "lang": "akk",
+      "form": "hesû",
+      "translit": "hesû",
+      "gloss": "cover up, conceal",
+      "relation": "possible",
+      "note": "The proposed connection runs from concealment to taking shelter. Hebrew describes the person who seeks protection, whereas the Akkadian verb can describe the act of covering something.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000043840; CAD Ḫ pp. 176–177"
+        }
+      ]
+    },
+    {
+      "id": "gez-cover",
+      "lang": "gez",
+      "form": "ሐሰወ",
+      "translit": "ḥasawa",
+      "gloss": "wrap, cover",
+      "relation": "possible",
+      "note": "Judith wraps her belongings. The comparison proposed in the Theological Lexicon of the Old Testament, p. 464, depends on a development from covering to seeking shelter.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 93, ሐሰወ I,1, Lbcbdaf7e7f804583ae2f10bc26efd3fc; Judith 10:5"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "No secure comparison establishing the older sound of ח was located. The lettuce word with the same consonants belongs elsewhere. The Peshitta nouns for refuge under גוס have different consonants. Hosah is also the name of a place on the border in Joshua 19:29."
 }
