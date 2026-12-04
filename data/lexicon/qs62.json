@@ -3,7 +3,7 @@
   "root": "קסטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "jug, pitcher",
   "summary": "A vessel for holding liquid. Jugs are among the vessels washed according to the elders’ tradition.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-c9906"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cop-c9906",
+      "lang": "egy",
+      "form": "ⲝⲉⲥⲧⲏⲥ",
+      "translit": "xestēs",
+      "gloss": "a liquid measure, sextarius",
+      "relation": "loan",
+      "note": "The Coptic word preserves the Greek form of Latin sextarius and denotes a measure. The Syriac word denotes the vessel itself in Mark 7:4, where Greek has the plural ξεστῶν.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9906, ⲝⲉⲥⲧⲏⲥ, sense CS12901 (DDGLC), from Greek ξέστης",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9906"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

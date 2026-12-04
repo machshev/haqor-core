@@ -3,7 +3,7 @@
   "root": "פסקיתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "bandage, binding strip",
   "summary": "A strip used for wrapping. Lazarus comes out of the tomb with his hands and feet still bound in strips.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01318"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01318",
+      "lang": "arc",
+      "form": "פְּסִיקְיָא",
+      "translit": "pəsīqyā",
+      "gloss": "band, girdle, bandage",
+      "relation": "loan",
+      "note": "The Targum uses the plural of the garment word. Jastrow derives it from Latin fascia. The Syriac burial account uses the strip to bind the body.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּסִיקְיָא (Q01318), Targum Jonathan to Isaiah 3:24"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "טלרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sandal",
   "summary": "Footwear worn for walking. Jesus tells the disciples to wear sandals when he sends them out.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00526"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-i00526",
+      "lang": "arc",
+      "form": "טְלָרִיתָא",
+      "translit": "ṭəlārīṯā",
+      "gloss": "soldier’s shoe",
+      "relation": "possible",
+      "note": "Jastrow explicitly compares the Syriac sandal while querying the derivation of the Targumic form. The Targum specifies military footwear and has a longer ending.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְלָרִיתָא (I00526), Targum Jonathan to 1 Kings 2:5"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
