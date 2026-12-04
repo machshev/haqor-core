@@ -3,7 +3,7 @@
   "root": "שׂתר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "break out",
   "summary": "Of swellings, to erupt on the body. The outbreak follows the arrival of the ark in Gath.",
   "words": [
@@ -32,9 +32,45 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-lca70372d38314638b92989d4f18ceb2f",
+        "ar-shatira"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-lca70372d38314638b92989d4f18ceb2f",
+      "lang": "gez",
+      "form": "ሠተረ",
+      "translit": "śatara",
+      "gloss": "lacerate, tear open",
+      "relation": "cognate",
+      "note": "Dillmann compares the Hebrew root with the Geʿez verb for tearing flesh. Hebrew uses the passive stem of swellings erupting on the body.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሠተረ, Sirach 42.5 and Didascalia 22 (TraCES Lca70372d38314638b92989d4f18ceb2f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lca70372d38314638b92989d4f18ceb2f"
+        }
+      ]
+    },
+    {
+      "id": "ar-shatira",
+      "lang": "ar",
+      "form": "شَتِرَ",
+      "translit": "šatira",
+      "gloss": "have a cracked lip or split eyelid",
+      "relation": "possible",
+      "note": "Lane records the physical splitting of skin. The Hebrew verb describes swellings breaking out.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1502, root شتر, شَتِرَ (n21670)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "סיר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "gloss": "cooking pot, thorn",
   "summary": "A pot is set on the fire and filled with water and meat. The same spelling also names a thorn, and Ecclesiastes plays on the sound of thorns crackling beneath a pot.",
   "words": [
@@ -36,7 +36,10 @@
           ]
         }
       ],
-      "gender": "mf"
+      "gender": "mf",
+      "cognate_ids": [
+        "gez-lcfb4ab94aa034036954a7d8a7ca6ca01"
+      ]
     },
     {
       "lemma": "סִיר",
@@ -67,6 +70,23 @@
       "gender": "m"
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-lcfb4ab94aa034036954a7d8a7ca6ca01",
+      "lang": "gez",
+      "form": "ጽህርት",
+      "translit": "ṣəhrət",
+      "gloss": "cauldron, cooking pot",
+      "relation": "possible",
+      "note": "Dillmann raises the possibility of a common origin for the vessel names. The Geʿez word has an additional medial consonant.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጽህርት, Sirach 13.2 and Ezekiel 24.3 (TraCES Lcfb4ab94aa034036954a7d8a7ca6ca01)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lcfb4ab94aa034036954a7d8a7ca6ca01"
+        }
+      ]
+    }
+  ],
   "note": "The indexing groups the vessel with סחר, travel and trade. Neither the form nor the passages show that derivation. The verse in Ecclesiastes deliberately brings the two nouns together.\n\nRoot (2026-11-21): Filed under the hollow root סיר: both the pot and סִירִים 'thorns' (Ecc 7:6, Hos 2:8) keep ī in every form, so the root is written with י and is not סור 'turn aside' (swr.json). No Hebrew verb of the root is attested."
 }

@@ -3,7 +3,7 @@
   "root": "קור",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "source"
   ],
@@ -72,6 +72,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-l1f08b26f990444178b62f0e972c67bd7"
       ]
     },
     {
@@ -102,5 +105,23 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 36 coverage."
+  "note": "Drafted for Psalm 36 coverage.",
+  "cognates": [
+    {
+      "id": "gez-l1f08b26f990444178b62f0e972c67bd7",
+      "lang": "gez",
+      "form": "ወቀረ",
+      "translit": "waqara",
+      "gloss": "excavate, hew",
+      "relation": "possible",
+      "note": "Dillmann compares the Hebrew digging verb under Geʿez waqara. The well and cistern passages illustrate excavation for water.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ወቀረ, Numbers 21.18 and 2 Chronicles 26.10 (TraCES L1f08b26f990444178b62f0e972c67bd7)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1f08b26f990444178b62f0e972c67bd7"
+        }
+      ]
+    }
+  ]
 }

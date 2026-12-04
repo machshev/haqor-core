@@ -3,7 +3,7 @@
   "root": "פנק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "pamper",
   "summary": "To accustom someone to indulgence. The proverb warns of the eventual effect on a servant so treated from childhood.",
   "words": [
@@ -32,6 +32,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01210",
+        "ar-fannaqa"
       ]
     },
     {
@@ -51,6 +55,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01210",
+        "ar-tafannaqa"
       ]
     },
     {
@@ -85,9 +93,59 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01210",
+        "ar-tafannaqa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01210",
+      "lang": "arc",
+      "form": "פְּנַק",
+      "translit": "pənaq",
+      "gloss": "pamper, take delight",
+      "relation": "cognate",
+      "note": "The intensive stem describes indulgent treatment, and its reflexive describes taking delight.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּנַק (Q01210), Targum Esther 2.9 and Targum Psalms 37.4, 11"
+        }
+      ]
+    },
+    {
+      "id": "ar-fannaqa",
+      "lang": "ar",
+      "form": "فَنَّقَ",
+      "translit": "fannaqa",
+      "gloss": "give someone a life of ease and plenty",
+      "relation": "cognate",
+      "note": "The Arabic intensive verb describes indulging another person, as does the Hebrew verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2450, root فنق, فنّقهُ (n34671)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tafannaqa",
+      "lang": "ar",
+      "form": "تَفَنَّقَ",
+      "translit": "tafannaqa",
+      "gloss": "live in ease, enjoy luxury",
+      "relation": "cognate",
+      "note": "The reflexive Arabic verb supplies a parallel specifically for the enjoyment of luxury.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2450, root فنق, تفنّق (n34673)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
