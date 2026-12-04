@@ -3,7 +3,7 @@
   "root": "אפרסנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "plot",
   "summary": "A secretly devised plan against someone. Saul learns of the plan to kill him at Damascus.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-35044"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-35044",
+      "lang": "sem",
+      "form": "ܐܵܦܲܪܣܢܵܐ",
+      "translit": "ʾāparsnā",
+      "gloss": "Sureth ruse",
+      "relation": "cognate",
+      "note": "The later Aramaic noun denotes a deceptive plan. The Pearlsong, commentary on line 39, discusses both a possible Iranian source and a connection with Syriac pursā. The modern usage leaves those proposals open.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 35044, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

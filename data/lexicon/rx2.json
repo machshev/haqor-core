@@ -3,7 +3,7 @@
   "root": "רשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "accuse",
   "summary": "To bring a charge against someone. Pilate tells the accusers that his examination has failed to establish their charges.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-13903"
       ]
     },
     {
@@ -55,6 +58,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-13934"
       ]
     },
     {
@@ -84,6 +90,37 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-13903",
+      "lang": "sem",
+      "form": "ܪܫܵܐ",
+      "translit": "ršā",
+      "gloss": "Sureth accuse",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 13903, Eastern Syriac"
+        }
+      ]
+    },
+    {
+      "id": "sureth-13934",
+      "lang": "sem",
+      "form": "ܪܸܫܝܵܢܵܐ",
+      "translit": "rešyānā",
+      "gloss": "Sureth censure, reproof",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 13934, Eastern Syriac"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

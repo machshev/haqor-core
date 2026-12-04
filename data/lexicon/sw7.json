@@ -3,7 +3,7 @@
   "root": "סוח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "street refuse",
   "summary": "Filth left lying in a public place. The bodies of the slain are compared to refuse in the streets.",
   "words": [
@@ -52,6 +52,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-38074"
       ]
     },
     {
@@ -73,9 +76,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-34427"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-38074",
+      "lang": "sem",
+      "form": "ܣܵܘܹܚ",
+      "translit": "sāwēḥ",
+      "gloss": "Sureth desire earnestly",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 38074, Eastern Syriac"
+        }
+      ]
+    },
+    {
+      "id": "sureth-34427",
+      "lang": "sem",
+      "form": "ܣܘܼܘܵܚܵܐ",
+      "translit": "sūwāḥā",
+      "gloss": "Sureth yearning",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 34427, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

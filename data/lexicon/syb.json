@@ -3,7 +3,7 @@
   "root": "סיב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "defile; defilement",
   "summary": "To make someone unclean, as Jesus teaches concerning what proceeds from the heart. Its nouns are defilement and abomination, and its participle the defiled (Rev 17:4–5; 21:8, 27).",
   "words": [
@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-34083"
       ]
     },
     {
@@ -143,10 +146,44 @@
             "syriac-be-defiled"
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-34091"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-34083",
+      "lang": "sem",
+      "form": "ܣܲܝܼܒ݂",
+      "translit": "sayyīḇ",
+      "gloss": "Sureth defile, pollute",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 34083, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "sureth-34091",
+      "lang": "sem",
+      "form": "ܡܣܲܝܒ݂ܵܐ",
+      "translit": "msayḇā",
+      "gloss": "Sureth polluted, unclean",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 34091, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: מסַיבֻֿותָֿא “abomination, pollution” (SEDRA lexeme 2082, root 1243 סיב; Rev 21:27); סֻויָבָֿא “abomination, pollution” (SEDRA lexeme 2084, root 1243 סיב; Rev 17:4, 17:5); מסַיבָֿא “defiled” (SEDRA lexeme 3512, root 1243 סיב; Rev 21:8)."
 }
