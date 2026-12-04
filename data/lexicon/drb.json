@@ -3,7 +3,7 @@
   "root": "דרב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "goad",
   "summary": "A pointed implement for urging an animal on. The Philistine smiths also service the goads used by Israelite farmers.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-darraba"
       ]
     },
     {
@@ -48,9 +51,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-darraba"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-darraba",
+      "lang": "ar",
+      "form": "دَرَّبَ",
+      "translit": "darraba",
+      "gloss": "accustom, train",
+      "relation": "possible",
+      "note": "Klein compares the Arabic verb and proposes a development from training an animal to the implement used to direct it, as with Hebrew מַלְמָד. The Arabic evidence is for the activity. The Hebrew nouns name the tool.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "D00777 דרב and D00780 דָּרְבָן"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
