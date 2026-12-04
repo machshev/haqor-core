@@ -3,7 +3,7 @@
   "root": "שפת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "psalms-21-30"
   ],
@@ -48,6 +48,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shpt"
       ]
     },
     {
@@ -127,7 +130,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-shpt",
+      "lang": "arc",
+      "form": "ࡔࡐࡕ",
+      "translit": "špt",
+      "gloss": "Mandaic set in place, put over a fire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "ŠPT, JRAS 1938, 3:21, in the context of an iron cooking pot"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The Psalm 22 form תִּשְׁפְּתֵנִי is a Qal imperfect with object suffix, “you set/place me”. Ezekiel 24:3 uses the same root for setting a cooking pot, and Isaiah 26:12 uses the related passive placement idea. The earlier morphology warning is resolved."
 }

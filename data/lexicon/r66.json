@@ -3,7 +3,7 @@
   "root": "רטט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "trembling",
   "summary": "Involuntary shaking in distress. Trembling seizes Damascus as the city turns to flee.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rtitia"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-rtitia",
+      "lang": "arc",
+      "form": "ࡓࡕࡉࡕࡉࡀ",
+      "translit": "rtitia",
+      "gloss": "Mandaic trembling, shaking, fear",
+      "relation": "cognate",
+      "note": "The Mandaic examples use the plural form.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "rtitia, sense a, Right Ginza 264:8 and Left Ginza 28:3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

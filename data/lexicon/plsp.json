@@ -3,7 +3,7 @@
   "root": "פלספ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "philosopher",
   "summary": "Someone engaged in philosophical inquiry. Philosophers from two schools discuss Paul’s teaching in Athens.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-pilasupa"
       ]
     },
     {
@@ -47,6 +50,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-pilasupa",
+      "lang": "arc",
+      "form": "ࡐࡉࡋࡀࡎࡅࡐࡀ",
+      "translit": "pilasupa",
+      "gloss": "Mandaic philosopher",
+      "relation": "loan",
+      "note": "Mandaic and Syriac borrow Greek φιλόσοφος.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pilasupa, Right Ginza"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

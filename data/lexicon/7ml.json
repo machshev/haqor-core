@@ -3,7 +3,7 @@
   "root": "חמל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "compassion, cherished object",
   "summary": "Pity that moves someone to give aid. The messengers take Lot and his family by the hand because of Yahweh’s compassion for him.",
   "words": [
@@ -101,9 +101,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hml"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-hml",
+      "lang": "arc",
+      "form": "ࡄࡌࡋ",
+      "translit": "hml",
+      "gloss": "Mandaic collect, assemble",
+      "relation": "cognate",
+      "note": "The comparison belongs to the Syriac verb for gathering.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "HML, DC 34:670, 672 and 1329"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

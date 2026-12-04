@@ -3,7 +3,7 @@
   "root": "רוז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rejoice",
   "summary": "To respond with gladness.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rwz"
       ]
     },
     {
@@ -49,9 +52,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rwz"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-rwz",
+      "lang": "arc",
+      "form": "ࡓࡅࡆ",
+      "translit": "ruz",
+      "gloss": "Mandaic rejoice, be glad",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "RWZ, ATS II no. 103, the soul rejoiced"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

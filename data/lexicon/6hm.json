@@ -3,7 +3,7 @@
   "root": "טהמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "family, lineage",
   "summary": "The kin to whom someone belongs by descent. Elizabeth's family hears the news of the birth, and a nobleman is described by his family standing.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-tuhma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-tuhma",
+      "lang": "arc",
+      "form": "ࡕࡅࡄࡌࡀ",
+      "translit": "tuhma",
+      "gloss": "Mandaic lineage, kindred",
+      "relation": "loan",
+      "note": "Drower and Macuch compare the Old Persian family name tau(h)ma.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "tuhma, Right Ginza 28:5 and 142:6"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

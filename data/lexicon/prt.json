@@ -3,7 +3,7 @@
   "root": "פרת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "crumb",
   "summary": "A small piece that falls from food on a table.",
   "words": [
@@ -51,9 +51,27 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-prt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-prt",
+      "lang": "arc",
+      "form": "ࡐࡓࡕ",
+      "translit": "prt",
+      "gloss": "Mandaic break apart, gape open",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "PRT, peal, with the parted-lips idiom in Right Ginza 247:12–13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

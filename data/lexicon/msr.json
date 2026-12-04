@@ -3,7 +3,7 @@
   "root": "מסר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "hand over",
   "summary": "The passive verb describes soldiers supplied for service. The active verb describes leading Israel into a breach of faith at Peor. In Syriac the verb is to accuse, and מָסֻורָא the accuser of the brothers (Rev 12:10).",
   "words": [
@@ -49,6 +49,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-msr"
       ]
     },
     {
@@ -92,7 +95,10 @@
           ]
         }
       ],
-      "summary": "The connection between the Syriac senses and the Hebrew verb for handing over is uncertain."
+      "summary": "The connection between the Syriac senses and the Hebrew verb for handing over is uncertain.",
+      "cognate_ids": [
+        "mand-msr"
+      ]
     },
     {
       "lemma": "מָסֻורָא",
@@ -124,7 +130,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-msr",
+      "lang": "arc",
+      "form": "ࡌࡎࡓ",
+      "translit": "msr",
+      "gloss": "Mandaic hand over, also scorn or despise",
+      "relation": "cognate",
+      "note": "The dictionary records both meanings.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "MSR, Right Ginza 14:17 for delivering someone into another's hands"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: מָסֻורָא “accuser, informer” (SEDRA lexeme 1819, root 1088 מסר; Rev 12:10)."
 }
