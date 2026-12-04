@@ -3,7 +3,7 @@
   "root": "טנא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "basket",
   "summary": "A container for carrying produce. The offerer puts the firstfruits in it and the priest receives it at the altar.",
   "words": [
@@ -39,9 +39,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-dnjt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "egy-dnjt",
+      "lang": "egy",
+      "form": "dnj.t",
+      "translit": "dnj.t",
+      "gloss": "vessel, produce basket",
+      "relation": "loan",
+      "note": "The Egyptian term names a container and also a measure of volume. Noonan identifies the Egyptian produce basket as the source of the Hebrew word used for carrying firstfruits.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "Lemma 179820, Wb 5, 467.2–8"
+        },
+        {
+          "source": "noonan-2019",
+          "locator": "pp. 110–111, טֶנֶא"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

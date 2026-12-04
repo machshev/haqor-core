@@ -3,7 +3,7 @@
   "root": "אתת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "plowshare, digging tool",
   "summary": "An iron implement taken to a smith for sharpening. Isaiah pictures swords hammered into these agricultural tools.",
   "words": [
@@ -35,9 +35,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ittu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-ittu",
+      "lang": "akk",
+      "form": "ittû",
+      "translit": "ittû",
+      "gloss": "seed funnel of a plow",
+      "relation": "possible",
+      "note": "Both terms denote agricultural equipment, but the Akkadian implement feeds seed into the furrow. The Hebrew implement in 1 Samuel 13:20 is taken to a smith for sharpening, so an exact identification is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000010800, ittû [seed-funnel] N"
+        },
+        {
+          "source": "cad",
+          "locator": "I/J p. 312, ittû B"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

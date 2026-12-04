@@ -26,10 +26,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-msrta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-msrta",
+      "lang": "arc",
+      "form": "מסרתא",
+      "translit": "msrtʾ",
+      "gloss": "baking pan, griddle",
+      "relation": "loan",
+      "note": "The Targum uses this pan name for Hebrew maḥăḇat in Leviticus. Koster proposes that the Aramaic noun was borrowed from the Hebrew word used for Tamar’s pan in 2 Samuel 13:9.",
+      "evidence": [
+        {
+          "source": "koster-machabath",
+          "locator": "Ancient Versions, Targum, Lev 2:5; variant מסריתא"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

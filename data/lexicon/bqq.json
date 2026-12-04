@@ -26,6 +26,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-b00321",
+        "syc-bagbuga"
       ]
     },
     {
@@ -104,7 +108,38 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00321",
+      "lang": "arc",
+      "form": "בּוּקָא",
+      "translit": "būqā",
+      "gloss": "earthen pitcher",
+      "relation": "possible",
+      "note": "Jastrow compares the Aramaic pitcher in a saying about empty vessels with the reduplicated Hebrew jar name. The Aramaic noun lacks the repeated syllable.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בּוּקָא (B00321), Babylonian Talmud, Avodah Zarah 37b"
+        }
+      ]
+    },
+    {
+      "id": "syc-bagbuga",
+      "lang": "syc",
+      "form": "ܒܓܒܘܓܐ",
+      "translit": "baḡbūḡā",
+      "gloss": "pitcher",
+      "relation": "possible",
+      "note": "Both vessel names repeat a syllable. The change from q to g and the possibility of independently imitating gurgling make common descent uncertain.",
+      "evidence": [
+        {
+          "source": "del-olmo-2007-b",
+          "locator": "discussion of b-q, s.v. Hebrew baqbūq and Syriac bagbūgā"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04"
 }

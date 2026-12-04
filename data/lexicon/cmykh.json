@@ -3,7 +3,7 @@
   "root": "שׂמיכה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "covering, blanket",
   "summary": "A covering spread over someone. Jael brings Sisera into her tent and covers him with it.",
   "words": [
@@ -27,9 +27,32 @@
       ],
       "bdb": [
         "u.bn.ad"
+      ],
+      "cognate_ids": [
+        "akk-samaku"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-samaku",
+      "lang": "akk",
+      "form": "samāku",
+      "translit": "samāku",
+      "gloss": "cover over, bury",
+      "relation": "possible",
+      "note": "HALOT discusses this verb in connection with the covering in Judges 4:18. The Akkadian evidence is verbal and includes burying or blocking. It supplies no name for a blanket.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025200, samāku [cover up] V"
+        },
+        {
+          "source": "cad",
+          "locator": "S p. 109, samāku"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

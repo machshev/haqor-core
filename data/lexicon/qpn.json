@@ -3,7 +3,7 @@
   "root": "קפנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "basket",
   "summary": "A container in which the disciples gather the pieces left after the meal.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kpwny"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kpwny",
+      "lang": "arc",
+      "form": "כפוני",
+      "translit": "kpwny",
+      "gloss": "basket, especially for dates",
+      "relation": "possible",
+      "note": "Lieberman and Sokoloff interpret the Galilean word as a basket, comparing Greek kophinos, the source of the Syriac noun. The meaning of the Galilean passage is disputed; another interpretation takes the object stolen to be a cluster of dates.",
+      "evidence": [
+        {
+          "source": "sokoloff-djpa",
+          "locator": "s.v. כפוני, pp. 249, 266; Jerusalem Talmud, Bava Qamma 6:2 (Escorial manuscript)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

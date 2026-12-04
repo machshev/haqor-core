@@ -3,7 +3,7 @@
   "root": "שׂרד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "service cloth, survivor, survive, marking tool",
   "summary": "Describes the textile work made for use in the sanctuary. In the battle with Og a survivor is a person left alive. The connection with the sanctuary textiles is uncertain. To remain alive after others perish. The survivors of the battle escape into fortified towns.",
   "words": [
@@ -74,6 +74,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-srida",
+        "ar-sharid"
       ]
     },
     {
@@ -101,6 +105,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-srida",
+        "ar-sharada"
       ]
     },
     {
@@ -143,9 +151,58 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sharid"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-srida",
+      "lang": "syc",
+      "form": "ܣܪܝܕܐ",
+      "translit": "srīḏā",
+      "gloss": "survivor, remnant",
+      "relation": "cognate",
+      "note": "The Syriac noun names the one left alive. It corresponds in form and sense to Hebrew śārîd and belongs with the survival verb in Joshua 10:20.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "Lexeme 2201 (SR;DA), Romans 9:29"
+        }
+      ]
+    },
+    {
+      "id": "ar-sharid",
+      "lang": "ar",
+      "form": "شَرِيدٌ",
+      "translit": "šarīd",
+      "gloss": "fugitive, remainder",
+      "relation": "cognate",
+      "note": "Lane records both someone driven away and what remains of goods or livestock. These senses parallel the survivor nouns in Hebrew and Syriac.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1531, root شرد, شَرِيدٌ (n22094)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sharada",
+      "lang": "ar",
+      "form": "شَرَدَ",
+      "translit": "šarada",
+      "gloss": "take flight, run away",
+      "relation": "cognate",
+      "note": "The Arabic verb describes fleeing. In Joshua 10:20 those left alive escape to fortified towns.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1531, root شرد, شَرَدَ (n22088)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
