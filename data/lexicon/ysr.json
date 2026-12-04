@@ -3,7 +3,7 @@
   "root": "יסר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "tags": [
     "discipline",
     "wisdom"
@@ -57,7 +57,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-a01408"
+      ]
     },
     {
       "lemma": "יָסַר",
@@ -179,6 +182,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-a01408"
       ]
     },
     {
@@ -201,10 +207,29 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-a01408"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-a01408",
+      "lang": "arc",
+      "form": "אִיסוּרָא",
+      "translit": "ʾīsūrā",
+      "gloss": "chastisement",
+      "relation": "cognate",
+      "note": "Jastrow assigns this noun to יסר. In Jeremiah the plural describes the discipline God administers. The homonymous word for a physical restraint belongs to אסר.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "A01408, אִיסוּרָא II, Targum Jonathan to Jeremiah 30:11 and Targum Qohelet 3:10"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Isaiah 17:1 is a passive form of סור, removal, despite overlap in the spelling of מוּסָר. The Aramaic noun יִסּוּרָא in Jastrow denotes a chain or prison, which does not establish the Hebrew sense of instruction.\n\nCognates (2026-12-03): none confirmed. Anderson and Moser set Ugaritic wsr \"teach\" beside יָסַר (SEM000526, UGC004678), but neither Segert, Fisher nor Oracc-Ugarit has it, so it waits on DULAT. Biella's Sabaean YSR \"send\" and Krahmalkov's Y-S-R \"govern justly\" are yšr, the root of יָשָׁר. Jastrow's Aramaic יְסַר is \"tie, vow\" (= אסר); its Ithpa. \"be tried\" (Cant. R.) follows the Hebrew יִסּוּרִין and is not counted."
 }

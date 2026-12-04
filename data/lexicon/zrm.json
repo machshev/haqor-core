@@ -2,7 +2,7 @@
   "id": "zrm",
   "root": "זרמ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "pour down, flood",
   "summary": "זרם describes water pouring in a flood.",
   "words": [
@@ -48,6 +48,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-g00718"
       ]
     },
     {
@@ -74,7 +77,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-g00718"
+      ]
     },
     {
       "lemma": "זִרְמָה",
@@ -101,5 +107,21 @@
   ],
   "note": "The Hebrew senses share the image of fluid pouring out. Akkadian zanānu “rain” differs in two consonants and is insufficient to establish a cognate.",
   "created": "2026-11-19",
-  "cognates": []
+  "cognates": [
+    {
+      "id": "arc-g00718",
+      "lang": "arc",
+      "form": "זַרְמִית",
+      "translit": "zarmīṯ",
+      "gloss": "shower, rainstorm",
+      "relation": "cognate",
+      "note": "Both passages use the Aramaic weather noun for a storm. Jastrow explicitly compares Hebrew זֶרֶם.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "G00718, זַרְמִית, Targum Jonathan to Isaiah 4:6 and 28:2"
+        }
+      ]
+    }
+  ]
 }

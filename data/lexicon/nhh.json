@@ -3,7 +3,7 @@
   "root": "נהה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lament, yearn",
   "summary": "To turn toward someone in grief or longing. After the ark has been at Kiriath-jearim for many years, all Israel yearns after Yahweh.",
   "words": [
@@ -28,6 +28,9 @@
                   "ref": "1Sa.7.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-n00259"
               ]
             }
           ]
@@ -102,6 +105,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-n00259",
+      "lang": "arc",
+      "form": "נְהֵי",
+      "translit": "nəhē",
+      "gloss": "follow eagerly, yearn after",
+      "relation": "cognate",
+      "note": "The Targum uses the reflexive stem where Israel turns to God in 1 Samuel. The Aramaic verb also occurs in Jeremiah where the Hebrew describes drawing near.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "N00259, נְהֵי I, Targum Jonathan to 1 Samuel 7:2 and Jeremiah 30:21"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

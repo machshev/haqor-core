@@ -3,7 +3,7 @@
   "root": "לפת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "grasp",
   "summary": "To take a firm hold. Samson braces himself against the two central pillars, one on each side.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "l.bw.aa"
+      ],
+      "cognate_ids": [
+        "ar-lafata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-lafata",
+      "lang": "ar",
+      "form": "لَفَتَ",
+      "translit": "lafata",
+      "gloss": "twist, turn aside",
+      "relation": "cognate",
+      "note": "Lane describes turning an object away from its original direction. The physical motion is clearest in Hebrew Job 6:18, where paths turn aside. In Judges 16:29 the verb describes Samson grasping the pillars.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2665, root لفت, لَفَتَهُ (n37853)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
