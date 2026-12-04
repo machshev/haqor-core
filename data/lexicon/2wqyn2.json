@@ -3,7 +3,7 @@
   "root": "אוקינא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "anchor, sounding line",
   "summary": "Gear lowered into the sea to hold a ship in place or measure the depth of water.",
   "words": [
@@ -39,9 +39,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "coptic-hook"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "coptic-hook",
+      "lang": "egy",
+      "form": "ⲟⲅⲅⲓⲛⲟⲥ",
+      "translit": "onginos",
+      "gloss": "hook",
+      "relation": "loan",
+      "note": "Coptic and Syriac both borrowed Greek ὄγκινος, itself from Latin uncinus. Syriac applies the word to an anchor and to the implement used to sound the depth in Acts 27.",
+      "evidence": [
+        {
+          "source": "butts-latin-syriac",
+          "locator": "p. 141, DDGLC 1509 and Förster p. 561"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
