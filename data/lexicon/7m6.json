@@ -3,7 +3,7 @@
   "root": "חמט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "small reptile, possibly a skink",
   "summary": "One of the ground creatures whose carcasses convey uncleanness. The list places it among reptiles but gives too little detail to identify the species securely.",
   "words": [
@@ -27,9 +27,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-hulmittu",
+        "arc-h00375"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-hulmittu",
+      "lang": "akk",
+      "form": "hulmiṭṭu",
+      "translit": "hulmiṭṭu",
+      "gloss": "a kind of lizard, also a dragon",
+      "relation": "possible",
+      "note": "The Akkadian reptile name contains an additional l. The lexical lists attest both an ordinary reptile sense and a fabulous creature.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "dcclt x0018483, hulmiṭṭu [dragon] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-h00375",
+      "lang": "arc",
+      "form": "חוּמְטָא",
+      "translit": "ḥūmṭā",
+      "gloss": "a kind of lizard",
+      "relation": "cognate",
+      "note": "The Targum uses the same three root consonants in its list of ground animals. The traditional identification as a chameleon is uncertain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוּמְטָא (H00375), Targum Onkelos Leviticus 11.30"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

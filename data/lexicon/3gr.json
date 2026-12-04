@@ -3,7 +3,7 @@
   "root": "עגר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "crane",
   "summary": "A bird whose call Hezekiah imitates in his distress. It is named beside the swallow in contrast with the cooing dove.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-igiru"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-igiru",
+      "lang": "akk",
+      "form": "igirû",
+      "translit": "igirû",
+      "gloss": "heron",
+      "relation": "possible",
+      "note": "The Akkadian lexical lists distinguish a wading bird. The Hebrew bird is identified chiefly by its call, so the comparison leaves its species open.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "dcclt x0015212, igirû [heron] N"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
