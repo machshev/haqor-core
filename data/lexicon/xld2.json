@@ -3,7 +3,7 @@
   "root": "שלדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "corpse",
   "summary": "The dead body taken away for burial.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shlanda"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-shlanda",
+      "lang": "arc",
+      "form": "ࡔࡋࡀࡍࡃࡀ",
+      "translit": "šlanda",
+      "gloss": "corpse, carcass",
+      "relation": "cognate",
+      "note": "The Mandaic noun has an additional nasal before d. The cited passages use it for a dead body, including one in decay.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "šlanda, Ginza Right 6:21–22 and 283:12"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

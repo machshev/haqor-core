@@ -3,7 +3,7 @@
   "root": "סוכנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rudder",
   "summary": "A ship’s steering device. The crew loosens the rudders’ fastenings as it prepares to run ashore.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-sukana"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-sukana",
+      "lang": "arc",
+      "form": "ࡎࡅࡊࡀࡍࡀ",
+      "translit": "sukana",
+      "gloss": "steering oar, rudder",
+      "relation": "cognate",
+      "note": "The Mandaic helmsman takes the steering oar. The dictionary also records the forms sikana and sukuna.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "sukana, Mandaean Book of John 152:1–2 and 162:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "זבנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "time, season",
   "summary": "An occasion, a length of time, or the appointed season for something to happen.",
   "words": [
@@ -108,9 +108,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-zibna"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-zibna",
+      "lang": "arc",
+      "form": "ࡆࡉࡁࡍࡀ",
+      "translit": "zibna",
+      "gloss": "time, occasion",
+      "relation": "cognate",
+      "note": "Mandaic uses the noun to count occasions and to speak of the time for prayer. The separate headword zibna 2 refers to buying.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "zibna 1, Ginza Right 385:9 and Canonical Prayerbook 152:1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

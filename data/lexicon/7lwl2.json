@@ -3,7 +3,7 @@
   "root": "חלולא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wedding feast",
   "summary": "The marriage celebration to which those who are ready accompany the bridegroom.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hilula"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-hilula",
+      "lang": "arc",
+      "form": "ࡄࡉࡋࡅࡋࡀ",
+      "translit": "hilula",
+      "gloss": "wedding, wedding feast",
+      "relation": "cognate",
+      "note": "The Mandaic passages describe arranging weddings for one's children and preparing a wedding feast and procession.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "hilula 1, Ginza Right 67:16 and 147:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
