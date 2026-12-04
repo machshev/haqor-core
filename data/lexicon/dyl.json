@@ -3,7 +3,7 @@
   "root": "דיל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "one’s own",
   "summary": "Marks the person to whom something belongs or whose interests it concerns.",
   "words": [
@@ -88,9 +88,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dili"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dili",
+      "lang": "arc",
+      "form": "דִּילִי",
+      "translit": "dīlī",
+      "gloss": "mine, belonging to me",
+      "relation": "cognate",
+      "note": "The possessive base takes personal suffixes. Onkelos uses the first-person plural for property belonging to the speakers and their children.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "Jastrow דִּי (D00442), Onkelos Genesis 31.16 and Babylonian Talmud Bava Kamma 117b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

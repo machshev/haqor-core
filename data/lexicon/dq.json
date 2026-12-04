@@ -3,7 +3,7 @@
   "root": "דק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "small",
   "summary": "Of limited size, here of the fish available to feed the crowd.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-d00984"
       ]
     },
     {
@@ -54,6 +57,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-d00984",
+      "lang": "sem",
+      "form": "דַּק",
+      "translit": "daq",
+      "gloss": "Mishnaic Hebrew small, fine",
+      "relation": "cognate",
+      "note": "The adjective distinguishes small birds. Syriac uses a reduplicated adjective for small fish.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּק (D00984), Mishnah Hullin 3.1"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

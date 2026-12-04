@@ -3,7 +3,7 @@
   "root": "דוצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "leap",
   "summary": "Dismay is pictured springing up before Leviathan.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00322"
       ]
     },
     {
@@ -66,9 +69,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-d00322"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-d00322",
+      "lang": "arc",
+      "form": "דּוּץ",
+      "translit": "dūṣ",
+      "gloss": "skip, exult",
+      "relation": "cognate",
+      "note": "The two passages describe rejoicing at a victory or a catch. The verb corresponds especially closely to the Syriac expression for leaping for joy.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דּוּץ (D00322), Targum 2 Samuel 1.20 and Habakkuk 1.15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

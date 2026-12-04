@@ -3,7 +3,7 @@
   "root": "בזע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tear, rend",
   "summary": "The verb describes tearing something apart. The noun denotes the opening left in torn cloth.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-b00459"
       ]
     },
     {
@@ -49,9 +52,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-b00459"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-b00459",
+      "lang": "arc",
+      "form": "בְּזַע",
+      "translit": "bəzaʿ",
+      "gloss": "tear, rend",
+      "relation": "cognate",
+      "note": "The Aramaic narrative uses the verb for rending garments, the same action underlying the Syriac verb and its noun for a tear.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּזַע (B00459), Jerusalem Talmud Moed Katan 3, 83d"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

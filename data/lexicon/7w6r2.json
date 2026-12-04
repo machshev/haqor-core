@@ -3,7 +3,7 @@
   "root": "חוטרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "club",
   "summary": "A stout stick carried alongside swords by the party that arrests Jesus.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-h00303"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-h00303",
+      "lang": "arc",
+      "form": "חוֹטֶר",
+      "translit": "ḥōṭer",
+      "gloss": "staff, rod",
+      "relation": "cognate",
+      "note": "The midrash speaks of an old man’s supporting staff. The Targum uses the plural for cut branches.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוֹטֶר (H00303), Leviticus Rabbah 18 and Targum Genesis 30.37"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

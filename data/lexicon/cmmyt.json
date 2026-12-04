@@ -3,7 +3,7 @@
   "root": "שׂממית",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lizard",
   "summary": "A small creature that can be taken in the hands, yet finds its way into royal palaces. Its exact species is uncertain.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01111"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01111",
+      "lang": "arc",
+      "form": "סְמָמִיתָא",
+      "translit": "səmāmītā",
+      "gloss": "spotted lizard",
+      "relation": "cognate",
+      "note": "The Targum uses the word for Hebrew ləṭāʾāh. The same Aramaic noun can also denote a spider, leaving the precise animal in Proverbs open.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְמָמִיתָא (O01111), Palestinian Targum Leviticus 11.30, reading cited from the Arukh"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

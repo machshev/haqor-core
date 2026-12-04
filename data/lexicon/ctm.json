@@ -3,7 +3,7 @@
   "root": "שׂתמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "shut out",
   "summary": "To bar passage to something. The sufferer cries for help but finds that God shuts out his prayer.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01706"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o01706",
+      "lang": "arc",
+      "form": "סְתַם",
+      "translit": "sətam",
+      "gloss": "shut, close up",
+      "relation": "cognate",
+      "note": "The Aramaic examples describe closing a gate and stopping water sources.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְתַם (O01706), Second Targum Esther 1.2 and Targum 2 Chronicles 32.3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

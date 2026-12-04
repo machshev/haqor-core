@@ -3,7 +3,7 @@
   "root": "שׂכינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "knife",
   "summary": "A cutting implement held against the throat in a warning to restrain one's appetite at a ruler's table.",
   "words": [
@@ -31,9 +31,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00899",
+        "ar-sikkin"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-o00899",
+      "lang": "arc",
+      "form": "סַכִּין",
+      "translit": "sakkīn",
+      "gloss": "knife",
+      "relation": "possible",
+      "note": "A speaker asks for a knife and is later asked to give it back. The tool name may have reached Hebrew through Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַכִּין (O00899), Babylonian Talmud Ketubot 77b"
+        }
+      ]
+    },
+    {
+      "id": "ar-sikkin",
+      "lang": "ar",
+      "form": "سِكِّين",
+      "translit": "sikkīn",
+      "gloss": "knife",
+      "relation": "loan",
+      "note": "The Arabic implement name shares the long ī and doubled k of the Aramaic form. The same term occurs in Hebrew.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1394, root سكن, سِكِّينٌ (n20270)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

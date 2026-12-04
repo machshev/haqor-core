@@ -3,7 +3,7 @@
   "root": "גמד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "short cubit",
   "summary": "A unit of length used to give the size of Ehud’s sword. The verse does not fix its precise modern equivalent.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "c.ci.ab"
+      ],
+      "cognate_ids": [
+        "arc-c01359"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-c01359",
+      "lang": "arc",
+      "form": "גַּרְמִידָא",
+      "translit": "garmīdā",
+      "gloss": "arm’s length, cubit",
+      "relation": "possible",
+      "note": "Bava Metzia gives a length in units of the arm. Jastrow records a variant without the r. The exact length of the biblical measure remains uncertain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גַּרְמִידָא (C01359), Babylonian Talmud Bava Metzia 64a and Targum Judges 3.16"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

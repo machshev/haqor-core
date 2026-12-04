@@ -36,6 +36,9 @@
                   "ref": "Psa.145.15",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hope"
               ]
             }
           ]
@@ -57,6 +60,9 @@
                   "ref": "Neh.2.15",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "ar-sabara"
               ]
             }
           ]
@@ -87,8 +93,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hope"
       ]
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-04",
+  "cognates": [
+    {
+      "id": "arc-hope",
+      "lang": "arc",
+      "form": "סְבַר",
+      "translit": "səḇar",
+      "gloss": "hope, expectation",
+      "relation": "cognate",
+      "note": "The Aramaic expression in Genesis Rabbah speaks of holding on to one’s hope.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְבַר IV (O00090), Genesis Rabbah 53 and Targum Job 5.16"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabara",
+      "lang": "ar",
+      "form": "سَبَرَ",
+      "translit": "sabara",
+      "gloss": "probe, examine the depth of a wound",
+      "relation": "possible",
+      "note": "The Arabic verb refers to inspecting a wound with an instrument. The Hebrew passage describes inspecting walls.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1293, root سبر, سَبَرَ الجُرْحَ (n18701)"
+        }
+      ]
+    }
+  ]
 }
