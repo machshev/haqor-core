@@ -3,7 +3,7 @@
   "root": "לאט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stealth, secrecy",
   "summary": "Quiet movement that avoids notice. Jael approaches the sleeping Sisera stealthily.",
   "words": [
@@ -51,9 +51,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-litu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-litu",
+      "lang": "akk",
+      "form": "līṭu",
+      "translit": "līṭu",
+      "gloss": "a garment",
+      "relation": "possible",
+      "note": "The comparison depends on reading the covering verb with לוט. It concerns wrapping rather than the adverb for secrecy.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000027000, tcma x000013420. Compare Klein L00220 on לוט and HALOT לוט on 2 Samuel 19:5."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

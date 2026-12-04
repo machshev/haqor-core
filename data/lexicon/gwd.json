@@ -3,7 +3,7 @@
   "root": "גוד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "raid, attack",
   "summary": "To make a sudden attack. Jacob says raiders will attack Gad and Gad in turn will attack at their heels.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "c.az.aa"
+      ],
+      "cognate_ids": [
+        "akk-gududu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-gududu",
+      "lang": "akk",
+      "form": "gudūdu",
+      "translit": "gudūdu",
+      "gloss": "battle troop, patrol",
+      "relation": "possible",
+      "note": "The proposed connection is through the troop noun גדוד and possible variant root גדד. The Akkadian noun may itself be West Semitic in origin.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000063920. Compare HALOT גוד, Genesis 49:19."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

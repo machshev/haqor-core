@@ -3,7 +3,7 @@
   "root": "דחח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be thrust down",
   "summary": "To be pushed so as to lose one's footing. The prophets face a dark, slippery path on which they are driven down and fall.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dhy"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dhy",
+      "lang": "arc",
+      "form": "דְּחִי",
+      "translit": "dəḥī",
+      "gloss": "thrust, push down",
+      "relation": "possible",
+      "note": "The relation depends on the geminate Hebrew form being a variant of דחה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "D00407, Targum Numbers 35:20. HALOT דחח identifies the Hebrew with דחה."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

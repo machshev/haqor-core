@@ -3,7 +3,7 @@
   "root": "מאמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "blemish",
   "summary": "A spot adhering to the hands. Job invokes the image when examining whether his conduct has been clean.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-muma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "syc-muma",
+      "lang": "syc",
+      "form": "ܡܘܡܐ",
+      "translit": "mūmā",
+      "gloss": "blemish",
+      "relation": "cognate",
+      "note": "The Hebrew reading tradition explicitly alternates the spelling containing aleph with מום.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "Under ምማቴ, citing Syriac ܡܽܘܡܳܐ alongside Hebrew מום. Compare HALOT מאום, Daniel 1:4 and Job 31:7."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

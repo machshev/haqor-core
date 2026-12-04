@@ -3,7 +3,7 @@
   "root": "צדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "deliberate intent",
   "summary": "Acting on purpose. Nebuchadnezzar asks the three men whether they have deliberately refused to worship his image.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-asshur-hsdh"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-asshur-hsdh",
+      "lang": "arc",
+      "form": "הצדה",
+      "translit": "hṣdh",
+      "gloss": "really, in truth",
+      "relation": "possible",
+      "note": "The inscription supplies a parallel for the interrogative expression. Interpreters differ between asking whether a report is true and asking whether an act was deliberate.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "צדא, Asshur ostracon KAI 233:12, compared with Daniel 3:14."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

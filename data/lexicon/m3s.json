@@ -3,7 +3,7 @@
   "root": "מעס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "convulse",
   "summary": "To throw into a fit. The demon convulses the boy as he approaches Jesus.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-sureth-28662"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-sureth-28662",
+      "lang": "sem",
+      "form": "ܡܥܵܣܬܵܐ",
+      "translit": "mʿāstā",
+      "gloss": "Sureth colic",
+      "relation": "possible",
+      "note": "The later noun concerns an abdominal complaint. The relationship to the older verb for convulsing is plausible but the symptoms are more narrowly localized.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 28662, Eastern Syriac."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
