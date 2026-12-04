@@ -3,7 +3,7 @@
   "root": "צנמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "be shriveled",
   "summary": "To be withered and dried out. Pharaoh describes the seven poor ears of grain in his dream as shriveled.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "r.cp.aa"
+      ],
+      "cognate_ids": [
+        "arc-tsunama"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-tsunama",
+      "lang": "arc",
+      "form": "צוּנָמָא",
+      "translit": "ṣūnāmāʾ",
+      "gloss": "hard stone",
+      "relation": "possible",
+      "note": "Hard stone contrasts with soft stone in the Aramaic passage. Hardness is one proposed explanation for the condition of the ears of grain in Pharaoh's dream.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רכיך, T00762, Jerusalem Talmud Kilayim VII, 30d. Compare HALOT, צנם, and Klein R00579."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "עקה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "parapet",
   "summary": "A barrier around the roof of a house that keeps someone from falling and the household from incurring bloodguilt.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-maq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "phn-maq",
+      "lang": "phn",
+      "form": "𐤌𐤏𐤒",
+      "translit": "mʿq",
+      "gloss": "wall, parapet",
+      "relation": "cognate",
+      "note": "The Phoenician dedication identifies the structure being presented. Hebrew uses the corresponding noun for the protective barrier around a roof.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 300, MʿQ, citing Magnanini p. 122 no. 11, dedication to Anat by the king of Kition and Idalion."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "עדד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "menstruation",
   "summary": "Menstrual discharge, here in a phrase describing a stained garment. The speaker uses the garment as an image of uncleanness.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-idda"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-idda",
+      "lang": "ar",
+      "form": "عِدَّة",
+      "translit": "ʿidda",
+      "gloss": "counted interval, woman's waiting period",
+      "relation": "cognate",
+      "note": "The Arabic noun names a prescribed waiting interval reckoned in cycles. The Hebrew plural in Isaiah concerns menstruation itself.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "عدد, n28286, عِدَّةُ المَرْأَةِ. Compare HALOT, עִדָּה, Isaiah 64:5."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

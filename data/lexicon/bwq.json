@@ -3,7 +3,7 @@
   "root": "בוק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "emptiness, desolation",
   "summary": "Nahum places two nouns that echo one another side by side in his lament over plundered Nineveh. Together they picture the city stripped bare.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-bewwaq"
       ]
     },
     {
@@ -49,9 +52,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-bewwaq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-bewwaq",
+      "lang": "sem",
+      "form": "bewwaq",
+      "translit": "bewwaq",
+      "gloss": "Maltese cause to gape, hollow out",
+      "relation": "possible",
+      "note": "Maltese has the same root consonants for making something hollow. Hebrew describes the resulting emptiness of a devastated place.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "bewwaq (5200a366e36f237975000b12) and tbewwaq (5200a366e36f237975000b13). Compare HALOT, בוק, citing JSS 3:65."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

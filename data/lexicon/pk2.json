@@ -3,7 +3,7 @@
   "root": "פכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "cheek",
   "summary": "The side of the face on which a person can be struck.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fakk"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-fakk",
+      "lang": "ar",
+      "form": "فَكّ",
+      "translit": "fakk",
+      "gloss": "jaw, side of the lower jaw",
+      "relation": "cognate",
+      "note": "The Syriac cheek and Arabic jaw are adjacent parts of the face. Arabic f corresponds to Syriac p, and both nouns double the k.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "فك, n34374. Compare Dolgopolsky, Nostratic Dictionary, Semitic *pakk-, cheek, side."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "קנמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "self",
   "summary": "The individual thing itself. With a possessive suffix, the word refers back to the house divided against itself.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-uqnum"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-uqnum",
+      "lang": "ar",
+      "form": "أُقْنُوم",
+      "translit": "ʾuqnūm",
+      "gloss": "hypostasis, individual person in Christian theology",
+      "relation": "loan",
+      "note": "Arabic borrowed the Syriac noun in a technical theological sense. In the Peshitta the Syriac word can simply mean someone's own self.",
+      "evidence": [
+        {
+          "source": "cairo-arabic-academy",
+          "locator": "al-Muʿjam al-wasīṭ, أُقْنُوم, plural أَقَانِيم."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "בור",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "make clear",
   "summary": "Qoheleth takes a matter to heart and seeks to make sense of it. He considers what it means for the righteous, the wise and their deeds to be in God’s hand.",
   "words": [
@@ -33,9 +33,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-bara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-bara",
+      "lang": "ar",
+      "form": "بَارَ",
+      "translit": "bāra",
+      "gloss": "try, examine, ascertain",
+      "relation": "cognate",
+      "note": "Arabic uses the verb for discovering what another person has in mind. Hebrew uses the infinitive for examining or clarifying a matter.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "بور, n3520, the request بُرْ لِي مَا عِنْدَ فُلَانٍ. Compare HALOT, בור, on Ecclesiastes 9:1."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

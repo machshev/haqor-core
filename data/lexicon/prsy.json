@@ -3,7 +3,7 @@
   "root": "פרסי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "expose publicly",
   "summary": "To bring someone before others in a way that subjects them to disgrace.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-parsi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-parsi",
+      "lang": "sem",
+      "form": "ܦܲܪܣܝܼ",
+      "translit": "parsī",
+      "gloss": "Urmiah Sureth exposed, uncovered",
+      "relation": "cognate",
+      "note": "The later adjective describes the exposed state. The Syriac verb in Matthew describes publicly exposing a person to disgrace.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 11395, Urmiah."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
