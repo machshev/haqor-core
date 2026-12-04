@@ -3,7 +3,7 @@
   "root": "טלק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "perish, be lost",
   "summary": "Lose one’s life. Paul describes affliction in Asia so overwhelming that he and his companions came close to perishing.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cpa-vanish"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "cpa-vanish",
+      "lang": "arc",
+      "form": "ܛܠܩ",
+      "translit": "ṭlq",
+      "gloss": "vanish",
+      "relation": "cognate",
+      "note": "Christian Palestinian Aramaic uses the reflexive stem for vanishing. The cited verb is partly restored. Syriac also uses the root for disappearance and applies it to the loss of life.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ṭlq, ethpaʿal 1(a.1), CYR(Catech) 6:25"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

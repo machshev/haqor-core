@@ -3,7 +3,7 @@
   "root": "אוא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "come to terms",
   "summary": "To reach agreement with an opponent before a dispute reaches the judge.",
   "words": [
@@ -53,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-lodging"
       ]
     },
     {
@@ -80,6 +83,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-lodging",
+      "lang": "arc",
+      "form": "אוונא",
+      "translit": "ʾawwānā",
+      "gloss": "inn, stopping place",
+      "relation": "loan",
+      "note": "CAL traces the noun in Jewish Babylonian Aramaic and Syriac to Parthian āwān. The Talmud speaks of moving between stopping places. John uses the word for a dwelling.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʾwwn n., sense 2, Babylonian Talmud Avodah Zarah 65a; compare John 14:23"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

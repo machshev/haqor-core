@@ -3,7 +3,7 @@
   "root": "אוצ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "urge to hurry",
   "summary": "To press someone to act without delay. At daybreak the messengers urge Lot to take his family out of the city.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "a.cc.aa"
+      ],
+      "cognate_ids": [
+        "jba-press"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "jba-press",
+      "lang": "arc",
+      "form": "אצץ",
+      "translit": "ʾṣṣ",
+      "gloss": "press, squeeze",
+      "relation": "possible",
+      "note": "Jewish Babylonian Aramaic uses the verb for physical pressure. The proposed comparison takes Hebrew urging as pressure on a person to act. The Aramaic root doubles its last consonant.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ʿṣṣ, ʾṣṣ, JBAmb2 64:2 and Moʿed Qaṭan 10b; cf. del Olmo Lete, Biconsonantal Semitic Lexicon, ʾaṢ-"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
