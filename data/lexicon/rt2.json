@@ -3,7 +3,7 @@
   "root": "רתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "instruct, admonish",
   "summary": "To give someone guidance. The Ethiopian asks for help understanding Scripture, and Paul recalls his admonitions to the elders.",
   "words": [
@@ -34,6 +34,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-13948"
       ]
     },
     {
@@ -54,9 +57,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-19176"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-13948",
+      "lang": "sem",
+      "form": "ܪܬܵܐ",
+      "translit": "rtā",
+      "gloss": "Sureth admonish",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 13948, Urmiah"
+        }
+      ]
+    },
+    {
+      "id": "sureth-19176",
+      "lang": "sem",
+      "form": "ܡܲܪܬܝܵܢܘܼܬܵܐ",
+      "translit": "martyānūtā",
+      "gloss": "Sureth advice, warning",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 19176, Eastern Syriac, Oraham, Bailis Shamun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

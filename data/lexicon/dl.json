@@ -3,7 +3,7 @@
   "root": "דל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "divorce, easy",
   "summary": "One word occurs in the expression for a certificate of divorce. The adjective describes something as easier to do. Their connection is unclear.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-2817"
       ]
     },
     {
@@ -48,6 +51,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-2817",
+      "lang": "sem",
+      "form": "ܕܘܼܠܵܠܵܐ",
+      "translit": "dūlālā",
+      "gloss": "Sureth divorce",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 2817, Urmiah"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

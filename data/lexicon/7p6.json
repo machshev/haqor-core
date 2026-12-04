@@ -3,7 +3,7 @@
   "root": "חפט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "carefully",
   "summary": "With close attention, as Herod tells the Magi to search for the child.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-4710"
       ]
     },
     {
@@ -68,6 +71,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-4709"
       ]
     },
     {
@@ -87,9 +93,58 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-4711"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-4710",
+      "lang": "sem",
+      "form": "ܚܦܝܼܛܵܐܝܼܬ",
+      "translit": "ḥpīṭāʾīt",
+      "gloss": "Sureth diligently, carefully",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 4710, Eastern Syriac, Oraham, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "sureth-4709",
+      "lang": "sem",
+      "form": "ܚܦܝܼܛܵܐ",
+      "translit": "ḥpīṭā",
+      "gloss": "Sureth earnest, diligent",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 4709, Eastern Syriac, Oraham, Sokoloff, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "sureth-4711",
+      "lang": "sem",
+      "form": "ܚܦܝܼܛܘܼܬܵܐ",
+      "translit": "ḥpīṭūtā",
+      "gloss": "Sureth diligence",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 4711, Eastern Syriac, Oraham, Bailis Shamun"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

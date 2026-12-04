@@ -3,7 +3,7 @@
   "root": "חרע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "craftiness",
   "summary": "Cunning in trying to trap another. Jesus recognizes the craftiness behind the question about paying tribute.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-4852"
       ]
     },
     {
@@ -43,9 +46,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-4850"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-4852",
+      "lang": "sem",
+      "form": "ܚܸܪܥܘܼܬܵܐ",
+      "translit": "ḥerʿūtā",
+      "gloss": "Sureth craftiness",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 4852, Urmiah"
+        }
+      ]
+    },
+    {
+      "id": "sureth-4850",
+      "lang": "sem",
+      "form": "ܚܸܪܥܵܐ",
+      "translit": "ḥerʿā",
+      "gloss": "Sureth crafty, cunning",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 4850, Urmiah"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

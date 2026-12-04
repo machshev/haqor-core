@@ -3,7 +3,7 @@
   "root": "לל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fool",
   "summary": "An insult directed at someone in anger.",
   "words": [
@@ -24,6 +24,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-6819"
       ]
     },
     {
@@ -43,9 +46,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-6820"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-6819",
+      "lang": "sem",
+      "form": "ܠܹܠܵܐ",
+      "translit": "lēlā",
+      "gloss": "Sureth fool",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 6819, Classical Syriac, Al Qosh"
+        }
+      ]
+    },
+    {
+      "id": "sureth-6820",
+      "lang": "sem",
+      "form": "ܠܹܠܘܼܬܵܐ",
+      "translit": "lēlūtā",
+      "gloss": "Sureth folly",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 6820, Urmiah"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

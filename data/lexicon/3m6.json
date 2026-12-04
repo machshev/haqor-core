@@ -3,7 +3,7 @@
   "root": "עמט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "darkness, mist",
   "summary": "An obscuring of light or sight. Peter speaks of the sun turning dark, and a mist comes over Elymas.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-27685"
       ]
     },
     {
@@ -55,9 +58,43 @@
             "syriac-darkness-mist"
           ]
         }
+      ],
+      "cognate_ids": [
+        "sureth-10354"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sureth-27685",
+      "lang": "sem",
+      "form": "ܥܲܡܛܵܢܵܐ",
+      "translit": "ʿamṭānā",
+      "gloss": "Sureth fog, darkness",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 27685, Classical Syriac, Tkhuma, Maclean, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "sureth-10354",
+      "lang": "sem",
+      "form": "ܥܵܡܘܿܛܵܐ",
+      "translit": "ʿāmōṭā",
+      "gloss": "Sureth dark, dim",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 10354, Eastern Syriac, Oraham"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
