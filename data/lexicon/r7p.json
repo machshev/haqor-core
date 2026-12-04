@@ -1,5 +1,36 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-rhp",
+      "lang": "uga",
+      "form": "rḫp",
+      "translit": "rḫp",
+      "gloss": "soar, hover",
+      "relation": "cognate",
+      "note": "In the Aqhat narrative the verb describes flight among birds of prey, closely matching the eagle in Deuteronomy 32:11.",
+      "evidence": [
+        {
+          "source": "dulat-2015",
+          "locator": "s.v. rḫp, Aqhat KTU 1.18 IV 20–21, 31–32"
+        }
+      ]
+    },
+    {
+      "id": "mand-mirahap",
+      "lang": "arc",
+      "form": "ࡌࡉࡓࡀࡄࡀࡐ",
+      "translit": "mirahap",
+      "gloss": "cherished, possibly consecrated",
+      "relation": "possible",
+      "note": "The Mandaic dictionary offers two readings of this participle. Its reading “cherished” supports comparison with the Syriac words for tender care.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. RHP, ATS I no. 235"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "hover, tremble",
@@ -11,7 +42,7 @@
   "tags": [
     "motion"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "words": [
     {
       "gloss": "hover, tremble",
@@ -40,7 +71,10 @@
               "gloss": "hover over"
             }
           ],
-          "stem": "piel"
+          "stem": "piel",
+          "cognate_ids": [
+            "uga-rhp"
+          ]
         },
         {
           "gloss": "tremble",
@@ -85,6 +119,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-mirahap"
       ]
     },
     {
@@ -107,6 +144,9 @@
             "syriac-tenderness"
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-mirahap"
       ]
     }
   ]

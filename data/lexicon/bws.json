@@ -3,7 +3,7 @@
   "root": "בוס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "trample",
   "summary": "בוס means to trample or tread down. Psalm 60 promises Yahweh will trample adversaries.",
   "words": [
@@ -83,6 +83,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-bss"
       ]
     },
     {
@@ -133,7 +136,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-bss",
+      "lang": "arc",
+      "form": "ࡁࡎࡅࡎ",
+      "translit": "bsus",
+      "gloss": "tread down",
+      "relation": "possible",
+      "note": "Drower and Macuch compare Hebrew בוס. The recorded Mandaic imperative has a second s, and they give no other inflected form to clarify its history.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. BSS, imperative bsus, DC 43 A 21"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for coverage of Psa.44.6; cognate research remains open."
 }

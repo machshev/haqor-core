@@ -3,7 +3,7 @@
   "root": "בסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "disregard",
   "summary": "To treat a person or an invitation as of little account.",
   "words": [
@@ -34,9 +34,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-bsa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-bsa",
+      "lang": "arc",
+      "form": "ࡁࡎࡀ",
+      "translit": "BSA",
+      "gloss": "scorn, disregard",
+      "relation": "cognate",
+      "note": "The Ginza prohibits treating one another with contempt. DC 22 applies the verb to disregarding someone's words.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. BSA, Right Ginza 43:15 and DC 22.182"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

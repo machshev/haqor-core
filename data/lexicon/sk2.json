@@ -3,7 +3,7 @@
   "root": "סכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "expect",
   "summary": "To look forward to someone’s coming.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-ska"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-ska",
+      "lang": "arc",
+      "form": "ࡎࡊࡀ",
+      "translit": "SKA",
+      "gloss": "look toward, await, expect",
+      "relation": "cognate",
+      "note": "In DC 34 Yawar waits for someone. The same verb also describes directing one's gaze toward an object.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.v. SKA, DC 34.231 and ATS II no. 129"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

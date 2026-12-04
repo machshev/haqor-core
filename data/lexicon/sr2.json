@@ -3,7 +3,7 @@
   "root": "סרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stink",
   "summary": "To give off the smell of decay. Martha expects an odor because Lazarus has been in the tomb four days.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-saria"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "mand-saria",
+      "lang": "arc",
+      "form": "ࡎࡀࡓࡉࡀ",
+      "translit": "saria",
+      "gloss": "stinking, putrid",
+      "relation": "cognate",
+      "note": "The participle describes foul-smelling water. Other examples apply it to a dog and a corpse.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "s.vv. SRA I and saria 3, Right Ginza 323:3–4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
