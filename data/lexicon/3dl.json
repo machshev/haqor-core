@@ -3,7 +3,7 @@
   "root": "עדל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fault, case",
   "summary": "Grounds for a charge, or the case that exists between two parties.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Mat.12.7",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-adhal"
           ]
         },
         {
@@ -64,9 +67,43 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-adhala"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-adhala",
+      "lang": "ar",
+      "form": "عَذَلَ",
+      "translit": "ʿaḏala",
+      "gloss": "blame, censure",
+      "relation": "cognate",
+      "note": "Arabic ḏ corresponds regularly to Aramaic d. Both verbs describe finding fault with someone.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1988, root عذل, عَذَلَهُ (n28482)"
+        }
+      ]
+    },
+    {
+      "id": "ar-adhal",
+      "lang": "ar",
+      "form": "عَذَلٌ",
+      "translit": "ʿaḏal",
+      "gloss": "blame, censure",
+      "relation": "cognate",
+      "note": "The Arabic noun supports the blame sense of the Syriac noun.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1989, root عذل, عَذَلٌ (n28484)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

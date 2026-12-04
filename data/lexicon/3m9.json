@@ -3,7 +3,7 @@
   "root": "עמצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "close",
   "summary": "To shut something, here the eyes that could otherwise see.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00916"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00916",
+      "lang": "arc",
+      "form": "עֲמַץ",
+      "translit": "ʿămaṣ",
+      "gloss": "close the eyes",
+      "relation": "cognate",
+      "note": "The Aramaic speaker describes closing and opening the eyes, the same action as in the Syriac verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲמַץ (P00916), Babylonian Talmud, Beṣah 22a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

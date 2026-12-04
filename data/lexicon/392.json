@@ -3,7 +3,7 @@
   "root": "עצא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "be obstinate",
   "summary": "To persist in resisting what one ought to heed. Those who are obstinate refuse to obey the truth.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-asa"
       ]
     },
     {
@@ -50,6 +53,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-isyan"
       ]
     },
     {
@@ -84,10 +90,44 @@
             "syriac-stubbornness"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-isyan"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-asa",
+      "lang": "ar",
+      "form": "عَصَى",
+      "translit": "ʿaṣā",
+      "gloss": "disobey, rebel",
+      "relation": "cognate",
+      "note": "The Arabic final-weak verb describes willful disobedience to an authority.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2069, root عصى, عَصَاهُ (n29394)"
+        }
+      ]
+    },
+    {
+      "id": "ar-isyan",
+      "lang": "ar",
+      "form": "عِصْيَانٌ",
+      "translit": "ʿiṣyān",
+      "gloss": "disobedience, rebellion",
+      "relation": "cognate",
+      "note": "The Arabic verbal noun parallels the Syriac abstract nouns for stubborn resistance. The formation in -yān is especially close to ܥܨܝܢܐ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2069, root عصى, عِصْيَانٌ (n29398)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "עֵציָיֻותָֿא (Jud 1:11, SEDRA lexeme 2389, used once) was added 2026-12-01 for Jude. SEDRA glosses it resistance, stubborn; Payne Smith: contumacy, stubborn disobedience or resistance, and for the pael, to resist, refuse, be wilfully disobedient."
 }

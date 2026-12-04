@@ -3,7 +3,7 @@
   "root": "עבי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "grow dull",
   "summary": "To lose responsiveness, as a heart becomes insensitive to the message.",
   "words": [
@@ -30,9 +30,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00040"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-p00040",
+      "lang": "arc",
+      "form": "עֲבֵי",
+      "translit": "ʿăḇē",
+      "gloss": "be thick, rough",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic verb has the physical sense of thickening. Matthew 13:15 uses the Syriac root figuratively of a heart that has become unresponsive.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲבֵי (P00040), Babylonian Talmud, Ḥullin 38a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

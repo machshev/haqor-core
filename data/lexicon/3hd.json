@@ -3,7 +3,7 @@
   "root": "עהד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "remember",
   "summary": "To recall something previously experienced, such as the loaves distributed to the crowd.",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ahida"
       ]
     },
     {
@@ -53,6 +56,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ahida",
+      "lang": "ar",
+      "form": "عَهِدَ",
+      "translit": "ʿahida",
+      "gloss": "be mindful of, keep in mind",
+      "relation": "cognate",
+      "note": "Lane records mindfulness of an obligation among the senses of the Arabic verb. This sense corresponds to the Syriac verb for remembering.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2182, root عهد, عَهِدَ إِلَيْهِ (n30856)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
