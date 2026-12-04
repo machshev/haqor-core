@@ -3,7 +3,7 @@
   "root": "דתבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "judge",
   "summary": "A judicial official named among those summoned to the dedication of the image.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-databara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-databara",
+      "lang": "akk",
+      "form": "dātabara",
+      "translit": "dātabara",
+      "gloss": "senior judicial official",
+      "relation": "loan",
+      "note": "The title follows a witness's name in Late Babylonian records. Both the Babylonian and Aramaic titles preserve the Iranian compound.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D p. 122, databara, PBS 2/1 34:13 and BE 9 83:18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "צחר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "white, light-coloured",
   "summary": "Pale in colour. Deborah’s song uses the adjective to distinguish the donkeys ridden by those she addresses.",
   "words": [
@@ -26,6 +26,9 @@
       ],
       "bdb": [
         "r.bs.ac"
+      ],
+      "cognate_ids": [
+        "ar-ashar"
       ]
     },
     {
@@ -49,9 +52,32 @@
       ],
       "bdb": [
         "r.bs.ab"
+      ],
+      "cognate_ids": [
+        "ar-ashar"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ashar",
+      "lang": "ar",
+      "form": "أَصْحَرُ",
+      "translit": "ʾaṣḥar",
+      "gloss": "dust-colored or reddish, sometimes mixed with white",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "note": "Lane attests the adjective specifically of a donkey's coat, as in Judges 5:10. The Arabic descriptions vary in hue.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1654, root صحر, أَصْحَرُ (n23808)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

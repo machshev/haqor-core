@@ -3,7 +3,7 @@
   "root": "דת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "law",
   "summary": "The traditional divided reading of the expression after “from his right hand” gives “fiery law.” The word division and the interpretation of this poetic line are uncertain.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-datu"
       ]
     },
     {
@@ -62,10 +65,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-datu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-datu",
+      "lang": "akk",
+      "form": "dātu",
+      "translit": "dātu",
+      "gloss": "royal decree, law",
+      "relation": "loan",
+      "note": "Babylonian contracts invoke the king's decree when requiring replacement of property or payment of tolls. The dictionary identifies an Old Persian loan.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D pp. 122–123, dātu, Dar. 53:15 and VAS 3 159:10"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants serve as a filing key. The derivation is uncertain."
 }
