@@ -3,7 +3,7 @@
   "root": "אדשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fruit, yield",
   "summary": "What an action produces. Paul looks for fruit from his work among the Romans, asks what fruit past conduct yielded, and calls the collection for Jerusalem a fruit to be delivered.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-atshia"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-atshia",
+      "lang": "arc",
+      "form": "ࡀࡈࡔࡉࡀ",
+      "translit": "aṭšia",
+      "gloss": "crops, agricultural produce",
+      "relation": "possible",
+      "note": "The Mandaic text names summer crops. CAL discusses both a Greek and a native Semitic origin for the lexeme.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ˀdš, ˀdšˀ, sense 2(1), Mandaic plural in AM 210:8"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

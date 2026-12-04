@@ -3,7 +3,7 @@
   "root": "אגפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "troop, contingent",
   "summary": "A body of men accompanying a ruler or army. The prince’s helpers and troops will be scattered to every wind.",
   "words": [
@@ -47,9 +47,44 @@
       ],
       "bdb": [
         "a.ax.ab"
+      ],
+      "cognate_ids": [
+        "akk-agappu",
+        "arc-agappa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-agappu",
+      "lang": "akk",
+      "form": "agappu",
+      "translit": "agappu",
+      "gloss": "wing",
+      "relation": "possible",
+      "note": "Klein compares the Hebrew military division with a wing and suggests Aramaic as the source of the Akkadian noun.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021750, agappu [wing]"
+        }
+      ]
+    },
+    {
+      "id": "arc-agappa",
+      "lang": "arc",
+      "form": "אֲגַפָּא",
+      "translit": "ʾăgappā",
+      "gloss": "wing of a bird",
+      "relation": "possible",
+      "note": "The comparison assumes a bodily wing supplied the image for part of an army.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲגַפָּא (A00333), Genesis Rabbah 75"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

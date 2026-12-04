@@ -3,7 +3,7 @@
   "root": "אגונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "contest",
   "summary": "An athletic competition. Those who enter a contest exercise self-control in pursuit of a crown.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agon"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-agon",
+      "lang": "arc",
+      "form": "ܐܓܘܢܐ",
+      "translit": "ʾagōnā",
+      "gloss": "contest, struggle",
+      "relation": "loan",
+      "note": "Christian Palestinian Aramaic and Syriac both use the Greek noun ἀγών.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "ˀgwn, ˀgwnˀ, sense 1, Christian Palestinian Aramaic"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
