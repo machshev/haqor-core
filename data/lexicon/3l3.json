@@ -3,7 +3,7 @@
   "root": "עלע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "suck up",
   "summary": "The eagle’s young drink blood where the slain lie.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-walagha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-walagha",
+      "lang": "ar",
+      "form": "وَلَغَ",
+      "translit": "walaġa",
+      "gloss": "lap up liquid",
+      "relation": "possible",
+      "note": "Arabic uses the verb of a dog lapping. The Hebrew verb describes the young taking up blood. The initial consonants differ, making the comparison uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3060, root ولغ, وَلَغَ (n44737)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

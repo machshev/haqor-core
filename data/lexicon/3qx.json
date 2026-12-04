@@ -3,7 +3,7 @@
   "root": "עקש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "conduct",
     "speech"
@@ -73,6 +73,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-aqasa"
       ]
     },
     {
@@ -147,10 +150,29 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-aqasa"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-aqasa",
+      "lang": "ar",
+      "form": "عَقَصَ",
+      "translit": "ʿaqaṣa",
+      "gloss": "twist the hair and tuck its ends back",
+      "relation": "possible",
+      "note": "Lane illustrates a physical twist. The comparison with Hebrew crookedness is uncertain because the final sibilants differ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2111, root عقص, عَقَصَتْ شَعَرَهَا (n29945)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The proper name Ikkesh has the form of the adjective. The words for an adversary and the Moabite place Ar have different consonants."
 }

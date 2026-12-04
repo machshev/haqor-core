@@ -3,7 +3,7 @@
   "root": "עלב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "covetousness",
   "summary": "Greed for what others have. Jesus names it among the evils that come from within a person.",
   "words": [
@@ -85,9 +85,47 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ghalaba",
+        "arc-humiliate"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ghalaba",
+      "lang": "ar",
+      "form": "غَلَبَ",
+      "translit": "ġalaba",
+      "gloss": "overpower, gain the upper hand",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The Arabic verb describes gaining mastery over someone. Syriac uses the corresponding consonants for taking advantage of another.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2279, root غلب, غَلَبَهُ (n32190)"
+        }
+      ]
+    },
+    {
+      "id": "arc-humiliate",
+      "lang": "arc",
+      "form": "עֲלַב",
+      "translit": "ʿălaḇ",
+      "gloss": "mistreat, mock",
+      "relation": "cognate",
+      "note": "The Targum passages use a derived stem of treatment inflicted on another person. Jastrow records variant readings with the consonants transposed.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲלַב (P00766), Targum Judges 19.25 and 1 Samuel 31.4, Lagarde edition"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

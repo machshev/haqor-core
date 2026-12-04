@@ -3,7 +3,7 @@
   "root": "עלפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wrap oneself, faintness",
   "summary": "To cover oneself with a garment. Tamar veils and wraps herself before taking her seat on the road. The trees of the field are pictured faint with grief when the great tree falls.",
   "words": [
@@ -25,6 +25,9 @@
                   "ref": "Gen.38.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-ghilaf"
               ]
             }
           ]
@@ -42,6 +45,9 @@
                   "ref": "Sng.5.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-ghilaf"
               ]
             },
             {
@@ -53,6 +59,9 @@
                   "ref": "Isa.51.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-weakness"
               ]
             }
           ]
@@ -79,10 +88,47 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-weakness"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-ghilaf",
+      "lang": "ar",
+      "form": "غِلَاف",
+      "translit": "ġilāf",
+      "gloss": "covering, envelope, sheath",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Lane includes the sheath of a sword among the things that enclose another object. This matches the covering senses of the Hebrew verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2284, root غلف, غِلَافٌ (n32277)"
+        }
+      ]
+    },
+    {
+      "id": "arc-weakness",
+      "lang": "arc",
+      "form": "עֲלַף",
+      "translit": "ʿălap̄",
+      "gloss": "be overcome by weakness",
+      "relation": "cognate",
+      "note": "The concern in Hullin is sudden weakness in a person’s hands while slaughtering. This corresponds to the loss-of-strength senses.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲלַף (P00840), Babylonian Talmud Hullin 3b"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The source index groups the noun with the verb under p.dc.aa."
 }

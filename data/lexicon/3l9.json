@@ -3,7 +3,7 @@
   "root": "עלצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "joy",
     "praise"
@@ -59,6 +59,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-elesu"
       ]
     },
     {
@@ -81,10 +84,29 @@
           "id": "exultation"
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-elesu"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-elesu",
+      "lang": "akk",
+      "form": "elēṣu",
+      "translit": "elēṣu",
+      "gloss": "rejoice, cause to rejoice",
+      "relation": "cognate",
+      "note": "The Akkadian verb is attested both for experiencing joy and for making someone rejoice.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000060880, elēṣu [swell] V"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The similar verb אלץ begins with aleph and means to urge. The Arabic comparisons examined do not establish a historical sound for either the ayin or the tsade of this verb."
 }

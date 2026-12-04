@@ -3,7 +3,7 @@
   "root": "צלפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "wound",
   "summary": "To inflict a bodily injury. A man cuts himself with stones, and the vineyard tenants wound a servant sent to them.",
   "words": [
@@ -34,9 +34,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-strike"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-strike",
+      "lang": "arc",
+      "form": "צְלַף",
+      "translit": "ṣəlap̄",
+      "gloss": "strike, swing a whip",
+      "relation": "cognate",
+      "note": "The Targum uses the verb for administering lashes. Syriac uses it of inflicting injury.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְלַף (R00539), Palestinian Targum Deuteronomy 25.3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

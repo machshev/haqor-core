@@ -3,7 +3,7 @@
   "root": "חוג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "circle, vault, drawing compass",
   "summary": "The noun describes the curved expanse of the heavens. The verb describes drawing a circular boundary on the waters.",
   "words": [
@@ -27,6 +27,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-circle"
       ]
     },
     {
@@ -54,6 +57,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-circle"
       ]
     },
     {
@@ -79,6 +85,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-circle",
+      "lang": "arc",
+      "form": "חוּגְתָא",
+      "translit": "ḥūgətā",
+      "gloss": "circle, boundary",
+      "relation": "cognate",
+      "note": "The Aramaic noun names the circle drawn over the deep.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוּגְתָא (H00255), Targum Proverbs 8.27"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

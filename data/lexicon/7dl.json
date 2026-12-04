@@ -3,7 +3,7 @@
   "root": "חדל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "cessation"
   ],
@@ -36,7 +36,10 @@
           ]
         }
       ],
-      "gloss": "see entry summary"
+      "gloss": "see entry summary",
+      "cognate_ids": [
+        "ar-khadhala"
+      ]
     },
     {
       "lemma": "חָדֵל",
@@ -82,7 +85,26 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-khadhala",
+      "lang": "ar",
+      "form": "خَذَلَ",
+      "translit": "ḫaḏala",
+      "gloss": "hold back from, forsake",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The Arabic verb is used of withholding help or deserting someone. Hebrew more generally describes leaving off an action.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 713, root خذل, خَذَلَهُ (n10193)"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Drafted for Psalm 36 coverage."
 }

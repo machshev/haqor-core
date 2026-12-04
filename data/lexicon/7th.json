@@ -3,7 +3,7 @@
   "root": "חתה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "take away",
   "summary": "To take away or snatch away.",
   "words": [
@@ -38,6 +38,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-rake"
       ]
     },
     {
@@ -63,8 +66,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-rake"
       ]
     }
   ],
-  "note": "Drafted for Psalm 52 coverage."
+  "note": "Drafted for Psalm 52 coverage.",
+  "cognates": [
+    {
+      "id": "arc-rake",
+      "lang": "arc",
+      "form": "חֲתִי",
+      "translit": "ḥătī",
+      "gloss": "rake or stir coals",
+      "relation": "cognate",
+      "note": "The Aramaic verb describes handling a fire, the action for which the Hebrew firepan is used.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲתִי (H01884), Targum Isaiah 30.14 and Babylonian Talmud Avodah Zarah 38b"
+        }
+      ]
+    }
+  ]
 }

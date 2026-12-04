@@ -3,7 +3,7 @@
   "root": "עבט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pledge, borrow, lend, swerve",
   "summary": "A borrower gives a pledge as security. The verb describes borrowing on security and extending a loan. In Joel the Piel describes turning aside from a path.",
   "words": [
@@ -39,6 +39,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pledge"
       ]
     },
     {
@@ -66,6 +69,9 @@
                   "ref": "Deu.15.8",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-pledge"
               ]
             }
           ]
@@ -87,6 +93,9 @@
                   "ref": "Deu.24.10",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-pledge"
               ]
             }
           ]
@@ -136,9 +145,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pledge"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-pledge",
+      "lang": "arc",
+      "form": "עֲבַט",
+      "translit": "ʿăḇaṭ",
+      "gloss": "seize goods as a pledge",
+      "relation": "cognate",
+      "note": "In the Aramaic legal discussion a resident’s goods may be seized for another resident’s unpaid taxes.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲבַט (P00038), Babylonian Talmud Bava Kamma 113b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
