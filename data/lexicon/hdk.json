@@ -3,7 +3,7 @@
   "root": "הדכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "tread down",
   "summary": "To crush someone underfoot. Yahweh challenges Job to humble the proud and tread the wicked down where they stand.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hadaka"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hadaka",
+      "lang": "ar",
+      "form": "هَدَكَ",
+      "translit": "hadaka",
+      "gloss": "demolish a building",
+      "relation": "possible",
+      "note": "The verbs share the consonants and the action of bringing something down by force. Arabic describes razing a structure, while Job 40:12 describes crushing the wicked where they stand.",
+      "evidence": [
+        {
+          "source": "cairo-arabic-academy",
+          "locator": "al-Muʿjam al-Wasīṭ, s.v. هدك, البناء. Klein E00286"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

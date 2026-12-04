@@ -3,7 +3,7 @@
   "root": "שׂעפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "unsettling thoughts",
   "summary": "Thoughts that divide or disturb the mind. They accompany a night vision and prompt Zophar to answer Job.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shaghifa"
       ]
     },
     {
@@ -60,6 +63,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-shaghifa",
+      "lang": "ar",
+      "form": "شَغِفَ",
+      "translit": "šaġifa",
+      "gloss": "be disturbed or disquieted by something",
+      "relation": "possible",
+      "note": "The Arabic construction supplies the emotional sense proposed for Job’s noun. A competing Hebrew explanation derives the image of divided thoughts from branching.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1566, n22562, شَغِفَ بِالشَّىْءِ. Klein U01532"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

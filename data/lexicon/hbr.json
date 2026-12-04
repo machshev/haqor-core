@@ -3,7 +3,7 @@
   "root": "הבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "divide the heavens",
   "summary": "To distinguish regions of the sky for divination. The practitioners are grouped with stargazers who make monthly predictions.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-habara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-habara",
+      "lang": "ar",
+      "form": "هَبَرَ",
+      "translit": "habara",
+      "gloss": "cut in pieces",
+      "relation": "possible",
+      "note": "The Arabic comparison explains the diviners as people who divide the heavens into regions. It depends on the reading הֹבְרֵי and on how their activity is understood.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "E00131, s.v. הבר. Damsma, Burn the Witch!, section 2.3, on Isaiah 47:13"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "לקק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lap",
   "summary": "To drink by drawing water up to the mouth as a dog laps. Gideon separates the men according to how they drink.",
   "words": [
@@ -53,9 +53,28 @@
       ],
       "bdb": [
         "l.bz.aa"
+      ],
+      "cognate_ids": [
+        "ar-laqqa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-laqqa",
+      "lang": "ar",
+      "form": "لَقَّ",
+      "translit": "laqqa",
+      "gloss": "lap, lick, of a dog",
+      "relation": "possible",
+      "note": "Judges 7:5 explicitly compares the drinkers to a dog. Klein treats the root as imitative, so independent formation is possible despite the close agreement in sound and action.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "L00647, s.v. לקק, Arabic laqqa"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

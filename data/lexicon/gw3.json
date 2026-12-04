@@ -1,5 +1,21 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-jaa",
+      "lang": "ar",
+      "form": "جَاعَ",
+      "translit": "jāʿa",
+      "gloss": "be hungry",
+      "relation": "possible",
+      "note": "The middle radical w appears in Arabic yajūʿu. Klein proposes a shift between starvation and dying. Hunger is not a necessary feature of the Hebrew verb and Lane’s Arabic headword does not itself entail death.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 487, n6711, root جوع. Klein C00330"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "die, perish",
@@ -11,7 +27,7 @@
   "tags": [
     "death"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "words": [
     {
       "gloss": "die, perish",
@@ -42,6 +58,9 @@
           ],
           "stem": "qal"
         }
+      ],
+      "cognate_ids": [
+        "ar-jaa"
       ]
     }
   ]
