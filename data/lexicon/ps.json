@@ -3,7 +3,7 @@
   "root": "פס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "permit, lot",
   "summary": "The verb grants leave to act. The noun denotes the lot cast to divide the garments. Their relationship is unclear.",
   "words": [
@@ -57,6 +57,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q00656"
       ]
     },
     {
@@ -79,6 +82,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00656",
+      "lang": "arc",
+      "form": "פְּיָיסָא",
+      "translit": "pəyāsā",
+      "gloss": "lot, balloting",
+      "relation": "possible",
+      "note": "Both sources use the noun for choosing by lot. The comparison belongs specifically to the Syriac noun for a lot.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּיָיסָא (Q00656), Babylonian Talmud Yoma 22a and Second Targum Esther 3.7"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

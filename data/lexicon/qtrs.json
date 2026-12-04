@@ -3,7 +3,7 @@
   "root": "קתרס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "gloss": "lyre",
   "summary": "A stringed instrument named in the musical signal for worship of the royal image. The Syriac קִיתָֿרֻודָֿא is a harpist (Rev 14:2).",
   "words": [
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s02298"
       ]
     },
     {
@@ -60,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s02298"
       ]
     },
     {
@@ -88,7 +94,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s02298",
+      "lang": "arc",
+      "form": "קַתְרוֹס",
+      "translit": "qatrōs",
+      "gloss": "lyre",
+      "relation": "loan",
+      "note": "The Targum uses the plural for musical instruments. The name belongs to the Greek kithara family.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַתְרוֹס (S02298), Targum Qohelet 2.8"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: קִיתָֿרֻודָֿא “harpist” (SEDRA lexeme 2817, root 1664 קיתרא; Rev 14:2)."
 }

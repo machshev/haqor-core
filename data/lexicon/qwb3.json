@@ -3,7 +3,7 @@
   "root": "קובע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "helmet",
   "summary": "A covering for the head in battle. Saul places his bronze helmet on David as he equips him to face Goliath.",
   "words": [
@@ -31,9 +31,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s00236"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s00236",
+      "lang": "arc",
+      "form": "קוֹבְעָא",
+      "translit": "qōḇʿā",
+      "gloss": "helmet, turban",
+      "relation": "possible",
+      "note": "The Targum uses the related headgear name for priests’ linen caps. Jastrow records spellings with initial q and k.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קוֹבְעָא (S00236), Targum Ezekiel 44.18"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

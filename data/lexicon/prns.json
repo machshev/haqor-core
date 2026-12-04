@@ -3,7 +3,7 @@
   "root": "פרנס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "provisions",
   "summary": "Supplies on which a population depends. Tyre and Sidon seek peace because their food comes from the king’s territory.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01886"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01886",
+      "lang": "arc",
+      "form": "פִּרְנוּס",
+      "translit": "pirnūs",
+      "gloss": "provision, sustenance",
+      "relation": "cognate",
+      "note": "The Targum uses the noun of provisions supplied to Hiram’s household.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּרְנוּס (Q01886), Targum 1 Kings 5.25"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "פזז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [
     "wealth"
   ],
@@ -33,7 +33,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-q00607"
+      ]
     },
     {
       "lemma": "פָּזַז",
@@ -63,7 +66,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q00607",
+      "lang": "arc",
+      "form": "פִּיזָּא",
+      "translit": "pīzzā",
+      "gloss": "fine gold",
+      "relation": "cognate",
+      "note": "An Aramaic description of objects covered in fine gold preserves the noun corresponding to Hebrew pāz.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּיזָּא (Q00607), Babylonian Talmud Gittin 58a"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "David’s leaping before the ark in 2 Samuel 6:16 belongs to the movement homograph."
 }

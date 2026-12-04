@@ -3,7 +3,7 @@
   "root": "מילא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "mile",
   "summary": "A measure of distance used of the journey someone is compelled to make.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-m01160"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-m01160",
+      "lang": "sem",
+      "form": "מִיל",
+      "translit": "mīl",
+      "gloss": "Mishnaic Hebrew mile",
+      "relation": "loan",
+      "note": "The Mishnah uses the mile to express the distance between stations. Both forms reflect Latin mille in its use as a measure of distance.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִיל (M01160), Mishnah Yoma 6.4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "פרקליטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "advocate, helper",
   "summary": "One sent to be with the disciples. Jesus identifies the Advocate as the Holy Spirit that will teach them, remind them of his words, and testify about him.",
   "words": [
@@ -36,9 +36,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-q02004"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-q02004",
+      "lang": "sem",
+      "form": "פְּרַקְלִיט",
+      "translit": "pəraqlīṭ",
+      "gloss": "Mishnaic Hebrew advocate, intercessor",
+      "relation": "loan",
+      "note": "Avot contrasts the advocate acquired by a good deed with an accuser. Both nouns adapt Greek paraklētos.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַקְלִיט (Q02004), Mishnah Avot 4.11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

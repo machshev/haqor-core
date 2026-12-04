@@ -3,7 +3,7 @@
   "root": "אספוגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "sponge",
   "summary": "An absorbent material filled with sour wine and offered to Jesus.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-o01323"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-o01323",
+      "lang": "sem",
+      "form": "סְפוֹג",
+      "translit": "səp̄ōg",
+      "gloss": "Mishnaic Hebrew sponge",
+      "relation": "loan",
+      "note": "The Mishnah describes a sponge fitted with a handle for wiping. Hebrew and Syriac share the Mediterranean sponge term represented by Greek spongos.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְפוֹג (O01323), Mishnah Shabbat 21.3"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "פרגלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "whip",
   "summary": "A lash used for scourging.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sem-q01553"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "sem-q01553",
+      "lang": "sem",
+      "form": "פַּרְגּוֹל",
+      "translit": "pargōl",
+      "gloss": "Rabbinic Hebrew whip, scourge",
+      "relation": "loan",
+      "note": "The Tosefta describes a whip with a knob on its end. Jastrow connects the implement name with Latin flagellum and Greek phragellion.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פַּרְגּוֹל (Q01553), Tosefta Kelim Bava Metzia 4.4"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

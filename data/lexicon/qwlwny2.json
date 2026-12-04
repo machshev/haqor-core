@@ -3,7 +3,7 @@
   "root": "קולוניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "colony",
   "summary": "A city with the status of a colony. The travelers identify Philippi in Macedonia by this designation.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s01373"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-s01373",
+      "lang": "arc",
+      "form": "קָלָנְיָא",
+      "translit": "qālānyā",
+      "gloss": "Roman colony",
+      "relation": "loan",
+      "note": "The Aramaic speaker asks for Tiberias to be declared a colony. Both Aramaic varieties use forms of Latin colonia.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קָלָנְיָא (S01373), Babylonian Talmud Avodah Zarah 10a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
