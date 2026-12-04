@@ -3,7 +3,7 @@
   "root": "דומ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "tags": [
     "silence",
     "waiting"
@@ -34,7 +34,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-dwm"
+      ]
     },
     {
       "lemma": "דּוּמָם",
@@ -59,7 +62,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-dwm"
+      ]
     },
     {
       "lemma": "דּוּמָה",
@@ -84,10 +90,29 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-dwm"
+      ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-dwm",
+      "lang": "arc",
+      "form": "דום",
+      "translit": "dwm",
+      "gloss": "be silent",
+      "relation": "cognate",
+      "note": "The Aramaic verb corresponds to the silence and stillness expressed by the Hebrew nouns.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "D00251, Jewish Aramaic דום. Compare HALOT דום I on the disputed derivation."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": " Dumah is a proper name and is linked separately; the adverb and noun are now included."
 }

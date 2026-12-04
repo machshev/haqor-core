@@ -3,7 +3,7 @@
   "root": "הדה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "stretch out",
   "summary": "To extend a limb toward something. A weaned child reaches a hand toward a snake's den.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hada"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hada",
+      "lang": "ar",
+      "form": "هدى",
+      "translit": "hadā",
+      "gloss": "guide, lead",
+      "relation": "possible",
+      "note": "Hebrew describes directing or stretching out the hand. The Arabic verb usually describes guiding someone.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "הדה, Isaiah 11:8. Compare Klein E00249."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

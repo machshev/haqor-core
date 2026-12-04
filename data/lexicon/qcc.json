@@ -3,7 +3,7 @@
   "root": "קשׂשׂ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "scale",
   "summary": "A plate covering the skin of a water creature. Scales together with fins distinguish the creatures that may be eaten.",
   "words": [
@@ -35,9 +35,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-aqashsha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-aqashsha",
+      "lang": "ar",
+      "form": "أقشّ",
+      "translit": "ʾaqašša",
+      "gloss": "shed scales, of a fish",
+      "relation": "possible",
+      "note": "The meaning is closely comparable. The Hebrew noun repeats a pair of consonants and the Arabic verb doubles its final consonant.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "S01565, קַשְׂקֶשֶׂת, Arabic form IV."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

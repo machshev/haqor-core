@@ -3,7 +3,7 @@
   "root": "שקק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "rush, thirst eagerly",
   "summary": "Invaders rush into a city and chariots race through its squares. The same spelling describes a person's pressing need for water.",
   "words": [
@@ -68,6 +68,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-tasaqwaqwa"
       ]
     },
     {
@@ -93,6 +96,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-tasaqwaqwa",
+      "lang": "gez",
+      "form": "ተሰቈቈ",
+      "translit": "tasaqʷaqʷa",
+      "gloss": "desire, covet",
+      "relation": "possible",
+      "note": "The Ethiopic verb takes another person's property as its object. Its meaning fits yearning. The Hebrew action noun describing an onrush has a separate etymological discussion.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "שׁקק II, citing Dillmann col. 353a, ተሰቈቈ, Acts 20:33."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "סהר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "prison, roundness",
   "summary": "In the expression “house of confinement,” the place where prisoners are held. Joseph is placed there with the king’s prisoners.",
   "words": [
@@ -69,9 +69,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-shr"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-shr",
+      "lang": "uga",
+      "form": "shr",
+      "translit": "shr",
+      "gloss": "be round, proposed reading",
+      "relation": "possible",
+      "note": "The Ugaritic interpretation is uncertain. The Hebrew comparison concerns the shape of the vessel in Song 7:3.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "*סהר, citing Aistleitner 1896 and Driver, Myths p. 146b."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

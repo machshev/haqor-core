@@ -3,7 +3,7 @@
   "root": "רענ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "luxuriant, green",
   "summary": "Green and flourishing vegetation.",
   "words": [
@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-raanan"
       ]
     },
     {
@@ -53,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-raanan"
       ]
     },
     {
@@ -78,5 +84,22 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage."
+  "note": "Drafted for Psalm 37 coverage.",
+  "cognates": [
+    {
+      "id": "arc-raanan",
+      "lang": "arc",
+      "form": "רַעֲנַן",
+      "translit": "raʿănan",
+      "gloss": "flourishing",
+      "relation": "cognate",
+      "note": "The Aramaic adjective describes the king prospering in his palace. Hebrew also applies the adjective to luxuriant plants.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "Hebrew רענן and Biblical Aramaic רענן, Daniel 4:1 (English 4:4)."
+        }
+      ]
+    }
+  ]
 }

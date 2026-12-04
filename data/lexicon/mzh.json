@@ -3,7 +3,7 @@
   "root": "מזה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "wasted",
   "summary": "Emaciated or exhausted. In the song the adjective describes people wasted by hunger.",
   "words": [
@@ -26,9 +26,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-mazza"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-mazza",
+      "lang": "ar",
+      "form": "مزّ",
+      "translit": "mazza",
+      "gloss": "suck",
+      "relation": "possible",
+      "note": "The proposed development is from sucking out the contents to the condition of being drained or wasted.",
+      "evidence": [
+        {
+          "source": "klein-1987",
+          "locator": "M01125, מָזֶה. Compare HALOT מזה I."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

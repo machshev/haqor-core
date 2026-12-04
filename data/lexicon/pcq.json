@@ -3,7 +3,7 @@
   "root": "פשׂק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "open wide",
   "summary": "To part the lips and speak without restraint. The speaker who opens them wide risks ruin.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-psq"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-psq",
+      "lang": "arc",
+      "form": "פסק",
+      "translit": "psq",
+      "gloss": "cut off, split",
+      "relation": "cognate",
+      "note": "Opening the lips or legs in Hebrew involves parting them. The Aramaic verb expresses separation.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "פשׂק, Jewish Aramaic פסק. Compare Hoftijzer and Jongeling, Dictionary p. 923, psq I."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
