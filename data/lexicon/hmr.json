@@ -3,7 +3,7 @@
   "root": "המר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "pit, depth",
   "summary": "A place into which someone can be cast and from which escape is difficult. The prayer that the wicked never rise again suggests pits or depths, though their precise nature is uncertain.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-mhmrt"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-mhmrt",
+      "lang": "uga",
+      "form": "mhmrt",
+      "translit": "mhmrt",
+      "gloss": "chasm, abyss",
+      "relation": "cognate",
+      "note": "The Ugaritic noun parallels npš in its context and matches the pit in Psalm 140.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "מהמרה, citing Gordon §19:779 and Aistleitner 847."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

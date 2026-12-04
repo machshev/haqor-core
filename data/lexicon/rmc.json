@@ -2,7 +2,7 @@
   "id": "rmc",
   "root": "רמשׂ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "gloss": "move about, creep",
   "summary": "The verb describes the movement of living creatures on land and in water. The collective noun gathers such creatures together, sometimes alongside livestock and wild beasts.",
   "words": [
@@ -46,6 +46,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-rmsa"
       ]
     },
     {
@@ -79,10 +82,29 @@
             "move"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-rmsa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-rmsa",
+      "lang": "arc",
+      "form": "רמסא",
+      "translit": "rmsʾ",
+      "gloss": "creeping creature",
+      "relation": "cognate",
+      "note": "HALOT also records the corresponding verb for crawling.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "רמשׂ and רמשׂ noun, Christian Palestinian Aramaic rmsʾ and rmstʾ, citing Schulthess p. 195b."
+        }
+      ]
+    }
+  ],
   "note": "The final consonant is sin. רמס “trample” belongs to ramas. The Arabic touch and Syriac gentleness proposed as parallels do not establish a cognate for animal movement.",
   "created": "2026-11-19",
   "doctrine": []

@@ -3,7 +3,7 @@
   "root": "נשת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be parched",
   "summary": "To dry out for lack of water. The tongues of the needy are parched while they search in vain for water.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-sanit"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-sanit",
+      "lang": "ar",
+      "form": "سنيت",
+      "translit": "sanīt",
+      "gloss": "arid, dry",
+      "relation": "possible",
+      "note": "The adjective has the same dryness sense. The consonants stand in a different order.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "נשת, Arabic sanit, sanīt, Isaiah 41:17."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

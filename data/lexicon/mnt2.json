@@ -3,7 +3,7 @@
   "root": "מנתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "hair",
   "summary": "A strand growing on the head, individually countable in Jesus’ comparison.",
   "words": [
@@ -28,9 +28,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mananu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-mananu",
+      "lang": "akk",
+      "form": "manānu",
+      "translit": "manānu",
+      "gloss": "hair, sinews",
+      "relation": "possible",
+      "note": "The Akkadian explicitly includes hair. Both hair and sinews can be described as strands.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "מן, citing AHw 602a for Akkadian manānu alongside Syriac menntā, nerve."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

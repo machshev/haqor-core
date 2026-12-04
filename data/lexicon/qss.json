@@ -3,7 +3,7 @@
   "root": "קסס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "strip off",
   "summary": "To remove the fruit from a plant. The vine loses both roots and fruit and its foliage withers.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "s.cg.aa"
+      ],
+      "cognate_ids": [
+        "ar-qashsha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qashsha",
+      "lang": "ar",
+      "form": "قشّ",
+      "translit": "qašša",
+      "gloss": "gather, pick up",
+      "relation": "possible",
+      "note": "The comparison depends on the interpretation of the verb as plucking off fruit. Ancient versions also interpret the fruit as rotting.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "קסס, Ezekiel 17:9, citing Gesenius–Buhl and Zimmerli pp. 372, 374."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

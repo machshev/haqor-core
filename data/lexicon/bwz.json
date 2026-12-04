@@ -3,7 +3,7 @@
   "root": "בוז",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "despise, contempt",
   "summary": "בוז expresses contempt, treating a person or thing as beneath regard.",
   "words": [
@@ -35,6 +35,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-buzta"
       ]
     },
     {
@@ -60,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-buzta"
       ]
     },
     {
@@ -82,9 +88,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-buzta"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted from the Psalms 31–33 coverage brief. Cognate evidence requires review."
+  "note": "Drafted from the Psalms 31–33 coverage brief. Cognate evidence requires review.",
+  "cognates": [
+    {
+      "id": "arc-buzta",
+      "lang": "arc",
+      "form": "בוזתא",
+      "translit": "būztā",
+      "gloss": "contempt",
+      "relation": "cognate",
+      "note": "The Aramaic noun corresponds most directly to the feminine Hebrew noun. The same meaning connects the Hebrew verb and its other action noun.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "בוזה, Jewish Aramaic בוזתא, Nehemiah 3:36."
+        }
+      ]
+    }
+  ]
 }

@@ -3,7 +3,7 @@
   "root": "ספח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "skin eruption, self-sown growth, bloodshed, veil",
   "summary": "Two nouns describe eruptions that the priest examines on the skin. A third designates grain that sprouts after harvest. Their historical connection is uncertain.",
   "words": [
@@ -236,6 +236,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-safaha"
       ]
     },
     {
@@ -265,6 +268,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-safaha",
+      "lang": "ar",
+      "form": "سفح",
+      "translit": "safaḥa",
+      "gloss": "spill, pour out",
+      "relation": "possible",
+      "note": "The comparison supports the traditional reading of bloodshed. A competing reading takes the Hebrew noun as infringement of justice.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "משׂפח, Isaiah 5:7, citing Wildberger pp. 172–173 and the alternative interpretation of Schottroff."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

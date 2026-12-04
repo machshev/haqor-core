@@ -3,7 +3,7 @@
   "root": "מאומה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "anything",
   "summary": "An indefinite thing, often in a negative expression. Abraham is told to do nothing at all to the boy.",
   "words": [
@@ -47,9 +47,28 @@
       ],
       "bdb": [
         "m.ad.ad"
+      ],
+      "cognate_ids": [
+        "akk-mimma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-mimma",
+      "lang": "akk",
+      "form": "mimma",
+      "translit": "mimma",
+      "gloss": "anything, something",
+      "relation": "possible",
+      "note": "The pronouns agree in function. HALOT treats the formation of the Hebrew word as uncertain.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "מאומה, citing AHw 653a–654b and von Soden §48e–f."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
