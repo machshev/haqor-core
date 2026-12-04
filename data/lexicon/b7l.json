@@ -3,7 +3,7 @@
   "root": "בחל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "loathe",
   "summary": "The shepherd loses patience with the other shepherds, who in turn loathe him. The verb describes their revulsion.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-balaha"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-balaha",
+      "lang": "ar",
+      "form": "بلح",
+      "translit": "balaḥa",
+      "gloss": "be fatigued",
+      "relation": "possible",
+      "note": "HALOT interprets the Hebrew as growing tired of someone. The last consonants are transposed. The Arabic fruit name belongs to a separate comparison.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "בחל, Zechariah 11:8. Compare Klein B00364–B00365."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

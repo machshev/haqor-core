@@ -3,7 +3,7 @@
   "root": "יקע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "be dislocated",
   "summary": "To be put out of joint. Jacob’s hip is dislocated as he wrestles with his opponent.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "j.db.aa"
+      ],
+      "cognate_ids": [
+        "ar-waqaa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-waqaa",
+      "lang": "ar",
+      "form": "وقع",
+      "translit": "waqaʿa",
+      "gloss": "fall, fall upon",
+      "relation": "possible",
+      "note": "The initial weak consonants correspond. The general Arabic motion verb leaves the specialized Hebrew sense of joint displacement uncertain.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "יקע, Genesis 32:26, comparing Arabic waqaʿa. See also Klein J00490."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

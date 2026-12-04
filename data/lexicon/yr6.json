@@ -3,7 +3,7 @@
   "root": "ירט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "act recklessly",
   "summary": "To follow a rash course. The angel uses the verb to explain why he has opposed Balaam on the road.",
   "words": [
@@ -32,9 +32,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tawarrata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-tawarrata",
+      "lang": "ar",
+      "form": "تورّط",
+      "translit": "tawarraṭa",
+      "gloss": "get into a predicament",
+      "relation": "possible",
+      "note": "The Arabic describes embarking on something from which escape is difficult. The interpretation of Balaam's course in Numbers 22:32 is disputed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2938, ورط, n41885, form V. Compare HALOT ירט and Klein J00531 on form II."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "המנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "be turbulent",
   "summary": "To act in disorder or rebellion. Jerusalem exceeds the surrounding nations in disregarding Yahweh’s statutes and judgments.",
   "words": [
@@ -32,9 +32,28 @@
       ],
       "bdb": [
         "e.bv.ac"
+      ],
+      "cognate_ids": [
+        "arc-hmwn"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hmwn",
+      "lang": "arc",
+      "form": "המון",
+      "translit": "hmwn",
+      "gloss": "tumult, crowd",
+      "relation": "possible",
+      "note": "The Aramaic evidence is nominal. Its relevance depends on associating the difficult Hebrew verb with the tumult noun.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "המון, Old Aramaic, DISO p. 66, also Jewish Aramaic המונא. Compare the discussion of Ezekiel 5:7."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

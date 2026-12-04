@@ -3,7 +3,7 @@
   "root": "בטה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "speak rashly",
   "summary": "To commit oneself in speech without due thought. A person may swear with the lips to do good or harm and only later recognize the obligation incurred.",
   "words": [
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-batbata"
       ]
     },
     {
@@ -58,9 +61,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-batbata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-batbata",
+      "lang": "ar",
+      "form": "بطبط",
+      "translit": "baṭbaṭa",
+      "gloss": "chatter",
+      "relation": "possible",
+      "note": "The reduplicated Arabic verb concerns uncontrolled speech. The Hebrew also specifies the rashness of what is said.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "בטא / בטה, Leviticus 5:4 and Proverbs 12:18."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

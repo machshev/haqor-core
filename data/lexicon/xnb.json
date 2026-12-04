@@ -3,7 +3,7 @@
   "root": "שנב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "window lattice",
   "summary": "The screened opening through which Sisera’s mother looks out as she waits for his return.",
   "words": [
@@ -27,9 +27,28 @@
       ],
       "bdb": [
         "v.ej.ab"
+      ],
+      "cognate_ids": [
+        "ar-manfas"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-manfas",
+      "lang": "ar",
+      "form": "منفس",
+      "translit": "manfas",
+      "gloss": "vent, opening for air",
+      "relation": "possible",
+      "note": "The proposed derivation involves metathesis of a Hebrew wind root. The identity of the openings is clearer than the relationship between their forms.",
+      "evidence": [
+        {
+          "source": "halot",
+          "locator": "אשנב, citing Koehler ZAW 58:228f. Compare Klein A02292."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
