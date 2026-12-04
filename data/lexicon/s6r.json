@@ -3,7 +3,7 @@
   "root": "סטר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "apart from, besides",
   "summary": "Excludes other people from the count just given.",
   "words": [
@@ -28,9 +28,44 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-setar",
+        "ar-shatr"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-setar",
+      "lang": "arc",
+      "form": "סְטַר",
+      "translit": "səṭar",
+      "gloss": "side, flank",
+      "relation": "cognate",
+      "note": "The witnesses in the Palestinian passage stand on opposite sides. Syriac uses the noun adverbially to set a group aside when counting, as in Matthew 14:21.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O00504, Jerusalem Talmud Sanhedrin 24c and Daniel 7:5"
+        }
+      ]
+    },
+    {
+      "id": "ar-shatr",
+      "lang": "ar",
+      "form": "شَطْر",
+      "translit": "šaṭr",
+      "gloss": "half, side, direction",
+      "relation": "cognate",
+      "note": "The Arabic phrase directs someone to face toward the sanctuary. The shared spatial noun helps explain the Syriac use for setting something apart.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1551, n22358, شَطْرٌ; Qurʾān 2:144"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

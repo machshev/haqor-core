@@ -3,7 +3,7 @@
   "root": "הכות",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "likewise",
   "summary": "In the same way as in the preceding action or example.",
   "words": [
@@ -52,9 +52,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kewat"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-kewat",
+      "lang": "arc",
+      "form": "כְּוָת",
+      "translit": "kəwāṯ",
+      "gloss": "like, in accordance with",
+      "relation": "cognate",
+      "note": "Jewish Aramaic adds a pronoun to compare an action or judgment with someone’s opinion. Syriac hāḵwāṯ combines the comparative element with hā to mean “in the same way.”",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "K00412, Babylonian Talmud Berakhot 36a and Jerusalem Talmud Berakhot 3a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

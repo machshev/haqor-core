@@ -3,7 +3,7 @@
   "root": "מכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "from here",
   "summary": "From the present location to another place.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mikka"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mikka",
+      "lang": "arc",
+      "form": "מיכא",
+      "translit": "mikkā",
+      "gloss": "from here",
+      "relation": "cognate",
+      "note": "The Palestinian phrase repeats מיכא to describe taking a little from each side. The Christian Palestinian reading מן כא in John 4:15 spells out the preposition and the word for “here.”",
+      "evidence": [
+        {
+          "source": "sokoloff-djpa",
+          "locator": "s.v. כה, Jerusalem Talmud Peah 20d(38)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

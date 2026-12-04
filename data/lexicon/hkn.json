@@ -3,7 +3,7 @@
   "root": "הכנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "in this way",
   "summary": "Points to the manner of an action or draws a comparison with another.",
   "words": [
@@ -148,9 +148,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hakhen"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hakhen",
+      "lang": "arc",
+      "form": "הָכֵן",
+      "translit": "hāḵēn",
+      "gloss": "thus, in this way",
+      "relation": "cognate",
+      "note": "The adverb combines the demonstrative hā with kēn. The Palestinian expression הָכֵינִי adds a pronoun to affirm that something is so.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "E00515, Targum Proverbs 23:7 and Isaiah 51:6; E00510, Jerusalem Talmud Yoma 39c"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

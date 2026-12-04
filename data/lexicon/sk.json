@@ -3,7 +3,7 @@
   "root": "סכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "at all",
   "summary": "In a negative command, excludes every instance of the action.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sakh"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sakh",
+      "lang": "arc",
+      "form": "סַךְ",
+      "translit": "saḵ",
+      "gloss": "total, number",
+      "relation": "cognate",
+      "note": "In a discussion of teaching, this noun introduces the number of pupils per teacher. Syriac uses the noun adverbially with a negative to give the categorical sense “at all.”",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "O00870, Babylonian Talmud Bava Batra 21a"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

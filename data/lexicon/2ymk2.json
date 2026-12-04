@@ -3,7 +3,7 @@
   "root": "אימכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "from where",
   "summary": "Asks about the source from which someone or something has come.",
   "words": [
@@ -40,9 +40,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mikka"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-mikka",
+      "lang": "arc",
+      "form": "מיכא",
+      "translit": "mikkā",
+      "gloss": "from here",
+      "relation": "cognate",
+      "note": "The m-k-ʾ sequence in Syriac ʾaymekkā is also the independent adverb mekkā. Palestinian Aramaic מן כא expresses the same source of movement. The Syriac interrogative adds the element meaning “where?”",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "kh and mkʾ, Targum Onqelos Numbers 22:24 and Christian Palestinian John 4:15"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
