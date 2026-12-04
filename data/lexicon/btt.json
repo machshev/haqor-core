@@ -3,7 +3,7 @@
   "root": "בתת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "gloss": "wasteland, desolate terrain",
   "summary": "An abandoned vineyard becomes a waste where thorns take over. A related noun describes the desolate valleys in which the invaders settle.",
   "words": [
@@ -49,10 +49,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-batta"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-batta",
+      "lang": "ar",
+      "form": "بَتَّ",
+      "translit": "batta",
+      "gloss": "sever, cut off",
+      "relation": "possible",
+      "note": "BDB relates the steep terrain of Isaiah 7:19 to an abruptly cut-off face. The Arabic verb supports that proposed image. The physical interpretation of the Hebrew terrain is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 147, n1690"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "Cognates (2026-12-03): none found. Arabic بَتَّ “cut off, sever” (Lane p. 147, n1690) and Akkadian batāqu “cut off” share no sense of waste ground; Oracc, Krahmalkov and Segert have nothing matching. The brief’s Anderson–Moser sets (*bnt “daughter”, *byt “house”) belong to other roots. Still open."
+  "note": "BDB p. 144 distinguishes the destroyed vineyard in Isaiah 5:6 from the possible precipitous terrain in 7:19. The proposed comparison with Arabic cutting applies to the latter. Akkadian batāqu “cut off” has another final radical and gives no independent sense of abandoned land."
 }

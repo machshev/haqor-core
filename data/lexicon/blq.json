@@ -3,7 +3,7 @@
   "root": "בלק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "lay waste",
   "summary": "To devastate an inhabited place. Yahweh lays the earth waste and scatters those who dwell on it.",
   "words": [
@@ -49,9 +49,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-balluqa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-balluqa",
+      "lang": "ar",
+      "form": "بَلُّوقَة",
+      "translit": "ballūqa",
+      "gloss": "desert, stretch of barren sand",
+      "relation": "possible",
+      "note": "Among several descriptions of this landform Lane records stretches of sand with little or no vegetation. Klein compares the noun with the Hebrew verb for laying land waste. Arabic describes the resulting landscape.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 253, n3261"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "B00677 בלק"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

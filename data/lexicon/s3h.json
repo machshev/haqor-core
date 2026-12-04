@@ -3,7 +3,7 @@
   "root": "סעה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-04",
   "gloss": "storm; sweep away",
   "summary": "סעה describes a violent sweeping storm, and סֹעָה is its storm-driven motion.",
   "words": [
@@ -35,8 +35,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-saa",
+        "syc-sea"
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage."
+  "note": "Drafted for Psalm 55 coverage.",
+  "cognates": [
+    {
+      "id": "ar-saa",
+      "lang": "ar",
+      "form": "سَعَى",
+      "translit": "saʿā",
+      "gloss": "go quickly, run",
+      "relation": "possible",
+      "note": "Arabic uses the verb of a person moving swiftly. Klein compares the motion of the wind in Psalm 55:9. The Hebrew participle occurs beside a separate word for a tempest.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1366, n19861, form I"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "O00896 סעה"
+        }
+      ]
+    },
+    {
+      "id": "syc-sea",
+      "lang": "syc",
+      "form": "ܣܥܐ",
+      "translit": "sʿā",
+      "gloss": "intrude, make an incursion",
+      "relation": "possible",
+      "note": "BDB compares the Syriac verb of making an attack with the Hebrew rushing wind. The Syriac passage illustrates intrusion into what one has not seen. The common motion is clearer than the proposed shift to a storm.",
+      "evidence": [
+        {
+          "source": "sedra",
+          "locator": "lexeme 2172 SEA, Colossians 2:18"
+        }
+      ]
+    }
+  ]
 }

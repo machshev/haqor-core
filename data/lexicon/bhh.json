@@ -1,5 +1,25 @@
 {
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-bahw",
+      "lang": "ar",
+      "form": "بَهْو",
+      "translit": "bahw",
+      "gloss": "vacant or intervening space",
+      "relation": "possible",
+      "note": "Lane distinguishes vacant space from the noun’s broader sense of spaciousness. The related adjective can describe an empty tent. The Hebrew noun occurs only in combination with תֹּהוּ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 270, n3468, sense 5, and n3472 بَاهٍ"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "B00155 בֹּהוּ"
+        }
+      ]
+    }
+  ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "emptiness",
@@ -11,7 +31,7 @@
   "tags": [
     "land"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-04",
   "words": [
     {
       "gender": "m",
@@ -69,7 +89,10 @@
             "phrase": "תֹהוּ וָבֹהוּ"
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "ar-bahw"
+      ]
     }
   ]
 }
