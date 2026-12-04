@@ -3,7 +3,7 @@
   "root": "שגל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-04",
   "tags": [],
   "gloss": "royal consort, violate",
   "summary": "The queen stands at the king’s right hand in the wedding song and sits beside him when he speaks to Nehemiah. The written forms of a verb with the same consonants describe the sexual violence that accompanies conquest.",
@@ -32,6 +32,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-queen"
       ]
     },
     {
@@ -59,6 +62,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-queen"
       ]
     },
     {
@@ -127,7 +133,23 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-queen",
+      "lang": "akk",
+      "form": "ša ēkalli",
+      "translit": "ša ēkalli",
+      "gloss": "queen, woman of the palace",
+      "relation": "possible",
+      "note": "The Assyrian court title has been proposed as the source of both the Hebrew and Biblical Aramaic nouns. The reading of the logographic title varies, and the route to the shorter West Semitic form is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000152580 and rinap x000036340; cf. M. Stol, Women in the Ancient Near East, discussion of the Assyrian queen"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The public reading substitutes forms of שכב in the four passages with the verb. The origin of the royal title and its relation to the verb are uncertain. Lane’s سجل describes pouring water, a distant comparison."
 }

@@ -3,7 +3,7 @@
   "root": "קטב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "gloss": "destructive plague",
   "summary": "A deadly affliction named with hunger and pestilence. The verse emphasizes its destructive effect without identifying a particular disease.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-plague-demon"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-plague-demon",
+      "lang": "arc",
+      "form": "קִטְבָּא",
+      "translit": "qiṭbā",
+      "gloss": "a plague demon",
+      "relation": "loan",
+      "note": "The Aramaic plural occurs in a discussion distinguishing two beings by time of day. Their names draw explicitly on Deuteronomy 32:24 and Psalm 91:6.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S00696, Babylonian Talmud Pesaḥim 111b"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
