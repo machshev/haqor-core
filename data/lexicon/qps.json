@@ -3,7 +3,7 @@
   "root": "קפס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "storage",
   "summary": "Provision for keeping a stock of goods. The rich man plans larger storage buildings, while ravens gather no such stores.",
   "words": [
@@ -57,9 +57,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qafasa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-qafasa",
+      "lang": "ar",
+      "form": "قَفَصَ",
+      "translit": "qafaṣa",
+      "gloss": "gather or draw together",
+      "relation": "cognate",
+      "note": "Lane records the general transitive sense and the specific act of gathering an animal’s feet together. This supports the Syriac verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2551, s.v. قفص, form I, قَفَصَهُ"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

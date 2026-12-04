@@ -3,7 +3,7 @@
   "root": "זלג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fork",
   "summary": "A pronged utensil made for service at the altar.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mazlagum"
       ]
     },
     {
@@ -57,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mazlagum"
       ]
     },
     {
@@ -97,6 +103,26 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-mazlagum",
+      "lang": "akk",
+      "form": "mazlagum",
+      "translit": "mazlagum",
+      "gloss": "fork or hook (disputed reading)",
+      "relation": "possible",
+      "note": "The Old Assyrian metal implement has been read as mazlagum and compared with Hebrew. Kahya proposes maslaqum, a cooking pot. The Hebrew use for lifting meat is clear in 1 Samuel 2:13–14.",
+      "evidence": [
+        {
+          "source": "kahya-2025",
+          "locator": "no. 11, pp. 19–20, OIP 27, 62:34 and ICK 2, 344:3"
+        },
+        {
+          "source": "cad",
+          "locator": "M/I, p. 438, mazlagu"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

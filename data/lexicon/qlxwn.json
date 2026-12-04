@@ -3,7 +3,7 @@
   "root": "קלשונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "fork",
   "summary": "A fork used in agricultural work. It appears among the implements the Israelites take to the Philistines to have serviced.",
   "words": [
@@ -27,9 +27,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qilshonin"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-qilshonin",
+      "lang": "arc",
+      "form": "קִלְשׁוֹנִין",
+      "translit": "qilšōnīn",
+      "gloss": "iron points, nails",
+      "relation": "cognate",
+      "note": "The Aramaic translator uses the plural for the nails in the proverb. The shared sense of a pointed iron implement connects the Aramaic noun to the Hebrew fork in 1 Samuel 13:21.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S01427, s.v. קלשונא, Targum Ecclesiastes 12:11"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

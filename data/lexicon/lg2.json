@@ -3,7 +3,7 @@
   "root": "לגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "gloss": "dish",
   "summary": "A vessel from which people at table take food.",
   "words": [
@@ -24,9 +24,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-legwen"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "gez-legwen",
+      "lang": "gez",
+      "form": "ልጕን",
+      "translit": "ləgʷən",
+      "gloss": "vessel used as a measure",
+      "relation": "possible",
+      "note": "The Ethiopic narrative describes a container filled with salt. Dillmann compares n-bearing Aramaic vessel names and Greek lagynos. The Syriac dish in Matthew 26:23 lacks that n, which leaves the relationship uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ልጕን, Lad86e78b75d04fc0a7724c19cfb032dc, Gad. T.H."
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
