@@ -8489,12 +8489,13 @@ mod tests {
         assert_eq!(*verse, 1);
         assert!(spans[0].text.starts_with("A psalm"), "{spans:?}");
 
-        // A reviewed ULT revision (data/ult_revisions.tsv): 2Ch 22:10's
-        // וַתְּדַבֵּר is "put down", not the parallel's "destroyed".
+        // 2Ch 22:10's וַתְּדַבֵּר: the verse review
+        // (src_texts/Haqor-Review/ot/39/22/10.json) reads "struck down", not the
+        // parallel's "destroyed".
         let chronicles = bible.chapter_translation(39, 22).unwrap();
         let (_, spans) = chronicles.iter().find(|(v, _)| *v == 10).unwrap();
         let text: String = spans.iter().map(|s| s.text.as_str()).collect();
-        assert!(text.contains("she put down"), "{text}");
+        assert!(text.contains("she struck down"), "{text}");
         assert!(!text.contains("destroyed"), "{text}");
 
         // Reviewed Peshitta English names every source word in Matthew 1:1.
@@ -11909,9 +11910,12 @@ mod tests {
         assert_eq!(info.prefix.as_deref(), Some("וְ"));
         assert_eq!(info.tense.as_deref(), Some("Participle (act.)"));
         let glosses = bible.verse_glosses(2, 35, 35).unwrap();
-        // The verse review (src_texts/Haqor-Review/ot/2/35/35.json) drops
-        // TAHOT's trailing "of"; either way the participle reads as a noun.
-        assert!(glosses[19].starts_with("and designers"), "{glosses:?}");
+        // The verse review (src_texts/Haqor-Review/ot/2/35/35.json) reads the
+        // participle as a noun among the craftsmen.
+        assert!(
+            glosses.iter().any(|g| g.starts_with("and a designer")),
+            "{glosses:?}"
+        );
     }
 
     #[test]
