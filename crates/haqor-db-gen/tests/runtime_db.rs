@@ -652,13 +652,18 @@ fn reviewed_translation_packets_round_trip_through_reader() {
                 for span in spans {
                     let lexical = span.text.chars().any(char::is_alphanumeric);
                     if lexical || !span.words.is_empty() {
+                        // A span may render several source words together
+                        // ("twelve" for שְׁנֵים עָשָׂר), and a supplied
+                        // explanation ("{(by hard toil|0,1)}") may gloss
+                        // several. A plain supplied word ("{that}") links none.
                         assert!(
-                            lexical && span.words.len() == 1,
+                            lexical && (span.supplied || !span.words.is_empty()),
                             "{name} {chapter}:{verse} {span:?}"
                         );
-                        let owner = &span.words[0];
-                        assert_eq!((owner.chapter, owner.verse), (chapter, verse));
-                        linked[usize::from(owner.position)] = true;
+                        for word in &span.words {
+                            assert_eq!((word.chapter, word.verse), (chapter, verse));
+                            linked[usize::from(word.position)] = true;
+                        }
                     }
                 }
                 assert!(
