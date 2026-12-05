@@ -56,6 +56,15 @@ and hyphens), in the app's own commentary shape:
   of its expression: lower case, apostrophes dropped, words joined by
   hyphens (`one’s nose burns` is `ones-nose-burns`). A text links one as
   `haqor:/idiom/ones-nose-burns?l=one%E2%80%99s%20nose%20burns`.
+- A walkthrough (the app's 3D models, `lib/src/walkthrough/walk_refs.dart`)
+  is `walkthrough` with the model's id (`tabernacle`), a station by its
+  title as a slug (`tabernacle@the-ark`), or a view of one's own
+  (`tabernacle@x,y,z,yaw,pitch,hidden,n|d`: the eye in cubits, its turn and
+  tilt in degrees, the layer bits lifted away, night or day). One part of a
+  model seen on its own is `walkItem`, `<model>:<part id>` (`tabernacle:ark`),
+  or seen from a side, `tabernacle:ark@yaw,pitch,distance` (degrees round
+  and above, cubits away). The app's "Reference this view" button gives the
+  link; the build does not check these ids, as the models live in the app.
 - A note has a title, is on at least one passage or element, and has text.
 
 ## Links in the text
