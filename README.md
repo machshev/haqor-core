@@ -294,7 +294,9 @@ Syriac ܐܟܠܩܪܨܐ (Murdock's "Calumniator") are "the false accuser"
 (`translation::ADVERSARY`, `translation::MURDOCK`); γέεννα and Murdock's
 "hell" for ܓܗܢܐ are "the valley of Hinnom" (`translation::HINNOM`); שְׁאוֹל
 and ᾅδης are "the grave" (`translation::SHEOL`, `translation::HADES`), as
-Murdock has ܫܝܘܠ; and נֶפֶשׁ
+Murdock has ܫܝܘܠ; σταυρός and the Syriac ܙܩܝܦܐ are "the stake", the
+upright the words name, not a "cross" (`translation::STAUROS`, and in
+Haqor's Peshitta English); and נֶפֶשׁ
 חַיָּה is "a living soul", man and animal alike (`translation::HEBREW`).
 
 ### People, places and word senses

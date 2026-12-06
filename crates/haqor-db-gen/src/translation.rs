@@ -246,6 +246,42 @@ const HINNOM: &[ByVerse] = &[
     (59, 3, 6, &[("Gehenna", 1, "the valley of Hinnom")]),
 ];
 
+/// The New Testament's English for σταυρός, by verse: a stake, the upright
+/// pole the word names from Homer on, not the "cross" of a later symbol. The
+/// Peshitta's ܙܩܝܦܐ, from ܙܩܦ "to raise up", is the same, and Haqor's English
+/// of it says stake too. Mark 10:21's "having taken up the stake", which the
+/// ULT's critical text lacks, is in [`SUPPLEMENT`].
+#[rustfmt::skip]
+const STAUROS: &[ByVerse] = &[
+    (40, 10, 38, &[("cross", 1, "stake")]),
+    (40, 16, 24, &[("cross", 1, "stake")]),
+    (40, 27, 32, &[("cross", 1, "stake")]),
+    (40, 27, 40, &[("cross", 1, "stake")]),
+    (40, 27, 42, &[("cross", 1, "stake")]),
+    (41, 8, 34, &[("cross", 1, "stake")]),
+    (41, 15, 21, &[("cross", 1, "stake")]),
+    (41, 15, 30, &[("cross", 1, "stake")]),
+    (41, 15, 32, &[("cross", 1, "stake")]),
+    (42, 9, 23, &[("cross", 1, "stake")]),
+    (42, 14, 27, &[("cross", 1, "stake")]),
+    (42, 23, 26, &[("cross", 1, "stake")]),
+    (43, 19, 17, &[("cross", 1, "stake")]),
+    (43, 19, 19, &[("cross", 1, "stake")]),
+    (43, 19, 25, &[("cross", 1, "stake")]),
+    (43, 19, 31, &[("cross", 1, "stake")]),
+    (46, 1, 17, &[("cross", 1, "stake")]),
+    (46, 1, 18, &[("cross", 1, "stake")]),
+    (48, 5, 11, &[("cross", 1, "stake")]),
+    (48, 6, 12, &[("cross", 1, "stake")]),
+    (48, 6, 14, &[("cross", 1, "stake")]),
+    (49, 2, 16, &[("cross", 1, "stake")]),
+    (50, 2, 8, &[("cross", 1, "stake")]),
+    (50, 3, 18, &[("cross", 1, "stake")]),
+    (51, 1, 20, &[("cross", 1, "stake")]),
+    (51, 2, 14, &[("cross", 1, "stake")]),
+    (58, 12, 2, &[("cross", 1, "stake")]),
+];
+
 /// Murdock's English made literal, by verse, as [`ADVERSARY`] and [`HINNOM`]
 /// make the ULT's. The Syriac's ܣܛܢܐ is the adversary, as σατανᾶς is (and
 /// stands for διάβολος too, John 6:70, where Murdock has "a devil"); its
@@ -2087,6 +2123,7 @@ pub fn build_translation(
     let new_testament = pack_ref(40, 0, 0);
     by_verse(&mut greek, ADVERSARY, "the TR's English")?;
     by_verse(&mut greek, HINNOM, "the TR's English")?;
+    by_verse(&mut greek, STAUROS, "the TR's English")?;
     for (reference, english) in verses.iter_mut().chain(greek.iter_mut()) {
         let ecclesia = replace_words(english, &ECCLESIA);
         *english = if *reference < new_testament {
