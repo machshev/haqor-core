@@ -7540,12 +7540,27 @@ impl Bible {
                 }
             }
         }
-        // Each region of the list is the place of its name drawn as ground.
+        // Each region of the list is the place of its name drawn as ground:
+        // its first location that is, which need not be its likeliest (the
+        // city of Samaria comes before the land).
+        let mut grounds: HashMap<u32, PlaceShape> = HashMap::new();
+        if self.location_extras("")?.starts_with("shape") {
+            let mut stmt = self.db.prepare(
+                "SELECT entity_id, shape FROM data.name_location \
+                 WHERE shape LIKE 'area:%' ORDER BY entity_id, ord",
+            )?;
+            let mut rows = stmt.query([])?;
+            while let Some(row) = rows.next()? {
+                if let Some(shape) = PlaceShape::decode(&row.get::<_, String>(1)?) {
+                    grounds.entry(row.get(0)?).or_insert(shape);
+                }
+            }
+        }
         let mut regions: Vec<(PlaceRegion, PlaceShape)> = Vec::new();
         for (group, names) in PLACE_REGIONS {
             for name in *names {
-                let region = places.iter().find_map(|p| match &p.location.shape {
-                    Some(shape @ PlaceShape::Area(_)) if p.place.name == *name => Some((
+                let region = places.iter().find_map(|p| match grounds.get(&p.place.id) {
+                    Some(shape) if p.place.name == *name => Some((
                         PlaceRegion {
                             id: p.place.id,
                             name: p.place.name.clone(),
