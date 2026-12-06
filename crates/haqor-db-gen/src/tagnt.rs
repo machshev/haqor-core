@@ -993,6 +993,25 @@ fn punctuate(chapter: &mut [(TrWord, Option<usize>)], words: &[TrWord]) {
 pub(crate) const PREPARED_TR: &str = "tr.tsv";
 pub(crate) const PREPARED_LEMMAS: &str = "greek_lemmas.tsv";
 
+/// The glosses Haqor gives σταυρός and the verbs made from it, as its
+/// translation does (`translation::STAUROS`, `translation::CRUCIFY`): the
+/// stake, the upright the word names, not the "cross" of a later symbol.
+const STAKE_LEMMAS: [(&str, &str); 4] = [
+    ("σταυρός", "stake"),
+    ("σταυρόω", "to put on a stake"),
+    ("συσταυρόομαι", "to be put on a stake with"),
+    ("ἀνασταυρόω", "to put on a stake again"),
+];
+
+/// Their English in context the same way. A phrase goes before its words:
+/// see [`crate::translation::replace_words`].
+const STAKE_WORDS: [(&str, &str); 4] = [
+    ("crucifying", "putting on a stake"),
+    ("crucified", "put on a stake"),
+    ("crucify", "put on a stake"),
+    ("cross", "stake"),
+];
+
 /// STEP Bible's abbreviation for a New Testament book.
 fn abbreviation(book: u8) -> &'static str {
     crate::journeys::BOOKS[usize::from(book) - 1]
@@ -1108,6 +1127,7 @@ pub fn build_greek(db: &Connection, src_texts: &Path) -> Result<GreekSummary> {
     let tx = db.unchecked_transaction()?;
     tx.execute_batch(SCHEMA)?;
     let mut summary = GreekSummary::default();
+    let mut stake_lemmas = std::collections::HashSet::new();
     {
         let mut insert =
             tx.prepare("INSERT INTO greek_lemma(lemma_id, lemma, gloss) VALUES (?1, ?2, ?3)")?;
@@ -1118,9 +1138,20 @@ pub fn build_greek(db: &Connection, src_texts: &Path) -> Result<GreekSummary> {
             else {
                 bail!("an unreadable dictionary form {line:?}");
             };
-            insert.execute(params![id.parse::<i64>()?, lemma, gloss])?;
+            let id = id.parse::<i64>()?;
+            let gloss = match STAKE_LEMMAS.iter().find(|(form, _)| *form == lemma) {
+                Some((_, stake)) => {
+                    stake_lemmas.insert(id);
+                    stake
+                }
+                None => gloss,
+            };
+            insert.execute(params![id, lemma, gloss])?;
             summary.lemmas += 1;
         }
+    }
+    if stake_lemmas.len() != STAKE_LEMMAS.len() {
+        bail!("{PREPARED_LEMMAS}: not every one of σταυρός and its verbs is there");
     }
     let mut grammars: HashMap<String, i64> = HashMap::new();
     let mut englishes: HashMap<String, i64> = HashMap::new();
@@ -1164,16 +1195,19 @@ pub fn build_greek(db: &Connection, src_texts: &Path) -> Result<GreekSummary> {
             summary.words += 1;
             summary.untagged += usize::from(lemma.is_none());
             summary.names += usize::from(name.is_some());
+            let english = crate::translation::replace_words(english, &crate::translation::ECCLESIA);
+            let english = if lemma.is_some_and(|l| stake_lemmas.contains(&l)) {
+                crate::translation::replace_words(&english, &STAKE_WORDS)
+            } else {
+                english
+            };
             insert.execute(params![
                 reference,
                 position,
                 word,
                 lemma,
                 intern(&mut grammars, grammar),
-                intern(
-                    &mut englishes,
-                    &crate::translation::replace_words(english, &crate::translation::ECCLESIA)
-                ),
+                intern(&mut englishes, &english),
                 name
             ])?;
         }

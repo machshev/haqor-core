@@ -246,6 +246,73 @@ const HINNOM: &[ByVerse] = &[
     (59, 3, 6, &[("Gehenna", 1, "the valley of Hinnom")]),
 ];
 
+/// The New Testament's English for σταυρόω and συσταυρόω, by verse: to put
+/// on a stake ([`STAUROS`]), not to "crucify", the Latin's word for fixing to
+/// a crux. Where the English puts the one put on it after the verb, it moves
+/// between "put" and "on a stake", both linked to the verb, as "they put him
+/// on a stake"; the brackets of the stored form are matched with it.
+#[rustfmt::skip]
+const CRUCIFY: &[ByVerse] = &[
+    (40, 20, 19, &[("to crucify him", 1, "to put him on a stake")]),
+    (40, 23, 34, &[("crucify", 1, "put on stakes")]),
+    (40, 26, 2, &[("be crucified", 1, "be put on a stake")]),
+    (40, 27, 22, &[("be crucified", 1, "be put on a stake")]),
+    (40, 27, 23, &[("be crucified", 1, "be put on a stake")]),
+    (40, 27, 26, &[("be crucified", 1, "be put on a stake")]),
+    (40, 27, 31, &[("crucify|19,18] {[him|19,18]}", 1,
+                    "put|19,18] {[him|19,18]} [on a stake|19,18]")]),
+    (40, 27, 35, &[("having crucified|0] [him|2]", 1, "having put|0] [him|2] [on a stake|0]")]),
+    (40, 27, 38, &[("are being crucified", 1, "are being put on stakes")]),
+    (40, 27, 44, &[("having being crucified", 1, "having been put on stakes")]),
+    (40, 28, 5, &[("having been crucified", 1, "having been put on a stake")]),
+    (41, 15, 13, &[("Crucify|4] [him|5]", 1, "Put|4] [him|5] [on a stake|4]")]),
+    (41, 15, 14, &[("Crucify|13] [him|14]", 1, "Put|13] [him|14] [on a stake|13]")]),
+    (41, 15, 15, &[("be crucified", 1, "be put on a stake")]),
+    (41, 15, 20, &[("crucify|19] [him|20]", 1, "put|19] [him|20] [on a stake|19]")]),
+    (41, 15, 24, &[("having crucified|1] [him|2]", 1, "having put|1] [him|2] [on a stake|1]")]),
+    (41, 15, 25, &[("crucified|5] [him|6]", 1, "put|5] [him|6] [on a stake|5]")]),
+    (41, 15, 27, &[("crucify|3] [two|4] [robbers|5]", 1,
+                    "put|3] [two|4] [robbers|5] [on stakes|3]")]),
+    (41, 15, 32, &[("having been crucified", 1, "having been put on stakes")]),
+    (41, 16, 6, &[("having been crucified", 1, "having been put on a stake")]),
+    (42, 23, 21, &[("Crucify, crucify [him|6]", 1,
+                    "Put on a stake, put [him|6] on a stake")]),
+    (42, 23, 23, &[("be crucified", 1, "be put on a stake")]),
+    (42, 23, 33, &[("crucified|10] [him|11]", 1, "put|10] [him|11] [on a stake|10]")]),
+    (42, 24, 7, &[("be crucified", 1, "be put on a stake")]),
+    (42, 24, 20, &[("crucified|14] [him|15]", 1, "put|14] [him|15] [on a stake|14]")]),
+    (43, 19, 6, &[("Crucify him", 1, "Put him on a stake"), ("crucify him", 1, "put him on a stake"),
+                  ("crucify him", 2, "put him on a stake")]),
+    (43, 19, 10, &[("crucify|13] [you|19]", 1, "put|13] [you|19] [on a stake|13]")]),
+    (43, 19, 15, &[("Crucify|5] [him|6]", 1, "Put|5] [him|6] [on a stake|5]"),
+                   ("crucify|14] [your|13] [king|12,11]", 1,
+                    "put|14] [your|13] [king|12,11] [on a stake|14]")]),
+    (43, 19, 16, &[("be crucified", 1, "be put on a stake")]),
+    (43, 19, 18, &[("crucified|2] [him|1]", 1, "put|2] [him|1] [on a stake|2]")]),
+    (43, 19, 20, &[("was crucified", 1, "was put on a stake")]),
+    (43, 19, 23, &[("crucified|4] [Jesus|6,5]", 1, "put|4] [Jesus|6,5] [on a stake|4]")]),
+    (43, 19, 32, &[("having been crucified with", 1, "having been put on a stake with")]),
+    (43, 19, 41, &[("was crucified", 1, "was put on a stake")]),
+    (44, 2, 36, &[("crucified", 1, "put on a stake")]),
+    (44, 4, 10, &[("crucified", 1, "put on a stake")]),
+    (45, 6, 6, &[("was crucified together", 1, "was put on the stake together")]),
+    (46, 1, 13, &[("crucified", 1, "put on a stake")]),
+    (46, 1, 23, &[("crucified", 1, "put on a stake")]),
+    (46, 2, 2, &[("crucified", 1, "put on a stake")]),
+    (46, 2, 8, &[("have crucified|17,12] [the|13] [Lord|14] [of glory|16,15]", 1,
+                  "have put|17,12] [the|13] [Lord|14] [of glory|16,15] [on a stake|17,12]")]),
+    (47, 13, 4, &[("crucified", 1, "put on a stake")]),
+    (48, 2, 20, &[("I have been crucified with", 1, "I have been put on the stake with")]),
+    (48, 3, 1, &[("crucified", 1, "put on a stake")]),
+    (48, 5, 24, &[("have crucified|6] [the|4] [flesh|5]", 1,
+                   "have put|6] [the|4] [flesh|5] [on the stake|6]")]),
+    (48, 6, 14, &[("has been crucified", 1, "has been put on a stake")]),
+    (58, 6, 6, &[("are crucifying again|6] [for themselves|7] [the|8] [Son|9] [of God|11,10]", 1,
+                  "are putting again|6] [for themselves|7] [the|8] [Son|9] [of God|11,10] \
+                   [on a stake|6]")]),
+    (66, 11, 8, &[("was crucified", 1, "was put on a stake")]),
+];
+
 /// The New Testament's English for σταυρός, by verse: a stake, the upright
 /// pole the word names from Homer on, not the "cross" of a later symbol. The
 /// Peshitta's ܙܩܝܦܐ, from ܙܩܦ "to raise up", is the same, and Haqor's English
@@ -2124,6 +2191,7 @@ pub fn build_translation(
     by_verse(&mut greek, ADVERSARY, "the TR's English")?;
     by_verse(&mut greek, HINNOM, "the TR's English")?;
     by_verse(&mut greek, STAUROS, "the TR's English")?;
+    by_verse(&mut greek, CRUCIFY, "the TR's English")?;
     for (reference, english) in verses.iter_mut().chain(greek.iter_mut()) {
         let ecclesia = replace_words(english, &ECCLESIA);
         *english = if *reference < new_testament {
