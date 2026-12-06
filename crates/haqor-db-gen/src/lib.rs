@@ -11,6 +11,7 @@ mod cognates;
 mod commentary;
 mod egyptian;
 mod events;
+mod games;
 mod geocoding;
 mod greek_lexicon;
 mod haqor_lexicon;
@@ -54,6 +55,7 @@ pub use artifacts::{ARTIFACTS, ArtifactsSummary, build_artifacts, gen_artifacts}
 pub use cognates::{Lang as CognateLang, cognate_keys};
 pub use commentary::{COMMENTARY_DIR, CommentarySummary, build_commentary, gen_commentary};
 pub use events::{EVENT_OVERRIDES, EventsSummary};
+pub use games::{GAMES_DIR, GamesSummary, build_games, gen_games, show_games};
 pub use haqor_core::normalize_surface;
 pub use haqor_lexicon::{
     LEXICON_DIR, Lexicon, LexiconSummary, build_haqor_lexicon, check_lexicon, check_lexicon_dir,

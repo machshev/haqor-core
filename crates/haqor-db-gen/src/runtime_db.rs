@@ -337,8 +337,8 @@ pub(crate) fn attach_lexicon_views(db: &Connection) -> Result<()> {
 /// `person_overrides.json`, its journeys from
 /// `journeys.json`, its corrections to the events from
 /// `event_overrides.json`, its prophecies from `prophecies.json`, its
-/// apologetics from `apologetics.json` and its book outlines from
-/// `outlines.json`.
+/// apologetics from `apologetics.json`, its book outlines from
+/// `outlines.json` and its games from `games/`.
 ///
 /// The output is created empty, then attached to the connection the generation
 /// databases already live on: the bulk tables copy schema-to-schema in SQL, and
@@ -433,6 +433,11 @@ pub fn generate_runtime(
     crate::outlines::build_outlines(
         &Connection::open(output)?,
         &data_dir.join(crate::outlines::OUTLINES),
+        src_texts,
+    )?;
+    crate::games::build_games(
+        &Connection::open(output)?,
+        &data_dir.join(crate::games::GAMES_DIR),
         src_texts,
     )?;
     // After the verses and the BDB entries it is checked against.

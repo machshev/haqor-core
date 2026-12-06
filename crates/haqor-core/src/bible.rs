@@ -1162,7 +1162,7 @@ pub struct VerseRef {
 }
 
 impl VerseRef {
-    fn unpack(reference: i64) -> Self {
+    pub(crate) fn unpack(reference: i64) -> Self {
         VerseRef {
             book: (reference >> 16) as u8,
             chapter: ((reference >> 8) & 255) as u8,

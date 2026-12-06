@@ -1,0 +1,773 @@
+{
+  "quiz": [
+    {
+      "id": "little-creation-maker",
+      "category": "beginnings",
+      "question": "Who made the heavens and the earth?",
+      "answer": "God",
+      "wrong": ["Adam", "Noah", "Moses"],
+      "refs": ["Gen.1.1"]
+    },
+    {
+      "id": "little-creation-days",
+      "category": "beginnings",
+      "question": "In how many days did God make the heavens and the earth?",
+      "answer": "Six",
+      "wrong": ["Two", "Ten", "Forty"],
+      "refs": ["Exo.20.11"]
+    },
+    {
+      "id": "little-creation-rest",
+      "category": "beginnings",
+      "question": "What did God do on the seventh day?",
+      "answer": "He rested",
+      "wrong": ["He made the sun", "He made the fish", "He made the man"],
+      "refs": ["Gen.2.2", "Exo.20.11"]
+    },
+    {
+      "id": "little-adam-dust",
+      "category": "beginnings",
+      "question": "What did God make the first man from?",
+      "answer": "The dust of the ground",
+      "wrong": ["A tree", "Water", "A stone"],
+      "refs": ["Gen.2.7"]
+    },
+    {
+      "id": "little-adam-wife",
+      "category": "beginnings",
+      "question": "What was the name of Adam's wife?",
+      "answer": "Eve",
+      "wrong": ["Sarah", "Mary", "Ruth"],
+      "refs": ["Gen.3.20"]
+    },
+    {
+      "id": "little-serpent",
+      "category": "beginnings",
+      "question": "Who told Eve she could eat the fruit God said not to eat?",
+      "answer": "The serpent",
+      "wrong": ["A lion", "A bird", "A donkey"],
+      "refs": ["Gen.3.1-5", "Gen.3.13"]
+    },
+    {
+      "id": "little-flood-rain",
+      "category": "beginnings",
+      "question": "How long did it rain in the flood?",
+      "answer": "Forty days and forty nights",
+      "wrong": ["One day", "Seven days", "Three days and three nights"],
+      "refs": ["Gen.7.12"]
+    },
+    {
+      "id": "little-flood-dove",
+      "category": "beginnings",
+      "question": "Which bird came back to Noah with an olive leaf?",
+      "answer": "A dove",
+      "wrong": ["A raven", "An eagle", "A sparrow"],
+      "refs": ["Gen.8.11"]
+    },
+    {
+      "id": "little-abraham-stars",
+      "category": "fathers",
+      "question": "God told Abraham to look up and count what?",
+      "answer": "The stars",
+      "wrong": ["The trees", "The fish", "The sheep"],
+      "refs": ["Gen.15.5"],
+      "note": "God said Abraham's children would be as many as the stars."
+    },
+    {
+      "id": "little-isaac",
+      "category": "fathers",
+      "question": "What was the name of the son Sarah had when she was old?",
+      "answer": "Isaac",
+      "wrong": ["Jacob", "Joseph", "Esau"],
+      "refs": ["Gen.21.2-3"]
+    },
+    {
+      "id": "little-esau",
+      "category": "fathers",
+      "question": "Who was Jacob's twin brother?",
+      "answer": "Esau",
+      "wrong": ["Isaac", "Joseph", "Abel"],
+      "refs": ["Gen.25.24-26"]
+    },
+    {
+      "id": "little-jacob-ladder",
+      "category": "fathers",
+      "question": "In Jacob's dream, what reached from the earth up to heaven?",
+      "answer": "A stairway",
+      "wrong": ["A tree", "A tower", "A mountain"],
+      "refs": ["Gen.28.12"]
+    },
+    {
+      "id": "little-jacob-sons",
+      "category": "fathers",
+      "question": "How many sons did Jacob have?",
+      "answer": "Twelve",
+      "wrong": ["Two", "Seven", "Ten"],
+      "refs": ["Gen.35.22"]
+    },
+    {
+      "id": "little-joseph-coat",
+      "category": "fathers",
+      "question": "Whose father Israel made him a special coat?",
+      "answer": "Joseph",
+      "wrong": ["Esau", "Isaac", "Benjamin"],
+      "refs": ["Gen.37.3"]
+    },
+    {
+      "id": "little-moses-river",
+      "category": "exodus",
+      "question": "Where did Moses' mother hide baby Moses?",
+      "answer": "In a little ark among the reeds by the river",
+      "wrong": ["In a cave", "Up a tree", "In a well"],
+      "refs": ["Exo.2.3"]
+    },
+    {
+      "id": "little-moses-found",
+      "category": "exodus",
+      "question": "Who found baby Moses?",
+      "answer": "Pharaoh's daughter",
+      "wrong": ["Pharaoh", "A shepherd", "A soldier"],
+      "refs": ["Exo.2.5-6"]
+    },
+    {
+      "id": "little-aaron",
+      "category": "exodus",
+      "question": "Who was Moses' brother, who spoke for him?",
+      "answer": "Aaron",
+      "wrong": ["Joshua", "Pharaoh", "Caleb"],
+      "refs": ["Exo.4.14-16"]
+    },
+    {
+      "id": "little-red-sea",
+      "category": "exodus",
+      "question": "Which sea did God open so Israel could walk through on dry ground?",
+      "answer": "The Sea of Reeds (the Red sea)",
+      "wrong": ["The Dead sea", "The sea of Galilee", "The Great sea"],
+      "refs": ["Exo.14.21-22", "Exo.15.4"]
+    },
+    {
+      "id": "little-quails",
+      "category": "exodus",
+      "question": "What birds did God send Israel to eat in the evening?",
+      "answer": "Quails",
+      "wrong": ["Ravens", "Doves", "Eagles"],
+      "refs": ["Exo.16.13"]
+    },
+    {
+      "id": "little-water-rock",
+      "category": "exodus",
+      "question": "What did Moses hit with his rod to get water for the people?",
+      "answer": "A rock",
+      "wrong": ["A tree", "The sand", "A wall"],
+      "refs": ["Exo.17.6"]
+    },
+    {
+      "id": "little-ten-commandments",
+      "category": "exodus",
+      "question": "How many commandments did God write on the two tablets of stone?",
+      "answer": "Ten",
+      "wrong": ["Two", "Seven", "Twelve"],
+      "refs": ["Deu.4.13", "Exo.34.28"]
+    },
+    {
+      "id": "little-joshua",
+      "category": "land",
+      "question": "Who led Israel into the land after Moses died?",
+      "answer": "Joshua",
+      "wrong": ["Aaron", "David", "Samson"],
+      "refs": ["Jos.1.1-2"]
+    },
+    {
+      "id": "little-jericho-times",
+      "category": "land",
+      "question": "How many times did Israel go round Jericho on the seventh day?",
+      "answer": "Seven",
+      "wrong": ["One", "Three", "Ten"],
+      "refs": ["Jos.6.15"]
+    },
+    {
+      "id": "little-samson",
+      "category": "land",
+      "question": "Who was very strong while his hair was not cut?",
+      "answer": "Samson",
+      "wrong": ["Gideon", "Joshua", "Samuel"],
+      "refs": ["Jdg.16.17"]
+    },
+    {
+      "id": "little-ruth",
+      "category": "land",
+      "question": "Who said to Naomi, \"Your people are my people, and your God is my God\"?",
+      "answer": "Ruth",
+      "wrong": ["Hannah", "Sarah", "Esther"],
+      "refs": ["Rut.1.16"]
+    },
+    {
+      "id": "little-samuel-eli",
+      "category": "land",
+      "question": "When God called little Samuel in the night, who did Samuel run to?",
+      "answer": "Eli",
+      "wrong": ["David", "Saul", "Moses"],
+      "refs": ["1Sa.3.4-5"]
+    },
+    {
+      "id": "little-saul-king",
+      "category": "kings",
+      "question": "Who was the first king of Israel?",
+      "answer": "Saul",
+      "wrong": ["David", "Solomon", "Samuel"],
+      "refs": ["1Sa.8.5", "1Sa.10.1", "1Sa.11.15"]
+    },
+    {
+      "id": "little-david-sheep",
+      "category": "kings",
+      "question": "What did David look after when he was a boy?",
+      "answer": "His father's sheep",
+      "wrong": ["Camels", "Horses", "Pigs"],
+      "refs": ["1Sa.16.11", "1Sa.17.34"]
+    },
+    {
+      "id": "little-david-harp",
+      "category": "kings",
+      "question": "What did David play for King Saul?",
+      "answer": "A lyre (a kind of harp)",
+      "wrong": ["A drum", "A trumpet", "A flute"],
+      "refs": ["1Sa.16.23"]
+    },
+    {
+      "id": "little-david-sling",
+      "category": "kings",
+      "question": "What did David use to bring down Goliath?",
+      "answer": "A sling and a stone",
+      "wrong": ["A bow and arrow", "A spear", "A big sword"],
+      "refs": ["1Sa.17.49-50"]
+    },
+    {
+      "id": "little-solomon-wisdom",
+      "category": "kings",
+      "question": "Which king asked God for a wise heart?",
+      "answer": "Solomon",
+      "wrong": ["Saul", "Pharaoh", "Ahab"],
+      "refs": ["1Ki.3.9-12"]
+    },
+    {
+      "id": "little-solomon-temple",
+      "category": "kings",
+      "question": "Which king built the house of Yahweh in Jerusalem?",
+      "answer": "Solomon",
+      "wrong": ["Saul", "Jonah", "Joshua"],
+      "refs": ["1Ki.6.1", "1Ki.6.14"]
+    },
+    {
+      "id": "little-esther",
+      "category": "kings",
+      "question": "Which queen asked the king to save her people?",
+      "answer": "Esther",
+      "wrong": ["Ruth", "Eve", "Hannah"],
+      "refs": ["Est.7.3"]
+    },
+    {
+      "id": "little-daniel-lions",
+      "category": "prophets",
+      "question": "Where was Daniel thrown because he prayed to God?",
+      "answer": "Into a den of lions",
+      "wrong": ["Into the sea", "Into a well", "Into a fire"],
+      "refs": ["Dan.6.10", "Dan.6.13", "Dan.6.16"]
+    },
+    {
+      "id": "little-daniel-angel",
+      "category": "prophets",
+      "question": "Who shut the lions' mouths so they did not hurt Daniel?",
+      "answer": "God's angel",
+      "wrong": ["The king", "Daniel's friends", "A lion tamer"],
+      "refs": ["Dan.6.22"]
+    },
+    {
+      "id": "little-fire-four",
+      "category": "prophets",
+      "question": "Three men were thrown into the fire. How many men did the king see walking in it?",
+      "answer": "Four",
+      "wrong": ["One", "Two", "Three"],
+      "refs": ["Dan.3.23-25"]
+    },
+    {
+      "id": "little-jonah-nineveh",
+      "category": "prophets",
+      "question": "Which city did God send Jonah to?",
+      "answer": "Nineveh",
+      "wrong": ["Jerusalem", "Bethlehem", "Jericho"],
+      "refs": ["Jon.1.2"]
+    },
+    {
+      "id": "little-jonah-days",
+      "category": "prophets",
+      "question": "How long was Jonah inside the great fish?",
+      "answer": "Three days and three nights",
+      "wrong": ["One hour", "Seven days", "Forty days"],
+      "refs": ["Jon.1.17"]
+    },
+    {
+      "id": "little-elijah-ravens",
+      "category": "prophets",
+      "question": "Which birds brought Elijah bread and meat?",
+      "answer": "Ravens",
+      "wrong": ["Doves", "Eagles", "Owls"],
+      "refs": ["1Ki.17.6"]
+    },
+    {
+      "id": "little-elijah-fire",
+      "category": "prophets",
+      "question": "When Elijah prayed on mount Carmel, what fell and burnt up the offering?",
+      "answer": "Fire",
+      "wrong": ["Snow", "Rain", "Stones"],
+      "refs": ["1Ki.18.20", "1Ki.18.36-38"]
+    },
+    {
+      "id": "little-mary-mother",
+      "category": "gospels",
+      "question": "Who was the mother of Jesus?",
+      "answer": "Mary",
+      "wrong": ["Elisabeth", "Sarah", "Martha"],
+      "refs": ["Luk.1.30-31"]
+    },
+    {
+      "id": "little-bethlehem",
+      "category": "gospels",
+      "question": "In which town was Jesus born?",
+      "answer": "Bethlehem",
+      "wrong": ["Nazareth", "Jerusalem", "Nineveh"],
+      "refs": ["Mat.2.1"]
+    },
+    {
+      "id": "little-manger",
+      "category": "gospels",
+      "question": "Where did Mary lay baby Jesus?",
+      "answer": "In a manger",
+      "wrong": ["In a boat", "In a palace", "In a basket"],
+      "refs": ["Luk.2.7"]
+    },
+    {
+      "id": "little-son-of-god",
+      "category": "gospels",
+      "question": "Jesus is the Son of …?",
+      "answer": "God",
+      "wrong": ["Moses", "Elijah", "Noah"],
+      "refs": ["Luk.1.35", "Mat.3.17"],
+      "note": "Jesus was born of Mary, and God was his Father."
+    },
+    {
+      "id": "little-water-wine",
+      "category": "gospels",
+      "question": "What did Jesus turn water into at the wedding?",
+      "answer": "Wine",
+      "wrong": ["Milk", "Honey", "Oil"],
+      "refs": ["Jhn.2.9"]
+    },
+    {
+      "id": "little-loaves",
+      "category": "gospels",
+      "question": "What did the boy have that Jesus used to feed the big crowd?",
+      "answer": "Five loaves and two small fishes",
+      "wrong": ["Ten loaves and a cake", "One loaf and one fish", "Two loaves and five fishes"],
+      "refs": ["Jhn.6.9-11"]
+    },
+    {
+      "id": "little-walk-sea",
+      "category": "gospels",
+      "question": "What did Jesus walk on to reach his disciples' boat?",
+      "answer": "The sea",
+      "wrong": ["A bridge", "A rope", "The sand"],
+      "refs": ["Mat.14.25"]
+    },
+    {
+      "id": "little-lazarus",
+      "category": "gospels",
+      "question": "Which friend of Jesus did he raise from the dead after four days?",
+      "answer": "Lazarus",
+      "wrong": ["Peter", "John", "Zacchaeus"],
+      "refs": ["Jhn.11.39", "Jhn.11.43-44"]
+    },
+    {
+      "id": "little-third-day",
+      "category": "gospels",
+      "question": "On which day did God raise Jesus from the dead?",
+      "answer": "The third day",
+      "wrong": ["The first day", "The seventh day", "The fortieth day"],
+      "refs": ["Luk.24.46", "1Co.15.4"]
+    },
+    {
+      "id": "little-twelve",
+      "category": "gospels",
+      "question": "How many apostles did Jesus choose?",
+      "answer": "Twelve",
+      "wrong": ["Three", "Seven", "Seventy"],
+      "refs": ["Luk.6.13"]
+    },
+    {
+      "id": "little-peter-fisherman",
+      "category": "apostles",
+      "question": "What was Peter's work before he followed Jesus?",
+      "answer": "A fisherman",
+      "wrong": ["A shepherd", "A king", "A builder"],
+      "refs": ["Mat.4.18-19"]
+    },
+    {
+      "id": "little-peter-prison",
+      "category": "apostles",
+      "question": "Who led Peter out of prison while the soldiers slept?",
+      "answer": "An angel",
+      "wrong": ["Paul", "The king", "His mother"],
+      "refs": ["Act.12.6-10"]
+    },
+    {
+      "id": "little-saul-light",
+      "category": "apostles",
+      "question": "Who saw a bright light from heaven on the road to Damascus?",
+      "answer": "Saul",
+      "wrong": ["Peter", "Silas", "Philip"],
+      "refs": ["Act.9.3-4"],
+      "note": "Saul was also called Paul (Acts 13:9)."
+    },
+    {
+      "id": "little-paul-silas-sing",
+      "category": "apostles",
+      "question": "Who prayed and sang with Paul in prison at midnight?",
+      "answer": "Silas",
+      "wrong": ["Peter", "Barnabas", "Luke"],
+      "refs": ["Act.16.25"]
+    },
+    {
+      "id": "little-paul-viper",
+      "category": "apostles",
+      "question": "What came out of the fire and held onto Paul's hand?",
+      "answer": "A viper",
+      "wrong": ["A mouse", "A spider", "A bird"],
+      "refs": ["Act.28.3-5"],
+      "note": "Paul shook it off into the fire and was not hurt."
+    },
+    {
+      "id": "little-philip-baptism",
+      "category": "apostles",
+      "question": "When the man from Ethiopia believed, what did Philip do?",
+      "answer": "Baptised him in the water",
+      "wrong": ["Gave him a coat", "Built him a house", "Gave him a horse"],
+      "refs": ["Act.8.36-38"]
+    },
+    {
+      "id": "little-jesus-return",
+      "category": "hope",
+      "question": "Who did the men in white say would come back from heaven?",
+      "answer": "Jesus",
+      "wrong": ["Moses", "Elijah", "Peter"],
+      "refs": ["Act.1.10-11"]
+    },
+    {
+      "id": "little-jesus-king",
+      "category": "hope",
+      "question": "When Jesus comes back, what will he be over the world?",
+      "answer": "King",
+      "wrong": ["A fisherman", "A soldier", "A servant"],
+      "refs": ["Luk.1.32-33", "Rev.11.15"]
+    },
+    {
+      "id": "little-dead-sleep",
+      "category": "hope",
+      "question": "What will happen to the people who sleep in the dust?",
+      "answer": "They will wake up",
+      "wrong": ["They will be forgotten", "They will stay there for ever", "They will turn into trees"],
+      "refs": ["Dan.12.2", "Jhn.5.28-29"],
+      "note": "When Jesus comes back, the dead will rise (1 Thessalonians 4:16)."
+    },
+    {
+      "id": "little-meek-earth",
+      "category": "hope",
+      "question": "Jesus said the meek will be given what?",
+      "answer": "The earth",
+      "wrong": ["Gold", "A big house", "Wings"],
+      "refs": ["Mat.5.5"]
+    },
+    {
+      "id": "little-wolf-lamb",
+      "category": "hope",
+      "question": "In God's kingdom, which animal will live with the lamb?",
+      "answer": "The wolf",
+      "wrong": ["The fish", "The camel", "The bee"],
+      "refs": ["Isa.11.6"]
+    }
+  ],
+  "riddles": [
+    {
+      "id": "little-noah",
+      "category": "beginnings",
+      "kind": "person",
+      "answer": "Noah",
+      "wrong": ["Abraham", "Moses", "Adam"],
+      "clues": [
+        { "text": "I found grace in the eyes of Yahweh.", "refs": ["Gen.6.8"] },
+        { "text": "My sons were Shem, Ham and Japheth.", "refs": ["Gen.6.10"] },
+        { "text": "I built an ark and the animals came in two by two.", "refs": ["Gen.6.14", "Gen.7.8-9"] }
+      ]
+    },
+    {
+      "id": "little-adam",
+      "category": "beginnings",
+      "kind": "person",
+      "answer": "Adam",
+      "wrong": ["Noah", "Abel", "Moses"],
+      "clues": [
+        { "text": "I gave names to all the animals.", "refs": ["Gen.2.19-20"] },
+        { "text": "I called my wife Eve.", "refs": ["Gen.3.20"] },
+        { "text": "God made me from the dust of the ground.", "refs": ["Gen.2.7"] },
+        { "text": "I was the first man.", "refs": ["1Co.15.45"] }
+      ]
+    },
+    {
+      "id": "little-abraham",
+      "category": "fathers",
+      "kind": "person",
+      "answer": "Abraham",
+      "wrong": ["Jacob", "Noah", "Joseph"],
+      "clues": [
+        { "text": "I am called the friend of God.", "refs": ["Jas.2.23"] },
+        { "text": "God told me to leave my home and go to a land he would show me.", "refs": ["Gen.12.1", "Gen.12.4"] },
+        { "text": "God said my children would be as many as the stars.", "refs": ["Gen.15.5"] },
+        { "text": "My wife was Sarah, and our son was Isaac.", "refs": ["Gen.21.2-3"] }
+      ]
+    },
+    {
+      "id": "little-joseph",
+      "category": "fathers",
+      "kind": "person",
+      "answer": "Joseph",
+      "wrong": ["Benjamin", "Esau", "Moses"],
+      "clues": [
+        { "text": "I became ruler over all the land of Egypt.", "refs": ["Gen.41.41"] },
+        { "text": "My brothers sold me for twenty shekels of silver.", "refs": ["Gen.37.27-28", "Gen.45.4"] },
+        { "text": "My father Israel made me a special coat.", "refs": ["Gen.37.3"] }
+      ]
+    },
+    {
+      "id": "little-moses",
+      "category": "exodus",
+      "kind": "person",
+      "answer": "Moses",
+      "wrong": ["Aaron", "Joshua", "Elijah"],
+      "clues": [
+        { "text": "My brother was Aaron.", "refs": ["Exo.4.14"] },
+        { "text": "God called to me out of a bush that burned but was not burnt up.", "refs": ["Exo.3.2-4"] },
+        { "text": "When I was a baby, I was hidden in a little ark by the river.", "refs": ["Exo.2.3"] },
+        { "text": "I stretched out my hand over the sea, and the waters opened.", "refs": ["Exo.14.21"] }
+      ]
+    },
+    {
+      "id": "little-david",
+      "category": "kings",
+      "kind": "person",
+      "answer": "David",
+      "wrong": ["Saul", "Solomon", "Samson"],
+      "clues": [
+        { "text": "I played the lyre for King Saul.", "refs": ["1Sa.16.23"] },
+        { "text": "I looked after my father's sheep.", "refs": ["1Sa.16.11", "1Sa.17.34"] },
+        { "text": "I brought down the giant Goliath with a sling and a stone.", "refs": ["1Sa.17.4", "1Sa.17.49-50"] }
+      ]
+    },
+    {
+      "id": "little-daniel",
+      "category": "prophets",
+      "kind": "person",
+      "answer": "Daniel",
+      "wrong": ["Jonah", "Elijah", "David"],
+      "clues": [
+        { "text": "I prayed to God three times a day by my open window.", "refs": ["Dan.6.10"] },
+        { "text": "I was thrown into a den of lions.", "refs": ["Dan.6.16"] },
+        { "text": "God sent his angel to shut the lions' mouths.", "refs": ["Dan.6.22"] }
+      ]
+    },
+    {
+      "id": "little-jonah",
+      "category": "prophets",
+      "kind": "person",
+      "answer": "Jonah",
+      "wrong": ["Daniel", "Peter", "Noah"],
+      "clues": [
+        { "text": "I fell fast asleep in a ship in a great storm.", "refs": ["Jon.1.4-5"] },
+        { "text": "God sent me to Nineveh, but I ran away.", "refs": ["Jon.1.2-3"] },
+        { "text": "A great fish swallowed me.", "refs": ["Jon.1.17"] }
+      ]
+    },
+    {
+      "id": "little-elijah",
+      "category": "prophets",
+      "kind": "person",
+      "answer": "Elijah",
+      "wrong": ["Elisha", "Moses", "Daniel"],
+      "clues": [
+        { "text": "Elisha left his oxen to follow me.", "refs": ["1Ki.19.19-21"] },
+        { "text": "Ravens brought me bread and meat.", "refs": ["1Ki.17.6"] },
+        { "text": "I prayed on mount Carmel, and the fire of Yahweh fell.", "refs": ["1Ki.18.20", "1Ki.18.36-38"] }
+      ]
+    },
+    {
+      "id": "little-mary",
+      "category": "gospels",
+      "kind": "person",
+      "answer": "Mary",
+      "wrong": ["Elisabeth", "Martha", "Ruth"],
+      "clues": [
+        { "text": "Elisabeth was my relative.", "refs": ["Luk.1.36"] },
+        { "text": "The angel Gabriel came to see me in Nazareth.", "refs": ["Luk.1.26-27"] },
+        { "text": "My baby was Jesus, the Son of God.", "refs": ["Luk.1.31-35"] }
+      ]
+    },
+    {
+      "id": "little-zacchaeus",
+      "category": "gospels",
+      "kind": "person",
+      "answer": "Zacchaeus",
+      "wrong": ["Lazarus", "Peter", "Nicodemus"],
+      "clues": [
+        { "text": "I was a rich man who gathered taxes.", "refs": ["Luk.19.2"] },
+        { "text": "I was too short to see Jesus over the crowd.", "refs": ["Luk.19.3"] },
+        { "text": "I climbed up a sycamore tree to see Jesus.", "refs": ["Luk.19.4"] }
+      ]
+    },
+    {
+      "id": "little-peter",
+      "category": "apostles",
+      "kind": "person",
+      "answer": "Peter",
+      "wrong": ["Paul", "John", "Andrew"],
+      "clues": [
+        { "text": "I said to Jesus, \"Thou art the Christ, the Son of the living God.\"", "refs": ["Mat.16.16"] },
+        { "text": "I walked on the water to go to Jesus.", "refs": ["Mat.14.28-29"] },
+        { "text": "I was a fisherman, and my brother was Andrew.", "refs": ["Mat.4.18"] }
+      ]
+    },
+    {
+      "id": "little-paul",
+      "category": "apostles",
+      "kind": "person",
+      "answer": "Paul",
+      "wrong": ["Peter", "Silas", "Philip"],
+      "clues": [
+        { "text": "I sang to God in prison at midnight with Silas.", "refs": ["Act.16.25"] },
+        { "text": "A viper held onto my hand, but I was not hurt.", "refs": ["Act.28.3-5"] },
+        { "text": "I saw a bright light from heaven on the road to Damascus.", "refs": ["Act.9.3-4"] },
+        { "text": "My other name was Saul.", "refs": ["Act.13.9"] }
+      ]
+    },
+    {
+      "id": "little-eden",
+      "category": "beginnings",
+      "kind": "place",
+      "answer": "The garden of Eden",
+      "wrong": ["Mount Sinai", "Jericho", "Bethlehem"],
+      "clues": [
+        { "text": "A river flowed out of Eden to water me.", "refs": ["Gen.2.10"] },
+        { "text": "The tree of life grew in the middle of me.", "refs": ["Gen.2.9"] },
+        { "text": "God put Adam in me to look after me.", "refs": ["Gen.2.15"] },
+        { "text": "I am the garden God planted eastward in Eden.", "refs": ["Gen.2.8"] }
+      ]
+    },
+    {
+      "id": "little-egypt",
+      "category": "exodus",
+      "kind": "place",
+      "answer": "Egypt",
+      "wrong": ["Nineveh", "Babylon", "Canaan"],
+      "clues": [
+        { "text": "Mary and Joseph took baby Jesus to me to keep him safe.", "refs": ["Mat.2.13-14"] },
+        { "text": "Joseph was ruler over all my land.", "refs": ["Gen.41.41"] },
+        { "text": "My people made Israel work hard as slaves.", "refs": ["Exo.1.13-14"] },
+        { "text": "My king was Pharaoh, and Moses led Israel out of me.", "refs": ["Exo.3.10"] }
+      ]
+    },
+    {
+      "id": "little-jericho",
+      "category": "land",
+      "kind": "place",
+      "answer": "Jericho",
+      "wrong": ["Jerusalem", "Nineveh", "Bethlehem"],
+      "clues": [
+        { "text": "Rahab lived in me and hid two spies.", "refs": ["Jos.2.1", "Jos.2.4"] },
+        { "text": "Israel went round me for seven days.", "refs": ["Jos.6.14-15"] },
+        { "text": "When the people shouted, my wall fell down.", "refs": ["Jos.6.20"] }
+      ]
+    },
+    {
+      "id": "little-bethlehem-place",
+      "category": "gospels",
+      "kind": "place",
+      "answer": "Bethlehem",
+      "wrong": ["Nazareth", "Jericho", "Egypt"],
+      "clues": [
+        { "text": "Naomi and Ruth came to me at the barley harvest.", "refs": ["Rut.1.22"] },
+        { "text": "David's father Jesse lived in me.", "refs": ["1Sa.16.1", "1Sa.17.12"] },
+        { "text": "Micah said a ruler of Israel would come out of me.", "refs": ["Mic.5.2"] },
+        { "text": "Jesus was born in me.", "refs": ["Mat.2.1"] }
+      ]
+    },
+    {
+      "id": "little-ark",
+      "category": "beginnings",
+      "kind": "thing",
+      "answer": "Noah's ark",
+      "wrong": ["The tower of Babel", "The tabernacle", "A fishing boat"],
+      "clues": [
+        { "text": "I was made of gopher wood.", "refs": ["Gen.6.14"] },
+        { "text": "I had a window and a door in my side.", "refs": ["Gen.6.16"] },
+        { "text": "I floated on top of the waters.", "refs": ["Gen.7.18"] },
+        { "text": "Noah, his family and the animals went into me.", "refs": ["Gen.7.7-9"] }
+      ]
+    },
+    {
+      "id": "little-rainbow",
+      "category": "beginnings",
+      "kind": "thing",
+      "answer": "The rainbow",
+      "wrong": ["The sun", "The moon", "A star"],
+      "clues": [
+        { "text": "When God sees me, he remembers his promise.", "refs": ["Gen.9.16"] },
+        { "text": "God promised there would never again be a flood to destroy all flesh.", "refs": ["Gen.9.15"] },
+        { "text": "God set me in the cloud after the flood.", "refs": ["Gen.9.13"] }
+      ]
+    },
+    {
+      "id": "little-burning-bush",
+      "category": "exodus",
+      "kind": "thing",
+      "answer": "The burning bush",
+      "wrong": ["The rod of Moses", "The ark", "The rainbow"],
+      "clues": [
+        { "text": "I was at Horeb, the mountain of God.", "refs": ["Exo.3.1-2"] },
+        { "text": "God called to Moses out of the middle of me.", "refs": ["Exo.3.4"] },
+        { "text": "I was on fire, but I was not burnt up.", "refs": ["Exo.3.2"] }
+      ]
+    },
+    {
+      "id": "little-manna",
+      "category": "exodus",
+      "kind": "thing",
+      "answer": "The manna",
+      "wrong": ["The quails", "The water from the rock", "The five loaves"],
+      "clues": [
+        { "text": "I tasted like wafers made with honey.", "refs": ["Exo.16.31"] },
+        { "text": "None of me came on the sabbath day.", "refs": ["Exo.16.26"] },
+        { "text": "God rained me from heaven like bread every morning.", "refs": ["Exo.16.4", "Exo.16.21"] },
+        { "text": "Israel called me manna.", "refs": ["Exo.16.31"] }
+      ]
+    },
+    {
+      "id": "little-great-fish",
+      "category": "prophets",
+      "kind": "thing",
+      "answer": "The great fish",
+      "wrong": ["The serpent", "A bear", "A raven"],
+      "clues": [
+        { "text": "Yahweh got me ready for a special job.", "refs": ["Jon.1.17"] },
+        { "text": "A man prayed to God from inside me.", "refs": ["Jon.2.1"] },
+        { "text": "I spat a man out onto dry land.", "refs": ["Jon.2.10"] },
+        { "text": "I swallowed Jonah, and he was inside me three days and three nights.", "refs": ["Jon.1.17"] }
+      ]
+    }
+  ]
+}

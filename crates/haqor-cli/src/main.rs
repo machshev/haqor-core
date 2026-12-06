@@ -438,6 +438,27 @@ enum DbCommands {
         #[arg(short, long, default_value = "src_texts")]
         src_texts: PathBuf,
     },
+    /// Rebuild the games of a runtime haqor.db in place from `data/games`
+    /// (gen-runtime also builds them), or with `--show` print every quiz
+    /// question and riddle beside the English of its verses, for review.
+    GenGames {
+        /// Runtime database to update.
+        #[arg(short, long, default_value = "data/haqor.db")]
+        db: PathBuf,
+        /// Haqor's games: `games.json` and a file per grade.
+        #[arg(long, default_value = "data/games")]
+        games: PathBuf,
+        /// Source texts directory holding STEPBible-Data, for the KJV/Hebrew
+        /// verse numbering.
+        #[arg(short, long, default_value = "src_texts")]
+        src_texts: PathBuf,
+        /// Print the items with their verses instead of writing them.
+        #[arg(long)]
+        show: bool,
+        /// With `--show`, only this grade's items.
+        #[arg(long)]
+        grade: Option<String>,
+    },
     /// Rebuild the Haqor lexicon tables of a runtime haqor.db in place from
     /// `data/lexicon`, checking it first (gen-runtime also builds them).
     GenHaqorLexicon {
@@ -953,6 +974,30 @@ fn main() -> Result<()> {
                     summary.passages,
                     db.display()
                 );
+            }
+            DbCommands::GenGames {
+                db,
+                games,
+                src_texts,
+                show,
+                grade,
+            } => {
+                if show {
+                    print!(
+                        "{}",
+                        haqor_db_gen::show_games(&db, &games, &src_texts, grade.as_deref())?
+                    );
+                } else {
+                    let summary = haqor_db_gen::gen_games(&db, &games, &src_texts)?;
+                    println!(
+                        "Wrote {} quiz questions and {} riddles in {} grades and {} categories to {}",
+                        summary.quiz,
+                        summary.riddles,
+                        summary.grades,
+                        summary.categories,
+                        db.display()
+                    );
+                }
             }
             DbCommands::GenHaqorLexicon {
                 db,

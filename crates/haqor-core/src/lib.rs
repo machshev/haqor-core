@@ -16,6 +16,9 @@ pub mod bible;
 /// as `haqor.db` stores it.
 pub mod greek;
 
+/// Haqor's games: a Bible quiz and "who/what/where am I?", graded by age.
+pub mod games;
+
 /// Grammar concepts and learner-facing teaching content.
 pub mod grammar;
 
