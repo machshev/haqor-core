@@ -1,15 +1,18 @@
 //! Build Haqor's games from `data/games/` (see `data/GAMES.md`): a Bible quiz
-//! and the guessing game "who/what/where am I?", graded by age.
+//! the guessing game "who/what/where am I?" and "where is it from?", graded
+//! by age.
 //!
 //! `games.json` names the grades and categories; each grade has a file of its
-//! own (`little.json`, …) with its quiz questions and riddles. Every answer is
+//! own (`little.json`, …) with its quiz questions, riddles and well-known
+//! verses. Every answer is
 //! backed by the verses that give it, and the build fails on a reference it
 //! cannot read or that is outside the corpus.
 //!
-//! The result is four tables: `game_grade`, `game_category`, `game_quiz` (a
+//! The result is five tables: `game_grade`, `game_category`, `game_quiz` (a
 //! question, its answer and wrong answers, and its verses packed onto the
 //! Hebrew numbering, as JSON) and `game_riddle` (who, what or where, the
-//! answer, and its clues, each with its verses, as JSON).
+//! answer, and its clues, each with its verses, as JSON) and `game_verse` (a
+//! well-known verse or two to say where it is from).
 
 use std::collections::HashSet;
 use std::path::Path;
@@ -35,6 +38,7 @@ DROP TABLE IF EXISTS game_grade;
 DROP TABLE IF EXISTS game_category;
 DROP TABLE IF EXISTS game_quiz;
 DROP TABLE IF EXISTS game_riddle;
+DROP TABLE IF EXISTS game_verse;
 CREATE TABLE game_grade(
     ord   INTEGER PRIMARY KEY,
     key   TEXT NOT NULL UNIQUE,
@@ -68,6 +72,12 @@ CREATE TABLE game_riddle(
     clues    TEXT NOT NULL,
     note     TEXT NOT NULL
 );
+CREATE TABLE game_verse(
+    id      INTEGER PRIMARY KEY,
+    grade   TEXT NOT NULL,
+    ref     INTEGER NOT NULL,
+    end_ref INTEGER NOT NULL
+);
 ";
 
 /// What a build wrote, for the log and the tests.
@@ -77,6 +87,7 @@ pub struct GamesSummary {
     pub categories: usize,
     pub quiz: usize,
     pub riddles: usize,
+    pub verses: usize,
 }
 
 /// A grade's key, title and ages, or a category's key and title (with empty
@@ -119,6 +130,8 @@ struct Read {
     categories: Vec<Heading>,
     quiz: Vec<Quiz>,
     riddles: Vec<Riddle>,
+    /// Each grade's well-known verses, with the references as written.
+    verses: Vec<(String, Span, String)>,
 }
 
 /// Reads the files' fields, collecting every fault instead of stopping at the
@@ -242,6 +255,7 @@ fn read(
     let mut seen = HashSet::new();
     let mut quiz = Vec::new();
     let mut riddles = Vec::new();
+    let mut verses_read = Vec::new();
     for (grade, _, _) in &grades {
         if only.is_some_and(|o| o != grade) {
             continue;
@@ -322,6 +336,22 @@ fn read(
                 clues,
             });
         }
+        let mut listed = HashSet::new();
+        for v in file["verses"].as_array().into_iter().flatten() {
+            let what = format!("{grade} verse");
+            let (spans, texts) = check.refs(&json!([v]), &what);
+            for (span, text) in spans.into_iter().zip(texts) {
+                if span.0 >> 16 != span.1 >> 16 || span.1 - span.0 > 1 {
+                    check
+                        .faults
+                        .push(format!("{what}: {text} is more than a verse or two"));
+                } else if !listed.insert(span) {
+                    check.faults.push(format!("{what}: {text} twice"));
+                } else {
+                    verses_read.push((grade.clone(), span, text));
+                }
+            }
+        }
     }
     for kind in RIDDLE_KINDS {
         for (grade, _, _) in &grades {
@@ -353,6 +383,7 @@ fn read(
         categories,
         quiz,
         riddles,
+        verses: verses_read,
     })
 }
 
@@ -412,7 +443,12 @@ fn write(db: &Connection, read: &Read) -> Result<()> {
             r.note
         ])?;
     }
-    drop((grade, category, quiz, riddle));
+    let mut verse =
+        tx.prepare("INSERT INTO game_verse(id, grade, ref, end_ref) VALUES (?1, ?2, ?3, ?4)")?;
+    for (i, (g, span, _)) in read.verses.iter().enumerate() {
+        verse.execute(params![i as i64 + 1, g, span.0, span.1])?;
+    }
+    drop((grade, category, quiz, riddle, verse));
     tx.commit()?;
     Ok(())
 }
@@ -456,10 +492,11 @@ pub fn build_games(db: &Connection, dir: &Path, src_texts: &Path) -> Result<Game
         categories: read.categories.len(),
         quiz: read.quiz.len(),
         riddles: read.riddles.len(),
+        verses: read.verses.len(),
     };
     info!(
-        "Games: {} quiz questions and {} riddles in {} grades and {} categories",
-        summary.quiz, summary.riddles, summary.grades, summary.categories
+        "Games: {} quiz questions, {} riddles and {} verses in {} grades and {} categories",
+        summary.quiz, summary.riddles, summary.verses, summary.grades, summary.categories
     );
     Ok(summary)
 }
@@ -573,6 +610,9 @@ pub fn show_games(
             out.push_str(&format!("    note: {}\n", r.note));
         }
     }
+    for (g, span, text) in read.verses.iter().filter(|v| wanted(&v.0)) {
+        out.push_str(&format!("[{g} verse] {text}  {}\n", english(&db, *span)?));
+    }
     Ok(out)
 }
 
@@ -606,6 +646,7 @@ mod tests {
         db.execute_batch("DETACH DATABASE src").unwrap();
         let summary = build_games(&db, &root.join("data").join(GAMES_DIR), &src_texts).unwrap();
         assert_eq!(summary.grades, 4);
+        assert!(summary.verses >= 20, "too few well-known verses");
         let empty: Vec<String> = db
             .prepare(
                 "SELECT key FROM game_grade g WHERE \

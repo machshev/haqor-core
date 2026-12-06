@@ -1,5 +1,5 @@
-//! Haqor's games: a Bible quiz and the guessing game "who/what/where am I?",
-//! graded by age, every answer backed by the verses that give it (see
+//! Haqor's games: a Bible quiz, the guessing game "who/what/where am I?"
+//! and "where is it from?", graded by age, every answer backed by the verses that give it (see
 //! `haqor-db-gen`'s `games` module and `data/GAMES.md`).
 //!
 //! The core serves the questions; playing them (turns, teams, scores) is the
@@ -65,6 +65,13 @@ pub struct Riddle {
     pub note: String,
 }
 
+/// A well-known verse, or two, to say where it is from.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct GameVerse {
+    pub grade: String,
+    pub passage: VerseSpan,
+}
+
 /// Everything the games draw on.
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
 pub struct Games {
@@ -72,6 +79,8 @@ pub struct Games {
     pub categories: Vec<GameCategory>,
     pub quiz: Vec<QuizQuestion>,
     pub riddles: Vec<Riddle>,
+    /// Empty for a grade that plays verses from anywhere.
+    pub verses: Vec<GameVerse>,
 }
 
 fn spans(value: &serde_json::Value) -> Vec<VerseSpan> {
@@ -172,11 +181,28 @@ impl Bible {
                 })
             })?
             .collect::<rusqlite::Result<_>>()?;
+        // A database built before the verse game has no verses.
+        let verses = if self.has_table("game_verse")? {
+            conn.prepare("SELECT grade, ref, end_ref FROM data.game_verse ORDER BY id")?
+                .query_map([], |row| {
+                    Ok(GameVerse {
+                        grade: row.get(0)?,
+                        passage: VerseSpan {
+                            first: VerseRef::unpack(row.get(1)?),
+                            last: VerseRef::unpack(row.get(2)?),
+                        },
+                    })
+                })?
+                .collect::<rusqlite::Result<_>>()?
+        } else {
+            Vec::new()
+        };
         Ok(Games {
             grades,
             categories,
             quiz,
             riddles,
+            verses,
         })
     }
 }

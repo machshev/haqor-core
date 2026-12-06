@@ -1,9 +1,10 @@
 # Games
 
-`games/` holds Haqor's games: a Bible quiz and the guessing game "who am
-I?" (or "what am I?", "where am I?"), each graded by age. They are Haqor's
-own, written from the text; `db gen-games` (or `db gen-runtime`) builds them
-into `haqor.db`, and the app plays them alone or with teams keeping score.
+`games/` holds Haqor's games: a Bible quiz, the guessing game "who am
+I?" (or "what am I?", "where am I?") and "where is it from?", each graded by
+age. They are Haqor's own, written from the text; `db gen-games` (or `db
+gen-runtime`) builds them into `haqor.db`, and the app plays them alone or
+with teams keeping score.
 
 ## Reading
 
@@ -75,7 +76,14 @@ Each grade has a file named by its id (`little.json`, …) with two lists.
   it, the app takes them from the grade's other riddles of the same kind;
 - `note`, optional, shown with the answer.
 
+`verses`, optional: well-known verses for "where is it from?", each a
+reference to one verse or two (`"Jhn.3.16"`, `"Gen.1.1-2"`). The verse is
+shown without its reference and the player names the book. A grade without
+them plays verses from anywhere in the Bible, as any grade can choose to.
+Choose verses a player of the grade could know, and none that teach against
+the reading above.
+
 ## Review
 
-`db gen-games --show [--grade little]` prints every question and riddle with
-the English of its verses, to check each answer against the text.
+`db gen-games --show [--grade little]` prints every question, riddle and verse
+with the English of its verses, to check each answer against the text.
