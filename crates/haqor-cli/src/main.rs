@@ -990,10 +990,14 @@ fn main() -> Result<()> {
                 } else {
                     let summary = haqor_db_gen::gen_games(&db, &games, &src_texts)?;
                     println!(
-                        "Wrote {} quiz questions, {} riddles and {} verses in {} grades and {} categories to {}",
+                        "Wrote {} quiz questions, {} riddles, {} verses, {} events, {} places, {} family questions and {} sayings in {} grades and {} categories to {}",
                         summary.quiz,
                         summary.riddles,
                         summary.verses,
+                        summary.events,
+                        summary.places,
+                        summary.family,
+                        summary.sayings,
                         summary.grades,
                         summary.categories,
                         db.display()

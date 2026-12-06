@@ -1,8 +1,9 @@
 # Games
 
 `games/` holds Haqor's games: a Bible quiz, the guessing game "who am
-I?" (or "what am I?", "where am I?") and "where is it from?", each graded by
-age. They are Haqor's own, written from the text; `db gen-games` (or `db
+I?" (or "what am I?", "where am I?"), "where is it from?", "put it in order",
+"where in the land?", "promise and fulfilment", "finish the verse", "who was
+whose?" and "who said it?", each graded by age. They are Haqor's own, written from the text; `db gen-games` (or `db
 gen-runtime`) builds them into `haqor.db`, and the app plays them alone or
 with teams keeping score.
 
@@ -83,6 +84,39 @@ on to the chapter, and then the verse, chosen from their numbers. A grade withou
 them plays verses from anywhere in the Bible, as any grade can choose to.
 Choose verses a player of the grade could know, and none that teach against
 the reading above.
+
+`events`, optional: the grade's events for "put it in order", **in the order
+they happened** (not the order of the books: Job, Chronicles and the prophets
+fall where their events do). Each is an `id`, a short `text` ("Noah builds
+the ark", "Saul is made king") and its `refs`. The game draws a few and asks
+for them in order, so any two events of the list must be in a certain order
+from the text: leave out an event whose place is unsure (Job's life) and
+events too close to tell apart (two things of one day). A grade with events
+has at least eight.
+
+`places`, optional: places for "where in the land?", each with an `id`, a
+`question` ("Where was Jesus born?"), the `answer` as shown ("Bethlehem"),
+the `place` (a place record's key in `haqor.db`, `bbeeyt-lae7aem@Gen.35.16`,
+whose first location is where the answer is drawn) and `refs`; `wrong` and
+`note` as for the quiz. The youngest choose from names, taking `wrong` or
+the grade's other answers; the others tap the map. Choose places whose site
+is known. A grade with places has at least four.
+
+`family`, optional: "who was whose?", each with an `id`, a `person` ("Isaac"),
+a `relation` (`father`, `mother`, `son`, `daughter`, `wife`, `husband`,
+`brother`, `sister`, `grandfather`, `grandmother`, `grandson`,
+`granddaughter`, `uncle`, `nephew`, `cousin` and the in-laws:
+`father-in-law`, …), the `answer`, `wrong` (two or more), `refs` and an
+optional `note`. The question is "Who was Isaac's father?", so the answer is
+the one person the text gives.
+
+`sayings`, optional: "who said it?", each with an `id`, a `category`, the
+`quote` (a phrase or a sentence, as the app's English gives it, without the
+speaker's name), the `speaker`, `wrong` (two or more), `refs` (the verse it
+is said in) and an optional `note`.
+
+"Promise and fulfilment" plays the curated prophecies (`prophecies.json`)
+and "finish the verse" the grades' `verses`; neither needs a list here.
 
 ## Review
 

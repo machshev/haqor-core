@@ -12,7 +12,11 @@
 //! question, its answer and wrong answers, and its verses packed onto the
 //! Hebrew numbering, as JSON) and `game_riddle` (who, what or where, the
 //! answer, and its clues, each with its verses, as JSON) and `game_verse` (a
-//! well-known verse or two to say where it is from).
+//! well-known verse or two to say where it is from), and for the later games
+//! `game_event` (a grade's events in their order, to put in order),
+//! `game_place` (a place to find on the map, with its position from the
+//! place records), `game_family` (who was whose father, wife, …) and
+//! `game_saying` (who said it).
 
 use std::collections::HashSet;
 use std::path::Path;
@@ -33,12 +37,46 @@ pub const GAMES_INDEX: &str = "games.json";
 /// What a riddle's answer is: "who am I?", "what am I?" or "where am I?".
 pub const RIDDLE_KINDS: &[&str] = &["person", "thing", "place"];
 
+/// What a family question asks of its person: "who was Isaac's father?".
+pub const FAMILY_RELATIONS: &[&str] = &[
+    "father",
+    "mother",
+    "son",
+    "daughter",
+    "wife",
+    "husband",
+    "brother",
+    "sister",
+    "grandfather",
+    "grandmother",
+    "grandson",
+    "granddaughter",
+    "uncle",
+    "nephew",
+    "cousin",
+    "father-in-law",
+    "mother-in-law",
+    "son-in-law",
+    "daughter-in-law",
+];
+
+/// The fewest events a grade with any can have, to draw a few to order.
+const MIN_EVENTS: usize = 8;
+
+/// The fewest places a grade with any can have, so one without wrong answers
+/// can borrow three.
+const MIN_PLACES: usize = 4;
+
 pub const SCHEMA: &str = "
 DROP TABLE IF EXISTS game_grade;
 DROP TABLE IF EXISTS game_category;
 DROP TABLE IF EXISTS game_quiz;
 DROP TABLE IF EXISTS game_riddle;
 DROP TABLE IF EXISTS game_verse;
+DROP TABLE IF EXISTS game_event;
+DROP TABLE IF EXISTS game_place;
+DROP TABLE IF EXISTS game_family;
+DROP TABLE IF EXISTS game_saying;
 CREATE TABLE game_grade(
     ord   INTEGER PRIMARY KEY,
     key   TEXT NOT NULL UNIQUE,
@@ -78,6 +116,49 @@ CREATE TABLE game_verse(
     ref     INTEGER NOT NULL,
     end_ref INTEGER NOT NULL
 );
+CREATE TABLE game_event(
+    id    INTEGER PRIMARY KEY,
+    key   TEXT NOT NULL UNIQUE,
+    grade TEXT NOT NULL,
+    ord   INTEGER NOT NULL,
+    text  TEXT NOT NULL,
+    refs  TEXT NOT NULL
+);
+CREATE TABLE game_place(
+    id        INTEGER PRIMARY KEY,
+    key       TEXT NOT NULL UNIQUE,
+    grade     TEXT NOT NULL,
+    question  TEXT NOT NULL,
+    answer    TEXT NOT NULL,
+    place     TEXT NOT NULL,
+    latitude  REAL NOT NULL,
+    longitude REAL NOT NULL,
+    wrong     TEXT NOT NULL,
+    refs      TEXT NOT NULL,
+    note      TEXT NOT NULL
+);
+CREATE TABLE game_family(
+    id       INTEGER PRIMARY KEY,
+    key      TEXT NOT NULL UNIQUE,
+    grade    TEXT NOT NULL,
+    person   TEXT NOT NULL,
+    relation TEXT NOT NULL,
+    answer   TEXT NOT NULL,
+    wrong    TEXT NOT NULL,
+    refs     TEXT NOT NULL,
+    note     TEXT NOT NULL
+);
+CREATE TABLE game_saying(
+    id       INTEGER PRIMARY KEY,
+    key      TEXT NOT NULL UNIQUE,
+    grade    TEXT NOT NULL,
+    category TEXT NOT NULL,
+    quote    TEXT NOT NULL,
+    speaker  TEXT NOT NULL,
+    wrong    TEXT NOT NULL,
+    refs     TEXT NOT NULL,
+    note     TEXT NOT NULL
+);
 ";
 
 /// What a build wrote, for the log and the tests.
@@ -88,6 +169,10 @@ pub struct GamesSummary {
     pub quiz: usize,
     pub riddles: usize,
     pub verses: usize,
+    pub events: usize,
+    pub places: usize,
+    pub family: usize,
+    pub sayings: usize,
 }
 
 /// A grade's key, title and ages, or a category's key and title (with empty
@@ -124,6 +209,54 @@ struct Riddle {
     note: String,
 }
 
+/// One of a grade's events, in the order the file gives them.
+struct Event {
+    key: String,
+    grade: String,
+    text: String,
+    refs: Vec<Span>,
+    refs_text: Vec<String>,
+}
+
+/// A place to find: its question, the answer as shown, and the place record
+/// it is, whose position the build looks up.
+struct Place {
+    key: String,
+    grade: String,
+    question: String,
+    answer: String,
+    place: String,
+    position: (f64, f64),
+    wrong: Vec<String>,
+    refs: Vec<Span>,
+    refs_text: Vec<String>,
+    note: String,
+}
+
+struct Family {
+    key: String,
+    grade: String,
+    person: String,
+    relation: String,
+    answer: String,
+    wrong: Vec<String>,
+    refs: Vec<Span>,
+    refs_text: Vec<String>,
+    note: String,
+}
+
+struct Saying {
+    key: String,
+    grade: String,
+    category: String,
+    quote: String,
+    speaker: String,
+    wrong: Vec<String>,
+    refs: Vec<Span>,
+    refs_text: Vec<String>,
+    note: String,
+}
+
 /// What the directory holds, read and checked.
 struct Read {
     grades: Vec<Heading>,
@@ -132,6 +265,10 @@ struct Read {
     riddles: Vec<Riddle>,
     /// Each grade's well-known verses, with the references as written.
     verses: Vec<(String, Span, String)>,
+    events: Vec<Event>,
+    places: Vec<Place>,
+    family: Vec<Family>,
+    sayings: Vec<Saying>,
 }
 
 /// Reads the files' fields, collecting every fault instead of stopping at the
@@ -256,6 +393,10 @@ fn read(
     let mut quiz = Vec::new();
     let mut riddles = Vec::new();
     let mut verses_read = Vec::new();
+    let mut events = Vec::new();
+    let mut places = Vec::new();
+    let mut family = Vec::new();
+    let mut sayings = Vec::new();
     for (grade, _, _) in &grades {
         if only.is_some_and(|o| o != grade) {
             continue;
@@ -352,6 +493,95 @@ fn read(
                 }
             }
         }
+        let mut id = |check: &mut Checker, value: &Value, what: &str| -> (String, String) {
+            let key = check.text(value, &format!("{grade} {what} id"));
+            let at = format!("{what} {key}");
+            if !seen.insert(key.clone()) {
+                check.faults.push(format!("{at}: repeated id"));
+            }
+            (key, at)
+        };
+        let listed_events = file["events"].as_array().map_or(0, Vec::len);
+        if listed_events > 0 && listed_events < MIN_EVENTS {
+            check.faults.push(format!(
+                "grade {grade}: {listed_events} events, fewer than {MIN_EVENTS}"
+            ));
+        }
+        for e in file["events"].as_array().into_iter().flatten() {
+            let (key, what) = id(&mut check, &e["id"], "event");
+            let (refs, refs_text) = check.refs(&e["refs"], &what);
+            events.push(Event {
+                grade: grade.clone(),
+                text: check.text(&e["text"], &format!("{what} text")),
+                key,
+                refs,
+                refs_text,
+            });
+        }
+        let listed_places = file["places"].as_array().map_or(0, Vec::len);
+        if listed_places > 0 && listed_places < MIN_PLACES {
+            check.faults.push(format!(
+                "grade {grade}: {listed_places} places, fewer than {MIN_PLACES}"
+            ));
+        }
+        for p in file["places"].as_array().into_iter().flatten() {
+            let (key, what) = id(&mut check, &p["id"], "place");
+            let answer = check.text(&p["answer"], &format!("{what} answer"));
+            let (refs, refs_text) = check.refs(&p["refs"], &what);
+            places.push(Place {
+                grade: grade.clone(),
+                question: check.text(&p["question"], &format!("{what} question")),
+                place: check.text(&p["place"], &format!("{what} place")),
+                position: (0.0, 0.0),
+                wrong: match &p["wrong"] {
+                    Value::Null => Vec::new(),
+                    w => check.wrong(w, &answer, 2, &what),
+                },
+                note: check.optional(&p["note"], &format!("{what} note")),
+                key,
+                answer,
+                refs,
+                refs_text,
+            });
+        }
+        for f in file["family"].as_array().into_iter().flatten() {
+            let (key, what) = id(&mut check, &f["id"], "family");
+            let relation = check.text(&f["relation"], &format!("{what} relation"));
+            if !relation.is_empty() && !FAMILY_RELATIONS.contains(&relation.as_str()) {
+                check
+                    .faults
+                    .push(format!("{what}: unknown relation {relation:?}"));
+            }
+            let answer = check.text(&f["answer"], &format!("{what} answer"));
+            let (refs, refs_text) = check.refs(&f["refs"], &what);
+            family.push(Family {
+                grade: grade.clone(),
+                person: check.text(&f["person"], &format!("{what} person")),
+                wrong: check.wrong(&f["wrong"], &answer, 2, &what),
+                note: check.optional(&f["note"], &format!("{what} note")),
+                key,
+                relation,
+                answer,
+                refs,
+                refs_text,
+            });
+        }
+        for s in file["sayings"].as_array().into_iter().flatten() {
+            let (key, what) = id(&mut check, &s["id"], "saying");
+            let speaker = check.text(&s["speaker"], &format!("{what} speaker"));
+            let (refs, refs_text) = check.refs(&s["refs"], &what);
+            sayings.push(Saying {
+                grade: grade.clone(),
+                category: category(&mut check, &s["category"], &what),
+                quote: check.text(&s["quote"], &format!("{what} quote")),
+                wrong: check.wrong(&s["wrong"], &speaker, 2, &what),
+                note: check.optional(&s["note"], &format!("{what} note")),
+                key,
+                speaker,
+                refs,
+                refs_text,
+            });
+        }
     }
     for kind in RIDDLE_KINDS {
         for (grade, _, _) in &grades {
@@ -384,7 +614,39 @@ fn read(
         quiz,
         riddles,
         verses: verses_read,
+        events,
+        places,
+        family,
+        sayings,
     })
+}
+
+/// Look up each place's position in the place records of `db`: its first
+/// location. Fails, naming each, on a place with no record or position.
+fn locate(db: &Connection, read: &mut Read) -> Result<()> {
+    if read.places.is_empty() {
+        return Ok(());
+    }
+    let mut stmt = db.prepare(
+        "SELECT l.latitude, l.longitude FROM name_entity e \
+         JOIN name_location l ON l.entity_id = e.entity_id \
+         WHERE e.key = ?1 AND e.kind = 'place' ORDER BY l.ord LIMIT 1",
+    )?;
+    let mut faults = Vec::new();
+    for p in &mut read.places {
+        match stmt.query_row([&p.place], |row| Ok((row.get(0)?, row.get(1)?))) {
+            Ok(position) => p.position = position,
+            Err(rusqlite::Error::QueryReturnedNoRows) => faults.push(format!(
+                "place {}: no place {:?} with a position",
+                p.key, p.place
+            )),
+            Err(e) => return Err(e.into()),
+        }
+    }
+    if !faults.is_empty() {
+        bail!("{} faults:\n  {}", faults.len(), faults.join("\n  "));
+    }
+    Ok(())
 }
 
 fn packed(spans: &[Span]) -> Value {
@@ -448,7 +710,75 @@ fn write(db: &Connection, read: &Read) -> Result<()> {
     for (i, (g, span, _)) in read.verses.iter().enumerate() {
         verse.execute(params![i as i64 + 1, g, span.0, span.1])?;
     }
-    drop((grade, category, quiz, riddle, verse));
+    let mut event = tx.prepare(
+        "INSERT INTO game_event(id, key, grade, ord, text, refs) VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
+    )?;
+    for (i, e) in read.events.iter().enumerate() {
+        event.execute(params![
+            i as i64 + 1,
+            e.key,
+            e.grade,
+            i as i64,
+            e.text,
+            packed(&e.refs).to_string()
+        ])?;
+    }
+    let mut place = tx.prepare(
+        "INSERT INTO game_place(id, key, grade, question, answer, place, latitude, longitude, \
+         wrong, refs, note) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)",
+    )?;
+    for (i, p) in read.places.iter().enumerate() {
+        place.execute(params![
+            i as i64 + 1,
+            p.key,
+            p.grade,
+            p.question,
+            p.answer,
+            p.place,
+            p.position.0,
+            p.position.1,
+            json!(p.wrong).to_string(),
+            packed(&p.refs).to_string(),
+            p.note
+        ])?;
+    }
+    let mut fam = tx.prepare(
+        "INSERT INTO game_family(id, key, grade, person, relation, answer, wrong, refs, note) \
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
+    )?;
+    for (i, f) in read.family.iter().enumerate() {
+        fam.execute(params![
+            i as i64 + 1,
+            f.key,
+            f.grade,
+            f.person,
+            f.relation,
+            f.answer,
+            json!(f.wrong).to_string(),
+            packed(&f.refs).to_string(),
+            f.note
+        ])?;
+    }
+    let mut saying = tx.prepare(
+        "INSERT INTO game_saying(id, key, grade, category, quote, speaker, wrong, refs, note) \
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
+    )?;
+    for (i, s) in read.sayings.iter().enumerate() {
+        saying.execute(params![
+            i as i64 + 1,
+            s.key,
+            s.grade,
+            s.category,
+            s.quote,
+            s.speaker,
+            json!(s.wrong).to_string(),
+            packed(&s.refs).to_string(),
+            s.note
+        ])?;
+    }
+    drop((
+        grade, category, quiz, riddle, verse, event, place, fam, saying,
+    ));
     tx.commit()?;
     Ok(())
 }
@@ -485,7 +815,8 @@ fn corpus_verses(db: &Connection) -> Result<HashSet<i64>> {
 pub fn build_games(db: &Connection, dir: &Path, src_texts: &Path) -> Result<GamesSummary> {
     let versification = versification(src_texts)?;
     let verses = corpus_verses(db)?;
-    let read = read(dir, &versification, &verses, None)?;
+    let mut read = read(dir, &versification, &verses, None)?;
+    locate(db, &mut read)?;
     write(db, &read)?;
     let summary = GamesSummary {
         grades: read.grades.len(),
@@ -493,10 +824,23 @@ pub fn build_games(db: &Connection, dir: &Path, src_texts: &Path) -> Result<Game
         quiz: read.quiz.len(),
         riddles: read.riddles.len(),
         verses: read.verses.len(),
+        events: read.events.len(),
+        places: read.places.len(),
+        family: read.family.len(),
+        sayings: read.sayings.len(),
     };
     info!(
-        "Games: {} quiz questions, {} riddles and {} verses in {} grades and {} categories",
-        summary.quiz, summary.riddles, summary.verses, summary.grades, summary.categories
+        "Games: {} quiz questions, {} riddles, {} verses, {} events, {} places, {} family \
+         questions and {} sayings in {} grades and {} categories",
+        summary.quiz,
+        summary.riddles,
+        summary.verses,
+        summary.events,
+        summary.places,
+        summary.family,
+        summary.sayings,
+        summary.grades,
+        summary.categories
     );
     Ok(summary)
 }
@@ -564,7 +908,8 @@ pub fn show_games(
     let db = Connection::open(path).with_context(|| format!("opening {}", path.display()))?;
     let versification = versification(src_texts)?;
     let verses = corpus_verses(&db)?;
-    let read = read(dir, &versification, &verses, grade)?;
+    let mut read = read(dir, &versification, &verses, grade)?;
+    locate(&db, &mut read)?;
     let wanted = |g: &str| grade.is_none_or(|w| w == g);
     let mut out = String::new();
     let refs = |out: &mut String, spans: &[Span], texts: &[String]| -> Result<()> {
@@ -613,6 +958,61 @@ pub fn show_games(
     for (g, span, text) in read.verses.iter().filter(|v| wanted(&v.0)) {
         out.push_str(&format!("[{g} verse] {text}  {}\n", english(&db, *span)?));
     }
+    for e in read.events.iter().filter(|e| wanted(&e.grade)) {
+        out.push_str(&format!("[{} event {}] {}\n", e.grade, e.key, e.text));
+        refs(&mut out, &e.refs, &e.refs_text)?;
+    }
+    for p in read.places.iter().filter(|p| wanted(&p.grade)) {
+        out.push_str(&format!(
+            "[{} place {}] {}\n    = {} ({} at {:.3}, {:.3}){}\n",
+            p.grade,
+            p.key,
+            p.question,
+            p.answer,
+            p.place,
+            p.position.0,
+            p.position.1,
+            if p.wrong.is_empty() {
+                String::new()
+            } else {
+                format!("   (not: {})", p.wrong.join(" | "))
+            }
+        ));
+        if !p.note.is_empty() {
+            out.push_str(&format!("    note: {}\n", p.note));
+        }
+        refs(&mut out, &p.refs, &p.refs_text)?;
+    }
+    for f in read.family.iter().filter(|f| wanted(&f.grade)) {
+        out.push_str(&format!(
+            "[{} family {}] {}'s {} = {}   (not: {})\n",
+            f.grade,
+            f.key,
+            f.person,
+            f.relation,
+            f.answer,
+            f.wrong.join(" | ")
+        ));
+        if !f.note.is_empty() {
+            out.push_str(&format!("    note: {}\n", f.note));
+        }
+        refs(&mut out, &f.refs, &f.refs_text)?;
+    }
+    for s in read.sayings.iter().filter(|s| wanted(&s.grade)) {
+        out.push_str(&format!(
+            "[{} {} saying {}] \"{}\"\n    = {}   (not: {})\n",
+            s.grade,
+            s.category,
+            s.key,
+            s.quote,
+            s.speaker,
+            s.wrong.join(" | ")
+        ));
+        if !s.note.is_empty() {
+            out.push_str(&format!("    note: {}\n", s.note));
+        }
+        refs(&mut out, &s.refs, &s.refs_text)?;
+    }
     Ok(out)
 }
 
@@ -636,7 +1036,7 @@ mod tests {
         let db = Connection::open_in_memory().unwrap();
         db.execute("ATTACH DATABASE ?1 AS src", [database.to_string_lossy()])
             .unwrap();
-        for table in ["verse", "greek_word"] {
+        for table in ["verse", "greek_word", "name_entity", "name_location"] {
             db.execute_batch(&format!(
                 "CREATE TABLE {table} AS SELECT * FROM src.{table}"
             ))
@@ -659,6 +1059,29 @@ mod tests {
             .collect::<rusqlite::Result<_>>()
             .unwrap();
         assert!(empty.is_empty(), "grades without games: {empty:?}");
+        for table in ["game_event", "game_place", "game_family", "game_saying"] {
+            let missing: Vec<String> = db
+                .prepare(&format!(
+                    "SELECT key FROM game_grade g WHERE \
+                     NOT EXISTS(SELECT 1 FROM {table} t WHERE t.grade = g.key)"
+                ))
+                .unwrap()
+                .query_map([], |r| r.get(0))
+                .unwrap()
+                .collect::<rusqlite::Result<_>>()
+                .unwrap();
+            assert!(missing.is_empty(), "grades without {table}: {missing:?}");
+        }
+        // Every place found on the map, in the lands of the Bible.
+        let lost: i64 = db
+            .query_row(
+                "SELECT COUNT(*) FROM game_place WHERE latitude NOT BETWEEN 20 AND 45 \
+                 OR longitude NOT BETWEEN 10 AND 55",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert_eq!(lost, 0);
         // Genesis 1:1 is the same in both numberings and is always cited.
         let creation: bool = db
             .query_row(
@@ -695,6 +1118,15 @@ mod tests {
               "riddles": [
                 { "id": "r", "category": "beginnings", "kind": "animal", "answer": "Noah",
                   "clues": [{ "text": "I built a boat.", "refs": ["Gen.1.1"] }] }
+              ],
+              "events": [{ "id": "e", "text": "Creation", "refs": ["Gen.1.1"] }],
+              "family": [
+                { "id": "f", "person": "Isaac", "relation": "pet", "answer": "Abraham",
+                  "wrong": ["Noah", "Moses"], "refs": ["Gen.1.1"] }
+              ],
+              "sayings": [
+                { "id": "s", "category": "beginnings", "quote": "Here I am.",
+                  "speaker": "Samuel", "wrong": ["Eli"], "refs": ["Gen.1.1"] }
               ]
             }"#,
         )
@@ -717,6 +1149,9 @@ mod tests {
             "quiz a: no verses",
             "riddle r: unknown kind \"animal\"",
             "riddle r: needs at least 3 clues",
+            "grade little: 1 events, fewer than 8",
+            "family f: unknown relation \"pet\"",
+            "saying s: needs at least 2 wrong answers",
         ] {
             assert!(err.contains(fault), "{fault} not in {err}");
         }
