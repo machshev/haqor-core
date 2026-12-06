@@ -133,6 +133,8 @@ CREATE TABLE game_place(
     place     TEXT NOT NULL,
     latitude  REAL NOT NULL,
     longitude REAL NOT NULL,
+    kind      TEXT NOT NULL,
+    shape     TEXT NOT NULL,
     wrong     TEXT NOT NULL,
     refs      TEXT NOT NULL,
     note      TEXT NOT NULL
@@ -227,6 +229,10 @@ struct Place {
     answer: String,
     place: String,
     position: (f64, f64),
+    /// The location's kind (`settlement`, `river`, `region`, …) and its
+    /// outline or course as the place records keep it, empty for a point.
+    kind: String,
+    shape: String,
     wrong: Vec<String>,
     refs: Vec<Span>,
     refs_text: Vec<String>,
@@ -533,6 +539,8 @@ fn read(
                 question: check.text(&p["question"], &format!("{what} question")),
                 place: check.text(&p["place"], &format!("{what} place")),
                 position: (0.0, 0.0),
+                kind: String::new(),
+                shape: String::new(),
                 wrong: match &p["wrong"] {
                     Value::Null => Vec::new(),
                     w => check.wrong(w, &answer, 2, &what),
@@ -621,21 +629,32 @@ fn read(
     })
 }
 
-/// Look up each place's position in the place records of `db`: its first
-/// location. Fails, naming each, on a place with no record or position.
+/// Look up each place's position, kind and shape in the place records of
+/// `db`: its first location. Fails, naming each, on a place with no record
+/// or position.
 fn locate(db: &Connection, read: &mut Read) -> Result<()> {
     if read.places.is_empty() {
         return Ok(());
     }
     let mut stmt = db.prepare(
-        "SELECT l.latitude, l.longitude FROM name_entity e \
+        "SELECT l.latitude, l.longitude, l.kind, l.shape FROM name_entity e \
          JOIN name_location l ON l.entity_id = e.entity_id \
          WHERE e.key = ?1 AND e.kind = 'place' ORDER BY l.ord LIMIT 1",
     )?;
     let mut faults = Vec::new();
     for p in &mut read.places {
-        match stmt.query_row([&p.place], |row| Ok((row.get(0)?, row.get(1)?))) {
-            Ok(position) => p.position = position,
+        match stmt.query_row([&p.place], |row| {
+            Ok((
+                (row.get(0)?, row.get(1)?),
+                row.get::<_, String>(2)?,
+                row.get::<_, String>(3)?,
+            ))
+        }) {
+            Ok((position, kind, shape)) => {
+                p.position = position;
+                p.kind = kind;
+                p.shape = shape;
+            }
             Err(rusqlite::Error::QueryReturnedNoRows) => faults.push(format!(
                 "place {}: no place {:?} with a position",
                 p.key, p.place
@@ -725,7 +744,8 @@ fn write(db: &Connection, read: &Read) -> Result<()> {
     }
     let mut place = tx.prepare(
         "INSERT INTO game_place(id, key, grade, question, answer, place, latitude, longitude, \
-         wrong, refs, note) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11)",
+         kind, shape, wrong, refs, note) \
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13)",
     )?;
     for (i, p) in read.places.iter().enumerate() {
         place.execute(params![
@@ -737,6 +757,8 @@ fn write(db: &Connection, read: &Read) -> Result<()> {
             p.place,
             p.position.0,
             p.position.1,
+            p.kind,
+            p.shape,
             json!(p.wrong).to_string(),
             packed(&p.refs).to_string(),
             p.note
@@ -964,12 +986,20 @@ pub fn show_games(
     }
     for p in read.places.iter().filter(|p| wanted(&p.grade)) {
         out.push_str(&format!(
-            "[{} place {}] {}\n    = {} ({} at {:.3}, {:.3}){}\n",
+            "[{} place {}] {}\n    = {} ({}, a {}{} at {:.3}, {:.3}){}\n",
             p.grade,
             p.key,
             p.question,
             p.answer,
             p.place,
+            p.kind,
+            if p.shape.is_empty() {
+                ""
+            } else if p.shape.starts_with("area") {
+                " with an outline"
+            } else {
+                " with a course"
+            },
             p.position.0,
             p.position.1,
             if p.wrong.is_empty() {

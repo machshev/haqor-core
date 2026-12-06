@@ -6,6 +6,7 @@
 //! app's.
 
 use crate::bible::{Bible, VerseRef, VerseSpan};
+use crate::names::PlaceShape;
 
 /// An age grade, youngest first: `little` (4–7), `junior`, `teen`, `adult`.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -93,6 +94,12 @@ pub struct GamePlace {
     pub place: String,
     pub latitude: f64,
     pub longitude: f64,
+    /// The location's kind: `settlement`, `river`, `region`, `body of
+    /// water`, …
+    pub kind: String,
+    /// Its outline (a region, a sea, an island) or course (a river); `None`
+    /// for a point, scored by the distance from it.
+    pub shape: Option<PlaceShape>,
     /// Names to choose between with the answer; empty to borrow the grade's
     /// other answers.
     pub wrong: Vec<String>,
@@ -304,7 +311,7 @@ impl Bible {
             games.places = conn
                 .prepare(
                     "SELECT key, grade, question, answer, place, latitude, longitude, wrong, \
-                     refs, note FROM data.game_place ORDER BY id",
+                     refs, note, kind, shape FROM data.game_place ORDER BY id",
                 )?
                 .query_map([], |row| {
                     Ok(GamePlace {
@@ -318,6 +325,8 @@ impl Bible {
                         wrong: texts(&json(row.get(7)?)),
                         refs: spans(&json(row.get(8)?)),
                         note: row.get(9)?,
+                        kind: row.get(10)?,
+                        shape: PlaceShape::decode(&row.get::<_, String>(11)?),
                     })
                 })?
                 .collect::<rusqlite::Result<_>>()?;
