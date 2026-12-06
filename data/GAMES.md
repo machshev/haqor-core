@@ -78,7 +78,8 @@ Each grade has a file named by its id (`little.json`, …) with two lists.
 
 `verses`, optional: well-known verses for "where is it from?", each a
 reference to one verse or two (`"Jhn.3.16"`, `"Gen.1.1-2"`). The verse is
-shown without its reference and the player names the book. A grade without
+shown without its reference and the player names the book; harder games go
+on to the chapter, and then the verse, chosen from their numbers. A grade without
 them plays verses from anywhere in the Bible, as any grade can choose to.
 Choose verses a player of the grade could know, and none that teach against
 the reading above.
