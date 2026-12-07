@@ -5,7 +5,7 @@
   "status": "draft",
   "updated": "2026-12-07",
   "gloss": "city, happen, roof beam, opposition",
-  "summary": "קִרְיָה names a settled city. The verb קָרָה describes what happens to someone, while קוֹרָה names a roof timber. Their relationship is uncertain. קְרִי names the hostility expressed in refusing to heed Yahweh. The noun מִקְרֶה names what happens to someone, including a chance encounter or a fate shared by all.",
+  "summary": "קִרְיָה names a settled city. The verb קָרָה describes what happens to someone and, in the piel, laying beams, while קוֹרָה names a roof timber. Their relationship is uncertain. קְרִי names the hostility expressed in refusing to heed Yahweh. The noun מִקְרֶה names what happens to someone, including a chance encounter or a fate shared by all.",
   "words": [
     {
       "lemma": "קִרְיָה",
@@ -38,32 +38,8 @@
     {
       "lemma": "קָרָה",
       "pos": "verb",
-      "gloss": "happen",
+      "gloss": "happen; lay beams",
       "stems": [
-        {
-          "stem": "hiphil",
-          "gloss": "bring about",
-          "senses": [
-            {
-              "id": "bring-about",
-              "gloss": "bring about",
-              "definition": "To cause an encounter or event. Abraham’s servant asks God to bring about the meeting he needs that day.",
-              "evidence": [
-                {
-                  "ref": "Gen.24.12",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Gen.27.20",
-                  "role": "example"
-                }
-              ],
-              "cognate_ids": [
-                "uga-qry"
-              ]
-            }
-          ]
-        },
         {
           "stem": "qal",
           "gloss": "happen",
@@ -87,10 +63,71 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "lay beams",
+          "senses": [
+            {
+              "id": "lay-beams",
+              "gloss": "lay beams",
+              "definition": "To fit a structure with beams. Nehemiah requests timber for the gates, and the builders lay the beams before hanging the doors.",
+              "evidence": [
+                {
+                  "ref": "Neh.2.8",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Neh.3.3",
+                  "role": "example"
+                },
+                {
+                  "ref": "Neh.3.6",
+                  "role": "example"
+                },
+                {
+                  "ref": "2Ch.34.11",
+                  "role": "example"
+                },
+                {
+                  "ref": "Psa.104.3",
+                  "role": "example"
+                }
+              ],
+              "cognate_ids": [
+                "arc-qora"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "bring about",
+          "senses": [
+            {
+              "id": "bring-about",
+              "gloss": "bring about",
+              "definition": "To cause an encounter or event. Abraham’s servant asks God to bring about the meeting he needs that day.",
+              "evidence": [
+                {
+                  "ref": "Gen.24.12",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Gen.27.20",
+                  "role": "example"
+                }
+              ],
+              "cognate_ids": [
+                "uga-qry"
+              ]
+            }
+          ]
         }
       ],
       "bdb": [
-        "s.dc.aa"
+        "s.dc.aa",
+        "s.dc.af"
       ]
     },
     {
@@ -271,52 +308,6 @@
             "phn-qrt",
             "ar-qarya",
             "arc-qarya"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "קָרָה",
-      "pos": "verb",
-      "gloss": "lay beams",
-      "bdb": [
-        "s.dc.af"
-      ],
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "lay beams",
-          "senses": [
-            {
-              "id": "lay-beams",
-              "gloss": "lay beams",
-              "definition": "To fit a structure with beams. Nehemiah requests timber for the gates, and the builders lay the beams before hanging the doors.",
-              "evidence": [
-                {
-                  "ref": "Neh.2.8",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Neh.3.3",
-                  "role": "example"
-                },
-                {
-                  "ref": "Neh.3.6",
-                  "role": "example"
-                },
-                {
-                  "ref": "2Ch.34.11",
-                  "role": "example"
-                },
-                {
-                  "ref": "Psa.104.3",
-                  "role": "example"
-                }
-              ],
-              "cognate_ids": [
-                "arc-qora"
-              ]
-            }
           ]
         }
       ]
@@ -618,5 +609,5 @@
       ]
     }
   ],
-  "note": "The noun קריה is kept separate from the unrelated verb קרה. Syriac ܩܪܝܐ supplies the city cognate.\n\nRoot (2026-11-21): Filed under the third-weak root קרה: קִרְיָה is qiry- with the feminine ־ָה, the same as Arabic قَرْيَةٌ 'town, village' under q-r-y (Lane p. 2988), and קֶרֶת (Pro 8:3, 9:3) is a shorter form. One spelling, one entry: the verbs קָרָה 'meet, befall' and 'lay beams' (Neh 2:8) share the key, though they mean something unrelated.\n\nCognates (2026-12-03): the city words share Ugaritic qrt / qryt, Phoenician qrt and Arabic قَرْيَةٌ (and the Syriac already listed, now named on them); “happen, meet” shares Ugaritic qry “meet”; the beam words share Jewish Babylonian Aramaic קוֹרָא “beam”. No cognate ties city, meeting and beam together. Open: קְרִי “hostility”, קָרֶה “nocturnal emission”, “common fate” and the Peshitta’s “field” have none. The existing arc-qarya is written in Syriac script under lang arc; its language may want correcting to syc.\n\nPeshitta beam (2026-12-07): קָרִיתָּא “beam” (SEDRA root 1709, Mat 7:3–5) moved here from קרא, beside קוֹרָה; SEDRA keeps it apart from the village word (root 1708)."
+  "note": "The noun קריה is kept separate from the unrelated verb קרה. Syriac ܩܪܝܐ supplies the city cognate.\n\nRoot (2026-11-21): Filed under the third-weak root קרה: קִרְיָה is qiry- with the feminine ־ָה, the same as Arabic قَرْيَةٌ 'town, village' under q-r-y (Lane p. 2988), and קֶרֶת (Pro 8:3, 9:3) is a shorter form. One spelling, one entry: the verbs קָרָה 'meet, befall' and 'lay beams' (Neh 2:8) share the key, though they mean something unrelated.\n\nCognates (2026-12-03): the city words share Ugaritic qrt / qryt, Phoenician qrt and Arabic قَرْيَةٌ (and the Syriac already listed, now named on them); “happen, meet” shares Ugaritic qry “meet”; the beam words share Jewish Babylonian Aramaic קוֹרָא “beam”. No cognate ties city, meeting and beam together. Open: קְרִי “hostility”, קָרֶה “nocturnal emission”, “common fate” and the Peshitta’s “field” have none. The existing arc-qarya is written in Syriac script under lang arc; its language may want correcting to syc.\n\nPeshitta beam (2026-12-07): קָרִיתָּא “beam” (SEDRA root 1709, Mat 7:3–5) moved here from קרא, beside קוֹרָה; SEDRA keeps it apart from the village word (root 1708).\n\nOne verb (2026-12-07): קָרָה “happen” (BDB s.dc.aa) and “lay beams” (s.dc.af) share the spelling, so they are one word, with the piel “lay beams” beside the qal and hiphil."
 }
