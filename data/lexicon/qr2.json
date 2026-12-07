@@ -15,19 +15,257 @@
     "feasts"
   ],
   "gloss": "call out; call, summon, name; proclaim; read aloud",
-  "summary": "קָרָא is to call out with the voice: to call to someone and so summon or invite him, to call on Yahweh, to give or speak a name, to proclaim a day or a message, and to read a book aloud in people's hearing. Its noun מִקְרָא is the calling out itself: a summons that gathers the people (the מִקְרָא קֹדֶשׁ, holy convocation, of each appointed time in Leviticus 23), and the reading aloud of the law (Neh 8:8). The Aramaic of Daniel and Ezra and the Peshitta use the same verb for calling, naming and reading, and the Peshitta's nouns are the called, the calling, the reading and the cock's crow; Akkadian, Ugaritic and Phoenician share call and invoke, Phoenician and Arabic share read. The same spelling also serves a verb of meeting and befalling (לִקְרַאת, to meet), which scripture also writes קרה; it is not shown to be linked to calling.",
+  "summary": "קָרָא is to call out with the voice: to call to someone and so summon or invite him, to call on Yahweh, to give or speak a name, to proclaim a day or a message, and to read a book aloud in people's hearing. Its noun מִקְרָא is the calling out itself: a summons that gathers the people (the מִקְרָא קֹדֶשׁ, holy convocation, of each appointed time in Leviticus 23), and the reading aloud of the law (Neh 8:8). The Aramaic of Daniel and Ezra and the Peshitta use the same verb for calling, naming and reading, and the Peshitta's nouns are the called, the calling, the reading and the cock's crow; Akkadian, Ugaritic and Phoenician share call and invoke, Phoenician and Arabic share read. The same verb also means to meet and befall (לִקְרַאת, to meet), a use scripture also writes קרה.",
   "words": [
     {
       "lemma": "קָרָא",
       "pos": "verb",
-      "gloss": "call out; call, summon, invite; name; proclaim; read aloud",
+      "gloss": "call out; call, summon, invite; name; proclaim; read aloud; meet, encounter; befall",
+      "summary": "One verb with two uses. First, to call out with the voice: to call to someone and so summon or invite him, to call on Yahweh, to name, to proclaim, and to read aloud. Second, to meet: to come upon someone, in friendship or in battle, or of trouble, to befall; its infinitive with לְ, לִקְרַאת, is “to meet, toward”. Scripture writes the meeting use also with ה (קָרָה): the same idiom “lest harm befall him” is spelled with א at Gen 42:4 and with ה at Gen 44:29, “the God of the Hebrews has met with us” with ה at Exo 3:18 and with א at Exo 5:3, and 2Sa 1:6 has both in one phrase. Ugaritic keeps qry “meet” apart from qrʾ “call”.",
       "bdb": [
-        "s.cy.aa"
+        "s.cy.aa",
+        "s.cz.aa"
       ],
+      "greek": [
+        {
+          "lemma": "καλέω",
+          "gloss": "call, name, invite",
+          "evidence": [
+            {
+              "ref": "Mat.1.23",
+              "note": "“They will call his name Immanuel” takes up Isa 7:14."
+            },
+            {
+              "ref": "Mat.2.15",
+              "note": "“Out of Egypt I called my son” takes up Hos 11:1."
+            },
+            {
+              "ref": "Mrk.11.17",
+              "note": "“My house shall be called a house of prayer” takes up the niphal of Isa 56:7."
+            },
+            {
+              "source": "macula-lxx",
+              "locator": "ISA 43:1 word 13",
+              "note": "ἐκάλεσα for קָרָאתִי, “I have called you by your name”."
+            }
+          ]
+        },
+        {
+          "lemma": "ἐπικαλέομαι",
+          "gloss": "call upon",
+          "evidence": [
+            {
+              "ref": "Act.2.21",
+              "note": "Takes up Jol 3:5, “everyone who calls on the name of the Lord”."
+            },
+            {
+              "ref": "Rom.10.13",
+              "note": "The same verse of Joel."
+            },
+            {
+              "ref": "Act.15.17",
+              "note": "“Upon whom my name has been called” takes up the niphal of Amo 9:12."
+            },
+            {
+              "source": "macula-lxx",
+              "locator": "JOL 3:5 word 4",
+              "note": "ἐπικαλέσηται for יִקְרָא."
+            }
+          ]
+        },
+        {
+          "lemma": "βοάω",
+          "gloss": "cry out",
+          "evidence": [
+            {
+              "ref": "Mat.3.3",
+              "note": "“The voice of one crying in the wilderness” takes up Isa 40:3."
+            },
+            {
+              "ref": "Jhn.1.23",
+              "note": "John applies Isa 40:3 to himself."
+            },
+            {
+              "source": "macula-lxx",
+              "locator": "ISA 40:3 word 2",
+              "note": "βοῶντος for קוֹרֵא."
+            }
+          ]
+        },
+        {
+          "lemma": "κηρύσσω",
+          "gloss": "proclaim as a herald",
+          "evidence": [
+            {
+              "ref": "Luk.4.18",
+              "note": "“To proclaim release to captives” takes up Isa 61:1."
+            },
+            {
+              "ref": "Luk.4.19",
+              "note": "“To proclaim the acceptable year of the Lord” takes up Isa 61:2."
+            },
+            {
+              "source": "macula-lxx",
+              "locator": "ISA 61:1 word 15",
+              "note": "κηρύξαι for לִקְרֹא."
+            }
+          ]
+        },
+        {
+          "lemma": "ἀναγινώσκω",
+          "gloss": "read",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "DEU 31:11 word 12",
+              "note": "ἀναγνώσεσθε for תִּקְרָא, read the law before all Israel."
+            },
+            {
+              "source": "macula-lxx",
+              "locator": "NEH 8:8 word 1",
+              "note": "ἀνέγνωσαν for וַיִּקְרְאוּ."
+            }
+          ]
+        },
+        {
+          "lemma": "συνάντησις",
+          "gloss": "meeting",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "EXO 19:17 word 5",
+              "note": "εἰς συνάντησιν τοῦ θεοῦ for לִקְרַאת הָאֱלֹהִים."
+            }
+          ]
+        }
+      ],
+      "usage": {
+        "parallels": [
+          {
+            "lemma": "עָנָה",
+            "note": "answer: calling looks for an answer, and Yahweh promises one.",
+            "evidence": [
+              {
+                "ref": "Jer.33.3"
+              },
+              {
+                "ref": "Isa.65.24"
+              },
+              {
+                "ref": "1Ki.18.24"
+              }
+            ]
+          },
+          {
+            "lemma": "הֵרִים קוֹל",
+            "note": "lift up the voice.",
+            "evidence": [
+              {
+                "ref": "Isa.58.1"
+              }
+            ]
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "קָרָא בְּשֵׁם יַהְוֶה",
+            "gloss": "call on the name of Yahweh; also, of Yahweh, proclaim his own name",
+            "evidence": [
+              {
+                "ref": "Gen.4.26"
+              },
+              {
+                "ref": "Gen.12.8"
+              },
+              {
+                "ref": "1Ki.18.24"
+              },
+              {
+                "ref": "Exo.34.5"
+              }
+            ]
+          },
+          {
+            "phrase": "קָרָא שֵׁם",
+            "gloss": "call the name: give a name",
+            "evidence": [
+              {
+                "ref": "Gen.4.25"
+              },
+              {
+                "ref": "Isa.7.14"
+              }
+            ]
+          },
+          {
+            "phrase": "נִקְרָא שֵׁם עַל",
+            "gloss": "a name is called over: belongs to its bearer",
+            "evidence": [
+              {
+                "ref": "2Sa.12.28"
+              },
+              {
+                "ref": "Deu.28.10"
+              },
+              {
+                "ref": "Amo.9.12"
+              }
+            ]
+          },
+          {
+            "phrase": "קָרָא דְּרוֹר",
+            "gloss": "proclaim liberty",
+            "evidence": [
+              {
+                "ref": "Lev.25.10"
+              },
+              {
+                "ref": "Isa.61.1"
+              },
+              {
+                "ref": "Jer.34.8"
+              }
+            ]
+          },
+          {
+            "phrase": "קָרָא בְּאָזְנֵי",
+            "gloss": "read in the ears of: read aloud to",
+            "evidence": [
+              {
+                "ref": "Exo.24.7"
+              },
+              {
+                "ref": "Deu.31.11"
+              },
+              {
+                "ref": "Jer.36.6"
+              }
+            ]
+          },
+          {
+            "phrase": "לִקְרַאת",
+            "gloss": "to meet; toward; against",
+            "evidence": [
+              {
+                "ref": "Gen.18.2"
+              },
+              {
+                "ref": "Exo.19.17"
+              },
+              {
+                "ref": "Amo.4.12"
+              },
+              {
+                "ref": "1Sa.17.21"
+              }
+            ]
+          }
+        ]
+      },
       "stems": [
         {
           "stem": "qal",
-          "gloss": "call; call on; name; proclaim; read",
+          "gloss": "call; call on; name; proclaim; read; meet; befall; (לִקְרַאת) to meet, toward",
           "senses": [
             {
               "id": "call-aloud",
@@ -301,12 +539,83 @@
                 "ar-qaraa",
                 "phn-qra"
               ]
+            },
+            {
+              "id": "befall-come-upon",
+              "gloss": "befall, come upon",
+              "definition": "Of harm or events: happen to someone, come upon him.",
+              "evidence": [
+                {
+                  "ref": "Gen.42.4",
+                  "role": "defining",
+                  "note": "“Lest harm befall him (יִקְרָאֶנּוּ אָסוֹן)”; the same words with קָרָה at Gen 44:29."
+                },
+                {
+                  "ref": "Gen.49.1",
+                  "role": "defining",
+                  "note": "“That I may tell you what will befall you in the last days.”"
+                },
+                {
+                  "ref": "Deu.31.29",
+                  "note": "Evil will befall you in the latter days."
+                },
+                {
+                  "ref": "Lev.10.19",
+                  "note": "“Such things have befallen me.”"
+                },
+                {
+                  "ref": "Isa.51.19"
+                },
+                {
+                  "ref": "Job.4.14",
+                  "note": "Dread came upon me."
+                }
+              ],
+              "cognate_ids": [
+                "uga-qry"
+              ]
+            },
+            {
+              "id": "go-to-meet-against",
+              "gloss": "go to meet; against",
+              "definition": "In the infinitive לִקְרַאת: go out to meet someone, in welcome or in battle; toward, opposite.",
+              "evidence": [
+                {
+                  "ref": "Gen.18.2",
+                  "role": "defining",
+                  "note": "Abraham runs from the tent door to meet the three men."
+                },
+                {
+                  "ref": "Exo.19.17",
+                  "role": "defining",
+                  "note": "Moses brings the people out of the camp to meet God, at the foot of the mountain."
+                },
+                {
+                  "ref": "1Sa.17.21",
+                  "role": "defining",
+                  "note": "Battle line against battle line."
+                },
+                {
+                  "ref": "Amo.4.12",
+                  "note": "“Prepare to meet your God, Israel.”"
+                },
+                {
+                  "ref": "Gen.14.17"
+                },
+                {
+                  "ref": "Jdg.11.34",
+                  "note": "His daughter comes out to meet him with tambourines."
+                }
+              ],
+              "cognate_ids": [
+                "uga-qry"
+              ]
             }
           ]
         },
         {
           "stem": "niphal",
-          "gloss": "be called, be named; be summoned; be read",
+          "gloss": "be called, be named; be summoned; be read; happen to meet, chance to be",
           "senses": [
             {
               "id": "be-called-be-named",
@@ -397,6 +706,37 @@
                 "ar-qaraa",
                 "phn-qra"
               ]
+            },
+            {
+              "id": "happen-to-meet-chance",
+              "gloss": "happen to meet; chance to be present",
+              "definition": "Meet unexpectedly, or happen to be in a place.",
+              "evidence": [
+                {
+                  "ref": "2Sa.1.6",
+                  "role": "defining",
+                  "note": "“I happened by chance (נִקְרֹא נִקְרֵיתִי) to be on Mount Gilboa”: א and ה in one phrase."
+                },
+                {
+                  "ref": "Exo.5.3",
+                  "role": "defining",
+                  "note": "“The God of the Hebrews has met with us (נִקְרָא)”; Exo 3:18 has נִקְרָה."
+                },
+                {
+                  "ref": "2Sa.18.9",
+                  "note": "Absalom happened to meet David's servants."
+                },
+                {
+                  "ref": "Deu.22.6",
+                  "note": "If a bird's nest happens to be before you on the way."
+                },
+                {
+                  "ref": "2Sa.20.1"
+                }
+              ],
+              "cognate_ids": [
+                "uga-qry"
+              ]
             }
           ]
         },
@@ -430,215 +770,29 @@
               ]
             }
           ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "καλέω",
-          "gloss": "call, name, invite",
-          "evidence": [
-            {
-              "ref": "Mat.1.23",
-              "note": "“They will call his name Immanuel” takes up Isa 7:14."
-            },
-            {
-              "ref": "Mat.2.15",
-              "note": "“Out of Egypt I called my son” takes up Hos 11:1."
-            },
-            {
-              "ref": "Mrk.11.17",
-              "note": "“My house shall be called a house of prayer” takes up the niphal of Isa 56:7."
-            },
-            {
-              "source": "macula-lxx",
-              "locator": "ISA 43:1 word 13",
-              "note": "ἐκάλεσα for קָרָאתִי, “I have called you by your name”."
-            }
-          ]
         },
         {
-          "lemma": "ἐπικαλέομαι",
-          "gloss": "call upon",
-          "evidence": [
+          "stem": "hiphil",
+          "gloss": "bring upon",
+          "senses": [
             {
-              "ref": "Act.2.21",
-              "note": "Takes up Jol 3:5, “everyone who calls on the name of the Lord”."
-            },
-            {
-              "ref": "Rom.10.13",
-              "note": "The same verse of Joel."
-            },
-            {
-              "ref": "Act.15.17",
-              "note": "“Upon whom my name has been called” takes up the niphal of Amo 9:12."
-            },
-            {
-              "source": "macula-lxx",
-              "locator": "JOL 3:5 word 4",
-              "note": "ἐπικαλέσηται for יִקְרָא."
-            }
-          ]
-        },
-        {
-          "lemma": "βοάω",
-          "gloss": "cry out",
-          "evidence": [
-            {
-              "ref": "Mat.3.3",
-              "note": "“The voice of one crying in the wilderness” takes up Isa 40:3."
-            },
-            {
-              "ref": "Jhn.1.23",
-              "note": "John applies Isa 40:3 to himself."
-            },
-            {
-              "source": "macula-lxx",
-              "locator": "ISA 40:3 word 2",
-              "note": "βοῶντος for קוֹרֵא."
-            }
-          ]
-        },
-        {
-          "lemma": "κηρύσσω",
-          "gloss": "proclaim as a herald",
-          "evidence": [
-            {
-              "ref": "Luk.4.18",
-              "note": "“To proclaim release to captives” takes up Isa 61:1."
-            },
-            {
-              "ref": "Luk.4.19",
-              "note": "“To proclaim the acceptable year of the Lord” takes up Isa 61:2."
-            },
-            {
-              "source": "macula-lxx",
-              "locator": "ISA 61:1 word 15",
-              "note": "κηρύξαι for לִקְרֹא."
-            }
-          ]
-        },
-        {
-          "lemma": "ἀναγινώσκω",
-          "gloss": "read",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "DEU 31:11 word 12",
-              "note": "ἀναγνώσεσθε for תִּקְרָא, read the law before all Israel."
-            },
-            {
-              "source": "macula-lxx",
-              "locator": "NEH 8:8 word 1",
-              "note": "ἀνέγνωσαν for וַיִּקְרְאוּ."
+              "id": "cause-to-befall",
+              "gloss": "cause to befall",
+              "definition": "Make something come upon someone.",
+              "evidence": [
+                {
+                  "ref": "Jer.32.23",
+                  "role": "defining",
+                  "note": "“You have made all this evil befall them.”"
+                }
+              ],
+              "cognate_ids": [
+                "uga-qry"
+              ]
             }
           ]
         }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "עָנָה",
-            "note": "answer: calling looks for an answer, and Yahweh promises one.",
-            "evidence": [
-              {
-                "ref": "Jer.33.3"
-              },
-              {
-                "ref": "Isa.65.24"
-              },
-              {
-                "ref": "1Ki.18.24"
-              }
-            ]
-          },
-          {
-            "lemma": "הֵרִים קוֹל",
-            "note": "lift up the voice.",
-            "evidence": [
-              {
-                "ref": "Isa.58.1"
-              }
-            ]
-          }
-        ],
-        "phrases": [
-          {
-            "phrase": "קָרָא בְּשֵׁם יַהְוֶה",
-            "gloss": "call on the name of Yahweh; also, of Yahweh, proclaim his own name",
-            "evidence": [
-              {
-                "ref": "Gen.4.26"
-              },
-              {
-                "ref": "Gen.12.8"
-              },
-              {
-                "ref": "1Ki.18.24"
-              },
-              {
-                "ref": "Exo.34.5"
-              }
-            ]
-          },
-          {
-            "phrase": "קָרָא שֵׁם",
-            "gloss": "call the name: give a name",
-            "evidence": [
-              {
-                "ref": "Gen.4.25"
-              },
-              {
-                "ref": "Isa.7.14"
-              }
-            ]
-          },
-          {
-            "phrase": "נִקְרָא שֵׁם עַל",
-            "gloss": "a name is called over: belongs to its bearer",
-            "evidence": [
-              {
-                "ref": "2Sa.12.28"
-              },
-              {
-                "ref": "Deu.28.10"
-              },
-              {
-                "ref": "Amo.9.12"
-              }
-            ]
-          },
-          {
-            "phrase": "קָרָא דְּרוֹר",
-            "gloss": "proclaim liberty",
-            "evidence": [
-              {
-                "ref": "Lev.25.10"
-              },
-              {
-                "ref": "Isa.61.1"
-              },
-              {
-                "ref": "Jer.34.8"
-              }
-            ]
-          },
-          {
-            "phrase": "קָרָא בְּאָזְנֵי",
-            "gloss": "read in the ears of: read aloud to",
-            "evidence": [
-              {
-                "ref": "Exo.24.7"
-              },
-              {
-                "ref": "Deu.31.11"
-              },
-              {
-                "ref": "Jer.36.6"
-              }
-            ]
-          }
-        ]
-      }
+      ]
     },
     {
       "lemma": "מִקְרָא",
@@ -893,178 +1047,6 @@
           ]
         }
       ]
-    },
-    {
-      "lemma": "קָרָא",
-      "pos": "verb",
-      "gloss": "meet, encounter; befall",
-      "summary": "A verb of meeting: to come upon someone, in friendship or in battle, or of trouble, to befall. Its infinitive with לְ, לִקְרַאת, is “to meet, toward”. Scripture writes the same verb also with ה (קָרָה): the same idiom “lest harm befall him” is spelled with א at Gen 42:4 and with ה at Gen 44:29, “the God of the Hebrews has met with us” with ה at Exo 3:18 and with א at Exo 5:3, and 2Sa 1:6 has both in one phrase. Ugaritic keeps qry “meet” apart from qrʾ “call”. So the evidence points to a third-weak root קרה written here with א; its link to calling is not established.",
-      "bdb": [
-        "s.cz.aa"
-      ],
-      "cognate_ids": [
-        "uga-qry"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "meet; befall; (לִקְרַאת) to meet, toward",
-          "senses": [
-            {
-              "id": "befall-come-upon",
-              "gloss": "befall, come upon",
-              "definition": "Of harm or events: happen to someone, come upon him.",
-              "evidence": [
-                {
-                  "ref": "Gen.42.4",
-                  "role": "defining",
-                  "note": "“Lest harm befall him (יִקְרָאֶנּוּ אָסוֹן)”; the same words with קָרָה at Gen 44:29."
-                },
-                {
-                  "ref": "Gen.49.1",
-                  "role": "defining",
-                  "note": "“That I may tell you what will befall you in the last days.”"
-                },
-                {
-                  "ref": "Deu.31.29",
-                  "note": "Evil will befall you in the latter days."
-                },
-                {
-                  "ref": "Lev.10.19",
-                  "note": "“Such things have befallen me.”"
-                },
-                {
-                  "ref": "Isa.51.19"
-                },
-                {
-                  "ref": "Job.4.14",
-                  "note": "Dread came upon me."
-                }
-              ]
-            },
-            {
-              "id": "go-to-meet-against",
-              "gloss": "go to meet; against",
-              "definition": "In the infinitive לִקְרַאת: go out to meet someone, in welcome or in battle; toward, opposite.",
-              "evidence": [
-                {
-                  "ref": "Gen.18.2",
-                  "role": "defining",
-                  "note": "Abraham runs from the tent door to meet the three men."
-                },
-                {
-                  "ref": "Exo.19.17",
-                  "role": "defining",
-                  "note": "Moses brings the people out of the camp to meet God, at the foot of the mountain."
-                },
-                {
-                  "ref": "1Sa.17.21",
-                  "role": "defining",
-                  "note": "Battle line against battle line."
-                },
-                {
-                  "ref": "Amo.4.12",
-                  "note": "“Prepare to meet your God, Israel.”"
-                },
-                {
-                  "ref": "Gen.14.17"
-                },
-                {
-                  "ref": "Jdg.11.34",
-                  "note": "His daughter comes out to meet him with tambourines."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "happen to meet, chance to be",
-          "senses": [
-            {
-              "id": "happen-to-meet-chance",
-              "gloss": "happen to meet; chance to be present",
-              "definition": "Meet unexpectedly, or happen to be in a place.",
-              "evidence": [
-                {
-                  "ref": "2Sa.1.6",
-                  "role": "defining",
-                  "note": "“I happened by chance (נִקְרֹא נִקְרֵיתִי) to be on Mount Gilboa”: א and ה in one phrase."
-                },
-                {
-                  "ref": "Exo.5.3",
-                  "role": "defining",
-                  "note": "“The God of the Hebrews has met with us (נִקְרָא)”; Exo 3:18 has נִקְרָה."
-                },
-                {
-                  "ref": "2Sa.18.9",
-                  "note": "Absalom happened to meet David's servants."
-                },
-                {
-                  "ref": "Deu.22.6",
-                  "note": "If a bird's nest happens to be before you on the way."
-                },
-                {
-                  "ref": "2Sa.20.1"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "bring upon",
-          "senses": [
-            {
-              "id": "cause-to-befall",
-              "gloss": "cause to befall",
-              "definition": "Make something come upon someone.",
-              "evidence": [
-                {
-                  "ref": "Jer.32.23",
-                  "role": "defining",
-                  "note": "“You have made all this evil befall them.”"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "συνάντησις",
-          "gloss": "meeting",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "EXO 19:17 word 5",
-              "note": "εἰς συνάντησιν τοῦ θεοῦ for לִקְרַאת הָאֱלֹהִים."
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "phrases": [
-          {
-            "phrase": "לִקְרַאת",
-            "gloss": "to meet; toward; against",
-            "evidence": [
-              {
-                "ref": "Gen.18.2"
-              },
-              {
-                "ref": "Exo.19.17"
-              },
-              {
-                "ref": "Amo.4.12"
-              },
-              {
-                "ref": "1Sa.17.21"
-              }
-            ]
-          }
-        ]
-      }
     },
     {
       "lemma": "קְרָא",
@@ -1701,5 +1683,5 @@
       ]
     }
   ],
-  "note": "Words left out: קוֹרֵא Kore (BDB s.cy.ac), a Levite's name, for a name entry. BDB's s.cy.aa key total (1355) includes 615 tokens of the spelling לִי “to me”, a spelling-index artifact, so its use count is far too high; the participle tokens are also counted under קֹרֵא (s.cy.ab), whose true uses as “partridge” are only 1Sa 26:20 and Jer 17:11. The niphal tokens are listed under both s.cy.aa and s.cz.aa; the sense split here (named / met) follows the verses. The meeting verb (s.cz.aa, with לִקְרַאת, BDB's s.cz.ab קְרַאת has no tokens of its own) is kept in this entry by its spelling, as asked; the evidence (Gen 42:4 ‖ 44:29, Exo 3:18 ‖ 5:3, 2Sa 1:6, and Ugaritic qry “meet” beside qrʾ “call”) points to a third-weak root קרה. It stays here because it shares the spelling קרא with calling (2026-12-07). The Peshitta's קָרִיתָּא “beam” (SEDRA root 1709, not 1702 קרא) moved to the קרה entry, beside קוֹרָה. Also for review: (1) the doctrine items are drafted from the verses only; the second takes Matthew's reading of Hos 11:1 and James's of Amo 9:12 as they stand. (2) The LXX renders מִקְרָא קֹדֶשׁ κλητὴ ἁγία, and Paul greets believers as κλητοῖς ἁγίοις (Rom 1:7; 1Co 1:2; Peshitta קרַיָא וקַדִּישֵא, “called and holy”); the New Testament does not quote Lev 23 there, so this is not entered as evidence; worth the user's judgement. (3) Exo 19:16–19 (God descends, the shofar sounds, the people go out לִקְרַאת הָאֱלֹהִים) and 1Th 4:16–17 (the Lord descends, the trumpet, we go to meet him, εἰς ἀπάντησιν; the Peshitta uses ܐܘܪܥܐ, not ܩܪܐ) share their terms; not entered as doctrine. (4) The “name” senses (qal name, niphal/pual be called) name no cognate: none checked shows naming, so lexicon-support counts the root's cognates against them; the partridge likewise has no cognate. Cognates checked: Lane قرأ pp. 2502–2504 (and قرى p. 2988, the Supplement, nothing for meeting); Oracc qerû and qerītu; Segert's glossary p. 200 read from the Archive.org OCR only (no PDF renderer available to check the page image); Krahmalkov pp. 430–431 from the local text; Anderson–Moser SEM000334. Wiktionary was used only as a lead. Not consulted: DULAT, CAD, Dillmann/Leslau (Ge'ez), Sabaic. Lane also reports قَرْءٌ “menstrual period; time”, not entered."
+  "note": "Words left out: קוֹרֵא Kore (BDB s.cy.ac), a Levite's name, for a name entry. BDB's s.cy.aa key total (1355) includes 615 tokens of the spelling לִי “to me”, a spelling-index artifact, so its use count is far too high; the participle tokens are also counted under קֹרֵא (s.cy.ab), whose true uses as “partridge” are only 1Sa 26:20 and Jer 17:11. The niphal tokens are listed under both s.cy.aa and s.cz.aa; the sense split here (named / met) follows the verses. The meeting use (s.cz.aa, with לִקְרַאת, BDB's s.cz.ab קְרַאת has no tokens of its own) is kept in this entry by its spelling, as asked; the evidence (Gen 42:4 ‖ 44:29, Exo 3:18 ‖ 5:3, 2Sa 1:6, and Ugaritic qry “meet” beside qrʾ “call”) points to a third-weak root קרה. It shares the spelling קרא with calling, so it stays here, and since 2026-12-07 it is one verb with the calling senses rather than a separate word (BDB s.cy.aa + s.cz.aa). The Peshitta's קָרִיתָּא “beam” (SEDRA root 1709, not 1702 קרא) moved to the קרה entry, beside קוֹרָה. Also for review: (1) the doctrine items are drafted from the verses only; the second takes Matthew's reading of Hos 11:1 and James's of Amo 9:12 as they stand. (2) The LXX renders מִקְרָא קֹדֶשׁ κλητὴ ἁγία, and Paul greets believers as κλητοῖς ἁγίοις (Rom 1:7; 1Co 1:2; Peshitta קרַיָא וקַדִּישֵא, “called and holy”); the New Testament does not quote Lev 23 there, so this is not entered as evidence; worth the user's judgement. (3) Exo 19:16–19 (God descends, the shofar sounds, the people go out לִקְרַאת הָאֱלֹהִים) and 1Th 4:16–17 (the Lord descends, the trumpet, we go to meet him, εἰς ἀπάντησιν; the Peshitta uses ܐܘܪܥܐ, not ܩܪܐ) share their terms; not entered as doctrine. (4) The “name” senses (qal name, niphal/pual be called) name no cognate: none checked shows naming, so lexicon-support counts the root's cognates against them; the partridge likewise has no cognate. Cognates checked: Lane قرأ pp. 2502–2504 (and قرى p. 2988, the Supplement, nothing for meeting); Oracc qerû and qerītu; Segert's glossary p. 200 read from the Archive.org OCR only (no PDF renderer available to check the page image); Krahmalkov pp. 430–431 from the local text; Anderson–Moser SEM000334. Wiktionary was used only as a lead. Not consulted: DULAT, CAD, Dillmann/Leslau (Ge'ez), Sabaic. Lane also reports قَرْءٌ “menstrual period; time”, not entered."
 }
