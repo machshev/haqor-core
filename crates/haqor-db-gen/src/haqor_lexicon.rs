@@ -328,7 +328,7 @@ impl SedraRoots {
         for entry in &lexicon.entries {
             for word in &entry.words {
                 let at = || format!("entry `{}`, word {}", entry.id, word.lemma);
-                if word.lang.as_deref() != Some("syc") {
+                if !word.lang.iter().any(|l| l == "syc") {
                     if word.sedra_root.is_some() {
                         claims
                             .faults

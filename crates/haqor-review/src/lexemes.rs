@@ -48,18 +48,22 @@ fn articles(lexicon: &Path) -> Result<BTreeMap<String, Vec<Lexeme>>> {
             continue;
         }
         for (index, w) in e["words"].as_array().into_iter().flatten().enumerate() {
-            lexemes.push(Lexeme {
-                index,
-                name: false,
-                lemma: nfc(w["lemma"].as_str().unwrap_or("")),
-                language: w["lang"].as_str().unwrap_or("he").to_owned(),
-                root: w["root"]
-                    .as_str()
-                    .or(e["root"].as_str())
-                    .unwrap_or("")
-                    .to_owned(),
-                pos: w["pos"].as_str().unwrap_or("").to_owned(),
-            });
+            // A word written alike in Biblical Aramaic and the Peshitta is a
+            // lexeme of each language.
+            for language in haqor_lexicon::json_word_langs(w) {
+                lexemes.push(Lexeme {
+                    index,
+                    name: false,
+                    lemma: nfc(w["lemma"].as_str().unwrap_or("")),
+                    language,
+                    root: w["root"]
+                        .as_str()
+                        .or(e["root"].as_str())
+                        .unwrap_or("")
+                        .to_owned(),
+                    pos: w["pos"].as_str().unwrap_or("").to_owned(),
+                });
+            }
         }
     }
     Ok(out)
@@ -246,6 +250,23 @@ mod tests {
         assert_eq!(resolve(&a, "ot", &analysis("בְּרַךְ", "arc", "noun")), Ok(5));
         assert!(resolve(&a, "ot", &analysis("בְּרָכָה", "he", "")).is_err());
         assert_eq!(resolve(&a, "greek", &json!({})), Ok(0));
+    }
+
+    #[test]
+    fn a_word_of_both_aramaics_is_a_lexeme_of_each() {
+        let dir = std::env::temp_dir().join(format!("haqor-review-lexemes-{}", std::process::id()));
+        fs::create_dir_all(&dir).unwrap();
+        let entry = json!({"id":"qr2","root":"קרא","words":[
+            {"lemma":"קָרָא","pos":"verb"},
+            {"lemma":"קְרָא","lang":["arc","syc"],"pos":"verb"}]});
+        fs::write(dir.join("qr2.json"), entry.to_string()).unwrap();
+        let a = articles(&dir).unwrap();
+        fs::remove_dir_all(&dir).unwrap();
+        let qr = |lemma: &str, language: &str| json!({"entry":{"existing":"qr2"},"lemma":lemma,"language":language,"root":"קרא"});
+        assert_eq!(resolve(&a, "ot", &qr("קְרָא", "arc")), Ok(1));
+        assert_eq!(resolve(&a, "peshitta", &qr("קְרָא", "syc")), Ok(1));
+        assert_eq!(resolve(&a, "ot", &qr("קָרָא", "he")), Ok(0));
+        assert!(resolve(&a, "ot", &qr("קְרָא", "he")).is_err());
     }
 }
 

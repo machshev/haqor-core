@@ -99,7 +99,8 @@ brief's sections:
 - **Add scripture's Aramaic words** of the root as words of the entry, with
   `lang` (`arc` Biblical Aramaic, `syc` the Peshitta) and their own `root`
   where the spelling differs (Aramaic דְּהַב under Hebrew זָהָב, אֲתַר under
-  אשר).
+  אשר). Where Biblical Aramaic and the Peshitta write a word alike it is one
+  word, `lang: ["arc", "syc"]`, not two.
 - **Check the brief's "filed here by spelling" tokens**: the brief groups
   tokens by spelling, so some belong to another root's verb.
 

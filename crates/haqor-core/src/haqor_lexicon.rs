@@ -108,6 +108,35 @@ pub const AFROASIATIC_LANGS: &[&str] = &["egy"];
 /// Biblical Aramaic, and the Syriac of the Peshitta.
 pub const WORD_LANGS: &[&str] = &["arc", "syc"];
 
+/// A word's `lang`: one code, or a list where Biblical Aramaic and the
+/// Peshitta write the word alike and one word serves both texts. Hebrew is
+/// the empty list.
+fn word_lang<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<String>, D::Error> {
+    #[derive(Deserialize)]
+    #[serde(untagged)]
+    enum Lang {
+        One(String),
+        Many(Vec<String>),
+    }
+    Ok(match Lang::deserialize(d)? {
+        Lang::One(lang) => vec![lang],
+        Lang::Many(langs) => langs,
+    })
+}
+
+/// The languages of a word in an entry's JSON, as [`Word::lang`] reads them,
+/// with `he` for a Hebrew word (no `lang`).
+pub fn json_word_langs(word: &serde_json::Value) -> Vec<String> {
+    match &word["lang"] {
+        serde_json::Value::String(lang) => vec![lang.clone()],
+        serde_json::Value::Array(langs) => langs
+            .iter()
+            .filter_map(|l| l.as_str().map(str::to_owned))
+            .collect(),
+        _ => vec!["he".to_owned()],
+    }
+}
+
 /// The stems an Aramaic verb's `stems` may name, Biblical Aramaic's and the
 /// Peshitta's.
 pub const ARAMAIC_STEMS: &[&str] = &[
@@ -331,9 +360,11 @@ pub struct Origin {
 #[serde(deny_unknown_fields)]
 pub struct Word {
     pub lemma: String,
-    /// `arc` or `syc` for a word of scripture's Aramaic; Hebrew when absent.
-    #[serde(default)]
-    pub lang: Option<String>,
+    /// `arc` or `syc` for a word of scripture's Aramaic, or both (a list)
+    /// where Biblical Aramaic and the Peshitta spell it alike; empty for
+    /// Hebrew, when absent.
+    #[serde(default, deserialize_with = "word_lang")]
+    pub lang: Vec<String>,
     /// The word's own root key where its spelling differs from the entry's
     /// (Aramaic דהב under Hebrew זהב).
     #[serde(default)]
@@ -1390,14 +1421,14 @@ impl Checker<'_> {
         if !is_hebrew(&word.lemma) {
             self.fault(at, format_args!("lemma `{}` must be Hebrew", word.lemma));
         }
-        let aramaic = match word.lang.as_deref() {
-            None => false,
-            Some(lang) if WORD_LANGS.contains(&lang) => true,
-            Some(lang) => {
+        for (i, lang) in word.lang.iter().enumerate() {
+            if !WORD_LANGS.contains(&lang.as_str()) {
                 self.fault(at, format_args!("unknown language `{lang}`"));
-                false
+            } else if word.lang[..i].contains(lang) {
+                self.fault(at, format_args!("language `{lang}` twice"));
             }
-        };
+        }
+        let aramaic = !word.lang.is_empty();
         if let Some(root) = &word.root
             && !is_root(root)
         {
@@ -2275,7 +2306,8 @@ pub struct SenseSupport {
 #[derive(Debug, Clone, PartialEq, Eq, serde::Serialize)]
 pub struct WordSupport {
     pub lemma: String,
-    pub lang: Option<String>,
+    /// The word's languages, as [`Word::lang`]: empty for Hebrew.
+    pub lang: Vec<String>,
     /// Its uses in scripture: the Old Testament tokens of its `bdb` keys.
     /// `None` when it names none.
     pub uses: Option<usize>,
@@ -2534,11 +2566,11 @@ pub fn support_report(lexicon: &Lexicon, db: &Connection, schema: &str) -> Strin
         let _ = writeln!(out, "|---|---|---|---|---|---|---|---|");
         let uses = bdb_uses(db, schema, entry);
         for s in entry_support(entry, &uses) {
-            let lang = s
-                .lang
-                .as_deref()
-                .map(|l| format!(" ({l})"))
-                .unwrap_or_default();
+            let lang = if s.lang.is_empty() {
+                String::new()
+            } else {
+                format!(" ({})", s.lang.join(", "))
+            };
             let n = s.uses.map_or("–".to_string(), |n| n.to_string());
             row(
                 &mut out,
@@ -3284,6 +3316,34 @@ mod tests {
             .unwrap_err()
             .to_string();
         assert!(error.contains("unknown language `aram`"), "{error}");
+    }
+
+    #[test]
+    fn a_word_may_be_both_biblical_aramaic_and_the_peshittas() {
+        let both = EREV.replace("\"lang\": \"arc\"", "\"lang\": [\"arc\", \"syc\"]");
+        assert_ne!(both, EREV);
+        assert_eq!(check(&both).unwrap().words, 3);
+        let entry: Entry = serde_json::from_str(&both).unwrap();
+        let word = entry.words.iter().find(|w| !w.lang.is_empty()).unwrap();
+        assert_eq!(word.lang, ["arc", "syc"]);
+        assert_eq!(entry_support(&entry, &|_| None)[2].lang, ["arc", "syc"]);
+        let error = check(&both.replace("[\"arc\", \"syc\"]", "[\"arc\", \"arc\"]"))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("language `arc` twice"), "{error}");
+        let error = check(&both.replace("[\"arc\", \"syc\"]", "[\"arc\", \"aram\"]"))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("unknown language `aram`"), "{error}");
+        let json: serde_json::Value = serde_json::from_str(&both).unwrap();
+        let langs: Vec<_> = json["words"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(json_word_langs)
+            .collect();
+        assert!(langs.contains(&vec!["he".to_owned()]));
+        assert!(langs.contains(&vec!["arc".to_owned(), "syc".to_owned()]));
     }
 
     #[test]

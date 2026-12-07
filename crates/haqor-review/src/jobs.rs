@@ -103,11 +103,15 @@ impl Catalog {
             for (index, w) in words.into_iter().enumerate() {
                 let root = w["root"].as_str().or(e["root"].as_str()).unwrap_or("");
                 let lemma = w["lemma"].as_str().unwrap_or("");
-                let summary = json!({"entry":e["id"],"word":index,"revision":revision,"name":e.get("name").is_some(),"root":root,"lemma":lemma,"language":w["lang"].as_str().unwrap_or("he"),
-                    "pos":w["pos"],"gloss":w["gloss"],"senses":sense_list(&w)});
-                for k in BTreeSet::from([fold_consonants(root), fold_consonants(lemma)]) {
-                    if !k.is_empty() {
-                        catalog.words.entry(k).or_default().push(summary.clone());
+                // A word written alike in Biblical Aramaic and the Peshitta is
+                // listed once for each language.
+                for language in haqor_core::haqor_lexicon::json_word_langs(&w) {
+                    let summary = json!({"entry":e["id"],"word":index,"revision":revision,"name":e.get("name").is_some(),"root":root,"lemma":lemma,"language":language,
+                        "pos":w["pos"],"gloss":w["gloss"],"senses":sense_list(&w)});
+                    for k in BTreeSet::from([fold_consonants(root), fold_consonants(lemma)]) {
+                        if !k.is_empty() {
+                            catalog.words.entry(k).or_default().push(summary.clone());
+                        }
                     }
                 }
             }

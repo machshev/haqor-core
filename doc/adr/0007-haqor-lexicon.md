@@ -130,7 +130,7 @@ the Peshitta) record the same roots in the dialect of their speakers. So:
 
 - **Hebrew and Aramaic share entries.** A word of scripture's Aramaic is a
   word of the entry for the Hebrew root it answers to, marked `arc` (Biblical
-  Aramaic) or `syc` (the Peshitta), with its own root key where the spelling
+  Aramaic) or `syc` (the Peshitta), or both where the two write it alike, with its own root key where the spelling
   differs (Aramaic דהב under Hebrew זהב, from one older ḏ). Its meaning is
   shown from its own verses, as a Hebrew word's is. Aramaic outside scripture
   stays a cognate. A root that scripture has only in Aramaic gets its own

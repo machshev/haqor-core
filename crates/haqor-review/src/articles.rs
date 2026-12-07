@@ -103,7 +103,9 @@ pub fn stage(tx: &Connection, j: &Job, answer: &mut Value, packet: &Value) -> Re
         lemma
             .nfc()
             .eq(answer["lemma"].as_str().unwrap_or("").chars())
-            && word["lang"].as_str().unwrap_or("he") == answer["language"]
+            && haqor_core::haqor_lexicon::json_word_langs(word)
+                .iter()
+                .any(|lang| answer["language"] == lang.as_str())
             && word.get("root").unwrap_or(&article["root"]) == &answer["root"]
     };
     if !name {
@@ -385,7 +387,7 @@ pub fn moved_lexeme(current: &str, draft: &Value) -> Result<Option<String>> {
     let identity = |w: &Value| {
         (
             w["lemma"].as_str().unwrap_or("").nfc().collect::<String>(),
-            w["lang"].as_str().unwrap_or("he").to_owned(),
+            haqor_core::haqor_lexicon::json_word_langs(w).join("+"),
             w["pos"].clone(),
         )
     };

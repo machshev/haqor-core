@@ -1050,17 +1050,20 @@
     },
     {
       "lemma": "קְרָא",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "call out; read; (hithpeel) be called",
-      "summary": "Biblical Aramaic, in Daniel and Ezra: a herald calls out, the wise men are asked to read the writing on the wall, a letter is read aloud before the king, and Daniel is called in.",
+      "gloss": "call out, call, call on, name; read; (passive) be called, be read",
+      "summary": "Biblical Aramaic and the Peshitta’s Syriac write the verb alike (ܩܪܐ, qrā). In Daniel and Ezra a herald calls out, the wise men are asked to read the writing on the wall, a letter is read aloud before the king, and Daniel is called in. The Peshitta’s New Testament keeps the Hebrew uses where it takes up the Old: the voice “calling” in the wilderness, “everyone who calls on the name of the Lord”, “out of Egypt I called my son”, “my name is called over them”; and it is the verb for reading the law and the prophets in the synagogue. In 1Co 15:52 the horn “calls” (תֵּקרֵא) when the dead are raised.",
       "bdb": [
         "xs.aj.aa"
       ],
       "stems": [
         {
           "stem": "peal",
-          "gloss": "call out; read",
+          "gloss": "call out; call, call on; name; read",
           "senses": [
             {
               "id": "call-out-proclaim",
@@ -1090,101 +1093,6 @@
                 "proclaim"
               ]
             },
-            {
-              "id": "read",
-              "gloss": "read",
-              "definition": "Read a writing, and make it known.",
-              "evidence": [
-                {
-                  "ref": "Dan.5.8",
-                  "role": "defining",
-                  "note": "The wise men could not read the writing or make known its interpretation."
-                },
-                {
-                  "ref": "Dan.5.17",
-                  "note": "“I will read the writing to the king.”"
-                },
-                {
-                  "ref": "Dan.5.15"
-                }
-              ],
-              "cognate_ids": [
-                "ar-qaraa",
-                "phn-qra"
-              ],
-              "kin": [
-                "read-aloud"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "peil",
-          "gloss": "be read aloud",
-          "senses": [
-            {
-              "id": "be-read-aloud",
-              "gloss": "be read aloud",
-              "definition": "Be read out before someone.",
-              "evidence": [
-                {
-                  "ref": "Ezr.4.18",
-                  "role": "defining",
-                  "note": "“The letter you sent us has been read distinctly before me.”"
-                },
-                {
-                  "ref": "Ezr.4.23"
-                }
-              ],
-              "cognate_ids": [
-                "ar-qaraa",
-                "phn-qra"
-              ],
-              "kin": [
-                "read-aloud"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hithpeel",
-          "gloss": "be called, be summoned",
-          "senses": [
-            {
-              "id": "be-summoned-2",
-              "gloss": "be summoned",
-              "definition": "Be called in.",
-              "evidence": [
-                {
-                  "ref": "Dan.5.12",
-                  "role": "defining",
-                  "note": "“Now let Daniel be called, and he will show the interpretation.”"
-                }
-              ],
-              "cognate_ids": [
-                "akk-qeru",
-                "uga-qra",
-                "phn-qra"
-              ],
-              "kin": [
-                "summon"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "קְרָא",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "call, call on, name; read",
-      "summary": "The Peshitta's ܩܪܐ (qrā). Its New Testament keeps the Hebrew uses where it takes up the Old: the voice “calling” in the wilderness, “everyone who calls on the name of the Lord”, “out of Egypt I called my son”, “my name is called over them”; and it is the verb for reading the law and the prophets in the synagogue. In 1Co 15:52 the horn “calls” (תֵּקרֵא) when the dead are raised.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "call; call on; name; read",
-          "senses": [
             {
               "id": "call-out-call-summon",
               "gloss": "call out; call, summon",
@@ -1279,13 +1187,25 @@
               ]
             },
             {
-              "id": "read-2",
+              "id": "read",
               "gloss": "read",
-              "definition": "Read a book aloud, as the law and the prophets in the synagogue.",
+              "definition": "Read a writing aloud and make it known: the writing on the wall, a book such as the law and the prophets in the synagogue.",
               "evidence": [
                 {
-                  "ref": "Luk.4.16",
+                  "ref": "Dan.5.8",
                   "role": "defining",
+                  "note": "The wise men could not read the writing or make known its interpretation."
+                },
+                {
+                  "ref": "Dan.5.17",
+                  "note": "“I will read the writing to the king.”"
+                },
+                {
+                  "ref": "Dan.5.15"
+                },
+                {
+                  "ref": "Luk.4.16",
+                  "role": "example",
                   "note": "Peshitta: on the sabbath Jesus stood up to read (למֵקרָא), and was given the book of Isaiah."
                 },
                 {
@@ -1303,6 +1223,60 @@
               ],
               "kin": [
                 "read-aloud"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peil",
+          "gloss": "be read aloud",
+          "senses": [
+            {
+              "id": "be-read-aloud",
+              "gloss": "be read aloud",
+              "definition": "Be read out before someone.",
+              "evidence": [
+                {
+                  "ref": "Ezr.4.18",
+                  "role": "defining",
+                  "note": "“The letter you sent us has been read distinctly before me.”"
+                },
+                {
+                  "ref": "Ezr.4.23"
+                }
+              ],
+              "cognate_ids": [
+                "ar-qaraa",
+                "phn-qra"
+              ],
+              "kin": [
+                "read-aloud"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpeel",
+          "gloss": "be called, be summoned",
+          "senses": [
+            {
+              "id": "be-summoned-2",
+              "gloss": "be summoned",
+              "definition": "Be called in.",
+              "evidence": [
+                {
+                  "ref": "Dan.5.12",
+                  "role": "defining",
+                  "note": "“Now let Daniel be called, and he will show the interpretation.”"
+                }
+              ],
+              "cognate_ids": [
+                "akk-qeru",
+                "uga-qra",
+                "phn-qra"
+              ],
+              "kin": [
+                "summon"
               ]
             }
           ]
@@ -1683,5 +1657,5 @@
       ]
     }
   ],
-  "note": "Words left out: קוֹרֵא Kore (BDB s.cy.ac), a Levite's name, for a name entry. BDB's s.cy.aa key total (1355) includes 615 tokens of the spelling לִי “to me”, a spelling-index artifact, so its use count is far too high; the participle tokens are also counted under קֹרֵא (s.cy.ab), whose true uses as “partridge” are only 1Sa 26:20 and Jer 17:11. The niphal tokens are listed under both s.cy.aa and s.cz.aa; the sense split here (named / met) follows the verses. The meeting use (s.cz.aa, with לִקְרַאת, BDB's s.cz.ab קְרַאת has no tokens of its own) is kept in this entry by its spelling, as asked; the evidence (Gen 42:4 ‖ 44:29, Exo 3:18 ‖ 5:3, 2Sa 1:6, and Ugaritic qry “meet” beside qrʾ “call”) points to a third-weak root קרה. It shares the spelling קרא with calling, so it stays here, and since 2026-12-07 it is one verb with the calling senses rather than a separate word (BDB s.cy.aa + s.cz.aa). The Peshitta's קָרִיתָּא “beam” (SEDRA root 1709, not 1702 קרא) moved to the קרה entry, beside קוֹרָה. Also for review: (1) the doctrine items are drafted from the verses only; the second takes Matthew's reading of Hos 11:1 and James's of Amo 9:12 as they stand. (2) The LXX renders מִקְרָא קֹדֶשׁ κλητὴ ἁγία, and Paul greets believers as κλητοῖς ἁγίοις (Rom 1:7; 1Co 1:2; Peshitta קרַיָא וקַדִּישֵא, “called and holy”); the New Testament does not quote Lev 23 there, so this is not entered as evidence; worth the user's judgement. (3) Exo 19:16–19 (God descends, the shofar sounds, the people go out לִקְרַאת הָאֱלֹהִים) and 1Th 4:16–17 (the Lord descends, the trumpet, we go to meet him, εἰς ἀπάντησιν; the Peshitta uses ܐܘܪܥܐ, not ܩܪܐ) share their terms; not entered as doctrine. (4) The “name” senses (qal name, niphal/pual be called) name no cognate: none checked shows naming, so lexicon-support counts the root's cognates against them; the partridge likewise has no cognate. Cognates checked: Lane قرأ pp. 2502–2504 (and قرى p. 2988, the Supplement, nothing for meeting); Oracc qerû and qerītu; Segert's glossary p. 200 read from the Archive.org OCR only (no PDF renderer available to check the page image); Krahmalkov pp. 430–431 from the local text; Anderson–Moser SEM000334. Wiktionary was used only as a lead. Not consulted: DULAT, CAD, Dillmann/Leslau (Ge'ez), Sabaic. Lane also reports قَرْءٌ “menstrual period; time”, not entered."
+  "note": "Words left out: קוֹרֵא Kore (BDB s.cy.ac), a Levite's name, for a name entry. BDB's s.cy.aa key total (1355) includes 615 tokens of the spelling לִי “to me”, a spelling-index artifact, so its use count is far too high; the participle tokens are also counted under קֹרֵא (s.cy.ab), whose true uses as “partridge” are only 1Sa 26:20 and Jer 17:11. The niphal tokens are listed under both s.cy.aa and s.cz.aa; the sense split here (named / met) follows the verses. The meeting use (s.cz.aa, with לִקְרַאת, BDB's s.cz.ab קְרַאת has no tokens of its own) is kept in this entry by its spelling, as asked; the evidence (Gen 42:4 ‖ 44:29, Exo 3:18 ‖ 5:3, 2Sa 1:6, and Ugaritic qry “meet” beside qrʾ “call”) points to a third-weak root קרה. It shares the spelling קרא with calling, so it stays here, and since 2026-12-07 it is one verb with the calling senses rather than a separate word (BDB s.cy.aa + s.cz.aa). The Peshitta's קָרִיתָּא “beam” (SEDRA root 1709, not 1702 קרא) moved to the קרה entry, beside קוֹרָה. Also for review: (1) the doctrine items are drafted from the verses only; the second takes Matthew's reading of Hos 11:1 and James's of Amo 9:12 as they stand. (2) The LXX renders מִקְרָא קֹדֶשׁ κλητὴ ἁγία, and Paul greets believers as κλητοῖς ἁγίοις (Rom 1:7; 1Co 1:2; Peshitta קרַיָא וקַדִּישֵא, “called and holy”); the New Testament does not quote Lev 23 there, so this is not entered as evidence; worth the user's judgement. (3) Exo 19:16–19 (God descends, the shofar sounds, the people go out לִקְרַאת הָאֱלֹהִים) and 1Th 4:16–17 (the Lord descends, the trumpet, we go to meet him, εἰς ἀπάντησιν; the Peshitta uses ܐܘܪܥܐ, not ܩܪܐ) share their terms; not entered as doctrine. (4) The “name” senses (qal name, niphal/pual be called) name no cognate: none checked shows naming, so lexicon-support counts the root's cognates against them; the partridge likewise has no cognate. Cognates checked: Lane قرأ pp. 2502–2504 (and قرى p. 2988, the Supplement, nothing for meeting); Oracc qerû and qerītu; Segert's glossary p. 200 read from the Archive.org OCR only (no PDF renderer available to check the page image); Krahmalkov pp. 430–431 from the local text; Anderson–Moser SEM000334. Wiktionary was used only as a lead. Not consulted: DULAT, CAD, Dillmann/Leslau (Ge'ez), Sabaic. Lane also reports قَرْءٌ “menstrual period; time”, not entered.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic קְרָא and the Peshitta’s קְרָא are one word with `lang` [\"arc\", \"syc\"]; its Syriac “read” sense merged into the Aramaic one (id `read`). The passive stem keeps each language’s name, hithpeel (Daniel) and ethpeel (Peshitta)."
 }
