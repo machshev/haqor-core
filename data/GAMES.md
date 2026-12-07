@@ -21,7 +21,16 @@ to heaven when he died", "the devil tempted Eve", "God the Son").
 
 Write as the text does: Jesus was put on a stake, not crucified, and on the
 stake (`σταυρός`), not a cross; `כפר` is covering, never atonement; the divine
-name in English is Yahweh, where a question names it at all. Creation is in
+name in English is Yahweh, where a question names it at all; the
+assembly of believers is the ecclesia, never the church. No wrong answer
+states a false teaching either (a trinity, an immortal soul, heaven at
+death): take wrong answers from the text instead.
+
+Write in plain modern English, in the app's own wording, not the KJV's
+(stairway, acacia wood, bronze serpent; Hebrew forms of Old Testament
+names: Enosh, Jonah, Elijah). A question asks one thing; an answer is
+short and of the same form as its wrong answers. British spelling, except
+inside a quote. Creation is in
 six days and the flood covered the whole earth. Ask only what the text says:
 not tradition (three wise men, an apple, Mary Magdalene a sinful woman) and
 not what Josephus or the rabbis add.
