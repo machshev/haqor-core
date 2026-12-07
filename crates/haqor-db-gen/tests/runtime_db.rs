@@ -708,7 +708,9 @@ fn reviewed_translation_packets_round_trip_through_reader() {
         let book = packet["book"].as_u64().unwrap() as u8;
         let chapter = packet["chapter"].as_u64().unwrap() as u8;
         let verse = packet["verse"].as_u64().unwrap() as u8;
-        let expected = haqor_core::translation::parse(translation, chapter, verse).unwrap();
+        // The build takes out the reviews' "(object)" marks (moving their links).
+        let translation = haqor_db_gen::drop_object_marker(translation);
+        let expected = haqor_core::translation::parse(&translation, chapter, verse).unwrap();
         let actual = if packet["source"] == "greek" {
             bible.greek_chapter_translation(book, chapter).unwrap()
         } else {

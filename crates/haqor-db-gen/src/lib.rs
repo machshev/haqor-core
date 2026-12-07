@@ -91,7 +91,7 @@ pub use syntax::{SyntaxSummary, build_syntax_trees, gen_syntax};
 pub use tagnt::{GreekSummary, build_greek, gen_greek};
 pub use translation::{
     SUPPLEMENT as TRANSLATION_SUPPLEMENT, TranslationBuild, TranslationSummary, build_translation,
-    gen_translation,
+    drop_object_marker, gen_translation,
 };
 pub use tsk::{TskSummary, build_thematic_references, gen_tsk};
 

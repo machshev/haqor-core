@@ -584,6 +584,62 @@ fn begins_sentence(before: &str) -> bool {
     true
 }
 
+/// The object marker אֵת has no English word. The reviews give it one so the
+/// English still links it, a supplied "(object)" (`{([object|n])}` or
+/// `{[(object)|n]}`), which reads as noise: it is taken out, with the space
+/// after it (or before it, at the end of the verse), and its links go to the
+/// object it marks, the next English word (the word before, at the end of a
+/// verse), so every Hebrew word stays linked. "Object" as a word of the
+/// English ("an object of hissing") is left alone.
+pub fn drop_object_marker(text: &str) -> String {
+    const FORMS: [(&str, &str); 2] = [("([object|", "])"), ("[(object)|", "]")];
+    let mut out = String::new();
+    let mut rest = text.to_string();
+    loop {
+        let found = FORMS
+            .iter()
+            .filter_map(|(open, close)| rest.find(open).map(|at| (at, *open, *close)))
+            .min_by_key(|(at, ..)| *at);
+        let Some((at, open, close)) = found else {
+            break;
+        };
+        let after_open = &rest[at + open.len()..];
+        let Some(end) = after_open.find(close) else {
+            break;
+        };
+        let links = after_open[..end].to_string();
+        let mut start = at;
+        let mut after = &after_open[end + close.len()..];
+        // The supplied-word braces round it go with it.
+        if rest[..start].ends_with('{') && after.starts_with('}') {
+            start -= 1;
+            after = &after[1..];
+        }
+        out.push_str(&rest[..start]);
+        if let Some(next) = after.strip_prefix(' ') {
+            after = next;
+        } else if out.ends_with(' ') {
+            out.pop();
+        }
+        // The next word's links end at the first "]" after its "|".
+        let next_close = after.find('[').and_then(|open| {
+            let bar = open + after[open..].find('|')?;
+            Some(bar + after[bar..].find(']')?)
+        });
+        rest = match next_close {
+            Some(close) => format!("{},{links}{}", &after[..close], &after[close..]),
+            None => {
+                if let Some(close) = out.rfind(']') {
+                    out.insert_str(close, &format!(",{links}"));
+                }
+                after.to_string()
+            }
+        };
+    }
+    out.push_str(&rest);
+    out
+}
+
 /// `text` with each of `words` replaced where it stands as a whole word, or
 /// a run of whole words a single space apart, a capital kept. The first of
 /// `words` to match at a place wins, so a phrase goes before its own words.
@@ -2220,6 +2276,9 @@ pub fn build_translation(
             rows[i].1 = english;
         }
     }
+    for (_, english) in verses.iter_mut().chain(greek.iter_mut()) {
+        *english = drop_object_marker(english);
+    }
     build.bytes = write_verses(
         &tx,
         &[
@@ -2354,6 +2413,30 @@ pub fn gen_translation(path: &Path, src_texts: &Path, data_dir: &Path) -> Result
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn object_marker_is_dropped() {
+        // Genesis 31:1, both forms the reviews write, and "object" as a word.
+        assert_eq!(
+            drop_object_marker(
+                "[has taken|6] {([object|8])} [everything|9], [he has gained|14] {([object|15])} [all|16]"
+            ),
+            "[has taken|6] [everything|9,8], [he has gained|14] [all|16,15]"
+        );
+        assert_eq!(
+            drop_object_marker("[and I will charge|9] {[(object)|10]} [the bloodshed of|11]"),
+            "[and I will charge|9] [the bloodshed of|11,10]"
+        );
+        assert_eq!(
+            drop_object_marker("“{([object|3,4])} [him|5]—{([object|6])} [her|7]"),
+            "“[him|5,3,4]—[her|7,6]"
+        );
+        assert_eq!(drop_object_marker("[saw|1] {([object|2])}."), "[saw|1,2].");
+        assert_eq!(
+            drop_object_marker("[an object of hissing|7] [object|8]"),
+            "[an object of hissing|7] [object|8]"
+        );
+    }
 
     fn exodus_3_14() -> HashMap<usize, PreparedBook> {
         let mut books = HashMap::new();
