@@ -3,7 +3,7 @@
   "root": "מלא",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "fullness",
     "fulfilment",
@@ -1595,9 +1595,12 @@
     },
     {
       "lemma": "מְלָא",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "fill; be filled",
+      "gloss": "fill; be filled; be full, fill; fulfil; be fulfilled; complete",
       "bdb": [
         "xm.ae.aa"
       ],
@@ -1607,7 +1610,7 @@
       "stems": [
         {
           "stem": "peal",
-          "gloss": "fill",
+          "gloss": "fill; be full, full of; be fulfilled (of years)",
           "senses": [
             {
               "id": "fill-the-earth",
@@ -1623,46 +1626,7 @@
               "kin": [
                 "qal-fill"
               ]
-            }
-          ]
-        },
-        {
-          "stem": "hithpeel",
-          "gloss": "be filled (with)",
-          "senses": [
-            {
-              "id": "be-filled-with-fury",
-              "gloss": "be filled with (fury)",
-              "definition": "To be filled with a passion.",
-              "evidence": [
-                {
-                  "ref": "Dan.3.19",
-                  "role": "defining",
-                  "note": "“Then Nebuchadnezzar הִתְמְלִי חֱמָא, and the form of his face was changed.”"
-                }
-              ],
-              "kin": [
-                "niphal-be-filled"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "מְלָא",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "be full, fill; fulfil; be filled; be fulfilled; complete",
-      "summary": "The Peshitta's ܡܠܐ, used where the Greek has πληρόω and πίμπλημι: in the peal “be full”, the pael “fill, fulfil”, the ethpeel “be filled”, the ethpaal “be fulfilled” (of words and of days), and the shaphel and eshtaphal “complete, be completed”. The New Testament's formula “that it might be fulfilled” is in the Peshitta the same root as Hebrew לְמַלֵּא אֶת־דְּבַר יַהְוֶה.",
-      "cognate_ids": [
-        "arc-mele"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "be full, full of; be fulfilled (of years)",
-          "senses": [
+            },
             {
               "id": "be-full-full-of",
               "gloss": "be full, full of (the spirit, grace)",
@@ -1698,6 +1662,27 @@
               "kin": [
                 "qal-be-full",
                 "adj-full-of-spirit"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpeel",
+          "gloss": "be filled (with)",
+          "senses": [
+            {
+              "id": "be-filled-with-fury",
+              "gloss": "be filled with (fury)",
+              "definition": "To be filled with a passion.",
+              "evidence": [
+                {
+                  "ref": "Dan.3.19",
+                  "role": "defining",
+                  "note": "“Then Nebuchadnezzar הִתְמְלִי חֱמָא, and the form of his face was changed.”"
+                }
+              ],
+              "kin": [
+                "niphal-be-filled"
               ]
             }
           ]
@@ -1897,7 +1882,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The Peshitta's ܡܠܐ, used where the Greek has πληρόω and πίμπλημι: in the peal “be full”, the pael “fill, fulfil”, the ethpeel “be filled”, the ethpaal “be fulfilled” (of words and of days), and the shaphel and eshtaphal “complete, be completed”. The New Testament's formula “that it might be fulfilled” is in the Peshitta the same root as Hebrew לְמַלֵּא אֶת־דְּבַר יַהְוֶה."
     },
     {
       "lemma": "מוּלָיָא",
@@ -2670,5 +2656,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key מלא as the corpus keys it (no existing entry had it). Words and keys: verb m.bz.aa, adjective m.bz.ab, nouns m.bz.ac, m.bz.ad, m.bz.af, m.bz.ae, m.bz.ah, Aramaic xm.ae.aa. Shared spellings inflate the counts: m.bz.aa and m.bz.ab each take in the other's tokens of the spelling מָלֵא (the brief marks them “also”), and m.bz.ad's 24 tokens are 21 adjectival feminines and 3 nouns (Exo 22:28; Num 18:27; Deu 22:9). The brief left out Jos 5:5, 7 (מָלוּ of מול). Left out: the Millo (מִלּוֹא, m.bz.ag, and בֵּית מִלּוֹא, b.bp.bc), a place; m.bz.ag also wrongly holds 2Sa 17:27 (לֹא דְבָר, Lo-debar). Akkadian tamlû “filling, terrace” (Oracc tcma x000018730) would suit the Millo as an earth fill, but places get no word here, so it is not recorded. Imlah (יִמְלָה/יִמְלָא, m.bz.ai, j.bq.af) is drafted as names/imlah.json. m.bz.ao (מְלוֹ) is a zero-token cross-reference to מְלֹא (Ezk 41:8 is counted under m.bz.ac). The brief's stem labels follow the corpus: the qal-tagged מָלֵא forms with an object (Exo 40:34; 1Ki 8:10) are verbs, the untagged ones (Num 7) adjectives. Peshitta stems are read from the vocalised forms (pael דֵּאמַלֵא, ethpeel וֵאתמלִי, ethpaal דּנֵתמַלֵא, shaphel משַמלֵא, eshtaphal ותֵשתַּמלֵא) and SEDRA's form codes for lexeme 1765 (MLA); the Peshitta uses שׁלם, not מלא, at Mrk 1:15, Luk 4:21, Gal 4:4, Jhn 19:24 and Jas 2:23. Ugaritic (Segert) and Sabaean (Biella) readings are from OCR only and the PDFs were not rendered; check the forms before review. Leads not followed: Ge'ez mälʾa “fill, be full” (Dillmann, Leslau; no local copy, no locator verified); CAD M/1 malû, especially whether Akkadian has a “fill the hand” idiom for entrusting or installing (Oracc lists “hand over, entrust” among malû's meanings but not the idiom); DULAT for Ugaritic mlʾ, mlu, mlat; Payne Smith for the Syriac nouns; the Mari and Old Babylonian “fill the hand” comparisons sometimes cited for מִלֵּא יָד. Open questions: (1) מִלֵּאת (Sng 5:12) is left with two readings; (2) the Arabic “conspire together” and “assembly” are recorded only as possible for the hithpael of Job 16:10 and מְלֹא “multitude”; (3) the doctrine items kingdom-of-god, filling-the-hand, spirit-is-gods-power and fullness-in-christ are reasoned conclusions for review."
+  "note": "Drafted 2026-11-15. Root key מלא as the corpus keys it (no existing entry had it). Words and keys: verb m.bz.aa, adjective m.bz.ab, nouns m.bz.ac, m.bz.ad, m.bz.af, m.bz.ae, m.bz.ah, Aramaic xm.ae.aa. Shared spellings inflate the counts: m.bz.aa and m.bz.ab each take in the other's tokens of the spelling מָלֵא (the brief marks them “also”), and m.bz.ad's 24 tokens are 21 adjectival feminines and 3 nouns (Exo 22:28; Num 18:27; Deu 22:9). The brief left out Jos 5:5, 7 (מָלוּ of מול). Left out: the Millo (מִלּוֹא, m.bz.ag, and בֵּית מִלּוֹא, b.bp.bc), a place; m.bz.ag also wrongly holds 2Sa 17:27 (לֹא דְבָר, Lo-debar). Akkadian tamlû “filling, terrace” (Oracc tcma x000018730) would suit the Millo as an earth fill, but places get no word here, so it is not recorded. Imlah (יִמְלָה/יִמְלָא, m.bz.ai, j.bq.af) is drafted as names/imlah.json. m.bz.ao (מְלוֹ) is a zero-token cross-reference to מְלֹא (Ezk 41:8 is counted under m.bz.ac). The brief's stem labels follow the corpus: the qal-tagged מָלֵא forms with an object (Exo 40:34; 1Ki 8:10) are verbs, the untagged ones (Num 7) adjectives. Peshitta stems are read from the vocalised forms (pael דֵּאמַלֵא, ethpeel וֵאתמלִי, ethpaal דּנֵתמַלֵא, shaphel משַמלֵא, eshtaphal ותֵשתַּמלֵא) and SEDRA's form codes for lexeme 1765 (MLA); the Peshitta uses שׁלם, not מלא, at Mrk 1:15, Luk 4:21, Gal 4:4, Jhn 19:24 and Jas 2:23. Ugaritic (Segert) and Sabaean (Biella) readings are from OCR only and the PDFs were not rendered; check the forms before review. Leads not followed: Ge'ez mälʾa “fill, be full” (Dillmann, Leslau; no local copy, no locator verified); CAD M/1 malû, especially whether Akkadian has a “fill the hand” idiom for entrusting or installing (Oracc lists “hand over, entrust” among malû's meanings but not the idiom); DULAT for Ugaritic mlʾ, mlu, mlat; Payne Smith for the Syriac nouns; the Mari and Old Babylonian “fill the hand” comparisons sometimes cited for מִלֵּא יָד. Open questions: (1) מִלֵּאת (Sng 5:12) is left with two readings; (2) the Arabic “conspire together” and “assembly” are recorded only as possible for the hithpael of Job 16:10 and מְלֹא “multitude”; (3) the doctrine items kingdom-of-god, filling-the-hand, spirit-is-gods-power and fullness-in-christ are reasoned conclusions for review.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְלָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

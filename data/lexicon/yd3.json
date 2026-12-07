@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ידע",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "knowledge",
     "covenant",
@@ -2070,19 +2070,22 @@
     },
     {
       "lemma": "יְדַע",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "know; (haphel) make known",
+      "gloss": "know; (haphel) make known; (aphel) make known; (ethpeel) be known",
       "bdb": [
         "xj.ac.aa"
       ],
       "cognate_ids": [
         "akk-edu",
-        "uga-yda",
+        "arc-yeda",
         "phn-yda",
-        "arc-yeda"
+        "uga-yda"
       ],
-      "summary": "The Aramaic of Daniel and Ezra: know, be known, and make known, above all of the God of heaven who makes known to kings what will be.",
+      "summary": "The Aramaic of Daniel and Ezra: know, be known, and make known, above all of the God of heaven who makes known to kings what will be. The Peshitta’s ܝܕܥ (īḏaʿ), its common verb of knowing, for γινώσκω and οἶδα; the verses cited are of knowing God, and being known by him.",
       "stems": [
         {
           "stem": "peal",
@@ -2131,6 +2134,44 @@
                 {
                   "ref": "Dan.2.8"
                 }
+              ]
+            },
+            {
+              "id": "know-god-his-own",
+              "gloss": "know (God, his own)",
+              "definition": "To know God, and of the Lord to know those who are his.",
+              "evidence": [
+                {
+                  "ref": "Jhn.17.3",
+                  "role": "defining",
+                  "note": "“This is life eternal, that they may know you, the only true God, and Jesus the Messiah whom you have sent.”"
+                },
+                {
+                  "ref": "1Jn.2.3",
+                  "role": "defining",
+                  "note": "“By this we know that we know him, if we keep his commandments.”"
+                },
+                {
+                  "ref": "1Jn.4.8",
+                  "note": "He who does not love has not known God, for God is love."
+                },
+                {
+                  "ref": "2Ti.2.19",
+                  "role": "defining",
+                  "note": "“The Lord knows those who are his.”"
+                },
+                {
+                  "ref": "Mat.7.23",
+                  "note": "“I never knew you.”"
+                },
+                {
+                  "ref": "Jhn.10.14",
+                  "note": "“I know mine, and am known by mine.”"
+                }
+              ],
+              "kin": [
+                "know-yahweh",
+                "god-knows-own"
               ]
             }
           ]
@@ -2207,106 +2248,6 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "lemma": "מַנְדַּע",
-      "lang": "arc",
-      "root": "מנדע",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "knowledge; understanding, reason",
-      "bdb": [
-        "xj.ac.ab"
-      ],
-      "cognate_ids": [
-        "arc-manda"
-      ],
-      "summary": "The Aramaic noun, with its נ before the ד: knowledge given by God, and the reason that returned to Nebuchadnezzar.",
-      "senses": [
-        {
-          "id": "manda-knowledge",
-          "gloss": "knowledge, understanding",
-          "definition": "Knowledge as God gives it, and a man’s right mind.",
-          "evidence": [
-            {
-              "ref": "Dan.2.21",
-              "role": "defining",
-              "note": "“He gives wisdom to the wise and knowledge to those who know understanding.”"
-            },
-            {
-              "ref": "Dan.4.31",
-              "role": "defining",
-              "note": "“I lifted up my eyes to heaven, and my understanding returned to me, and I blessed the Most High.”"
-            },
-            {
-              "ref": "Dan.4.33"
-            },
-            {
-              "ref": "Dan.5.12",
-              "note": "In Daniel, “an excellent spirit, knowledge and understanding”."
-            }
-          ],
-          "kin": [
-            "knowledge"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "יְדַע",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "know; (aphel) make known; (ethpeel) be known",
-      "summary": "The Peshitta’s ܝܕܥ (īḏaʿ), its common verb of knowing, for γινώσκω and οἶδα; the verses cited are of knowing God, and being known by him.",
-      "cognate_ids": [
-        "arc-yeda"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "know",
-          "senses": [
-            {
-              "id": "know-god-his-own",
-              "gloss": "know (God, his own)",
-              "definition": "To know God, and of the Lord to know those who are his.",
-              "evidence": [
-                {
-                  "ref": "Jhn.17.3",
-                  "role": "defining",
-                  "note": "“This is life eternal, that they may know you, the only true God, and Jesus the Messiah whom you have sent.”"
-                },
-                {
-                  "ref": "1Jn.2.3",
-                  "role": "defining",
-                  "note": "“By this we know that we know him, if we keep his commandments.”"
-                },
-                {
-                  "ref": "1Jn.4.8",
-                  "note": "He who does not love has not known God, for God is love."
-                },
-                {
-                  "ref": "2Ti.2.19",
-                  "role": "defining",
-                  "note": "“The Lord knows those who are his.”"
-                },
-                {
-                  "ref": "Mat.7.23",
-                  "note": "“I never knew you.”"
-                },
-                {
-                  "ref": "Jhn.10.14",
-                  "note": "“I know mine, and am known by mine.”"
-                }
-              ],
-              "kin": [
-                "know-yahweh",
-                "god-knows-own"
-              ]
-            }
-          ]
         },
         {
           "stem": "ethpeel",
@@ -2360,6 +2301,50 @@
                 "teach"
               ]
             }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "מַנְדַּע",
+      "lang": "arc",
+      "root": "מנדע",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "knowledge; understanding, reason",
+      "bdb": [
+        "xj.ac.ab"
+      ],
+      "cognate_ids": [
+        "arc-manda"
+      ],
+      "summary": "The Aramaic noun, with its נ before the ד: knowledge given by God, and the reason that returned to Nebuchadnezzar.",
+      "senses": [
+        {
+          "id": "manda-knowledge",
+          "gloss": "knowledge, understanding",
+          "definition": "Knowledge as God gives it, and a man’s right mind.",
+          "evidence": [
+            {
+              "ref": "Dan.2.21",
+              "role": "defining",
+              "note": "“He gives wisdom to the wise and knowledge to those who know understanding.”"
+            },
+            {
+              "ref": "Dan.4.31",
+              "role": "defining",
+              "note": "“I lifted up my eyes to heaven, and my understanding returned to me, and I blessed the Most High.”"
+            },
+            {
+              "ref": "Dan.4.33"
+            },
+            {
+              "ref": "Dan.5.12",
+              "note": "In Daniel, “an excellent spirit, knowledge and understanding”."
+            }
+          ],
+          "kin": [
+            "knowledge"
           ]
         }
       ]
@@ -2954,5 +2939,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (Lev 23:43, “so that your generations may know”) and Numbers 10 (Num 10:31, “you know our camping places”; Deuel, Num 10:20). Keys: the brief’s counts overlap. j.au.aa and xj.ac.aa each count the other’s tokens where the spelling could be either (Hebrew יָדַע in Gen 4:1 etc. under xj.ac.aa; Aramaic Dan 2:8, 2:22 etc. under j.au.aa), and j.au.aa’s “(no stem)” tokens are דַּעַת nouns also under j.au.ae, whose “Qal” tokens are in turn infinitives of the verb (Jos 4:24; Jdg 3:2; 1Ki 8:60; Isa 48:4; Jer 9:5; Ezk 38:16; Mic 6:5; Ecc 1:17). j.au.ab (Jada, 1Ch 2:28, 32) likewise counts ten qal forms יָדָע. Rut 2:1 (qere מוֹדַע) and Job 38:12 (piel יִדַּעְתָּה) have no BDB key in the database and are not counted. Zero-token cross-reference keys d.by.af, d.by.ag, d.bz.ab, j.at.ai, m.am.ah, m.am.av, m.av.ab, m.bu.ak and xm.ak.ad are not claimed. Names left for their own entries: יָדָע Jada (j.au.ab), יְדַעְיָה Jedaiah (j.au.af), יְדִיעֲאֵל Jediael (j.au.ah), יַדּוּעַ Jaddua (j.au.ag), and the compounds אֶלְיָדָע, בְּעֶלְיָדָע, יְהוֹיָדָע, filed under other roots. Jdg 8:16 (hiphil וַיֹּדַע, “taught” the men of Succoth with thorns) is kept in the count but not cited; it is often read as וַיָּדָשׁ “threshed” (cf. 8:7). The poel of 1Sa 21:3 is a single use and its sense uncertain. The noun’s defining verse Jer 22:16 is the infinitive. Peshitta: SEDRA root 768 ܝܕܥ, lexemes 1304 (verb, 704 NT tokens), 1305 ܝܕܥܬܐ (49), 1306 ܡܕܥܐ (18), 1302 ܝܕܝܥܐ (12), 1301 ܝܕܘܥܐ (2), 1307 ܫܘܘܕܥܐ (2Pe 1:2, 3, 8; 2:20, for ἐπίγνωσις; entered 2026-12-01 as שֻוודָּעָא), 3532 ܝܕܥܐ (Rom 7:1, “those who know”); ܝܕܝܥܘܬܐ (Rom 1:19) entered as ידִֿיעֻותָֿא; all verses cited were checked against the Peshitta words table. The Peshitta does not use ܝܕܥ at Mat 1:25 or Luk 1:34 (it has another verb), so those verses are cited only for γινώσκω. Cognates not entered: Arabic. Wiktionary links Arabic daʿā “call” by metathesis, which has no evidence behind it; Lane’s وَدَعَ (p. 3051) is “be still; leave; bid farewell”, which does not share the meaning. Geʿez ʾaydaʿa “inform” (named by Biella and by Anderson and Moser, who gloss it “make”) was not checked in Dillmann or Leslau. Ugaritic dʿt “knowledge” (Wiktionary only) not checked in a dictionary. Segert’s glossary page (188) is inferred from the OCR text layer’s position between the page heads for 184 and 190; the scan was not viewed. Open questions for review: (1) the reading of Gog in Ezk 38–39 as the invasion at Christ’s return, stated in the doctrine; (2) the poel of 1Sa 21:3 and the piel of Job 38:12 as stems of their own; (3) sab-yda named on יִדְּעֹנִי for the shared idea of knowledge sought from a god or the dead."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (Lev 23:43, “so that your generations may know”) and Numbers 10 (Num 10:31, “you know our camping places”; Deuel, Num 10:20). Keys: the brief’s counts overlap. j.au.aa and xj.ac.aa each count the other’s tokens where the spelling could be either (Hebrew יָדַע in Gen 4:1 etc. under xj.ac.aa; Aramaic Dan 2:8, 2:22 etc. under j.au.aa), and j.au.aa’s “(no stem)” tokens are דַּעַת nouns also under j.au.ae, whose “Qal” tokens are in turn infinitives of the verb (Jos 4:24; Jdg 3:2; 1Ki 8:60; Isa 48:4; Jer 9:5; Ezk 38:16; Mic 6:5; Ecc 1:17). j.au.ab (Jada, 1Ch 2:28, 32) likewise counts ten qal forms יָדָע. Rut 2:1 (qere מוֹדַע) and Job 38:12 (piel יִדַּעְתָּה) have no BDB key in the database and are not counted. Zero-token cross-reference keys d.by.af, d.by.ag, d.bz.ab, j.at.ai, m.am.ah, m.am.av, m.av.ab, m.bu.ak and xm.ak.ad are not claimed. Names left for their own entries: יָדָע Jada (j.au.ab), יְדַעְיָה Jedaiah (j.au.af), יְדִיעֲאֵל Jediael (j.au.ah), יַדּוּעַ Jaddua (j.au.ag), and the compounds אֶלְיָדָע, בְּעֶלְיָדָע, יְהוֹיָדָע, filed under other roots. Jdg 8:16 (hiphil וַיֹּדַע, “taught” the men of Succoth with thorns) is kept in the count but not cited; it is often read as וַיָּדָשׁ “threshed” (cf. 8:7). The poel of 1Sa 21:3 is a single use and its sense uncertain. The noun’s defining verse Jer 22:16 is the infinitive. Peshitta: SEDRA root 768 ܝܕܥ, lexemes 1304 (verb, 704 NT tokens), 1305 ܝܕܥܬܐ (49), 1306 ܡܕܥܐ (18), 1302 ܝܕܝܥܐ (12), 1301 ܝܕܘܥܐ (2), 1307 ܫܘܘܕܥܐ (2Pe 1:2, 3, 8; 2:20, for ἐπίγνωσις; entered 2026-12-01 as שֻוודָּעָא), 3532 ܝܕܥܐ (Rom 7:1, “those who know”); ܝܕܝܥܘܬܐ (Rom 1:19) entered as ידִֿיעֻותָֿא; all verses cited were checked against the Peshitta words table. The Peshitta does not use ܝܕܥ at Mat 1:25 or Luk 1:34 (it has another verb), so those verses are cited only for γινώσκω. Cognates not entered: Arabic. Wiktionary links Arabic daʿā “call” by metathesis, which has no evidence behind it; Lane’s وَدَعَ (p. 3051) is “be still; leave; bid farewell”, which does not share the meaning. Geʿez ʾaydaʿa “inform” (named by Biella and by Anderson and Moser, who gloss it “make”) was not checked in Dillmann or Leslau. Ugaritic dʿt “knowledge” (Wiktionary only) not checked in a dictionary. Segert’s glossary page (188) is inferred from the OCR text layer’s position between the page heads for 184 and 190; the scan was not viewed. Open questions for review: (1) the reading of Gog in Ezk 38–39 as the invasion at Christ’s return, stated in the doctrine; (2) the poel of 1Sa 21:3 and the piel of Job 38:12 as stems of their own; (3) sab-yda named on יִדְּעֹנִי for the shared idea of knowledge sought from a god or the dead.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write יְדַע alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

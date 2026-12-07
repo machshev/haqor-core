@@ -3,7 +3,7 @@
   "root": "נפל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "falling",
     "death",
@@ -1533,22 +1533,25 @@
     },
     {
       "lemma": "נְפַל",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "fall; fall down (in worship); fall to (one's duty)",
+      "gloss": "fall; fall down (in worship); fall to (one's duty); fall on the neck; fall slain; fall in ruin; (of fear) fall upon; (of a word) fail",
       "bdb": [
         "xn.al.aa"
       ],
       "cognate_ids": [
-        "uga-npl",
+        "arc-nepal",
         "phn-npl",
-        "arc-nepal"
+        "uga-npl"
       ],
-      "summary": "The Aramaic of Daniel and Ezra, eleven times. Most are Nebuchadnezzar's command to fall down and worship the golden image, which the three Jews refused.",
+      "summary": "The Aramaic of Daniel and Ezra, eleven times. Most are Nebuchadnezzar's command to fall down and worship the golden image, which the three Jews refused. The Peshitta's common verb “fall”, about 157 times in the New Testament, used in every way the Hebrew verb is.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "fall; fall down (in worship); fall (from heaven); fall to",
+          "gloss": "fall; fall down (in worship); fall (from heaven); fall to; fall down; fall upon; fail",
           "senses": [
             {
               "id": "aram-fall-prostrate",
@@ -1582,6 +1585,19 @@
                   "ref": "Dan.2.46",
                   "role": "defining",
                   "note": "“Then King Nebuchadnezzar נְפַל עַל אַנְפּוֹהִי and worshipped Daniel.”"
+                },
+                {
+                  "ref": "Mat.2.11",
+                  "role": "example",
+                  "note": "The wise men “fell down and worshipped him (וַנפַֿלו סגֵֿדֿו לֵה)”."
+                },
+                {
+                  "ref": "Act.10.25",
+                  "note": "Cornelius “fell and worshipped at his feet”; Peter: “stand up, I also am a man” (Act 10:26)."
+                },
+                {
+                  "ref": "Rev.19.10",
+                  "note": "John “fell before his feet to worship him”; the angel: “see you do not … worship God”."
                 }
               ],
               "kin": [
@@ -1637,27 +1653,7 @@
               "kin": [
                 "fall-to-lot"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "נְפַל",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "fall; fall down (in worship); fall on the neck; fall slain; fall in ruin; (of fear) fall upon; (of a word) fail",
-      "cognate_ids": [
-        "uga-npl",
-        "phn-npl",
-        "arc-nepal"
-      ],
-      "summary": "The Peshitta's common verb “fall”, about 157 times in the New Testament, used in every way the Hebrew verb is.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "fall; fall down; fall upon; fail",
-          "senses": [
+            },
             {
               "id": "fall-fall-down",
               "gloss": "fall, fall down",
@@ -1682,30 +1678,6 @@
               ],
               "kin": [
                 "fall-down"
-              ]
-            },
-            {
-              "id": "fall-down-and-worship",
-              "gloss": "fall down (and worship)",
-              "definition": "To fall before someone in worship or entreaty; with סְגֶד “worship”.",
-              "evidence": [
-                {
-                  "ref": "Mat.2.11",
-                  "role": "defining",
-                  "note": "The wise men “fell down and worshipped him (וַנפַֿלו סגֵֿדֿו לֵה)”."
-                },
-                {
-                  "ref": "Act.10.25",
-                  "note": "Cornelius “fell and worshipped at his feet”; Peter: “stand up, I also am a man” (Act 10:26)."
-                },
-                {
-                  "ref": "Rev.19.10",
-                  "note": "John “fell before his feet to worship him”; the angel: “see you do not … worship God”."
-                }
-              ],
-              "kin": [
-                "fall-prostrate",
-                "aram-fall-prostrate"
               ]
             },
             {
@@ -2153,5 +2125,5 @@
       ]
     }
   ],
-  "note": "Root key נפל, which is BDB's own key for the verb and its nouns; no existing entry had this root. No letter of נפל is a merged one, so there are no sounds. BDB keys: n.ek.aa (verb, 434 tokens: qal 367, hiphil 61, hithpael 5, pilpel 1), xn.al.aa (Aramaic verb, 10), n.ek.af מַפֶּלֶת, n.ek.ab נֵפֶל, n.ek.ag נְפִלִים, n.ek.ac מַפָּל. מַפָּלָה (n.ek.ad, Isa 17:1) and מַפֵּלָה (n.ek.ae, Isa 23:13; 25:2) are one word in two spellings; the brief counts the same three tokens under both keys, so only n.ek.ad is named, as the README directs for keys listing the same occurrences. m.da.bb is a cross-reference with no tokens. Dan 7:20 וּנְפַלָה is Aramaic “fell” but is not among the ten tokens counted under xn.al.aa; it is cited all the same. Num 5:22 לַנְפִּל is cited under the hiphil (“to make the thigh fall”); check its stem analysis. 2026-12-01 review: Num 5:22 moved from bring-forth to cause-fall, since its sense is making the thigh fall, not birth (unless the thigh's falling is read as miscarriage); the qal sense fall-on-something-with was reglossed to cover Exo 21:18 “falls to bed”. Hos 14:1 in the brief is the Hebrew numbering (English 13:16). Peshitta words from SEDRA root 1191 NIL: lexeme 1996 NPL “fall” (157 tokens, all peal in SEDRA's analysis) and 1995 MPOLTA “fall, collapse” (Mat 7:27; Luk 2:34; 6:49); vocalised Syriac in the notes is copied from the database; the lemma מַפּוּלְתָּא is a standard form. Cognates: Ugaritic from Segert's glossary p. 194 (leaf 221) and §64 p. 89, OCR only; Krahmalkov pp. 332 and 300 from the pdftotext copy, page images not checked. Leads not followed: Arabic نفل, which a lead links to “fell to his share”; Lane's article (p. 3036) gives only “he gave him spoil”, “a free gift”, “a supererogatory gift or prayer”, with no sense “fall”, so it is left out rather than forced onto “fall to one's lot”. Ge'ez not consulted (Dillmann, Leslau). DULAT not consulted for the Ugaritic forms. Akkadian napālu and nappaltu are entered as possible only: Akkadian “fall” is maqātu, and napālu's core is “tear down, dig out”. נְפִלִים: per the task, only what Gen 6:4 and Num 13:32–33 show is written; nothing on angels or on the identity of the sons of God, which the passages do not settle. Doctrine topic king-of-babylon rests on Isa 14:4, 12, 15–16, 20 only."
+  "note": "Root key נפל, which is BDB's own key for the verb and its nouns; no existing entry had this root. No letter of נפל is a merged one, so there are no sounds. BDB keys: n.ek.aa (verb, 434 tokens: qal 367, hiphil 61, hithpael 5, pilpel 1), xn.al.aa (Aramaic verb, 10), n.ek.af מַפֶּלֶת, n.ek.ab נֵפֶל, n.ek.ag נְפִלִים, n.ek.ac מַפָּל. מַפָּלָה (n.ek.ad, Isa 17:1) and מַפֵּלָה (n.ek.ae, Isa 23:13; 25:2) are one word in two spellings; the brief counts the same three tokens under both keys, so only n.ek.ad is named, as the README directs for keys listing the same occurrences. m.da.bb is a cross-reference with no tokens. Dan 7:20 וּנְפַלָה is Aramaic “fell” but is not among the ten tokens counted under xn.al.aa; it is cited all the same. Num 5:22 לַנְפִּל is cited under the hiphil (“to make the thigh fall”); check its stem analysis. 2026-12-01 review: Num 5:22 moved from bring-forth to cause-fall, since its sense is making the thigh fall, not birth (unless the thigh's falling is read as miscarriage); the qal sense fall-on-something-with was reglossed to cover Exo 21:18 “falls to bed”. Hos 14:1 in the brief is the Hebrew numbering (English 13:16). Peshitta words from SEDRA root 1191 NIL: lexeme 1996 NPL “fall” (157 tokens, all peal in SEDRA's analysis) and 1995 MPOLTA “fall, collapse” (Mat 7:27; Luk 2:34; 6:49); vocalised Syriac in the notes is copied from the database; the lemma מַפּוּלְתָּא is a standard form. Cognates: Ugaritic from Segert's glossary p. 194 (leaf 221) and §64 p. 89, OCR only; Krahmalkov pp. 332 and 300 from the pdftotext copy, page images not checked. Leads not followed: Arabic نفل, which a lead links to “fell to his share”; Lane's article (p. 3036) gives only “he gave him spoil”, “a free gift”, “a supererogatory gift or prayer”, with no sense “fall”, so it is left out rather than forced onto “fall to one's lot”. Ge'ez not consulted (Dillmann, Leslau). DULAT not consulted for the Ugaritic forms. Akkadian napālu and nappaltu are entered as possible only: Akkadian “fall” is maqātu, and napālu's core is “tear down, dig out”. נְפִלִים: per the task, only what Gen 6:4 and Num 13:32–33 show is written; nothing on angels or on the identity of the sons of God, which the passages do not settle. Doctrine topic king-of-babylon rests on Isa 14:4, 12, 15–16, 20 only.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write נְפַל alike, so it is one word with `lang` [\"arc\", \"syc\"]; its Syriac senses `fall-down-and-worship` joined the Aramaic ones of the same gloss."
 }

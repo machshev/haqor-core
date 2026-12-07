@@ -4,7 +4,7 @@
   "root": "שפר",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "tags": [
     "beauty",
     "pleasing",
@@ -340,16 +340,19 @@
     },
     {
       "lemma": "שְׁפַר",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "seem good, be pleasing",
+      "gloss": "seem good, be pleasing; please, be pleasing",
       "bdb": [
         "xv.bd.aa"
       ],
       "stems": [
         {
           "stem": "peal",
-          "gloss": "seem good, be pleasing",
+          "gloss": "seem good, be pleasing; please, be pleasing",
           "senses": [
             {
               "id": "arc-shephar-pleasing",
@@ -374,56 +377,11 @@
                   "note": "May my counsel be pleasing to you."
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שְׁפַרְפָּר",
-      "lang": "arc",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "dawn, first light",
-      "bdb": [
-        "xv.bd.ac"
-      ],
-      "cognate_ids": [
-        "ar-asfara"
-      ],
-      "summary": "Formed by repeating the root's last two letters. Its one use sets it beside נָגְהָא, brightness.",
-      "senses": [
-        {
-          "id": "arc-dawn",
-          "gloss": "dawn, first light",
-          "definition": "The first brightness of the day.",
-          "evidence": [
-            {
-              "ref": "Dan.6.20",
-              "role": "defining",
-              "note": "בִּשְׁפַּרְפָּרָא יְקוּם בְּנָגְהָא, the king rose at first light, at daybreak, and hurried to the lions' den."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שְׁפַר",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "please, be pleasing",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "please, be pleasing",
-          "senses": [
+            },
             {
               "id": "syc-please-god",
               "gloss": "please God",
               "definition": "Be pleasing to God, as the faithful are and as the Son always is.",
-              "kin": [
-                "arc-shephar-pleasing"
-              ],
               "evidence": [
                 {
                   "ref": "Heb.11.5",
@@ -455,9 +413,6 @@
               "id": "syc-please-people",
               "gloss": "please someone",
               "definition": "Be pleasing to another person, or seek to be.",
-              "kin": [
-                "arc-shephar-pleasing"
-              ],
               "evidence": [
                 {
                   "ref": "Mrk.6.22",
@@ -477,6 +432,34 @@
                   "note": "Herod saw that it pleased the Jews."
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "שְׁפַרְפָּר",
+      "lang": "arc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "dawn, first light",
+      "bdb": [
+        "xv.bd.ac"
+      ],
+      "cognate_ids": [
+        "ar-asfara"
+      ],
+      "summary": "Formed by repeating the root's last two letters. Its one use sets it beside נָגְהָא, brightness.",
+      "senses": [
+        {
+          "id": "arc-dawn",
+          "gloss": "dawn, first light",
+          "definition": "The first brightness of the day.",
+          "evidence": [
+            {
+              "ref": "Dan.6.20",
+              "role": "defining",
+              "note": "בִּשְׁפַּרְפָּרָא יְקוּם בְּנָגְהָא, the king rose at first light, at daybreak, and hurried to the lions' den."
             }
           ]
         }
@@ -735,5 +718,5 @@
       ]
     }
   ],
-  "note": "Left out: שֶׁפֶר Mount Shepher (v.fm.ac, Num 33:23) and שָׁפִיר Shaphir (v.fm.af, Mic 1:11), place names awaiting their own entries; שְׁפַתַּיִם (v.fm.ak), which BDB lists here but whose tokens are filed under שׁפת. The midwife שִׁפְרָה is names/shiphrah. Peshitta words from SEDRA root שפר (lexemes 3294–3297) and שיפורא (3188); their Syriac pointing in Hebrew letters is ours. 1Co 15:52 and 1Th 4:16 have קרנא, horn, in the Peshitta, not שיפורא. Leads not yet followed: Ugaritic and Phoenician for š-p-r 'beautiful'; Akkadian šuparruru 'spread out' for שַׁפְרִיר."
+  "note": "Left out: שֶׁפֶר Mount Shepher (v.fm.ac, Num 33:23) and שָׁפִיר Shaphir (v.fm.af, Mic 1:11), place names awaiting their own entries; שְׁפַתַּיִם (v.fm.ak), which BDB lists here but whose tokens are filed under שׁפת. The midwife שִׁפְרָה is names/shiphrah. Peshitta words from SEDRA root שפר (lexemes 3294–3297) and שיפורא (3188); their Syriac pointing in Hebrew letters is ours. 1Co 15:52 and 1Th 4:16 have קרנא, horn, in the Peshitta, not שיפורא. Leads not yet followed: Ugaritic and Phoenician for š-p-r 'beautiful'; Akkadian šuparruru 'spread out' for שַׁפְרִיר.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write שְׁפַר alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

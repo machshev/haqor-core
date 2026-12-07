@@ -3,7 +3,7 @@
   "root": "מצא",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "finding",
     "seeking",
@@ -996,24 +996,27 @@
     },
     {
       "lemma": "מְטָא",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "מטא",
       "pos": "verb",
-      "gloss": "reach, attain to; come upon; arrive (of a time)",
+      "gloss": "reach, attain to; come upon; arrive (of a time); reach, arrive; come (of a time); attain; fall to (as a share)",
       "bdb": [
         "xm.ad.aa"
       ],
       "cognate_ids": [
+        "akk-masu",
         "arc-meta",
-        "uga-mza",
         "uga-mgy",
-        "akk-masu"
+        "uga-mza"
       ],
-      "summary": "The Aramaic of Daniel, eight times. It answers to Hebrew מָצָא as Aramaic ṭ answers to Hebrew צ where the older sound was ṯ̣ (Ugaritic mẓʾ, with ẓ, keeps it apart). It keeps the older sense “reach, come to” where the Hebrew has mostly moved to “find”.",
+      "summary": "The Aramaic of Daniel, eight times. It answers to Hebrew מָצָא as Aramaic ṭ answers to Hebrew צ where the older sound was ṯ̣ (Ugaritic mẓʾ, with ẓ, keeps it apart). It keeps the older sense “reach, come to” where the Hebrew has mostly moved to “find”. The Peshitta's ܡܛܐ (mṭā), 66 times in the New Testament: the same verb as the Aramaic of Daniel. It is used of travellers arriving, of a time or an hour that has come, and of attaining a goal. The Peshitta's word for “find” is another verb, ܫܟܚ.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "reach, attain to; come upon; arrive",
+          "gloss": "reach, attain to; come upon; arrive; reach, arrive; come (of a time); attain; fall to",
           "senses": [
             {
               "id": "arc-reach",
@@ -1074,33 +1077,8 @@
                   "role": "defining",
                   "note": "“Until the Ancient of Days came … וְזִמְנָא מְטָה, and the saints possessed the kingdom”: the time came."
                 }
-              ],
-              "kin": [
-                "syc-time-came"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "מְטָא",
-      "lang": "syc",
-      "root": "מטא",
-      "pos": "verb",
-      "gloss": "reach, arrive; come (of a time); attain; fall to (as a share)",
-      "cognate_ids": [
-        "arc-meta",
-        "uga-mza",
-        "uga-mgy",
-        "akk-masu"
-      ],
-      "summary": "The Peshitta's ܡܛܐ (mṭā), 66 times in the New Testament: the same verb as the Aramaic of Daniel. It is used of travellers arriving, of a time or an hour that has come, and of attaining a goal. The Peshitta's word for “find” is another verb, ܫܟܚ.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "reach, arrive; come (of a time); attain; fall to",
-          "senses": [
+            },
             {
               "id": "syc-arrive",
               "gloss": "reach, arrive at (a place)",
@@ -1117,9 +1095,6 @@
                 {
                   "ref": "Luk.19.29"
                 }
-              ],
-              "kin": [
-                "arc-reach"
               ]
             },
             {
@@ -1161,9 +1136,6 @@
                   "ref": "1Pe.4.7",
                   "note": "“The end of all things is arriving (מַטיַתֿ)”: the Greek has ἤγγικεν, “has drawn near”."
                 }
-              ],
-              "kin": [
-                "arc-time-came"
               ]
             },
             {
@@ -1530,5 +1502,5 @@
       ]
     }
   ],
-  "note": "Root: BDB's key מצא is the verb's own root and no other entry has it. `db lexicon-brief מצא` lists the verb (m.db.aa, 455 tokens: qal 307, niphal 140, hiphil 8). Left out: מְצֹבָיָה (m.db.ad, 1Ch 11:47 “the Mezobaite”, 1 use), a gentilic of a place whose derivation is unknown; it is a people/place name, not a word of this root's sense, and its key is left unclaimed. מַצָּבָה (n.ep.ag, 0 tokens) belongs to נצב. The brief lists εὑρίσκω as a Greek loan: it is not a loan, and is recorded only as a rendering. Sng 8:10 כְּמוֹצְאֵת is counted under the hiphil by the brief; it is cited under the qal “attain” with the reading as hiphil of יָצָא noted. The Aramaic מְטָא is a word of the entry with its own root מטא (xm.ad.aa, 8 uses in Daniel). The Peshitta has two verbs: ܡܛܐ “reach, arrive” (SEDRA lexeme 1741, root 1041 MYA), and ܡܨܐ “be able” (SEDRA lexeme 1826, root 1094 M/A); both are kept as words. Sounds: Ugaritic mẓʾ and Aramaic mṭʾ show ṯ̣ behind צ. Akkadian maṣû cannot show the sound; Syriac and Jewish Aramaic mṣʾ “be able” show ṣ, which, if inherited, would make a second older root (*mṣʾ “suffice, be able” beside *mṯ̣ʾ “reach”); no sound is recorded for them, since they may be borrowed from Akkadian or Hebrew. Open question for the reviewer. Segert is cited from the Archive.org OCR (pp. 147, 192 by running heads); the Ugaritic signs for mẓʾ are written with ʾa, which is a guess at the root's form. Leads not followed: DULAT (del Olmo Lete and Sanmartín) for mẓʾ and mġy; Ge'ez maṣʾa “come” (Dillmann, Leslau; Wiktionary's Hebrew entry compares it, and Fisher 1969 seems to compare mġy with Ge'ez, but the OCR is unreadable); Payne Smith and Brockelmann for ܡܛܐ and ܡܨܐ; CAD M/1 for maṣû; Klein's Arabic comparison; Arabic maḍā (Segert) not checked in Lane. Peshitta verses for ܡܛܐ and ܡܨܐ were found through the Haqor database's SEDRA word links."
+  "note": "Root: BDB's key מצא is the verb's own root and no other entry has it. `db lexicon-brief מצא` lists the verb (m.db.aa, 455 tokens: qal 307, niphal 140, hiphil 8). Left out: מְצֹבָיָה (m.db.ad, 1Ch 11:47 “the Mezobaite”, 1 use), a gentilic of a place whose derivation is unknown; it is a people/place name, not a word of this root's sense, and its key is left unclaimed. מַצָּבָה (n.ep.ag, 0 tokens) belongs to נצב. The brief lists εὑρίσκω as a Greek loan: it is not a loan, and is recorded only as a rendering. Sng 8:10 כְּמוֹצְאֵת is counted under the hiphil by the brief; it is cited under the qal “attain” with the reading as hiphil of יָצָא noted. The Aramaic מְטָא is a word of the entry with its own root מטא (xm.ad.aa, 8 uses in Daniel). The Peshitta has two verbs: ܡܛܐ “reach, arrive” (SEDRA lexeme 1741, root 1041 MYA), and ܡܨܐ “be able” (SEDRA lexeme 1826, root 1094 M/A); both are kept as words. Sounds: Ugaritic mẓʾ and Aramaic mṭʾ show ṯ̣ behind צ. Akkadian maṣû cannot show the sound; Syriac and Jewish Aramaic mṣʾ “be able” show ṣ, which, if inherited, would make a second older root (*mṣʾ “suffice, be able” beside *mṯ̣ʾ “reach”); no sound is recorded for them, since they may be borrowed from Akkadian or Hebrew. Open question for the reviewer. Segert is cited from the Archive.org OCR (pp. 147, 192 by running heads); the Ugaritic signs for mẓʾ are written with ʾa, which is a guess at the root's form. Leads not followed: DULAT (del Olmo Lete and Sanmartín) for mẓʾ and mġy; Ge'ez maṣʾa “come” (Dillmann, Leslau; Wiktionary's Hebrew entry compares it, and Fisher 1969 seems to compare mġy with Ge'ez, but the OCR is unreadable); Payne Smith and Brockelmann for ܡܛܐ and ܡܨܐ; CAD M/1 for maṣû; Klein's Arabic comparison; Arabic maḍā (Segert) not checked in Lane. Peshitta verses for ܡܛܐ and ܡܨܐ were found through the Haqor database's SEDRA word links.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְטָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

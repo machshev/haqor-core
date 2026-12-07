@@ -3,7 +3,7 @@
   "root": "נקש",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-07",
   "tags": [
     "actions"
   ],
@@ -100,11 +100,11 @@
     {
       "lemma": "נְקַשׁ",
       "pos": "verb",
-      "gloss": "knock together",
+      "gloss": "knock together; knock, play an instrument",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "knock together",
+          "gloss": "knock together; knock; play an instrument",
           "senses": [
             {
               "gloss": "knock together",
@@ -123,24 +123,7 @@
                 "ar-strike"
               ],
               "id": "knock-together"
-            }
-          ]
-        }
-      ],
-      "lang": "arc",
-      "bdb": [
-        "xn.ap.aa"
-      ]
-    },
-    {
-      "lemma": "נְקַשׁ",
-      "pos": "verb",
-      "gloss": "knock, play an instrument",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "knock; play an instrument",
-          "senses": [
+            },
             {
               "id": "knock",
               "gloss": "knock",
@@ -177,9 +160,6 @@
                 "syc-knock",
                 "mandaic-knock",
                 "ar-strike"
-              ],
-              "kin": [
-                "knock-together"
               ]
             },
             {
@@ -223,7 +203,13 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": [
+        "arc",
+        "syc"
+      ],
+      "bdb": [
+        "xn.ap.aa"
+      ]
     }
   ],
   "cognates": [
@@ -289,5 +275,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The contrast between trapping in the Hebrew passages and knocking in Aramaic leaves the historical relationship uncertain. Psalm 9:17 has an active-looking participle where the surrounding image suggests the wicked person is caught. The corpus also places nard here, already covered under נרד. Nergal and Nergal-sharezer have different consonants."
+  "note": "The contrast between trapping in the Hebrew passages and knocking in Aramaic leaves the historical relationship uncertain. Psalm 9:17 has an active-looking participle where the surrounding image suggests the wicked person is caught. The corpus also places nard here, already covered under נרד. Nergal and Nergal-sharezer have different consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write נְקַשׁ alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

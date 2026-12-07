@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "פתח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "opening",
     "speech",
@@ -1734,9 +1734,12 @@
     },
     {
       "lemma": "פְּתַח",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "open",
+      "gloss": "open; (pael) open eyes; (passive) be opened",
       "bdb": [
         "xq.ai.aa"
       ],
@@ -1770,38 +1773,7 @@
               ]
             }
           ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἐφφαθά",
-          "gloss": "be opened",
-          "relation": "loan",
-          "evidence": [
-            {
-              "source": "abbott-smith",
-              "locator": "s.v. ἐφφαθά",
-              "note": "From Aramaic אֶתְפְּתַח, “be opened”."
-            },
-            {
-              "ref": "Mrk.7.34",
-              "role": "defining",
-              "note": "Jesus said to the deaf man, “Ephphatha”, that is, “Be opened”; and his ears were opened (v. 35)."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "פְּתַח",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "open; (pael) open eyes; (passive) be opened",
-      "summary": "The Peshitta’s ܦܬܚ (pṯaḥ), its verb for opening where the Greek has ἀνοίγω and διανοίγω: doors, mouths, the heavens, graves, eyes and ears, books and seals.",
-      "cognate_ids": [
-        "arc-petah"
-      ],
-      "stems": [
+        },
         {
           "stem": "peal",
           "gloss": "open",
@@ -1969,7 +1941,27 @@
             }
           ]
         }
-      ]
+      ],
+      "greek": [
+        {
+          "lemma": "ἐφφαθά",
+          "gloss": "be opened",
+          "relation": "loan",
+          "evidence": [
+            {
+              "source": "abbott-smith",
+              "locator": "s.v. ἐφφαθά",
+              "note": "From Aramaic אֶתְפְּתַח, “be opened”."
+            },
+            {
+              "ref": "Mrk.7.34",
+              "role": "defining",
+              "note": "Jesus said to the deaf man, “Ephphatha”, that is, “Be opened”; and his ears were opened (v. 35)."
+            }
+          ]
+        }
+      ],
+      "summary": "The Peshitta’s ܦܬܚ (pṯaḥ), its verb for opening where the Greek has ἀνοίγω and διανοίγω: doors, mouths, the heavens, graves, eyes and ears, books and seals."
     },
     {
       "lemma": "מַפְתְּחָא",
@@ -2515,5 +2507,5 @@
       ]
     }
   ],
-  "note": "Root key פתח as the corpus has it. BDB files the verb twice, q.ea.aa “open” and q.eb.aa “engrave”, with the same 147 tokens under each; the entry takes q.ea.aa only and gives the engraving sense under the piel and pual. BDB also files seven qal tokens under the noun key q.ea.ab by spelling, and the two הַמַּפְתֵּחַ tokens (Jdg 3:25; 1Ch 9:27) under both מִפְתָּח (q.ea.ai) and מַפְתֵּחַ (q.ea.aj), so both counts include them. The hithpael of Isa 52:2 (הִתְפַּתְּחִי) has no BDB key in the database. Names left out for their own entries: יִפְתָּח Jephthah (q.ea.ag; also the town Iphtah, Jos 15:43), פְּתַחְיָה Pethahiah (q.ea.af), and the places יִפְתַּח־אֵל Iphtah-el (q.ea.ah, whose key in the database wrongly takes every token of אֵל) and נֶפְתּוֹחַ Nephtoah (q.ea.ak). Not yet consulted: Leslau or Dillmann for Ge’ez (cited here from Anderson and Moser only), CAD for petû and patāḫu, Payne Smith for Syriac ܦܬܚܐ “door”. Whether the engraving sense is an older ptḫ (Akkadian patāḫu “pierce”) or ptḥ “open” in the sense of cutting open is open; the Phoenician ptḥ “engraving” beside ptḥ “open” and “doorway” keeps them together for now. Segert’s OCR writes pth; the scan should be checked for the ḥ."
+  "note": "Root key פתח as the corpus has it. BDB files the verb twice, q.ea.aa “open” and q.eb.aa “engrave”, with the same 147 tokens under each; the entry takes q.ea.aa only and gives the engraving sense under the piel and pual. BDB also files seven qal tokens under the noun key q.ea.ab by spelling, and the two הַמַּפְתֵּחַ tokens (Jdg 3:25; 1Ch 9:27) under both מִפְתָּח (q.ea.ai) and מַפְתֵּחַ (q.ea.aj), so both counts include them. The hithpael of Isa 52:2 (הִתְפַּתְּחִי) has no BDB key in the database. Names left out for their own entries: יִפְתָּח Jephthah (q.ea.ag; also the town Iphtah, Jos 15:43), פְּתַחְיָה Pethahiah (q.ea.af), and the places יִפְתַּח־אֵל Iphtah-el (q.ea.ah, whose key in the database wrongly takes every token of אֵל) and נֶפְתּוֹחַ Nephtoah (q.ea.ak). Not yet consulted: Leslau or Dillmann for Ge’ez (cited here from Anderson and Moser only), CAD for petû and patāḫu, Payne Smith for Syriac ܦܬܚܐ “door”. Whether the engraving sense is an older ptḫ (Akkadian patāḫu “pierce”) or ptḥ “open” in the sense of cutting open is open; the Phoenician ptḥ “engraving” beside ptḥ “open” and “doorway” keeps them together for now. Segert’s OCR writes pth; the scan should be checked for the ḥ.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write פְּתַח alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

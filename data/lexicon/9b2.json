@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "צבא",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "war",
     "army",
@@ -773,9 +773,12 @@
     },
     {
       "lemma": "צְבָא",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "wish, will, be pleased",
+      "gloss": "wish, will, be pleased; will, wish",
       "bdb": [
         "xr.aa.aa"
       ],
@@ -784,11 +787,11 @@
         "ar-saba",
         "arc-tsevei"
       ],
-      "summary": "Daniel’s Aramaic verb “wish, will”. It shares the spelling צבא but not the meaning: its cognates (Akkadian ṣabû, Arabic ṣabā, with ṣ) belong to a root ending in a weak letter, ṣbw/ṣby, and the Aramaic spelling with א is the usual merging of such verbs in Aramaic. Its tie to the root “host” is therefore not shown; it stays in this entry by its spelling.",
+      "summary": "Daniel’s Aramaic verb “wish, will”. It shares the spelling צבא but not the meaning: its cognates (Akkadian ṣabû, Arabic ṣabā, with ṣ) belong to a root ending in a weak letter, ṣbw/ṣby, and the Aramaic spelling with א is the usual merging of such verbs in Aramaic. Its tie to the root “host” is therefore not shown; it stays in this entry by its spelling. The Peshitta’s ܨܒܐ (ṣbā), its usual word for θέλω “will, wish”: the same word as Daniel’s צְבָא.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "wish, will",
+          "gloss": "wish, will; will, wish",
           "senses": [
             {
               "id": "most-high-wills",
@@ -822,7 +825,6 @@
                 }
               ],
               "kin": [
-                "syc-will",
                 "syc-will-noun"
               ]
             },
@@ -835,6 +837,32 @@
                   "ref": "Dan.7.19",
                   "role": "defining",
                   "note": "“Then I wished (צְבִית) to know the truth about the fourth beast.”"
+                }
+              ]
+            },
+            {
+              "id": "syc-will",
+              "gloss": "will, wish",
+              "definition": "To will or wish: of the leper’s plea and Jesus’ answer, and of Jesus yielding his will to the Father’s.",
+              "evidence": [
+                {
+                  "ref": "Mat.8.2",
+                  "to": "Mat.8.3",
+                  "role": "defining",
+                  "note": "“Lord, if you will (ܨܒܐ), you can make me clean” … “I will (ܨܒܐ ܐܢܐ); be clean.”"
+                },
+                {
+                  "ref": "Mat.26.39",
+                  "role": "defining",
+                  "note": "“Not as I will, but as you will.”"
+                },
+                {
+                  "ref": "Mat.1.19",
+                  "note": "Joseph, “not willing to make her a public example”."
+                },
+                {
+                  "ref": "Mat.27.34",
+                  "note": "Having tasted the vinegar mixed with gall, “he would not drink”."
                 }
               ]
             }
@@ -890,55 +918,6 @@
           ],
           "kin": [
             "most-high-wills"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "צְבָא",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "will, wish",
-      "cognate_ids": [
-        "akk-sabu-wish",
-        "ar-saba",
-        "arc-tsevei"
-      ],
-      "summary": "The Peshitta’s ܨܒܐ (ṣbā), its usual word for θέλω “will, wish”: the same word as Daniel’s צְבָא.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "will, wish",
-          "senses": [
-            {
-              "id": "syc-will",
-              "gloss": "will, wish",
-              "definition": "To will or wish: of the leper’s plea and Jesus’ answer, and of Jesus yielding his will to the Father’s.",
-              "evidence": [
-                {
-                  "ref": "Mat.8.2",
-                  "to": "Mat.8.3",
-                  "role": "defining",
-                  "note": "“Lord, if you will (ܨܒܐ), you can make me clean” … “I will (ܨܒܐ ܐܢܐ); be clean.”"
-                },
-                {
-                  "ref": "Mat.26.39",
-                  "role": "defining",
-                  "note": "“Not as I will, but as you will.”"
-                },
-                {
-                  "ref": "Mat.1.19",
-                  "note": "Joseph, “not willing to make her a public example”."
-                },
-                {
-                  "ref": "Mat.27.34",
-                  "note": "Having tasted the vinegar mixed with gall, “he would not drink”."
-                }
-              ],
-              "kin": [
-                "most-high-wills"
-              ]
-            }
           ]
         }
       ]
@@ -1374,5 +1353,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (צָבָא, Num 10:14–28). Database root key צבא as given. Verse numbers are the Hebrew text’s (Dan 4:14 = English 4:17, Dan 6:18 = 6:17, Psa 46:8 = 46:7, Psa 68:12–13 = 68:11–12, 1Ch 12:34 = 12:33). Two older roots under the one spelling: “host, wage war” shows ṣ́ (Sabaic ḍbʾ, Arabic ḍbʾ possible), the Aramaic “will” ṣ (Arabic ṣbw possible; Akkadian ṣabû); the Aramaic verb is filed by BDB and by the database under צבא, and MACULA lemmatises it as צבה. צְבוּ (Dan 6:18) is BDB xr.aa.ab, root key צבו, kept here with the Aramaic verb whose noun it is. Not entered: Ugaritic ṣbu “army, troops” (only Wiktionary seen; not found in the OCR of Segert or Fisher); Ge’ez ḍabʾa / ṣabʾ “wage war; army” (Dillmann and Leslau not consulted; Biella p. 433 compares Eth ḍabʾa); Sabaic s¹bʾ “set out, campaign” (Biella p. 323), a different root. Not consulted: CAD for ṣābu; DULAT. Biella and Krahmalkov read from their text layers only, page images unchecked. The noun’s key r.ac.ab: Dan 8:10 and 8:13 are counted under it; the Num 4:23 and 8:24 phrase לִצְבֹא צָבָא has one token under each word. Psa 68:13 מַלְכֵי צְבָאוֹת is kept under the title sense only as a note; it is human armies. The Peshitta words (ܨܒܐ, ܨܒܝܢܐ, ܨܒܐܘܬ) were found by SEDRA lexemes 2652, 2654, 2655 (root 1571–1572) through the BFBS word list; ܨܒܘܬܐ “thing, matter” (lexeme 2653) was added later as צבֻֿותָֿא, whose lemma is in the Peshitta transcription's pointing rather than the pointed Hebrew-letter form the other syc words use (2026-12-01 review: lemma left as is, since a word's id comes from it). Doctrine ‘heavens-in-prophecy’ applies Mat 24:29 to the judgment on “this generation” (24:34); the draft named AD 70, dropped 2026-12-01 as a date the verses do not give; reviewer to confirm the reading. Open questions: (1) whether to keep the Aramaic “will” words in this entry or move them to a צבי/צבה entry if one is written; (2) Dan 10:1 צָבָא “conflict” or “hard service”; (3) Isa 31:4 לִצְבֹּא עַל, fight upon or against Mount Zion."
+  "note": "Drafted 2026-11-13 for Numbers 10 (צָבָא, Num 10:14–28). Database root key צבא as given. Verse numbers are the Hebrew text’s (Dan 4:14 = English 4:17, Dan 6:18 = 6:17, Psa 46:8 = 46:7, Psa 68:12–13 = 68:11–12, 1Ch 12:34 = 12:33). Two older roots under the one spelling: “host, wage war” shows ṣ́ (Sabaic ḍbʾ, Arabic ḍbʾ possible), the Aramaic “will” ṣ (Arabic ṣbw possible; Akkadian ṣabû); the Aramaic verb is filed by BDB and by the database under צבא, and MACULA lemmatises it as צבה. צְבוּ (Dan 6:18) is BDB xr.aa.ab, root key צבו, kept here with the Aramaic verb whose noun it is. Not entered: Ugaritic ṣbu “army, troops” (only Wiktionary seen; not found in the OCR of Segert or Fisher); Ge’ez ḍabʾa / ṣabʾ “wage war; army” (Dillmann and Leslau not consulted; Biella p. 433 compares Eth ḍabʾa); Sabaic s¹bʾ “set out, campaign” (Biella p. 323), a different root. Not consulted: CAD for ṣābu; DULAT. Biella and Krahmalkov read from their text layers only, page images unchecked. The noun’s key r.ac.ab: Dan 8:10 and 8:13 are counted under it; the Num 4:23 and 8:24 phrase לִצְבֹא צָבָא has one token under each word. Psa 68:13 מַלְכֵי צְבָאוֹת is kept under the title sense only as a note; it is human armies. The Peshitta words (ܨܒܐ, ܨܒܝܢܐ, ܨܒܐܘܬ) were found by SEDRA lexemes 2652, 2654, 2655 (root 1571–1572) through the BFBS word list; ܨܒܘܬܐ “thing, matter” (lexeme 2653) was added later as צבֻֿותָֿא, whose lemma is in the Peshitta transcription's pointing rather than the pointed Hebrew-letter form the other syc words use (2026-12-01 review: lemma left as is, since a word's id comes from it). Doctrine ‘heavens-in-prophecy’ applies Mat 24:29 to the judgment on “this generation” (24:34); the draft named AD 70, dropped 2026-12-01 as a date the verses do not give; reviewer to confirm the reading. Open questions: (1) whether to keep the Aramaic “will” words in this entry or move them to a צבי/צבה entry if one is written; (2) Dan 10:1 צָבָא “conflict” or “hard service”; (3) Isa 31:4 לִצְבֹּא עַל, fight upon or against Mount Zion.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write צְבָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

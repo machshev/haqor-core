@@ -3,7 +3,7 @@
   "created": "2026-11-11",
   "root": "קרב",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "nearness",
     "approach",
@@ -1053,17 +1053,20 @@
     },
     {
       "lemma": "קְרֵב",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "come near; bring near, offer",
+      "gloss": "come near; bring near, offer; draw near, touch; fight",
       "bdb": [
         "xs.ak.aa"
       ],
-      "summary": "Biblical Aramaic, used as the Hebrew is: men come near the king or the furnace; the haphel and pael bring sacrifices near; and one like a son of man is brought near before the Ancient of Days.",
+      "summary": "Biblical Aramaic, used as the Hebrew is: men come near the king or the furnace; the haphel and pael bring sacrifices near; and one like a son of man is brought near before the Ancient of Days. The Peshitta’s verb in all three of the Hebrew root’s directions: the peal draws near (and touches), the pael brings near and offers, and the aphel fights, as קְרָב is battle.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "come near, approach",
+          "gloss": "come near, approach; draw near, approach; touch",
           "senses": [
             {
               "id": "come-near-2",
@@ -1099,109 +1102,7 @@
               "cognate_ids": [
                 "akk-qerebu"
               ]
-            }
-          ]
-        },
-        {
-          "stem": "pael",
-          "gloss": "offer",
-          "senses": [
-            {
-              "id": "offer-2",
-              "gloss": "offer",
-              "definition": "Bring sacrifices to the altar.",
-              "evidence": [
-                {
-                  "ref": "Ezr.7.17",
-                  "role": "defining",
-                  "note": "Buy bulls, rams, lambs “and offer them on the altar of the house of your God”."
-                }
-              ],
-              "kin": [
-                "offer"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "haphel",
-          "gloss": "bring near; offer",
-          "senses": [
-            {
-              "id": "bring-near-present",
-              "gloss": "bring near, present",
-              "definition": "Bring someone before a ruler; bring offerings to God.",
-              "evidence": [
-                {
-                  "ref": "Dan.7.13",
-                  "role": "defining",
-                  "note": "One like a son of man came with the clouds to the Ancient of Days, “and they brought him near before him”."
-                },
-                {
-                  "ref": "Ezr.6.17",
-                  "role": "defining",
-                  "note": "At the dedication of the house “they offered” a hundred bulls, two hundred rams…"
-                },
-                {
-                  "ref": "Ezr.6.10",
-                  "note": "That they may offer pleasing sacrifices to the God of heaven."
-                }
-              ],
-              "kin": [
-                "offer",
-                "bring-near-to-god"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "קְרָב",
-      "lang": "arc",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "war",
-      "bdb": [
-        "xs.ak.ab"
-      ],
-      "summary": "Once in Biblical Aramaic, of the horn’s war on the holy ones (Dan 7:21): the same word as the Hebrew קְרָב.",
-      "senses": [
-        {
-          "id": "war",
-          "gloss": "war",
-          "definition": "War waged against someone.",
-          "evidence": [
-            {
-              "ref": "Dan.7.21",
-              "role": "defining",
-              "note": "The horn “made war (עָבְדָה קְרָב) with the holy ones and prevailed over them”."
             },
-            {
-              "ref": "Rev.13.7",
-              "note": "John’s echo of Dan 7:21: it was given to the beast “to make war with the saints”; the Peshitta has קְרָבָא."
-            }
-          ],
-          "kin": [
-            "battle"
-          ],
-          "cognate_ids": [
-            "akk-qarabu"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "קְרֵב",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "draw near, touch; bring near, offer; fight",
-      "summary": "The Peshitta’s verb in all three of the Hebrew root’s directions: the peal draws near (and touches), the pael brings near and offers, and the aphel fights, as קְרָב is battle.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "draw near, approach; touch",
-          "senses": [
             {
               "id": "draw-near",
               "gloss": "draw near",
@@ -1254,8 +1155,23 @@
         },
         {
           "stem": "pael",
-          "gloss": "bring near, offer",
+          "gloss": "offer; bring near, offer",
           "senses": [
+            {
+              "id": "offer-2",
+              "gloss": "offer",
+              "definition": "Bring sacrifices to the altar.",
+              "evidence": [
+                {
+                  "ref": "Ezr.7.17",
+                  "role": "defining",
+                  "note": "Buy bulls, rams, lambs “and offer them on the altar of the house of your God”."
+                }
+              ],
+              "kin": [
+                "offer"
+              ]
+            },
             {
               "id": "offer-bring-near",
               "gloss": "offer, bring near",
@@ -1297,6 +1213,37 @@
           ]
         },
         {
+          "stem": "haphel",
+          "gloss": "bring near; offer",
+          "senses": [
+            {
+              "id": "bring-near-present",
+              "gloss": "bring near, present",
+              "definition": "Bring someone before a ruler; bring offerings to God.",
+              "evidence": [
+                {
+                  "ref": "Dan.7.13",
+                  "role": "defining",
+                  "note": "One like a son of man came with the clouds to the Ancient of Days, “and they brought him near before him”."
+                },
+                {
+                  "ref": "Ezr.6.17",
+                  "role": "defining",
+                  "note": "At the dedication of the house “they offered” a hundred bulls, two hundred rams…"
+                },
+                {
+                  "ref": "Ezr.6.10",
+                  "note": "That they may offer pleasing sacrifices to the God of heaven."
+                }
+              ],
+              "kin": [
+                "offer",
+                "bring-near-to-god"
+              ]
+            }
+          ]
+        },
+        {
           "stem": "aphel",
           "gloss": "fight, make war",
           "senses": [
@@ -1328,6 +1275,41 @@
                 "come-to-battle"
               ]
             }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "קְרָב",
+      "lang": "arc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "war",
+      "bdb": [
+        "xs.ak.ab"
+      ],
+      "summary": "Once in Biblical Aramaic, of the horn’s war on the holy ones (Dan 7:21): the same word as the Hebrew קְרָב.",
+      "senses": [
+        {
+          "id": "war",
+          "gloss": "war",
+          "definition": "War waged against someone.",
+          "evidence": [
+            {
+              "ref": "Dan.7.21",
+              "role": "defining",
+              "note": "The horn “made war (עָבְדָה קְרָב) with the holy ones and prevailed over them”."
+            },
+            {
+              "ref": "Rev.13.7",
+              "note": "John’s echo of Dan 7:21: it was given to the beast “to make war with the saints”; the Peshitta has קְרָבָא."
+            }
+          ],
+          "kin": [
+            "battle"
+          ],
+          "cognate_ids": [
+            "akk-qarabu"
           ]
         }
       ]
@@ -1902,5 +1884,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-11 from the brief, for Lev 23 (וְהִקְרַבְתֶּם 23:8, 16, 18, 25, 27, 36, 37; קָרְבַּן 23:14). ONE ENTRY: approach, offering, inside/midst and battle kept together. Evidence they belong: Akkadian has qerēbu “come near”, qerbu “midst; innards” and qarābu “battle” in one root; Ugaritic has q-r-b “approach” and qrb “midst” (Segert p. 200); scripture says armies “come near” to battle and a battle “draws near” (1Ki 20:29; Deu 20:3, 10); the Peshitta uses QRB for draw near, offer (pael), fight (aphel), war (qrābā), offering and neighbour. No merged letter in קרב, so no sound split is possible. LEFT OUT: קַרְדֹּם “axe” (BDB s.db.ac, 5 tokens) is filed in this section of BDB but its consonants are q-r-d-m, not formed from קרב; it belongs to its own entry (root key קרדמ), still to be written. Proper names (none of this root found in the brief). BDB KEYS: s.da.af and s.da.ag list the same 82 קָרְבָּן tokens, so only s.da.af is used (קֻרְבָּן Neh 10:35; 13:31 is the same word). s.da.ab (verbal adj.) overlaps the verb’s 7 “no stem” tokens. xs.ak.ab (Aramaic קְרָב) counts 4 Hebrew tokens spelled alike (Zec 14:3; Psa 78:9; Job 38:23; Ecc 9:18); only Dan 7:21 is Aramaic. The brief files Psa 65:5 also under the Aramaic verb (xs.ak.aa, “piel”); it is Hebrew and is cited only under the Hebrew piel. Verse numbers are the Hebrew text’s (Exo 22:7 = Eng 22:8; Num 16:9–10, 17:5, 17:28; Psa 65:5 = Eng 65:4; Psa 69:19; Psa 34:19 = Eng 34:18; Psa 38:12 = Eng 38:11; Ecc 4:17 = Eng 5:1). PESHITTA: words and verses from SEDRA’s BFBS word list (lexemes 2874 qurāḇā, 2875 qurbānā, 2876 qreḇ, 2877 qrāḇā, 2878 qarīḇā, 2879 qarīḇūṯā); stems from SEDRA’s English table (pael “bring near / offer”, aphel “fight”). Pointing of the Syriac lemmas in Hebrew script is mine from SEDRA’s vocalised forms (geminations not marked in SEDRA; qarrīḇā may be the better form). GREEK: κορβᾶν recorded as a loan (Abbott-Smith; Mark 7:11 glosses it “a gift”); κορβανᾶς (Mat 27:6, treasury) is noted on it, not given its own record (Abbott-Smith has no separate entry in the local data). COGNATES: Segert p. 200 checked against the scan image (archive.org leaf 227). Ge’ez qarba from Anderson–Moser only (Dillmann/Leslau not consulted). A suggested link of קֶרֶב to Arabic qalb “heart” was not followed (no evidence beyond resemblance). Arabic قُرْبَان marked possible (may be a loan from Aramaic religious use). Akkadian qarābu “battle” is Neo-Assyrian only; could be from Aramaic. Phoenician/Punic qrb not looked up in Krahmalkov."
+  "note": "Drafted 2026-11-11 from the brief, for Lev 23 (וְהִקְרַבְתֶּם 23:8, 16, 18, 25, 27, 36, 37; קָרְבַּן 23:14). ONE ENTRY: approach, offering, inside/midst and battle kept together. Evidence they belong: Akkadian has qerēbu “come near”, qerbu “midst; innards” and qarābu “battle” in one root; Ugaritic has q-r-b “approach” and qrb “midst” (Segert p. 200); scripture says armies “come near” to battle and a battle “draws near” (1Ki 20:29; Deu 20:3, 10); the Peshitta uses QRB for draw near, offer (pael), fight (aphel), war (qrābā), offering and neighbour. No merged letter in קרב, so no sound split is possible. LEFT OUT: קַרְדֹּם “axe” (BDB s.db.ac, 5 tokens) is filed in this section of BDB but its consonants are q-r-d-m, not formed from קרב; it belongs to its own entry (root key קרדמ), still to be written. Proper names (none of this root found in the brief). BDB KEYS: s.da.af and s.da.ag list the same 82 קָרְבָּן tokens, so only s.da.af is used (קֻרְבָּן Neh 10:35; 13:31 is the same word). s.da.ab (verbal adj.) overlaps the verb’s 7 “no stem” tokens. xs.ak.ab (Aramaic קְרָב) counts 4 Hebrew tokens spelled alike (Zec 14:3; Psa 78:9; Job 38:23; Ecc 9:18); only Dan 7:21 is Aramaic. The brief files Psa 65:5 also under the Aramaic verb (xs.ak.aa, “piel”); it is Hebrew and is cited only under the Hebrew piel. Verse numbers are the Hebrew text’s (Exo 22:7 = Eng 22:8; Num 16:9–10, 17:5, 17:28; Psa 65:5 = Eng 65:4; Psa 69:19; Psa 34:19 = Eng 34:18; Psa 38:12 = Eng 38:11; Ecc 4:17 = Eng 5:1). PESHITTA: words and verses from SEDRA’s BFBS word list (lexemes 2874 qurāḇā, 2875 qurbānā, 2876 qreḇ, 2877 qrāḇā, 2878 qarīḇā, 2879 qarīḇūṯā); stems from SEDRA’s English table (pael “bring near / offer”, aphel “fight”). Pointing of the Syriac lemmas in Hebrew script is mine from SEDRA’s vocalised forms (geminations not marked in SEDRA; qarrīḇā may be the better form). GREEK: κορβᾶν recorded as a loan (Abbott-Smith; Mark 7:11 glosses it “a gift”); κορβανᾶς (Mat 27:6, treasury) is noted on it, not given its own record (Abbott-Smith has no separate entry in the local data). COGNATES: Segert p. 200 checked against the scan image (archive.org leaf 227). Ge’ez qarba from Anderson–Moser only (Dillmann/Leslau not consulted). A suggested link of קֶרֶב to Arabic qalb “heart” was not followed (no evidence beyond resemblance). Arabic قُرْبَان marked possible (may be a loan from Aramaic religious use). Akkadian qarābu “battle” is Neo-Assyrian only; could be from Aramaic. Phoenician/Punic qrb not looked up in Krahmalkov.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write קְרֵב alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

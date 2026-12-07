@@ -3,7 +3,7 @@
   "root": "סופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "gloss": "come to an end, end",
   "summary": "The wicked come to an end in terror. A valley can also have an end, as can a speech. The same spelling names reeds and a rushing storm.",
   "words": [
@@ -160,11 +160,11 @@
         "xo.ad.aa"
       ],
       "pos": "verb",
-      "gloss": "end, be fulfilled",
+      "gloss": "end, be fulfilled; perish, consume",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "be fulfilled",
+          "gloss": "be fulfilled; perish",
           "senses": [
             {
               "id": "be-fulfilled",
@@ -173,6 +173,17 @@
               "evidence": [
                 {
                   "ref": "Dan.4.30",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "perish",
+              "gloss": "perish",
+              "definition": "Paul warns people who devour one another that they may perish at one another’s hands.",
+              "evidence": [
+                {
+                  "ref": "Gal.5.15",
                   "role": "defining"
                 }
               ]
@@ -195,9 +206,29 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "aphel",
+          "gloss": "consume",
+          "senses": [
+            {
+              "id": "consume",
+              "gloss": "consume",
+              "definition": "The disciples ask whether to call fire down to consume the villagers.",
+              "evidence": [
+                {
+                  "ref": "Luk.9.54",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
         }
       ],
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "cognate_ids": [
         "arc-end"
       ]
@@ -228,51 +259,6 @@
       ],
       "lang": "arc",
       "gender": "m",
-      "cognate_ids": [
-        "arc-end"
-      ]
-    },
-    {
-      "lemma": "סוּף",
-      "pos": "verb",
-      "gloss": "perish, consume",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "perish",
-          "senses": [
-            {
-              "id": "perish",
-              "gloss": "perish",
-              "definition": "Paul warns people who devour one another that they may perish at one another’s hands.",
-              "evidence": [
-                {
-                  "ref": "Gal.5.15",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "aphel",
-          "gloss": "consume",
-          "senses": [
-            {
-              "id": "consume",
-              "gloss": "consume",
-              "definition": "The disciples ask whether to call fire down to consume the villagers.",
-              "evidence": [
-                {
-                  "ref": "Luk.9.54",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lang": "syc",
       "cognate_ids": [
         "arc-end"
       ]
@@ -334,5 +320,5 @@
       ]
     }
   ],
-  "note": "The place names Suph (Deu 1:1) and Suphah (Num 21:14) have uncertain meanings. The storm and reed have no established semantic link to the verb meaning cease."
+  "note": "The place names Suph (Deu 1:1) and Suphah (Num 21:14) have uncertain meanings. The storm and reed have no established semantic link to the verb meaning cease.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write סוּף alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

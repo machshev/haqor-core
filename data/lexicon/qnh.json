@@ -3,7 +3,7 @@
   "root": "קנה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "acquiring",
     "buying",
@@ -1100,23 +1100,32 @@
     },
     {
       "lemma": "קְנָא",
-      "lang": "syc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "קנא",
-      "sedra_root": 1679,
       "pos": "verb",
-      "gloss": "acquire, get, possess; (ethpeel) be acquired; (aphel) cause to acquire, gain",
-      "summary": "The Peshitta's ܩܢܐ (qnā), for κτάομαι and its kin: the same verb as Hebrew קָנָה, with the Aramaic final א.",
-      "cognate_ids": [
-        "akk-qanu-v",
-        "arc-qena",
-        "ar-iqtana",
-        "sab-qny"
+      "gloss": "buy; acquire, get, possess; (ethpeel) be acquired; (aphel) cause to acquire, gain",
+      "bdb": [
+        "xs.ag.aa"
       ],
       "stems": [
         {
           "stem": "peal",
-          "gloss": "acquire, get; possess",
+          "gloss": "buy; acquire, get; possess",
           "senses": [
+            {
+              "id": "buy-2",
+              "gloss": "buy",
+              "definition": "Ezra is to buy bulls, rams and lambs with the money entrusted to him.",
+              "evidence": [
+                {
+                  "ref": "Ezr.7.17",
+                  "role": "defining"
+                }
+              ]
+            },
             {
               "id": "acquire-get-possess",
               "gloss": "acquire, get; possess",
@@ -1205,7 +1214,15 @@
             }
           ]
         }
-      ]
+      ],
+      "cognate_ids": [
+        "akk-qanu-v",
+        "ar-iqtana",
+        "arc-qena",
+        "sab-qny"
+      ],
+      "sedra_root": 1679,
+      "summary": "The Peshitta's ܩܢܐ (qnā), for κτάομαι and its kin: the same verb as Hebrew קָנָה, with the Aramaic final א."
     },
     {
       "lemma": "קֶנְיָנָא",
@@ -1329,39 +1346,6 @@
             "measuring-reed"
           ]
         }
-      ]
-    },
-    {
-      "lemma": "קְנָא",
-      "lang": "arc",
-      "root": "קנא",
-      "pos": "verb",
-      "gloss": "buy",
-      "bdb": [
-        "xs.ag.aa"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "buy",
-          "senses": [
-            {
-              "id": "buy-2",
-              "gloss": "buy",
-              "definition": "Ezra is to buy bulls, rams and lambs with the money entrusted to him.",
-              "evidence": [
-                {
-                  "ref": "Ezr.7.17",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-qena",
-        "akk-qanu-v"
       ]
     }
   ],
@@ -1761,5 +1745,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key קנה. Words left out: קִנָּמוֹן cinnamon (s.cc.ag; Exo 30:23, Pro 7:17, Sng 4:14), a foreign word with consonants q-n-m-n and no tie to this root (Jastrow files it under קנם; Greek κιννάμωμον, Rev 18:13, comes from it): it needs its own entry. קְנַז Kenaz (s.cc.ad) and the gentilic קְנִזִּי Kenizzite (s.cc.ae) are root קנז, filed here by BDB's alphabetical order; no name entry written. The place קָנָה Kanah (s.cc.ac; the wadi, Jos 16:8, 17:9, and the town in Asher, Jos 19:28) is a place name; its six verb tokens are the verb's, filed there by spelling. Ezk 8:3 הַמַּקְנֶה is קנא “provoke jealousy”. Names written: elkanah (אֶלְקָנָה, a.dl.bw) and mikneiah (מִקְנֵיָהוּ, s.cb.ae). Cain (קַיִן, Gen 4:1) is named with Eve's word קָנִיתִי, but the name is root קין; not given a name entry here. Open questions: (1) Whether קָנֶה “reed” belongs to the root at all: every cognate language keeps reed and acquire apart (Akkadian qanû N and qanû V; Anderson–Moser SEM001045 and SEM000326), and Wiktionary derives the West Semitic reed word from Akkadian. No sound in a merged letter separates them (the root has none of ח ע ש ז צ); the final ה may stand for w in the reed (*qanaw-) against y in the verb (qny), not checked. (2) “Create” for the verb rests on Ugaritic qny (Wiktionary) and the Phoenician title of El “qn ʾrṣ” (Karatepe), which is not yet cited: find it in krahmalkov-2000 or DEAPS. Ge'ez is cited only through Anderson–Moser and Wiktionary; check dillmann-1865 or leslau-1987. Arabic: Lane's قنو is in the supplement and not available; Wiktionary's قِنّ “slave … one that is kept or acquired” may bear on מִקְנָה (the bought slave) and the hiphil, root uncertain. (3) Job 36:33 מִקְנֶה is obscure and uncited. (4) The Peshitta of Act 20:28 uses ܩܢܐ (“which he acquired with his blood”); not cited, as it needs the reading of “God” there and of “his blood” weighed. (5) κανών is entered as a loan on Thayer's and Abbott-Smith's etymology through κάννα; check that κάννα is Semitic before review. The reed's key (74 tokens) includes the twelve imperatives קְנֵה, which are the verb's; the verb's key includes the reed of Ezk 40:5. Peshitta words are SEDRA lexemes 2837 (ܩܢܐ), 2838 (ܩܢܝܢܐ) and 2846 (ܩܢܝܐ)."
+  "note": "Drafted 2026-11-18. Root key קנה. Words left out: קִנָּמוֹן cinnamon (s.cc.ag; Exo 30:23, Pro 7:17, Sng 4:14), a foreign word with consonants q-n-m-n and no tie to this root (Jastrow files it under קנם; Greek κιννάμωμον, Rev 18:13, comes from it): it needs its own entry. קְנַז Kenaz (s.cc.ad) and the gentilic קְנִזִּי Kenizzite (s.cc.ae) are root קנז, filed here by BDB's alphabetical order; no name entry written. The place קָנָה Kanah (s.cc.ac; the wadi, Jos 16:8, 17:9, and the town in Asher, Jos 19:28) is a place name; its six verb tokens are the verb's, filed there by spelling. Ezk 8:3 הַמַּקְנֶה is קנא “provoke jealousy”. Names written: elkanah (אֶלְקָנָה, a.dl.bw) and mikneiah (מִקְנֵיָהוּ, s.cb.ae). Cain (קַיִן, Gen 4:1) is named with Eve's word קָנִיתִי, but the name is root קין; not given a name entry here. Open questions: (1) Whether קָנֶה “reed” belongs to the root at all: every cognate language keeps reed and acquire apart (Akkadian qanû N and qanû V; Anderson–Moser SEM001045 and SEM000326), and Wiktionary derives the West Semitic reed word from Akkadian. No sound in a merged letter separates them (the root has none of ח ע ש ז צ); the final ה may stand for w in the reed (*qanaw-) against y in the verb (qny), not checked. (2) “Create” for the verb rests on Ugaritic qny (Wiktionary) and the Phoenician title of El “qn ʾrṣ” (Karatepe), which is not yet cited: find it in krahmalkov-2000 or DEAPS. Ge'ez is cited only through Anderson–Moser and Wiktionary; check dillmann-1865 or leslau-1987. Arabic: Lane's قنو is in the supplement and not available; Wiktionary's قِنّ “slave … one that is kept or acquired” may bear on מִקְנָה (the bought slave) and the hiphil, root uncertain. (3) Job 36:33 מִקְנֶה is obscure and uncited. (4) The Peshitta of Act 20:28 uses ܩܢܐ (“which he acquired with his blood”); not cited, as it needs the reading of “God” there and of “his blood” weighed. (5) κανών is entered as a loan on Thayer's and Abbott-Smith's etymology through κάννα; check that κάννα is Semitic before review. The reed's key (74 tokens) includes the twelve imperatives קְנֵה, which are the verb's; the verb's key includes the reed of Ezk 40:5. Peshitta words are SEDRA lexemes 2837 (ܩܢܐ), 2838 (ܩܢܝܢܐ) and 2846 (ܩܢܝܐ).\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write קְנָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

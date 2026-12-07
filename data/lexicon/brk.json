@@ -3,7 +3,7 @@
   "root": "ברכ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "blessing",
     "praise",
@@ -1838,13 +1838,16 @@
     },
     {
       "lemma": "בְּרַךְ",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "kneel; bless (God); blessed",
+      "gloss": "kneel; bless (God); blessed; bless; be blessed",
       "bdb": [
         "xb.am.aa"
       ],
-      "summary": "Daniel's Aramaic has the verb as the Hebrew does: kneeling in prayer (peal), blessing God (pael), and בְּרִיךְ “blessed (be)” in a king's praise of Israel's God.",
+      "summary": "Daniel's Aramaic has the verb as the Hebrew does: kneeling in prayer (peal), blessing God (pael), and בְּרִיךְ “blessed (be)” in a king's praise of Israel's God. The Peshitta's ܒܪܟ: kneel (peal), bless (pael), and be blessed (ethpaal), where the Greek has γονυπετέω or κάμπτω γόνυ, εὐλογέω and ἐνευλογέω.",
       "cognate_ids": [
         "arc-berak"
       ],
@@ -1869,6 +1872,27 @@
                   "ref": "Dan.6.11",
                   "role": "defining",
                   "note": "“Three times a day הוּא בָּרֵךְ עַל־בִּרְכוֹהִי, and prayed and gave thanks before his God.”"
+                }
+              ]
+            },
+            {
+              "id": "syc-kneel",
+              "gloss": "kneel, bow the knee",
+              "definition": "To kneel on the knees: in mockery before Jesus, and of the seven thousand who did not kneel to Baal.",
+              "kin": [
+                "kneel",
+                "knee-bowed"
+              ],
+              "evidence": [
+                {
+                  "ref": "Mat.27.29",
+                  "role": "defining",
+                  "note": "The soldiers “וַברַכו עַל בֻּורכַּיהֻון before him and mocked him”."
+                },
+                {
+                  "ref": "Rom.11.4",
+                  "role": "defining",
+                  "note": "1Ki 19:18: “who did not kneel on their knees (דּעַל בֻּורכַּיהֻון לָא בּרֵכו) nor worship Baal.”"
                 }
               ]
             }
@@ -1897,7 +1921,7 @@
         },
         {
           "stem": "pael",
-          "gloss": "bless (God)",
+          "gloss": "bless (God); bless",
           "senses": [
             {
               "id": "arc-bless-god",
@@ -1921,6 +1945,87 @@
                   "ref": "Dan.4.31",
                   "role": "defining",
                   "note": "Nebuchadnezzar: “וּלְעִלָּאָה בָּרְכֵת, and I praised (שַׁבְּחֵת) and honoured him who lives for ever.”"
+                }
+              ]
+            },
+            {
+              "id": "syc-bless",
+              "gloss": "bless",
+              "definition": "To bless men, with words or by laying on hands; to bless the bread before breaking it; and God's blessing of Abraham.",
+              "kin": [
+                "man-blesses",
+                "god-blesses"
+              ],
+              "evidence": [
+                {
+                  "ref": "Heb.6.14",
+                  "role": "defining",
+                  "note": "Gen 22:17: “דַּמבַרָכֻו אֵבַּרכָך”, blessing I will bless you."
+                },
+                {
+                  "ref": "Luk.24.50",
+                  "role": "defining",
+                  "note": "“He lifted up his hands ובַרֵך אֵנֻון.”"
+                },
+                {
+                  "ref": "Mat.5.44",
+                  "role": "defining",
+                  "note": "“Bless (ובַרֵכו) him who curses you.”"
+                },
+                {
+                  "ref": "Act.3.26",
+                  "note": "God sent his son “blessing you (מבַרֵך לכֻון), if you turn from your evil”."
+                },
+                {
+                  "ref": "Heb.11.20",
+                  "note": "“By faith Isaac blessed (בַּרֵך) Jacob and Esau.”"
+                },
+                {
+                  "ref": "Mrk.10.16",
+                  "note": "He laid his hand on the children and blessed them."
+                },
+                {
+                  "ref": "Mat.26.26",
+                  "note": "Jesus took bread “ובַרֵך” and broke it."
+                },
+                {
+                  "ref": "Rom.12.14",
+                  "note": "“Bless those who persecute you; bless and do not curse.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpaal",
+          "gloss": "be blessed",
+          "senses": [
+            {
+              "id": "syc-be-blessed",
+              "gloss": "be blessed",
+              "definition": "The passive: the nations blessed in Abraham and his seed, and the less blessed by the greater.",
+              "kin": [
+                "nations-blessed",
+                "nations-blessed-hith"
+              ],
+              "evidence": [
+                {
+                  "ref": "Gal.3.8",
+                  "role": "defining",
+                  "note": "Gen 12:3: “in you נֵתבַּרכֻון all the nations.”"
+                },
+                {
+                  "ref": "Act.3.25",
+                  "role": "defining",
+                  "note": "Gen 22:18: “in your seed נֵתבַּרכָן all the families of the earth.”"
+                },
+                {
+                  "ref": "Gal.3.9",
+                  "note": "“The believers are blessed (מֵתבַּרכִין) with believing Abraham.”"
+                },
+                {
+                  "ref": "Heb.7.7",
+                  "note": "“The less is blessed (מֵתבַּרַך) by the greater.”"
                 }
               ]
             }
@@ -2017,132 +2122,6 @@
             {
               "ref": "Nam.2.11",
               "note": "The Hebrew has the same picture with בִּרְכַּיִם: “the knees knock together (וּפִק בִּרְכַּיִם).”"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "בְּרַךְ",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "kneel; bless; be blessed",
-      "summary": "The Peshitta's ܒܪܟ: kneel (peal), bless (pael), and be blessed (ethpaal), where the Greek has γονυπετέω or κάμπτω γόνυ, εὐλογέω and ἐνευλογέω.",
-      "cognate_ids": [
-        "arc-berak"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "kneel",
-          "senses": [
-            {
-              "id": "syc-kneel",
-              "gloss": "kneel, bow the knee",
-              "definition": "To kneel on the knees: in mockery before Jesus, and of the seven thousand who did not kneel to Baal.",
-              "kin": [
-                "kneel",
-                "knee-bowed"
-              ],
-              "evidence": [
-                {
-                  "ref": "Mat.27.29",
-                  "role": "defining",
-                  "note": "The soldiers “וַברַכו עַל בֻּורכַּיהֻון before him and mocked him”."
-                },
-                {
-                  "ref": "Rom.11.4",
-                  "role": "defining",
-                  "note": "1Ki 19:18: “who did not kneel on their knees (דּעַל בֻּורכַּיהֻון לָא בּרֵכו) nor worship Baal.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "pael",
-          "gloss": "bless",
-          "senses": [
-            {
-              "id": "syc-bless",
-              "gloss": "bless",
-              "definition": "To bless men, with words or by laying on hands; to bless the bread before breaking it; and God's blessing of Abraham.",
-              "kin": [
-                "man-blesses",
-                "god-blesses"
-              ],
-              "evidence": [
-                {
-                  "ref": "Heb.6.14",
-                  "role": "defining",
-                  "note": "Gen 22:17: “דַּמבַרָכֻו אֵבַּרכָך”, blessing I will bless you."
-                },
-                {
-                  "ref": "Luk.24.50",
-                  "role": "defining",
-                  "note": "“He lifted up his hands ובַרֵך אֵנֻון.”"
-                },
-                {
-                  "ref": "Mat.5.44",
-                  "role": "defining",
-                  "note": "“Bless (ובַרֵכו) him who curses you.”"
-                },
-                {
-                  "ref": "Act.3.26",
-                  "note": "God sent his son “blessing you (מבַרֵך לכֻון), if you turn from your evil”."
-                },
-                {
-                  "ref": "Heb.11.20",
-                  "note": "“By faith Isaac blessed (בַּרֵך) Jacob and Esau.”"
-                },
-                {
-                  "ref": "Mrk.10.16",
-                  "note": "He laid his hand on the children and blessed them."
-                },
-                {
-                  "ref": "Mat.26.26",
-                  "note": "Jesus took bread “ובַרֵך” and broke it."
-                },
-                {
-                  "ref": "Rom.12.14",
-                  "note": "“Bless those who persecute you; bless and do not curse.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "ethpaal",
-          "gloss": "be blessed",
-          "senses": [
-            {
-              "id": "syc-be-blessed",
-              "gloss": "be blessed",
-              "definition": "The passive: the nations blessed in Abraham and his seed, and the less blessed by the greater.",
-              "kin": [
-                "nations-blessed",
-                "nations-blessed-hith"
-              ],
-              "evidence": [
-                {
-                  "ref": "Gal.3.8",
-                  "role": "defining",
-                  "note": "Gen 12:3: “in you נֵתבַּרכֻון all the nations.”"
-                },
-                {
-                  "ref": "Act.3.25",
-                  "role": "defining",
-                  "note": "Gen 22:18: “in your seed נֵתבַּרכָן all the families of the earth.”"
-                },
-                {
-                  "ref": "Gal.3.9",
-                  "note": "“The believers are blessed (מֵתבַּרכִין) with believing Abraham.”"
-                },
-                {
-                  "ref": "Heb.7.7",
-                  "note": "“The less is blessed (מֵתבַּרַך) by the greater.”"
-                }
-              ]
             }
           ]
         }
@@ -2911,5 +2890,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key ברכ, BDB's key and the corpus's; no other entry had it. Words and keys: verb b.dd.aa; בְּרָכָה b.dd.ac; בֶּרֶךְ b.dd.ab; בְּרֵכָה b.dd.af; Aramaic verb xb.am.aa; Aramaic noun בְּרַךְ xb.am.ab; Aramaic אַרְכֻבָּה xb.am.ac under its own root key ארכבה (Dan 5:6, 1 token). Names drafted in names/: Baruch (b.dd.ae), Berechiah with Jeberechiah (b.dd.ah), Barachel (b.dd.ag). Not drafted: Beracah (b.dd.ad), the man of 1Ch 12:3 (bberaakaah@1Ch.12.3) and the valley of 2Ch 20:26, a place; its key also counts 15 tokens of the noun בְּרָכָה by spelling. Zero-token cross-references left out: b.dd.ai (בֶּרֶכְיָה, whose tokens are under b.dd.ah), j.ai.ag, xa.bi.ac. Shared tokens: b.dd.aa's 26 “(no stem)” tokens are the name Baruch, and its qal tokens include the passive participle בָּרוּךְ, which b.dd.ae (the name) also counts, 56 of them; only 26 of b.dd.ae's 82 tokens are the name. xb.am.aa's five “piel” tokens (Num 23:25; Deu 33:11; Psa 132:15; Job 2:9; 1Ch 4:10) are Hebrew בָּרֵךְ filed there by spelling; its Aramaic tokens are Dan 2:19, 20; 3:28; 4:31; 6:11. Stems: the qal is used only as “kneel” (2Ch 6:13; Psa 95:6) and in the passive participle בָּרוּךְ, which is kept under the qal; Dan 2:20 מְבָרַךְ is the pael participle. The piel's “bless” for curse (Job 1:5, 11; 2:5, 9; 1Ki 21:10, 13) is written from the verses only; Psa 10:3 (בֹצֵעַ בֵּרֵךְ נִאֵץ יַהְוֶה) is ambiguous between “the greedy man blesses (himself), despises Yahweh” and a euphemism, and is not cited. The hithpael of Gen 22:18; 26:4 is given the passive sense on the strength of Act 3:25 (ἐνευλογηθήσονται); its reflexive sense is clear in Deu 29:18 and Isa 65:16. The link between knee/kneel and bless is not shown by scripture; the summary says so. The Arabic dictionary derives bāraka from the camel's kneeling (“lay down … in a place and clave thereto”) and birka “pool” from water remaining in it; these are recorded in the cognate notes as Arabic's own account, not as the Hebrew's meaning. Leads not followed: Ugaritic brkt “pool” (Wiktionary only; check DULAT); DULAT and CAD B (birku) not consulted; Segert and Krahmalkov and Biella read from OCR, transliteration normalized, PDFs not rendered; Fisher 1969 has brk I “bless” and II “knee” with Geʿez forms (OCR around source.txt line 3130, page uncertain, about p. 57) not cited; Dillmann and Leslau not consulted for Geʿez; Akkadian karābu “bless, pray” and ikribu “blessing” have k-r-b, not b-r-k, and are not recorded (a claimed metathesis, unverified); Egyptian brk “gift” (a lead from another lexicon, perhaps a Semitic loan) not checked in the TLA; Payne Smith for the Syriac words not consulted; Mandaic braka not checked. Origins (checked 2026-12-01): no `origins` split is recorded. b, r and k are not merged letters, so no cognate's sounds can tell two older roots apart; the split, if any, rests on meaning only. For one root: Ugaritic (Segert's glossary), Geʿez (Anderson-Moser brk bless/kneel, bərk knee) and Jewish Aramaic have bless and knee in the one spelling, and Arabic keeps bless, kneel (of camels) and pool (birka) in one article. For two: Akkadian has birku knee but blesses with karābu, Fisher 1969 numbers brk I bless / II knee, Biella numbers Sabaean BRK I bless / II cistern and Krahmalkov Phoenician BRK I bless / II gift (the last is plainly one word: בְּרָכָה is a gift in Hebrew too). If the user wants a split, the natural one is two origins, knee-kneel (בֶּרֶךְ, qal/hiphil kneel, arc בְּרַךְ noun and peal, אַרְכֻבָּה, syc knee and peal; akk-birku, ar-baraka-kneel, uga-brk-n, gez-berk, arc-birka, arc-arkubta, ar-rukba) and bless (the rest), with בְּרֵכָה pool unassigned or with knee-kneel after Arabic birka; but the verb בָּרַךְ spans both and a word takes one origin, so the verb would need splitting or one origin chosen. Review: (1) the cognate notes quote the Arabic dictionary's derivations; (2) אַרְכֻבָּה is kept in the entry though Arabic files rukba under rkb; (3) the doctrine statements on the blessing of Abraham, the inheritance of the land and the coming in the name are reasoned conclusions; (4) Rom 9:5 (εὐλογητός) is deliberately not cited."
+  "note": "Drafted 2026-11-15. Root key ברכ, BDB's key and the corpus's; no other entry had it. Words and keys: verb b.dd.aa; בְּרָכָה b.dd.ac; בֶּרֶךְ b.dd.ab; בְּרֵכָה b.dd.af; Aramaic verb xb.am.aa; Aramaic noun בְּרַךְ xb.am.ab; Aramaic אַרְכֻבָּה xb.am.ac under its own root key ארכבה (Dan 5:6, 1 token). Names drafted in names/: Baruch (b.dd.ae), Berechiah with Jeberechiah (b.dd.ah), Barachel (b.dd.ag). Not drafted: Beracah (b.dd.ad), the man of 1Ch 12:3 (bberaakaah@1Ch.12.3) and the valley of 2Ch 20:26, a place; its key also counts 15 tokens of the noun בְּרָכָה by spelling. Zero-token cross-references left out: b.dd.ai (בֶּרֶכְיָה, whose tokens are under b.dd.ah), j.ai.ag, xa.bi.ac. Shared tokens: b.dd.aa's 26 “(no stem)” tokens are the name Baruch, and its qal tokens include the passive participle בָּרוּךְ, which b.dd.ae (the name) also counts, 56 of them; only 26 of b.dd.ae's 82 tokens are the name. xb.am.aa's five “piel” tokens (Num 23:25; Deu 33:11; Psa 132:15; Job 2:9; 1Ch 4:10) are Hebrew בָּרֵךְ filed there by spelling; its Aramaic tokens are Dan 2:19, 20; 3:28; 4:31; 6:11. Stems: the qal is used only as “kneel” (2Ch 6:13; Psa 95:6) and in the passive participle בָּרוּךְ, which is kept under the qal; Dan 2:20 מְבָרַךְ is the pael participle. The piel's “bless” for curse (Job 1:5, 11; 2:5, 9; 1Ki 21:10, 13) is written from the verses only; Psa 10:3 (בֹצֵעַ בֵּרֵךְ נִאֵץ יַהְוֶה) is ambiguous between “the greedy man blesses (himself), despises Yahweh” and a euphemism, and is not cited. The hithpael of Gen 22:18; 26:4 is given the passive sense on the strength of Act 3:25 (ἐνευλογηθήσονται); its reflexive sense is clear in Deu 29:18 and Isa 65:16. The link between knee/kneel and bless is not shown by scripture; the summary says so. The Arabic dictionary derives bāraka from the camel's kneeling (“lay down … in a place and clave thereto”) and birka “pool” from water remaining in it; these are recorded in the cognate notes as Arabic's own account, not as the Hebrew's meaning. Leads not followed: Ugaritic brkt “pool” (Wiktionary only; check DULAT); DULAT and CAD B (birku) not consulted; Segert and Krahmalkov and Biella read from OCR, transliteration normalized, PDFs not rendered; Fisher 1969 has brk I “bless” and II “knee” with Geʿez forms (OCR around source.txt line 3130, page uncertain, about p. 57) not cited; Dillmann and Leslau not consulted for Geʿez; Akkadian karābu “bless, pray” and ikribu “blessing” have k-r-b, not b-r-k, and are not recorded (a claimed metathesis, unverified); Egyptian brk “gift” (a lead from another lexicon, perhaps a Semitic loan) not checked in the TLA; Payne Smith for the Syriac words not consulted; Mandaic braka not checked. Origins (checked 2026-12-01): no `origins` split is recorded. b, r and k are not merged letters, so no cognate's sounds can tell two older roots apart; the split, if any, rests on meaning only. For one root: Ugaritic (Segert's glossary), Geʿez (Anderson-Moser brk bless/kneel, bərk knee) and Jewish Aramaic have bless and knee in the one spelling, and Arabic keeps bless, kneel (of camels) and pool (birka) in one article. For two: Akkadian has birku knee but blesses with karābu, Fisher 1969 numbers brk I bless / II knee, Biella numbers Sabaean BRK I bless / II cistern and Krahmalkov Phoenician BRK I bless / II gift (the last is plainly one word: בְּרָכָה is a gift in Hebrew too). If the user wants a split, the natural one is two origins, knee-kneel (בֶּרֶךְ, qal/hiphil kneel, arc בְּרַךְ noun and peal, אַרְכֻבָּה, syc knee and peal; akk-birku, ar-baraka-kneel, uga-brk-n, gez-berk, arc-birka, arc-arkubta, ar-rukba) and bless (the rest), with בְּרֵכָה pool unassigned or with knee-kneel after Arabic birka; but the verb בָּרַךְ spans both and a word takes one origin, so the verb would need splitting or one origin chosen. Review: (1) the cognate notes quote the Arabic dictionary's derivations; (2) אַרְכֻבָּה is kept in the entry though Arabic files rukba under rkb; (3) the doctrine statements on the blessing of Abraham, the inheritance of the land and the coming in the name are reasoned conclusions; (4) Rom 9:5 (εὐλογητός) is deliberately not cited.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write בְּרַךְ alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

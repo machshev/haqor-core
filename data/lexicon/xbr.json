@@ -3,7 +3,7 @@
   "root": "שבר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "breaking",
     "ruin",
@@ -1552,10 +1552,13 @@
     {
       "lemma": "תְּבַר",
       "origin": "break",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "תבר",
       "pos": "verb",
-      "gloss": "break; (peil participle) brittle",
+      "gloss": "break; (peil participle) brittle; (pael) shatter, break; (ethpeel) be broken",
       "bdb": [
         "xw.aa.aa"
       ],
@@ -1563,7 +1566,7 @@
         "arc-tevar",
         "syc-tevar"
       ],
-      "summary": "Scripture's Aramaic form of the root, with ת for the older ṯ where Hebrew has ש: once, in Daniel's interpretation of the image.",
+      "summary": "Scripture's Aramaic form of the root, with ת for the older ṯ where Hebrew has ש: once, in Daniel's interpretation of the image. The Peshitta's verb for “break”, in the very passages where the New Testament takes up the Hebrew שָׁבַר: the reed not broken (Isa 42:3), the broken of heart (Isa 61:1), the bone not broken (Exo 12:46).",
       "stems": [
         {
           "stem": "peil",
@@ -1586,21 +1589,7 @@
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "lemma": "תְּבַר",
-      "origin": "break",
-      "lang": "syc",
-      "root": "תבר",
-      "pos": "verb",
-      "gloss": "break; (pael) shatter, break; (ethpeel) be broken",
-      "cognate_ids": [
-        "syc-tevar"
-      ],
-      "summary": "The Peshitta's verb for “break”, in the very passages where the New Testament takes up the Hebrew שָׁבַר: the reed not broken (Isa 42:3), the broken of heart (Isa 61:1), the bone not broken (Exo 12:46).",
-      "stems": [
+        },
         {
           "stem": "peal",
           "gloss": "break; (passive participle) broken",
@@ -1962,5 +1951,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins."
+  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write תְּבַר alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

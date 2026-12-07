@@ -3,7 +3,7 @@
   "root": "עצב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "tags": [
     "grief",
     "work",
@@ -434,11 +434,11 @@
         "xp.am.aa"
       ],
       "pos": "verb",
-      "gloss": "be pained",
+      "gloss": "be pained; bind up",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "be pained",
+          "gloss": "be pained; bandage",
           "senses": [
             {
               "id": "be-pained",
@@ -453,24 +453,7 @@
               "kin": [
                 "hurt"
               ]
-            }
-          ]
-        }
-      ],
-      "lang": "arc",
-      "cognate_ids": [
-        "arc-atsab"
-      ]
-    },
-    {
-      "lemma": "עֲצַב",
-      "pos": "verb",
-      "gloss": "bind up",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "bandage",
-          "senses": [
+            },
             {
               "id": "bandage",
               "gloss": "bandage",
@@ -485,7 +468,13 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": [
+        "arc",
+        "syc"
+      ],
+      "cognate_ids": [
+        "arc-atsab"
+      ]
     }
   ],
   "cognates": [
@@ -527,5 +516,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The relation between suffering and shaping is uncertain. The Syriac action of binding a wound gives a third attested use of the consonants."
+  "note": "The relation between suffering and shaping is uncertain. The Syriac action of binding a wound gives a third attested use of the consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write עֲצַב alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

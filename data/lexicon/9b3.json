@@ -3,7 +3,7 @@
   "root": "צבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "tags": [
     "body",
     "clothing"
@@ -175,7 +175,7 @@
         "xr.ab.aa"
       ],
       "pos": "verb",
-      "gloss": "wet, soak",
+      "gloss": "wet, soak; dip, wet",
       "stems": [
         {
           "stem": "hithpaal",
@@ -202,7 +202,7 @@
         },
         {
           "stem": "pael",
-          "gloss": "drench",
+          "gloss": "drench; wet, wash",
           "senses": [
             {
               "id": "drench",
@@ -214,16 +214,53 @@
                   "role": "defining"
                 }
               ]
+            },
+            {
+              "id": "wet-wash",
+              "gloss": "wet, wash",
+              "definition": "The woman wets Jesus’ feet with her tears.",
+              "evidence": [
+                {
+                  "ref": "Luk.7.38",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Luk.7.44"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "peal",
+          "gloss": "dip into liquid",
+          "senses": [
+            {
+              "id": "dip-into-liquid",
+              "gloss": "dip into liquid",
+              "definition": "The rich man asks for the tip of a finger dipped in water. Jesus dips a morsel before giving it to Judas.",
+              "evidence": [
+                {
+                  "ref": "Luk.16.24",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Jhn.13.26"
+                }
+              ]
             }
           ]
         }
       ],
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "cognate_ids": [
+        "akk-sapu",
         "ar-sabagha",
         "gez-sabha",
-        "mand-sba-dip",
-        "akk-sapu"
+        "mand-sba-dip"
       ]
     },
     {
@@ -254,60 +291,6 @@
         "ar-isba",
         "uga-usba",
         "gez-asbat"
-      ]
-    },
-    {
-      "lemma": "צְבַע",
-      "pos": "verb",
-      "gloss": "dip, wet",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "dip into liquid",
-          "senses": [
-            {
-              "id": "dip-into-liquid",
-              "gloss": "dip into liquid",
-              "definition": "The rich man asks for the tip of a finger dipped in water. Jesus dips a morsel before giving it to Judas.",
-              "evidence": [
-                {
-                  "ref": "Luk.16.24",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Jhn.13.26"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "pael",
-          "gloss": "wet, wash",
-          "senses": [
-            {
-              "id": "wet-wash",
-              "gloss": "wet, wash",
-              "definition": "The woman wets Jesus’ feet with her tears.",
-              "evidence": [
-                {
-                  "ref": "Luk.7.38",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Luk.7.44"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lang": "syc",
-      "cognate_ids": [
-        "ar-sabagha",
-        "gez-sabha",
-        "mand-sba-dip",
-        "akk-sapu"
       ]
     }
   ],
@@ -465,5 +448,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The group contains more than one historical root. A further proposed comparison for the names Zibeon and Zeboim is the Arabic word for hyena. The biblical narratives do not explain either name."
+  "note": "The group contains more than one historical root. A further proposed comparison for the names Zibeon and Zeboim is the Arabic word for hyena. The biblical narratives do not explain either name.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write צְבַע alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

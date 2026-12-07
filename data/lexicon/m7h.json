@@ -3,7 +3,7 @@
   "root": "מחה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "tags": [
     "judgment",
     "writing"
@@ -200,11 +200,11 @@
         "xm.ac.aa"
       ],
       "pos": "verb",
-      "gloss": "strike",
+      "gloss": "strike; strike or afflict",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "strike a blow",
+          "gloss": "strike a blow; strike",
           "senses": [
             {
               "id": "strike-a-blow",
@@ -219,46 +219,7 @@
                   "ref": "Dan.4.32"
                 }
               ]
-            }
-          ]
-        }
-      ],
-      "lang": "arc",
-      "cognate_ids": [
-        "arc-meha"
-      ]
-    },
-    {
-      "lemma": "מָחוֹז",
-      "bdb": [
-        "m.bm.ae"
-      ],
-      "pos": "noun",
-      "gloss": "harbour, desired destination",
-      "senses": [
-        {
-          "id": "harbour-desired-destination",
-          "gloss": "harbour, desired destination",
-          "definition": "When the storm is stilled, Yahweh guides the sailors to the harbour they desired. The verse identifies a destination reachable by sea.",
-          "evidence": [
-            {
-              "ref": "Psa.107.30",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "gender": "m"
-    },
-    {
-      "lemma": "מְחָא",
-      "pos": "verb",
-      "gloss": "strike or afflict",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "strike",
-          "senses": [
+            },
             {
               "id": "strike-2",
               "gloss": "strike",
@@ -294,10 +255,35 @@
           ]
         }
       ],
-      "lang": "syc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "cognate_ids": [
         "arc-meha"
       ]
+    },
+    {
+      "lemma": "מָחוֹז",
+      "bdb": [
+        "m.bm.ae"
+      ],
+      "pos": "noun",
+      "gloss": "harbour, desired destination",
+      "senses": [
+        {
+          "id": "harbour-desired-destination",
+          "gloss": "harbour, desired destination",
+          "definition": "When the storm is stilled, Yahweh guides the sailors to the harbour they desired. The verse identifies a destination reachable by sea.",
+          "evidence": [
+            {
+              "ref": "Psa.107.30",
+              "role": "defining"
+            }
+          ]
+        }
+      ],
+      "gender": "m"
     },
     {
       "lemma": "מְחוֹתָא",
@@ -365,5 +351,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Isaiah 25:6 describes food rich in marrow and supplies no evidence for wiping. The harbour noun has close Aramaic parallels but no secure derivation from either Hebrew verb. Mahol, father of the sages in 1 Kings 5:11, has a different final consonant."
+  "note": "Isaiah 25:6 describes food rich in marrow and supplies no evidence for wiping. The harbour noun has close Aramaic parallels but no secure derivation from either Hebrew verb. Mahol, father of the sages in 1 Kings 5:11, has a different final consonant.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְחָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

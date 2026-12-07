@@ -3,7 +3,7 @@
   "root": "נגד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "speech",
     "prophecy",
@@ -1689,20 +1689,23 @@
     },
     {
       "lemma": "נְגַד",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "flow, stream (Biblical Aramaic)",
+      "gloss": "flow, stream (Biblical Aramaic); draw, pull, drag; lead aside; withdraw; (pael) scourge (Peshitta)",
       "bdb": [
         "xn.ab.aa"
       ],
       "cognate_ids": [
         "arc-negad"
       ],
-      "summary": "Biblical Aramaic, once only (Dan 7:10), of a river. It is the common Aramaic verb “draw, pull, stretch out”, which the Peshitta has for drawing a net and for the Father drawing men; a stream is water drawn out along its course. How this Aramaic sense joins the Hebrew “be in front” is not settled: the meeting point is leading, since the one who draws others after him goes in front (Peshitta נָגוֹדָא “guide”, Hebrew נָגִיד).",
+      "summary": "Biblical Aramaic, once only (Dan 7:10), of a river. It is the common Aramaic verb “draw, pull, stretch out”, which the Peshitta has for drawing a net and for the Father drawing men; a stream is water drawn out along its course. How this Aramaic sense joins the Hebrew “be in front” is not settled: the meeting point is leading, since the one who draws others after him goes in front (Peshitta נָגוֹדָא “guide”, Hebrew נָגִיד). The Peshitta’s verb for drawing: a net to land, a man aside, men to court, and the Father drawing men to the Son; where the Greek has ἕλκω, ἑλκύω and σύρω. In the pael it is to scourge, where the Greek has μαστιγόω and φραγελλόω. The step from drawing to scourging is not shown by scripture; the Aramaic noun for the lash is a strap, a thing drawn out.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "flow, stream",
+          "gloss": "flow, stream; draw, pull, drag; lead aside; withdraw",
           "senses": [
             {
               "id": "flow-arc",
@@ -1714,29 +1717,8 @@
                   "role": "defining",
                   "note": "נְהַר דִּי־נוּר נָגֵד וְנָפֵק מִן־קֳדָמוֹהִי: “a river of fire was flowing and coming out from before him”; “flowing” is paired with “coming out”."
                 }
-              ],
-              "kin": [
-                "draw-syc"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "נְגַד",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "draw, pull, drag; lead aside; withdraw; (pael) scourge (Peshitta)",
-      "cognate_ids": [
-        "arc-negad"
-      ],
-      "summary": "The Peshitta’s verb for drawing: a net to land, a man aside, men to court, and the Father drawing men to the Son; where the Greek has ἕλκω, ἑλκύω and σύρω. In the pael it is to scourge, where the Greek has μαστιγόω and φραγελλόω. The step from drawing to scourging is not shown by scripture; the Aramaic noun for the lash is a strap, a thing drawn out.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "draw, pull, drag; lead aside; withdraw",
-          "senses": [
+            },
             {
               "id": "draw-syc",
               "gloss": "draw, pull, drag",
@@ -1771,9 +1753,6 @@
                   "ref": "Jas.2.6",
                   "note": "The rich “drag you to the house of judgment”."
                 }
-              ],
-              "kin": [
-                "flow-arc"
               ]
             },
             {
@@ -1821,9 +1800,6 @@
                   "role": "defining",
                   "note": "Prophecy never came by man’s will, “but holy men of God spoke as they were led along by holy spirit”."
                 }
-              ],
-              "kin": [
-                "flow-arc"
               ]
             }
           ]
@@ -2330,5 +2306,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key נגד as the database and BDB key it; no other entry has it. Words and keys: נָגַד n.ar.aa (hiphil 335, hophal 35), נֶגֶד n.ar.ab, נָגִיד n.ar.ac, Aramaic נֶגֶד xn.ab.ab (the key counts 53 tokens by spelling; only Dan 6:11 is Aramaic, and n.ar.ab likewise includes Dan 6:11), Aramaic נְגַד xn.ab.aa (Dan 7:10). No personal name is formed from the root in the text, so no name entries. Verse numbers are the Hebrew text’s (Psa 36:2 = English 36:1; Psa 51:5 = 51:3; Psa 30:10 = 30:9; Dan 6:11 = 6:10; Mic 5:1 = 5:2). Peshitta: SEDRA root 1136 נגד, lexemes 1899 verb, 1901 נָגוֹדָא, 1900 נֶגְדָּא, 1898 מְנַגְּדָנָא; all four entered; the Syriac lemmas’ pointing is mine from the forms in the text and should be checked. Open question for review: how Aramaic “draw, pull, flow, scourge” joins Hebrew “be in front, make known”. The entry offers leading (נָגוֹדָא, נָגִיד) as the meeting point and says so in the words’ summaries; it may be that two older roots share the spelling, but no cognate shows a sound difference (the root has no merged letter). Dan 9:26 עַם נָגִיד הַבָּא: the doctrine item states the AD 70 destruction by the Roman armies and cites Mat 22:7 (“his armies”); it does not decide whether the “leader who comes” is the Roman commander or the Messiah whose armies they are, since the verse alone does not. Dan 11:22 נְגִיד בְּרִית is listed without identification. Cognate locators: Krahmalkov p. 324 and Biella p. 291 are from the scans’ OCR text only (no PDF renderer here); Biella’s page is counted from page footers after the printed 289 and needs checking against the PDF. Leads not followed (no verified locator): Ge'ez nagada “travel, trade” (Dillmann, Leslau); Old Aramaic ngd “officer” in the Sefire treaties (KAI 224); Arabic najīd “courageous” (Lane p. 2768, verified but not entered since it shares no sense with the Hebrew); Syriac dictionaries (Payne Smith, Brockelmann) for ܢܓܕ; CAL for the Aramaic. Oracc has no Akkadian ngd. Not entered from the Peshitta verb’s uses: Act 22:29 (infinitive, “to scourge”), Act 16:22–23, 37; 22:25; Mat 10:17; 23:34; Mrk 10:34; 15:15; Luk 18:33, all pael “scourge” as cited."
+  "note": "Drafted 2026-11-15. Root key נגד as the database and BDB key it; no other entry has it. Words and keys: נָגַד n.ar.aa (hiphil 335, hophal 35), נֶגֶד n.ar.ab, נָגִיד n.ar.ac, Aramaic נֶגֶד xn.ab.ab (the key counts 53 tokens by spelling; only Dan 6:11 is Aramaic, and n.ar.ab likewise includes Dan 6:11), Aramaic נְגַד xn.ab.aa (Dan 7:10). No personal name is formed from the root in the text, so no name entries. Verse numbers are the Hebrew text’s (Psa 36:2 = English 36:1; Psa 51:5 = 51:3; Psa 30:10 = 30:9; Dan 6:11 = 6:10; Mic 5:1 = 5:2). Peshitta: SEDRA root 1136 נגד, lexemes 1899 verb, 1901 נָגוֹדָא, 1900 נֶגְדָּא, 1898 מְנַגְּדָנָא; all four entered; the Syriac lemmas’ pointing is mine from the forms in the text and should be checked. Open question for review: how Aramaic “draw, pull, flow, scourge” joins Hebrew “be in front, make known”. The entry offers leading (נָגוֹדָא, נָגִיד) as the meeting point and says so in the words’ summaries; it may be that two older roots share the spelling, but no cognate shows a sound difference (the root has no merged letter). Dan 9:26 עַם נָגִיד הַבָּא: the doctrine item states the AD 70 destruction by the Roman armies and cites Mat 22:7 (“his armies”); it does not decide whether the “leader who comes” is the Roman commander or the Messiah whose armies they are, since the verse alone does not. Dan 11:22 נְגִיד בְּרִית is listed without identification. Cognate locators: Krahmalkov p. 324 and Biella p. 291 are from the scans’ OCR text only (no PDF renderer here); Biella’s page is counted from page footers after the printed 289 and needs checking against the PDF. Leads not followed (no verified locator): Ge'ez nagada “travel, trade” (Dillmann, Leslau); Old Aramaic ngd “officer” in the Sefire treaties (KAI 224); Arabic najīd “courageous” (Lane p. 2768, verified but not entered since it shares no sense with the Hebrew); Syriac dictionaries (Payne Smith, Brockelmann) for ܢܓܕ; CAL for the Aramaic. Oracc has no Akkadian ngd. Not entered from the Peshitta verb’s uses: Act 22:29 (infinitive, “to scourge”), Act 16:22–23, 37; 22:25; Mat 10:17; 23:34; Mrk 10:34; 15:15; Luk 18:33, all pael “scourge” as cited.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write נְגַד alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

@@ -3,7 +3,7 @@
   "root": "דלק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "tags": [
     "fire",
     "pursuit"
@@ -118,7 +118,7 @@
         "xd.ak.aa"
       ],
       "pos": "verb",
-      "gloss": "burn",
+      "gloss": "burn; burn, shine",
       "stems": [
         {
           "stem": "peal",
@@ -132,6 +132,10 @@
                 {
                   "ref": "Dan.7.9",
                   "role": "defining"
+                },
+                {
+                  "ref": "Jhn.5.35",
+                  "role": "example"
                 }
               ],
               "kin": [
@@ -141,39 +145,10 @@
           ]
         }
       ],
-      "lang": "arc",
-      "cognate_ids": [
-        "arc-delaq"
-      ]
-    },
-    {
-      "lemma": "דְּלַק",
-      "pos": "verb",
-      "gloss": "burn, shine",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "burn",
-          "senses": [
-            {
-              "id": "burn-3",
-              "gloss": "burn",
-              "definition": "John is pictured as a lamp burning and giving light.",
-              "evidence": [
-                {
-                  "ref": "Jhn.5.35",
-                  "role": "defining"
-                }
-              ],
-              "kin": [
-                "burn",
-                "flame"
-              ]
-            }
-          ]
-        }
+      "lang": [
+        "arc",
+        "syc"
       ],
-      "lang": "syc",
       "cognate_ids": [
         "arc-delaq"
       ]
@@ -221,5 +196,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic comparisons directly support burning. The precise path from fire to pursuit is uncertain."
+  "note": "The Aramaic comparisons directly support burning. The precise path from fire to pursuit is uncertain.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write דְּלַק alike, so it is one word with `lang` [\"arc\", \"syc\"]; its Syriac senses `burn-3` joined the Aramaic ones of the same gloss."
 }

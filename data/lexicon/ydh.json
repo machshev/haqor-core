@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "ידה",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "tags": [
     "thanksgiving",
     "praise",
@@ -637,17 +637,20 @@
     },
     {
       "lemma": "יְדָא",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "ידא",
       "pos": "verb",
-      "gloss": "(haphel, aphel) give thanks, praise",
+      "gloss": "(haphel, aphel) give thanks, praise; (aphel) give thanks, confess, acknowledge; (eshtaphal) promise, agree",
       "bdb": [
         "xj.ab.aa"
       ],
       "cognate_ids": [
         "arc-awdi"
       ],
-      "summary": "Twice, both of Daniel, with ה or א for the Hebrew’s ה and the same w: מְהוֹדֵא, מוֹדֵא.",
+      "summary": "Twice, both of Daniel, with ה or א for the Hebrew’s ה and the same w: מְהוֹדֵא, מוֹדֵא. The Peshitta’s verb, about 80 times. Its aphel ܐܘܕܝ (ʾawdī), with the same w as the Hebrew hiphil, renders both ἐξομολογέω and εὐχαριστέω and ὁμολογέω: thanks, confession of sins, and confession of Christ. Its eshtaphal ܐܫܬܘܕܝ is to promise or agree, a sense the Hebrew does not show.",
       "stems": [
         {
           "stem": "haphel",
@@ -672,7 +675,7 @@
         },
         {
           "stem": "aphel",
-          "gloss": "give thanks",
+          "gloss": "give thanks; confess, acknowledge",
           "senses": [
             {
               "id": "give-thanks-to-god-2",
@@ -688,23 +691,7 @@
                   "note": "Three times a day he knelt “and prayed and gave thanks (מוֹדֵא) before his God, as he had done before”."
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "יְדָא",
-      "lang": "syc",
-      "root": "ידא",
-      "pos": "verb",
-      "gloss": "(aphel) give thanks, confess, acknowledge; (eshtaphal) promise, agree",
-      "summary": "The Peshitta’s verb, about 80 times. Its aphel ܐܘܕܝ (ʾawdī), with the same w as the Hebrew hiphil, renders both ἐξομολογέω and εὐχαριστέω and ὁμολογέω: thanks, confession of sins, and confession of Christ. Its eshtaphal ܐܫܬܘܕܝ is to promise or agree, a sense the Hebrew does not show.",
-      "stems": [
-        {
-          "stem": "aphel",
-          "gloss": "give thanks; confess, acknowledge",
-          "senses": [
+            },
             {
               "id": "give-thanks-3",
               "gloss": "give thanks",
@@ -773,9 +760,6 @@
                 }
               ]
             }
-          ],
-          "cognate_ids": [
-            "arc-awdi"
           ]
         },
         {
@@ -1114,5 +1098,5 @@
       ]
     }
   ],
-  "note": "The hiphil and hithpael show an older w, as do Aramaic and Syriac ʾawdī and Geʿez wadaya. The noun for the hand retains y across these languages and is filed under יד. How throwing came to express acknowledgement is uncertain. SEDRA 1298–1300 supply the Syriac verb, promise and thanksgiving. The derivation of the Syriac promise sense remains open. Jidlaph has no established connection to this verb."
+  "note": "The hiphil and hithpael show an older w, as do Aramaic and Syriac ʾawdī and Geʿez wadaya. The noun for the hand retains y across these languages and is filed under יד. How throwing came to express acknowledgement is uncertain. SEDRA 1298–1300 supply the Syriac verb, promise and thanksgiving. The derivation of the Syriac promise sense remains open. Jidlaph has no established connection to this verb.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write יְדָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

@@ -4,7 +4,7 @@
   "root": "רעע",
   "status": "reviewed",
   "reviewed": "2026-12-02",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "evil",
     "sin",
@@ -1937,17 +1937,20 @@
     },
     {
       "lemma": "רְעַע",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "break, shatter",
+      "gloss": "break, shatter; (passive participle) bruised; (ethpeel) be shattered",
       "bdb": [
         "xt.am.aa"
       ],
       "cognate_ids": [
-        "arc-raa",
-        "ar-radda"
+        "ar-radda",
+        "arc-raa"
       ],
-      "summary": "Biblical Aramaic, twice in one verse of the iron kingdom of Nebuchadnezzar’s image, beside דְּקַק, “crush”: the pael participle מְרָעַע and the peal imperfect תֵרֹעַ.",
+      "summary": "Biblical Aramaic, twice in one verse of the iron kingdom of Nebuchadnezzar’s image, beside דְּקַק, “crush”: the pael participle מְרָעַע and the peal imperfect תֵרֹעַ. The Peshitta’s ܪܥ, “break”: the bruised reed of Isa 42:3 quoted in Mat 12:20, where the Hebrew has רָצוּץ of root רצץ, and the one who falls on the stone and is shattered (Mat 21:44; Luk 20:18).",
       "stems": [
         {
           "stem": "pael",
@@ -1972,7 +1975,7 @@
         },
         {
           "stem": "peal",
-          "gloss": "break",
+          "gloss": "break; (passive participle) bruised",
           "senses": [
             {
               "id": "break-in-pieces",
@@ -1988,26 +1991,7 @@
               "kin": [
                 "break"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "רְעַע",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "(passive participle) bruised; (ethpeel) be shattered",
-      "cognate_ids": [
-        "arc-raa",
-        "ar-radda"
-      ],
-      "summary": "The Peshitta’s ܪܥ, “break”: the bruised reed of Isa 42:3 quoted in Mat 12:20, where the Hebrew has רָצוּץ of root רצץ, and the one who falls on the stone and is shattered (Mat 21:44; Luk 20:18).",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "(passive participle) bruised",
-          "senses": [
+            },
             {
               "id": "syc-bruised",
               "gloss": "bruised, crushed",
@@ -2326,5 +2310,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 and Numbers 10 (Ahira אֲחִירַע, Num 10:27). The corpus keys the root רעע, as the task gave it. BDB keys t.dq.ac (adjective רַע), t.dq.ad (noun רַע) and t.dq.ae (רָעָה) are given the same 670 tokens by the database, which maps them by spelling; t.dq.af (רָעַע “be evil”) and t.dr.aa (רָעַע “break”) share about 229 tokens; so each of these words’ use counts is too high, and which use is which word was read from the sense. The Syriac רְעַע is SEDRA root 1773, lexemes 3042 “broken” and 3043 ܪܥܝܥܐ “bruised”. מֵרַע (Dan 11:27) has no bdb key here. Left out: t.dh.ac and t.dm.ae, zero-token cross-references to רֹעַ and רֹעָה; Ahira a.ck.ba goes to names/ahira.json; Beriah בְּרִיעָה (1Ch 7:23, “because it was בְּרָעָה in his house”), whose name the text itself explains from רָעָה, has no name entry yet (it is not in Lev 23 or Num 10). Words of other roots kept out: רֵעַ “friend” and רָעָה “shepherd, pasture” (root רעה); רֵעַ/רוּעַ “shout” (entry rua). The brief files Mic 3:2 רָע under רוע by spelling: it is “evil” and is cited here; 1Ki 16:25 וַיָּרַע (filed under רוע) is the hiphil “did evil” (see rua.json’s note). Two older roots in one spelling: “be bad, evil” (Phoenician rʿ, with which Arabic رعاع may go) and “break” (Aramaic רעע, Syriac ܪܥ, Arabic رضّ raḍḍa, Hebrew רצץ: *ṣ́ behind the Aramaic ע). The `sounds` field allows only ʿ or ġ for ע, so the ṣ́ of ar-radda is stated in its note, not recorded; lexicon-splits will not show the split. Anderson–Moser SEM000381 lists rʿʿ “bad” for Hebrew and Aramaic only (Aramaic ARM028784 “evil”); Jewish Aramaic’s ordinary word for “bad” is בִּישׁ (Jastrow), and the Peshitta’s is ܒܝܫ, so no Aramaic cognate for “evil” is entered. Lane’s تَرَعْرَعَتِ السِّنُّ “the tooth became loose and wobbled” (p. 1103, n15831) might bear on Pro 25:19 שֵׁן רֹעָה; not entered. Not found or not consulted: Ugaritic (Segert’s glossary OCR shows no rʿ “bad” or “break”), Akkadian (Oracc gave only unrelated r- words; Akkadian “evil” is lemnu), Sabaean (Biella OCR gave nothing), Ge’ez (Dillmann, Leslau not consulted). The Septuagint read Psa 2:9 תְּרֹעֵם as from רעה “shepherd” (ποιμανεῖς), and Revelation keeps that reading; the Hebrew’s parallel תְּנַפְּצֵם supports “break”. Open for review: (1) Pro 18:24 לְהִתְרֹעֵעַ and Isa 8:9 רֹעוּ are placed under “break” and marked uncertain; (2) the Biblical Aramaic מְרָעַע is entered as pael though the database tags it peal; (3) the doctrine items “evil-from-god” and “the-heart-of-man” state that scripture names no second power or outside tempter as the source of evil, from Isa 45:5–7, Gen 6:5, 8:21, Mat 15:19 and Jas 1:13–14; (4) the kingdom-of-god item identifies the stone with Christ from Mat 21:42–44 and does not name the fourth kingdom."
+  "note": "Drafted 2026-11-13 for Leviticus 23 and Numbers 10 (Ahira אֲחִירַע, Num 10:27). The corpus keys the root רעע, as the task gave it. BDB keys t.dq.ac (adjective רַע), t.dq.ad (noun רַע) and t.dq.ae (רָעָה) are given the same 670 tokens by the database, which maps them by spelling; t.dq.af (רָעַע “be evil”) and t.dr.aa (רָעַע “break”) share about 229 tokens; so each of these words’ use counts is too high, and which use is which word was read from the sense. The Syriac רְעַע is SEDRA root 1773, lexemes 3042 “broken” and 3043 ܪܥܝܥܐ “bruised”. מֵרַע (Dan 11:27) has no bdb key here. Left out: t.dh.ac and t.dm.ae, zero-token cross-references to רֹעַ and רֹעָה; Ahira a.ck.ba goes to names/ahira.json; Beriah בְּרִיעָה (1Ch 7:23, “because it was בְּרָעָה in his house”), whose name the text itself explains from רָעָה, has no name entry yet (it is not in Lev 23 or Num 10). Words of other roots kept out: רֵעַ “friend” and רָעָה “shepherd, pasture” (root רעה); רֵעַ/רוּעַ “shout” (entry rua). The brief files Mic 3:2 רָע under רוע by spelling: it is “evil” and is cited here; 1Ki 16:25 וַיָּרַע (filed under רוע) is the hiphil “did evil” (see rua.json’s note). Two older roots in one spelling: “be bad, evil” (Phoenician rʿ, with which Arabic رعاع may go) and “break” (Aramaic רעע, Syriac ܪܥ, Arabic رضّ raḍḍa, Hebrew רצץ: *ṣ́ behind the Aramaic ע). The `sounds` field allows only ʿ or ġ for ע, so the ṣ́ of ar-radda is stated in its note, not recorded; lexicon-splits will not show the split. Anderson–Moser SEM000381 lists rʿʿ “bad” for Hebrew and Aramaic only (Aramaic ARM028784 “evil”); Jewish Aramaic’s ordinary word for “bad” is בִּישׁ (Jastrow), and the Peshitta’s is ܒܝܫ, so no Aramaic cognate for “evil” is entered. Lane’s تَرَعْرَعَتِ السِّنُّ “the tooth became loose and wobbled” (p. 1103, n15831) might bear on Pro 25:19 שֵׁן רֹעָה; not entered. Not found or not consulted: Ugaritic (Segert’s glossary OCR shows no rʿ “bad” or “break”), Akkadian (Oracc gave only unrelated r- words; Akkadian “evil” is lemnu), Sabaean (Biella OCR gave nothing), Ge’ez (Dillmann, Leslau not consulted). The Septuagint read Psa 2:9 תְּרֹעֵם as from רעה “shepherd” (ποιμανεῖς), and Revelation keeps that reading; the Hebrew’s parallel תְּנַפְּצֵם supports “break”. Open for review: (1) Pro 18:24 לְהִתְרֹעֵעַ and Isa 8:9 רֹעוּ are placed under “break” and marked uncertain; (2) the Biblical Aramaic מְרָעַע is entered as pael though the database tags it peal; (3) the doctrine items “evil-from-god” and “the-heart-of-man” state that scripture names no second power or outside tempter as the source of evil, from Isa 45:5–7, Gen 6:5, 8:21, Mat 15:19 and Jas 1:13–14; (4) the kingdom-of-god item identifies the stone with Christ from Mat 21:42–44 and does not name the fourth kingdom.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write רְעַע alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

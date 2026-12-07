@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "יספ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "addition",
     "increase",
@@ -777,16 +777,19 @@
     },
     {
       "lemma": "יְסַף",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "(hophal) be added",
+      "gloss": "(hophal) be added; (aphel) add, do again, go on; (ettaphal) be added",
       "bdb": [
         "xj.ah.aa"
       ],
       "cognate_ids": [
         "arc-ysp"
       ],
-      "summary": "Scripture’s Aramaic has the verb once, the passive of its causative stem (הוּסְפַת), in Nebuchadnezzar’s account of his restoring.",
+      "summary": "Scripture’s Aramaic has the verb once, the passive of its causative stem (הוּסְפַת), in Nebuchadnezzar’s account of his restoring. The Peshitta’s ܐܘܣܦ (ʾawsep), the causative stem, where the Greek has προστίθημι and some like words; it keeps the Hebrew idiom of adding to do a thing, doing it again (Luk 20:11). Its passive ܐܬܬܘܣܦ (ʾettawsap) is to be added, of believers to the ecclesia and of things given besides.",
       "stems": [
         {
           "stem": "hophal",
@@ -804,24 +807,11 @@
                 }
               ],
               "kin": [
-                "be-added",
-                "added-syc"
+                "be-added"
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "lemma": "יְסַף",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "(aphel) add, do again, go on; (ettaphal) be added",
-      "cognate_ids": [
-        "arc-ysp"
-      ],
-      "summary": "The Peshitta’s ܐܘܣܦ (ʾawsep), the causative stem, where the Greek has προστίθημι and some like words; it keeps the Hebrew idiom of adding to do a thing, doing it again (Luk 20:11). Its passive ܐܬܬܘܣܦ (ʾettawsap) is to be added, of believers to the ecclesia and of things given besides.",
-      "stems": [
+        },
         {
           "stem": "aphel",
           "gloss": "add; do again, go on to do",
@@ -947,8 +937,7 @@
                 }
               ],
               "kin": [
-                "be-added",
-                "added-arc"
+                "be-added"
               ]
             }
           ]
@@ -1138,5 +1127,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (the name אֶלְיָסָף, Num 10:20; names/eliasaph.json); Leviticus 23 has no word of the root. BDB key j.bz.aa also counts some 200 tokens of the name יוֹסֵף (Joseph), its “no stem” group, so the verb’s use count is high by that much; j.bz.ab (the name) in turn counts four hiphil verbs (Lev 5:16; 2Sa 24:3; Jol 2:2; 1Ch 21:3), cited here under the hiphil. 2Sa 6:1 וַיֹּסֶף is filed under the verb by spelling but analysed as אָסַף, and is left out. Left out as names, for their own entries: יוֹסֵף / יְהוֹסֵף (Joseph, j.bz.ab; “may he add”, Gen 30:24) and יוֹסִפְיָה (Josiphiah, j.bz.ac, Ezr 8:10); j.ba.ag, a zero-token cross-reference, is left out. The forms סְפוּ (Isa 29:1; Jer 7:21) and סְפוֹת (Num 32:14; Deu 29:18; Isa 30:1), “add”, are keyed to ספה (o.cd.aa) in the database, not here; review whether they are imperatives and infinitives of this verb. Peshitta: SEDRA root 830 ܝܣܦ, lexeme 1394 (;SI), “add; increase”, aphel and ettaphal only in the New Testament; Payne Smith not read for it. Hebrew verse numbers are the database’s (Lev 5:24 = English 6:5; Deu 13:1 = English 12:32; Dan 4:33 = English 4:36; Psa 61:7 = English 61:6). Not entered: Ugaritic (no ysp in Segert’s glossary; DULAT not consulted); Arabic (Lane has no وسف or يسف in this sense); Geʿez wassaka “add” (Dillmann and Leslau not consulted, and k for פ is not a regular correspondence); Wiktionary’s Syriac ܬܘܣܦܬܐ “addition” (a lead, not checked in Payne Smith). Akkadian waṣābu is kept only as possible. Open questions for review: (1) whether Gal 3:19 “the law was added” deserves a doctrine point of its own; (2) the reading of Isa 11:11 “a second time” is left as a plain note under “do again”, with no prophetic conclusion drawn."
+  "note": "Drafted 2026-11-13 for Numbers 10 (the name אֶלְיָסָף, Num 10:20; names/eliasaph.json); Leviticus 23 has no word of the root. BDB key j.bz.aa also counts some 200 tokens of the name יוֹסֵף (Joseph), its “no stem” group, so the verb’s use count is high by that much; j.bz.ab (the name) in turn counts four hiphil verbs (Lev 5:16; 2Sa 24:3; Jol 2:2; 1Ch 21:3), cited here under the hiphil. 2Sa 6:1 וַיֹּסֶף is filed under the verb by spelling but analysed as אָסַף, and is left out. Left out as names, for their own entries: יוֹסֵף / יְהוֹסֵף (Joseph, j.bz.ab; “may he add”, Gen 30:24) and יוֹסִפְיָה (Josiphiah, j.bz.ac, Ezr 8:10); j.ba.ag, a zero-token cross-reference, is left out. The forms סְפוּ (Isa 29:1; Jer 7:21) and סְפוֹת (Num 32:14; Deu 29:18; Isa 30:1), “add”, are keyed to ספה (o.cd.aa) in the database, not here; review whether they are imperatives and infinitives of this verb. Peshitta: SEDRA root 830 ܝܣܦ, lexeme 1394 (;SI), “add; increase”, aphel and ettaphal only in the New Testament; Payne Smith not read for it. Hebrew verse numbers are the database’s (Lev 5:24 = English 6:5; Deu 13:1 = English 12:32; Dan 4:33 = English 4:36; Psa 61:7 = English 61:6). Not entered: Ugaritic (no ysp in Segert’s glossary; DULAT not consulted); Arabic (Lane has no وسف or يسف in this sense); Geʿez wassaka “add” (Dillmann and Leslau not consulted, and k for פ is not a regular correspondence); Wiktionary’s Syriac ܬܘܣܦܬܐ “addition” (a lead, not checked in Payne Smith). Akkadian waṣābu is kept only as possible. Open questions for review: (1) whether Gal 3:19 “the law was added” deserves a doctrine point of its own; (2) the reading of Isa 11:11 “a second time” is left as a plain note under “do again”, with no prophetic conclusion drawn.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write יְסַף alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

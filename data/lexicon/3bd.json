@@ -4,7 +4,7 @@
   "root": "עבד",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "service",
     "work",
@@ -1353,10 +1353,13 @@
     },
     {
       "lemma": "עֲבַד",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "do, make",
-      "summary": "Scripture’s Aramaic uses עֲבַד where Hebrew uses עָשָׂה: God makes heaven and earth and does signs, a king makes an image or a feast, the horn makes war. For “serve” the same Aramaic uses פְּלַח (Dan 3:28; 6:21).",
+      "gloss": "do, make; keep (a feast)",
+      "summary": "Scripture’s Aramaic uses עֲבַד where Hebrew uses עָשָׂה: God makes heaven and earth and does signs, a king makes an image or a feast, the horn makes war. For “serve” the same Aramaic uses פְּלַח (Dan 3:28; 6:21). The Peshitta’s ܥܒܕ (ʿbad), as in Biblical Aramaic: do, make, and keep a feast, where the Greek has ποιέω.",
       "bdb": [
         "xp.aa.aa"
       ],
@@ -1414,6 +1417,33 @@
                 },
                 {
                   "ref": "Ezr.7.18"
+                }
+              ]
+            },
+            {
+              "id": "do-the-will-the",
+              "gloss": "do (the will, the work); keep (the Passover)",
+              "definition": "Do the will or works of the one who sends; keep a feast.",
+              "evidence": [
+                {
+                  "ref": "Jhn.4.34",
+                  "role": "defining",
+                  "note": "“My food is to do the will of him who sent me and to finish his work (עְבָדֵהּ).”"
+                },
+                {
+                  "ref": "Jhn.17.4",
+                  "note": "“I have finished the work which you gave me to do.”"
+                },
+                {
+                  "ref": "Mat.7.21"
+                },
+                {
+                  "ref": "Mat.26.18",
+                  "role": "defining",
+                  "note": "“I will keep the Passover at your house with my disciples.”"
+                },
+                {
+                  "ref": "Mat.26.19"
                 }
               ]
             }
@@ -1578,55 +1608,6 @@
           ],
           "kin": [
             "make-do"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "עֲבַד",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "do, make; keep (a feast)",
-      "summary": "The Peshitta’s ܥܒܕ (ʿbad), as in Biblical Aramaic: do, make, and keep a feast, where the Greek has ποιέω.",
-      "cognate_ids": [
-        "arc-abad",
-        "phn-abd-v"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "do, make",
-          "senses": [
-            {
-              "id": "do-the-will-the",
-              "gloss": "do (the will, the work); keep (the Passover)",
-              "definition": "Do the will or works of the one who sends; keep a feast.",
-              "evidence": [
-                {
-                  "ref": "Jhn.4.34",
-                  "role": "defining",
-                  "note": "“My food is to do the will of him who sent me and to finish his work (עְבָדֵהּ).”"
-                },
-                {
-                  "ref": "Jhn.17.4",
-                  "note": "“I have finished the work which you gave me to do.”"
-                },
-                {
-                  "ref": "Mat.7.21"
-                },
-                {
-                  "ref": "Mat.26.18",
-                  "role": "defining",
-                  "note": "“I will keep the Passover at your house with my disciples.”"
-                },
-                {
-                  "ref": "Mat.26.19"
-                }
-              ],
-              "kin": [
-                "make-do"
-              ]
-            }
           ]
         }
       ]
@@ -2239,5 +2220,5 @@
       ]
     }
   ],
-  "note": "Root key עבד. Sounds: Arabic, Ugaritic and Sabaic all show ʿ behind ע for both “serve” and “servant”; no cognate shows ġ, so there is no split behind the merged letter. The Aramaic and Punic sense “do, make” has no cognate in a language that keeps ʿ and ġ apart (Arabic عبد does not mean “do”), so its older sound is not shown by evidence; it is kept as one root with the Hebrew, which itself pairs עָבַד with עָשָׂה (Isa 28:21). No cognate was found for “till, work the ground”; scripture’s own use (Gen 2:5, 15; Exo 20:9) carries that sense. BDB key notes: p.ac.aa also counts the names עוֹבֵד/עֹבֵד אֱדֹם (11 tokens, “(no stem)”) and one Aramaic token (Ezr 7:18, “Peal”); xp.aa.aa counts one Hebrew token (Exo 3:12, qal) by spelling. The four “hophal” tokens (Exo 20:5, 23:24, Deu 5:9, 13:3) are kept with the qal sense “serve other gods”. Left out: the names עֶבֶד מֶלֶךְ (p.ac.ag, whose 907 tokens are in fact מֶלֶךְ filed by spelling), עֹבֵד אֱדֹם, עֶבֶד (n.pr., p.ac.ac), עַבְדִּי, עֹבַדְיָהוּ, עוֹבֵד, עֲבֵד נְגוֹ (both keys), עַבְדּוֹן, עַבְדָּא, עַבְדְּאֵל, עַבְדִּיאֵל: names belong in names/. Cross-reference keys m.ct.af and xm.al.ag have no tokens. Peshitta words from SEDRA root 1328 (lexemes 2219–2226, 3544, 3514) with verses from the BFBS word list; not entered: lexeme 2219 ܡܥܒܕܢܐ “worker” (Rom 4:15 only, mentioned in the summary of מַעְבְּדָנוּתָא), 3544 ܡܫܥܒܕܐ “subjected” (2Ti 3:3, one token) and 3514 (one token, Heb 12:27, no gloss in SEDRA). Peshitta checks: Mat 12:18 and Php 2:7 use ܥܒܕܐ; Act 3:13, 26, Mat 6:24 do not (not ʿabdā), so those are cited only from the Greek. The Peshitta’s “serve” is mostly ܦܠܚ (SEDRA root ILK), as Biblical Aramaic serves with פְּלַח (Dan 3:28; 6:21). Scan cites checked against page images 2026-11-11: Segert p. 195 (leaf 222); Krahmalkov p. 351 (local PDF page 353); Biella p. 349 (leaf 362). Krahmalkov p. 352 (ʿBD III) is OCR only (page unverified). Not consulted: Dillmann for Ge’ez ዐበደ (which the leads give as “be foolish, mad”, apparently not this root; Ge’ez serves with ገብረ), DULAT for an Ugaritic verb ʿbd, CAD for Akkadian abdu. Open questions for review: (1) the “work of service” reading (ordinary labour, narrower than כָּל־מְלָאכָה) rests on Lev 23’s contrast and Exo 12:16; see also laak.json. (2) Whether Act 3:13’s παῖς “servant” should be read as an allusion to Isa 52:13 (ἐδόξασεν; LXX δοξασθήσεται); the doctrine cites it only as Peter’s words. (3) The Greek λατρεία link to Rom 12:1 and Hebrews is through the Septuagint’s rendering of עֲבֹדָה (Exo 12:25–26), a bridge only. (4) The Syriac vocalisations in Hebrew script are standard forms, not copied from SEDRA’s vocalised words."
+  "note": "Root key עבד. Sounds: Arabic, Ugaritic and Sabaic all show ʿ behind ע for both “serve” and “servant”; no cognate shows ġ, so there is no split behind the merged letter. The Aramaic and Punic sense “do, make” has no cognate in a language that keeps ʿ and ġ apart (Arabic عبد does not mean “do”), so its older sound is not shown by evidence; it is kept as one root with the Hebrew, which itself pairs עָבַד with עָשָׂה (Isa 28:21). No cognate was found for “till, work the ground”; scripture’s own use (Gen 2:5, 15; Exo 20:9) carries that sense. BDB key notes: p.ac.aa also counts the names עוֹבֵד/עֹבֵד אֱדֹם (11 tokens, “(no stem)”) and one Aramaic token (Ezr 7:18, “Peal”); xp.aa.aa counts one Hebrew token (Exo 3:12, qal) by spelling. The four “hophal” tokens (Exo 20:5, 23:24, Deu 5:9, 13:3) are kept with the qal sense “serve other gods”. Left out: the names עֶבֶד מֶלֶךְ (p.ac.ag, whose 907 tokens are in fact מֶלֶךְ filed by spelling), עֹבֵד אֱדֹם, עֶבֶד (n.pr., p.ac.ac), עַבְדִּי, עֹבַדְיָהוּ, עוֹבֵד, עֲבֵד נְגוֹ (both keys), עַבְדּוֹן, עַבְדָּא, עַבְדְּאֵל, עַבְדִּיאֵל: names belong in names/. Cross-reference keys m.ct.af and xm.al.ag have no tokens. Peshitta words from SEDRA root 1328 (lexemes 2219–2226, 3544, 3514) with verses from the BFBS word list; not entered: lexeme 2219 ܡܥܒܕܢܐ “worker” (Rom 4:15 only, mentioned in the summary of מַעְבְּדָנוּתָא), 3544 ܡܫܥܒܕܐ “subjected” (2Ti 3:3, one token) and 3514 (one token, Heb 12:27, no gloss in SEDRA). Peshitta checks: Mat 12:18 and Php 2:7 use ܥܒܕܐ; Act 3:13, 26, Mat 6:24 do not (not ʿabdā), so those are cited only from the Greek. The Peshitta’s “serve” is mostly ܦܠܚ (SEDRA root ILK), as Biblical Aramaic serves with פְּלַח (Dan 3:28; 6:21). Scan cites checked against page images 2026-11-11: Segert p. 195 (leaf 222); Krahmalkov p. 351 (local PDF page 353); Biella p. 349 (leaf 362). Krahmalkov p. 352 (ʿBD III) is OCR only (page unverified). Not consulted: Dillmann for Ge’ez ዐበደ (which the leads give as “be foolish, mad”, apparently not this root; Ge’ez serves with ገብረ), DULAT for an Ugaritic verb ʿbd, CAD for Akkadian abdu. Open questions for review: (1) the “work of service” reading (ordinary labour, narrower than כָּל־מְלָאכָה) rests on Lev 23’s contrast and Exo 12:16; see also laak.json. (2) Whether Act 3:13’s παῖς “servant” should be read as an allusion to Isa 52:13 (ἐδόξασεν; LXX δοξασθήσεται); the doctrine cites it only as Peter’s words. (3) The Greek λατρεία link to Rom 12:1 and Hebrews is through the Septuagint’s rendering of עֲבֹדָה (Exo 12:25–26), a bridge only. (4) The Syriac vocalisations in Hebrew script are standard forms, not copied from SEDRA’s vocalised words.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write עֲבַד alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

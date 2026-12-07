@@ -2,7 +2,7 @@
   "id": "prs",
   "root": "פרס",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "gloss": "divide, split",
   "summary": "Bread is divided to feed someone else, and an animal’s split hoof marks its kind. Daniel uses the Aramaic verb to explain the writing that foretells the division of a kingdom.",
   "words": [
@@ -134,8 +134,11 @@
     {
       "lemma": "פְּרַס",
       "pos": "verb",
-      "gloss": "divide",
-      "lang": "arc",
+      "gloss": "divide; spread",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "cognate_ids": [
         "akk-cut"
       ],
@@ -159,8 +162,26 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "peal",
+          "gloss": "spread out",
+          "senses": [
+            {
+              "id": "spread-out",
+              "gloss": "spread out",
+              "definition": "People spread their clothes on the road before Jesus.",
+              "evidence": [
+                {
+                  "ref": "Luk.19.36",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "sedra_root": 1542
     },
     {
       "lemma": "פְּרֵס",
@@ -230,32 +251,6 @@
           ]
         }
       ]
-    },
-    {
-      "lemma": "פְּרַס",
-      "pos": "verb",
-      "sedra_root": 1542,
-      "gloss": "spread",
-      "lang": "syc",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "spread out",
-          "senses": [
-            {
-              "id": "spread-out",
-              "gloss": "spread out",
-              "definition": "People spread their clothes on the road before Jesus.",
-              "evidence": [
-                {
-                  "ref": "Luk.19.36",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
   "cognates": [
@@ -274,7 +269,7 @@
       ]
     }
   ],
-  "note": "Daniel plays on the sound of Persia and division. Persia is an Iranian country name and the verse gives no Semitic derivation. The relation of the bird name to breaking is open. The Syriac verb for dividing (SEDRA 2597) has no indexed NT token.",
+  "note": "Daniel plays on the sound of Persia and division. Persia is an Iranian country name and the verse gives no Semitic derivation. The relation of the bird name to breaking is open. The Syriac verb for dividing (SEDRA 2597) has no indexed NT token.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write פְּרַס alike, so it is one word with `lang` [\"arc\", \"syc\"].",
   "created": "2026-11-19",
   "doctrine": []
 }

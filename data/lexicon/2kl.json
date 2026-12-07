@@ -4,7 +4,7 @@
   "root": "אכל",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "tags": [
     "food",
     "eating",
@@ -1427,18 +1427,22 @@
     },
     {
       "lemma": "אֲכַל",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "eat, devour; (with קַרְצֵי) accuse",
+      "gloss": "eat, devour; (with קַרְצֵי) accuse; (aphel) feed; (ethpeel, with ܩܪܨܐ) be accused",
       "bdb": [
         "xa.al.aa"
       ],
       "cognate_ids": [
-        "arc-akal",
         "akk-akalu",
-        "akk-karsa-akalu"
+        "akk-karsa-akalu",
+        "ar-akkala",
+        "arc-akal"
       ],
-      "summary": "Daniel’s Aramaic: to eat (grass, like oxen), to devour (of the beasts of the visions), and in the phrase “eat the pieces of” someone, to accuse him, an idiom Akkadian has too (karṣī akālu).",
+      "summary": "Daniel’s Aramaic: to eat (grass, like oxen), to devour (of the beasts of the visions), and in the phrase “eat the pieces of” someone, to accuse him, an idiom Akkadian has too (karṣī akālu). The Peshitta’s ܐܟܠ (ʾḵal), its ordinary verb for eating where the Greek has ἐσθίω, φαγεῖν or τρώγω; it also keeps the Aramaic idiom of accusing, “eat the pieces of” someone, and makes from it its word for διάβολος, ܐܟܠ ܩܪܨܐ (ʾāḵel qarṣā), “eater of pieces”: a false accuser, of men (2Ti 3:3) and of the false accuser of the gospels and Revelation.",
       "stems": [
         {
           "stem": "peal",
@@ -1507,47 +1511,7 @@
                 "akk-karsa-akalu",
                 "ar-akkala"
               ]
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "phrases": [
-          {
-            "phrase": "אֲכַל קַרְצֵי",
-            "gloss": "accuse (“eat the pieces of” someone)",
-            "evidence": [
-              {
-                "ref": "Dan.3.8",
-                "role": "defining",
-                "note": "Certain Chaldeans “ate the pieces of the Jews” (וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא): they accused them to the king."
-              },
-              {
-                "ref": "Dan.6.25",
-                "role": "defining",
-                "note": "The men “who had eaten the pieces of Daniel” (דִּי־אֲכַלוּ קַרְצוֹהִי דִּי דָנִיֵּאל) were cast into the den themselves."
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "lemma": "אֲכַל",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "eat, devour; (aphel) feed; (ethpeel, with ܩܪܨܐ) be accused",
-      "summary": "The Peshitta’s ܐܟܠ (ʾḵal), its ordinary verb for eating where the Greek has ἐσθίω, φαγεῖν or τρώγω; it also keeps the Aramaic idiom of accusing, “eat the pieces of” someone, and makes from it its word for διάβολος, ܐܟܠ ܩܪܨܐ (ʾāḵel qarṣā), “eater of pieces”: a false accuser, of men (2Ti 3:3) and of the false accuser of the gospels and Revelation.",
-      "cognate_ids": [
-        "arc-akal",
-        "akk-karsa-akalu",
-        "ar-akkala"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "eat, devour",
-          "senses": [
+            },
             {
               "id": "eat-devour",
               "gloss": "eat; devour",
@@ -1635,9 +1599,6 @@
                   "note": "The steward “was accused (διεβλήθη)” to his master of wasting his goods."
                 }
               ],
-              "kin": [
-                "accuse-arc"
-              ],
               "cognate_ids": [
                 "akk-karsa-akalu",
                 "ar-akkala"
@@ -1648,6 +1609,22 @@
       ],
       "usage": {
         "phrases": [
+          {
+            "phrase": "אֲכַל קַרְצֵי",
+            "gloss": "accuse (“eat the pieces of” someone)",
+            "evidence": [
+              {
+                "ref": "Dan.3.8",
+                "role": "defining",
+                "note": "Certain Chaldeans “ate the pieces of the Jews” (וַאֲכַלוּ קַרְצֵיהוֹן דִּי יְהוּדָיֵא): they accused them to the king."
+              },
+              {
+                "ref": "Dan.6.25",
+                "role": "defining",
+                "note": "The men “who had eaten the pieces of Daniel” (דִּי־אֲכַלוּ קַרְצוֹהִי דִּי דָנִיֵּאל) were cast into the den themselves."
+              }
+            ]
+          },
           {
             "phrase": "אֲכַל קַרְצָא",
             "gloss": "accuse (“eat the pieces of” someone); (ethpeel) be accused",
@@ -2242,5 +2219,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (תֹּאכֵלוּ, Lev 23:6; תֹאכְלוּ, 23:14). Root key אכל as the database has it. Every BDB word under the root is kept. BDB key a.dc.aa also counts 2Sa 22:39 וָאֲכַלֵּם and Ezk 43:8 וָאֲכַל (piel), which are forms of כלה “finish, consume” (piel), not this root, so no piel stem is entered; and Ezk 21:33 לְהָכִיל (counted under the hiphil, “polished to consume”), which may be הֵכִיל “contain” (כול); BDB’s note on Pro 30:1 וְאֻכָל (read וָאֵכֶל, see כלה) is left out. Its ‘no stem’ tokens (Exo 12:4; 16:16, 18, 21; Mal 1:12, אָכְלוֹ) are also counted under אֹכֶל (a.dc.ab), where they are cited. The forms אֻכַּל (Exo 3:2; Isa 1:20; Nam 1:10; Neh 2:3, 13) are entered as pual; they may be a qal passive. The Aramaic key xa.al.aa counts seventeen Hebrew qal forms spelled אָכְלָה (Num 21:28; Jol 1:19 etc.) besides its seven tokens in Daniel (3:8; 4:30; 6:25; 7:5, 7, 19, 23), so its use count is high. m.ad.ah and m.bx.ae are zero-token cross-references, put on מַאֲכָל and מַכֹּלֶת. Klein’s אוֹכִיל (Hos 11:4) is the hiphil of the verb and is cited there. Peshitta: SEDRA root 89 ܐܟܠ, lexemes 112 ܐܟܠ (eat; accuse; feed), 113 ܐܟܠ ܩܪܨܐ (accuser, for διάβολος ×17), 116 ܡܐܟܘܠܬܐ (food), 117 ܡܐܟܠ ܩܪܨܐ (accusation), found in the BFBS word list; verse lists taken from it. 113 and 117 are entered as phrases of the Syriac verb, not as words, and their reviewed occurrences name the verb. Not entered: 111 ܐܟܘܠܐ glutton (Mat 11:19; Luk 7:34, for φάγος), 115 ܐܟܠܐ eater, moth (Mat 6:19–20; Heb 12:29 ‘devouring fire’), 118 ܡܐܟܠܐ food (Rom 14:17; Col 2:16; Heb 9:10); the Hebrew-script pointings of the Syriac lemmas are approximate and should be checked against Payne Smith. Not consulted: Geʿez (Dillmann, Leslau) for ʾəkl “grain, food”, known here only from Biella’s comparison; Payne Smith for the Syriac. No merged letters in the root. Judgment calls for review: (1) the doctrine ‘false-accuser’ states the wilderness reading of Mat 4 / Luk 4 and of Rev 2:10 as the ruling powers; (2) the ‘creation’ doctrine reads Gen 1:29–30 and 9:3 as no flesh-eating before the flood; (3) the ‘consuming-fire’ doctrine’s conclusion that judgment consumes rather than torments."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (תֹּאכֵלוּ, Lev 23:6; תֹאכְלוּ, 23:14). Root key אכל as the database has it. Every BDB word under the root is kept. BDB key a.dc.aa also counts 2Sa 22:39 וָאֲכַלֵּם and Ezk 43:8 וָאֲכַל (piel), which are forms of כלה “finish, consume” (piel), not this root, so no piel stem is entered; and Ezk 21:33 לְהָכִיל (counted under the hiphil, “polished to consume”), which may be הֵכִיל “contain” (כול); BDB’s note on Pro 30:1 וְאֻכָל (read וָאֵכֶל, see כלה) is left out. Its ‘no stem’ tokens (Exo 12:4; 16:16, 18, 21; Mal 1:12, אָכְלוֹ) are also counted under אֹכֶל (a.dc.ab), where they are cited. The forms אֻכַּל (Exo 3:2; Isa 1:20; Nam 1:10; Neh 2:3, 13) are entered as pual; they may be a qal passive. The Aramaic key xa.al.aa counts seventeen Hebrew qal forms spelled אָכְלָה (Num 21:28; Jol 1:19 etc.) besides its seven tokens in Daniel (3:8; 4:30; 6:25; 7:5, 7, 19, 23), so its use count is high. m.ad.ah and m.bx.ae are zero-token cross-references, put on מַאֲכָל and מַכֹּלֶת. Klein’s אוֹכִיל (Hos 11:4) is the hiphil of the verb and is cited there. Peshitta: SEDRA root 89 ܐܟܠ, lexemes 112 ܐܟܠ (eat; accuse; feed), 113 ܐܟܠ ܩܪܨܐ (accuser, for διάβολος ×17), 116 ܡܐܟܘܠܬܐ (food), 117 ܡܐܟܠ ܩܪܨܐ (accusation), found in the BFBS word list; verse lists taken from it. 113 and 117 are entered as phrases of the Syriac verb, not as words, and their reviewed occurrences name the verb. Not entered: 111 ܐܟܘܠܐ glutton (Mat 11:19; Luk 7:34, for φάγος), 115 ܐܟܠܐ eater, moth (Mat 6:19–20; Heb 12:29 ‘devouring fire’), 118 ܡܐܟܠܐ food (Rom 14:17; Col 2:16; Heb 9:10); the Hebrew-script pointings of the Syriac lemmas are approximate and should be checked against Payne Smith. Not consulted: Geʿez (Dillmann, Leslau) for ʾəkl “grain, food”, known here only from Biella’s comparison; Payne Smith for the Syriac. No merged letters in the root. Judgment calls for review: (1) the doctrine ‘false-accuser’ states the wilderness reading of Mat 4 / Luk 4 and of Rev 2:10 as the ruling powers; (2) the ‘creation’ doctrine reads Gen 1:29–30 and 9:3 as no flesh-eating before the flood; (3) the ‘consuming-fire’ doctrine’s conclusion that judgment consumes rather than torments.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write אֲכַל alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

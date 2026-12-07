@@ -3,7 +3,7 @@
   "root": "פרק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-07",
   "tags": [
     "deliverance",
     "separation"
@@ -187,11 +187,11 @@
         "xq.af.aa"
       ],
       "pos": "verb",
-      "gloss": "break off",
+      "gloss": "break off; deliver, depart",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "break off, renounce",
+          "gloss": "break off, renounce; deliver, leave",
           "senses": [
             {
               "id": "break-off-renounce",
@@ -206,25 +206,7 @@
               "kin": [
                 "free"
               ]
-            }
-          ]
-        }
-      ],
-      "lang": "arc",
-      "cognate_ids": [
-        "arc-peraq",
-        "ar-faraqa"
-      ]
-    },
-    {
-      "lemma": "פְּרַק",
-      "pos": "verb",
-      "gloss": "deliver, depart",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "deliver, leave",
-          "senses": [
+            },
             {
               "id": "rescue-redeem",
               "gloss": "rescue, redeem",
@@ -330,7 +312,14 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": [
+        "arc",
+        "syc"
+      ],
+      "cognate_ids": [
+        "ar-faraqa",
+        "arc-peraq"
+      ]
     },
     {
       "lemma": "פּוּרְקָנָא",
@@ -409,5 +398,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The rare crossroads and plunder senses each rest on a single passage. Isaiah 65:4 has the written form פרק alongside read מרק. The text does not specify the precise thing denoted by the former."
+  "note": "The rare crossroads and plunder senses each rest on a single passage. Isaiah 65:4 has the written form פרק alongside read מרק. The text does not specify the precise thing denoted by the former.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write פְּרַק alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

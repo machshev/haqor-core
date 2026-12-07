@@ -4,7 +4,7 @@
   "root": "שנה",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "time",
     "calendar",
@@ -1267,22 +1267,25 @@
     {
       "lemma": "שְׁנָא",
       "origin": "year",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "שנא",
       "pos": "verb",
-      "gloss": "change; be different",
+      "gloss": "change; be different; depart, remove; be out of one’s mind",
       "bdb": [
         "xv.az.aa"
       ],
       "cognate_ids": [
-        "arc-shene",
-        "akk-shanu-change"
+        "akk-shanu-change",
+        "arc-shene"
       ],
-      "summary": "Biblical Aramaic, spelled with א: to be changed or different, to change a word or a decree. In Daniel it marks what God alone changes (times, seasons, kings) against the law of the Medes and Persians that may not be changed and the horn that thinks to change times and law.",
+      "summary": "Biblical Aramaic, spelled with א: to be changed or different, to change a word or a decree. In Daniel it marks what God alone changes (times, seasons, kings) against the law of the Medes and Persians that may not be changed and the horn that thinks to change times and law. The Peshitta’s ܫܢܐ: in the pael to move away, depart, remove; in the ethpaal to be removed; in the peal to be out of one’s mind, gone from oneself. It is the Syriac of the Hebrew “change” (š), not of “repeat”, which Syriac writes ܬܢܐ: the Hebrew piel “moved her” (Est 2:9) and David’s “changed his behaviour” as he feigned madness (1Sa 21:14) are the same two senses.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "be changed; be different",
+          "gloss": "be changed; be different; be out of one’s mind",
           "senses": [
             {
               "id": "be-changed-participle-different",
@@ -1318,12 +1321,35 @@
                   "note": "The den sealed “that nothing might be changed concerning Daniel”."
                 }
               ]
+            },
+            {
+              "id": "be-out-of-one",
+              "gloss": "be out of one’s mind, be mad",
+              "definition": "To be gone from one’s right mind.",
+              "evidence": [
+                {
+                  "ref": "Act.26.24",
+                  "role": "defining",
+                  "note": "Festus: “Paul, you are out of your mind (ܫܢܝܬ); much learning has turned you to madness”; Paul: “I am not out of my mind” (26:25)."
+                },
+                {
+                  "ref": "Act.26.25"
+                },
+                {
+                  "ref": "Jhn.10.20",
+                  "note": "“He has a demon and is out of his mind.”"
+                },
+                {
+                  "ref": "1Co.14.23",
+                  "note": "“Will they not say that you are mad?”"
+                }
+              ]
             }
           ]
         },
         {
           "stem": "pael",
-          "gloss": "change; set aside",
+          "gloss": "change; set aside; depart; remove; pass over",
           "senses": [
             {
               "id": "change-alter-set-aside",
@@ -1343,6 +1369,46 @@
                 {
                   "ref": "Dan.7.7",
                   "note": "The fourth beast “was different (מְשַׁנְּיָה) from all the beasts before it”."
+                }
+              ]
+            },
+            {
+              "id": "syc-remove",
+              "gloss": "depart; remove, move; pass over",
+              "definition": "To move from one place or state to another, or to move something away.",
+              "evidence": [
+                {
+                  "ref": "Mat.17.20",
+                  "role": "defining",
+                  "note": "“Say to this mountain, Remove from here to there, and it will remove.”"
+                },
+                {
+                  "ref": "Mat.4.12",
+                  "role": "defining",
+                  "note": "Hearing John was delivered up, Jesus “departed (ܫܢܝ) into Galilee”."
+                },
+                {
+                  "ref": "Act.7.4",
+                  "note": "God “removed him” from Haran into this land."
+                },
+                {
+                  "ref": "Act.7.43",
+                  "note": "From Amo 5:27: “I will remove you beyond Babylon.”"
+                },
+                {
+                  "ref": "Heb.11.5",
+                  "note": "Enoch “was not found, because God removed him” (Gen 5:24)."
+                },
+                {
+                  "ref": "Jhn.5.24",
+                  "note": "He who hears “has passed from death to life”; also 1Jn 3:14."
+                },
+                {
+                  "ref": "1Jn.3.14"
+                },
+                {
+                  "ref": "Phm.1.15",
+                  "note": "Onesimus “departed for a season”."
                 }
               ]
             }
@@ -1414,8 +1480,31 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "ethpaal",
+          "gloss": "be removed",
+          "senses": [
+            {
+              "id": "be-removed-be-carried",
+              "gloss": "be removed, be carried over",
+              "definition": "To be moved from one place to another.",
+              "evidence": [
+                {
+                  "ref": "Heb.11.5",
+                  "role": "defining",
+                  "note": "“By faith Enoch was removed (ܐܫܬܢܝ) that he should not see death.”"
+                },
+                {
+                  "ref": "Act.7.16",
+                  "note": "The fathers “were carried over to Shechem”."
+                }
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "sedra_root": 1907
     },
     {
       "lemma": "תִּנְיָן",
@@ -1578,119 +1667,6 @@
           "kin": [
             "year-round",
             "appointed-year"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שְׁנָא",
-      "origin": "year",
-      "lang": "syc",
-      "root": "שנא",
-      "sedra_root": 1907,
-      "pos": "verb",
-      "gloss": "depart, remove; be out of one’s mind",
-      "cognate_ids": [
-        "arc-shene",
-        "akk-shanu-change"
-      ],
-      "summary": "The Peshitta’s ܫܢܐ: in the pael to move away, depart, remove; in the ethpaal to be removed; in the peal to be out of one’s mind, gone from oneself. It is the Syriac of the Hebrew “change” (š), not of “repeat”, which Syriac writes ܬܢܐ: the Hebrew piel “moved her” (Est 2:9) and David’s “changed his behaviour” as he feigned madness (1Sa 21:14) are the same two senses.",
-      "stems": [
-        {
-          "stem": "pael",
-          "gloss": "depart; remove; pass over",
-          "senses": [
-            {
-              "id": "syc-remove",
-              "gloss": "depart; remove, move; pass over",
-              "definition": "To move from one place or state to another, or to move something away.",
-              "evidence": [
-                {
-                  "ref": "Mat.17.20",
-                  "role": "defining",
-                  "note": "“Say to this mountain, Remove from here to there, and it will remove.”"
-                },
-                {
-                  "ref": "Mat.4.12",
-                  "role": "defining",
-                  "note": "Hearing John was delivered up, Jesus “departed (ܫܢܝ) into Galilee”."
-                },
-                {
-                  "ref": "Act.7.4",
-                  "note": "God “removed him” from Haran into this land."
-                },
-                {
-                  "ref": "Act.7.43",
-                  "note": "From Amo 5:27: “I will remove you beyond Babylon.”"
-                },
-                {
-                  "ref": "Heb.11.5",
-                  "note": "Enoch “was not found, because God removed him” (Gen 5:24)."
-                },
-                {
-                  "ref": "Jhn.5.24",
-                  "note": "He who hears “has passed from death to life”; also 1Jn 3:14."
-                },
-                {
-                  "ref": "1Jn.3.14"
-                },
-                {
-                  "ref": "Phm.1.15",
-                  "note": "Onesimus “departed for a season”."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "ethpaal",
-          "gloss": "be removed",
-          "senses": [
-            {
-              "id": "be-removed-be-carried",
-              "gloss": "be removed, be carried over",
-              "definition": "To be moved from one place to another.",
-              "evidence": [
-                {
-                  "ref": "Heb.11.5",
-                  "role": "defining",
-                  "note": "“By faith Enoch was removed (ܐܫܬܢܝ) that he should not see death.”"
-                },
-                {
-                  "ref": "Act.7.16",
-                  "note": "The fathers “were carried over to Shechem”."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "peal",
-          "gloss": "be out of one’s mind",
-          "senses": [
-            {
-              "id": "be-out-of-one",
-              "gloss": "be out of one’s mind, be mad",
-              "definition": "To be gone from one’s right mind.",
-              "evidence": [
-                {
-                  "ref": "Act.26.24",
-                  "role": "defining",
-                  "note": "Festus: “Paul, you are out of your mind (ܫܢܝܬ); much learning has turned you to madness”; Paul: “I am not out of my mind” (26:25)."
-                },
-                {
-                  "ref": "Act.26.25"
-                },
-                {
-                  "ref": "Jhn.10.20",
-                  "note": "“He has a demon and is out of his mind.”"
-                },
-                {
-                  "ref": "1Co.14.23",
-                  "note": "“Will they not say that you are mad?”"
-                }
-              ]
-            }
           ]
         }
       ]
@@ -2602,5 +2578,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (שָׁנָה Lev 23:12, 18, 19, 41; שְׁנַיִם 23:13, 17, 18, 19, 20) and Numbers 10 (שְׁתֵּי 10:2; שֵׁנִית 10:6; בַּשָּׁנָה הַשֵּׁנִית בַּחֹדֶשׁ הַשֵּׁנִי 10:11). The task's “שָׁנָה repeat” in these chapters is only BDB's spelling overlap: no verb of the root occurs in Lev 23 or Num 10. Root key שנה, as the corpus keys it. Two older roots in the one spelling: š (year; change: Arabic sana and tasannaha, Ugaritic šnt, Aramaic šattā and šənē) and ṯ (two, second, double, repeat: Arabic ṯny, Ugaritic ṯn and ṯny, Sabaic ṯny, Aramaic tənē and tərēn, Syriac tnā and trēn); the verb is entered as two words, one per root, as erev does. BDB keys: v.ek.aa (change) and v.em.aa (repeat) list the same verb tokens and also the many year tokens spelled שָׁנָה, so each verb's use count is inflated and the two overlap; the verses cited were sorted by reading. v.ek.ab (year) also counts the construct שְׁנֵי “two” by spelling, and xv.az.ab (Aramaic year) counts the Hebrew construct שְׁנַת; only Dan 6:1, 7:1, Ezr 4:24, 5:11, 13, 6:3, 15 are Aramaic year. Psa 77:11 שְׁנוֹת is put under “change” (qal infinitive, as the corpus parses it) with the reading “years” noted. Zero-token cross-references m.dw.an, v.ei.ah, v.ei.ak and v.gk.ad are left out, as is xw.ah.ae (תְּרֵין, no tokens). Left out as another root: שְׁנָה “sleep” (xj.al.ab, Dan 6:19) and Hebrew שֵׁנָה (v.em.af), which are of ישׁן; Syriac ܫܢܐ “tooth” and ܫܢܬܐ “sleep” likewise. Included on the cognates' evidence: Aramaic תְּרֵין with r for n. Moved out on review (2026-11-28): תָּנָה “recount” to its own root תנה (tnh), and scarlet שָׁנִי to שני (xny), as neither is tied to this root by more than cognates or spelling. Biblical Aramaic תִּנְיָן and תִּנְיָנוּת take root תנא, as the Peshitta's do. Peshitta words found through SEDRA roots ܫܢܐ (lexeme 3271), ܫܢܬܐ (3279), ܬܢܐ (3415, 3416) and ܬܪܝܢ (3440); the stems of ܫܢܐ are assigned from the vocalised forms (pael ܫܰܢܺܝ “departed”, ethpaal ܐܶܫܬܰܢܺܝ, peal ܫܢܰܝܬ “you are mad”), not from a Syriac dictionary; Payne Smith not consulted. Segert's page numbers (pp. 202–204) and Biella's (pp. 546–547) and Krahmalkov's (pp. 473–474, 483–484) are from the OCR text layers, page images unchecked. The LXX's δευτερονόμιον for מִשְׁנֵה הַתּוֹרָה (Deu 17:18) is not aligned in MACULA and so not cited. Not consulted: Geʿez (Dillmann, Leslau) for sanat “year”; DULAT. Open questions for review: (1) the two verbs kept as two words by older sound, with each verse sorted by reading (Pro 24:21 and Jer 2:36 under “change”; the LXX reads Jer 2:36 as “repeat”); (2) Aramaic תְּרֵין placed here on cognate evidence; (3) the doctrine items day-for-a-year, year-of-favour (AD 70) and israel-reunited are stated as reasoned conclusions in the user's scheme.\n\nSyriac added 2026-12-01 for Revelation: שנָיָא “madness” (SEDRA lexeme 3272, root 1907 שנא; Rev 18:3). It is a lexeme apart from 3553 שָניָא “mad, ravings” (Luk 24:11)."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (שָׁנָה Lev 23:12, 18, 19, 41; שְׁנַיִם 23:13, 17, 18, 19, 20) and Numbers 10 (שְׁתֵּי 10:2; שֵׁנִית 10:6; בַּשָּׁנָה הַשֵּׁנִית בַּחֹדֶשׁ הַשֵּׁנִי 10:11). The task's “שָׁנָה repeat” in these chapters is only BDB's spelling overlap: no verb of the root occurs in Lev 23 or Num 10. Root key שנה, as the corpus keys it. Two older roots in the one spelling: š (year; change: Arabic sana and tasannaha, Ugaritic šnt, Aramaic šattā and šənē) and ṯ (two, second, double, repeat: Arabic ṯny, Ugaritic ṯn and ṯny, Sabaic ṯny, Aramaic tənē and tərēn, Syriac tnā and trēn); the verb is entered as two words, one per root, as erev does. BDB keys: v.ek.aa (change) and v.em.aa (repeat) list the same verb tokens and also the many year tokens spelled שָׁנָה, so each verb's use count is inflated and the two overlap; the verses cited were sorted by reading. v.ek.ab (year) also counts the construct שְׁנֵי “two” by spelling, and xv.az.ab (Aramaic year) counts the Hebrew construct שְׁנַת; only Dan 6:1, 7:1, Ezr 4:24, 5:11, 13, 6:3, 15 are Aramaic year. Psa 77:11 שְׁנוֹת is put under “change” (qal infinitive, as the corpus parses it) with the reading “years” noted. Zero-token cross-references m.dw.an, v.ei.ah, v.ei.ak and v.gk.ad are left out, as is xw.ah.ae (תְּרֵין, no tokens). Left out as another root: שְׁנָה “sleep” (xj.al.ab, Dan 6:19) and Hebrew שֵׁנָה (v.em.af), which are of ישׁן; Syriac ܫܢܐ “tooth” and ܫܢܬܐ “sleep” likewise. Included on the cognates' evidence: Aramaic תְּרֵין with r for n. Moved out on review (2026-11-28): תָּנָה “recount” to its own root תנה (tnh), and scarlet שָׁנִי to שני (xny), as neither is tied to this root by more than cognates or spelling. Biblical Aramaic תִּנְיָן and תִּנְיָנוּת take root תנא, as the Peshitta's do. Peshitta words found through SEDRA roots ܫܢܐ (lexeme 3271), ܫܢܬܐ (3279), ܬܢܐ (3415, 3416) and ܬܪܝܢ (3440); the stems of ܫܢܐ are assigned from the vocalised forms (pael ܫܰܢܺܝ “departed”, ethpaal ܐܶܫܬܰܢܺܝ, peal ܫܢܰܝܬ “you are mad”), not from a Syriac dictionary; Payne Smith not consulted. Segert's page numbers (pp. 202–204) and Biella's (pp. 546–547) and Krahmalkov's (pp. 473–474, 483–484) are from the OCR text layers, page images unchecked. The LXX's δευτερονόμιον for מִשְׁנֵה הַתּוֹרָה (Deu 17:18) is not aligned in MACULA and so not cited. Not consulted: Geʿez (Dillmann, Leslau) for sanat “year”; DULAT. Open questions for review: (1) the two verbs kept as two words by older sound, with each verse sorted by reading (Pro 24:21 and Jer 2:36 under “change”; the LXX reads Jer 2:36 as “repeat”); (2) Aramaic תְּרֵין placed here on cognate evidence; (3) the doctrine items day-for-a-year, year-of-favour (AD 70) and israel-reunited are stated as reasoned conclusions in the user's scheme.\n\nSyriac added 2026-12-01 for Revelation: שנָיָא “madness” (SEDRA lexeme 3272, root 1907 שנא; Rev 18:3). It is a lexeme apart from 3553 שָניָא “mad, ravings” (Luk 24:11).\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write שְׁנָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

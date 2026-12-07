@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שמע",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "hearing",
     "obedience",
@@ -1364,21 +1364,24 @@
     },
     {
       "lemma": "שְׁמַע",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "hear; (hithpaal) obey",
+      "gloss": "hear; (hithpaal) obey; (ethpeel) be heard; obey",
       "bdb": [
         "xv.aw.aa"
       ],
       "cognate_ids": [
-        "arc-shema",
+        "akk-semu",
         "ar-samia",
-        "akk-semu"
+        "arc-shema"
       ],
       "stems": [
         {
           "stem": "peal",
-          "gloss": "hear",
+          "gloss": "hear; hear, listen",
           "senses": [
             {
               "id": "hear",
@@ -1418,48 +1421,7 @@
                 "hear-sound",
                 "hear-report"
               ]
-            }
-          ]
-        },
-        {
-          "stem": "hithpaal",
-          "gloss": "obey",
-          "senses": [
-            {
-              "id": "obey-arc",
-              "gloss": "obey",
-              "definition": "To make oneself hear, and so obey.",
-              "evidence": [
-                {
-                  "ref": "Dan.7.27",
-                  "role": "defining",
-                  "note": "The kingdom given to the people of the saints of the Most High: “all dominions will serve and obey (יִשְׁתַּמְּעוּן) him”."
-                }
-              ],
-              "kin": [
-                "obey-voice"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שְׁמַע",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "hear; (ethpeel) be heard; obey",
-      "summary": "The Peshitta’s ܫܡܥ, its verb for the Greek ἀκούω: “Hear, Israel” in Jesus’ own mouth (Mrk 12:29), and “hear him” from the cloud (Mat 17:5). Its ethpeel is both “be heard” and “obey”.",
-      "cognate_ids": [
-        "arc-shema",
-        "ar-samia",
-        "akk-semu"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "hear, listen",
-          "senses": [
+            },
             {
               "id": "hear-listen",
               "gloss": "hear, listen",
@@ -1486,6 +1448,27 @@
               ],
               "kin": [
                 "listen",
+                "obey-voice"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpaal",
+          "gloss": "obey",
+          "senses": [
+            {
+              "id": "obey-arc",
+              "gloss": "obey",
+              "definition": "To make oneself hear, and so obey.",
+              "evidence": [
+                {
+                  "ref": "Dan.7.27",
+                  "role": "defining",
+                  "note": "The kingdom given to the people of the saints of the Most High: “all dominions will serve and obey (יִשְׁתַּמְּעוּן) him”."
+                }
+              ],
+              "kin": [
                 "obey-voice"
               ]
             }
@@ -1527,7 +1510,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The Peshitta’s ܫܡܥ, its verb for the Greek ἀκούω: “Hear, Israel” in Jesus’ own mouth (Mrk 12:29), and “hear him” from the cloud (Mat 17:5). Its ethpeel is both “be heard” and “obey”."
     },
     {
       "lemma": "שֶׁמְעָא",
@@ -2112,5 +2096,5 @@
       ]
     }
   ],
-  "note": "Proper names of the root have their own entries in names/: written so far שִׁמְעוֹן (simeon) and אֱלִישָׁמָע (elishama). Still to write: יִשְׁמָעֵאל (v.ed.au), שִׁמְעִי (v.ed.aq), שְׁמַעְיָה(וּ) (v.ed.as), שִׁמְעָא/שִׁמְעָה (v.ed.ah, v.ed.ai), שֶׁמַע n.pr.m (v.ed.ac), שַׁמּוּעַ (v.ed.an), מִשְׁמָע n.pr.m (v.ed.az), שִׁמְעָת (v.ed.ak), יִשְׁמַעְיָה(וּ) (v.ed.aw), שָׁמָע (v.ed.ag), שְׁמָעָה (v.ed.aj). The gentilics יִשְׁמְעֵאלִי (v.ed.av), שִׁמְעִי adj. (v.ed.ar) and שִׁמְעָתִים (v.ed.al) go with their names’ entries; שִׁמְעוֹנִי (v.ed.ap) is on the simeon name entry. שְׁמַע n.pr.loc (v.ed.af, Jos 15:26) is a place and has no name entry. The database lists the same tokens under v.ed.ab and v.ed.ad (and under both, Shimei and the verb’s pausal שָׁמַע), so their counts are spelling matches, not true uses: שֵׁמַע has about 17 real uses and שֶׁמַע only Psa 150:5. The brief’s שֹׁמַע tokens in Num 30 are the verb’s infinitive with suffix (שָׁמְעוֹ). Jer 4:19 שָׁמַעַתְּ is filed under the verb by spelling but analysed under another root by the database; it is plainly qal of שָׁמַע (“you hear, my soul, the sound of the shofar”) and worth checking. Syriac words follow SEDRA root 1888 (lexemes 3243–3249); the aphel “make hear” is in SEDRA’s gloss but no verse was checked for it. Ge'ez is cited from Wiktionary only; Dillmann’s column for ሰምዐ not yet looked up."
+  "note": "Proper names of the root have their own entries in names/: written so far שִׁמְעוֹן (simeon) and אֱלִישָׁמָע (elishama). Still to write: יִשְׁמָעֵאל (v.ed.au), שִׁמְעִי (v.ed.aq), שְׁמַעְיָה(וּ) (v.ed.as), שִׁמְעָא/שִׁמְעָה (v.ed.ah, v.ed.ai), שֶׁמַע n.pr.m (v.ed.ac), שַׁמּוּעַ (v.ed.an), מִשְׁמָע n.pr.m (v.ed.az), שִׁמְעָת (v.ed.ak), יִשְׁמַעְיָה(וּ) (v.ed.aw), שָׁמָע (v.ed.ag), שְׁמָעָה (v.ed.aj). The gentilics יִשְׁמְעֵאלִי (v.ed.av), שִׁמְעִי adj. (v.ed.ar) and שִׁמְעָתִים (v.ed.al) go with their names’ entries; שִׁמְעוֹנִי (v.ed.ap) is on the simeon name entry. שְׁמַע n.pr.loc (v.ed.af, Jos 15:26) is a place and has no name entry. The database lists the same tokens under v.ed.ab and v.ed.ad (and under both, Shimei and the verb’s pausal שָׁמַע), so their counts are spelling matches, not true uses: שֵׁמַע has about 17 real uses and שֶׁמַע only Psa 150:5. The brief’s שֹׁמַע tokens in Num 30 are the verb’s infinitive with suffix (שָׁמְעוֹ). Jer 4:19 שָׁמַעַתְּ is filed under the verb by spelling but analysed under another root by the database; it is plainly qal of שָׁמַע (“you hear, my soul, the sound of the shofar”) and worth checking. Syriac words follow SEDRA root 1888 (lexemes 3243–3249); the aphel “make hear” is in SEDRA’s gloss but no verse was checked for it. Ge'ez is cited from Wiktionary only; Dillmann’s column for ሰምዐ not yet looked up.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write שְׁמַע alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

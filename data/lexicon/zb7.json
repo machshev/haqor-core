@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "זבח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "sacrifice",
     "worship",
@@ -1390,7 +1390,10 @@
     },
     {
       "lemma": "דְּבַח",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "דבח",
       "pos": "verb",
       "gloss": "sacrifice",
@@ -1399,10 +1402,10 @@
       ],
       "cognate_ids": [
         "ar-dhabaha",
-        "uga-dbh",
-        "arc-debach"
+        "arc-debach",
+        "uga-dbh"
       ],
-      "summary": "Biblical Aramaic, once, in Cyrus’s decree; Aramaic ד answers to Hebrew ז from older ḏ.",
+      "summary": "Biblical Aramaic, once, in Cyrus’s decree; Aramaic ד answers to Hebrew ז from older ḏ. The Peshitta’s ܕܒܚ (dbaḥ), where the Greek has θύω, and once (Heb 9:28) with the sins of many as its object: Christ in his own person slaughtered them.",
       "stems": [
         {
           "stem": "peal",
@@ -1421,6 +1424,57 @@
               ],
               "kin": [
                 "sacrifice-to-god"
+              ]
+            },
+            {
+              "id": "sacrifice-the-passover-to",
+              "gloss": "sacrifice (the Passover; to demons); slaughter (sins)",
+              "definition": "Sacrifice the Passover lamb; what the nations sacrifice to demons; and of Christ, who in his own person slaughtered the sins of many.",
+              "evidence": [
+                {
+                  "ref": "Mrk.14.12",
+                  "role": "defining",
+                  "note": "“On the first day of unleavened bread, when the Jews דָּבְחִין the Passover.”"
+                },
+                {
+                  "ref": "1Co.10.20",
+                  "role": "defining",
+                  "note": "What the nations sacrifice, “to demons they sacrifice and not to God” (Deu 32:17)."
+                },
+                {
+                  "ref": "Heb.9.28",
+                  "role": "defining",
+                  "note": "“So also Christ was offered (ܐܬܩܪܒ) once, and in his own person דְּבַח the sins of many”: the Peshitta has the sins themselves slaughtered, where the Greek has “to bear the sins of many”."
+                }
+              ],
+              "kin": [
+                "sacrifice-to-god"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pael",
+          "gloss": "sacrifice",
+          "senses": [
+            {
+              "id": "sacrifice-to-idols-or",
+              "gloss": "sacrifice (to idols, or to men as gods)",
+              "definition": "Offer sacrifice: to the calf in the wilderness, and at Lystra to Paul and Barnabas taken for gods.",
+              "evidence": [
+                {
+                  "ref": "Act.7.41",
+                  "role": "defining",
+                  "note": "“They made a calf in those days and sacrificed sacrifices to idols.”"
+                },
+                {
+                  "ref": "Act.14.13",
+                  "role": "defining",
+                  "note": "The priest of Zeus brought bulls and garlands, wishing to sacrifice."
+                },
+                {
+                  "ref": "Act.14.18"
+                }
               ]
             }
           ]
@@ -1489,77 +1543,6 @@
           ],
           "kin": [
             "altar-of-sacrifice"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "דְּבַח",
-      "lang": "syc",
-      "root": "דבח",
-      "pos": "verb",
-      "gloss": "sacrifice",
-      "summary": "The Peshitta’s ܕܒܚ (dbaḥ), where the Greek has θύω, and once (Heb 9:28) with the sins of many as its object: Christ in his own person slaughtered them.",
-      "cognate_ids": [
-        "ar-dhabaha",
-        "arc-debach"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "sacrifice",
-          "senses": [
-            {
-              "id": "sacrifice-the-passover-to",
-              "gloss": "sacrifice (the Passover; to demons); slaughter (sins)",
-              "definition": "Sacrifice the Passover lamb; what the nations sacrifice to demons; and of Christ, who in his own person slaughtered the sins of many.",
-              "evidence": [
-                {
-                  "ref": "Mrk.14.12",
-                  "role": "defining",
-                  "note": "“On the first day of unleavened bread, when the Jews דָּבְחִין the Passover.”"
-                },
-                {
-                  "ref": "1Co.10.20",
-                  "role": "defining",
-                  "note": "What the nations sacrifice, “to demons they sacrifice and not to God” (Deu 32:17)."
-                },
-                {
-                  "ref": "Heb.9.28",
-                  "role": "defining",
-                  "note": "“So also Christ was offered (ܐܬܩܪܒ) once, and in his own person דְּבַח the sins of many”: the Peshitta has the sins themselves slaughtered, where the Greek has “to bear the sins of many”."
-                }
-              ],
-              "kin": [
-                "sacrifice-to-god"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "pael",
-          "gloss": "sacrifice",
-          "senses": [
-            {
-              "id": "sacrifice-to-idols-or",
-              "gloss": "sacrifice (to idols, or to men as gods)",
-              "definition": "Offer sacrifice: to the calf in the wilderness, and at Lystra to Paul and Barnabas taken for gods.",
-              "evidence": [
-                {
-                  "ref": "Act.7.41",
-                  "role": "defining",
-                  "note": "“They made a calf in those days and sacrificed sacrifices to idols.”"
-                },
-                {
-                  "ref": "Act.14.13",
-                  "role": "defining",
-                  "note": "The priest of Zeus brought bulls and garlands, wishing to sacrifice."
-                },
-                {
-                  "ref": "Act.14.18"
-                }
-              ]
-            }
           ]
         }
       ]
@@ -2198,5 +2181,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (זֶבַח, Lev 23:19, 37) and Numbers 10 (זִבְחֵי שַׁלְמֵיכֶם, Num 10:10). The database keys the root זבח, as here. BDB key g.ae.ac (n.pr.m. Zebah, the Midianite king, Jdg 8:5–21; Psa 83:12) is left unclaimed for a name entry: all 65 of its tokens are also counted under g.ae.ab, so g.ae.ab’s 174 uses include those twelve or so of the name. g.ae.aa also counts seven noun tokens (Lev 17:8; Num 15:8; Isa 57:7; Hos 6:6; Psa 50:5; Ecc 4:17; 2Ch 7:12) and g.ae.ab one verb token (1Ki 8:63). Left out: m.be.af and xm.aa.ah, zero-token cross-references; the name זְבִינָא (Zebina, Ezr 10:43, g.ae.af), which BDB files here but glosses “bought”, from Aramaic זבן “buy” (Jastrow s.v. זְבִינָא, זַבִּינָא), so not this root, and in any case a name. Biblical Aramaic words take the database’s own root keys (דבח; מדבח for the altar). Peshitta: SEDRA root 413 דבח, lexemes 639 (verb), 640 ܕܒܚܐ, 641 ܕܒܚܬܐ, 642 ܕܒܝܚܘܬܐ, 643 ܡܕܒܚܐ, 3482 ܕܒܝܚܐ, with their New Testament verses taken from the database; Payne Smith not read. Segert’s page for the glossary entry (p. 183) is from the running heads of the OCR text; Biella’s pages and the Sabaic forms are from OCR only (heading printed ḎBḤ); Krahmalkov’s from the pdftotext layer; none checked against the page image. Ugaritic mdbḥ rests on the Proto-Semitic root list only (not in Segert’s glossary); DULAT not consulted. Geʿez zabḥa likewise; Dillmann and Leslau not read. Krahmalkov’s ZBḤ III “sacrificial priest” has no Hebrew word to match and is only mentioned. Open questions for review: (1) whether the piel is rightly glossed “sacrifice repeatedly, in number”, since most of its uses are of high places and idols; (2) the doctrine item sacrifice-in-the-kingdom is a judgment call in the user’s prophetic scheme (Isa 56; Isa 19; Zec 14; Ezk 43 read of the millennial age); (3) Psa 106:37 uses qal, 38 piel, of the same act; (4) Pro 17:1 read as feasting meat."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (זֶבַח, Lev 23:19, 37) and Numbers 10 (זִבְחֵי שַׁלְמֵיכֶם, Num 10:10). The database keys the root זבח, as here. BDB key g.ae.ac (n.pr.m. Zebah, the Midianite king, Jdg 8:5–21; Psa 83:12) is left unclaimed for a name entry: all 65 of its tokens are also counted under g.ae.ab, so g.ae.ab’s 174 uses include those twelve or so of the name. g.ae.aa also counts seven noun tokens (Lev 17:8; Num 15:8; Isa 57:7; Hos 6:6; Psa 50:5; Ecc 4:17; 2Ch 7:12) and g.ae.ab one verb token (1Ki 8:63). Left out: m.be.af and xm.aa.ah, zero-token cross-references; the name זְבִינָא (Zebina, Ezr 10:43, g.ae.af), which BDB files here but glosses “bought”, from Aramaic זבן “buy” (Jastrow s.v. זְבִינָא, זַבִּינָא), so not this root, and in any case a name. Biblical Aramaic words take the database’s own root keys (דבח; מדבח for the altar). Peshitta: SEDRA root 413 דבח, lexemes 639 (verb), 640 ܕܒܚܐ, 641 ܕܒܚܬܐ, 642 ܕܒܝܚܘܬܐ, 643 ܡܕܒܚܐ, 3482 ܕܒܝܚܐ, with their New Testament verses taken from the database; Payne Smith not read. Segert’s page for the glossary entry (p. 183) is from the running heads of the OCR text; Biella’s pages and the Sabaic forms are from OCR only (heading printed ḎBḤ); Krahmalkov’s from the pdftotext layer; none checked against the page image. Ugaritic mdbḥ rests on the Proto-Semitic root list only (not in Segert’s glossary); DULAT not consulted. Geʿez zabḥa likewise; Dillmann and Leslau not read. Krahmalkov’s ZBḤ III “sacrificial priest” has no Hebrew word to match and is only mentioned. Open questions for review: (1) whether the piel is rightly glossed “sacrifice repeatedly, in number”, since most of its uses are of high places and idols; (2) the doctrine item sacrifice-in-the-kingdom is a judgment call in the user’s prophetic scheme (Isa 56; Isa 19; Zec 14; Ezk 43 read of the millennial age); (3) Psa 106:37 uses qal, 38 piel, of the same act; (4) Pro 17:1 read as feasting meat.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write דְּבַח alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }

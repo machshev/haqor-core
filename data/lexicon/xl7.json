@@ -3,7 +3,7 @@
   "created": "2026-11-15",
   "root": "שלח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "tags": [
     "sending",
     "mission",
@@ -1470,22 +1470,25 @@
     },
     {
       "lemma": "שְׁלַח",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "verb",
-      "gloss": "send; put out (the hand)",
+      "gloss": "send; put out (the hand); (ethpeel) be sent",
       "bdb": [
         "xv.ar.aa"
       ],
       "cognate_ids": [
-        "uga-shlh",
+        "arc-shelach",
         "phn-shlh",
-        "arc-shelach"
+        "uga-shlh"
       ],
-      "summary": "The Aramaic of Daniel and Ezra, fourteen times: twelve in the peal and two in its passive. It is used as the Hebrew qal: kings send word and letters, God sends his angel, and a man puts out his hand against God's house.",
+      "summary": "The Aramaic of Daniel and Ezra, fourteen times: twelve in the peal and two in its passive. It is used as the Hebrew qal: kings send word and letters, God sends his angel, and a man puts out his hand against God's house. The Peshitta's ܫܠܚ. Its common verb for sending is ܫܕܪ; ܫܠܚ comes eighteen times in the New Testament, most of them of one sent by God or by the ecclesia with a charge: the Father who sent Jesus, Gabriel sent to Mary, the prophets sent to Jerusalem, Barnabas and Saul sent out by the holy spirit.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "send (word, a letter, an angel); put out (the hand)",
+          "gloss": "send (word, a letter, an angel); put out (the hand); send",
           "senses": [
             {
               "id": "send-word-a-letter",
@@ -1549,6 +1552,39 @@
               "kin": [
                 "lay-hand-on"
               ]
+            },
+            {
+              "id": "send-with-a-charge",
+              "gloss": "send (with a charge)",
+              "definition": "As the Hebrew qal: to send someone to speak or act for the sender.",
+              "evidence": [
+                {
+                  "ref": "Luk.4.18",
+                  "role": "defining",
+                  "note": "ܘܫܠܚܢܝ, “and he has sent me to heal the broken-hearted”: Isa 61:1, שְׁלָחַנִי, in the same root."
+                },
+                {
+                  "ref": "Mat.10.40",
+                  "role": "defining",
+                  "note": "“He who receives you receives me, and he who receives me receives him who sent me (ܕܫܠܚܢܝ).”"
+                },
+                {
+                  "ref": "Jhn.5.36",
+                  "note": "“The works that I do bear witness of me, that the Father has sent me.”"
+                },
+                {
+                  "ref": "Mat.23.37",
+                  "note": "“Jerusalem … who stones those who are sent (ܕܫܠܝܚܝܢ) to her.”"
+                },
+                {
+                  "ref": "Rev.1.1",
+                  "note": "The revelation God gave to Jesus Christ, which “he made known, sending (ܫܠܚ) by the hand of his angel to his servant John”: the Hebrew “send by the hand of”."
+                }
+              ],
+              "kin": [
+                "god-sends-man",
+                "send-word"
+              ]
             }
           ]
         },
@@ -1578,8 +1614,42 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "ethpeel",
+          "gloss": "be sent",
+          "senses": [
+            {
+              "id": "be-sent-2",
+              "gloss": "be sent",
+              "definition": "The passive: of an angel sent from God, and of men sent out to preach.",
+              "evidence": [
+                {
+                  "ref": "Luk.1.26",
+                  "role": "defining",
+                  "note": "“In the sixth month the angel Gabriel was sent (ܐܫܬܠܚ) from God to Galilee.” So Luk 1:19, “I was sent to speak with you”."
+                },
+                {
+                  "ref": "Luk.1.19"
+                },
+                {
+                  "ref": "Rom.10.15",
+                  "role": "defining",
+                  "note": "“How shall they preach unless they are sent (ܢܫܬܠܚܘܢ)?”"
+                },
+                {
+                  "ref": "Act.13.4",
+                  "note": "Barnabas and Saul, “being sent out by the holy spirit, went down to Seleucia”."
+                }
+              ],
+              "kin": [
+                "god-sends-man"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "sedra_root": 1873
     },
     {
       "lemma": "שֶׁלַח",
@@ -1923,93 +1993,6 @@
           "kin": [
             "send-forth",
             "shoots"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שְׁלַח",
-      "lang": "syc",
-      "pos": "verb",
-      "sedra_root": 1873,
-      "gloss": "send; (ethpeel) be sent",
-      "cognate_ids": [
-        "uga-shlh",
-        "phn-shlh",
-        "arc-shelach"
-      ],
-      "summary": "The Peshitta's ܫܠܚ. Its common verb for sending is ܫܕܪ; ܫܠܚ comes eighteen times in the New Testament, most of them of one sent by God or by the ecclesia with a charge: the Father who sent Jesus, Gabriel sent to Mary, the prophets sent to Jerusalem, Barnabas and Saul sent out by the holy spirit.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "send",
-          "senses": [
-            {
-              "id": "send-with-a-charge",
-              "gloss": "send (with a charge)",
-              "definition": "As the Hebrew qal: to send someone to speak or act for the sender.",
-              "evidence": [
-                {
-                  "ref": "Luk.4.18",
-                  "role": "defining",
-                  "note": "ܘܫܠܚܢܝ, “and he has sent me to heal the broken-hearted”: Isa 61:1, שְׁלָחַנִי, in the same root."
-                },
-                {
-                  "ref": "Mat.10.40",
-                  "role": "defining",
-                  "note": "“He who receives you receives me, and he who receives me receives him who sent me (ܕܫܠܚܢܝ).”"
-                },
-                {
-                  "ref": "Jhn.5.36",
-                  "note": "“The works that I do bear witness of me, that the Father has sent me.”"
-                },
-                {
-                  "ref": "Mat.23.37",
-                  "note": "“Jerusalem … who stones those who are sent (ܕܫܠܝܚܝܢ) to her.”"
-                },
-                {
-                  "ref": "Rev.1.1",
-                  "note": "The revelation God gave to Jesus Christ, which “he made known, sending (ܫܠܚ) by the hand of his angel to his servant John”: the Hebrew “send by the hand of”."
-                }
-              ],
-              "kin": [
-                "god-sends-man",
-                "send-word"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "ethpeel",
-          "gloss": "be sent",
-          "senses": [
-            {
-              "id": "be-sent-2",
-              "gloss": "be sent",
-              "definition": "The passive: of an angel sent from God, and of men sent out to preach.",
-              "evidence": [
-                {
-                  "ref": "Luk.1.26",
-                  "role": "defining",
-                  "note": "“In the sixth month the angel Gabriel was sent (ܐܫܬܠܚ) from God to Galilee.” So Luk 1:19, “I was sent to speak with you”."
-                },
-                {
-                  "ref": "Luk.1.19"
-                },
-                {
-                  "ref": "Rom.10.15",
-                  "role": "defining",
-                  "note": "“How shall they preach unless they are sent (ܢܫܬܠܚܘܢ)?”"
-                },
-                {
-                  "ref": "Act.13.4",
-                  "note": "Barnabas and Saul, “being sent out by the holy spirit, went down to Seleucia”."
-                }
-              ],
-              "kin": [
-                "god-sends-man"
-              ]
-            }
           ]
         }
       ]
@@ -2535,5 +2518,5 @@
       ]
     }
   ],
-  "note": "Root: the brief's key שלח is kept; no existing entry has it, and BDB's key is the root itself. BDB files שֻׁלְחָן under its own heading (v.dm); it is kept here under “one spelling, one entry”, with Ugaritic ṯlḥn recording that its ש is ṯ where the verb's is š: lexicon-splits should show the split. Token counts in the brief are by spelling: שְׁלַח (arc) really has 14 uses, שֶׁלַח “weapon” 8, מִשְׁלָח 7, מִשְׁלוֹחַ 3, שִׁלֹחַ 2 (Isa 8:6; Neh 3:15), and the name Shelah 9; the rest are the verb's or each other's forms. v.dl.ad (BDB's שֶׁלַח of Neh 3:15) is put with v.dl.ag on שִׁלֹחַ; m.dw.ae is BDB's cross-reference heading for מִשְׁלָח and has no tokens. Names: שֶׁלַח son of Arpachshad (v.dl.ac), מְתוּשֶׁלַח (m.ea.ac, filed by BDB under מת) and שִׁלְחִי (v.dl.ae) have name entries (shelah, methuselah, shilhi). Judah's son שֵׁלָה (Gen 38:5) is spelt with ה and belongs to another root (שלה); he is left out, and so is Shiloh. Aramaic and Syriac שְׁלַח “strip, take off, flay” with שִׁלְחָא “hide” (Peshitta ܫܠܚ, SEDRA root 1874, lexemes 3214–3215: Mat 27:28, 31; Mrk 15:20; Luk 10:30; Act 19:16; 2Co 5:4; Col 3:9; the noun at Col 2:11, 15; Jastrow s.v. שְׁלַח, second meaning, and שֶׁלַח I “hide”) was first left out as another root; the Peshitta verb and noun (sedra_root 1874) were since added as syc words, and on 2026-12-01 given summaries saying their tie to “send” is not shown. They name no cognate; whether to add ar سلخ with {\"ח\": \"ḫ\"} (and so an `origins` split) is for the reviewer. Arabic سَلَخَ “strip off the hide” (Lane p. 1403) shows ḫ behind its ח, against the ḥ of Ugaritic šlḥ and Arabic silāḥ, and no Hebrew word of scripture has the sense (Hebrew uses פָּשַׁט). Adding that cognate would count against the “send” words in lexicon-support. Leads not followed: (1) Ugaritic šlḥ as a noun “sword/weapon” is cited from Wiktionary only; check DULAT (šlḥ II) and the Kirta passage usually cited (KTU 1.14 I 20) and replace the citation. (2) DULAT for šlḥ “send” and ṯlḥn, to replace or join Segert's glossary; Segert pages are from the OCR text with the running heads (pp. 202, 204), PDF not rendered. (3) Akkadian šiltāḫu “arrow” (Oracc armep x000020410) has been connected with שֶׁלַח; it has ḫ and an infixed t and was not recorded. Akkadian šalāḫu “pull out” (Oracc, Neo-Assyrian) may belong with the “strip” root. (4) Old Aramaic and Deir ʿAlla uses of šlḥ, and Sabaic, not checked (nothing found in Biella's OCR text). (5) Later Hebrew שֶׁלַח / בֵּית הַשְּׁלָחִין “irrigation channel, irrigated field” (Jastrow s.v. שֶׁלַח III, who compares Job 5:10 and Neh 3:15) bears on שִׁלֹחַ, on Sng 4:13 and on Job 33:18; 36:12, which some read as “pass over the channel”; the entry keeps “weapon” in Job because the same book's parallel is the pit and death, but the reviewer should look at it. (6) Neh 4:17 אִישׁ שִׁלְחוֹ הַמָּיִם is left as a broken sentence. (7) The Septuagint's ἀπόστολος at 3 Kingdoms 14:6 is in Codex Alexandrinus only (so Abbott-Smith); MACULA's alignment does not have it. (8) MACULA leaves many inflected forms of ἐξαποστέλλω unlemmatised, so its count (161) is low. Peshitta facts are from SEDRA root 1873 (lexemes 3211 ܫܠܚ ×18, 3212 ܫܠܝܚܐ ×86, 3213 ܫܠܝܚܘܬܐ ×5) through the runtime database."
+  "note": "Root: the brief's key שלח is kept; no existing entry has it, and BDB's key is the root itself. BDB files שֻׁלְחָן under its own heading (v.dm); it is kept here under “one spelling, one entry”, with Ugaritic ṯlḥn recording that its ש is ṯ where the verb's is š: lexicon-splits should show the split. Token counts in the brief are by spelling: שְׁלַח (arc) really has 14 uses, שֶׁלַח “weapon” 8, מִשְׁלָח 7, מִשְׁלוֹחַ 3, שִׁלֹחַ 2 (Isa 8:6; Neh 3:15), and the name Shelah 9; the rest are the verb's or each other's forms. v.dl.ad (BDB's שֶׁלַח of Neh 3:15) is put with v.dl.ag on שִׁלֹחַ; m.dw.ae is BDB's cross-reference heading for מִשְׁלָח and has no tokens. Names: שֶׁלַח son of Arpachshad (v.dl.ac), מְתוּשֶׁלַח (m.ea.ac, filed by BDB under מת) and שִׁלְחִי (v.dl.ae) have name entries (shelah, methuselah, shilhi). Judah's son שֵׁלָה (Gen 38:5) is spelt with ה and belongs to another root (שלה); he is left out, and so is Shiloh. Aramaic and Syriac שְׁלַח “strip, take off, flay” with שִׁלְחָא “hide” (Peshitta ܫܠܚ, SEDRA root 1874, lexemes 3214–3215: Mat 27:28, 31; Mrk 15:20; Luk 10:30; Act 19:16; 2Co 5:4; Col 3:9; the noun at Col 2:11, 15; Jastrow s.v. שְׁלַח, second meaning, and שֶׁלַח I “hide”) was first left out as another root; the Peshitta verb and noun (sedra_root 1874) were since added as syc words, and on 2026-12-01 given summaries saying their tie to “send” is not shown. They name no cognate; whether to add ar سلخ with {\"ח\": \"ḫ\"} (and so an `origins` split) is for the reviewer. Arabic سَلَخَ “strip off the hide” (Lane p. 1403) shows ḫ behind its ח, against the ḥ of Ugaritic šlḥ and Arabic silāḥ, and no Hebrew word of scripture has the sense (Hebrew uses פָּשַׁט). Adding that cognate would count against the “send” words in lexicon-support. Leads not followed: (1) Ugaritic šlḥ as a noun “sword/weapon” is cited from Wiktionary only; check DULAT (šlḥ II) and the Kirta passage usually cited (KTU 1.14 I 20) and replace the citation. (2) DULAT for šlḥ “send” and ṯlḥn, to replace or join Segert's glossary; Segert pages are from the OCR text with the running heads (pp. 202, 204), PDF not rendered. (3) Akkadian šiltāḫu “arrow” (Oracc armep x000020410) has been connected with שֶׁלַח; it has ḫ and an infixed t and was not recorded. Akkadian šalāḫu “pull out” (Oracc, Neo-Assyrian) may belong with the “strip” root. (4) Old Aramaic and Deir ʿAlla uses of šlḥ, and Sabaic, not checked (nothing found in Biella's OCR text). (5) Later Hebrew שֶׁלַח / בֵּית הַשְּׁלָחִין “irrigation channel, irrigated field” (Jastrow s.v. שֶׁלַח III, who compares Job 5:10 and Neh 3:15) bears on שִׁלֹחַ, on Sng 4:13 and on Job 33:18; 36:12, which some read as “pass over the channel”; the entry keeps “weapon” in Job because the same book's parallel is the pit and death, but the reviewer should look at it. (6) Neh 4:17 אִישׁ שִׁלְחוֹ הַמָּיִם is left as a broken sentence. (7) The Septuagint's ἀπόστολος at 3 Kingdoms 14:6 is in Codex Alexandrinus only (so Abbott-Smith); MACULA's alignment does not have it. (8) MACULA leaves many inflected forms of ἐξαποστέλλω unlemmatised, so its count (161) is low. Peshitta facts are from SEDRA root 1873 (lexemes 3211 ܫܠܚ ×18, 3212 ܫܠܝܚܐ ×86, 3213 ܫܠܝܚܘܬܐ ×5) through the runtime database.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write שְׁלַח alike, so it is one word with `lang` [\"arc\", \"syc\"]."
 }
