@@ -53,6 +53,24 @@ jobs:
         run: |
           cargo clippy
 
+  lexicon:
+    # Runs on every push, not only when a crate changes: a commit touching
+    # only data/lexicon or src_texts selects no crate below, yet a lexicon
+    # fault refuses every save from the app's Lexicon review page.
+    name: Lexicon checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Cache Cargo build outputs
+        uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: haqor-core-lexicon
+          workspaces: . -> target
+          cache-bin: false
+      - run: cargo test --package haqor-core --lib the_lexicon_checks
+
   changed_crates:
     name: Find changed crates
     runs-on: ubuntu-latest

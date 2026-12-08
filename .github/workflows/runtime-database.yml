@@ -100,6 +100,11 @@ jobs:
           HAQOR_REQUIRE_DATA: "1"
         run: nix develop --command cargo test -p haqor-db-gen --test runtime_db --test name_roots
 
+      - name: Check the lexicon against the runtime database
+        env:
+          HAQOR_REQUIRE_DATA: "1"
+        run: nix develop --command cargo test -p haqor-core --lib the_lexicon_checks
+
       - name: Verify shipping database invariants
         env:
           EXPECTED_CODEC: ${{ inputs.blob-codec }}

@@ -1257,7 +1257,8 @@ fn root_letters(root: &str) -> Vec<String> {
 
 /// Collects every fault with the path to it, so one run reports them all.
 struct Checker<'a> {
-    verses: &'a HashSet<i64>,
+    /// The text's verses, or `None` to leave citations' verses unchecked.
+    verses: Option<&'a HashSet<i64>>,
     sources: HashSet<&'a str>,
     /// The `id`s of the cognates of the entry being checked, with the origin
     /// each goes with, if it names one.
@@ -1307,7 +1308,7 @@ impl Checker<'_> {
             return None;
         };
         let packed = pack_ref(book.into(), chapter.into(), verse.into());
-        if !self.verses.contains(&packed) {
+        if self.verses.is_some_and(|verses| !verses.contains(&packed)) {
             self.fault(at, format_args!("`{reference}` is no verse of the text"));
             return None;
         }
@@ -1844,7 +1845,7 @@ pub fn check_lexicon(
     src_texts: Option<&Path>,
     people: Option<&HashMap<String, (i64, String, String)>>,
 ) -> Result<LexiconSummary> {
-    check_lexicon_with_registered_forms(lexicon, verses, src_texts, people, &HashSet::new())
+    check_lexicon_with_registered_forms(lexicon, Some(verses), src_texts, people, &HashSet::new())
 }
 
 /// Validate against the runtime verses and registered spellings of titles and months.
@@ -1867,7 +1868,7 @@ pub fn check_runtime_lexicon(
     }
     check_lexicon_with_registered_forms(
         lexicon,
-        &verses_of(db)?,
+        Some(&verses_of(db)?),
         Some(src_texts),
         Some(people),
         &forms,
@@ -1876,7 +1877,7 @@ pub fn check_runtime_lexicon(
 
 fn check_lexicon_with_registered_forms(
     lexicon: &Lexicon,
-    verses: &HashSet<i64>,
+    verses: Option<&HashSet<i64>>,
     src_texts: Option<&Path>,
     people: Option<&HashMap<String, (i64, String, String)>>,
     registered_forms: &HashSet<(i64, String)>,
@@ -2897,7 +2898,7 @@ mod tests {
                 let forms = HashSet::from([(entity_id, id.clone())]);
                 let result = check_lexicon_with_registered_forms(
                     &lexicon,
-                    &verses(),
+                    Some(&verses()),
                     None,
                     Some(&records),
                     &forms,
@@ -3120,12 +3121,34 @@ mod tests {
         std::fs::remove_dir_all(&dir).unwrap();
     }
 
-    /// The checked-in lexicon passes its own checks.
+    /// The checked-in lexicon passes every check that needs no database (ids,
+    /// schema, links between entries, sources), so a data-only change cannot
+    /// break the Lexicon review page's saves where `data/haqor.db` is absent.
+    #[test]
+    fn the_lexicon_checks_without_the_database() {
+        let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let lexicon = read_lexicon(&root.join("data").join(LEXICON_DIR)).unwrap();
+        check_lexicon_with_registered_forms(
+            &lexicon,
+            None,
+            Some(&root.join("src_texts")),
+            None,
+            &HashSet::new(),
+        )
+        .unwrap();
+    }
+
+    /// The checked-in lexicon passes its own checks, `db check-lexicon`'s
+    /// whole set, against the runtime database.
     #[test]
     fn the_lexicon_checks() {
         let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
         let database = root.join("data/haqor.db");
         if !database.exists() {
+            assert!(
+                std::env::var_os("HAQOR_REQUIRE_DATA").is_none(),
+                "HAQOR_REQUIRE_DATA is set but data/haqor.db is missing"
+            );
             eprintln!("skipping: data/haqor.db unavailable");
             return;
         }
