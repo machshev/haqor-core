@@ -108,9 +108,13 @@ pub const AFROASIATIC_LANGS: &[&str] = &["egy"];
 /// Biblical Aramaic, and the Syriac of the Peshitta.
 pub const WORD_LANGS: &[&str] = &["arc", "syc"];
 
-/// A word's `lang`: one code, or a list where Biblical Aramaic and the
-/// Peshitta write the word alike and one word serves both texts. Hebrew is
-/// the empty list.
+/// Hebrew's code in a word's `lang` list: only beside another language, where
+/// one word serves the Hebrew text and scripture's Aramaic (כְּתָב in `ktb`).
+/// A Hebrew word alone leaves `lang` out.
+pub const HEBREW: &str = "he";
+
+/// A word's `lang`: one code, or a list where scripture's languages write the
+/// word alike and one word serves each text. Hebrew alone is the empty list.
 fn word_lang<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<String>, D::Error> {
     #[derive(Deserialize)]
     #[serde(untagged)]
@@ -360,9 +364,9 @@ pub struct Origin {
 #[serde(deny_unknown_fields)]
 pub struct Word {
     pub lemma: String,
-    /// `arc` or `syc` for a word of scripture's Aramaic, or both (a list)
-    /// where Biblical Aramaic and the Peshitta spell it alike; empty for
-    /// Hebrew, when absent.
+    /// `arc` or `syc` for a word of scripture's Aramaic, or a list where
+    /// scripture's languages spell it alike (`he` among them for Hebrew);
+    /// empty for Hebrew alone, when absent.
     #[serde(default, deserialize_with = "word_lang")]
     pub lang: Vec<String>,
     /// The word's own root key where its spelling differs from the entry's
@@ -1421,14 +1425,18 @@ impl Checker<'_> {
         if !is_hebrew(&word.lemma) {
             self.fault(at, format_args!("lemma `{}` must be Hebrew", word.lemma));
         }
+        if word.lang == [HEBREW] {
+            self.fault(at, "leave `lang` out for a Hebrew word");
+        }
         for (i, lang) in word.lang.iter().enumerate() {
-            if !WORD_LANGS.contains(&lang.as_str()) {
+            if !WORD_LANGS.contains(&lang.as_str()) && lang != HEBREW {
                 self.fault(at, format_args!("unknown language `{lang}`"));
             } else if word.lang[..i].contains(lang) {
                 self.fault(at, format_args!("language `{lang}` twice"));
             }
         }
-        let aramaic = !word.lang.is_empty();
+        let hebrew = word.lang.is_empty() || word.lang.iter().any(|l| l == HEBREW);
+        let aramaic = word.lang.iter().any(|l| l != HEBREW);
         if let Some(root) = &word.root
             && !is_root(root)
         {
@@ -1455,8 +1463,8 @@ impl Checker<'_> {
         let mut seen = HashSet::new();
         for (i, stem) in word.stems.iter().enumerate() {
             let at = format!("{at}.stems[{i}]");
-            let stems = if aramaic { ARAMAIC_STEMS } else { STEMS };
-            if !stems.contains(&stem.stem.as_str()) {
+            let name = stem.stem.as_str();
+            if !(hebrew && STEMS.contains(&name) || aramaic && ARAMAIC_STEMS.contains(&name)) {
                 self.fault(&at, format_args!("unknown stem `{}`", stem.stem));
             }
             if !seen.insert(stem.stem.as_str()) {
@@ -3344,6 +3352,41 @@ mod tests {
             .collect();
         assert!(langs.contains(&vec!["he".to_owned()]));
         assert!(langs.contains(&vec!["arc".to_owned(), "syc".to_owned()]));
+    }
+
+    #[test]
+    fn a_word_may_be_both_hebrew_and_aramaic() {
+        let both = EREV.replace("\"lang\": \"arc\"", "\"lang\": [\"he\", \"arc\"]");
+        assert_eq!(check(&both).unwrap().words, 3);
+        // Either language's stems: the Aramaic hithpaal, or a Hebrew qal.
+        check(&both.replace("\"hithpaal\"", "\"qal\"")).unwrap();
+        let error = check(&both.replace("\"hithpaal\"", "\"aphel_x\""))
+            .unwrap_err()
+            .to_string();
+        assert!(error.contains("unknown stem `aphel_x`"), "{error}");
+        // Hebrew alone leaves `lang` out.
+        let error = check(&EREV.replace("\"lang\": \"arc\"", "\"lang\": [\"he\"]"))
+            .unwrap_err()
+            .to_string();
+        assert!(
+            error.contains("leave `lang` out for a Hebrew word"),
+            "{error}"
+        );
+        let error = check(&EREV.replace("\"lang\": \"arc\"", "\"lang\": \"he\""))
+            .unwrap_err()
+            .to_string();
+        assert!(
+            error.contains("leave `lang` out for a Hebrew word"),
+            "{error}"
+        );
+        let json: serde_json::Value = serde_json::from_str(&both).unwrap();
+        assert!(
+            json["words"]
+                .as_array()
+                .unwrap()
+                .iter()
+                .any(|w| json_word_langs(w) == ["he", "arc"])
+        );
     }
 
     #[test]

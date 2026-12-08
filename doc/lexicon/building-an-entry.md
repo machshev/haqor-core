@@ -100,7 +100,8 @@ brief's sections:
   `lang` (`arc` Biblical Aramaic, `syc` the Peshitta) and their own `root`
   where the spelling differs (Aramaic דְּהַב under Hebrew זָהָב, אֲתַר under
   אשר). Where Biblical Aramaic and the Peshitta write a word alike it is one
-  word, `lang: ["arc", "syc"]`, not two.
+  word, `lang: ["arc", "syc"]`, not two; so too where the Hebrew and an
+  Aramaic write it alike, `lang: ["he", "arc"]` (כְּתָב in `ktb`).
 - **Check the brief's "filed here by spelling" tokens**: the brief groups
   tokens by spelling, so some belong to another root's verb.
 

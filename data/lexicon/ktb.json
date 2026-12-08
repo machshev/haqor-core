@@ -3,7 +3,7 @@
   "root": "כתב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "tags": [
     "writing",
     "scripture",
@@ -914,26 +914,30 @@
     },
     {
       "lemma": "כְּתָב",
+      "lang": [
+        "he",
+        "arc"
+      ],
       "pos": "noun",
       "gender": "m",
-      "gloss": "a writing, written document, edict; script; register",
+      "gloss": "a writing, written document, edict; script; register; inscription; what is written",
       "bdb": [
-        "k.dn.ab"
+        "k.dn.ab",
+        "xk.aj.ab"
       ],
       "cognate_ids": [
         "ar-kitab",
         "arc-ketava",
         "phn-ktbt"
       ],
-      "summary": "Seventeen times, all in the books of the exile and after (Ezekiel, Esther, Daniel, Ezra, Nehemiah, Chronicles), where the Aramaic of the same books has the same word. It is the thing written: a document, the script it is written in, or a register of names.",
+      "summary": "Seventeen times in the Hebrew, all in the books of the exile and after (Ezekiel, Esther, Daniel, Ezra, Nehemiah, Chronicles), and twelve in the Aramaic of Daniel and Ezra, mostly in the emphatic כְּתָבָא: one word in both. It is the thing written: a document or a written decree, which once signed and sealed stands; the script a people writes in; a register of names; the writing on Belshazzar's wall; and what is written in the book of Moses.",
       "senses": [
         {
           "id": "writing-document",
           "gloss": "a writing, written document, edict",
           "definition": "Something set down in writing: a letter in reply, a written order of the king, which once written and sealed stands.",
           "kin": [
-            "miktav-document",
-            "arc-written-decree"
+            "miktav-document"
           ],
           "evidence": [
             {
@@ -1034,61 +1038,7 @@
               "ref": "Neh.7.64"
             }
           ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "γραφή",
-          "gloss": "a writing; scripture",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "1Ch.28.19, בִּכְתָב → γραφῇ; 2Ch.2.10, בִּכְתָב → γραφῇ; Ezr.2.62, כְתָבָם → γραφὴν; γραφή renders כְּתָב ×6 (Hebrew and Aramaic counted together)"
-            },
-            {
-              "ref": "Jhn.10.35",
-              "role": "defining",
-              "note": "“καὶ οὐ δύναται λυθῆναι ἡ γραφή”: Peshitta “ולָא מֵשכַּח כּתָבָא דּנֵשתּרֵא”."
-            },
-            {
-              "ref": "2Ti.3.16",
-              "role": "defining",
-              "note": "“Πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν”: Peshitta “כֻּל כּתָב דַּברֻוחָא אֵתכּתֵב”."
-            },
-            {
-              "ref": "Luk.24.27",
-              "note": "“διηρμήνευεν αὐτοῖς ἐν πάσαις ταῖς γραφαῖς τὰ περὶ ἑαυτοῦ.”"
-            },
-            {
-              "ref": "Jhn.5.39",
-              "note": "“ἐραυνᾶτε τὰς γραφάς … ἐκεῖναί εἰσιν αἱ μαρτυροῦσαι περὶ ἐμοῦ.”"
-            },
-            {
-              "ref": "Rom.15.4"
-            },
-            {
-              "ref": "Act.17.11"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "כְּתָב",
-      "lang": "arc",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "a writing, inscription; written decree; what is written",
-      "bdb": [
-        "xk.aj.ab"
-      ],
-      "cognate_ids": [
-        "ar-kitab",
-        "arc-ketava",
-        "phn-ktbt"
-      ],
-      "summary": "The Aramaic of Daniel and Ezra, twelve times, mostly in the emphatic כְּתָבָא: the writing on Belshazzar's wall, the decree Darius signed, and what is written in the book of Moses.",
-      "senses": [
+        },
         {
           "id": "arc-inscription",
           "gloss": "a writing, inscription",
@@ -1129,9 +1079,6 @@
           "id": "arc-written-decree",
           "gloss": "written decree",
           "definition": "A royal order put in writing and signed, which then cannot be changed.",
-          "kin": [
-            "writing-document"
-          ],
           "evidence": [
             {
               "ref": "Dan.6.9",
@@ -1163,6 +1110,42 @@
             {
               "ref": "Ezr.7.22",
               "note": "“And salt דִּי־לָא כְתָב”: which is not written, that is, without a set amount."
+            }
+          ]
+        }
+      ],
+      "greek": [
+        {
+          "lemma": "γραφή",
+          "gloss": "a writing; scripture",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "1Ch.28.19, בִּכְתָב → γραφῇ; 2Ch.2.10, בִּכְתָב → γραφῇ; Ezr.2.62, כְתָבָם → γραφὴν; γραφή renders כְּתָב ×6 (Hebrew and Aramaic counted together)"
+            },
+            {
+              "ref": "Jhn.10.35",
+              "role": "defining",
+              "note": "“καὶ οὐ δύναται λυθῆναι ἡ γραφή”: Peshitta “ולָא מֵשכַּח כּתָבָא דּנֵשתּרֵא”."
+            },
+            {
+              "ref": "2Ti.3.16",
+              "role": "defining",
+              "note": "“Πᾶσα γραφὴ θεόπνευστος καὶ ὠφέλιμος πρὸς διδασκαλίαν”: Peshitta “כֻּל כּתָב דַּברֻוחָא אֵתכּתֵב”."
+            },
+            {
+              "ref": "Luk.24.27",
+              "note": "“διηρμήνευεν αὐτοῖς ἐν πάσαις ταῖς γραφαῖς τὰ περὶ ἑαυτοῦ.”"
+            },
+            {
+              "ref": "Jhn.5.39",
+              "note": "“ἐραυνᾶτε τὰς γραφάς … ἐκεῖναί εἰσιν αἱ μαρτυροῦσαι περὶ ἐμοῦ.”"
+            },
+            {
+              "ref": "Rom.15.4"
+            },
+            {
+              "ref": "Act.17.11"
             }
           ]
         }
@@ -2127,5 +2110,5 @@
       ]
     }
   ],
-  "note": "Root: כתב, the brief's key, which is the words' own root; no other entry has it. Counts: BDB's k.dn.aa gathers 1261 tokens, but 1040 of them are the word לוֹ, filed there by spelling (the brief's “(no stem)” group); the verb itself is 202 qal, 17 niphal and 2 piel tokens. Hos 8:12 (אֶכְתָּב־) is not in the brief's qal list but is the verb. Est 8:8 כְתָב and Ezr 7:22 כְתָב are counted under both k.dn.ab and xk.aj.ab: the first is Hebrew, the second Aramaic. Exo 34:27, Jer 30:2 and Ezk 24:2 (כְּתָב־ imperative) are counted under the noun k.dn.ab by spelling but are the verb. Left out: כִּתִּי / כִּתִּים (k.dn.ae), a people (Gen 10:4), filed under כתב by alphabet only and no word of this root (Phoenician kt, kty, Kition); m.by.am is a zero-token cross-reference. No personal name is formed from the root. Peshitta words entered after the first draft: כתבונא “little book” (SEDRA 1602; Rev 10:2 and following, added 2026-12-01), כתבתא “handwriting” (1603; 1Co 16:21; 2Th 3:17), מכתבנותא “enrolment” (1604; Luk 2:2) and כתיבתא “inscription, letters” (3491; Luk 20:24; Heb 5:12; Rev 21:12). Leads not followed: Ugaritic ktb (“write”; listed in Anderson and Moser SEM000193 as UGC002391, but not in Segert's glossary, and DULAT not seen); Geʿez kätäbä / kǝtab (Leslau 1987 and Dillmann not seen; kǝtab may be a loan from Arabic); Sabaic (Biella's scan not searchable for the root); Old and Imperial Aramaic ktb in inscriptions (DEAPS, CAL not consulted); Oracc gives no Akkadian ktb. Krahmalkov's pages were read from the scan's extracted text only: check pp. 244–245 and 281 against the PDF. Open question: whether “write” goes back to pricking or stitching (ar-kutba, recorded as possible and named on no word).\n\nSyriac added 2026-12-01 for Revelation: כּתָֿבֻֿונָא “little book” (SEDRA lexeme 1602, root 938 כתב; Rev 10:10, 10:2, 10:8, 10:9).\n\nReview 2026-12-01: SEDRA lexeme ids moved here from the summaries: the verb כְּתַב is 1600, כְּתָבָא 1601. Open: the lemma כּתִֿיבָֿא (3491) is spelled without the ת of the form in Luk 20:24 (כּתִֿיבָֿתָֿא) and of the note's own spelling כתיבתא; check SEDRA's lemma before changing it. The four small Syriac nouns were given kin senses (enrolment → record-enrol, register; inscription → arc-inscription, miktav-writing; handwriting → miktav-writing), so the root's cognates no longer count against them.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write כְּתַב alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "Root: כתב, the brief's key, which is the words' own root; no other entry has it. Counts: BDB's k.dn.aa gathers 1261 tokens, but 1040 of them are the word לוֹ, filed there by spelling (the brief's “(no stem)” group); the verb itself is 202 qal, 17 niphal and 2 piel tokens. Hos 8:12 (אֶכְתָּב־) is not in the brief's qal list but is the verb. Est 8:8 כְתָב and Ezr 7:22 כְתָב are counted under both k.dn.ab and xk.aj.ab: the first is Hebrew, the second Aramaic. Exo 34:27, Jer 30:2 and Ezk 24:2 (כְּתָב־ imperative) are counted under the noun k.dn.ab by spelling but are the verb. Left out: כִּתִּי / כִּתִּים (k.dn.ae), a people (Gen 10:4), filed under כתב by alphabet only and no word of this root (Phoenician kt, kty, Kition); m.by.am is a zero-token cross-reference. No personal name is formed from the root. Peshitta words entered after the first draft: כתבונא “little book” (SEDRA 1602; Rev 10:2 and following, added 2026-12-01), כתבתא “handwriting” (1603; 1Co 16:21; 2Th 3:17), מכתבנותא “enrolment” (1604; Luk 2:2) and כתיבתא “inscription, letters” (3491; Luk 20:24; Heb 5:12; Rev 21:12). Leads not followed: Ugaritic ktb (“write”; listed in Anderson and Moser SEM000193 as UGC002391, but not in Segert's glossary, and DULAT not seen); Geʿez kätäbä / kǝtab (Leslau 1987 and Dillmann not seen; kǝtab may be a loan from Arabic); Sabaic (Biella's scan not searchable for the root); Old and Imperial Aramaic ktb in inscriptions (DEAPS, CAL not consulted); Oracc gives no Akkadian ktb. Krahmalkov's pages were read from the scan's extracted text only: check pp. 244–245 and 281 against the PDF. Open question: whether “write” goes back to pricking or stitching (ar-kutba, recorded as possible and named on no word).\n\nSyriac added 2026-12-01 for Revelation: כּתָֿבֻֿונָא “little book” (SEDRA lexeme 1602, root 938 כתב; Rev 10:10, 10:2, 10:8, 10:9).\n\nReview 2026-12-01: SEDRA lexeme ids moved here from the summaries: the verb כְּתַב is 1600, כְּתָבָא 1601. Open: the lemma כּתִֿיבָֿא (3491) is spelled without the ת of the form in Luk 20:24 (כּתִֿיבָֿתָֿא) and of the note's own spelling כתיבתא; check SEDRA's lemma before changing it. The four small Syriac nouns were given kin senses (enrolment → record-enrol, register; inscription → arc-inscription, miktav-writing; handwriting → miktav-writing), so the root's cognates no longer count against them.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write כְּתַב alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nHebrew and Aramaic (2026-12-08): the Hebrew כְּתָב (k.dn.ab) and the Aramaic כְּתָב (xk.aj.ab) are written alike, so they are one word with `lang` [\"he\", \"arc\"]; its senses keep both texts' verses side by side, and the kin link between the Hebrew written document and the Aramaic written decree is dropped, since they are one word now."
 }
