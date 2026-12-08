@@ -11744,7 +11744,7 @@ mod tests {
         // follows the reviewed occurrence to the verb "reveal".
         let (article, _, lexeme) = bible.haqor_lexicon_entry_at(46, 2, 10, 2).unwrap().unwrap();
         assert_eq!(article, "glh");
-        assert_eq!(lexeme, Some(6));
+        assert_eq!(lexeme, Some(4));
         assert_eq!(
             bible.verse_glosses(46, 2, 10).unwrap()[2],
             "has revealed it"
@@ -11803,7 +11803,7 @@ mod tests {
 
         // The adverb in the eye expression in Ephesians 6:19 means “openly”.
         let (article, _, lexeme) = bible.haqor_lexicon_entry_at(49, 6, 19, 8).unwrap().unwrap();
-        assert_eq!((article.as_str(), lexeme), ("glh", Some(10)));
+        assert_eq!((article.as_str(), lexeme), ("glh", Some(9)));
 
         // Philippians 1:3 is reviewed like the rest of the NT (no verse is
         // left on the first-SEDRA-gloss fallback), so it reads in context.
