@@ -3,7 +3,7 @@
   "root": "גממ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "tags": [
     "grammar",
     "particle",
@@ -1055,7 +1055,9 @@
       ],
       "cognate_ids": [
         "ar-jamma",
-        "ar-jamm"
+        "ar-jamm",
+        "ar-jumma",
+        "ar-majamm"
       ],
       "pos": "noun",
       "gender": "f",
@@ -1148,6 +1150,38 @@
           "note": "jamman \"abundantly, much, greatly\"; \"Adverbial accusative of جَمّ (jamm, 'gathered, bunched')\"."
         }
       ]
+    },
+    {
+      "id": "ar-jumma",
+      "lang": "ar",
+      "form": "جُمَّةٌ",
+      "translit": "jumma",
+      "gloss": "the collective mass of the hair of the head; (of a plant) a tuft, a bud",
+      "relation": "possible",
+      "note": "A feminine noun of the root naming a thing gathered into one mass: the lexicographers define it as مُجْتَمَعُ شَعْرِ الرَّأْسِ, \"the collected mass of the hair of the head\". It is the nearest Arabic word in sense and shape to מְגַמָּה, and if the two are related, מְגַמַּת פְּנֵיהֶם (Hab 1:9) is \"the mass of their faces\", the whole host set forward together. The link rests on the root alone.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 449, جُمَّةٌ (n6221)",
+          "note": "\"The collective mass of the hair of the head, or the head of hair, (مُجْتَمَعَ شَعْرِ الرَّأْسِ …)\"; \"accord. to IDrd, much hair\"."
+        }
+      ]
+    },
+    {
+      "id": "ar-majamm",
+      "lang": "ar",
+      "form": "مَجَمٌّ",
+      "translit": "majamm",
+      "gloss": "a place where water collects and remains; (figuratively) the breast, where knowledge is gathered",
+      "relation": "possible",
+      "note": "A noun of place with the prefix m-, formed like מְגַמָּה: the place where water gathers, and by figure the breast, \"because it is the place in which are collected the knowledge &c. that it retains\". It shows the root making an m-noun of gathering, not that מְגַמָּה meant the same.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 450, مَجَمٌّ (n6238)",
+          "note": "\"A place where water remains: or to which it reaches, and where it ends\"; \"The breast, or bosom, or mind … because it is the place in which are collected the knowledge &c. that it retains\"."
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -1219,5 +1253,5 @@
       ]
     }
   ],
-  "note": "Root: keyed גממ, the database's key for these words (BDB section c.ck), and not by the particle's own consonants גמ as the other particle entries are (אַךְ, כִּי, אִם). The reason is that here the key is not an alphabetical accident: the lexical tradition derives the particle from a root גמם \"be many, mass\", scripture has a noun of that root with doubled מ filed with it (מְגַמָּה, Hab 1:9), and Arabic has the verb (jamma). No existing entry has root גממ or גמ. The derivation is still only likely: no verb גמם occurs in scripture, the particle never takes a suffix that would show a doubled מ, and מְגַמָּה is a single use of uncertain sense, so both Arabic cognates are 'possible' and the summary says so; מְגַמָּה's lexicon-support balance is negative because the one certain cognate (Moabite gm) is named on the particle only. Open: בְּשַׁגַּם (Gen 6:3) is read here as בְּ + שֶׁ + גַּם \"in that he also\"; the other reading, the infinitive of שׁגג \"in their erring\", would take the verse out of this entry (it then also leaves the mortality doctrine). If the reviewer prefers the particle keyed by its own consonants (root גמ), מְגַמָּה would then need its own entry or a word-level root. BDB keys c.cg.ab and m.aj.al are cross-references with no tokens and are not claimed. Aramaic: scripture's Aramaic and the Peshitta have no גַּם; their word is אַף / ܐܦ (Dan 6:23; BDB a.ex.aa Hebrew, xa.be.aa Aramaic), which belongs to its own entry and is recorded here only as a parallel under usage. Jastrow's גַּם in the Talmud is the Hebrew particle discussed as a term of exegesis, not an Aramaic word, and is not cited. Senses are illustrative, not exhaustive (769 tokens), and many verses can be read under two senses (\"also\" or \"even\": Psa 139:10; \"I myself\" or \"I in turn\": Gen 20:6, Ezk 5:8); the dividing line between gam-self and gam-in-turn in particular is for the reviewer. Verses left unused because their reading is disputed: Psa 37:25 (גַּם־זָקַנְתִּי, \"and now am old\"), Isa 43:13 (גַּם־מִיּוֹם), Pro 17:26, Sng 8:1, Jer 13:23, Jer 31:36–37 and 33:26 (גַּם opening an apodosis, \"then also\": a use worth a sense of its own if the reviewer wants it). Isa 66:21 \"of them also\" is cited only for the particle; whether \"them\" is the nations or the brothers they bring is left open, so it is not used under gentiles-in-israel. Psalms, Joel and Malachi are cited by Hebrew verse numbers. Greek: MACULA's alignment has no Greek for גַּם at Gen 15:14 (the Septuagint has δέ) or Jol 3:2 (a bare καί), so Acts 7:7 and 2:18 are cited as the New Testament's own renderings; καίγε ×5 in the alignment is the same καί γε written as one word. Leads not followed: Samalian gm \"also\" in the Hadad and Panamuwa inscriptions (KAI 214, 215), not verified in any source to hand; Ugaritic gm \"aloud\" is g \"voice\" + adverbial -m (Segert §55, citing KTU 1.6 III 22) and is not this word; Krahmalkov's Neo-Punic GM (KAI 161, p. 140) is of unknown meaning; Biella has no Sabaean gm(m) of this sense (her ĠMM \"clouds\" is another root); Phoenician and Ugaritic use ʾp for \"also\", which belongs with אַף. Also not followed: later Hebrew גמם \"cut level, lop\" (Mishnah Shebi'it 4:5), which matches Arabic أَجَمُّ \"hornless\" (Lane p. 450) and may be the same root in another sense or a second root; it is not in scripture. Not consulted: CAD, DULAT, Leslau (Ge'ez gəmmā?), Hoftijzer–Jongeling for epigraphic gm."
+  "note": "Root: keyed גממ, the database's key for these words (BDB section c.ck), and not by the particle's own consonants גמ as the other particle entries are (אַךְ, כִּי, אִם). The reason is that here the key is not an alphabetical accident: the lexical tradition derives the particle from a root גמם \"be many, mass\", scripture has a noun of that root with doubled מ filed with it (מְגַמָּה, Hab 1:9), and Arabic has the verb (jamma). No existing entry has root גממ or גמ. The derivation is still only likely: no verb גמם occurs in scripture, the particle never takes a suffix that would show a doubled מ, and מְגַמָּה is a single use of uncertain sense, so all four Arabic cognates are 'possible' (jumma \"mass of hair\" and majamm \"place where water collects\" are named on מְגַמָּה only, for their sense and m-noun shape) and the summary says so; מְגַמָּה's lexicon-support balance is negative because the one certain cognate (Moabite gm) is named on the particle only. Open: בְּשַׁגַּם (Gen 6:3) is read here as בְּ + שֶׁ + גַּם \"in that he also\"; the other reading, the infinitive of שׁגג \"in their erring\", would take the verse out of this entry (it then also leaves the mortality doctrine). If the reviewer prefers the particle keyed by its own consonants (root גמ), מְגַמָּה would then need its own entry or a word-level root. BDB keys c.cg.ab and m.aj.al are cross-references with no tokens and are not claimed. Aramaic: scripture's Aramaic and the Peshitta have no גַּם; their word is אַף / ܐܦ (Dan 6:23; BDB a.ex.aa Hebrew, xa.be.aa Aramaic), which belongs to its own entry and is recorded here only as a parallel under usage. Jastrow's גַּם in the Talmud is the Hebrew particle discussed as a term of exegesis, not an Aramaic word, and is not cited. Senses are illustrative, not exhaustive (769 tokens), and many verses can be read under two senses (\"also\" or \"even\": Psa 139:10; \"I myself\" or \"I in turn\": Gen 20:6, Ezk 5:8); the dividing line between gam-self and gam-in-turn in particular is for the reviewer. Verses left unused because their reading is disputed: Psa 37:25 (גַּם־זָקַנְתִּי, \"and now am old\"), Isa 43:13 (גַּם־מִיּוֹם), Pro 17:26, Sng 8:1, Jer 13:23, Jer 31:36–37 and 33:26 (גַּם opening an apodosis, \"then also\": a use worth a sense of its own if the reviewer wants it). Isa 66:21 \"of them also\" is cited only for the particle; whether \"them\" is the nations or the brothers they bring is left open, so it is not used under gentiles-in-israel. Psalms, Joel and Malachi are cited by Hebrew verse numbers. Greek: MACULA's alignment has no Greek for גַּם at Gen 15:14 (the Septuagint has δέ) or Jol 3:2 (a bare καί), so Acts 7:7 and 2:18 are cited as the New Testament's own renderings; καίγε ×5 in the alignment is the same καί γε written as one word. Leads not followed: Samalian gm \"also\" in the Hadad and Panamuwa inscriptions (KAI 214, 215), not verified in any source to hand; Ugaritic gm \"aloud\" is g \"voice\" + adverbial -m (Segert §55, citing KTU 1.6 III 22) and is not this word; Krahmalkov's Neo-Punic GM (KAI 161, p. 140) is of unknown meaning; Biella has no Sabaean gm(m) of this sense (her ĠMM \"clouds\" is another root); Phoenician and Ugaritic use ʾp for \"also\", which belongs with אַף. Also not followed: later Hebrew גמם \"cut level, lop\" (Mishnah Shebi'it 4:5), which matches Arabic أَجَمُّ \"hornless\" (Lane p. 450) and may be the same root in another sense or a second root; it is not in scripture. Not consulted: CAD, DULAT, Leslau (Ge'ez gəmmā?), Hoftijzer–Jongeling for epigraphic gm."
 }
