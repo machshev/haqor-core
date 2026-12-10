@@ -2185,17 +2185,30 @@ fn same_root(a: &str, b: &str) -> bool {
 /// words it is prefixed to (`word_proclitic`). `schema` prefixes the runtime
 /// database's tables (`"data."` through a `Bible`, `""` opened directly).
 pub fn bdb_tokens(db: &Connection, schema: &str, key: &str, root: &str) -> rusqlite::Result<usize> {
-    const NT_START: i64 = 40 << 16;
+    bdb_tokens_in(db, schema, key, root, 0..NT_START)
+}
+
+/// The packed first verse of the New Testament, where Hebrew uses end.
+const NT_START: i64 = 40 << 16;
+
+/// [`bdb_tokens`] counted over the packed verses `refs` only.
+fn bdb_tokens_in(
+    db: &Connection,
+    schema: &str,
+    key: &str,
+    root: &str,
+    refs: std::ops::Range<i64>,
+) -> rusqlite::Result<usize> {
     let mut stmt = db.prepare_cached(&format!(
         "SELECT coalesce(i.root, ''), coalesce(c.part_of_speech = 'Verb', 0), count(*) \
          FROM {schema}surface_entry se \
          JOIN {schema}word w ON w.surface_id = se.surface_id \
          LEFT JOIN {schema}word_info i ON i.info_id = w.info_id \
          LEFT JOIN {schema}morph_cell c ON c.cell_id = i.cell_id \
-         WHERE se.key = ?1 AND w.ref < ?2 GROUP BY 1, 2"
+         WHERE se.key = ?1 AND w.ref >= ?2 AND w.ref < ?3 GROUP BY 1, 2"
     ))?;
     let rows: Vec<(String, bool, usize)> = stmt
-        .query_map(rusqlite::params![key, NT_START], |r| {
+        .query_map(rusqlite::params![key, refs.start, refs.end], |r| {
             Ok((r.get(0)?, r.get(1)?, r.get::<_, i64>(2)? as usize))
         })?
         .collect::<rusqlite::Result<_>>()?;
@@ -2224,9 +2237,11 @@ pub fn bdb_tokens(db: &Connection, schema: &str, key: &str, root: &str) -> rusql
     )?;
     if has_proclitics {
         let mut stmt = db.prepare_cached(&format!(
-            "SELECT count(*) FROM {schema}word_proclitic WHERE key = ?1 AND ref < ?2"
+            "SELECT count(*) FROM {schema}word_proclitic WHERE key = ?1 AND ref >= ?2 AND ref < ?3"
         ))?;
-        total += stmt.query_row(rusqlite::params![key, NT_START], |r| r.get::<_, i64>(0))? as usize;
+        total += stmt.query_row(rusqlite::params![key, refs.start, refs.end], |r| {
+            r.get::<_, i64>(0)
+        })? as usize;
     }
     Ok(total)
 }
@@ -2687,7 +2702,30 @@ pub fn entry_uses(bible: &crate::bible::Bible, json: &str) -> usize {
     uses_in(bible.conn(), "data.", json)
 }
 
+/// Whether the entry written as `json` bears on chapter `chapter` of Haqor's
+/// book `book`: its words (for a name entry, the name) are used there, as
+/// [`entry_uses`] counts them, or it cites a verse of it. The review page
+/// filters by it, to review the entries met in the chapter being read.
+pub fn entry_in_chapter(bible: &crate::bible::Bible, json: &str, book: u8, chapter: u8) -> bool {
+    in_chapter(bible.conn(), "data.", json, book, chapter)
+}
+
+fn in_chapter(db: &Connection, schema: &str, json: &str, book: u8, chapter: u8) -> bool {
+    let cited = references_in(json)
+        .iter()
+        .any(|(_, (b, c, _))| *b == book && *c == chapter);
+    cited || {
+        let start = pack_ref(book.into(), chapter.into(), 0);
+        uses_over(db, schema, json, start..start + 256) > 0
+    }
+}
+
 fn uses_in(db: &Connection, schema: &str, json: &str) -> usize {
+    uses_over(db, schema, json, 0..NT_START)
+}
+
+/// The tokens of the entry's `bdb` keys over the packed verses `refs`.
+fn uses_over(db: &Connection, schema: &str, json: &str, refs: std::ops::Range<i64>) -> usize {
     // Only the keys are read, so an entry that fails the full schema still
     // counts.
     #[derive(Deserialize)]
@@ -2709,7 +2747,8 @@ fn uses_in(db: &Connection, schema: &str, json: &str) -> usize {
     let Ok(keys) = serde_json::from_str::<Keys>(json) else {
         return 0;
     };
-    let count = |key: &str, root: &str| bdb_tokens(db, schema, key, root).unwrap_or(0);
+    let count =
+        |key: &str, root: &str| bdb_tokens_in(db, schema, key, root, refs.clone()).unwrap_or(0);
     let own: usize = keys.bdb.iter().map(|key| count(key, &keys.root)).sum();
     let words: usize = keys
         .words
@@ -2756,6 +2795,35 @@ mod tests {
             0
         );
         assert_eq!(uses_in(&db, "", "not json"), 0);
+    }
+
+    #[test]
+    fn entry_in_chapter_by_use_or_citation() {
+        let db = Connection::open_in_memory().unwrap();
+        db.execute_batch(
+            "CREATE TABLE surface_entry (surface_id INTEGER, key TEXT);
+             CREATE TABLE word (surface_id INTEGER, ref INTEGER, info_id INTEGER);
+             CREATE TABLE word_info (info_id INTEGER, root TEXT, cell_id INTEGER);
+             CREATE TABLE morph_cell (cell_id INTEGER, part_of_speech TEXT);
+             CREATE TABLE lexicon_entry (key TEXT, root TEXT, pos TEXT);
+             INSERT INTO surface_entry VALUES (1, 'a.aa'), (2, 'n.aa');",
+        )
+        .unwrap();
+        // `a.aa` in Genesis 2:7; `n.aa` in Genesis 3:1.
+        db.execute(
+            "INSERT INTO word VALUES (1, ?1, NULL), (2, ?2, NULL)",
+            [pack_ref(1, 2, 7), pack_ref(1, 3, 1)],
+        )
+        .unwrap();
+        let root = r#"{"id": "r", "root": "אמר", "words": [{"lemma": "x", "bdb": ["a.aa"]}]}"#;
+        assert!(in_chapter(&db, "", root, 1, 2));
+        assert!(!in_chapter(&db, "", root, 1, 3));
+        let name = r#"{"id": "n", "root": "אמר", "bdb": ["n.aa"], "people": []}"#;
+        assert!(in_chapter(&db, "", name, 1, 3));
+        // Cited only: Romans 1:20, which no `bdb` key counts.
+        let cited = r#"{"id": "c", "root": "q", "words": [], "x": {"ref": "Rom.1.20"}}"#;
+        assert!(in_chapter(&db, "", cited, 45, 1));
+        assert!(!in_chapter(&db, "", cited, 45, 2));
     }
 
     fn verses() -> HashSet<i64> {
