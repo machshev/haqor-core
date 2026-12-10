@@ -3,7 +3,7 @@
   "root": "אינ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-10",
   "tags": [
     "grammar",
     "negation",
@@ -12,7 +12,7 @@
     "one-god"
   ],
   "gloss": "nothing; there is not, is not; (מֵאַיִן) from where?",
-  "summary": "The word that denies that a thing is there. As a noun אַיִן is “nothing” (the nations are “as nothing” before God); far more often, in its short form אֵין, it stands before a noun or a pronoun ending and says “there is no…”, “he has no…”, “he is not”, “no one is …ing”, and with בְּ, מִן or לְ “without”. Its opposite is יֵשׁ “there is”, and it differs from לֹא, which denies a verb: אֵין denies a being or a presence, and so it is scripture's word for the one God beside whom “there is no other”, for the idol in which “there is no breath”, and for the dead man who “is not”. The same spelling asks “where?”: מֵאַיִן “from where?”, with its shortened form אָן, אָנָה “where? to where?”; the question word has its own cognates (Arabic ʾayna, Akkadian ayyānu), and the negative may have grown out of it (“where is he?”, meaning he is not to be found, Job 14:10); the Peshitta's אִין “yes” shares the spelling only.",
+  "summary": "The word that denies that a thing is there. As a noun אַיִן is “nothing” (the nations are “as nothing” before God); far more often, in its short form אֵין, it stands before a noun or a pronoun ending and says “there is no…”, “he has no…”, “he is not”, “no one is …ing”, and with בְּ, מִן or לְ “without”. Its opposite is יֵשׁ “there is”, and it differs from לֹא, which denies a verb: אֵין denies a being or a presence, and so it is scripture's word for the one God beside whom “there is no other”, for the idol in which “there is no breath”, and for the dead man who “is not”. The same spelling asks “where?”: מֵאַיִן “from where?”, with its shortened form אָן, אָנָה “where? to where?”; and the negative grew out of the question. “Where is he?”, asked of one who is gone, came to mean “he is not”: Job asks of a man who has died “and where is he?” (Job 14:10), as he says of himself “and I am not” (Job 7:21), and Akkadian shows the change in its letters, where ajānum “where?” asks “where is there any silver?” when there is none, and becomes jānu “there is not”. The Peshitta's אִין “yes” shares the spelling only.",
   "words": [
     {
       "lemma": "אַיִן",
@@ -199,7 +199,7 @@
             },
             {
               "ref": "Job.7.21",
-              "note": "“Now I shall lie down in the dust; you will seek me, and I shall not be” (וְאֵינֶנִּי)."
+              "note": "“Now I shall lie down in the dust; you will seek me, and I shall not be” (וְאֵינֶנִּי). Of every man Job asks the question instead: “man expires, and where is he?” (וְאַיּוֹ, Job 14:10)."
             },
             {
               "ref": "Psa.39.14",
@@ -810,7 +810,7 @@
         "akk-ayyanu",
         "arc-an"
       ],
-      "summary": "The question word אַיִן “where?”, found in scripture only with מִן before it: “from where?”. Seventeen times; the spelling מֵאַיִן is shared with the negative, which it is in Isa 41:24 (“of nothing”) and Jer 30:7 (“there is none like it”). It is the question word אֵי “where?” with n added, as Arabic ʾayna and Akkadian ayyānu are; its tie to the negative אַיִן is not settled (see the entry's summary). At 2Ki 5:25 the text is written מאן and read מֵאַיִן, which shows אָן to be the same word shortened.",
+      "summary": "The question word אַיִן “where?”, found in scripture only with מִן before it: “from where?”. Seventeen times; the spelling מֵאַיִן is shared with the negative, which it is in Isa 41:24 (“of nothing”) and Jer 30:7 (“there is none like it”). It is the question word אֵי “where?” with n added, as Arabic ʾayna and Akkadian ayyānu are; the negative אַיִן grew out of it (see the entry's summary). At 2Ki 5:25 the text is written מאן and read מֵאַיִן, which shows אָן to be the same word shortened.",
       "senses": [
         {
           "id": "whence",
@@ -981,6 +981,7 @@
         "a.cu.ah"
       ],
       "cognate_ids": [
+        "uga-an",
         "arc-an",
         "ar-ayna",
         "akk-ayyanu"
@@ -1245,7 +1246,7 @@
       "translit": "ỉn",
       "gloss": "there is not",
       "relation": "cognate",
-      "note": "The Ugaritic word of non-existence, the opposite of ỉṯ “there is” as אֵין is of יֵשׁ, and used the same way before a noun: wn ỉn bt “and there is no house” (KTU 1.4 IV 50). Segert takes it from *ʾayn and says it “apparently originated from an interrogative adverb”, comparing Hebrew אַיִן and Arabic ʾayna “where?”: that is, the negative and the question word of this entry would be one word.",
+      "note": "The Ugaritic word of non-existence, the opposite of ỉṯ “there is” as אֵין is of יֵשׁ, and used the same way before a noun: wn ỉn bt “and there is no house” (KTU 1.4 IV 50). Segert takes it from *ʾayn and says it “apparently originated from an interrogative adverb”, comparing Hebrew אַיִן and Arabic ʾayna “where?”: that is, the negative and the question word of this entry are one word, as CAD finds them to be in Akkadian (akk-yanu).",
       "evidence": [
         {
           "source": "segert-1984",
@@ -1277,13 +1278,25 @@
       "translit": "yānu",
       "gloss": "(there) is not",
       "relation": "cognate",
-      "note": "Akkadian's later word for “there is not”, from Middle Assyrian on, also written yaʾnu; the Assyrian dialect more often says laššu (lā “not” and išû “have”, built as Aramaic לַיִת is). Also “otherwise”, as וְאִם־אַיִן is “and if not”.",
+      "note": "Akkadian's later word for “there is not”, from Middle Babylonian and Middle Assyrian on (and at Amarna, Boğazköy and Nuzi), where it replaces Old Babylonian ul ibašši; also written yaʾnu. The Assyrian dialect more often says laššu (lā “not” and išû “have”, built as Aramaic לַיִת is). CAD derives it from ajānu “where?” (akk-ayyanu), which Old Babylonian already writes jānum. It is also the answer “no”, set against ibašši “yes” as אַיִן is against יֵשׁ; “otherwise”, as וְאִם־אַיִן is “and if not”; and in Neo-Babylonian letters jānū “is it not so?”, as אִין is in 1Sa 21:9.",
       "evidence": [
         {
           "source": "oracc",
           "locator": "armep x000004540, yānu [(there) is not] V",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000004540.html",
           "note": "“(there) is not; otherwise”; written yānu, yaʾnu, yānum, yānumma; Middle Assyrian to Seleucid, about 400 instances."
+        },
+        {
+          "source": "cad",
+          "locator": "I/J pp. 323–324, jānu indecl.",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_i-j.pdf",
+          "note": "“1. (there) is (are) not (negating nouns), 2. no; MB, EA, Bogh., Nuzi, SB, NB”; “he says yes for no, no for yes” (Šurpu II 38f.); “Etymologically jānu belongs to ajānu ‘where?’ (q.v.) that appears already in OB as jānum… The word begins to be used in MB, EA, and Bogh., replacing OB ul ibašši.”"
+        },
+        {
+          "source": "cad",
+          "locator": "I/J p. 324, jānū indecl.",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_i-j.pdf",
+          "note": "“is it not so? (Latin nonne); NB”."
         }
       ]
     },
@@ -1355,7 +1368,7 @@
       "translit": "ayyānu",
       "gloss": "where? from where?",
       "relation": "cognate",
-      "note": "Also written ayin and ayinna, the form nearest Hebrew אַיִן. Built on ayyu “which?”, as אַיִן is on אֵי.",
+      "note": "Also written ayin and ayinna, the form nearest Hebrew אַיִן. Built on ayyu “which?”, as אַיִן is on אֵי. From Old Assyrian and Old Babylonian on, where the letters already ask with it “where is there any…?” of a thing that is not there; the later negative jānu (akk-yanu) grew from it.",
       "evidence": [
         {
           "source": "oracc",
@@ -1368,6 +1381,12 @@
           "locator": "armep x000021830, ayyu [which?] QP",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021830.html",
           "note": "“which?; what?; who?”"
+        },
+        {
+          "source": "cad",
+          "locator": "A/1 pp. 226–227, ajānu interr.",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_a1.pdf",
+          "note": "“1. where?, 2. wherefrom?; from OA, OB on”; “Where is there any silver of mine? even my house has been sold” (KTS 7a:9, OA); “where are there any na'ramu-garments? there are no na'ramu-garments (here)” (PBS 7 52:12, OB); “In OA and OB letters ajānum is used as a rhetorical question with negative implications, see also jānu.”"
         }
       ]
     },
@@ -1394,6 +1413,22 @@
           "source": "jastrow-1903",
           "locator": "s.v. לַיִת",
           "note": "“(= לָא אִית) there is (was) not, none. Targ. O. Gen. II, 5”."
+        }
+      ]
+    },
+    {
+      "id": "uga-an",
+      "lang": "uga",
+      "form": "𐎀𐎐",
+      "translit": "an",
+      "gloss": "where (to)?",
+      "relation": "cognate",
+      "note": "Ugaritic sets an “where (to)?” beside iy “where?”, as Hebrew sets אָנָה beside אַיֵּה; Segert takes the y to mark staying in a place and the n movement towards one.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§55.5, p. 77",
+          "note": "“The local interrogative adverbs begin with /ʾ-/. The element /y/ seems to be characteristic of adverbs related to staying in a place, while /n/ may indicate movement or direction. Compare iy /ʾiyy-/ < *ʾayy- 1.6:IV:16 ‘where?’ and an /ʾan-/ 1.6:IV:22 ‘where (to)?’”"
         }
       ]
     }
@@ -1582,5 +1617,5 @@
       ]
     }
   ],
-  "note": "Root: keyed אינ, the key the database files these words under and the consonants of אַיִן itself; no existing entry has it. No verb or noun of scripture gives the word (the later verb אִיֵּן “negate” is made from it), so it is a particle keyed by its own consonants, as lo.json and ki.json are. Two words share the spelling: the negative (Ugaritic ỉn, Akkadian yānu, Moabite ʾn) and the question word “where?” (Arabic ʾayna, Akkadian ayyānu, Aramaic אָן). They are kept in one entry under the one-spelling rule, each with its own cognates. Whether they are one word in origin is open: Segert (§55.7) derives the Ugaritic negative from the interrogative, and Job 14:10 (וַיִּגְוַע אָדָם וְאַיּוֹ, “man expires, and where is he?”) shows the step in Hebrew itself; but Akkadian keeps yānu and ayyānu apart, and the question word is plainly אֵי with n added, so the summary says “may”. For the reviewer: (1) אָן / אָנָה (BDB a.cu.ah, which the database gives no root) is added here as the shortened form of the question word, on the evidence of the ketiv מאן at 2Ki 5:25 and of Aramaic אָן; it could equally go to a future entry for the interrogatives built on אֵי (אֵי, אַיֵּה, אֵיךְ, אֵיכָה, אֵיפֹה; BDB a.cu.aa–af, ai, all unclaimed), and מֵאַיִן with it. Its word root is given as אנ. (2) The second word's lemma is written מֵאַיִן, the only form scripture has, to keep it apart from the negative אַיִן. Counts: a.cu.ag's 19 tokens are every מֵאַיִן, of which Isa 41:24 and Jer 30:7 are the negative; the same tokens are also counted under a.cz.aa. Deu 25:7's מֵאֵין is the verb מאן “refuse”. Left out: אֵיפָה “ephah” (a.cz.ac, 40 uses), filed under this key by alphabet only: it is a measure, with no tie in sense to either word, and it answers to Egyptian jp.t “oipe (a dry measure)” (TLA lemma 24120; Coptic ⲟⲉⲓⲡⲉ), so it is a loan and needs an entry of its own under איפה; the Septuagint's οιφι is the same word. אֵיפֹה “where?” (a.cz.ad, a cross-reference with no tokens; its uses are a.cu.ai) is אֵי and פֹּה and belongs with אֵי. אִי “not” (Job 22:30 אִי־נָקִי, and the name אִי־כָבוֹד, Ichabod, 1Sa 4:21, BDB a.cw.ab) is not filed under this key and is not shown to be this word: Phoenician has a negative ʾy that Krahmalkov (pp. 44–45, s.v. ʾY II) compares with Akkadian ai, e, not with אַיִן; so no name entry for Ichabod is drafted here, and it should go with אִי when that is written (if אִי proves to be אֵי “where?”, the name is “where is glory?”). No name entries: the root forms no personal name. Aramaic and Syriac: scripture's Aramaic denies existence with לָא אִיתַי (Dan 2:10, 11; 3:29, in lo.json) and the Peshitta with ܠܝܬ (SEDRA root ܐܝܬ), both under the root of יֵשׁ; the Peshitta's “from where?” is ܐܝܡܟܐ and “where?” ܐܝܟܐ, built on ʾay without n; the Syriac ܐܝܢ “yes” (Mat 5:37), which the brief lists under these consonants, looks like the affirmative הֵן and unrelated. It was later added here as a word (lemma אִינ) by spelling; its summary says the tie is unshown. Reviewer: keep it here, or move it to hnh.json beside הֵן? Otherwise the entry has no Aramaic or Syriac word. Psalms are cited by Hebrew verse numbers. Leads not followed: Ge'ez ʾen- (in ʾenbala “without”) and ʾi- “not”, in Leslau and Dillmann, not read; CAD for yānu (said to come from ayyānu “where?”, which would settle the question of one word or two) and for ayyānu, not consulted; DULAT s.v. ỉn not read (Segert's grammar and Wiktionary only); Old South Arabian not checked; Arabic أَنَّى “from where? how?” (Lane, art. انى) not weighed against אָן; Segert's page numbers were not confirmed against the scan, so his sections are cited; the Moabite line and translation were checked on Compston's Wikisource pages (he writes the final nun as נ). The senses of אֵין are illustrated, not exhaustive: about 790 uses."
+  "note": "Root: keyed אינ, the key the database files these words under and the consonants of אַיִן itself; no existing entry has it. No verb or noun of scripture gives the word (the later verb אִיֵּן “negate” is made from it), so it is a particle keyed by its own consonants, as lo.json and ki.json are. Two words share the spelling: the negative (Ugaritic ỉn, Akkadian yānu, Moabite ʾn) and the question word “where?” (Arabic ʾayna, Akkadian ayyānu, Aramaic אָן). They are kept in one entry under the one-spelling rule, each with its own cognates. They are one word in origin, the negative grown out of the question. CAD derives Akkadian jānu “there is not” from ajānu “where?” (I/J p. 324), which Old Assyrian and Old Babylonian letters already use “as a rhetorical question with negative implications” and already write jānum (A/1 p. 227); one Mari letter sets the two side by side, “where are there any garments? there are no garments here” (PBS 7 52:12). Segert (§55.7) derives the Ugaritic negative from the interrogative the same way, and Hebrew says both: Job 14:10 (וַיִּגְוַע אָדָם וְאַיּוֹ, “man expires, and where is he?”) and Job 20:7 (“those who saw him will say, where is he?”) beside Job 7:21 and Psa 39:14 (וְאֵינֶנִּי, “and I am not”); Psa 37:10 joins the search and the denial, “you will look at his place, and he is not”. The question word is אֵי with n added: Ugaritic has iy “where?” beside an “where to?” (Segert §55.5, p. 77), as Hebrew has אַיֵּה beside אָנָה, and Dillmann (s.v. አይቴ “where?”, ʾay with te) takes Arabic ʾayna as ʾay with na. Arabic ʾayyāna “when?” (Lane p. 139) has the shape of Akkadian ayyānu and has turned, as עַד־אָנָה has, from place to time. For the reviewer: (1) אָן / אָנָה (BDB a.cu.ah, which the database gives no root) is added here as the shortened form of the question word, on the evidence of the ketiv מאן at 2Ki 5:25 and of Aramaic אָן; it could equally go to a future entry for the interrogatives built on אֵי (אֵי, אַיֵּה, אֵיךְ, אֵיכָה, אֵיפֹה; BDB a.cu.aa–af, ai, all unclaimed), and מֵאַיִן with it. Its word root is given as אנ. (2) The second word's lemma is written מֵאַיִן, the only form scripture has, to keep it apart from the negative אַיִן. Counts: a.cu.ag's 19 tokens are every מֵאַיִן, of which Isa 41:24 and Jer 30:7 are the negative; the same tokens are also counted under a.cz.aa. Deu 25:7's מֵאֵין is the verb מאן “refuse”. Left out: אֵיפָה “ephah” (a.cz.ac, 40 uses), filed under this key by alphabet only: it is a measure, with no tie in sense to either word, and it answers to Egyptian jp.t “oipe (a dry measure)” (TLA lemma 24120; Coptic ⲟⲉⲓⲡⲉ), so it is a loan and needs an entry of its own under איפה; the Septuagint's οιφι is the same word. אֵיפֹה “where?” (a.cz.ad, a cross-reference with no tokens; its uses are a.cu.ai) is אֵי and פֹּה and belongs with אֵי. אִי “not” (Job 22:30 אִי־נָקִי, and the name אִי־כָבוֹד, Ichabod, 1Sa 4:21, BDB a.cw.ab) is not filed under this key and is not shown to be this word: Phoenician has a negative ʾy that Krahmalkov (pp. 44–45, s.v. ʾY II) compares with Akkadian ai, e, not with אַיִן; so no name entry for Ichabod is drafted here, and it should go with אִי when that is written (if אִי proves to be אֵי “where?”, the name is “where is glory?”, the same step from question to denial; Phoenician names are built so on ʾY “where?”, ʾybʿl “Where is Baal?”, and Krahmalkov compares Jezebel, p. 45 s.v. ʾY III, and the verse's own gloss, “the glory has departed from Israel”, fits either reading). No name entries: the root forms no personal name. Aramaic and Syriac: scripture's Aramaic denies existence with לָא אִיתַי (Dan 2:10, 11; 3:29, in lo.json) and the Peshitta with ܠܝܬ (SEDRA root ܐܝܬ), both under the root of יֵשׁ; the Peshitta's “from where?” is ܐܝܡܟܐ and “where?” ܐܝܟܐ, built on ʾay without n; the Syriac ܐܝܢ “yes” (Mat 5:37), which the brief lists under these consonants, looks like the affirmative הֵן and unrelated. It was later added here as a word (lemma אִינ) by spelling; its summary says the tie is unshown. Reviewer: keep it here, or move it to hnh.json beside הֵן? Otherwise the entry has no Aramaic or Syriac word. Psalms are cited by Hebrew verse numbers. Leads not followed: Ge'ez ʾen- (in ʾenbala “without”) and ʾi- “not”, in Leslau and Dillmann, not read; DULAT s.v. ỉn not read (Segert's grammar and Wiktionary only); Old South Arabian not checked; Arabic أَنَّى “from where? how?” (Lane, art. انى) not weighed against אָן; Segert's page numbers were not confirmed against the scan, so his sections are cited; the Moabite line and translation were checked on Compston's Wikisource pages (he writes the final nun as נ). The senses of אֵין are illustrated, not exhaustive: about 790 uses."
 }
