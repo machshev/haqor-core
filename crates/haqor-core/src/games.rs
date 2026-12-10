@@ -44,6 +44,9 @@ pub struct QuizQuestion {
     /// of the book and the chapter it is on; 0 for the topical quiz.
     pub book: u8,
     pub chapter: u8,
+    /// False for a chapter question still in draft, which only admin mode
+    /// plays; true for every other question.
+    pub signed_off: bool,
 }
 
 /// One clue of a [`Riddle`], in the answer's own voice.
@@ -159,7 +162,8 @@ pub struct Games {
     pub grades: Vec<GameGrade>,
     pub categories: Vec<GameCategory>,
     pub quiz: Vec<QuizQuestion>,
-    /// The signed-off chapter questions (see [`crate::chapter_quiz`]).
+    /// The chapter questions (see [`crate::chapter_quiz`]), drafts too:
+    /// the app plays a draft only in admin mode.
     pub chapter_quiz: Vec<QuizQuestion>,
     pub riddles: Vec<Riddle>,
     /// Empty for a grade that plays verses from anywhere.
@@ -250,6 +254,7 @@ impl Bible {
                     note: row.get(7)?,
                     book: 0,
                     chapter: 0,
+                    signed_off: true,
                 })
             })?
             .collect::<rusqlite::Result<_>>()?;

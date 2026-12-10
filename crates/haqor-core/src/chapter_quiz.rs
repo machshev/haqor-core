@@ -407,16 +407,16 @@ fn spans(value: &serde_json::Value) -> Vec<VerseSpan> {
 }
 
 impl Bible {
-    /// The signed-off chapter questions, in the Bible's order and each
-    /// chapter's. Empty for a database built before them.
+    /// The chapter questions, drafts too (see [`QuizQuestion::signed_off`]),
+    /// in the Bible's order and each chapter's. Empty for a database built before them.
     pub fn chapter_quiz(&self) -> rusqlite::Result<Vec<QuizQuestion>> {
         if !self.has_table("chapter_question")? {
             return Ok(Vec::new());
         }
         self.conn()
             .prepare(
-                "SELECT key, grade, question, answer, wrong, refs, note, book, chapter \
-                 FROM data.chapter_question WHERE signed_off = 1 ORDER BY id",
+                "SELECT key, grade, question, answer, wrong, refs, note, book, chapter, signed_off \
+                 FROM data.chapter_question ORDER BY id",
             )?
             .query_map([], |row| {
                 let json = |i: usize| -> rusqlite::Result<serde_json::Value> {
@@ -438,6 +438,7 @@ impl Bible {
                     note: row.get(6)?,
                     book: row.get(7)?,
                     chapter: row.get(8)?,
+                    signed_off: row.get(9)?,
                 })
             })?
             .collect()
