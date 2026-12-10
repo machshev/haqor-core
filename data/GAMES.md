@@ -131,3 +131,58 @@ and "finish the verse" the grades' `verses`; neither needs a list here.
 
 `db gen-games --show [--grade little]` prints every question, riddle and verse
 with the English of its verses, to check each answer against the text.
+
+## Chapter questions
+
+`games/chapters/` holds quiz questions on one chapter at a time, for a reader
+who has just read it: the reader's menu offers the chapter's quiz, and the
+games' "Chapter quiz" plays any chapter that has questions. They follow the
+reading and style above, and are graded by age like the rest; a chapter's
+questions for the youngest ask what a child takes from it (who wrote it, who
+is greeted, what Abraham believed), an adult's its argument and its
+quotations.
+
+Each chapter is a file `chapters/<book>/<chapter>.json` (`chapters/Rom/3.json`)
+with the book's abbreviation (`"book": "Rom"`), the `chapter` and its
+`questions`, the youngest grade's first and each grade's in the chapter's
+order. A question has
+
+- `id`, kebab case, unique across every chapter, beginning with the book and
+  chapter and the grade (`rom3-junior-all-sinned`);
+- `grade`, one of `games.json`'s;
+- `status`: `draft` until the user has signed it off, then `reviewed`, with
+  the day in `reviewed` (`YYYY-MM-DD`) straight after it;
+- `created` and `updated`, the days it was written and last changed; an
+  `updated` later than `reviewed` means it has changed since sign-off;
+- `question`, `answer`, `wrong` (two or more, three usual) and an optional
+  `note`, as for the quiz;
+- `refs`, the verses that give the answer: at least one in the chapter
+  itself; others (an Old Testament verse it quotes) may follow. A reference
+  is a verse or a run of verses in one chapter (`Rom.3.23`, `Rom.3.21-26`),
+  numbered as the reader numbers the text: the Hebrew Bible's numbering in the
+  Old Testament (`Psa.51.6`, not the English Bible's 51:4), as the lexicon's
+  references are.
+
+Only signed-off questions unchanged since are played; drafts are seen only on
+the review page. `db gen-games` checks them with the rest (`--show` prints
+them with their verses' English) and builds them into `chapter_question`.
+
+### Reviewing in the app
+
+The app's **Question review** page (reader menu, in admin mode) lists the
+chapter questions by book, chapter and grade, marks each signed off, draft or
+changed since sign-off, and shows a question as it is played with the text
+of its verses. On the desktop it reads this directory (found beside the app's
+checkout, or named by `HAQOR_GAMES_DIR=$HOME/base/haqor-core/data/games`),
+edits a question's text and signs it off: **Sign off** sets `status` to
+`reviewed` and `reviewed` to the day and saves at once; **Withdraw sign-off**
+puts it back to `draft`; saving an edit moves `updated` to the day. A save is
+checked first (every chapter file, ids, grades, references) and nothing is
+written if it fails. Files are written in the layout `jq .` writes.
+
+On a phone the page reads the bundled `haqor.db` and offers **Approve** for a
+question needing no edit, or a review note on it. These sync with progress,
+and `cargo run -p haqor-admin -- review-questions` opens the synced queue in
+the terminal (`c` copies an item for an LLM session, `s` handles selected
+items). An approval signs off the question in its file only if it still
+matches the version approved on the phone.

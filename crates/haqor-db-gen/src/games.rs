@@ -77,6 +77,7 @@ DROP TABLE IF EXISTS game_event;
 DROP TABLE IF EXISTS game_place;
 DROP TABLE IF EXISTS game_family;
 DROP TABLE IF EXISTS game_saying;
+DROP TABLE IF EXISTS chapter_question;
 CREATE TABLE game_grade(
     ord   INTEGER PRIMARY KEY,
     key   TEXT NOT NULL UNIQUE,
@@ -161,6 +162,22 @@ CREATE TABLE game_saying(
     refs     TEXT NOT NULL,
     note     TEXT NOT NULL
 );
+CREATE TABLE chapter_question(
+    id         INTEGER PRIMARY KEY,
+    key        TEXT NOT NULL UNIQUE,
+    book_name  TEXT NOT NULL,
+    book       INTEGER NOT NULL,
+    chapter    INTEGER NOT NULL,
+    grade      TEXT NOT NULL,
+    signed_off INTEGER NOT NULL,
+    question   TEXT NOT NULL,
+    answer     TEXT NOT NULL,
+    wrong      TEXT NOT NULL,
+    refs       TEXT NOT NULL,
+    note       TEXT NOT NULL,
+    json       TEXT NOT NULL
+);
+CREATE INDEX chapter_question_chapter ON chapter_question(book, chapter);
 ";
 
 /// What a build wrote, for the log and the tests.
@@ -175,6 +192,9 @@ pub struct GamesSummary {
     pub places: usize,
     pub family: usize,
     pub sayings: usize,
+    /// Chapter questions, and how many of them are signed off.
+    pub chapter_questions: usize,
+    pub chapter_signed_off: usize,
 }
 
 /// A grade's key, title and ages, or a category's key and title (with empty
@@ -805,6 +825,54 @@ fn write(db: &Connection, read: &Read) -> Result<()> {
     Ok(())
 }
 
+/// Write the chapter questions, checked, into `chapter_question`: each with
+/// its verses packed and its source JSON, which a phone review hashes.
+fn write_chapters(
+    db: &Connection,
+    chapters: &[(std::path::PathBuf, haqor_core::chapter_quiz::ChapterFile)],
+) -> Result<()> {
+    use haqor_core::chapter_quiz::packed_span;
+    let tx = db.unchecked_transaction()?;
+    let mut insert = tx.prepare(
+        "INSERT INTO chapter_question(id, key, book_name, book, chapter, grade, signed_off, \
+         question, answer, wrong, refs, note, json) \
+         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13)",
+    )?;
+    let mut id = 0i64;
+    for (_, file) in chapters {
+        let book = haqor_core::haqor_lexicon::parse_reference(&format!("{}.1.1", file.book))
+            .context("unknown book")?
+            .0;
+        for q in &file.questions {
+            id += 1;
+            let refs: Value = q
+                .refs
+                .iter()
+                .filter_map(|r| packed_span(r))
+                .map(|(first, last)| json!([first, last]))
+                .collect();
+            insert.execute(params![
+                id,
+                q.id,
+                file.book,
+                book,
+                file.chapter,
+                q.grade,
+                q.signed_off(),
+                q.question,
+                q.answer,
+                json!(q.wrong).to_string(),
+                refs.to_string(),
+                q.note,
+                q.source()
+            ])?;
+        }
+    }
+    drop(insert);
+    tx.commit()?;
+    Ok(())
+}
+
 fn versification(src_texts: &Path) -> Result<Versification> {
     let tahot = crate::stepbible::source_dir(src_texts);
     Versification::from_tahot(&tahot).with_context(|| {
@@ -839,8 +907,15 @@ pub fn build_games(db: &Connection, dir: &Path, src_texts: &Path) -> Result<Game
     let verses = corpus_verses(db)?;
     let mut read = read(dir, &versification, &verses, None)?;
     locate(db, &mut read)?;
+    // Checked before anything is written, so a fault leaves the tables be.
+    let chapters = haqor_core::chapter_quiz::read_chapters(dir)?;
+    let grades: Vec<String> = read.grades.iter().map(|g| g.0.clone()).collect();
+    let chapter_summary = haqor_core::chapter_quiz::check(&chapters, &grades, &verses)?;
     write(db, &read)?;
+    write_chapters(db, &chapters)?;
     let summary = GamesSummary {
+        chapter_questions: chapter_summary.questions,
+        chapter_signed_off: chapter_summary.signed_off,
         grades: read.grades.len(),
         categories: read.categories.len(),
         quiz: read.quiz.len(),
@@ -853,7 +928,8 @@ pub fn build_games(db: &Connection, dir: &Path, src_texts: &Path) -> Result<Game
     };
     info!(
         "Games: {} quiz questions, {} riddles, {} verses, {} events, {} places, {} family \
-         questions and {} sayings in {} grades and {} categories",
+         questions and {} sayings in {} grades and {} categories; {} chapter questions \
+         ({} signed off)",
         summary.quiz,
         summary.riddles,
         summary.verses,
@@ -862,7 +938,9 @@ pub fn build_games(db: &Connection, dir: &Path, src_texts: &Path) -> Result<Game
         summary.family,
         summary.sayings,
         summary.grades,
-        summary.categories
+        summary.categories,
+        summary.chapter_questions,
+        summary.chapter_signed_off
     );
     Ok(summary)
 }
@@ -1042,6 +1120,35 @@ pub fn show_games(
             out.push_str(&format!("    note: {}\n", s.note));
         }
         refs(&mut out, &s.refs, &s.refs_text)?;
+    }
+    for (_, file) in haqor_core::chapter_quiz::read_chapters(dir)? {
+        for q in file.questions.iter().filter(|q| wanted(&q.grade)) {
+            out.push_str(&format!(
+                "[{} {}.{} {} {}] {}\n    = {}   (not: {})\n",
+                q.grade,
+                file.book,
+                file.chapter,
+                q.id,
+                if q.signed_off() {
+                    "signed off"
+                } else {
+                    "draft"
+                },
+                q.question,
+                q.answer,
+                q.wrong.join(" | ")
+            ));
+            if !q.note.is_empty() {
+                out.push_str(&format!("    note: {}\n", q.note));
+            }
+            for r in &q.refs {
+                let english = match haqor_core::chapter_quiz::packed_span(r) {
+                    Some(span) => english(&db, span)?,
+                    None => "(cannot read)".into(),
+                };
+                out.push_str(&format!("      {r}  {english}\n"));
+            }
+        }
     }
     Ok(out)
 }

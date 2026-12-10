@@ -16,6 +16,9 @@ pub mod bible;
 /// as `haqor.db` stores it.
 pub mod greek;
 
+/// Quiz questions on one chapter at a time, each signed off on its own.
+pub mod chapter_quiz;
+
 /// Haqor's games: a Bible quiz and "who/what/where am I?", graded by age.
 pub mod games;
 

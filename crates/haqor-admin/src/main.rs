@@ -139,6 +139,23 @@ enum Command {
         #[arg(long, default_value = "data/lexicon")]
         lexicon: PathBuf,
     },
+    /// Review phone approvals and notes on the chapter quiz questions in the
+    /// TUI; an approval signs off the question in its chapter file.
+    ReviewQuestions {
+        /// Canonical learner-progress database, instead of the sync server.
+        #[arg(long, conflicts_with = "server")]
+        progress: Option<PathBuf>,
+        /// Sync-server URL; defaults to the app's saved setting.
+        #[arg(long, conflicts_with = "progress")]
+        server: Vec<String>,
+        #[arg(long)]
+        pin: Option<String>,
+        #[arg(long)]
+        token: Option<String>,
+        /// The games directory, whose `chapters` are signed off.
+        #[arg(long, default_value = "data/games")]
+        games: PathBuf,
+    },
 }
 
 fn remote_settings(
@@ -250,6 +267,22 @@ fn main() -> Result<()> {
                 haqor_admin::review_lexicon_from_server(&remote, &lexicon)?
             };
             println!("Handled {count} lexicon review decision(s).");
+            Ok(())
+        }
+        Command::ReviewQuestions {
+            progress,
+            server,
+            pin,
+            token,
+            games,
+        } => {
+            let count = if let Some(progress) = progress {
+                haqor_admin::review_questions(&progress, &games)?
+            } else {
+                let remote = remote_settings(server, pin, token)?;
+                haqor_admin::review_questions_from_server(&remote, &games)?
+            };
+            println!("Handled {count} question review decision(s).");
             Ok(())
         }
     }

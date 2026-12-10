@@ -1213,7 +1213,7 @@ pub fn article_id(text: &str) -> Result<(String, &'static str)> {
     }
 }
 
-fn is_kebab(s: &str) -> bool {
+pub(crate) fn is_kebab(s: &str) -> bool {
     !s.is_empty()
         && s.split('-').all(|part| {
             !part.is_empty()
@@ -1223,7 +1223,7 @@ fn is_kebab(s: &str) -> bool {
         })
 }
 
-fn is_date(s: &str) -> bool {
+pub(crate) fn is_date(s: &str) -> bool {
     let b = s.as_bytes();
     b.len() == 10
         && b[4] == b'-'

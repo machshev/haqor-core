@@ -40,6 +40,10 @@ pub struct QuizQuestion {
     pub refs: Vec<VerseSpan>,
     /// Shown with the answer, if not empty.
     pub note: String,
+    /// For a chapter question (see [`crate::chapter_quiz`]), Haqor's number
+    /// of the book and the chapter it is on; 0 for the topical quiz.
+    pub book: u8,
+    pub chapter: u8,
 }
 
 /// One clue of a [`Riddle`], in the answer's own voice.
@@ -155,6 +159,8 @@ pub struct Games {
     pub grades: Vec<GameGrade>,
     pub categories: Vec<GameCategory>,
     pub quiz: Vec<QuizQuestion>,
+    /// The signed-off chapter questions (see [`crate::chapter_quiz`]).
+    pub chapter_quiz: Vec<QuizQuestion>,
     pub riddles: Vec<Riddle>,
     /// Empty for a grade that plays verses from anywhere.
     pub verses: Vec<GameVerse>,
@@ -242,6 +248,8 @@ impl Bible {
                     wrong: texts(&json(row.get(5)?)),
                     refs: spans(&json(row.get(6)?)),
                     note: row.get(7)?,
+                    book: 0,
+                    chapter: 0,
                 })
             })?
             .collect::<rusqlite::Result<_>>()?;
@@ -291,6 +299,7 @@ impl Bible {
             grades,
             categories,
             quiz,
+            chapter_quiz: self.chapter_quiz()?,
             riddles,
             verses,
             ..Games::default()

@@ -1,5 +1,7 @@
 //! Review decisions made against the immutable lexicon JSON shipped in the app.
 //! A source hash keeps a phone sign-off from silently approving a newer edit.
+//! Chapter quiz questions (see [`crate::chapter_quiz`]) are reviewed through
+//! the same records, as `entry_kind` `question` with `target_kind` `entry`.
 
 use std::path::Path;
 
@@ -11,7 +13,7 @@ use sha2::{Digest, Sha256};
 pub struct LexiconReviewRecord {
     pub id: String,
     pub entry_id: String,
-    /// `root` or `name`.
+    /// `root` or `name`, or `question` for a chapter quiz question.
     pub entry_kind: String,
     /// SHA-256 of the JSON shown to the reviewer.
     pub source_hash: String,
@@ -39,7 +41,8 @@ pub fn source_hash(json: &str) -> String {
 pub fn save(db: &Connection, record: &LexiconReviewRecord) -> rusqlite::Result<()> {
     let valid = !record.id.trim().is_empty()
         && !record.entry_id.trim().is_empty()
-        && matches!(record.entry_kind.as_str(), "root" | "name")
+        && matches!(record.entry_kind.as_str(), "root" | "name" | "question")
+        && (record.entry_kind != "question" || record.target_kind == "entry")
         && record.source_hash.len() == 64
         && record.source_hash.bytes().all(|b| b.is_ascii_hexdigit())
         && matches!(

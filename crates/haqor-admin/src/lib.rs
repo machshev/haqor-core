@@ -19,9 +19,63 @@ const LEGACY_APP_ID: &str = "com.example.haqor";
 
 mod issue_tui;
 
+/// Which phone reviews a queue handles: the lexicon's or the chapter
+/// questions', which share the synced review records.
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Queue {
+    Lexicon,
+    Questions,
+}
+
+impl Queue {
+    fn holds(self, record: &haqor_core::lexicon_review::LexiconReviewRecord) -> bool {
+        (record.entry_kind == "question") == (self == Queue::Questions)
+    }
+
+    fn noun(self) -> &'static str {
+        match self {
+            Queue::Lexicon => "lexicon",
+            Queue::Questions => "question",
+        }
+    }
+}
+
+fn question_reports(progress: &Path) -> Result<Vec<haqor_core::tutor::IssueReport>> {
+    haqor_core::lexicon_review::read_file(progress)?
+        .into_iter()
+        .filter(|record| Queue::Questions.holds(record))
+        .map(|record| {
+            let context_json = serde_json::to_string(&json!({
+                "question": record.entry_id,
+                "sourceHash": record.source_hash,
+                "approved": record.approved,
+                "file": "data/games/chapters (search by id)",
+            }))?;
+            Ok(haqor_core::tutor::IssueReport {
+                id: record.id,
+                report_type: if record.approved {
+                    "question approval"
+                } else {
+                    "question note"
+                }
+                .into(),
+                note: if record.approved {
+                    format!("Approve chapter question {} as reviewed", record.entry_id)
+                } else {
+                    format!("{}: {}", record.entry_id, record.note)
+                },
+                context_json,
+                created_epoch: record.created_epoch,
+                updated_epoch: record.updated_epoch,
+            })
+        })
+        .collect()
+}
+
 fn lexicon_reports(progress: &Path) -> Result<Vec<haqor_core::tutor::IssueReport>> {
     haqor_core::lexicon_review::read_file(progress)?
         .into_iter()
+        .filter(|record| Queue::Lexicon.holds(record))
         .map(|record| {
             let context_json = serde_json::to_string(&json!({
                 "entry": record.entry_id,
@@ -126,17 +180,49 @@ fn apply_lexicon_approval(
     Ok(())
 }
 
-fn review_lexicon_file(progress: &Path, lexicon: &Path, remote: Option<&Remote>) -> Result<usize> {
-    let reports = lexicon_reports(progress)?;
-    issue_tui::review(reports, " Lexicon reviews ", |action, _current| {
+fn reports(queue: Queue, progress: &Path) -> Result<Vec<haqor_core::tutor::IssueReport>> {
+    match queue {
+        Queue::Lexicon => lexicon_reports(progress),
+        Queue::Questions => question_reports(progress),
+    }
+}
+
+/// Apply a phone approval of a chapter question only when the checkout
+/// still holds exactly the version approved.
+fn apply_question_approval(
+    record: &haqor_core::lexicon_review::LexiconReviewRecord,
+    dir: &Path,
+) -> Result<()> {
+    if !record.approved {
+        return Ok(());
+    }
+    let date = chrono::DateTime::from_timestamp(record.updated_epoch, 0)
+        .context("invalid approval timestamp")?
+        .date_naive()
+        .to_string();
+    haqor_core::chapter_quiz::sign_off(dir, &record.entry_id, &record.source_hash, &date)
+}
+
+fn review_queue_file(
+    queue: Queue,
+    progress: &Path,
+    dir: &Path,
+    remote: Option<&Remote>,
+) -> Result<usize> {
+    let noun = queue.noun();
+    let title = match queue {
+        Queue::Lexicon => " Lexicon reviews ",
+        Queue::Questions => " Question reviews ",
+    };
+    issue_tui::review(reports(queue, progress)?, title, |action, _current| {
         let now = SystemTime::now().duration_since(UNIX_EPOCH)?.as_secs() as i64;
         let (resolved, message) = match action {
             issue_tui::Action::Pull => {
                 if let Some(remote) = remote {
-                    let snapshot = download_remote_snapshot(remote, "lexicon reviews")?;
+                    let snapshot = download_remote_snapshot(remote, &format!("{noun} reviews"))?;
                     std::fs::write(progress, snapshot)?;
                 }
-                (0, "Pulled lexicon reviews".to_string())
+                (0, format!("Pulled {noun} reviews"))
             }
             issue_tui::Action::Edit { id, note } => {
                 if !haqor_core::lexicon_review::update_note_file(progress, &id, &note, now)? {
@@ -146,7 +232,7 @@ fn review_lexicon_file(progress: &Path, lexicon: &Path, remote: Option<&Remote>)
                     let merged = post_sync_snapshot(remote, &std::fs::read(progress)?)?;
                     std::fs::write(progress, merged)?;
                 }
-                (0, "Updated lexicon review note".to_string())
+                (0, format!("Updated {noun} review note"))
             }
             issue_tui::Action::Sync(ids) => {
                 let records = haqor_core::lexicon_review::read_file(progress)?;
@@ -156,7 +242,10 @@ fn review_lexicon_file(progress: &Path, lexicon: &Path, remote: Option<&Remote>)
                         .iter()
                         .find(|record| &record.id == id)
                         .with_context(|| format!("review {id} is no longer active"))?;
-                    apply_lexicon_approval(record, lexicon)?;
+                    match queue {
+                        Queue::Lexicon => apply_lexicon_approval(record, dir)?,
+                        Queue::Questions => apply_question_approval(record, dir)?,
+                    }
                     let changed = if record.approved {
                         haqor_core::lexicon_review::mark_handled_file(progress, id, now)?
                     } else {
@@ -175,15 +264,16 @@ fn review_lexicon_file(progress: &Path, lexicon: &Path, remote: Option<&Remote>)
                         .any(|id| still_active.iter().any(|record| &record.id == id))
                     {
                         bail!(
-                            "sync server did not retain resolved lexicon reviews; update and restart it"
+                            "sync server did not retain resolved {} reviews; update and restart it",
+                            noun
                         );
                     }
                 }
-                (count, format!("Handled {count} lexicon review(s)"))
+                (count, format!("Handled {count} {noun} review(s)"))
             }
         };
         Ok(issue_tui::ActionResult {
-            reports: lexicon_reports(progress)?,
+            reports: reports(queue, progress)?,
             resolved,
             message,
         })
@@ -191,14 +281,29 @@ fn review_lexicon_file(progress: &Path, lexicon: &Path, remote: Option<&Remote>)
 }
 
 pub fn review_lexicon(progress: &Path, lexicon: &Path) -> Result<usize> {
-    review_lexicon_file(progress, lexicon, None)
+    review_queue_file(Queue::Lexicon, progress, lexicon, None)
 }
 
 pub fn review_lexicon_from_server(remote: &Remote, lexicon: &Path) -> Result<usize> {
-    let snapshot = download_remote_snapshot(remote, "lexicon reviews")?;
+    review_queue_from_server(Queue::Lexicon, remote, lexicon)
+}
+
+/// Handle phone approvals and notes on the chapter questions of `games`
+/// (`data/games`), from a progress database.
+pub fn review_questions(progress: &Path, games: &Path) -> Result<usize> {
+    review_queue_file(Queue::Questions, progress, games, None)
+}
+
+pub fn review_questions_from_server(remote: &Remote, games: &Path) -> Result<usize> {
+    review_queue_from_server(Queue::Questions, remote, games)
+}
+
+fn review_queue_from_server(queue: Queue, remote: &Remote, dir: &Path) -> Result<usize> {
+    let snapshot = download_remote_snapshot(remote, &format!("{} reviews", queue.noun()))?;
     let nonce = SystemTime::now().duration_since(UNIX_EPOCH)?.as_nanos();
     let temporary = std::env::temp_dir().join(format!(
-        "haqor-admin-review-lexicon-{}-{nonce}.db",
+        "haqor-admin-review-{}-{}-{nonce}.db",
+        queue.noun(),
         std::process::id()
     ));
     std::fs::write(&temporary, snapshot)?;
@@ -208,7 +313,7 @@ pub fn review_lexicon_from_server(remote: &Remote, lexicon: &Path) -> Result<usi
             "sync server has no lexicon review table; update and restart it, then sync the phone again"
         );
     }
-    let result = review_lexicon_file(&temporary, lexicon, Some(remote));
+    let result = review_queue_file(queue, &temporary, dir, Some(remote));
     let _ = std::fs::remove_file(&temporary);
     result
 }
