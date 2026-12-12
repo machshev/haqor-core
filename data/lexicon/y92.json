@@ -4,7 +4,7 @@
   "status": "reviewed",
   "reviewed": "2026-12-04",
   "created": "2026-11-13",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "movement",
     "exodus",
@@ -1142,7 +1142,8 @@
             ]
           }
         ]
-      }
+      },
+      "summary": "The simple verb describes leaving. In Lev 23:43 Yahweh causes Israel to go out, bringing the people out of Egypt."
     },
     {
       "lemma": "מוֹצָא",
@@ -1194,6 +1195,10 @@
           ],
           "kin": [
             "go-out-come-in"
+          ],
+          "cognate_ids": [
+            "akk-situ",
+            "uga-ysu"
           ]
         },
         {
@@ -1936,6 +1941,21 @@
         {
           "source": "lane",
           "locator": "p. 2945, root وضأ, وَضُؤَ (n42004)"
+        }
+      ]
+    },
+    {
+      "id": "uga-ysu",
+      "lang": "uga",
+      "form": "𐎊𐎕𐎜",
+      "translit": "yṣʾu",
+      "gloss": "exit",
+      "relation": "cognate",
+      "note": "The noun names a way out, as מוֹצָא does beside the entrance in Ezk 43:11.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "yṣʾu[exit]N x000003340, yṣʾihm"
         }
       ]
     }

@@ -4,7 +4,7 @@
   "root": "עלה",
   "status": "reviewed",
   "reviewed": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "tags": [
     "height",
     "movement",
@@ -20,7 +20,8 @@
       "pos": "preposition",
       "gloss": "on, over, against; concerning, because of",
       "bdb": [
-        "p.cs.ar"
+        "p.cs.ar",
+        "xp.af.aa"
       ],
       "senses": [
         {
@@ -130,8 +131,56 @@
             "akk-eli",
             "phn-al"
           ]
+        },
+        {
+          "id": "on-over",
+          "gloss": "on, over",
+          "definition": "Position on something, or authority over it.",
+          "evidence": [
+            {
+              "ref": "Dan.6.11",
+              "role": "defining",
+              "note": "Daniel kneels on his knees."
+            },
+            {
+              "ref": "Dan.2.48",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "ar-ala-prep",
+            "akk-eli",
+            "uga-al",
+            "phn-al",
+            "gez-laela"
+          ]
+        },
+        {
+          "id": "concerning",
+          "gloss": "concerning",
+          "definition": "Introduce the matter about which an action is taken.",
+          "evidence": [
+            {
+              "ref": "Dan.2.18",
+              "role": "defining",
+              "note": "Mercy is sought concerning this mystery."
+            }
+          ],
+          "cognate_ids": [
+            "ar-ala-prep",
+            "akk-eli",
+            "uga-al",
+            "phn-al",
+            "gez-laela"
+          ]
         }
-      ]
+      ],
+      "lang": [
+        "he",
+        "arc"
+      ],
+      "root": "על",
+      "summary": "The spatial sense “on” extends to what is added to something else. In Lev 23:18 the animals are presented in addition to the bread."
     },
     {
       "lemma": "עָלָה",
@@ -441,7 +490,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The offering goes up in smoke. Lev 1:9 describes the priest making the whole offering smoke on the altar, and Lev 23:12 names the lamb offered this way."
     },
     {
       "lemma": "מַעַל",
@@ -594,7 +644,8 @@
       "pos": "adjective",
       "gloss": "upper, highest; Most High",
       "bdb": [
-        "p.cs.ai"
+        "p.cs.ai",
+        "xp.ae.ad"
       ],
       "senses": [
         {
@@ -635,11 +686,33 @@
           "cognate_ids": [
             "ar-ala"
           ]
+        },
+        {
+          "id": "most-high-3",
+          "gloss": "Most High",
+          "definition": "The plural title עֶלְיוֹנִין in expressions naming the holy ones of the Most High.",
+          "evidence": [
+            {
+              "ref": "Dan.7.18",
+              "role": "defining",
+              "note": "The holy ones of the Most High receive the kingdom."
+            },
+            {
+              "ref": "Dan.7.25",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "ar-ala",
+            "gez-leul"
+          ]
         }
       ],
-      "cognate_ids": [
-        "gez-leul"
-      ]
+      "lang": [
+        "he",
+        "arc"
+      ],
+      "root": "עליונ"
     },
     {
       "lemma": "מַעֲלֶה",
@@ -845,50 +918,29 @@
       ]
     },
     {
-      "lemma": "עַל",
-      "pos": "preposition",
-      "gloss": "on, over, concerning",
-      "bdb": [
-        "xp.af.aa"
-      ],
+      "lemma": "עֲלָתָא",
+      "pos": "noun",
+      "gloss": "altar",
       "senses": [
         {
-          "id": "on-over",
-          "gloss": "on, over",
-          "definition": "Position on something, or authority over it.",
+          "id": "altar",
+          "gloss": "altar",
+          "definition": "A structure dedicated to a deity, here bearing an inscription.",
           "evidence": [
             {
-              "ref": "Dan.6.11",
+              "ref": "Act.17.23",
               "role": "defining",
-              "note": "Daniel kneels on his knees."
-            },
-            {
-              "ref": "Dan.2.48",
-              "role": "defining"
-            }
-          ]
-        },
-        {
-          "id": "concerning",
-          "gloss": "concerning",
-          "definition": "Introduce the matter about which an action is taken.",
-          "evidence": [
-            {
-              "ref": "Dan.2.18",
-              "role": "defining",
-              "note": "Mercy is sought concerning this mystery."
+              "note": "Paul finds an altar inscribed “To an unknown god”."
             }
           ]
         }
       ],
-      "lang": "arc",
-      "root": "על",
+      "lang": "syc",
+      "root": "עלא",
+      "gender": "f",
+      "summary": "An altar in its one occurrence. The form is retained with the offering-family, without using this one verse to reconstruct its derivation.",
       "cognate_ids": [
-        "ar-ala-prep",
-        "akk-eli",
-        "uga-al",
-        "phn-al",
-        "gez-laela"
+        "phn-alt"
       ]
     },
     {
@@ -956,36 +1008,24 @@
       ]
     },
     {
-      "lemma": "עֶלְיוֹן",
-      "pos": "adjective",
-      "gloss": "Most High",
-      "bdb": [
-        "xp.ae.ad"
-      ],
+      "lemma": "עַל",
+      "pos": "noun",
+      "gloss": "height",
+      "gender": "m",
       "senses": [
         {
-          "id": "most-high-3",
-          "gloss": "Most High",
-          "definition": "The plural title עֶלְיוֹנִין in expressions naming the holy ones of the Most High.",
+          "id": "height",
+          "gloss": "height",
+          "definition": "An elevated station. David introduces himself in his oracle as the man raised on high.",
           "evidence": [
             {
-              "ref": "Dan.7.18",
-              "role": "defining",
-              "note": "The holy ones of the Most High receive the kingdom."
-            },
-            {
-              "ref": "Dan.7.25",
+              "ref": "2Sa.23.1",
               "role": "defining"
             }
           ]
         }
       ],
-      "lang": "arc",
-      "root": "עליונ",
-      "cognate_ids": [
-        "ar-ala",
-        "gez-leul"
-      ]
+      "summary": "Height names the position reached by rising or being raised."
     },
     {
       "lemma": "עֲלִי",
@@ -1260,51 +1300,6 @@
         "ar-ala",
         "ar-ulliyya",
         "phn-alt-chamber"
-      ]
-    },
-    {
-      "lemma": "עֲלָתָא",
-      "pos": "noun",
-      "gloss": "altar",
-      "senses": [
-        {
-          "id": "altar",
-          "gloss": "altar",
-          "definition": "A structure dedicated to a deity, here bearing an inscription.",
-          "evidence": [
-            {
-              "ref": "Act.17.23",
-              "role": "defining",
-              "note": "Paul finds an altar inscribed “To an unknown god”."
-            }
-          ]
-        }
-      ],
-      "lang": "syc",
-      "root": "עלא",
-      "gender": "f",
-      "summary": "An altar in its one occurrence. The form is retained with the offering-family, without using this one verse to reconstruct its derivation.",
-      "cognate_ids": [
-        "phn-alt"
-      ]
-    },
-    {
-      "lemma": "עַל",
-      "pos": "noun",
-      "gloss": "height",
-      "gender": "m",
-      "senses": [
-        {
-          "id": "height",
-          "gloss": "height",
-          "definition": "An elevated station. David introduces himself in his oracle as the man raised on high.",
-          "evidence": [
-            {
-              "ref": "2Sa.23.1",
-              "role": "defining"
-            }
-          ]
-        }
       ]
     }
   ],

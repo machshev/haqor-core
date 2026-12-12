@@ -4,7 +4,7 @@
   "root": "אחד",
   "status": "reviewed",
   "reviewed": "2026-12-10",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "number",
     "unity",
@@ -846,13 +846,70 @@
       ]
     },
     {
+      "lemma": "לחֻודֿ",
+      "lang": "syc",
+      "root": "חוד",
+      "pos": "adjective",
+      "gloss": "alone",
+      "summary": "“Alone”, by oneself: the same stem as בַּלחֻודֿ “only”, and like it tied to חַד “one” by form and sense only.",
+      "senses": [
+        {
+          "id": "syriac-alone",
+          "gloss": "alone",
+          "definition": "Left by oneself, as the woman is when her accusers go out one by one.",
+          "evidence": [
+            {
+              "ref": "Jhn.8.9",
+              "role": "defining"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "חַדֿ-בּשַבָּא",
+      "lang": "syc",
+      "root": "חד",
+      "pos": "noun",
+      "gloss": "first day of the week",
+      "summary": "One word in Revelation for what the Gospels write as two, חַדֿ בּשַבָּא: “one in the week”, the day after the sabbath.",
+      "senses": [
+        {
+          "id": "syriac-first-day-of-the-week",
+          "gloss": "first day of the week",
+          "definition": "The first day of the week, counted “one” as Gen 1:5 counts “day one”. John was in the Spirit on that day when he heard behind him a great voice like a trumpet; where the Greek has the Lord’s day, the Peshitta’s Revelation names the first day of the week.",
+          "evidence": [
+            {
+              "ref": "Rev.1.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Jhn.20.1",
+              "role": "example",
+              "note": "The Gospels write it as two words, בּחַדֿ בּשַבָּא: Mary comes to the tomb early on the first day of the week."
+            },
+            {
+              "ref": "Act.20.7",
+              "role": "example",
+              "note": "On the first day of the week the disciples gather to break bread."
+            },
+            {
+              "ref": "Gen.1.5",
+              "role": "example",
+              "note": "The first day of creation is counted יוֹם אֶחָד, “day one”."
+            }
+          ],
+          "kin": [
+            "peshitta-first"
+          ]
+        }
+      ]
+    },
+    {
       "lemma": "חַד",
       "pos": "numeral",
-      "gloss": "one",
-      "summary": "The Aramaic form of אֶחָד, once in Hebrew (Ezk 33:30), beside אַחַד in the same phrase.",
-      "cognate_ids": [
-        "arc-chad"
-      ],
+      "gloss": "one; first; once",
+      "summary": "The Aramaic form of אֶחָד, once in Hebrew (Ezk 33:30), beside אַחַד in the same phrase. Biblical Aramaic חַד, feminine חֲדָה, in Daniel and Ezra: the same word as Hebrew אֶחָד, with the same range from “one” to “first”. The Peshitta’s ܚܕ (ḥad), feminine ܚܕܐ (ḥdā). Its New Testament says in the same word what the Hebrew says with אֶחָד: one God, one flesh, one shepherd, “not even one”, once a year, and “one in the week” for the first day.",
       "senses": [
         {
           "id": "one-another",
@@ -867,28 +924,11 @@
           ],
           "kin": [
             "one-other"
+          ],
+          "cognate_ids": [
+            "arc-chad"
           ]
-        }
-      ]
-    },
-    {
-      "lemma": "חַד",
-      "lang": "arc",
-      "root": "חד",
-      "pos": "numeral",
-      "gloss": "one; a; first; (כַּחֲדָה) together",
-      "bdb": [
-        "xa.ai.ab"
-      ],
-      "cognate_ids": [
-        "arc-chad",
-        "ar-ahad",
-        "uga-ahd",
-        "phn-ahd",
-        "gez-ahadu"
-      ],
-      "summary": "Biblical Aramaic חַד, feminine חֲדָה, in Daniel and Ezra: the same word as Hebrew אֶחָד, with the same range from “one” to “first”.",
-      "senses": [
+        },
         {
           "id": "aramaic-one",
           "gloss": "one, a single; one of",
@@ -932,6 +972,13 @@
           "kin": [
             "one-number",
             "a-certain"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -947,6 +994,13 @@
           ],
           "kin": [
             "one-same"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -969,6 +1023,13 @@
           ],
           "kin": [
             "first"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -984,6 +1045,13 @@
           ],
           "kin": [
             "as-one"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -996,25 +1064,15 @@
               "role": "defining",
               "note": "Nebuchadnezzar commanded “to heat the furnace one seven (חַד־שִׁבְעָה) more than it was wont to be heated”."
             }
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
-        }
-      ]
-    },
-    {
-      "lemma": "חַד",
-      "lang": "syc",
-      "root": "חד",
-      "pos": "numeral",
-      "gloss": "one; first; once",
-      "cognate_ids": [
-        "arc-chad",
-        "ar-ahad",
-        "uga-ahd",
-        "phn-ahd",
-        "gez-ahadu"
-      ],
-      "summary": "The Peshitta’s ܚܕ (ḥad), feminine ܚܕܐ (ḥdā). Its New Testament says in the same word what the Hebrew says with אֶחָד: one God, one flesh, one shepherd, “not even one”, once a year, and “one in the week” for the first day.",
-      "senses": [
+        },
         {
           "id": "peshitta-one-god",
           "gloss": "one (of God)",
@@ -1050,6 +1108,13 @@
           ],
           "kin": [
             "yahweh-one"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -1086,6 +1151,13 @@
           ],
           "kin": [
             "one-same"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -1101,6 +1173,13 @@
           ],
           "kin": [
             "not-one"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -1125,6 +1204,13 @@
           ],
           "kin": [
             "first"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         },
         {
@@ -1145,8 +1231,24 @@
           ],
           "kin": [
             "once"
+          ],
+          "cognate_ids": [
+            "arc-chad",
+            "ar-ahad",
+            "uga-ahd",
+            "phn-ahd",
+            "gez-ahadu"
           ]
         }
+      ],
+      "lang": [
+        "he",
+        "arc",
+        "syc"
+      ],
+      "root": "חד",
+      "bdb": [
+        "xa.ai.ab"
       ]
     },
     {
@@ -1208,7 +1310,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "One added to ten."
     },
     {
       "lemma": "מֵחדָֿא",
@@ -1284,7 +1387,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The expression marks an action that follows at once. How it developed from “one” is uncertain."
     },
     {
       "lemma": "בַּלחֻודֿ",
@@ -1393,67 +1497,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "lemma": "לחֻודֿ",
-      "lang": "syc",
-      "root": "חוד",
-      "pos": "adjective",
-      "gloss": "alone",
-      "summary": "“Alone”, by oneself: the same stem as בַּלחֻודֿ “only”, and like it tied to חַד “one” by form and sense only.",
-      "senses": [
-        {
-          "id": "syriac-alone",
-          "gloss": "alone",
-          "definition": "Left by oneself, as the woman is when her accusers go out one by one.",
-          "evidence": [
-            {
-              "ref": "Jhn.8.9",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "חַדֿ-בּשַבָּא",
-      "lang": "syc",
-      "root": "חד",
-      "pos": "noun",
-      "gloss": "first day of the week",
-      "summary": "One word in Revelation for what the Gospels write as two, חַדֿ בּשַבָּא: “one in the week”, the day after the sabbath.",
-      "senses": [
-        {
-          "id": "syriac-first-day-of-the-week",
-          "gloss": "first day of the week",
-          "definition": "The first day of the week, counted “one” as Gen 1:5 counts “day one”. John was in the Spirit on that day when he heard behind him a great voice like a trumpet; where the Greek has the Lord’s day, the Peshitta’s Revelation names the first day of the week.",
-          "evidence": [
-            {
-              "ref": "Rev.1.10",
-              "role": "defining"
-            },
-            {
-              "ref": "Jhn.20.1",
-              "role": "example",
-              "note": "The Gospels write it as two words, בּחַדֿ בּשַבָּא: Mary comes to the tomb early on the first day of the week."
-            },
-            {
-              "ref": "Act.20.7",
-              "role": "example",
-              "note": "On the first day of the week the disciples gather to break bread."
-            },
-            {
-              "ref": "Gen.1.5",
-              "role": "example",
-              "note": "The first day of creation is counted יוֹם אֶחָד, “day one”."
-            }
-          ],
-          "kin": [
-            "peshitta-first"
-          ]
-        }
-      ]
+      ],
+      "summary": "Each one acts in relation to the other."
     }
   ],
   "cognates": [

@@ -4,7 +4,7 @@
   "root": "חדש",
   "status": "reviewed",
   "reviewed": "2026-11-12",
-  "updated": "2026-11-11",
+  "updated": "2026-12-12",
   "tags": [
     "new",
     "renewal",
@@ -385,7 +385,8 @@
       "cognate_ids": [
         "ar-hadith",
         "akk-essu",
-        "phn-hds-new"
+        "phn-hds-new",
+        "arc-hadat"
       ],
       "usage": {
         "opposites": [
@@ -503,7 +504,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The grain offering is new because it comes from the new crop. Lev 23:16–17 calls the loaves firstfruits."
     },
     {
       "lemma": "חָדַשׁ",
@@ -605,7 +607,8 @@
       ],
       "cognate_ids": [
         "ar-hadatha",
-        "akk-edesu"
+        "akk-edesu",
+        "arc-haddit"
       ],
       "greek": [
         {
@@ -670,7 +673,8 @@
       ],
       "cognate_ids": [
         "ar-hadith",
-        "akk-essu"
+        "akk-essu",
+        "arc-hadat"
       ]
     },
     {
@@ -765,7 +769,8 @@
       ],
       "cognate_ids": [
         "ar-hadith",
-        "akk-essu"
+        "akk-essu",
+        "arc-hadat"
       ]
     },
     {
@@ -837,7 +842,8 @@
       ],
       "cognate_ids": [
         "ar-hadatha",
-        "akk-edesu"
+        "akk-edesu",
+        "arc-haddit"
       ]
     },
     {
@@ -1084,6 +1090,42 @@
           "note": "Meanings: fresh; new; new (one)."
         }
       ]
+    },
+    {
+      "id": "arc-hadat",
+      "lang": "arc",
+      "form": "חֲדַת",
+      "translit": "ḥădat",
+      "gloss": "new",
+      "relation": "cognate",
+      "note": "The new king in Egypt. The final ת corresponds to Hebrew שׁ as in the verb for renewing.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "H00222 חֲדַת, Targum Exo 1:8"
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      }
+    },
+    {
+      "id": "arc-haddit",
+      "lang": "arc",
+      "form": "חַדִּת",
+      "translit": "ḥaddit",
+      "gloss": "renew, restore",
+      "relation": "cognate",
+      "note": "Renewing the kingship at Gilgal makes an existing thing new again.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "H00223 חַדִּת, Targum 1Sa 11:14"
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      }
     }
   ],
   "doctrine": [

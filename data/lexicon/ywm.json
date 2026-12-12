@@ -4,7 +4,7 @@
   "root": "יומ",
   "status": "reviewed",
   "reviewed": "2026-11-12",
-  "updated": "2026-11-09",
+  "updated": "2026-12-12",
   "tags": [
     "time",
     "day",
@@ -20,7 +20,8 @@
       "pos": "noun",
       "gloss": "day; today; time; (pl.) lifetime, years",
       "bdb": [
-        "j.ay.aa"
+        "j.ay.aa",
+        "xj.ad.ad"
       ],
       "senses": [
         {
@@ -248,6 +249,54 @@
               ]
             }
           ]
+        },
+        {
+          "id": "arc-day",
+          "gloss": "day, days",
+          "definition": "A day or a series of days marking time.",
+          "evidence": [
+            {
+              "ref": "Ezr.6.9",
+              "role": "defining",
+              "note": "The supplies are to be given day by day."
+            },
+            {
+              "ref": "Dan.6.8",
+              "role": "defining",
+              "note": "The prohibition is to last thirty days."
+            }
+          ],
+          "cognate_ids": [
+            "ar-yawm",
+            "akk-umu",
+            "uga-ym",
+            "phn-ym",
+            "sab-ywm",
+            "arc-yoma"
+          ]
+        },
+        {
+          "id": "arc-ancient-of-days",
+          "gloss": "days, of great age",
+          "definition": "In עַתִּיק יוֹמִין, “advanced in days”, the plural marks great age; the title names the one who sits in judgment.",
+          "evidence": [
+            {
+              "ref": "Dan.7.9",
+              "role": "defining",
+              "note": "The Ancient of Days sits, his clothing white as snow and his hair like pure wool."
+            },
+            {
+              "ref": "Dan.7.22"
+            }
+          ],
+          "cognate_ids": [
+            "ar-yawm",
+            "akk-umu",
+            "uga-ym",
+            "phn-ym",
+            "sab-ywm",
+            "arc-yoma"
+          ]
         }
       ],
       "gender": "m",
@@ -407,7 +456,12 @@
             ]
           }
         ]
-      }
+      },
+      "lang": [
+        "he",
+        "arc"
+      ],
+      "summary": "A day marks a span of time and a place in a sequence. Lev 23:3 counts six days of work and singles out the seventh."
     },
     {
       "lemma": "יוֹמָם",
@@ -451,61 +505,48 @@
       ]
     },
     {
-      "lemma": "יוֹם",
+      "lemma": "אִימָמָא",
       "pos": "noun",
-      "gloss": "day",
-      "bdb": [
-        "xj.ad.ad"
-      ],
+      "gloss": "daytime",
+      "summary": "The Syriac answer to יוֹמָם: daytime, set beside night. The initial א (as in Aramaic אִימָמָא) stands where Hebrew has י.",
+      "root": "איממ",
       "senses": [
         {
-          "id": "arc-day",
-          "gloss": "day, days",
-          "definition": "A day or a series of days marking time.",
+          "id": "syc-daytime",
+          "gloss": "daytime, by day",
+          "definition": "The light part of the day, paired with night: “night and day”, “three days and three nights”.",
           "evidence": [
             {
-              "ref": "Ezr.6.9",
+              "ref": "Mrk.4.27",
               "role": "defining",
-              "note": "The supplies are to be given day by day."
+              "note": "He sleeps and rises night and day."
             },
             {
-              "ref": "Dan.6.8",
+              "ref": "Luk.2.37",
               "role": "defining",
-              "note": "The prohibition is to last thirty days."
+              "note": "Anna serves with fastings and prayers night and day."
+            },
+            {
+              "ref": "Act.9.24",
+              "note": "They watched the gates day and night."
+            },
+            {
+              "ref": "Mat.12.40",
+              "note": "Three days and three nights, as Jon 2:1 has שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת."
             }
           ],
           "kin": [
-            "counted-day"
-          ]
-        },
-        {
-          "id": "arc-ancient-of-days",
-          "gloss": "days, of great age",
-          "definition": "In עַתִּיק יוֹמִין, “advanced in days”, the plural marks great age; the title names the one who sits in judgment.",
-          "evidence": [
-            {
-              "ref": "Dan.7.9",
-              "role": "defining",
-              "note": "The Ancient of Days sits, his clothing white as snow and his hair like pure wool."
-            },
-            {
-              "ref": "Dan.7.22"
-            }
-          ],
-          "kin": [
-            "lifetime"
+            "by-day",
+            "daylight"
           ]
         }
       ],
-      "lang": "arc",
+      "lang": "syc",
       "gender": "m",
       "cognate_ids": [
+        "arc-imama",
         "ar-yawm",
-        "akk-umu",
-        "uga-ym",
-        "phn-ym",
-        "sab-ywm",
-        "arc-yoma"
+        "akk-umu"
       ]
     },
     {
@@ -601,51 +642,6 @@
         "arc-yomana",
         "gez-yom",
         "akk-uma"
-      ]
-    },
-    {
-      "lemma": "אִימָמָא",
-      "pos": "noun",
-      "gloss": "daytime",
-      "summary": "The Syriac answer to יוֹמָם: daytime, set beside night. The initial א (as in Aramaic אִימָמָא) stands where Hebrew has י.",
-      "root": "איממ",
-      "senses": [
-        {
-          "id": "syc-daytime",
-          "gloss": "daytime, by day",
-          "definition": "The light part of the day, paired with night: “night and day”, “three days and three nights”.",
-          "evidence": [
-            {
-              "ref": "Mrk.4.27",
-              "role": "defining",
-              "note": "He sleeps and rises night and day."
-            },
-            {
-              "ref": "Luk.2.37",
-              "role": "defining",
-              "note": "Anna serves with fastings and prayers night and day."
-            },
-            {
-              "ref": "Act.9.24",
-              "note": "They watched the gates day and night."
-            },
-            {
-              "ref": "Mat.12.40",
-              "note": "Three days and three nights, as Jon 2:1 has שְׁלֹשָׁה יָמִים וּשְׁלֹשָׁה לֵילוֹת."
-            }
-          ],
-          "kin": [
-            "by-day",
-            "daylight"
-          ]
-        }
-      ],
-      "lang": "syc",
-      "gender": "m",
-      "cognate_ids": [
-        "arc-imama",
-        "ar-yawm",
-        "akk-umu"
       ]
     }
   ],

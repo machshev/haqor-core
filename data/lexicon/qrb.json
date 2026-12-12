@@ -3,7 +3,7 @@
   "created": "2026-11-11",
   "root": "קרב",
   "status": "draft",
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "tags": [
     "nearness",
     "approach",
@@ -966,9 +966,10 @@
       "gender": "m",
       "gloss": "battle, close fighting",
       "bdb": [
-        "s.da.ac"
+        "s.da.ac",
+        "xs.ak.ab"
       ],
-      "summary": "Battle, war; in poetry and late prose. Its link to “come near” is shown in scripture itself: armies “come near” to battle and a battle “draws near” when it is joined (1Ki 20:29; Deu 20:3). Akkadian qarābu “battle” and the Peshitta’s קְרָבָא “war” and aphel “fight” are the same word.",
+      "summary": "Battle, war; in poetry and late prose. Its link to “come near” is shown in scripture itself: armies “come near” to battle and a battle “draws near” when it is joined (1Ki 20:29; Deu 20:3). Akkadian qarābu “battle” and the Peshitta’s קְרָבָא “war” and aphel “fight” are the same word. Once in Biblical Aramaic, of the horn’s war on the holy ones (Dan 7:21): the same word as the Hebrew קְרָב.",
       "senses": [
         {
           "id": "battle",
@@ -1016,6 +1017,25 @@
           "cognate_ids": [
             "akk-qarabu"
           ]
+        },
+        {
+          "id": "war",
+          "gloss": "war",
+          "definition": "War waged against someone.",
+          "evidence": [
+            {
+              "ref": "Dan.7.21",
+              "role": "defining",
+              "note": "The horn “made war (עָבְדָה קְרָב) with the holy ones and prevailed over them”."
+            },
+            {
+              "ref": "Rev.13.7",
+              "note": "John’s echo of Dan 7:21: it was given to the beast “to make war with the saints”; the Peshitta has קְרָבָא."
+            }
+          ],
+          "cognate_ids": [
+            "akk-qarabu"
+          ]
         }
       ],
       "greek": [
@@ -1049,7 +1069,11 @@
             ]
           }
         ]
-      }
+      },
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "lemma": "קְרֵב",
@@ -1280,36 +1304,26 @@
       ]
     },
     {
-      "lemma": "קְרָב",
-      "lang": "arc",
+      "lemma": "קַרִיבוּתָא",
+      "lang": "syc",
       "pos": "noun",
-      "gender": "m",
-      "gloss": "war",
-      "bdb": [
-        "xs.ak.ab"
-      ],
-      "summary": "Once in Biblical Aramaic, of the horn’s war on the holy ones (Dan 7:21): the same word as the Hebrew קְרָב.",
+      "gender": "f",
+      "gloss": "nearness, access",
+      "summary": "Once in the Peshitta, for Greek προσαγωγή.",
       "senses": [
         {
-          "id": "war",
-          "gloss": "war",
-          "definition": "War waged against someone.",
+          "id": "nearness-access",
+          "gloss": "nearness, access",
+          "definition": "Freedom to come near to God.",
           "evidence": [
             {
-              "ref": "Dan.7.21",
+              "ref": "Eph.3.12",
               "role": "defining",
-              "note": "The horn “made war (עָבְדָה קְרָב) with the holy ones and prevailed over them”."
-            },
-            {
-              "ref": "Rev.13.7",
-              "note": "John’s echo of Dan 7:21: it was given to the beast “to make war with the saints”; the Peshitta has קְרָבָא."
+              "note": "In him “we have boldness and access with confidence through faith in him”."
             }
           ],
           "kin": [
-            "battle"
-          ],
-          "cognate_ids": [
-            "akk-qarabu"
+            "nearness-to-god"
           ]
         }
       ]
@@ -1496,31 +1510,6 @@
               "ref": "Eph.2.18",
               "role": "defining",
               "note": "“Through him we both have access in one spirit to the Father.”"
-            }
-          ],
-          "kin": [
-            "nearness-to-god"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "קַרִיבוּתָא",
-      "lang": "syc",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "nearness, access",
-      "summary": "Once in the Peshitta, for Greek προσαγωγή.",
-      "senses": [
-        {
-          "id": "nearness-access",
-          "gloss": "nearness, access",
-          "definition": "Freedom to come near to God.",
-          "evidence": [
-            {
-              "ref": "Eph.3.12",
-              "role": "defining",
-              "note": "In him “we have boldness and access with confidence through faith in him”."
             }
           ],
           "kin": [

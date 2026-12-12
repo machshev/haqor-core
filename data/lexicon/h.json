@@ -4,7 +4,7 @@
   "root": "ה",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "grammar",
     "question",
@@ -17,16 +17,12 @@
     {
       "lemma": "הֲ",
       "bdb": [
-        "e.ac.aa"
-      ],
-      "cognate_ids": [
-        "ar-a",
-        "ar-hal",
-        "arc-ha"
+        "e.ac.aa",
+        "xe.aa.aa"
       ],
       "pos": "particle",
       "gloss": "is it…?, does…?; (הֲלֹא) is it not…?; (הֲ…אִם) … or …?; whether",
-      "summary": "About 744 uses in the Hebrew (273 of them הֲלֹא), always joined to the first word of its clause: הֲ before most letters (הֲשֹׁמֵר, Gen 4:9), הַ before a guttural or a shewa (הַאַתָּה, Gen 27:21; הַלְּבֶן, Gen 17:17), הֶ before a guttural with qamets (הֶאָנֹכִי, Num 11:12). Once it stands alone: הֲ לַיהוָה, Deu 32:6. A question can also be asked with no particle at all (\"you are my son Esau?\", Gen 27:24, after הַאַתָּה in 27:21), so הֲ marks a question but is not needed for one.",
+      "summary": "About 744 uses in the Hebrew (273 of them הֲלֹא), always joined to the first word of its clause: הֲ before most letters (הֲשֹׁמֵר, Gen 4:9), הַ before a guttural or a shewa (הַאַתָּה, Gen 27:21; הַלְּבֶן, Gen 17:17), הֶ before a guttural with qamets (הֶאָנֹכִי, Num 11:12). Once it stands alone: הֲ לַיהוָה, Deu 32:6. A question can also be asked with no particle at all (\"you are my son Esau?\", Gen 27:24, after הַאַתָּה in 27:21), so הֲ marks a question but is not needed for one. The same particle in Daniel's Aramaic, five times, three of them הֲלָא. Its form is Hebrew's, though Aramaic's article is the suffix -ā, not a prefix.",
       "senses": [
         {
           "id": "ha-yes-no",
@@ -80,6 +76,11 @@
               "ref": "Gen.3.11",
               "note": "Yahweh to Adam: \"הֲמִן הָעֵץ, have you eaten of the tree I commanded you not to eat of?\""
             }
+          ],
+          "cognate_ids": [
+            "ar-a",
+            "ar-hal",
+            "arc-ha"
           ]
         },
         {
@@ -142,6 +143,11 @@
               "ref": "Gen.4.7",
               "note": "\"הֲלוֹא, if you do well, shall there not be a lifting up?\""
             }
+          ],
+          "cognate_ids": [
+            "ar-a",
+            "ar-hal",
+            "arc-ha"
           ]
         },
         {
@@ -251,6 +257,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-a",
+            "ar-hal",
+            "arc-ha"
           ]
         },
         {
@@ -285,6 +296,11 @@
               "ref": "Jdg.20.28",
               "note": "\"Shall I yet again go out to battle … or shall I cease (אִם אֶחְדָּל)?\""
             }
+          ],
+          "cognate_ids": [
+            "ar-a",
+            "ar-hal",
+            "arc-ha"
           ]
         },
         {
@@ -333,6 +349,11 @@
               "ref": "Gen.37.32",
               "note": "\"Know now הַכְּתֹנֶת בִּנְךָ הִוא אִם לֹא, whether it is your son's coat or not.\""
             }
+          ],
+          "cognate_ids": [
+            "ar-a",
+            "ar-hal",
+            "arc-ha"
           ]
         },
         {
@@ -366,6 +387,59 @@
               "ref": "2Ki.6.21",
               "note": "\"הַאַכֶּה אַכֶּה, my father, shall I strike them?\""
             }
+          ],
+          "cognate_ids": [
+            "ar-a",
+            "ar-hal",
+            "arc-ha"
+          ]
+        },
+        {
+          "id": "is-it-asking-yes",
+          "gloss": "is it…? (asking yes or no)",
+          "definition": "Asks whether a thing is so.",
+          "evidence": [
+            {
+              "ref": "Dan.3.14",
+              "role": "defining",
+              "note": "\"הַצְדָּא, is it true, Shadrach, Meshach and Abed-nego, that you do not serve my gods?\": answered in 3:16–18."
+            },
+            {
+              "ref": "Dan.6.21",
+              "role": "defining",
+              "note": "\"Daniel, servant of the living God, הַיְכִל, has your God been able to deliver you from the lions?\" Daniel answers \"My God sent his angel\" (6:23)."
+            }
+          ],
+          "cognate_ids": [
+            "arc-ha",
+            "ar-a",
+            "ar-hal"
+          ]
+        },
+        {
+          "id": "is-it-not",
+          "gloss": "(הֲלָא) is it not…?",
+          "definition": "With the negative לָא, expects the answer yes.",
+          "evidence": [
+            {
+              "ref": "Dan.3.24",
+              "role": "defining",
+              "note": "\"Did we not cast three men bound into the fire?\" \"True, O king.\""
+            },
+            {
+              "ref": "Dan.6.13",
+              "role": "defining",
+              "note": "\"Did you not sign a decree…?\" \"The thing is certain.\""
+            },
+            {
+              "ref": "Dan.4.27",
+              "note": "\"הֲלָא, is not this great Babylon that I have built…?\": a boast, not a request for an answer."
+            }
+          ],
+          "cognate_ids": [
+            "arc-ha",
+            "ar-a",
+            "ar-hal"
           ]
         }
       ],
@@ -696,67 +770,10 @@
             ]
           }
         ]
-      }
-    },
-    {
-      "lemma": "הֲ",
-      "lang": "arc",
-      "bdb": [
-        "xe.aa.aa"
-      ],
-      "cognate_ids": [
-        "arc-ha",
-        "ar-a",
-        "ar-hal"
-      ],
-      "pos": "particle",
-      "gloss": "is it…?; (הֲלָא) is it not…?",
-      "summary": "The same particle in Daniel's Aramaic, five times, three of them הֲלָא. Its form is Hebrew's, though Aramaic's article is the suffix -ā, not a prefix.",
-      "senses": [
-        {
-          "id": "is-it-asking-yes",
-          "gloss": "is it…? (asking yes or no)",
-          "definition": "Asks whether a thing is so.",
-          "kin": [
-            "ha-yes-no"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.3.14",
-              "role": "defining",
-              "note": "\"הַצְדָּא, is it true, Shadrach, Meshach and Abed-nego, that you do not serve my gods?\": answered in 3:16–18."
-            },
-            {
-              "ref": "Dan.6.21",
-              "role": "defining",
-              "note": "\"Daniel, servant of the living God, הַיְכִל, has your God been able to deliver you from the lions?\" Daniel answers \"My God sent his angel\" (6:23)."
-            }
-          ]
-        },
-        {
-          "id": "is-it-not",
-          "gloss": "(הֲלָא) is it not…?",
-          "definition": "With the negative לָא, expects the answer yes.",
-          "kin": [
-            "ha-expect-yes"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.3.24",
-              "role": "defining",
-              "note": "\"Did we not cast three men bound into the fire?\" \"True, O king.\""
-            },
-            {
-              "ref": "Dan.6.13",
-              "role": "defining",
-              "note": "\"Did you not sign a decree…?\" \"The thing is certain.\""
-            },
-            {
-              "ref": "Dan.4.27",
-              "note": "\"הֲלָא, is not this great Babylon that I have built…?\": a boast, not a request for an answer."
-            }
-          ]
-        }
+      },
+      "lang": [
+        "he",
+        "arc"
       ]
     },
     {

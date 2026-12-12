@@ -187,20 +187,12 @@
     "purpose",
     "time"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "words": [
     {
       "bdb": [
-        "l.aa.ab"
-      ],
-      "cognate_ids": [
-        "ar-li",
-        "arc-l",
-        "syc-l",
-        "phn-l",
-        "uga-l",
-        "sab-l",
-        "gez-la"
+        "l.aa.ab",
+        "xl.aa.aa"
       ],
       "gloss": "to, for; belonging to, of; into, as; according to; at (a time); to (with an infinitive)",
       "greek": [
@@ -326,7 +318,16 @@
             }
           ],
           "gloss": "to, toward (a place, a person spoken to)",
-          "id": "le-to"
+          "id": "le-to",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
         },
         {
           "definition": "The one something is given to, or done for or against: the person the act is for, often the doer himself (\"for yourselves\").",
@@ -449,7 +450,16 @@
             }
           ],
           "gloss": "to (a recipient), for (one who benefits)",
-          "id": "le-dative"
+          "id": "le-dative",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
         },
         {
           "definition": "The one a thing belongs to. With הָיָה, יֵשׁ or אֵין, what is or is not someone's to have.",
@@ -538,6 +548,15 @@
               "gloss": "of, by (the one a psalm belongs to)",
               "id": "le-author"
             }
+          ],
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
           ]
         },
         {
@@ -572,7 +591,16 @@
             }
           ],
           "gloss": "into, as (what a thing becomes or serves for)",
-          "id": "le-into"
+          "id": "le-into",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
         },
         {
           "definition": "The measure or grouping a thing goes by (\"after its kind\", \"by their hosts\"), and the one a statement is about.",
@@ -598,7 +626,16 @@
             }
           ],
           "gloss": "according to, by; as to, concerning",
-          "id": "le-according"
+          "id": "le-according",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
         },
         {
           "definition": "The time a thing happens at or is ready by, the span it lasts for, and in \"for ever\" and \"throughout your generations\" the whole stretch it runs to.",
@@ -628,7 +665,16 @@
             }
           ],
           "gloss": "at, by, toward (a time); for (a span); throughout",
-          "id": "le-time"
+          "id": "le-time",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
         },
         {
           "definition": "Before an infinitive, the end an act is for; after \"be\", what is about to happen.",
@@ -653,7 +699,16 @@
             }
           ],
           "gloss": "to, in order to, for (with an infinitive)",
-          "id": "le-purpose"
+          "id": "le-purpose",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
         },
         {
           "definition": "Now and then, and often in scripture's Aramaic, it marks the direct object, where Greek has the accusative.",
@@ -670,10 +725,69 @@
             }
           ],
           "gloss": "(marks the object of a verb)",
-          "id": "le-object"
+          "id": "le-object",
+          "cognate_ids": [
+            "ar-li",
+            "arc-l",
+            "syc-l",
+            "phn-l",
+            "uga-l",
+            "sab-l",
+            "gez-la"
+          ]
+        },
+        {
+          "definition": "The one addressed, given to or written to.",
+          "evidence": [
+            {
+              "note": "\"The king answered לְדָנִיֵּאל, to Daniel.\"",
+              "ref": "Dan.2.47",
+              "role": "defining"
+            },
+            {
+              "note": "\"לָךְ, to you, God of my fathers, I give thanks and praise, for you have given לִי, to me, wisdom and might.\"",
+              "ref": "Dan.2.23",
+              "role": "defining"
+            },
+            {
+              "note": "\"לְכוֹן אָמְרִין, to you it is said, peoples, nations and tongues.\"",
+              "ref": "Dan.3.4",
+              "role": "defining"
+            },
+            {
+              "note": "\"Darius the king wrote לְכָל־עַמְמַיָּא, to all the peoples\".",
+              "ref": "Dan.6.26"
+            },
+            {
+              "note": "\"I, Artaxerxes the king, make a decree לְכֹל גִּזַּבְרַיָּא, for all the treasurers\".",
+              "ref": "Ezr.7.21"
+            }
+          ],
+          "gloss": "to, for (one spoken or given to)",
+          "id": "to-for-one-spoken",
+          "cognate_ids": [
+            "arc-l",
+            "syc-l"
+          ]
+        },
+        {
+          "definition": "Before a noun, the object of a verb; before an infinitive, its purpose.",
+          "evidence": [
+            {
+              "note": "\"He commanded לְהוֹבָדָה לְכֹל חַכִּימֵי בָבֶל, to destroy all the wise men of Babylon\": the first לְ of purpose, the second of the object.",
+              "ref": "Dan.2.12",
+              "role": "defining"
+            }
+          ],
+          "gloss": "(marks the object); to (with an infinitive)",
+          "id": "marks-the-object-to",
+          "cognate_ids": [
+            "arc-l",
+            "syc-l"
+          ]
         }
       ],
-      "summary": "Never written alone: it is prefixed (לְמִינוֹ, Gen 1:11), takes the article's vowel (לַחֹדֶשׁ, Lev 23:5; לַיהוָה, Lev 23:3), and with suffixes is built straight on the one letter, לִי \"to me\", לְךָ \"to you\", לוֹ \"to him\", לָנוּ \"to us\" (Num 10:31), לָכֶם \"to you\" (Lev 23:5 and through the chapter), לָהֶם \"to them\", as Ugaritic ly, lk, lh and lhm are built on l, and Arabic lī, laka, lahu, lakum are built on l. Its senses all start from one picture, the one or the thing a matter is directed to or set down for, and it covers what Greek does with the dative case: to whom something is said or given, for whom it is done, whose it is. The database counts none of its tokens under this word yet (see the entry's note).",
+      "summary": "Never written alone: it is prefixed (לְמִינוֹ, Gen 1:11), takes the article's vowel (לַחֹדֶשׁ, Lev 23:5; לַיהוָה, Lev 23:3), and with suffixes is built straight on the one letter, לִי \"to me\", לְךָ \"to you\", לוֹ \"to him\", לָנוּ \"to us\" (Num 10:31), לָכֶם \"to you\" (Lev 23:5 and through the chapter), לָהֶם \"to them\", as Ugaritic ly, lk, lh and lhm are built on l, and Arabic lī, laka, lahu, lakum are built on l. Its senses all start from one picture, the one or the thing a matter is directed to or set down for, and it covers what Greek does with the dative case: to whom something is said or given, for whom it is done, whose it is. The database counts none of its tokens under this word yet (see the entry's note). Scripture's Aramaic words are words of the same preposition with the same range, and uses it much more often than Hebrew to mark a verb's object (Dan 2:12), as Ugaritic and especially Syriac do. With suffixes: לָךְ, to you, God of my fathers, I give thanks … you have given לִי, to me, wisdom and might (Dan 2:23), לְכֹן \"to you\" (Dan 3:4), לָהֶם \"to them\" (Dan 2:23).",
       "usage": {
         "parallels": [
           {
@@ -822,7 +936,11 @@
             "phrase": "לְעֵינֵי"
           }
         ]
-      }
+      },
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "bdb": [
@@ -866,64 +984,6 @@
         }
       ],
       "summary": "A longer form of לְ with an added -mô, found only in Job (27:14; 29:21; 38:40; 40:4); the emphatic ending makes the poetic suffixed לָמוֹ \"to them\" (Psa 2:4; 38:40), as Ugaritic ly, lk, lh and lhm are built on l. Ugaritic has the same lengthened lm beside l."
-    },
-    {
-      "bdb": [
-        "xl.aa.aa"
-      ],
-      "cognate_ids": [
-        "arc-l",
-        "syc-l"
-      ],
-      "gloss": "to, for; (marks the object)",
-      "lang": "arc",
-      "lemma": "לְ",
-      "pos": "preposition",
-      "senses": [
-        {
-          "definition": "The one addressed, given to or written to.",
-          "evidence": [
-            {
-              "note": "\"The king answered לְדָנִיֵּאל, to Daniel.\"",
-              "ref": "Dan.2.47",
-              "role": "defining"
-            },
-            {
-              "note": "\"לָךְ, to you, God of my fathers, I give thanks and praise, for you have given לִי, to me, wisdom and might.\"",
-              "ref": "Dan.2.23",
-              "role": "defining"
-            },
-            {
-              "note": "\"לְכוֹן אָמְרִין, to you it is said, peoples, nations and tongues.\"",
-              "ref": "Dan.3.4",
-              "role": "defining"
-            },
-            {
-              "note": "\"Darius the king wrote לְכָל־עַמְמַיָּא, to all the peoples\".",
-              "ref": "Dan.6.26"
-            },
-            {
-              "note": "\"I, Artaxerxes the king, make a decree לְכֹל גִּזַּבְרַיָּא, for all the treasurers\".",
-              "ref": "Ezr.7.21"
-            }
-          ],
-          "gloss": "to, for (one spoken or given to)",
-          "id": "to-for-one-spoken"
-        },
-        {
-          "definition": "Before a noun, the object of a verb; before an infinitive, its purpose.",
-          "evidence": [
-            {
-              "note": "\"He commanded לְהוֹבָדָה לְכֹל חַכִּימֵי בָבֶל, to destroy all the wise men of Babylon\": the first לְ of purpose, the second of the object.",
-              "ref": "Dan.2.12",
-              "role": "defining"
-            }
-          ],
-          "gloss": "(marks the object); to (with an infinitive)",
-          "id": "marks-the-object-to"
-        }
-      ],
-      "summary": "Scripture's Aramaic words are words of the same preposition with the same range, and uses it much more often than Hebrew to mark a verb's object (Dan 2:12), as Ugaritic and especially Syriac do. With suffixes: לָךְ, to you, God of my fathers, I give thanks … you have given לִי, to me, wisdom and might (Dan 2:23), לְכֹן \"to you\" (Dan 3:4), לָהֶם \"to them\" (Dan 2:23)."
     },
     {
       "lemma": "ל",
@@ -2874,7 +2934,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The Syriac prefix marks the person addressed or the one for whom something is done."
     }
   ]
 }

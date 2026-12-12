@@ -278,7 +278,7 @@
     "condition",
     "wish"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "words": [
     {
       "bdb": [
@@ -1121,6 +1121,40 @@
       }
     },
     {
+      "lemma": "לַו",
+      "lang": "syc",
+      "root": "הו",
+      "sedra_root": 493,
+      "pos": "particle",
+      "gloss": "not",
+      "senses": [
+        {
+          "id": "syriac-not",
+          "gloss": "not",
+          "definition": "Negates an identification, description, or source. John denies being the Messiah, and Jesus distinguishes the hired worker from the shepherd.",
+          "evidence": [
+            {
+              "ref": "Jhn.1.13",
+              "role": "defining"
+            },
+            {
+              "ref": "Jhn.1.20",
+              "role": "example"
+            },
+            {
+              "ref": "Jhn.7.25",
+              "role": "example"
+            },
+            {
+              "ref": "Jhn.10.12",
+              "role": "example"
+            }
+          ]
+        }
+      ],
+      "summary": "This negative denies what is said of the subject, as לֹא does in Hebrew."
+    },
+    {
       "bdb": [
         "xl.ab.aa",
         "xl.ae.ac"
@@ -1151,7 +1185,10 @@
           "lemma": "οὐ"
         }
       ],
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "lemma": "לָא",
       "pos": "particle",
       "senses": [
@@ -1245,9 +1282,38 @@
           "kin": [
             "no-thing"
           ]
+        },
+        {
+          "definition": "Negates a statement or command, and answers \"no\".",
+          "evidence": [
+            {
+              "note": "\"Do not think (לָא תַּסְבְּרוּן) that I came to loose the law or the prophets; I did not come to loose but to fulfil\" (לָא … אֶלָּא).",
+              "ref": "Mat.5.17",
+              "role": "defining"
+            },
+            {
+              "note": "\"Let your word be yes, yes, and no, no\" (וְלָא לָא).",
+              "ref": "Mat.5.37",
+              "role": "defining"
+            },
+            {
+              "note": "\"Those who were not my people\" (דְּלָא הֲווֹ עַמִּי), Hos 2:25.",
+              "ref": "Rom.9.25"
+            },
+            {
+              "note": "\"With a people that is no people\" (בְּעַם דְּלָא עַם), Deu 32:21.",
+              "ref": "Rom.10.19"
+            },
+            {
+              "note": "\"I will not leave you nor forsake you\", Deu 31:6.",
+              "ref": "Heb.13.5"
+            }
+          ],
+          "gloss": "not; no",
+          "id": "not-no"
         }
       ],
-      "summary": "Scripture's Aramaic negative, 82 times (Jer 10:11, Daniel, Ezra), in the same uses as Hebrew לֹא. Once spelled with ה, כְּלָה \"as nothing\" (Dan 4:32).",
+      "summary": "Scripture's Aramaic negative, 82 times (Jer 10:11, Daniel, Ezra), in the same uses as Hebrew לֹא. Once spelled with ה, כְּלָה \"as nothing\" (Dan 4:32). The Peshitta's ܠܐ (lā), for οὐ, μή and the answering \"no\"; it renders Hosea's לֹא עַמִּי and Moses' לֹא עָם word for word.",
       "usage": {
         "phrases": [
           {
@@ -1288,49 +1354,6 @@
           }
         ]
       }
-    },
-    {
-      "cognate_ids": [
-        "akk-la",
-        "ar-la",
-        "arc-la"
-      ],
-      "gloss": "not; no",
-      "lang": "syc",
-      "lemma": "לָא",
-      "pos": "particle",
-      "senses": [
-        {
-          "definition": "Negates a statement or command, and answers \"no\".",
-          "evidence": [
-            {
-              "note": "\"Do not think (לָא תַּסְבְּרוּן) that I came to loose the law or the prophets; I did not come to loose but to fulfil\" (לָא … אֶלָּא).",
-              "ref": "Mat.5.17",
-              "role": "defining"
-            },
-            {
-              "note": "\"Let your word be yes, yes, and no, no\" (וְלָא לָא).",
-              "ref": "Mat.5.37",
-              "role": "defining"
-            },
-            {
-              "note": "\"Those who were not my people\" (דְּלָא הֲווֹ עַמִּי), Hos 2:25.",
-              "ref": "Rom.9.25"
-            },
-            {
-              "note": "\"With a people that is no people\" (בְּעַם דְּלָא עַם), Deu 32:21.",
-              "ref": "Rom.10.19"
-            },
-            {
-              "note": "\"I will not leave you nor forsake you\", Deu 31:6.",
-              "ref": "Heb.13.5"
-            }
-          ],
-          "gloss": "not; no",
-          "id": "not-no"
-        }
-      ],
-      "summary": "The Peshitta's ܠܐ (lā), for οὐ, μή and the answering \"no\"; it renders Hosea's לֹא עַמִּי and Moses' לֹא עָם word for word."
     },
     {
       "cognate_ids": [
@@ -1378,39 +1401,6 @@
         }
       ],
       "summary": "The Peshitta's ܐܠܘ (ʾellū), the Syriac counterpart of לוּ, for an unreal condition; with ܠܐ it is ʾellū lā, the counterpart of לוּלֵא."
-    },
-    {
-      "lemma": "לַו",
-      "lang": "syc",
-      "root": "הו",
-      "sedra_root": 493,
-      "pos": "particle",
-      "gloss": "not",
-      "senses": [
-        {
-          "id": "syriac-not",
-          "gloss": "not",
-          "definition": "Negates an identification, description, or source. John denies being the Messiah, and Jesus distinguishes the hired worker from the shepherd.",
-          "evidence": [
-            {
-              "ref": "Jhn.1.13",
-              "role": "defining"
-            },
-            {
-              "ref": "Jhn.1.20",
-              "role": "example"
-            },
-            {
-              "ref": "Jhn.7.25",
-              "role": "example"
-            },
-            {
-              "ref": "Jhn.10.12",
-              "role": "example"
-            }
-          ]
-        }
-      ]
     }
   ]
 }

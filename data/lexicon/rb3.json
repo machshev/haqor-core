@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "רבע",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "number",
     "time",
@@ -25,18 +25,10 @@
       "bdb": [
         "t.al.ab",
         "a.fm.al",
-        "xa.be.ag"
+        "xa.be.ag",
+        "xt.ad.ab"
       ],
-      "cognate_ids": [
-        "ar-arbaa",
-        "uga-arb",
-        "akk-erbe",
-        "phn-arb",
-        "sab-arb",
-        "arc-arba",
-        "gez-arbau"
-      ],
-      "summary": "Feminine אַרְבַּע (construct אַרְבַּע), masculine אַרְבָּעָה (construct אַרְבַּעַת): as with the other numbers from three to ten, the form with ־ָה goes with masculine nouns (אַרְבָּעָה מְלָכִים, Gen 14:9) and the shorter with feminine (אַרְבַּע כַּנְפוֹת, Isa 11:12). With a suffix, “the four of them” (לְאַרְבַּעְתָּם, Ezk 1:10). Over three hundred uses.",
+      "summary": "Feminine אַרְבַּע (construct אַרְבַּע), masculine אַרְבָּעָה (construct אַרְבַּעַת): as with the other numbers from three to ten, the form with ־ָה goes with masculine nouns (אַרְבָּעָה מְלָכִים, Gen 14:9) and the shorter with feminine (אַרְבַּע כַּנְפוֹת, Isa 11:12). With a suffix, “the four of them” (לְאַרְבַּעְתָּם, Ezk 1:10). Over three hundred uses. Biblical Aramaic אַרְבַּע, masculine אַרְבְּעָה, in Daniel and Ezra: the same word as the Hebrew. A handful of uses (Dan 3:25; 7:2, 3, 6, 17; Ezr 6:17).",
       "senses": [
         {
           "id": "four",
@@ -309,6 +301,54 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-arbaa",
+            "uga-arb",
+            "akk-erbe",
+            "phn-arb",
+            "sab-arb",
+            "arc-arba",
+            "gez-arbau"
+          ]
+        },
+        {
+          "id": "aramaic-four",
+          "gloss": "four",
+          "definition": "The number four: the four men in the fire, the four beasts and four winds of Daniel’s vision.",
+          "evidence": [
+            {
+              "ref": "Dan.3.25",
+              "role": "defining",
+              "note": "“Lo, I see four (אַרְבְּעָה) men loose, walking in the midst of the fire”, where three had been bound (3:23–24)."
+            },
+            {
+              "ref": "Dan.7.17",
+              "role": "defining",
+              "note": "“These great beasts, which are four (אַרְבַּע), are four (אַרְבְּעָה) kings, who shall arise out of the earth.”"
+            },
+            {
+              "ref": "Dan.7.2",
+              "note": "“The four winds of heaven were stirring up the great sea”: the phrase of the Hebrew."
+            },
+            {
+              "ref": "Dan.7.3",
+              "note": "Four great beasts came up from the sea, different one from another."
+            },
+            {
+              "ref": "Dan.7.6",
+              "note": "The leopard with four wings of a bird and four heads."
+            },
+            {
+              "ref": "Ezr.6.17",
+              "note": "At the dedication of the house: a hundred bulls, two hundred rams, four hundred lambs."
+            }
+          ],
+          "cognate_ids": [
+            "arc-arba",
+            "ar-arbaa",
+            "uga-arb",
+            "akk-erbe"
           ]
         }
       ],
@@ -504,7 +544,11 @@
             ]
           }
         ]
-      }
+      },
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "lemma": "אַרְבָּעִים",
@@ -1461,58 +1505,22 @@
       }
     },
     {
-      "lemma": "אַרְבַּע",
-      "lang": "arc",
-      "pos": "numeral",
-      "gender": "mf",
-      "gloss": "four; (with מְאָה) four hundred",
-      "bdb": [
-        "xt.ad.ab"
-      ],
-      "cognate_ids": [
-        "arc-arba",
-        "ar-arbaa",
-        "uga-arb",
-        "akk-erbe"
-      ],
-      "summary": "Biblical Aramaic אַרְבַּע, masculine אַרְבְּעָה, in Daniel and Ezra: the same word as the Hebrew. A handful of uses (Dan 3:25; 7:2, 3, 6, 17; Ezr 6:17).",
+      "lemma": "רֵבֿעָא",
+      "lang": "syc",
+      "pos": "noun",
+      "sedra_root": 202,
+      "gloss": "measure of capacity",
+      "summary": "Once, of the stone water jars at Cana (Jhn 2:6). Its link to the number is not shown: it may have been a fourth part of a larger measure, but no verse says so.",
       "senses": [
         {
-          "id": "aramaic-four",
-          "gloss": "four",
-          "definition": "The number four: the four men in the fire, the four beasts and four winds of Daniel’s vision.",
+          "id": "syriac-measure-of-capacity",
+          "gloss": "measure of capacity",
+          "definition": "A unit used to state how much a jar holds. Each stone water jar holds two or three measures.",
           "evidence": [
             {
-              "ref": "Dan.3.25",
-              "role": "defining",
-              "note": "“Lo, I see four (אַרְבְּעָה) men loose, walking in the midst of the fire”, where three had been bound (3:23–24)."
-            },
-            {
-              "ref": "Dan.7.17",
-              "role": "defining",
-              "note": "“These great beasts, which are four (אַרְבַּע), are four (אַרְבְּעָה) kings, who shall arise out of the earth.”"
-            },
-            {
-              "ref": "Dan.7.2",
-              "note": "“The four winds of heaven were stirring up the great sea”: the phrase of the Hebrew."
-            },
-            {
-              "ref": "Dan.7.3",
-              "note": "Four great beasts came up from the sea, different one from another."
-            },
-            {
-              "ref": "Dan.7.6",
-              "note": "The leopard with four wings of a bird and four heads."
-            },
-            {
-              "ref": "Ezr.6.17",
-              "note": "At the dedication of the house: a hundred bulls, two hundred rams, four hundred lambs."
+              "ref": "Jhn.2.6",
+              "role": "defining"
             }
-          ],
-          "kin": [
-            "four",
-            "four-quarters",
-            "four-hundreds"
           ]
         }
       ]
@@ -1830,7 +1838,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "Four counted with ten, as in the three groups of fourteen in Mat 1:17."
     },
     {
       "lemma": "מַרבּעָא",
@@ -1852,27 +1861,6 @@
             {
               "ref": "Rom.4.19",
               "note": "Abraham considered his own body dead and the deadness of Sarah’s womb (מַרבּעָא)."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "רֵבֿעָא",
-      "lang": "syc",
-      "pos": "noun",
-      "sedra_root": 202,
-      "gloss": "measure of capacity",
-      "summary": "Once, of the stone water jars at Cana (Jhn 2:6). Its link to the number is not shown: it may have been a fourth part of a larger measure, but no verse says so.",
-      "senses": [
-        {
-          "id": "syriac-measure-of-capacity",
-          "gloss": "measure of capacity",
-          "definition": "A unit used to state how much a jar holds. Each stone water jar holds two or three measures.",
-          "evidence": [
-            {
-              "ref": "Jhn.2.6",
-              "role": "defining"
             }
           ]
         }

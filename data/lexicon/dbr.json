@@ -4,7 +4,7 @@
   "root": "דבר",
   "status": "reviewed",
   "reviewed": "2026-11-08",
-  "updated": "2026-11-08",
+  "updated": "2026-12-12",
   "tags": [
     "speech",
     "word-of-god",
@@ -181,7 +181,8 @@
       },
       "cognate_ids": [
         "phn-dbr-word"
-      ]
+      ],
+      "summary": "What someone says can specify a matter to be attended to. In Lev 23:37 דְּבַר־יוֹם בְּיוֹמוֹ is each day’s requirement on its own day."
     },
     {
       "lemma": "דָּבַר",
@@ -446,7 +447,8 @@
             ]
           }
         ]
-      }
+      },
+      "summary": "The speaker addresses someone. In Lev 23:1–2 Yahweh speaks to Moses and tells him to speak to Israel."
     },
     {
       "lemma": "מִדְבָּר",
@@ -654,7 +656,8 @@
       "pos": "noun",
       "gloss": "cause, reason; manner",
       "bdb": [
-        "d.ai.af"
+        "d.ai.af",
+        "xd.ac.ab"
       ],
       "senses": [
         {
@@ -700,12 +703,33 @@
               "role": "defining"
             }
           ]
+        },
+        {
+          "id": "reason-purpose-2",
+          "gloss": "reason, purpose",
+          "definition": "In עַל דִּבְרַת דִּי, introduce the purpose for which something occurs.",
+          "evidence": [
+            {
+              "ref": "Dan.2.30",
+              "role": "defining",
+              "note": "The mystery is revealed so that the king may know its interpretation."
+            },
+            {
+              "ref": "Dan.4.14",
+              "role": "defining"
+            }
+          ]
         }
       ],
       "gender": "f",
       "cognate_ids": [
         "phn-dbr-word"
-      ]
+      ],
+      "lang": [
+        "he",
+        "arc"
+      ],
+      "root": "דברה"
     },
     {
       "lemma": "דְּבוֹרָה",
@@ -862,35 +886,36 @@
       ]
     },
     {
-      "lemma": "דִּבְרָה",
+      "lemma": "מְדַבְּרָנוּתָא",
       "pos": "noun",
-      "gloss": "reason, purpose",
-      "bdb": [
-        "xd.ac.ab"
-      ],
+      "gloss": "administration, stewardship",
       "senses": [
         {
-          "id": "reason-purpose-2",
-          "gloss": "reason, purpose",
-          "definition": "In עַל דִּבְרַת דִּי, introduce the purpose for which something occurs.",
+          "id": "administration-stewardship",
+          "gloss": "administration, stewardship",
+          "definition": "The ordering of affairs or a responsibility entrusted to someone.",
           "evidence": [
             {
-              "ref": "Dan.2.30",
+              "ref": "Eph.1.10",
               "role": "defining",
-              "note": "The mystery is revealed so that the king may know its interpretation."
+              "note": "The administration of the fullness of times."
             },
             {
-              "ref": "Dan.4.14",
+              "ref": "Eph.3.2",
+              "role": "defining"
+            },
+            {
+              "ref": "Col.1.25",
               "role": "defining"
             }
           ]
         }
       ],
-      "lang": "arc",
-      "root": "דברה",
+      "lang": "syc",
       "gender": "f",
       "cognate_ids": [
-        "phn-dbr-word"
+        "ar-dabbara",
+        "uga-udbr"
       ]
     },
     {
@@ -1180,39 +1205,6 @@
       ],
       "lang": "syc",
       "gender": "m",
-      "cognate_ids": [
-        "ar-dabbara",
-        "uga-udbr"
-      ]
-    },
-    {
-      "lemma": "מְדַבְּרָנוּתָא",
-      "pos": "noun",
-      "gloss": "administration, stewardship",
-      "senses": [
-        {
-          "id": "administration-stewardship",
-          "gloss": "administration, stewardship",
-          "definition": "The ordering of affairs or a responsibility entrusted to someone.",
-          "evidence": [
-            {
-              "ref": "Eph.1.10",
-              "role": "defining",
-              "note": "The administration of the fullness of times."
-            },
-            {
-              "ref": "Eph.3.2",
-              "role": "defining"
-            },
-            {
-              "ref": "Col.1.25",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "lang": "syc",
-      "gender": "f",
       "cognate_ids": [
         "ar-dabbara",
         "uga-udbr"

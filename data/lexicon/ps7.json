@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "פסח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "feast",
     "sacrifice",
@@ -191,7 +191,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "arc-pisha"
+      ]
     },
     {
       "lemma": "פָּסַח",
@@ -586,6 +589,21 @@
         {
           "source": "oracc",
           "locator": "armep x000140820, pessû [lame] AJ; armep x000078400, pessû [lame one] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-pisha",
+      "lang": "arc",
+      "form": "פִּסְחָא",
+      "translit": "pisḥā",
+      "gloss": "Passover",
+      "relation": "loan",
+      "note": "Jewish Aramaic preserves ס in the feast name where the Peshitta writes צ. The name may have passed from Hebrew with the observance. It gives no independent evidence for how the verb came to mean spare.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "Q01257 פִּסְחָא, Onkelos Exo 12:11, Targum 2Ch 30:18"
         }
       ]
     }

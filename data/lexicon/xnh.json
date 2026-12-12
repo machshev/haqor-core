@@ -4,7 +4,7 @@
   "root": "שנה",
   "status": "reviewed",
   "reviewed": "2026-12-08",
-  "updated": "2026-12-07",
+  "updated": "2026-12-12",
   "tags": [
     "time",
     "calendar",
@@ -1541,81 +1541,56 @@
       ]
     },
     {
-      "lemma": "תִּנְיָנוּת",
-      "origin": "two",
-      "lang": "arc",
-      "root": "תנא",
-      "pos": "adverb",
-      "gloss": "a second time",
-      "bdb": [
-        "xw.ae.ac"
-      ],
-      "cognate_ids": [
-        "arc-tene",
-        "ar-thana"
-      ],
-      "summary": "Biblical Aramaic, the adverb formed from תִּנְיָן: a second time, again.",
+      "lemma": "שָניָא",
+      "lang": "syc",
+      "root": "שנא",
+      "sedra_root": 1907,
+      "origin": "year",
+      "pos": "noun",
+      "gloss": "ravings",
       "senses": [
         {
-          "id": "a-second-time",
-          "gloss": "a second time",
-          "definition": "Again, once more.",
+          "id": "syriac-ravings",
+          "gloss": "ravings",
+          "definition": "Speech dismissed as the product of an unsound mind. The apostles regard the women's report from the tomb in this way.",
           "evidence": [
             {
-              "ref": "Dan.2.7",
-              "role": "defining",
-              "note": "“They answered a second time (תִנְיָנוּת) and said, Let the king tell his servants the dream.”"
+              "ref": "Luk.24.11",
+              "role": "defining"
             }
-          ],
-          "kin": [
-            "second-time"
           ]
         }
-      ]
+      ],
+      "summary": "The report seemed to the hearers like disordered speech. A connection to a change of mind or condition is possible but unproved."
     },
     {
-      "lemma": "תְּרֵין",
-      "origin": "two",
-      "lang": "arc",
-      "root": "תרינ",
-      "pos": "numeral",
-      "gloss": "two",
-      "bdb": [
-        "xw.ae.ad"
-      ],
-      "cognate_ids": [
-        "arc-tere",
-        "ar-ithnan",
-        "uga-tn",
-        "akk-shina"
-      ],
-      "summary": "Biblical Aramaic for “two”, feminine תַּרְתֵּין: the Aramaic of שְׁנַיִם, with ת for the older ṯ and r for the n (Arabic iṯnān, Ugaritic ṯn). With עֲשַׂר it makes twelve.",
+      "lemma": "שנָיָא",
+      "lang": "syc",
+      "root": "שנא",
+      "sedra_root": 1907,
+      "origin": "year",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "madness, wild excess",
       "senses": [
         {
-          "id": "two-with-twelve",
-          "gloss": "two; (with עֲשַׂר) twelve",
-          "definition": "The number two, alone or in twelve and sixty-two.",
+          "id": "syriac-madness",
+          "gloss": "madness, wild excess",
+          "definition": "Being out of one’s mind, of Babylon’s unrestrained excess: the merchants of the earth grow rich from the power of her madness, where the Greek has her luxury. The nations who drink her wine go mad.",
           "evidence": [
             {
-              "ref": "Ezr.6.17",
-              "role": "defining",
-              "note": "“Twelve (תְּרֵי־עֲשַׂר) male goats for all Israel, according to the number of the tribes of Israel.”"
+              "ref": "Rev.18.3",
+              "role": "defining"
             },
             {
-              "ref": "Dan.4.26",
-              "note": "“At the end of twelve months.”"
-            },
-            {
-              "ref": "Dan.6.1",
-              "note": "“Sixty-two (שִׁתִּין וְתַרְתֵּין) years.”"
-            },
-            {
-              "ref": "Ezr.4.24",
-              "note": "“The second year”, literally “the year of two”."
+              "ref": "Jer.51.7",
+              "role": "example",
+              "note": "The nations have drunk of Babylon’s wine; therefore the nations are mad (יִתְהֹלְלוּ)."
             }
           ],
           "kin": [
-            "two-count"
+            "be-out-of-one",
+            "syriac-ravings"
           ]
         }
       ]
@@ -1714,16 +1689,37 @@
     {
       "lemma": "תִּנְיָנוּת",
       "origin": "two",
-      "lang": "syc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "תנא",
       "pos": "adverb",
-      "gloss": "twice, a second time",
+      "gloss": "a second time",
+      "bdb": [
+        "xw.ae.ac"
+      ],
       "cognate_ids": [
         "arc-tene",
         "ar-thana"
       ],
-      "summary": "The Peshitta’s ܬܢܝܢܘܬ, the adverb of ܬܢܝܢܐ, as Biblical Aramaic תִּנְיָנוּת.",
+      "summary": "Biblical Aramaic, the adverb formed from תִּנְיָן: a second time, again. The Peshitta’s ܬܢܝܢܘܬ, the adverb of ܬܢܝܢܐ, as Biblical Aramaic תִּנְיָנוּת.",
       "senses": [
+        {
+          "id": "a-second-time",
+          "gloss": "a second time",
+          "definition": "Again, once more.",
+          "evidence": [
+            {
+              "ref": "Dan.2.7",
+              "role": "defining",
+              "note": "“They answered a second time (תִנְיָנוּת) and said, Let the king tell his servants the dream.”"
+            }
+          ],
+          "kin": [
+            "second-time"
+          ]
+        },
         {
           "id": "twice",
           "gloss": "twice",
@@ -1744,16 +1740,51 @@
     {
       "lemma": "תְּרֵין",
       "origin": "two",
-      "lang": "syc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "root": "תרינ",
       "pos": "numeral",
       "gloss": "two",
-      "cognate_ids": [
-        "arc-tere",
-        "ar-ithnan"
+      "bdb": [
+        "xw.ae.ad"
       ],
-      "summary": "The Peshitta’s ܬܪܝܢ, feminine ܬܪܬܝܢ, as Biblical Aramaic תְּרֵין: the two witnesses of the law, the two made one flesh, the two made one new man.",
+      "summary": "Biblical Aramaic for “two”, feminine תַּרְתֵּין: the Aramaic of שְׁנַיִם, with ת for the older ṯ and r for the n (Arabic iṯnān, Ugaritic ṯn). With עֲשַׂר it makes twelve. The Peshitta’s ܬܪܝܢ, feminine ܬܪܬܝܢ, as Biblical Aramaic תְּרֵין: the two witnesses of the law, the two made one flesh, the two made one new man.",
       "senses": [
+        {
+          "id": "two-with-twelve",
+          "gloss": "two; (with עֲשַׂר) twelve",
+          "definition": "The number two, alone or in twelve and sixty-two.",
+          "evidence": [
+            {
+              "ref": "Ezr.6.17",
+              "role": "defining",
+              "note": "“Twelve (תְּרֵי־עֲשַׂר) male goats for all Israel, according to the number of the tribes of Israel.”"
+            },
+            {
+              "ref": "Dan.4.26",
+              "note": "“At the end of twelve months.”"
+            },
+            {
+              "ref": "Dan.6.1",
+              "note": "“Sixty-two (שִׁתִּין וְתַרְתֵּין) years.”"
+            },
+            {
+              "ref": "Ezr.4.24",
+              "note": "“The second year”, literally “the year of two”."
+            }
+          ],
+          "kin": [
+            "two-count"
+          ],
+          "cognate_ids": [
+            "arc-tere",
+            "ar-ithnan",
+            "uga-tn",
+            "akk-shina"
+          ]
+        },
         {
           "id": "two",
           "gloss": "two",
@@ -1790,6 +1821,10 @@
           ],
           "kin": [
             "two-count"
+          ],
+          "cognate_ids": [
+            "arc-tere",
+            "ar-ithnan"
           ]
         }
       ]
@@ -1857,61 +1892,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "lemma": "שָניָא",
-      "lang": "syc",
-      "root": "שנא",
-      "sedra_root": 1907,
-      "origin": "year",
-      "pos": "noun",
-      "gloss": "ravings",
-      "senses": [
-        {
-          "id": "syriac-ravings",
-          "gloss": "ravings",
-          "definition": "Speech dismissed as the product of an unsound mind. The apostles regard the women's report from the tomb in this way.",
-          "evidence": [
-            {
-              "ref": "Luk.24.11",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שנָיָא",
-      "lang": "syc",
-      "root": "שנא",
-      "sedra_root": 1907,
-      "origin": "year",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "madness, wild excess",
-      "senses": [
-        {
-          "id": "syriac-madness",
-          "gloss": "madness, wild excess",
-          "definition": "Being out of one’s mind, of Babylon’s unrestrained excess: the merchants of the earth grow rich from the power of her madness, where the Greek has her luxury. The nations who drink her wine go mad.",
-          "evidence": [
-            {
-              "ref": "Rev.18.3",
-              "role": "defining"
-            },
-            {
-              "ref": "Jer.51.7",
-              "role": "example",
-              "note": "The nations have drunk of Babylon’s wine; therefore the nations are mad (יִתְהֹלְלוּ)."
-            }
-          ],
-          "kin": [
-            "be-out-of-one",
-            "syriac-ravings"
-          ]
-        }
-      ]
+      ],
+      "summary": "The compound counts two with ten."
     }
   ],
   "cognates": [

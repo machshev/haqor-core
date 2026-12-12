@@ -4,7 +4,7 @@
   "root": "כלל",
   "status": "reviewed",
   "reviewed": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "tags": [
     "wholeness",
     "completion",
@@ -21,7 +21,8 @@
       "pos": "noun",
       "gloss": "all, every, the whole",
       "bdb": [
-        "k.bn.ab"
+        "k.bn.ab",
+        "xk.ad.ab"
       ],
       "senses": [
         {
@@ -82,6 +83,23 @@
               "note": "He has made everything beautiful in its time."
             }
           ]
+        },
+        {
+          "id": "all-every",
+          "gloss": "all, every",
+          "definition": "A whole set, or each member of it.",
+          "evidence": [
+            {
+              "ref": "Dan.2.38",
+              "role": "defining",
+              "note": "The king is made ruler over them all."
+            },
+            {
+              "ref": "Dan.7.23",
+              "role": "defining",
+              "note": "The kingdom devours the whole earth."
+            }
+          ]
         }
       ],
       "gender": "m",
@@ -109,7 +127,13 @@
             }
           ]
         }
-      ]
+      ],
+      "lang": [
+        "he",
+        "arc"
+      ],
+      "root": "כל",
+      "summary": "The whole is defined by what follows. In Lev 23:3 the prohibition covers all work and applies in every dwelling place."
     },
     {
       "lemma": "כַּלָּה",
@@ -503,44 +527,26 @@
       ]
     },
     {
-      "lemma": "כֹּל",
-      "pos": "noun",
-      "gloss": "all, the whole",
-      "bdb": [
-        "xk.ad.ab"
-      ],
+      "lemma": "כֻּלעֵדָּנ",
+      "lang": "syc",
+      "root": "כל",
+      "sedra_root": 2030,
+      "pos": "adverb",
+      "gloss": "always, at all times",
       "senses": [
         {
-          "id": "all-every",
-          "gloss": "all, every",
-          "definition": "A whole set, or each member of it.",
+          "id": "syriac-at-every-time",
+          "gloss": "always, at all times",
+          "definition": "At every time. In the call to prayer, this expression tells the readers how often to keep watch.",
           "evidence": [
             {
-              "ref": "Dan.2.38",
-              "role": "defining",
-              "note": "The king is made ruler over them all."
-            },
-            {
-              "ref": "Dan.7.23",
-              "role": "defining",
-              "note": "The kingdom devours the whole earth."
+              "ref": "Eph.6.18",
+              "role": "defining"
             }
           ]
         }
       ],
-      "lang": "arc",
-      "root": "כל",
-      "gender": "m",
-      "cognate_ids": [
-        "ar-kull",
-        "akk-kullatu",
-        "uga-kl",
-        "phn-kl",
-        "moab-kl",
-        "sab-kl",
-        "gez-kwellu",
-        "arc-kol"
-      ]
+      "summary": "The whole range of time gives “at all times”."
     },
     {
       "lemma": "כְּלַל",
@@ -821,7 +827,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "Every occasion, hence “always”."
     },
     {
       "lemma": "כֻּליֻומ",
@@ -842,7 +849,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The days are taken one by one, “every day”."
     },
     {
       "lemma": "כֻּלמֵדֵּמ",
@@ -875,7 +883,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The scope of “all” extends to things."
     },
     {
       "lemma": "כֻּלחַדֿ",
@@ -896,7 +905,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "The whole group is taken one member at a time."
     },
     {
       "lemma": "כֻּלמַנ",
@@ -917,7 +927,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "“All who” extends the statement to anyone who meets the condition."
     },
     {
       "lemma": "כֻּלבַּרנָש",
@@ -938,28 +949,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "lemma": "כֻּלעֵדָּנ",
-      "lang": "syc",
-      "root": "כל",
-      "sedra_root": 2030,
-      "pos": "adverb",
-      "gloss": "always, at all times",
-      "senses": [
-        {
-          "id": "syriac-at-every-time",
-          "gloss": "always, at all times",
-          "definition": "At every time. In the call to prayer, this expression tells the readers how often to keep watch.",
-          "evidence": [
-            {
-              "ref": "Eph.6.18",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
+      ],
+      "summary": "The scope of “all” extends to every human being."
     }
   ],
   "cognates": [

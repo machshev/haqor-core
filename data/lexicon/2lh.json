@@ -523,7 +523,7 @@
     "oath",
     "curse"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "words": [
     {
       "bdb": [
@@ -1128,7 +1128,8 @@
     },
     {
       "bdb": [
-        "a.dk.aa"
+        "a.dk.aa",
+        "xa.ao.aa"
       ],
       "cognate_ids": [
         "ar-ula",
@@ -1160,9 +1161,25 @@
           ],
           "gloss": "these",
           "id": "these"
+        },
+        {
+          "definition": "A plural demonstrative in the Aramaic saying in Jeremiah.",
+          "evidence": [
+            {
+              "note": "“Under these heavens” closes the Aramaic verse.",
+              "ref": "Jer.10.11",
+              "role": "defining"
+            }
+          ],
+          "gloss": "these",
+          "id": "these-3"
         }
       ],
-      "summary": "A plural demonstrative for people or things, not a word for deity. Its relation to the God-words is not established."
+      "summary": "A plural demonstrative for people or things, not a word for deity. Its relation to the God-words is not established.",
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "bdb": [
@@ -1757,14 +1774,8 @@
     },
     {
       "bdb": [
-        "a.dj.aa"
-      ],
-      "cognate_ids": [
-        "ar-ula",
-        "phn-elle",
-        "sab-el-these",
-        "gez-ellu",
-        "akk-ullu"
+        "a.dj.aa",
+        "xa.an.aa"
       ],
       "gloss": "these",
       "lemma": "אֵל",
@@ -1784,10 +1795,32 @@
             }
           ],
           "gloss": "these",
-          "id": "these-2"
+          "id": "these-2",
+          "cognate_ids": [
+            "ar-ula",
+            "phn-elle",
+            "sab-el-these",
+            "gez-ellu",
+            "akk-ullu"
+          ]
+        },
+        {
+          "id": "these-in-ezra",
+          "gloss": "these",
+          "definition": "Points to the particular temple vessels that Cyrus tells Sheshbazzar to take back to Jerusalem.",
+          "evidence": [
+            {
+              "ref": "Ezr.5.15",
+              "role": "defining"
+            }
+          ]
         }
       ],
-      "summary": "A shorter demonstrative form beside אֵלֶּה, distinct from the divine noun אֵל."
+      "summary": "A shorter demonstrative form beside אֵלֶּה, distinct from the divine noun אֵל.",
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "bdb": [
@@ -1833,34 +1866,35 @@
       ]
     },
     {
-      "bdb": [
-        "xa.ao.aa"
-      ],
-      "cognate_ids": [
-        "ar-ula",
-        "phn-elle",
-        "sab-el-these",
-        "gez-ellu",
-        "akk-ullu"
-      ],
-      "gloss": "these",
+      "lemma": "אִלֵּךְ",
       "lang": "arc",
-      "lemma": "אֵלֶּה",
       "pos": "pronoun",
+      "gloss": "these",
+      "bdb": [
+        "xa.ar.aa"
+      ],
       "senses": [
         {
-          "definition": "A plural demonstrative in the Aramaic saying in Jeremiah.",
+          "id": "these-aramaic",
+          "gloss": "these",
+          "definition": "Points to people already in view, including the men whom the king orders to stop building.",
           "evidence": [
             {
-              "note": "“Under these heavens” closes the Aramaic verse.",
-              "ref": "Jer.10.11",
+              "ref": "Ezr.4.21",
               "role": "defining"
+            },
+            {
+              "ref": "Ezr.5.9",
+              "role": "example"
+            },
+            {
+              "ref": "Ezr.6.8",
+              "role": "example"
             }
-          ],
-          "gloss": "these",
-          "id": "these-3"
+          ]
         }
-      ]
+      ],
+      "summary": "Like אֵלֶּה, this Aramaic plural points back to the people already mentioned."
     },
     {
       "bdb": [
@@ -2051,58 +2085,6 @@
           ],
           "gloss": "goddess",
           "id": "goddess"
-        }
-      ]
-    },
-    {
-      "lemma": "אִלֵּךְ",
-      "lang": "arc",
-      "pos": "pronoun",
-      "gloss": "these",
-      "bdb": [
-        "xa.ar.aa"
-      ],
-      "senses": [
-        {
-          "id": "these-aramaic",
-          "gloss": "these",
-          "definition": "Points to people already in view, including the men whom the king orders to stop building.",
-          "evidence": [
-            {
-              "ref": "Ezr.4.21",
-              "role": "defining"
-            },
-            {
-              "ref": "Ezr.5.9",
-              "role": "example"
-            },
-            {
-              "ref": "Ezr.6.8",
-              "role": "example"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "אֵל",
-      "lang": "arc",
-      "pos": "pronoun",
-      "gloss": "these",
-      "bdb": [
-        "xa.an.aa"
-      ],
-      "senses": [
-        {
-          "id": "these-in-ezra",
-          "gloss": "these",
-          "definition": "Points to the particular temple vessels that Cyrus tells Sheshbazzar to take back to Jerusalem.",
-          "evidence": [
-            {
-              "ref": "Ezr.5.15",
-              "role": "defining"
-            }
-          ]
         }
       ]
     }

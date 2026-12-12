@@ -4,7 +4,7 @@
   "root": "אמר",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "tags": [
     "speech",
     "thought",
@@ -13,7 +13,7 @@
     "creation"
   ],
   "gloss": "say, speak; say in the heart, think; command, utterance, reply, upper bough",
-  "summary": "The Hebrew Bible's ordinary verb of saying: it introduces nearly every reported speech, from \"And God said\" at creation to the prophets' \"Thus says יַהְוֶה\". What is said may be spoken to another, said \"in the heart\" as thought or resolve, or spoken with authority as a command. Its nouns name what is said, and אִמְרָה above all names יַהְוֶה's word, called refined and trusted as his promise. Aramaic, Syriac and Phoenician share the sense \"say\", Arabic has \"command\" and Ge'ez \"show, make known\"; Akkadian and Ugaritic have a verb ʾmr \"see\", which may be the same root.",
+  "summary": "The Hebrew Bible's ordinary verb of saying: it introduces nearly every reported speech, from \"And God said\" at creation to the prophets' \"Thus says יַהְוֶה\". What is said may be spoken to another, said \"in the heart\" as thought or resolve, or spoken with authority as a command. Its nouns name what is said, and אִמְרָה above all names יַהְוֶה's word, called refined and trusted as his promise. Aramaic, Syriac and Phoenician share the sense \"say\", Arabic has \"command\" and Ge'ez \"show, make known\"; Akkadian and Ugaritic have a verb ʾmr \"see\", which may be the same root. Aramaic אִמַּר and Syriac אֵמרָא name a lamb, alongside Akkadian immeru “sheep”. No link to speaking is evident.",
   "words": [
     {
       "lemma": "אָמַר",
@@ -334,7 +334,8 @@
         "phn-amar",
         "moab-amar",
         "arc-amar"
-      ]
+      ],
+      "summary": "The words following לֵאמֹר give the content of the speech. Lev 23:1–2 moves from Yahweh speaking to Moses to what Moses is to say to Israel."
     },
     {
       "lemma": "אִמְרָה",
@@ -591,7 +592,8 @@
         "gez-amara",
         "phn-amar",
         "moab-amar",
-        "arc-amar"
+        "arc-amar",
+        "uga-amr-order"
       ]
     },
     {
@@ -705,6 +707,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-emar"
       ]
     },
     {
@@ -737,7 +742,11 @@
           ]
         }
       ],
-      "summary": "The sacrificial animal shares the spelling of the root for speaking. The connection in meaning is unclear."
+      "summary": "The sacrificial animal shares the spelling of the root for speaking. The connection in meaning is unclear.",
+      "cognate_ids": [
+        "arc-immar",
+        "akk-immeru"
+      ]
     },
     {
       "lemma": "מֵאמַר",
@@ -760,7 +769,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "A direction is what the priests say should be supplied (Ezr 6:9)."
     },
     {
       "lemma": "אָמִיר",
@@ -811,6 +821,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-immar",
+        "akk-immeru"
       ]
     }
   ],
@@ -976,6 +990,66 @@
           "source": "leslau-1987",
           "locator": "p. 25, ʾammara",
           "note": "Lists Ugaritic ʾmr \"see\"."
+        }
+      ]
+    },
+    {
+      "id": "uga-amr-order",
+      "lang": "uga",
+      "form": "𐎀𐎎𐎗",
+      "translit": "ʾamr",
+      "gloss": "order",
+      "relation": "cognate",
+      "note": "A command, like the king’s מַאֲמָר in Est 1:15. The noun supports the sense of authoritative speech independently of the look-alike verb for seeing.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ʾamr[order]N x000003880, ʾamrk"
+        }
+      ]
+    },
+    {
+      "id": "arc-emar",
+      "lang": "arc",
+      "form": "אֵימַר",
+      "translit": "ʾēmar",
+      "gloss": "speech, utterance",
+      "relation": "cognate",
+      "note": "What a speaker says, as in Balaam’s oracle.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "A01348 אֵימַר, Targum Num 24:3"
+        }
+      ]
+    },
+    {
+      "id": "arc-immar",
+      "lang": "arc",
+      "form": "אִימַּר",
+      "translit": "ʾimmar",
+      "gloss": "lamb",
+      "relation": "cognate",
+      "note": "The animal among Jacob’s flocks. The same consonants also spell a word for speech.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "A01350 אִימַּר, Targum Gen 30:32"
+        }
+      ]
+    },
+    {
+      "id": "akk-immeru",
+      "lang": "akk",
+      "form": "immeru",
+      "translit": "immeru",
+      "gloss": "sheep",
+      "relation": "cognate",
+      "note": "The Akkadian noun names the animal without specifying its age. It supports a separate animal name alongside the verb for speaking.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000003850, immeru [sheep] N"
         }
       ]
     }

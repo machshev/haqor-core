@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "מנח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "offering",
     "sacrifice",
@@ -14,7 +14,7 @@
     "worship"
   ],
   "gloss": "gift, tribute; offering; the grain offering",
-  "summary": "The root is known in scripture only from the noun מִנְחָה, in Hebrew and in the Aramaic of Ezra and Daniel: a gift brought to someone greater to honour him or win his favour: Jacob’s droves sent ahead to Esau (Gen 32:21), the tribute of a subject king (2Sa 8:2), and so what is brought to God. Cain’s fruit and Abel’s firstlings are both a מִנְחָה (Gen 4:3–5), but in the law the word names the grain offering: fine flour with oil and frankincense, a handful burnt and the rest the priests’ (Lev 2:1–3), as with the lamb of the sheaf and the “new מִנְחָה” of the fiftieth day (Lev 23:13, 16). The evening מִנְחָה marks the hour of prayer (1Ki 18:36; Dan 9:21). Arabic manaḥa “give, grant” and Punic mnḥt “offering, gift” share the sense.",
+  "summary": "The root is known in scripture only from the noun מִנְחָה, in Hebrew and in the Aramaic of Ezra and Daniel: a gift brought to someone greater to honour him or win his favour: Jacob’s droves sent ahead to Esau (Gen 32:21), the tribute of a subject king (2Sa 8:2), and so what is brought to God. Cain’s fruit and Abel’s firstlings are both a מִנְחָה (Gen 4:3–5), but in the law the word names the grain offering: fine flour with oil and frankincense, a handful burnt and the rest the priests’ (Lev 2:1–3), as with the lamb of the sheaf and the “new מִנְחָה” of the fiftieth day (Lev 23:13, 16). The evening מִנְחָה marks the hour of prayer (1Ki 18:36; Dan 9:21). Arabic manaḥa “give, grant” and Punic mnḥt “offering, gift” share the sense. Ugaritic mnḥ names the delivery and mnḥt the tribute.",
   "words": [
     {
       "lemma": "מִנְחָה",
@@ -22,14 +22,10 @@
       "gender": "f",
       "gloss": "gift, present; tribute; offering; grain offering",
       "bdb": [
-        "m.cn.ab"
+        "m.cn.ab",
+        "xm.al.ad"
       ],
-      "cognate_ids": [
-        "ar-manaha",
-        "phn-mnht",
-        "arc-minhata"
-      ],
-      "summary": "What is brought to another as a gift, and above all what is brought to Yahweh. Outside the law it is a present or a tribute; in Genesis and the narratives any offering to God; in the law, the grain offering, brought on its own or with the burnt offerings.",
+      "summary": "What is brought to another as a gift, and above all what is brought to Yahweh. Outside the law it is a present or a tribute; in Genesis and the narratives any offering to God; in the law, the grain offering, brought on its own or with the burnt offerings. Scripture’s Aramaic has the same word twice: in Ezra the grain offerings that go with the animals bought for the altar at Jerusalem, and in Daniel the offering Nebuchadnezzar orders made to Daniel.",
       "senses": [
         {
           "id": "gift-present",
@@ -76,6 +72,12 @@
               "ref": "Psa.45.13",
               "note": "“The daughter of Tyre with a מִנְחָה; the rich of the people will seek your face.”"
             }
+          ],
+          "cognate_ids": [
+            "ar-manaha",
+            "phn-mnht",
+            "arc-minhata",
+            "uga-mnh"
           ]
         },
         {
@@ -134,6 +136,13 @@
               "role": "defining",
               "note": "“The kings of Tarshish and the coastlands will return מִנְחָה; the kings of Sheba and Seba will bring a gift (אֶשְׁכָּר)”, and all kings bow down to him (Psa 72:11)."
             }
+          ],
+          "cognate_ids": [
+            "ar-manaha",
+            "phn-mnht",
+            "arc-minhata",
+            "uga-mnht",
+            "uga-mnh"
           ]
         },
         {
@@ -220,6 +229,11 @@
             {
               "ref": "Mal.3.4"
             }
+          ],
+          "cognate_ids": [
+            "ar-manaha",
+            "phn-mnht",
+            "arc-minhata"
           ]
         },
         {
@@ -337,6 +351,11 @@
               "ref": "Ezk.46.14",
               "note": "In Ezekiel’s house, a מִנְחָה every morning, a sixth of an ephah with a third of a hin of oil."
             }
+          ],
+          "cognate_ids": [
+            "ar-manaha",
+            "phn-mnht",
+            "arc-minhata"
           ]
         },
         {
@@ -381,6 +400,31 @@
               "role": "defining",
               "note": "“Let my prayer be set as incense before you, the lifting up of my hands as the מִנְחָה of the evening.”"
             }
+          ],
+          "cognate_ids": [
+            "ar-manaha",
+            "phn-mnht",
+            "arc-minhata"
+          ]
+        },
+        {
+          "id": "offering-grain-offering",
+          "gloss": "offering, grain offering",
+          "definition": "An offering brought to God, or, by a heathen king, to a man he took for one through whom God spoke; in Ezra the grain offering beside the animal sacrifices and drink offerings.",
+          "evidence": [
+            {
+              "ref": "Ezr.7.17",
+              "role": "defining",
+              "note": "Artaxerxes’ letter: with this silver buy “bulls, rams, lambs, וּמִנְחָתְהוֹן וְנִסְכֵּיהוֹן”, their grain offerings and drink offerings, and offer them on the altar of the house of your God in Jerusalem."
+            },
+            {
+              "ref": "Dan.2.46",
+              "role": "defining",
+              "note": "Nebuchadnezzar fell on his face, bowed to Daniel, “and commanded that a מִנְחָה and sweet smells (נִיחֹחִין) be offered to him”, after Daniel had told him “there is a God in heaven who reveals secrets” (Dan 2:28)."
+            }
+          ],
+          "cognate_ids": [
+            "arc-minhata"
           ]
         }
       ],
@@ -685,43 +729,10 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "lemma": "מִנְחָה",
-      "lang": "arc",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "offering, grain offering",
-      "bdb": [
-        "xm.al.ad"
       ],
-      "cognate_ids": [
-        "arc-minhata"
-      ],
-      "summary": "Scripture’s Aramaic has the same word twice: in Ezra the grain offerings that go with the animals bought for the altar at Jerusalem, and in Daniel the offering Nebuchadnezzar orders made to Daniel.",
-      "senses": [
-        {
-          "id": "offering-grain-offering",
-          "gloss": "offering, grain offering",
-          "definition": "An offering brought to God, or, by a heathen king, to a man he took for one through whom God spoke; in Ezra the grain offering beside the animal sacrifices and drink offerings.",
-          "evidence": [
-            {
-              "ref": "Ezr.7.17",
-              "role": "defining",
-              "note": "Artaxerxes’ letter: with this silver buy “bulls, rams, lambs, וּמִנְחָתְהוֹן וְנִסְכֵּיהוֹן”, their grain offerings and drink offerings, and offer them on the altar of the house of your God in Jerusalem."
-            },
-            {
-              "ref": "Dan.2.46",
-              "role": "defining",
-              "note": "Nebuchadnezzar fell on his face, bowed to Daniel, “and commanded that a מִנְחָה and sweet smells (נִיחֹחִין) be offered to him”, after Daniel had told him “there is a God in heaven who reveals secrets” (Dan 2:28)."
-            }
-          ],
-          "kin": [
-            "offering-to-god",
-            "grain-offering"
-          ]
-        }
+      "lang": [
+        "he",
+        "arc"
       ]
     }
   ],
@@ -781,6 +792,42 @@
           "note": "“offering; meal offering. Targ. Lev. II, 1; a. fr. … 2) afternoon, afternoon prayer, Minḥah.”"
         }
       ]
+    },
+    {
+      "id": "uga-mnht",
+      "lang": "uga",
+      "form": "𐎎𐎐𐎈𐎚",
+      "translit": "mnḥt",
+      "gloss": "tribute",
+      "relation": "cognate",
+      "note": "A payment delivered to a superior, like the tribute David received in 2Sa 8:2. The noun alone says nothing about grain.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "mnḥt[tribute]N x000001330"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "uga-mnh",
+      "lang": "uga",
+      "form": "𐎎𐎐𐎈",
+      "translit": "mnḥ",
+      "gloss": "deliver, delivery",
+      "relation": "cognate",
+      "note": "The act of handing something over helps explain how a present and a payment owed can both be called מִנְחָה.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "mnḥ[deliver]V x000001320, mnḥ[delivery]N x000001310"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
     }
   ],
   "doctrine": [
@@ -909,5 +956,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (מִנְחָה, Lev 23:13, 16, 18, 37); Numbers 10 has no word of this root. The root has no verb in scripture; BDB’s root key m.cn.aa (“lend, give a gift”, no tokens) is left unclaimed. Left out as belonging elsewhere: m.cn.ag, whose 40 tokens are the preposition מִנִּי (poetic מִן, “from”) and once the land Minni (Jer 51:27, a place, so no name entry); m.cn.ah (מִנֵּי, a cross-reference to מִן, no tokens); m.cn.ak (מִנְיָמִין, the name Miniamin, a cross-reference to מִיָּמִן under ימן). The Aramaic word is keyed xm.al.ad, whose root column is מנחה; its tokens are Dan 2:46 and Ezr 7:17 but the key also picks up some twenty Hebrew tokens of the same spelling (e.g. Isa 39:1; Ezk 46:14; Mal 1:10), and Dan 2:46 is also counted under m.cn.ab, so both words’ counts overlap. Some derive מִנְחָה from נוח (hiphil “set down, deposit”); Arabic minḥa “gift” with ḥ and a giving sense, and Krahmalkov’s Punic mnḥt “offering” filed apart from mnḥt “what is set down”, keep it under מנח; reviewer to judge. The Septuagint transliterates it μαναα in 2Ki 8:8–9; 17:3–4; 20:12 and elsewhere (×16), a form not in the New Testament. Not entered: Egyptian mnḥtj, which Wiktionary glosses “gift, tribute” but TLA tla600248 gives as a title, “military tenant”; Ugaritic mnḥ “tribute, gift”, which is not in Segert’s glossary or Fisher and was not checked in a dictionary (DULAT not in sources.json). No Syriac lexeme of the root in the Peshitta New Testament (SEDRA). Psa 40:7 is the only verse the Septuagint renders by προσφορά, and Hebrews 10 quotes it; the doctrine on Dan 9:27 follows the AD 70 reading of data/prophecies.json. Open questions: (1) sense split between gift, tribute and offering to God; (2) whether Lev 23:16’s leavened loaves should be called a grain offering at all, since they were not burnt.\n\nRoot (2026-11-21): Filed under מנח 'give': Arabic مَنَحَ 'give, grant' and مِنْحَةٌ 'a gift' (Lane p. 2737) and Phoenician mnḥt 'offering' keep the three consonants. Scripture has no verb of the root."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (מִנְחָה, Lev 23:13, 16, 18, 37); Numbers 10 has no word of this root. The root has no verb in scripture; BDB’s root key m.cn.aa (“lend, give a gift”, no tokens) is left unclaimed. Left out as belonging elsewhere: m.cn.ag, whose 40 tokens are the preposition מִנִּי (poetic מִן, “from”) and once the land Minni (Jer 51:27, a place, so no name entry); m.cn.ah (מִנֵּי, a cross-reference to מִן, no tokens); m.cn.ak (מִנְיָמִין, the name Miniamin, a cross-reference to מִיָּמִן under ימן). The Aramaic word is keyed xm.al.ad, whose root column is מנחה; its tokens are Dan 2:46 and Ezr 7:17 but the key also picks up some twenty Hebrew tokens of the same spelling (e.g. Isa 39:1; Ezk 46:14; Mal 1:10), and Dan 2:46 is also counted under m.cn.ab, so the two keys overlap. Some derive מִנְחָה from נוח (hiphil “set down, deposit”); Arabic minḥa “gift” with ḥ and a giving sense, and Krahmalkov’s Punic mnḥt “offering” filed apart from mnḥt “what is set down”, keep it under מנח; reviewer to judge. The Septuagint transliterates it μαναα in 2Ki 8:8–9; 17:3–4; 20:12 and elsewhere (×16), a form not in the New Testament. Not entered: Egyptian mnḥtj, which Wiktionary glosses “gift, tribute” but TLA tla600248 gives as a title, “military tenant”. No Syriac lexeme of the root in the Peshitta New Testament (SEDRA). Psa 40:7 is the only verse the Septuagint renders by προσφορά, and Hebrews 10 quotes it; the doctrine on Dan 9:27 follows the AD 70 reading of data/prophecies.json. Open questions: (1) sense split between gift, tribute and offering to God; (2) whether Lev 23:16’s leavened loaves should be called a grain offering at all, since they were not burnt.\n\nRoot (2026-11-21): Filed under מנח 'give': Arabic مَنَحَ 'give, grant' and مِنْحَةٌ 'a gift' (Lane p. 2737) and Phoenician mnḥt 'offering' keep the three consonants. Scripture has no verb of the root."
 }

@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "בינ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "understanding",
     "wisdom",
@@ -1305,11 +1305,8 @@
       "gender": "f",
       "gloss": "understanding, insight",
       "bdb": [
-        "b.bo.ae"
-      ],
-      "cognate_ids": [
-        "ar-bana",
-        "uga-byn"
+        "b.bo.ae",
+        "xb.af.ac"
       ],
       "senses": [
         {
@@ -1395,6 +1392,10 @@
             {
               "ref": "2Ch.2.11"
             }
+          ],
+          "cognate_ids": [
+            "ar-bana",
+            "uga-byn"
           ]
         },
         {
@@ -1429,6 +1430,26 @@
               "ref": "Dan.1.20",
               "note": "In matters of wisdom and understanding they were ten times better than all the magicians."
             }
+          ],
+          "cognate_ids": [
+            "ar-bana",
+            "uga-byn"
+          ]
+        },
+        {
+          "id": "understanding",
+          "gloss": "understanding",
+          "definition": "Understanding, which God gives with wisdom and knowledge.",
+          "evidence": [
+            {
+              "ref": "Dan.2.21",
+              "role": "defining",
+              "note": "God “gives wisdom to the wise and knowledge to those who know understanding”."
+            }
+          ],
+          "cognate_ids": [
+            "ar-bana",
+            "arc-bin"
           ]
         }
       ],
@@ -1510,16 +1531,21 @@
             ]
           }
         ]
-      }
+      },
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "lemma": "בִּירָה",
       "pos": "noun",
       "gender": "f",
       "gloss": "citadel, palace",
-      "summary": "A word of the Persian period, used of the citadel of Susa, the fortress by the temple in Jerusalem, and once of the temple as Yahweh’s palace. It answers to Aramaic בִּירְתָא and Akkadian birtu “fort”, from which it was most probably borrowed through Aramaic; whether it goes back to the root of “between” is not clear, and it is kept here because the text’s spelling files it with בינ.",
+      "summary": "A word of the Persian period, used of the citadel of Susa, the fortress by the temple in Jerusalem, and once of the temple as Yahweh’s palace. It answers to Aramaic בִּירְתָא and Akkadian birtu “fort”, from which it was most probably borrowed through Aramaic; whether it goes back to the root of “between” is not clear, and it is kept here because the text’s spelling files it with בינ. Emphatic בִּירְתָא; the Aramaic of Hebrew בִּירָה, most probably from Akkadian birtu.",
       "bdb": [
-        "b.bo.al"
+        "b.bo.al",
+        "xb.af.ad"
       ],
       "cognate_ids": [
         "akk-birtu"
@@ -1580,6 +1606,18 @@
               "ref": "1Ch.29.19"
             }
           ]
+        },
+        {
+          "id": "citadel",
+          "gloss": "citadel",
+          "definition": "A royal fortress where records were kept.",
+          "evidence": [
+            {
+              "ref": "Ezr.6.2",
+              "role": "defining",
+              "note": "Cyrus’s decree was found in a scroll “at Achmetha, in the citadel in the province of Media”."
+            }
+          ]
         }
       ],
       "greek": [
@@ -1593,6 +1631,10 @@
             }
           ]
         }
+      ],
+      "lang": [
+        "he",
+        "arc"
       ]
     },
     {
@@ -1650,104 +1692,6 @@
               "ref": "Dan.7.8",
               "role": "defining",
               "note": "Another little horn came up “among them” (בֵּינֵיהֵן)."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "בִּינָה",
-      "lang": "arc",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "understanding",
-      "bdb": [
-        "xb.af.ac"
-      ],
-      "cognate_ids": [
-        "ar-bana",
-        "arc-bin"
-      ],
-      "senses": [
-        {
-          "id": "understanding",
-          "gloss": "understanding",
-          "definition": "Understanding, which God gives with wisdom and knowledge.",
-          "kin": [
-            "binah-understanding"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.2.21",
-              "role": "defining",
-              "note": "God “gives wisdom to the wise and knowledge to those who know understanding”."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "בִּירָה",
-      "lang": "arc",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "citadel",
-      "summary": "Emphatic בִּירְתָא; the Aramaic of Hebrew בִּירָה, most probably from Akkadian birtu.",
-      "bdb": [
-        "xb.af.ad"
-      ],
-      "cognate_ids": [
-        "akk-birtu"
-      ],
-      "senses": [
-        {
-          "id": "citadel",
-          "gloss": "citadel",
-          "definition": "A royal fortress where records were kept.",
-          "evidence": [
-            {
-              "ref": "Ezr.6.2",
-              "role": "defining",
-              "note": "Cyrus’s decree was found in a scroll “at Achmetha, in the citadel in the province of Media”."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "בֵּינַי",
-      "lang": "syc",
-      "root": "ביני",
-      "pos": "preposition",
-      "gloss": "between",
-      "cognate_ids": [
-        "ar-bayna",
-        "uga-bn",
-        "arc-bein"
-      ],
-      "senses": [
-        {
-          "id": "between",
-          "gloss": "between",
-          "definition": "Between two places or parties, and between one person and another.",
-          "evidence": [
-            {
-              "ref": "Mat.23.35",
-              "role": "defining",
-              "note": "Zacharias, whom you killed “between the temple and the altar”."
-            },
-            {
-              "ref": "Luk.16.26",
-              "role": "defining",
-              "note": "“Between us and you a great gulf is fixed.”"
-            },
-            {
-              "ref": "Mat.18.15",
-              "note": "Rebuke your brother between you and him alone."
-            },
-            {
-              "ref": "Act.15.9",
-              "note": "God put no difference between us and them, purifying their hearts by faith."
             }
           ]
         }
@@ -1849,6 +1793,45 @@
             {
               "ref": "Ezk.41.9",
               "note": "בֵּית צְלָעוֹת, the space between the side chambers, or “the house of the side chambers”."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lemma": "בֵּינַי",
+      "lang": "syc",
+      "root": "ביני",
+      "pos": "preposition",
+      "gloss": "between",
+      "cognate_ids": [
+        "ar-bayna",
+        "uga-bn",
+        "arc-bein"
+      ],
+      "senses": [
+        {
+          "id": "between",
+          "gloss": "between",
+          "definition": "Between two places or parties, and between one person and another.",
+          "evidence": [
+            {
+              "ref": "Mat.23.35",
+              "role": "defining",
+              "note": "Zacharias, whom you killed “between the temple and the altar”."
+            },
+            {
+              "ref": "Luk.16.26",
+              "role": "defining",
+              "note": "“Between us and you a great gulf is fixed.”"
+            },
+            {
+              "ref": "Mat.18.15",
+              "note": "Rebuke your brother between you and him alone."
+            },
+            {
+              "ref": "Act.15.9",
+              "note": "God put no difference between us and them, purifying their hearts by faith."
             }
           ]
         }

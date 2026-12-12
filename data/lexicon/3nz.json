@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ענז",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "animals",
     "flock",
@@ -21,16 +21,10 @@
       "gender": "f",
       "gloss": "she-goat; goat; (pl.) goats, goats' hair",
       "bdb": [
-        "p.dx.ab"
+        "p.dx.ab",
+        "xp.ak.ab"
       ],
-      "cognate_ids": [
-        "ar-anz",
-        "akk-enzu",
-        "uga-iz",
-        "phn-iz",
-        "arc-iz"
-      ],
-      "summary": "The singular is the female, with feminine agreement (Gen 15:9; Num 15:27); the plural עִזִּים, mostly in construct after another noun (שְׂעִיר, גְּדִי, צְפִיר), names the kind, so that “a buck of the goats” is a male. Most of its 74 uses are in the law of offerings and the history of sacrifice.",
+      "summary": "The singular is the female, with feminine agreement (Gen 15:9; Num 15:27); the plural עִזִּים, mostly in construct after another noun (שְׂעִיר, גְּדִי, צְפִיר), names the kind, so that “a buck of the goats” is a male. Most of its 74 uses are in the law of offerings and the history of sacrifice. Biblical Aramaic, once, in the plural עִזִּין, in the same phrase as Hebrew צְפִירֵי עִזִּים.",
       "senses": [
         {
           "id": "she-goat",
@@ -85,6 +79,13 @@
               "ref": "1Ki.20.27",
               "note": "Israel camped before Aram “like two little flocks of goats”."
             }
+          ],
+          "cognate_ids": [
+            "ar-anz",
+            "akk-enzu",
+            "uga-iz",
+            "phn-iz",
+            "arc-iz"
           ]
         },
         {
@@ -281,6 +282,13 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-anz",
+            "akk-enzu",
+            "uga-iz",
+            "phn-iz",
+            "arc-iz"
           ]
         },
         {
@@ -323,6 +331,28 @@
             {
               "ref": "1Sa.19.16"
             }
+          ],
+          "cognate_ids": [
+            "ar-anz",
+            "akk-enzu",
+            "uga-iz",
+            "phn-iz",
+            "arc-iz"
+          ]
+        },
+        {
+          "id": "goats-he-goats-for",
+          "gloss": "goats (he-goats for a sin offering)",
+          "definition": "In צְפִירֵי עִזִּין, he-goats of the goats, offered at the dedication of the rebuilt house as a sin offering for all Israel.",
+          "evidence": [
+            {
+              "ref": "Ezr.6.17",
+              "role": "defining",
+              "note": "“And for a sin offering for all Israel, twelve he-goats of the goats (צְפִירֵי עִזִּין), by the number of the tribes of Israel”: as Hebrew צְפִירֵי עִזִּים in 2Ch 29:21."
+            }
+          ],
+          "cognate_ids": [
+            "arc-iz"
           ]
         }
       ],
@@ -534,36 +564,12 @@
             ]
           }
         ]
-      }
-    },
-    {
-      "lemma": "עֵז",
-      "lang": "arc",
-      "root": "עז",
-      "bdb": [
-        "xp.ak.ab"
+      },
+      "lang": [
+        "he",
+        "arc"
       ],
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "goat",
-      "cognate_ids": [
-        "arc-iz"
-      ],
-      "summary": "Biblical Aramaic, once, in the plural עִזִּין, in the same phrase as Hebrew צְפִירֵי עִזִּים.",
-      "senses": [
-        {
-          "id": "goats-he-goats-for",
-          "gloss": "goats (he-goats for a sin offering)",
-          "definition": "In צְפִירֵי עִזִּין, he-goats of the goats, offered at the dedication of the rebuilt house as a sin offering for all Israel.",
-          "evidence": [
-            {
-              "ref": "Ezr.6.17",
-              "role": "defining",
-              "note": "“And for a sin offering for all Israel, twelve he-goats of the goats (צְפִירֵי עִזִּין), by the number of the tribes of Israel”: as Hebrew צְפִירֵי עִזִּים in 2Ch 29:21."
-            }
-          ]
-        }
-      ]
+      "root": "עז"
     },
     {
       "lemma": "עֵזָא",

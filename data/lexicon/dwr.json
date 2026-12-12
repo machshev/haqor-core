@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "דור",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "time",
     "generation",
@@ -657,55 +657,25 @@
       }
     },
     {
-      "lemma": "דּוּר",
-      "pos": "verb",
-      "gloss": "dwell; heap up (round)",
-      "summary": "Two uses only: “dwell” (Psa 84:11) and “pile” the bones under a pot (Ezk 24:5). Both senses rest on a single verse each.",
-      "bdb": [
-        "d.az.aa"
+      "lemma": "מֶדְיָרָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "storey, upper floor",
+      "summary": "The Peshitta’s ܡܕܝܪܐ, a floor or loft of a house; once, in Act 20:9. Its tie to “dwell” is through the house; its one use barely fixes it.",
+      "cognate_ids": [
+        "ar-dar"
       ],
-      "stems": [
+      "senses": [
         {
-          "stem": "qal",
-          "gloss": "dwell; pile",
-          "senses": [
+          "id": "storey-floor",
+          "gloss": "storey, floor",
+          "definition": "A level of a house.",
+          "evidence": [
             {
-              "id": "dur-dwell",
-              "gloss": "dwell",
-              "definition": "To live in a place: the psalmist would rather stand at the threshold of God’s house than dwell in the tents of wickedness.",
-              "cognate_ids": [
-                "ar-dar",
-                "arc-dur"
-              ],
-              "kin": [
-                "dor-dwelling",
-                "medor-dwelling"
-              ],
-              "evidence": [
-                {
-                  "ref": "Psa.84.11",
-                  "role": "defining",
-                  "note": "“I choose to stand at the threshold in the house of my God rather than דּוּר in the tents of wickedness.”"
-                }
-              ]
-            },
-            {
-              "id": "dur-pile",
-              "gloss": "pile, heap up",
-              "definition": "To heap wood or bones under a cooking pot: the boiling pot of Jerusalem’s siege.",
-              "kin": [
-                "meduarah-pile"
-              ],
-              "evidence": [
-                {
-                  "ref": "Ezk.24.5",
-                  "role": "defining",
-                  "note": "“Take the choice of the flock, and also pile (דּוּר) the bones under it”; Ezk 24:9–10 goes on with the pile (מְדוּרָה) of wood."
-                }
-              ],
-              "cognate_ids": [
-                "arc-medurta"
-              ]
+              "ref": "Act.20.9",
+              "role": "defining",
+              "note": "Eutychus fell “from the third storey”."
             }
           ]
         }
@@ -788,18 +758,58 @@
     },
     {
       "lemma": "דּוּר",
-      "lang": "arc",
       "pos": "verb",
-      "gloss": "dwell",
-      "summary": "Daniel’s Aramaic verb “dwell”, of men, beasts and birds, and in the participle “those who dwell in all the earth”. It occurs at Dan 4:18, and as the participles דָּיְרִין, דָּיְרֵי and the imperfect יְדוּרָן (Dan 2:38; 3:31; 4:9; 4:32; 6:26).",
+      "gloss": "dwell; heap up (round)",
+      "summary": "Two uses only: “dwell” (Psa 84:11) and “pile” the bones under a pot (Ezk 24:5). Both senses rest on a single verse each. Daniel’s Aramaic verb “dwell”, of men, beasts and birds, and in the participle “those who dwell in all the earth”. It occurs at Dan 4:18, and as the participles דָּיְרִין, דָּיְרֵי and the imperfect יְדוּרָן (Dan 2:38; 3:31; 4:9; 4:32; 6:26).",
       "bdb": [
+        "d.az.aa",
         "xd.ad.aa"
       ],
-      "cognate_ids": [
-        "arc-dur",
-        "ar-dar"
-      ],
       "stems": [
+        {
+          "stem": "qal",
+          "gloss": "dwell; pile",
+          "senses": [
+            {
+              "id": "dur-dwell",
+              "gloss": "dwell",
+              "definition": "To live in a place: the psalmist would rather stand at the threshold of God’s house than dwell in the tents of wickedness.",
+              "cognate_ids": [
+                "ar-dar",
+                "arc-dur"
+              ],
+              "kin": [
+                "dor-dwelling",
+                "medor-dwelling"
+              ],
+              "evidence": [
+                {
+                  "ref": "Psa.84.11",
+                  "role": "defining",
+                  "note": "“I choose to stand at the threshold in the house of my God rather than דּוּר in the tents of wickedness.”"
+                }
+              ]
+            },
+            {
+              "id": "dur-pile",
+              "gloss": "pile, heap up",
+              "definition": "To heap wood or bones under a cooking pot: the boiling pot of Jerusalem’s siege.",
+              "kin": [
+                "meduarah-pile"
+              ],
+              "evidence": [
+                {
+                  "ref": "Ezk.24.5",
+                  "role": "defining",
+                  "note": "“Take the choice of the flock, and also pile (דּוּר) the bones under it”; Ezk 24:9–10 goes on with the pile (מְדוּרָה) of wood."
+                }
+              ],
+              "cognate_ids": [
+                "arc-medurta"
+              ]
+            }
+          ]
+        },
         {
           "stem": "peal",
           "gloss": "dwell",
@@ -808,9 +818,6 @@
               "id": "dwell-live-in-a",
               "gloss": "dwell, live (in a place)",
               "definition": "To live somewhere: beasts under a tree and birds in its branches; peoples in all the earth.",
-              "kin": [
-                "dur-dwell"
-              ],
               "evidence": [
                 {
                   "ref": "Dan.4.18",
@@ -839,8 +846,16 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-dur",
+            "ar-dar"
           ]
         }
+      ],
+      "lang": [
+        "he",
+        "arc"
       ]
     },
     {
@@ -1104,31 +1119,6 @@
             {
               "ref": "Rev.11.2",
               "note": "The court outside the temple, given to the nations."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "מֶדְיָרָא",
-      "lang": "syc",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "storey, upper floor",
-      "summary": "The Peshitta’s ܡܕܝܪܐ, a floor or loft of a house; once, in Act 20:9. Its tie to “dwell” is through the house; its one use barely fixes it.",
-      "cognate_ids": [
-        "ar-dar"
-      ],
-      "senses": [
-        {
-          "id": "storey-floor",
-          "gloss": "storey, floor",
-          "definition": "A level of a house.",
-          "evidence": [
-            {
-              "ref": "Act.20.9",
-              "role": "defining",
-              "note": "Eutychus fell “from the third storey”."
             }
           ]
         }

@@ -4,7 +4,7 @@
   "root": "ענה",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-11-19",
+  "updated": "2026-12-12",
   "tags": [
     "speech",
     "prayer",
@@ -1578,15 +1578,12 @@
       "lemma": "עְנָא",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "take up (what is said): answer, respond",
-      "summary": "The Peshitta's verb for answering, the Syriac form of the root, in the gospels' “answered and said”, and at 2Co 6:2 for “I answered you” of Isa 49:8.",
-      "cognate_ids": [
-        "arc-ane-answer"
-      ],
+      "gloss": "answer; be occupied",
+      "summary": "The Peshitta's verb for answering, the Syriac form of the root, in the gospels' “answered and said”, and at 2Co 6:2 for “I answered you” of Isa 49:8. A second Peshitta use of the Syriac verb (SEDRA lexeme 2363): to be taken up with something, matching Ecclesiastes' עָנָה. At 1Co 7:5 it is devoting oneself to fasting and prayer, what Hebrew calls humbling the soul (Lev 23:27; Isa 58:3).",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "answer",
+          "gloss": "answer; be occupied",
           "senses": [
             {
               "id": "answer-reply-2",
@@ -1619,6 +1616,41 @@
               "kin": [
                 "answer-reply",
                 "yahweh-answers"
+              ],
+              "cognate_ids": [
+                "arc-ane-answer"
+              ]
+            },
+            {
+              "id": "be-occupied-with-devote",
+              "gloss": "be occupied with, devote oneself to",
+              "definition": "Be taken up with a work or pursuit.",
+              "evidence": [
+                {
+                  "ref": "Luk.10.40",
+                  "role": "defining",
+                  "note": "Martha “was occupied with much serving”."
+                },
+                {
+                  "ref": "1Co.7.5",
+                  "role": "defining",
+                  "note": "“That you may be free for (devote yourselves to) fasting and prayer.”"
+                },
+                {
+                  "ref": "1Th.4.11",
+                  "note": "“Be occupied with your own affairs.”"
+                },
+                {
+                  "ref": "2Ti.2.16",
+                  "note": "Empty talk adds to the wickedness of those occupied with it."
+                }
+              ],
+              "kin": [
+                "be-occupied",
+                "afflict-soul"
+              ],
+              "cognate_ids": [
+                "ar-ana-concern"
               ]
             }
           ]
@@ -1813,48 +1845,31 @@
       }
     },
     {
-      "lemma": "עְנָא",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "be taken up (with): be occupied, devote oneself",
-      "summary": "A second Peshitta use of the Syriac verb (SEDRA lexeme 2363): to be taken up with something, matching Ecclesiastes' עָנָה. At 1Co 7:5 it is devoting oneself to fasting and prayer, what Hebrew calls humbling the soul (Lev 23:27; Isa 58:3).",
-      "cognate_ids": [
-        "ar-ana-concern"
+      "lemma": "עֲנֵה",
+      "lang": "arc",
+      "pos": "adjective",
+      "gloss": "brought low: poor, afflicted",
+      "bdb": [
+        "xp.aj.ab"
       ],
-      "stems": [
+      "summary": "Biblical Aramaic for the Hebrew עָנִי, one bowed down; once.",
+      "cognate_ids": [
+        "arc-anya-poor"
+      ],
+      "senses": [
         {
-          "stem": "peal",
-          "gloss": "be occupied",
-          "senses": [
+          "id": "poor-oppressed",
+          "gloss": "poor, oppressed",
+          "definition": "Those brought low, to whom mercy is due.",
+          "evidence": [
             {
-              "id": "be-occupied-with-devote",
-              "gloss": "be occupied with, devote oneself to",
-              "definition": "Be taken up with a work or pursuit.",
-              "evidence": [
-                {
-                  "ref": "Luk.10.40",
-                  "role": "defining",
-                  "note": "Martha “was occupied with much serving”."
-                },
-                {
-                  "ref": "1Co.7.5",
-                  "role": "defining",
-                  "note": "“That you may be free for (devote yourselves to) fasting and prayer.”"
-                },
-                {
-                  "ref": "1Th.4.11",
-                  "note": "“Be occupied with your own affairs.”"
-                },
-                {
-                  "ref": "2Ti.2.16",
-                  "note": "Empty talk adds to the wickedness of those occupied with it."
-                }
-              ],
-              "kin": [
-                "be-occupied",
-                "afflict-soul"
-              ]
+              "ref": "Dan.4.24",
+              "role": "defining",
+              "note": "Daniel to Nebuchadnezzar: “break off your iniquities by showing mercy to the poor (עֲנָיִן).”"
             }
+          ],
+          "kin": [
+            "ani-poor"
           ]
         }
       ]
@@ -2297,36 +2312,6 @@
           ],
           "kin": [
             "now-time"
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "עֲנֵה",
-      "lang": "arc",
-      "pos": "adjective",
-      "gloss": "brought low: poor, afflicted",
-      "bdb": [
-        "xp.aj.ab"
-      ],
-      "summary": "Biblical Aramaic for the Hebrew עָנִי, one bowed down; once.",
-      "cognate_ids": [
-        "arc-anya-poor"
-      ],
-      "senses": [
-        {
-          "id": "poor-oppressed",
-          "gloss": "poor, oppressed",
-          "definition": "Those brought low, to whom mercy is due.",
-          "evidence": [
-            {
-              "ref": "Dan.4.24",
-              "role": "defining",
-              "note": "Daniel to Nebuchadnezzar: “break off your iniquities by showing mercy to the poor (עֲנָיִן).”"
-            }
-          ],
-          "kin": [
-            "ani-poor"
           ]
         }
       ]

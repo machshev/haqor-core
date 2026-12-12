@@ -4,7 +4,7 @@
   "root": "ו",
   "status": "reviewed",
   "reviewed": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "grammar",
     "conjunction",
@@ -19,21 +19,12 @@
     {
       "lemma": "וְ",
       "bdb": [
-        "f.ab.aa"
-      ],
-      "cognate_ids": [
-        "ar-wa",
-        "akk-u",
-        "uga-w",
-        "phn-w",
-        "sab-w",
-        "gez-wa",
-        "arc-w",
-        "syc-w"
+        "f.ab.aa",
+        "xf.aa.aa"
       ],
       "pos": "conjunction",
       "gloss": "and; and then; and so; but, yet; even, namely; or; with; while; then; so that",
-      "summary": "Never written alone: the Open Scriptures Hebrew Bible marks it as the first segment of 50,012 Hebrew words and never as a word by itself. Its vowel follows the next sound: וְ (about 24,300 words); וּ before ב, מ, פ or a shewa (about 8,400: וּבְכָל, Deu 6:5; וּמֵעֵץ, Gen 2:17); וַ before a hateph-patah (וַאֲנַחְנוּ, Isa 53:4) and, with the next letter doubled, before the narrative verb (וַיֹּאמֶר, Gen 1:3); וָ before the first person of that verb (וָאֹמַר, Deu 1:9; about 610 words) and in pause, above all in fixed pairs (טוֹב וָרָע, Gen 2:9; וְיוֹם וָלַיְלָה, Gen 8:22); and וִ, וֶ, וֵ by the vowel that follows (וִהְיִיתֶם, Gen 3:5). Of its words, 14,921 are wayyiqtol verbs (וַיֹּאמֶר, \"and he said\") and 5,639 weqatal (וְאָהַבְתָּ, \"and you shall love\"), forms OSHB never tags without it; the rest join nouns (9,900), particles, prepositions, pronouns and other verb forms. The narrative and the consequence uses are senses of this word, not another word: the same prefix, with the same vowel rules, joins the same narratives as plain \"and\" (Gen 1:5 has both), and Biblical Aramaic, which has the word but not the verb forms, tells its narratives with וְ and a perfect (Dan 6:11).",
+      "summary": "Never written alone: the Open Scriptures Hebrew Bible marks it as the first segment of 50,012 Hebrew words and never as a word by itself. Its vowel follows the next sound: וְ (about 24,300 words); וּ before ב, מ, פ or a shewa (about 8,400: וּבְכָל, Deu 6:5; וּמֵעֵץ, Gen 2:17); וַ before a hateph-patah (וַאֲנַחְנוּ, Isa 53:4) and, with the next letter doubled, before the narrative verb (וַיֹּאמֶר, Gen 1:3); וָ before the first person of that verb (וָאֹמַר, Deu 1:9; about 610 words) and in pause, above all in fixed pairs (טוֹב וָרָע, Gen 2:9; וְיוֹם וָלַיְלָה, Gen 8:22); and וִ, וֶ, וֵ by the vowel that follows (וִהְיִיתֶם, Gen 3:5). Of its words, 14,921 are wayyiqtol verbs (וַיֹּאמֶר, \"and he said\") and 5,639 weqatal (וְאָהַבְתָּ, \"and you shall love\"), forms OSHB never tags without it; the rest join nouns (9,900), particles, prepositions, pronouns and other verb forms. The narrative and the consequence uses are senses of this word, not another word: the same prefix, with the same vowel rules, joins the same narratives as plain \"and\" (Gen 1:5 has both), and Biblical Aramaic, which has the word but not the verb forms, tells its narratives with וְ and a perfect (Dan 6:11). The same conjunction in the Aramaic of Daniel, Ezra and Jer 10:11, on 709 words, prefixed and pointed as in Hebrew (וּ before a labial or shewa, וּגְבוּרְתָא, Dan 2:20; וַ before a hateph, וַאֲרוּ, Dan 7:13). Biblical Aramaic has no wayyiqtol or weqatal: its narrative joins perfects and participles with וְ (Dan 6:11), and OSHB tags no sequential perfect there (the 70 perfects after וְ are plain perfects). So the Hebrew narrative and consequence uses belong to what the verb form does after the conjunction, while the joining word is one and the same.",
       "senses": [
         {
           "id": "ve-and",
@@ -101,6 +92,16 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-wa",
+            "akk-u",
+            "uga-w",
+            "phn-w",
+            "sab-w",
+            "gez-wa",
+            "arc-w",
+            "syc-w"
           ]
         },
         {
@@ -414,6 +415,90 @@
               "ref": "Exo.3.10",
               "note": "\"לְכָה וְאֶשְׁלָחֲךָ אֶל־פַּרְעֹה וְהוֹצֵא אֶת־עַמִּי, come, and I will send you to Pharaoh, that you may bring out my people\"."
             }
+          ]
+        },
+        {
+          "id": "arc-ve-and",
+          "gloss": "and",
+          "definition": "Joins words and clauses, as the Hebrew.",
+          "evidence": [
+            {
+              "ref": "Dan.7.14",
+              "role": "defining",
+              "note": "\"וְלֵהּ יְהִיב שָׁלְטָן וִיקָר וּמַלְכוּ, and to him was given dominion and glory and a kingdom\"."
+            },
+            {
+              "ref": "Jer.10.11",
+              "note": "\"אֱלָהַיָּא דִּי־שְׁמַיָּא וְאַרְקָא לָא עֲבַדוּ, the gods that did not make the heavens and the earth\"."
+            },
+            {
+              "ref": "Dan.2.20",
+              "note": "\"דִּי חָכְמְתָא וּגְבוּרְתָא דִּי לֵהּ־הִיא, for wisdom and might are his\"."
+            },
+            {
+              "ref": "Dan.2.44",
+              "note": "\"וּבְיוֹמֵיהוֹן דִּי מַלְכַיָּא אִנּוּן יְקִים אֱלָהּ שְׁמַיָּא מַלְכוּ, and in the days of these kings the God of heaven will set up a kingdom\"."
+            }
+          ],
+          "cognate_ids": [
+            "arc-w",
+            "syc-w"
+          ]
+        },
+        {
+          "id": "arc-ve-but",
+          "gloss": "but",
+          "definition": "Where what follows stands against what went before.",
+          "evidence": [
+            {
+              "ref": "Dan.3.18",
+              "role": "defining",
+              "note": "After \"our God … is able to deliver us\" (Dan 3:17): \"וְהֵן לָא, but if not, be it known to you, O king, that we will not serve your gods\"."
+            },
+            {
+              "ref": "Dan.2.30",
+              "note": "\"וַאֲנָה לָא בְחָכְמָה דִּי־אִיתַי בִּי, but as for me, not by any wisdom that is in me has this secret been revealed to me\"."
+            }
+          ],
+          "cognate_ids": [
+            "arc-w",
+            "syc-w"
+          ]
+        },
+        {
+          "id": "arc-ve-or",
+          "gloss": "or",
+          "definition": "Where any one of the things joined is meant.",
+          "evidence": [
+            {
+              "ref": "Dan.3.29",
+              "role": "defining",
+              "note": "\"דִּי כָל־עַם אֻמָּה וְלִשָּׁן דִּי־יֵאמַר שָׁלוּ, that any people, nation or language that speaks anything amiss\": any one of them, with a singular verb."
+            }
+          ],
+          "cognate_ids": [
+            "arc-w",
+            "syc-w"
+          ]
+        },
+        {
+          "id": "arc-ve-while",
+          "gloss": "while, with (circumstance)",
+          "definition": "Before a clause whose subject comes first, the circumstance of the main action.",
+          "evidence": [
+            {
+              "ref": "Dan.6.11",
+              "role": "defining",
+              "note": "\"וְדָנִיֵּאל כְּדִי יְדַע … עַל לְבַיְתֵהּ וְכַוִּין פְּתִיחָן לֵהּ בְּעִלִּיתֵהּ נֶגֶד יְרוּשְׁלֶם, and Daniel, when he knew … went into his house, his windows being open in his upper room toward Jerusalem\"."
+            },
+            {
+              "ref": "Dan.7.13",
+              "note": "\"וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה, and behold, with the clouds of heaven one like a son of man was coming\"."
+            }
+          ],
+          "cognate_ids": [
+            "arc-w",
+            "syc-w"
           ]
         }
       ],
@@ -744,102 +829,10 @@
             ]
           }
         ]
-      }
-    },
-    {
-      "lemma": "וְ",
-      "lang": "arc",
-      "bdb": [
-        "xf.aa.aa"
-      ],
-      "cognate_ids": [
-        "arc-w",
-        "syc-w"
-      ],
-      "pos": "conjunction",
-      "gloss": "and; but; or; while",
-      "summary": "The same conjunction in the Aramaic of Daniel, Ezra and Jer 10:11, on 709 words, prefixed and pointed as in Hebrew (וּ before a labial or shewa, וּגְבוּרְתָא, Dan 2:20; וַ before a hateph, וַאֲרוּ, Dan 7:13). Biblical Aramaic has no wayyiqtol or weqatal: its narrative joins perfects and participles with וְ (Dan 6:11), and OSHB tags no sequential perfect there (the 70 perfects after וְ are plain perfects). So the Hebrew narrative and consequence uses belong to what the verb form does after the conjunction, while the joining word is one and the same.",
-      "senses": [
-        {
-          "id": "arc-ve-and",
-          "gloss": "and",
-          "definition": "Joins words and clauses, as the Hebrew.",
-          "kin": [
-            "ve-and"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.7.14",
-              "role": "defining",
-              "note": "\"וְלֵהּ יְהִיב שָׁלְטָן וִיקָר וּמַלְכוּ, and to him was given dominion and glory and a kingdom\"."
-            },
-            {
-              "ref": "Jer.10.11",
-              "note": "\"אֱלָהַיָּא דִּי־שְׁמַיָּא וְאַרְקָא לָא עֲבַדוּ, the gods that did not make the heavens and the earth\"."
-            },
-            {
-              "ref": "Dan.2.20",
-              "note": "\"דִּי חָכְמְתָא וּגְבוּרְתָא דִּי לֵהּ־הִיא, for wisdom and might are his\"."
-            },
-            {
-              "ref": "Dan.2.44",
-              "note": "\"וּבְיוֹמֵיהוֹן דִּי מַלְכַיָּא אִנּוּן יְקִים אֱלָהּ שְׁמַיָּא מַלְכוּ, and in the days of these kings the God of heaven will set up a kingdom\"."
-            }
-          ]
-        },
-        {
-          "id": "arc-ve-but",
-          "gloss": "but",
-          "definition": "Where what follows stands against what went before.",
-          "kin": [
-            "ve-but"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.3.18",
-              "role": "defining",
-              "note": "After \"our God … is able to deliver us\" (Dan 3:17): \"וְהֵן לָא, but if not, be it known to you, O king, that we will not serve your gods\"."
-            },
-            {
-              "ref": "Dan.2.30",
-              "note": "\"וַאֲנָה לָא בְחָכְמָה דִּי־אִיתַי בִּי, but as for me, not by any wisdom that is in me has this secret been revealed to me\"."
-            }
-          ]
-        },
-        {
-          "id": "arc-ve-or",
-          "gloss": "or",
-          "definition": "Where any one of the things joined is meant.",
-          "kin": [
-            "ve-or"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.3.29",
-              "role": "defining",
-              "note": "\"דִּי כָל־עַם אֻמָּה וְלִשָּׁן דִּי־יֵאמַר שָׁלוּ, that any people, nation or language that speaks anything amiss\": any one of them, with a singular verb."
-            }
-          ]
-        },
-        {
-          "id": "arc-ve-while",
-          "gloss": "while, with (circumstance)",
-          "definition": "Before a clause whose subject comes first, the circumstance of the main action.",
-          "kin": [
-            "ve-while"
-          ],
-          "evidence": [
-            {
-              "ref": "Dan.6.11",
-              "role": "defining",
-              "note": "\"וְדָנִיֵּאל כְּדִי יְדַע … עַל לְבַיְתֵהּ וְכַוִּין פְּתִיחָן לֵהּ בְּעִלִּיתֵהּ נֶגֶד יְרוּשְׁלֶם, and Daniel, when he knew … went into his house, his windows being open in his upper room toward Jerusalem\"."
-            },
-            {
-              "ref": "Dan.7.13",
-              "note": "\"וַאֲרוּ עִם־עֲנָנֵי שְׁמַיָּא כְּבַר אֱנָשׁ אָתֵה הֲוָה, and behold, with the clouds of heaven one like a son of man was coming\"."
-            }
-          ]
-        }
+      },
+      "lang": [
+        "he",
+        "arc"
       ]
     }
   ],

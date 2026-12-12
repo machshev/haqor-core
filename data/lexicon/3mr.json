@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "עמר",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "harvest",
     "measure",
@@ -12,7 +12,7 @@
     "slavery"
   ],
   "gloss": "sheaf; omer (a measure); bind sheaves",
-  "summary": "עֹמֶר is a sheaf of cut grain, the bundle a reaper leaves in the field, and also the measure of the manna, an omer a head a day, a tenth of an ephah (Exo 16:16, 36). עָמִיר is the cut grain or sheaves gathered for the threshing floor, and the piel is binding sheaves. In Lev 23 the עֹמֶר of the first of the harvest is waved before Yahweh, and the count to the feast of weeks begins from it. The hithpael, used twice of treating a captive woman or a stolen man as goods to be sold, has no link to the sheaf shown by the verses. Jewish Aramaic uses the same words for sheaf, omer and binding sheaves. Aramaic עֲמַר denotes wool in the comparison with white hair.",
+  "summary": "עֹמֶר is a sheaf of cut grain, the bundle a reaper leaves in the field, and also the measure of the manna, an omer a head a day, a tenth of an ephah (Exo 16:16, 36). עָמִיר is the cut grain or sheaves gathered for the threshing floor, and the piel is binding sheaves. In Lev 23 the עֹמֶר of the first of the harvest is waved before Yahweh, and the count to the feast of weeks begins from it. The hithpael, used twice of treating a captive woman or a stolen man as goods to be sold, has no link to the sheaf shown by the verses. Jewish Aramaic uses the same words for sheaf, omer and binding sheaves. Aramaic עֲמַר denotes wool in the comparison with white hair. In Syriac the verb עמַר means to dwell (Mat 2:23), and its nouns name the inhabitant and the dwelling. Neither wool nor dwelling has a demonstrated link to binding sheaves.",
   "words": [
     {
       "lemma": "עֹמֶר",
@@ -284,6 +284,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-wool"
       ]
     },
     {
@@ -322,6 +325,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dwell"
       ]
     },
     {
@@ -342,6 +348,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dwell"
       ]
     },
     {
@@ -370,6 +379,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dwell"
       ]
     },
     {
@@ -395,6 +407,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dwell"
       ]
     },
     {
@@ -419,6 +434,9 @@
             "wool"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-wool"
       ]
     }
   ],
@@ -485,6 +503,36 @@
         {
           "source": "lane",
           "locator": "p. 2292, root غمر, غُمَرٌ (n32394); تغمّر “he drank from a small cup such as is called غُمَر” (n32387)"
+        }
+      ]
+    },
+    {
+      "id": "arc-wool",
+      "lang": "arc",
+      "form": "עֲמַר",
+      "translit": "ʿămar",
+      "gloss": "wool",
+      "relation": "cognate",
+      "note": "Wool paired with linen identifies the fibre, as the comparison with hair does in Dan 7:9.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "P00931 עֲמַר III, Targums Deu 22:11 and Lev 13:48"
+        }
+      ]
+    },
+    {
+      "id": "arc-dwell",
+      "lang": "arc",
+      "form": "עֲמַר",
+      "translit": "ʿămar",
+      "gloss": "stay, dwell",
+      "relation": "cognate",
+      "note": "The reading with ר varies with ד in both passages. The Peshitta independently has the verb for settling in a place (Mat 2:23).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "P00929 עֲמַר II, Targum Pro 30:28 and 25:24"
         }
       ]
     }

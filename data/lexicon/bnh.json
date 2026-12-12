@@ -519,7 +519,7 @@
     "messiah",
     "worship"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "words": [
     {
       "bdb": [
@@ -1975,11 +1975,8 @@
     },
     {
       "bdb": [
-        "b.cb.ah"
-      ],
-      "cognate_ids": [
-        "ar-bana",
-        "arc-binyana"
+        "b.cb.ah",
+        "xb.ai.ab"
       ],
       "gender": "m",
       "gloss": "building, structure",
@@ -2007,10 +2004,34 @@
           "id": "binyan-structure",
           "kin": [
             "banah-build"
+          ],
+          "cognate_ids": [
+            "ar-bana",
+            "arc-binyana"
+          ]
+        },
+        {
+          "definition": "A building under construction.",
+          "evidence": [
+            {
+              "note": "“What are the names of the men who are building דְנָה בִנְיָנָא, this building?”",
+              "ref": "Ezr.5.4",
+              "role": "defining"
+            }
+          ],
+          "gloss": "building",
+          "id": "building-2",
+          "cognate_ids": [
+            "arc-binyana",
+            "ar-bana"
           ]
         }
       ],
-      "summary": "Seven times, all in Ezekiel’s vision of the house (Ezk 40–42): a building measured by the man with the reed."
+      "summary": "Seven times, all in Ezekiel’s vision of the house (Ezk 40–42): a building measured by the man with the reed. Once in scripture’s Aramaic (Ezr 5:4), of the house of God being rebuilt.",
+      "lang": [
+        "he",
+        "arc"
+      ]
     },
     {
       "bdb": [
@@ -2093,36 +2114,41 @@
       "summary": "Once (Ezk 40:2): what Ezekiel saw on the very high mountain was “as the frame of a city”."
     },
     {
-      "bdb": [
-        "xb.ai.ab"
-      ],
       "cognate_ids": [
-        "arc-binyana",
-        "ar-bana"
+        "ar-bana",
+        "arc-bny"
       ],
       "gender": "m",
-      "gloss": "building",
-      "lang": "arc",
-      "lemma": "בִּנְיָן",
+      "gloss": "builder",
+      "lang": "syc",
+      "lemma": "בַּנָּיָא",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A building under construction.",
+          "definition": "One who builds; the builders who rejected the stone, and Christ as builder of God’s house.",
           "evidence": [
             {
-              "note": "“What are the names of the men who are building דְנָה בִנְיָנָא, this building?”",
-              "ref": "Ezr.5.4",
+              "note": "Psa 118:22: the stone the builders rejected.",
+              "ref": "Mat.21.42",
               "role": "defining"
+            },
+            {
+              "note": "Said to the rulers of Israel, the builders.",
+              "ref": "Act.4.11"
+            },
+            {
+              "note": "ܒܢܝܗ ܕܒܝܬܐ, the builder of the house.",
+              "ref": "Heb.3.3"
             }
           ],
-          "gloss": "building",
-          "id": "building-2",
+          "gloss": "builder",
+          "id": "builder",
           "kin": [
-            "binyan-structure"
+            "banah-build"
           ]
         }
       ],
-      "summary": "Once in scripture’s Aramaic (Ezr 5:4), of the house of God being rebuilt."
+      "summary": "The Peshitta’s ܒܢܝܐ (bannāyā), in 5 verses, the builders of Psa 118:22 and the builder of the house in Heb 3:3."
     },
     {
       "cognate_ids": [
@@ -2302,43 +2328,6 @@
         }
       ],
       "summary": "The Peshitta’s ܒܢܝܢܐ (bennyānā), in about 20 verses, for οἰκοδομή: a building, and the building up of the ecclesia."
-    },
-    {
-      "cognate_ids": [
-        "ar-bana",
-        "arc-bny"
-      ],
-      "gender": "m",
-      "gloss": "builder",
-      "lang": "syc",
-      "lemma": "בַּנָּיָא",
-      "pos": "noun",
-      "senses": [
-        {
-          "definition": "One who builds; the builders who rejected the stone, and Christ as builder of God’s house.",
-          "evidence": [
-            {
-              "note": "Psa 118:22: the stone the builders rejected.",
-              "ref": "Mat.21.42",
-              "role": "defining"
-            },
-            {
-              "note": "Said to the rulers of Israel, the builders.",
-              "ref": "Act.4.11"
-            },
-            {
-              "note": "ܒܢܝܗ ܕܒܝܬܐ, the builder of the house.",
-              "ref": "Heb.3.3"
-            }
-          ],
-          "gloss": "builder",
-          "id": "builder",
-          "kin": [
-            "banah-build"
-          ]
-        }
-      ],
-      "summary": "The Peshitta’s ܒܢܝܐ (bannāyā), in 5 verses, the builders of Psa 118:22 and the builder of the house in Heb 3:3."
     }
   ]
 }

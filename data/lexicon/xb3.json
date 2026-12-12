@@ -3,7 +3,7 @@
   "created": "2026-11-11",
   "root": "שבע",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "number",
     "time",
@@ -796,7 +796,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "Seven gives the count and seventh the position. The seventh day follows six days of work (Lev 23:3)."
     },
     {
       "lemma": "שִׁבְעִים",
@@ -1220,8 +1221,46 @@
       ]
     },
     {
+      "lemma": "שַׁבְעִין",
+      "lang": "syc",
+      "pos": "numeral",
+      "gloss": "seventy",
+      "cognate_ids": [
+        "ar-sab",
+        "sab-sbc",
+        "arc-shebaa"
+      ],
+      "senses": [
+        {
+          "id": "seventy-2",
+          "gloss": "seventy",
+          "definition": "The Peshitta’s seventy.",
+          "evidence": [
+            {
+              "ref": "Mat.18.22",
+              "role": "defining",
+              "note": "Seventy times seven."
+            },
+            {
+              "ref": "Luk.10.1",
+              "note": "The Lord appoints seventy others."
+            },
+            {
+              "ref": "Act.7.14"
+            },
+            {
+              "ref": "Act.23.23"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "lemma": "שְׁבַע",
-      "lang": "arc",
+      "lang": [
+        "arc",
+        "syc"
+      ],
       "pos": "numeral",
       "gloss": "seven",
       "bdb": [
@@ -1267,21 +1306,7 @@
               "note": "Sent by the king and his seven counsellors."
             }
           ]
-        }
-      ]
-    },
-    {
-      "lemma": "שְׁבַע",
-      "lang": "syc",
-      "pos": "numeral",
-      "gloss": "seven",
-      "cognate_ids": [
-        "ar-sab",
-        "uga-sbc",
-        "sab-sbc",
-        "arc-shebaa"
-      ],
-      "senses": [
+        },
         {
           "id": "seven-2",
           "gloss": "seven",
@@ -1338,41 +1363,6 @@
               "ref": "Heb.4.4",
               "role": "defining",
               "note": "God ceased on the seventh day from all his works."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "שַׁבְעִין",
-      "lang": "syc",
-      "pos": "numeral",
-      "gloss": "seventy",
-      "cognate_ids": [
-        "ar-sab",
-        "sab-sbc",
-        "arc-shebaa"
-      ],
-      "senses": [
-        {
-          "id": "seventy-2",
-          "gloss": "seventy",
-          "definition": "The Peshitta’s seventy.",
-          "evidence": [
-            {
-              "ref": "Mat.18.22",
-              "role": "defining",
-              "note": "Seventy times seven."
-            },
-            {
-              "ref": "Luk.10.1",
-              "note": "The Lord appoints seventy others."
-            },
-            {
-              "ref": "Act.7.14"
-            },
-            {
-              "ref": "Act.23.23"
             }
           ]
         }
