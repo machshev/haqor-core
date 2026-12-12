@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "לקח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-12",
   "tags": [
     "taking",
     "receiving",
@@ -30,13 +30,13 @@
         "phn-lqh",
         "moab-lqh",
         "akk-lequ",
-        "arc-leqach"
+        "arc-lqh-old"
       ],
       "summary": "One of the commonest verbs of scripture, almost all in the qal. Its object is anything that can pass into someone’s hand or keeping: an object, an animal for the altar, a wife, a gift, a city, a life, a word of correction. Yahweh is often its subject, taking a man, a family or a nation for himself.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "take, take hold of; bring; take as wife; receive, accept; capture; take away; choose",
+          "gloss": "take, take hold of; bring; take as wife; take as a daughter; buy; receive, accept; capture; take away; choose",
           "senses": [
             {
               "id": "take-in-hand",
@@ -114,10 +114,10 @@
             },
             {
               "id": "take-wife",
-              "gloss": "take (a woman) as wife; take (a child) as one’s own",
-              "definition": "To take a woman into one’s house as wife, the usual way of saying “marry”; once of taking an orphan as one’s daughter.",
+              "gloss": "take as wife, marry",
+              "definition": "To take a woman as wife, either for oneself or for another.",
               "cognate_ids": [
-                "akk-liqutu"
+                "arc-leqach"
               ],
               "evidence": [
                 {
@@ -151,7 +151,17 @@
                 {
                   "ref": "Hos.1.2",
                   "note": "“Go, take for yourself a wife of whoredoms.”"
-                },
+                }
+              ]
+            },
+            {
+              "id": "take-as-daughter",
+              "gloss": "take as one’s daughter",
+              "definition": "To receive a child into one’s family as a daughter.",
+              "cognate_ids": [
+                "akk-liqutu"
+              ],
+              "evidence": [
                 {
                   "ref": "Est.2.7",
                   "role": "defining",
@@ -222,8 +232,28 @@
                 "leqach-teaching"
               ],
               "cognate_ids": [
+                "akk-lequ-agent",
                 "ar-laqiha",
                 "gez-laqqaha"
+              ]
+            },
+            {
+              "id": "buy",
+              "gloss": "buy, purchase",
+              "definition": "To take goods from someone who offers them for sale.",
+              "cognate_ids": [
+                "phn-lqh",
+                "akk-lequ"
+              ],
+              "evidence": [
+                {
+                  "ref": "Neh.10.32",
+                  "role": "defining",
+                  "note": "The peoples bring goods to sell, and the community pledges not to take (נִקַּח) any from them on the sabbath."
+                }
+              ],
+              "kin": [
+                "wares-goods-for-sale"
               ]
             },
             {
@@ -980,11 +1010,11 @@
       "lemma": "מַלְקוֹחַ",
       "pos": "noun",
       "gender": "m",
-      "gloss": "what is taken in war: spoil, prey",
+      "gloss": "spoil, prey; jaws, gums (dual)",
       "bdb": [
         "l.bx.ad"
       ],
-      "summary": "What is taken in war, man and beast: the spoil of Midian divided in Num 31, and the prey Yahweh takes back from the mighty in Isa 49.",
+      "summary": "In Numbers 31 and Isaiah 49 the word denotes people or animals taken in war. In Psalm 22:16 the dual refers to the jaws or gums. Whether this use comes from the jaws taking hold of food is uncertain.",
       "senses": [
         {
           "id": "spoil-prey-people-and",
@@ -1016,6 +1046,25 @@
           ],
           "kin": [
             "capture"
+          ]
+        },
+        {
+          "id": "jaws-gums-of-the",
+          "gloss": "jaws, gums (of the mouth)",
+          "definition": "The jaws or gums, the inside of the mouth, to which a parched tongue sticks.",
+          "evidence": [
+            {
+              "ref": "Psa.22.16",
+              "role": "defining",
+              "note": "“My strength is dried up like a potsherd, and my tongue cleaves to my מַלְקוֹחָי, and you lay me in the dust of death.” Jesus’ “I thirst” on the stake (Jhn 19:28) answers to this verse of the psalm whose first words he cried (Mat 27:46)."
+            },
+            {
+              "ref": "Jhn.19.28",
+              "note": "Comparison, without the word: “that the scripture might be fulfilled”, Jesus says “I thirst”."
+            }
+          ],
+          "cognate_ids": [
+            "akk-liqu"
           ]
         }
       ],
@@ -1063,37 +1112,6 @@
               "to": "Luk.11.22",
               "role": "defining",
               "note": "When a stronger than the strong man comes, he takes his armour “and divides his spoils (σκῦλα)”: the prey taken from the mighty of Isa 49:24–25, said by Jesus of his casting out."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "lemma": "מַלְקוֹחַ",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "jaw, gums (dual)",
-      "bdb": [
-        "l.bx.ae"
-      ],
-      "cognate_ids": [
-        "akk-liqu"
-      ],
-      "summary": "Once, in the dual, of the mouth to which a dried tongue cleaves (Psa 22:16). The spelling is the root’s, perhaps “what takes” the food, but the link is not clear: no cognate of “take” means jaw, and Akkadian līqu “palate” may be another root. One use fixes it.",
-      "senses": [
-        {
-          "id": "jaws-gums-of-the",
-          "gloss": "jaws, gums (of the mouth)",
-          "definition": "The jaws or gums, the inside of the mouth, to which a parched tongue sticks.",
-          "evidence": [
-            {
-              "ref": "Psa.22.16",
-              "role": "defining",
-              "note": "“My strength is dried up like a potsherd, and my tongue cleaves to my מַלְקוֹחָי, and you lay me in the dust of death.” Jesus’ “I thirst” on the stake (Jhn 19:28) answers to this verse of the psalm whose first words he cried (Mat 27:46)."
-            },
-            {
-              "ref": "Jhn.19.28",
-              "note": "Comparison, without the word: “that the scripture might be fulfilled”, Jesus says “I thirst”."
             }
           ]
         }
@@ -1292,7 +1310,7 @@
       "translit": "leqû",
       "gloss": "take, take away; receive, accept; acquire, purchase",
       "relation": "cognate",
-      "note": "Akkadian has lost the ḥ, as it loses all the gutturals. Its range is the Hebrew’s: take, take away, receive, accept, purchase; lēqû is “one who receives”.",
+      "note": "The final ḥ of Hebrew לקח is absent in Akkadian leqû. Both verbs can express receiving, buying or taking away.",
       "evidence": [
         {
           "source": "oracc",
@@ -1300,13 +1318,24 @@
           "note": "“accept; acquire; … purchase; receive; … take; take away” (×5570, Old Assyrian to Hellenistic)."
         },
         {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000208 lqḥ [take], AKK006001 leqû [take]"
+        }
+      ]
+    },
+    {
+      "id": "akk-lequ-agent",
+      "lang": "akk",
+      "form": "lēqû",
+      "translit": "lēqû",
+      "gloss": "one who takes or receives",
+      "relation": "cognate",
+      "note": "The agent noun corresponding to leqû “take”.",
+      "evidence": [
+        {
           "source": "oracc",
           "locator": "armep x000101040, lēqû [one who takes] N",
           "note": "“one who accepts; one who receives; one who takes”."
-        },
-        {
-          "source": "anderson-moser-2024",
-          "locator": "SEM000208 lqḥ [take], AKK006001 leqû [take]"
         }
       ]
     },
@@ -1327,13 +1356,32 @@
       ]
     },
     {
+      "id": "arc-lqh-old",
+      "lang": "arc",
+      "form": "לקח",
+      "translit": "lqḥ",
+      "gloss": "take (Old Aramaic)",
+      "relation": "cognate",
+      "note": "The initial l is absent in yqḥ, as in Hebrew יִקַּח.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 191, §93, /l-q-ḥ/, Ancient Aramaic lqḥ, yqḥ"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000208 lqḥ [take], ARM014250 LQḤ [take]"
+        }
+      ]
+    },
+    {
       "id": "arc-leqach",
       "lang": "arc",
       "form": "לְקַח",
       "translit": "ləqaḥ",
       "gloss": "(ithpeel) be taken, be married (Jewish Aramaic)",
       "relation": "cognate",
-      "note": "Rare in Aramaic, which usually says נְסַב for “take”; the Mishnah’s Aramaic has the passive of a woman taken in marriage, the sense of לָקַח אִשָּׁה. Segert also lists Old Aramaic lqḥ, yqḥ (not yet followed to the inscriptions).",
+      "note": "Rare in Aramaic, which usually says נְסַב for “take”; the Mishnah’s Aramaic has the passive of a woman taken in marriage, the sense of לָקַח אִשָּׁה.",
       "evidence": [
         {
           "source": "jastrow-1903",
@@ -1510,5 +1558,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (וּלְקַחְתֶּם, Lev 23:40); the root does not occur in Numbers 10. Root key לקח as the corpus keys it. BDB keys l.bx.ad (spoil) and l.bx.ae (jaw) each count all eight tokens of both homographs (Num 31:11, 12, 26, 27, 32; Isa 49:24, 25; Psa 22:16), so each word’s use count is eight where the true counts are seven and one; kept as two words, each with its own key. The brief’s verb “(no stem)” tokens Deu 32:2 and Job 11:4 are the noun לֶקַח, and 1Ki 17:11 לִקְחִי, listed under the noun’s key, is the qal imperative. The qal passive (Gen 12:15; 18:4; 2Ki 2:10; Ezk 15:3; Job 28:2) is folded into the pual, since the schema has no qal-passive stem; review. Ezk 17:5 קָח (beside צַפְצָפָה “willow”) and Hos 11:3 קָחָם are short forms read as the verb; Ezk 17:5 is uncertain (some read a noun “shoot”, cf. the later Aramaic/Syriac word); the zero-token cross-references m.ck.ab, m.df.ap and s.bb.ac are left out. Left out: the name לִקְחִי (Likhi, 1Ch 7:19, key l.bx.ac), for names/ (not drafted in this task); Klein’s note that Egyptian borrowed מַלְקוֹחַ (not checked in TLA); Coptic ϩⲁϭⲉ “snare” (Wiktionary link, no evidence of a tie). Peshitta: Syriac has no root lqḥ (none in SEDRA’s roots); it says nsb for “take”. Not yet consulted: DULAT for Ugaritic, Dillmann/Leslau for Geʿez ለቀሐ, CAD L for leqû, DEAPS/CAL for Old Aramaic lqḥ (Segert names it). Krahmalkov and Segert read from text layers/OCR only. Lead not cited: Jhn 12:13, where the crowd “took (ἔλαβον) the branches of the palm trees”, echoes the act of Lev 23:40 but is not a quotation. Open questions: (1) qal passive under pual; (2) the Arabic and Geʿez cognates kept as possible; (3) Psa 73:24 אַחַר כָּבוֹד “after glory” or “with glory”; (4) the taken-by-god doctrine’s use of 2Ch 21:12."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (וּלְקַחְתֶּם, Lev 23:40); the root does not occur in Numbers 10. Root key לקח as the corpus keys it. BDB keys l.bx.ad and l.bx.ae for מַלְקוֹחַ index the same eight occurrences. Seven denote spoil and one denotes jaws (Psa 22:16). The brief’s verb “(no stem)” tokens Deu 32:2 and Job 11:4 are the noun לֶקַח, and 1Ki 17:11 לִקְחִי, listed under the noun’s key, is the qal imperative. The qal passive (Gen 12:15; 18:4; 2Ki 2:10; Ezk 15:3; Job 28:2) is folded into the pual, since the schema has no qal-passive stem; review. Ezk 17:5 קָח (beside צַפְצָפָה “willow”) and Hos 11:3 קָחָם are short forms read as the verb; Ezk 17:5 is uncertain (some read a noun “shoot”, cf. the later Aramaic/Syriac word); the zero-token cross-references m.ck.ab, m.df.ap and s.bb.ac are left out. Left out: the name לִקְחִי (Likhi, 1Ch 7:19, key l.bx.ac), for names/ (not drafted in this task); Klein’s note that Egyptian borrowed מַלְקוֹחַ (not checked in TLA); Coptic ϩⲁϭⲉ “snare” (Wiktionary link, no evidence of a tie). Peshitta: Syriac has no root lqḥ (none in SEDRA’s roots); it says nsb for “take”. Not yet consulted: DULAT for Ugaritic, Dillmann/Leslau for Geʿez ለቀሐ, CAD L for leqû, DEAPS/CAL for Old Aramaic lqḥ (Segert names it). Krahmalkov and Segert read from text layers/OCR only. Lead not cited: Jhn 12:13, where the crowd “took (ἔλαβον) the branches of the palm trees”, echoes the act of Lev 23:40 but is not a quotation. Open questions: (1) qal passive under pual; (2) the Arabic and Geʿez cognates kept as possible; (3) Psa 73:24 אַחַר כָּבוֹד “after glory” or “with glory”; (4) the taken-by-god doctrine’s use of 2Ch 21:12."
 }
