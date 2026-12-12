@@ -1,20 +1,13 @@
-//! Import the people, places and word senses STEP Bible tells apart, and
-//! where OpenBible.info places them.
-//!
-//! The prepared STEP Bible files (see [`crate::stepbible::prepare`]) tag
-//! each TAHOT word with the TIPNR record it names, if any, and the TBESH
-//! sense it has. Here TAHOT's words are aligned to the corpus as for its
-//! glosses, so each tag lands on a word of Haqor's text:
+//! Import people and places from STEP Bible and locations from OpenBible.info.
+//! TAHOT words link the corpus to TIPNR records.
 //!
 //! - `word_name` links a word to the person or place (`name_entity`) it
 //!   names, so a reader can tell which Zechariah a verse means. The record's
 //!   name forms, family and other links, and positions on a map
 //!   (`name_location`, OpenBible.info's, or TIPNR's where it has none, or
 //!   Haqor's own where `data/place_overrides.json` gives them) come with it.
-//! - `surface_sense` gives each surface the sense (`sense`) most of its
-//!   occurrences have, and `word_sense` the occurrences that differ — the
-//!   same spelling read as "lie down" in one verse and "be dead" in another.
-//!   Sense 0 in `word_sense` marks an occurrence with no sense at all.
+//!
+//! Word senses come from Haqor articles and reviewed verse annotations.
 //!
 //! Nothing is keyed by Strong's numbers: ids are the prepared files' own.
 
@@ -28,7 +21,7 @@ use rusqlite::{Connection, OptionalExtension, params};
 use serde_json::Value;
 
 use crate::geocoding::{Location, Place};
-use crate::stepbible::{PREPARED_NAMES, PREPARED_SENSES};
+use crate::stepbible::PREPARED_NAMES;
 
 pub const SCHEMA: &str = "
 DROP TABLE IF EXISTS name_entity;
@@ -168,7 +161,7 @@ CREATE TABLE name_verse(
 ) WITHOUT ROWID;
 CREATE INDEX idx_name_verse_ref ON name_verse(ref);
 
--- A sense of a word (TBESH): `lexeme_id` gathers the senses of one word,
+-- A reviewed Haqor sense: `lexeme_id` gathers the senses of one word,
 -- `word` is its Hebrew headword, `language` hebrew or aramaic, and `gloss`
 -- the word's gloss then the sense's, after a colon where the word has
 -- several (\"to lie down: be dead\"). `occurrences` counts the corpus's
@@ -223,8 +216,7 @@ pub struct NamesSummary {
     /// Places with a photograph or a view of where they may have been.
     pub pictured: usize,
     pub senses: usize,
-    /// Words of the corpus with a sense, and the rows it took to say so:
-    /// one per surface, and one per occurrence differing from its surface.
+    /// Reviewed occurrences with an explicit Haqor sense.
     pub sense_words: usize,
     pub surface_senses: usize,
     pub word_senses: usize,
@@ -1186,88 +1178,17 @@ pub fn build_names(
     // After the events, which the sequences order.
     summary.sequences = crate::sequences::build(&tx, event_sequences, &place_keys)?;
 
-    // Senses, keyed by surface where they can be: each surface takes the
-    // sense most of its occurrences have, and only the others are listed.
-    let surface_of: HashMap<(i64, i64), i64> = tx
-        .prepare("SELECT ref, position, surface_id FROM word")?
-        .query_map([], |row| Ok(((row.get(0)?, row.get(1)?), row.get(2)?)))?
-        .collect::<rusqlite::Result<_>>()?;
-    let mut by_surface: HashMap<i64, HashMap<u32, usize>> = HashMap::new();
-    let mut sense_counts: HashMap<u32, i64> = HashMap::new();
-    for (reference, position, tag) in &tags {
-        let Some(&surface) = surface_of.get(&(*reference, *position)) else {
-            continue;
-        };
-        let sense = tag.sense.unwrap_or(0);
-        *by_surface
-            .entry(surface)
-            .or_default()
-            .entry(sense)
-            .or_default() += 1;
-        if sense != 0 {
-            *sense_counts.entry(sense).or_default() += 1;
-            summary.sense_words += 1;
-        }
-    }
-    let surface_sense: HashMap<i64, u32> = by_surface
-        .iter()
-        .filter_map(|(&surface, counts)| {
-            let (&sense, _) = counts
-                .iter()
-                .filter(|(sense, _)| **sense != 0)
-                .max_by_key(|&(sense, count)| (count, std::cmp::Reverse(*sense)))?;
-            Some((surface, sense))
-        })
-        .collect();
-    {
-        let mut insert =
-            tx.prepare("INSERT INTO surface_sense(surface_id, sense_id) VALUES (?1, ?2)")?;
-        for (surface, sense) in &surface_sense {
-            insert.execute(params![surface, sense])?;
-        }
-        summary.surface_senses = surface_sense.len();
-        let mut insert =
-            tx.prepare("INSERT INTO word_sense(ref, position, sense_id) VALUES (?1, ?2, ?3)")?;
-        for (reference, position, tag) in &tags {
-            let Some(&surface) = surface_of.get(&(*reference, *position)) else {
-                continue;
-            };
-            let Some(&usual) = surface_sense.get(&surface) else {
-                continue;
-            };
-            let sense = tag.sense.unwrap_or(0);
-            if sense != usual {
-                insert.execute(params![reference, position, sense])?;
-                summary.word_senses += 1;
-            }
-        }
-    }
-    {
-        let mut insert = tx.prepare(
-            "INSERT INTO sense(sense_id, lexeme_id, word, language, gloss, occurrences) \
-             VALUES (?1, ?2, ?3, ?4, ?5, ?6)",
-        )?;
-        for line in read(PREPARED_SENSES)?.lines() {
-            let fields: Vec<&str> = line.split('\t').collect();
-            let [id, lexeme, word, language, gloss] = fields[..] else {
-                bail!("an unreadable prepared sense: {line:?}");
-            };
-            let id: u32 = id.parse()?;
-            let Some(&count) = sense_counts.get(&id) else {
-                continue;
-            };
-            insert.execute(params![
-                id,
-                lexeme.parse::<u32>()?,
-                word,
-                language,
-                crate::tsk::name_the_lord(gloss),
-                count
-            ])?;
-            summary.senses += 1;
-        }
-    }
     tx.execute_batch(INDEXES)?;
+    // In a full build the Haqor articles and reviews are loaded later.
+    if tx.table_exists(None, "haqor_lexicon")? {
+        tx.execute_batch(include_str!("dictionary.sql"))?;
+        summary.senses =
+            tx.query_row("SELECT count(*) FROM sense", [], |r| r.get::<_, u32>(0))? as usize;
+        summary.sense_words = tx.query_row("SELECT count(*) FROM word_sense", [], |r| {
+            r.get::<_, u32>(0)
+        })? as usize;
+        summary.word_senses = summary.sense_words;
+    }
     tx.commit()?;
     info!(
         "Names: {} records, {} words naming one, and {} New Testament verses ({} references \
@@ -1559,7 +1480,9 @@ mod tests {
         .unwrap();
         eprintln!("{summary:?}");
         assert!(summary.name_words > 35_000, "{summary:?}");
-        assert!(summary.sense_words > 240_000, "{summary:?}");
+        // This fixture has no Haqor articles. The name import supplies no dictionary.
+        assert_eq!(summary.sense_words, 0);
+        assert_eq!(summary.senses, 0);
         assert!(summary.geocoded > 900, "{summary:?}");
         assert!(summary.pictured > 600, "{summary:?}");
         assert!(summary.name_verses > 4_500, "{summary:?}");

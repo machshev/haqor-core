@@ -709,7 +709,7 @@ const LEXICAL_BASE_READY: &str =
 /// gate behind possessive-suffix grammar and rank as complex noun forms.
 /// 30 re-keys roots with a sin apart from the shin root spelled alike
 /// (שׂרה, not שרה), as the corpus now files them.
-const SURFACE_META_VERSION: i64 = 30;
+const SURFACE_META_VERSION: i64 = 31;
 
 /// Bumped when the meaning of the materialised readability columns changes.
 /// Version 2 makes `verse_progress.unknown_words` count distinct vocabulary
@@ -2744,9 +2744,15 @@ impl Bible {
                     // the inflected rendering headlines (and is quizzed); the
                     // lexeme sense demotes to a "root meaning" line.
                     None if !inflected.is_empty()
-                        && inflected.to_lowercase() != gloss.to_lowercase() =>
+                        && crate::bible::leading_sense(&inflected).to_lowercase()
+                            != crate::bible::leading_sense(&gloss).to_lowercase() =>
                     {
-                        (inflected, gloss, String::new(), false)
+                        (
+                            inflected,
+                            crate::bible::leading_sense(&gloss),
+                            String::new(),
+                            false,
+                        )
                     }
                     None => (gloss, String::new(), String::new(), false),
                 },
@@ -2879,6 +2885,7 @@ impl Bible {
             return Ok(());
         }
 
+        let article_names = self.conn().table_exists(Some("data"), "haqor_surface")?;
         let surfaces: Vec<(i64, String, Option<String>)> = {
             let mut stmt = self.conn().prepare(
                 "SELECT surface_id, text, lexical_class FROM data.surface \
@@ -2933,7 +2940,9 @@ impl Bible {
                 // "gold"). A curated gloss overrides everything, exactly as it
                 // does on the card: curated names are names (מֹשֶׁה), curated
                 // vocabulary is not (בְּנֵי "sons of" bridges to BDB's *Bani*).
-                let is_name = if crate::vocab_gloss::curated_name(self.conn(), &text) {
+                let is_name = if article_names && parsed.is_some() {
+                    parsed.as_ref().is_some_and(|w| w.is_name)
+                } else if crate::vocab_gloss::curated_name(self.conn(), &text) {
                     true
                 } else if crate::vocab_gloss::curated_gloss(self.conn(), &text).is_some() {
                     false
@@ -5339,40 +5348,11 @@ mod tests {
             .execute_batch("ATTACH DATABASE ':memory:' AS progress")?;
         init_progress_schema(bible.conn())?;
 
-        // אֶזְבָּי — a one-occurrence name bridged to the spurious root אות
-        // with gloss "n.pr.m. father of one of David's men".
-        let card = bible.word_card("אֶזְבָּי")?.expect("Ezbai has a surface");
-        assert_eq!(card.gloss, NAME_GLOSS);
-        assert!(
-            card.note.contains("father of one of David"),
-            "citation kept as note, got {:?}",
-            card.note
-        );
-        assert!(
-            card.root.is_empty(),
-            "spurious root hidden: {:?}",
-            card.root
-        );
-        assert!(card.distractors.is_empty(), "name cards self-grade");
-
-        // אֶלְיַחְבָּא — a name whose BDB entry carries `n.pr.m` only in the
-        // `pos` column; the gloss is the bare etymology "God hides", so the
-        // gloss-text sniff alone carded it as vocabulary (root אלה).
-        let card = bible.word_card("אֶלְיַחְבָּא")?.expect("Eliahba exists");
-        assert_eq!(card.gloss, NAME_GLOSS);
-        assert!(
-            card.root.is_empty(),
-            "spurious root hidden: {:?}",
-            card.root
-        );
-        // הַשַּׁעַלְבֹנִי — a gentilic (`adj.gent`) whose gloss is the bare
-        // abbreviation; it carded as "the adj.gent.".
-        let card = bible.word_card("הַשַּׁעַלְבֹנִי")?.expect("gentilic exists");
-        assert_eq!(card.gloss, NAME_GLOSS);
-        assert!(!card.note.contains("adj.gent"), "note: {:?}", card.note);
-
-        // Famous names the bridge mis-glosses are curated.
+        // Both rare and frequent names now have Haqor name entries.
         for (surface, gloss) in [
+            ("אֶזְבָּי", "Ezbai"),
+            ("אֶלְיַחְבָּא", "Eliahba"),
+            ("הַשַּׁעַלְבֹנִי", "Shaalbonite"),
             ("מֹשֶׁה", "Moses"),
             ("אַבְרָהָם", "Abraham"),
             ("שְׁלֹמֹה", "Solomon"),
@@ -5729,20 +5709,12 @@ mod tests {
         let card = bible.word_card("בַּיִת")?.expect("בַּיִת is a surface");
         assert_eq!(card.root_gloss, "");
 
-        // A proclitic on a function word composes too — the primary analysis
-        // curates אֲשֶׁר as "that", and the vav must remain in the result.
-        let card = bible.word_card("וַאֲשֶׁר")?.expect("וַאֲשֶׁר is a surface");
-        assert_eq!(card.gloss, "and that");
-        assert_eq!(card.root_gloss, "that");
-
-        // A curated gloss is the final learner meaning, served verbatim —
-        // trimming it to one sense would lose the rest entirely (curated
-        // cards carry no root-meaning line): אֵין keeps "there is not,
-        // without", כִּי keeps all four of its senses.
-        let card = bible.word_card("אֵין")?.expect("אֵין is a surface");
-        assert_eq!(card.gloss, "there is not, without");
-        let card = bible.word_card("כִּי")?.expect("כִּי is a surface");
-        assert_eq!(card.gloss, "for, because, that, when");
+        // The card composes its proclitic with the first Haqor sense.
+        let card = bible.word_card("וַאֲשֶׁר")?.unwrap();
+        assert_eq!(card.gloss, "and who");
+        assert_eq!(card.root_gloss, "who");
+        assert_eq!(bible.word_card("אֵין")?.unwrap().gloss, "nothing");
+        assert_eq!(bible.word_card("כִּי")?.unwrap().gloss, "for");
         Ok(())
     }
 
@@ -5760,7 +5732,7 @@ mod tests {
 
         // This correction has since landed in the checked-in overlay exactly,
         // while the second still changes what the learner sees.
-        bible.set_tutor_gloss_override("כִּי", "for, because, that, when", "", 10)?;
+        bible.set_tutor_gloss_override("כִּי", "for", "", 10)?;
         bible.set_tutor_gloss_override("בַּיִת", "dwelling", "", 20)?;
         assert_eq!(
             bible.tutor_gloss_override_stats()?,
@@ -5781,7 +5753,7 @@ mod tests {
         );
         assert_eq!(
             bible.word_card("כִּי")?.expect("כִּי is a surface").gloss,
-            "for, because, that, when"
+            "for"
         );
         assert_eq!(
             bible.word_card("בַּיִת")?.expect("בַּיִת is a surface").gloss,
@@ -5879,7 +5851,7 @@ mod tests {
         assert_eq!(card.gloss, "king", "got {card:?}");
 
         let card = bible.word_card("חֹדֶשׁ")?.expect("חֹדֶשׁ is a surface");
-        assert_eq!(card.gloss, "month", "got {card:?}");
+        assert_eq!(card.gloss, "new moon", "got {card:?}");
         Ok(())
     }
 

@@ -118,7 +118,10 @@ jobs:
           test "$(query "SELECT count(*) FROM word_info;")" -gt 50000
           test "$(query "SELECT count(*) FROM syntax_tree;")" -eq 23213
           test "$(query "SELECT count(*) FROM translation_verse;")" -gt 23150
-          test "$(query "SELECT count(*) FROM word WHERE gloss_id IS NOT NULL;")" -gt 250000
+          test "$(query "SELECT count(*) FROM word w JOIN word_info i USING(info_id) JOIN gloss g ON g.gloss_id=i.gloss_id WHERE i.flags & 4;")" -gt 300000
+          test "$(query "SELECT count(*) FROM nt_word WHERE entry_id IS NOT NULL AND gloss IS NOT NULL;")" -gt 100000
+          test "$(query "SELECT count(*) FROM haqor_dictionary_link;")" -gt 10000
+          test "$(query "SELECT (SELECT count(*) FROM reader_gloss)+(SELECT count(*) FROM word_gloss)+(SELECT count(*) FROM surface_override);")" -eq 0
           unresolved="$(query "SELECT count(*) FROM word WHERE info_id IS NULL;")"
           test "$unresolved" -lt 300
           plain="$(query "SELECT count(*) FROM word w WHERE w.info_id IS NULL AND NOT EXISTS(SELECT 1 FROM ketiv k WHERE k.ref = w.ref AND k.position = w.position);")"

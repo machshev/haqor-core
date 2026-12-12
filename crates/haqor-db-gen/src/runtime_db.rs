@@ -72,30 +72,6 @@ pub fn pack_ref(book: i64, chapter: i64, verse: i64) -> i64 {
     (book << 16) | (chapter << 8) | verse
 }
 
-/// Interning pool: distinct strings in, small integer ids out.
-#[derive(Default)]
-struct Pool {
-    ids: HashMap<String, i64>,
-}
-
-impl Pool {
-    /// Id for `value`, inserting it on first sight. Returns `None` for the
-    /// empty string so callers can store a NULL instead of pooling a blank.
-    fn intern(&mut self, value: &str) -> Option<i64> {
-        if value.is_empty() {
-            return None;
-        }
-        let next = self.ids.len() as i64 + 1;
-        Some(*self.ids.entry(value.to_string()).or_insert(next))
-    }
-
-    fn rows(&self) -> Vec<(i64, &str)> {
-        let mut rows: Vec<(i64, &str)> = self.ids.iter().map(|(k, v)| (*v, k.as_str())).collect();
-        rows.sort_unstable();
-        rows
-    }
-}
-
 /// The closed morphology enumerations of a [`HebrewWord`], interned as a unit:
 /// a resolved reading repeats the same combination thousands of times.
 #[derive(Clone, PartialEq, Eq, Hash, PartialOrd, Ord)]
@@ -149,7 +125,6 @@ type InfoRow = (i64, String, Option<i64>, i64, i64);
 
 struct Builder {
     cells: HashMap<MorphCell, i64>,
-    glosses: Pool,
     infos: HashMap<InfoKey, i64>,
     /// Emitted `word_info` rows, in id order: (surface_id, root, gloss_id,
     /// cell_id, flags).
@@ -165,7 +140,6 @@ impl Builder {
     fn new() -> Self {
         Builder {
             cells: HashMap::new(),
-            glosses: Pool::default(),
             infos: HashMap::new(),
             info_rows: Vec::new(),
             row_ids: HashMap::new(),
@@ -242,7 +216,7 @@ impl Builder {
             });
         let word = resolve(db, key.surface_id, surface_text, tagging)?;
         let cell_id = self.cell_id(MorphCell::of(&word));
-        let gloss_id = self.glosses.intern(&word.gloss);
+        let gloss_id = None; // populated from Haqor after review links are loaded
         let flags = if word.vav_con { FLAG_VAV_CON } else { 0 }
             | if word.is_name { FLAG_IS_NAME } else { 0 };
         let row: InfoRow = (key.surface_id, word.root.clone(), gloss_id, cell_id, flags);
@@ -366,7 +340,6 @@ pub fn generate_runtime(
 
     let mut encoder = Encoder::new(db, codec)?;
     let mut builder = Builder::new();
-    let mut reader_glosses = Pool::default();
     let words = {
         let tx = db.unchecked_transaction()?;
         let verses = copy_verses(db, &mut encoder)?;
@@ -381,10 +354,9 @@ pub fn generate_runtime(
         info!("  {proclitics} (token, prefixed particle) links");
         copy_syriac(db)?;
 
-        let words = build_words(db, &mut builder, &mut reader_glosses)?;
+        let words = build_words(db, &mut builder)?;
         resolve_surfaces(db, &mut builder)?;
         write_word_info(db, &builder)?;
-        write_glosses(db, &builder.glosses, &reader_glosses)?;
         write_meta(db, codec, &encoder)?;
         tx.commit()?;
         info!("Copied {verses} verses and {ketivs} ketiv readings");
@@ -1370,8 +1342,7 @@ fn copy_verse_stats(db: &Connection) -> Result<()> {
 /// `lexical_index` stay behind: they bridge a token's Strong's lemma to an
 /// entry, which is resolved here rather than at read time.
 fn copy_lexicon(db: &Connection) -> Result<()> {
-    let mut stmt =
-        db.prepare("SELECT bdb_id, root, word, cons, pos, gloss, type FROM lexdb.bdb")?;
+    let mut stmt = db.prepare("SELECT bdb_id, root, word, cons, pos, NULL, type FROM lexdb.bdb")?;
     let mut insert = db.prepare(
         "INSERT INTO out.lexicon_entry(key, root, word, norm, cons, pos, gloss, kind)
          VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8)",
@@ -1400,10 +1371,8 @@ fn copy_lexicon(db: &Connection) -> Result<()> {
     db.execute_batch(
         "INSERT INTO out.entry_root(key, root, ord, label)
            SELECT bdb_id, root, ord, label FROM lexdb.entry_root;
-         INSERT INTO out.word_gloss(surface, gloss, note, is_name, reader_override)
-           SELECT surface, gloss, note, is_name, reader_override FROM lexdb.word_glosses;
          INSERT INTO out.surface_override(surface, root, gloss)
-           SELECT surface, root, gloss FROM lexdb.lexicon_overrides",
+           SELECT surface, root, '' FROM lexdb.lexicon_overrides",
     )?;
     Ok(())
 }
@@ -1545,8 +1514,7 @@ fn copy_syriac(db: &Connection) -> Result<()> {
                   keyNumber, keyState, keyTense, keyForm, keySuffixPerson,
                   keySuffixGender, keySuffixNumber
            FROM sedradb.words;
-         INSERT INTO out.syriac_gloss(gloss_id, lexeme_id, before, meaning, after)
-           SELECT keyEnglish, keyLexeme, strBefore, strMeaning, strAfter FROM sedradb.english",
+",
     )?;
 
     // The NT reader walks a chapter's words in source-token order, which the
@@ -1570,10 +1538,10 @@ fn copy_syriac(db: &Connection) -> Result<()> {
 /// One row per corpus token, pointing at the rendering it resolves to. This is
 /// where the (surface, tagging) pairs are discovered: the reader's per-word
 /// work happens once, here.
-fn build_words(db: &Connection, builder: &mut Builder, reader_glosses: &mut Pool) -> Result<usize> {
+fn build_words(db: &Connection, builder: &mut Builder) -> Result<usize> {
     let mut stmt = db.prepare(
         "SELECT vw.book, vw.chapter, vw.verse, vw.position, vw.surface_id, s.text,
-                vw.reader_gloss, p.source_word, p.lemma, p.morph
+                p.source_word, p.lemma, p.morph
          FROM hebrewdb.verse_word vw
          JOIN hebrewdb.surface s ON s.surface_id = vw.surface_id
          LEFT JOIN hebrewdb.oshb_primary p
@@ -1591,12 +1559,11 @@ fn build_words(db: &Connection, builder: &mut Builder, reader_glosses: &mut Pool
         let position: i64 = row.get(3)?;
         let surface_id: i64 = row.get(4)?;
         let text: String = row.get(5)?;
-        let reader_gloss: String = row.get(6)?;
-        let source_word: Option<String> = row.get(7)?;
+        let source_word: Option<String> = row.get(6)?;
         let tagging = match (
             source_word,
+            row.get::<_, Option<String>>(7)?,
             row.get::<_, Option<String>>(8)?,
-            row.get::<_, Option<String>>(9)?,
         ) {
             (Some(source_word), Some(lemma), Some(morph)) => Some((source_word, lemma, morph)),
             _ => None,
@@ -1617,7 +1584,7 @@ fn build_words(db: &Connection, builder: &mut Builder, reader_glosses: &mut Pool
             position,
             surface_id,
             info_id,
-            reader_glosses.intern(&reader_gloss),
+            None::<i64>,
         ])?;
         count += 1;
         if count % 50_000 == 0 {
@@ -1694,18 +1661,6 @@ fn write_word_info(db: &Connection, builder: &Builder) -> Result<()> {
             cell.prefix,
             cell.obj_suffix,
         ])?;
-    }
-    Ok(())
-}
-
-fn write_glosses(db: &Connection, word_info: &Pool, reader: &Pool) -> Result<()> {
-    let mut insert = db.prepare("INSERT INTO out.gloss(gloss_id, text) VALUES (?1, ?2)")?;
-    for (id, text) in word_info.rows() {
-        insert.execute(params![id, text])?;
-    }
-    let mut insert = db.prepare("INSERT INTO out.reader_gloss(gloss_id, text) VALUES (?1, ?2)")?;
-    for (id, text) in reader.rows() {
-        insert.execute(params![id, text])?;
     }
     Ok(())
 }
@@ -1791,15 +1746,5 @@ mod tests {
         assert_eq!(format_timestamp(1_000_000_000), "2001-09-09T01:46:40Z");
         // A leap day, which the March-based civil algorithm has to place.
         assert_eq!(format_timestamp(1_709_164_800), "2024-02-29T00:00:00Z");
-    }
-
-    #[test]
-    fn pool_skips_empty_and_reuses_ids() {
-        let mut pool = Pool::default();
-        assert_eq!(pool.intern(""), None);
-        let first = pool.intern("and he said").unwrap();
-        assert_eq!(pool.intern("and he said"), Some(first));
-        assert_ne!(pool.intern("the king"), Some(first));
-        assert_eq!(pool.rows().len(), 2);
     }
 }

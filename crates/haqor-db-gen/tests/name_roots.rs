@@ -53,14 +53,9 @@ fn a_compound_name_offers_both_of_its_roots() {
         vec!["אלה", "עזר"],
         "Eliezer is God (אל) + help (עזר); BDB prints it under אלה"
     );
-    // The section root leads, and the labels say what each root means so the
-    // choice reads as "god" against "help" rather than as two spellings.
     assert!(options[0].is_primary && !options[1].is_primary);
-    // The label is the element's own gloss, which is what says which sense of a
-    // shared section is meant: אלה heads the demonstrative אֵלֶּה "these", but
-    // the element Eliezer is built from is אֵל "god".
-    assert_eq!(options[0].gloss, "god");
-    assert_eq!(options[1].gloss, "help");
+    assert!(options[0].gloss.contains("mighty one"), "{options:?}");
+    assert!(options[1].gloss.contains("help"), "{options:?}");
 
     // The frequent names never reach the noun parser — the prefilter classifies
     // them — so they are reached as headwords in their own right instead. Israel

@@ -146,8 +146,13 @@ fn stored_renderings_match_live_resolution() {
             }),
             _ => None,
         };
-        let live = resolve(db, *surface_id, text, tagging);
-        let stored = info_id.and_then(|id| stored_word(db, id, text));
+        let mut live = resolve(db, *surface_id, text, tagging);
+        let mut stored = info_id.and_then(|id| stored_word(db, id, text));
+        // Generation resolves morphology. The dictionary pass supplies the
+        // English independently from Haqor articles, checked below.
+        for w in live.iter_mut().chain(stored.iter_mut()) {
+            w.gloss.clear();
+        }
         if live != stored && mismatches.len() < 10 {
             mismatches.push(format!(
                 "{text} (surface {surface_id}): {live:?} != {stored:?}"
@@ -185,7 +190,7 @@ fn stored_renderings_match_live_resolution() {
     let known = |root: &str| -> bool {
         db.query_row(
             "SELECT EXISTS(SELECT 1 FROM rt.entry_root WHERE root = ?1) \
-                 OR EXISTS(SELECT 1 FROM rt.surface_override WHERE root = ?1)",
+                 OR EXISTS(SELECT 1 FROM lexdb.lexicon_overrides WHERE root = ?1)",
             [root],
             |row| row.get(0),
         )
@@ -193,8 +198,13 @@ fn stored_renderings_match_live_resolution() {
     };
     let mut from_tokens = 0;
     for (surface_id, text, info_id) in &surfaces {
-        let live = resolve(db, *surface_id, text, None);
-        let stored = info_id.and_then(|id| stored_word(db, id, text));
+        let mut live = resolve(db, *surface_id, text, None);
+        let mut stored = info_id.and_then(|id| stored_word(db, id, text));
+        // Generation resolves morphology. The dictionary pass supplies the
+        // English independently from Haqor articles, checked below.
+        for w in live.iter_mut().chain(stored.iter_mut()) {
+            w.gloss.clear();
+        }
         if live == stored {
             continue;
         }
@@ -225,79 +235,67 @@ fn stored_renderings_match_live_resolution() {
     let _ = std::fs::remove_file(&output);
 }
 
-/// The differential test cannot see a fault that hits both sides of the
-/// comparison: the stored rendering and the live one share every helper, so a
-/// lexicon lookup that silently fails during generation agrees with itself.
-/// That is not hypothetical — it happened, and every curated override
-/// disappeared from the build while the differential test stayed green.
-///
-/// So this checks the built database against the curated *source* instead:
-/// every override in `lexicon_overrides` has to be visible in what the reader
-/// would show for that surface.
+/// Check the actual shipping projections independently of morphology resolution.
 #[test]
-fn curated_overrides_survive_into_the_build() {
+fn runtime_english_comes_from_haqor() {
     require_data!();
-    let output = std::env::temp_dir().join("haqor-runtime-curated.db");
-    generate_runtime(&data_dir(), &src_texts(), &output, BlobCodec::None)
-        .expect("generating haqor.db");
-
-    let db = open_generation_dbs(&data_dir()).expect("opening generation databases");
-    db.execute("ATTACH DATABASE ?1 AS rt", [output.to_string_lossy()])
-        .expect("attaching the generated database");
-
-    let mut stmt = db
-        .prepare(
-            "SELECT o.surface, o.root, o.gloss,
-                    COALESCE(wi.root, ''), COALESCE(g.text, '')
-             FROM lexdb.lexicon_overrides o
-             JOIN rt.surface s ON s.text = o.surface
-             LEFT JOIN rt.word_info wi ON wi.info_id = s.info_id
-             LEFT JOIN rt.gloss g ON g.gloss_id = wi.gloss_id",
-        )
-        .expect("preparing");
-    let rows = stmt
-        .query_map([], |row| {
-            Ok((
-                row.get::<_, String>(0)?,
-                row.get::<_, String>(1)?,
-                row.get::<_, String>(2)?,
-                row.get::<_, String>(3)?,
-                row.get::<_, String>(4)?,
-            ))
-        })
-        .expect("querying")
-        .collect::<rusqlite::Result<Vec<_>>>()
-        .expect("collecting");
-    assert!(
-        rows.len() > 50,
-        "expected the curated overrides to reach the build, matched {}",
-        rows.len()
+    let db = rusqlite::Connection::open(data_dir().join("haqor.db")).unwrap();
+    let count = |sql: &str| db.query_row(sql, [], |r| r.get::<_, i64>(0)).unwrap();
+    for table in ["word_gloss", "reader_gloss", "surface_override"] {
+        assert_eq!(
+            count(&format!("SELECT count(*) FROM {table}")),
+            0,
+            "{table}"
+        );
+    }
+    assert_eq!(
+        count("SELECT count(*) FROM word WHERE gloss_id IS NOT NULL"),
+        0
     );
-
-    // Not every override wins: the table is consulted as one input to the
-    // resolution, and a surface with a strong verb or noun reading can keep it.
-    // So this is a floor, not an equality — the fault it guards against took
-    // *all* of them to zero. Currently 84 of 99 glosses and 46 roots survive.
-    let glosses_kept = rows
-        .iter()
-        .filter(|(_, _, gloss, _, stored)| !gloss.is_empty() && stored == gloss)
-        .count();
-    let roots_kept = rows
-        .iter()
-        .filter(|(_, root, _, stored, _)| !root.is_empty() && stored == root)
-        .count();
-    assert!(
-        glosses_kept > 60,
-        "only {glosses_kept} of {} curated glosses reached the build",
-        rows.len()
+    assert_eq!(
+        count("SELECT count(*) FROM syntax_tree WHERE tree GLOB '*|[^}]*'"),
+        0
+    );
+    assert!(count("SELECT count(*) FROM haqor_dictionary WHERE lexeme>=0") > 10000);
+    assert!(count("SELECT count(*) FROM word_sense") > 7000);
+    assert_eq!(
+        count(
+            "SELECT count(*) FROM word_sense w JOIN word USING(ref,position)
+        JOIN word_info i USING(info_id) WHERE i.sense_id IS NULL"
+        ),
+        0
+    );
+    assert_eq!(
+        count(
+            "SELECT count(*) FROM syriac_gloss g WHERE NOT EXISTS(
+        SELECT 1 FROM haqor_dictionary_link l JOIN haqor_dictionary d USING(id,lexeme)
+        WHERE l.language='aramaic' AND l.key=cast(g.lexeme_id AS TEXT) AND g.meaning=d.gloss)"
+        ),
+        0
+    );
+    assert_eq!(
+        count(
+            "SELECT count(*) FROM lexicon_entry e WHERE e.gloss<>'' AND NOT EXISTS(
+        SELECT 1 FROM haqor_dictionary_link l JOIN haqor_dictionary d USING(id,lexeme)
+        WHERE l.language='hebrew' AND l.key=e.key AND instr(e.gloss,d.gloss)>0)"
+        ),
+        0
+    );
+    assert_eq!(count("SELECT count(*) FROM word_info i JOIN gloss g USING(gloss_id)
+        WHERE (i.flags&4)=0 AND g.text NOT IN(SELECT gloss FROM haqor_dictionary UNION SELECT gloss FROM lexicon_entry)"),0);
+    assert_eq!(
+        count(
+            "SELECT count(*) FROM surface s JOIN word_info i USING(info_id) WHERE i.gloss_id IS NULL"
+        ),
+        0
     );
     assert!(
-        roots_kept > 30,
-        "only {roots_kept} of {} curated roots reached the build",
-        rows.len()
+        count("SELECT count(*) FROM word_info WHERE flags&4 AND gloss_id IS NOT NULL") > 300000
     );
-
-    let _ = std::fs::remove_file(&output);
+    assert!(
+        count("SELECT count(*) FROM nt_word WHERE entry_id IS NOT NULL AND gloss IS NOT NULL")
+            > 100000
+    );
 }
 
 /// The compressed build has to be readable, and readable *only* with what the

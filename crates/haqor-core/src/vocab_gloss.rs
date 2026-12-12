@@ -1,16 +1,6 @@
-//! Curated learner glosses for the most frequent OT surface forms.
-//!
-//! The automatic BDB bridge ([`crate::bible::Bible::hebrew_word_info`]) keys on
-//! citation form and often mis-glosses closed-class particles, pronominal-
-//! suffixed forms and construct chains (and cannot see homograph context). This
-//! table pins a concise learner gloss — and an optional composition note — for
-//! the highest-frequency such words, so the tutor shows the right meaning
-//! regardless of how the parser resolved the surface.
-//!
-//! This data lives here, in the core, rather than in the Flutter layer: the app
-//! is presentation only. Lookups normalise both the stored surface and the
-//! table's keys through [`vocab_key`](crate::vocab_gloss::vocab_key), so combining-mark order and dagesh
-//! variants (בֶּן/בֶן) collapse to one key.
+//! Runtime tutor cards use Haqor name entries and reviewed forms of
+//! prepositions with suffixes. The generation resolver also accepts a
+//! source table of glosses with teaching notes.
 
 use rusqlite::Connection;
 
@@ -72,6 +62,23 @@ fn query_curated_gloss(
     surface: &str,
     reader_override_only: bool,
 ) -> Option<CuratedGloss> {
+    if let Ok(mut stmt) = db.prepare_cached(
+        "SELECT coalesce(c.name,g.text) FROM data.haqor_card c
+         LEFT JOIN data.gloss g USING(gloss_id) WHERE c.surface=?1",
+    ) {
+        if reader_override_only {
+            return None;
+        }
+        return stmt
+            .query_row([crate::normalize_surface(surface)], |row| {
+                Ok(CuratedGloss {
+                    gloss: row.get(0)?,
+                    note: None,
+                })
+            })
+            .ok();
+    }
+    // Generation databases use the original resolver input.
     let key = vocab_key(surface);
     let query = if reader_override_only {
         "SELECT surface, gloss, note FROM word_gloss WHERE reader_override = 1"
@@ -98,6 +105,13 @@ fn query_curated_gloss(
 /// (`crate::bible::is_name_gloss`) can't see them. Complements that check
 /// wherever the tutor classifies names.
 pub fn curated_name(db: &Connection, surface: &str) -> bool {
+    if let Ok(mut stmt) =
+        db.prepare_cached("SELECT name IS NOT NULL FROM data.haqor_card WHERE surface=?1")
+    {
+        return stmt
+            .query_row([crate::normalize_surface(surface)], |r| r.get(0))
+            .unwrap_or(false);
+    }
     let key = vocab_key(surface);
     let Ok(mut stmt) = db.prepare("SELECT surface FROM word_gloss WHERE is_name = 1") else {
         return false;
@@ -132,33 +146,18 @@ mod tests {
     }
 
     #[test]
-    fn curated_gloss_matches_dagesh_variants() {
-        // Cargo runs this from the package root, so the data dir has to be
-        // named relative to the manifest, not to the cwd.
+    fn runtime_cards_use_haqor_names_and_reviewed_prepositions() {
         let data = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data/haqor.db");
         if !data.exists() {
             return;
         }
         let db = Connection::open_in_memory().unwrap();
-        db.execute_batch(&format!(
-            "ATTACH DATABASE '{}' AS data",
-            data.to_str().unwrap()
-        ))
-        .unwrap();
-        // "the word" is registered under הַדָּבָר; a dagesh-stripped spelling
-        // still resolves.
-        assert!(curated_gloss(&db, "הַדָּבָר").is_some());
-        assert_eq!(curated_gloss(&db, "אֶת").unwrap().gloss, "←");
-        assert_eq!(curated_gloss(&db, "אֵת").unwrap().gloss, "←");
-        assert_eq!(curated_gloss(&db, "וְאֶת").unwrap().gloss, "and ←");
-        assert_eq!(curated_gloss(&db, "וְאֵת").unwrap().gloss, "and ←");
-        assert!(curated_gloss(&db, "כִּי").unwrap().note.is_none());
-        assert_eq!(
-            curated_reader_gloss(&db, "אֱלֹהִים").unwrap().gloss,
-            "Mighty-ones"
-        );
-        assert!(curated_reader_gloss(&db, "עַל").is_none());
-        // An ordinary content word is not curated.
+        db.execute("ATTACH DATABASE ?1 AS data", [data.to_str().unwrap()])
+            .unwrap();
+        assert!(curated_name(&db, "אַהֲרֹן"));
+        assert_eq!(curated_gloss(&db, "אַהֲרֹן").unwrap().gloss, "Aaron");
+        assert_eq!(curated_gloss(&db, "אֵלָי").unwrap().gloss, "to me");
+        assert!(curated_reader_gloss(&db, "אֱלֹהִים").is_none());
         assert!(curated_gloss(&db, "בָּרָא").is_none());
     }
 }

@@ -2286,6 +2286,11 @@ pub fn build_translation(
             ("greek_translation_verse", &greek),
         ],
     )?;
+    // Full generation imports the articles later. Incremental translation
+    // builds must refresh the dictionary links to the new token reviews.
+    if tx.table_exists(None, "haqor_lexicon")? {
+        tx.execute_batch(include_str!("dictionary.sql"))?;
+    }
     tx.commit()?;
     for (name, summary) in [("Hebrew", build.hebrew), ("TR", build.greek)] {
         info!(

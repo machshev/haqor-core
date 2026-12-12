@@ -48,6 +48,10 @@ pub enum WordSearchField {
     Prefix,
     /// Its gloss says what was typed, in English.
     Gloss,
+    WordGloss,
+    RootGloss,
+    WordSummary,
+    RootSummary,
 }
 
 impl WordSearchField {
@@ -58,6 +62,10 @@ impl WordSearchField {
             WordSearchField::Root => "root",
             WordSearchField::Prefix => "prefix",
             WordSearchField::Gloss => "gloss",
+            Self::WordGloss => "wordGloss",
+            Self::RootGloss => "rootGloss",
+            Self::WordSummary => "wordSummary",
+            Self::RootSummary => "rootSummary",
         }
     }
 }
@@ -100,11 +108,75 @@ const PER_LANGUAGE: usize = 30;
 /// with more is tried as typed beyond them.
 const SHIN_VARIANTS: usize = 4;
 
+fn field_rank(field: WordSearchField) -> u8 {
+    match field {
+        WordSearchField::RootGloss => 3,
+        WordSearchField::WordSummary => 6,
+        WordSearchField::RootSummary => 7,
+        _ => 0,
+    }
+}
+
 impl Bible {
+    /// Search only linked Haqor articles. A word's prose belongs to that
+    /// lexeme alone, while a root's prose can find any of its linked words.
+    fn article_matches(
+        &self,
+        english: &str,
+        language: WordSearchLanguage,
+    ) -> rusqlite::Result<Vec<WordSearchMatch>> {
+        use WordSearchField::{RootGloss, RootSummary, WordGloss, WordSummary};
+        if !self.has_table("haqor_dictionary")? {
+            return Ok(Vec::new());
+        }
+        let mut stmt = self.conn().prepare_cached(
+            "SELECT l.key, d.lexeme, d.gloss, d.summary
+             FROM data.haqor_dictionary d JOIN data.haqor_dictionary_link l
+               ON l.id=d.id AND (d.lexeme=-1 OR l.lexeme=d.lexeme)
+             WHERE l.language=?1 AND (d.gloss LIKE ?2 OR (length(?3)>=3 AND d.summary LIKE ?2))",
+        )?;
+        let mut rows = stmt.query(rusqlite::params![
+            language.as_str(),
+            format!("%{english}%"),
+            english
+        ])?;
+        let mut found = HashMap::new();
+        let mut ranks = HashMap::new();
+        let phrase = format!(" {english} ");
+        while let Some(row) = rows.next()? {
+            let key: String = row.get(0)?;
+            let root = row.get::<_, i64>(1)? < 0;
+            let (field, rank) = if let Some(rank) = gloss_rank(&row.get::<_, String>(2)?, english) {
+                (if root { RootGloss } else { WordGloss }, rank)
+            } else if english.len() >= 3
+                && format!(" {} ", english_key(&row.get::<_, String>(3)?)).contains(&phrase)
+            {
+                (if root { RootSummary } else { WordSummary }, 0)
+            } else {
+                continue;
+            };
+            let rank = field_rank(field) + rank;
+            if ranks.get(&key).is_none_or(|old| rank < *old) {
+                ranks.insert(key.clone(), rank);
+                found.insert(key, field);
+            }
+        }
+        let matches = if language == WordSearchLanguage::Hebrew {
+            self.hebrew_matches(found)?
+        } else {
+            let ids = found
+                .into_iter()
+                .filter_map(|(key, field)| Some((key.parse().ok()?, field)))
+                .collect();
+            self.aramaic_matches(ids, "")?
+        };
+        Ok(closest_first(matches, Some(&ranks)))
+    }
+
     /// The dictionary words `query` names, by script: Hebrew letters search
     /// the Old Testament's Hebrew and the Peshitta alike, Syriac letters the
     /// Peshitta first, Greek letters the Greek New Testament, and Latin
-    /// letters every lexicon's English glosses. Within each language the
+    /// letters Haqor glosses and summaries and Greek lemma glosses. Within each language the
     /// closest matches ([`WordSearchField`]) come first, then the most used.
     /// Words the text never uses are left out.
     pub fn search_words(&self, query: &str) -> rusqlite::Result<Vec<WordSearchMatch>> {
@@ -126,9 +198,9 @@ impl Bible {
                 if english.is_empty() {
                     return Ok(out);
                 }
-                out.extend(self.search_hebrew_glosses(&english)?);
+                out.extend(self.article_matches(&english, WordSearchLanguage::Hebrew)?);
                 out.extend(self.search_greek_glosses(&english)?);
-                out.extend(self.search_aramaic_glosses(&english)?);
+                out.extend(self.article_matches(&english, WordSearchLanguage::Aramaic)?);
             }
             None => {}
         }
@@ -194,54 +266,14 @@ impl Bible {
         })? {
             note(key?, WordSearchField::Form);
         }
-        Ok(closest_first(self.hebrew_matches(found)?, None))
-    }
-
-    /// BDB entries by their English: BDB's own gloss, the senses TBESH gives
-    /// the forms filed under them, and the reader's English for those forms
-    /// in the text (`the shepherds`), each ranked by how closely it says
-    /// `english` and an entry by its closest.
-    fn search_hebrew_glosses(&self, english: &str) -> rusqlite::Result<Vec<WordSearchMatch>> {
-        let db = self.conn();
-        let mut ranks: HashMap<String, u8> = HashMap::new();
-        let mut rank_rows = |sql: &str| -> rusqlite::Result<()> {
-            let mut stmt = db.prepare_cached(sql)?;
-            for row in stmt.query_map([english], |row| {
-                Ok((row.get::<_, String>(0)?, row.get::<_, String>(1)?))
-            })? {
-                let (key, gloss) = row?;
-                if let Some(rank) = gloss_rank(&gloss, english) {
-                    let best = ranks.entry(key).or_insert(rank);
-                    *best = (*best).min(rank);
-                }
+        let mut matches = self.hebrew_matches(found)?;
+        let norm = crate::normalize_surface(query);
+        for m in &mut matches {
+            if let Some(form) = m.forms.iter().find(|f| **f == norm) {
+                m.word = form.clone();
             }
-            Ok(())
-        };
-        rank_rows("SELECT key, gloss FROM data.lexicon_entry WHERE gloss LIKE '%' || ?1 || '%'")?;
-        if self.has_table("sense")? {
-            rank_rows(
-                "SELECT DISTINCT se.key, s.gloss FROM data.sense s \
-                 JOIN data.surface_sense ss ON ss.sense_id = s.sense_id \
-                 JOIN data.surface_entry se ON se.surface_id = ss.surface_id \
-                 JOIN data.lexicon_entry e ON e.key = se.key AND e.norm = s.word \
-                 WHERE s.gloss LIKE '%' || ?1 || '%'",
-            )?;
         }
-        if self.has_table("reader_gloss")? {
-            rank_rows(
-                "SELECT DISTINCT se.key, g.text FROM data.reader_gloss g \
-                 JOIN data.word w ON w.gloss_id = g.gloss_id \
-                 JOIN data.word_info wi ON wi.info_id = w.info_id \
-                 JOIN data.surface_entry se ON se.surface_id = w.surface_id \
-                 JOIN data.lexicon_entry e ON e.key = se.key AND e.root = wi.root \
-                 WHERE g.text LIKE '%' || ?1 || '%'",
-            )?;
-        }
-        let found = ranks
-            .keys()
-            .map(|key| (key.clone(), WordSearchField::Gloss))
-            .collect();
-        Ok(closest_first(self.hebrew_matches(found)?, Some(&ranks)))
+        Ok(ranked_matches(matches, None, Some(&norm)))
     }
 
     /// The BDB entries `found`, each with its forms in the text, the closest
@@ -349,35 +381,7 @@ impl Bible {
                 .and_modify(|f| *f = (*f).min(field))
                 .or_insert(field);
         }
-        Ok(closest_first(self.aramaic_matches(found)?, None))
-    }
-
-    fn search_aramaic_glosses(&self, english: &str) -> rusqlite::Result<Vec<WordSearchMatch>> {
-        if !self.has_sedra()? {
-            return Ok(Vec::new());
-        }
-        let mut stmt = self.conn().prepare_cached(
-            "SELECT CAST(lexeme_id AS INTEGER), meaning FROM data.syriac_gloss \
-             WHERE meaning LIKE '%' || ?1 || '%'",
-        )?;
-        let mut found = HashMap::new();
-        let mut ranks: HashMap<String, u8> = HashMap::new();
-        for row in stmt.query_map([english], |row| {
-            Ok((
-                row.get::<_, Option<i64>>(0)?,
-                row.get::<_, Option<String>>(1)?,
-            ))
-        })? {
-            let (Some(id), Some(meaning)) = row? else {
-                continue;
-            };
-            if let Some(rank) = gloss_rank(&meaning, english) {
-                let best = ranks.entry(id.to_string()).or_insert(rank);
-                *best = (*best).min(rank);
-                found.insert(id, WordSearchField::Gloss);
-            }
-        }
-        Ok(closest_first(self.aramaic_matches(found)?, Some(&ranks)))
+        Ok(closest_first(self.aramaic_matches(found, query)?, None))
     }
 
     /// The SEDRA lexemes `found`, each with its commonest form, the closest
@@ -385,6 +389,7 @@ impl Bible {
     fn aramaic_matches(
         &self,
         found: HashMap<i64, WordSearchField>,
+        query: &str,
     ) -> rusqlite::Result<Vec<WordSearchMatch>> {
         let db = self.conn();
         let category = self.sedra_category_column("l")?;
@@ -438,7 +443,16 @@ impl Bible {
                     .and_then(decode_category)
                     .unwrap_or_default()
                     .to_string(),
-                word: display(&forms[0].0),
+                word: forms
+                    .iter()
+                    .find(|(form, _)| display(form) == query)
+                    .or_else(|| {
+                        forms
+                            .iter()
+                            .find(|(form, _)| bare_letters(form) == bare_letters(query))
+                    })
+                    .map(|(form, _)| display(form))
+                    .unwrap_or_else(|| display(&forms[0].0)),
                 forms: Vec::new(),
                 lexeme,
                 occurrences,
@@ -650,8 +664,16 @@ fn is_name(m: &WordSearchMatch) -> bool {
 }
 
 fn closest_first(
+    matches: Vec<WordSearchMatch>,
+    gloss_ranks: Option<&HashMap<String, u8>>,
+) -> Vec<WordSearchMatch> {
+    ranked_matches(matches, gloss_ranks, None)
+}
+
+fn ranked_matches(
     mut matches: Vec<WordSearchMatch>,
     gloss_ranks: Option<&HashMap<String, u8>>,
+    exact: Option<&str>,
 ) -> Vec<WordSearchMatch> {
     // A name says what it means in its gloss ("son of; god; Hadad"), so it
     // follows the words that mean what was asked for.
@@ -662,8 +684,13 @@ fn closest_first(
         })
     };
     matches.sort_by(|a, b| {
-        a.matched
-            .cmp(&b.matched)
+        (Some(b.word.as_str()) == exact)
+            .cmp(&(Some(a.word.as_str()) == exact))
+            .then(
+                a.matched
+                    .min(WordSearchField::Gloss)
+                    .cmp(&b.matched.min(WordSearchField::Gloss)),
+            )
             .then(rank(a).cmp(&rank(b)))
             .then(b.occurrences.cmp(&a.occurrences))
             .then_with(|| a.headword.cmp(&b.headword))
@@ -765,6 +792,33 @@ const GREEK_EXTENDED: &str = "ααααααααααααααααεεεεεε__εε
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn english_finds_article_fields_on_their_own_words() {
+        let Some(bible) = bible() else { return };
+        for (query, key, field) in [
+            ("thus", "haqor:kh:0", WordSearchField::WordGloss),
+            ("course of life", "d.ci.ab", WordSearchField::WordGloss),
+            ("way trodden", "d.ci.aa", WordSearchField::RootGloss),
+            ("road underfoot", "d.ci.ab", WordSearchField::WordSummary),
+            ("grapes and olives", "d.ci.ab", WordSearchField::RootSummary),
+        ] {
+            let hits = bible.search_words(query).unwrap();
+            assert!(
+                hits.iter().any(|m| m.key == key && m.matched == field),
+                "{query}: {:?}",
+                hits.iter().map(|m| (&m.key, m.matched)).collect::<Vec<_>>()
+            );
+            if field == WordSearchField::WordSummary {
+                assert!(!hits.iter().any(|m| m.key == "d.ci.aa"));
+            }
+            if field == WordSearchField::RootGloss {
+                assert!(
+                    hits.iter()
+                        .any(|m| m.language == WordSearchLanguage::Aramaic && m.matched == field)
+                );
+            }
+        }
+    }
     use super::*;
     use std::path::Path;
 
@@ -860,6 +914,7 @@ mod tests {
         assert_eq!(first.root, "אמר");
         assert_eq!(first.matched, WordSearchField::Headword);
         assert!(first.forms.iter().any(|f| f == "וַיֹּאמֶר"));
+        assert_eq!(first.word, "וַיֹּאמֶר");
     }
 
     #[test]
@@ -902,7 +957,14 @@ mod tests {
         ] {
             let first = matches.iter().find(|m| m.language == language);
             let first = first.unwrap_or_else(|| panic!("no {language:?} match"));
-            assert_eq!(first.matched, WordSearchField::Gloss);
+            assert_eq!(
+                first.matched,
+                if language == WordSearchLanguage::Greek {
+                    WordSearchField::Gloss
+                } else {
+                    WordSearchField::WordGloss
+                }
+            );
             assert_eq!(gloss_rank(&first.gloss, "love"), Some(0), "{first:?}");
         }
         assert!(find(&matches, WordSearchLanguage::Hebrew, "אָהֵב").is_some());

@@ -167,8 +167,9 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             }
         }
     }
-    tx.commit()?;
     check_review_lexemes(&lexicon, src_texts)?;
+    tx.execute_batch(include_str!("dictionary.sql"))?;
+    tx.commit()?;
     info!(
         "Haqor lexicon: {} entries, {} names",
         lexicon.entries.len(),

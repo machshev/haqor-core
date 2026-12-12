@@ -391,21 +391,10 @@ fn read_prepared(dir: &Path) -> Result<Vec<(Verse, Node)>> {
         .map(|line| {
             let (id, tree) = line.split_once('\t').context("a line without a tree")?;
             let verse = parse_verse(id).with_context(|| format!("unknown verse {id:?}"))?;
-            let mut tree =
-                parse_source(tree).with_context(|| format!("reading the tree of {id}"))?;
-            name_the_lord(&mut tree);
+            let tree = parse_source(tree).with_context(|| format!("reading the tree of {id}"))?;
             Ok((verse, tree))
         })
         .collect()
-}
-
-/// Write the divine name in a tree's glosses where MACULA writes "LORD"
-/// (see [`crate::tsk::name_the_lord`]).
-fn name_the_lord(tree: &mut Node) {
-    match tree {
-        Node::Group { children, .. } => children.iter_mut().for_each(name_the_lord),
-        Node::Morpheme { gloss, .. } => *gloss = crate::tsk::name_the_lord(gloss),
-    }
 }
 
 /// A word's letters, the key words are placed by: its consonants, finals
@@ -553,22 +542,16 @@ fn write_tree(
                 }
                 if run.len() < morphemes[&position] {
                     let mut text = String::new();
-                    let mut glosses = Vec::new();
                     for node in &run {
-                        if let Node::Morpheme {
-                            text: t, gloss: g, ..
-                        } = node
-                        {
+                        if let Node::Morpheme { text: t, .. } = node {
                             text.push_str(t);
-                            if !g.is_empty() {
-                                glosses.push(g.as_str());
-                            }
                         }
                     }
                     out.push('{');
                     push_escaped(out, text.trim());
+                    // Keep the part boundary. English belongs to the reviewed
+                    // token, not to the source tree's morphemes.
                     out.push('|');
-                    push_escaped(out, &glosses.join(" "));
                     out.push('}');
                 }
             }
@@ -783,7 +766,7 @@ mod tests {
     }
 
     /// A conjunction written on the verb it joins to the clause before sits
-    /// apart from it in the tree: each part keeps its own text and gloss.
+    /// apart from it in the tree: each part keeps its own text.
     #[test]
     fn writes_split_words_with_their_parts() {
         let xml = r#"<chapter><sentence id="GEN 1:3">
@@ -797,7 +780,7 @@ mod tests {
         let (_, tree) = &trees(xml)[0];
         assert_eq!(
             compact(tree, &["וַיֹּאמֶר", "אֱלֹהִים"]),
-            "[ 0{וַ|and} [cl 0:v{יֹּ֥אמֶר|said} 1:s]]"
+            "[ 0{וַ|} [cl 0:v{יֹּ֥אמֶר|} 1:s]]"
         );
     }
 

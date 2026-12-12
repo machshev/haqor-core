@@ -2721,7 +2721,13 @@ pub fn inflected_gloss(w: &HebrewWord) -> String {
     if w.reviewed {
         return w.gloss.clone();
     }
-    let base = primary_sense(&w.gloss);
+    // Haqor places "be" after "come to pass" in the entry for היה.
+    // Use its copula sense for the learner's simple inflection.
+    let base = if w.root == "היה" && sense_clauses(&w.gloss).iter().any(|s| s.trim() == "be") {
+        "be".to_owned()
+    } else {
+        primary_sense(&w.gloss)
+    };
     if base.is_empty() {
         return w.gloss.clone();
     }
@@ -4249,7 +4255,15 @@ impl Bible {
              WHERE s.surface_id = ?1",
             joins = WORD_INFO_JOINS.replace('%', "s"),
         );
-        self.stored_word_info(&sql, rusqlite::params![surface_id], &norm)
+        let mut word = self.stored_word_info(&sql, rusqlite::params![surface_id], &norm)?;
+        if let Ok(mut stmt) = self
+            .db
+            .prepare_cached("SELECT is_name FROM data.haqor_surface WHERE surface_id=?1")
+            && let Ok(is_name) = stmt.query_row([surface_id], |r| r.get(0))
+        {
+            word.is_name = is_name;
+        }
+        Some(word)
     }
 
     /// Whether any BDB lexeme whose pointed headword matches `surface` — or,
@@ -9243,18 +9257,19 @@ mod tests {
         let named = bible.chapters_named(31, 1..=4).unwrap();
         assert!(named.windows(2).all(|w| w[0].0 <= w[1].0));
 
-        // שָׁכַב in 2 Kings 14:29 is "lie down" as "be dead", one of its
-        // senses.
-        let sense = bible.word_sense(11, 14, 29, 0).unwrap().unwrap();
-        assert_eq!(sense.gloss, "to lie down");
-        assert_eq!(sense.sense.meaning, "be dead");
-        assert!(sense.senses.len() >= 4, "{sense:?}");
-        let dead = bible.sense_occurrences(sense.sense.id).unwrap();
-        assert_eq!(dead.len() as u32, sense.sense.occurrences);
+        // Genesis 1:1 links ברא to the Haqor sense "create". No sense
+        // is inferred for a token without an explicit review assignment.
+        let sense = bible.word_sense(1, 1, 1, 1).unwrap().unwrap();
+        assert!(sense.gloss.starts_with("create"));
+        assert_eq!(sense.sense.meaning, "create");
+        assert!(sense.senses.len() >= 2, "{sense:?}");
+        let occurrences = bible.sense_occurrences(sense.sense.id).unwrap();
+        assert_eq!(occurrences.len() as u32, sense.sense.occurrences);
         assert_eq!(
-            bible.word_sense_gloss(11, 14, 29, 0).unwrap(),
-            "to lie down: be dead"
+            bible.word_sense_gloss(1, 1, 1, 1).unwrap(),
+            format!("{}: create", sense.gloss)
         );
+        assert!(bible.word_sense(11, 14, 29, 0).unwrap().is_none());
         // A name has no sense.
         assert!(bible.word_sense(11, 14, 29, 8).unwrap().is_none());
         assert_eq!(bible.word_sense_gloss(11, 14, 29, 8).unwrap(), "");
@@ -11261,9 +11276,9 @@ mod tests {
             .expect("dictionary headword resolves");
         assert_eq!(info.word, word);
         assert_eq!(info.root, "יעד");
-        assert_eq!(info.gloss, "appoint");
+        assert!(info.gloss.starts_with("appoint,"));
         assert_eq!(info.part_of_speech.as_deref(), Some("Verb"));
-        assert_eq!(inflected_gloss(&info), "appoint");
+        assert_eq!(inflected_gloss(&info), info.gloss);
         assert!(info.form.is_none() && info.tense.is_none() && info.person.is_none());
         assert!(info.gender.is_none() && info.number.is_none() && info.state.is_none());
         assert!(info.prefix.is_none() && info.obj_suffix.is_none() && !info.vav_con);
@@ -11307,7 +11322,7 @@ mod tests {
             .hebrew_word_info("הָיְתָה")
             .expect("3fs perfect of היה should parse");
         assert_eq!(was.root, "היה");
-        assert_eq!(was.gloss, "be");
+        assert_eq!(was.gloss, "come to pass, become, be");
         assert_eq!(was.tense.as_deref(), Some("Perfect"));
         assert_eq!(was.gender.as_deref(), Some("Feminine"));
         assert_eq!(inflected_gloss(&was), "she was");
@@ -11376,7 +11391,7 @@ mod tests {
         let info = bible
             .hebrew_word_info("אֵת")
             .expect("object marker resolves");
-        assert_eq!(info.gloss, "mark of the accusative");
+        assert!(info.gloss.starts_with("(marks the definite object"));
         if reviewed(11, 19, 15) {
             return;
         }
@@ -11882,7 +11897,7 @@ mod tests {
         let info = bible
             .hebrew_word_info("וַיְהִי")
             .expect("wayyiqtol form resolves");
-        assert_eq!(info.gloss, "be");
+        assert_eq!(info.gloss, "come to pass, become, be");
         let glosses = bible.verse_glosses(1, 1, 3).unwrap();
         assert_eq!(glosses[4], "and there was");
     }
@@ -12059,12 +12074,8 @@ mod tests {
         let (common, proper): (Vec<_>, Vec<_>) = tree.iter().partition(|e| !e.is_proper_noun());
         // The verb "hear" lands in the common group; the name "Simeon" in the
         // proper group.
-        assert!(common.iter().any(|e| e.gloss == "hear"));
-        assert!(
-            proper
-                .iter()
-                .any(|e| e.gloss.contains("second son of Jacob"))
-        );
+        assert!(common.iter().any(|e| e.gloss.starts_with("hear;")));
+        assert!(proper.iter().any(|e| e.gloss.starts_with("Simeon;")));
         // The marker drives the split, and `prep`/`pron` never read as proper.
         assert!(proper.iter().all(|e| e.pos.starts_with("n.pr")));
         assert!(common.iter().all(|e| !e.pos.starts_with("n.pr")));
@@ -12082,12 +12093,11 @@ mod tests {
         };
         // The verb heads the "verb" group; the names group as "proper".
         assert_eq!(cat("be willing"), Some("verb"));
-        assert_eq!(cat("my father is joy"), Some("proper")); // אֲבִיגַיִל
-        // אבוגיל is a bare cross-reference ("see אֲבִיגַיִל"): it carries no pos of
-        // its own but inherits the target's, so it groups with the proper names
-        // rather than falling through to "other".
+        assert_eq!(cat("Abigail;"), Some("proper")); // אֲבִיגַיִל
+        // A spelling alias keeps its grammatical label without importing
+        // the former dictionary's English cross-reference.
         let abugil = bible.hebrew_bdb_by_id("a.ae.bd").unwrap().unwrap();
-        assert!(abugil.gloss.starts_with("see"));
+        assert!(abugil.gloss.is_empty());
         assert_eq!(abugil.pos_category(), "proper");
         // The pos-less "father" section header (type="root") is the root's
         // etymology, not a lexeme; it heads the "root" group.
@@ -12104,19 +12114,9 @@ mod tests {
     fn test_hebrew_bdb_xref_navigation() {
         require_data!();
         let bible = Bible::open(data_dir()).unwrap();
-        // נַחְנוּ (id n.cr.am) is a cross-reference stub "see אֲנַחְנוּ", and
-        // a link can name an entry by its id (`a.ef.ac`, אֲנַחְנוּ).
-        let stub = bible
-            .hebrew_bdb_by_id("n.cr.am")
-            .unwrap()
-            .expect("stub entry exists");
-        assert_eq!(
-            xref_target(&stub.gloss).map(fold_consonants),
-            Some("אנחנו".into())
-        );
-
-        // Following that id resolves to a real lexeme with a root, so the app
-        // can land on the target's root tree.
+        // The spelling index remains navigable without legacy prose.
+        let stub = bible.hebrew_bdb_by_id("n.cr.am").unwrap().unwrap();
+        assert!(stub.gloss.is_empty());
         let target = bible
             .hebrew_bdb_by_id("a.ef.ac")
             .unwrap()
@@ -12161,7 +12161,7 @@ mod tests {
         let tree = bible.hebrew_bdb_by_root("חרש").unwrap();
         assert!(
             tree.iter()
-                .any(|entry| entry.gloss == "carving; skilful working")
+                .any(|entry| entry.gloss == "carving, craftsmanship")
         );
         assert!(tree.iter().all(|entry| {
             !(entry.is_root
@@ -12265,7 +12265,7 @@ mod tests {
             .hebrew_word_info("עֲצֵי")
             .expect("trees-of construct should resolve");
         assert_eq!(tree.root, "עצה");
-        assert_eq!(tree.gloss, "tree; trees; wood");
+        assert!(tree.gloss.starts_with("tree; wood"));
         assert_eq!(tree.number.as_deref(), Some("Plural"));
         assert_eq!(tree.state.as_deref(), Some("Construct"));
     }
@@ -12291,7 +12291,7 @@ mod tests {
         // perfect of the verb "be; become light" in BDB.  The generated noun
         // analysis and curated surface gloss must keep the reader on the noun.
         let bare = bible.hebrew_word_info("אוֹר").expect("noun should parse");
-        assert_eq!(bare.gloss, "light");
+        assert!(bare.gloss.starts_with("light;"));
         assert_eq!(bare.form, None);
         assert_eq!(bare.gender.as_deref(), Some("Masculine"));
         assert_eq!(bare.number.as_deref(), Some("Singular"));
@@ -12301,7 +12301,7 @@ mod tests {
         // BDB with the exact pointing of the derived noun, so the noun bridge
         // used to serve the verb's gloss and the card read "the be".
         let info = bible.hebrew_word_info("הָאוֹר").expect("noun should parse");
-        assert_eq!(info.gloss, "light");
+        assert_eq!(info.gloss, bare.gloss);
         assert_eq!(inflected_gloss(&info), "the light");
     }
 
@@ -12315,7 +12315,7 @@ mod tests {
         // and the card read "(a name)". Real vocabulary must win the tie.
         let (_, gloss, is_name) =
             crate::resolve::cons_root(bible.conn(), "גּוּר").expect("גּוּר bridges");
-        assert_eq!(gloss, "whelp; young");
+        assert_eq!(gloss, "cub, whelp");
         assert!(!is_name);
     }
 
@@ -12389,29 +12389,22 @@ mod tests {
     }
 
     #[test]
-    fn test_curated_gloss_overrides_homograph() {
+    fn article_glosses_resolve_function_word_homographs() {
         require_data!();
         let bible = Bible::open(data_dir()).unwrap();
-        // The curated override pins the function-word sense for closed-class
-        // words whose consonant skeleton collides with an unrelated lexeme,
-        // ahead of any BDB lookup. כִּי "that/because" must not bridge to the
-        // verb כוה "burn"; אֲשֶׁר "who/which" not to אשׁר "go straight".
-        // This is the concise lexicon gloss; the fuller learner-card gloss
-        // belongs to the separate `word_glosses` overlay.
-        assert_eq!(
-            curated_gloss(&bible.db, "כִּי"),
-            Some((String::new(), "for".to_string()))
-        );
-        let (_, asher) = curated_gloss(&bible.db, "אֲשֶׁר").expect("relative particle is curated");
-        assert_eq!(asher, "that");
-        assert_eq!(
-            curated_gloss(&bible.db, "חָלַם"),
-            Some(("חלם".to_string(), "dream".to_string()))
-        );
-        // Matching ignores cantillation, so an accented surface still resolves.
-        assert!(curated_gloss(&bible.db, "אֲשֶׁ\u{0596}ר").is_some());
-        // An ordinary word is left for the BDB lookups.
-        assert_eq!(curated_gloss(&bible.db, "מֶלֶךְ"), None);
+        for (form, expected) in [
+            ("כִּי", "for, because"),
+            ("אֲשֶׁ֖ר", "who, which"),
+            ("חָלַם", "dream"),
+        ] {
+            assert!(
+                bible
+                    .hebrew_word_info(form)
+                    .unwrap()
+                    .gloss
+                    .starts_with(expected)
+            );
+        }
     }
 
     #[test]
