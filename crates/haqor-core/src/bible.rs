@@ -1742,6 +1742,8 @@ pub struct Occurrence {
     pub lexeme: String,
     /// Haqor article and stable word_id, independent of article word order.
     pub haqor_word: Option<(String, u32)>,
+    /// Assigned Haqor sense, scoped to this article and word.
+    pub haqor_sense: Option<String>,
     /// The parse, component by component, so a caller can filter on one
     /// dimension at a time — every stem of a root, or every plural, rather than
     /// the full cross-product of labels. Each field is empty where the analysis
@@ -4608,6 +4610,33 @@ impl Bible {
             .optional()
     }
 
+    /// The Haqor article, stable word ID and sense assigned to a token.
+    pub fn haqor_sense_at(
+        &self,
+        book: u8,
+        chapter: u8,
+        verse: u8,
+        position: u32,
+    ) -> rusqlite::Result<Option<(String, u32, String)>> {
+        let (table, source) = if book < 40 {
+            (
+                "word_info",
+                "data.word w JOIN data.word_info i USING(info_id) WHERE w.ref = ?1 AND w.position = ?2",
+            )
+        } else {
+            ("nt_word", "data.nt_word i WHERE i.ref = ?1 AND i.ord = ?2")
+        };
+        if !self.has_column(table, "review_word_id")? {
+            return Ok(None);
+        }
+        self.db.query_row(
+            &format!("SELECT i.entry_id, i.review_word_id, i.sense_id FROM {source}
+                      AND i.entry_id IS NOT NULL AND i.review_word_id IS NOT NULL AND i.sense_id IS NOT NULL"),
+            rusqlite::params![pack_ref(book, chapter, verse), position],
+            |row| Ok((row.get(0)?, row.get(1)?, row.get(2)?)),
+        ).optional()
+    }
+
     /// Resolve the reviewed article attached to one concrete occurrence, as
     /// its id, its JSON and the reviewed lexeme: that word's index in the
     /// article's `words`, where the review recorded one. This preserves
@@ -5549,9 +5578,9 @@ impl Bible {
         params: impl rusqlite::Params,
     ) -> rusqlite::Result<Vec<Occurrence>> {
         let word_link = if self.has_column("word_info", "review_word_id")? {
-            "wi.entry_id AS article, wi.review_word_id AS word_key"
+            "wi.entry_id AS article, wi.review_word_id AS word_key, wi.sense_id AS assigned_sense"
         } else {
-            "NULL AS article, NULL AS word_key"
+            "NULL AS article, NULL AS word_key, NULL AS assigned_sense"
         };
         let sql = format!(
             "SELECT w.ref >> 16, (w.ref >> 8) & 255, w.ref & 255, w.position, s.text, \
@@ -5581,6 +5610,7 @@ impl Bible {
                 position: row.get(3)?,
                 surface,
                 lexeme: String::new(),
+                haqor_sense: row.get("assigned_sense")?,
                 haqor_word: row
                     .get::<_, Option<String>>("article")?
                     .zip(row.get::<_, Option<u32>>("word_key")?),
@@ -5806,9 +5836,9 @@ impl Bible {
     /// lexeme and its parse in the vocabulary the OT tokens use.
     fn sedra_root_tokens(&self, key_root: i64) -> rusqlite::Result<Vec<Occurrence>> {
         let word_link = if self.has_column("nt_word", "review_word_id")? {
-            "o.entry_id AS article, o.review_word_id AS word_key"
+            "o.entry_id AS article, o.review_word_id AS word_key, o.sense_id AS assigned_sense"
         } else {
-            "NULL AS article, NULL AS word_key"
+            "NULL AS article, NULL AS word_key, NULL AS assigned_sense"
         };
         let mut stmt = self.db.prepare(&format!(
             "SELECT o.ref >> 16, (o.ref >> 8) & 255, o.ref & 255, o.ord, w.vocalised, \
@@ -5845,6 +5875,7 @@ impl Bible {
                 verse: row.get(2)?,
                 position: row.get(3)?,
                 lexeme: display(row.get(5)?),
+                haqor_sense: row.get("assigned_sense")?,
                 haqor_word: row
                     .get::<_, Option<String>>("article")?
                     .zip(row.get::<_, Option<u32>>("word_key")?),
