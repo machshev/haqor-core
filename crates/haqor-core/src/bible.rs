@@ -1740,6 +1740,8 @@ pub struct Occurrence {
     /// SEDRA's lexeme for an NT token. Empty for OT tokens, whose root family
     /// is split by part of speech instead.
     pub lexeme: String,
+    /// Haqor article and stable word_id, independent of article word order.
+    pub haqor_word: Option<(String, u32)>,
     /// The parse, component by component, so a caller can filter on one
     /// dimension at a time — every stem of a root, or every plural, rather than
     /// the full cross-product of labels. Each field is empty where the analysis
@@ -5546,9 +5548,14 @@ impl Bible {
         filter: &str,
         params: impl rusqlite::Params,
     ) -> rusqlite::Result<Vec<Occurrence>> {
+        let word_link = if self.has_column("word_info", "review_word_id")? {
+            "wi.entry_id AS article, wi.review_word_id AS word_key"
+        } else {
+            "NULL AS article, NULL AS word_key"
+        };
         let sql = format!(
             "SELECT w.ref >> 16, (w.ref >> 8) & 255, w.ref & 255, w.position, s.text, \
-                    {WORD_INFO_COLUMNS} \
+                    {WORD_INFO_COLUMNS}, {word_link} \
              FROM data.word w \
              JOIN data.surface s ON s.surface_id = w.surface_id \
              {joins} \
@@ -5574,6 +5581,9 @@ impl Bible {
                 position: row.get(3)?,
                 surface,
                 lexeme: String::new(),
+                haqor_word: row
+                    .get::<_, Option<String>>("article")?
+                    .zip(row.get::<_, Option<u32>>("word_key")?),
                 parse,
                 parse_label,
             })
@@ -5795,10 +5805,15 @@ impl Bible {
     /// Every NT token of a SEDRA root, in reading order, each with its
     /// lexeme and its parse in the vocabulary the OT tokens use.
     fn sedra_root_tokens(&self, key_root: i64) -> rusqlite::Result<Vec<Occurrence>> {
+        let word_link = if self.has_column("nt_word", "review_word_id")? {
+            "o.entry_id AS article, o.review_word_id AS word_key"
+        } else {
+            "NULL AS article, NULL AS word_key"
+        };
         let mut stmt = self.db.prepare(&format!(
             "SELECT o.ref >> 16, (o.ref >> 8) & 255, o.ref & 255, o.ord, w.vocalised, \
                     l.lexeme, w.gender, w.person, w.number, w.state, w.tense, w.form, \
-                    {category} \
+                    {category}, {word_link} \
              FROM data.nt_word o \
              JOIN data.syriac_word w ON o.word_id = w.word_id \
              JOIN data.syriac_lexeme l ON w.lexeme_id = l.lexeme_id \
@@ -5830,6 +5845,9 @@ impl Bible {
                 verse: row.get(2)?,
                 position: row.get(3)?,
                 lexeme: display(row.get(5)?),
+                haqor_word: row
+                    .get::<_, Option<String>>("article")?
+                    .zip(row.get::<_, Option<u32>>("word_key")?),
                 parse: OccurrenceParse::of(&info),
                 parse_label: morph_summary(&info),
                 surface,
