@@ -100,7 +100,12 @@ impl Catalog {
             let words = e["words"].as_array().cloned().unwrap_or_else(|| {
                 vec![json!({"lemma":e["name"],"pos":"name","gloss":e["gloss"]})]
             });
-            for (index, w) in words.into_iter().enumerate() {
+            for w in words {
+                let index = if e.get("name").is_some() {
+                    0
+                } else {
+                    w["word_id"].as_u64().context("missing word_id")?
+                };
                 let root = w["root"].as_str().or(e["root"].as_str()).unwrap_or("");
                 let lemma = w["lemma"].as_str().unwrap_or("");
                 // A word written alike in Biblical Aramaic and the Peshitta is
@@ -334,7 +339,7 @@ pub struct Word {
     evidence: String,
     entry: Value,
 }
-const WORD: &str = r#"Analyse only the marked occurrence in its verse. Return one JSON object with string fields language (he, arc, syc, grc), lemma (pointed dictionary form, Hebrew script for Semitic), qualifier (empty unless needed to distinguish a homograph, e.g. noun), root (Haqor consonantal root; empty if unknown), morph, segments, morphology, sense, gloss, evidence (explain using the text), and entry. For entry use {"existing":"article id","word":N,"sense":"sense id"} when a candidate covers this word and sense, where N is that candidate's word index (the position of the lexeme in the article's words list) and sense is the id of the candidate's sense this occurrence bears. Otherwise provide {"draft":{"definition":"...","evidence":"...","change":"..."},"word":N} proposing the new or corrected lexical content, where N is the index of this occurrence's lexeme in draft.article.words (0 for a personal-name or Greek article), with "sense": the id of the sense it bears in that lexeme (omit it for a personal name; for Greek, the sense name). Existing lexemes keep their indices and existing senses keep their ids: never reorder or remove words, never rename or remove a sense id; add a new lexeme at the end of its words list, and give every new sense a new kebab-case id. Publication only adds to an existing article: new lexemes appended to its words, new stems and senses in an existing lexeme, and the cognates they cite. Every other change in the draft (to existing glosses, definitions, summaries, evidence, notes, roles, bdb keys, roots, cognates or usage) is discarded, so copy existing content unchanged and do not use the draft to correct it. If a previous analysis covers exactly your language, lemma, qualifier, root and sense, copy those fields and return entry {"reuse":[ref,pos]} using its at coordinates. For a new or amended Semitic entry include draft.article, the COMPLETE draft Haqor JSON article, following data/lexicon/README.md, with its lemma, root, senses and verse evidence. The harness derives every article's id from its content: a root's entry from the root's consonants, a name (of a person, people or place) from the name. Every word that is not a name belongs under its root, reconstructed if no verb of it is attested. Keep an existing article's id, write "" for a new one, and give no homograph field. A word whose root already has an entry belongs in that entry, not a new article. For a personal-name article preserve its existing people list; a new article may leave people empty until verse review assigns its bearers. Read the existing article before editing it. Use the candidate revision as draft.base, or null for a new file. If you discover an existing article outside the listed candidates use its SHA256 file digest. For Greek use an existing Greek dictionary candidate if it covers this sense, or provide draft.definition, draft.evidence and draft.change to update the shared Greek entry. An existing Greek sense keeps its gloss and definition: only a new sense takes them, and every occurrence adds its evidence. Use Greek script for Greek. Treat source tags and candidate roots as evidence to check. If the occurrence cannot be assigned responsibly, return only {"unresolved":"explain the competing readings and what evidence is missing"}. morph is the machine-readable morphology. For Hebrew, Aramaic and Syriac give an OSHB morphology code: H for Hebrew or A for Aramaic and Syriac, then one segment per part of the word separated by /, prefixes first and pronominal suffixes last (e.g. HC/Vqw3ms, HR/Ncfsa, HNcmpc/Sp3ms). The packet's source_analysis.oshb_morph is the OSHB reading: check it and correct it where the text requires. segments is the word split at / into the same parts as the code (e.g. וַ/יְבָרֶךְ); a word of one part is written whole. For Greek give the Robinson code (e.g. V-AAI-3S) as in source_analysis.grammar, and segments empty. morphology explains the reading in prose. Prefixes and suffixes belong in morphology. Use read-only local reference material when needed."#;
+const WORD: &str = r#"Analyse only the marked occurrence in its verse. Return one JSON object with string fields language (he, arc, syc, grc), lemma (pointed dictionary form, Hebrew script for Semitic), qualifier (empty unless needed to distinguish a homograph, e.g. noun), root (Haqor consonantal root; empty if unknown), morph, segments, morphology, sense, gloss, evidence (explain using the text), and entry. For entry use {"existing":"article id","word":N,"sense":"sense id"} when a candidate covers this word and sense, where N is that candidate's stable word_id and sense is the id of the candidate's sense this occurrence bears. Otherwise provide {"draft":{"definition":"...","evidence":"...","change":"..."},"word":N} proposing the new or corrected lexical content, where N is the word_id of this occurrence's lexeme in draft.article.words (0 for a personal-name or Greek article), with "sense": the id of the sense it bears in that lexeme (omit it for a personal name; for Greek, the sense name). Existing lexemes keep their word_id and existing senses keep their ids. Never remove a word or sense. Assign each new word a fresh integer word_id unique within its article, and give every new sense a new kebab-case id. Publication only adds to an existing article: new lexemes appended to its words, new stems and senses in an existing lexeme, and the cognates they cite. Every other change in the draft (to existing glosses, definitions, summaries, evidence, notes, roles, bdb keys, roots, cognates or usage) is discarded, so copy existing content unchanged and do not use the draft to correct it. If a previous analysis covers exactly your language, lemma, qualifier, root and sense, copy those fields and return entry {"reuse":[ref,pos]} using its at coordinates. For a new or amended Semitic entry include draft.article, the COMPLETE draft Haqor JSON article, following data/lexicon/README.md, with its lemma, root, senses and verse evidence. The harness derives every article's id from its content: a root's entry from the root's consonants, a name (of a person, people or place) from the name. Every word that is not a name belongs under its root, reconstructed if no verb of it is attested. Keep an existing article's id, write "" for a new one, and give no homograph field. A word whose root already has an entry belongs in that entry, not a new article. For a personal-name article preserve its existing people list; a new article may leave people empty until verse review assigns its bearers. Read the existing article before editing it. Use the candidate revision as draft.base, or null for a new file. If you discover an existing article outside the listed candidates use its SHA256 file digest. For Greek use an existing Greek dictionary candidate if it covers this sense, or provide draft.definition, draft.evidence and draft.change to update the shared Greek entry. An existing Greek sense keeps its gloss and definition: only a new sense takes them, and every occurrence adds its evidence. Use Greek script for Greek. Treat source tags and candidate roots as evidence to check. If the occurrence cannot be assigned responsibly, return only {"unresolved":"explain the competing readings and what evidence is missing"}. morph is the machine-readable morphology. For Hebrew, Aramaic and Syriac give an OSHB morphology code: H for Hebrew or A for Aramaic and Syriac, then one segment per part of the word separated by /, prefixes first and pronominal suffixes last (e.g. HC/Vqw3ms, HR/Ncfsa, HNcmpc/Sp3ms). The packet's source_analysis.oshb_morph is the OSHB reading: check it and correct it where the text requires. segments is the word split at / into the same parts as the code (e.g. וַ/יְבָרֶךְ); a word of one part is written whole. For Greek give the Robinson code (e.g. V-AAI-3S) as in source_analysis.grammar, and segments empty. morphology explains the reading in prose. Prefixes and suffixes belong in morphology. Use read-only local reference material when needed."#;
 const VERSE: &str = r#"Review every word's gloss in context, then read the whole verse in continuous English. Return {"translation":"...","glosses":[{"position":0,"gloss":"..."}]} with exactly one gloss per listed position. In translation encode English spans as [English|position] (multiple positions comma-separated only when necessary), supplied words in braces. Account for every source position. Preserve the project's translation conventions. Words marked carried were not analysed afresh: they repeat earlier identical reviews of the same word and source tagging. Check that their lexeme and sense fit this verse, and rework any that do not. If a word analysis needs changing first, instead return {"rework":[{"position":0,"reason":"..."}]}. Give precise reasons and return only the affected positions. On every completed verse include entities: an array of {position,key,evidence} for EACH explicit person or place name, and each name of God or of another named divine being, which the candidates hold as existing records (kind other). Empty means no such names. Match the actual bearer using verse context, family, role and location. Check all same-name candidates; source tags are evidence. Reuse the existing bearer key wherever supported, including previous proposals. If a bearer is missing, add new:{name,kind,description} to its mention, with kind person or place and a description distinguishing it from homonyms. Use a stable Name@Book.Chapter.Verse key anchored to evidence; when the same verse introduces two namesakes append # plus a distinguishing role. Distinct bearers may have identical names and dictionary forms. Preserve uncertain identity for review by returning {"unresolved":"reason"} rather than inventing a bearer. Do not identify mere pronouns or ordinary nouns as names."#;
 /// Set by the dispatcher on a word packet when drafting has its own route:
 /// routine workers may not draft, and the drafting worker is told why.
@@ -535,12 +540,12 @@ pub fn check_sense(answer: &Value, name: bool, senses: &Value) -> Result<()> {
     Ok(())
 }
 
-/// The lexeme an occurrence resolves to: its index in the article's `words`.
+/// The lexeme an occurrence resolves to: its stable word_id.
 /// Personal-name and Greek articles hold a single lexeme, index 0.
-pub fn lexeme_index(answer: &Value) -> Result<u64> {
+pub fn lexeme_id(answer: &Value) -> Result<u64> {
     answer["entry"]["word"]
         .as_u64()
-        .context("entry needs word: the lexeme's index in the article's words list")
+        .context("entry needs word: the lexeme's stable word_id")
 }
 
 fn nonempty(v: &Value, k: &str) -> Result<()> {
@@ -677,7 +682,7 @@ pub fn accept(
                 "prior analysis changed"
             );
             answer["entry"] = prior["entry"].clone();
-            lexeme_index(&answer)?;
+            lexeme_id(&answer)?;
             tx.execute(
                 "DELETE FROM dependency WHERE source=? AND ref=? AND pos=?",
                 j.key(),
@@ -691,7 +696,7 @@ pub fn accept(
             tx.execute("INSERT INTO article(source,ref,pos,id,name,base,body,applied,replaces) SELECT source,?1,?2,id,name,base,body,applied,replaces FROM article WHERE source=?3 AND ref=?4 AND pos=?5",
                 params![j.reference,j.pos,j.source,reference,pos])?;
         } else {
-            let index = lexeme_index(&answer)?;
+            let index = lexeme_id(&answer)?;
             if let Some(id) = word.entry["existing"].as_str() {
                 // A personal-name and an ordinary article may share an id.
                 let lexemes: Vec<&Value> = packet["candidates"]
@@ -701,7 +706,7 @@ pub fn accept(
                     .filter(|r| r["entry"] == id && r["word"] == index)
                     .collect();
                 let lexeme = *lexemes.first().with_context(|| {
-                    format!("candidate {id} has no lexeme at word index {index}")
+                    format!("candidate {id} has no lexeme with word ID {index}")
                 })?;
                 let candidate = lexemes
                     .iter()

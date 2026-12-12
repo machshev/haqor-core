@@ -137,6 +137,7 @@ Cantillation and meteg are not part of the word and are left out.
 
 | Field | |
 |---|---|
+| `word_id` | A stable non-negative integer unique within this article. Start at 0 and allocate a fresh number for each new word. Keep it when editing or moving a word and never reuse a retired ID. A passage’s `entry.word` stores this ID. Only the generated database uses the current list position for display. |
 | `lemma` | The pointed dictionary form (`נֶפֶשׁ`, `אָמַר`), in Hebrew script for the Aramaic too (`אֲמַר`). |
 | `lang` | `arc` for Biblical Aramaic, `syc` for the Peshitta's Syriac; left out for Hebrew. A word both write alike is one word with both, `["arc", "syc"]` (קְרָא "call, read" in `qr2`): its stems and senses hold both texts' verses, and the passive stems keep each language's name (hithpeel, ethpeel). Where the Hebrew and an Aramaic write it alike, the list names Hebrew as `he`, `["he", "arc"]` (כְּתָב "a writing" in `ktb`); `he` alone is never written. |
 | `root` | The word's own root key, where its spelling differs from the entry's (`דהב`, `אתר`); left out otherwise. |

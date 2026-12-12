@@ -363,6 +363,9 @@ pub struct Origin {
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Word {
+    /// Stable within this article. Only legacy JSON can lack it.
+    #[serde(default)]
+    pub word_id: Option<u32>,
     pub lemma: String,
     /// `arc` or `syc` for a word of scripture's Aramaic, or a list where
     /// scripture's languages spell it alike (`he` among them for Hebrew);
@@ -679,6 +682,17 @@ pub fn read_lexicon(dir: &Path) -> Result<Lexicon> {
         );
     }
     let entries = read_entries(entry_paths(dir, false)?, |e: &Entry| &e.id)?;
+    for entry in &entries {
+        let mut ids = HashSet::new();
+        for word in &entry.words {
+            let id = word
+                .word_id
+                .with_context(|| format!("{}: missing word_id for {}", entry.id, word.lemma))?;
+            if !ids.insert(id) {
+                bail!("{}: duplicate word_id {id}", entry.id);
+            }
+        }
+    }
     let names = read_entries(entry_paths(&dir.join(NAMES_DIR), true)?, |e: &NameEntry| {
         &e.id
     })?;

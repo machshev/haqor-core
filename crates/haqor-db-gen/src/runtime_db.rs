@@ -438,14 +438,16 @@ pub fn generate_runtime(
 }
 
 /// Columns the reviewed analysis of a word adds to `word_info` and `nt_word`.
-const REVIEW_COLUMNS: [(&str, &str, &str); 14] = [
+const REVIEW_COLUMNS: [(&str, &str, &str); 16] = [
     ("word_info", "entry_id", "TEXT"),
+    ("word_info", "review_word_id", "INTEGER"),
     ("word_info", "lexeme", "INTEGER"),
     ("word_info", "sense_id", "TEXT"),
     ("word_info", "base_id", "INTEGER"),
     ("nt_word", "root", "TEXT"),
     ("nt_word", "gloss", "TEXT"),
     ("nt_word", "entry_id", "TEXT"),
+    ("nt_word", "review_word_id", "INTEGER"),
     ("nt_word", "lexeme", "INTEGER"),
     ("nt_word", "sense_id", "TEXT"),
     ("nt_word", "cell_id", "INTEGER"),
@@ -613,7 +615,7 @@ pub(crate) fn apply_reviews(
     }
     if peshitta {
         db.execute_batch(
-            "UPDATE nt_word SET root = NULL, gloss = NULL, entry_id = NULL, lexeme = NULL, sense_id = NULL, cell_id = NULL
+            "UPDATE nt_word SET root = NULL, gloss = NULL, entry_id = NULL, review_word_id = NULL, lexeme = NULL, sense_id = NULL, cell_id = NULL
                WHERE root IS NOT NULL OR gloss IS NOT NULL OR entry_id IS NOT NULL OR cell_id IS NOT NULL",
         )?;
     }
@@ -790,8 +792,8 @@ pub(crate) fn apply_reviews(
                         },
                     };
                     db.execute(
-                        "INSERT INTO word_info(surface_id, root, gloss_id, cell_id, flags, entry_id, lexeme, sense_id, base_id)
-                         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)",
+                        "INSERT INTO word_info(surface_id, root, gloss_id, cell_id, flags, entry_id, review_word_id, lexeme, sense_id, base_id)
+                         VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?7, ?8, ?9)",
                         params![
                             surface_id,
                             text("root").map(str::to_owned).unwrap_or(base_root),
@@ -815,7 +817,7 @@ pub(crate) fn apply_reviews(
                         _ => None,
                     };
                     db.execute(
-                        "UPDATE nt_word SET root = ?3, gloss = ?4, entry_id = ?5, lexeme = ?6, cell_id = ?7, sense_id = ?8
+                        "UPDATE nt_word SET root = ?3, gloss = ?4, entry_id = ?5, review_word_id = ?6, lexeme = ?6, cell_id = ?7, sense_id = ?8
                          WHERE ref = ?1 AND ord = ?2",
                         params![reference, position, text("root"), gloss, entry_id, lexeme, cell_id, sense_id],
                     )?;

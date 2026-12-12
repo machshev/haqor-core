@@ -1,4 +1,4 @@
-//! Backfill `entry.word`, the lexeme index, on occurrences reviewed before
+//! Backfill `entry.word`, the stable word ID, on occurrences reviewed before
 //! the harness asked for one. An occurrence whose dictionary form matches one
 //! lexeme of its article is linked in its tracked verse file. Every other
 //! occurrence goes back to its worker with the article's candidate lexemes.
@@ -47,7 +47,8 @@ fn articles(lexicon: &Path) -> Result<BTreeMap<String, Vec<Lexeme>>> {
             });
             continue;
         }
-        for (index, w) in e["words"].as_array().into_iter().flatten().enumerate() {
+        for w in e["words"].as_array().into_iter().flatten() {
+            let index = w["word_id"].as_u64().context("missing word_id")? as usize;
             // A word written alike in Biblical Aramaic and the Peshitta is a
             // lexeme of each language.
             for language in haqor_lexicon::json_word_langs(w) {
@@ -69,7 +70,7 @@ fn articles(lexicon: &Path) -> Result<BTreeMap<String, Vec<Lexeme>>> {
     Ok(out)
 }
 
-/// The lexeme index an analysis resolves to, or why it cannot be decided.
+/// The stable word ID an analysis resolves to, or why it cannot be decided.
 fn resolve(
     articles: &BTreeMap<String, Vec<Lexeme>>,
     source: &str,
@@ -124,7 +125,7 @@ fn resolve(
         .collect::<Vec<_>>()
         .join("; ");
     Err(format!(
-        "Give entry.word, the index of this occurrence's lexeme in article {id}. {} Its words are: {listed}.",
+        "Give entry.word, the stable ID of this occurrence's lexeme in article {id}. {} Its words are: {listed}.",
         if matches.is_empty() {
             format!("No word of the article is {lemma} ({language}, root {root}).")
         } else {
@@ -257,14 +258,14 @@ mod tests {
         let dir = std::env::temp_dir().join(format!("haqor-review-lexemes-{}", std::process::id()));
         fs::create_dir_all(&dir).unwrap();
         let entry = json!({"id":"qr2","root":"קרא","words":[
-            {"lemma":"קָרָא","pos":"verb"},
-            {"lemma":"קְרָא","lang":["arc","syc"],"pos":"verb"}]});
+            {"word_id":0,"lemma":"קָרָא","pos":"verb"},
+            {"word_id":17,"lemma":"קְרָא","lang":["arc","syc"],"pos":"verb"}]});
         fs::write(dir.join("qr2.json"), entry.to_string()).unwrap();
         let a = articles(&dir).unwrap();
         fs::remove_dir_all(&dir).unwrap();
         let qr = |lemma: &str, language: &str| json!({"entry":{"existing":"qr2"},"lemma":lemma,"language":language,"root":"קרא"});
-        assert_eq!(resolve(&a, "ot", &qr("קְרָא", "arc")), Ok(1));
-        assert_eq!(resolve(&a, "peshitta", &qr("קְרָא", "syc")), Ok(1));
+        assert_eq!(resolve(&a, "ot", &qr("קְרָא", "arc")), Ok(17));
+        assert_eq!(resolve(&a, "peshitta", &qr("קְרָא", "syc")), Ok(17));
         assert_eq!(resolve(&a, "ot", &qr("קָרָא", "he")), Ok(0));
         assert!(resolve(&a, "ot", &qr("קְרָא", "he")).is_err());
     }
@@ -346,7 +347,12 @@ pub fn link_senses(review: &Path, lexicon: &Path, dry_run: bool) -> Result<()> {
                 continue;
             };
             // Name articles have no senses; their occurrences bear none.
-            let Some(lexeme) = articles.get(id).map(|a| &a["words"][index as usize]) else {
+            let Some(lexeme) = articles.get(id).and_then(|a| {
+                a["words"]
+                    .as_array()?
+                    .iter()
+                    .find(|w| w["word_id"] == index)
+            }) else {
                 continue;
             };
             let senses = crate::jobs::sense_list(lexeme);

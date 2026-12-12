@@ -15,7 +15,7 @@ use std::collections::{HashMap, HashSet};
 use std::path::Path;
 
 use anyhow::{Context, Result, bail};
-use log::{info, warn};
+use log::info;
 use rusqlite::{Connection, params};
 use unicode_normalization::UnicodeNormalization;
 
@@ -167,7 +167,23 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             }
         }
     }
-    check_review_lexemes(&lexicon, src_texts)?;
+    let wrong = check_review_lexemes(&lexicon, src_texts)?;
+    if wrong > 0 {
+        bail!("{wrong} invalid reviewed word IDs");
+    }
+    // In pre-ID databases the original array positions are the initial IDs.
+    for table in ["nt_word", "word_info"] {
+        if !tx.query_row(
+            "SELECT EXISTS(SELECT 1 FROM pragma_table_info(?1) WHERE name='review_word_id')",
+            [table],
+            |r| r.get::<_, bool>(0),
+        )? {
+            tx.execute_batch(&format!(
+                "ALTER TABLE {table} ADD COLUMN review_word_id INTEGER;
+                UPDATE {table} SET review_word_id = lexeme WHERE lexeme IS NOT NULL;"
+            ))?;
+        }
+    }
     tx.execute_batch(include_str!("dictionary.sql"))?;
     tx.commit()?;
     info!(
@@ -199,10 +215,7 @@ fn root_entries(lexicon: &Lexicon) -> HashMap<&str, &str> {
     out
 }
 
-/// Reviewed occurrences address a lexeme by its index in the article's
-/// `words`. Warn of any in `src_texts/Haqor-Review` whose index no longer
-/// names a word with the reviewed dictionary form, as after an article's
-/// words were reordered by hand.
+/// Match the article-local word ID and the dictionary form independently.
 pub fn check_review_lexemes(lexicon: &Lexicon, src_texts: &Path) -> Result<usize> {
     let root = src_texts.join("Haqor-Review");
     if !root.try_exists()? {
@@ -222,6 +235,8 @@ pub fn check_review_lexemes(lexicon: &Lexicon, src_texts: &Path) -> Result<usize
         }
     }
     files.sort();
+    let entries: HashMap<_, _> = lexicon.entries.iter().map(|e| (e.id.as_str(), e)).collect();
+    let names: HashMap<_, _> = lexicon.names.iter().map(|n| (n.id.as_str(), n)).collect();
     let mut wrong = Vec::new();
     for path in files {
         let packet: serde_json::Value = serde_json::from_str(&std::fs::read_to_string(&path)?)
@@ -247,19 +262,19 @@ pub fn check_review_lexemes(lexicon: &Lexicon, src_texts: &Path) -> Result<usize
             let fold = haqor_core::data_support::fold_consonants;
             // A name article may share its id with an ordinary one.
             let named = index == 0
-                && lexicon.names.iter().any(|n| {
-                    n.id == id && (nfc(&n.name) == lemma || syriac && fold(&n.name) == fold(&lemma))
+                && names.get(id).is_some_and(|n| {
+                    nfc(&n.name) == lemma || syriac && fold(&n.name) == fold(&lemma)
                 });
-            let found = lexicon
-                .entries
-                .iter()
-                .find(|e| e.id == id)
-                .and_then(|e| e.words.get(index as usize))
+            let found = entries
+                .get(id)
+                .and_then(|e| {
+                    e.words
+                        .iter()
+                        .find(|w| w.word_id.map(u64::from) == Some(index))
+                })
                 .map(|w| nfc(&w.lemma));
             // An article not published yet is checked when it is.
-            let unpublished = found.is_none()
-                && !lexicon.entries.iter().any(|e| e.id == id)
-                && !lexicon.names.iter().any(|n| n.id == id);
+            let unpublished = !entries.contains_key(id) && !names.contains_key(id);
             if !named && !unpublished && found.as_deref() != Some(lemma.as_str()) {
                 wrong.push(format!(
                     "{} position {}: {id} word {index} is {found:?}, reviewed as {lemma}",
@@ -270,8 +285,8 @@ pub fn check_review_lexemes(lexicon: &Lexicon, src_texts: &Path) -> Result<usize
         }
     }
     if !wrong.is_empty() {
-        warn!(
-            "{} reviewed occurrences name a lexeme index whose word differs; reopen them in haqor-review:\n  {}",
+        eprintln!(
+            "{} reviewed occurrences name a word ID whose lemma differs; reopen them in haqor-review:\n  {}",
             wrong.len(),
             wrong
                 .iter()
@@ -389,7 +404,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn a_review_lexeme_index_must_name_the_reviewed_word() -> Result<()> {
+    fn review_word_ids_survive_reordering_and_detect_deletion() -> Result<()> {
         let src = std::env::temp_dir().join(format!("haqor-review-lexemes-{}", std::process::id()));
         let dir = src.join("Haqor-Review/ot/1/1");
         std::fs::create_dir_all(&dir)?;
@@ -408,11 +423,15 @@ mod tests {
         };
         let entry: Entry = serde_json::from_value(serde_json::json!({
             "id":"barak","root":"ברכ","status":"draft","updated":"2026-11-20","gloss":"bless","summary":"",
-            "words":[{"lemma":"בָּרַךְ","pos":"verb","gloss":"bless"},{"lemma":"בְּרָכָה","pos":"noun","gloss":"blessing"}]
+            "words":[{"word_id":0,"lemma":"בָּרַךְ","pos":"verb","gloss":"bless"},{"word_id":1,"lemma":"בְּרָכָה","pos":"noun","gloss":"blessing"}]
         }))?;
         lexicon.entries.push(entry);
         write(vec![word(0, "בָּרַךְ", 0), word(1, "בְּרָכָה", 1)])?;
         assert_eq!(check_review_lexemes(&lexicon, &src)?, 0);
+        lexicon.entries[0].words.reverse();
+        assert_eq!(check_review_lexemes(&lexicon, &src)?, 0);
+        lexicon.entries[0].words.pop();
+        assert_eq!(check_review_lexemes(&lexicon, &src)?, 1);
         write(vec![word(0, "בְּרָכָה", 0), word(1, "בְּרָכָה", 7)])?;
         assert_eq!(check_review_lexemes(&lexicon, &src)?, 2);
         std::fs::remove_dir_all(src)?;

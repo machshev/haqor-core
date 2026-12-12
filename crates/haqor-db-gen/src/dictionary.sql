@@ -15,6 +15,16 @@ SELECT id,-1,root,coalesce(json_extract(json,'$.gloss'),''),coalesce(json_extrac
 FROM haqor_lexicon;
 CREATE TEMP TABLE article_words AS
 SELECT h.id,w.key AS lexeme,w.value AS body FROM haqor_lexicon h,json_each(h.json,'$.words') w;
+-- Keep the packed array position used by readers in sync on both translation
+-- and lexicon refreshes. Names use their single implicit word 0.
+CREATE TEMP TABLE word_positions AS
+SELECT id,coalesce(json_extract(body,'$.word_id'),lexeme) AS word_id,lexeme FROM article_words;
+CREATE UNIQUE INDEX temp.word_position_id ON word_positions(id,word_id);
+UPDATE word_info AS i SET lexeme=p.lexeme FROM word_positions p
+ WHERE i.entry_id=p.id AND i.review_word_id=p.word_id AND i.lexeme IS NOT p.lexeme;
+UPDATE nt_word AS n SET lexeme=p.lexeme FROM word_positions p
+ WHERE n.entry_id=p.id AND n.review_word_id=p.word_id AND n.lexeme IS NOT p.lexeme;
+DROP TABLE word_positions;
 INSERT INTO haqor_dictionary
 SELECT id,lexeme,json_extract(body,'$.lemma'),json_extract(body,'$.gloss'),
        coalesce(json_extract(body,'$.summary'),'') FROM article_words;

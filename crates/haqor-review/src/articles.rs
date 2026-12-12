@@ -48,7 +48,7 @@ pub fn stage(tx: &Connection, j: &Job, answer: &mut Value, packet: &Value) -> Re
         j.key(),
     )?;
     let draft = &answer["entry"]["draft"];
-    let index = crate::jobs::lexeme_index(answer)?;
+    let index = crate::jobs::lexeme_id(answer)?;
     if draft.is_null() {
         return Ok(());
     }
@@ -109,15 +109,21 @@ pub fn stage(tx: &Connection, j: &Job, answer: &mut Value, packet: &Value) -> Re
             && word.get("root").unwrap_or(&article["root"]) == &answer["root"]
     };
     if !name {
+        let words = article["words"].as_array().context("missing words")?;
+        let mut ids = HashSet::new();
+        for w in words {
+            let id = w["word_id"].as_u64().context("missing word_id")?;
+            ensure!(ids.insert(id), "duplicate word_id {id}");
+        }
+        let selected = words
+            .iter()
+            .find(|w| w["word_id"] == index)
+            .context("unknown word_id")?;
         ensure!(
-            article["words"].get(index as usize).is_some_and(covers),
+            covers(selected),
             "draft word {index} is not the resolved word and root"
         );
-        crate::jobs::check_sense(
-            answer,
-            false,
-            &json!(crate::jobs::sense_list(&article["words"][index as usize])),
-        )?;
+        crate::jobs::check_sense(answer, false, &json!(crate::jobs::sense_list(selected)))?;
     } else {
         use unicode_normalization::UnicodeNormalization;
         ensure!(
@@ -378,9 +384,7 @@ pub fn article_path(lexicon: &Path, id: &str, name: bool) -> PathBuf {
     }
 }
 
-/// Reviewed occurrences address a lexeme by its index in `words`, so an edit
-/// may change a lexeme's content or append new ones but never move or remove
-/// one. Returns the reason a draft breaks that.
+/// Additive drafts must preserve each existing word and its senses by ID.
 pub fn moved_lexeme(current: &str, draft: &Value) -> Result<Option<String>> {
     use unicode_normalization::UnicodeNormalization;
     let current: Value = serde_json::from_str(current)?;
@@ -393,16 +397,13 @@ pub fn moved_lexeme(current: &str, draft: &Value) -> Result<Option<String>> {
     };
     let empty = Vec::new();
     let after = draft["words"].as_array().unwrap_or(&empty);
-    for (index, word) in current["words"]
-        .as_array()
-        .unwrap_or(&empty)
-        .iter()
-        .enumerate()
-    {
+    for word in current["words"].as_array().unwrap_or(&empty).iter() {
+        let index = word["word_id"].as_u64().context("missing word_id")?;
+        let kept_word = after.iter().find(|w| w["word_id"] == index);
         let (lemma, lang, pos) = identity(word);
-        if after.get(index).map(identity) != Some((lemma.clone(), lang.clone(), pos.clone())) {
+        if kept_word.map(identity) != Some((lemma.clone(), lang.clone(), pos.clone())) {
             return Ok(Some(format!(
-                "The draft moves or removes word {index} ({lemma}, {lang}, {pos}) of the current article. Reviewed occurrences address lexemes by index: keep every existing word at its index and append new lexemes at the end."
+                "The draft changes the identity of or removes word {index} ({lemma}, {lang}, {pos}) of the current article. Keep each existing word_id."
             )));
         }
         // Occurrences name the sense they bear by id, so a lexeme keeps them all.
@@ -412,7 +413,7 @@ pub fn moved_lexeme(current: &str, draft: &Value) -> Result<Option<String>> {
                 .filter_map(|s| s["id"].as_str().map(str::to_owned))
                 .collect()
         };
-        let kept = ids(&after[index]);
+        let kept = ids(kept_word.unwrap());
         if let Some(id) = ids(word).into_iter().find(|id| !kept.contains(id)) {
             return Ok(Some(format!(
                 "The draft removes or renames sense `{id}` of word {index} ({lemma}). Reviewed occurrences name the sense they bear by id: keep every existing sense id in its word."
@@ -456,8 +457,8 @@ pub fn additive(current: &str, draft: &Value, name: bool) -> Result<Option<Strin
             merged["words"] = json!([]);
         }
         let words = merged["words"].as_array_mut().unwrap();
-        for (index, word) in new_words.iter().enumerate() {
-            match words.get_mut(index) {
+        for word in new_words {
+            match words.iter_mut().find(|w| w["word_id"] == word["word_id"]) {
                 Some(have) => add_senses_of_word(have, word, &mut cited),
                 None => {
                     collect_cognate_ids(word, &mut cited);
@@ -693,7 +694,7 @@ mod tests {
         let current = json!({
             "id":"zh","root":"זה","status":"reviewed","reviewed":"2026-11-01","updated":"2026-11-01",
             "gloss":"this","cognates":[{"id":"ar-dha","lang":"ar","form":"ذا","gloss":"this"}],
-            "words":[{"lemma":"זֶה","pos":"pronoun","bdb":["g.ah.aa"],"senses":[
+            "words":[{"word_id":0,"lemma":"זֶה","pos":"pronoun","bdb":["g.ah.aa"],"senses":[
                 {"id":"this","gloss":"this","definition":"Points at a thing.",
                  "evidence":[{"ref":"Gen.37.19","note":"הַלָּזֶה בָּא","role":"defining"}],
                  "senses":[{"id":"this-near","gloss":"this here","evidence":[{"ref":"Gen.5.29"}]}]}]}]
@@ -709,13 +710,13 @@ mod tests {
                         {"id":"gez-ze","lang":"gez","form":"ዝ","gloss":"this"},
                         {"id":"sab-dhn","lang":"sem","form":"ḏn","gloss":"this"}],
             "words":[
-                {"lemma":"זֶה","pos":"pronoun","bdb":[],"senses":[
+                {"word_id":0,"lemma":"זֶה","pos":"pronoun","bdb":[],"senses":[
                     {"id":"this","gloss":"that","definition":"Changed.",
                      "evidence":[{"ref":"Gen.37.19","note":"הַלָּזֶה הַלָּזֶה בָּא"}],
                      "senses":[{"id":"this-near","gloss":"x","evidence":[]},
                                {"id":"this-time","gloss":"now","evidence":[{"ref":"Gen.27.36"}]}]},
                     {"id":"this-one","gloss":"this one","evidence":[{"ref":"Gen.15.7"}],"cognate_ids":["gez-ze"]}]},
-                {"lemma":"זוֹ","pos":"pronoun","senses":[{"id":"zo","gloss":"this (f)","evidence":[{"ref":"Hos.7.16"}]}]}]
+                {"word_id":1,"lemma":"זוֹ","pos":"pronoun","senses":[{"id":"zo","gloss":"this (f)","evidence":[{"ref":"Hos.7.16"}]}]}]
         });
         let merged: Value = serde_json::from_str(&additive(&current, &draft, false)?.unwrap())?;
         let zeh = &merged["words"][0];
@@ -743,9 +744,8 @@ mod tests {
 
     #[test]
     fn a_review_adding_nothing_leaves_the_article() -> Result<()> {
-        let current =
-            json!({"id":"zh","words":[{"lemma":"זֶה","senses":[{"id":"this","gloss":"this"}]}]});
-        let draft = json!({"id":"zh","words":[{"lemma":"זֶה","senses":[{"id":"this","gloss":"rewritten"}]}]});
+        let current = json!({"id":"zh","words":[{"word_id":0,"lemma":"זֶה","senses":[{"id":"this","gloss":"this"}]}]});
+        let draft = json!({"id":"zh","words":[{"word_id":0,"lemma":"זֶה","senses":[{"id":"this","gloss":"rewritten"}]}]});
         assert_eq!(additive(&current.to_string(), &draft, false)?, None);
         Ok(())
     }
@@ -762,25 +762,27 @@ mod tests {
     }
 
     #[test]
-    fn drafts_keep_existing_lexemes_at_their_index() -> Result<()> {
+    fn drafts_keep_existing_word_ids_across_reordering() -> Result<()> {
         let current = json!({"words":[
-            {"lemma":"בְּרַךְ","lang":"arc","pos":"verb"},
-            {"lemma":"בְּרַךְ","lang":"arc","pos":"noun"}]})
+            {"word_id":0,"lemma":"בְּרַךְ","lang":"arc","pos":"verb"},
+            {"word_id":1,"lemma":"בְּרַךְ","lang":"arc","pos":"noun"}]})
         .to_string();
         let appended = json!({"words":[
-            {"lemma":"בְּרַךְ","lang":"arc","pos":"verb","gloss":"bless"},
-            {"lemma":"בְּרַךְ","lang":"arc","pos":"noun"},
-            {"lemma":"בְּרָכָה","pos":"noun"}]});
+            {"word_id":0,"lemma":"בְּרַךְ","lang":"arc","pos":"verb","gloss":"bless"},
+            {"word_id":1,"lemma":"בְּרַךְ","lang":"arc","pos":"noun"},
+            {"word_id":2,"lemma":"בְּרָכָה","pos":"noun"}]});
         assert_eq!(moved_lexeme(&current, &appended)?, None);
-        let swapped = json!({"words":[
-            {"lemma":"בְּרַךְ","lang":"arc","pos":"noun"},
-            {"lemma":"בְּרַךְ","lang":"arc","pos":"verb"}]});
+        let mut swapped = json!({"words":[
+            {"word_id":1,"lemma":"בְּרַךְ","lang":"arc","pos":"noun"},
+            {"word_id":0,"lemma":"בְּרַךְ","lang":"arc","pos":"verb"}]});
+        assert_eq!(moved_lexeme(&current, &swapped)?, None);
+        swapped["words"][1]["word_id"] = json!(7);
         assert!(
             moved_lexeme(&current, &swapped)?
                 .unwrap()
                 .contains("word 0")
         );
-        let removed = json!({"words":[{"lemma":"בְּרַךְ","lang":"arc","pos":"verb"}]});
+        let removed = json!({"words":[{"word_id":0,"lemma":"בְּרַךְ","lang":"arc","pos":"verb"}]});
         assert!(
             moved_lexeme(&current, &removed)?
                 .unwrap()

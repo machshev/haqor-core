@@ -7,9 +7,15 @@ All 7,958 Peshitta verses have reviewed English and complete word links.
 Every source word is linked, and every Peshitta verse supports
 word selection in the English reader.
 
+Passage reviews store the article ID and its stable `word_id` in
+`entry.word`. New words get fresh IDs even if other words move or disappear.
+The database resolves these IDs to display positions when built. The older
+missing-entry reports below record the proposed positions at review time.
+The numbers in `translation.tsv` are still source positions within each verse.
+
 Matthew’s 1,071 verses have one Aramaic owner per English span. The
 [verse reviews](../Haqor-Review/peshitta/40) give the surface, root, dictionary
-form and zero-based Haqor lexeme index at each source position.
+form and Haqor stable word ID at each source position.
 The [missing-entry report](../../doc/lexicon/matthew-missing-entries.tsv)
 lists the intended article and index, the SEDRA lexeme IDs and every affected
 occurrence. Within an existing article, new lexemes take the listed slots
@@ -21,7 +27,7 @@ for Babylon, בעז for Boaz and אסא for Asa as filing keys.
 The [Mark verse reviews](../Haqor-Review/peshitta/41) cover all 678
 verses. Each English span selects one Aramaic word. At every source
 position the review records the surface, contextual English, root, lemma,
-article ID and zero-based lexeme index. The
+article ID and stable word ID. The
 [Mark missing-entry report](../../doc/lexicon/mark-missing-entries.tsv)
 lists the intended targets and every occurrence that needs them. A new
 lexeme takes the indicated slot in its article. A new name article starts
@@ -51,7 +57,7 @@ corresponding Hebrew names under `9rp#3` (Zarephath, 4:26) and
 
 John’s 21 chapters have 879 verse reviews covering all 12,409 Aramaic word
 positions. Every English span has one source owner. Each word records its
-contextual English, root, lemma, article ID and zero-based lexeme index.
+contextual English, root, lemma, article ID and stable word ID.
 The report identifies the 84 proposed targets and lists all 130 positions
 that use them. A proposed lexeme takes the listed slot in its article. A
 new name article starts at slot zero. The reviews flag provisional name
@@ -66,7 +72,7 @@ include dwelling in 1:14 (`gn#1`), purification in 2:6 and 3:25
 The [Acts verse reviews](../Haqor-Review/peshitta/44) cover 1,007 verses
 and 15,385 Aramaic word positions across all 28 chapters. Each English
 span selects one source word. Each word records its contextual English,
-root, dictionary form, article ID and zero-based lexeme index.
+root, dictionary form, article ID and stable word ID.
 The [Acts missing-entry report](../../doc/lexicon/acts-missing-entries.tsv)
 records the 339 targets added to the lexicon, with their SEDRA lexeme IDs
 and verse positions. Each row gives the word’s zero-based slot in its article.
@@ -88,7 +94,7 @@ share in 1:17, 1:25 and 8:21.
 
 Romans has 433 verse reviews across 16 chapters. Each English span selects
 one Aramaic word. All 5,768 source positions carry the surface form,
-contextual English, root, lexeme, article ID and zero-based word index.
+contextual English, root, lexeme, article ID and stable word ID.
 The missing-entry report records the 72 lexemes and 29 name articles added
 for Romans and lists the source positions for each. A name marked `filing key` has a provisional root.
 [Romans verse reviews](../Haqor-Review/peshitta/45) ·
@@ -104,7 +110,7 @@ Romans 11:23](https://cal.huc.edu/getlex.php?coord=620451123&word=8)
 
 The 437 verse reviews for 1 Corinthians cover all 5,987 Aramaic words.
 Each English span selects one source word. The reviews record the Aramaic surface, contextual English,
-root, dictionary form, article ID and zero-based lexeme index for each word.
+root, dictionary form, article ID and stable word ID for each word.
 The report records the 54 Syriac lexemes and four name articles added for
 1 Corinthians and lists all 76 source positions that link to them. The verse
 reviews use each personal name as its provisional filing root.
@@ -163,7 +169,7 @@ idolatrous worship in 5:20 (`pl7#7`), and obeying in 5:25 (`xlm#12`).
 The six Ephesians chapters have 155 verse reviews. All 1,894 English spans
 select one Aramaic word, covering all 1,774 source positions. Each review
 records the pointed surface, contextual English, root, dictionary form,
-article ID and zero-based lexeme index. The report lists all 25 occurrences
+article ID and stable word ID. The report lists all 25 occurrences
 of the 22 missing targets. Seventeen need a lexeme in an existing article
 and five need a new article.
 [Ephesians verse reviews](../Haqor-Review/peshitta/49) ·
@@ -188,7 +194,7 @@ The four new personal names use provisional filing roots.
 
 Colossians has 95 verse reviews. All 1,212 English spans select one
 Aramaic word, and every one of the 1,133 source positions has a root,
-lemma, article ID and word index. The report lists 25 missing targets
+lemma, article ID and stable word ID. The report lists 25 missing targets
 at 30 positions. Eleven need a lexeme in an existing article, five need
 a root article and lexeme, and nine need a name article. The proposed
 name articles use provisional filing roots.
@@ -197,7 +203,7 @@ name articles use provisional filing roots.
 
 1 Thessalonians has 89 verse reviews. Each of its 1,198 English spans selects
 one Aramaic word. All 1,117 source positions record a contextual gloss, root,
-lemma, Haqor article ID and zero-based lexeme index. The report identifies
+lemma, Haqor article ID and stable word ID. The report identifies
 five lexemes to add to existing articles and five lexemes that need new
 root articles, with all 11 affected positions.
 [1 Thessalonians verse reviews](../Haqor-Review/peshitta/52) ·
@@ -205,14 +211,14 @@ root articles, with all 11 affected positions.
 
 2 Thessalonians has 47 verse reviews covering all 609 Aramaic word positions.
 Each English span selects one word. The review gives its contextual English,
-root, dictionary form, Haqor article ID and zero-based lexeme index. Three
+root, dictionary form, Haqor article ID and stable word ID. Three
 Syriac lexemes need new slots in existing articles.
 [2 Thessalonians verse reviews](../Haqor-Review/peshitta/53) ·
 [2 Thessalonians missing-entry report](../../doc/lexicon/2-thessalonians-missing-entries.tsv)
 
 1 Timothy has 113 verse reviews. Each of its 1,688 English spans selects one
 Aramaic word, and the reviews supply a contextual gloss, root, lemma, article
-ID and word index for all 1,507 source positions. The missing-entry report
+ID and stable word ID for all 1,507 source positions. The missing-entry report
 records 21 intended targets at 23 positions. Seventeen need a lexeme in an
 existing article, three need a root article, and Hymenaeus needs a name
 article. His proposed root is a provisional filing key.
@@ -221,7 +227,7 @@ article. His proposed root is a provisional filing key.
 
 2 Timothy has 83 verse reviews covering all 1,040 Aramaic words. Each of the
 1,131 English spans selects one source word. The reviews give the contextual
-English, root, lemma, article ID and zero-based lexeme index for every position.
+English, root, lemma, article ID and stable word ID for every position.
 The missing-entry report lists 33 targets at 35 positions. Sixteen need lexemes
 in existing articles, two need new root articles, and fifteen need name articles.
 The proposed names use filing keys until their derivations are established.
@@ -238,7 +244,7 @@ Artemas, Nicopolis and Zenas use the names as provisional filing keys.
 
 Philemon’s 25 verse reviews link all 294 English spans to individual Aramaic
 words. All 277 source positions have a root, dictionary form, article ID
-and zero-based lexeme index. Two name articles still need to be written,
+and stable word ID. Two name articles still need to be written,
 one for Philemon (1:1) and one for Apphia (1:2). Each uses its Syriac
 name as a provisional filing key at index zero. The Philemon article
 follows SEDRA’s dictionary spelling פילימונ. The verse preserves the
@@ -248,7 +254,7 @@ shorter spelling פילמונ after the preposition.
 
 Hebrews has 303 verse reviews across 13 chapters. Each of its 4,686 English
 spans selects one Aramaic word. The reviews give the pointed surface,
-contextual English, root, lemma, article ID and zero-based word index for
+contextual English, root, lemma, article ID and stable word ID for
 all 4,288 source positions. The report lists the 57 missing targets and all
 97 occurrences that use them. These include 39 lexemes in existing articles,
 three new root articles and 15 Syriac name articles.
@@ -274,7 +280,7 @@ for Job.
 1 Peter has 105 verse reviews across five chapters. Each of its 1,705
 English spans selects one Aramaic word, and all 1,535 source positions give
 the pointed surface, contextual English, root, lemma, article ID and
-zero-based word index. The report lists 18 missing targets at 19
+stable word ID. The report lists 18 missing targets at 19
 positions: 14 lexemes in existing articles, three new root articles and
 one Syriac name article, for Cappadocia.
 [1 Peter verse reviews](../Haqor-Review/peshitta/60) ·
@@ -283,7 +289,7 @@ one Syriac name article, for Cappadocia.
 2 Peter has 61 verse reviews across three chapters. Each of its 1,124
 English spans selects one Aramaic word, and all 1,028 source positions give
 the pointed surface, contextual English, root, lemma, article ID and
-zero-based word index. The report lists 30 missing targets at 35
+stable word ID. The report lists 30 missing targets at 35
 positions: 24 lexemes in existing articles, four new root articles and two
 Syriac name articles, for Balaam and Beor.
 [2 Peter verse reviews](../Haqor-Review/peshitta/61) ·
@@ -292,7 +298,7 @@ Syriac name articles, for Balaam and Beor.
 1 John has 105 verse reviews across five chapters. Each of its 1,672
 English spans selects one Aramaic word, and all 1,547 source positions give
 the pointed surface, contextual English, root, lemma, article ID and
-zero-based word index. The report lists the one target that was missing,
+stable word ID. The report lists the one target that was missing,
 at one position: the noun error, מַטעיָנֻותָֿא (4:6), now entered at slot 5
 of the article for טעא.
 [1 John verse reviews](../Haqor-Review/peshitta/62) ·
@@ -328,7 +334,7 @@ article for פַּרפַּע, revel (1:12), and Syriac name articles for Michael
 Revelation has 404 verse reviews across 22 chapters. Each of its 6,862
 English spans selects one Aramaic word, and all 6,329 source positions give
 the pointed surface, contextual English, root, lemma, article ID and
-zero-based word index. The report lists the 89 targets that were missing,
+stable word ID. The report lists the 89 targets that were missing,
 at 168 positions, now entered: 52 Syriac words for existing articles, 23
 new root articles (among them the gems of 21:19-20, wormwood, the censer
 and the diadem) and 14 Syriac name articles: Jezebel, Abaddon, Gog and
@@ -14231,8 +14237,10 @@ Source checks for Revelation 1:
   [CAL bar](https://cal.huc.edu/oneentry.php?cits=all&lemma=br+N).
   The source has tribulation and endurance in Jesus without another
   Messiah title there; the title is present later in the same verse.
-- In 1:10, “on the day / of Sunday” separately represents day and
-  `חדבשבא`, which explicitly names Sunday. The suffix in “behind me” is
+- In 1:10, “on the first day of the week” links “on” and “day” to
+  `ביומא`, “the first” to `דחד` and “of the week” to `בשבא`. Haqor splits
+  SEDRA’s combined form 6233 into 6231 and 20618 in `BFBS.cache` so each
+  part of the phrase can be selected. The suffix in “behind me” is
   first-person common singular. In 1:12, the infinitive is recognizing
   the voice, and the speaking verb is perfect. The seeing clause continues
   into the human-form figure in 1:13, whose garment noun is ephod.

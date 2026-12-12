@@ -11716,6 +11716,20 @@ mod tests {
         }
         let bible = Bible::open(&data).unwrap();
 
+        let assert_word = |book, chapter, verse, position, expected: &str, lemma: &str| {
+            let (id, json, index) = bible
+                .haqor_lexicon_entry_at(book, chapter, verse, position)
+                .unwrap()
+                .unwrap();
+            let article: serde_json::Value = serde_json::from_str(&json).unwrap();
+            assert_eq!(id, expected);
+            assert_eq!(article["words"][index.unwrap() as usize]["lemma"], lemma);
+        };
+        // The day, the numeral and the week have separate passage targets.
+        assert_word(66, 1, 10, 2, "ywm", "יַוְמָא");
+        assert_word(66, 1, 10, 3, "27d", "חַד");
+        assert_word(66, 1, 10, 4, "xbt", "שַׁבְּתָא");
+
         // Luke 1:37 puts "task" last in Syriac and earlier in the English.
         let text = bible.get(42, 1, 37).unwrap();
         let verse = bible
@@ -11757,9 +11771,7 @@ mod tests {
 
         // In 1 Corinthians 2:10 the SEDRA homograph is a wave. The reader
         // follows the reviewed occurrence to the verb "reveal".
-        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(46, 2, 10, 2).unwrap().unwrap();
-        assert_eq!(article, "glh");
-        assert_eq!(lexeme, Some(4));
+        assert_word(46, 2, 10, 2, "glh", "גְּלָא");
         assert_eq!(
             bible.verse_glosses(46, 2, 10).unwrap()[2],
             "has revealed it"
@@ -11782,9 +11794,7 @@ mod tests {
         );
 
         // The wide-open heart in 6:11 belongs to the verb for being wide.
-        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(47, 6, 11, 6).unwrap().unwrap();
-        assert_eq!(article, "rw7");
-        assert_eq!(lexeme, Some(10));
+        assert_word(47, 6, 11, 6, "rw7", "רְוַח");
 
         // The leaven saying in Galatians keeps the reviewed glosses in Syriac order.
         let galatians = bible
@@ -11799,8 +11809,7 @@ mod tests {
         assert_eq!(bible.verse_glosses(48, 5, 9).unwrap(), galatians.glosses);
 
         // The preposition in "from among the dead" belongs to "among".
-        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(48, 1, 1, 17).unwrap().unwrap();
-        assert_eq!((article.as_str(), lexeme), ("byn", Some(10)));
+        assert_word(48, 1, 1, 17, "byn", "בַּינָת");
 
         // Reviewed Ephesians glosses follow Syriac word order.
         let ephesians = bible
@@ -11817,8 +11826,7 @@ mod tests {
         assert_eq!(bible.verse_glosses(49, 4, 5).unwrap(), ephesians.glosses);
 
         // The adverb in the eye expression in Ephesians 6:19 means “openly”.
-        let (article, _, lexeme) = bible.haqor_lexicon_entry_at(49, 6, 19, 8).unwrap().unwrap();
-        assert_eq!((article.as_str(), lexeme), ("glh", Some(9)));
+        assert_word(49, 6, 19, 8, "glh", "גֵּליָא");
 
         // Philippians 1:3 is reviewed like the rest of the NT (no verse is
         // left on the first-SEDRA-gloss fallback), so it reads in context.

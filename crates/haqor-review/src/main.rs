@@ -165,7 +165,7 @@ enum Action {
         #[arg(long)]
         retire: bool,
     },
-    /// Record the lexeme index on occurrences reviewed before it was required;
+    /// Record the stable word ID on occurrences reviewed before it was required;
     /// reopen those whose lexeme cannot be decided from the article.
     LinkLexemes {
         #[arg(long, default_value = "data/lexicon")]
