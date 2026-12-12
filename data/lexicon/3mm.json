@@ -752,7 +752,8 @@
         "he",
         "arc"
       ],
-      "root": "עמ"
+      "root": "עמ",
+      "origin": "people"
     },
     {
       "lemma": "עִם",
@@ -1234,7 +1235,8 @@
         "he",
         "arc"
       ],
-      "root": "עמ"
+      "root": "עמ",
+      "origin": "people"
     },
     {
       "lemma": "מֵעִם",
@@ -1297,7 +1299,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "lemma": "עָמַם",
@@ -1360,7 +1363,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "dim"
     },
     {
       "lemma": "עַמָּא",
@@ -1432,7 +1436,8 @@
             "am-peoples"
           ]
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "lemma": "עַם",
@@ -1477,7 +1482,8 @@
             "im-presence"
           ]
         }
-      ]
+      ],
+      "origin": "people"
     }
   ],
   "cognates": [
@@ -1505,7 +1511,8 @@
           "source": "lane",
           "locator": "p. 2148, root عم, عَمَّ (n30444)"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "sab-amt",
@@ -1527,7 +1534,8 @@
           "source": "biella-1982",
           "locator": "p. 372, ʿmt “people”"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "sab-am-prep",
@@ -1545,7 +1553,8 @@
           "source": "biella-1982",
           "locator": "p. 370, ʿM, pp. ʿm(n), b-ʿm"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "uga-amm",
@@ -1563,7 +1572,8 @@
           "source": "segert-1984",
           "locator": "p. 196, §93 glossary, ʿm “closest male paternal relative”"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "uga-am-prep",
@@ -1581,7 +1591,8 @@
           "source": "segert-1984",
           "locator": "p. 196, §93 glossary, ʿm “with, to”"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "phn-am",
@@ -1596,7 +1607,8 @@
           "source": "krahmalkov-2000",
           "locator": "pp. 375–376, ʿM I"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "arc-amma",
@@ -1616,7 +1628,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. עֲמַם II (P00906)"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "arc-im",
@@ -1631,7 +1644,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. עִם II (P00848)"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "ar-ghamma",
@@ -1653,7 +1667,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000083 ġmm [dark] V, HEB005589 ʿamam [dim] V, ARB024769 gam~a [Grieved]"
         }
-      ]
+      ],
+      "origin": "dim"
     },
     {
       "id": "arc-amam",
@@ -1676,7 +1691,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000083 ġmm [dark] V, ARM022632 ʿMM [dull] V"
         }
-      ]
+      ],
+      "origin": "dim"
     },
     {
       "id": "ar-maa",
@@ -1691,7 +1707,8 @@
           "source": "lane",
           "locator": "p. 3022, مَعَ (n43645)"
         }
-      ]
+      ],
+      "origin": "people"
     },
     {
       "id": "akk-ammu",
@@ -1706,7 +1723,8 @@
           "source": "oracc",
           "locator": "armep x000085920, ammu [people] N"
         }
-      ]
+      ],
+      "origin": "people"
     }
   ],
   "doctrine": [
@@ -1880,5 +1898,21 @@
       ]
     }
   ],
-  "note": "Root key עממ as the database keys the noun and the verb; BDB files the preposition עִם (p.dj.aa), מֵעִם (p.dj.ab, root key מעמ) and the kinsman עַם (p.dj.ad) in a section with no root key, and the Aramaic words under עמ (xp.ag.ag, xp.ah.aa). p.dj.ad, “kinsman”, covers the same tokens as p.di.ab and is left unnamed so they are not counted twice; its sense is am-kin here. The stake-reference keys p.dk.ac (עִמָּנוּאֵל), p.dg.ac (עַמִּיאֵל) and the names p.dj.ac Immanuel, p.dj.ag–ah Ammon/Ammonite, p.dj.ai Ammiel, p.dj.aj Ammihud, p.dj.ak Ammizabad, p.dj.am Amminadab, p.dj.an Ammishaddai are left for name entries; Ben-ammi, Lo-ammi (Hosea’s son) and the names in -ʿam (Eliam, Jeroboam, Rehoboam, Jashobeam…) likewise. עָמִית “fellow” (p.dg.ab) and עֻמָּה / לְעֻמַּת “alongside” (p.dj.ae) are filed under עמה in the database and are not taken here, though they look like the same ʿmm “together” (Lev 19:15–17 has עָמִית beside עַם); a reviewer may want them moved in. The link of עִם to עַם is argued from Sabaean, Ugaritic and Arabic, not shown by a verse; the verb עָמַם is a separate older root (ġ), kept here because it shares the spelling. Deu 32:43 עַמּוֹ is read by the Septuagint and Rom 15:10 as “with (μετά) his people”, the Peshitta “עַם עַמֵּהּ”: a reading of the line, not evidence for the root link. Egyptian ꜥꜣm “Asiatic” (TLA 35400) has been compared with עַם but would be a borrowing into Egyptian, outside this schema; not recorded. Still to consult: Payne Smith for Syriac ʿammā/ʿam; DULAT for Ugaritic ʿm; Ge’ez ʿamm (Leslau) not checked."
+  "note": "Root key עממ as the database keys the noun and the verb; BDB files the preposition עִם (p.dj.aa), מֵעִם (p.dj.ab, root key מעמ) and the kinsman עַם (p.dj.ad) in a section with no root key, and the Aramaic words under עמ (xp.ag.ag, xp.ah.aa). p.dj.ad, “kinsman”, covers the same tokens as p.di.ab and is left unnamed so they are not counted twice; its sense is am-kin here. The stake-reference keys p.dk.ac (עִמָּנוּאֵל), p.dg.ac (עַמִּיאֵל) and the names p.dj.ac Immanuel, p.dj.ag–ah Ammon/Ammonite, p.dj.ai Ammiel, p.dj.aj Ammihud, p.dj.ak Ammizabad, p.dj.am Amminadab, p.dj.an Ammishaddai are left for name entries; Ben-ammi, Lo-ammi (Hosea’s son) and the names in -ʿam (Eliam, Jeroboam, Rehoboam, Jashobeam…) likewise. עָמִית “fellow” (p.dg.ab) and עֻמָּה / לְעֻמַּת “alongside” (p.dj.ae) are filed under עמה in the database and are not taken here, though they look like the same ʿmm “together” (Lev 19:15–17 has עָמִית beside עַם); a reviewer may want them moved in. The link of עִם to עַם is argued from Sabaean, Ugaritic and Arabic, not shown by a verse; the verb עָמַם is a separate older root (ġ), kept here because it shares the spelling. Deu 32:43 עַמּוֹ is read by the Septuagint and Rom 15:10 as “with (μετά) his people”, the Peshitta “עַם עַמֵּהּ”: a reading of the line, not evidence for the root link. Egyptian ꜥꜣm “Asiatic” (TLA 35400) has been compared with עַם but would be a borrowing into Egyptian, outside this schema; not recorded. Still to consult: Payne Smith for Syriac ʿammā/ʿam; DULAT for Ugaritic ʿm; Ge’ez ʿamm (Leslau) not checked.",
+  "origins": [
+    {
+      "id": "people",
+      "gloss": "people, kin, with",
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "dim",
+      "gloss": "be dim, darken",
+      "sounds": {
+        "ע": "ġ"
+      }
+    }
+  ]
 }
