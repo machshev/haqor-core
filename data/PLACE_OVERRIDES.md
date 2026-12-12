@@ -169,8 +169,8 @@ Eden is placed at the highest peak of Aragats. The garden is "eastward in
 Eden" (Genesis 2:8), and "a river went out of Eden to water the garden; and
 from thence it was parted, and became into four heads" (2:10): one river comes
 into the garden and four go out of it. So the one river is drawn as Eden's
-course, from the peak into the caldera and out by its east ravine, the
-caldera's outlet, 22.8 km down the mountain as the water runs today; the
+course, from the caldera floor out by its east ravine, the
+caldera's outlet, 20.4 km down the mountain as the water runs today; the
 garden lies along it on the eastern slope; and the four heads part at the
 garden's lower edge. The waters of the house Ezekiel saw go out the same way,
 eastward and as one river (Ezekiel 47:1-12), and the way into the garden is
