@@ -116,29 +116,13 @@ type Occurrence = (&'static str, usize, &'static str);
 /// [`by_verse`].
 type ByVerse = (i64, i64, i64, &'static [Occurrence]);
 
-/// The Old Testament's English made literal, by verse. נֶפֶשׁ חַיָּה, a
-/// living soul, is what the man became (Genesis 2:7) and what every animal
-/// is (Genesis 1:20-30, 9:10-16): the ULT makes the one a "living being" and
-/// the others "living creatures", hiding that the Hebrew says the same of
-/// both. שָׂטָן has no article in 1 Chronicles 21:1, "an adversary", not
+/// The reviewed verses supply נֶפֶשׁ חַיָּה for people and animals alike.
+/// שָׂטָן has no article in 1 Chronicles 21:1, "an adversary", not
 /// "the adversary"; and the שְׂעִירִם of Leviticus 17:7 are goats, as the
 /// ULT has them in 2 Chronicles 11:15, not "goat demons". The rest set
 /// [`SHEOL`]'s grave where "the grave" will not do.
 #[rustfmt::skip]
 const HEBREW: &[ByVerse] = &[
-    (1, 1, 20, &[("creature", 1, "soul")]),
-    (1, 1, 21, &[("creature", 1, "soul")]),
-    (1, 1, 24, &[("creature", 1, "soul")]),
-    (1, 1, 30, &[("has", 1, "has a"), ("breath", 1, "soul")]),
-    (1, 2, 7, &[("being", 1, "soul")]),
-    (1, 2, 19, &[("creature", 1, "soul")]),
-    (1, 9, 10, &[("creature", 1, "soul")]),
-    (1, 9, 12, &[("creature", 1, "soul")]),
-    (1, 9, 15, &[("creature", 1, "soul")]),
-    (1, 9, 16, &[("creature", 1, "soul")]),
-    (3, 11, 10, &[("life", 1, "soul")]),
-    (3, 11, 46, &[("life", 1, "soul")]),
-    (14, 47, 9, &[("creature", 1, "soul")]),
     (38, 21, 1, &[("the adversary", 1, "an adversary")]),
     (3, 17, 7, &[("goat demons", 1, "goats")]),
     (5, 32, 22, &[("Sheol", 1, "grave")]),
