@@ -329,7 +329,7 @@ Scripture:
 A source in `sources.json`:
 
 ```json
-{ "source": "lane", "locator": "Book I, p. 2826, art. نفس", "note": "breath; soul; self" }
+{ "source": "lane", "locator": "Book I, p. 2826, art. نفس", "note": "breath; self" }
 ```
 
 - `locator`: where in the work: entry, page, column, line or text number.
