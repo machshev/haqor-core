@@ -1,0 +1,166 @@
+{
+  "id": "byr",
+  "created": "2026-12-13",
+  "root": "ביר",
+  "status": "draft",
+  "updated": "2026-12-13",
+  "tags": [
+    "fortresses"
+  ],
+  "gloss": "citadel, fortress, palace",
+  "summary": "בִּירָה is a fortified place, especially a royal citadel such as Susa (Est 1:2). David also calls the temple a palace for Yahweh (1Ch 29:1, 19). The Hebrew and Aramaic forms probably derive from Akkadian birtu “fort”.",
+  "words": [
+    {
+      "word_id": 4,
+      "lemma": "בִּירָה",
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "citadel, palace",
+      "summary": "Hebrew בִּירָה denotes the royal citadel at Susa, the fortress by the temple in Jerusalem and the temple itself as Yahweh’s palace. In Ezra 6:2 the Aramaic emphatic form בִּירְתָא denotes the citadel at Achmetha.",
+      "bdb": [
+        "b.bo.al",
+        "xb.af.ad"
+      ],
+      "cognate_ids": [
+        "akk-birtu"
+      ],
+      "senses": [
+        {
+          "id": "birah-citadel",
+          "gloss": "royal citadel",
+          "definition": "The fortified royal quarter of a city, as Susa the citadel, where the king held court.",
+          "evidence": [
+            {
+              "ref": "Est.1.2",
+              "role": "defining",
+              "note": "Ahasuerus sat on his royal throne “in Susa the citadel”."
+            },
+            {
+              "ref": "Neh.1.1",
+              "role": "defining"
+            },
+            {
+              "ref": "Dan.8.2"
+            },
+            {
+              "ref": "Est.2.5"
+            },
+            {
+              "ref": "Est.9.6"
+            }
+          ]
+        },
+        {
+          "id": "the-fortress-of-the",
+          "gloss": "the fortress of the temple",
+          "definition": "The fortress belonging to the house of God in Jerusalem, with its gates and its commander.",
+          "evidence": [
+            {
+              "ref": "Neh.2.8",
+              "role": "defining",
+              "note": "Timber “for the gates of the citadel which belongs to the house”."
+            },
+            {
+              "ref": "Neh.7.2",
+              "note": "Hananiah, ruler of the citadel."
+            }
+          ]
+        },
+        {
+          "id": "the-temple-as-yahweh",
+          "gloss": "the temple as Yahweh’s palace",
+          "definition": "The temple Solomon is to build, called a palace because it is the house of the king, Yahweh.",
+          "evidence": [
+            {
+              "ref": "1Ch.29.1",
+              "role": "defining",
+              "note": "“The work is great, for the palace is not for man but for Yahweh God.”"
+            },
+            {
+              "ref": "1Ch.29.19"
+            }
+          ]
+        },
+        {
+          "id": "citadel",
+          "gloss": "citadel",
+          "definition": "A royal fortress where records were kept.",
+          "evidence": [
+            {
+              "ref": "Ezr.6.2",
+              "role": "defining",
+              "note": "Cyrus’s decree was found in a scroll “at Achmetha, in the citadel in the province of Media”."
+            }
+          ]
+        }
+      ],
+      "greek": [
+        {
+          "lemma": "πόλις",
+          "gloss": "city",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Est.1.2, בִּירָה → πόλει; πόλις renders בִּירָה ×8 (MACULA alignment)"
+            }
+          ]
+        }
+      ],
+      "lang": [
+        "he",
+        "arc"
+      ]
+    },
+    {
+      "word_id": 5,
+      "lemma": "בִּירָנִית",
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "fortress",
+      "summary": "A derivative of בִּירָה, used in the plural for the fortresses built by Jehoshaphat and Jotham.",
+      "bdb": [
+        "b.bo.am"
+      ],
+      "cognate_ids": [
+        "akk-birtu"
+      ],
+      "senses": [
+        {
+          "id": "fortress",
+          "gloss": "fortress",
+          "definition": "A fortified place built to hold a land.",
+          "evidence": [
+            {
+              "ref": "2Ch.17.12",
+              "role": "defining",
+              "note": "Jehoshaphat built in Judah fortresses and store cities."
+            },
+            {
+              "ref": "2Ch.27.4",
+              "role": "defining",
+              "note": "Jotham built fortresses and towers in the wooded areas."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cognates": [
+    {
+      "id": "akk-birtu",
+      "lang": "akk",
+      "form": "birtu",
+      "translit": "birtu",
+      "gloss": "fort, fortress",
+      "relation": "loan",
+      "note": "Akkadian birtu “fort, fortifications” is a probable source of Aramaic בִּירְתָא and, perhaps through Aramaic, Hebrew בִּירָה.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000007800, birtu [fort] N"
+        }
+      ]
+    }
+  ],
+  "note": "ביר groups the loanword and its derivative by spelling. Its use here does not imply a Hebrew verbal root."
+}
