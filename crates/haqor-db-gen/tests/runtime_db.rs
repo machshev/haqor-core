@@ -187,9 +187,11 @@ fn stored_renderings_match_live_resolution() {
     // override) knows, the generator stores the rendering most of the surface's
     // own tokens got instead — so a differing default must be one of those,
     // with a known root, standing in for an unknown or missing one.
+    // Surface defaults are chosen before the dictionary pass adds Haqor-only
+    // roots to rt.entry_root. Check the lexicon available at resolution time.
     let known = |root: &str| -> bool {
         db.query_row(
-            "SELECT EXISTS(SELECT 1 FROM rt.entry_root WHERE root = ?1) \
+            "SELECT EXISTS(SELECT 1 FROM lexdb.entry_root WHERE root = ?1) \
                  OR EXISTS(SELECT 1 FROM lexdb.lexicon_overrides WHERE root = ?1)",
             [root],
             |row| row.get(0),
