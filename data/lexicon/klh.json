@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "כלה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-14",
   "tags": [
     "completion",
     "end",
@@ -16,7 +16,7 @@
     "judgment"
   ],
   "gloss": "be finished, come to an end; finish, make an end of; vessel; kidneys",
-  "summary": "The verb is to come to the end of something: a work finished (Gen 2:1–2; Exo 39:32), a store spent (Gen 21:15), eyes and self spent with longing (Psa 84:3; 119:81–82), people consumed (Psa 90:7); in the piel, to finish a thing or to make an end of people (Exo 32:10). The noun כָּלָה is that end in full, the “full end” Yahweh makes of the nations but not of Jacob (Jer 30:11), the end decreed (Isa 10:23; Dan 9:27); תַּכְלִית is an end or limit, כִּלָּיוֹן a failing or annihilation. Two common nouns stand beside these whose tie to “finish” is not shown: כְּלִי, any made thing — vessel, implement, weapon, instrument, jewel — and כִּלְיָה, the kidneys, with the heart the hidden self that Yahweh tries (Jer 17:10). Ugaritic and Phoenician-Punic kly (finish, annihilate) and Aramaic כְּלֵי (be finished) share the verb’s sense; the kidney word, which the Peshitta has as כּוּלִיתָא (Rev 2:23), has its own cognates across Semitic, all meaning only “kidney”.",
+  "summary": "The verb is to come to the end of something: a work finished (Gen 2:1–2; Exo 39:32), a store spent (Gen 21:15), eyes and self spent with longing (Psa 84:3; 119:81–82), people consumed (Psa 90:7); in the piel, to finish a thing or to make an end of people (Exo 32:10). The noun כָּלָה is that end in full, the “full end” Yahweh makes of the nations but not of Jacob (Jer 30:11), the end decreed (Isa 10:23; Dan 9:27); תַּכְלִית is an end or limit, כִּלָּיוֹן a failing or annihilation. Two common nouns stand beside these whose tie to “finish” is not shown: כְּלִי, any made thing — vessel, implement, weapon, instrument, jewel — and כִּלְיָה, the kidneys, with the heart the hidden self that Yahweh tries (Jer 17:10). Ugaritic and Phoenician-Punic kly (finish, annihilate), Aramaic כְּלֵי (be finished) and Mandaic KLA (come to an end, put an end to) share the verb’s sense. The kidney word, which the Peshitta has as כּוּלִיתָא (Rev 2:23), has its own cognates in every branch of Semitic (Akkadian, Ugaritic, Aramaic, Arabic, Ge’ez), all “kidney” and none tied to a verb; Egyptian borrowed it.",
   "words": [
     {
       "word_id": 0,
@@ -451,7 +451,9 @@
       "cognate_ids": [
         "uga-kly",
         "phn-kly",
-        "arc-keley"
+        "arc-keley",
+        "mand-kla",
+        "ar-kalaa"
       ],
       "summary": "Qal: of something reaching its end — a span of time or a work completed, a store used up, eyes, self or flesh spent with longing or grief, people consumed; and of evil “determined”, settled to its end. Piel: to finish doing a thing (the usual “when he had finished speaking”), to complete a work or a span of days, to carry wrath or a word through to its end, and to make an end of people: consume, destroy. Pual, twice: be finished.",
       "stems": [
@@ -1258,7 +1260,8 @@
       ],
       "cognate_ids": [
         "arc-kelaah",
-        "phn-kly"
+        "phn-kly",
+        "mand-kla"
       ],
       "summary": "The end made in full: almost always Yahweh’s, in the phrase עָשָׂה כָלָה “make a full end”, which he will do to the nations among whom Israel is scattered but never to Israel itself (Jer 30:11; 46:28). Paired with נֶחֱרָצָה, it is the end decreed (Isa 10:23; 28:22; Dan 9:27). A few times it stands as an adverb, “altogether”.",
       "senses": [
@@ -1468,7 +1471,12 @@
       "cognate_ids": [
         "akk-kalitu",
         "uga-klyt",
-        "arc-kolya"
+        "arc-kolya",
+        "ar-kulya",
+        "gez-kwelit",
+        "mand-kulaia",
+        "soq-keloih",
+        "egy-grtj"
       ],
       "summary": "Always plural: the kidneys of a sacrificed animal, burnt with their fat on the altar; and a man’s kidneys as his hidden self, set beside the heart, which Yahweh tests and the risen Christ claims to search (Rev 2:23). Its cognates (Akkadian kalītu, Ugaritic klyt, Aramaic כּוֹלְיָא) all mean kidney; how it belongs to the root of “finish” is not shown, and it may be a word of its own that only shares the letters.",
       "senses": [
@@ -1649,7 +1657,12 @@
       "cognate_ids": [
         "akk-kalitu",
         "uga-klyt",
-        "arc-kolya"
+        "arc-kolya",
+        "ar-kulya",
+        "gez-kwelit",
+        "mand-kulaia",
+        "soq-keloih",
+        "egy-grtj"
       ],
       "senses": [
         {
@@ -1930,6 +1943,10 @@
           "source": "segert-1984",
           "locator": "p. 98, §64.73",
           "note": "\"yn ... d nkly b dbḥ 4.213:24 “wine ... which was used up at the sacrifice”\"."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "kly[finish]V x000000690"
         }
       ],
       "note": "Ugaritic has the Hebrew senses in the same stems: the simple and passive of a supply used up (Gen 21:15), the doubled stem of finishing off an enemy (Exo 32:10)."
@@ -2001,6 +2018,38 @@
       "note": "Aramaic, in a phrase like Hebrew עָשָׂה כָלָה “make a full end”."
     },
     {
+      "id": "mand-kla",
+      "lang": "arc",
+      "form": "ࡊࡋࡀ",
+      "translit": "KLA II",
+      "gloss": "be complete, come to an end; complete, put an end to; (ethpeel) vanish",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, KLA II, KLL I (read from the page image)",
+          "note": "\"to (be) complete, achieve, accomplish, end; measure\": nikilinun lalam almia “they put an end to them for ever” DC 43 J 209; kalin ʿl dbar ʿšiul “they end at the wilderness of Sheol” Gs 17:24; ethpeel mitkil ubaṭlia “they vanish” Gs 44:10."
+        }
+      ],
+      "note": "Mandaic, an eastern Aramaic beside the Babylonian of the Talmud, with both sides of the Hebrew verb: coming to an end, and making an end of people for ever (Exo 32:10). The dictionary keeps it apart from KLA I “hold back, restrain”, which answers Hebrew כלא, and gives the same verb a sense “measure”, with a pointer to KUL “measure, hold, contain”."
+    },
+    {
+      "id": "ar-kalaa",
+      "lang": "ar",
+      "form": "كَلَأَ",
+      "translit": "kalaʾa",
+      "gloss": "(of a life) come to its end; (of a debt) be put off; (form IV) bring one’s life to its close",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2623, root كلأ, كَلَأَهُ (n37122); p. 2624, أَكْلَاَ, كَالِئٌ (n37132), أَكْلَأُ (n37133)",
+          "note": "كَلَأَ عُمْرُهُ \"His life came to an end: (K:) or was long, and was delayed. (A.)\"; اكلأ عُمُرَهُ \"He brought his life to its close. (K.)\"; أَكْلَأَ العُمُرِ \"the extreme, or most distant, period of life\"; كَلَأَ الدَّيْنُ \"The debt, or its payment, was put off\". \"The verb is also used without hemzeh, thus; كَلَاتُ … and كَلَيْتُ … in the dial. of Kureysh\"."
+        }
+      ],
+      "note": "Arabic has no verb kly “finish”. The nearest is this use of kalaʾa, whose common sense is to guard or keep (the root that answers Hebrew כלא): a life reaching its far end. Lane’s two authorities differ on whether the life ended or was drawn out, and the debt put off shows the idea is of the last and latest, not of a thing used up. Quraysh said the verb with y for the hamza (kalaytu), the shape of the Hebrew root. Uncertain."
+    },
+    {
       "id": "akk-kalitu",
       "lang": "akk",
       "form": "kalītu",
@@ -2033,6 +2082,11 @@
           "source": "fisher-1969",
           "locator": "p. 237",
           "note": "Among the body-part terms Ugaritic shares with Ethiopic: “heart (lb), liver (kbd), kidneys (klyt)”."
+        },
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 335, klyt, KTU 1.82:3",
+          "note": "\"Ug. klyt [f.], “kidneys” (KTU 1.82:3)\"."
         }
       ]
     },
@@ -2056,6 +2110,107 @@
           "note": "Syriac kulitā; the Peshitta’s word in Rev 2:23."
         }
       ]
+    },
+    {
+      "id": "ar-kulya",
+      "lang": "ar",
+      "form": "كُلْيَة",
+      "translit": "kulya, kulwa; pl. kulā",
+      "gloss": "kidney",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 136, root ايد, أَيِّدٌ (n1585); p. 716, root خرب, خُرْبَةٌ (n10243); p. 3003, root كلو, الكُلْيَتَانِ (n43108)",
+          "note": "Lane has no article of its own for the word (the late volumes), but uses it: رَمَى فَأَصَابَ الكُلَى \"he shoots, and hits the kidneys\"; the water-bag’s \"two kidney-shaped pieces of leather (كُلْيَتَانِ)\"; الكُلْيَتَانِ \"A name of two stars on the ear of Taurus\"."
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic كلية (kulya), etymology 2; كلوة (kulwa)",
+          "url": "https://en.wiktionary.org/wiki/%D9%83%D9%84%D9%8A%D8%A9",
+          "note": "\"kidney\"; كلوة \"alternative form of كُلْيَة\"."
+        }
+      ],
+      "note": "In the old poetry the kidneys are where the spear or arrow is aimed (Lam 3:13; Job 16:13)."
+    },
+    {
+      "id": "gez-kwelit",
+      "lang": "gez",
+      "form": "ኵሊት",
+      "translit": "kʷəlit, pl. kʷəlyāt",
+      "gloss": "kidney",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 822–823, ኵሊት",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La39f14fae9864966be24575b37b3578d",
+          "note": "\"subst. m. et fem., Pl. ኵልያት et ኵለያት … ren\", Exo 29:13; Lev 3:4; \"renibus attribuuntur varii animi motus et affectus\": ዘይፈትን፡ ልበ፡ ወኵልያተ Jer 11:20."
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 109, kly klyt (read from the page image)",
+          "note": "Beside Ugaritic klyt: Ge’ez ኵሊት kʷəlit, Tigrinya the same or kulit, kʷälalit, Amharic ኩላሊት kulalit, “kidneys”."
+        }
+      ],
+      "note": "The Ge’ez examples of the kidneys as the seat of feeling are from the Ge’ez Bible, so they show how the translators took the Hebrew, not a native idiom."
+    },
+    {
+      "id": "mand-kulaia",
+      "lang": "arc",
+      "form": "ࡊࡅࡋࡀࡉࡀ",
+      "translit": "kulai(a), pl. kuliata",
+      "gloss": "kidney",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 207, kulai(a) (read from the page image)",
+          "note": "\"kidney\": kulai d-arnab “the kidney of a hare” AM 131; kab(a)dh ukuliath “his liver and his kidneys” Gy 143:22."
+        }
+      ]
+    },
+    {
+      "id": "soq-keloih",
+      "lang": "sem",
+      "form": "keloih",
+      "translit": "keloih",
+      "gloss": "Soqotri intestines",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "blazek-2020-anatomy",
+          "locator": "pp. 31–32, s.v. ʾankwilʾa ‘kidney’, comparative Semitic forms",
+          "note": "\"Akk kalītu, Ug klyt, Hb kilyā, Aram-Syr kulyā, Ar kulya id., Soqotri keloih „intestines“, Gz, Ty kwəlit, Argobba kullay etc. „kidney“\"."
+        }
+      ],
+      "note": "The one cognate that is not “kidney”: in Soqotri, of the Modern South Arabian languages, the word is the inward parts at large. Cited from a comparative list, not from a Soqotri dictionary."
+    },
+    {
+      "id": "egy-grtj",
+      "lang": "egy",
+      "form": "gr.tj",
+      "translit": "gr.tj",
+      "gloss": "kidneys",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla168180, gr.tj, “Nieren” (Meeks, AL 77.4681; Hoch, Sem. Words, no. 520)"
+        },
+        {
+          "source": "coptic-lexicon",
+          "locator": "C7680, ϭⲗⲱⲧ, senses CS8531–CS8533 (CD 813a)",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C7680",
+          "note": "\"kidney\"; \"internal organ, entrails\"; \"loins\"."
+        },
+        {
+          "source": "blazek-2020-anatomy",
+          "locator": "p. 32, s.v. ʾankwilʾa ‘kidney’",
+          "note": "\"Copt Glwt „rein; lombes, entrailles“ < WSe, cf. Hb kilyā, pl. kelāyōt\"."
+        }
+      ],
+      "note": "The Semitic word borrowed into Egyptian, where the native word for kidney is gg.t. It lives on as Coptic ϭⲗⲱⲧ, whose senses “inward parts” and “loins” are those of the Hebrew plural."
     }
   ],
   "doctrine": [
@@ -2180,5 +2335,5 @@
       ]
     }
   ],
-  "note": "Drafted for Lev 23:22 (לֹא תְכַלֶּה פְּאַת שָׂדְךָ). BDB keys not claimed: k.bk.af כִּלְיוֹן (Naomi’s son Kilion, Rut 1:2) and k.bk.ad כְּלוּהוּ/כלוהי (Ezr 10:35) are people, left for name entries; a.dc.ad וְאֻכָל (Pro 30:1), which BDB would repoint וָאֵכֶל “and I am spent” from this verb, is left as the text points it, a name; the zero-token cross-reference keys k.bl.aa, k.bm.ae, k.bm.af, m.bx.ac and w.ap.ad were not claimed. The verb tokens BDB files here at Gen 23:6 and 1Sa 6:10 are of כלא (restrain), not this root. כְּלִי and כִּלְיָה stand without any cognate that shares “finish”: no Semitic cognate of כְּלִי was found in the vendored dictionaries (Phoenician and Aramaic use other words for “vessel”), and the kidney word’s cognates (Akkadian, Ugaritic, Aramaic, Syriac; Arabic kulya and Ge’ez kʷəlit were not checked in their own dictionaries) all mean only kidney. Both may be separate roots sharing the letters; kept here as the rule asks. Arabic has no verb kly ‘finish’ (Lane’s كلو is thin, the late volumes); Ge’ez not checked (Dillmann, Leslau). Akkadian kalû ‘hold back’ answers כלא, and kalû/kullatu ‘all’ answer כלל: not cited here. כַּלָּה “bride” (Isa 61:10, beside this entry’s כֵלִים) is not of this root but of כלל, in kll.json. Doctrine ‘decreed-end’ states the AD 70 reading of Dan 9:27 for the user’s review; ‘creation’ states the six-day reading. מִכְלָה’s sense rests on 2Ch 4:21 alone. The OCR of Fisher's Ethiopic beside Ugaritic klyt is unreadable; check the page image."
+  "note": "Drafted for Lev 23:22 (לֹא תְכַלֶּה פְּאַת שָׂדְךָ). BDB keys not claimed: k.bk.af כִּלְיוֹן (Naomi’s son Kilion, Rut 1:2) and k.bk.ad כְּלוּהוּ/כלוהי (Ezr 10:35) are people, left for name entries; a.dc.ad וְאֻכָל (Pro 30:1), which BDB would repoint וָאֵכֶל “and I am spent” from this verb, is left as the text points it, a name; the zero-token cross-reference keys k.bl.aa, k.bm.ae, k.bm.af, m.bx.ac and w.ap.ad were not claimed. The verb tokens BDB files here at Gen 23:6 and 1Sa 6:10 are of כלא (restrain), not this root. כְּלִי and כִּלְיָה stand without any cognate that shares “finish”: no Semitic cognate of כְּלִי was found in the vendored dictionaries (Phoenician and Aramaic use other words for “vessel”), and the kidney word’s cognates (Akkadian, Ugaritic, Aramaic, Syriac, Mandaic, Arabic, Ge’ez) all mean only kidney, save Soqotri keloih “intestines”, cited from Blažek’s list and not from a Soqotri dictionary. Drower and Macuch pass on Haupt’s guess that the kidney is “something enclosed” (from כלא); no text supports it. Both may be separate roots sharing the letters; kept here as the rule asks. Arabic has no verb kly ‘finish’ (Lane’s كلو is thin, the late volumes; Wiktionary’s Arabic has none either); the nearest is kalaʾa of a life reaching its end, recorded as possible. Ge’ez has no such verb: Dillmann’s ከለየ is an unused root he sets with كال ‘measure’, and ከልአ/ከልዐ is ‘take off (clothes)’. Syriac ܟܠܐ is only ‘withhold, hinder’ (כלא). Sabaic not checked: Biella’s OCR is unreadable at KLʾ. On כְּלִי, searched again 2026-12-14 (Wiktionary, Oracc Akkadian and Ugaritic, Krahmalkov, Drower and Macuch, the Aramaic word list): still no cognate. Mandaic KLA II joins ‘complete’ and ‘measure’ and points to KUL ‘measure, hold, contain’, which is the one lead for the view that כְּלִי is a container, of כול. Akkadian kalû ‘hold back’ answers כלא, and kalû/kullatu ‘all’ answer כלל: not cited here. כַּלָּה “bride” (Isa 61:10, beside this entry’s כֵלִים) is not of this root but of כלל, in kll.json. Doctrine ‘decreed-end’ states the AD 70 reading of Dan 9:27 for the user’s review; ‘creation’ states the six-day reading. מִכְלָה’s sense rests on 2Ch 4:21 alone."
 }
