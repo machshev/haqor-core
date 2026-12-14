@@ -3,7 +3,7 @@
   "root": "כול",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-14",
   "tags": [
     "measure",
     "containing",
@@ -13,7 +13,7 @@
     "temple"
   ],
   "gloss": "hold, contain; sustain, provide for; bear, endure",
-  "summary": "To hold what is put in: a measure holds the dust of the earth, a basin holds two thousand baths, a cistern holds water or cannot, and the heavens cannot hold God. The hiphil is to contain and to hold in, and so to bear or endure (“the nations cannot endure his indignation”); the pilpel כִּלְכֵּל is to hold up and keep a man, to sustain him with bread and water, as Joseph sustained his father's house and Yahweh sustained Israel forty years in the wilderness, and also to contain and to bear (“who can endure the day of his coming?”). Arabic kāla and Aramaic כּוּל “measure”, and Akkadian kullu “hold, contain, maintain, provide”, show the same two sides: holding a measure, and holding up and providing. The Peshitta keeps the measuring side: its verb כִּיל and nouns כְּיָלְתָּא and כַּילָא are the measure one deals with and the spirit given “not by measure”; its word for Noah's ark is listed here, but its tie to the root is not clear.",
+  "summary": "To hold what is put in: a measure holds the dust of the earth, a basin holds two thousand baths, a cistern holds water or cannot, and the heavens cannot hold God. The hiphil is to contain and to hold in, and so to bear or endure (“the nations cannot endure his indignation”); the pilpel כִּלְכֵּל is to hold up and keep a man, to sustain him with bread and water, as Joseph sustained his father's house and Yahweh sustained Israel forty years in the wilderness, and also to contain and to bear (“who can endure the day of his coming?”). Arabic kāla and Aramaic כּוּל “measure”, and Akkadian kullu “hold, contain, maintain, provide”, show the same two sides: holding a measure, and holding up and providing. Mandaic KUL has both in the one verb: measure, hold, contain. The Peshitta keeps the measuring side: its verb כִּיל and nouns כְּיָלְתָּא and כַּילָא are the measure one deals with and the spirit given “not by measure”; its word for Noah's ark is listed here, but its tie to the root is not clear.",
   "words": [
     {
       "word_id": 0,
@@ -24,7 +24,8 @@
         "k.au.aa"
       ],
       "cognate_ids": [
-        "akk-kullu"
+        "akk-kullu",
+        "mand-kul"
       ],
       "summary": "About thirty-six times: one qal, eleven hiphil, and the reduplicated pilpel כִּלְכֵּל with its passive polpal. The core is holding: a vessel holds its measure, a man is held up with food, a heart holds in a word or wrath until it cannot, and a man holds out under what comes on him.",
       "stems": [
@@ -33,7 +34,13 @@
           "gloss": "hold (in a measure), measure out",
           "cognate_ids": [
             "ar-kala",
-            "arc-kul"
+            "arc-kul",
+            "mand-kul",
+            "arc-mekilta",
+            "sem-sureth-kael",
+            "sab-kyl",
+            "mt-kejl",
+            "gez-maklit"
           ],
           "senses": [
             {
@@ -126,6 +133,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-kul",
+            "gez-akala"
           ]
         },
         {
@@ -422,7 +433,11 @@
       "gloss": "measure; be measured",
       "cognate_ids": [
         "ar-kala",
-        "arc-kul"
+        "arc-kul",
+        "mand-kul",
+        "sem-sureth-kael",
+        "sab-kyl",
+        "mt-kejl"
       ],
       "summary": "The Peshitta's verb of the root, in the saying “with the measure you measure it will be measured to you”: the measuring of the Hebrew qal (Isa 40:12), in the hollow root's y spelling as in the Hebrew hiphil הֵכִיל.",
       "stems": [
@@ -490,7 +505,13 @@
       "gloss": "measure",
       "cognate_ids": [
         "ar-kala",
-        "arc-kul"
+        "arc-kul",
+        "mand-kul",
+        "arc-mekilta",
+        "sem-sureth-kael",
+        "sab-kyl",
+        "mt-kejl",
+        "gez-maklit"
       ],
       "senses": [
         {
@@ -527,7 +548,13 @@
       "gloss": "measure",
       "cognate_ids": [
         "ar-kala",
-        "arc-kul"
+        "arc-kul",
+        "mand-kul",
+        "arc-mekilta",
+        "sem-sureth-kael",
+        "sab-kyl",
+        "mt-kejl",
+        "gez-maklit"
       ],
       "senses": [
         {
@@ -629,6 +656,149 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. כּוּל II, כִּיל (ch.) (K00260), citing Targ. O. Ex. XVI, 18; Targ. Ruth III, 15; Targ. Is. XXVII, 8; Men. 53b “when he measures”; Ithpe. “to be measured”, Targ. Is. XL, 12"
+        },
+        {
+          "source": "cal",
+          "locator": "kwl vb., G (JLAtg, Gal, Sam, JBA, Man), C (JLAtg, JPAEpig, PTA, CPA, Syr), Ct “to be measured” (CPA, Syr)",
+          "note": "“to measure” in every later dialect, western and eastern; no Old or Imperial Aramaic attestation is listed."
+        },
+        {
+          "source": "ids-aramaic",
+          "locator": "215-12-540-1 (measure)",
+          "note": "kāl, of measuring volume."
+        }
+      ]
+    },
+    {
+      "id": "mand-kul",
+      "lang": "arc",
+      "form": "ࡊࡅࡋ",
+      "translit": "KUL, KIL",
+      "gloss": "measure, hold, contain, compute; (aphel) hold an office for a time",
+      "relation": "cognate",
+      "note": "Mandaic, an eastern Aramaic. The dictionary gives the one verb the two sides of the Hebrew, measuring and holding, and sets it beside Hebrew כול, the Syriac aphel, Arabic kāla and Akkadian kullu. Every text it quotes is of measuring: the living waters, an oblation, “beyond measure”. The holding side shows in the aphel, of holding an office, which CAL compares with Akkadian kullu.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 206, KUL, KIL (read from the page image)",
+          "note": "\"to measure, hold, contain, compute\": kma ʿkalmia hiia Jb 204:1 “how long shall I measure the living waters?”; kaiil zidqa “he measures the oblation”; mikal Gs 118:24 “without measure, beyond measure”. Derivatives kila, kilaia 1, kilta 2."
+        },
+        {
+          "source": "cal",
+          "locator": "kwl vb., G “to measure” (Man.), C sense 2 (Man.), HG 2612",
+          "note": "C sense 2 “to hold office for a period of time”, Mandaic only, with a comparison to Akkadian kullu (CAD K, p. 513a)."
+        }
+      ]
+    },
+    {
+      "id": "arc-mekilta",
+      "lang": "arc",
+      "form": "מְכִילְתָּא، כְּיָלְתָּא",
+      "translit": "mekīltā, kyāltā",
+      "gloss": "a measure; a dry measure of three seahs, the ephah; the omer",
+      "relation": "cognate",
+      "note": "The Aramaic nouns of the verb, in every dialect from Qumran on. The Targums use מְכִילְתָּא for the ephah (Zec 5:10) and for the “large and small measure” of Deu 25:14; כְּיָלְתָּא is the Peshitta's noun and also the omer of Exo 16:33 in Christian Palestinian Aramaic.",
+      "evidence": [
+        {
+          "source": "cal",
+          "locator": "mkylh, mkyltˀ n.f., sense 1 (Qumran, JLAtg, PTA, CPA, Sam, LJLA), citing TgJ Zec 5:10, TN Deut 25:14",
+          "note": "“measure”; “a specific dry measure equivalent to 3 seahs (i.e. BH אֵיפָה)”."
+        },
+        {
+          "source": "cal",
+          "locator": "kylh, kyltˀ n.f., sense 1 (CPA, Syr, JBA, Man), citing BT BM 40a, CPA Ex 16:33",
+          "note": "“measure”; “a specific measure: omer”."
+        }
+      ]
+    },
+    {
+      "id": "sem-sureth-kael",
+      "lang": "sem",
+      "form": "ܟܵܐܸܠ",
+      "translit": "kāʾil",
+      "gloss": "Sureth measure; fill to the brim",
+      "relation": "cognate",
+      "note": "The verb lives on in modern eastern Aramaic. Its second sense, filling a vessel to the brim, is measuring by what the vessel holds.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 5621, ܟܵܐܸܠ, Eastern Syriac",
+          "note": "“1) to measure ; 2) to fill to the brim”"
+        },
+        {
+          "source": "sureth-dictionary",
+          "locator": "entry 23026, ܐܲܟܝܼܠ, Classical Syriac",
+          "note": "“to measure”"
+        }
+      ]
+    },
+    {
+      "id": "sab-kyl",
+      "lang": "sem",
+      "form": "𐩫𐩡𐩩",
+      "translit": "klt (root kyl)",
+      "gloss": "Sabaic measurement, area (?)",
+      "relation": "possible",
+      "note": "Sabaic, once or twice and of land, not of a vessel: the measure a palm grove is to have. The dictionary queries its own gloss and sets the word beside Arabic kāla and Mehri kiyôl “measure”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 245, KYL (noun kltn), C570/1 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“MEASUREMENT, AREA (?) [Cf Ar kāla (y), Mh kiyôl ‘measure.’]”; C570/1 “let the palmgrove have this measurement”."
+        }
+      ]
+    },
+    {
+      "id": "mt-kejl",
+      "lang": "sem",
+      "form": "kejjel, kejl",
+      "translit": "kejjel, kejl",
+      "gloss": "Maltese measure, weigh, estimate; a measure",
+      "relation": "cognate",
+      "note": "Maltese has the Arabic root whole: the verb, the noun kejl, kejla “a measuring instrument, a quantity” and kejjiel “one who measures”.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "Maltese lexemes 5200a366e36f237975000f43 (kejjel), 561216b993f9884b20a9ae85 (kejl), 561216e693f9884b20a9ae89 (kejla), 5612171293f9884b20a9ae8f (kejjiel)",
+          "note": "Root k-j-l: “to measure, to weigh, to estimate”; “a measure, a scale”."
+        }
+      ]
+    },
+    {
+      "id": "gez-maklit",
+      "lang": "gez",
+      "form": "መክሊት",
+      "translit": "maklit",
+      "gloss": "talent (of silver), a weight",
+      "relation": "possible",
+      "note": "Ge'ez has no verb of the root in use: kalaya “measure” stands in the dictionaries but is taken as made up from this noun. The noun is a fixed weight, not a measure of capacity, and its tie to Arabic kāla is the dictionary's proposal. The same article gives Jibbali micol “measure” as kin and Tigre käyyälä “measure” as a loan from Arabic.",
+      "evidence": [
+        {
+          "source": "leslau-1987",
+          "locator": "p. 339, maklit I",
+          "note": "“talent (of silver)”; “related to Ar. kāla (kyl) ‘measure’ (v), Sh. micol ‘measure’ (n)”; “Te. käyyälä ‘measure’ is an Arabic loanword”."
+        },
+        {
+          "source": "leslau-1987",
+          "locator": "p. 284, kalaya",
+          "note": "“‘measure’; seems to be a reconstructed form from maklit ‘talent (weight)’”, with Dillmann's comparison to Arabic kāla, Aramaic and Hebrew kwl."
+        }
+      ]
+    },
+    {
+      "id": "gez-akala",
+      "lang": "gez",
+      "form": "አከለ",
+      "translit": "ʾakala",
+      "gloss": "be equal, suffice, be enough, amount to; (causative) have enough, make full, fill",
+      "relation": "possible",
+      "note": "Ge'ez, with kin in Tigrinya, Tigre and Amharic. The root is written with ʾ, not as a hollow root, so the link is uncertain. Its sense is near the Hebrew hiphil and pilpel: a thing is enough when it holds out, and a man is sustained when he has enough. Dillmann tied its noun māʾəkal “middle, midst” to הֵכִיל “contain”, and Leslau repeats the comparison without deciding it.",
+      "evidence": [
+        {
+          "source": "leslau-1987",
+          "locator": "p. 15, ʾakala",
+          "note": "“be equal, suffice, be enough, be approximately, be about, amount to, have enough”; “SEMITIC: Dillmann 782 considers it to be related to Heb. kwl, (hifʿil) hekil ‘contain’; cp. also Ar. kāla (kyl) ‘measure’, Aram. kāl (kwl), Akk. kullu ‘hold, contain’.”"
         }
       ]
     }
@@ -742,5 +912,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key כול (BDB k.au.aa). The verb's tokens: qal 1 (Isa 40:12), hiphil 11, pilpel 23, piel 1 (1Ki 18:4, the same reduplicated form as the pilpel, filed under it here), polpal 1 (1Ki 20:27, recorded as the schema's pilpal). The brief's 629 tokens with no stem are the quantifier כֹּל, which belongs to kalal (k.bn.ab, with the Aramaic xk.ad.ab) and stays there; they are counted under k.au.aa by spelling, so this word's use count in lexicon-support is inflated by them. Ezk 21:33 לְהָכִיל (of the sword) is analysed by the corpus as אכל and left out; Ezk 23:32, also listed under a.dc.aa, is kept here as “contain”. Calcol (k.au.ab) is in names/calcol.json. k.bm.ag (כִּלְכֵּל, a zero-token cross-reference) is left unassigned. Peshitta: the verb כִּיל (aphel, ethpeel) and the nouns כְּיָלְתָּא and כַּילָא “measure” are added as syc words (SEDRA root כיל, lexemes 1511–1513; the aphel/ethpeel reading follows the vocalised forms in the database). The Peshitta's כֵּוֵילָא “ark” (Mat 24:38; Luk 17:27), which the brief lists under כול, is kept as a word (never drop a word) with its summary saying the tie is unclear: Wiktionary takes it from Greek χηλός “chest”, not from this root; to check in Payne Smith or Brockelmann, and if a loan, whether it belongs elsewhere. 2026-12-01 polish: Peshitta added to root summary; ark word given a summary; AD 70 date in day-of-his-coming doctrine replaced by what Mat 24 says (the verses do not give a date); Jhn 3:34 no longer ascribed to the Baptist (the speaker is disputed). Kalal's כְּלִי “vessel” is not claimed here (it is in kalah). Leads not followed: Ugaritic kl “contain, measure” (DULAT not vendored; not in Segert's glossary under kwl); Phoenician and Ge'ez; CAD for kâlu/kullu. Open questions: (1) whether the pilpel's “sustain” comes from holding up (Akkadian kullu “maintain, provide”) or from measuring out rations (Gen 47:12, “according to the little ones”); the entry takes the first and notes both; (2) whether הֵכִיל and כִּלְכֵּל share a root with כָּלָה and כָּלַל (all with כ־ל) is not argued. The doctrine statements, including the AD 70 reading of Mal 3:2 with Mat 24, are for review."
+  "note": "Drafted 2026-11-18. Root key כול (BDB k.au.aa). The verb's tokens: qal 1 (Isa 40:12), hiphil 11, pilpel 23, piel 1 (1Ki 18:4, the same reduplicated form as the pilpel, filed under it here), polpal 1 (1Ki 20:27, recorded as the schema's pilpal). The brief's 629 tokens with no stem are the quantifier כֹּל, which belongs to kalal (k.bn.ab, with the Aramaic xk.ad.ab) and stays there; they are counted under k.au.aa by spelling, so this word's use count in lexicon-support is inflated by them. Ezk 21:33 לְהָכִיל (of the sword) is analysed by the corpus as אכל and left out; Ezk 23:32, also listed under a.dc.aa, is kept here as “contain”. Calcol (k.au.ab) is in names/calcol.json. k.bm.ag (כִּלְכֵּל, a zero-token cross-reference) is left unassigned. Peshitta: the verb כִּיל (aphel, ethpeel) and the nouns כְּיָלְתָּא and כַּילָא “measure” are added as syc words (SEDRA root כיל, lexemes 1511–1513; the aphel/ethpeel reading follows the vocalised forms in the database). The Peshitta's כֵּוֵילָא “ark” (Mat 24:38; Luk 17:27), which the brief lists under כול, is kept as a word (never drop a word) with its summary saying the tie is unclear: Wiktionary takes it from Greek χηλός “chest”, not from this root; to check in Payne Smith or Brockelmann, and if a loan, whether it belongs elsewhere. 2026-12-01 polish: Peshitta added to root summary; ark word given a summary; AD 70 date in day-of-his-coming doctrine replaced by what Mat 24 says (the verses do not give a date); Jhn 3:34 no longer ascribed to the Baptist (the speaker is disputed). Kalal's כְּלִי “vessel” is not claimed here (it is in kalah). Cognates searched again 2026-12-14. Added: Mandaic KUL (Drower and Macuch p. 206, with CAL’s aphel “hold office”), the Aramaic nouns from Qumran on (CAL), Sureth, Maltese, and as possible Sabaic klt (Biella p. 245), Ge’ez maklit and Ge’ez ʾakala (Leslau pp. 339, 284, 15). Not found: Ugaritic kl “contain, measure”, which Klein states: the Oracc Ugarit glossary has only kl “totality” and klkl “anybody”, and Segert and Fisher have no such verb (DULAT not seen). Phoenician: nothing under KL, KWL or KYL in Krahmalkov. Old and Imperial Aramaic: CAL lists none. Arabic has no root kwl in Lane. SabaWeb did not answer. CAD for kâlu and kullu still not read. Open questions: (1) whether the pilpel's “sustain” comes from holding up (Akkadian kullu “maintain, provide”) or from measuring out rations (Gen 47:12, “according to the little ones”); the entry takes the first and notes both; (2) whether הֵכִיל and כִּלְכֵּל share a root with כָּלָה and כָּלַל (all with כ־ל) is not argued. The doctrine statements, including the AD 70 reading of Mal 3:2 with Mat 24, are for review."
 }
