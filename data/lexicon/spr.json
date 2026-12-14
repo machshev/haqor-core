@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ספר",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "tags": [
     "counting",
     "number",
@@ -14,8 +14,23 @@
     "feasts",
     "judgment"
   ],
-  "gloss": "count; recount, tell; writing, letter, book; scribe; number",
-  "summary": "The verb in the qal is to count, item by item: the stars, the days of cleansing, the fifty days from the עֹמֶר to the new grain offering (Gen 15:5; Lev 15:28; 23:15–16); in the piel it is to tell over, recount in order, above all Yahweh's works to the next generation (Psa 78:3–6). סֵפֶר is a writing: a letter, a deed or bill of divorce, a scroll or book, the book of the law, the book God keeps of the living, and the skill of writing itself (2Sa 11:14; Deu 24:1; 31:24–26; Exo 32:32–33; Isa 29:11–12). סֹפֵר is the one who counts and writes, the king's scribe, the muster officer, and Ezra the scribe of the law; מִסְפָּר is number, “without number” and “men of number”, few. The Aramaic of Ezra and Daniel and the Peshitta have the same nouns for book and scribe (סְפַר, סָפַר; סֶפְרָא, סָפְרָא), and Ugaritic and Phoenician use spr in the same senses, count, document, scribe and number.",
+  "gloss": "count; recount, tell; writing, letter, book; scribe; number; cut hair, shave; shore",
+  "summary": "The verb in the qal is to count, item by item: the stars, the days of cleansing, the fifty days from the עֹמֶר to the new grain offering (Gen 15:5; Lev 15:28; 23:15–16); in the piel it is to tell over, recount in order, above all Yahweh's works to the next generation (Psa 78:3–6). סֵפֶר is a writing: a letter, a deed or bill of divorce, a scroll or book, the book of the law, the book God keeps of the living, and the skill of writing itself (2Sa 11:14; Deu 24:1; 31:24–26; Exo 32:32–33; Isa 29:11–12). סֹפֵר is the one who counts and writes, the king's scribe, the muster officer, and Ezra the scribe of the law; מִסְפָּר is number, “without number” and “men of number”, few. The Aramaic of Ezra and Daniel and the Peshitta have the same nouns for book and scribe (סְפַר, סָפַר; סֶפְרָא, סָפְרָא), and Ugaritic and Phoenician use spr in the same senses, count, document, scribe and number. Two other Syriac words share the consonants ספר. One means to cut hair (Acts 18:18), the other the shore of a sea (Matt 13:2).",
+  "origins": [
+    {
+      "id": "count-write",
+      "gloss": "count, recount, write",
+      "note": "The muster officer both counts and keeps records (2Ki 25:19). Counting and writing are grouped here provisionally."
+    },
+    {
+      "id": "shave",
+      "gloss": "cut hair, shave"
+    },
+    {
+      "id": "shore",
+      "gloss": "shore, coast"
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -696,7 +711,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 1,
@@ -1316,7 +1332,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 2,
@@ -1586,15 +1603,16 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 3,
       "lemma": "ספר",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "shave",
-      "summary": "The Peshitta's verb “shave”, of Paul shaving his head at Cenchrea for a vow. It is spelled as this root, but its tie to “count, write” is not shown: no verse links the senses, and it may be another root that shares the spelling.",
+      "gloss": "cut hair, shave",
+      "summary": "Paul cuts the hair of his head in connection with a vow at Cenchrea. In 1 Corinthians 11:6 the same verb describes a woman having her hair cut.",
       "stems": [
         {
           "stem": "pael",
@@ -1612,8 +1630,27 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "ethpaal",
+          "gloss": "have one’s hair cut",
+          "senses": [
+            {
+              "id": "hair-cut",
+              "gloss": "have one’s hair cut",
+              "definition": "To have the hair of the head cut short.",
+              "evidence": [
+                {
+                  "ref": "1Co.11.6",
+                  "role": "defining",
+                  "note": "The verb occurs twice, first in the instruction to have her hair cut and then in the phrase about the disgrace of having it cut or shaved off."
+                }
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "origin": "shave"
     },
     {
       "word_id": 4,
@@ -1666,7 +1703,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 5,
@@ -1713,7 +1751,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 6,
@@ -1741,7 +1780,8 @@
       ],
       "bdb": [
         "o.ck.ab"
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 7,
@@ -1770,7 +1810,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 8,
@@ -1798,7 +1839,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 9,
@@ -1866,7 +1908,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 10,
@@ -1911,7 +1954,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "word_id": 11,
@@ -2183,7 +2227,40 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "count-write"
+    },
+    {
+      "word_id": 12,
+      "lemma": "סְפָרָא",
+      "lang": "syc",
+      "pos": "noun",
+      "gender": "m",
+      "gloss": "shore, coast",
+      "summary": "The land along the edge of the water, from the beach where a net is hauled in to the coast of Tyre and Sidon.",
+      "senses": [
+        {
+          "id": "seashore",
+          "gloss": "shore, coast",
+          "definition": "The strip of land bordering a sea or lake.",
+          "evidence": [
+            {
+              "ref": "Mat.13.2",
+              "note": "Jesus sits in the boat while the crowd stands on the shore."
+            },
+            {
+              "ref": "Mat.13.48",
+              "role": "defining",
+              "note": "The fishermen haul the full net up onto the shore and sit down to sort the catch."
+            },
+            {
+              "ref": "Luk.6.17",
+              "note": "People come from the coast of Tyre and Sidon."
+            }
+          ]
+        }
+      ],
+      "origin": "shore"
     }
   ],
   "cognates": [
@@ -2206,7 +2283,8 @@
           "locator": "text 86.63 (KTU 1.17:VI:28–29)",
           "note": "assprk.ʿm.bʿl | šnt … tspr.yrḫm, “I shall make you count years with Baal… you will count months.”"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "uga-sipr",
@@ -2222,7 +2300,8 @@
           "locator": "p. 195, §93 Glossary, spr /sipr-/ (KTU 6.24:1; 4.338:1; 1.85:1)",
           "note": "“written text, document”; “list”; “treatise” (H. sēpɛr, Aram. sǝpar, siprin, Akkad. (< Aram.) sipru)."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "uga-sapir",
@@ -2238,7 +2317,8 @@
           "locator": "p. 195, §93 Glossary, spr /sāpir-/ (KTU 1.16:VI:59)",
           "note": "“scribe” (H. sōpēr, Aram. sāpar, Akkad. šāpiru)."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "uga-mspr",
@@ -2254,7 +2334,8 @@
           "locator": "p. 195, §93 Glossary, sprt (KTU 1.127:9; cf. 1.23:57; mspr 1.4:V:42)",
           "note": "“recitation”(?)"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "phn-spr",
@@ -2270,7 +2351,8 @@
           "locator": "p. 346, SPR I",
           "note": "“n.m. 1. INSCRIPTION (KAI 1.2; 24.14–15) … 2. DOCUMENT: see SPR NQT, ‘quittance’.”"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "phn-soper",
@@ -2286,7 +2368,8 @@
           "locator": "p. 346, SPR II",
           "note": "“[Heb. soper] n.m. SCRIBE”: ʿbdʾšmn rb sprm, “Abdeshmun, chief of the scribes”."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "phn-mspr",
@@ -2306,7 +2389,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000435 spr[count]V; PUN001408 spr[scribe]N"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "phn-sprm",
@@ -2322,7 +2406,8 @@
           "locator": "p. 347, SPRM",
           "note": "“n.pl. NARRATIVE, STORY”, CIS i 6000.7/8."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "arc-sefar",
@@ -2342,7 +2427,8 @@
           "locator": "s.v. סָפַר I",
           "note": "(Talmudic Hebrew-Aramaic) “to write; to count”."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "arc-sipra",
@@ -2358,7 +2444,8 @@
           "locator": "s.v. סִפְרָא",
           "note": "“= h. סֵפֶר. Targ. Is. XXIX, 11 … Targ. Ex. XVII, 14. Targ. II Chr. XXXIV, 15”."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "arc-sapar",
@@ -2373,7 +2460,8 @@
           "locator": "s.v. סָפַר II (סַפְרָא I)",
           "note": "“= h. סוֹפֵר, scribe, writer of documents; copyist. Targ. Jer. XXXVI, 20”."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "akk-sipru",
@@ -2389,7 +2477,8 @@
           "locator": "armep x000063030, sipru [document] N",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000063030.html"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "akk-sepiru",
@@ -2409,7 +2498,8 @@
           "source": "oracc",
           "locator": "armep x000005490, sepīru [parchment scribe] N"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "akk-shipru",
@@ -2430,7 +2520,8 @@
           "locator": "tsae x000007380, šapāru [send] V",
           "note": "Meanings include “send (a message)”, “keep writing”, “govern”."
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "ar-sifr",
@@ -2451,7 +2542,8 @@
           "locator": "p. 1370, root سفر, سَفَرَ (n19930), -A2-",
           "note": "سَفَرَ الكِتَابَ “He wrote the book, or writing.”"
         }
-      ]
+      ],
+      "origin": "count-write"
     },
     {
       "id": "ar-safir",
@@ -2467,7 +2559,8 @@
           "locator": "p. 1371, root سفر, سَافِرٌ (n19945), -A2-",
           "note": "“A writer; a scribe: in the Nabathæan language سَافِرَا: pl. سَفَرَةٌ: which is also applied to the angels who register actions.”"
         }
-      ]
+      ],
+      "origin": "count-write"
     }
   ],
   "doctrine": [
@@ -2627,5 +2720,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. Database keying: the corpus keys the root ספר, as given. Shared indexes: BDB's o.ck.ab (סִפְרָה) holds the same tokens as o.ck.aa (סֵפֶר), and o.ck.ad (סֹפֵר) the same as o.ck.ac (the verb), so per the README only o.ck.aa and o.ck.ac are named; סִפְרָה's one use (Psa 56:9) and סֹפֵר's ~56 are counted under them. The surface סָפַר is keyed to o.ck.ac, o.ck.ad and Aramaic xo.ag.ab together (Ezr 7:12, 21; 2Sa 24:10), so a few tokens count twice. o.ck.aj and m.cs.ak are cross-references with no tokens. Left out as proper names: מִסְפָּר / מִסְפֶּרֶת Mispar, Mispereth (o.ck.ai; Ezr 2:2; Neh 7:7; its key also shares the common noun's tokens) and סֹפֶרֶת Sophereth (o.ck.ak; Ezr 2:55; Neh 7:57), people, not drafted here; places סְפָר Sephar (o.ck.af, Gen 10:30), סְפָרַד Sepharad (o.ck.al, Oba 1:20), סְפַרְוַיִם Sepharvaim (o.ck.am) and the gentilic סְפַרְוִי (o.ck.an), which cannot be name entries; Sepharvaim is a foreign city name and its tie to this root is not shown. Not in scripture's Hebrew: post-biblical ספר “cut hair” (Syriac ܣܦܪ “shave”, SEDRA root 1305) and סְפָר “border, shore” (Syriac ܣܦܪܐ “shore”, SEDRA 2189), probably other roots. Open questions: (1) whether the count and the writing senses are one root: Ugaritic and Phoenician have both under one spelling with s, which the entry follows; Akkadian šipru/šapāru “message, send” is recorded only as possible because of the sibilant. (2) Isa 33:18 סֹפֵר is entered as the qal participle (“one who counts”) with kin to the muster scribe. (3) Doctrine “counting-to-the-fiftieth-day” states the omer-day resurrection and the leavened loaves as the user's reading would; check the reviewer wants the leaven point. (4) Psa 87:6 qal glossed “counts/records”. Leads not followed: Ge'ez ሰፈረ säfära “measure” (Wiktionary etymology for Hebrew ספר; Dillmann and Leslau not checked); Payne Smith for the Syriac verb; Old South Arabian not checked. 2026-12-01 review: a second סֹפֵר word (sense id scribe, Psa 45:2 only, bdb o.ck.ad), left by the 2026-11-20 root merge, duplicates the main סֹפֵר word and names o.ck.ad, which this note says is deliberately not named; it is kept (words are not removed) for the reviewer to merge. The Syriac ספר “shave” (Act 18:18) was added with the Acts lexemes though this note calls Syriac “shave” probably another root; its summary now says the tie is not shown. Database bookkeeping (shared BDB keys, SEDRA lexemes 2187, 2188) moved out of the word summaries; Dan 12:4 moved from book-of-god to book; Job 38:37 (piel) dropped from the qal sense count, kept under count-over. The second סֹפֵר now names no key, so its one-verse sense no longer counts those tokens again."
+  "note": "Drafted 2026-11-13. Database keying: the corpus keys the root ספר, as given. Shared indexes: BDB's o.ck.ab (סִפְרָה) holds the same tokens as o.ck.aa (סֵפֶר), and o.ck.ad (סֹפֵר) the same as o.ck.ac (the verb), so per the README only o.ck.aa and o.ck.ac are named; סִפְרָה's one use (Psa 56:9) and סֹפֵר's ~56 are counted under them. The surface סָפַר is keyed to o.ck.ac, o.ck.ad and Aramaic xo.ag.ab together (Ezr 7:12, 21; 2Sa 24:10), so a few tokens count twice. o.ck.aj and m.cs.ak are cross-references with no tokens. Left out as proper names: מִסְפָּר / מִסְפֶּרֶת Mispar, Mispereth (o.ck.ai; Ezr 2:2; Neh 7:7; its key also shares the common noun's tokens) and סֹפֶרֶת Sophereth (o.ck.ak; Ezr 2:55; Neh 7:57), people, not drafted here; places סְפָר Sephar (o.ck.af, Gen 10:30), סְפָרַד Sepharad (o.ck.al, Oba 1:20), סְפַרְוַיִם Sepharvaim (o.ck.am) and the gentilic סְפַרְוִי (o.ck.an), which cannot be name entries; Sepharvaim is a foreign city name and its tie to this root is not shown. SEDRA distinguishes roots 1305 (2186, cut hair), 1306 (2187, book and 2188, scribe) and 1307 (2189, shore). Open questions: (1) whether the count and the writing senses are one root: Ugaritic and Phoenician have both under one spelling with s, which the entry follows; Akkadian šipru/šapāru “message, send” is recorded only as possible because of the sibilant. (2) Isa 33:18 סֹפֵר is entered as the qal participle (“one who counts”) with kin to the muster scribe. (3) Doctrine “counting-to-the-fiftieth-day” states the omer-day resurrection and the leavened loaves as the user's reading would; check the reviewer wants the leaven point. (4) Psa 87:6 qal glossed “counts/records”. Leads not followed: Ge'ez ሰፈረ säfära “measure” (Wiktionary etymology for Hebrew ספר; Dillmann and Leslau not checked); Payne Smith for the Syriac verb; Old South Arabian not checked. The writer in Psa 45:2 is included under סֹפֵר (word 11). Dan 12:4 moved from book-of-god to book. Job 38:37 (piel) is under count-over."
 }
