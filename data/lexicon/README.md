@@ -126,7 +126,7 @@ Cantillation and meteg are not part of the word and are left out.
 | `updated` | The date of the last substantive change, `YYYY-MM-DD`. |
 | `tags` | Kebab case topics to filter by (`life`, `death`, `body`, `speech`). |
 | `gloss` | A few words: the root's core meaning, as the word sheet shows it. |
-| `summary` | Two to four sentences: the core meaning and how scripture uses it. Markdown: a long one may be set in paragraphs (a blank line between) and lists; the app renders it, and shows it as plain text where it is cut short. |
+| `summary` | Two to four sentences: the core meaning and how scripture uses it. Markdown: a long one may be set in paragraphs (a blank line between) and lists; the app renders it, and shows it as plain text where it is cut short. A passage named in it (`Ezk 16:8–13`, then `16:15–18` alone for the same book) is linked by the app; write no link yourself. |
 | `origins` | Optional: where the spelling stands for two or more older roots (ערב "evening" and "pledge"), each of them: `id` (kebab case, unique in the entry), `gloss` (a few words, heading its words in the app), optional `sounds` (the older sound behind a merged letter, as on a cognate, where that is what tells them apart) and `note`. Every word then names one in `origin`. It is the editor's judgment, from whatever evidence shows it: cognates, sounds, meaning, BDB's numbered roots. |
 | `words` | The words formed from the root (below), commonest first. |
 | `cognates` | The root in the other Semitic languages (below). |
