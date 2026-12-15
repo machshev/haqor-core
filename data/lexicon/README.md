@@ -305,7 +305,8 @@ or sounds like a Hebrew one.
 
 Each item has a kebab case `topic` (`mortality`, `resurrection`,
 `kingdom-of-god`), a `statement`, and `evidence`, which must be scripture
-citations only.
+citations only. The statement is Markdown, as a summary is: a long one may be set in
+paragraphs and lists.
 
 The statement is written evidence-first: what the verses show, in their own
 terms, and then what follows from them. It is not a creed with proof texts
