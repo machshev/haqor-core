@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חמש",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-15",
   "tags": [
     "number",
     "time",
@@ -13,11 +13,31 @@
     "body"
   ],
   "gloss": "five; fifty; fifth, a fifth part; (in array) armed; belly",
-  "summary": "חמש is the number five: חָמֵשׁ “five”, its plural חֲמִשִּׁים “fifty”, the ordinal חֲמִישִׁי “fifth”, whose feminine is also “a fifth part”, and the piel “take a fifth” (Gen 41:34). Scripture uses five as a count, as a small number against a great one (Lev 26:8; Isa 30:17), in dates (the fifteenth of the month for חַג הַמַּצּוֹת and חַג הַסֻּכּוֹת, Lev 23:6, 34), and the fifth part as the addition to a restitution (Lev 5:16; Num 5:7); fifty days counted from the waved sheaf bring the new grain offering (Lev 23:16), the day the New Testament calls Pentecost. Two rarer words share the spelling: חֲמֻשִׁים “arrayed for war” (Jos 1:14, where Moses had said חֲלוּצִים), tied to the number only by Arabic and Sabaic words for “army” from the same root, and חֹמֶשׁ “belly” (2Sa 20:10), whose cognates show another older root (ḥmṯ) behind the same letters. The Peshitta’s חַמְשָׁא “five” and חַמְשִׁין “fifty” are the same numbers in the New Testament, and Arabic ḵams, Ugaritic ḫmš, Akkadian ḫamiš, Sabaic ḫms, Phoenician ḥmš and Aramaic חֲמֵשׁ all mean “five”.",
+  "summary": "חמש is the number five: חָמֵשׁ “five”, its plural חֲמִשִּׁים “fifty”, the ordinal חֲמִישִׁי “fifth”, whose feminine is also “a fifth part”, and the piel “take a fifth” (Gen 41:34). Scripture uses five as a count, as a small number against a great one (Lev 26:8; Isa 30:17), in dates (the fifteenth of the month for חַג הַמַּצּוֹת and חַג הַסֻּכּוֹת, Lev 23:6, 34), and the fifth part as the addition to a restitution (Lev 5:16; Num 5:7); fifty days counted from the waved sheaf bring the new grain offering (Lev 23:16), the day the New Testament calls Pentecost. Two rarer words share the spelling: חֲמֻשִׁים “arrayed for war” (Jos 1:14, where Moses had said חֲלוּצִים), tied to the number only by Arabic and Sabaic words for “army” from the same root, and חֹמֶשׁ “belly” (2Sa 20:10), whose cognates show another older root behind the same letters: its first letter is ḥ, where five has ḫ. The Peshitta’s חַמְשָׁא “five” and חַמְשִׁין “fifty” are the same numbers in the New Testament, and Arabic ḵams, Ugaritic ḫmš, Akkadian ḫamiš, Sabaic ḫms, Phoenician ḥmš and Aramaic חֲמֵשׁ all mean “five”.",
+  "origins": [
+    {
+      "id": "five",
+      "gloss": "five; fifty; a fifth part; (in array) armed",
+      "sounds": {
+        "ח": "ḫ",
+        "ש": "š"
+      },
+      "note": "Arabic ḵams, Ugaritic ḫmš and Sabaic ḫms¹ show both sounds; Akkadian ḫamiš and Ge’ez ḫäms show the ḫ, and Aramaic חֲמֵשׁ the š. חֲמֻשִׁים “arrayed for war” goes here by its sounds: Arabic ḵamīs and Sabaic ḫms¹ “army” are of the root of five in both languages, though why an army is so named is not shown."
+    },
+    {
+      "id": "belly",
+      "gloss": "belly, abdomen",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Akkadian emšu “abdomen”, where ḫ would have been kept, and Ge’ez ḥəmś “belly” with ሐ: the first letter is ḥ, not the ḫ of five. No cognate read so far shows the older sound of the ש. Nothing joins the belly in meaning to the number."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
       "lemma": "חָמֵשׁ",
+      "origin": "five",
       "pos": "numeral",
       "gender": "mf",
       "gloss": "five; (with עָשָׂר) fifteen; (with מֵאוֹת, אֲלָפִים) five hundred, five thousand",
@@ -263,6 +283,7 @@
     {
       "word_id": 1,
       "lemma": "חֲמִשִּׁים",
+      "origin": "five",
       "pos": "numeral",
       "gloss": "fifty; fiftieth; a company of fifty",
       "bdb": [
@@ -460,6 +481,7 @@
     {
       "word_id": 2,
       "lemma": "חֲמִישִׁי",
+      "origin": "five",
       "pos": "adjective",
       "gloss": "fifth; (fem. חֲמִישִׁית) a fifth part",
       "bdb": [
@@ -623,6 +645,7 @@
     {
       "word_id": 3,
       "lemma": "חֲמֻשִׁים",
+      "origin": "five",
       "pos": "adjective",
       "gloss": "arrayed for war, in battle order",
       "bdb": [
@@ -685,6 +708,7 @@
     {
       "word_id": 4,
       "lemma": "חֹמֶשׁ",
+      "origin": "five",
       "pos": "noun",
       "gender": "m",
       "gloss": "a fifth part",
@@ -720,6 +744,7 @@
     {
       "word_id": 5,
       "lemma": "חִמֵּשׁ",
+      "origin": "five",
       "pos": "verb",
       "gloss": "take a fifth",
       "bdb": [
@@ -757,6 +782,7 @@
     {
       "word_id": 6,
       "lemma": "חֹמֶשׁ",
+      "origin": "belly",
       "pos": "noun",
       "gender": "m",
       "gloss": "belly, abdomen",
@@ -767,7 +793,7 @@
         "akk-emsu",
         "gez-hems"
       ],
-      "summary": "Spelled as “a fifth part” but a different word: its cognates point to an older ḥmṯ, “belly”, where five is ḫmš, so two older roots stand behind one Hebrew spelling. All four uses are of a man struck a death blow אֶל־הַחֹמֶשׁ in the wars of David’s reign.",
+      "summary": "Spelled as “a fifth part” but a different word: its cognates show ḥ as its first letter, where five has ḫ, so two older roots stand behind one Hebrew spelling. All four uses are of a man struck a death blow אֶל־הַחֹמֶשׁ in the wars of David’s reign.",
       "senses": [
         {
           "id": "belly-abdomen",
@@ -799,6 +825,7 @@
     {
       "word_id": 7,
       "lemma": "חַמְשָׁא",
+      "origin": "five",
       "lang": "syc",
       "pos": "numeral",
       "gloss": "five; fifth; (in compounds) fifteen, five hundred",
@@ -931,6 +958,7 @@
     {
       "word_id": 8,
       "lemma": "חַמְשִׁין",
+      "origin": "five",
       "lang": "syc",
       "pos": "numeral",
       "gloss": "fifty",
@@ -984,6 +1012,7 @@
   "cognates": [
     {
       "id": "ar-khams",
+      "origin": "five",
       "lang": "ar",
       "form": "خَمْسَة، خَمْس",
       "translit": "ḵamsa, ḵams",
@@ -1004,6 +1033,7 @@
     },
     {
       "id": "ar-khamsun",
+      "origin": "five",
       "lang": "ar",
       "form": "خَمْسُونَ",
       "translit": "ḵamsūna",
@@ -1023,6 +1053,7 @@
     },
     {
       "id": "ar-khamis",
+      "origin": "five",
       "lang": "ar",
       "form": "خَامِس",
       "translit": "ḵāmis",
@@ -1042,6 +1073,7 @@
     },
     {
       "id": "ar-khums",
+      "origin": "five",
       "lang": "ar",
       "form": "خُمُس، خُمْس؛ خَمَسَ",
       "translit": "ḵumus, ḵums; ḵamasa",
@@ -1067,6 +1099,7 @@
     },
     {
       "id": "ar-khamis-army",
+      "origin": "five",
       "lang": "ar",
       "form": "خَمِيس",
       "translit": "ḵamīs",
@@ -1087,6 +1120,7 @@
     },
     {
       "id": "uga-hms",
+      "origin": "five",
       "lang": "uga",
       "form": "𐎃𐎎𐎌، 𐎃𐎎𐎌𐎚",
       "translit": "ḫmš, ḫmšt",
@@ -1108,6 +1142,7 @@
     },
     {
       "id": "uga-hmsm",
+      "origin": "five",
       "lang": "uga",
       "form": "𐎃𐎎𐎌𐎎",
       "translit": "ḫmšm",
@@ -1128,6 +1163,7 @@
     },
     {
       "id": "akk-hamis",
+      "origin": "five",
       "lang": "akk",
       "form": "ḫamiš",
       "translit": "ḫamiš, ḫamšat",
@@ -1146,6 +1182,7 @@
     },
     {
       "id": "akk-hamsa",
+      "origin": "five",
       "lang": "akk",
       "form": "ḫamšā",
       "translit": "ḫamšā",
@@ -1164,6 +1201,7 @@
     },
     {
       "id": "akk-hamsu",
+      "origin": "five",
       "lang": "akk",
       "form": "ḫamšu",
       "translit": "ḫamšu",
@@ -1185,6 +1223,7 @@
     },
     {
       "id": "sab-hms",
+      "origin": "five",
       "lang": "sem",
       "form": "𐩭𐩣𐩪، 𐩭𐩣𐩪𐩩، 𐩭𐩣𐩪𐩹",
       "translit": "ḫms¹, ḫms¹t, ḫms¹y",
@@ -1205,6 +1244,7 @@
     },
     {
       "id": "sab-hms-army",
+      "origin": "five",
       "lang": "sem",
       "form": "𐩭𐩣𐩪",
       "translit": "ḫms¹",
@@ -1225,6 +1265,7 @@
     },
     {
       "id": "phn-hms",
+      "origin": "five",
       "lang": "phn",
       "form": "𐤇𐤌𐤔، 𐤇𐤌𐤔𐤕",
       "translit": "ḥmš, ḥmšt",
@@ -1241,6 +1282,7 @@
     },
     {
       "id": "phn-hmsy",
+      "origin": "five",
       "lang": "phn",
       "form": "𐤇𐤌𐤔𐤉",
       "translit": "ḥmšy",
@@ -1256,6 +1298,7 @@
     },
     {
       "id": "phn-hmsm",
+      "origin": "five",
       "lang": "phn",
       "form": "𐤇𐤌𐤔𐤌",
       "translit": "ḥmšm",
@@ -1271,6 +1314,7 @@
     },
     {
       "id": "arc-chamesh",
+      "origin": "five",
       "lang": "arc",
       "form": "חֲמֵשׁ، חַמְשָׁא؛ חַמְשִׁין",
       "translit": "ḥămēš, ḥamšā; ḥamšīn",
@@ -1290,6 +1334,7 @@
     },
     {
       "id": "arc-chumsha",
+      "origin": "five",
       "lang": "arc",
       "form": "חוּמְשָׁא",
       "translit": "ḥumšā",
@@ -1308,6 +1353,7 @@
     },
     {
       "id": "gez-hams",
+      "origin": "five",
       "lang": "gez",
       "form": "ኀምስ، ኀምስቱ",
       "translit": "ḫäms, ḫämsətu",
@@ -1326,6 +1372,7 @@
     },
     {
       "id": "akk-emsu",
+      "origin": "belly",
       "lang": "akk",
       "form": "emšu",
       "translit": "emšu, enšu",
@@ -1349,6 +1396,7 @@
     },
     {
       "id": "gez-hems",
+      "origin": "belly",
       "lang": "gez",
       "form": "ሕምሥ",
       "translit": "ḥəmś",
@@ -1431,5 +1479,5 @@
       ]
     }
   ],
-  "note": "Root key חמש as the database keys it (BDB h.dr, h.ds, h.dt). Two older roots in one spelling: five and its words show ḫ and š (Arabic, Ugaritic, Sabaean, Akkadian, Ge’ez; Aramaic ש rules out ṯ); חֹמֶשׁ “belly” shows ḥ (Akkadian emšu, Ge’ez ḥəmś), and the Wiktionary Proto-Semitic lead gives *ḥamṯ- with Ugaritic ḥmṯ, Syriac ḥumšā “loins, belly” and Tigre ḥəməs, not yet found in their own dictionaries (Segert’s glossary has no ḥmṯ; Fisher’s OCR is unreadable there). Syriac ḥumšā “belly” has š where Aramaic should have t from ṯ, so it may be borrowed from Hebrew; not recorded. חֲמֻשִׁים: the link to five rests on Arabic ḵamīs and Sabaean ḫms¹ “army”; the explanation by five divisions is the Arab lexicographers’ and is not cited as fact; the old rendering “by fives” (Exo 13:18) is not taken. Num 32:17 חֻשִׁים is filed elsewhere (BDB under חוּשׁ); some read it as חֲמֻשִׁים, not followed. The Peshitta does not use this root for Pentecost (Act 2:1 uses a Greek loan), so πεντηκοστή is recorded only as the Septuagint bridge through πεντηκοστὸν ἔτος (Lev 25:10–11). Segert p. 186 (leaf 213), Biella p. 205 (leaf 218) and Krahmalkov p. 188 were read from the OCR text only; check the page images. Ge’ez forms are from Wiktionary only; check Dillmann and Leslau. The fem. ordinal חֲמִישִׁית as “fifth part” (Gen 47:24; Lev 5:16 etc.) is under BDB h.dr.af with the ordinal, so it is a sense of חֲמִישִׁי, not a word. Not written: any doctrine from five as a number in itself; scripture draws none. Review 2026-12-01: SEDRA files the Syriac compounds חַמְשַׁעְסַר “fifteen” and חַמֵשְׁמָאא “five hundred” as lexemes of their own under the root חמש; they are cited under חַמְשָׁא’s fifteen-five-hundred sense (moved here from the word’s summary). The Ugaritic and Sabaean evidence notes were read from the OCR text; check the page images."
+  "note": "Root key חמש as the database keys it (BDB h.dr, h.ds, h.dt). Two older roots in one spelling: five and its words show ḫ and š (Arabic, Ugaritic, Sabaean, Akkadian, Ge’ez; Aramaic ש rules out ṯ); חֹמֶשׁ “belly” shows ḥ (Akkadian emšu, Ge’ez ḥəmś), and the Wiktionary Proto-Semitic lead gives *ḥamṯ- with Ugaritic ḥmṯ, Syriac ḥumšā “loins, belly” and Tigre ḥəməs, not yet found in their own dictionaries (Segert’s glossary has no ḥmṯ; Fisher’s OCR is unreadable there). Syriac ḥumšā “belly” has š where Aramaic should have t from ṯ, so it may be borrowed from Hebrew; not recorded. חֲמֻשִׁים: the link to five rests on Arabic ḵamīs and Sabaean ḫms¹ “army”; the explanation by five divisions is the Arab lexicographers’ and is not cited as fact; the old rendering “by fives” (Exo 13:18) is not taken. Num 32:17 חֻשִׁים is filed elsewhere (BDB under חוּשׁ); some read it as חֲמֻשִׁים, not followed. The Peshitta does not use this root for Pentecost (Act 2:1 uses a Greek loan), so πεντηκοστή is recorded only as the Septuagint bridge through πεντηκοστὸν ἔτος (Lev 25:10–11). Segert p. 186 (leaf 213), Biella p. 205 (leaf 218) and Krahmalkov p. 188 were read from the OCR text only; check the page images. Ge’ez forms are from Wiktionary only; check Dillmann and Leslau. The fem. ordinal חֲמִישִׁית as “fifth part” (Gen 47:24; Lev 5:16 etc.) is under BDB h.dr.af with the ordinal, so it is a sense of חֲמִישִׁי, not a word. Not written: any doctrine from five as a number in itself; scripture draws none. Review 2026-12-01: SEDRA files the Syriac compounds חַמְשַׁעְסַר “fifteen” and חַמֵשְׁמָאא “five hundred” as lexemes of their own under the root חמש; they are cited under חַמְשָׁא’s fifteen-five-hundred sense (moved here from the word’s summary). The Ugaritic and Sabaean evidence notes were read from the OCR text; check the page images. 2026-12-15: the words are separated by their older sounds into the origins “five” (ḫ, š) and “belly” (ḥ). The belly’s third letter is left unstated: ṯ rests only on the Wiktionary lead above, and Ge’ez ḥəmś is written with ś, which an old ṯ would not be expected to give (to check in Leslau). חֲמֻשִׁים is entered under “five” because its Arabic and Sabaean cognates have ḫ and š."
 }
