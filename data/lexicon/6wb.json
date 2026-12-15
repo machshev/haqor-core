@@ -4,7 +4,7 @@
   "root": "טוב",
   "status": "reviewed",
   "reviewed": "2026-12-04",
-  "updated": "2026-12-04",
+  "updated": "2026-12-15",
   "tags": [
     "goodness",
     "creation",
@@ -2431,16 +2431,16 @@
       "lang": "syc",
       "pos": "noun",
       "gender": "f",
-      "gloss": "grace, kindness, favour",
+      "gloss": "goodness shown: grace, favour; a gift; thanks",
       "cognate_ids": [
         "akk-tabtu"
       ],
-      "summary": "The Peshitta’s ܛܝܒܘܬܐ (ṭaybūtā), its word for χάρις, “grace”: a noun of this root, goodness shown to someone: grace, kindness, favour.",
+      "summary": "The Peshitta’s ܛܝܒܘܬܐ (ṭaybūtā), a noun of this root: goodness shown to someone. It stands wherever the Greek has χάρις: the grace of God, the favour a person finds with another or does him, a gift made in kindness, and the thanks returned for a good done.",
       "senses": [
         {
           "id": "grace-favour-of-god",
-          "gloss": "grace, favour (of God)",
-          "definition": "God’s goodness and kindness shown freely to those who have not earned it, by which they are justified and saved.",
+          "gloss": "goodness shown by God: grace, favour",
+          "definition": "The goodness God shows to someone: the good he does him freely, not as wages owed, by which men are justified and saved.",
           "evidence": [
             {
               "ref": "Jhn.1.17",
@@ -2467,11 +2467,99 @@
             {
               "ref": "Luk.1.30",
               "note": "“You have found ܛܝܒܘܬܐ with God.”"
+            },
+            {
+              "ref": "Rom.4.4",
+              "role": "defining",
+              "note": "“To the one who works, his wages are not reckoned to him as ܛܝܒܘܬܐ but as what is owed to him.”"
             }
           ],
           "kin": [
             "god-goodness",
             "benefit-done"
+          ]
+        },
+        {
+          "id": "favour-with-others",
+          "gloss": "favour (found with someone, or done him)",
+          "definition": "The goodwill a person has in another’s eyes, and a kindness done to win or show it.",
+          "evidence": [
+            {
+              "ref": "Act.7.10",
+              "role": "defining",
+              "note": "God “gave him ܛܝܒܘܬܐ and wisdom before Pharaoh king of Egypt”."
+            },
+            {
+              "ref": "Luk.2.52",
+              "note": "Jesus grew “in his stature and in his wisdom and in ܛܝܒܘܬܐ before God and people”."
+            },
+            {
+              "ref": "Act.24.27",
+              "role": "defining",
+              "note": "Felix, “to do the Jews a ܛܝܒܘܬܐ, left Paul bound”."
+            },
+            {
+              "ref": "Act.25.3"
+            },
+            {
+              "ref": "Act.25.9"
+            }
+          ]
+        },
+        {
+          "id": "gift-of-kindness",
+          "gloss": "a gift, an act of kindness",
+          "definition": "The good itself that is given: a gift made out of kindness, as the collection for the saints in Jerusalem.",
+          "evidence": [
+            {
+              "ref": "1Co.16.3",
+              "role": "defining",
+              "note": "“Those you choose I will send with a letter, to carry your ܛܝܒܘܬܐ to Jerusalem.”"
+            },
+            {
+              "ref": "2Co.8.6",
+              "role": "defining",
+              "note": "Titus is to complete among the Corinthians “this ܛܝܒܘܬܐ”, their giving."
+            },
+            {
+              "ref": "2Co.8.4"
+            },
+            {
+              "ref": "2Co.8.7"
+            },
+            {
+              "ref": "2Co.8.19"
+            }
+          ]
+        },
+        {
+          "id": "thanks",
+          "gloss": "thanks; credit (for good done)",
+          "definition": "The goodness owned in return for a good done: thanks given, and the credit a good deed earns.",
+          "evidence": [
+            {
+              "ref": "Luk.17.9",
+              "role": "defining",
+              "note": "“Does he give ܛܝܒܘܬܐ to that servant, who did what was commanded him?”"
+            },
+            {
+              "ref": "Rom.6.17",
+              "role": "defining",
+              "note": "“But ܛܝܒܘ to God”: thanks be to God."
+            },
+            {
+              "ref": "Luk.6.32",
+              "note": "“If you love those who love you, what is your ܛܝܒܘܬܐ?”"
+            },
+            {
+              "ref": "1Co.15.57"
+            },
+            {
+              "ref": "2Co.9.15"
+            },
+            {
+              "ref": "1Co.10.30"
+            }
           ]
         }
       ]
