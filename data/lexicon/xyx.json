@@ -3,8 +3,8 @@
   "root": "שיש",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "marble",
-  "summary": "A decorative building stone. David includes it among the stones gathered in abundance for the temple. Esther uses the shorter form שֵׁשׁ for the pillars and pavement at the royal feast. The Syriac שִישָא is marble among Babylon’s cargo (Rev 18:12).",
+  "gloss": "marble, alabaster",
+  "summary": "A white building stone. David gathers אַבְנֵי־שַׁיִשׁ “stones of marble” in abundance for the temple (1Ch 29:2); the shorter form שֵׁשׁ is the pillars and pavement of the Persian king’s feast (Est 1:6) and the pillars the beloved’s legs are likened to (Sng 5:15). The Syriac שִישָא is marble among Babylon’s cargo (Rev 18:12). Outside Aramaic no Semitic language has the word; Egyptian has šs “alabaster”, so the stone’s name may have come from Egypt, as שֵׁשׁ “fine linen” (under שש) may have: Hebrew and Egyptian both have a cloth and a stone under the one spelling.",
   "words": [
     {
       "word_id": 0,
@@ -29,7 +29,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-u01091"
+        "arc-u01091",
+        "egy-shs"
       ]
     },
     {
@@ -44,19 +45,27 @@
         {
           "id": "marble-pillars-and-pavement",
           "gloss": "marble",
-          "definition": "A decorative stone used both for the pillars that hold the hangings and for the pavement at the royal feast.",
+          "definition": "A fine stone for pillars and pavement: the pillars that hold the hangings and the pavement at the king’s feast, and the pillars the beloved’s legs are likened to.",
           "evidence": [
             {
               "ref": "Est.1.6",
-              "role": "defining"
+              "role": "defining",
+              "note": "Hangings of white and blue held by cords of בּוּץ and purple “on rings of silver and pillars of שֵׁשׁ”, and couches of gold and silver “on a pavement of בַּהַט and שֵׁשׁ and דַּר and סֹחֶרֶת”: a stone for pillars and for paving, twice in the verse."
+            },
+            {
+              "ref": "Sng.5.15",
+              "role": "defining",
+              "note": "“His legs are pillars of שֵׁשׁ set on sockets of fine gold”; she has called him “white (צַח) and ruddy” (5:10) and his body ivory (5:14)."
             }
           ]
         }
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-u01091"
-      ]
+        "arc-u01091",
+        "egy-shs"
+      ],
+      "summary": "The short form of שַׁיִשׁ, as לֵיל beside לַיִל; three times, of pillars and a pavement. It is spelled as שֵׁשׁ “six” and שֵׁשׁ “fine linen”, which are words of שש."
     },
     {
       "word_id": 2,
@@ -106,9 +115,28 @@
           "locator": "שַׁיִשׁ ² (U01091), Second Targum to Esther 1:2 and Bava Batra 4a"
         }
       ]
+    },
+    {
+      "id": "egy-shs",
+      "lang": "egy",
+      "form": "šs",
+      "translit": "šs, šs.t",
+      "gloss": "alabaster; alabaster vessels",
+      "relation": "possible",
+      "note": "Egypt’s white stone for vessels and building, with overseers “of alabaster” among its titles. Like the Hebrew in letters and in meaning, and Hebrew has no verb or other word of a root שיש to make the stone’s name from; so the name may be the Egyptian one, borrowed, the Aramaic with it. Not certain: scripture does not tie the stone to Egypt as it does the linen (its שֵׁשׁ is in Persia and in the Song), and the Egyptian shows nothing for the י of שַׁיִשׁ.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla156950, šs “alabaster; alabaster vessels” (Wb 4, 540.10–541.5; Harris, Minerals, 77 f.)"
+        },
+        {
+          "source": "tla",
+          "locator": "tla157000, šs.t “alabaster (and objects made of alabaster)” (Wb 4, 541.6–10; Harris, Minerals, 78)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04",
-  "note": "Syriac added 2026-12-01 for Revelation: שִישָא “marble” (SEDRA lexeme 3189, root 1858 שישא; Rev 18:12)."
+  "updated": "2026-12-15",
+  "note": "Syriac added 2026-12-01 for Revelation: שִישָא “marble” (SEDRA lexeme 3189, root 1858 שישא; Rev 18:12).\n\n2026-12-15: the lead from שש followed: is the stone tied to שֵׁשׁ “fine linen”? Found: (1) Semitic: only Aramaic has the word (Jewish Aramaic שַׁיְשָׁא in Jastrow; Syriac in Payne Smith, “marble”); the brief finds nothing in Akkadian (whose alabaster is gišnugallu, parūtu), Arabic or Ugaritic, and no root שיש or שוש “be white” in any source read. Jastrow’s own “= שושו, smooth” is his derivation, with no evidence given. (2) Egyptian: šs and šs.t “alabaster” (TLA), added as `possible`. (3) So Hebrew שֵׁשׁ is a cloth and a stone, and Egyptian šs is a stone and, in the older reading of the linen word (Wb 4, 539–542; TLA now reads sšr.w), a cloth. TLA files the Egyptian stone and cloth under different roots, so Egyptian itself shows no shared sense such as “white”; what the pair shows is that both Hebrew words can be explained at once as Egyptian words that sounded alike. That favours the loan account of the linen over the “six strands” one, but only as far as the reading šs for the linen holds; to check in Noonan 2019 and Harris, Minerals. That both are white is true of the things (the Septuagint has Parian stone at 1Ch 29:2; Rev 19:14 calls the linen white) but no word found means “white”. The Septuagint’s πάριον and μαρμάρινοι are not recorded as Greek renderings: neither is in the New Testament. שֵׁשׁ stays here with שַׁיִשׁ as its short form, though it is spelled as the words of שש; whether “one spelling, one entry” should move it there is for the user. Sng 5:15 added to שֵׁשׁ (only Est 1:6 was cited)."
 }
