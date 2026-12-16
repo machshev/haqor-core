@@ -10,7 +10,7 @@
     "sacrifice"
   ],
   "gloss": "cauldron, cooking pot",
-  "summary": "One noun, קַלַּחַת, a pot for boiling flesh: one of the vessels at Shiloh into which the priest’s servant thrust his fork (1Sa 2:14), and the pot of Micah’s figure for rulers who cut up the people like meat (Mic 3:3). No verb or other word of the root is found in scripture, so the verses give the thing and not a root sense. Ugaritic qlḫt “cauldron” is the same word, with ḫ as its third consonant, and Egyptian qrḥ.t “pot” answers to it: a name for a vessel shared between Canaan and Egypt.",
+  "summary": "One noun, קַלַּחַת, a pot for boiling flesh: one of the vessels at Shiloh into which the priest’s servant thrust his fork (1Sa 2:14), and the pot of Micah’s figure for rulers who cut up the people like meat (Mic 3:3). No verb or other word of the root is found in scripture, so the verses give the thing and not a root sense. Egyptian qrḥ.t is the common word there for a pot and for earthenware, with the same ḥ as the Hebrew, and the word most likely came from Egypt; Ugaritic has it once, as qlḫt in a scribe’s practice list. Arabic q-l-ḫ and q-l-ḥ have no vessel.",
   "words": [
     {
       "word_id": 0,
@@ -80,11 +80,15 @@
       "translit": "qlḫt",
       "gloss": "cauldron",
       "relation": "cognate",
-      "note": "The same word as קַלַּחַת, with ḫ as its third consonant (Hebrew ח): the root is q-l-ḫ.",
+      "note": "Found once, KTU 5.22:16, in a list of unconnected words and names taken to be a scribe’s exercise; the next word is qmḫ for qmḥ “flour”, the scribe writing ḫ where ḥ was meant, so the ḫ of qlḫt does not show the older sound of the Hebrew ח (de Moor, de Hoop and Sanders, SAHD, after Dietrich, Loretz and Sanmartín, UF 7, 1975, p. 166). “Cooking pot” is given it from the Hebrew and Egyptian words; the list itself does not show what it was.",
       "evidence": [
         {
           "source": "wiktionary",
           "locator": "Ugaritic 𐎖𐎍𐎃𐎚 (qlḫt), noun"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000324 qlḫt [pot], UGC003470 qlḫt [pot], HEB006563 qallaḥat [caldron]"
         }
       ]
     },
@@ -95,11 +99,15 @@
       "translit": "qrḥt",
       "gloss": "pot, pottery",
       "relation": "loan",
-      "note": "Egyptian qrḥ.t “pot” answers to qlḫt and קַלַּחַת, Egyptian r standing for Semitic l. Which way it went is not settled: the Coptic dictionary marks the Coptic form ϭⲁⲗⲁϩⲧ “pot” (Sahidic) a Semitic loan word.",
+      "note": "Egyptian qrḥ.t “pot; pottery” answers to קַלַּחַת consonant for consonant, Egyptian r standing for Semitic l and ḥ for ח. It is a common word in Egyptian, with compounds of its own (sḏ-qrḥ.t “potsherd”), while Hebrew has the word twice and Ugaritic once, with no verb beside it; that weighs for Egypt as its home. Lambdin, Ellenbogen and Noonan take it so; Hoch takes the Egyptian and Coptic from a Canaanite word, and the Coptic dictionary marks ϭⲁⲗⲁϩⲧ “pot” (Sahidic) a Semitic loan word. Not settled.",
       "evidence": [
         {
           "source": "tla",
           "locator": "tla161890, qrḥ.t “pottery; pot” (Wb 5, 62.12–63.4)"
+        },
+        {
+          "source": "tla",
+          "locator": "tla150200, sḏ-qrḥ.t “potsherd” (Wb 4, 375.11)"
         },
         {
           "source": "coptic-lexicon",
@@ -108,5 +116,5 @@
       ]
     }
   ],
-  "note": "Moved out of qlh.json (קלה) on 2026-12-16. BDB files קַלַּחַת under קלה (s.bo.ac), with the “held light” words; the key is kept so the entry joins to the corpus tokens, but the ח is its own third consonant, as Ugaritic qlḫt shows, and no sense ties a boiling pot to קלה. Ugaritic ḫ fixes the older sound of the ח as ḫ, not ḥ. Which way the word passed between Egyptian and Semitic is not settled (see the Egyptian cognate). Arabic q-l-ḫ and the Ugaritic texts where qlḫt stands are not yet looked up."
+  "note": "Moved out of qlh.json (קלה) on 2026-12-16. BDB files קַלַּחַת under קלה (s.bo.ac), with the “held light” words; the key is kept so the entry joins to the corpus tokens, but the ח is its own third consonant and no sense ties a boiling pot to קלה. The older sound of the ח: Egyptian qrḥ.t has ḥ; the Ugaritic ḫ is from a scribe who elsewhere in the same list wrote ḫ for ḥ, so it is not evidence against ḥ. Arabic looked up 2026-12-16: Lane p. 2557 قلخ is a camel’s braying, pulling up a tree, striking a dry thing on a dry thing, hollow reeds; p. 2556 قلح is yellowness of the teeth; neither has a vessel (Wiktionary’s Arabic adds none). Ugaritic looked up the same day, at second hand: the Semantics of Ancient Hebrew Database entry קַלַּחַת “stewpot” (de Moor, de Hoop and Sanders, sahd-online.com, 2011, updated 2026, marked work in progress) and Noonan, “Egyptian Loanwords as Evidence for the Authenticity of the Exodus and Wilderness Traditions”, pp. 57–58 with table 3 (qlḫt, KTU 5.22:16, once; Hebrew קַלַּחַת in his table of Egyptian loans). Neither is a registered source in sources.json, so they are named here and in the cognate notes and not cited as evidence rows. Not opened: KTU itself, DULAT, Dietrich–Loretz–Sanmartín 1975, Hoch (Semitic Words in Egyptian Texts, pp. 331–332), Lambdin 1953, Noonan 2019 pp. 192–193. SAHD’s other leads, not taken up: Assyrian qulliu, a bowl of clay or bronze (CAD Q 297–98), if the form was qlḥ; a Ugaritic divine name qlḥ; 4QSamᵃ lacks the word at 1Sa 2:14. SAHD renders the word “stewpot”, a fairly deep pot of clay or metal with a wide mouth."
 }
