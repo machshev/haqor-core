@@ -14,15 +14,15 @@
     "youth"
   ],
   "gloss": "an age, time beyond sight, long duration; hide; young man, young woman",
-  "summary": "עוֹלָם is time reaching beyond sight, back to the days of old (Deu 32:7) or onward, and the subject sets its extent: a servant’s lifetime (Exo 21:6), a desolation until the spirit is poured out (Isa 32:14–15), or Yahweh’s reign, which has no end (Exo 15:18). Its plural עֹלָמִים and the Aramaic עָלַם of Daniel and Ezra speak of ages past and to come, and the Peshitta’s עָלְמָא is both “age” (“this age and the age to come”) and “the world”. The spelling stands for more than one older root. The youth words עֶלֶם “young man”, עַלְמָה “young woman” and עֲלוּמִים “youth”, with the Peshitta’s עְלַיְמָא, go back to an older ġlm (Ugaritic ġlm, Arabic ġulām), apart from the time word’s ʿlm. The verb עָלַם is “be hidden, hide, look away” (Lev 5:2–4; Deu 22:1–4), with תַּעֲלֻמָה “secret”; no cognate shows its older sound, and whether “time out of view” comes from it is not shown.",
+  "summary": "עוֹלָם is time reaching beyond sight, back to the days of old (Deu 32:7) or onward, and the subject sets its extent: a servant’s lifetime (Exo 21:6), a desolation until the spirit is poured out (Isa 32:14–15), or Yahweh’s reign, which has no end (Exo 15:18). Its plural עֹלָמִים and the Aramaic עָלַם of Daniel and Ezra speak of ages past and to come, and the Peshitta’s עָלְמָא is both “age” (“this age and the age to come”) and “the world”. The verb עָלַם is “be hidden, hide, look away” (Lev 5:2–4; Deu 22:1–4), with תַּעֲלֻמָה “secret”; no cognate has been verified for it, and whether “time out of view” comes from it is not shown. The youth words עֶלֶם “young man”, עַלְמָה “young woman” and עֲלוּמִים “youth”, with the Peshitta’s עְלַיְמָא, go back to an older ġlm (Ugaritic ġlm, Arabic ġulām), apart from the time word’s ʿlm.",
   "origins": [
     {
       "id": "age",
-      "gloss": "an age, time beyond sight",
+      "gloss": "an age, time beyond sight; be hidden",
       "sounds": {
         "ע": "ʿ"
       },
-      "note": "Ugaritic ʿlm “unlimited time” has ʿ, where Ugaritic writes ʿ and ġ apart; Phoenician ʿlm and Aramaic עָלְמָא have the same word without showing the sound."
+      "note": "Ugaritic ʿlm “unlimited time” has ʿ, where Ugaritic writes ʿ and ġ apart; Phoenician ʿlm and Aramaic עָלְמָא have the same word without showing the sound. The verb “be hidden, hide” and תַּעֲלֻמָה stay here because no verified cognate shows another sound behind them: the root is split only where cognates show the older sounds."
     },
     {
       "id": "youth",
@@ -31,11 +31,6 @@
         "ע": "ġ"
       },
       "note": "Ugaritic ġlm “boy” and ġlmt “girl”, Arabic ġulām and Sabaic ġlm all have ġ, in the three languages that keep it apart from ʿ. Arabic ġalima “be stirred by desire” may be the same root."
-    },
-    {
-      "id": "hide",
-      "gloss": "be hidden, hide",
-      "note": "No checked cognate shows the older sound, so the cognates place it with neither of the others; the verses do not tie it to them. Anderson and Moser list a Geʿez ʿlm “hidden”, unchecked, and Geʿez merged the two sounds."
     }
   ],
   "words": [
@@ -559,7 +554,7 @@
     {
       "word_id": 1,
       "lemma": "עָלַם",
-      "origin": "hide",
+      "origin": "age",
       "pos": "verb",
       "gloss": "be hidden; hide; hide oneself, look away",
       "bdb": [
@@ -978,7 +973,7 @@
     {
       "word_id": 5,
       "lemma": "תַּעֲלֻמָה",
-      "origin": "hide",
+      "origin": "age",
       "pos": "noun",
       "gender": "f",
       "gloss": "hidden thing, secret",
@@ -1605,7 +1600,7 @@
     },
     {
       "id": "gez-lm-hidden",
-      "origin": "hide",
+      "origin": "age",
       "lang": "gez",
       "form": "ዐለመ",
       "translit": "ʿlm",
@@ -1798,5 +1793,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-11 for Leviticus 23 (חֻקַּת עוֹלָם, Lev 23:14, 21, 31, 41). Left out: the names עָלֶמֶת (Alemeth, p.cx.af), יַעְלָם (Jalam, p.cx.ag), עַלְמוֹן (Almon, p.cx.ac) and עַלְמֹן דִּבְלָתָיְמָה (Almon-diblathaim, p.cx.ad), which belong in names/; the zero-token cross-reference keys p.bi.aj, p.cj.af, p.cz.ac (עֵילוֹם, a spelling of עוֹלָם), p.cx.ae, p.cz.ad, p.cz.ae (עַל־מוּת, Psa 9:1, 48:15, a heading of unclear sense that may or may not be עֲלָמוֹת; the brief gives them no tokens), j.cg.af and w.bh.ah. The plural עֲלָמוֹת in Psa 46:1 and 1Ch 15:20 is kept as a sense of עַלְמָה, as BDB’s key counts it. Merged letter ע: the time word shows ʿ (Ugaritic ʿlm, and Arabic ʿālam if native); the youth words show ġ (Ugaritic ġlm, ġlmt; Arabic ġulām; Sabaic ġlm); no cognate shows the sound behind the verb “hide”, so whether “hidden” and “time out of view” are one older root is not shown by the cognates either way, and the verses never tie them. Anderson and Moser put all three under one *ġlm, against Ugaritic ʿlm for the time word; the entry follows the Ugaritic spelling. The Peshitta does not use ʿlm for “hide” (Payne Smith p. 415 has only the Palpel “blow away”, not entered), and renders Isa 7:14 at Mat 1:23 by ܒܬܘܠܬܐ, not ܥܠܝܡܬܐ. Peshitta words were found from SEDRA roots 1383 ܥܠܡܐ (lexemes 2331 age/world, 2332, 2333, 3515 the compound ܠܥܠܡܥܠܡܝܢ at Rom 16:26, since entered as the word עָלַמעָלמִינ) and SEDRA counts 413 New Testament uses of ܥܠܡܐ and 1382 ܥܠܝܡܐ (2329, 2330) via the BFBS word list; the brief found no Peshitta root because SEDRA keys these roots with a final ܐ. Payne Smith pp. 414 (ܥܠܝܡܐ “a youth, maiden; … a serving-lad, hand-maiden; adj. young”) and 415 (ܥܠܡܐ “an age, generation, life-time, era; eternity, ever … 2) the world”) were read from the Dukhrana page images 0423 and 0424 but are not cited as sources: the Peshitta’s own verses are. Scans checked from page images: Segert pp. 196–197 (archive.org leaves 223–224), Biella p. 395 (leaf 408; the examples on p. 396 from OCR only). Krahmalkov p. 371 (ʿLM I, ʿLM II, ʿLMT) read from the local PDF’s text layer only; page image unverified (no renderer available). Not entered: Arabic ʿalima “know”, ʿalam “sign, mark” (no shared meaning); Akkadian ullânu/ellamu “before” (proposed for the time word, not checked); Klein’s Nabataean and Palmyrene ʿlym (not followed). Not consulted: DULAT, Dillmann/Leslau for Geʿez ʿālam “world” and ʿlm “hidden”, CAL. Draft revision 2026-11-15: the core עוֹלָם gloss now describes an age or span beyond view; “for ever” is kept as a contextual or idiomatic rendering, and לְעוֹלָם וָעֶד is read provisionally as “for an age and continuing onward.” The “hidden” derivation remains unproved by the cognates. Ecc 3:11 now has its own uncertain sense. Open questions for review: (1) whether this time-horizon gloss fits all uses; (2) the precise force of Ecc 3:11; (3) Mic 5:1 is glossed only by its words, with no doctrinal reading; (4) the doctrine “statute-of-the-age” states that עוֹלָם statutes lasted for their age, from Heb 7 and Col 2; check this is wanted as worded; (5) the Psa 46:1 heading sense of עֲלָמוֹת. Polish 2026-12-01: (6) the word עֲלָמוֹת (Alamoth, 1Ch 15:20) duplicates the עַלְמָה sense on-a-musical-setting, which already cites 1Ch 15:20; merge or keep? (7) the Syriac compound’s lemma עָלַמעָלמִינ is unpointed and run together; check its form. (8) Psa 45:7 “Your throne, O God”, quoted of the Son in Heb 1:8, is cited without comment; אֱלֹהִים there is said to the king, so a note on that reading may be wanted. Added 2026-12-16: Arabic ġalima (Lane p. 2286, n32300, n32302, n32305) as a possible cognate of the youth words, read from the local Lane text; the direction between verb and noun is not shown. Split 2026-12-16 into `origins`: age (ʿ), youth (ġ) and hide (sound not shown); עֲלָמוֹת (Alamoth) is listed with youth on its likeness to עַלְמָה, which its own summary leaves uncertain."
+  "note": "Drafted 2026-11-11 for Leviticus 23 (חֻקַּת עוֹלָם, Lev 23:14, 21, 31, 41). Left out: the names עָלֶמֶת (Alemeth, p.cx.af), יַעְלָם (Jalam, p.cx.ag), עַלְמוֹן (Almon, p.cx.ac) and עַלְמֹן דִּבְלָתָיְמָה (Almon-diblathaim, p.cx.ad), which belong in names/; the zero-token cross-reference keys p.bi.aj, p.cj.af, p.cz.ac (עֵילוֹם, a spelling of עוֹלָם), p.cx.ae, p.cz.ad, p.cz.ae (עַל־מוּת, Psa 9:1, 48:15, a heading of unclear sense that may or may not be עֲלָמוֹת; the brief gives them no tokens), j.cg.af and w.bh.ah. The plural עֲלָמוֹת in Psa 46:1 and 1Ch 15:20 is kept as a sense of עַלְמָה, as BDB’s key counts it. Merged letter ע: the time word shows ʿ (Ugaritic ʿlm, and Arabic ʿālam if native); the youth words show ġ (Ugaritic ġlm, ġlmt; Arabic ġulām; Sabaic ġlm); no cognate shows the sound behind the verb “hide”, so whether “hidden” and “time out of view” are one older root is not shown by the cognates either way, and the verses never tie them. Anderson and Moser put all three under one *ġlm, against Ugaritic ʿlm for the time word; the entry follows the Ugaritic spelling. The Peshitta does not use ʿlm for “hide” (Payne Smith p. 415 has only the Palpel “blow away”, not entered), and renders Isa 7:14 at Mat 1:23 by ܒܬܘܠܬܐ, not ܥܠܝܡܬܐ. Peshitta words were found from SEDRA roots 1383 ܥܠܡܐ (lexemes 2331 age/world, 2332, 2333, 3515 the compound ܠܥܠܡܥܠܡܝܢ at Rom 16:26, since entered as the word עָלַמעָלמִינ) and SEDRA counts 413 New Testament uses of ܥܠܡܐ and 1382 ܥܠܝܡܐ (2329, 2330) via the BFBS word list; the brief found no Peshitta root because SEDRA keys these roots with a final ܐ. Payne Smith pp. 414 (ܥܠܝܡܐ “a youth, maiden; … a serving-lad, hand-maiden; adj. young”) and 415 (ܥܠܡܐ “an age, generation, life-time, era; eternity, ever … 2) the world”) were read from the Dukhrana page images 0423 and 0424 but are not cited as sources: the Peshitta’s own verses are. Scans checked from page images: Segert pp. 196–197 (archive.org leaves 223–224), Biella p. 395 (leaf 408; the examples on p. 396 from OCR only). Krahmalkov p. 371 (ʿLM I, ʿLM II, ʿLMT) read from the local PDF’s text layer only; page image unverified (no renderer available). Not entered: Arabic ʿalima “know”, ʿalam “sign, mark” (no shared meaning); Akkadian ullânu/ellamu “before” (proposed for the time word, not checked); Klein’s Nabataean and Palmyrene ʿlym (not followed). Not consulted: DULAT, Dillmann/Leslau for Geʿez ʿālam “world” and ʿlm “hidden”, CAL. Draft revision 2026-11-15: the core עוֹלָם gloss now describes an age or span beyond view; “for ever” is kept as a contextual or idiomatic rendering, and לְעוֹלָם וָעֶד is read provisionally as “for an age and continuing onward.” The “hidden” derivation remains unproved by the cognates. Ecc 3:11 now has its own uncertain sense. Open questions for review: (1) whether this time-horizon gloss fits all uses; (2) the precise force of Ecc 3:11; (3) Mic 5:1 is glossed only by its words, with no doctrinal reading; (4) the doctrine “statute-of-the-age” states that עוֹלָם statutes lasted for their age, from Heb 7 and Col 2; check this is wanted as worded; (5) the Psa 46:1 heading sense of עֲלָמוֹת. Polish 2026-12-01: (6) the word עֲלָמוֹת (Alamoth, 1Ch 15:20) duplicates the עַלְמָה sense on-a-musical-setting, which already cites 1Ch 15:20; merge or keep? (7) the Syriac compound’s lemma עָלַמעָלמִינ is unpointed and run together; check its form. (8) Psa 45:7 “Your throne, O God”, quoted of the Son in Heb 1:8, is cited without comment; אֱלֹהִים there is said to the king, so a note on that reading may be wanted. Added 2026-12-16: Arabic ġalima (Lane p. 2286, n32300, n32302, n32305) as a possible cognate of the youth words, read from the local Lane text; the direction between verb and noun is not shown. Split 2026-12-16 into `origins` by the older sounds the cognates show: age (ʿ), with “hide” left in it for want of evidence of another sound, and youth (ġ); עֲלָמוֹת (Alamoth) is listed with youth on its likeness to עַלְמָה, which its own summary leaves uncertain. Cognates for “hide” looked for 2026-12-16 in the local sources: Klein (עלם I) says “a base with no equivalents in the other Sem. languages”; Dillmann’s ዐለመ is a bare cross-reference with no “hide” sense in the local text; Lane has no hiding sense under علم or غلم; Segert’s glossary has no such verb; Jastrow’s “conceal” is the Hebrew verb continued, and his Aramaic עֲלֵם is “be strong”. Wiktionary (Hebrew root ע־ל־ם, etymology 1) claims a Ugaritic ʿlm “to be hidden, unknown; to go unnoticed” and Aramaic עַלֵּם “conceal” without a source: if the Ugaritic is real it shows ʿ, with the time word. Not checked: DULAT for that verb and for Ugaritic ġlmt beside ẓlmt “darkness” (KTU 1.4 VII 54–55), which some read as “concealment” and which would show ġ instead."
 }
