@@ -37,7 +37,7 @@
       "sounds": {
         "ע": "ġ"
       },
-      "note": "Arabic ġurāb “raven” and ġarab “willow” have ġ, both filed under ġaraba “go away, be far; (of the sun) set”. Akkadian āribu and Syriac ʿūrḇā are the same bird, and Syriac ʿarbəṯā and Jewish Aramaic ʿarbā the same tree, without showing the sound. The bird and the tree are grouped by the sound; no verse and no cognate shows a meaning they share."
+      "note": "Arabic ġurāb “raven” and ġarab “willow” have ġ, both filed under ġaraba “go away, be far, be hidden; (of the sun) set”. Akkadian āribu and Syriac ʿūrḇā are the same bird, and Syriac ʿarbəṯā and Jewish Aramaic ʿarbā the same tree, without showing the sound. The raven is the black bird (Sng 5:11), and the same Arabic root has ġirbīb “intensely black”: by meaning it goes with the dark of evening, and in Arabic evening has ġ too, so the raven is evidence for placing the evening words here and not with ʿrb. The willow is always the tree of the brook (Lev 23:40; Isa 44:4); Arabic ġarb is also a flow of water or of tears and the large bucket for drawing water (Lane p. 2241), which may be its tie, but no text shows it. Nothing ties the tree to the bird beyond the sound."
     }
   ],
   "words": [
@@ -1440,11 +1440,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "raven, crow",
-      "summary": "The black carrion bird, unclean for Israel, which God feeds and which fed Elijah. Arabic ġurāb, Akkadian āribu and Syriac ʿurbā are the same bird, and Arabic shows ġ behind its ע, so it is not a word of ʿrb “mingle”. Arabic files it under ġaraba “go away, be far”, and the raven Noah sent out kept going to and fro and did not come back to him as the dove did (Gen 8:7–9), but no text names the bird from that.",
+      "summary": "The black bird, “black as a raven” (Sng 5:11): the carrion bird, unclean for Israel, which God feeds and which fed Elijah. Arabic ġurāb, Akkadian āribu and Syriac ʿurbā are the same bird, and Arabic shows ġ behind its ע. In Arabic the same root has ġirbīb “intensely black” and the sun’s setting, so the raven is the bird of evening’s colour; the Hebrew evening words, though, have ʿ in Ugaritic and Sabaean. Arabic also files the bird under “go away, be far”, and the raven Noah sent out kept going to and fro and did not come back to him as the dove did (Gen 8:7–9). No verse names the bird from either.",
       "cognate_ids": [
         "ar-ghurab",
         "akk-aribu",
-        "syc-urba"
+        "syc-urba",
+        "ar-ghirbib"
       ],
       "senses": [
         {
@@ -1713,7 +1714,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "willow (or poplar)",
-      "summary": "A tree of the watercourses, “willows of the brook”, whose boughs Israel took with palm and leafy branches to rejoice before Yahweh at the feast of booths (Lev 23:40). Arabic ġarab is the willow, with ġ, and Syriac ʿarbəṯā the same tree, so it is not a word of ʿrb “mingle”, and only its spelling is shared with עֲרָבָה, the desert plain. Only in the plural.",
+      "summary": "A tree of the watercourses, always by water: “willows of the brook”, whose boughs Israel took with palm and leafy branches to rejoice before Yahweh at the feast of booths (Lev 23:40), willows by the streams (Isa 44:4) and by the rivers of Babylon (Psa 137:2). Arabic ġarab is the willow, with ġ, and Syriac ʿarbəṯā the same tree; only its spelling is shared with עֲרָבָה, the desert plain. Arabic ġarb is also flowing water, which may be why the tree is so named, but its tie to the raven, or to mingling, is not shown. Only in the plural.",
       "cognate_ids": [
         "ar-gharab",
         "syc-arbeta",
@@ -2800,6 +2801,24 @@
           "locator": "p. 1994, root عرب, عَرُوبٌ (n28552)"
         }
       ]
+    },
+    {
+      "id": "ar-ghirbib",
+      "lang": "ar",
+      "form": "غِرْبِيبٌ",
+      "translit": "ġirbīb",
+      "gloss": "intensely black",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Lane’s sources: أَسْوَدُ غِرْبِيبٌ “intensely black”, of grapes, of an old man’s hair, and of black-streaked mountains, under the same Arabic root as ġurāb, “a certain black bird”, and ġaraba “(of the sun) set”. Scripture has “black as a raven” (Sng 5:11). It ties the raven to the dark of evening in Arabic, where all three have ġ. Possible only, as a word for the colour and not the bird.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2242, root غرب, غَرْبِيبٌ (n31614)"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -2981,5 +3000,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. Left out, for name entries or as places: the gentilics עֲרָב (p.fe.ad), עֲרָבִי (p.fe.ac) and עַרְבִי (p.fe.ae), Arab, Arabia; עֲרַב (p.fe.ab), which BDB glosses “steppe” but whose every use is Arabia (Isa 21:13; Jer 25:24; Ezk 27:21; 2Ch 9:14); the man Oreb, the Midianite prince, and the rock of Oreb (p.fg.ac; 3oreeb@Jdg.7.25), in names/3oreeb.json; the place בֵּית הָעֲרָבָה (b.bp.bo). m.da.aj, m.da.ak and w.bi.af are cross-references with no tokens. The brief files tokens by spelling, so several keys share tokens: Jer 31:26 and Isa 24:11 appear under both p.fd.aa and p.ff.ac (entered under “be pleasing” and “grow dark” respectively), Jdg 19:9 and Ezk 27:9 under both p.fc.aa and p.ff.ac (entered under “become evening” and “exchange”), Hos 9:4 under p.fc.aa (entered under “be pleasing”), Pro 17:18 עֹרֵב under the raven keys (entered under the verb), and every הָעֶרֶב under both עֵרֶב keys and עֲרַב/עֲרָב; p.fb.ab and p.fb.ac list the same tokens, and each is given to its own word (mixed company; woof) by reading. Open questions: (1) The sounds do not divide cleanly. Arabic has ġ for sunset/west, raven and willow; Sabaean has ʿ for pledge/hostage, and Ugaritic and Sabaean also write ʿ for “enter, (of the sun) set”, with Akkadian erēbu “enter”; Sabaean ġrbn “west (?)” is queried. So the evening words name cognates with both sounds. Whether evening goes with Arabic ġrb “go away, set” or with ʿrb “enter” (the sun’s going in, as Hebrew בּוֹא הַשֶּׁמֶשׁ), and whether pledge is “enter (as a pledge)”, is left open. (2) The Arabah, the swarm and “be pleasing” have no cognate of their own, so lexicon-support counts the root’s cognates against them. Leads not followed: Arabic ʿaraba “a river with a strong current” (Lane p. 1994) for the Arabah does not fit its sense of dry land; Akkadian urbatu “rush” for the willow; Jewish Aramaic מְעָרַב “well-mixed, seasoned” as a bridge from “mix” to “be pleasing”. (3) Psa 68:5 עֲרָבוֹת is entered as “deserts” from Psa 68:8; Ugaritic rkb ʿrpt “rider of the clouds” (Segert p. 197, under ʿrpt) is another root and is not cited. (4) Ge’ez is from Wiktionary only (Dillmann and Leslau not checked); Syriac raven and willow are from Wiktionary (Payne Smith not checked). (5) Heb 7:22 ἔγγυος is not the Septuagint’s rendering of עָרַב (ἐγγυάω, ἐκδέχομαι), so it is cited under the Peshitta’s ʿarrābā and in doctrine, not as a Greek rendering. (6) The Syriac “sift” (SEDRA root 1425) is kept with an unclear link; Arabic ġarbala is recorded as possible. The brief's count for עֵרֶב “mixed company” includes the tokens of עֶרֶב “evening”, which shares the spelling. Origins added 2026-12-16: `mingle` (ʿ; the root idea is taken from Hebrew’s own use against בדל, since בּוֹא is its word for “go in”) and `raven-willow` (ġ). The evening words are placed with ʿ on Ugaritic, Sabaean and Deu 16:6 against Arabic’s ġ; moving them is a change of `origin` on words 0, 5, 11, 17, 18 and 20. No word is a duplicate: עָרַב (three), עֲרָבָה (two), מַעֲרָב (two) and Syriac עְרַב (two) are different words written alike, each with its own BDB key or verses. “Be pleasing” is tied to mingling by Ezk 16:37 and Pro 14:10, with Aramaic “well-mixed” and Arabic ʿarūb (possible); Sabaean ʿrb “offer a sacrifice” (Biella p. 381) is a further lead, not named in its cognate_ids."
+  "note": "Drafted 2026-11-13. Left out, for name entries or as places: the gentilics עֲרָב (p.fe.ad), עֲרָבִי (p.fe.ac) and עַרְבִי (p.fe.ae), Arab, Arabia; עֲרַב (p.fe.ab), which BDB glosses “steppe” but whose every use is Arabia (Isa 21:13; Jer 25:24; Ezk 27:21; 2Ch 9:14); the man Oreb, the Midianite prince, and the rock of Oreb (p.fg.ac; 3oreeb@Jdg.7.25), in names/3oreeb.json; the place בֵּית הָעֲרָבָה (b.bp.bo). m.da.aj, m.da.ak and w.bi.af are cross-references with no tokens. The brief files tokens by spelling, so several keys share tokens: Jer 31:26 and Isa 24:11 appear under both p.fd.aa and p.ff.ac (entered under “be pleasing” and “grow dark” respectively), Jdg 19:9 and Ezk 27:9 under both p.fc.aa and p.ff.ac (entered under “become evening” and “exchange”), Hos 9:4 under p.fc.aa (entered under “be pleasing”), Pro 17:18 עֹרֵב under the raven keys (entered under the verb), and every הָעֶרֶב under both עֵרֶב keys and עֲרַב/עֲרָב; p.fb.ab and p.fb.ac list the same tokens, and each is given to its own word (mixed company; woof) by reading. Open questions: (1) The sounds do not divide cleanly. Arabic has ġ for sunset/west, raven and willow; Sabaean has ʿ for pledge/hostage, and Ugaritic and Sabaean also write ʿ for “enter, (of the sun) set”, with Akkadian erēbu “enter”; Sabaean ġrbn “west (?)” is queried. So the evening words name cognates with both sounds. Whether evening goes with Arabic ġrb “go away, set” or with ʿrb “enter” (the sun’s going in, as Hebrew בּוֹא הַשֶּׁמֶשׁ), and whether pledge is “enter (as a pledge)”, is left open. (2) The Arabah, the swarm and “be pleasing” have no cognate of their own, so lexicon-support counts the root’s cognates against them. Leads not followed: Arabic ʿaraba “a river with a strong current” (Lane p. 1994) for the Arabah does not fit its sense of dry land; Akkadian urbatu “rush” for the willow; Jewish Aramaic מְעָרַב “well-mixed, seasoned” as a bridge from “mix” to “be pleasing”. (3) Psa 68:5 עֲרָבוֹת is entered as “deserts” from Psa 68:8; Ugaritic rkb ʿrpt “rider of the clouds” (Segert p. 197, under ʿrpt) is another root and is not cited. (4) Ge’ez is from Wiktionary only (Dillmann and Leslau not checked); Syriac raven and willow are from Wiktionary (Payne Smith not checked). (5) Heb 7:22 ἔγγυος is not the Septuagint’s rendering of עָרַב (ἐγγυάω, ἐκδέχομαι), so it is cited under the Peshitta’s ʿarrābā and in doctrine, not as a Greek rendering. (6) The Syriac “sift” (SEDRA root 1425) is kept with an unclear link; Arabic ġarbala is recorded as possible. The brief's count for עֵרֶב “mixed company” includes the tokens of עֶרֶב “evening”, which shares the spelling. Origins added 2026-12-16: `mingle` (ʿ; the root idea is taken from Hebrew’s own use against בדל, since בּוֹא is its word for “go in”) and `raven-willow` (ġ). The evening words are placed with ʿ on Ugaritic, Sabaean and Deu 16:6 against Arabic’s ġ; moving them is a change of `origin` on words 0, 5, 11, 17, 18 and 20. No word is a duplicate: עָרַב (three), עֲרָבָה (two), מַעֲרָב (two) and Syriac עְרַב (two) are different words written alike, each with its own BDB key or verses. “Be pleasing” is tied to mingling by Ezk 16:37 and Pro 14:10, with Aramaic “well-mixed” and Arabic ʿarūb (possible); Sabaean ʿrb “offer a sacrifice” (Biella p. 381) is a further lead, not named in its cognate_ids. Leads from Arabic ġrb (Lane pp. 2240–2244), not yet followed: ġarīb “stranger, one not of one’s own people”, iġtaraba “marry one not of one’s kindred” and muġarrib “one in whom a foreign strain has entered” stand close to עֵרֶב “mixed company” and to the mingling of Ezr 9:2, and would put the mixing words with ġ, not ʿ; ġirbīb “black” ties the raven to evening. If the evening and mixing words follow Arabic, the ʿ group is the pledge alone, where Ugaritic, Sabaean and Akkadian ʿrb “enter” answers to Hebrew בּוֹא."
 }
