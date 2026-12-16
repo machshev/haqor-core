@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "גור",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "sojourning",
     "stranger",
@@ -910,16 +910,13 @@
       "lemma": "מָגוֹר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "sojourning; place of sojourning",
+      "gloss": "sojourning, place of sojourning; terror, dread",
       "bdb": [
         "c.bf.ag",
-        "m.aj.ah"
+        "m.aj.ah",
+        "c.bh.ab"
       ],
-      "cognate_ids": [
-        "ar-jawara",
-        "arc-gur"
-      ],
-      "summary": "Always plural in scripture, מְגוּרִים: the time or place of one's sojourning. “The land of your sojournings” is Canaan, promised to the fathers while they lived in it as outsiders.",
+      "summary": "Two meanings share this spelling, as the verb's do. As “sojourning” it is always plural in scripture, מְגוּרִים: the time or place of one's sojourning; “the land of your sojournings” is Canaan, promised to the fathers while they lived in it as outsiders. As “terror” it is the terror and the thing that causes it, Jeremiah's cry מָגוֹר מִסָּבִיב, “terror on every side”; this goes with the verb's sense “dread”, and no cognate in another language has been found for it beyond a disputed Phoenician name-type, so its tie to the root rests on Hebrew alone.",
       "senses": [
         {
           "id": "sojourning",
@@ -970,6 +967,55 @@
               "ref": "Psa.55.16",
               "note": "“Evils are in their dwelling, in their midst.”"
             }
+          ],
+          "cognate_ids": [
+            "ar-jawara",
+            "arc-gur"
+          ]
+        },
+        {
+          "id": "terror",
+          "gloss": "terror, dread",
+          "definition": "Terror that surrounds and overwhelms, and the one who becomes a terror to others.",
+          "evidence": [
+            {
+              "ref": "Jer.6.25",
+              "role": "defining",
+              "note": "“Do not go out to the field … for the enemy has a sword; terror on every side.”"
+            },
+            {
+              "ref": "Jer.20.3",
+              "role": "defining",
+              "note": "Yahweh renames Pashhur מָגוֹר מִסָּבִיב, “Terror on every side”: “I will make you a terror to yourself and to all your friends” (Jer 20:4)."
+            },
+            {
+              "ref": "Jer.20.4"
+            },
+            {
+              "ref": "Jer.20.10",
+              "note": "Jeremiah hears the whispering of many: “Terror on every side!”"
+            },
+            {
+              "ref": "Jer.46.5"
+            },
+            {
+              "ref": "Jer.49.29"
+            },
+            {
+              "ref": "Psa.31.14",
+              "note": "“I have heard the slander of many, terror on every side.”"
+            },
+            {
+              "ref": "Isa.31.9",
+              "note": "Assyria's rock shall pass away “for terror”."
+            },
+            {
+              "ref": "Lam.2.22",
+              "note": "“You have called, as to a feast day, my terrors from every side.”"
+            }
+          ],
+          "cognate_ids": [
+            "phn-gr-fear"
           ]
         }
       ],
@@ -1019,69 +1065,7 @@
                 "ref": "Ezk.20.38"
               }
             ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 3,
-      "lemma": "מָגוֹר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "terror, dread",
-      "bdb": [
-        "c.bh.ab"
-      ],
-      "cognate_ids": [
-        "phn-gr-fear"
-      ],
-      "summary": "Terror, and the thing that causes it; Jeremiah's cry מָגוֹר מִסָּבִיב, “terror on every side”. It goes with the verb's sense “dread”; no cognate in another language has been found for it beyond a disputed Phoenician name-type, so its tie to the root rests on Hebrew alone.",
-      "senses": [
-        {
-          "id": "terror",
-          "gloss": "terror, dread",
-          "definition": "Terror that surrounds and overwhelms, and the one who becomes a terror to others.",
-          "evidence": [
-            {
-              "ref": "Jer.6.25",
-              "role": "defining",
-              "note": "“Do not go out to the field … for the enemy has a sword; terror on every side.”"
-            },
-            {
-              "ref": "Jer.20.3",
-              "role": "defining",
-              "note": "Yahweh renames Pashhur מָגוֹר מִסָּבִיב, “Terror on every side”: “I will make you a terror to yourself and to all your friends” (Jer 20:4)."
-            },
-            {
-              "ref": "Jer.20.4"
-            },
-            {
-              "ref": "Jer.20.10",
-              "note": "Jeremiah hears the whispering of many: “Terror on every side!”"
-            },
-            {
-              "ref": "Jer.46.5"
-            },
-            {
-              "ref": "Jer.49.29"
-            },
-            {
-              "ref": "Psa.31.14",
-              "note": "“I have heard the slander of many, terror on every side.”"
-            },
-            {
-              "ref": "Isa.31.9",
-              "note": "Assyria's rock shall pass away “for terror”."
-            },
-            {
-              "ref": "Lam.2.22",
-              "note": "“You have called, as to a feast day, my terrors from every side.”"
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "phrases": [
+          },
           {
             "phrase": "מָגוֹר מִסָּבִיב",
             "gloss": "terror on every side",
@@ -1864,5 +1848,5 @@
       ]
     }
   ],
-  "note": "Root key גור as the corpus keys it. BDB files the verb under three keys (c.bf.aa sojourn, c.bg.aa stir up strife, c.bh.aa dread) that hold the same tokens; only c.bf.aa is named on the verb so its tokens are counted once, and the senses are split by verse; c.bg.aa and c.bh.aa are left unnamed but belong to this verb. Left out: the places Gur (c.bf.ab, 2Ki 9:27), Gur-baal (c.bf.ac, 2Ch 26:7; its key's tokens in the database are all בַּעַל tokens), Jagur (c.bf.af and its cross-reference j.am.ab, Jos 15:21); Jer 30:23 מִתְגּוֹרֵר (root גרר) and Ezk 21:17 מְגוּרֵי (root מגר), which the database analyses elsewhere; and Agur (Pro 30:1, key a.az.ab), a name not filed here. Counting: c.bg.ac (cub) also holds Gen 26:3 (imperative “sojourn”); c.bf.ah (storehouse) holds Isa 66:4, which is “fear”; c.bf.ag and c.bh.ab share Gen 47:9 and Lam 2:22 (Lam 2:22 is cited under “terror”). Open: (1) How “dread” and “stir up strife” relate to “sojourn” is not shown; the Ugaritic “attack” and Arabic jāra “act wrongfully” support the strife sense, but “dread” has only Krahmalkov's reading of Punic gr-DN names, which could equally be “client of DN”. (2) Cub: Arabic jarw is j-r-w (third-weak), not j-w-r; Akkadian gerru matches; whether the cub word is another root in this spelling is undecided. (3) Ge'ez form ጎር from Wiktionary and Fisher's OCR; Leslau and Dillmann not consulted for it. (4) Biella's page for Sabaean grtn (p. 76) and its root heading are uncertain from the OCR; Fisher's page numbers are from OCR. (5) Hos 7:14 hithpolel is unclear. (6) Isa 54:15 could be read as “sojourn” (whoever sojourns with you shall fall to you). (7) The Peshitta's ܓܘܪ “commit adultery” and its nouns are entered as words of the entry; their link to sojourning is not shown. (8) Payne Smith and CAL not consulted for the Syriac and Aramaic."
+  "note": "Root key גור as the corpus keys it. BDB files the verb under three keys (c.bf.aa sojourn, c.bg.aa stir up strife, c.bh.aa dread) that hold the same tokens; only c.bf.aa is named on the verb so its tokens are counted once, and the senses are split by verse; c.bg.aa and c.bh.aa are left unnamed but belong to this verb. Left out: the places Gur (c.bf.ab, 2Ki 9:27), Gur-baal (c.bf.ac, 2Ch 26:7; its key's tokens in the database are all בַּעַל tokens), Jagur (c.bf.af and its cross-reference j.am.ab, Jos 15:21); Jer 30:23 מִתְגּוֹרֵר (root גרר) and Ezk 21:17 מְגוּרֵי (root מגר), which the database analyses elsewhere; and Agur (Pro 30:1, key a.az.ab), a name not filed here. Counting: c.bg.ac (cub) also holds Gen 26:3 (imperative “sojourn”); c.bf.ah (storehouse) holds Isa 66:4, which is “fear”; c.bf.ag and c.bh.ab share Gen 47:9 and Lam 2:22 (Lam 2:22 is cited under “terror”). Open: (1) How “dread” and “stir up strife” relate to “sojourn” is not shown; the Ugaritic “attack” and Arabic jāra “act wrongfully” support the strife sense, but “dread” has only Krahmalkov's reading of Punic gr-DN names, which could equally be “client of DN”. (2) Cub: Arabic jarw is j-r-w (third-weak), not j-w-r; Akkadian gerru matches; whether the cub word is another root in this spelling is undecided. (3) Ge'ez form ጎር from Wiktionary and Fisher's OCR; Leslau and Dillmann not consulted for it. (4) Biella's page for Sabaean grtn (p. 76) and its root heading are uncertain from the OCR; Fisher's page numbers are from OCR. (5) Hos 7:14 hithpolel is unclear. (6) Isa 54:15 could be read as “sojourn” (whoever sojourns with you shall fall to you). (7) The Peshitta's ܓܘܪ “commit adultery” and its nouns are entered as words of the entry; their link to sojourning is not shown. (8) Payne Smith and CAL not consulted for the Syriac and Aramaic. (9) מָגוֹר “sojourning” and מָגוֹר “terror” are one word since 2026-12-16, each a sense of it, because the text spells them alike; “terror” was word_id 3, and that id is retired."
 }
