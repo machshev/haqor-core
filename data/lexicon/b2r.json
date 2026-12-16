@@ -3,13 +3,13 @@
   "root": "באר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [
     "water",
     "earth"
   ],
   "gloss": "well, pit, cistern",
-  "summary": "A well provides water, while a cistern may hold water, mud or nothing at all. Its depth makes it a prison or a trap. Psalm 7 turns the image against the person who dug the pit.",
+  "summary": "A hole dug in the ground. A well (בְּאֵר) is dug down to water, and a cistern (בּוֹר) is hewn to hold it, though it may hold only mud or nothing at all. Its depth makes it a prison or a trap, and the pit is where the dead go down. Psalm 7 turns the image against the person who dug the pit. The verb, make plain, has a cognate of its own, and what ties it to the well is not yet shown.",
   "words": [
     {
       "word_id": 0,
@@ -57,12 +57,23 @@
             {
               "ref": "Psa.88.5"
             }
+          ],
+          "cognate_ids": [
+            "phn-bur",
+            "sab-brt"
           ]
         }
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-bir"
+        "ar-bir",
+        "ar-baara",
+        "akk-burtu",
+        "akk-buru",
+        "sab-bar",
+        "arc-bera",
+        "mand-bira",
+        "gez-barbir"
       ]
     },
     {
@@ -92,7 +103,13 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-bir"
+        "ar-bir",
+        "ar-baara",
+        "akk-burtu",
+        "akk-buru",
+        "sab-bar",
+        "arc-bera",
+        "mand-bira"
       ]
     },
     {
@@ -127,7 +144,11 @@
             }
           ]
         }
-      ]
+      ],
+      "cognate_ids": [
+        "akk-baru"
+      ],
+      "summary": "The link to the well is not clear. Akkadian has the same verb, establish, prove, make evident, beside its own word for a well, and nothing there joins the two."
     },
     {
       "word_id": 3,
@@ -154,7 +175,12 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-bir"
+        "ar-bir",
+        "akk-burtu",
+        "akk-buru",
+        "sab-bar",
+        "arc-bera",
+        "mand-bira"
       ]
     }
   ],
@@ -172,8 +198,155 @@
           "locator": "p. 145, بِئْرٌ"
         }
       ]
+    },
+    {
+      "id": "ar-baara",
+      "lang": "ar",
+      "form": "بَأَرَ",
+      "translit": "baʾara",
+      "gloss": "dig a well; dig a hollow in the ground to cook in; hide a thing, store it up for a time of need",
+      "relation": "cognate",
+      "note": "The verb the Hebrew lacks: a well is a thing dug. The hollow so dug is a بُؤْرَة (buʾra), and a thing stored up a بَئِيرَة (baʾīra). The storing sense runs the other way from the Hebrew piel, make plain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 145, بَأَرَ, بُؤْرَةٌ and بَئِيرَةٌ"
+        }
+      ]
+    },
+    {
+      "id": "akk-burtu",
+      "lang": "akk",
+      "form": "būrtu",
+      "translit": "būrtu",
+      "gloss": "cistern, well, pit, hole",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000021340, būrtu [cistern]; armep/x000007990, būrtu [well]"
+        }
+      ]
+    },
+    {
+      "id": "akk-buru",
+      "lang": "akk",
+      "form": "būru",
+      "translit": "būru",
+      "gloss": "cistern, well, pool",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "asbp/x000010270, būru [cistern]"
+        }
+      ]
+    },
+    {
+      "id": "akk-baru",
+      "lang": "akk",
+      "form": "bâru",
+      "translit": "bâru",
+      "gloss": "be firm, appear; in the doubled stem establish, prove, convict, declare",
+      "relation": "cognate",
+      "note": "The doubled-stem forms (ubtaʾʾar, baʾʾura) show the middle aleph, so this is b-ʾ-r as the Hebrew piel is, with a meaning that fits all three of its verses. Nothing in the Akkadian ties this verb to būrtu and būru, the well.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000008060, bâru [appear], including the forms ubtaʾʾar and baʾʾura"
+        }
+      ]
+    },
+    {
+      "id": "sab-bar",
+      "lang": "sem",
+      "form": "𐩨𐩱𐩧",
+      "translit": "bʾr",
+      "gloss": "Sabaic: well; as a verb, dig a well, provide with wells",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 35, B'R",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "arc-bera",
+      "lang": "arc",
+      "form": "בֵּירָא",
+      "translit": "bērā",
+      "gloss": "well, pit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בֵּיר, בֵּירָא (B00700), Targum of Genesis 16:14"
+        }
+      ]
+    },
+    {
+      "id": "mand-bira",
+      "lang": "arc",
+      "form": "ࡁࡉࡓࡀ",
+      "translit": "bira, abira",
+      "gloss": "Mandaic: well, pit, hole, cavity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 62, bira 1"
+        }
+      ]
+    },
+    {
+      "id": "phn-bur",
+      "lang": "phn",
+      "form": "𐤁𐤀𐤓",
+      "translit": "bʾr, in Latin letters bur",
+      "gloss": "Punic: tomb, mausoleum",
+      "relation": "cognate",
+      "note": "Written with aleph in Punic. The pit as the place of the dead, as in the Psalms.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 124–125, BR"
+        }
+      ]
+    },
+    {
+      "id": "sab-brt",
+      "lang": "sem",
+      "form": "𐩨𐩧𐩩",
+      "translit": "brt",
+      "gloss": "Sabaic: tomb, sepulchre",
+      "relation": "possible",
+      "note": "Written without aleph and filed under b-w-r, apart from Sabaic bʾr, the well; whether it is this root is not shown.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 38, BWR",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-barbir",
+      "lang": "gez",
+      "form": "በርቢር",
+      "translit": "barbir",
+      "gloss": "pit, cistern",
+      "relation": "possible",
+      "note": "It stands in Ezekiel 32:18, where the Hebrew has בּוֹר. The syllable is doubled and there is no aleph, so the link is not sure.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 503, በርቢር (read from the OCR)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The form with aleph is especially clear in the Bethlehem well. The verb for explaining or writing clearly shares consonants with well, but its origin is uncertain."
+  "note": "The form with aleph is especially clear in the Bethlehem well (2 Sam 23:15) and in Jer 2:13. No common idea joining the verb to the well is shown: the Akkadian verb bâru means be firm, establish, prove, and Arabic baʾara beside dig a well means hide, store up. To check: Ugaritic bỉr, well, is so far only a Wiktionary lead (not in the Oracc Ugarit glossary), so look it up in DULAT; Dillmann’s own note on barbir is unreadable in the OCR; Jastrow has one Aramaic pael of the verb (B00042, Y. Moed Katan 3), which may be the Hebrew word in Aramaic dress. Eccl 9:1 לָבוּר, examine, is in the entry bwr; Arabic bāra, try, assay, prove (Lane p. 274) goes with it, not with this root."
 }
