@@ -3,9 +3,9 @@
   "root": "אש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
-  "gloss": "foundation",
-  "summary": "The supporting base of a structure. Sheshbazzar lays the foundations of the temple in Jerusalem.",
+  "updated": "2026-12-16",
+  "gloss": "foundation; buttress",
+  "summary": "The supporting base of a structure. Sheshbazzar lays the foundations (אֻשַּׁיָּא) of the house of God in Jerusalem (Ezr 5:16); the Hebrew אָשְׁיָה is what holds up a city's wall, the buttresses of Babylon that fall as her walls are torn down (Jer 50:15). Akkadian uššu is the foundation and the foundation trench of a building, and the Targums' אוּשָּׁא is both foundation and fortification.",
   "words": [
     {
       "word_id": 0,
@@ -39,7 +39,37 @@
         }
       ],
       "cognate_ids": [
-        "arc-usha"
+        "arc-usha",
+        "akk-ushshu"
+      ]
+    },
+    {
+      "word_id": 1,
+      "lemma": "אָשְׁיָה",
+      "pos": "noun",
+      "gloss": "buttress",
+      "bdb": [
+        "a.gd.ab"
+      ],
+      "gender": "f",
+      "summary": "What a city wall stands on or is held up by, once, of Babylon. It is entered with Aramaic אֹשׁ “foundation” on the strength of the sense and of Akkadian uššu “foundation” and the Targums' אוּשָּׁא “foundation, fortification”; the text's morphology keys it to אשה, the spelling of the fire-offering, with which it has no tie of sense.",
+      "senses": [
+        {
+          "id": "buttress",
+          "gloss": "buttress",
+          "definition": "A structure supporting a city's defences. Babylon's buttresses fall as her walls are torn down.",
+          "evidence": [
+            {
+              "ref": "Jer.50.15",
+              "role": "defining",
+              "note": "“Her buttresses (אָשְׁיוֹתֶיהָ) have fallen, her walls are torn down.”"
+            }
+          ]
+        }
+      ],
+      "cognate_ids": [
+        "arc-usha",
+        "akk-ushshu"
       ]
     }
   ],
@@ -57,7 +87,23 @@
           "locator": "אוּשָּׁא (A00917), Targums to 1 Kings 6:16 and 7:7"
         }
       ]
+    },
+    {
+      "id": "akk-ushshu",
+      "lang": "akk",
+      "form": "uššu",
+      "translit": "uššu",
+      "gloss": "foundation, foundation trench",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000038920, uššu [foundation] N",
+          "note": "Meanings “foundation; foundation trench”, 1,565 instances."
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "אָשְׁיָה “buttress” (a.gd.ab, Jer 50:15) was moved here on 2026-12-16 from the fire entry `2xh` (אשה), where the morphology's root key had put it: its sense and its cognates are those of אֹשׁ, not of fire. It is given no word `root`: the corpus keys its token אשה, and a word root אשה would put this entry on the fire-offering's tokens; its token finds the entry through a.gd.ab, and the review of Jer 50:15 names this entry with the root אש. Open: whether the root is ʾšš (Akkadian uššu, Aramaic אוּשָּׁא with doubled š) or ʾšy (the י of אָשְׁיָה); not consulted: CAD uššu, HALOT."
 }

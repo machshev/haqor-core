@@ -11,7 +11,7 @@
     "judgment",
     "feasts"
   ],
-  "gloss": "fire; an offering to the altar's fire, buttress",
+  "gloss": "fire; an offering to the altar's fire",
   "summary": "אֵשׁ is fire: the fire that cooks, warms, refines and destroys, the fire kept burning on the altar day and night, and the fire in which Yahweh appeared at Sinai and by which he judged (Lev 6:6; Deu 4:12; Gen 19:24); Yahweh himself is “a consuming fire” (Deu 4:24). אִשֶּׁה is formed from it: what is given to the altar's fire, the offering or the part of it made to smoke there as “a scent of appeasement to Yahweh”, and from there the holy offerings as a whole, from which the priests ate their portion (Lev 2:2–3; 23:13, 37; Deu 18:1). Its doubled ש is the doubled ש of אֵשׁ with a suffix, אִשּׁוֹ “his fire” (Deu 4:36), and the Biblical Aramaic אֶשָּׁא, Ugaritic išt, Akkadian išātu and Phoenician ʾš are the same word for fire.",
   "words": [
     {
@@ -1017,30 +1017,6 @@
           ]
         }
       ]
-    },
-    {
-      "word_id": 5,
-      "lemma": "אָשְׁיָה",
-      "pos": "noun",
-      "gloss": "buttress",
-      "bdb": [
-        "a.gd.ab"
-      ],
-      "gender": "f",
-      "summary": "How this word relates to the root's other senses is uncertain.",
-      "senses": [
-        {
-          "id": "buttress",
-          "gloss": "buttress",
-          "definition": "A structure supporting a city's defenses. Babylon's buttresses fall as her walls are torn down.",
-          "evidence": [
-            {
-              "ref": "Jer.50.15",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
     }
   ],
   "cognates": [
@@ -1259,5 +1235,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (אִשֶּׁה, Lev 23:8, 13, 18, 25, 27, 36, 37). Root key: the database keys אִשֶּׁה (a.gb.ac) and the Kethiv אֶשָּׁה (a.gb.ab) under אשה (the two are one word since 2026-12-16, the Kethiv as its sense “fire”, because the text spells them alike; the Kethiv was word_id 2, and that id is retired), and gives אֵשׁ (a.gb.aa) no root at all (its 378 tokens carry an empty morphology root), so the entry takes אשה, the key the corpus uses. אֵשׁ is given no word `root`: its own consonants would be אש, which the corpus uses for Biblical Aramaic אֹשׁ “foundation” (xa.bi.ai, Ezr 4:12; 5:16; 6:3), and a word root אש would put this entry on those tokens; its tokens find the entry through a.gb.aa. Decision on אִשֶּׁה: kept with אֵשׁ. For: (1) the doubled ש, as in אֵשׁ with a suffix (אִשּׁוֹ Deu 4:36; Job 18:5; אִשָּׁם Isa 66:24) and in Aramaic אֶשָּׁא; (2) it goes with הִקְטִיר “make smoke” (Lev 1:9; 2:2, 11; 3:11) and is set beside הָאֵשׁ (Lev 1:17; 3:5); (3) Lev 2:11 defines it as what is made to smoke. Against: it also covers wine (Num 15:10) and what the priests eat (Lev 2:3; 24:9; Deu 18:1; Jos 13:14; 1Sa 2:28); this is read as the whole offering named from its burnt part. The English translation in the database renders it “gift”; a proposed Ugaritic cognate meaning “gift” (with ṯ, which would split the root) was looked for and not found in Segert's glossary (only un and itnn “gift”), so it is not entered; if found in DULAT it should be added as `possible` with sounds {ש: ṯ}. Left out, from BDB's grouping under the same key אשה (a.gd.*), as words of other roots: אָשְׁיָה “buttress, foundation” (a.gd.ab, Jer 50:15, 0 tokens), which with Aramaic אֹשׁ “foundation” and Akkadian uššu “foundation” (Oracc armep x000038920) belongs to a root ʾšš/ʾšy “found”, a homograph that wants its own entry; אֶשֶׁךְ “testicle” (a.gd.ak, Lev 21:20; Akkadian iškum, Ugaritic ušk: a root ʾšk); אֶשְׁכּוֹל “cluster” (a.gd.al; Ugaritic uṯkl); the names יֹאשִׁיָּהוּ Josiah (a.gd.ac, j.af.ab), אֶשְׁכֹּל Eshcol (a.gd.am), אַשְׁכְּנַז Ashkenaz (a.gd.an), אֲשִׁימָא Ashima (a.gd.aj); and the place and people names אַשּׁוּר Asshur/Assyria (a.gd.af, from Akkadian Aššur), אַשּׁוּרִם (a.gd.ag), אֲשׁוּרִי (a.gd.ah). Because the morphology gives all of these the root אשה, the app's root lookup will show this entry on their tokens (291) until they have entries of their own. Also not this word: a.gb.ad אִשׁ “there is” (2Sa 14:19; Mic 6:10), a by-form of יֵשׁ. Greek: Thayer's “Hebr. אֵשׁ” under πῦρ is an equivalence, not a derivation, so πῦρ is a rendering, not a loan. Peshitta: SEDRA root 229 ܐܫ, lexeme 309 ܐܫܬܐ “fever” (verses from the BFBS word list); the Peshitta's fire is ܢܘܪܐ. Arabic has no word for fire of this root (Lane's أُسّ is “foundation”). Not consulted: Dillmann and Leslau for Geʿez (Fisher read by OCR only, p. 49 by the OCR's page number), DULAT, CAD išātu. Open questions for review: (1) whether אִשֶּׁה should be glossed “fire-offering” (as here) or “offering, gift”; (2) the entry root אשה, shared by the BDB group above; (3) whether a ʾšš “foundation” entry (Aramaic אֹשׁ, Hebrew אָשְׁיָה) should be made as homograph 2 of אשה; (4) the unquenched-fire doctrine."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (אִשֶּׁה, Lev 23:8, 13, 18, 25, 27, 36, 37). Root key: the database keys אִשֶּׁה (a.gb.ac) and the Kethiv אֶשָּׁה (a.gb.ab) under אשה (the two are one word since 2026-12-16, the Kethiv as its sense “fire”, because the text spells them alike; the Kethiv was word_id 2, and that id is retired), and gives אֵשׁ (a.gb.aa) no root at all (its 378 tokens carry an empty morphology root), so the entry takes אשה, the key the corpus uses. אֵשׁ is given no word `root`: its own consonants would be אש, which the corpus uses for Biblical Aramaic אֹשׁ “foundation” (xa.bi.ai, Ezr 4:12; 5:16; 6:3), and a word root אש would put this entry on those tokens; its tokens find the entry through a.gb.aa. Decision on אִשֶּׁה: kept with אֵשׁ. For: (1) the doubled ש, as in אֵשׁ with a suffix (אִשּׁוֹ Deu 4:36; Job 18:5; אִשָּׁם Isa 66:24) and in Aramaic אֶשָּׁא; (2) it goes with הִקְטִיר “make smoke” (Lev 1:9; 2:2, 11; 3:11) and is set beside הָאֵשׁ (Lev 1:17; 3:5); (3) Lev 2:11 defines it as what is made to smoke. Against: it also covers wine (Num 15:10) and what the priests eat (Lev 2:3; 24:9; Deu 18:1; Jos 13:14; 1Sa 2:28); this is read as the whole offering named from its burnt part. The English translation in the database renders it “gift”; a proposed Ugaritic cognate meaning “gift” (with ṯ, which would split the root) was looked for and not found in Segert's glossary (only un and itnn “gift”), so it is not entered; if found in DULAT it should be added as `possible` with sounds {ש: ṯ}. Left out, from BDB's grouping under the same key אשה (a.gd.*), as words of other roots: אָשְׁיָה “buttress, foundation” (a.gd.ab, Jer 50:15, 0 tokens), which with Aramaic אֹשׁ “foundation” and Akkadian uššu “foundation” (Oracc armep x000038920) belongs to a root ʾšš/ʾšy “found” (it was entered here as word_id 5 from 2026-11-30, with its link unclear, and moved on 2026-12-16 to the foundation entry `2x`, אש; that id is retired); אֶשֶׁךְ “testicle” (a.gd.ak, Lev 21:20; Akkadian iškum, Ugaritic ušk: a root ʾšk); אֶשְׁכּוֹל “cluster” (a.gd.al; Ugaritic uṯkl); the names יֹאשִׁיָּהוּ Josiah (a.gd.ac, j.af.ab), אֶשְׁכֹּל Eshcol (a.gd.am), אַשְׁכְּנַז Ashkenaz (a.gd.an), אֲשִׁימָא Ashima (a.gd.aj); and the place and people names אַשּׁוּר Asshur/Assyria (a.gd.af, from Akkadian Aššur), אַשּׁוּרִם (a.gd.ag), אֲשׁוּרִי (a.gd.ah). Because the morphology gives all of these the root אשה, the app's root lookup will show this entry on their tokens (291) until they have entries of their own. Also not this word: a.gb.ad אִשׁ “there is” (2Sa 14:19; Mic 6:10), a by-form of יֵשׁ. Greek: Thayer's “Hebr. אֵשׁ” under πῦρ is an equivalence, not a derivation, so πῦρ is a rendering, not a loan. Peshitta: SEDRA root 229 ܐܫ, lexeme 309 ܐܫܬܐ “fever” (verses from the BFBS word list); the Peshitta's fire is ܢܘܪܐ. Arabic has no word for fire of this root (Lane's أُسّ is “foundation”). Not consulted: Dillmann and Leslau for Geʿez (Fisher read by OCR only, p. 49 by the OCR's page number), DULAT, CAD išātu. Open questions for review: (1) whether אִשֶּׁה should be glossed “fire-offering” (as here) or “offering, gift”; (2) the entry root אשה, shared by the BDB group above; (3) settled: the foundation words אֹשׁ and אָשְׁיָה are in `2x`; (4) the unquenched-fire doctrine."
 }
