@@ -1,0 +1,112 @@
+{
+  "id": "ql7",
+  "created": "2026-12-16",
+  "root": "קלח",
+  "status": "draft",
+  "updated": "2026-12-16",
+  "tags": [
+    "vessel",
+    "cooking",
+    "sacrifice"
+  ],
+  "gloss": "cauldron, cooking pot",
+  "summary": "One noun, קַלַּחַת, a pot for boiling flesh: one of the vessels at Shiloh into which the priest’s servant thrust his fork (1Sa 2:14), and the pot of Micah’s figure for rulers who cut up the people like meat (Mic 3:3). No verb or other word of the root is found in scripture, so the verses give the thing and not a root sense. Ugaritic qlḫt “cauldron” is the same word, with ḫ as its third consonant, and Egyptian qrḥ.t “pot” answers to it: a name for a vessel shared between Canaan and Egypt.",
+  "words": [
+    {
+      "word_id": 0,
+      "lemma": "קַלַּחַת",
+      "pos": "noun",
+      "gender": "f",
+      "gloss": "cauldron, cooking pot",
+      "summary": "A pot for boiling flesh, named beside סִיר, דּוּד, כִּיּוֹר and פָּרוּר. Twice in scripture.",
+      "bdb": [
+        "s.bo.ac"
+      ],
+      "cognate_ids": [
+        "uga-qlht",
+        "egy-qrht"
+      ],
+      "senses": [
+        {
+          "id": "cauldron-pot-for-boiling",
+          "gloss": "cauldron, pot for boiling flesh",
+          "definition": "One of the vessels in which sacrificial or common meat was boiled, named beside סִיר, דּוּד, כִּיּוֹר and פָּרוּר.",
+          "evidence": [
+            {
+              "ref": "1Sa.2.14",
+              "role": "defining",
+              "note": "Eli’s sons’ servant thrust his fork into the basin, kettle, קַלַּחַת or pot while the flesh was boiling, and took what it brought up."
+            },
+            {
+              "ref": "Mic.3.3",
+              "role": "defining",
+              "note": "Israel’s rulers chop up the people “as in the pot (סִיר), as flesh within the קַלַּחַת”."
+            }
+          ]
+        }
+      ],
+      "usage": {
+        "parallels": [
+          {
+            "lemma": "סִיר",
+            "note": "Pot.",
+            "evidence": [
+              {
+                "ref": "Mic.3.3"
+              },
+              {
+                "ref": "1Sa.2.14"
+              }
+            ]
+          },
+          {
+            "lemma": "דּוּד",
+            "note": "Kettle.",
+            "evidence": [
+              {
+                "ref": "1Sa.2.14"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "cognates": [
+    {
+      "id": "uga-qlht",
+      "lang": "uga",
+      "form": "𐎖𐎍𐎃𐎚",
+      "translit": "qlḫt",
+      "gloss": "cauldron",
+      "relation": "cognate",
+      "note": "The same word as קַלַּחַת, with ḫ as its third consonant (Hebrew ח): the root is q-l-ḫ.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Ugaritic 𐎖𐎍𐎃𐎚 (qlḫt), noun"
+        }
+      ]
+    },
+    {
+      "id": "egy-qrht",
+      "lang": "egy",
+      "form": "qrḥ.t",
+      "translit": "qrḥt",
+      "gloss": "pot, pottery",
+      "relation": "loan",
+      "note": "Egyptian qrḥ.t “pot” answers to qlḫt and קַלַּחַת, Egyptian r standing for Semitic l. Which way it went is not settled: the Coptic dictionary marks the Coptic form ϭⲁⲗⲁϩⲧ “pot” (Sahidic) a Semitic loan word.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla161890, qrḥ.t “pottery; pot” (Wb 5, 62.12–63.4)"
+        },
+        {
+          "source": "coptic-lexicon",
+          "locator": "C7690, ϭⲁⲗⲁϩⲧ (S) f. “pot”, “semitisches Lehnwort” (CD 813b–814a)"
+        }
+      ]
+    }
+  ],
+  "note": "Moved out of qlh.json (קלה) on 2026-12-16. BDB files קַלַּחַת under קלה (s.bo.ac), with the “held light” words; the key is kept so the entry joins to the corpus tokens, but the ח is its own third consonant, as Ugaritic qlḫt shows, and no sense ties a boiling pot to קלה. Ugaritic ḫ fixes the older sound of the ח as ḫ, not ḥ. Which way the word passed between Egyptian and Semitic is not settled (see the Egyptian cognate). Arabic q-l-ḫ and the Ugaritic texts where qlḫt stands are not yet looked up."
+}
