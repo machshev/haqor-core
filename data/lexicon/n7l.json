@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נחל",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "inheritance",
     "land",
@@ -13,11 +13,30 @@
     "feasts"
   ],
   "gloss": "receive as an allotted holding, inherit; inheritance; (another older root) wadi, torrent-valley",
-  "summary": "One Hebrew spelling covering two older roots, as the cognates show. With ḥ, נָחַל is to receive a holding allotted to one, to inherit, and in the causative stems to apportion it; נַחֲלָה is that holding: a family's or tribe's share of the land, kept in the family and passed to heirs (Num 27:8; 36:7; 1Ki 21:3), any portion given one (Gen 31:14), Israel as Yahweh's own (Deu 32:9), and Yahweh himself as the Levites' inheritance (Deu 18:2). With ḫ, נַחַל is the wadi, a valley whose stream runs in the rains and dries in the heat (1Ki 17:7; Job 6:15), the boundaries of the land (the wadi of Egypt, the Arnon), the place of the willows Israel took up at Sukkot (Lev 23:40), and the stream that flows from the house in Ezekiel’s vision and gives life where it goes (Ezk 47:9); the Peshitta's נַחלָא is the valley filled up in Luk 3:5. Ugaritic, Sabaean and Arabic keep the two apart: nḥl “give, inherit” beside nḫl “wadi” and “palm grove”.",
+  "summary": "One Hebrew spelling covering two older roots, as the cognates show. With ḥ, נָחַל is to receive a holding allotted to one, to inherit, and in the causative stems to apportion it; נַחֲלָה is that holding: a family's or tribe's share of the land, kept in the family and passed to heirs (Num 27:8; 36:7; 1Ki 21:3), any portion given one (Gen 31:14), Israel as Yahweh's own (Deu 32:9), and Yahweh himself as the Levites' inheritance (Deu 18:2). With ḫ, נַחַל is the wadi, a valley whose stream runs in the rains and dries in the heat (1Ki 17:7; Job 6:15), the boundaries of the land (the wadi of Egypt, the Arnon), the place of the willows Israel took up at Sukkot (Lev 23:40), and the stream that flows from the house in Ezekiel’s vision and gives life where it goes (Ezk 47:9); the Peshitta's נַחלָא is the valley filled up in Luk 3:5. Ugaritic, Sabaean and Arabic keep the two apart: nḥl “give, inherit” beside nḫl “wadi” and “palm grove”. Ezekiel sets the two side by side: the land falls to the tribes as a נַחֲלָה (Ezk 47:14), and its south side runs נַחֲלָה, “to the wadi”, on to the great sea (Ezk 47:19; 48:28), the two words written alike.",
+  "origins": [
+    {
+      "id": "inherit",
+      "gloss": "give a holding to be kept; receive it, inherit",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Ugaritic nḥlt “inheritance” and nḥl “heir”, Sabaean nḥl “give, put at one's disposal” and nḥlt “gift, usufruct”, Arabic naḥala “give” and niḥla “gift” all have ḥ, in the three languages that keep it apart from ḫ. The cognates speak from the giver's side and Hebrew from both: the qal receives the holding, the piel and hiphil give it. נְחִילָה stays here because nothing shows another sound behind it; its link to the root is itself unclear."
+    },
+    {
+      "id": "wadi",
+      "gloss": "wadi, torrent-valley",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Ugaritic nḫl “torrent, wadi” and Akkadian naḫallu “wadi, gorge” have ḫ. The Aramaic and Syriac words are the same noun and do not show the sound. Sabaean nḫl “palm grove” and Arabic naḫl “palm trees” share the ḫ; whether the palm and the wadi are one older root is not shown. No cognate ties the wadi to the holding, and no verse derives one from the other."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
       "lemma": "נַחֲלָה",
+      "origin": "inherit",
       "pos": "noun",
       "gender": "f",
       "gloss": "inheritance: an allotted holding, a share; what belongs to one as his own",
@@ -521,6 +540,7 @@
     {
       "word_id": 1,
       "lemma": "נַחַל",
+      "origin": "wadi",
       "pos": "noun",
       "gender": "m",
       "gloss": "wadi, torrent-valley; the stream in it, a torrent",
@@ -650,6 +670,14 @@
               "ref": "1Sa.30.9",
               "to": "1Sa.30.10",
               "note": "The wadi Besor, where the weary two hundred stayed."
+            },
+            {
+              "ref": "Ezk.47.19",
+              "note": "The south side of the land to be divided runs from Tamar to the waters of Meribath Kadesh, נַחֲלָה “to the wadi”, on to the great sea: the wadi of Egypt, written here exactly as נַחֲלָה “inheritance” five verses after the land falls to the tribes בְּנַחֲלָה (Ezk 47:14)."
+            },
+            {
+              "ref": "Ezk.48.28",
+              "note": "The same border again, נַחֲלָה “to the wadi”, and the next verse has the land allotted מִנַּחֲלָה, “as an inheritance”."
             }
           ]
         },
@@ -971,6 +999,7 @@
     {
       "word_id": 2,
       "lemma": "נָחַל",
+      "origin": "inherit",
       "pos": "verb",
       "gloss": "receive as an allotted holding, inherit; (piel, hiphil) apportion, give as an inheritance",
       "summary": "The verb of נַחֲלָה, often with it as object (“inherit an inheritance”, Num 18:23): to come into a holding allotted by lot or left by a father, and with Yahweh as subject to take a people as his own.",
@@ -1349,6 +1378,7 @@
     {
       "word_id": 3,
       "lemma": "נְחִילָה",
+      "origin": "inherit",
       "pos": "noun",
       "gender": "f",
       "gloss": "(in a psalm title) meaning uncertain; perhaps “inheritances”",
@@ -1374,6 +1404,7 @@
     {
       "word_id": 4,
       "lemma": "נַחלָא",
+      "origin": "wadi",
       "lang": "syc",
       "root": "נחלא",
       "pos": "noun",
@@ -1401,6 +1432,7 @@
   "cognates": [
     {
       "id": "uga-nhlt",
+      "origin": "inherit",
       "lang": "uga",
       "form": "𐎐𐎈𐎍𐎚",
       "translit": "nḥlt",
@@ -1423,6 +1455,7 @@
     },
     {
       "id": "uga-nhl-heir",
+      "origin": "inherit",
       "lang": "uga",
       "form": "𐎐𐎈𐎍",
       "translit": "nḥl",
@@ -1441,6 +1474,7 @@
     },
     {
       "id": "sab-nhl",
+      "origin": "inherit",
       "lang": "sem",
       "form": "nḥl, nḥlt",
       "translit": "nḥl, nḥlt",
@@ -1459,6 +1493,7 @@
     },
     {
       "id": "ar-nahala",
+      "origin": "inherit",
       "lang": "ar",
       "form": "نَحَلَ، نِحْلَة",
       "translit": "naḥala, niḥla",
@@ -1485,6 +1520,7 @@
     },
     {
       "id": "uga-nkhl",
+      "origin": "wadi",
       "lang": "uga",
       "form": "𐎐𐎃𐎍",
       "translit": "nḫl",
@@ -1511,6 +1547,7 @@
     },
     {
       "id": "akk-nakhallu",
+      "origin": "wadi",
       "lang": "akk",
       "form": "naḫallu, naḫlu",
       "translit": "naḫallu",
@@ -1533,6 +1570,7 @@
     },
     {
       "id": "arc-nachala",
+      "origin": "wadi",
       "lang": "arc",
       "form": "נַחֲלָא",
       "translit": "naḥălā",
@@ -1548,6 +1586,7 @@
     },
     {
       "id": "syc-nachla",
+      "origin": "wadi",
       "lang": "syc",
       "form": "ܢܚܠܐ",
       "translit": "naḥlā",
@@ -1563,6 +1602,7 @@
     },
     {
       "id": "sab-nkhl",
+      "origin": "wadi",
       "lang": "sem",
       "form": "nḫl",
       "translit": "nḫl",
@@ -1581,6 +1621,7 @@
     },
     {
       "id": "ar-nakhl",
+      "origin": "wadi",
       "lang": "ar",
       "form": "نَخْل، نَخْلَة",
       "translit": "naḫl, naḫla",
@@ -1739,5 +1780,5 @@
       ]
     }
   ],
-  "note": "Two older roots in one spelling: ḥ “give, allot, inherit” (Ugaritic nḥlt, nḥl “heir”; Sabaean nḥl “give”; Arabic naḥala “give”) and ḫ “wadi” (Ugaritic nḫl, Akkadian naḫallu), with Sabaean nḫl “palm grove” and Arabic naḫl “palm trees” as possible kin of the ḫ root. BDB keys: n.cq.ac (“palm-tree”, for Num 24:6) lists the same occurrences as n.cq.ab, so only n.cq.ab is named; the Num 24:6 note gives the palm reading. The database's n.cq.ab/n.cq.ac token lists include נחלה “inheritance” tokens by spelling (e.g. Num 26:62, Jos 19:49); the spellings are not separated here. n.cq.af (נַחֲלָת, a cross-reference with no tokens) is named on נַחֲלָה. Not followed: Syriac naḥlā in Payne Smith or Brockelmann (only Wiktionary cited); Lane's full article on نحل “give” (the vendored Lane has only two lines at p. 3029); the Proto-Semitic list sets Hebrew naḥal “get” under *nḫl “heir”, against the Ugaritic ḥ, and is not cited. נְחִילוֹת is kept with its link to the root unclear; נֶחֱלָמִי (names/nae7eaelaamiy) and Nahaliel (names/na7ealiy2eel) have name entries. Num 26:55 moved (2026-12-01) from the qal “apportion” sense to “inherit”: its יִנְחָלוּ is the tribes inheriting. For Arabic نحل the vendored Lane gives only niḥla “a thing ordained, or a religion”; the giving sense is from Wiktionary, and Segert and Biella both set niḥla “gift” beside the Ugaritic and Sabaean."
+  "note": "Two older roots in one spelling: ḥ “give, allot, inherit” (Ugaritic nḥlt, nḥl “heir”; Sabaean nḥl “give”; Arabic naḥala “give”) and ḫ “wadi” (Ugaritic nḫl, Akkadian naḫallu), with Sabaean nḫl “palm grove” and Arabic naḫl “palm trees” as possible kin of the ḫ root. BDB keys: n.cq.ac (“palm-tree”, for Num 24:6) lists the same occurrences as n.cq.ab, so only n.cq.ab is named; the Num 24:6 note gives the palm reading. The database's n.cq.ab/n.cq.ac token lists include נחלה “inheritance” tokens by spelling (e.g. Num 26:62, Jos 19:49); the spellings are not separated here. n.cq.af (נַחֲלָת, a cross-reference with no tokens) is named on נַחֲלָה. Not followed: Syriac naḥlā in Payne Smith or Brockelmann (only Wiktionary cited); Lane's full article on نحل “give” (the vendored Lane has only two lines at p. 3029); the Proto-Semitic list sets Hebrew naḥal “get” under *nḫl “heir”, against the Ugaritic ḥ, and is not cited. נְחִילוֹת is kept with its link to the root unclear; נֶחֱלָמִי (names/nae7eaelaamiy) and Nahaliel (names/na7ealiy2eel) have name entries. Num 26:55 moved (2026-12-01) from the qal “apportion” sense to “inherit”: its יִנְחָלוּ is the tribes inheriting. For Arabic نحل the vendored Lane gives only niḥla “a thing ordained, or a religion”; the giving sense is from Wiktionary, and Segert and Biella both set niḥla “gift” beside the Ugaritic and Sabaean. Split 2026-12-16 into `origins` by the older sounds the cognates show: inherit (ḥ) and wadi (ḫ); נְחִילָה is listed with inherit for want of evidence of another sound, and the palm cognates with wadi on their ḫ alone. No common idea of the two is entered: none is shown by the cognates. Ezk 47:19 and 48:28 (נַחֲלָה “to the wadi”, pointed as “inheritance”, against נַחְלָה in Num 34:5) added to the border sense as the place where the text sets the two words together."
 }
