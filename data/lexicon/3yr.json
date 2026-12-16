@@ -83,7 +83,26 @@
       "gloss": "ass, wild or domestic",
       "id": "ar-ayr",
       "lang": "ar",
-      "note": "The Hebrew עַיִר with the same consonants and vowel pattern. The Arabic lexicographers derive it from the verb “to go to and fro”; Arabic has no word for a city from this root.",
+      "note": "The Hebrew עַיִר with the same consonants and vowel pattern. The Arabic lexicographers derive it from the verb “to go to and fro”; Arabic has no word for a city from this root, but the same word is a ridge and a mountain (ar-ayr-ridge).",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "translit": "ʿayr"
+    },
+    {
+      "evidence": [
+        {
+          "locator": "Book I, p. 2208, art. عير, عَيْرٌ (n31189)",
+          "note": "Under a second head, apart from the ass: “The prominence, or ridge, in the middle of the iron head or blade of an arrow or of a spear or of a sword”; “The prominent line, like a little wall, in the middle of a leaf”; “An edge, or a ridge, of a rock, naturally prominent”; “Anything prominent, or protuberant, in an even thing”. Further heads: “A wooden pin, peg, or stake, which is fixed in the ground or in a wall”; “A mountain. And also the name of A mountain of El-Medeeneh”.",
+          "source": "lane"
+        }
+      ],
+      "form": "عَيْر",
+      "gloss": "prominence, ridge; ridge of a rock; a mountain",
+      "id": "ar-ayr-ridge",
+      "lang": "ar",
+      "note": "The same Arabic word as the ass, with the middle y of Hebrew עִיר. It is what stands up out of a level surface, from the rib of a leaf to a ridge of rock and a mountain, which agrees with Sabaean ʿr, rock and hill. Lane sets these senses under a head of their own and does not derive the ass from them or them from the ass.",
       "relation": "cognate",
       "sounds": {
         "ע": "ʿ"
@@ -203,10 +222,10 @@
   ],
   "gloss": "city, town",
   "id": "3yr",
-  "note": "Drafted 2026-11-15. Root key: BDB files עִיר “city” (p.cm.ad) under עיפ, an alphabetical accident (עָיֵף “weary” is the real root there), and the database's word_info gives most of its tokens the root עור by spelling. The entry is keyed by the noun's own consonants, עיר, as ki.json (כי, filed under כוה) and im.json (אמ, filed under אלצ) are, and joins to the tokens by the BDB key p.cm.ad. עיר is also the key BDB gives עַיִר “male ass” (p.cn.ab), so by “one spelling, one entry” that word is kept here, with its own cognates; all the cognates show ʿ, so the sounds do not separate the two, but nothing ties their meanings. Left for entries of their own: עוּר “awake”, עִיר “excitement, anguish” (p.bp.ab: Jer 15:8; Hos 11:9; its token count is the city's, by spelling), עוֹר “skin”, עִוֵּר “blind”, עָרוֹם / עֵירֹם “naked” (all under עור), and עָיֵף / עִיף “weary” (עיפ). The Aramaic עִיר “watcher” of Dan 4:10, 14, 20 (xp.ad.ak, which the database keys to the root עיר) belongs with עוּר “awake” and is left for that entry; until it exists a root lookup for עיר will bring a watcher token here. Scripture's Aramaic word for a city is קִרְיָה (another root), and the Peshitta has another word (Mat 4:5, לַמדִֿינַתֿ קֻודֿשָא in the database's Hebrew-script transliteration), so the entry has no Aramaic word. Places are left out: עָר Ar of Moab (p.fa.af), עִיר שֶׁמֶשׁ (p.cm.ah), עִיר־הַמֶּלַח (p.cm.af), עִיר הַתְּמָרִים (p.cm.ai, treated as a phrase), עִיר נָחָשׁ. Names drafted: Ir, Iri, Iram, Irad; not drafted: עִירָא Ira (p.cn.ac, three men) and עִירוּ Iru (p.cn.ae), whose tie to this word rests on spelling alone. Brief's reference list for “city” includes tokens of other words: Gen 49:11 עִירוֹ is the colt, and the verb forms of עוּר are already excluded. Leads not followed: Sumerian iri/uru “city”, which Wiktionary compares (not a Semitic language, and no dictionary of it is among the sources); Mari Akkadian ḫârum, ayarum “he-ass”, which Segert compares (not found in the Oracc glossaries); Syriac ܥܝܠܐ “colt”, the Peshitta's word in Mat 21:5, which Wiktionary compares with עַיִר though it has l for r; Datina and Hadrami ʿurr “mountain” and Yemeni ʿurr “hill fortress”, named by Biella. Krahmalkov's page is read from the text layer's page footers (ʿR II follows the footer 385), and his first text is printed in the text layer as KAI 31 A 7, probably the Kition account KAI 37: check against the scan. Segert's text number for the ass (KTU 1.19) was not legible enough in the text layer to cite by line. The he-ass key's eight tokens include one “cities” of Jdg 10:4, and Gen 49:11 עִירוֹ is counted with “city”.",
+  "note": "Drafted 2026-11-15. Root key: BDB files עִיר “city” (p.cm.ad) under עיפ, an alphabetical accident (עָיֵף “weary” is the real root there), and the database's word_info gives most of its tokens the root עור by spelling. The entry is keyed by the noun's own consonants, עיר, as ki.json (כי, filed under כוה) and im.json (אמ, filed under אלצ) are, and joins to the tokens by the BDB key p.cm.ad. עיר is also the key BDB gives עַיִר “male ass” (p.cn.ab), so by “one spelling, one entry” that word is kept here, with its own cognates; all the cognates show ʿ, so the sounds do not separate the two, but nothing ties their meanings. Left for entries of their own: עוּר “awake”, עִיר “excitement, anguish” (p.bp.ab: Jer 15:8; Hos 11:9; its token count is the city's, by spelling), עוֹר “skin”, עִוֵּר “blind”, עָרוֹם / עֵירֹם “naked” (all under עור), and עָיֵף / עִיף “weary” (עיפ). The Aramaic עִיר “watcher” of Dan 4:10, 14, 20 (xp.ad.ak, which the database keys to the root עיר) belongs with עוּר “awake” and is left for that entry; until it exists a root lookup for עיר will bring a watcher token here. Scripture's Aramaic word for a city is קִרְיָה (another root), and the Peshitta has another word (Mat 4:5, לַמדִֿינַתֿ קֻודֿשָא in the database's Hebrew-script transliteration), so the entry has no Aramaic word. Places are left out: עָר Ar of Moab (p.fa.af), עִיר שֶׁמֶשׁ (p.cm.ah), עִיר־הַמֶּלַח (p.cm.af), עִיר הַתְּמָרִים (p.cm.ai, treated as a phrase), עִיר נָחָשׁ. Names drafted: Ir, Iri, Iram, Irad; not drafted: עִירָא Ira (p.cn.ac, three men) and עִירוּ Iru (p.cn.ae), whose tie to this word rests on spelling alone. Brief's reference list for “city” includes tokens of other words: Gen 49:11 עִירוֹ is the colt, and the verb forms of עוּר are already excluded. Leads not followed: Sumerian iri/uru “city”, which Wiktionary compares (not a Semitic language, and no dictionary of it is among the sources); Mari Akkadian ḫârum, ayarum “he-ass”, which Segert compares (not found in the Oracc glossaries); Syriac ܥܝܠܐ “colt”, the Peshitta's word in Mat 21:5, which Wiktionary compares with עַיִר though it has l for r; Datina and Hadrami ʿurr “mountain” and Yemeni ʿurr “hill fortress”, named by Biella. Krahmalkov's page is read from the text layer's page footers (ʿR II follows the footer 385), and his first text is printed in the text layer as KAI 31 A 7, probably the Kition account KAI 37: check against the scan. Segert's text number for the ass (KTU 1.19) was not legible enough in the text layer to cite by line. The he-ass key's eight tokens include one “cities” of Jdg 10:4, and Gen 49:11 עִירוֹ is counted with “city”. 2026-12-16: summary and first sense re-centred on the stronghold on the height, from Sabaean ʿr and the second head of Lane's عَيْر (ridge, ridge of a rock, mountain), added as ar-ayr-ridge. Lane marks that head off from the ass, and no source says the ass is named from the ridge, so the tie of עַיִר to עִיר stays open.",
   "root": "עיר",
   "status": "draft",
-  "summary": "עִיר is a settled place enclosed for defence: a city or town of any size, set against the open field, the wilderness and the unwalled villages around it, and also the stronghold within a city, as the stronghold of Zion is “the city of David”. Its plural is עָרִים. Scripture uses it of the cities given to the Levites and the cities of refuge, and above all of Jerusalem, the city of holiness and the city of Yahweh. The same spelling holds עַיִר, the male or young ass, a separate word whose tie to “city” no verse or cognate shows.",
+  "summary": "עִיר is at root a stronghold on a height. Sabaean ʿr runs from the rock or hill, to the fortress built on it, to the inhabited place as against the tilled land, and Arabic ʿayr is a ridge of rock and a mountain; so in scripture the stronghold of Zion is “the city of David”, cities stand on their mounds and are fortified “into the heavens”, and a city is gone up against. From this it is the walled city or town of any size, with its gate, set against the open field, the wilderness and the unwalled villages around it. Its plural is עָרִים. Scripture uses it of the cities given to the Levites and the cities of refuge, and above all of Jerusalem, the city of holiness and the city of Yahweh. The same spelling holds עַיִר, the male or young ass, a separate word whose tie to “city” no verse shows, though Arabic has the same pair in one word, ʿayr being both the ass and a ridge.",
   "tags": [
     "city",
     "dwelling",
@@ -215,7 +234,7 @@
     "animals"
   ],
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "words": [
     {
       "word_id": 0,
@@ -225,7 +244,8 @@
       "cognate_ids": [
         "uga-ir",
         "phn-r",
-        "sab-r"
+        "sab-r",
+        "ar-ayr-ridge"
       ],
       "gender": "f",
       "gloss": "city, town",
@@ -267,7 +287,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "A built and settled place enclosed by a wall, with a gate where its elders sit, of any size; distinguished from the villages that have no wall and from the open field.",
+          "definition": "A stronghold with the people settled in it: a place built on its mound or height and shut in by a wall, with a gate where its elders sit, of any size; distinguished from the villages that have no wall and from the open field.",
           "evidence": [
             {
               "note": "A house in עִיר חוֹמָה, “a city with a wall”, is set against the houses of הַחֲצֵרִים אֲשֶׁר אֵין־לָהֶם חֹמָה סָבִיב, “the villages that have no wall around”, which are counted with the field.",
@@ -284,6 +304,23 @@
               "note": "The spies are to see what הֶעָרִים are, “whether in camps or in fortresses”; the answer (Num 13:28) is that the cities are fortified and very great.",
               "ref": "Num.13.19",
               "role": "defining"
+            },
+            {
+              "note": "הֶעָרִים הָעֹמְדוֹת עַל־תִּלָּם, “the cities that stood on their mounds”: Israel burned none of them but Hazor.",
+              "ref": "Jos.11.13",
+              "role": "defining"
+            },
+            {
+              "note": "עָרִים גְּדֹלֹת וּבְצוּרֹת בַּשָּׁמָיִם: “cities great and fortified into the heavens” (so too Deu 9:1).",
+              "ref": "Deu.1.28"
+            },
+            {
+              "note": "עִיר גִּבֹּרִים עָלָה חָכָם: “a wise man goes up a city of mighty men, and brings down the strength it trusts in”.",
+              "ref": "Pro.21.22"
+            },
+            {
+              "note": "“A city set on a hill cannot be hid.”",
+              "ref": "Mat.5.14"
             },
             {
               "note": "The first city: Cain וַיְהִי בֹּנֶה עִיר, “was building a city”, and named it after his son Enoch.",
@@ -415,7 +452,7 @@
           "id": "citadel"
         }
       ],
-      "summary": "The plural is עָרִים, as if from a singular עָר, the form of the Moabite place Ar (Num 21:28; Isa 15:1); once the plural is עֲיָרִים, in a play on the asses of Jdg 10:4. Size does not make an עִיר: Zoar is “a little one” and Nineveh “great”. What marks it is the wall and gate that the villages lack.",
+      "summary": "The plural is עָרִים, as if from a singular עָר, the form of the Moabite place Ar (Num 21:28; Isa 15:1); once the plural is עֲיָרִים, in a play on the asses of Jdg 10:4. Size does not make an עִיר: Zoar is “a little one” and Nineveh “great”. What marks it is its strength: the height it stands on, and the wall and gate that the villages lack.",
       "usage": {
         "opposites": [
           {
@@ -798,7 +835,7 @@
           "id": "male-ass-young-ass"
         }
       ],
-      "summary": "A separate word in the same letters: the he-ass, and especially the young one that is ridden. Its cognates are the Arabic and Ugaritic words for the ass, not the words for a city, and how its meaning goes back to a root shared with עִיר is not understood. Scripture plays on the likeness once (Jdg 10:4). Gen 49:11's עִירוֹ is this word, “his colt”, though spelled as “his city”.",
+      "summary": "A separate word in the same letters: the he-ass, and especially the young one that is ridden. Its cognates are the Arabic and Ugaritic words for the ass, not the words for a city, and how its meaning goes back to a root shared with עִיר is not understood. Arabic ʿayr is also a ridge, of a blade, a leaf or a rock, and a mountain, so Arabic too holds the ass and the height in one word; but Lane lists them apart, and nothing says the ass is named from the ridge. Scripture plays on the likeness once (Jdg 10:4). Gen 49:11's עִירוֹ is this word, “his colt”, though spelled as “his city”.",
       "usage": {
         "parallels": [
           {
