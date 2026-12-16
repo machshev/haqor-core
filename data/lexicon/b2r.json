@@ -8,8 +8,8 @@
     "water",
     "earth"
   ],
-  "gloss": "well, pit, cistern",
-  "summary": "A hole dug in the ground. A well (בְּאֵר) is dug down to water, and a cistern (בּוֹר) is hewn to hold it, though it may hold only mud or nothing at all. Its depth makes it a prison or a trap, and the pit is where the dead go down. Psalm 7 turns the image against the person who dug the pit. The verb, make plain, has a cognate of its own, and what ties it to the well is not yet shown.",
+  "gloss": "dig out; well, pit",
+  "summary": "To dig out. A well (בְּאֵר) is dug down to water, and a cistern (בּוֹר) is hewn to hold it, though it may hold only mud or nothing at all. Its depth makes it a prison or a trap, and the pit is where the dead go down. Psalm 7 turns the image against the person who dug the pit. The verb digs out words: Moses lays the law open, and what is written is laid open for the reader.",
   "words": [
     {
       "word_id": 0,
@@ -110,7 +110,23 @@
         "sab-bar",
         "arc-bera",
         "mand-bira"
-      ]
+      ],
+      "usage": {
+        "parallels": [
+          {
+            "lemma": "חָפַר",
+            "note": "“Dig”: the well is what is dug. The song in Numbers sets כָּרָה, “dig”, beside it.",
+            "evidence": [
+              {
+                "ref": "Gen.26.19"
+              },
+              {
+                "ref": "Num.21.18"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "word_id": 2,
@@ -119,26 +135,29 @@
         "b.ac.aa"
       ],
       "pos": "verb",
-      "gloss": "explain, write plainly",
+      "gloss": "dig out, lay open",
       "stems": [
         {
           "stem": "piel",
-          "gloss": "make clear",
+          "gloss": "dig out, lay open",
           "senses": [
             {
               "id": "make-clear",
-              "gloss": "make clear",
-              "definition": "Moses undertakes to explain the law. Israel must inscribe its words plainly on stones, and Habakkuk must write his vision clearly on tablets.",
+              "gloss": "lay open, make plain",
+              "definition": "Moses undertakes to lay the law open. Its words are to be written on the limed stones laid well open, and Habakkuk is to lay his vision open on tablets, so that the one reading it may run.",
               "evidence": [
                 {
                   "ref": "Deu.1.5",
                   "role": "defining"
                 },
                 {
-                  "ref": "Deu.27.8"
+                  "ref": "Deu.27.8",
+                  "note": "The stones are coated with lime (27:2–4), so the words are written on them, not cut in: laid open to be read."
                 },
                 {
-                  "ref": "Hab.2.2"
+                  "ref": "Hab.2.2",
+                  "role": "defining",
+                  "note": "The purpose is given: so that the one reading it may run."
                 }
               ]
             }
@@ -146,9 +165,11 @@
         }
       ],
       "cognate_ids": [
-        "akk-baru"
+        "akk-baru",
+        "ar-baara",
+        "sab-bar"
       ],
-      "summary": "The link to the well is not clear. Akkadian has the same verb, establish, prove, make evident, beside its own word for a well, and nothing there joins the two."
+      "summary": "No verse uses the verb of digging in the ground; it is read as digging from the nouns, which are things dug, and from the way Hebrew uses digging for searching out. The spies are sent to חפר, dig out, the land (Deut 1:22, seventeen verses after Moses lays the law open; Josh 2:2–3), and the eagle digs out its food by sight (Job 39:29). What is dug out is brought into the open, and so made plain."
     },
     {
       "word_id": 3,
@@ -206,7 +227,7 @@
       "translit": "baʾara",
       "gloss": "dig a well; dig a hollow in the ground to cook in; hide a thing, store it up for a time of need",
       "relation": "cognate",
-      "note": "The verb the Hebrew lacks: a well is a thing dug. The hollow so dug is a بُؤْرَة (buʾra), and a thing stored up a بَئِيرَة (baʾīra). The storing sense runs the other way from the Hebrew piel, make plain.",
+      "note": "The verb of digging itself. The hollow so dug is a بُؤْرَة (buʾra), and a thing stored up a بَئِيرَة (baʾīra). Hiding in a dug hole and the Hebrew piel, laying open what is dug out, part from the one act of digging.",
       "evidence": [
         {
           "source": "lane",
@@ -249,7 +270,7 @@
       "translit": "bâru",
       "gloss": "be firm, appear; in the doubled stem establish, prove, convict, declare",
       "relation": "cognate",
-      "note": "The doubled-stem forms (ubtaʾʾar, baʾʾura) show the middle aleph, so this is b-ʾ-r as the Hebrew piel is, with a meaning that fits all three of its verses. Nothing in the Akkadian ties this verb to būrtu and būru, the well.",
+      "note": "The doubled-stem forms (ubtaʾʾar, baʾʾura) show the middle aleph, so this is b-ʾ-r as the Hebrew piel is. Appear, declare, prove and convict are the bringing into the open that the piel shows. Be firm, last, does not follow from digging, and nothing in the Akkadian ties this verb to būrtu and būru, the well.",
       "evidence": [
         {
           "source": "oracc",
@@ -348,5 +369,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The form with aleph is especially clear in the Bethlehem well (2 Sam 23:15) and in Jer 2:13. No common idea joining the verb to the well is shown: the Akkadian verb bâru means be firm, establish, prove, and Arabic baʾara beside dig a well means hide, store up. To check: Ugaritic bỉr, well, is so far only a Wiktionary lead (not in the Oracc Ugarit glossary), so look it up in DULAT; Dillmann’s own note on barbir is unreadable in the OCR; Jastrow has one Aramaic pael of the verb (B00042, Y. Moed Katan 3), which may be the Hebrew word in Aramaic dress. Eccl 9:1 לָבוּר, examine, is in the entry bwr; Arabic bāra, try, assay, prove (Lane p. 274) goes with it, not with this root."
+  "note": "The form with aleph is especially clear in the Bethlehem well (2 Sam 23:15) and in Jer 2:13. Root sense dig out, the piel dig out, lay open: the user’s reading, 2026-12-16. Open against it: Hebrew has no qal of the verb and no verse where it digs ground; Akkadian bâru also means be firm, last, which digging does not explain, and the piel’s three verses could also be read make sure, confirm (Deut 27:26 יָקִים, Hab 2:3 it will not lie). To check: Ugaritic bỉr, well, is so far only a Wiktionary lead (not in the Oracc Ugarit glossary), so look it up in DULAT; Dillmann’s own note on barbir is unreadable in the OCR; Jastrow has one Aramaic pael of the verb (B00042, Y. Moed Katan 3), which may be the Hebrew word in Aramaic dress. Eccl 9:1 לָבוּר, examine, is in the entry bwr; Arabic bāra, try, assay, prove (Lane p. 274) goes with it, not with this root."
 }
