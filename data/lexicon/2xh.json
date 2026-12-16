@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "אשה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "fire",
     "sacrifice",
@@ -582,9 +582,10 @@
       "lemma": "אִשֶּׁה",
       "pos": "noun",
       "gender": "m",
-      "gloss": "offering to the fire, fire-offering",
+      "gloss": "offering to the fire, fire-offering; fire (written text, Jer 6:29)",
       "bdb": [
-        "a.gb.ac"
+        "a.gb.ac",
+        "a.gb.ab"
       ],
       "cognate_ids": [
         "uga-isht",
@@ -593,7 +594,7 @@
         "arc-eshsha",
         "gez-esat"
       ],
-      "summary": "What is given to Yahweh's altar fire: 65 uses, all in the law of offerings (Exodus to Numbers), with Deu 18:1, Jos 13:14 and 1Sa 2:28. It is tied to the fire by its form (the doubled ש of אִשּׁוֹ, “his fire”), by the verb that goes with it, הִקְטִיר “make to smoke” on the altar, and by the text setting it beside אֵשׁ (Lev 3:5). It also covers what was brought with the burnt part and not itself burned (the drink offering, Num 15:10) and the holy offerings from which the priests ate, so that some read it as “gift”; scripture's use fits “what is given to the fire”, the whole offering named from its altar part.",
+      "summary": "What is given to Yahweh's altar fire: 65 uses, all in the law of offerings (Exodus to Numbers), with Deu 18:1, Jos 13:14 and 1Sa 2:28. It is tied to the fire by its form (the doubled ש of אִשּׁוֹ, “his fire”), by the verb that goes with it, הִקְטִיר “make to smoke” on the altar, and by the text setting it beside אֵשׁ (Lev 3:5). It also covers what was brought with the burnt part and not itself burned (the drink offering, Num 15:10) and the holy offerings from which the priests ate, so that some read it as “gift”; scripture's use fits “what is given to the fire”, the whole offering named from its altar part. The same spelling אשה stands once for fire itself: in the written text of Jer 6:29 the consonants מאשתם give a feminine אֶשָּׁה, מֵאֶשָּׁתָם “from their fire”, where the reading tradition divides them מֵאֵשׁ תַּם, “by the fire the lead is consumed”. That feminine form is the form of Aramaic אֶשָּׁא, Ugaritic išt and Akkadian išātu. The two are entered as one word because the text spells them alike.",
       "senses": [
         {
           "id": "fire-offering",
@@ -760,6 +761,21 @@
               "note": "“I gave to the house of your father all the אִשֵּׁי of the sons of Israel.”"
             }
           ]
+        },
+        {
+          "id": "fire",
+          "gloss": "fire (written text, Jer 6:29)",
+          "definition": "Fire itself, as a feminine אֶשָּׁה in the written text of one verse: the bellows blow, the fire refines in vain, the wicked are not separated out.",
+          "evidence": [
+            {
+              "ref": "Jer.6.29",
+              "role": "defining",
+              "note": "“The bellows blow; the lead is consumed of the fire (written מאשתם); in vain the refiner refines.”"
+            }
+          ],
+          "kin": [
+            "fire-burning"
+          ]
         }
       ],
       "greek": [
@@ -913,36 +929,6 @@
           }
         ]
       }
-    },
-    {
-      "word_id": 2,
-      "lemma": "אֶשָּׁה",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "fire (written text, Jer 6:29)",
-      "bdb": [
-        "a.gb.ab"
-      ],
-      "cognate_ids": [
-        "uga-isht",
-        "akk-ishatu",
-        "arc-eshsha"
-      ],
-      "summary": "A feminine form of אֵשׁ, read in the written text of Jer 6:29, where the consonants מאשתם give מֵאֶשָּׁתָם “from their fire”; the reading tradition divides them מֵאֵשׁ תַּם, “by the fire the lead is consumed”, which is the text counted here. Its form is the form of Aramaic אֶשָּׁא, Ugaritic išt and Akkadian išātu.",
-      "senses": [
-        {
-          "id": "fire",
-          "gloss": "fire",
-          "definition": "The bellows blow, the fire refines in vain: the wicked are not separated out.",
-          "evidence": [
-            {
-              "ref": "Jer.6.29",
-              "role": "defining",
-              "note": "“The bellows blow; the lead is consumed of the fire (written מאשתם); in vain the refiner refines.”"
-            }
-          ]
-        }
-      ]
     },
     {
       "word_id": 3,
@@ -1273,5 +1259,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (אִשֶּׁה, Lev 23:8, 13, 18, 25, 27, 36, 37). Root key: the database keys אִשֶּׁה (a.gb.ac) and the Kethiv אֶשָּׁה (a.gb.ab) under אשה, and gives אֵשׁ (a.gb.aa) no root at all (its 378 tokens carry an empty morphology root), so the entry takes אשה, the key the corpus uses. אֵשׁ is given no word `root`: its own consonants would be אש, which the corpus uses for Biblical Aramaic אֹשׁ “foundation” (xa.bi.ai, Ezr 4:12; 5:16; 6:3), and a word root אש would put this entry on those tokens; its tokens find the entry through a.gb.aa. Decision on אִשֶּׁה: kept with אֵשׁ. For: (1) the doubled ש, as in אֵשׁ with a suffix (אִשּׁוֹ Deu 4:36; Job 18:5; אִשָּׁם Isa 66:24) and in Aramaic אֶשָּׁא; (2) it goes with הִקְטִיר “make smoke” (Lev 1:9; 2:2, 11; 3:11) and is set beside הָאֵשׁ (Lev 1:17; 3:5); (3) Lev 2:11 defines it as what is made to smoke. Against: it also covers wine (Num 15:10) and what the priests eat (Lev 2:3; 24:9; Deu 18:1; Jos 13:14; 1Sa 2:28); this is read as the whole offering named from its burnt part. The English translation in the database renders it “gift”; a proposed Ugaritic cognate meaning “gift” (with ṯ, which would split the root) was looked for and not found in Segert's glossary (only un and itnn “gift”), so it is not entered; if found in DULAT it should be added as `possible` with sounds {ש: ṯ}. Left out, from BDB's grouping under the same key אשה (a.gd.*), as words of other roots: אָשְׁיָה “buttress, foundation” (a.gd.ab, Jer 50:15, 0 tokens), which with Aramaic אֹשׁ “foundation” and Akkadian uššu “foundation” (Oracc armep x000038920) belongs to a root ʾšš/ʾšy “found”, a homograph that wants its own entry; אֶשֶׁךְ “testicle” (a.gd.ak, Lev 21:20; Akkadian iškum, Ugaritic ušk: a root ʾšk); אֶשְׁכּוֹל “cluster” (a.gd.al; Ugaritic uṯkl); the names יֹאשִׁיָּהוּ Josiah (a.gd.ac, j.af.ab), אֶשְׁכֹּל Eshcol (a.gd.am), אַשְׁכְּנַז Ashkenaz (a.gd.an), אֲשִׁימָא Ashima (a.gd.aj); and the place and people names אַשּׁוּר Asshur/Assyria (a.gd.af, from Akkadian Aššur), אַשּׁוּרִם (a.gd.ag), אֲשׁוּרִי (a.gd.ah). Because the morphology gives all of these the root אשה, the app's root lookup will show this entry on their tokens (291) until they have entries of their own. Also not this word: a.gb.ad אִשׁ “there is” (2Sa 14:19; Mic 6:10), a by-form of יֵשׁ. Greek: Thayer's “Hebr. אֵשׁ” under πῦρ is an equivalence, not a derivation, so πῦρ is a rendering, not a loan. Peshitta: SEDRA root 229 ܐܫ, lexeme 309 ܐܫܬܐ “fever” (verses from the BFBS word list); the Peshitta's fire is ܢܘܪܐ. Arabic has no word for fire of this root (Lane's أُسّ is “foundation”). Not consulted: Dillmann and Leslau for Geʿez (Fisher read by OCR only, p. 49 by the OCR's page number), DULAT, CAD išātu. Open questions for review: (1) whether אִשֶּׁה should be glossed “fire-offering” (as here) or “offering, gift”; (2) the entry root אשה, shared by the BDB group above; (3) whether a ʾšš “foundation” entry (Aramaic אֹשׁ, Hebrew אָשְׁיָה) should be made as homograph 2 of אשה; (4) the unquenched-fire doctrine."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (אִשֶּׁה, Lev 23:8, 13, 18, 25, 27, 36, 37). Root key: the database keys אִשֶּׁה (a.gb.ac) and the Kethiv אֶשָּׁה (a.gb.ab) under אשה (the two are one word since 2026-12-16, the Kethiv as its sense “fire”, because the text spells them alike; the Kethiv was word_id 2, and that id is retired), and gives אֵשׁ (a.gb.aa) no root at all (its 378 tokens carry an empty morphology root), so the entry takes אשה, the key the corpus uses. אֵשׁ is given no word `root`: its own consonants would be אש, which the corpus uses for Biblical Aramaic אֹשׁ “foundation” (xa.bi.ai, Ezr 4:12; 5:16; 6:3), and a word root אש would put this entry on those tokens; its tokens find the entry through a.gb.aa. Decision on אִשֶּׁה: kept with אֵשׁ. For: (1) the doubled ש, as in אֵשׁ with a suffix (אִשּׁוֹ Deu 4:36; Job 18:5; אִשָּׁם Isa 66:24) and in Aramaic אֶשָּׁא; (2) it goes with הִקְטִיר “make smoke” (Lev 1:9; 2:2, 11; 3:11) and is set beside הָאֵשׁ (Lev 1:17; 3:5); (3) Lev 2:11 defines it as what is made to smoke. Against: it also covers wine (Num 15:10) and what the priests eat (Lev 2:3; 24:9; Deu 18:1; Jos 13:14; 1Sa 2:28); this is read as the whole offering named from its burnt part. The English translation in the database renders it “gift”; a proposed Ugaritic cognate meaning “gift” (with ṯ, which would split the root) was looked for and not found in Segert's glossary (only un and itnn “gift”), so it is not entered; if found in DULAT it should be added as `possible` with sounds {ש: ṯ}. Left out, from BDB's grouping under the same key אשה (a.gd.*), as words of other roots: אָשְׁיָה “buttress, foundation” (a.gd.ab, Jer 50:15, 0 tokens), which with Aramaic אֹשׁ “foundation” and Akkadian uššu “foundation” (Oracc armep x000038920) belongs to a root ʾšš/ʾšy “found”, a homograph that wants its own entry; אֶשֶׁךְ “testicle” (a.gd.ak, Lev 21:20; Akkadian iškum, Ugaritic ušk: a root ʾšk); אֶשְׁכּוֹל “cluster” (a.gd.al; Ugaritic uṯkl); the names יֹאשִׁיָּהוּ Josiah (a.gd.ac, j.af.ab), אֶשְׁכֹּל Eshcol (a.gd.am), אַשְׁכְּנַז Ashkenaz (a.gd.an), אֲשִׁימָא Ashima (a.gd.aj); and the place and people names אַשּׁוּר Asshur/Assyria (a.gd.af, from Akkadian Aššur), אַשּׁוּרִם (a.gd.ag), אֲשׁוּרִי (a.gd.ah). Because the morphology gives all of these the root אשה, the app's root lookup will show this entry on their tokens (291) until they have entries of their own. Also not this word: a.gb.ad אִשׁ “there is” (2Sa 14:19; Mic 6:10), a by-form of יֵשׁ. Greek: Thayer's “Hebr. אֵשׁ” under πῦρ is an equivalence, not a derivation, so πῦρ is a rendering, not a loan. Peshitta: SEDRA root 229 ܐܫ, lexeme 309 ܐܫܬܐ “fever” (verses from the BFBS word list); the Peshitta's fire is ܢܘܪܐ. Arabic has no word for fire of this root (Lane's أُسّ is “foundation”). Not consulted: Dillmann and Leslau for Geʿez (Fisher read by OCR only, p. 49 by the OCR's page number), DULAT, CAD išātu. Open questions for review: (1) whether אִשֶּׁה should be glossed “fire-offering” (as here) or “offering, gift”; (2) the entry root אשה, shared by the BDB group above; (3) whether a ʾšš “foundation” entry (Aramaic אֹשׁ, Hebrew אָשְׁיָה) should be made as homograph 2 of אשה; (4) the unquenched-fire doctrine."
 }
