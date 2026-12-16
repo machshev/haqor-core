@@ -3,7 +3,7 @@
   "root": "אזנ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "tags": [
     "body",
     "hearing",
@@ -16,6 +16,24 @@
   ],
   "gloss": "ear; give ear, listen; (another older root) scales, weigh",
   "summary": "The ear, as a part of the body and as the organ of hearing, and the hiphil verb made from it, “give ear”. Words spoken “in the ears of” someone are spoken in his hearing; to incline the ear is to attend, to uncover the ear is to reveal, and Yahweh, who planted the ear, gives ear to prayer and opens the ear of his servant to obey; the Peshitta's אֵדֿנָא is the same ear (“he who has ears to hear, let him hear”). The scales מֹאזְנַיִם and the piel “weigh” share the spelling only: Arabic wazana, Ugaritic mznm and scripture's own Aramaic מֹאזַנְיָא show a root wzn with z, where the ear shows ḏ (Arabic ʾuḏun, Aramaic ʾudnā). The soldier's אָזֵן of Deu 23:14, “equipment”, is kept here, though its tie to either root is not clear.",
+  "origins": [
+    {
+      "id": "ear",
+      "gloss": "ear, listen",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Arabic ʾuḏun and Aramaic ʾudnā show ḏ. The equipment may take its name from an attachment like the ear of a vessel."
+    },
+    {
+      "id": "weigh",
+      "gloss": "weigh, scales",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Arabic wazana and Ugaritic mznm keep the z of the weighing words."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -556,7 +574,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "ear"
     },
     {
       "word_id": 1,
@@ -787,7 +806,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "ear"
     },
     {
       "word_id": 2,
@@ -980,7 +1000,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "weigh"
     },
     {
       "word_id": 3,
@@ -1015,7 +1036,8 @@
             "weighed-in-scales"
           ]
         }
-      ]
+      ],
+      "origin": "weigh"
     },
     {
       "word_id": 4,
@@ -1052,7 +1074,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "weigh"
     },
     {
       "word_id": 5,
@@ -1080,7 +1103,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "word_id": 6,
@@ -1128,7 +1152,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "ear"
     }
   ],
   "cognates": [
@@ -1153,7 +1178,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000509 uḏn [ear] N, ARB000306 ʾuḏn [ear]"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "ar-adhina",
@@ -1177,7 +1203,8 @@
           "locator": "p. 43, أَذَانٌ (n490)",
           "note": "“A making known; a notification; an announcement.”"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "akk-uznu",
@@ -1196,7 +1223,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000509 uḏn [ear] N, AKK014461 uznu [ear] N"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "uga-udn",
@@ -1218,7 +1246,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000509 uḏn [ear] N, UGC000106 udn [ear] N"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "syc-edna",
@@ -1240,7 +1269,8 @@
           "source": "wiktionary",
           "locator": "Classical Syriac ܐܕܢܐ (ʾeḏnā)"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "arc-udna",
@@ -1258,7 +1288,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. אוֹדֶן, אוּדְנָא (A00568), citing Targ. Is. LXIV, 3; Targ. Ps. XVIII, 45; Targ. Ex. XXIX, 20; Targ. Deut. XXIX, 3"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "gez-ezn",
@@ -1276,7 +1307,8 @@
           "source": "wiktionary",
           "locator": "Proto-Semitic *ʔuḏn-, descendants: Ge'ez እዝን (ʾəzn)"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "ar-wazana",
@@ -1300,7 +1332,8 @@
           "locator": "Hebrew מאזניים, etymology",
           "note": "A dual of *מוֹזֵן from ו־ז־ן “weigh”, compared with Arabic وَزَنَ."
         }
-      ]
+      ],
+      "origin": "weigh"
     },
     {
       "id": "uga-mznm",
@@ -1322,7 +1355,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001114 mzn [weigh?], UGC002985 mzn [weight] N"
         }
-      ]
+      ],
+      "origin": "weigh"
     },
     {
       "id": "gez-mazzana",
@@ -1336,7 +1370,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001114 mzn [weigh?], GEZ003821 mazzana [weigh] V"
         }
-      ]
+      ],
+      "origin": "weigh"
     },
     {
       "id": "akk-uzuntu",
@@ -1351,7 +1386,8 @@
           "source": "oracc",
           "locator": "armep x000120060, uzuntu [ring or attachment on implements] N"
         }
-      ]
+      ],
+      "origin": "ear"
     },
     {
       "id": "egy-jdn",
@@ -1366,7 +1402,8 @@
           "source": "tla",
           "locator": "tla34070, jdn “ear” (Wb 1, 154)"
         }
-      ]
+      ],
+      "origin": "ear"
     }
   ],
   "doctrine": [

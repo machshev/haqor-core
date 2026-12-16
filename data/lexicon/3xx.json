@@ -3,12 +3,30 @@
   "root": "עשש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [
     "animals"
   ],
   "gloss": "moth, waste away",
   "summary": "Isaiah and Job describe the damage a moth does to a garment. Hosea uses that slow destruction to describe what Ephraim faces. The verb describes a sufferer whose eyes and bones waste away.",
+  "origins": [
+    {
+      "id": "moth",
+      "gloss": "moth",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic ʿuṯṯa names the same insect with ʿ."
+    },
+    {
+      "id": "weaken",
+      "gloss": "waste away",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Arabic ġaṯṯa “grow lean or weak” suggests ġ for the verb."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -68,7 +86,8 @@
             "syc-moth"
           ]
         }
-      ]
+      ],
+      "origin": "moth"
     },
     {
       "word_id": 1,
@@ -107,7 +126,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "weaken"
     }
   ],
   "cognates": [
@@ -131,7 +151,8 @@
           "source": "oracc",
           "locator": "armep/x000085290"
         }
-      ]
+      ],
+      "origin": "moth"
     },
     {
       "id": "ar-moth",
@@ -153,7 +174,8 @@
           "source": "lane",
           "locator": "p. 1951, n28022"
         }
-      ]
+      ],
+      "origin": "moth"
     },
     {
       "id": "syc-moth",
@@ -171,7 +193,8 @@
           "source": "kogan-2011-lexicon",
           "locator": "p. 213, §5.6.5, SED II no. 45"
         }
-      ]
+      ],
+      "origin": "moth"
     },
     {
       "id": "ar-ghaththa",
@@ -191,7 +214,8 @@
           "locator": "Book I, p. 2229, art. غث, form I (n31441)",
           "note": "Said of flesh becoming lean and of a sheep or goat becoming weak."
         }
-      ]
+      ],
+      "origin": "weaken"
     }
   ],
   "note": "Job 9:9 names a constellation alongside Orion and the Pleiades. The Aramaic grass in Daniel 4–5 belongs to a separate word. In Matthew 6:19 the Peshitta uses a different Syriac word for moth, ܣܣܐ. The Arabic comparison for the verb would distinguish its initial consonant from that of the moth. The Hebrew contexts establish wasting away but cannot decide the historical relationship."

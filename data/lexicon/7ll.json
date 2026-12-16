@@ -3,7 +3,7 @@
   "root": "חלל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "holiness",
     "profane",
@@ -17,6 +17,29 @@
   ],
   "gloss": "profane, make common; begin; pierce, wound; the slain",
   "summary": "One spelling holding two older roots. With ḥ (Arabic ḥalla “untie; become free, lawful”, Ugaritic ḥll) it is to loose a thing from holiness and make it common: to profane Yahweh's name, his sabbaths, his sanctuary and holy things, a covenant or one's word, and, of a vineyard, to bring its fruit into common use; its noun חֹל is the common set against the holy, and חָלִילָה “to the profane!” is the oath “far be it!”; the Peshitta's verb חַל profanes the sabbath too, and also means “wash”. The hiphil “begin” (with its noun תְּחִלָּה), about fifty times, is the same spelling, though how it comes from the root is not shown. With ḫ (Arabic ḫalla “pierce, transfix”) it is to pierce: the noun חָלָל is one pierced, the slain of the sword lying on the field or in the grave, and the polal says of Yahweh's servant, “he was pierced for our transgressions” (Isa 53:5); the hole in the ground and the bored pipe, the flute, go with it. The window (Ugaritic ḥln, with ḥ) is not “pierced”, and the offering loaf חַלָּה has no clear tie to either.",
+  "origins": [
+    {
+      "id": "common",
+      "gloss": "make common, profane, begin, window",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Ugaritic ḥll supports “profane” and ḥln gives the same sound for the window. “Begin” stays with the verb provisionally. Its piercing senses belong with ḫ."
+    },
+    {
+      "id": "pierce",
+      "gloss": "pierce, slain, pipe, hole",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic ḫalla describes piercing. The slain person and the hollow pipe fit here. Where חָלָל means “profane” it belongs with ḥ."
+    },
+    {
+      "id": "loaf",
+      "gloss": "offering loaf",
+      "note": "No comparison here shows whether the loaf was named for a hole or for something else."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -937,7 +960,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "common"
     },
     {
       "word_id": 1,
@@ -1205,7 +1229,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "pierce"
     },
     {
       "word_id": 2,
@@ -1326,7 +1351,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "word_id": 3,
@@ -1475,7 +1501,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "common"
     },
     {
       "word_id": 4,
@@ -1573,7 +1600,8 @@
             "common"
           ]
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "word_id": 5,
@@ -1635,7 +1663,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "loaf"
     },
     {
       "word_id": 6,
@@ -1746,7 +1775,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "common"
     },
     {
       "word_id": 7,
@@ -1812,7 +1842,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "pierce"
     },
     {
       "word_id": 8,
@@ -1846,7 +1877,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "pierce"
     },
     {
       "word_id": 9,
@@ -1902,7 +1934,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "common"
     }
   ],
   "cognates": [
@@ -1986,7 +2019,8 @@
           "locator": "Book I, p. 622, art. حل, إِحْلِيلٌ (n8760)",
           "note": "“The orifice through which the urine passes forth … and the orifice through which the milk passes forth from the breast.”"
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "id": "uga-hln",
@@ -2005,7 +2039,8 @@
           "locator": "Ugaritic 𐎈𐎍𐎐 (ḥln), noun: window",
           "url": "https://en.wiktionary.org/wiki/%F0%90%8E%88%F0%90%8E%8D%F0%90%8E%90"
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "id": "uga-hll",
@@ -2023,7 +2058,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001079 ḥll [profane], UGC001843 ḥll [desacralisation]"
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "id": "akk-elelu",
@@ -2042,7 +2078,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001079 ḥll [profane], AKK002246 elēlu [be(come) pure]"
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "id": "arc-chalal",
@@ -2057,7 +2094,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. חֲלַל (H01073), citing Targ. O. Lev. XXI, 14 (part. pass. חֲלִיל, degraded); Targ. Ez. XXII, 26 (וְחַלַת, be profaned); Targ. Prov. XXX, 9 (Pa., desecrate, profane)"
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "id": "syc-hll",
@@ -2072,7 +2110,8 @@
           "source": "sedra",
           "locator": "root 607 KL; lexemes 984 KL (wash; profane), 983 KOLA (profane)"
         }
-      ]
+      ],
+      "origin": "common"
     },
     {
       "id": "syc-hlala",
@@ -2088,7 +2127,8 @@
           "locator": "Classical Syriac ܚܠܠܐ, noun (etym. 1): hole, cavity; trench; cave, cavern, tunnel; mine",
           "url": "https://en.wiktionary.org/wiki/%DC%9A%DC%A0%DC%A0%DC%90"
         }
-      ]
+      ],
+      "origin": "pierce"
     }
   ],
   "doctrine": [

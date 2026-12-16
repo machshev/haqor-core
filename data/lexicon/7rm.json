@@ -2,9 +2,27 @@
   "id": "7rm",
   "root": "חרמ",
   "status": "draft",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "gloss": "devote, ban",
   "summary": "חרם concerns something set apart under a ban or devoted status.",
+  "origins": [
+    {
+      "id": "devote",
+      "gloss": "devote, ban, curse",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic ḥaruma and Sabaic ḥrm describe what is sacred or forbidden. The net sense remains uncertain. The use of the verb for mutilation goes with ḫ."
+    },
+    {
+      "id": "cut",
+      "gloss": "slit, mutilate, sickle",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic ḫarama describes slitting or piercing. The sickle is placed here tentatively as a cutting tool."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -71,7 +89,8 @@
         "ar-haruma",
         "sab-hrm",
         "gez-harama"
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "word_id": 1,
@@ -111,7 +130,8 @@
         "sab-hrm",
         "gez-harama",
         "arc-herma"
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "word_id": 2,
@@ -133,7 +153,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "cut"
     },
     {
       "word_id": 3,
@@ -166,7 +187,8 @@
         "ar-kharama",
         "arc-harim",
         "akk-haramu"
-      ]
+      ],
+      "origin": "cut"
     },
     {
       "word_id": 4,
@@ -195,7 +217,8 @@
       ],
       "cognate_ids": [
         "gez-harama"
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "word_id": 5,
@@ -218,7 +241,8 @@
       ],
       "cognate_ids": [
         "gez-harama"
-      ]
+      ],
+      "origin": "devote"
     }
   ],
   "doctrine": [],
@@ -249,7 +273,8 @@
           "locator": "p. 554, root حرم, حرّمهُ (n7754)",
           "note": "“He forbade it, prohibited it, or made it unlawful”, said of God and of a man."
         }
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "id": "sab-hrm",
@@ -268,7 +293,8 @@
           "url": "https://archive.org/details/DOOSA",
           "note": "“(1) BE SACRED, TABOO [Ar ḥarama ‘be forbidden,’ ḥaram ‘sacred, taboo’]”, R4176/6 “for they are sacred”; “(2) INCUR INTERDICT, BE ‘BANNED’”, J723/4 “from the interdict he had incurred”; h-stem “PREVENT, INTERDICT [Eth ʾaḥrama ‘prevent’]” (OCR read; dots lost)."
         }
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "id": "gez-harama",
@@ -292,7 +318,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000136 ḫrm [sacred] V, GEZ002467 ḥarama [forbid] V"
         }
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "id": "arc-herma",
@@ -307,7 +334,8 @@
           "locator": "s.v. חֶרְמָא (H01718)",
           "note": "“net. Targ. Hab. I, 15. | = חֵרֶם 3) [property set apart … doomed to destruction]. Targ. O. Lev. XXVII, 21 … Targ. Josh. VI, 17, sq.”."
         }
-      ]
+      ],
+      "origin": "devote"
     },
     {
       "id": "ar-kharama",
@@ -334,7 +362,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001072 ḫrm [pierce] V, ARB007263 xaram"
         }
-      ]
+      ],
+      "origin": "cut"
     },
     {
       "id": "arc-harim",
@@ -350,7 +379,8 @@
           "locator": "s.v. חֲרַם (H01715)",
           "note": "“to perforate. Part. pass. חֲרִים, חָרִים flat-nosed … Targ. O. Lev. XXI, 18”."
         }
-      ]
+      ],
+      "origin": "cut"
     },
     {
       "id": "akk-haramu",
@@ -369,7 +399,8 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000094390.html",
           "note": "×4; sense “cutting off”."
         }
-      ]
+      ],
+      "origin": "cut"
     }
   ],
   "created": "2026-11-19"

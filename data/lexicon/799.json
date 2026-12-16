@@ -3,13 +3,36 @@
   "root": "חצצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [
     "archery",
     "stones"
   ],
   "gloss": "arrow, gravel, divide",
   "summary": "An arrow is shot from a bow. Gravel consists of small hard pieces that grind against the teeth. The verb describes locusts going out in divisions. The evidence for connecting all three meanings is uncertain.",
+  "origins": [
+    {
+      "id": "arrow",
+      "gloss": "arrow",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Arabic ḥaẓwa names a small arrow, as it does for the arrow under חצה."
+    },
+    {
+      "id": "gravel",
+      "gloss": "gravel",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic ḥaṣā names the small stones with ṣ."
+    },
+    {
+      "id": "divide",
+      "gloss": "divide, cut off",
+      "note": "The divisions may go with the half under חצה. The disputed shooting sense may go with the arrow. Neither establishes the sound for the verb."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -46,7 +69,8 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "origin": "arrow"
     },
     {
       "word_id": 1,
@@ -111,7 +135,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "word_id": 2,
@@ -140,7 +165,8 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "origin": "gravel"
     }
   ],
   "cognates": [
@@ -160,7 +186,8 @@
       "sounds": {
         "ח": "ḥ",
         "צ": "ṯ̣"
-      }
+      },
+      "origin": "arrow"
     },
     {
       "id": "ar-hasa",
@@ -178,7 +205,8 @@
       "sounds": {
         "ח": "ḥ",
         "צ": "ṣ"
-      }
+      },
+      "origin": "gravel"
     },
     {
       "id": "arc-chatsets",

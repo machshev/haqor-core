@@ -3,7 +3,7 @@
   "root": "חרפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [
     "speech",
     "shame",
@@ -11,6 +11,29 @@
   ],
   "gloss": "taunt, reproach, disgrace",
   "summary": "Reproach may be spoken against another person or borne as public shame. Psalm 15 names the harm done by repeating a reproach against a neighbour.",
+  "origins": [
+    {
+      "id": "reproach",
+      "gloss": "reproach, sharpness",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Aramaic ḥărap joins sharpening and reviling. The adverb is formed from the adjective “sharp”. The evidence for ḥ here is less direct than that for winter."
+    },
+    {
+      "id": "winter",
+      "gloss": "winter, spend the winter",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic ḫarīf names the harvest season. The Hebrew verb is formed from the season’s name."
+    },
+    {
+      "id": "designate",
+      "gloss": "be designated",
+      "note": "The designation of a woman for a man has no clear parallel among these cognates."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -67,7 +90,8 @@
       ],
       "cognate_ids": [
         "arc-haraf"
-      ]
+      ],
+      "origin": "reproach"
     },
     {
       "word_id": 1,
@@ -113,7 +137,8 @@
       "gender": "f",
       "cognate_ids": [
         "arc-haraf"
-      ]
+      ],
+      "origin": "reproach"
     },
     {
       "word_id": 2,
@@ -148,7 +173,8 @@
       "gender": "m",
       "cognate_ids": [
         "ar-kharif"
-      ]
+      ],
+      "origin": "winter"
     },
     {
       "word_id": 3,
@@ -179,7 +205,8 @@
       ],
       "cognate_ids": [
         "ar-kharif"
-      ]
+      ],
+      "origin": "winter"
     },
     {
       "word_id": 4,
@@ -207,7 +234,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "designate"
     },
     {
       "word_id": 5,
@@ -230,7 +258,8 @@
       "lang": "syc",
       "cognate_ids": [
         "arc-haraf"
-      ]
+      ],
+      "origin": "reproach"
     },
     {
       "word_id": 6,
@@ -250,7 +279,8 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "origin": "reproach"
     }
   ],
   "cognates": [
@@ -269,7 +299,8 @@
       ],
       "sounds": {
         "ח": "ḥ"
-      }
+      },
+      "origin": "reproach"
     },
     {
       "id": "ar-kharif",
@@ -286,7 +317,8 @@
       ],
       "sounds": {
         "ח": "ḫ"
-      }
+      },
+      "origin": "winter"
     }
   ],
   "doctrine": [],

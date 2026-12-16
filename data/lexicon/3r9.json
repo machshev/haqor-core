@@ -3,13 +3,36 @@
   "root": "ערצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "tags": [
     "fear",
     "violence"
   ],
   "gloss": "dread, terrify",
   "summary": "The same verb describes the fear someone feels and the terror another inflicts. Psalm 10 closes by asking for that terror to end.",
+  "origins": [
+    {
+      "id": "fear",
+      "gloss": "dread, terrify",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic ʿariṣa can describe quivering. If this is the movement of someone trembling with fear, it suggests ṣ."
+    },
+    {
+      "id": "befall",
+      "gloss": "befall",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ʿaraḍa lahu describes something happening to someone and suggests an older lateral sound."
+    },
+    {
+      "id": "uncertain",
+      "gloss": "ravine slope, stranger",
+      "note": "Neither comparison explains the slope or the stranger. Their older sounds remain open."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -107,7 +130,8 @@
             "ar-aris"
           ]
         }
-      ]
+      ],
+      "origin": "fear"
     },
     {
       "word_id": 1,
@@ -152,7 +176,8 @@
             "terrify"
           ]
         }
-      ]
+      ],
+      "origin": "fear"
     },
     {
       "word_id": 2,
@@ -178,7 +203,8 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "origin": "fear"
     },
     {
       "word_id": 3,
@@ -200,7 +226,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 4,
@@ -226,7 +253,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 5,
@@ -255,7 +283,8 @@
             "ar-arada"
           ]
         }
-      ]
+      ],
+      "origin": "befall"
     }
   ],
   "cognates": [
@@ -281,7 +310,8 @@
         "ע": "ʿ",
         "צ": "ṣ"
       },
-      "note": "The consonants correspond. Besides lively or bounding movement, Lane gives quivering: lightning flickers, a sword vibrates, and with form VIII “his skin quivered, or quaked”. That trembling is the nearest point to the Hebrew dread."
+      "note": "The consonants correspond. Besides lively or bounding movement, Lane gives quivering: lightning flickers, a sword vibrates, and with form VIII “his skin quivered, or quaked”. That trembling is the nearest point to the Hebrew dread.",
+      "origin": "fear"
     },
     {
       "id": "ar-arada",
@@ -306,7 +336,8 @@
           "locator": "Arabic اعترض (iʕtaraḍa), verb",
           "note": "“to happen to, to befall (someone)”, among other senses."
         }
-      ]
+      ],
+      "origin": "befall"
     }
   ],
   "doctrine": [],

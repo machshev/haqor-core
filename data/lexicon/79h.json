@@ -3,7 +3,7 @@
   "root": "חצה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "division",
     "half",
@@ -15,6 +15,24 @@
   ],
   "gloss": "divide in two, halve; half, middle",
   "summary": "To divide, above all into two: Jacob divides his people into two camps, Gideon his men into three companies, owners divide the price of an ox, Moses the spoil between the army and the congregation; in the niphal the Jordan's waters are divided “here and here”, and a kingdom is divided. Its nouns are the half that results and the middle where the line falls: חֲצִי “half” (half a cubit, the half tribe of Manasseh, “up to half the kingdom”) and “middle” (בַּחֲצִי הַלַּיְלָה, midnight), מַחֲצִית the half shekel and midday, חָצוֹת midnight, מֶחֱצָה the half of the spoil. Akkadian eṣû “slit” and Punic ḥṣy “half” share the meaning; the rare חֵצִי “arrow” has cognates of its own (Ugaritic ḥẓ, Arabic ḥaẓwa) and its tie to the root is not clear.",
+  "origins": [
+    {
+      "id": "divide",
+      "gloss": "divide, half, middle",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic ḥāṣṣa “divide” and ḥiṣṣa “share” suggest ṣ for what is parted or allotted."
+    },
+    {
+      "id": "arrow",
+      "gloss": "arrow",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Ugaritic ḥẓ and Arabic ḥaẓwa agree on the older sound behind צ."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -245,7 +263,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "divide"
     },
     {
       "word_id": 1,
@@ -440,7 +459,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "divide"
     },
     {
       "word_id": 2,
@@ -556,7 +576,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "divide"
     },
     {
       "word_id": 3,
@@ -594,7 +615,8 @@
             "machatsit-middle"
           ]
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "word_id": 4,
@@ -631,7 +653,8 @@
             "divide-share"
           ]
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "word_id": 5,
@@ -674,7 +697,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "arrow"
     }
   ],
   "cognates": [
@@ -695,7 +719,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001148 ḥṣy [slit] V, AKK002594 eṣû [slit] V, HEB002466 ḥaṣah [divide] V"
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "id": "pun-hsy",
@@ -710,7 +735,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000147 ḥṣy [half] N, PUN000729 ḥṣy [half] N"
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "id": "ar-hissa",
@@ -735,7 +761,8 @@
           "locator": "Book I, p. 580, art. حص, حَاصَصْتُهُ الشَّىْءَ (n8163); حِصَّةٌ (n8169)",
           "note": "“I divided with him the thing, each of us allotting to himself his portion”; “a portion, lot, or share”."
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "id": "ar-hazwa",
@@ -760,7 +787,8 @@
           "locator": "Book I, p. 595, art. حظ, حَظٌّ (n8404)",
           "note": "“Fortune … and a share, portion, or lot.”"
         }
-      ]
+      ],
+      "origin": "arrow"
     },
     {
       "id": "uga-hz",
@@ -783,7 +811,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000160 ḥẓ [arrow] N, UGC001959 ḥẓ [arrow] N"
         }
-      ]
+      ],
+      "origin": "arrow"
     },
     {
       "id": "akk-usu",
@@ -802,7 +831,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000160 ḥẓ [arrow] N, AKK014367 ūṣu [arrow] N"
         }
-      ]
+      ],
+      "origin": "arrow"
     },
     {
       "id": "gez-hass",
@@ -820,7 +850,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000160 ḥẓ [arrow] N, GEZ002504 ḥaṣṣ [arrow] N"
         }
-      ]
+      ],
+      "origin": "arrow"
     },
     {
       "id": "syc-hsa",
@@ -836,7 +867,8 @@
           "locator": "p. 153, ܚܨܐ",
           "note": "“To pluck out, tear out the eyes; to knock out a tooth … Pa. to tear or root out the eyes, the nails.”"
         }
-      ]
+      ],
+      "origin": "divide"
     },
     {
       "id": "arc-chatsei",
@@ -851,7 +883,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. חֲצֵי, citing Targ. Prov. XXX, 17; Y. Ḥall. IV, end, 60b (מִיחֲצִי שיניי, to pick my teeth with)"
         }
-      ]
+      ],
+      "origin": "divide"
     }
   ],
   "doctrine": [

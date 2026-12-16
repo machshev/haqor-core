@@ -3,10 +3,33 @@
   "root": "חמר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [],
   "gloss": "foam, wine, clay, heap, donkey",
   "summary": "The waters in Psalm 46 roar and foam. Wine can foam in a cup, and the song of Moses calls grape juice wine. The same Hebrew consonants also occur in words for clay, a heap, a measure of grain and the donkey.",
+  "origins": [
+    {
+      "id": "donkey",
+      "gloss": "donkey",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic ḥimār names the same animal."
+    },
+    {
+      "id": "wine",
+      "gloss": "wine, foam",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic ḫamr gives the sound for wine. Fermenting may explain the churning verb, though its use for coating with bitumen remains uncertain."
+    },
+    {
+      "id": "uncertain",
+      "gloss": "clay, measure, bitumen, heaps, game animal",
+      "note": "Neither the wine nor the donkey fixes the sound of these words. Their common spelling leaves their relationships open."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -40,7 +63,8 @@
       ],
       "cognate_ids": [
         "ar-donkey"
-      ]
+      ],
+      "origin": "donkey"
     },
     {
       "word_id": 1,
@@ -82,7 +106,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 2,
@@ -113,7 +138,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 3,
@@ -160,7 +186,8 @@
           ]
         }
       ],
-      "summary": "Doubled forms describe the churning of a sufferer’s inward parts in Lamentations 1:20 and 2:11. In Job 16:16 the face is reddened by weeping."
+      "summary": "Doubled forms describe the churning of a sufferer’s inward parts in Lamentations 1:20 and 2:11. In Job 16:16 the face is reddened by weeping.",
+      "origin": "wine"
     },
     {
       "word_id": 4,
@@ -191,7 +218,8 @@
       ],
       "cognate_ids": [
         "ar-wine"
-      ]
+      ],
+      "origin": "wine"
     },
     {
       "word_id": 5,
@@ -222,7 +250,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 6,
@@ -249,7 +278,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 7,
@@ -275,7 +305,8 @@
       ],
       "cognate_ids": [
         "ar-wine"
-      ]
+      ],
+      "origin": "wine"
     },
     {
       "word_id": 8,
@@ -298,7 +329,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 9,
@@ -325,7 +357,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 10,
@@ -352,7 +385,8 @@
       ],
       "cognate_ids": [
         "ar-donkey"
-      ]
+      ],
+      "origin": "donkey"
     },
     {
       "word_id": 11,
@@ -379,7 +413,8 @@
       ],
       "cognate_ids": [
         "ar-wine"
-      ]
+      ],
+      "origin": "wine"
     }
   ],
   "cognates": [
@@ -398,7 +433,8 @@
       ],
       "sounds": {
         "ח": "ḫ"
-      }
+      },
+      "origin": "wine"
     },
     {
       "id": "ar-donkey",
@@ -415,7 +451,8 @@
       ],
       "sounds": {
         "ח": "ḥ"
-      }
+      },
+      "origin": "donkey"
     },
     {
       "id": "arc-ferment",
@@ -429,7 +466,8 @@
           "source": "jastrow-1903",
           "locator": "חֲמַר II H01221"
         }
-      ]
+      ],
+      "origin": "wine"
     }
   ],
   "doctrine": [],

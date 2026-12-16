@@ -3,7 +3,7 @@
   "root": "עמד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "standing",
     "service",
@@ -16,6 +16,24 @@
   ],
   "gloss": "stand, stay, endure; stand before (serve); make stand, establish; pillar",
   "summary": "To be on one’s feet and stay there: to stand in a place, to stand before a king or before Yahweh as his servant, to stand still and stop, to hold one’s ground against an enemy, and so to last (Gen 18:22; 1Ki 17:1; Jos 10:13; Jos 21:44; Psa 33:11). Where קוּם is the movement of getting up, עָמַד is the state of standing and remaining, though the late books (Daniel, Ezra, Nehemiah, Chronicles, Esther) also use it for a king or a deliverer “arising” and for Daniel standing up to his lot at the end of the days (Dan 8:23; Est 4:14; Dan 12:13). The hiphil makes stand: presents a person before another, stations and appoints, sets up doors and idols, and establishes a covenant or a throne (Num 27:19; 2Ch 19:5; Neh 3:1; Psa 105:10). Its chief noun is עַמּוּד, the pillar that stands and holds up, whether of the tabernacle, of Solomon’s house, or of cloud and fire; the Peshitta has the same noun, ʿammūdā, and Arabic ʿamada “prop up” and ʿamūd “pillar”, Akkadian emēdu “lean on” and Phoenician and Geʿez ʿmd “column” show the same root. The Peshitta’s verb ʿmad, with its nouns “baptism” and “baptizer”, means “be immersed, baptized”, and how it belongs to this root is not clear.",
+  "origins": [
+    {
+      "id": "stand",
+      "gloss": "stand, pillar",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic ʿamūd and Geʿez ʿamd name the pillar that holds something up."
+    },
+    {
+      "id": "immerse",
+      "gloss": "immerse, baptize",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "Possibly ġ from Arabic ġamada, putting something into its sheath. The comparison depends on the motion alone. The Arabic baptism word with ʿ may reflect Syriac usage."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -1466,7 +1484,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "stand"
     },
     {
       "word_id": 1,
@@ -1742,7 +1761,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "stand"
     },
     {
       "word_id": 2,
@@ -1796,7 +1816,8 @@
             "appoint"
           ]
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "word_id": 3,
@@ -1875,7 +1896,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "stand"
     },
     {
       "word_id": 4,
@@ -1904,7 +1926,8 @@
             "withstand"
           ]
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "word_id": 5,
@@ -1933,7 +1956,8 @@
             "stand"
           ]
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "word_id": 6,
@@ -1978,7 +2002,8 @@
             "pillar-of-cloud"
           ]
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "word_id": 7,
@@ -2065,7 +2090,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "immerse"
     },
     {
       "word_id": 8,
@@ -2140,7 +2166,8 @@
             "syc-be-baptized"
           ]
         }
-      ]
+      ],
+      "origin": "immerse"
     },
     {
       "word_id": 9,
@@ -2186,7 +2213,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "immerse"
     }
   ],
   "cognates": [
@@ -2221,7 +2249,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000601 ʿmd [lean]"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "ar-amud",
@@ -2245,7 +2274,8 @@
           "locator": "p. 2152, root عمد, عُمْدَةٌ (n30497); عِمَادٌ (n30503)",
           "note": "“A thing by which another thing is stayed, propped, or supported; a stay, prop, or support”; عِمَادٌ “Lofty buildings”."
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "ar-ammada",
@@ -2266,7 +2296,8 @@
           "locator": "p. 2153, root عمد, المَعْمُودِيَةُ (n30511)",
           "note": "“held by some to be of Arabic origin, but by others, of Syriac … [Baptism: and baptismal water] … in which they dip their children.”"
         }
-      ]
+      ],
+      "origin": "immerse"
     },
     {
       "id": "ar-ghamada",
@@ -2294,7 +2325,8 @@
           "source": "wiktionary",
           "locator": "Classical Syriac ܥܡܘܕܐ, etymology 2 (diver; baptismal candidate): “From the root ܥ ܡ ܕ related to immersing, from Proto-Semitic *ġ-m-d”"
         }
-      ]
+      ],
+      "origin": "immerse"
     },
     {
       "id": "akk-emedu",
@@ -2319,7 +2351,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000601 ʿmd [lean], AKK002311 emēdu [lean on]"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "phn-md",
@@ -2339,7 +2372,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM001033 ʿmd [column], PUN001547 ʿmd [column]"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "gez-amd",
@@ -2357,7 +2391,8 @@
           "source": "wiktionary",
           "locator": "Ge'ez ዐምድ (ʿämd), noun: column supporting member in a structure; obelisk, pillar; mast; stele"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "gez-ammada",
@@ -2375,7 +2410,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000601 ʿmd [lean], GEZ000771 ʿammada [sustain]"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "sab-md",
@@ -2401,7 +2437,8 @@
           "url": "https://archive.org/details/DOOSA",
           "note": "“in exp b-ʿmd ʿdy: STRAIGHT TO, DIRECTLY TO [Ar ʿamada ʾilā ‘he intended it, he directed himself, or his course … to it’ (Lane/2151A).]”"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "arc-ammuda",
@@ -2417,7 +2454,8 @@
           "locator": "s.v. עַמּוּדָא I",
           "note": "“column, stand. Targ. Y. Gen. XIX, 26. Targ. Ex. XIII, 22; a. fr. … Keth. 17ᵃ איפסיק ע׳ דנורא a column of fire was interposed between him and the rest of the world.”"
         }
-      ]
+      ],
+      "origin": "stand"
     },
     {
       "id": "uga-md",
@@ -2435,7 +2473,8 @@
           "source": "wiktionary",
           "locator": "Ugaritic 𐎓𐎎𐎄 (ʿmd), noun: pillar, column; verb: to stand"
         }
-      ]
+      ],
+      "origin": "stand"
     }
   ],
   "doctrine": [

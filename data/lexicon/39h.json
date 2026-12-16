@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "עצה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "tree",
     "wood",
@@ -16,6 +16,35 @@
   ],
   "gloss": "tree; wood, timber; a piece of wood: stick, pole",
   "summary": "עֵץ is a tree, growing and bearing fruit after its kind (Gen 1:11–12), and the wood cut from it: timber for the ark and the tabernacle, wood laid on the altar, a stick, a pole on which a man is hanged (Deu 21:22–23). Scripture uses the tree for man, planted by water or brought low (Psa 1:3; Ezk 17:24), and the wood for the idols men carve and bow to (Isa 44:19); Lev 23:40 takes fruit and boughs of trees for the feast of סֻכּוֹת. Akkadian iṣu, Ugaritic and Phoenician ʿṣ, Ge'ez ʿəṣ́ and Arabic ʿiḍāh “thorn trees” are the same word, and Biblical Aramaic has it as אָע. Under the same letters stand two words the cognates put under other older roots: עָצֶה, the bone the fat tail is taken off by (Lev 3:9), and the verb עָצָה, to shut the eyes (Pro 16:30).",
+  "origins": [
+    {
+      "id": "tree",
+      "gloss": "tree, wood",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ʿiḍāh and the Geʿez tree word agree on the two sounds. Aramaic has ע where Hebrew has צ."
+    },
+    {
+      "id": "spine",
+      "gloss": "lower spine",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ"
+      },
+      "note": "Arabic ʿuṣʿuṣ names the tailbone with ṣ."
+    },
+    {
+      "id": "close",
+      "gloss": "shut the eyes",
+      "sounds": {
+        "ע": "ġ",
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ʾaġḍā has ġ and ḍ together in this very action."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -769,7 +798,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "tree"
     },
     {
       "word_id": 1,
@@ -838,7 +868,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "word_id": 2,
@@ -878,7 +909,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "word_id": 3,
@@ -906,7 +938,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "spine"
     },
     {
       "word_id": 4,
@@ -943,7 +976,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "close"
     }
   ],
   "cognates": [
@@ -960,7 +994,8 @@
           "source": "oracc",
           "locator": "armep x000004600, iṣu [tree] N (meanings: kindling, log, stick, tree, wood)"
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "id": "uga-is",
@@ -978,7 +1013,8 @@
           "source": "segert-1984",
           "locator": "p. 196, §93 Glossary, ʿṣ “tree, bush, wood”"
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "id": "phn-is",
@@ -993,7 +1029,8 @@
           "source": "krahmalkov-2000",
           "locator": "p. 383, ʿṢ [Heb. ʿeṣ] n.m. 1. WOOD 2. VINE"
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "id": "gez-is",
@@ -1012,7 +1049,8 @@
           "source": "wiktionary",
           "locator": "Ge'ez ዕፅ (ʕəṣ́)"
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "id": "ar-idah",
@@ -1037,7 +1075,8 @@
           "locator": "p. 2071, root عض, مُعِضٌّ (n29418)",
           "note": "“One whose camels feed upon [the trees called] عِضّ.”"
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "id": "arc-a",
@@ -1056,7 +1095,8 @@
           "locator": "s.v. אָע, אָעָא",
           "note": "“(h. עֵץ) wood, woods; also wooden handle. Ezra V, 8 … Targ. O. Lev. XIV, 4.”"
         }
-      ]
+      ],
+      "origin": "tree"
     },
     {
       "id": "ar-usus",
@@ -1080,7 +1120,8 @@
           "source": "wiktionary",
           "locator": "Arabic عصعص (ʕuṣʕuṣ); Proto-West Semitic *ʕaṣay- “backbone”"
         }
-      ]
+      ],
+      "origin": "spine"
     },
     {
       "id": "ar-aghda",
@@ -1100,7 +1141,8 @@
           "locator": "p. 2268, root غضو and غضى, اغضى (n32011)",
           "note": "“He contracted his eyelids; drew them near together … or he closed his eyelids upon his iris.”"
         }
-      ]
+      ],
+      "origin": "close"
     }
   ],
   "doctrine": [

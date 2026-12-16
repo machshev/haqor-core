@@ -2,9 +2,43 @@
   "id": "7rx",
   "root": "חרש",
   "status": "draft",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "gloss": "be silent; deaf",
   "summary": "חרש denotes silence and the condition of being deaf or unresponsive.",
+  "origins": [
+    {
+      "id": "silent",
+      "gloss": "silent, deaf",
+      "sounds": {
+        "ח": "ḫ",
+        "ש": "š"
+      },
+      "note": "Arabic ḫarisa “be speechless” gives both sounds. The description of the wind may mean “still”."
+    },
+    {
+      "id": "plough",
+      "gloss": "plough, ploughing",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "ṯ"
+      },
+      "note": "Ugaritic ḥrṯ and Arabic ḥaraṯa agree on tilling. Where the same verb describes work in other materials it may go with the craftsman."
+    },
+    {
+      "id": "craft",
+      "gloss": "craftsmanship, magic",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "note": "Ugaritic distinguishes ḥrš “craftsman” from ḥrṯ “ploughman”. The reading of ḥrš as magic is tentative, so the connection with sorcery remains open."
+    },
+    {
+      "id": "woodland",
+      "gloss": "woodland",
+      "note": "No cognate here names woodland or fixes its older sounds."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -77,7 +111,8 @@
       ],
       "cognate_ids": [
         "ar-kharisa"
-      ]
+      ],
+      "origin": "silent"
     },
     {
       "word_id": 1,
@@ -103,7 +138,8 @@
       "cognate_ids": [
         "arc-h01785",
         "ar-kharisa"
-      ]
+      ],
+      "origin": "silent"
     },
     {
       "word_id": 2,
@@ -128,7 +164,8 @@
       ],
       "cognate_ids": [
         "ar-kharisa"
-      ]
+      ],
+      "origin": "silent"
     },
     {
       "word_id": 3,
@@ -217,7 +254,8 @@
         "uga-hrth",
         "akk-eresu",
         "gez-harasa"
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "word_id": 4,
@@ -248,7 +286,8 @@
       "cognate_ids": [
         "phn-haresh",
         "uga-harrash"
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "word_id": 5,
@@ -278,7 +317,8 @@
       "gender": "f",
       "cognate_ids": [
         "phn-haresh"
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "word_id": 6,
@@ -308,7 +348,8 @@
         "akk-eresu",
         "gez-harasa",
         "phn-harish"
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "word_id": 7,
@@ -340,7 +381,8 @@
         "ar-haratha",
         "uga-hrth",
         "gez-harasa"
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "word_id": 8,
@@ -367,7 +409,8 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "origin": "woodland"
     },
     {
       "word_id": 9,
@@ -394,7 +437,8 @@
       "cognate_ids": [
         "uga-hrsh-magic",
         "arc-h01786"
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "word_id": 10,
@@ -416,7 +460,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "silent"
     },
     {
       "word_id": 11,
@@ -466,7 +511,8 @@
       ],
       "cognate_ids": [
         "ar-kharisa"
-      ]
+      ],
+      "origin": "silent"
     },
     {
       "word_id": 12,
@@ -499,7 +545,8 @@
       "cognate_ids": [
         "uga-hrsh-magic",
         "arc-h01786"
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "word_id": 13,
@@ -528,7 +575,8 @@
       "cognate_ids": [
         "uga-hrsh-magic",
         "arc-h01786"
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "word_id": 14,
@@ -556,7 +604,8 @@
       "cognate_ids": [
         "uga-hrsh-magic",
         "arc-h01786"
-      ]
+      ],
+      "origin": "craft"
     }
   ],
   "doctrine": [],
@@ -574,7 +623,8 @@
           "source": "jastrow-1903",
           "locator": "חַרְשָׁא, H01785, Targum Exodus 4:11"
         }
-      ]
+      ],
+      "origin": "silent"
     },
     {
       "id": "ar-haratha",
@@ -602,7 +652,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000141 ḥrṯ [plow] V, ARB005303"
         }
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "id": "uga-hrth",
@@ -626,7 +677,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000141 ḥrṯ [plow] V, UGC001902 ḥrṯ [plough] V"
         }
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "id": "akk-eresu",
@@ -646,7 +698,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000141 ḥrṯ [plow] V, AKK002459 erēšu [cultivate] V"
         }
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "id": "gez-harasa",
@@ -668,7 +721,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000141 ḥrṯ [plow] V, GEZ002477 ḥarasa [plow] V"
         }
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "id": "phn-harish",
@@ -686,7 +740,8 @@
           "locator": "p. 197, ḤRŠ II [Heb. ḥārîš] PLOUGHING",
           "note": "KAI 26 A II 18–III 2 (Ph): “a sheep in the time of ploughing and a sheep in the time of harvesting”."
         }
-      ]
+      ],
+      "origin": "plough"
     },
     {
       "id": "phn-haresh",
@@ -724,7 +779,8 @@
           "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
           "note": "1.17:V:24 “craftsman” (cf. H. ḥārāš)."
         }
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "id": "uga-hrsh-magic",
@@ -748,7 +804,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000140 ḥrš [magic] V, UGC001897 ḥrš [Gt] V"
         }
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "id": "arc-h01786",
@@ -767,7 +824,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000140 ḥrš [magic] V, ARM028962 ḤRŠ [practice] V"
         }
-      ]
+      ],
+      "origin": "craft"
     },
     {
       "id": "ar-kharisa",
@@ -791,7 +849,8 @@
           "locator": "p. 722, root خرس, أَخْرَسُ (n10335)",
           "note": "“Dumb; prevented from speaking by natural conformation”."
         }
-      ]
+      ],
+      "origin": "silent"
     }
   ],
   "created": "2026-11-19"

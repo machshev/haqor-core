@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חצר",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "sanctuary",
     "worship",
@@ -16,6 +16,31 @@
   ],
   "gloss": "enclosure, court; settlement, village; grass; trumpet",
   "summary": "Three distinct fields of words share the spelling חצר: חָצֵר is an enclosed open space, above all the court of the tabernacle and the courts of Yahweh’s house where Israel came to worship, and in the plural the unwalled settlements, “villages”, around the cities (Lev 25:31). חָצִיר is green grass, the figure of man’s short life: “all flesh is grass … but the word of our God shall stand for ever” (Isa 40:6–8). חֲצֹצְרָה is the hammered silver trumpet the priests blew to gather the congregation, move the camps, sound the alarm in war and mark the appointed times (Num 10:2–10), and Chronicles makes a verb from it for sounding them (1Ch 15:24). The cognates show that more than one older root has fallen together here: Ugaritic ḥẓr and Arabic ḥaẓīra “enclosure” behind the court, Arabic ḥaḍar and Sabaic ḥḍr “settled land, dwelling” behind the villages, Arabic ḫaḍira “be green” behind the grass; how the trumpet’s name belongs to any of them is not known.",
+  "origins": [
+    {
+      "id": "court",
+      "gloss": "enclosure, court",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṯ̣"
+      },
+      "note": "Ugaritic ḥẓr and Arabic ḥaẓīra point to the enclosed court. Arabic ḥṣr is another possible comparison. The same word includes villages, for which Arabic ḥaḍar and Sabaic ḥḍr suggest a third sound behind צ."
+    },
+    {
+      "id": "grass",
+      "gloss": "green grass",
+      "sounds": {
+        "ח": "ḫ",
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ḫaḍira “be green” accounts for the grass. The exceptional settlement reading belongs with the villages."
+    },
+    {
+      "id": "trumpet",
+      "gloss": "trumpet, sound the trumpet",
+      "note": "The verb comes from the instrument. The Aramaic forms do not settle either older sound."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -495,7 +520,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "court"
     },
     {
       "word_id": 1,
@@ -782,7 +808,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "trumpet"
     },
     {
       "word_id": 2,
@@ -1043,7 +1070,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "grass"
     },
     {
       "word_id": 3,
@@ -1116,7 +1144,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "trumpet"
     }
   ],
   "cognates": [
@@ -1137,7 +1166,8 @@
           "source": "segert-1984",
           "locator": "pp. 185–186, §93 Glossary, ḥẓr; texts KTU 1.14 III (lḥẓry al tṣr) and 1.100:68 (yštql lḥẓrh)"
         }
-      ]
+      ],
+      "origin": "court"
     },
     {
       "id": "ar-hazira",
@@ -1156,7 +1186,8 @@
           "source": "lane",
           "locator": "p. 595, حَظَرَهُ (n8411); p. 595, حِظَارٌ (n8413); p. 596, حَظِيرَةٌ (n8414)"
         }
-      ]
+      ],
+      "origin": "court"
     },
     {
       "id": "sab-hzr",
@@ -1175,7 +1206,8 @@
           "source": "biella-1982",
           "locator": "p. 172, ḤẒR"
         }
-      ]
+      ],
+      "origin": "court"
     },
     {
       "id": "sab-hsr",
@@ -1266,7 +1298,8 @@
           "source": "krahmalkov-2000",
           "locator": "p. 194, ḤṢR III"
         }
-      ]
+      ],
+      "origin": "court"
     },
     {
       "id": "phn-hsr-settle",
@@ -1281,7 +1314,8 @@
           "source": "krahmalkov-2000",
           "locator": "p. 193, Ḥ-Ṣ-R I"
         }
-      ]
+      ],
+      "origin": "court"
     },
     {
       "id": "ar-khadir",
@@ -1300,7 +1334,8 @@
           "source": "lane",
           "locator": "p. 755, خَضِرٌ (n10873); p. 755, خَضَارٌ (n10878); p. 756, أَخْضَرُ (n10888)"
         }
-      ]
+      ],
+      "origin": "grass"
     },
     {
       "id": "arc-hatsira",
@@ -1315,7 +1350,8 @@
           "source": "jastrow-1903",
           "locator": "H01530, חֲצִירָא; H01543, חֲצַר"
         }
-      ]
+      ],
+      "origin": "grass"
     },
     {
       "id": "arc-hatsotsarta",
