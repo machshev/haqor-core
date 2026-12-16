@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "יעד",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "tags": [
     "time",
     "assembly",
@@ -224,7 +224,9 @@
           ],
           "cognate_ids": [
             "ar-waada",
-            "sab-wad"
+            "sab-wad",
+            "arc-waada",
+            "egy-mwad"
           ]
         },
         {
@@ -261,7 +263,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-mawid"
+            "ar-mawid",
+            "arc-waada"
           ]
         },
         {
@@ -900,7 +903,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-mawid"
+        "ar-mawid",
+        "arc-waada"
       ]
     }
   ],
@@ -1016,6 +1020,46 @@
           "locator": "armep x000003950, adānu [fixed date] N",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000003950.html",
           "note": "Senses: “appointed time”, “appropriate time”, “deadline”, “fixed date”, “fixed time”, “period”, “term”."
+        }
+      ]
+    },
+    {
+      "id": "arc-waada",
+      "lang": "arc",
+      "form": "וַועֲדָא",
+      "translit": "waʿădā",
+      "gloss": "meeting, appointment; (with בי) house of meeting, college",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Jewish Aramaic of the Jerusalem Talmud, with the first w as in Syriac וַעְדָּא. Later Hebrew has the same word, וַעַד, “meeting, appointment”, and בֵּית וַעַד, a meeting place, of the scholars’ house and of the Temple.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "וַועֲדָא (F00072), Y. Berakhot II, 5c; Y. Megillah I, 71d",
+          "note": "“(בית) בי ו׳ college … נעביד ב׳ ו׳ let us have school”."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "וַעַד (F00071), Avot 1:4",
+          "note": "“meeting, appointment. בֵּית ו׳ meeting place … let thy house be a meeting place for scholars”."
+        }
+      ]
+    },
+    {
+      "id": "egy-mwad",
+      "lang": "egy",
+      "form": "mwꜥd",
+      "translit": "mwꜥd",
+      "gloss": "assembly, council",
+      "relation": "loan",
+      "note": "A Semitic word written in Egyptian, the same m-noun as מוֹעֵד in its sense of an assembly, with the first w written. The lemma list files it among Hoch’s Semitic words (no. 161).",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla853912, mwꜥd; Hoch, Sem. Words, no. 161",
+          "note": "“Ratsversammlung”; “assembly”."
         }
       ]
     }
