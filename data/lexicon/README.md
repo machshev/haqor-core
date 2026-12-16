@@ -48,7 +48,7 @@ Further reading:
   or cognates pointing elsewhere); proper names have their own entries (see
   "A name entry").
 - **One spelling, one entry.** Where cognates show that one Hebrew spelling
-  covers two older roots (ערב "evening" behind ġ, "pledge" behind ʿ), the
+  covers two older roots (ערב "raven" behind ġ, "pledge" behind ʿ), the
   entry stays one, and each sense names the cognates that go with it
   (`cognate_ids`), whose `sounds` record the older sound behind the merged
   letter. `db lexicon-splits` lists these across the lexicon. Two roots that
@@ -127,7 +127,7 @@ Cantillation and meteg are not part of the word and are left out.
 | `tags` | Kebab case topics to filter by (`life`, `death`, `body`, `speech`). |
 | `gloss` | A few words: the root's core meaning, as the word sheet shows it. |
 | `summary` | Two to four sentences: the core meaning and how scripture uses it. Markdown: a long one may be set in paragraphs (a blank line between) and lists; the app renders it, and shows it as plain text where it is cut short. A passage named in it (`Ezk 16:8–13`, then `16:15–18` alone for the same book) is linked by the app; write no link yourself. |
-| `origins` | Optional: where the spelling stands for two or more older roots (ערב "evening" and "pledge"), each of them: `id` (kebab case, unique in the entry), `gloss` (a few words, heading its words in the app), optional `sounds` (the older sound behind a merged letter, as on a cognate, where that is what tells them apart) and `note`. Every word then names one in `origin`. It is the editor's judgment, from whatever evidence shows it: cognates, sounds, meaning, BDB's numbered roots. |
+| `origins` | Optional: where the spelling stands for two or more older roots (ערב "go in" and "raven"), each of them: `id` (kebab case, unique in the entry), `gloss` (a few words, heading its words in the app), optional `sounds` (the older sound behind a merged letter, as on a cognate, where that is what tells them apart) and `note`. Every word then names one in `origin`. It is the editor's judgment, from whatever evidence shows it: cognates, sounds, meaning, BDB's numbered roots. |
 | `words` | The words formed from the root (below), commonest first. |
 | `cognates` | The root in the other Semitic languages (below). |
 | `doctrine` | What the word's use teaches (below). May be empty. |

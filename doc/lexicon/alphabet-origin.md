@@ -419,7 +419,7 @@ whatever script records them.
 - **A word's meaning is shown from its use**, in scripture first, then from
   its cognates. The letters' pictures are not evidence of meaning.
 - **Behind a merged letter there may be two older roots.** One Hebrew spelling
-  can hold two words that were once spoken differently (ערב "evening", whose
+  can hold two words that were once spoken differently (ערב "raven", whose
   cognates have ġ; ערב "pledge", whose cognates have ʿ). Each sense records
   the cognates that show which sound it goes with, and `db lexicon-splits`
   collects these across the lexicon.

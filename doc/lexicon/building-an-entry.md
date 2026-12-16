@@ -135,7 +135,7 @@ A sense cites scripture only; the validator rejects anything else.
 4. Give the cognate an `id` and name it in `cognate_ids` on the words, stems
    or senses it goes with.
    - Two senses showing **different** sounds behind one letter are two older
-     roots in one spelling (ערב "evening", ġ; "pledge", ʿ). Keep them in the
+     roots in one spelling (ערב "raven", ġ; "pledge", ʿ). Keep them in the
      one entry; the tags make the split visible.
    - Two senses showing the **same** sound are evidence that their meanings
      belong together (זכר "remember" and "male", both ḏkr).

@@ -136,7 +136,7 @@ the Peshitta) record the same roots in the dialect of their speakers. So:
   stays a cognate. A root that scripture has only in Aramaic gets its own
   entry, keyed by its Aramaic spelling.
 - **One entry per spelling.** The 22 letters cover about 29 older consonants,
-  so one Hebrew spelling can hold two older roots (ערב: "evening", whose
+  so one Hebrew spelling can hold two older roots (ערב: "raven", whose
   cognates have ġ; "pledge", whose cognates have ʿ). The entry stays one;
   each word, stem or sense names the cognates that go with it, and each
   cognate records the sound it shows behind the merged letter. That is what
