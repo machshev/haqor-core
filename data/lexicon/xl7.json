@@ -3,7 +3,7 @@
   "created": "2026-11-15",
   "root": "שלח",
   "status": "draft",
-  "updated": "2026-12-07",
+  "updated": "2026-12-16",
   "tags": [
     "sending",
     "mission",
@@ -18,6 +18,24 @@
   ],
   "gloss": "send; stretch out (the hand); let go, send away; table; weapon",
   "summary": "The verb is to make a thing or a person go from oneself: to send a messenger, a letter or a gift, and to put out the hand or what is in it. In the piel the stress is on the letting go: to release a captive or a slave, to see a guest off, to drive out, to send away a wife, and, of Yahweh, to let loose sword, famine and pestilence. Scripture's commonest sender is Yahweh, who sends Moses, the prophets, his angel, his word and his spirit; the one sent speaks and acts for the one who sent him. The Aramaic of Daniel and Ezra uses the verb as the Hebrew qal, and in the Peshitta the same root names the apostles, the שְׁלִיחֵא, “sent ones”. Its nouns are a sending out (מִשְׁלָח, מִשְׁלוֹחַ), a send-off or parting gift (שִׁלּוּחִים), and shoots a plant puts out; the conduit's name שִׁלֹחַ John interprets “Sent”. Words of the same spelling stand apart: שֶׁלַח “weapon”; שֻׁלְחָן “table”, which the Ugaritic shows to be of another older root; and the Peshitta's “strip, putting off”, whose tie to “send” is not shown.",
+  "origins": [
+    {
+      "id": "send",
+      "gloss": "send, put forth, strip",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Ugaritic šlḥ gives š both for sending and for the weapon. Aramaic keeps š in the words for sending and stripping."
+    },
+    {
+      "id": "table",
+      "gloss": "table",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Ugaritic ṯlḥn names the table with ṯ and distinguishes it from šlḥ “send”."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -1220,7 +1238,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "send"
     },
     {
       "word_id": 1,
@@ -1468,7 +1487,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "table"
     },
     {
       "word_id": 2,
@@ -1652,7 +1672,8 @@
           ]
         }
       ],
-      "sedra_root": 1873
+      "sedra_root": 1873,
+      "origin": "send"
     },
     {
       "word_id": 3,
@@ -1731,7 +1752,8 @@
             "vine-shoots"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 4,
@@ -1793,7 +1815,8 @@
             "send-forth"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 5,
@@ -1845,7 +1868,8 @@
             "lay-hand-on"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 6,
@@ -1919,7 +1943,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 7,
@@ -1967,7 +1992,8 @@
             "let-go"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 8,
@@ -2004,7 +2030,8 @@
             "shoots"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 9,
@@ -2054,7 +2081,8 @@
             "god-sends-man"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 10,
@@ -2094,7 +2122,8 @@
             "god-sends-man"
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 11,
@@ -2128,7 +2157,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "word_id": 12,
@@ -2157,7 +2187,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "send"
     }
   ],
   "cognates": [
@@ -2179,7 +2210,8 @@
           "locator": "p. 202, §93 Glossary, /š-l-ḥ/",
           "note": "“1.24:21 … ‘to send’; D ašlḥk 1.17:VI:28 … ‘to send’ (H. šālaḥ, yišlaḥ, also Pi. (of God); Aram. šəlaḥ, yišlaḥ)”."
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "uga-shlh-sword",
@@ -2199,7 +2231,8 @@
           "locator": "Ugaritic 𐎌𐎍𐎈 (šlḥ), noun",
           "note": "“sword”. No Ugaritic dictionary entry or text was checked for this noun: see the entry's note."
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "uga-tlhn",
@@ -2224,7 +2257,8 @@
           "locator": "Ugaritic 𐎘𐎍𐎈𐎐 (ṯlḥn), noun",
           "note": "“table … Compare Hebrew שֻׁלְחָן (šulḥān).”"
         }
-      ]
+      ],
+      "origin": "table"
     },
     {
       "id": "phn-shlh",
@@ -2245,7 +2279,8 @@
           "locator": "p. 461, ŠLḤ (personal name); p. 85, ʾŠRŠLḤ",
           "note": "“short form of the name-type šlḥ-DN, DN-šlḥ, DN send!”; “ʾASSUR-SALOḤ (‘Assur send!’)”."
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "arc-shelach",
@@ -2265,7 +2300,8 @@
           "url": "https://www.sefaria.org/Jastrow,_%D7%A9%D6%B0%D7%81%D7%9C%D6%B7%D7%97.1",
           "note": "“to send, send off. Targ. Num. XIII, 2. Targ. O. ib. 16 … Pa. to send; to send off, dismiss. Targ. O. Lev. XVI, 21, sq. Targ. O. Ex. VIII, 17”."
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "arc-sheliach",
@@ -2289,7 +2325,8 @@
           "locator": "s.v. שְׁלִיחוּתָא (U01311)",
           "note": "“עבדה שְׁלִיחוּתֵיה it … carried out his commission”."
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "ar-silah",
@@ -2314,7 +2351,8 @@
           "locator": "p. 1402, root سلح, سلّحهُ (form 2); تسلّح (form 5)",
           "note": "“He armed him with a weapon or weapons”; “He wore, or put on, [or armed himself with,] a weapon, or weapons.”"
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "ar-saraha",
@@ -2339,7 +2377,8 @@
           "locator": "p. 1344, root سرح, سَرَّحَ (form 2)",
           "note": "“The dismissing a wife by divorcement … He sent her forth from his abode; or let her go free … [And The causing water to flow; or letting it flow.]”"
         }
-      ]
+      ],
+      "origin": "send"
     },
     {
       "id": "akk-shalu",
@@ -2356,7 +2395,8 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000025370.html",
           "note": "Meanings: cast away, cast off, flinging, shoot, shooting off, spray, throw, throw away (×92, Middle and Neo-Assyrian)."
         }
-      ]
+      ],
+      "origin": "send"
     }
   ],
   "doctrine": [

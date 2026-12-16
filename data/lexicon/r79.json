@@ -3,13 +3,31 @@
   "root": "רחצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "tags": [
     "water",
     "cleansing"
   ],
   "gloss": "wash, bathe, washing",
   "summary": "Water cleans a person’s feet or body. The psalmist invokes clean hands as a sign of innocence before Yahweh’s altar.",
+  "origins": [
+    {
+      "id": "wash",
+      "gloss": "wash, bathe",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic raḥaḍa describes washing the body or a garment. Its ḍ points to the older lateral sound."
+    },
+    {
+      "id": "trust",
+      "gloss": "trust",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Aramaic rəḥēṣ keeps ṣ in the verb for relying on someone. Akkadian has the same spelling for both meanings."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -108,7 +126,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "wash"
     },
     {
       "word_id": 1,
@@ -139,7 +158,8 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "origin": "wash"
     },
     {
       "word_id": 2,
@@ -170,7 +190,8 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "origin": "wash"
     },
     {
       "word_id": 3,
@@ -205,7 +226,8 @@
       "lang": "arc",
       "cognate_ids": [
         "arc-rechets"
-      ]
+      ],
+      "origin": "trust"
     }
   ],
   "cognates": [
@@ -225,7 +247,8 @@
       "sounds": {
         "ח": "ḥ",
         "צ": "ṣ"
-      }
+      },
+      "origin": "trust"
     },
     {
       "id": "ar-rahada",
@@ -258,7 +281,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000355 rḥḍ [wash] V, ARB010463 raHaDa [Washed]"
         }
-      ]
+      ],
+      "origin": "wash"
     },
     {
       "id": "gez-rehda",
@@ -282,7 +306,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000355 rḥḍ [wash] V, GEZ004672 rEḥḍa [sweat] V"
         }
-      ]
+      ],
+      "origin": "wash"
     },
     {
       "id": "akk-rahasu-wash",
@@ -307,7 +332,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000355 rḥḍ [wash] V, AKK009780 rahāṣu [trample] V"
         }
-      ]
+      ],
+      "origin": "wash"
     },
     {
       "id": "akk-rahasu-trust",
@@ -326,7 +352,8 @@
           "source": "oracc",
           "locator": "tsae x000019760, rahāṣu [trust] V"
         }
-      ]
+      ],
+      "origin": "trust"
     }
   ],
   "doctrine": [],

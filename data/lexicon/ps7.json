@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "פסח",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "tags": [
     "feast",
     "sacrifice",
@@ -13,6 +13,24 @@
   ],
   "gloss": "pass over, sparing; hop, limp; the פֶּסַח",
   "summary": "פָּסַח is a movement of the legs: people hop or limp, and a man is lame. Its great use is Yahweh's act on the night he struck Egypt: he saw the blood on the doors and passed over the houses, not letting the destroyer in, and so spared those inside. Scripture sets that act beside shielding, delivering and rescuing (Exo 12:27; Isa 31:5). The פֶּסַח is named for it: the lamb slaughtered on the fourteenth of the first month, and the appointed time kept by eating it. The New Testament keeps the word itself as πάσχα, and calls Christ our πάσχα (1Co 5:7).",
+  "origins": [
+    {
+      "id": "pass",
+      "gloss": "pass over, Passover",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The proposed comparison with Arabic fasaḥa depends on the sense of taking long steps. It gives a possible ḥ for passing over. The same Hebrew verb also covers limping."
+    },
+    {
+      "id": "lame",
+      "gloss": "lame",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic fasaḫa describes dislocating a limb. The link with lameness is tentative, and Akkadian pessû confirms only the meaning. The two groups may still belong together."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -195,7 +213,8 @@
       },
       "cognate_ids": [
         "arc-pisha"
-      ]
+      ],
+      "origin": "pass"
     },
     {
       "word_id": 1,
@@ -369,7 +388,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "pass"
     },
     {
       "word_id": 2,
@@ -479,7 +499,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "lame"
     },
     {
       "word_id": 3,
@@ -539,7 +560,8 @@
             "pesach-offering"
           ]
         }
-      ]
+      ],
+      "origin": "pass"
     }
   ],
   "cognates": [
@@ -560,7 +582,8 @@
           "locator": "p. 2395, root فسح, فَسُحَ (n33826)",
           "note": "spacious; made room for him; فَسْحٌ the making wide steps"
         }
-      ]
+      ],
+      "origin": "pass"
     },
     {
       "id": "ar-fasakha",
@@ -609,7 +632,8 @@
           "source": "jastrow-1903",
           "locator": "Q01257 פִּסְחָא, Onkelos Exo 12:11, Targum 2Ch 30:18"
         }
-      ]
+      ],
+      "origin": "pass"
     }
   ],
   "doctrine": [

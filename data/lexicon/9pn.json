@@ -3,7 +3,7 @@
   "root": "צפנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "north",
     "direction",
@@ -16,6 +16,24 @@
   ],
   "gloss": "north; hide, store up, treasure",
   "summary": "One spelling with two sides. The noun צָפוֹן is the north: the direction set against the south (נֶגֶב, תֵּימָן, דָּרוֹם), the north side of the Dwelling and the altar, the north wind, and above all “the land of the north”, from which Yahweh brought invaders on Jerusalem (Babylon, Jer 1:14–15) and from which he will gather Israel back (Jer 16:15); at the end Gog comes “from the recesses of the north” against the regathered land (Ezk 38:15). The verb צָפַן is to hide something to keep it, a child or a spy (Exo 2:2; Jos 2:4), or to store it up as treasure, Yahweh's words in the heart and his goodness for those who fear him (Psa 119:11; 31:20); intransitive, to lie hidden in ambush. Ugaritic, Aramaic and Phoenician share “north” (the holy mountain Ṣapan) with ṣ behind צ; whether “hide” is the same older root is not shown by any checked cognate.",
+  "origins": [
+    {
+      "id": "north",
+      "gloss": "north",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Ugaritic Ṣapan names the mountain and Aramaic ṣippūnā the direction."
+    },
+    {
+      "id": "hide",
+      "gloss": "hide, treasure",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "The proposed Ugaritic ẓpn “hide” would distinguish what is put away for safekeeping from the north. The reading still needs confirmation."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -459,7 +477,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "north"
     },
     {
       "word_id": 1,
@@ -746,7 +765,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "hide"
     },
     {
       "word_id": 2,
@@ -777,7 +797,8 @@
             "north-region"
           ]
         }
-      ]
+      ],
+      "origin": "north"
     },
     {
       "word_id": 3,
@@ -806,7 +827,8 @@
             "store-up"
           ]
         }
-      ]
+      ],
+      "origin": "hide"
     },
     {
       "word_id": 4,
@@ -834,7 +856,8 @@
             "store-up"
           ]
         }
-      ]
+      ],
+      "origin": "hide"
     }
   ],
   "cognates": [
@@ -864,7 +887,8 @@
           "source": "wiktionary",
           "locator": "Ugaritic 𐎕𐎔𐎐 (ṣpn), noun: north"
         }
-      ]
+      ],
+      "origin": "north"
     },
     {
       "id": "arc-tsippuna",
@@ -883,7 +907,8 @@
           "locator": "s.v. צִיפּוּנָא",
           "note": "“= h. צָפוֹן, north. Targ. Ex. XXVI, 20 … Targ. Is. XIV, 13 … Yoma 32ᵇ (transl. Jer. XLVI, 20) עממין קטולין מצ׳ murderous peoples from the north.”"
         }
-      ]
+      ],
+      "origin": "north"
     },
     {
       "id": "akk-sapunu",
@@ -900,7 +925,8 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000064910.html",
           "note": "“north” (×4; Neo-Assyrian)."
         }
-      ]
+      ],
+      "origin": "north"
     },
     {
       "id": "phn-baal-saphon",
@@ -916,7 +942,8 @@
           "locator": "p. 118, s.v. BʿLṢPN",
           "note": "“Baal/Proprietor of <Mount> Saphon, the god Baal as master of his divine mountain Ṣapon (Jabal al-Aqraʿ)”; KAI 50.2/3, “Baalsaphon and all the gods of Daphnae”; KAI 69.1, “Temple of Baalsaphon”."
         }
-      ]
+      ],
+      "origin": "north"
     },
     {
       "id": "uga-zpn",
@@ -934,7 +961,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000548 ẓpn [hide] V, UGC004974 ẓpn [hide] V; HEB006385 ṣapan [hide] V"
         }
-      ]
+      ],
+      "origin": "hide"
     },
     {
       "id": "gez-sfn",
@@ -949,7 +977,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000919 ṣpn [hide] V, GEZ005467 ṣfn [hide] V"
         }
-      ]
+      ],
+      "origin": "hide"
     },
     {
       "id": "akk-sapanu",
@@ -964,7 +993,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000548 ẓpn [hide] V, AKK010960 ṣapānu [shelter] V, √ṣpn"
         }
-      ]
+      ],
+      "origin": "hide"
     }
   ],
   "doctrine": [

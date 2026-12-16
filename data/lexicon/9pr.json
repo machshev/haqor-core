@@ -3,13 +3,44 @@
   "root": "צפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "tags": [
     "animals",
     "birds"
   ],
   "gloss": "bird, small bird",
   "summary": "The Hebrew word can cover birds generally or a single small bird. Its size and swift flight make it an image for one seeking refuge. The Aramaic bird in Daniel’s tree and the Syriac sparrow in the Gospels show the same range. The Aramaic word טְפַר names a nail or claw in comparisons involving the king and the beasts. The Syriac טֵפֿרָא is a claw (Rev 4:8) and the onyx stone (Rev 21:20). The Syriac אֻורדּעָא, the frog of Rev 16:13, answers צְפַרְדֵּעַ.",
+  "origins": [
+    {
+      "id": "bird",
+      "gloss": "bird, sparrow",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Phoenician ṣpr names a bird. Arabic ʿuṣfūr “sparrow” also has ṣ, though it adds an initial ʿ."
+    },
+    {
+      "id": "nail",
+      "gloss": "nail, claw, engraving point",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Arabic ẓufr and Aramaic ṭuprā agree on the sound. The point used to engrave is like a claw."
+    },
+    {
+      "id": "frog",
+      "gloss": "frog",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ḍifdiʿ suggests an older lateral sound for the frog. The missing r makes the comparison uncertain."
+    },
+    {
+      "id": "uncertain",
+      "gloss": "depart, diadem, goat, morning",
+      "note": "Aramaic supplies a parallel for morning. The evidence here does not settle the older sound for each of these words or show a common meaning."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -72,7 +103,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "bird"
     },
     {
       "word_id": 1,
@@ -104,7 +136,8 @@
         "phn-spr",
         "ar-usfur",
         "akk-issuru"
-      ]
+      ],
+      "origin": "bird"
     },
     {
       "word_id": 2,
@@ -132,7 +165,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 3,
@@ -169,7 +203,8 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "origin": "uncertain"
     },
     {
       "word_id": 4,
@@ -200,7 +235,8 @@
         "akk-supru",
         "gez-sefr",
         "arc-tupra"
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "word_id": 5,
@@ -227,7 +263,8 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "origin": "uncertain"
     },
     {
       "word_id": 6,
@@ -257,7 +294,8 @@
       "gender": "f",
       "cognate_ids": [
         "ar-difdi"
-      ]
+      ],
+      "origin": "frog"
     },
     {
       "word_id": 7,
@@ -287,7 +325,8 @@
         "phn-spr",
         "ar-usfur",
         "akk-issuru"
-      ]
+      ],
+      "origin": "bird"
     },
     {
       "word_id": 8,
@@ -313,7 +352,8 @@
       "lang": "syc",
       "cognate_ids": [
         "arc-tsafra"
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 9,
@@ -337,7 +377,8 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "origin": "uncertain"
     },
     {
       "word_id": 10,
@@ -361,7 +402,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "word_id": 11,
@@ -395,7 +437,8 @@
         "akk-supru",
         "gez-sefr",
         "arc-tupra"
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "word_id": 12,
@@ -444,7 +487,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "word_id": 13,
@@ -478,7 +522,8 @@
       ],
       "cognate_ids": [
         "ar-difdi"
-      ]
+      ],
+      "origin": "frog"
     }
   ],
   "cognates": [
@@ -497,7 +542,8 @@
       ],
       "sounds": {
         "צ": "ṣ"
-      }
+      },
+      "origin": "bird"
     },
     {
       "id": "ar-usfur",
@@ -515,7 +561,8 @@
           "source": "lane",
           "locator": "p. 2064, root عصفر, عُصْفُورٌ (n29352)"
         }
-      ]
+      ],
+      "origin": "bird"
     },
     {
       "id": "akk-issuru",
@@ -531,7 +578,8 @@
           "locator": "armep x000000870, iṣṣūru [bird] N",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000000870.html"
         }
-      ]
+      ],
+      "origin": "bird"
     },
     {
       "id": "ar-zufr",
@@ -548,7 +596,8 @@
           "source": "lane",
           "locator": "p. 1912, root ظفر, ظُفْرٌ (n27567)"
         }
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "id": "akk-supru",
@@ -568,7 +617,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000920 ẓpr [fingernail] N, AKK011234 ṣupru"
         }
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "id": "gez-sefr",
@@ -588,7 +638,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000920 ẓpr [fingernail] N, GEZ005471"
         }
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "id": "arc-tupra",
@@ -606,7 +657,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. טוּפְרָא, I00210"
         }
-      ]
+      ],
+      "origin": "nail"
     },
     {
       "id": "arc-tsafra",
@@ -621,7 +673,8 @@
           "locator": "s.v. צְפַר IV, R00715",
           "note": "“morning. Targ. Gen. I, 5. Targ. Ps. XC, 6; a. v. fr.”"
         }
-      ]
+      ],
+      "origin": "uncertain"
     },
     {
       "id": "ar-difdi",
@@ -639,7 +692,8 @@
           "source": "lane",
           "locator": "p. 1795, root ضفدع, ضِفْدِعٌ (n25904)"
         }
-      ]
+      ],
+      "origin": "frog"
     }
   ],
   "doctrine": [],

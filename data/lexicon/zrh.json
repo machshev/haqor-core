@@ -3,9 +3,27 @@
   "root": "זרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-16",
   "gloss": "scatter",
   "summary": "The root is associated with scatter. The folded breastpiece measures a span on each side. Isaiah asks whose hand could measure the heavens in the same way.",
+  "origins": [
+    {
+      "id": "scatter",
+      "gloss": "scatter, winnow",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Arabic ذَرَى describes scattering. The fork and the winds are named for what they scatter."
+    },
+    {
+      "id": "span",
+      "gloss": "handspan",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Jewish Aramaic and Syriac zartā and Mandaic zirta keep z in the measure of the outstretched hand."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -33,7 +51,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "scatter"
     },
     {
       "word_id": 1,
@@ -59,7 +78,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "scatter"
     },
     {
       "word_id": 2,
@@ -108,7 +128,8 @@
             "mandaic-span"
           ]
         }
-      ]
+      ],
+      "origin": "span"
     },
     {
       "word_id": 3,
@@ -128,7 +149,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "scatter"
     }
   ],
   "cognates": [
@@ -147,7 +169,8 @@
           "source": "lane",
           "locator": "ذرو, pp. 968-969"
         }
-      ]
+      ],
+      "origin": "scatter"
     },
     {
       "id": "arc-span",
@@ -164,7 +187,8 @@
           "source": "jastrow-1903",
           "locator": "G00739, Targum Onkelos Exo 28:16"
         }
-      ]
+      ],
+      "origin": "span"
     },
     {
       "id": "syc-span",
@@ -181,7 +205,8 @@
           "source": "payne-smith-1903",
           "locator": "s.v. ܙܪܬܐ, measure of twelve fingers"
         }
-      ]
+      ],
+      "origin": "span"
     },
     {
       "id": "mandaic-span",
@@ -198,7 +223,8 @@
           "source": "drower-macuch-1963",
           "locator": "s.v. zirta, Ginza Yamina 159:19"
         }
-      ]
+      ],
+      "origin": "span"
     }
   ],
   "doctrine": [],

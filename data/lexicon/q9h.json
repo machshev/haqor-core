@@ -3,7 +3,7 @@
   "root": "קצה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "end",
     "edge",
@@ -16,6 +16,24 @@
   ],
   "gloss": "end, edge, extremity; cut off; commander",
   "summary": "The end or edge of a thing: of a staff, a camp, a border, a curtain, and above all of the earth and the heavens, “from one end of the earth to the other end of the earth”. It marks the end of a span of time (“at the end of three days”), and “from the end” of a people is from its whole range, so in late books מִקְצָת is “some of”. The rare verb cuts off or cuts short, of peoples, feet and Israel's borders, and scrapes a wall; the Peshitta's ܩܨܐ of the same root breaks the bread. Arabic qaṣā, aqṣā “be far, farthest” and Aramaic קְצָת “end, part” share the sense of the outermost point; whether קָצִין “commander” belongs to the same older root is not settled.",
+  "origins": [
+    {
+      "id": "end",
+      "gloss": "end, part, cut off",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic qaṣā gives the far end. Aramaic qəṣāt “part” and qṣy “break off” also have ṣ."
+    },
+    {
+      "id": "ruler",
+      "gloss": "commander, ruler",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic qaḍā “decide” and qāḍin “judge” suggest that the ruler may be named for deciding cases, as in Mic 3:1."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -415,7 +433,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "end"
     },
     {
       "word_id": 1,
@@ -577,7 +596,8 @@
           }
         ],
         "phrases": []
-      }
+      },
+      "origin": "end"
     },
     {
       "word_id": 2,
@@ -655,7 +675,8 @@
             "part-of-arc"
           ]
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "word_id": 3,
@@ -711,7 +732,8 @@
             "whole-extent"
           ]
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "word_id": 4,
@@ -754,7 +776,8 @@
             "ends-of-earth-f"
           ]
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "word_id": 5,
@@ -840,7 +863,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "word_id": 6,
@@ -946,7 +970,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "word_id": 7,
@@ -1015,7 +1040,8 @@
             "break-bread-syc"
           ]
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "word_id": 8,
@@ -1129,7 +1155,8 @@
         ],
         "opposites": [],
         "phrases": []
-      }
+      },
+      "origin": "ruler"
     }
   ],
   "cognates": [
@@ -1155,7 +1182,8 @@
           "locator": "Arabic أقصى; قصي",
           "note": "أَقْصَى “furthest, most distant; farthest part”; قَصِيّ “far, remote”."
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "id": "arc-qetsat",
@@ -1174,7 +1202,8 @@
           "locator": "s.v. קְצָת (Ch.)",
           "note": "“Part. Targ. O. Num. XXII, 41. Targ. Job IV, 12 … 1) extreme end. Targ. Y. Num. l. c.”"
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "id": "arc-qsy",
@@ -1198,7 +1227,8 @@
           "source": "sedra",
           "locator": "lexeme 2863, QCA (root QCA), break; lexeme 2864, QCYA, fragment"
         }
-      ]
+      ],
+      "origin": "end"
     },
     {
       "id": "ar-qada",
@@ -1222,7 +1252,8 @@
           "locator": "Arabic قاض",
           "note": "qāḍin “judge”."
         }
-      ]
+      ],
+      "origin": "ruler"
     }
   ],
   "doctrine": [

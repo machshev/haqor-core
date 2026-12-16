@@ -3,12 +3,30 @@
   "root": "צלע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [
     "body"
   ],
   "gloss": "rib, side, side chamber, board, limp, stumbling",
   "summary": "Yahweh God takes one of the man’s ribs and closes the flesh in its place. The word also describes the sides of the ark, rooms along the temple walls and boards lining its interior. A second word spelled with the same consonants describes Jacob limping after his hip is struck. Arabic preserves the difference between their initial consonants.",
+  "origins": [
+    {
+      "id": "rib",
+      "gloss": "rib, side",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic ḍilaʿ and Aramaic ʿilʿā agree on the older lateral sound in the name of the rib and the side."
+    },
+    {
+      "id": "limp",
+      "gloss": "limp, stumble",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Arabic ẓalaʿa and the ṭ in Aramaic ʾaṭlaʿ distinguish limping from the rib."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -142,7 +160,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "word_id": 1,
@@ -183,7 +202,8 @@
         }
       ],
       "lang": "arc",
-      "root": "עלע"
+      "root": "עלע",
+      "origin": "rib"
     },
     {
       "word_id": 2,
@@ -231,7 +251,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "limp"
     },
     {
       "word_id": 3,
@@ -268,7 +289,8 @@
             "limp"
           ]
         }
-      ]
+      ],
+      "origin": "limp"
     }
   ],
   "cognates": [
@@ -288,7 +310,8 @@
           "source": "oracc",
           "locator": "armep x000019550"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "ar-rib",
@@ -306,7 +329,8 @@
           "source": "lane",
           "locator": "n25963, p. 1800"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "uga-rib",
@@ -324,7 +348,8 @@
           "source": "watson-2015-anatomy",
           "locator": "ṣlʕ, KTU 4.247:16"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "imp-rib",
@@ -342,7 +367,8 @@
           "source": "cal",
           "locator": "ˁlˁ, ˁlˁˀ noun, Ahiqar, TAD C1.1 line 90"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "jew-rib",
@@ -360,7 +386,8 @@
           "source": "cal",
           "locator": "ˁlˁ, ˁlˁˀ noun, Targum Onkelos Genesis 2:21"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "syr-rib",
@@ -378,7 +405,8 @@
           "source": "cal",
           "locator": "ˁlˁ, ˁlˁˀ noun, Peshitta Genesis 2:21"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "mand-rib",
@@ -396,7 +424,8 @@
           "source": "cal",
           "locator": "ˁlˁ, ˁlˁˀ noun, MandAmulet 17:V54"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "meh-rib",
@@ -414,7 +443,8 @@
           "source": "kogan-2011-lexicon",
           "locator": "§6.1.12, Rib, SED I no. 272"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "jib-rib",
@@ -432,7 +462,8 @@
           "source": "kogan-2011-lexicon",
           "locator": "§6.1.12, Rib, SED I no. 272"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "soq-rib",
@@ -450,7 +481,8 @@
           "source": "kogan-2011-lexicon",
           "locator": "§6.1.12, Rib, SED I no. 272"
         }
-      ]
+      ],
+      "origin": "rib"
     },
     {
       "id": "ar-limp",
@@ -468,7 +500,8 @@
           "source": "lane",
           "locator": "n27611, p. 1917"
         }
-      ]
+      ],
+      "origin": "limp"
     },
     {
       "id": "arc-limp",
@@ -486,7 +519,8 @@
           "source": "jastrow-1903",
           "locator": "I00519, טְלַע I, afel, Targum Onkelos Genesis 32:32"
         }
-      ]
+      ],
+      "origin": "limp"
     }
   ],
   "note": "Arabic ḍ in the rib word and ẓ in the limping verb point to two older roots. The shared spelling of Zelah does not establish the town name’s meaning. The personal names Zelophehad, Zalaph and Zelek and the place name Zelzah are grouped nearby in the catalogue, but the passages give no derivation from either word."

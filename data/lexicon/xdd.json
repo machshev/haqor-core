@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שדד",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "violence",
     "destruction",
@@ -15,6 +15,29 @@
   ],
   "gloss": "devastate, despoil; devastation, violence; Shaddai, the Almighty",
   "summary": "The verb is to deal violently with and lay waste: an army coming on a land, a city or a tent pulled down, a robber by night, a son who assaults his father (Jer 4:20; 48:8; Oba 1:5; Pro 19:26). Most of its uses are the prophets’ cry over the nations and Judah, and in them Yahweh himself “devastates” by the destroyers he sends (Jer 25:36; 51:53–55). שֹׁד is the devastation, and the violence men do, often paired with חָמָס (Jer 6:7; Ezk 45:9). שַׁדַּי, the name God gave himself to the fathers (Exo 6:3), is set beside שֹׁד twice: “as devastation from Shaddai it comes” (Isa 13:6; Joel 1:15); Job speaks of his arrows and his great power (Job 6:4; 37:23), and in Genesis El Shaddai is the God who makes fruitful. The letters שד also spell שַׁד “breast”, a separate older word (ṯd in Ugaritic and Arabic, where the verb is šdd), which Jacob’s blessing sets beside Shaddai in play (Gen 49:25).",
+  "origins": [
+    {
+      "id": "devastate",
+      "gloss": "devastate, violence, Shaddai",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Ugaritic yšdd gives š for devastating. The doubled ד and the play on שֹׁד in Isa 13:6 and Joe 1:15 favour placing Shaddai here, though the name remains unexplained."
+    },
+    {
+      "id": "breast",
+      "gloss": "breast",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Ugaritic ṯd, Arabic ṯady and Aramaic taddā agree on the older sound in the body part."
+    },
+    {
+      "id": "uncertain",
+      "gloss": "woman or concubine (?)",
+      "note": "The meaning in Ecc 2:8 is disputed. Neither sound can be assigned securely."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -458,7 +481,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "devastate"
     },
     {
       "word_id": 1,
@@ -773,7 +797,8 @@
       },
       "cognate_ids": [
         "uga-shdd"
-      ]
+      ],
+      "origin": "devastate"
     },
     {
       "word_id": 2,
@@ -1049,7 +1074,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "devastate"
     },
     {
       "word_id": 3,
@@ -1246,7 +1272,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "breast"
     },
     {
       "word_id": 4,
@@ -1287,7 +1314,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "uncertain"
     }
   ],
   "cognates": [
@@ -1308,7 +1336,8 @@
           "locator": "p. 201, §93 Glossary, /š-d-d/: yšdd 1.103:37 = 86.744",
           "note": "“to devastate” (H. š-d-d)"
         }
-      ]
+      ],
+      "origin": "devastate"
     },
     {
       "id": "akk-shadadu",
@@ -1324,7 +1353,8 @@
           "locator": "armep x000005250, šadādu [drag] V",
           "note": "drag, drag off, pull, pull out, tear out, stretch, tow"
         }
-      ]
+      ],
+      "origin": "devastate"
     },
     {
       "id": "uga-td",
@@ -1342,7 +1372,8 @@
           "locator": "p. 204, §93 Glossary, ṯd 1.4:VI:56 = 87.7",
           "note": "“breast” (H. šad, Syr. tdā; cf. Arab. ṯady)"
         }
-      ]
+      ],
+      "origin": "breast"
     },
     {
       "id": "ar-thady",
@@ -1365,7 +1396,8 @@
           "locator": "p. 333, root ثدى, ثَدِىَ (n4368)",
           "note": "“It became moist or moistened”; ثداهُ “He fed him, or nourished him”"
         }
-      ]
+      ],
+      "origin": "breast"
     },
     {
       "id": "syc-tda",
@@ -1383,7 +1415,8 @@
           "source": "sedra",
           "locator": "lexeme 3359 TDA (breast), root 1950 TDA"
         }
-      ]
+      ],
+      "origin": "breast"
     },
     {
       "id": "arc-tadda",
@@ -1402,7 +1435,8 @@
           "locator": "s.v. תַּדָּא",
           "note": "= h. שַׁד, breast; pl. תַּדִּין, תַּדַּיָּא. Targ. Y. I Gen. XLIX, 25; Targ. Job III, 12; Targ. Cant. VIII, 1."
         }
-      ]
+      ],
+      "origin": "breast"
     }
   ],
   "doctrine": [

@@ -3,7 +3,7 @@
   "root": "נצח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "tags": [
     "direction",
     "music",
@@ -11,6 +11,24 @@
   ],
   "gloss": "direct, excel, endure",
   "summary": "The Psalms address the person directing the music. Ezra uses the verb for overseeing builders. The noun commonly expresses duration, and Daniel’s Aramaic verb describes distinction among officials.",
+  "origins": [
+    {
+      "id": "excel",
+      "gloss": "excel, prevail, endure",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Aramaic nəṣaḥ “prevail” and Syriac naṣīḥā “illustrious” have ṣ. Direction and lasting prominence are grouped here with excellence."
+    },
+    {
+      "id": "blood",
+      "gloss": "lifeblood",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic naḍaḥa “spatter” may explain the blood spattered on the garments in Isa 63:3. The sound depends on that comparison."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -83,7 +101,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "excel"
     },
     {
       "word_id": 1,
@@ -129,7 +148,8 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "origin": "excel"
     },
     {
       "word_id": 2,
@@ -159,7 +179,8 @@
       "gender": "m",
       "cognate_ids": [
         "ar-nadaha"
-      ]
+      ],
+      "origin": "blood"
     },
     {
       "word_id": 3,
@@ -195,7 +216,8 @@
       "cognate_ids": [
         "arc-netsah",
         "phn-nsh"
-      ]
+      ],
+      "origin": "excel"
     },
     {
       "word_id": 4,
@@ -226,7 +248,8 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "origin": "excel"
     },
     {
       "word_id": 5,
@@ -256,7 +279,8 @@
       "lang": "syc",
       "cognate_ids": [
         "syc-natsiha"
-      ]
+      ],
+      "origin": "excel"
     }
   ],
   "cognates": [
@@ -276,7 +300,8 @@
       "sounds": {
         "צ": "ṣ",
         "ח": "ḥ"
-      }
+      },
+      "origin": "excel"
     },
     {
       "id": "arc-netsah",
@@ -298,7 +323,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000850 nṣḥ [pure] V, ARM019885 NṢḤ [shine] V"
         }
-      ]
+      ],
+      "origin": "excel"
     },
     {
       "id": "phn-nsh",
@@ -317,7 +343,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000850 nṣḥ [pure] V, PUN001351 nṣḥ [defeat] V"
         }
-      ]
+      ],
+      "origin": "excel"
     },
     {
       "id": "gez-natsha",
@@ -342,7 +369,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000850 nṣḥ [pure] V, GEZ004034 naṣḥa [pure] V"
         }
-      ]
+      ],
+      "origin": "excel"
     },
     {
       "id": "ar-nadaha",
@@ -367,7 +395,8 @@
           "locator": "p. 2806, root نضح, انتضح (n39962)",
           "note": "“انتضح البَوْلُ عَلَى الثَّوْبِ The urine became sprinkled upon the garment”."
         }
-      ]
+      ],
+      "origin": "blood"
     }
   ],
   "doctrine": [],

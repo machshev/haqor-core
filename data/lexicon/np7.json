@@ -13,7 +13,11 @@
           "locator": "cmawro, napāḫu [blow], x000024410",
           "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000024410.html"
         }
-      ]
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "blow"
     },
     {
       "id": "arc-npah",
@@ -27,7 +31,8 @@
           "source": "ids-aramaic",
           "locator": "215-10-380-1 (blow)"
         }
-      ]
+      ],
+      "origin": "blow"
     },
     {
       "id": "gez-nafeha",
@@ -42,7 +47,11 @@
           "locator": "s.v. ነፍኀ (TraCES L6231b0d8e84d4dd18807c26726c687de)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L6231b0d8e84d4dd18807c26726c687de"
         }
-      ]
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "blow"
     },
     {
       "id": "ar-n3965",
@@ -56,7 +65,11 @@
           "source": "lane",
           "locator": "Book I, p. 308, تُفَّاحٌ (n3965)"
         }
-      ]
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "origin": "apple"
     }
   ],
   "created": "2026-11-20",
@@ -71,7 +84,25 @@
     "breath",
     "life"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
+  "origins": [
+    {
+      "id": "blow",
+      "gloss": "blow, breathe, bellows",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Geʿez nafəḫa and Akkadian napāḫu both end in ḫ. The bellows blow air."
+    },
+    {
+      "id": "apple",
+      "gloss": "apple, apple tree",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic tuffāḥ names the fruit with ḥ. The contrast with the verbs for blowing leaves a derivation from breath uncertain."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -141,7 +172,8 @@
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "origin": "blow"
     },
     {
       "word_id": 1,
@@ -164,7 +196,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "blow"
     },
     {
       "word_id": 2,
@@ -206,7 +239,8 @@
           ]
         }
       ],
-      "summary": "The connection between the fruit name and the verb for blowing is uncertain."
+      "summary": "The connection between the fruit name and the verb for blowing is uncertain.",
+      "origin": "apple"
     },
     {
       "word_id": 3,
@@ -232,7 +266,8 @@
             "breathe-into"
           ]
         }
-      ]
+      ],
+      "origin": "blow"
     },
     {
       "word_id": 4,
@@ -261,7 +296,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "blow"
     }
   ]
 }

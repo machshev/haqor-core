@@ -3,7 +3,7 @@
   "root": "בטח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-16",
   "tags": [
     "trust",
     "security",
@@ -17,6 +17,24 @@
   ],
   "gloss": "trust, rely on; be secure, unafraid; security",
   "summary": "To lean one's weight on someone or something and so be without fear: to trust in, and, with no object, to be secure, at ease. Scripture sets trust in Yahweh against trust in man, wealth, walls, idols or one's own righteousness, and its opposites are fear and being put to shame: “I will trust and not be afraid” (Isa 12:2), “in you they trusted and were not ashamed” (Psa 22:6). The noun בֶּטַח is security, above all Israel dwelling לָבֶטַח “in security” in the land Yahweh gives them, promised under the covenant and to be fulfilled in the latter days; it is also the false ease of a people off guard. Jewish Aramaic and Punic use the same root for trust; the “watermelons” of Num 11:5, named once, are a separate word in the same spelling.",
+  "origins": [
+    {
+      "id": "trust",
+      "gloss": "trust, security",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Aramaic and Punic confirm the sense. The proposed link with Arabic baṭaḥa “spread out” would give ḥ, but the change of meaning is uncertain."
+    },
+    {
+      "id": "melon",
+      "gloss": "watermelon",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic biṭṭīḫ names the fruit with ḫ. The Aramaic fruit name agrees in meaning."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -421,7 +439,8 @@
           }
         ],
         "phrases": []
-      }
+      },
+      "origin": "trust"
     },
     {
       "word_id": 1,
@@ -736,7 +755,8 @@
             ]
           }
         ]
-      }
+      },
+      "origin": "trust"
     },
     {
       "word_id": 2,
@@ -836,7 +856,8 @@
             "security"
           ]
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "word_id": 3,
@@ -886,7 +907,8 @@
             "trust-in"
           ]
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "word_id": 4,
@@ -917,7 +939,8 @@
             "trust-in"
           ]
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "word_id": 5,
@@ -946,7 +969,8 @@
             "be-secure"
           ]
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "word_id": 6,
@@ -976,7 +1000,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "melon"
     }
   ],
   "cognates": [
@@ -993,7 +1018,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. בְּטַח (ch.), citing Taan. 22b (trusts in idols); Af. Targ. Ruth II, 13; Ithpe. Targ. Jer. XII, 5 (to feel safe)"
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "id": "pun-bth",
@@ -1008,7 +1034,8 @@
           "source": "anderson-moser-2024",
           "locator": "SEM000986 bṭḥ [trust] V, PUN000315 bṭḥ [trust] V; ARM003679 BṬḤ [trust] V"
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "id": "ar-bataha",
@@ -1032,7 +1059,8 @@
           "locator": "Book I, p. 216, art. بطح, انبطح (n2737)",
           "note": "“He lay, or lay as though thrown down or extended, upon his face … extended upon the ground.”"
         }
-      ]
+      ],
+      "origin": "trust"
     },
     {
       "id": "ar-bittikh",
@@ -1056,7 +1084,8 @@
           "locator": "Book I, p. 216, art. بطخ, أَبْطَخُوا (n2746)",
           "note": "“They had abundance of بِطِّيخ.”"
         }
-      ]
+      ],
+      "origin": "melon"
     },
     {
       "id": "arc-avattikha",
@@ -1071,7 +1100,8 @@
           "source": "jastrow-1903",
           "locator": "s.v. אֲבַטִּיחָא (ch.), citing Targ. O. Num. XI, 5; and s.v. אֲבַטִּיחַ, melon, Maasr. I, 4–5"
         }
-      ]
+      ],
+      "origin": "melon"
     }
   ],
   "doctrine": [

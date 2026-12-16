@@ -3,13 +3,36 @@
   "root": "שעל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-16",
   "tags": [
     "animals",
     "body"
   ],
   "gloss": "fox, jackal, cupped hand, handful, narrow path",
   "summary": "Little foxes damage the flowering vines. The same animal name appears in scenes of ruined cities and scavenging, where jackal is also a plausible rendering. A different word describes a cupped hand measuring water or holding grain. Balaam’s donkey encounters a narrow passage with a wall on either side.",
+  "origins": [
+    {
+      "id": "fox",
+      "gloss": "fox, jackal",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Arabic ṯaʿlab and Aramaic taʿălā preserve the distinction in the animal name."
+    },
+    {
+      "id": "hand",
+      "gloss": "cupped hand, handful",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Aramaic šuʿlā names the hollow of the hand and keeps š."
+    },
+    {
+      "id": "path",
+      "gloss": "narrow path",
+      "note": "The comparisons for the animal and the hand leave the sound in the path word open."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -72,7 +95,8 @@
             "syc-fox"
           ]
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "word_id": 1,
@@ -119,7 +143,8 @@
             "fox"
           ]
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "word_id": 2,
@@ -157,7 +182,8 @@
             "syc-palm"
           ]
         }
-      ]
+      ],
+      "origin": "hand"
     },
     {
       "word_id": 3,
@@ -182,7 +208,8 @@
             }
           ]
         }
-      ]
+      ],
+      "origin": "path"
     }
   ],
   "cognates": [
@@ -202,7 +229,8 @@
           "source": "oracc",
           "locator": "armep x000018680"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "ar-fox",
@@ -220,7 +248,8 @@
           "source": "lane",
           "locator": "n4453, p. 338"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "ar-thuala",
@@ -238,7 +267,8 @@
           "source": "lane",
           "locator": "n4447, p. 337"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "arc-fox",
@@ -256,7 +286,8 @@
           "source": "jastrow-1903",
           "locator": "V00781, תַּעַל"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "mand-fox",
@@ -274,7 +305,8 @@
           "source": "drower-macuch-1963",
           "locator": "tala 1, DC 26.613"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "meh-fox",
@@ -292,7 +324,8 @@
           "source": "kogan-2011-lexicon",
           "locator": "§5.2.1.2, Wolf, fox, SED II no. 237"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "jib-fox",
@@ -310,7 +343,8 @@
           "source": "kogan-2011-lexicon",
           "locator": "§5.2.1.2, Wolf, fox, SED II no. 237"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "amor-name",
@@ -328,7 +362,8 @@
           "source": "dirbas-2017",
           "locator": "pp. 21–22, ARM 26/1 40, 51"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "uga-name",
@@ -346,7 +381,8 @@
           "source": "dirbas-2017",
           "locator": "p. 22, Ṯʿlbn, after Gröndahl p. 198"
         }
-      ]
+      ],
+      "origin": "fox"
     },
     {
       "id": "arc-palm",
@@ -364,7 +400,8 @@
           "source": "cal",
           "locator": "šˁwl, šwˁlˀ, noun meaning palm"
         }
-      ]
+      ],
+      "origin": "hand"
     },
     {
       "id": "syc-palm",
@@ -382,7 +419,8 @@
           "source": "payne-smith-1903",
           "locator": "s.v. ܫܘܥܠܐ"
         }
-      ]
+      ],
+      "origin": "hand"
     }
   ],
   "note": "Aramaic t and Arabic ṯ distinguish the fox word from the palm word, which has š in Aramaic. The passages give too little detail to identify the species in every setting. The place name Shaalbim preserves a b like Arabic ṯaʿlab, but no passage explains the town name. The relation of the narrow vineyard path to the cupped hand remains uncertain."

@@ -2,9 +2,27 @@
   "id": "qb9",
   "root": "קבצ",
   "status": "draft",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "gloss": "gather",
   "summary": "קבצ means to gather people together.",
+  "origins": [
+    {
+      "id": "gather",
+      "gloss": "gather",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Arabic qabaḍa “seize, gather” suggests the lateral sound for the verb. Arabic with ṣ also describes gathering, so the distinction is tentative."
+    },
+    {
+      "id": "heap",
+      "gloss": "heap, gathering",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic qibṣ names what has been collected, a multitude or a heap. Its verb may also explain the Hebrew verb."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -57,7 +75,8 @@
       "cognate_ids": [
         "ar-qabad",
         "ar-qibs"
-      ]
+      ],
+      "origin": "gather"
     },
     {
       "word_id": 1,
@@ -82,7 +101,8 @@
       ],
       "cognate_ids": [
         "ar-qibs"
-      ]
+      ],
+      "origin": "heap"
     },
     {
       "word_id": 2,
@@ -108,7 +128,8 @@
       ],
       "cognate_ids": [
         "ar-qibs"
-      ]
+      ],
+      "origin": "heap"
     }
   ],
   "doctrine": [],
@@ -129,7 +150,8 @@
           "source": "wiktionary",
           "locator": "Arabic قبض (qabaḍa), to seize; Hebrew קבץ entry links this as a possible cognate"
         }
-      ]
+      ],
+      "origin": "gather"
     },
     {
       "id": "ar-qibs",

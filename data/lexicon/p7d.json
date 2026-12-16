@@ -3,13 +3,31 @@
   "root": "פחד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-16",
   "tags": [
     "fear",
     "reverence"
   ],
   "gloss": "dread, tremble, fear",
   "summary": "The verb and noun together picture a sudden experience of dread in Psalm 14. The object of fear varies from a human oppressor to God himself.",
+  "origins": [
+    {
+      "id": "fear",
+      "gloss": "fear, dread",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Aramaic pəḥad shares the sense of fear. The assignment to ḥ is less certain than the Arabic evidence for the thigh."
+    },
+    {
+      "id": "thigh",
+      "gloss": "thigh",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic faḫiḏ gives ḫ in the name of the body part."
+    }
+  ],
   "words": [
     {
       "word_id": 0,
@@ -98,7 +116,8 @@
       ],
       "cognate_ids": [
         "arc-pehad"
-      ]
+      ],
+      "origin": "fear"
     },
     {
       "word_id": 1,
@@ -147,7 +166,8 @@
       "gender": "m",
       "cognate_ids": [
         "arc-pehad"
-      ]
+      ],
+      "origin": "fear"
     },
     {
       "word_id": 2,
@@ -176,7 +196,8 @@
       "gender": "f",
       "cognate_ids": [
         "arc-pehad"
-      ]
+      ],
+      "origin": "fear"
     },
     {
       "word_id": 3,
@@ -203,7 +224,8 @@
       "cognate_ids": [
         "ar-fakhidh",
         "arc-pahdin"
-      ]
+      ],
+      "origin": "thigh"
     }
   ],
   "cognates": [
@@ -222,7 +244,8 @@
       ],
       "sounds": {
         "ח": "ḥ"
-      }
+      },
+      "origin": "fear"
     },
     {
       "id": "arc-pahdin",
@@ -238,7 +261,8 @@
           "locator": "s.v. פַּחְדִּין, Q00450",
           "note": "“[blown up, balls] testicles. Targ. O. Lev. XXI, 20 … Targ. Job XL, 17 … פחדוהי”."
         }
-      ]
+      ],
+      "origin": "thigh"
     },
     {
       "id": "ar-fakhidh",
@@ -261,7 +285,8 @@
           "locator": "p. 2348, root فخذ, فَخَذَهُ (n33188)",
           "note": "“He hit, or hurt, his (another's) thigh”."
         }
-      ]
+      ],
+      "origin": "thigh"
     }
   ],
   "doctrine": [],
