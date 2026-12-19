@@ -244,6 +244,16 @@ fn ensure_commentary_notes(db: &Connection, schema: &str) -> rusqlite::Result<()
 }
 
 fn merge_attached_snapshot(db: &Connection) -> rusqlite::Result<()> {
+    // Presiding stores a whole template or dated meeting per id. Revisions
+    // sort by fixed-width UTC microseconds then a per-edit random suffix.
+    // An empty document is a retained deletion, not an absent record.
+    for schema in ["progress", "sync"] {
+        db.execute_batch(&format!(
+            "CREATE TABLE IF NOT EXISTS {schema}.presiding_services(
+                id TEXT PRIMARY KEY, revision TEXT NOT NULL, document TEXT NOT NULL
+            )"
+        ))?;
+    }
     ensure_updated_epochs(db, "progress")?;
     ensure_updated_epochs(db, "sync")?;
     ensure_gloss_overrides(db, "progress")?;
@@ -438,6 +448,13 @@ fn merge_attached_snapshot(db: &Connection) -> rusqlite::Result<()> {
              WHERE excluded.updated_epoch > progress.commentary_notes.updated_epoch
                 OR (excluded.updated_epoch = progress.commentary_notes.updated_epoch
                     AND excluded.deleted > progress.commentary_notes.deleted);",
+        )?;
+        db.execute_batch(
+            "INSERT INTO progress.presiding_services(id, revision, document)
+             SELECT id, revision, document FROM sync.presiding_services WHERE true
+             ON CONFLICT(id) DO UPDATE SET
+                revision=excluded.revision, document=excluded.document
+             WHERE excluded.revision > progress.presiding_services.revision;",
         )?;
         crate::memorise::merge_memory(db)?;
         crate::reading_plans::merge_reading_plans(db)?;
@@ -1039,6 +1056,49 @@ mod tests {
 
         let _ = fs::remove_file(&canonical);
         let _ = fs::remove_file(&incoming);
+        Ok(())
+    }
+
+    #[test]
+    fn presiding_merges_independent_meetings_and_retains_deletions() -> anyhow::Result<()> {
+        let server = temp_path("presiding-server.db");
+        let phone = temp_path("presiding-phone.db");
+        let laptop = temp_path("presiding-laptop.db");
+        for path in [&phone, &laptop] {
+            let db = Connection::open_in_memory()?;
+            db.execute(
+                "ATTACH DATABASE ?1 AS progress",
+                [path.to_string_lossy().as_ref()],
+            )?;
+            init_progress_schema(&db)?;
+        }
+        // A pre-presiding snapshot still merges and acquires the table.
+        merge_progress_files(&server, &laptop)?;
+        let desktop = Connection::open(&laptop)?;
+        desktop.execute_batch(
+            "INSERT INTO presiding_services VALUES
+            ('sunday','100-a','meeting'), ('lecture','100-a','template');",
+        )?;
+        merge_progress_files(&server, &laptop)?;
+        merge_progress_files(&phone, &server)?;
+        let mobile = Connection::open(&phone)?;
+        mobile.execute_batch(
+            "UPDATE presiding_services SET revision='110-a', document='assigned'
+            WHERE id='sunday';
+            UPDATE presiding_services SET revision='111-a', document='' WHERE id='lecture';",
+        )?;
+        desktop.execute_batch("INSERT INTO presiding_services VALUES ('class','112-b','new');")?;
+        merge_progress_files(&server, &phone)?;
+        merge_progress_files(&server, &laptop)?;
+        merge_progress_files(&laptop, &server)?;
+        let mut stmt = desktop.prepare("SELECT document FROM presiding_services ORDER BY id")?;
+        let docs = stmt
+            .query_map([], |r| r.get::<_, String>(0))?
+            .collect::<Result<Vec<_>, _>>()?;
+        assert_eq!(docs, ["new", "", "assigned"]);
+        for path in [&server, &phone, &laptop] {
+            fs::remove_file(path)?;
+        }
         Ok(())
     }
 
