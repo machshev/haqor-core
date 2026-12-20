@@ -51,3 +51,21 @@ the fetch script are tracked. These consultation copies are optional: the
 registry's `local` fields stay empty because nonempty paths are required by
 the lexicon validator and database generator, including on fresh checkouts.
 Database builds and app packaging do not need to download these works.
+
+## Old Syriac gospels
+
+Three scans of the standard printed editions of the Old Syriac gospels, for
+consulting readings beside the Peshitta (fetched from the Internet Archive on
+2026-12-20):
+
+| Directory | Work | Download host |
+|---|---|---|
+| `burkitt-1904-text` | F. C. Burkitt, *Evangelion da-Mepharreshe*, vol. 1: the Curetonian text with the Sinaitic readings and a facing English translation (Cambridge, 1904) | [Internet Archive](https://archive.org/details/cu31924092359680) |
+| `burkitt-1904-notes` | The same, vol. 2: introduction and notes | [Internet Archive](https://archive.org/details/cu31924092359698) |
+| `lewis-1910` | Agnes Smith Lewis, *The Old Syriac Gospels or Evangelion da-Mepharreshe*: the Sinaitic palimpsest with the Curetonian variants (London, 1910) | [Internet Archive](https://archive.org/details/oldsyriacgospels00lewirich) |
+
+All three are out of copyright. The host's OCR did not recognise the
+Estrangela type: `source.txt` has the English and Greek of the notes but no
+usable Syriac, so a Syriac reading has to be read off the page in
+`source.pdf`. No machine-readable Old Syriac text is in the repository; SEDRA
+III has only the Peshitta.
