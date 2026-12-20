@@ -64,8 +64,13 @@ consulting readings beside the Peshitta (fetched from the Internet Archive on
 | `burkitt-1904-notes` | The same, vol. 2: introduction and notes | [Internet Archive](https://archive.org/details/cu31924092359698) |
 | `lewis-1910` | Agnes Smith Lewis, *The Old Syriac Gospels or Evangelion da-Mepharreshe*: the Sinaitic palimpsest with the Curetonian variants (London, 1910) | [Internet Archive](https://archive.org/details/oldsyriacgospels00lewirich) |
 
-All three are out of copyright. The host's OCR did not recognise the
-Estrangela type: `source.txt` has the English and Greek of the notes but no
-usable Syriac, so a Syriac reading has to be read off the page in
-`source.pdf`. No machine-readable Old Syriac text is in the repository; SEDRA
-III has only the Peshitta.
+All three are out of copyright. Their text layers are uneven: Burkitt's
+text volume has recognised Syriac (with errors) and a searchable English,
+while his notes volume and this scan of Lewis have no usable Syriac, so a
+reading there has to be taken from the page in `source.pdf`. SEDRA III has
+only the Peshitta.
+
+`lewis-1910-layers` holds the text layers of three other scans of Lewis's
+edition, which do carry recognised Syriac: `dbs.txt`, `unse01.txt` and
+`unse0000.txt`. None is accurate alone; `scripts/old-syriac/merge.pl`
+combines them (see `src_texts/OldSyriac/README.md`).
