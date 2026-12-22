@@ -108,6 +108,10 @@ Still needed:
 
 ## Observations so far
 
+The [names test](nt-names-test.md) has been run on Matthew, Luke and Acts. It
+points moderately to Greek behind the Syriac of Luke and Acts, and leaves
+Matthew undecided.
+
 Peshitta readings are from the SEDRA text. The Aramaic behind the Greek is a
 proposal in each case. These were picked as examples, not found by a
 systematic search, so they are not a score.

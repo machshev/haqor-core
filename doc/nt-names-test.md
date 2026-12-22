@@ -77,3 +77,101 @@ Terah ח, Nahor ח, Shelah ש and ח, Serug ג, Peleg ג, Eber ע, Reu ע, Lamec
 Arpachshad כ and ש, Methuselah ש and ח, Enoch ח and כ, Enosh ש, Hamor ח,
 Zarephath צ, Naaman ע, Elisha ש and ע, Iturea ט, Kish ש, Haran ח, and Rephan
 (Acts 7:43; Hebrew כיון).
+
+# Results
+
+Run 2026-12-22 on the SEDRA text. The rules and expected letters above were
+not changed afterwards.
+
+## Scores
+
+| Group | Matthew | Luke | Acts |
+|---|---|---|---|
+| Opaque, Semitic | 5 of 5 | 7 of 11 | 3 of 5 |
+| Transparent, Semitic | 5 of 7 | 15 of 15 | 6 of 6 |
+| Old Testament, Semitic | none listed | 16 of 16 | 3 of 4 |
+| **By the fixed rule** | direct or independent knowledge | mixed | mixed |
+
+### Opaque names
+
+| Name | Peshitta | Matthew | Luke | Acts |
+|---|---|---|---|---|
+| Nazareth | נצרת | Semitic | Semitic | Semitic |
+| Chorazin | כורזין | Semitic | Semitic | |
+| Gennesaret | גנסר | Semitic | Semitic | |
+| Alphaeus | חלפי | Semitic | Semitic | Semitic |
+| Azor | עזור | Semitic | | |
+| Chuza | כוזא | | Semitic | |
+| Semei | שמעי | | Semitic | |
+| Er | עיר | | Semitic | |
+| Nain | נאין | | **Greek-led** | |
+| Heli | הלי | | **Greek-led** | |
+| Esli | חסלי | | **Greek-led** | |
+| Maath | מאת | | **Greek-led** | |
+| Silas | שילא | | | Semitic |
+| Agabus | אגבוס | | | **Greek-led** |
+| Manaen | מנאיל | | | **Greek-led** (ח missing; the ending is neither) |
+
+Counting each name once: places 3 of 4 Semitic, people 6 of 11.
+
+### Exceptions in the other groups
+
+- Gethsemane, גדסמן (Matthew 26:36): **Greek-led**, ס for the ש of שמן, "oil".
+- Zadok, זדוק (Matthew 1:14): *other*. The ז is regular Syriac, as in *zaddiqa*,
+  "righteous", and the word for Sadducees, so it says nothing.
+- Rephan, רפן (Acts 7:43): **Greek-led**; the Hebrew has כיון.
+
+## What it shows
+
+**Matthew passes the fixed rule, but on thin ground.** Four of its five names
+are Nazareth, Chorazin, Gennesaret and Alphaeus, which are spelled the same way
+in Luke or Acts too. They look like forms Aramaic-speaking believers already
+used, whatever text was in front of the translator, so they cannot tell the
+books apart. Only Azor is Matthew's own, and that name could be guessed from
+the Old Testament. Counting only names found in a single book:
+
+| | Matthew | Luke | Acts |
+|---|---|---|---|
+| Opaque, Semitic | 1 of 1 | 3 of 7 | 1 of 3 |
+
+This count was not one of the fixed rules.
+
+**In Luke and Acts the pattern fits a knowledgeable translator working from
+Greek.** Where a name was in use or could be looked up, the Syriac is right.
+Where it was neither, the Greek tends to show through: Nain, Heli, Esli, Maath,
+Agabus, Manaen. A direct Aramaic line should not lose the ע of Heli or the ח
+of Maath and Manaen.
+
+So the test counts for Greek behind the Syriac of Luke and Acts, moderately,
+and leaves Matthew **undecided**.
+
+## Noticed afterwards, not scored
+
+Picked out after seeing the results, so weaker.
+
+- **Guessing from the Old Testament.** Elmodam (Luke 3:28) is אלמודד, the
+  Almodad of Genesis 10:26, and Amos (Luke 3:25) is עמוץ, Isaiah's father, not
+  the prophet. Correct letters in a genealogy may therefore be guesses.
+- **Greek-led:** Addi אדי, if the name is עדי; Abiud אביוד and Eliud אליוד
+  (Matthew 1:13-15), if they are names in -הוד; and in Acts, Azotus אזוטוס
+  (Hebrew אשדוד), Gaza גזא (עזה) and Sharon סרונא (שרון).
+- **Not from the Greek:** Acco עכו, where the Greek has Ptolemais (Acts 21:7),
+  and Mesopotamia as Beth Nahrin. These are the ordinary local names.
+- **Unexplained:** Jairus יוארש (Luke 8:41), Magdala מגדו (Matthew 15:39), and
+  "Alans" for Elamites (Acts 2:9).
+- Golgotha גגולתא keeps the second ל, which the Greek drops, and drops the
+  first, which the Greek keeps.
+- Of the other uncertain names: Achim אכין, Cosam קוסם, Rhesa רסא, Melea מליא,
+  Barsabbas ברשבא, Barnabas ברנבא, Iscariot סכריוטא, Emmaus עמאוס. The second
+  Cainan is present.
+
+## Limits
+
+- The numbers are small. One or two names would move any of these scores.
+- The seven names with an Old Testament basis assume the New Testament man bore
+  that same name. If Heli or Maath was a different name, its score falls away.
+- The spellings marked "from memory" (Nazareth, Chorazin, Gennesaret, Chuza)
+  still need checking against a source.
+- It tests the Peshitta as printed. The Old Syriac may differ, and a name
+  revised towards Greek would look Greek-led here.
+- It bears on question B only, not on the language Matthew was written in.
