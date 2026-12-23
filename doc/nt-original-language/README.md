@@ -135,6 +135,9 @@ used such forms in real speech.
 - The Old Syriac keeps some Aramaic idiom the Peshitta lost, yet also misreads
   Greek. It may be a translation from Greek by people who knew some sayings in
   Aramaic already.
+- The Peshitta gospels show signs of revision towards the Greek, and Greek is
+  already in the Old Syriac behind them: see the
+  [Old Syriac check](evidence/old-syriac-check.md).
 
 ## Limits
 

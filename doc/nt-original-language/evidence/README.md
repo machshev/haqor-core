@@ -25,6 +25,9 @@ weighed afresh. Verdicts and strength ratings are left out.
 - **[`short-list.md`](short-list.md): start here.** The 60 cases that may show
   direction, each asked the same two questions, with full verses in
   `short-list.tsv`.
+- **[`old-syriac-check.md`](old-syriac-check.md)**: the gospel cases of the short
+  list read in the Sinaitic and Curetonian, with every translation note in the
+  gospels compared.
 - **[`ot-control.md`](ot-control.md)**: the same search for Greek look-alike
   misreadings run on the Syriac Old Testament, with a blind reading of 535 hits
   in `ot-control-blind-test.tsv`.

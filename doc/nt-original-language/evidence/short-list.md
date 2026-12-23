@@ -23,16 +23,17 @@ provisional.** The verses are the evidence.
 
 ## What stands out
 
-- 43 cases are easier from Greek, 16 easier from a Semitic source, 1 even. **Do not
+- 43 cases are easier from Greek, 15 easier from a Semitic source, 2 even. **Do not
   weigh those totals.** The pool leaned towards Greek from the start (see
   [the notes on bias](README.md)), and a list of cases is not a sample.
-- **Only 10 are hard to get from a Semitic source.** The other 33 "Greek" cases
+- **Only 9 are hard to get from a Semitic source.** The other 34 "Greek" cases
   need just one extra step. This includes some the summary calls its strongest:
   Acts 19:38, Acts 6:7, Eph 4:19 and 1 Tim 1:4.
-- **In the gospels, all three hard cases could come from later revision.** They are
-  Mark 2:28, Mark 15:34 and John 11:16. In the last two the Sinaitic is reported to
-  lack the tell-tale words. So for the gospels, "made from Greek" and "made from
-  Aramaic, then revised" are both still open.
+- **In the gospels, two hard cases stand in the oldest Syriac we have:** Mark 2:28
+  and Luke 4:29. Luke 4:29 is the stronger, but there the Peshitta has the right
+  words, so it tells us about the Old Syriac and not directly about the Peshitta.
+  Mark 15:34 and John 11:16 have been marked down: the Sinaitic lacks the
+  tell-tale words, so a reviser probably added them.
 - **In Acts and the letters, four do not look like a reviser's additions:** Acts
   20:14 (Thasos), 1 Cor 11:20 (the Lord's day), Eph 1:14 with its four companions,
   and Titus 2:14 ("a new people"). Heb 12:15 is hard too, but bears first on the
@@ -40,15 +41,15 @@ provisional.** The verses are the evidence.
 - **On the other side, only Cana (John 2:1) is hard to get from Greek**, and that may
   be a wrong identification. The others read better than the Greek, but a good
   translator could have repaired it. The ones I would weigh first are John 8:56,
-  Acts 3:16, 1 Tim 2:15 and John 13:21.
+  Acts 3:16 and 1 Tim 2:15. John 13:21 has dropped out: the Sinaitic has another
+  verb there.
 
 ## Hard to get from a Semitic source
 
 | Nr | Passage | What | Semitic source? | Greek? | Reason and reply |
 |---|---|---|---|---|---|
-| 1 | Mark 2:28 | "Man" is ברנשא in 2:27 but ברה דאנשא here | hardly | easily | In Aramaic both would be *bar nasha* and the "so" follows. The Syriac has the stiff form that copies Greek. It may have been altered out of reverence |
-| 6 | Mark 15:34 | The cry, then "that is", then the same two words למנא שבקתני again | hardly | easily | The Greek's explanation carried over. The Sinaitic gives the cry once, so it may have been added by a reviser |
-| 20 | John 11:16 | "Tauma who is called Tama": Twin who is called Twin. Also at 20:24 and 21:2 | hardly | easily | Only the Greek needs the note. The Sinaitic lacks it in all three places, so it may have been added by a reviser |
+| 1 | Mark 2:28 | "Man" is ברנשא in 2:27 but ברה דאנשא here | hardly | easily | In Aramaic both would be *bar nasha* and the "so" follows. The stiff form that copies Greek is already in the Sinaitic, so it is not a late touch. It may have been altered out of reverence |
+| 9 | Luke 4:29 | Greek "brow of the hill... throw him down"; Sinaitic "*Pros*, the hill... *hang* him" | hardly | easily | *katakrēmnisai* / *kremasai*. The Sinaitic also leaves Greek *ophrys*, "brow", in Syriac letters as if it named the hill. Two marks of Greek in one verse. The Peshitta is right in both |
 | 24 | Acts 1:19 | "חקל דמא, whose translation is קורית דמ" | hardly | easily | חקלא is an ordinary Syriac word for "field" and needs no translating. A reviser could have added it |
 | 35 | Acts 20:14 | Greek "Assos"; Syriac "Thasos", twice | hardly | easily | ΑΣΣΟΝ after an article gives ΘΑΣΣΟΝ, found in Greek copies. Thasos is off the route, and the writer was on board |
 | 40 | 1 Cor 11:20 | Greek "the Lord's supper"; Syriac "as is right for *the day* of our Lord" | hardly | easily | The same Greek adjective names the Lord's day (Rev 1:10). Nothing in Aramaic links supper and day |
@@ -62,13 +63,14 @@ provisional.** The verses are the evidence.
 | Nr | Passage | What | Semitic source? | Greek? | Reason and reply |
 |---|---|---|---|---|---|
 | 3 | Mark 3:18 | Simon the קנניא, "Kananite". Also Matt 10:4 | with an extra step | easily | The Greek hides Aramaic "zealot". Luke 6:15, where the Greek translates it, has טננא, "zealot" |
-| 4 | Mark 4:20 | Greek ΕΝ thirty, "*in* thirty" or "*one* thirty"; Syriac "in thirty, in sixty" | with an extra step | easily | Aramaic multiplies with "one", as the Syriac does at 10:30. Here that is lost. At 4:8 the Peshitta words it freely |
-| 7 | Luke 1:3 | Greek "followed *all things*" or "all people"; Syriac "been near to *them all*" | with an extra step | easily | The Syriac takes "people", probably the wrong side, and then also has "everything" |
-| 9 | Luke 4:29 | Greek "throw him down the cliff"; Sinaitic "*hang* him" | with an extra step | easily | *katakrēmnisai* / *kremasai*. The Peshitta is right. One witness |
+| 4 | Mark 4:20 | Greek ΕΝ thirty, "*in* thirty" or "*one* thirty"; Syriac "in thirty, in sixty" | with an extra step | easily | Aramaic multiplies with "one", as the Syriac does at 10:30. Here that is lost. The Sinaitic already has "in thirty and in sixty" at 4:8; its leaf for 4:20 is lost |
+| 6 | Mark 15:34 | The cry, then "that is", then the same two words למנא שבקתני again | with an extra step | easily | The Greek's explanation carried over. The Sinaitic gives the cry once, so a reviser probably added it |
+| 7 | Luke 1:3 | Greek "followed *all things*" or "all people"; Syriac "been near to *them all*" | with an extra step | easily | The Sinaitic takes "things" (כלהינ), the Peshitta "people" (כלהונ), and then also has "everything". Two Syriac versions, two sides of one Greek form |
 | 12 | Luke 12:58 | Greek "make an effort", literally "give *ergasia*"; Peshitta "give trade", Sinaitic "his work", Curetonian "his profit" | with an extra step | easily | Three Syriac tries at the senses of one Greek word. The Peshitta's word may itself mean "endeavour" |
 | 14 | Luke 19:44 | Greek "time of your *visitation*"; Curetonian "day of your *greatness*" | with an extra step | easily | *episkopē* is also an overseer's rank. The Peshitta has "visitation". An Aramaic word for "office" could also explain it |
 | 15 | Luke 20:46 | Greek "walk in *robes*"; Old Syriac "in *porches*". So the Sinaitic at Mark 12:38 | with an extra step | easily | *stolais* / *stoais*. The two Syriac loan words are also alike |
-| 18 | John 3:7 | Peshitta "born *anew*"; Curetonian "*from above*"; Greek *anōthen* is both | with an extra step | easily | The Peshitta alone could be original, with "from above" in 3:31. But then the Curetonian has the other sense of the Greek word |
+| 18 | John 3:7 | Peshitta "born *anew*"; Curetonian "*from above*"; Greek *anōthen* is both | with an extra step | easily | The Peshitta alone could be original, with "from above" in 3:31. But then the Curetonian has the other sense of the Greek word. The Sinaitic has "anew" at 3:3 and lacks the phrase here |
+| 20 | John 11:16 | "Tauma who is called Tama": Twin who is called Twin. Also at 20:24 and 21:2 | with an extra step | easily | Only the Greek needs the note. The Sinaitic lacks it in all three places, so a reviser probably added it |
 | 22 | John 16:31 | Greek "you believe" or "believe!"; Peshitta "Believe!", Sinaitic "now you believe me" | with an extra step | easily | Two Syriac versions settle one Greek form in two ways |
 | 25 | Acts 2:9 | Greek "Elamites"; Syriac אלניא, "Alans" | with an extra step | easily | The Syriac Old Testament has עילמ. A slip inside Syriac is possible |
 | 27 | Acts 6:7 | Greek "*priests*" obeyed the faith; Syriac "*Jews*" | with an extra step | easily | ΙΕΡΕΩΝ / ΙΟΥΔΑΙΩΝ. "Jews" says little in Jerusalem. If it was first, the slip is in the Greek |
@@ -99,16 +101,15 @@ provisional.** The verses are the evidence.
 
 | Nr | Passage | What | Semitic source? | Greek? | Reason and reply |
 |---|---|---|---|---|---|
-| 2 | Mark 3:17 | Greek *Boanērges*; Syriac בני רגשי | easily | with an extra step | A sound form where the Greek is garbled. "Sons of" is given by the explanation beside it |
+| 2 | Mark 3:17 | Greek *Boanērges*; Syriac בני רגשי | easily | with an extra step | A sound form where the Greek is garbled. The Sinaitic has the name with no explanation. "Sons of" is easily supplied, and Burkitt says the rest has no meaning in Syriac |
 | 5 | Mark 10:46 | Greek "son of Timaeus, Bartimaeus"; Syriac "Timai bar Timai" | easily | with an extra step | A natural name the Greek could have doubled. A translator would tidy it the same way |
 | 10 | Luke 6:22 | Greek "cast out your name as evil"; Sinaitic "put forth concerning you a name that is evil" | easily | with an extra step | The Hebrew idiom for slander, also in the Syriac of Deut 22:14. The Peshitta follows the Greek word for word. A translator might know the idiom |
-| 11 | Luke 11:48 | Luke "you *build*"; Matt 23:31 "you are *sons*". Curetonian has "sons", Sinaitic "build" | easily | with an extra step | בנין is both. The Curetonian may be copying Matthew |
-| 13 | Luke 14:18 | Greek "began *from one* to excuse themselves"; Old Syriac "*at once*" | easily | with an extra step | Aramaic *min ḥada* is "at once". The Peshitta has "from one", like the Greek, which looks like revision |
+| 11 | Luke 11:48 | Luke "you *build*"; Matt 23:31 "you are *sons*". Curetonian has "sons", Sinaitic "build" | easily | with an extra step | בנין is both. The Sinaitic has it with no "graves" after it, so it can be read either way; the Curetonian writes plain "sons". The split could arise inside Syriac. The Curetonian may be copying Matthew |
+| 13 | Luke 14:18 | Greek "began *from one* to excuse themselves"; Old Syriac "*at once*" | easily | with an extra step | Aramaic *min ḥada* is "at once". Both Old Syriac copies have מחדא. The Peshitta has "from one", like the Greek, which looks like revision |
 | 16 | Luke 24:32 | Greek "was not our heart *burning*"; all the Syriac "*heavy*" | easily | with an extra step | יקיד / יקיר. "Heavy of heart" is at 24:25. The slip is as easy in copying Syriac |
-| 17 | John 2:1 | Cana is קטנא | with an extra step | hardly | Greek *Kana* cannot give the ט. But the Hebrew name is קנה, so it may be a wrong place |
+| 17 | John 2:1 | Cana is קטנא | with an extra step | hardly | Greek *Kana* cannot give the ט. The Sinaitic has it at 21:2; its leaf for 2:1 is lost. But the Hebrew name is קנה, so it may be a wrong place |
 | 19 | John 8:56 | Greek "*rejoiced* to see my day, and saw, and was glad"; Syriac "was *longing* to see" | easily | with an extra step | Burney argued for a verb with both senses before noting this. "Longed" is also the obvious repair, and the double sense was not confirmed |
-| 21 | John 13:21 | One rare verb, אתעזז, for two Greek ones, at 11:33, 11:38 and here | easily | with an extra step | These are its only uses in the Peshitta New Testament. A translator could echo himself, since "in the spirit" stands in both |
-| 23 | John 19:13 | Gabbatha is גפיפתא | easily | with an extra step | Not a copy of the Greek letters. It could be a guess from the meaning |
+| 23 | John 19:13 | Gabbatha is גפיפתא | easily | with an extra step | Not a copy of the Greek letters. It could be a guess from the meaning. Both Old Syriac copies are lost here |
 | 26 | Acts 3:16 | Greek "his *name* made this man strong"; Syriac "*he* strengthened and healed him" | easily | with an extra step | שמה can be "his name" or "he made him". Anyone smoothing would drop the second "name" |
 | 30 | Acts 15:22 | Silas is שילא, with ש, which Greek cannot show | easily | with an extra step | In the letters he is סלונוס, from Greek Silvanus. A known name |
 | 46 | Col 2:15 | Greek "having *stripped off* the principalities"; Syriac "by putting off his *body* he exposed the principalities" | easily | with an extra step | A few Greek and Latin copies have "flesh" (look-alike words), so it could also join two Greek readings |
@@ -121,6 +122,7 @@ provisional.** The verses are the evidence.
 | Nr | Passage | What | Semitic source? | Greek? | Reason and reply |
 |---|---|---|---|---|---|
 | 8 | Luke 2:14 | Greek *eudokia*, "good pleasure"; Syriac "good hope" | with an extra step | with an extra step | Looks like *eu* + *dokia*, "good expectation". Elsewhere the Syriac has "will" for the word. Could be a hymn's wording |
+| 21 | John 13:21 | One rare verb, אתעזז, for two Greek ones, at 11:33, 11:38 and here | with an extra step | with an extra step | The Sinaitic has the verb at 11:33 and 11:38 but a different one here, אתזיע. So the link is in the Peshitta only, and may be an echo made in revision |
 
 ## Looked at and left out
 
@@ -148,19 +150,13 @@ These seemed directional until both questions were asked, or a text was checked.
 - I chose and rated these alone, knowing the books. I am the same kind of model that
   wrote the first round.
 - The Greek is a Textus Receptus and the Syriac a printed Peshitta; both were read
-  for every case. The Syriac Old Testament was read where it is cited. **Old
-  Syriac wording and Greek manuscript readings are taken from the earlier files**
-  and were not looked up again.
+  for every case. The Syriac Old Testament was read where it is cited. The Old
+  Syriac was then read in Burkitt's edition. **Greek manuscript readings are taken
+  from the earlier files** and were not looked up again.
 - The order of cases is by verse, not by strength.
 
-## Next: the Old Syriac
+## The Old Syriac
 
-23 of the gospel cases can be looked for in the page scans of Burkitt and Lewis:
-Mark 2:28, Mark 3:17, Mark 3:18, Mark 4:20, Mark 10:46, Mark 15:34, Luke 1:3,
-Luke 2:14, Luke 4:29, Luke 6:22, Luke 11:48, Luke 12:58, Luke 14:18, Luke
-19:44, Luke 20:46, Luke 24:32, John 2:1, John 3:7, John 8:56, John 11:16, John
-13:21, John 16:31, John 19:13.
-
-For each, the question is whether the *older* Syriac already follows the Greek. If it
-does, a later reviser is not the cause. If the older Syriac lacks it, revision
-becomes the better account there.
+The gospel cases have been read in the Old Syriac: see
+[`old-syriac-check.md`](old-syriac-check.md). The ratings above include what it
+changed.
