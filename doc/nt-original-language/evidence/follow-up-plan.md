@@ -42,3 +42,34 @@ mistakes but add no witness weight.
    A Hebrew source needs actual Hebrew support. LXX can explain an NT
    quotation. A single quotation has zero weight for composition. No
    extrapolation from opening verses or correlated hits.
+
+## Addition to step 5, fixed before any item was read
+
+23 December 2026. Only the numbers of hits were known when this was written.
+The old packet was chosen because the *Syriac* fits another sense of the
+Greek, so it cannot mirror the first test. Add a screen that can.
+
+* **C, the reverse screen.** A Greek word with no known counterpart in its
+  verse fits another sense of a leftover Syriac word, or another word with
+  the same consonants or root. All 709 NT hits, and 250 from each of the four
+  Old Testament sets. The old packet is **A** (1,471 items), the opening
+  verses are **B** (318 verses, after the script's filter on verse length).
+* **Both directions, one standard.** Readers score every item twice: Greek
+  using a wrong sense of the Syriac (R), and Syriac using a wrong sense of
+  the Greek (F). F repeats the first test with readers who are not told of
+  the study. Items from all sets are mixed, without references.
+* **Controls.** Greek made from Hebrew (Torah, Joshua–Kings, prophets)
+  should give *some* R, since Hebrew and Syriac share many roots. Syriac
+  taken as made from Greek (Wisdom and others, and the five later NT books)
+  shows how often R appears by mistake.
+* **What each outcome weighs.** Compare verses both readers score, per
+  verse read and, for capped sets, scaled by the share read.
+  1. The Hebrew-source sets do not exceed the from-Greek sets in R: the
+     test cannot detect a Semitic source. An NT null then scores zero.
+  2. They do, and the 22-book NT does not exceed the from-Greek sets: low
+     weight against Greek made from a text close to the Peshitta. It says
+     less about an Aramaic source unlike the Peshitta.
+  3. They do, and the NT exceeds the from-Greek sets too: medium weight for
+     a Semitic stage at those passages, after step 3's checks.
+* **Expected:** outcome 1 or 2. An R case in the Greek of a book tests
+  question A. F tests question B. Neither cancels the other.

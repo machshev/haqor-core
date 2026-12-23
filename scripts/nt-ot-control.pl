@@ -67,6 +67,40 @@ my %fnS; for my $g (keys %fg) { my $h = $lk{$g} or next; my $n = sum0 values %$h
 sub stem { my $s = shift; $s =~ s/^(?:αντι|απο|απ|αφ|δια|εισ|εκ|εξ|εν|εμ|επι|επ|εφ|κατα|κατ|καθ|μετα|παρα|παρ|περι|προσ|προ|συν|συμ|συγ|υπερ|υπο|ανα|αν)(?=.{4})//; $s }
 sub kin { my ($a, $b) = @_; for my $p ([$a, $b], [stem($a), stem($b)], [stem($a), $b], [$a, stem($b)]) { my ($x, $y) = @$p; my $n = min(5, length $x, length $y); return 1 if $n >= 3 && substr($x, 0, $n) eq substr($y, 0, $n) } 0 }
 
+# --- reverse mode: perl scripts/nt-ot-control.pl PESHITTA LXX WORKDIR reverse ---
+# The mirror of the senses mode, see evidence/reverse-senses.md: places where a
+# Greek word left unexplained fits another sense of a leftover Syriac word, or
+# another word with the same consonants or the same root. Writes three blind
+# packets: the reverse screen (C), the old senses items (A) and whole verses (B).
+if (($ARGV[3] // '') eq 'reverse') {
+  my %stop = map { $_ => 1 } qw(the and for with from that this into upon one not make have give take thing things person become used also any all its his her out off away aphel pael ethpaal ethpeel plural part);
+  my $wd = sub { map { s/(?:ing|ed|es|s|ness|ment|ly|er)$//r } grep { length > 2 && !$stop{$_} } split /[^a-z]+/, lc($_[0] // '') };
+  my (%root, %byroot); for (q_("select lexeme_id,root_id from syriac_lexeme")) { next unless $_->[1]; $root{$_->[0]} = $_->[1]; push @{$byroot{$_->[1]}}, $_->[0] }
+  my (%first, %other, %sg, %gl); for my $m (q_("select lexeme_id,meaning from syriac_gloss order by gloss_id")) { my ($y, $t) = @$m; push @{$gl{$y}}, $t; for my $p (split /;/, $t) { my @w = $wd->($p); $sg{$y}{$_} = 1 for @w; if ($first{$y}) { $other{$y}{$_} = 1 for @w } else { $first{$y} = { map { $_ => 1 } @w } } } }
+  my (%main, %lm); for my $m (q_("select lemma,gloss from greek_lemma")) { my $n = nf($m->[0]); $main{$n}{$_} = 1 for $wd->($m->[1]); $lm{$n} //= "$m->[0] '$m->[1]'" }
+  my $fits = sub { my ($g, $y) = @_; return 1 if $firm{$y} && grep { $_ eq $g } @{$firm{$y}}; !!grep { $main{$g}{$_} } keys %{$sg{$y} || {}} };
+  my $why = sub { my ($g, $y, $sf) = @_; return '' if grep { $main{$g}{$_} } keys %{$first{$y} || {}}; return '' if $firm{$y} && grep { $_ eq $g } @{$firm{$y}};
+    return 'sense' if grep { $main{$g}{$_} } keys %{$other{$y} || {}};
+    for my $s ($sf, map { $sf =~ s/^[ודבל]{$_}//r } 1..2) { last if length $s < 2; for my $z (sort keys %{$sl{$s} || {}}) { return "letters $lex{$z}" if $z ne $y && $fits->($g, $z) } }
+    if (my $r = $root{$y}) { for my $z (@{$byroot{$r}}) { return "root $lex{$z}" if $z ne $y && $fits->($g, $z) } } '' };
+  my (%un, %uy, %by, %hit, %n); push @{$by{$v{$_}[0]}}, $_ for @order;
+  for my $k (@order) { my ($s, $G, $Y) = @{$v{$k}}; my %g = map { $_->[1] => 1 } @$G; my %s; $s{$_->[1]} //= $_->[0] for @$Y;
+    $un{$k} = [grep { my $g = $_; $main{$g} && !$fg{$g} && !$prop{$g} && !grep { loose($g, $_) } keys %s } sort keys %g];
+    $uy{$k} = [map { [$_, $s{$_}] } grep { my $y = $_; $y !~ /^\?/ && !$fnS{$y} && !grep { loose($_, $y) } keys %g } sort keys %s] }
+  for my $s (sort keys %by) { for my $i (0..20) { my @pool; if ($i) { srand(700+$i); @pool = shuffle map { @{$uy{$_}} } @{$by{$s}} }
+      for my $k (@{$by{$s}}) { my @y = $i ? splice(@pool, 0, scalar @{$uy{$k}}) : @{$uy{$k}}; for my $g (@{$un{$k}}) { for my $y (@y) { my $r = $why->($g, @$y) or next; $n{$s}[$i]++; push @{$hit{$s}}, [$k, $g, $y->[0], $r] unless $i } } } } }
+  for my $s (sort keys %by) { my @c = map { $n{$s}[$_] // 0 } 1..20; printf "%-42s %5d verses  found %4d  chance %6.1f | %s\n", $s, scalar @{$by{$s}}, $n{$s}[0] // 0, sum0(@c)/20, join ', ', map { my $t = $_; "$t " . grep { $_->[3] =~ /^$t/ } @{$hit{$s} || []} } qw(sense letters root) }
+  my %pn; for my $g (keys %prop) { my $x = $lk{$g} or next; $pn{$_} = 1 for grep { $x->{$_} >= .5 * $sc{$_} } keys %$x }
+  my $line = sub { my ($X, $names, $i, $w) = @_; join ' ', map { my $t = $names->{$X->[$_][1]} ? '[name]' : $X->[$_][2] // $X->[$_][0]; defined $i && $_ == $i ? "*$t*" : $t } defined $i ? (max(0, $i-$w)..min($#$X, $i+$w)) : (0..$#$X) };
+  my $emit = sub { my ($f, @r) = @_; open my $p, '>', "$W/$f.packet.tsv" or die; open my $q, '>', "$W/$f.key.tsv" or die; my $n = 0; for (shuffle @r) { $n++; print $p join("\t", "$f$n", @{$_->[1]}), "\n"; print $q join("\t", "$f$n", @{$_->[0]}), "\n" } close $p; close $q; print "packet $f: $n items\n" };
+  srand(53); my $cap = 250; my @c;
+  for my $s (sort keys %hit) { my @x = shuffle @{$hit{$s}}; my $m = $s =~ /^NT/ ? @x : min($cap, scalar @x); for my $h (@x[0..$m-1]) { my ($k, $g, $y, $r) = @$h; my ($G, $Y) = @{$v{$k}}[1, 2]; my ($i) = grep { $G->[$_][1] eq $g } 0..$#$G; my ($j) = grep { $Y->[$_][1] eq $y } 0..$#$Y;
+      push @c, [[$s, $k, $r], [$line->($G, \%prop, $i, 6), $lm{$g} // $g, $line->($Y, \%pn, $j, 6), "$lex{$y}: " . join('; ', @{$gl{$y} || ['?']})]] } }
+  $emit->('C', @c);
+  my @a; { open my $f, '<', 'doc/nt-original-language/evidence/ot-control-senses.tsv' or die; <$f>; while (<$f>) { chomp; my @x = split /\t/, $_, -1; push @a, [[@x[0..2]], [@x[3..6]]] } } $emit->('A', @a);
+  my @b; for my $k (@order) { my ($s, $G, $Y) = @{$v{$k}}; next unless $s =~ /^NT|Torah/ && $k =~ / 1:(\d+)$/ && $1 <= 10; push @b, [[$s, $k, 'opening'], [$line->($G, \%prop), $line->($Y, \%pn)]] } $emit->('B', @b);
+  exit }
+
 # --- senses mode: perl scripts/nt-ot-control.pl PESHITTA LXX WORKDIR senses ---
 # Two further controls, see evidence/ot-control-senses.md: how widely the Syriac
 # renderings of one Greek word are spread, and places where the Syriac fits
