@@ -18,6 +18,9 @@ The two questions are kept apart: **A**, the language the book was written in;
 > Peshitta NT and one in the Torah. These are candidates for review.
 > See the [recount and overlap](evidence/ot-control-senses.md#recount-after-the-witness-audit)
 > before treating them as translation errors.
+> The [same test in reverse](evidence/reverse-senses.md) finds one NT verse, Matt 6:20,
+> where the Greek might misread Syriac. It finds too few in Greek made from Hebrew
+> to be able to decide, so that low count has no weight.
 
 ## Reassessment after the witness checks
 
@@ -107,6 +110,7 @@ sensitivity check, not a new scoring rule.
 | Matthew | Papias, Irenaeus, Origen and Jerome say he wrote in Hebrew. They may not be independent, and may mean a different work from ours | a book |
 | Matt 28:1 | Aramaic נגה could explain “dawning” at evening. Luke 23:54 already uses the Greek verb of the approaching sabbath. Actual dawn is also possible in Matthew | narrative |
 | Matt 5:13, Mark 9:50 | Salt "becomes foolish" or "unsalted"; the root תפל covers both | a saying |
+| Matt 6:19–20 | *Brōsis*, "eating", for a pest beside the moth. Aramaic אכלא, "devourer", fits. The Septuagint already has *brōsis* for the Hebrew at Mal 3:11 | a saying |
 | Matt 6:12, Luke 11:4 | *Ḥoba* covers debts and sins. Luke retains “indebted” in the same verse, so “sins” could clarify the metaphor in Greek | a saying |
 | Mark 2:27-28 | "Man" and "son of man", if both were *bar nasha*, make the "so" follow | a saying |
 | Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander | a saying |

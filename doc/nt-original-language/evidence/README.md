@@ -40,6 +40,8 @@ explains which inferences changed.
   in `ot-control-blind-test.tsv`.
 - **[`ot-control-senses.md`](ot-control-senses.md)**: the same test for places where
   the Syriac takes the wrong sense of a Greek word; items in `ot-control-senses.tsv`.
+- **[`reverse-senses.md`](reverse-senses.md)**: the sense test in reverse, asking whether the
+  Greek misread the Syriac, with both directions read blind.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.
