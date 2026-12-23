@@ -9,6 +9,10 @@ The two questions are kept apart: **A**, the language the book was written in;
 > routes for the Syriac and did not test a third: Aramaic source material later
 > revised towards the Greek. See [the evidence to review](evidence/README.md),
 > which also sets out where bias could have entered.
+>
+> **Point 1 under "Result" is weaker than it reads.** A later
+> [control on the Old Testament](evidence/ot-control.md) found apparent "misread
+> Greek" about as often in the Syriac Torah, which was made from Hebrew.
 
 ## Result
 

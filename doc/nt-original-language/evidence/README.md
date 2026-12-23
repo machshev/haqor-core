@@ -22,6 +22,9 @@ weighed afresh. Verdicts and strength ratings are left out.
   `greek-variants.tsv`.
 - **[`bezae.md`](bezae.md)**: Codex Bezae's own readings in the gospels and Acts,
   with 854 of them listed for review in `bezae-readings.tsv`.
+- **[`ot-control.md`](ot-control.md)**: the same search for Greek look-alike
+  misreadings run on the Syriac Old Testament, with a blind reading of 535 hits
+  in `ot-control-blind-test.tsv`.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.
@@ -74,6 +77,7 @@ explained from Greek at all.
 4. **Chance was tested on one side only.** Apparent Aramaic cases were
    discounted because 1 Corinthians gave eight. Nobody asked how many apparent
    *Greek* misreadings turn up in a Syriac text that did not come from Greek.
+   Since tested for look-alikes: [as many in the Torah](ot-control.md).
 5. **Repair was used as an answer on one side.** Where the Syriac made better
    sense than the Greek, the reply was often "a translator smoothed it". That
    can always be said, so it should not cancel an item by itself.
@@ -94,8 +98,8 @@ For discussion; none has been adopted.
   way and not the other. Agreement shows contact, not direction.
 - Give a "through Greek" item full weight only if the *Old Syriac* has it too,
   where that survives.
-- Add the missing control: the Peshitta **Old Testament**, much of it made from
-  Hebrew. Search it for apparent Greek misreadings in the same way, to see how
-  many arise by chance.
+- The missing control, the Peshitta **Old Testament**, has now been
+  [run for look-alikes](ot-control.md). It suggests rating those cases medium at
+  most, unless a Semitic source could not give the same Syriac.
 - Say "agrees with the Byzantine text" or "agrees with the older copies", rather
   than "later" or "original".
