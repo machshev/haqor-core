@@ -5,6 +5,9 @@ Peshitta, from the printed editions. Nothing imports them into the databases.
 
 - `sinaitic.tsv`: Matthew 27 in the Sinaitic palimpsest, from Lewis, corrected by eye.
 - `burkitt.tsv`: all four gospels from Burkitt, read by machine from the page images.
+- `sinaitic-from-notes.tsv`: 1,333 verses where the Sinaitic differs from the text of `burkitt.tsv`,
+  rebuilt from its footnotes by machine (`sinaitic-prompt.txt`). Eight were spot-checked against their notes.
+  It leaves out 30 verses missing in the Sinaitic and 38 whose notes were unclear.
 
 ## Sources
 

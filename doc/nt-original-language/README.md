@@ -24,7 +24,9 @@ The two questions are kept apart: **A**, the language the book was written in;
 > more. That is low weight against a Greek NT made from Aramaic close to the Peshitta.
 > [Every verse of the NT](evidence/whole-nt.md) has since been read this way. The result holds:
 > 19 of 7,420 verses against 9 of 198 in Daniel. Two cases survive checking, both shared by
-> Matthew and Luke. No book-level verdict below has been changed.
+> Matthew and Luke.
+> The [Old Syriac gospels](evidence/old-syriac-test.md) read the same way give no more cases than the
+> Peshitta, but add Luke 6:22 and perhaps 14:18. No book-level verdict below has been changed.
 
 ## Second witness pass
 
@@ -135,7 +137,7 @@ sensitivity check, not a new scoring rule.
 | Matt 6:12, Luke 11:4 | *Ḥoba* covers debts and sins. Luke retains “indebted” in the same verse, so “sins” could clarify the metaphor in Greek | a saying |
 | Matt 24:51, Luke 12:46 | "Cut him in two and give him his portion"; Aramaic פלג is "divide" or "allot" | a saying |
 | Mark 2:27-28 | "Man" and "son of man", if both were *bar nasha*, make the "so" follow | a saying |
-| Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander | a saying |
+| Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander. The [Old Syriac has the idiom](evidence/old-syriac-test.md#luke-622-the-new-case); the Peshitta follows the Greek | a saying |
 | Acts 3:16 | Awkward "his name made strong"; the same letters can be "he made him" | a source |
 | 1 Thess 5:3, Luke 21:34-35 | "Birth pangs" and "snare" may both be חבל | a saying |
 | Hebrews | Clement says it was written in Hebrew and translated by Luke | a book |

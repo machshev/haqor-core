@@ -1,0 +1,8 @@
+Each line below has a verse reference, the Syriac text of a printed edition, and its footnotes about the manuscript S, separated by " | ". Write out the text of the verse as it stands in S, by applying the footnotes to the printed text.
+
+- "x] y S": S has y in place of x. "x] om. S": S lacks x. "x] + y S": S has y after x. "x] pr. y S": S has y before x. A form alone before S replaces the word most like it. "2°" means the second occurrence. "x......z]" means everything from x to z. "tr." or "after": change the order. "§ in S" or remarks on the manuscript change nothing.
+- Change nothing else. Do not correct or complete the text from memory.
+- If S is illegible or missing for the verse or a large part of it, write MISSING. If a note cannot be applied with confidence, write UNSURE.
+
+Output one line per verse, tab separated: the reference, then the text of S (or MISSING or UNSURE). No other text. Last, a line END.
+

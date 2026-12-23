@@ -124,7 +124,7 @@ sets are steadier: 3.0% and 4.5% for Theodotion, 0.25% and 0.26% for the New Tes
 - **I did the checking**, knowing which verses were which. Theodotion's nine were not put
   through the same checks, so compare 9 with 19, not with 2.
 - The witness is the Peshitta. Where it was itself revised towards the Greek, it would hide
-  the very misreadings looked for. **The Old Syriac gospels are the place to look next.**
+  the very misreadings looked for. The [Old Syriac gospels](old-syriac-test.md) have since been read, with much the same result.
 - 25 verses of the New Testament were dropped where the two texts differ greatly in length or one lacks it.
 
 ## How it was done

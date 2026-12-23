@@ -52,6 +52,8 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
   known to come from Aramaic, beside 400 New Testament verses.
 - **[`whole-nt.md`](whole-nt.md)**: every New Testament verse read blind in both
   directions, with Theodotion's Daniel hidden among them, and the 19 Greek cases checked.
+- **[`old-syriac-test.md`](old-syriac-test.md)**: the same reading of the gospels with the Old Syriac in place
+  of the Peshitta, and the 18 Greek cases checked.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.
