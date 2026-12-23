@@ -20,9 +20,11 @@ weighed afresh. Verdicts and strength ratings are left out.
 - **[`variants.md`](variants.md)**: Greek manuscript variants tested against
   Syriac, and Syriac variants against Greek, with all 3,233 Greek ones in
   `greek-variants.tsv`.
+- **[`bezae.md`](bezae.md)**: Codex Bezae's own readings in the gospels and Acts,
+  with 854 of them listed for review in `bezae-readings.tsv`.
 
-All of it except the variants is built by `scripts/nt-evidence.pl`. **Running the script again
-overwrites these files**, so keep your own notes in a copy.
+The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
+script again overwrites those files**, so keep your own notes in a copy.
 
 ## How to read an item
 
