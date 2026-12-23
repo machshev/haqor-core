@@ -1,0 +1,13 @@
+This is a page of a printed edition of the Old Syriac gospels, in Estrangela type. Transcribe the main Syriac text above the horizontal rule, exactly as printed.
+
+This text is NOT the Peshitta and often differs from it in words, order and spelling. Copy the letters on the page, even where you expect another word. Look at each word. Do not correct, complete or harmonise.
+
+Format, one line per verse, tab separated: V, the verse number, the text.
+- Small raised figures mark where each verse begins. Text before the first figure on the page belongs to the verse begun on the page before: give it the number 0.
+- Where a new chapter begins, write a line: CHAPTER, tab, its number if printed.
+- Consonants in Syriac script, words separated by single spaces. Leave out vowel points, dots, punctuation, asterisks, paragraph marks and marginal notes.
+- Rejoin a word divided between lines. Use … for a gap in the manuscript. Put a ? directly after a word whose letters you cannot make out with confidence.
+
+Then the footnotes: for each note that gives a reading of S (the Sinaitic), one line, tab separated: S, the verse number, the note in full as printed (consonants only for the Syriac, keep the brackets, "om.", "+" and the letters naming witnesses).
+
+Output only these lines, and last a line END.

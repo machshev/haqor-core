@@ -1,10 +1,10 @@
 # Old Syriac gospels
 
-A transcription in progress of the Old Syriac gospels, the Syriac text older
-than the Peshitta, from the printed editions. So far one chapter of one
-witness: Matthew 27 in the Sinaitic palimpsest (`sinaitic.tsv`). It is a
-pilot, read once and not yet checked by a second reader, and nothing imports
-it into the databases.
+Transcriptions of the Old Syriac gospels, the Syriac text older than the
+Peshitta, from the printed editions. Nothing imports them into the databases.
+
+- `sinaitic.tsv`: Matthew 27 in the Sinaitic palimpsest, from Lewis, corrected by eye.
+- `burkitt.tsv`: all four gospels from Burkitt, read by machine from the page images.
 
 ## Sources
 
@@ -18,6 +18,26 @@ Both are out of copyright. The scans and their text layers are local
 reference copies (`src_texts/ReferenceScans/`, fetched by
 `scripts/fetch-reference-scans.sh`); no machine-readable Old Syriac text was
 found under an open licence.
+
+## `burkitt.tsv`
+
+3,530 rows: the reference, the text (consonants only), the Sinaitic readings in the
+footnotes, and the page of the scan (printed page + 24). `?` marks a doubtful word, `…` a gap.
+The text is the Curetonian where it survives and otherwise the Sinaitic. Where the
+manuscripts put verses in another order, so does the file. Three verses have two rows.
+Only footnotes naming S were copied. Curetonian and Aphrahat readings were left out, and
+so were the brackets for words Burkitt supplied.
+
+Made by `transcribe.sh` (one reading of each page image by `claude-opus-5-6`, told
+that the text is not the Peshitta), then `burkitt.pl`, which works out the chapters. How good it is:
+
+- **Matthew 27:** 811 of 821 words (98.8%) as in the corrected `sinaitic.tsv`. Some of the rest
+  are differences between the two editions (`check-matthew27.pl`).
+- **The scan's own text layer**, never shown to the reader, has 88.7% of the words of four letters or
+  more on the same page. The next page has 20.7% of them by chance (`check-layer.pl`).
+- **Known fault:** a doubled nun was sometimes copied as one, as in ܬܚܙܘܢܢܝ. Cases the text
+  layer showed were put right. It has not been checked by eye throughout: look at the page before
+  resting anything on one word.
 
 ## `sinaitic.tsv`
 
