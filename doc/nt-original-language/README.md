@@ -5,6 +5,11 @@ Evidence for and against, gathered 2026-12-23 under
 The two questions are kept apart: **A**, the language the book was written in;
 **B**, how the Syriac got its text.
 
+> **Provisional.** The verdicts below are under review. They offered only two
+> routes for the Syriac and did not test a third: Aramaic source material later
+> revised towards the Greek. See [the evidence to review](evidence/README.md),
+> which also sets out where bias could have entered.
+
 ## Result
 
 1. **B is the firmer answer.** In every book of the original Peshitta, the
