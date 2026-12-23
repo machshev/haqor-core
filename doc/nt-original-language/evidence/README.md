@@ -10,6 +10,12 @@ and the [Syriac quotations and Matthew comparison](syriac-quotations.md)
 alongside the original observations. The [book reassessment](../README.md#reassessment-after-the-witness-checks)
 explains which inferences changed.
 
+The [second pass](second-pass.md) covers the three publication checks,
+Ephrem's commentaries and the remaining thirteen controls. Compare the
+[continuous Matthew passages](matthew-continuity.md) and the
+[reverse-only and Daniel tests](reverse-only.md) with the separate
+[paired screen](reverse-senses.md).
+
 ## What is here
 
 - **One file per book** (`40-matthew.md` to `66-revelation.md`): 857 items in

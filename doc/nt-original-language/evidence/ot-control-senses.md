@@ -53,7 +53,7 @@ includes selected rows from Joshua–Kings and the prophets as well as Torah.
 Of these four overlaps, Acts 23:23 has a Greek variant that supplies
 “throwers” directly. Setting it aside leaves **16 candidates** for a
 possible new misinterpretation, including all six originally rated good.
-This is a sensitivity check. The remaining 16 include 13 outside the audit.
+This is a sensitivity check. The remaining 16 include 13 outside that first audit. The [second pass](second-pass.md#completing-the-control-audit) now covers all thirteen.
 Even the three other overlaps allow alternative explanations, including
 ordinary Syriac idiom in Eph 1:10. Cases 43, 44, 48 and 60 contributed
 nothing to the 17. The withdrawal below concerns a separate test.

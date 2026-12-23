@@ -22,6 +22,23 @@ The two questions are kept apart: **A**, the language the book was written in;
 > where the Greek might misread Syriac. It finds too few in Greek made from Hebrew
 > to be able to decide, so that low count has no weight.
 
+## Second witness pass
+
+The [additional audit](evidence/second-pass.md) brings the original
+17 control verses to full coverage under the selected-witness method.
+Among the final thirteen, the clearest sign of Greek contact is the
+word-gatherer in Acts 17:18. The Pauline commentary attributed to Ephrem
+also has the day interpretation at 1 Cor 11:20 in Latin via Armenian.
+It cannot independently date the Syriac wording.
+
+[Two continuous passages in Matthew](evidence/matthew-continuity.md)
+show some continuity around changes towards Greek. Neither has two
+distinctive, independent flanks. The [reverse-only review and direct
+Daniel comparison](evidence/reverse-only.md) found a plausible Aramaic
+mechanism in Dan 2:35. No comparably secure New Testament example emerged.
+The number of proposals changes with the prompt. These results do not
+warrant changing a book's original-language assessment.
+
 ## Reassessment after the witness checks
 
 The [independent review](evidence/independent-review.md) records the checks behind these qualifications.
@@ -194,7 +211,7 @@ used such forms in real speech.
 - **These are not independent judgements.** Nine agents of one AI model read
   the books under one brief. Their agreement adds little; a shared leaning
   would show up in every book. Weigh the evidence, not the row of verdicts.
-- The new check covers 60 selected cases. It uses manuscript transcriptions
+- The checks cover 60 selected cases and 13 additional controls. They use manuscript transcriptions
   and an apparatus comparing editions, supplemented by individual reports.
   The rest of the discovery record still includes unverified variants.
 - Several "through Greek" items assume that a particular Greek reading came
@@ -203,11 +220,14 @@ used such forms in real speech.
 - The Aramaic-priority case was tested partly second-hand. Black, Casey,
   Wellhausen and some of Torrey were not available in full.
 - The Syriac quotation search covers Aphrahat’s Demonstrations and
-  Ephrem’s Nativity hymns. It can miss paraphrases and other works.
+  Ephrem’s Nativity hymns, plus selected commentary passages in Latin
+  via Armenian. It can miss paraphrases and other works.
 
 ## Further checks
 
 Compare the first edition of P49 with the damaged edge at Ephesians 4:19.
-Check 1 Peter 1:13 in the full Catholic Epistles apparatus. Extend the
-search to Ephrem’s commentary, keeping its language and transmission
-distinct from direct Syriac citations. Follow the [same method](../nt-original-language.md#method).
+Check 1 Peter 1:13 in the full Catholic Epistles apparatus, especially
+GA 044 at units 30 and 32. Obtain Brock’s full Hebrews 2:9 collation.
+The [access record](evidence/second-pass.md) distinguishes reports from
+primary texts. Check the original-language witnesses to the commentaries
+where they survive. Follow the [same method](../nt-original-language.md#method).
