@@ -155,11 +155,11 @@ These seemed directional until both questions were asked, or a text was checked.
 
 ## Next: the Old Syriac
 
-24 of the gospel cases can be read in the page scans of Burkitt and Lewis:
+23 of the gospel cases can be looked for in the page scans of Burkitt and Lewis:
 Mark 2:28, Mark 3:17, Mark 3:18, Mark 4:20, Mark 10:46, Mark 15:34, Luke 1:3,
 Luke 2:14, Luke 4:29, Luke 6:22, Luke 11:48, Luke 12:58, Luke 14:18, Luke
 19:44, Luke 20:46, Luke 24:32, John 2:1, John 3:7, John 8:56, John 11:16, John
-13:21, John 16:31, John 19:13, Acts 6:7.
+13:21, John 16:31, John 19:13.
 
 For each, the question is whether the *older* Syriac already follows the Greek. If it
 does, a later reviser is not the cause. If the older Syriac lacks it, revision
