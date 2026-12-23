@@ -100,3 +100,29 @@ matching the numbering. No candidates had been looked for.
   itself agrees with the Greek is not a misreading.
 * **Expected:** outcome 1. Theodotion is literal and usually taken as a
   revision of an older Greek version, so few errors should survive. F should be near zero.
+
+## The whole New Testament, fixed before reading
+
+23 December 2026. The [Daniel control](daniel-control.md) read 400 New Testament
+verses, and [packet B](reverse-senses.md) 218 more. Those results are known. Now read every
+verse of all 27 books, those again included, with the same prompt.
+
+* **Hidden calibration.** Theodotion's 198 Aramaic-chapter verses, against the
+  Peshitta, are scattered through, about one a batch. If both readers flag fewer
+  than 3 of them, detection failed in this setting and the New Testament count
+  scores zero. The five later books, taken as Syriac from Greek, give the
+  rate of mistaken R.
+* **Main measure.** Verses both readers flag R, 22-book New Testament against the
+  calibration, Fisher. Also compare with the five later books.
+* **Check every R case both readers flag:** another ordinary Greek sense, a Greek variant,
+  a Septuagint or everyday Greek precedent, and whether the Syriac could be
+  explaining the Greek. Any of these scores zero as an error. A case that survives has medium
+  weight for a Semitic stage *at that passage*. Parallel passages count once.
+* **Books.** Keep Luke 1–2 and Acts 1–12 apart. A book needs three independent
+  surviving cases before the test says anything for a Semitic text of it. A low
+  count is low weight against, and only for books of 100 verses or more, where
+  Theodotion's rate would give about three. For shorter books it scores zero.
+* **Sayings.** Mark by hand whether each surviving case is in speech of Jesus.
+* **F cases** both readers flag are listed for question B, and not checked here.
+* **Expected:** a rate near 0.3%, about 20 verses, most of which fail the checks. If
+  any survive, they are more likely in the gospels' sayings.
