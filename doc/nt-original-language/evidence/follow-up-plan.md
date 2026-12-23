@@ -73,3 +73,30 @@ Greek, so it cannot mirror the first test. Add a screen that can.
      a Semitic stage at those passages, after step 3's checks.
 * **Expected:** outcome 1 or 2. An R case in the Greek of a book tests
   question A. F tests question B. Neither cancels the other.
+
+## Daniel as a control for the reverse test, fixed before reading
+
+23 December 2026. The [reverse test](reverse-senses.md) lacked Greek known to
+come from Aramaic. Daniel 2:4b–7:28 is Aramaic. I had seen a few verses while
+matching the numbering. No candidates had been looked for.
+
+* **Whole verses, not the screen.** About 200 verses are too few for the screen.
+  Readers see each verse in full, as in packet B, and score R and F.
+* **Four sets, mixed and shuffled, one prompt.** (1) Theodotion against the
+  Peshitta, which matches the New Testament situation. (2) Theodotion against the Aramaic
+  text itself, the most the test could find. (3) The Old Greek of
+  chapters 2, 3 and 7 against the Peshitta, a freer translation. Its chapter 4–6
+  text differs too much to pair. (4) 400 verses drawn at random from the 22-book
+  New Testament, outside the opening verses already read.
+  Theodotion's Hebrew chapters (1, 8–12) go in as a fifth, for comparison.
+* **Main measure.** R verses both readers flag, set 1 against set 4, Fisher.
+  1. No clear excess (p above 0.05): the test still cannot detect an Aramaic
+     source through the Peshitta. The New Testament null stays at zero.
+  2. Clear excess: the test works for a literal translation. The New
+     Testament null then has **low** weight against Greek made from a text as close
+     to the Peshitta as the Aramaic of Daniel is.
+  Set 2 and set 3 explain the result. They do not change its weight.
+* **Then check each R case** against the Aramaic. A case where the Aramaic
+  itself agrees with the Greek is not a misreading.
+* **Expected:** outcome 1. Theodotion is literal and usually taken as a
+  revision of an older Greek version, so few errors should survive. F should be near zero.
