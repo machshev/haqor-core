@@ -126,3 +126,32 @@ verse of all 27 books, those again included, with the same prompt.
 * **F cases** both readers flag are listed for question B, and not checked here.
 * **Expected:** a rate near 0.3%, about 20 verses, most of which fail the checks. If
   any survive, they are more likely in the gospels' sayings.
+
+## The Old Syriac gospels, fixed before reading
+
+23 December 2026. The Peshitta may have been revised towards the Greek, which would hide
+misreadings the test looks for. Read the gospels again with the Old Syriac in its place. The whole-NT
+results are known, and so are the readings of the [Old Syriac check](old-syriac-check.md).
+
+* **Text.** Burkitt's edition (1904), transcribed from the page images: the Curetonian where it
+  survives, otherwise the Sinaitic. The Sinaitic's differences are in his footnotes, and are read
+  separately if they can be recovered well enough. Measure the transcription against Matthew 27,
+  already corrected by eye, and against the scan's own text layer, which also shows
+  whether a reader has slipped towards the Peshitta.
+* **Same test.** Same prompt, model, batch size, filter on verse length and two blind readers. Theodotion's 198
+  verses are hidden among them again. If both readers flag fewer than 3, the result scores zero.
+* **Main measures**, on verses both readers flag R. (1) Old Syriac against Theodotion, Fisher.
+  (2) Old Syriac against the Peshitta *in the same verses*, using the whole-NT run, by counting verses flagged
+  in only one of the two (exact sign test).
+* **Checks.** Look up every flagged verse on the page first. A copying mistake removes it. Then apply the
+  whole-NT checks unchanged. Say for each survivor whether the Old Syriac word differs from the
+  Peshitta's. **Only a survivor resting on a different word is new evidence.**
+* **Weights.**
+  1. No clear excess over the Peshitta (p above 0.05) and no new survivor: revision was not hiding
+     such cases. The low weight against a Greek text made from Aramaic now covers this older Syriac too, for each gospel.
+  2. New survivors: medium weight for a Semitic stage at each passage, parallels counted once.
+     A gospel needs three, as before.
+  3. An excess whose cases fail the checks: zero, and say so.
+* **F cases** are counted against the Peshitta's in the same verses. More in the Old Syriac would mean
+  that Greek already lay behind it. They are not checked here.
+* **Expected:** outcome 1, with a rate near the Peshitta's.
