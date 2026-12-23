@@ -61,5 +61,5 @@ I read all five chapters, Greek against Peshitta. The repo's Greek has no varian
 ## What would settle it
 
 - For A: a place where the Greek makes poor sense and one Aramaic word repairs it, with no Greek cause.
-- For B: a check of Greek and Latin copies at 1:13. If none reads "joy", the Peshitta's reading is its own misreading of Greek.
+- For B: a check of Greek and Latin copies at 1:13. See the [second pass](evidence/second-pass.md). Silence alone cannot rule out free rendering or a lost reading.
 - Early Syriac quotations of 1 Peter, for example in Aphrahat.
