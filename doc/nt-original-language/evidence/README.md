@@ -60,13 +60,13 @@ The first round asked whether the Syriac came "directly" from Aramaic or
 
 | Kind of evidence | G | S | R |
 |---|---|---|---|
-| Syriac misreads a Greek word or look-alike | expected | not expected | possible where a reviser worked |
+| Syriac shows a demonstrated misreading requiring Greek | expected | not expected | possible where a reviser worked |
 | Syriac agrees with one group of Greek copies | expected | **also possible**: both may go back to the same source | expected |
 | Syriac explains a word its readers knew | expected | odd | expected |
 | Greek misreads an Aramaic word, and the Syriac has the right one | check what could prompt a repair | expected | expected |
 | One Syriac word covers two Greek readings | possible through ordinary synonymy | possible | possible |
 | The older Syriac differs more from the Greek than the later | possible | possible | expected |
-| Syriac reads more smoothly; Greek loanwords | no weight | no weight | no weight |
+| Syriac reads more smoothly | no weight | no weight | no weight |
 
 So a Greek misreading in the Peshitta counts against S **at that spot**. It
 does not by itself separate G from R. The useful question for that is whether
