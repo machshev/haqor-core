@@ -22,6 +22,9 @@ weighed afresh. Verdicts and strength ratings are left out.
   `greek-variants.tsv`.
 - **[`bezae.md`](bezae.md)**: Codex Bezae's own readings in the gospels and Acts,
   with 854 of them listed for review in `bezae-readings.tsv`.
+- **[`short-list.md`](short-list.md): start here.** The 60 cases that may show
+  direction, each asked the same two questions, with full verses in
+  `short-list.tsv`.
 - **[`ot-control.md`](ot-control.md)**: the same search for Greek look-alike
   misreadings run on the Syriac Old Testament, with a blind reading of 535 hits
   in `ot-control-blind-test.tsv`.
