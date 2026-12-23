@@ -1,8 +1,9 @@
 # Evaluating the original language of each New Testament book
 
 Criteria for weighing the Peshitta against the Greek New Testament, book by
-book. Written 2026-12-22. No book has been scored yet; the expectations at the
-end are starting points, not results.
+book. Written 2026-12-22. The results are in
+[the book-by-book summary](nt-original-language/README.md); the expectations at
+the end were written before them.
 
 ## The question
 
@@ -52,7 +53,8 @@ but by inference.
 2 Peter, 2 and 3 John, Jude and Revelation were not in the original Peshitta,
 so B cannot be scored for them. The same goes for passages it lacked, such as
 Luke 22:17-18 and John 7:53-8:11. The SEDRA text Haqor uses includes these
-books and both passages, supplied from other sources.
+books and both passages, supplied from other sources. It also has Acts 8:37
+and 15:34, which the Khabouris codex lacks.
 
 ## No weight
 
@@ -125,7 +127,7 @@ systematic search, so they are not a score.
 | Acts 1:19 | *Ḥaqel dma* "in the language of the country", then translated *qurit dem*. The ח is right, though any Aramaic speaker could restore it | B: weak either way |
 | Mark 15:34 | *Il il lmana shbaqtani* is explained in Syriac; Matt 27:46 has no explanation | B: weak |
 | Matt 27:16-17 | "Barabbas"; the Sinaitic has "Jesus bar Abba" | B: the Syriac text changed over time |
-| Heb 9:15-18 | The argument needs a word for both "covenant" and "will". Greek *diathēkē* is one, and so is its Aramaic loan *diyatiqa*, which the Peshitta uses; Hebrew *berit* is hard to read as "will" | A: against Hebrew; Greek or Aramaic both possible |
+| Heb 9:15-18 | The argument needs a word for both "covenant" and "will". Greek *diathēkē* is one. Its Aramaic loan *diyatiqa*, which the Peshitta uses, is defined by Jastrow as both, but all his examples are wills. Hebrew *berit* is hard to read as "will" | A: against Hebrew; Greek easiest, Aramaic possible |
 
 ## Expectations before scoring
 
