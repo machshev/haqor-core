@@ -93,6 +93,8 @@ with a "your view" column.
 
 ## Next
 
+Point 2 is done: see [the whole New Testament](whole-nt.md).
+
 1. **Remove the clue.** Compare plain narrative with plain narrative: the Greek *Acts
    of Thomas* beside its Syriac, or the Aramaic chapters of Ezra and their Greek.
 2. **Read all of the New Testament** this way, about 7,000 more verses, so that single books

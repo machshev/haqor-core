@@ -22,6 +22,9 @@ The two questions are kept apart: **A**, the language the book was written in;
 > where the Greek might misread Syriac. On
 > [Theodotion's Daniel](evidence/daniel-control.md), made from Aramaic, the test finds clearly
 > more. That is low weight against a Greek NT made from Aramaic close to the Peshitta.
+> [Every verse of the NT](evidence/whole-nt.md) has since been read this way. The result holds:
+> 19 of 7,420 verses against 9 of 198 in Daniel. Two cases survive checking, both shared by
+> Matthew and Luke. No book-level verdict below has been changed.
 
 ## Second witness pass
 
@@ -126,10 +129,11 @@ sensitivity check, not a new scoring rule.
 | Passage | Evidence | Reaches to |
 |---|---|---|
 | Matthew | Papias, Irenaeus, Origen and Jerome say he wrote in Hebrew. They may not be independent, and may mean a different work from ours | a book |
-| Matt 28:1 | Aramaic נגה could explain “dawning” at evening. Luke 23:54 already uses the Greek verb of the approaching sabbath. Actual dawn is also possible in Matthew | narrative |
-| Matt 5:13, Mark 9:50 | Salt "becomes foolish" or "unsalted"; the root תפל covers both | a saying |
+| Matt 28:1 | Aramaic נגה could explain “dawning” at evening. Luke 23:54 already uses the Greek verb of the approaching sabbath. Actual dawn is also possible in Matthew. Luke 23:54 [survived the whole-NT check](evidence/whole-nt.md#the-two-that-survive) | narrative |
+| Matt 5:13, Mark 9:50 | Salt "becomes foolish" or "unsalted"; the root תפל covers both. Weaker than it looks: Greek physicians already used *mōros* for "insipid" ([note](evidence/whole-nt.md#salt-a-well-known-case-loses-its-force)) | a saying |
 | Matt 6:19–20 | *Brōsis*, "eating", for a pest beside the moth. Aramaic אכלא, "devourer", fits. The Septuagint already has *brōsis* for the Hebrew at Mal 3:11 | a saying |
 | Matt 6:12, Luke 11:4 | *Ḥoba* covers debts and sins. Luke retains “indebted” in the same verse, so “sins” could clarify the metaphor in Greek | a saying |
+| Matt 24:51, Luke 12:46 | "Cut him in two and give him his portion"; Aramaic פלג is "divide" or "allot" | a saying |
 | Mark 2:27-28 | "Man" and "son of man", if both were *bar nasha*, make the "so" follow | a saying |
 | Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander | a saying |
 | Acts 3:16 | Awkward "his name made strong"; the same letters can be "he made him" | a source |

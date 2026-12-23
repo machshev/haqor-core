@@ -50,6 +50,8 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
   Greek misread the Syriac, with both directions read blind.
 - **[`daniel-control.md`](daniel-control.md)**: the reverse test on Theodotion's Daniel, Greek
   known to come from Aramaic, beside 400 New Testament verses.
+- **[`whole-nt.md`](whole-nt.md)**: every New Testament verse read blind in both
+  directions, with Theodotion's Daniel hidden among them, and the 19 Greek cases checked.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.
