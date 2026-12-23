@@ -27,8 +27,8 @@ provisional.** The verses are the evidence.
   weigh those totals.** The pool leaned towards Greek from the start (see
   [the notes on bias](README.md)), and a list of cases is not a sample.
 - **Only 9 are hard to get from a Semitic source.** The other 34 "Greek" cases
-  need just one extra step. This includes some the summary calls its strongest:
-  Acts 19:38, Acts 6:7, Eph 4:19 and 1 Tim 1:4.
+  need just one extra step. Examples include Acts 19:38,
+  Acts 6:7, Eph 4:19 and 1 Tim 1:4.
 - **In the gospels, two hard cases stand in the oldest Syriac we have:** Mark 2:28
   and Luke 4:29. Luke 4:29 is the stronger, but there the Peshitta has the right
   words, so it tells us about the Old Syriac and not directly about the Peshitta.

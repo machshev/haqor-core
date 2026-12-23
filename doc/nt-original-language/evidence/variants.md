@@ -27,17 +27,29 @@ look-alikes, and both are known to the Syriac, English and Hebrew tables.
 | English | 154 (18%) |
 | Hebrew | 189 (22%) |
 
-- **Syriac does only slightly better than English.** 45 places are covered by
-  Syriac only and 30 by English only. Chance alone would give a gap that size
-  about one time in nine.
+The same two Greek lemmas always give the same dictionary result, even
+when reversed. Count each unordered pair once within each comparison.
+“Only” compares Syriac with English. The two-sided exact binomial test
+uses just the pairs or places where they disagree.
+
+| Selection | Unit | Total | Syriac only | English only | p |
+|---|---|---:|---:|---:|---:|
+| All | Places | 867 | 45 | 30 | 0.11 |
+| All | Distinct pairs | 492 | 25 | 16 | 0.21 |
+| Bezae alone | Places | 201 | 19 | 9 | 0.09 |
+| Bezae alone | Distinct pairs | 152 | 10 | 9 | 1.00 |
+
+Neither comparison gives clear evidence of a Syriac advantage. In Bezae,
+παιδίον / παῖς occurs six times and θεωρέω / ὁράω three times. Those two
+pairs account for seven of the ten extra Syriac-only places. The place
+counts describe frequency. Repetitions are dependent, and even distinct
+pairs can share words, so the probabilities are approximate guides.
+
 - **About four in five of these variants are not covered by one Syriac word**, so
   this is not a general explanation of the variants.
 - Random pairs of words are covered about 1% of the time or less. So the matches
   are real, but as English gives nearly as many, most need nothing more than
   copyists swapping synonyms.
-- **Bezae alone** leans most towards Syriac: 54 against 44 of 201, with 19 covered
-  by Syriac only and 9 by English only. Chance would give that about one time in
-  eleven. It is a hint worth following, not a finding.
 - **Words one confusable letter apart** (ד/ר, ח/ע and so on): one case found, one
   expected by chance.
 

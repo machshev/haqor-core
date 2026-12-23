@@ -10,15 +10,15 @@ The two questions are kept apart: **A**, the language the book was written in;
 > revised towards the Greek. See [the evidence to review](evidence/README.md),
 > which also sets out where bias could have entered.
 >
-> **Point 1 under "Result" is weaker than it reads.** A later
+> A later
 > [control on the Old Testament](evidence/ot-control.md) found apparent "misread
 > Greek" about as often in the Syriac Torah, which was made from Hebrew.
 
-## Result
+## First-round results
 
-1. **B is the firmer answer.** In every book of the original Peshitta, the
-   Syriac we have looks as if it came through Greek. No book gave a strong case
-   for a direct line from Aramaic.
+1. The first round favoured Greek influence in every book of the original
+   Peshitta. Its ratings below did not distinguish initial translation
+   from later revision towards Greek.
 2. **A is less certain, and differs by book.** No book was shown to be
    translated from Hebrew or Aramaic. Matthew is undecided. Hebrews, James,
    Jude, Revelation and the sources of Luke 1-2 and Acts 1-12 remain open to a
@@ -76,7 +76,7 @@ this summary has it as undecided.
 | Hebrews | Clement says it was written in Hebrew and translated by Luke | a book |
 | Rev 18:23 | "Because your merchants" where "whose merchants" is expected | a source |
 
-## Strongest evidence that the Syriac came through Greek
+## First-round candidates for Greek influence
 
 Checked in the Greek and Peshitta texts unless noted. The Greek look-alikes in
 brackets are partly from memory.
@@ -87,12 +87,15 @@ brackets are partly from memory.
 | Acts 19:38 | "They are craftsmen" for *agoraioi*, "court days" |
 | Acts 6:7 | "Jews" for "priests" (*Ioudaiōn*, *hiereōn*) |
 | Eph 4:19 | "Cut off their hope" for "past feeling" (*apēlpikotes*, *apēlgēkotes*) |
-| 1 Tim 1:4 | "Building" for "stewardship" (*oikodomēn*, *oikonomian*) |
 | Heb 12:3 | Sinners opposed to "themselves", an early Greek reading that hardly makes sense |
 | Mark 2:28 | "Son of man" as ברה דאנשא, not ברנשא as in verse 27, so the argument is lost |
 | John 3:7 | "Anew", where the Curetonian has "from above": two senses of one Greek word |
 | Luke 12:58 | "Trade"; the Sinaitic has "his work", the Curetonian "his profit": all for *ergasia* |
 | Matt 1:25, 27:34 | Later Greek readings, where Old Syriac copies have the shorter or older one |
+
+The [OT control](evidence/ot-control.md#the-four-good-cases-in-the-new-testament)
+flags 1 Tim 1:4 separately. “Building” agrees with a reported Greek variant.
+That agreement alone cannot establish direction. The witness still needs checking.
 
 For comparison, the later Syriac of Revelation, which was not in the original
 Peshitta, turns the name Antipas into a verb,
@@ -101,11 +104,13 @@ Peshitta, turns the name Antipas into a verb,
 ## What the control shows
 
 1 Corinthians yielded eight apparent "Aramaic original" cases, one of them
-good (7:3). So **one good case in a long book is no more than chance**. Outside
-the sayings, no book was seen to rise clearly above that.
+rated good (7:3). This comparison assumes Greek composition and transmission
+through Greek. One book cannot establish a chance rate or a threshold for
+dismissing an individual case. The separate [Torah test](evidence/ot-control.md)
+examines apparent Greek look-alikes in Syriac made from Hebrew.
 
-It also shows that the Peshitta often words things freely, about once in twelve
-verses, in a book translated from Greek. A freer or smoother Syriac reading is
+In 1 Corinthians the Peshitta words things freely about once in twelve
+verses. A freer or smoother Syriac reading is
 therefore not a sign of independence. The other books were not counted in the
 same way, so the comparison is a rough one.
 
@@ -127,10 +132,11 @@ used such forms in real speech.
 
 ## What this means for the Peshitta's value
 
-- For the original wording, the Greek comes first, in every book as we have it.
-- The Peshitta is an early witness to the Greek text behind it, and the Old
-  Syriac gospels often to an older one.
-- It shows which Semitic words Aramaic-speaking believers chose. That does not
+- Judge which witness best preserves the wording at each passage. Neither
+  composition language nor transmission route gives a witness automatic priority.
+- Compare the Peshitta and Old Syriac with individual Greek readings, allowing
+  for an earlier reading to survive in a later witness.
+- The Peshitta shows which Semitic words Aramaic-speaking believers chose. That does not
   depend on Aramaic originals.
 - The Old Syriac keeps some Aramaic idiom the Peshitta lost, yet also misreads
   Greek. It may be a translation from Greek by people who knew some sayings in
@@ -154,10 +160,8 @@ used such forms in real speech.
   Wellhausen and some of Torrey were not available in full.
 - Aphrahat and Ephrem were not compared directly. This is the largest gap.
 
-## Next steps, in order of value
+## Next steps
 
-1. A Greek apparatus, to replace the variants given from memory.
-2. Aphrahat's and Ephrem's quotations against the Peshitta.
-3. More Old Syriac: Matthew 5-7 (sayings) beside a narrative chapter.
-4. Matthew's own narrative (1-2; 27:3-10; 27:62-28:15), searched for clear
-   mistranslations. Three or four like 28:1 would change the verdict.
+Follow the [revised method](../nt-original-language.md#method). The
+[first Old Syriac check](evidence/old-syriac-check.md) already covers
+23 gospel cases from the short list.

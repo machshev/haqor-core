@@ -62,5 +62,26 @@ sub name_{my($r,$a,$b)=split /\t/,$_[0];($r>>16).' '.(($r>>8)&255).':'.($r&255).
 # headline comparison: not look-alikes, without say/said, both words known to all three tables
 print "\nHeadline: not Greek look-alikes, without say/said, words known to all three tables\n";
 my $say=qr/λέγω|εἶπον|φημί/;sub lg{my $s=0;$s+=log for 2..$_[0];$s}
-for my $m('','Bezae','Sinaiticus','Washington'){my($n,$b,$c,%h)=(0,0,0,map{$_=>0}qw(Syriac English Hebrew));for my $q(@t){my(undef,$x,$y)=split /\t/,$q;next if like_($q)||($x=~$say&&$y=~$say);next if $m&&join(',',keys %{$u{$q}{ms}})ne$m;$n++;my %r=map{$_=>cov($lang{$_},$x,$y)?1:0}keys %h;$h{$_}+=$r{$_} for keys %h;$b++ if $r{Syriac}&&!$r{English};$c++ if $r{English}&&!$r{Syriac}}
-my($t,$p)=($b+$c,0);$p+=exp(lg($t)-lg($_)-lg($t-$_)-$t*log 2) for 0..min($b,$c);printf "%-16s n=%d Syriac %d English %d Hebrew %d; Syriac only %d, English only %d, p=%.2f\n",$m?"$m alone":'all',$n,@h{qw(Syriac English Hebrew)},$b,$c,min(1,2*$p)}
+for my $m ('','Bezae','Sinaiticus','Washington') {
+    for my $unit (qw(places pairs)) {
+        my ($n,$b,$c) = (0,0,0);
+        my %h = map { $_ => 0 } qw(Syriac English Hebrew);
+        my %seen;
+        for my $q (@t) {
+            my (undef,$x,$y) = split /\t/, $q;
+            next if like_($q) || ($x =~ $say && $y =~ $say);
+            next if $m && join(',',keys %{$u{$q}{ms}}) ne $m;
+            # Coverage is symmetric and identical wherever the pair recurs.
+            next if $unit eq 'pairs' && $seen{join("\t",sort($x,$y))}++;
+            $n++;
+            my %r = map { $_ => cov($lang{$_},$x,$y) ? 1 : 0 } keys %h;
+            $h{$_} += $r{$_} for keys %h;
+            $b++ if $r{Syriac} && !$r{English};
+            $c++ if $r{English} && !$r{Syriac};
+        }
+        my ($t,$p) = ($b+$c,0);
+        $p += exp(lg($t)-lg($_)-lg($t-$_)-$t*log 2) for 0..min($b,$c);
+        printf "%-16s %s n=%d Syriac %d English %d Hebrew %d; Syriac only %d, English only %d, p=%.2f\n",
+            $m ? "$m alone" : 'all', $unit, $n, @h{qw(Syriac English Hebrew)}, $b, $c, min(1,2*$p);
+    }
+}
