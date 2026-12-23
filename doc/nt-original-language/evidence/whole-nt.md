@@ -101,7 +101,7 @@ John, Romans, Hebrews and the letters to Corinth have none at all.
 ## The other direction
 
 Both readers flag 120 verses where the Syriac seems to take a Greek word wrongly, against
-none in Theodotion's 198. These are **unchecked**. Greek variants and ordinary Syriac usage will remove many.
+none in Theodotion's 198. These are **unchecked**. Greek variants and ordinary Syriac usage will remove many: in the [Old Syriac gospels](old-syriac-greek-slips.md), 41 of 56 fell or stayed undecided.
 They bear on question B only, and fit translation from Greek and later revision
 equally. Hebrews has the most for its length among the long books. The five later books
 have more than the 22 (4.1% to 1.6%, p = 0.0003). That may mean they are simply more

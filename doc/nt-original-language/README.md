@@ -26,7 +26,9 @@ The two questions are kept apart: **A**, the language the book was written in;
 > 19 of 7,420 verses against 9 of 198 in Daniel. Two cases survive checking, both shared by
 > Matthew and Luke.
 > The [Old Syriac gospels](evidence/old-syriac-test.md) read the same way give no more cases than the
-> Peshitta, but add Luke 6:22 and perhaps 14:18. No book-level verdict below has been changed.
+> Peshitta, but add Luke 6:22 and perhaps 14:18.
+> Checked the other way, its Luke has [clear misreadings of Greek](evidence/old-syriac-greek-slips.md).
+> No book-level verdict below has been changed.
 
 ## Second witness pass
 

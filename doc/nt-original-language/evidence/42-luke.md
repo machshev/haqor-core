@@ -908,7 +908,7 @@ the printed SEDRA text in Hebrew letters.
 
 **Observation or claim:** Greek "the time of your *visitation*" (*episkopē*). C: "the day of thy *greatness*", and Aphrahat has "her greatness". The translator took it as the rank of an overseer. Cureton and Burkitt both explain it so.
 
-**Reply:** The Targums use this Aramaic word for a Hebrew word for office, so a Semitic source meaning both is conceivable. S has "visitation".
+**Reply:** The Targums use this Aramaic word for a Hebrew word for office, and that Hebrew word, פקדה, also means "visitation" (Jer 8:12), so a Semitic source could give both. S has "visitation".
 
 **Source:** [Burkitt 1 and 2]
 

@@ -23,7 +23,7 @@ Aramaic idiom.
 - **R, Old Syriac against Theodotion:** p = 0.0000000002.
 - **R, Old Syriac against the Peshitta:** 10 verses flagged only in the Old Syriac, 7 only in the
   Peshitta, p = 0.63. No excess.
-- **F, the same comparison:** 37 against 13, p = 0.0009. Many of these are one habit, "village" for Greek
+- **F, the same comparison:** 37 against 13, p = 0.0009. After [checking](old-syriac-greek-slips.md) it is 11 against 3, p = 0.06. Many of these are one habit, "village" for Greek
   *agros*, "field". Without them it is 30 against 11, p = 0.004.
 
 ## What it weighs
@@ -33,8 +33,8 @@ Aramaic idiom.
 - **For a Semitic stage at two more passages in Luke:** medium at 6:22, less at 14:18.
 - **Luke reaches the count of three** set in the rules: 6:22, 12:46 and 23:54, with 14:18 as a possible
   fourth. See [below](#luke-and-the-count-of-three).
-- **On the Syriac's own route:** Greek already lay behind the Old Syriac, if the F cases hold up.
-  They are unchecked. A text free of Greek is not to be found here.
+- **On the Syriac's own route:** Greek already lay behind the Old Syriac, and in Luke the case is strong.
+  The [56 verses have been checked](old-syriac-greek-slips.md): 15 survive, 6 of them strong. A text free of Greek is not to be found here.
 
 ## The eighteen R verses, checked
 
@@ -94,6 +94,8 @@ Semitic text of it. Luke now has them. Weigh these points before leaning on that
 
 - **Three of the four are sayings of Jesus**, two of them shared with Matthew. That fits an Aramaic
   source for the sayings as well as an Aramaic Luke. Only 23:54 is narrative.
+- **Greek lay behind the Old Syriac of Luke** ([checked since](old-syriac-greek-slips.md)). So the idiom at 6:22 could
+  be the translator's own.
 - **The rate is still low:** 10 in 1,085 verses (0.9%), against 7.1% for Theodotion.
 - **I decided what survives**, knowing the count needed.
 - An author who thought in Aramaic could have written 23:54 himself.

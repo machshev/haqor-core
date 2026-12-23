@@ -38,7 +38,7 @@ English, his footnotes and his notes in volume 2. A = Aphrahat as Burkitt quotes
 | Luke 11:48 | C: "you are the sons (בניא) of those murderers". S: ואנתונ בנינ אנתונ, with no "graves" | S can be read "you build" *or* "you are sons". So C needs only a Syriac text like S, no Greek |
 | Luke 12:58 | C: הנינה, "his profit". S: עבדה, "his work" | Confirmed. With the Peshitta's "trade", three tries at one Greek word |
 | Luke 14:18 | S and C: מחדא, "at once" | Confirmed. The Peshitta's "from one" follows the Greek |
-| Luke 19:44 | C: "the day of your greatness", and A has "her greatness". S: "visitation", misspelled | Confirmed. The odd rendering is as old as A |
+| Luke 19:44 | C: "the day of your greatness", and A has "her greatness". S: "visitation", misspelled | Reading confirmed, as old as A. **Marked down since:** Hebrew פקדה has both senses too ([why](old-syriac-greek-slips.md)) |
 | Luke 20:46; Mark 12:38 | "in porches": S and C in Luke, S in Mark | Confirmed |
 | Luke 24:32 | S and C: "heavy" | Confirmed in all the Syriac. Burkitt thinks it a slip within Syriac |
 | John 2:1 | S lost. At 21:2 it has קטנא | The form is older than the Peshitta |
