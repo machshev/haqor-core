@@ -31,6 +31,8 @@ weighed afresh. Verdicts and strength ratings are left out.
 - **[`ot-control.md`](ot-control.md)**: the same search for Greek look-alike
   misreadings run on the Syriac Old Testament, with a blind reading of 535 hits
   in `ot-control-blind-test.tsv`.
+- **[`ot-control-senses.md`](ot-control-senses.md)**: the same test for places where
+  the Syriac takes the wrong sense of a Greek word; items in `ot-control-senses.tsv`.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.
@@ -46,7 +48,7 @@ script again overwrites those files**, so keep your own notes in a copy.
 - The Old Syriac is quoted only inside the observations, mostly from Burkitt's
   English. The Greek is one printed text and shows no variants.
 
-## Three explanations, not two
+## Three explanations for the route of the Syriac
 
 The first round asked whether the Syriac came "directly" from Aramaic or
 "through Greek". That left out a third possibility:
@@ -61,8 +63,8 @@ The first round asked whether the Syriac came "directly" from Aramaic or
 | Syriac misreads a Greek word or look-alike | expected | not expected | possible where a reviser worked |
 | Syriac agrees with one group of Greek copies | expected | **also possible**: both may go back to the same source | expected |
 | Syriac explains a word its readers knew | expected | odd | expected |
-| Greek misreads an Aramaic word, and the Syriac has the right one | only as a lucky repair | expected | expected |
-| Greek copies or gospels differ, and the Syriac has the one word behind both | not expected | expected | possible |
+| Greek misreads an Aramaic word, and the Syriac has the right one | check what could prompt a repair | expected | expected |
+| One Syriac word covers two Greek readings | possible through ordinary synonymy | possible | possible |
 | The older Syriac differs more from the Greek than the later | possible | possible | expected |
 | Syriac reads more smoothly; Greek loanwords | no weight | no weight | no weight |
 
@@ -95,17 +97,14 @@ explained from Greek at all.
 The complete lists are less exposed to 1, 2, 4 and 6, because nothing in them was
 chosen. The choice of the 857 items was not neutral in that sense.
 
-## Possible changes to the criteria
+## How to use the revised criteria
 
-For discussion; none has been adopted.
+The [rules](../../nt-original-language.md#rules) were revised after the
+short list and its first Old Syriac check. Keep the 857 items as a discovery
+record. The 60 cases were selected from them, so the directional totals
+cannot measure the relative likelihood of the routes.
 
-- Score each item against G, S and R, instead of "for" and "against".
-- Count only evidence that shows **direction**: a mistake that can be made one
-  way and not the other. Agreement shows contact, not direction.
-- Give a "through Greek" item full weight only if the *Old Syriac* has it too,
-  where that survives.
-- The missing control, the Peshitta **Old Testament**, has now been
-  [run for look-alikes](ot-control.md). It suggests rating those cases medium at
-  most, unless a Semitic source could not give the same Syriac.
-- Say "agrees with the Byzantine text" or "agrees with the older copies", rather
-  than "later" or "original".
+Start with the [manuscript checks](../../nt-original-language.md#method).
+Record what would distinguish G, S and R before consulting unread evidence.
+For any proposed change, give its trigger and mechanism in either direction.
+Name the witnesses that agree before inferring which reading came first.

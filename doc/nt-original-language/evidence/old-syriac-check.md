@@ -112,7 +112,7 @@ Where the Sinaitic can be read, it has 3 of 17. The Peshitta has 9 of the same 1
 
 ## Next
 
-1. Run the Old Testament control on "second sense" cases. That is now the main
-   untested support for 1 Cor 11:20 and Eph 1:14.
+1. Done since: the Old Testament control on "second sense" cases. It supports
+   1 Cor 11:20 and not Eph 1:14. See [`ot-control-senses.md`](ot-control-senses.md).
 2. There is no Old Syriac copy of Acts or the letters. Early Syriac writers
    who quote them are the nearest thing, Aphrahat first.

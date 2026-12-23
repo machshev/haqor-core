@@ -67,6 +67,53 @@ my %fnS; for my $g (keys %fg) { my $h = $lk{$g} or next; my $n = sum0 values %$h
 sub stem { my $s = shift; $s =~ s/^(?:αντι|απο|απ|αφ|δια|εισ|εκ|εξ|εν|εμ|επι|επ|εφ|κατα|κατ|καθ|μετα|παρα|παρ|περι|προσ|προ|συν|συμ|συγ|υπερ|υπο|ανα|αν)(?=.{4})//; $s }
 sub kin { my ($a, $b) = @_; for my $p ([$a, $b], [stem($a), stem($b)], [stem($a), $b], [$a, stem($b)]) { my ($x, $y) = @$p; my $n = min(5, length $x, length $y); return 1 if $n >= 3 && substr($x, 0, $n) eq substr($y, 0, $n) } 0 }
 
+# --- senses mode: perl scripts/nt-ot-control.pl PESHITTA LXX WORKDIR senses ---
+# Two further controls, see evidence/ot-control-senses.md: how widely the Syriac
+# renderings of one Greek word are spread, and places where the Syriac fits
+# another sense, or a part, of a Greek word left unexplained.
+if (($ARGV[3] // '') eq 'senses') { require JSON::PP;
+  my %dic = map { nf($_->[0]) => 1 } q_("select lemma from greek_lemma"); my %root = map { $_->[0] => $_->[1] } @{[q_("select lexeme_id,root_id from syriac_lexeme")]}; my $rt = sub { my $y = $_[0]; $root{$y} ? "r$root{$y}" : $y };
+  # spread: Greek words found in 3-8 verses of a set, and whether any two of those
+  # verses share a Syriac root more than its frequency there would explain
+  my %grp = ('NT Acts' => 'NT Acts and letters', 'NT letters' => 'NT Acts and letters', 'NT 1 Corinthians' => 'NT Acts and letters');
+  my (%sv, %df, %at); for my $k (@order) { my $s = $grp{$v{$k}[0]} // $v{$k}[0]; my %y = map { $rt->($_->[1]) => 1 } @{$v{$k}[2]}; $sv{$s}{$k} = \%y; $df{$s}{$_}++ for keys %y; my %g = map { $_->[1] => 1 } @{$v{$k}[1]}; push @{$at{$s}{$_}}, $k for grep { !$fg{$_} && !$prop{$_} } keys %g }
+  my $mine = sub { my ($k, $l) = @_; my %h; for my $y (map { $_->[1] } @{$v{$k}[2]}) { next if $fnS{$y}; my $z = $t{$l}{$y} // 0; next if grep { $_ ne $l && ($t{$_}{$y} // 0) > $z } map { $_->[1] } @{$v{$k}[1]}; $h{$rt->($y)} = 1 } \%h };
+  my $best = sub { my ($s, $ks, $l) = @_; my $N = keys %{$sv{$s}}; my $n = @$ks; my %c; for my $k (@$ks) { $c{$_}++ for keys %{$l ? $mine->($k, $l) : $sv{$s}{$k}} } my ($b, $w) = (1, "");
+    for my $y (keys %c) { my $c = $c{$y}; next if $c < 2; my $p = $df{$s}{$y}/$N; my ($tail, $q) = (0, (1-$p)**$n); for my $i (0..$n) { $tail += $q if $i >= $c; $q *= ($n-$i)/($i+1)*$p/(1-$p) if $p < 1 } ($b, $w) = ($c, $y) if $tail < .03 && $c > $b } wantarray ? ($b, $w) : $b };
+  my $pid = fork // die; if (!$pid) { open my $o, '>', "$W/spread.tsv"; print $o join("\t", qw(set lemma verses most_alike shared refs)), "\n"; my (%d, %tot, %same, %all);
+  for my $s (sort keys %at) { for my $l (sort keys %{$at{$s}}) { my $ks = $at{$s}{$l}; my $n = @$ks; next if $n < 3 || $n > 8 || !$dic{$l};
+      next if grep { grep { /^\?/ } keys %{$mine->($_, $l)} } @$ks; # a word matched by its letters only
+     my ($b, $sh) = $best->($s, $ks, $l); $tot{$s}{$n}++; $d{$s}{$n}++ if $b == 1; $same{$s} += $b; $all{$s} += $n; print $o join("\t", $s, $l, $n, $b, join("/", sort map { $lex{$_} } grep { $rt->($_) eq $sh } keys %lex) || "-", join ', ', @$ks), "\n" } }
+  print "spread: Greek words whose Syriac differs in every verse, by number of verses\n";
+  for my $s (sort keys %tot) { printf "%-42s %s\n", $s, join '  ', map { my $t = $tot{$s}{$_} // 0; $t ? sprintf('%d: %d/%d=%.0f%%', $_, $d{$s}{$_}//0, $t, 100*($d{$s}{$_}//0)/$t) : "$_: -" } 3..8; printf "%-42s most-used rendering covers %.0f%% of verses\n", '', 100*$same{$s}/$all{$s} }
+    exit 0 }
+  # other senses: dictionary words, words cited in the entry, and parts of the word
+  my $J = JSON::PP->new->utf8; my (%bold, %cite, %part); my %stop = map { $_ => 1 } qw(the and for with from that this into upon one not make have give take thing things person become used also any all its his her out off away);
+  my $wd = sub { return unless defined $_[0]; map { s/(?:ing|ed|es|s|ness|ment|ly|er)$//r } grep { length > 2 && !$stop{$_} } split /[^a-z]+/, lc $_[0] };
+  my %inNT; $inNT{nf $_->[0]} = 1 for q_("select lemma from greek_lemma");
+  open my $lx, '<:raw', 'src_texts/STEPBible-Data/greek_lexicon.jsonl' or die; while (<$lx>) { my $e = $J->decode($_); next if ($e->{source} // '') ne 'abbott-smith'; my $h = nf($e->{headword}); my @q = ($e->{body}{senses}); while (@q) { my $x = shift @q; if (ref $x eq 'ARRAY') { push @q, @$x } elsif (ref $x eq 'HASH') { if (defined $x->{t}) { if ($x->{b}) { $bold{$h}{$_} = 1 for $wd->($x->{t}) } elsif ($x->{g} && $x->{t} !~ /\./) { my $c = nf($x->{t}); $cite{$h}{$c} = 1 if length $c > 3 && $c ne $h } } else { push @q, grep { ref } values %$x } } } }
+  open my $rf, '<', 'src_texts/STEPBible-Data/greek_roots.tsv' or die; while (<$rf>) { chomp; my ($l, $r) = split /\t/; ($l, $r) = (nf($l), nf($r)); $part{$l}{$r} = 1 if $l ne $r && !$fg{$r} }
+  my %sg; for my $m (q_("select lexeme_id,meaning from syriac_gloss")) { $sg{$m->[0]}{$_} = 1 for $wd->($m->[1]) }
+  my $why = sub { my ($g, $y) = @_; for my $p (sort keys %{$part{$g} || {}}) { return "part $p" if ($lk{$p}{$y} // 0) >= 3 && $firm{$y} && grep { $_ eq $p } @{$firm{$y}} } for my $c (sort keys %{$cite{$g} || {}}) { return "cited $c" if $firm{$y} && grep { $_ eq $c } @{$firm{$y}} } my @w = grep { $bold{$g}{$_} } sort keys %{$sg{$y} || {}}; @w ? "sense @w" : '' };
+  my %main; for my $m (q_("select lemma,gloss from greek_lemma")) { $main{nf $m->[0]}{$_} = 1 for $wd->($m->[1]) }
+  my $plain = sub { my ($g, $y, $r) = @_; my $s = $sg{$y} || {}; return 1 if grep { $main{$g}{$_} } keys %$s; $r !~ /^sense/ && grep { $bold{$g}{$_} } keys %$s };
+  my (%memo, %n, %hit, %elig); my $w = sub { $memo{"$_[0] $_[1]"} //= do { my $r = $why->(@_); $r ne '' && $plain->(@_, $r) ? '' : $r } };
+  my (%un, %uy); my %by; push @{$by{$v{$_}[0]}}, $_ for @order;
+  for my $k (@order) { my ($s, $G, $Y) = @{$v{$k}}; my %g = map { $_->[1] => 1 } @$G; my %s = map { $_->[1] => 1 } @$Y; $un{$k} = [grep { my $g = $_; $inNT{$g} && !$fg{$g} && !$prop{$g} && !grep { loose($g, $_) } keys %s } sort keys %g]; $uy{$k} = [grep { my $y = $_; !$fnS{$y} && !grep { loose($_, $y) } keys %g } sort keys %s]; $elig{$s} += @{$un{$k}} }
+  for my $s (keys %by) { for my $i (0..20) { my @pool; if ($i) { srand(500+$i); @pool = shuffle map { @{$uy{$_}} } @{$by{$s}} } for my $k (@{$by{$s}}) { my @y = $i ? splice(@pool, 0, scalar @{$uy{$k}}) : @{$uy{$k}}; for my $g (@{$un{$k}}) { for my $y (@y) { my $r = $w->($g, $y) or next; $n{$s}[$i]++; push @{$hit{$s}}, [$k, $g, $y, $r] unless $i } } } } }
+  print "\nsecond senses and parts: found, chance, unexplained Greek words searched\n"; for my $s (sort keys %by) { my @c = map { $n{$s}[$_] // 0 } 1..20; printf "%-42s %5d verses  found %4d  chance %6.1f  searched %6d  | %s\n", $s, scalar @{$by{$s}}, $n{$s}[0] // 0, sum0(@c)/20, $elig{$s}, join ', ', map { my $t = $_; "$t " . grep { $_->[3] =~ /^$t/ } @{$hit{$s} || []} } qw(part cited sense) }
+  open my $h, '>', "$W/sense-hits.tsv"; for my $s (sort keys %hit) { print $h join("\t", $s, @$_[0, 1], $lex{$_->[2]}, $_->[3]), "\n" for @{$hit{$s}} }
+  # blind packet: no references, names masked, sets shuffled, one line per Greek word
+  { my %lm; $lm{nf $_->[0]} //= "$_->[0] '$_->[1]'" for q_("select lemma,gloss from greek_lemma"); my %gl; push @{$gl{$_->[0]}}, $_->[1] for q_("select lexeme_id,meaning from syriac_gloss");
+    my %pn; for my $g (keys %prop) { my $x = $lk{$g} or next; $pn{$_} = 1 for grep { $x->{$_} >= .5 * $sc{$_} } keys %$x }
+    my @take = (['OT Torah (from Hebrew)', 9999], ['OT Joshua-Kings (from Hebrew)', 120], ['OT prophets (from Hebrew)', 125], ['Wisdom, 2-4 Macc etc (from Greek)', 150], (map { [$_, 9999] } 'NT gospels', 'NT Acts', 'NT 1 Corinthians', 'NT letters', 'NT later Syriac (2Pet 2-3Jn Jude Rev)'));
+    srand(31); my @pk; for my $q (@take) { my @x = shuffle @{$hit{$q->[0]}}; push @pk, map { [$q->[0], @$_] } @x[0..min($q->[1], scalar @x)-1] } @pk = shuffle @pk;
+    open my $pf, '>', "$W/packet.tsv"; open my $kf, '>', "$W/key.tsv"; print $kf join("\t", qw(item set verse kind)), "\n"; my $n = 0;
+    for my $c (@pk) { my ($set, $k, $g, $y, $r) = @$c; $n++; my ($G, $Y) = @{$v{$k}}[1, 2]; my ($i) = grep { $G->[$_][1] eq $g } 0..$#$G; my ($j) = grep { $Y->[$_][1] eq $y } 0..$#$Y;
+      my $gc = join ' ', map { $prop{$G->[$_][1]} ? '[name]' : $_ == $i ? "*$G->[$_][2]*" : $G->[$_][2] } max(0, $i-5)..min($#$G, $i+5); my $sc = join ' ', map { $pn{$Y->[$_][1]} ? '[name]' : $_ == $j ? "*$Y->[$_][0]*" : $Y->[$_][0] } max(0, $j-5)..min($#$Y, $j+5);
+      print $pf join("\t", $n, $gc, $lm{$g} // $g, $sc, "$lex{$y}: " . join('; ', @{$gl{$y} || ['?']})), "\n"; print $kf join("\t", $n, $set, $k, $r), "\n" } print "packet: $n items\n" }
+  waitpid $pid, 0; die "spread failed\n" if $?; exit }
+
 # --- words left unexplained in each verse ---
 my (%set, %ung, %uns);
 for my $k (@order) { my ($set, $G, $Y) = @{$v{$k}}; push @{$set{$set}}, $k; my %g = map { $_->[1] => $_->[0] } @$G; my %s = map { $_->[1] => $_->[0] } @$Y;

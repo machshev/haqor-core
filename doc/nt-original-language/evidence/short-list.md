@@ -35,9 +35,10 @@ provisional.** The verses are the evidence.
   Mark 15:34 and John 11:16 have been marked down: the Sinaitic lacks the
   tell-tale words, so a reviser probably added them.
 - **In Acts and the letters, four do not look like a reviser's additions:** Acts
-  20:14 (Thasos), 1 Cor 11:20 (the Lord's day), Eph 1:14 with its four companions,
-  and Titus 2:14 ("a new people"). Heb 12:15 is hard too, but bears first on the
-  letter's own language. This is now the core of the case for Greek there.
+  17:22 ("fear of demons"), Acts 20:14 (Thasos), 1 Cor 11:20 (the Lord's day) and
+  Titus 2:14 ("a new people"). Eph 1:14 stood here before and has been marked down:
+  see [the second control](ot-control-senses.md). Heb 12:15 is hard too, but
+  bears first on the letter's own language. This is now the core of the case for Greek there.
 - **On the other side, only Cana (John 2:1) is hard to get from Greek**, and that may
   be a wrong identification. The others read better than the Greek, but a good
   translator could have repaired it. The ones I would weigh first are John 8:56,
@@ -51,9 +52,9 @@ provisional.** The verses are the evidence.
 | 1 | Mark 2:28 | "Man" is ברנשא in 2:27 but ברה דאנשא here | hardly | easily | In Aramaic both would be *bar nasha* and the "so" follows. The stiff form that copies Greek is already in the Sinaitic, so it is not a late touch. It may have been altered out of reverence |
 | 9 | Luke 4:29 | Greek "brow of the hill... throw him down"; Sinaitic "*Pros*, the hill... *hang* him" | hardly | easily | *katakrēmnisai* / *kremasai*. The Sinaitic also leaves Greek *ophrys*, "brow", in Syriac letters as if it named the hill. Two marks of Greek in one verse. The Peshitta is right in both |
 | 24 | Acts 1:19 | "חקל דמא, whose translation is קורית דמ" | hardly | easily | חקלא is an ordinary Syriac word for "field" and needs no translating. A reviser could have added it |
+| 31 | Acts 17:22 | Greek "very *religious*"; Syriac "excessive in the *fear of demons*" | hardly | easily | The Greek word is made of "fear" and "demon". It spoils a polite opening. At 17:18 slang "seed-picker" is likewise "gatherer of words". But the Greek can be mildly critical |
 | 35 | Acts 20:14 | Greek "Assos"; Syriac "Thasos", twice | hardly | easily | ΑΣΣΟΝ after an article gives ΘΑΣΣΟΝ, found in Greek copies. Thasos is off the route, and the writer was on board |
 | 40 | 1 Cor 11:20 | Greek "the Lord's supper"; Syriac "as is right for *the day* of our Lord" | hardly | easily | The same Greek adjective names the Lord's day (Rev 1:10). Nothing in Aramaic links supper and day |
-| 43 | Eph 1:14 | Greek *peripoiēsis*: "those who live" here, "possession" 1 Thess 5:9, "that you may be" 2 Thess 2:14, "obtains" Heb 10:39, "redeemed" 1 Pet 2:9 | hardly | easily | All five places of the word have a different Syriac. Five unlike Semitic phrases, in letters by different hands, would all have become one uncommon Greek word |
 | 50 | Titus 2:14 | Greek "a people *of his own*"; Syriac "a *new* people" | hardly | easily | The phrase is Israel's title in the Law. The Syriac Torah has "beloved people" for it at Deut 7:6; 14:2; 26:18. A Semitic letter would have had the title itself. "New" might be a deliberate change |
 | 51 | Heb 2:9 | Printed Peshitta "by his *grace*"; Khabouris "*apart from* God" | hardly | easily | *chariti* / *chōris*. The Syriac words are not alike, so the split came in from Greek at some stage, perhaps in revision |
 | 56 | Heb 12:15 | "Root of bitterness... *trouble* you"; Syriac "*harm* you" | hardly | easily | Deut 29 has a root bearing "gall". ΕΝ ΧΟΛΗ, "in gall", became ΕΝΟΧΛΗ, "trouble", in Greek. The Syriac Torah has gall-like words, not "harm". It shows the *letter* used the Greek Bible, and the Syriac follows the letter |
@@ -76,7 +77,6 @@ provisional.** The verses are the evidence.
 | 27 | Acts 6:7 | Greek "*priests*" obeyed the faith; Syriac "*Jews*" | with an extra step | easily | ΙΕΡΕΩΝ / ΙΟΥΔΑΙΩΝ. "Jews" says little in Jerusalem. If it was first, the slip is in the Greek |
 | 28 | Acts 8:40 | Ashdod is אזוטוס, from Greek Azotus | with an extra step | easily | The Syriac Joshua and Amos have אשדוד. But Azotus was the town's official name |
 | 29 | Acts 9:34 | Aeneas is אניס when spoken of (9:33), אניא when spoken to. So with Agrippa, Cornelius and Paul | with an extra step | easily | Aramaic has no such cases. 12 of 14 places. Exceptions: Festus (Acts 26:25), Timothy (1 Tim 1:18). It may reflect real speech |
-| 31 | Acts 17:18 | Greek slang "seed-picker", a babbler; Syriac "collector of words" | with an extra step | easily | Built from the parts of the Greek word, though the sense is nearly right |
 | 32 | Acts 17:31 | Greek "having given *assurance* to all"; Syriac "turned every person to *faith* in him" | with an extra step | easily | *pistis* in its common sense, missing the idiom |
 | 33 | Acts 18:7 | Greek "Justus"; Syriac "Titus" | with an extra step | easily | ΟΝΟΜΑΤΙ ΙΟΥΣΤΟΥ with ΤΙ doubled gives "Titius" or "Titus". The Syriac can write Justus (1:23) |
 | 34 | Acts 19:38 | Greek "court days are held"; Syriac "they are craftsmen" | with an extra step | easily | *agoraioi* is also "market people". The remark spoils the sentence. But "craftsmen" could be a scribe repeating the word from earlier in the verse |
@@ -86,6 +86,7 @@ provisional.** The verses are the evidence.
 | 39 | Rom 5:6 | Greek "for *while* we were still weak"; Syriac "but *if* the Messiah..." | with an extra step | easily | ΕΤΙ / ΕΙ ΓΕ. "If" leaves the Syriac sentence hanging |
 | 41 | 2 Cor 11:32 | King Aretas is ארטוס; his own name was Ḥaritat | with an extra step | easily | Ḥ and t are lost and a Greek ending added. One name |
 | 42 | Eph 1:10 | Greek "sum up"; Syriac "be made new from the head" | with an extra step | easily | *ana* as "again", *kephalē* as "head". But the phrase is ordinary Syriac for "anew" |
+| 43 | Eph 1:14 | Greek "redemption of the *possession*" (*peripoiēsis*); Syriac "of those who *live*" | with an extra step | easily | The Greek word can mean "keeping alive". It is worded differently in most of its five places, but that is common in Syriac made from Hebrew too, so it adds nothing |
 | 44 | Eph 4:19 | Greek "*past feeling*"; Syriac "cut off their *hope*" | with an extra step | easily | *apēlgēkotes* / *apēlpikotes*. Some Greek copies have "hope" too, so it shows contact |
 | 45 | Phil 2:16 | Greek "holding forth the word of life"; Syriac "you are to them *in the place of life*" | with an extra step | easily | Greek *logon epechein* can mean "take the place of". So "word" has vanished |
 | 48 | 1 Tim 1:4 | Greek "*stewardship* of God"; Syriac "*building up*" | with an extra step | easily | *oikonomian* / *oikodomēn*. Claromontanus' first hand has it too, so it shows contact |
@@ -144,9 +145,9 @@ These seemed directional until both questions were asked, or a text was checked.
 
 ## Limits
 
-- **The control covered look-alikes only.** Cases where the Syriac has a *second
-  sense* of a Greek word have not been tested on the Old Testament. Some may
-  arise by chance there too. That matters most for 1 Cor 11:20 and Eph 1:14.
+- **The two controls differ.** Look-alikes are about as common in Syriac made from
+  Hebrew; [wrong senses](ot-control-senses.md) are much rarer there. So a "two senses"
+  or "taken in parts" case deserves more weight than a look-alike.
 - I chose and rated these alone, knowing the books. I am the same kind of model that
   wrote the first round.
 - The Greek is a Textus Receptus and the Syriac a printed Peshitta; both were read

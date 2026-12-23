@@ -32,6 +32,9 @@ more.
 
 The test weakens an argument. It does not decide between the three explanations.
 
+**A [second control](ot-control-senses.md)** has since tested the other main argument,
+that the Syriac took the wrong *sense* of a Greek word. That one survives.
+
 ## Why the Torah has them
 
 Not mainly by accident. In at least seven of its nine cases the Syriac simply

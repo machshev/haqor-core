@@ -13,6 +13,9 @@ The two questions are kept apart: **A**, the language the book was written in;
 > A later
 > [control on the Old Testament](evidence/ot-control.md) found apparent "misread
 > Greek" about as often in the Syriac Torah, which was made from Hebrew.
+> A [second control](evidence/ot-control-senses.md) found the opposite for *wrong
+> senses* of a Greek word: 17 in the New Testament, 1 in the Torah. That supports
+> point 1 in Acts and the letters, but does not rule out revision.
 
 ## First-round results
 
