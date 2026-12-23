@@ -48,6 +48,8 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
   the Syriac takes the wrong sense of a Greek word; items in `ot-control-senses.tsv`.
 - **[`reverse-senses.md`](reverse-senses.md)**: the sense test in reverse, asking whether the
   Greek misread the Syriac, with both directions read blind.
+- **[`daniel-control.md`](daniel-control.md)**: the reverse test on Theodotion's Daniel, Greek
+  known to come from Aramaic, beside 400 New Testament verses.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.

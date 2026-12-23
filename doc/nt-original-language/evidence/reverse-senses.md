@@ -5,6 +5,10 @@ Syriac took the wrong sense of a Greek word. This asks the opposite, and puts
 both questions to the same readers. The [rules and weights](follow-up-plan.md)
 were committed (f0b9a08fc) before any item was read.
 
+> **Since tested on Greek known to come from Aramaic.** The [Daniel control](daniel-control.md)
+> shows that reading whole verses can detect it. The low New Testament count now has
+> low weight, not zero. The text below stands as first written.
+
 ## Result
 
 **The reverse test cannot decide the question.** It finds almost no Greek
@@ -140,7 +144,7 @@ PESHITTA LXX WORKDIR reverse` (about 45 seconds). The readers' wording is in
 
 ## Next
 
-A stronger control: Greek known to be made from Syriac or Aramaic, such as the
+Part done: see the [Daniel control](daniel-control.md). A stronger control: Greek known to be made from Syriac or Aramaic, such as the
 Greek of the *Acts of Thomas* (usually taken as from Syriac) or Theodotion's
 Daniel 2–7. If the test finds R there, a New Testament null would
 start to mean something.

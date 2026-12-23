@@ -19,8 +19,9 @@ The two questions are kept apart: **A**, the language the book was written in;
 > See the [recount and overlap](evidence/ot-control-senses.md#recount-after-the-witness-audit)
 > before treating them as translation errors.
 > The [same test in reverse](evidence/reverse-senses.md) finds one NT verse, Matt 6:20,
-> where the Greek might misread Syriac. It finds too few in Greek made from Hebrew
-> to be able to decide, so that low count has no weight.
+> where the Greek might misread Syriac. On
+> [Theodotion's Daniel](evidence/daniel-control.md), made from Aramaic, the test finds clearly
+> more. That is low weight against a Greek NT made from Aramaic close to the Peshitta.
 
 ## Second witness pass
 
