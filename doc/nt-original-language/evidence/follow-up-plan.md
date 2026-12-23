@@ -179,3 +179,20 @@ the language of composition.
   behind the Old Syriac there; 1 or 2, medium; none, zero. This cannot tell a translation made from Greek from
   a revision against Greek, unless the slips run through the text and are not mended to the Peshitta.
 * **Expected:** most of the "village" cases fall, and a core survives.
+
+## The 120 verses where the Peshitta seems to misread Greek, fixed before checking
+
+23 December 2026. Both blind readers flagged them in the [whole-NT reading](whole-nt.md). I had seen the 32 in the
+gospels, which came up in the [Old Syriac check](old-syriac-greek-slips.md), but not the other 88.
+
+* **Same checks, same order** as for the Old Syriac: page or text, ordinary Syriac, a fair sense of the Greek,
+  a Greek variant, a Semitic source, and then strong or arguable. The Peshitta text is the one in the database.
+* **A yardstick.** The 21 flagged verses of the five later books (2 Peter, 2-3 John, Jude, Revelation) are checked in
+  the same way. Their Syriac came from Greek. If few of them survive as strong, few survivors elsewhere
+  is no sign of independence from Greek.
+* **Counting.** One habit or repeated Greek word is one case in a book, and is named once across the whole list.
+* **Weights, by book:** 3 or more separate strong cases, high weight that Greek lay behind the Syriac there;
+  1 or 2, medium; none, zero. Zero is not evidence of independence.
+* **What it cannot show.** A Syriac text made from Greek and one revised against Greek can carry the same slips.
+  It says nothing directly on the language a book was written in.
+* **Expected:** about a third survive, as in the Old Syriac (15 of 56), with the strong ones mostly in the letters.
