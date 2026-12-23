@@ -56,6 +56,8 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
   of the Peshitta, and the 18 Greek cases checked.
 - **[`old-syriac-greek-slips.md`](old-syriac-greek-slips.md)**: the 56 verses where the Old Syriac seems to misread
   Greek, checked. Four strong cases survive, three of them in Luke.
+- **[`peshitta-greek-slips.md`](peshitta-greek-slips.md)**: the 120 verses where the Peshitta seems to misread
+  Greek, checked beside 21 from the five later books. Nine strong cases survive, most clearly in Hebrews.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.

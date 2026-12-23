@@ -28,6 +28,7 @@ The two questions are kept apart: **A**, the language the book was written in;
 > The [Old Syriac gospels](evidence/old-syriac-test.md) read the same way give no more cases than the
 > Peshitta, but add Luke 6:22 and perhaps 14:18.
 > Checked the other way, its Luke has [clear misreadings of Greek](evidence/old-syriac-greek-slips.md).
+> So does the [Peshitta](evidence/peshitta-greek-slips.md), most clearly in Hebrews.
 > No book-level verdict below has been changed.
 
 ## Second witness pass

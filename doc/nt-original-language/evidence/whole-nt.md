@@ -101,10 +101,10 @@ John, Romans, Hebrews and the letters to Corinth have none at all.
 ## The other direction
 
 Both readers flag 120 verses where the Syriac seems to take a Greek word wrongly, against
-none in Theodotion's 198. These are **unchecked**. Greek variants and ordinary Syriac usage will remove many: in the [Old Syriac gospels](old-syriac-greek-slips.md), 41 of 56 fell or stayed undecided.
+none in Theodotion's 198. They have since been [checked](peshitta-greek-slips.md): 37 survive, 12 of them strong, and 83 fell or stayed undecided. In the [Old Syriac gospels](old-syriac-greek-slips.md) it was 41 of 56.
 They bear on question B only, and fit translation from Greek and later revision
 equally. Hebrews has the most for its length among the long books. The five later books
-have more than the 22 (4.1% to 1.6%, p = 0.0003). That may mean they are simply more
+have more than the 22 (4.1% to 1.6%, p = 0.0003; after checking, 1.4% to 0.5%, p = 0.02). That may mean they are simply more
 literal, or that the older Syriac owes less to Greek. This test cannot say which.
 
 ## How steady are the readers?

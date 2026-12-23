@@ -91,4 +91,5 @@ The direction fits a Peshitta corrected against Greek, as the [earlier check](ol
 - "No Semitic word does this" means none that I know or found, not that none exists.
 - Dictionary meanings are from Payne Smith's *Compendious Syriac Dictionary* (1903), partly read through poor OCR.
 - The early Greek copies are the handful for each verse in the CNTR transcriptions. Later copies were not searched.
-- The readers misjudged at least one Syriac word. So some of the 120 whole-NT cases will fall in the same way.
+- The readers misjudged at least one Syriac word. Many of the [120 whole-NT cases](peshitta-greek-slips.md) fell in the same way.
+- Found since: Syriac לבב is both "comfort" and "exhort". It is not "entreat", so the *parakalein* case stands.
