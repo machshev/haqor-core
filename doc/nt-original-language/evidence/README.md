@@ -17,8 +17,11 @@ weighed afresh. Verdicts and strength ratings are left out.
     so where several names stand in one verse it can be the wrong one.
   - `all-explained-words.md`: all 29 verses where the Greek uses a word for
     "translate" or "in Hebrew", with the Syriac.
+- **[`variants.md`](variants.md)**: Greek manuscript variants tested against
+  Syriac, and Syriac variants against Greek, with all 3,233 Greek ones in
+  `greek-variants.tsv`.
 
-All of it is built by `scripts/nt-evidence.pl`. **Running the script again
+All of it except the variants is built by `scripts/nt-evidence.pl`. **Running the script again
 overwrites these files**, so keep your own notes in a copy.
 
 ## How to read an item
