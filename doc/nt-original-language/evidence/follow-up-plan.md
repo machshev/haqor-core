@@ -155,3 +155,27 @@ results are known, and so are the readings of the [Old Syriac check](old-syriac-
 * **F cases** are counted against the Peshitta's in the same verses. More in the Old Syriac would mean
   that Greek already lay behind it. They are not checked here.
 * **Expected:** outcome 1, with a rate near the Peshitta's.
+
+## The 56 verses where the Old Syriac seems to misread Greek, fixed before checking
+
+23 December 2026. Both blind readers flagged them ([test](old-syriac-test.md)). I had read the list, with the
+readers' reasons, but had looked nothing up. They bear on question B, the Syriac's own route, and not on
+the language of composition.
+
+* **Checks, in order.** The first that applies decides.
+  1. *Page.* The key word must be on Burkitt's page as copied.
+  2. *Ordinary Syriac.* If the word carries the sense the passage needs in Syriac made from Hebrew
+     (the Old Testament Peshitta), or in the dictionary without leaning on the gospel verse, it scores zero.
+  3. *The Greek is not misread.* If the Syriac gives a fair sense of the Greek as printed, zero.
+  4. *A Greek variant.* If Greek copies have what the Syriac has, it is contact with a Greek reading, counted
+     separately. It is not a misreading.
+  5. *A Semitic source.* If a Hebrew or Aramaic word could give the Syriac as easily, or the Greek could be the one that
+     slipped, it is undecided.
+  6. What is left **survives**: strong where no Semitic word is known to join the two senses, otherwise arguable.
+* **Counting.** One habit or one repeated Greek word is one case, however many verses it fills. Say
+  whether each survivor is in the Sinaitic, the Curetonian or both, and whether the Peshitta has it.
+* **The Peshitta comparison** (37 verses against 13) is counted again on what survives, for both texts.
+* **Weights.** Independent strong survivors in a gospel: 3 or more, high weight that Greek lay
+  behind the Old Syriac there; 1 or 2, medium; none, zero. This cannot tell a translation made from Greek from
+  a revision against Greek, unless the slips run through the text and are not mended to the Peshitta.
+* **Expected:** most of the "village" cases fall, and a core survives.
