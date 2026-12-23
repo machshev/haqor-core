@@ -8,6 +8,10 @@ naturally run *one way*.
 `short-list.tsv` has the same 60 with the full Greek and Syriac verses, the item
 numbers they came from, and a "your view" column.
 
+The [witness audit](witness-audit.md) checks the readings behind these
+ratings. Keep these original ratings for comparison. In particular, use
+the audit for the Greek alternatives in cases 27, 33, 36, 39, 48 and 55.
+
 ## The two questions
 
 After [the Old Testament control](ot-control.md), "it looks like misread Greek" is

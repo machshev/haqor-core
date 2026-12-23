@@ -3,6 +3,13 @@
 The raw material behind [the summary](../README.md), set out so it can be
 weighed afresh. Verdicts and strength ratings are left out.
 
+## Witness review
+
+Read the [predictions](witness-predictions.md), the [60-case audit](witness-audit.md)
+and the [Syriac quotations and Matthew comparison](syriac-quotations.md)
+alongside the original observations. The [book reassessment](../README.md#reassessment-after-the-witness-checks)
+explains which inferences changed.
+
 ## What is here
 
 - **One file per book** (`40-matthew.md` to `66-revelation.md`): 857 items in
@@ -104,7 +111,7 @@ short list and its first Old Syriac check. Keep the 857 items as a discovery
 record. The 60 cases were selected from them, so the directional totals
 cannot measure the relative likelihood of the routes.
 
-Start with the [manuscript checks](../../nt-original-language.md#method).
+Continue the [method](../../nt-original-language.md#method) for further witnesses.
 Record what would distinguish G, S and R before consulting unread evidence.
 For any proposed change, give its trigger and mechanism in either direction.
 Name the witnesses that agree before inferring which reading came first.

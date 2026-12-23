@@ -17,6 +17,32 @@ The two questions are kept apart: **A**, the language the book was written in;
 > senses* of a Greek word: 17 in the New Testament, 1 in the Torah. That supports
 > Greek influence in Acts and the letters, whether by translation or by revision.
 
+## Reassessment after the witness checks
+
+The [60 cases](evidence/witness-audit.md) test particular readings.
+The [Syriac quotations and Matthew comparison](evidence/syriac-quotations.md)
+add evidence about which forms were in use. The clearest result concerns
+**Greek influence at particular passages**. This review leaves the language
+of each finished book at its previous provisional assessment. It withdraws
+any inference from these cases alone that the Syriac of a whole book
+must have begun as a translation from Greek.
+
+| Book and short-list case numbers | Revised judgement about transmission |
+|---|---|
+| Matthew, further sample | The initial route remains undecided. The measure in 5:15 and the repeated term for the sick person in 8:6,8 point in different directions. The sample does not sustain high confidence in a particular initial route. |
+| Mark 1–6 | Greek influence is already plausible at 2:28. The added explanations at 3:17 and 15:34 fit subsequent revision. Distinguish the two stages. |
+| Luke 7–16 | The double difficulty at 4:29 concerns the Sinaitic. Aphrahat shares the unusual Curetonian reading at 19:44 and the Peshitta hope phrase at 2:14. No single surviving version consistently preserves all the earlier forms. |
+| John 17–23 | The repeated Twin explanation fits expansion. The verb linking chapters 11 and 13 is less persuasive for an independent source because Sinaitic lacks the link. |
+| Acts 24–38 | Reduce weight on a fresh error at 6:7 and 23:23. The port in 20:13–14 and the wind in 27:14 still favour Greek influence. Neither dates that influence. |
+| Romans 39, 1 Corinthians 40, 2 Corinthians 41 | The conditional in Romans has a Greek parallel. The day and supper problem remains suggestive. Aretas alone has little force. The three letters cannot validate one another as controls. |
+| Ephesians 42–44, Philippians 45, Colossians 46 | Remove variation in renderings of possession as independent evidence. Philippians still has a possible Greek idiom behind its wording. Colossians may combine readings or explain the object from context. |
+| 2 Thessalonians 47, 1 Timothy 48–49, Titus 50 | The reversed relationship in 2 Thessalonians is unresolved. Building has Greek support and the children clarify a plural verb. New people remains unexplained by the compared readings. |
+| Hebrews 51–56 | Greek contact remains persuasive. The two Syriac readings at 2:9 and Greek spellings at 12:15 undermine any simple account of which witness made a mistake. The prophetic quotation cannot decide composition. |
+| James 57, 1 Peter 58–59, 1 John 60 | The wheel and milk images invite explanation. Joy in 1 Peter still lacks a match in the compared Greek witnesses. The personal object in 1 John needs interpretation under either common reading. |
+
+Other books received no new book-level assessment. The table below
+preserves the original judgements for comparison.
+
 ## First-round results
 
 1. The first round favoured Greek influence in every book of the original
@@ -98,7 +124,8 @@ brackets are partly from memory.
 
 The [OT control](evidence/ot-control.md#the-four-good-cases-in-the-new-testament)
 flags 1 Tim 1:4 separately. “Building” agrees with a reported Greek variant.
-That agreement alone cannot establish direction. The witness still needs checking.
+The [hand-specific report](evidence/witness-audit.md#supplementary-reports)
+supports that distinction. Agreement alone cannot establish direction.
 
 For comparison, the later Syriac of Revelation, which was not in the original
 Peshitta, turns the name Antipas into a verb,
@@ -153,18 +180,20 @@ used such forms in real speech.
 - **These are not independent judgements.** Nine agents of one AI model read
   the books under one brief. Their agreement adds little; a shared leaning
   would show up in every book. Weigh the evidence, not the row of verdicts.
-- Only the items in the tables above, and a few others, were checked a second
-  time. The rest stand on the agents' reading, with sources marked in each file.
-- The repo has no Greek apparatus. Many variant readings are from memory.
+- The new check covers 60 selected cases. It uses manuscript transcriptions
+  and an apparatus comparing editions, supplemented by individual reports.
+  The rest of the discovery record still includes unverified variants.
 - Several "through Greek" items assume that a particular Greek reading came
   first, which is sometimes disputed. A slip could also have entered when the
   Syriac was later revised, rather than when it was first made.
 - The Aramaic-priority case was tested partly second-hand. Black, Casey,
   Wellhausen and some of Torrey were not available in full.
-- Aphrahat and Ephrem were not compared directly. This is the largest gap.
+- The Syriac quotation search covers Aphrahat’s Demonstrations and
+  Ephrem’s Nativity hymns. It can miss paraphrases and other works.
 
-## Next steps
+## Further checks
 
-Follow the [revised method](../nt-original-language.md#method). The
-[first Old Syriac check](evidence/old-syriac-check.md) already covers
-23 gospel cases from the short list.
+Compare the first edition of P49 with the damaged edge at Ephesians 4:19.
+Check 1 Peter 1:13 in the full Catholic Epistles apparatus. Extend the
+search to Ephrem’s commentary, keeping its language and transmission
+distinct from direct Syriac citations. Follow the [same method](../nt-original-language.md#method).

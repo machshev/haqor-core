@@ -34,7 +34,7 @@ search. Each row gives the reading that matters and what it can establish.
   the numbered file. Greek spellings are normalised unless the letters
   matter. Unmarked readings use the transcription's base layer. Only report
   changes of hand where identified. Supplied words do not count as surviving
-  letters. This checks transcriptions rather than photographs.
+  letters. Except for the P49 check below, this uses transcriptions rather than photographs.
 * **Ed.** indicates a relevant difference in the [SBLGNT apparatus](https://github.com/jjmccollum/sblgnt-tei/tree/2a95589b2a9cb9b8bda5372650c7f55745ceecad/usfm)
   (Michael W. Holmes, encoded by Joey McCollum). Checked at every verse.
   It [compares editions](https://www.sbl-site.org/resources/digital-texts/).
@@ -63,13 +63,13 @@ search. Each row gives the reading that matters and what it can establish.
 | 5 | Mark 10:46 | 01 has both names, 032 only son of Timaeus | 100.22 | טימי בר טימי also in Sinaitic. A bilingual explanation or familiar patronymic suits either route. Greek variation includes shortening. |
 | 6 | Mark 15:34 | 01 cry and explanation, corrected spelling of “forsook”, 05 gloss has “reproached” | 115.11 | Repeats למנא שבקתני. Sinaitic gives the cry once. Expansion towards Greek fits without dating the initial translation. |
 | 7 | Luke 1:3 | 03 παρηκολουθηκότι … πᾶσιν | 117.24 | “Near to them all” with לכלהון against Sinaitic feminine. The Greek form allows people or things. Different interpretations fit a common Greek prompt. |
-| 8 | Luke 2:14 | 01 03 εὐδοκίας, Ed. also εὐδοκία | 122.26 | סברא טבא, good hope. Neither Greek ending supplies “hope”. Sinaitic favour and the older reported hope tradition call for separate quotation checks. |
+| 8 | Luke 2:14 | 01 03 εὐδοκίας, Ed. also εὐδοκία | 122.26 | סברא טבא, good hope. Neither Greek ending supplies “hope”. Sinaitic has favour. [Aphrahat and Ephrem](syriac-quotations.md) attest hope. |
 | 9 | Luke 4:29 | 03 ὀφρύος and κατακρημνίσαι | 129.10 | Brow and throwing down in K. The Pros and hanging combination belongs to Sinaitic. Its two difficulties support Greek influence there only. |
 | 10 | Luke 6:22 | 03 cast out your name as evil | 134.24 | שמכון, your name. Sinaitic preserves the alternative construction. Both a Semitic idiom and closer later rendering are plausible. |
 | 11 | Luke 11:48 | 03 05 build without object, 02 adds tombs. Ed. both. Matt 23:31 has sons in 03 | 160.4 | בנין with graves removes the ambiguity found in Sinaitic. Curetonian sons fits either a Syriac reinterpretation or the Matthew parallel. |
 | 12 | Luke 12:58 | 03 P75 ἐργασίαν | 164.22 | תאגורתא, trade. Alongside work and profit in the older witnesses this favours repeated interpretation of Greek. Their order is unclear. |
 | 13 | Luke 14:18 | 03 ἀπὸ μιᾶς | 168.21 | מן חד follows the components while both older witnesses say at once. Convergence fits revision. A translator could independently supply the temporal sense. |
-| 14 | Luke 19:44 | 03 ἐπισκοπῆς | 181.25 | סוערנכי, visitation. Curetonian greatness needs a separate explanation. No competing Greek noun in the edition comparison. |
+| 14 | Luke 19:44 | 03 ἐπισκοπῆς | 181.25 | סוערנכי, visitation. [Aphrahat](syriac-quotations.md) also has the Curetonian greatness reading. No competing Greek noun in the edition comparison. |
 | 15 | Luke 20:46 | 03 robes here and Mark 12:38 | 184.22 | אסטלא at both (106.4). Porches in older Syriac could arise through similar loans within Syriac as well as Greek. |
 | 16 | Luke 24:32 | 03 P75 burning, 05 covered | 197.5 | יקיר, heavy, also in both older versions. Covered differs from heavy. A Syriac copying explanation still competes with Greek variation. |
 | 17 | John 2:1 | 03 P66 Cana | 201.19 | קטנא here and 21:2 (255.6). Sinaitic survives there. Stable local spelling is compatible with independent knowledge under G. |
@@ -87,7 +87,7 @@ search. Each row gives the reading that matters and what it can establish.
 | 24 | Acts 1:19 | 01 Αχελδαμαχ, 03 Ακελδαμαχ, both explain field of blood | 259.7 | חקל דמא followed by קורית דם. The local language notice plus gloss favours a Greek stage, though readers of another dialect could need clarification. |
 | 25 | Acts 2:9 | 01 skips Elamites, 03 Αιλαμειται, 04 Εμαλειται | 260.10 | אלניא. Neither omission nor transposition yields Alans directly. An unfamiliar people name could change in either language. |
 | 26 | Acts 3:16 | 03 explicitly repeats name as subject | 264.16 | “He strengthened and healed.” Avoiding the repeated abstract subject and supplying the outcome is a motivated repair. The Semitic reconstruction remains possible. |
-| 27 | Acts 6:7 | 01 Jews, 02 03 P45 priests | 272.15 | יהודיא. An extant Greek reading matches K. No need to posit a translator confusing priests and Jews. Latin priests. |
+| 27 | Acts 6:7 | 01 first hand and 22 minuscules Jews [f], 02 03 P45 priests | 272.15 | יהודיא. An extant Greek reading matches K. No need to posit a translator confusing priests and Jews. Latin priests. |
 | 28 | Acts 8:40 | 03 Azotus | 280.23 | אזוטוס. The Greek form is clear but could be conventional geography. It cannot settle the route of Acts. |
 | 29 | Acts 9:34 | 03 Αἰνέαν in 9:33, Αἰνέα in address | 283.20 | אניס → אניא (283.19–20). K distinguishes address, without copying the Greek accusative. Borrowed usage remains possible. |
 | 30 | Acts 15:22 | 01 Σιλαν, 03 Σειλαν | 300.8 | שילא. The initial consonant cannot be uniquely recovered from Greek. Independent knowledge of a name is enough. |
@@ -125,7 +125,7 @@ search. Each row gives the reading that matters and what it can establish.
 | 57 | Jas 3:6 | 03 τροχὸν τῆς γενέσεως | 341.28 | Course of generations plus wheel comparison (continues on 342). A gloss can unpack the image. No basis for dating the longer expression first. |
 | 58 | 1 Pet 1:13 | 01 02 04 χάριν, P72 χαρειν | 346.13 | חדותא, joy. Latin gratiam. P72 does not spell χαράν. Joy remains unexplained by a matching reading in this sample. Free rendering and a lost variant are both possible. |
 | 59 | 1 Pet 2:2 | 03 λογικόν with εἰς σωτηρίαν, Ed. also omits the latter | 347.13 | Word and spiritual milk, with לחיא, unto life. The nearby word in 1:23–25 motivates expansion. Keep the ending separate from the double rendering. |
-| 60 | 1 John 2:20 | 01 03 πάντες, 02 04 πάντα. Ed. both | 355.17 | כל אנש, every person, as object. “You all know” makes all the subject. “You know all things” has a different object. Latin omnia. Neither is an exact grammatical match. |
+| 60 | 1 John 2:20 | 01 03 πάντες, 02 04 πάντα. Ed. both | 355.17 | כל אנש, every person, as object. “You all know” makes all the subject. “You know all things” has a different object. Latin omnia. Neither usual interpretation matches exactly. Taking πάντα as masculine singular would require an implied person. |
 
 ## Supplementary reports
 
@@ -138,7 +138,9 @@ They do not constitute new inspections of those manuscripts.
 * [b] [Expositor’s Greek Testament on Ephesians 4:19](https://www.truthaccordingtoscripture.com/commentaries/egt/ephesians-4.php)
   reports forms with the sense of despair. The [summary citing Thielman](https://www.wenstrom.org/downloads/written/exposition/eph2023/Exegesis_and_Exposition_of_Ephesians_4.19.pdf#page=3)
   includes P49, whereas CNTR shows gamma before reconstructed letters.
-  Check the image before assigning this papyrus.
+  In the [Yale recto photograph](https://commons.wikimedia.org/wiki/File:New_Haven,_Yale_University_Library,_Beinecke_Library_Ms_P._CtYBR_inv._415_(Papyrus_49)_recto_Eph_4,_16-29.jpg)
+  the letters after ΟΙΤΙΝΕΣ ΑΠΗΛ meet the break in the upper fragment.
+  I cannot distinguish gamma from pi securely there. Leave P49 open.
 * [c] [ICC on Colossians 2:15](https://biblehub.com/commentaries/icc/colossians/2.htm)
   reports flesh and powers in G and a Latin parallel in Hilary. This
   differs from the fuller Syriac construction. Hilary is a quotation witness.
@@ -148,6 +150,9 @@ They do not constitute new inspections of those manuscripts.
 * [e] [Encyclopedia of New Testament Textual Criticism, Hebrews 2:9](https://www.holybibleinstitute.com/files/Encyclopedia_Textual_Criticism.pdf#page=377)
   lists 0243 and the text of 1739 for χωρίς. SBL’s choice is editorial,
   not an additional witness.
+* [f] [Gäbel, The Import of the Versions, pp. 6–7 and n. 26](https://www.jbtc.org/v21/TC-2016-Gabel.pdf#page=6)
+  reports the ECM collations for Acts 6:7. These include 180, 330 and 424.
+  The witnesses may share ancestry. Their number is not a vote for priority.
 
 The CNTR-derived comparisons are adapted under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
