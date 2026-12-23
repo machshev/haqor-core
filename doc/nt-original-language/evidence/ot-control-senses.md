@@ -7,9 +7,9 @@ one tests the other main argument: that the Syriac New Testament sometimes has a
 
 ## Result
 
-**This argument survives its control, where the look-alikes did not.**
+**Readers flagged proportionally more verses in the NT than in the Torah.**
 
-| Set | Role | Verses | Hits read | Possible or good (both readers) | Good (both) |
+| Set | Role | Verses | Word matches read | Verses possible or good (both readers) | Verses good (both) |
 |---|---|---|---|---|---|
 | Torah | made from Hebrew | 5,721 | 255 | 1 | 0 |
 | Joshua-Kings, prophets (part) | made from Hebrew | sample | 245 | 2 | 0 |
@@ -21,14 +21,42 @@ one tests the other main argument: that the Syriac New Testament sometimes has a
 | - 1 Corinthians | taken as Greek | 436 | 35 | 1 | 1 |
 | - Other letters | | 2,204 | 349 | 8 | 2 |
 
-- **New Testament against Torah, per verse:** 17 to 1. Chance would give that less
-  than once in a thousand. For good cases, 6 to 0, about one time in thirty.
-- **Per hit read**, against all the books from Hebrew: 17 of 762 to 3 of 500 (chance
-  about one in sixty), and good cases 6 to 0 (about one in twenty).
-- **The books from Greek behave as they should**: 8 of 209, more than those from
-  Hebrew. In this test the New Testament looks like them.
-- **Most of it is in Acts and the letters.** The gospels have two, and one of those
-  is not in the older Syriac (below).
+## Recount after the witness audit
+
+The two readers flagged **17 distinct verses** in the 22-book NT.
+Acts 17:22 generated two positive rows, one for fear and one for demons,
+from a single compound. The original per-hit comparison divided a verse
+count by a word-match count. Here are the two units kept separate, from
+[the unblinded table](ot-control-senses.tsv). For each verse count it
+once if both readers scored the same row at least 1, or both 2 for good.
+
+| Unit | Original Peshitta NT | Comparison | Two-sided Fisher p |
+|---|---:|---:|---:|
+| All verses, possible or good | 17 / 7,420 | Torah 1 / 5,721 | 0.00059 |
+| All verses, good | 6 / 7,420 | Torah 0 / 5,721 | 0.039 |
+| Screened word matches, possible or good | 18 / 762 | Hebrew-source sets 3 / 500 | 0.022 |
+| Screened word matches, good | 7 / 762 | Hebrew-source sets 0 / 500 | 0.047 |
+| Distinct screened verses, possible or good | 17 / 655 | Hebrew-source sets 3 / 474 | 0.020 |
+| Distinct screened verses, good | 6 / 655 | Hebrew-source sets 0 / 474 | 0.043 |
+
+The tests describe the original screen. Repeated words, related verses,
+differences in genre and the NT dictionary limit the independence and
+comparability assumed by these tests. The screened Hebrew-source comparison
+includes selected rows from Joshua–Kings and the prophets as well as Torah.
+
+| Original positive verses | Also in the [60-case audit](witness-audit.md) | Outside that audit |
+|---|---|---|
+| Gospels | None | Matt 19:10, Luke 1:1 |
+| Acts | 17:22 (31), 23:23 (36) | 1:4, 11:12, 15:20, 17:18 |
+| Letters | 1 Cor 11:20 (40), Eph 1:10 (42) | 2 Cor 2:14, 7:2, 10:10, Gal 4:18, Eph 6:13, Heb 6:11, 7:28 |
+
+Of these four overlaps, Acts 23:23 has a Greek variant that supplies
+“throwers” directly. Setting it aside leaves **16 candidates** for a
+possible new misinterpretation, including all six originally rated good.
+This is a sensitivity check. The remaining 16 include 13 outside the audit.
+Even the three other overlaps allow alternative explanations, including
+ordinary Syriac idiom in Eph 1:10. Cases 43, 44, 48 and 60 contributed
+nothing to the 17. The withdrawal below concerns a separate test.
 
 ## The good cases
 
@@ -86,9 +114,9 @@ Wisdom and the others, taken as made from Greek, reach only 49%. So this measure
 
 ## What this means for the three explanations
 
-- **Syriac from Greek:** supported in Acts and the letters.
-- **Syriac from Aramaic, independent of Greek:** harder to hold there. The Torah
-  shows how little of this independence would give.
+- **Syriac from Greek:** compatible with the concentration in Acts and the letters.
+- **Syriac from Aramaic, independent of Greek:** the Torah gives fewer candidates,
+  but it cannot establish the expected rate for independent Aramaic letters.
 - **Syriac from Aramaic, then revised to Greek:** still open. A reviser can take a
   Greek word wrongly too, as Luke 1:1 may show. For the gospels it fits well.
 

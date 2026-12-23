@@ -10,16 +10,16 @@ English, his footnotes and his notes in volume 2. A = Aphrahat as Burkitt quotes
 
 ## In short
 
-1. **The Peshitta gospels show revision towards the Greek.** The clearest sign is a
-   group of notes that explain a Syriac word in Syriac. The Peshitta has them and the
-   Sinaitic mostly does not.
+1. **The Peshitta more often retains explanations found in Greek.** This fits
+   revision towards Greek. Separate translators could also differ in
+   how often they omitted an explanation familiar to their readers.
 2. **But Greek is already in the oldest Syriac we have.** Luke 4:29 is the plainest
    case, with two marks in one verse.
 3. **So "Aramaic first, then revised towards Greek" gains one step and faces one
-   problem.** The revision is visible. A Syriac gospel text *free* of Greek is not:
+   problem.** The difference is visible. A Syriac gospel text *free* of Greek is not:
    if there was one, it lies behind both copies.
-4. **Some Semitic-looking readings are older than the Peshitta**, and three were
-   *lost* in it: Luke 6:22, Luke 14:18, and the "sons" reading of Luke 11:48.
+4. **Some Semitic-looking readings occur in Old Syriac** but differ from
+   the Peshitta at Luke 6:22, Luke 14:18, and the "sons" reading of Luke 11:48.
 
 ## The readings
 
@@ -64,7 +64,7 @@ I know of no Semitic wording that gives both. The Peshitta has both right.
 
 ## The translation notes
 
-Three of the cases turned out to be one pattern, so I checked **every** place where a
+Three of the cases suggested a pattern. The following table compares places where a
 gospel stops to translate a name or word.
 
 | Passage | Greek note | Peshitta | Sinaitic |
@@ -89,16 +89,33 @@ gospel stops to translate a name or word.
 | John 20:24 | Thomas, "twin" | has it | no |
 | John 21:2 | Thomas, "twin" | has it | no |
 
-Where the Sinaitic can be read, it has 3 of 17. The Peshitta has 9 of the same 17.
+The Sinaitic is legible at 17 of the 19 places. It has a note at 3 of
+those 17, the Peshitta at 9. Counting both directions gives the following.
 
-- **For a Semitic source:** a text written in Aramaic would have no such notes, and
-  the older copy has almost none.
-- **The reply:** a sensible translator from Greek would drop them too, since they
-  tell a Syriac reader nothing. Two of the three kept are ones that help: a Hebrew name
+| Note present | Places | Examples |
+|---|---:|---|
+| Both | 2 | Matt 1:23 and Mark 15:22 |
+| Peshitta alone | 7 | Matt 27:33, Mark 3:17 and 15:34, John 11:16, 20:16, 20:24 and 21:2 |
+| Sinaitic alone | 1 | John 1:42 explicitly names the Greek equivalent |
+| Neither | 7 | Includes Matt 27:46, Mark 7:11 and 7:34 |
+
+Count the three Thomas explanations as one editorial choice and the
+seven Peshitta-only places reduce to five groups. Even those groups may
+be related. Mark 5:41 and John 19:17 cannot tell us which version added
+or dropped a note because the Sinaitic is lost there.
+
+- **For a Semitic source:** an author addressing speakers of the same dialect
+  might leave familiar expressions unexplained. Names and regional forms
+  could still need explanation.
+- **The reply:** a translator from Greek could drop redundant notes too. Two of the three kept are ones that help: a Hebrew name
   and a local place name. The third says "in Greek". So this pattern does not
   decide between the two.
 - **What it does show** is that the seven extra notes in the Peshitta follow the Greek.
-  They fit revision well. An original that later lost them is also possible.
+  They fit revision, but a translator using Greek independently could
+  retain the notes while another omitted them. To favour revision over
+  separate translations, look for a distinctive shared Syriac rendering
+  on either side of a changed gloss. John 1:42 also cautions against
+  assuming that every change goes in the same direction.
 
 ## Limits
 

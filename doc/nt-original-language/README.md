@@ -14,11 +14,14 @@ The two questions are kept apart: **A**, the language the book was written in;
 > [control on the Old Testament](evidence/ot-control.md) found apparent "misread
 > Greek" about as often in the Syriac Torah, which was made from Hebrew.
 > A [second control](evidence/ot-control-senses.md) found the opposite for *wrong
-> senses* of a Greek word: 17 in the New Testament, 1 in the Torah. That supports
-> Greek influence in Acts and the letters, whether by translation or by revision.
+> senses* of a Greek word. Readers flagged 17 verses in the original
+> Peshitta NT and one in the Torah. These are candidates for review.
+> See the [recount and overlap](evidence/ot-control-senses.md#recount-after-the-witness-audit)
+> before treating them as translation errors.
 
 ## Reassessment after the witness checks
 
+The [independent review](evidence/independent-review.md) records the checks behind these qualifications.
 The [60 cases](evidence/witness-audit.md) test particular readings.
 The [Syriac quotations and Matthew comparison](evidence/syriac-quotations.md)
 add evidence about which forms were in use. The clearest result concerns
@@ -29,11 +32,11 @@ must have begun as a translation from Greek.
 
 | Book and short-list case numbers | Revised judgement about transmission |
 |---|---|
-| Matthew, further sample | The initial route remains undecided. The measure in 5:15 and the repeated term for the sick person in 8:6,8 point in different directions. The sample does not sustain high confidence in a particular initial route. |
-| Mark 1–6 | Greek influence is already plausible at 2:28. The added explanations at 3:17 and 15:34 fit subsequent revision. Distinguish the two stages. |
+| Matthew, further sample | The initial route remains undecided. The native measure in 5:15 is neutral. The repetition in 8:6 and 8:8 weakly favours convergence, without distinguishing translation from revision. |
+| Mark 1–6 | Greek influence is already plausible at 2:28. The explanations at 3:17 and 15:34 fit revision. Independent handling of glosses by translators is also possible. |
 | Luke 7–16 | The double difficulty at 4:29 concerns the Sinaitic. Aphrahat shares the unusual Curetonian reading at 19:44 and the Peshitta hope phrase at 2:14. No single surviving version consistently preserves all the earlier forms. |
 | John 17–23 | The repeated Twin explanation fits expansion. The verb linking chapters 11 and 13 is less persuasive for an independent source because Sinaitic lacks the link. |
-| Acts 24–38 | Reduce weight on a fresh error at 6:7 and 23:23. The port in 20:13–14 and the wind in 27:14 still favour Greek influence. Neither dates that influence. |
+| Acts 24–38 | The readings at 6:7, 20:13–14 and 23:23 all have Greek parallels. The unusual port and the specific military term are especially informative about contact. The wind in 27:14 separately suggests Greek influence. None dates it. |
 | Romans 39, 1 Corinthians 40, 2 Corinthians 41 | The conditional in Romans has a Greek parallel. The day and supper problem remains suggestive. Aretas alone has little force. The three letters cannot validate one another as controls. |
 | Ephesians 42–44, Philippians 45, Colossians 46 | Remove variation in renderings of possession as independent evidence. Philippians still has a possible Greek idiom behind its wording. Colossians may combine readings or explain the object from context. |
 | 2 Thessalonians 47, 1 Timothy 48–49, Titus 50 | The reversed relationship in 2 Thessalonians is unresolved. Building has Greek support and the children clarify a plural verb. New people remains unexplained by the compared readings. |
@@ -90,14 +93,21 @@ a translator reaches for wording already known. The runs are also mostly
 sayings. Against them stand the early reports that Matthew wrote in Hebrew. So
 this summary has it as undecided.
 
-## Strongest evidence for Semitic originals or sources
+The weight matters. If the unusual shared interruptions at Matthew 9:6
+and 24:15 receive medium weight, as in the [Matthew discussion](40-matthew.md),
+the case for a shared written source strengthens. An author using Greek
+Mark and a translator consulting it can both preserve those interruptions.
+I retain the original low weight for composition. This is a retrospective
+sensitivity check, not a new scoring rule.
+
+## Candidates for Semitic originals or sources
 
 | Passage | Evidence | Reaches to |
 |---|---|---|
 | Matthew | Papias, Irenaeus, Origen and Jerome say he wrote in Hebrew. They may not be independent, and may mean a different work from ours | a book |
-| Matt 28:1 | "Dawning" used of the evening; Aramaic נגה can mean both | narrative |
+| Matt 28:1 | Aramaic נגה could explain “dawning” at evening. Luke 23:54 already uses the Greek verb of the approaching sabbath. Actual dawn is also possible in Matthew | narrative |
 | Matt 5:13, Mark 9:50 | Salt "becomes foolish" or "unsalted"; the root תפל covers both | a saying |
-| Matt 6:12, Luke 11:4 | "Debts" and "sins"; *ḥoba* covers both | a saying |
+| Matt 6:12, Luke 11:4 | *Ḥoba* covers debts and sins. Luke retains “indebted” in the same verse, so “sins” could clarify the metaphor in Greek | a saying |
 | Mark 2:27-28 | "Man" and "son of man", if both were *bar nasha*, make the "so" follow | a saying |
 | Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander | a saying |
 | Acts 3:16 | Awkward "his name made strong"; the same letters can be "he made him" | a source |

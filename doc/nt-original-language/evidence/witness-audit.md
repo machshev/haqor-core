@@ -10,8 +10,8 @@ search. Each row gives the reading that matters and what it can establish.
 
 * **A Greek alternative can remove a proposed translation error.** Compare
   Acts 6:7, 23:23 and Romans 5:6. A Greek copy already gives the relevant
-  sense. Acts 18:7 is only a partial match. In 1 John 2:20 neither of the
-  two common readings has the same grammatical construction as the Syriac.
+  sense. Acts 18:7 is only a partial match. In 1 John 2:20 neither usual
+  interpretation fully accounts for the personal object in the Syriac.
 * **Different Syriac witnesses must stay separate.** At Hebrews 2:9 the
   local Khabouris transcription differs from the printed text in the case
   file. At Luke 4:29 the striking pair of difficulties belongs to the
@@ -96,7 +96,7 @@ search. Each row gives the reading that matters and what it can establish.
 | 33 | Acts 18:7 | 01 Titus Justus, 03 Titius Justus, 02 Justus. Ed. with or without Titius | 308.14 | טטוס alone. Latin Titi Justi. K retains a name present in 01 without its second element. No checked form is an exact match. |
 | 34 | Acts 19:38 | 03 05 ἀγοραῖοι with craftsmen earlier | 313.16 | אומנא. The legal context makes craftsmen awkward. Repetition from earlier in this sentence competes with misinterpreting the Greek. |
 | 35 | Acts 20:14 | 01 03 Assos twice, other witnesses Thasos [a] | 314.26 | תסוס twice (314.23,26). This is a shared geographical difficulty. The witnesses differ between verses, and a repeated name could be harmonised. |
-| 36 | Acts 23:23 | 01 03 δεξιολάβους, 02 δεξιοβόλους | 324.12 | Throwers with the right hand fits 02 directly. A guess from the less transparent form is unnecessary. |
+| 36 | Acts 23:23 | 01 03 δεξιολάβους, 02 δεξιοβόλους | 324.12 | Throwers with the right hand fits 02 directly. A translator could also interpret the obscure form in 01 and 03 from its parts. The agreement does not identify the exemplar. |
 | 37 | Acts 27:7 | 03 Cnidus and Salmone without classifications, Attalia at 14:25 | 332.21 | Adds island and city. Italy-like spelling at 298.12. Geographical explanation or confusion could enter during copying. |
 | 38 | Acts 27:14 | 01 02 03 Εὐρακύλων, Ed. also Εὐροκλύδων | 333.10 | The naming formula precedes both Typhonikos and Euroclydon. Moving the Greek adjective into the name favours Greek influence independently of the wind variant. |
 
@@ -116,7 +116,7 @@ search. Each row gives the reading that matters and what it can establish.
 | 48 | 1 Tim 1:4 | 01 02 οἰκονομίαν, D first hand building [d] | 472.8 | בנינא. Latin ædificationem. The reported Greek reading accounts for K without a fresh mistake. Ed. varies elsewhere in this verse. |
 | 49 | 1 Tim 2:15 | 01 childbearing followed by plural remain | 474.5 | Her children gives an explicit antecedent. The change of number supplies a motive for clarification. The Syriac form cannot establish priority by itself. |
 | 50 | Titus 2:14 | 01 02 04 περιούσιον | 486.13 | New people. Latin acceptabilem. Neither supplies new. Guessing a rare word or deliberately stressing renewal both remain possible. |
-| 51 | Heb 2:9 | P46 01 03 χάριτι, Ed. adopts χωρίς [e] | 490.10 | סטר מן אלהא, apart from God. SEDRA בטיבותה, by his grace. Latin gratia Dei. Genuine variation within Syriac tracks two Greek readings, with no secure order of translation or revision. |
+| 51 | Heb 2:9 | P46 01 03 χάριτι, Ed. adopts χωρίς [e] | 490.10 | סטר מן אלהא, apart from God. SEDRA has בטיבותה אלהא, “in his grace, God”, without a linking ד before אלהא. God is read as the subject in Haqor. Greek χάριτι θεοῦ and Latin gratia Dei have “of God”. The alternatives align in vocabulary but differ in syntax. Their order remains open. |
 | 52 | Heb 5:8 | 03 5:7 ends with ἀπὸ τῆς εὐλαβείας, 5:8 learned from sufferings | 493.19 | K ends the hearing clause at 493.16–18 and combines fear and sufferings at 493.19. A different attachment explains the change without a different set of Greek words. |
 | 53 | Heb 8:11 | 01 πολίτην, P46 03 πολειτην | 498.4 | בר מדינתה, fellow citizen. A close lexical match. The single quotation earns no composition weight. |
 | 54 | Heb 11:1 | 01 P46 ὑπόστασις | 502.21 | Assurance and an explanatory comparison with fulfilment. The following contrast with unseen things motivates expansion. Two glosses need not imply two sources. |
@@ -125,7 +125,7 @@ search. Each row gives the reading that matters and what it can establish.
 | 57 | Jas 3:6 | 03 τροχὸν τῆς γενέσεως | 341.28 | Course of generations plus wheel comparison (continues on 342). A gloss can unpack the image. No basis for dating the longer expression first. |
 | 58 | 1 Pet 1:13 | 01 02 04 χάριν, P72 χαρειν | 346.13 | חדותא, joy. Latin gratiam. P72 does not spell χαράν. Joy remains unexplained by a matching reading in this sample. Free rendering and a lost variant are both possible. |
 | 59 | 1 Pet 2:2 | 03 λογικόν with εἰς σωτηρίαν, Ed. also omits the latter | 347.13 | Word and spiritual milk, with לחיא, unto life. The nearby word in 1:23–25 motivates expansion. Keep the ending separate from the double rendering. |
-| 60 | 1 John 2:20 | 01 03 πάντες, 02 04 πάντα. Ed. both | 355.17 | כל אנש, every person, as object. “You all know” makes all the subject. “You know all things” has a different object. Latin omnia. Neither usual interpretation matches exactly. Taking πάντα as masculine singular would require an implied person. |
+| 60 | 1 John 2:20 | 01 03 πάντες, 02 04 πάντα. Ed. both | 355.17 | אנתונ is the subject and ל marks לכל אנש, every person, as the likely object. “You all know” makes all the subject. “You know all things” has a different object. Latin omnia. Neither usual interpretation matches exactly. Taking πάντα as masculine singular would require an implied person. |
 
 ## Supplementary reports
 
