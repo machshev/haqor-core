@@ -268,9 +268,9 @@ reference. What matters is how the Peshitta New Testament uses the verb elsewher
 - **So the Peshitta has the same oddity as the Greek**, and does not keep a clear "allot him". That fits a Syriac made from the Greek, and equally an ambiguous Aramaic
   that the Greek took literally. [mine]
 
-### "Those who put on a false face"
+### "Those who put on a face"
 
-The Peshitta's word for "hypocrites" in Matt 24:51 is the idiom נסבי באפא, literally "those who take by the face". "False" is supplied by Haqor's English. [read]
+The Peshitta's word for "hypocrites" in Matt 24:51 is the idiom נסבי באפא, literally "those who take by the face". Haqor's English had "put on a false face", changed 2026-12-24 to "put on a face", since "false" has no Syriac word behind it. [read]
 
 - **In the Syriac Old Testament it means to show partiality**: Lev 19:15, Deut 10:17, Job 34:19. Acts 10:34 has that sense too.
 - **In the Gospels it means pretence**, as the contexts show: Matt 6:16, 23:27–28. The Old Syriac has the same idiom.

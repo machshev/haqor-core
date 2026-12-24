@@ -11998,7 +11998,7 @@ Source checks for James 5:
   men d-rish is over … again (1:3, 1:23, as in John 3:3); men qdim is
   in … former times (2:10, 3:5, 3:20); d-men batharken is that follows
   afterwards (1:11); mesab b-appe is favor shown … to persons (1:17,
-  1:22) and, in the vice list of 2:1, putting on … a false face (as in
+  1:22) and, in the vice list of 2:1, putting on … a face (as in
   Matthew 23:28); al appay is on … account of (3:14, 4:14); mappaq
   b-ruha is a plea … in defense (3:15); l-alam almin is forever … and
   ever (4:11, 5:11); and the greeting sha'la shlamkhon is asks after …

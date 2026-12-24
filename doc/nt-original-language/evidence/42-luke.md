@@ -488,7 +488,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 23:23**
   - Greek: Οὐαὶ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί, ὅτι ἀποδεκατοῦτε τὸ ἡδύοσμον καὶ τὸ ἄνηθον καὶ τὸ κύμινον καὶ ἀφήκατε τὰ βαρύτερα τοῦ νόμου, τὴν κρίσιν καὶ τὸν ἔλεον καὶ τὴν πίστιν· ταῦτα ἔδει ποιῆσαι κἀκεῖνα μὴ ἀφιέναι.
   - Syriac: וי לכון ספרא ופרישא נסבי באפא דמעסרין אנתון ננעא ושבתא וכמונא ושבקתון יקירתה דנמוסא דינא וחננא והימנותא הלין דין ולא הוא דתעבדון והלין לא תשבקון
-  - English of the Syriac: Woe to you, scribes and Pharisees, you who put on a false face! For you tithe mint and dill and cumin, and have neglected the weightier matters of the law—judgment and mercy and faith. It was proper, however, that you should do these and not neglect the others.
+  - English of the Syriac: Woe to you, scribes and Pharisees, you who put on a face! For you tithe mint and dill and cumin, and have neglected the weightier matters of the law—judgment and mercy and faith. It was proper, however, that you should do these and not neglect the others.
 
 **Observation or claim:** Argument: "Rue" against "dill": *shabbara* misread for *shibta*.; Why it does not count: Weak. Jastrow's *shibra* is mullein, not rue. The Peshitta and C in Luke have פגנא, which looks like Greek *pēganon*.
 
@@ -537,7 +537,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 23:13**
   - Greek: Οὐαὶ δὲ ὑμῖν, γραμματεῖς καὶ Φαρισαῖοι ὑποκριταί, ὅτι κλείετε τὴν βασιλείαν τῶν οὐρανῶν ἔμπροσθεν τῶν ἀνθρώπων· ὑμεῖς γὰρ οὐκ εἰσέρχεσθε οὐδὲ τοὺς εἰσερχομένους ἀφίετε εἰσελθεῖν.
   - Syriac: וי לכון ספרא ופרישא נסבי באפא דאכלין אנתון בתא דארמלתא בעלתא דמורכין אנתון צלותכון מטל הנא תקבלון דינא יתירא
-  - English of the Syriac: Woe to you, scribes and Pharisees, you who put on a false face! For you consume widows’ houses while you make a show of drawing out your prayers. Because of this you will receive a greater judgment.
+  - English of the Syriac: Woe to you, scribes and Pharisees, you who put on a face! For you consume widows’ houses while you make a show of drawing out your prayers. Because of this you will receive a greater judgment.
 
 **Observation or claim:** Argument: "Taken away the key"; S and C "hidden".; Why it does not count: One Greek copy is said to have "hidden" as well [memory], so a Greek cause is open.
 
@@ -609,7 +609,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 24:51**
   - Greek: καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
   - Syriac: ונפלגיוהי ונסים מנתה עם נסבי באפא תמן נהוא בכיא וחורק שנא
-  - English of the Syriac: and will divide him and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
+  - English of the Syriac: and will divide him and assign his portion with those who put on a face; there will be weeping and gnashing of teeth.
 
 **Observation or claim:** "He will *cut him in two* and set his portion with..." does not fit a man who then has a portion. Aramaic *palleg* is "divide" and perhaps "assign". S has "divide his portion".
 

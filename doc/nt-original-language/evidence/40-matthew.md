@@ -367,7 +367,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 6:16**
   - Greek: Ὅταν δὲ νηστεύητε, μὴ γίνεσθε ὥσπερ οἱ ὑποκριταὶ σκυθρωποί· ἀφανίζουσιν γὰρ τὰ πρόσωπα αὐτῶν ὅπως φανῶσιν τοῖς ἀνθρώποις νηστεύοντες. ἀμὴν λέγω ὑμῖν ὅτι· ἀπέχουσιν τὸν μισθὸν αὐτῶν.
   - Syriac: אמתי דין דצימין אנתון לא תהוון כמירא איך נסבי באפא מחבלין גיר פרצופיהון איך דנתחזון לבנינשא דצימין ואמין אמר אנא לכון דקבלו אגרהון
-  - English of the Syriac: But when you fast, do not be gloomy like those who put on a false face. For they disfigure their faces so that people may see that they are fasting. Truly I say to you, they have received their reward.
+  - English of the Syriac: But when you fast, do not be gloomy like those who put on a face. For they disfigure their faces so that people may see that they are fasting. Truly I say to you, they have received their reward.
 
 **Observation or claim:** Claim: Greek plays: *kakous kakōs*; *aphanizousin... phanōsin*.; Why it does not count: Decorative. Good Greek style is not evidence. The Peshitta copies the first (ביש ביש).
 
@@ -619,7 +619,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 16:3**
   - Greek: καὶ πρωΐ· σήμερον χειμών, πυρράζει γὰρ στυγνάζων ὁ οὐρανός. ὑποκριταί τὸ μὲν πρόσωπον τοῦ οὐρανοῦ γινώσκετε διακρίνειν, τὰ δὲ σημεῖα τῶν καιρῶν οὐ δύνασθε;
   - Syriac: ובצפרא אמרין אנתון יומנא סתוא הו סמקת גיר שמיא כמיראית נסבי באפא פרצופא דשמיא ידעין אנתון דתבקון אתותא דזבנא הנא לא ידעין אנתון דתפרשון
-  - English of the Syriac: And in the morning you say, Today it will be stormy, for the heavens are a gloomy red. You who put on a false face! You know how to examine the appearance of the heavens; you do not know how to discern the signs of this time.
+  - English of the Syriac: And in the morning you say, Today it will be stormy, for the heavens are a gloomy red. You who put on a face! You know how to examine the appearance of the heavens; you do not know how to discern the signs of this time.
 
 **Observation or claim:** Old Syriac: no weather signs (S, C); Peshitta: has them; Greek: many old copies lack them [memory]
 
@@ -822,7 +822,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 24:51**
   - Greek: καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
   - Syriac: ונפלגיוהי ונסים מנתה עם נסבי באפא תמן נהוא בכיא וחורק שנא
-  - English of the Syriac: and will divide him and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
+  - English of the Syriac: and will divide him and assign his portion with those who put on a face; there will be weeping and gnashing of teeth.
 - **Luke 12:46**
   - Greek: ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει.
   - Syriac: נאתא מרה דעבדא הו ביומא דלא סבר ובשעתא דלא ידע ונפלגיוהי ונסים מנתה עם הנון דלא מהימנין
@@ -841,7 +841,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 24:51**
   - Greek: καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
   - Syriac: ונפלגיוהי ונסים מנתה עם נסבי באפא תמן נהוא בכיא וחורק שנא
-  - English of the Syriac: and will divide him and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
+  - English of the Syriac: and will divide him and assign his portion with those who put on a face; there will be weeping and gnashing of teeth.
 
 **Observation or claim:** נפלגיוהי reads better than the Greek.
 
