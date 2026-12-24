@@ -12,8 +12,8 @@ been brought into line with Greek manuscripts, in sayings and narrative alike.
 **A, original language:** leaning Greek; confidence medium. *(The
 [summary](README.md) has "undecided", because shared wording is weighed low.)*
 
-- *Narrative:* leaning Greek; confidence medium. Only one good Aramaic case
-  was found (28:1).
+- *Narrative:* leaning Greek; confidence medium. The one Aramaic case
+  found (28:1) was set aside 2026-12-24.
 - *Sayings of Jesus:* Aramaic behind them; confidence high that they were
   first spoken so, medium that any were written so. The sayings had already
   become fixed Greek, shared with Mark and Luke, before or as this book was
@@ -73,7 +73,7 @@ It does not say that our Greek was made from that work word for word.
 |---|---|---|---|---|
 | 5:13 (Luke 14:34; Mark 9:50) | If the salt "becomes **foolish**" (*mōranthē*). Mark has "becomes **unsalted**" (*analon*). The Semitic root תפל, *tapel*, is "unsalted, insipid"; its noun תִּפְלָה is "folly, frivolity". One root explains both. | medium to high | It shows an Aramaic or Hebrew *saying*. Matthew and Luke share the odd Greek verb, so both used one Greek rendering. | [text]; [Jastrow] תָּפֵל, תִּפְלָה |
 | 6:12 (Luke 11:4) | "Debts" in Matthew, "sins" in Luke. Aramaic חובא, *ḥoba*, is both. | medium | Luke keeps "everyone indebted to us", so he may have explained one Greek text for Greek readers. | [text]; [Jastrow] חוֹבָא "debt... sin, guilt" |
-| 24:51 (Luke 12:46) | The bad servant is "cut in two" (*dichotomēsei*) and then given a share with others. Aramaic פלג is "divide, share"; "assign him his portion" would fit. The Peshitta's נפלגיוהי fits both. | medium for Aramaic behind it | The same strange Greek word is in Luke. Burkitt calls this "one of the strongest arguments that the common source of Matt and Lk was in Greek". He too suspects a mistranslation behind it. | [text]; [Jastrow] פְּלַג; [Burkitt 2, note on Luke 12:46] |
+| 24:51 (Luke 12:46) | The bad servant is "cut in two" (*dichotomēsei*) and then given a share with others. Aramaic פלג is "divide, share"; "assign him his portion" would fit. The Peshitta's נפלגיוהי fits both, and the Syriac of Isa 53:12 has [the same form for "allot him a share"](evidence/three-passages.md#3-matthew-2451-and-luke-1246-cut-him-in-two-and-set-his-portion). | medium for Aramaic behind it | The same strange Greek word is in Luke. Burkitt calls this "one of the strongest arguments that the common source of Matt and Lk was in Greek". He too suspects a mistranslation behind it. | [text]; [Jastrow] פְּלַג; [Burkitt 2, note on Luke 12:46] |
 | 6:1 | "Righteousness" (NA) against "almsgiving" (TR), *within manuscripts of Matthew*. צדקה is both. | low to medium | A scribe could take "almsgiving" from verse 2, or gloss a Jewish idiom. S has "righteousness", C "gift": each follows a Greek reading. | [text]; [TAGNT]; [Jastrow]; [Burkitt 1] |
 | 11:19 | Wisdom is justified by her "works" (NA) or "children" (TR), *within manuscripts of Matthew*. The Peshitta's עבדיה can be read "her works" or "her servants" by the vowels alone. | low to medium | Luke 7:35 has "children", so a scribe harmonising Matthew with Luke explains it with no Aramaic. | [text]; [TAGNT] |
 | 23:26 (Luke 11:41) | "Cleanse" against "give alms". Aramaic דכי "be clean" and זכי "be clear", also "do good, give". | low to medium | Jastrow gives זכי both senses, which helps. But Luke's verse also makes sense as his own point. | [text]; [Jastrow] דכי, זכי |
@@ -227,7 +227,7 @@ Sources: [text]; [Burkitt 1]; [TAGNT].
 
 - **For a Semitic book:** three or four clear mistranslations in *narrative found
   only in Matthew* (chapters 1-2, 27:3-10, 27:62-28:15). There no shared Greek
-  source can be blamed. I found one candidate, at 28:1.
+  source can be blamed. I found one candidate, at 28:1, since set aside.
 - **For a Semitic book:** Greek copies of Matthew that differ from each other in
   ways only one Aramaic word explains, with no help from Luke. 6:1 and 11:19 come
   nearest, and both have a Greek explanation.

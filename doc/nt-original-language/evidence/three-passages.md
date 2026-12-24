@@ -2,7 +2,7 @@
 
 Prepared 2026-12-24. Reading many verses at once [could not settle question A](less-familiar.md), so these three are set out
 singly: Luke 23:54, Luke 6:22, and Matthew 24:51 with Luke 12:46. In each, the Greek is odd and an Aramaic or Hebrew
-expression might explain it. **The weighing is left to you.** Each part ends with a space for your view. Your views on Luke 23:54 and Luke 6:22 are recorded; the third is open.
+expression might explain it. **The weighing is left to you.** Each part ends with a space for your view. Your views on all three are recorded.
 
 How each fact was checked:
 
@@ -16,7 +16,7 @@ How each fact was checked:
 |---|---|---|
 | Luke 23:54 | A pagan Greek horoscope calls a date "dawning" at the *third hour of the night* | Strongly against needing Aramaic |
 | Luke 6:22 | Bezae's order, "cast out" first, is shared by eight other Old Latin copies and Cyprian. Two of these plainly say "cast *you* out", which has no odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first against, if that order is older; the second mixed |
-| Matt 24:51, Luke 12:46 | The Greek Psalter has "set your portion with". The Peshitta passages checked use other verbs for cutting up a person | Both ways |
+| Matt 24:51, Luke 12:46 | The Syriac of Isa 53:12 uses the same verb form, with a person as object, to mean "allot him a share". The Peshitta passages checked use other verbs for cutting up a person. The Greek Psalter has "set your portion with" | The first two for the proposal, the third against |
 
 ## 1. Luke 23:54: the sabbath "dawning" at evening
 
@@ -71,7 +71,7 @@ gave the literal Greek.
 **What would settle it:** more dated Greek papyri with this verb and an hour. One is enough to show the usage existed, but not
 how common it was.
 
-**Your view (2026-12-24):** Luke 23:54 no longer counts as evidence for Aramaic behind Luke. Matt 28:1 was not part of the question.
+**Your view (2026-12-24):** Luke 23:54 no longer counts as evidence for Aramaic behind Luke. Matt 28:1 is set aside too, for the same reason.
 
 ## 2. Luke 6:22: "cast out your name as evil"
 
@@ -182,7 +182,9 @@ Aramaic source for the sayings as well as an Aramaic Luke, and cannot choose bet
 "cast out a bad name *upon* you", in an early Greek copy, which would favour the proposal.
 
 **Your view (2026-12-24):** Not firm either way. The words were spoken in Aramaic in any case, and the idiom belongs to that speech. A
-Syriac translator could have restored a well-known Semitic idiom from the Greek.
+Syriac translator could have restored a well-known Semitic idiom from the Greek. Syriac is itself an Aramaic dialect, so the idiom may simply have been
+native to it. People also moved freely between the areas, as Saul and the Jewish brethren at Damascus show (Acts 9), so idioms would
+cross over, to a lesser extent even into Greek.
 
 ## 3. Matthew 24:51 and Luke 12:46: "cut him in two and set his portion"
 
@@ -213,7 +215,12 @@ Two forms have been suggested:
   among those cursed for ever. [quoted, in translation; Hebrew not checked]
 - **The Syriac verb is not the usual one for cutting up a person.** In 1 Kings 3:25 the living child is cut with פסק, in Judges 19:29 the body with פשח, and
   in Dan 2:5 the threat uses פסק. פלג is used of the animals in Gen 15:10. [read] So the Syriac here
-  may keep "allot", or may simply follow the Greek "cut in two".
+  may keep "allot", or may simply follow the Greek "cut in two". The Syriac of Susanna 55 and 59 also uses another verb, צרא, for splitting the elders. [read]
+- **The same Syriac form means "allot him a share" at Isa 53:12.** The Hebrew is אחלק לו ברבים, "I will allot *to him* among the many". The Peshitta
+  has אפלגיוהי בסגיאא, with "him" as a suffix on the verb and no word for "to him". Matthew and Luke have the same verb and suffix, נפלגיוהי. [read] So the
+  Aramaic could be taken either way, just as the proposal needs. It is one example, in Syriac and not Jewish Aramaic, and it translates Hebrew.
+- **The Greek verb has no independent sense nearer to "allot".** The dictionaries give "cut in two", "bisect" and "divide into two" in logic. Some add "punish
+  severely", "scourge" or "set apart", but cite only these Gospel verses for it. [quoted: LSJ, DGE and Bailly at lsj.gr; Thayer]
 
 ### Against
 
@@ -233,16 +240,18 @@ Two forms have been suggested:
 - So even if the proposal is right, it supports Aramaic *behind the saying*, and counts somewhat *against* each
   Gospel being translated separately from Aramaic. One Gospel's Greek translator could still have used the other's Greek.
 
-**What would settle it:** an Aramaic text where פלג takes a person as its object and means "give him his share", with no word for "to him".
+**What would settle it:** I first asked for an Aramaic text where פלג takes a person as its object and means "give him his share", with no word for "to
+him". Isa 53:12 in Syriac is one. An example in Jewish Aramaic would be stronger still.
 
-**Your view:**
+**Your view (2026-12-24):** A clear misunderstanding of the original Semitic words. It seems a big mistake for an inspired original, assuming the
+Greek cannot be translated closer to the original sense. (The dictionaries give no independent support for a closer sense.)
 
 ## What follows for Luke
 
 Luke [reached a count of three](old-syriac-test.md#luke-and-the-count-of-three) with 6:22, 12:46 and 23:54. The count was set
 beforehand as a sign of a Semitic text behind the Greek. With 23:54 set aside:
 
-- two remain, with 14:18 as a possible third, and 6:22 is judged not firm either way;
+- two remain, with 14:18 as a possible third. 12:46 is judged a clear misunderstanding, and 6:22 not firm either way;
 - **all of them are sayings of Jesus**, and Matthew shares one;
 - this test then has nothing from Luke's narrative.
 
@@ -272,5 +281,6 @@ None of this shows that the Peshitta was made from Greek, since that is question
   [Thayer](https://biblehub.com/thayers/1544.htm).
 - [3 Baruch](https://greekdoc.com/DOCUMENTS/pseudepigrapha/3baruch.html).
 - Community Rule: [notes on columns 1 and 2](https://nearemmaus.wordpress.com/2013/01/17/notes-on-1qs-columns-1-and-2/), seen as a search summary.
-- Syriac Old Testament at Luke 6:22: [ETCBC Peshitta](https://github.com/ETCBC/peshitta), commit 9850f5a.
+- Greek verb "cut in two": [lsj.gr](https://lsj.gr/wiki/διχοτομέω), [Thayer](https://biblehub.com/thayers/1371.htm).
+- Syriac Old Testament at Luke 6:22 and Matt 24:51: [ETCBC Peshitta](https://github.com/ETCBC/peshitta), commit 9850f5a.
 - Greek copies: CNTR transcriptions. Septuagint, Peshitta, Old Syriac, Jastrow and Burkitt: the project's own copies.

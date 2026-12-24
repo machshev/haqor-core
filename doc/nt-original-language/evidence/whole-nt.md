@@ -57,14 +57,14 @@ unlike the Peshitta, or a translation by someone who knew what was meant.
   uses the same phrase on its own account at John 19:31, where the Greek has nothing
   like it, so it is native idiom. I found no earlier Greek for this. (Later the same day I did find a pagan horoscope for AD 81 with [the same usage at night](three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening), so this case was set aside for Luke.) Five of the six
   early Greek copies checked have this verb or a close form. Bezae has "before the sabbath", which
-  looks like an escape from the difficulty. Matt 28:1 has the same verb but may mean real dawn. **This is
+  looks like an escape from the difficulty. Matt 28:1 has the same verb but may mean real dawn, and has been set aside too. **This is
   in the narrative**, not a saying, so it is the more interesting of the two. It
   could be a Semitic source, or a writer who thought in Aramaic.
 - **"Cut him in two and give him his portion", Matt 24:51, Luke 12:46.** A man cut in two
   has no use for a portion. An Aramaic verb "divide" could have meant "allot him his
   portion". But the threat may simply be fierce language, since cutting in two was a real
   punishment. The Peshitta has the same verb and can be taken either way. **This is a saying
-  of Jesus.**
+  of Jesus.** (Since [strengthened by Isa 53:12](three-passages.md#3-matthew-2451-and-luke-1246-cut-him-in-two-and-set-his-portion) in Syriac.)
 
 ### Salt: a well-known case loses its force
 
