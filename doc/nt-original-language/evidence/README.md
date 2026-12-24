@@ -60,6 +60,8 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
   Greek, checked beside 21 from the five later books. Nine strong cases survive, most clearly in Hebrews.
 - **[`less-familiar.md`](less-familiar.md)**: the reverse test on Ezra, Nehemiah, Judges to Kings and Maccabees, whose routes are known. It
   withdraws the weight given to the whole-NT count. Items in `less-familiar.tsv`.
+- **[`three-passages.md`](three-passages.md)**: Luke 23:54, Luke 6:22, and Matt 24:51 with Luke 12:46, each with the case for and against, and
+  space for your view.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.

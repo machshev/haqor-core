@@ -1,0 +1,210 @@
+# Three passages to weigh one by one
+
+Prepared 2026-12-24. Reading many verses at once [could not settle question A](less-familiar.md), so these three are set out
+singly: Luke 23:54, Luke 6:22, and Matthew 24:51 with Luke 12:46. In each, the Greek is odd and an Aramaic or Hebrew
+expression might explain it. **The weighing is left to you.** Each part ends with a space for your view.
+
+How each fact was checked:
+
+- **[read]**: read in the text itself, or in a scan or transcription of it;
+- **[quoted]**: read as quoted in a dictionary, commentary or web page, not at the source;
+- **[mine]**: my own inference.
+
+## What is new
+
+| Passage | New evidence | Which way it points |
+|---|---|---|
+| Luke 23:54 | A pagan Greek horoscope calls a date "dawning" at the *third hour of the night* | Strongly against needing Aramaic |
+| Luke 6:22 | Bezae has the verbs in another order, which removes the odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first is unclear, the second mixed |
+| Matt 24:51, Luke 12:46 | The Greek Psalter has "set your portion with". The Peshitta passages checked use other verbs for cutting up a person | Both ways |
+
+## 1. Luke 23:54: the sabbath "dawning" at evening
+
+### The texts
+
+| Witness | Text | Meaning |
+|---|---|---|
+| Greek: P75, Sinaiticus, Alexandrinus, Vaticanus, Ephraemi | σάββατον ἐπέφωσκεν | the sabbath was dawning |
+| Greek: Washington | σάββατον ἐπιφαυσκεν | the same, a sister verb |
+| Greek: Bezae | ἦν δὲ ἡ ἡμέρα πρὸ σαββάτου | it was the day before the sabbath |
+| Curetonian, Peshitta | ושבתא נגהא הות | the sabbath was growing light |
+| Matt 28:1, Greek | ὀψὲ δὲ σαββάτων, τῇ ἐπιφωσκούσῃ εἰς μίαν σαββάτων | late on the sabbath, as it dawned towards the first day |
+| Matt 28:1, Old Syriac and Peshitta | ברמשא דין בשבתא דנגה חד בשבא | in the *evening* of the sabbath, as the first day grew light |
+
+All [read]. It is Friday evening: the women go home and then rest on the sabbath (23:56).
+
+### The proposal
+
+Aramaic נגה, "grow light", is also said of a day that begins at nightfall. A translator, or a writer thinking in Aramaic,
+gave the literal Greek.
+
+### For
+
+- **The idiom is real and native.** The Peshitta adds "because the sabbath was growing light" at John 19:31, where the Greek
+  has nothing like it. [read]
+- **Hebrew and Jewish Aramaic have it too.** Mishnah Pesachim 1:1 has אור לארבעה עשר, "the light of the 14th", for the evening
+  before. Jastrow gives נגה a second sense, "to get dark" (Taanit 24a, Shabbat 10a). [read in Jastrow]
+- **The Septuagint does not supply it.** It never has this verb, and it uses the sister verb only of shining (Job 25:5, 31:26, 41:10). [read]
+- **Burkitt** called the Greek verb a real example of "Jewish Greek". [quoted, Moulton and Milligan]
+- Bezae's plain wording could be an escape from an odd phrase. [mine]
+
+### Against
+
+- **A pagan Greek text has the same usage.** The horoscope P.Lond. I 130, lines 37–42, dates a birth in AD 81:
+  Φαρμουθὶ τῇ ἐπιφωσκούσῃ ἕκτῃ ἐπὶ τρίτης τῆς νυκτὸς ὥρας, "on the *dawning* sixth of Pharmouthi, at the *third hour of the
+  night*". It goes on, "as the Romans reckon, the Kalends of April". The writer is an astrologer who appeals to the
+  ancient Egyptians. [read in Kenyon's edition of 1893, from a poor machine transcription; I restored the letters]
+  - This is about Luke's own time, and the hour is mid-evening, as in Luke.
+  - Moulton and Milligan saw no direct trace of Semitic influence in it. They quote the date but not the hour. [read]
+- **Later Greek has it as well**, though these writers may be following the Gospels: Gospel of Peter 2, "the sabbath is dawning", and
+  9, "in the *night* in which the Lord's day was dawning" [quoted, Moulton and Milligan].
+- Only one word is involved.
+
+### What it would show
+
+- If the Greek is a misreading or a literal copy of Aramaic, it is **narrative**, so it would touch the book and not only the
+  sayings of Jesus. An author who thought in Aramaic would explain it equally well.
+- With the horoscope, ordinary Greek also explains it. The Syriac remains good idiom, but it no longer explains
+  something that Greek cannot.
+- **Matt 28:1** now has the same reply. It is also less clear, since real dawn is possible there (Mark 16:2 has sunrise).
+
+**What would settle it:** more dated Greek papyri with this verb and an hour. One is enough to show the usage existed, but not
+how common it was.
+
+**Your view:**
+
+## 2. Luke 6:22: "cast out your name as evil"
+
+### The texts
+
+| Witness | Text | Meaning |
+|---|---|---|
+| Greek: P75, Sinaiticus, Alexandrinus, Vaticanus, Washington, GA 029 | καὶ ὀνειδίσωσιν καὶ ἐκβάλωσιν τὸ ὄνομα ὑμῶν ὡς πονηρόν | and revile, and cast out your name as evil |
+| Greek: Bezae | καὶ ἐκβάλωσιν καὶ ὀνειδίσωσιν τὸ ὄνομα ὑμῶν ὡς πονηρόν | and cast out, and revile your name as evil |
+| Old Syriac | ומפקין עליכון שמא דביש | and put out *about you* a name that is evil |
+| Peshitta | ומפקין שמכון איך בישא | and put out *your name* as evil |
+| Matt 5:11 | εἴπωσιν πᾶν πονηρὸν ῥῆμα καθ᾽ ὑμῶν | say every evil word against you |
+| Deut 22:14, Hebrew | והוציא עליה שם רע | and brings out upon her a bad name |
+| Deut 22:14, Septuagint | κατενέγκῃ αὐτῆς ὄνομα πονηρόν | brings *down* a bad name on her |
+| Deut 22:19, Septuagint | ἐξήνεγκεν ὄνομα πονηρὸν ἐπὶ παρθένον | brought *out* a bad name upon a virgin |
+
+All [read].
+
+### The proposal
+
+Jesus used the idiom for slander, "bring out a bad name about you". The Aramaic verb אפק means both "bring out" and
+"put out", and the Greek took the second. "A bad name about you" then became "your name as bad".
+
+### For
+
+- **The idiom fits exactly**, and it was in living use: later Jewish law calls a slanderer מוציא שם רע. [read in Jastrow]
+- **Matthew's parallel has the plain sense**, evil speech against you. The opposite saying in Luke 6:26 is also about speech: "when all speak well of you". [read]
+- **The Old Syriac has the idiom in full**, although the Greek does not. [read]
+- **The Greek is strained.** The dictionaries consulted give this verse a sense of its own, "reject with contempt". [quoted, Thayer]
+- **Not copied from the Septuagint**, which uses other verbs for this idiom. In its 94 verses with ἐκβάλλω, a name is never the object. [read]
+
+### Against
+
+- **The Greek can be read as it stands.** The ICC commentary compares Greek uses of the verb for hissing an actor off the stage or rejecting
+  something with scorn: "throw your name contemptuously away". [quoted]
+- **The Septuagint uses the verb for rejecting words**: Ps 50:17 (Greek 49:17), ἐξέβαλες τοὺς λόγους μου εἰς τὰ ὀπίσω, "you cast my words behind you". [read]
+- **The line before speaks of being shut out**, "when they separate you". Casting out a name could continue that thought. The
+  Expositor's Greek Testament takes it as erasing a name from the synagogue roll; the ICC says the verb never means that. [quoted]
+- **The Septuagint could be a model after all.** Deut 22:19 has "brought out a bad name", so a Greek writer who knew it could
+  have varied the verb. [mine]
+- **The Old Syriac may be the translator's own idiom.** That version of Luke [shows Greek behind it](old-syriac-greek-slips.md).
+- **Bezae's order gives easy Greek**: "cast [you] out, and revile your name as evil". If that were the older order, there would be no odd phrase to explain. But the
+  other six copies agree against it, and it could be a smoothing. I have not checked Bezae's Latin column here. [mine]
+
+### What it would show
+
+It is a **saying of Jesus**. If the proposal is right, a Semitic form of the saying lies behind Luke's Greek. That fits an
+Aramaic source for the sayings as well as an Aramaic Luke, and cannot choose between them.
+
+**What would settle it:** a Greek writer free of Semitic influence who "casts out" someone's name, which would favour plain Greek; or the full idiom,
+"cast out a bad name *upon* you", in an early Greek copy, which would favour the proposal.
+
+**Your view:**
+
+## 3. Matthew 24:51 and Luke 12:46: "cut him in two and set his portion"
+
+### The texts
+
+| Witness | Text | Meaning |
+|---|---|---|
+| Greek, both Gospels, every early copy checked | διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν (Luke: ἀπίστων) θήσει | he will cut him in two and set his portion with the hypocrites (Luke: unfaithful) |
+| Peshitta; Curetonian in Luke | ונפלגיוהי ונסים מנתה עם | he will divide him and set his portion with |
+| Sinaitic, Luke | ונפלגיהי מנתה ונסימיהי | he will divide his portion and set him |
+
+All [read]. The Greek copies are Sinaiticus, Alexandrinus (Luke only), Vaticanus, Ephraemi (Matthew only), Bezae and Washington, with P45 and P75 in Luke.
+
+### The proposal
+
+Two forms have been suggested:
+
+- **פלג, "divide" or "allot".** The master "will allot him his portion with the hypocrites", and the Greek took "divide him" literally.
+- **A word for "cut off"**, as in the biblical "cut off from his people" (Burkitt, vol. 2, on Luke 12:46). He thought the Greek "probably a mere misrendering". [read]
+
+### For
+
+- **The two halves clash.** A man cut in two has no further use for a place among the hypocrites. Luke goes on to
+  beatings, many or few (12:47–48). [read]
+- **פלג does mean "allot".** Jastrow gives "distribute, assign a share", and the Peshitta uses the verb of spoil and inheritance
+  (Exod 15:9, Ezek 47:22). [read]
+- **"Cut off" and "portion" stand together at Qumran.** Community Rule 2:16–17 curses the hypocrite: he is to be cut off from the sons of light, and his lot set
+  among those cursed for ever. [quoted, in translation; Hebrew not checked]
+- **The Syriac verb is not the usual one for cutting up a person.** In 1 Kings 3:25 the living child is cut with פסק, in Judges 19:29 the body with פשח, and
+  in Dan 2:5 the threat uses פסק. פלג is used of the animals in Gen 15:10. [read] So the Syriac here
+  may keep "allot", or may simply follow the Greek "cut in two".
+
+### Against
+
+- **Cutting in two was a real threat and punishment.** The angel will split the elders in two (Susanna 55, 59), and the king threatens to cut his wise men in pieces (Dan 2:5). [read]
+- **Greek has this very verb for it.** 3 Baruch 16:3: διχοτομήσατε αὐτοὺς ἐν μαχαίρᾳ, "cut them in two with the sword". [read in an online
+  text] The passage may be Christian, so it may depend on the Gospels.
+- **"Set his portion with" needs no misreading.** Psalm 50:18 (Greek 49:18) already has μετὰ μοιχῶν τὴν μερίδα σου ἐτίθεις, "you set your portion with
+  adulterers". The phrase can mean "share their fate", even after death. [read; the last step is mine]
+- **"Allot" makes the sentence say the same thing twice**: "allot him, and set his portion". [mine]
+- **The Sinaitic's "divide his portion" is a slip.** Burkitt explains it as a misplaced correction. [read]
+
+### What it would show
+
+- It is a **saying of Jesus**, shared by both Gospels.
+- **It may point to a shared Greek text.** If two Gospels have the same rare wrong word, it is unlikely that each made the mistake separately.
+  Burkitt called this one of the strongest arguments that their common source was in Greek.
+- So even if the proposal is right, it supports Aramaic *behind the saying*, and counts somewhat *against* each
+  Gospel being translated separately from Aramaic. One Gospel's Greek translator could still have used the other's Greek.
+
+**What would settle it:** an Aramaic text where פלג takes a person as its object and means "give him his share", with no word for "to him".
+
+**Your view:**
+
+## If you agree about Luke 23:54
+
+Luke [reached a count of three](old-syriac-test.md#luke-and-the-count-of-three) with 6:22, 12:46 and 23:54. The count was set
+beforehand as a sign of a Semitic text behind the Greek. Without 23:54:
+
+- two remain, with 14:18 as a possible third;
+- **all of them are sayings of Jesus**, and Matthew shares one;
+- this test then has nothing from Luke's narrative.
+
+The current reading of Luke, "Aramaic behind some sayings", would stand. The case for a wholly Aramaic Luke would be weaker.
+None of this shows that the Peshitta was made from Greek, since that is question B.
+
+## Not checked
+
+- Burkitt's and Turner's articles on the verb "dawn" (*Journal of Theological Studies* 14).
+- The Hebrew of Community Rule 2:16–17.
+- The end of the Ahiqar story, where a wicked steward dies, often compared with Matt 24:51.
+- Greek authors cited by dictionaries for cutting a body in two, such as Plutarch, *Pyrrhus* 24.
+
+## Sources
+
+- Kenyon, *Greek Papyri in the British Museum* 1 (1893), pp. 132–134: [archive.org](https://archive.org/details/greekpapyriinbri01brit_0).
+  The British Library also gives [the third hour of the night](https://searcharchives.bl.uk/catalog/041-003780502).
+- Moulton and Milligan, *Vocabulary of the Greek Testament*, under ἐπιφώσκω: [archive.org](https://archive.org/details/vocabularyofgree00mouluoft).
+- Luke 6:22: [ICC](https://biblehub.com/commentaries/icc/luke/6.htm), [Expositor's Greek Testament](https://biblehub.com/commentaries/egt/luke/6.htm),
+  [Thayer](https://biblehub.com/thayers/1544.htm).
+- [3 Baruch](https://greekdoc.com/DOCUMENTS/pseudepigrapha/3baruch.html).
+- Community Rule: [notes on columns 1 and 2](https://nearemmaus.wordpress.com/2013/01/17/notes-on-1qs-columns-1-and-2/), seen as a search summary.
+- Greek copies: CNTR transcriptions. Septuagint, Peshitta, Old Syriac, Jastrow and Burkitt: the project's own copies.

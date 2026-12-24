@@ -118,7 +118,7 @@ text behind the Greek: 6:22, 12:46 and 23:54, with 14:18 as a possible fourth. I
 **Aramaic behind some sayings**, not behind the whole book, because:
 
 - all but 23:54 are sayings of Jesus, and Matthew shares 12:46;
-- 23:54, the sabbath "dawning" at evening, is narrative, but an author who thought in Aramaic could have written it;
+- 23:54, the sabbath "dawning" at evening, is narrative, but an author who thought in Aramaic could have written it, and a pagan horoscope [now shows the same usage in Greek](evidence/three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening). Without it the count is two, both sayings;
 - few cases were found. That now counts for little, since [translated narrative can show as few](evidence/less-familiar.md).
 
 ## What the tests showed
@@ -143,7 +143,7 @@ text behind the Greek: 6:22, 12:46 and 23:54, with 14:18 as a possible fourth. I
 | Passage | Evidence | Reaches to |
 |---|---|---|
 | Matthew | Papias, Irenaeus, Origen and Jerome say he wrote in Hebrew. They may not be independent, and may mean a different work from ours | a book |
-| Matt 28:1 | Aramaic נגה could explain “dawning” at evening. Luke 23:54 already uses the Greek verb of the approaching sabbath. Actual dawn is also possible in Matthew. Luke 23:54 [survived the whole-NT check](evidence/whole-nt.md#the-two-that-survive) | narrative |
+| Matt 28:1 | Aramaic נגה could explain “dawning” at evening. Luke 23:54 already uses the Greek verb of the approaching sabbath. Actual dawn is also possible in Matthew. Luke 23:54 [survived the whole-NT check](evidence/whole-nt.md#the-two-that-survive), but a pagan horoscope for AD 81 [has the same Greek usage](evidence/three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening) at night, which weakens both | narrative |
 | Matt 5:13, Mark 9:50 | Salt "becomes foolish" or "unsalted"; the root תפל covers both. Weaker than it looks: Greek physicians already used *mōros* for "insipid" ([note](evidence/whole-nt.md#salt-a-well-known-case-loses-its-force)) | a saying |
 | Matt 6:19–20 | *Brōsis*, "eating", for a pest beside the moth. Aramaic אכלא, "devourer", fits. The Septuagint already has *brōsis* for the Hebrew at Mal 3:11 | a saying |
 | Matt 6:12, Luke 11:4 | *Ḥoba* covers debts and sins. Luke retains “indebted” in the same verse, so “sins” could clarify the metaphor in Greek | a saying |
@@ -205,7 +205,8 @@ used such forms in real speech.
 1. **Your own review.** The "your view" columns are empty. The 12 strong verses in
    [`peshitta-greek-slips.tsv`](evidence/peshitta-greek-slips.tsv) carry most of B.
 2. **Done 2026-12-24:** [the less familiar control](evidence/less-familiar.md). Reading more verses this way would add little. Single
-   passages, weighed one by one, are now the better evidence on A.
+   passages, weighed one by one, are now the better evidence on A. [Three are set out for your view](evidence/three-passages.md):
+   Luke 23:54, Luke 6:22, and Matt 24:51 with Luke 12:46.
 3. Smaller points: the first edition of P49 at Ephesians 4:19; 1 Peter 1:13 in the full apparatus, especially GA 044;
    Brock's full collation of Hebrews 2:9. See the [access record](evidence/second-pass.md).
 

@@ -55,7 +55,7 @@ unlike the Peshitta, or a translation by someone who knew what was meant.
 - **"The sabbath was dawning", Luke 23:54.** It was evening, the wrong time for dawn.
   Aramaic says a day "grows light" when it begins at nightfall. The Syriac
   uses the same phrase on its own account at John 19:31, where the Greek has nothing
-  like it, so it is native idiom. I found no earlier Greek for this. Five of the six
+  like it, so it is native idiom. I found no earlier Greek for this. (Later the same day I did find a pagan horoscope for AD 81 with [the same usage at night](three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening), so this case is now much weaker.) Five of the six
   early Greek copies checked have this verb or a close form. Bezae has "before the sabbath", which
   looks like an escape from the difficulty. Matt 28:1 has the same verb but may mean real dawn. **This is
   in the narrative**, not a saying, so it is the more interesting of the two. It

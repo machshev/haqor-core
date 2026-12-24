@@ -98,7 +98,7 @@ Semitic text of it. Luke now has them. Weigh these points before leaning on that
   be the translator's own.
 - **The rate is still low:** 10 in 1,085 verses (0.9%), against 7.1% for Theodotion.
 - **I decided what survives**, knowing the count needed.
-- An author who thought in Aramaic could have written 23:54 himself.
+- An author who thought in Aramaic could have written 23:54 himself. A pagan horoscope also has [the same usage in Greek](three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening), found after this test.
 
 **Decided 2026-12-24:** the [summary](../README.md#luke) records this as Aramaic behind some sayings, not behind the whole book.
 
