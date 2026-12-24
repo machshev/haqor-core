@@ -42,9 +42,9 @@ the number, and Greek copyists change it all the time.
 
 ## Fail
 
-| Passage | Claim | Why |
+| Passage | Claim | Why it fails |
 |---|---|---|
-| 1 Cor 13:3 | יקד "burn" or "boast" | "Boast" is in none of our dictionaries. The Greek differs by one letter |
+| 1 Cor 13:3 | יקד "burn" or "boast" | "Boast" is in none of our dictionaries for this word. The [full review](variant-review.md) found **a better pair**: יקד "burn" and יקר "be heavy, be honoured", which differ only in the dot of ד and ר. That is near "boast", not the same. The Greek also differs by one letter, so it would be arguable at most |
 | 1 Cor 11:10 | שולטנא "power" or "veil" | No Greek copy differs. "Covering" is not a sense of the word |
 | Col 3:6–7 | "children" or "deeds" of disobedience | No Greek copy differs |
 | Mark 4:30; Rev 6:15; 14:6; 14:18; Matt 10:23; Jas 5:16; Rev 2:20 | one word for two synonyms | The readings mean much the same. In Revelation the Syriac is a later version made from Greek |

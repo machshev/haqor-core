@@ -33,6 +33,9 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
 - **[`variants.md`](variants.md)**: Greek manuscript variants tested against
   Syriac, and Syriac variants against Greek, with all 3,233 Greek ones in
   `greek-variants.tsv`.
+- **[`variant-review.md`](variant-review.md)**: every Greek variant read beside the Peshitta and Old Syriac, with made-up variants and Daniel as controls. It
+  replaces the machine check above. All readings are in `variant-review-readings.tsv`, the 282 that fit in `variant-review-cases.tsv`.
+- **[`published-claims.md`](published-claims.md)**: Lataster's "split words", each checked against the manuscripts and all three Syriac texts.
 - **[`bezae.md`](bezae.md)**: Codex Bezae's own readings in the gospels and Acts,
   with 854 of them listed for review in `bezae-readings.tsv`.
 - **[`short-list.md`](short-list.md): start here.** The 60 cases that may show

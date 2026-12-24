@@ -1,5 +1,7 @@
 # Variants: does one word in the other language explain both readings?
 
+**Replaced 2026-12-24** by a [reading of every variant](variant-review.md) beside the Peshitta and the Old Syriac.
+
 Run 2026-12-23. The proposal is that where Greek copies differ, a single
 Aramaic or Syriac word often lies behind both. The reverse was tested too: where
 Syriac copies differ, does a single Greek word lie behind both?
