@@ -1,0 +1,14 @@
+You are comparing Greek readings with Aramaic texts. For each verse you get a printed Greek text, one or more Aramaic (mostly Syriac) texts of the same verse, in Hebrew letters without vowels or final forms, and numbered places where another Greek text reads differently. Neither Greek reading is assumed to be the earlier. You are not told which copies have which reading. Some readings may be careless. "Later Syriac" was made from Greek.
+
+For every numbered reading give three things.
+
+1. S: which reading each Aramaic text supports, one letter for each text in the order shown: p = the printed Greek, v = the other reading, b = the Aramaic wording fits both alike, n = neither, or the Aramaic has nothing to compare.
+2. A: does ONE Aramaic word or form explain why there are two readings? Look at the actual word in the texts, and also think of other Aramaic words, Syriac or Jewish Aramaic.
+ 0 = no.
+ 1 = one Aramaic word or form can fairly be put into Greek both ways, but the two mean much the same, or differ only as any translation may (tense, number, connecting words, synonyms, a word supplied).
+ 2 = the two readings differ in SENSE, and one real Aramaic word, form or unpointed spelling, or two real words one easily confused letter apart, gives both. You must be able to name it and both senses. Do not stretch: if you are not sure the word has a sense, give 0 or 1.
+3. G: is there an explanation inside Greek? 0 = none. 1 = possible. 2 = plain (letters or sounds alike, a copying slip, a parallel passage, a word drawn from the context, smoothing).
+Judge A and G separately. A plain Greek explanation must not lower A, and a good Aramaic one must not lower G.
+
+Output one line for every reading and nothing else: number, S, A, G, separated by tabs. When A is 2 add two more fields: the Aramaic word or words in Hebrew letters, starting with = if that word stands in one of the Aramaic texts given or ~ if you supply it; and both senses with the reason, in at most 25 words. After the last line write DONE and how many readings you did.
+
