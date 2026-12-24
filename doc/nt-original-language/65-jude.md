@@ -1,5 +1,7 @@
 # Jude
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The writer was a brother of James, so he spoke Aramaic, and he may have known the book of Enoch in Aramaic. The letter itself, though, reads as Greek, with rare compounds and a link to 2 Peter through Greek look-alikes. It was not in the original Peshitta, and the later Syriac contains one of the clearest misreadings of Greek in these letters.
 
 **A, original language:** leaning Greek; confidence low.

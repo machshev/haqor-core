@@ -1,5 +1,7 @@
 # 2 Thessalonians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** Very little to go on. The readers and setting are those of
 1 Thessalonians, so Greek is the natural assumption. The best-looking Aramaic
 case, "firstfruits" or "from the beginning" (2:13), fails because one Greek

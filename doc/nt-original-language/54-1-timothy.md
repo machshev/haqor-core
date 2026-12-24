@@ -1,5 +1,7 @@
 # 1 Timothy
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The clearest book of this group for B. The Syriac follows Greek
 readings that began as Greek slips (1:4) and takes Greek words apart (1:9, 6:5).
 In 3:16 it has "who" or "which", never "God". One verse, 2:15, offers a fair

@@ -1,5 +1,7 @@
 # Acts
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The finished book, prologue to Rome, was most likely written in
 Greek. Aramaic sources behind parts of chapters 1-15 are possible, but the best
 cases for them are arguable rather than proved. The Syriac came through Greek:

@@ -1,5 +1,7 @@
 # 1 Corinthians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** This is the control book. Its argument, audience and one line of
 Greek verse all point to Greek. The Syriac shows a few places where only a Greek
 text explains it, above all 11:20, where "the Lord's supper" has become "the day

@@ -1,5 +1,7 @@
 # 3 John
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** This is a private note to a man with a Roman name, about others with Greek names. It is most simply a Greek letter, but it is too short to prove much. It was not in the original Peshitta, and the Syriac printed today comes from Greek.
 
 **A, original language:** leaning Greek; confidence low to medium.

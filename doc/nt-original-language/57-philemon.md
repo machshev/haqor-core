@@ -1,5 +1,7 @@
 # Philemon
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** A short private letter in which Paul's request turns on the name
 Onesimus, "useful". The play needs Greek *knowledge* and in v20 perhaps the Greek
 *word*. The Syriac keeps the sense and loses the name. The book is too short for a

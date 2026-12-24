@@ -100,7 +100,7 @@ Semitic text of it. Luke now has them. Weigh these points before leaning on that
 - **I decided what survives**, knowing the count needed.
 - An author who thought in Aramaic could have written 23:54 himself.
 
-I have not changed the assessment of Luke. That is for you to weigh.
+**Decided 2026-12-24:** the [summary](../README.md#luke) records this as Aramaic behind some sayings, not behind the whole book.
 
 ## Limits
 

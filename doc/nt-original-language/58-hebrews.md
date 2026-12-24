@@ -1,5 +1,7 @@
 # Hebrews
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The letter reads as a Greek composition. Its reasoning about the
 covenant needs a word that means both "covenant" and "will", which Greek has and
 Hebrew has not. Against that stands an early report, from Clement of Alexandria,

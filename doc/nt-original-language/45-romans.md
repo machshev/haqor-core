@@ -1,5 +1,7 @@
 # Romans
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The letter reads as a Greek letter by a man who also thought in
 Hebrew. The Syriac follows readings that arose from Greek sounds and Greek
 look-alikes (5:1, 5:6, 2:17). The best case on the other side is 8:24, where one

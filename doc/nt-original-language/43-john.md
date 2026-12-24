@@ -1,5 +1,7 @@
 # John
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The finished book reads as a Greek book by someone who knew
 Palestine and thought in Aramaic. A few sayings may go back to Aramaic wording,
 but no single case proves a written Aramaic Gospel. The Peshitta of John mostly

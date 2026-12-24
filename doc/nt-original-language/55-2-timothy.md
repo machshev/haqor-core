@@ -1,5 +1,7 @@
 # 2 Timothy
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** A personal letter, so the readers' language tells us less than in
 the public letters. Nothing in it needs an Aramaic original. The Syriac's "book
 case" for "cloak" in 4:13 and its Greek-shaped "Jannes and Jambres" in 3:8 point

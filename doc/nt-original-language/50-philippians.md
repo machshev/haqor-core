@@ -1,5 +1,7 @@
 # Philippians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** A Greek letter to a Roman colony, with civic language that suits
 that city. The hymn in 2:6-11 could rest on Aramaic or Hebrew *thought*, but as
 it stands it uses Greek constructions, and the test below does not show a

@@ -1,5 +1,7 @@
 # Galatians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The arguments on both sides are thinner here than in the other
 three letters. Everything found suits a Greek letter by a Hebrew-trained writer.
 The Syriac shows signs of Greek, but no decisive misreading, and it agrees with

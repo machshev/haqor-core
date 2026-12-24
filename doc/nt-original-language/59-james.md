@@ -1,5 +1,7 @@
 # James
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** James thinks like a Jew of the land of Israel and stands close to
 the sayings of Jesus, but no early writer says it was written in Hebrew or
 Aramaic, and no mistranslation has been shown. The small signs point to Greek

@@ -2,7 +2,7 @@
 
 Criteria for weighing the Peshitta against the Greek New Testament, book by
 book. The original criteria and expectations date from 2026-12-22.
-The [first-round summary](nt-original-language/README.md) records that review.
+The [summary](nt-original-language/README.md) has the current assessment of each book, and the first round in its archive.
 
 **Revised 2026-12-23, after seeing the evidence.** The 857 observations are
 a discovery record. The [60 shortlisted cases](nt-original-language/evidence/short-list.md)

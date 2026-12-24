@@ -1,5 +1,7 @@
 # Luke
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The finished Gospel looks like a Greek work, and its author says
 he used older accounts. Several of the sayings, and perhaps the story of
 chapters 1-2, go back to Aramaic or Hebrew. The Syriac shows clear signs of a

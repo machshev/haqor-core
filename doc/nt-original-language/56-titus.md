@@ -1,5 +1,7 @@
 # Titus
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** Titus quotes a line of Greek verse that scans perfectly (1:12), to
 a Greek working among Cretans. The Syriac keeps the sense, not the verse. It also
 fails to recognise the Old Testament phrase "a people of his own" (2:14), which

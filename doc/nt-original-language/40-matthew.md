@@ -1,5 +1,7 @@
 # Matthew
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The Greek Matthew we have does not look like a plain translation
 of one Hebrew or Aramaic book. It shares long stretches of exact Greek with
 Mark and Luke. But many sayings of Jesus rest on Aramaic, and every early

@@ -1,5 +1,7 @@
 # 2 Corinthians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** Another letter to Corinth, with Greek puns that the Syriac loses.
 Its strongest single item is a name: the Peshitta spells the Nabataean king
 Aretas from the Greek, without the ח of his real name. Some Hebrew thinking shows

@@ -1,5 +1,7 @@
 # 1 John
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The letter is simple Greek with a Semitic rhythm, and its language goes with John's Gospel. Nothing in it needs an Aramaic original, though nothing rules one out either. The Peshitta follows Greek readings in several places, but the case is not as strong as in 1 Peter.
 
 **A, original language:** leaning Greek; confidence low to medium. This verdict should move with the one for John.

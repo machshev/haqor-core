@@ -1,5 +1,7 @@
 # Mark
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The finished book looks like a Greek work for readers outside
 Judea, built on Aramaic speech. The sayings show real Aramaic underneath; the
 narrative has several clever Aramaic proposals but none that is secure. The

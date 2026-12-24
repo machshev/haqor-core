@@ -1,5 +1,7 @@
 # 1 Thessalonians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** A Greek letter to people who had "turned from idols" in a
 Macedonian port. In 5:3 it echoes a saying of Jesus which probably did have a
 Hebrew or Aramaic form. The Syriac has a combined reading in 3:2 that seems to

@@ -1,5 +1,7 @@
 # Colossians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** A Greek letter to a Greek-speaking inland town, dealing with
 "philosophy" and "elements". The Syriac carries several readings that arose
 inside Greek copying, above all in 4:8 and perhaps 2:15. A few Syriac readings

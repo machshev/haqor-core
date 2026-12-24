@@ -1,5 +1,7 @@
 # 2 John
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** This is a very short Greek letter with a Greek greeting at its centre. There is too little text for a firm verdict. It was not in the original Peshitta, and the Syriac printed today is a later version from Greek.
 
 **A, original language:** leaning Greek; confidence low to medium.

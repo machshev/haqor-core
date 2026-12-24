@@ -1,5 +1,7 @@
 # Ephesians
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The letter reads like Greek written by someone soaked in Hebrew
 prayer and scripture. The heaped-up style is real, but it is not evidence of
 translation. The Syriac twice follows what the Greek suggests where an Aramaic

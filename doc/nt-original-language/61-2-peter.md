@@ -1,5 +1,7 @@
 # 2 Peter
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** This looks like a letter composed in Greek. Its Greek is unusual, its link with Jude runs through Greek look-alike words, and no solid mistranslation has been shown. The letter was not in the original Peshitta, and the later Syriac version is plainly made from Greek.
 
 **A, original language:** Greek; confidence medium to high.

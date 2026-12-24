@@ -1,5 +1,7 @@
 # Revelation
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** This is the hardest book in the New Testament to judge, and the best candidate among these seven for Semitic writing underneath. The writer plainly thought in Hebrew or Aramaic, and parts of chapters 11-18 may come from Hebrew sources. The finished book, sent to seven cities of Asia, still looks more like Greek written by such a man than like a translation. The Syriac versions are certainly from Greek.
 
 **A, original language:** leaning Greek; confidence low to medium. By section:

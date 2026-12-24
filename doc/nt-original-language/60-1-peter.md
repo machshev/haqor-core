@@ -1,5 +1,7 @@
 # 1 Peter
 
+> First-round assessment. The [summary](README.md#assessment-by-book) has the current one.
+
 **In short:** The letter reads as a Greek letter written for readers in Asia Minor, with an author or helper who thought in Jewish ways. An Aramaic draft by Peter is possible, since early writers speak of him using an interpreter, but nothing in the wording proves one. The Peshitta shows several slips and choices that only a Greek text explains.
 
 **A, original language:** leaning Greek; confidence medium.
