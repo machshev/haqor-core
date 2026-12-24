@@ -16,7 +16,7 @@ How each fact was checked:
 |---|---|---|
 | Luke 23:54 | A pagan Greek horoscope calls a date "dawning" at the *third hour of the night* | Strongly against needing Aramaic |
 | Luke 6:22 | Bezae's order, "cast out" first, is shared by eight other Old Latin copies and Cyprian. Two of these plainly say "cast *you* out", which has no odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first against, if that order is older; the second mixed |
-| Matt 24:51, Luke 12:46 | The Syriac of Isa 53:12 uses the same verb form, with a person as object, to mean "allot him a share". The Peshitta passages checked use other verbs for cutting up a person. The Greek Psalter has "set your portion with" | The first two for the proposal, the third against |
+| Matt 24:51, Luke 12:46 | The Syriac of Isa 53:12 uses the same verb form, with a person as object, to mean "allot him a share". The Peshitta passages checked use other verbs for cutting up a person. The Greek Psalter has "set your portion with" | The first two for the proposal, the third against. [The Targums](#the-targums) point both ways |
 
 ## 1. Luke 23:54: the sabbath "dawning" at evening
 
@@ -218,7 +218,7 @@ Two forms have been suggested:
   may keep "allot", or may simply follow the Greek "cut in two". The Syriac of Susanna 55 and 59 also uses another verb, צרא, for splitting the elders. [read]
 - **The same Syriac form means "allot him a share" at Isa 53:12.** The Hebrew is אחלק לו ברבים, "I will allot *to him* among the many". The Peshitta
   has אפלגיוהי בסגיאא, with "him" as a suffix on the verb and no word for "to him". Matthew and Luke have the same verb and suffix, נפלגיוהי. [read] So the
-  Aramaic could be taken either way, just as the proposal needs. It is one example, in Syriac and not Jewish Aramaic, and it translates Hebrew.
+  Aramaic could be taken either way, just as the proposal needs. It is one example, in Syriac, and it translates Hebrew. [The Targums do not write it this way](#the-targums).
 - **The Greek verb has no independent sense nearer to "allot".** The dictionaries give "cut in two", "bisect" and "divide into two" in logic. Some add "punish
   severely", "scourge" or "set apart", but cite only these Gospel verses for it. [quoted: LSJ, DGE and Bailly at lsj.gr; Thayer]
 
@@ -231,6 +231,31 @@ Two forms have been suggested:
   adulterers". The phrase can mean "share their fate", even after death. [read; the last step is mine]
 - **"Allot" makes the sentence say the same thing twice**: "allot him, and set his portion". [mine]
 - **The Sinaitic's "divide his portion" is a slip.** Burkitt explains it as a misplaced correction. [read]
+- **Jewish Aramaic uses this verb for cutting up a body**, and with a plain "him" it means "divide", not "allot to". See [the Targums](#the-targums).
+
+### The Targums
+
+Checked 2026-12-24: every form of פלג in the Targums on Sefaria, in printed editions, including the Palestinian fragments. Targum Neofiti is not
+there in full and was not checked. The Targums were written down later than the Gospels, so they are only a guide to Jesus' own speech. [read]
+
+| Use | Examples |
+|---|---|
+| Allot *to* a person, always with ל | Isa 53:12 אפליג **ליה**, "I will allot to him"; Job 39:17 לא פליג לה; 1 Chr 26:5 פליג ליה איקרא; 2 Sam 6:19 |
+| Person as plain object: divide a *group* | Gen 32:8 the people; Gen 33:1 the children; Gen 49:7 אפלגנון; 1 Chr 24:3 |
+| Cut up a *body* | Exod 29:17, Lev 1:6, 1:12, 8:20, the offerings; Gen 15:10 |
+| Cut up a *person*: other verbs | 1 Kgs 3:25 פסק; Judg 19:29 הדם; 1 Sam 15:33 פשח |
+| "Set your portion with" | Ps 50:18 ועם גיופי שויתא חולקך, "with adulterers you set your portion" |
+
+- **Against: the Syriac form was not found.** Where the Syriac of Isa 53:12 has "allot him", the Targum has "allot *to him*". So נפלגיוהי with the sense "allot him
+  a share" is not shown for Jewish Aramaic.
+- **For: "to him" could itself be misread.** In Aramaic ל also marks a plain object, as in Dan 2:14 and 2:24, "to kill the wise men" (לחכימי). So פלג ליה could be
+  read "allot to him" or "divide him". No Targum example was found of it being read the second way. [mine]
+- **Both ways: the Greek verb is a natural rendering of this one.** At Exod 29:17 the Hebrew "cut in pieces" is פלג in Onkelos and διχοτομέω in the Septuagint. A
+  translator who saw פלג could well write διχοτομέω. But for the same reason Jesus could have said פלג and *meant* "cut in pieces".
+- **2 Kgs 19:7 is not used.** The edition has ואפליגיה בחרבא, "divide him with the sword", but the same verse at Isa 37:7 has another verb, "make him fall", so it looks like a
+  copying error.
+
+**Result:** the misunderstanding is possible in Jewish Aramaic, but by a slightly different route from the Syriac one, and it is not proved. [mine]
 
 ### What it would show
 
@@ -241,10 +266,10 @@ Two forms have been suggested:
   Gospel being translated separately from Aramaic. One Gospel's Greek translator could still have used the other's Greek.
 
 **What would settle it:** I first asked for an Aramaic text where פלג takes a person as its object and means "give him his share", with no word for "to
-him". Isa 53:12 in Syriac is one. An example in Jewish Aramaic would be stronger still.
+him". Isa 53:12 in Syriac is one. None was found in the Targums.
 
 **Your view (2026-12-24):** A clear misunderstanding of the original Semitic words. It seems a big mistake for an inspired original, assuming the
-Greek cannot be translated closer to the original sense. (The dictionaries give no independent support for a closer sense.)
+Greek cannot be translated closer to the original sense. (The dictionaries give no independent support for a closer sense.) This view was given before the Targums were checked.
 
 ## What follows for Luke
 
@@ -262,6 +287,7 @@ None of this shows that the Peshitta was made from Greek, since that is question
 
 - Burkitt's and Turner's articles on the verb "dawn" (*Journal of Theological Studies* 14).
 - The Hebrew of Community Rule 2:16–17.
+- Targum Neofiti for פלג.
 - The end of the Ahiqar story, where a wicked steward dies, often compared with Matt 24:51.
 - Old Latin copy l at Luke 6:22, and later Greek copies in the full apparatus.
 - Greek authors cited by dictionaries for cutting a body in two, such as Plutarch, *Pyrrhus* 24.
@@ -281,6 +307,7 @@ None of this shows that the Peshitta was made from Greek, since that is question
   [Thayer](https://biblehub.com/thayers/1544.htm).
 - [3 Baruch](https://greekdoc.com/DOCUMENTS/pseudepigrapha/3baruch.html).
 - Community Rule: [notes on columns 1 and 2](https://nearemmaus.wordpress.com/2013/01/17/notes-on-1qs-columns-1-and-2/), seen as a search summary.
+- Targums: [Sefaria](https://www.sefaria.org/texts/Tanakh/Targum), mostly the Mikraot Gedolot text.
 - Greek verb "cut in two": [lsj.gr](https://lsj.gr/wiki/διχοτομέω), [Thayer](https://biblehub.com/thayers/1371.htm).
 - Syriac Old Testament at Luke 6:22 and Matt 24:51: [ETCBC Peshitta](https://github.com/ETCBC/peshitta), commit 9850f5a.
 - Greek copies: CNTR transcriptions. Septuagint, Peshitta, Old Syriac, Jastrow and Burkitt: the project's own copies.
