@@ -22,6 +22,9 @@ to the Peshitta.** The test caught Theodotion again. It found no more in the
 - **After checking, two of the 19 survive** as single phenomena. Both are shared by
   Matthew and Luke. No book reaches the three needed.
 
+> **Withdrawn 2026-12-24.** The weight below is now zero. [Less familiar books](less-familiar.md) known to be translated give no more
+> cases than the New Testament, and the readers recognised nearly every verse.
+
 This is **low weight against**, as fixed in advance, for each book of 100 verses or
 more. It scores zero for 1 Thessalonians, 2 Thessalonians, Colossians,
 2 Timothy, Titus and Philemon, which are too short. It does not test an Aramaic source

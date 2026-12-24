@@ -34,6 +34,8 @@ Whole verses, mixed and shuffled, flagged by *both* readers:
 
 ## What it weighs
 
+> **Withdrawn 2026-12-24.** The weight below is now zero: see [less familiar books](less-familiar.md).
+
 As fixed in advance: **low weight against** the Greek New Testament having been made
 from an Aramaic text close to the Peshitta. This bears on question A. It says
 little about:

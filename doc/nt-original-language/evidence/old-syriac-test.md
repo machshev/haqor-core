@@ -28,7 +28,7 @@ Aramaic idiom.
 
 ## What it weighs
 
-- **Against a Greek gospel made from an Aramaic text close to the Syriac:** still low weight.
+- **Against a Greek gospel made from an Aramaic text close to the Syriac:** low weight, **withdrawn to zero 2026-12-24** ([why](less-familiar.md)).
   It now covers the older Syriac too, for each of the four gospels.
 - **For a Semitic stage at two more passages in Luke:** medium at 6:22, less at 14:18.
 - **Luke reaches the count of three** set in the rules: 6:22, 12:46 and 23:54, with 14:18 as a possible

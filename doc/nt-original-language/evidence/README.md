@@ -58,6 +58,8 @@ Ephrem's commentaries and the remaining thirteen controls. Compare the
   Greek, checked. Four strong cases survive, three of them in Luke.
 - **[`peshitta-greek-slips.md`](peshitta-greek-slips.md)**: the 120 verses where the Peshitta seems to misread
   Greek, checked beside 21 from the five later books. Nine strong cases survive, most clearly in Hebrews.
+- **[`less-familiar.md`](less-familiar.md)**: the reverse test on Ezra, Nehemiah, Judges to Kings and Maccabees, whose routes are known. It
+  withdraws the weight given to the whole-NT count. Items in `less-familiar.tsv`.
 
 The book files and `all-*` files are built by `scripts/nt-evidence.pl`. **Running the
 script again overwrites those files**, so keep your own notes in a copy.

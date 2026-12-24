@@ -19,8 +19,10 @@ Two questions are kept apart: **A**, the language the book was written in;
   for Hebrews and Luke, medium for ten books and low or absent for the other ten of the 22.
 - **Whether the Syriac was *made* from Greek or *revised* towards it is mostly open.**
   Making fits better in Luke and Hebrews. Revision is visible in the gospels.
-- **This does not settle A.** An Aramaic original could have been put into Greek, and the Syriac made
+- **That does not settle A.** An Aramaic original could have been put into Greek, and the Syriac made
   from that. But then the Peshitta is not that original, at least where it misreads Greek.
+- **The number of misreadings cannot settle A.** A [control](evidence/less-familiar.md) shows that Greek translated from Hebrew can have as
+  few as the New Testament.
 - **Neither text comes first as a rule.** Judge each passage on its own evidence.
 
 ## Three routes for the Syriac
@@ -107,7 +109,7 @@ Three things pull different ways.
   are more telling, but an author using Greek Mark and a translator consulting it could both keep them.
 - **From the reading of every verse:** Matthew has more places than other books where the Greek might misread Aramaic,
   8 in 1,070 verses. Most turn out to be Septuagint phrases or shared with Luke. It is
-  [far below](evidence/whole-nt.md#matthew-stands-out-a-little) a Greek text known to come from Aramaic.
+  [far below](evidence/whole-nt.md#matthew-stands-out-a-little) Theodotion's Daniel, but [translated narrative](evidence/less-familiar.md) can be as low, so this decides nothing.
 
 ### Luke
 
@@ -117,7 +119,7 @@ text behind the Greek: 6:22, 12:46 and 23:54, with 14:18 as a possible fourth. I
 
 - all but 23:54 are sayings of Jesus, and Matthew shares 12:46;
 - 23:54, the sabbath "dawning" at evening, is narrative, but an author who thought in Aramaic could have written it;
-- the rate is 0.9% of verses, against 7.1% for Theodotion's Daniel.
+- few cases were found. That now counts for little, since [translated narrative can show as few](evidence/less-familiar.md).
 
 ## What the tests showed
 
@@ -128,9 +130,11 @@ text behind the Greek: 6:22, 12:46 and 23:54, with 14:18 as a possible fourth. I
 | Does the Peshitta misread Greek? | [120 verses checked](evidence/peshitta-greek-slips.md), with later books as a yardstick | 12 verses strong, making 9 cases; 25 arguable |
 | Does the Old Syriac misread Greek? | [56 verses checked](evidence/old-syriac-greek-slips.md) | 6 verses strong, making 4 cases, 3 of them in Luke; 9 arguable |
 | Do such cases arise by chance? | [Look-alikes](evidence/ot-control.md) and [wrong senses](evidence/ot-control-senses.md) in the Syriac Torah, made from Hebrew | Look-alikes: as often as in the New Testament, so medium at most. Wrong senses: 1 against 17, so they do count |
+| Would the first test notice a translated book? | [Less familiar books](evidence/less-familiar.md) whose route is known | In Ezra and Nehemiah, yes: 14 of 386. In Judges to Kings, 2 of 400, and in 1 Maccabees, 2 of 400. The New Testament sample gave none |
 
-- **The first result is low weight** against a Greek book made from Aramaic close to the Syriac. It says nothing for the
-  six letters under 100 verses, about an Aramaic text *unlike* the Syriac, or about a translator who understood his source.
+- **The first two results have no weight against an Aramaic original.** They were first given low weight. A
+  [test on less familiar books](evidence/less-familiar.md) withdrew it: Greek narrative translated from Hebrew, and 1 Maccabees,
+  give no more cases than the New Testament does. They do not support an Aramaic original either.
 - **Few surviving slips do not show independence.** Even in the later books, whose Syriac certainly came from Greek, only 2 of 21
   flagged verses came through as strong.
 
@@ -187,7 +191,8 @@ used such forms in real speech.
 
 - **These are not independent judgements.** One AI model read the books, did the blind readings and
   checked the cases. A shared leaning would show up everywhere. Weigh the evidence, not the row of verdicts.
-- **The blind readers could recognise the texts**, and know what is usually said of them.
+- **The readers were not blind in practice.** Asked to name the book, they placed [all but one of 2,251 verses](evidence/less-familiar.md#the-readers-were-not-blind).
+  They also know what is usually said of these texts.
 - **The checking was not blind.** I knew which text each case came from.
 - **The levels in the table are judgements**, not scores. One case moved up or down changes several of them.
 - The Aramaic-priority case was tested partly second-hand. Black, Casey, Wellhausen and some of Torrey were not
@@ -199,8 +204,8 @@ used such forms in real speech.
 
 1. **Your own review.** The "your view" columns are empty. The 12 strong verses in
    [`peshitta-greek-slips.tsv`](evidence/peshitta-greek-slips.tsv) carry most of B.
-2. **A less familiar control**, such as Ezra's Aramaic or the Acts of Thomas, to see how far the blind readers lean on
-   recognising the text.
+2. **Done 2026-12-24:** [the less familiar control](evidence/less-familiar.md). Reading more verses this way would add little. Single
+   passages, weighed one by one, are now the better evidence on A.
 3. Smaller points: the first edition of P49 at Ephesians 4:19; 1 Peter 1:13 in the full apparatus, especially GA 044;
    Brock's full collation of Hebrews 2:9. See the [access record](evidence/second-pass.md).
 

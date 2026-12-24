@@ -7,7 +7,7 @@ were committed (f0b9a08fc) before any item was read.
 
 > **Since tested on Greek known to come from Aramaic.** The [Daniel control](daniel-control.md)
 > shows that reading whole verses can detect it. The low New Testament count now has
-> low weight, not zero. The text below stands as first written.
+> low weight, not zero. That was withdrawn to zero on 2026-12-24: see [less familiar books](less-familiar.md). The text below stands as first written.
 
 ## Result
 
