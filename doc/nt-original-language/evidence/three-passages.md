@@ -2,7 +2,7 @@
 
 Prepared 2026-12-24. Reading many verses at once [could not settle question A](less-familiar.md), so these three are set out
 singly: Luke 23:54, Luke 6:22, and Matthew 24:51 with Luke 12:46. In each, the Greek is odd and an Aramaic or Hebrew
-expression might explain it. **The weighing is left to you.** Each part ends with a space for your view. Your view on Luke 23:54 is recorded; the other two are open.
+expression might explain it. **The weighing is left to you.** Each part ends with a space for your view. Your views on Luke 23:54 and Luke 6:22 are recorded; the third is open.
 
 How each fact was checked:
 
@@ -113,7 +113,9 @@ Jesus used the idiom for slander, "bring out a bad name about you". The Aramaic 
   Expositor's Greek Testament takes it as erasing a name from the synagogue roll; the ICC says the verb never means that. [quoted]
 - **The Septuagint could be a model after all.** Deut 22:19 has "brought out a bad name", so a Greek writer who knew it could
   have varied the verb. [mine]
-- **The Old Syriac may be the translator's own idiom.** That version of Luke [shows Greek behind it](old-syriac-greek-slips.md).
+- **The Old Syriac may be the translator's own idiom.** That version of Luke [shows Greek behind it](old-syriac-greek-slips.md), and
+  the idiom was ready to hand: the Syriac Deuteronomy has it with the same verb, ונפק עליה שמא בישא (22:14) and אפק שמא בישא על (22:19). There
+  it translates a Hebrew text that has the idiom, so it shows the phrase was known, not that Syriac writers used it freely. [read]
 - **Another form of the verse has no odd phrase**: "cast *you* out, and revile your name as evil". Bezae's Greek can be read so, and
   [much of the Old Latin](#the-other-old-latin-copies) has the same order. If that form is older, the proposal has nothing to explain. But every other early Greek copy
   checked is against it, and it could be a smoothing.
@@ -179,7 +181,8 @@ Aramaic source for the sayings as well as an Aramaic Luke, and cannot choose bet
 **What would settle it:** a Greek writer free of Semitic influence who "casts out" someone's name, which would favour plain Greek; or the full idiom,
 "cast out a bad name *upon* you", in an early Greek copy, which would favour the proposal.
 
-**Your view:**
+**Your view (2026-12-24):** Not firm either way. The words were spoken in Aramaic in any case, and the idiom belongs to that speech. A
+Syriac translator could have restored a well-known Semitic idiom from the Greek.
 
 ## 3. Matthew 24:51 and Luke 12:46: "cut him in two and set his portion"
 
@@ -239,7 +242,7 @@ Two forms have been suggested:
 Luke [reached a count of three](old-syriac-test.md#luke-and-the-count-of-three) with 6:22, 12:46 and 23:54. The count was set
 beforehand as a sign of a Semitic text behind the Greek. With 23:54 set aside:
 
-- two remain, with 14:18 as a possible third;
+- two remain, with 14:18 as a possible third, and 6:22 is judged not firm either way;
 - **all of them are sayings of Jesus**, and Matthew shares one;
 - this test then has nothing from Luke's narrative.
 
@@ -269,4 +272,5 @@ None of this shows that the Peshitta was made from Greek, since that is question
   [Thayer](https://biblehub.com/thayers/1544.htm).
 - [3 Baruch](https://greekdoc.com/DOCUMENTS/pseudepigrapha/3baruch.html).
 - Community Rule: [notes on columns 1 and 2](https://nearemmaus.wordpress.com/2013/01/17/notes-on-1qs-columns-1-and-2/), seen as a search summary.
+- Syriac Old Testament at Luke 6:22: [ETCBC Peshitta](https://github.com/ETCBC/peshitta), commit 9850f5a.
 - Greek copies: CNTR transcriptions. Septuagint, Peshitta, Old Syriac, Jastrow and Burkitt: the project's own copies.

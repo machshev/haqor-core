@@ -109,7 +109,7 @@ a real but modest sign.
 
 | Passage | Evidence | Strength | Best reply from the other side | Source |
 |---|---|---|---|---|
-| 6:22 | S has the true idiom, "put forth concerning you a name that is evil". That is what the Aramaic saying would have been. | Medium, for S | A Syriac translator would recognise the idiom through the Greek. The **Peshitta** has "put out your name *like* evil", which follows the Greek word for word. | [text]; [Burkitt 1] |
+| 6:22 | S has the true idiom, "put forth concerning you a name that is evil". That is what the Aramaic saying would have been. | Medium, for S | A Syriac translator would recognise the idiom through the Greek; the Syriac Deuteronomy has it at 22:14 and 22:19, so it was ready to hand. The **Peshitta** has "put out your name *like* evil", which follows the Greek word for word. | [text]; [Burkitt 1] |
 | 13:33 | Greek: "today and tomorrow and the next day I must *go*", which sits awkwardly after 13:32. Peshitta: "today and tomorrow I must *work*, and the next day I will *go*". That is clear and may be the original sense. | Medium | S and C agree with the *Greek*. The clear reading appears only in the later version, so it looks like tidying. | [text]; [Burkitt 1] |
 | 11:48 | C keeps the "sons" sense. The Peshitta's בנין אנתון could be read either way until "their graves" follows. | Low to medium | C may be copying Matthew. | [text]; [Burkitt 1] |
 | 14:18 | S and C have "at once", the good Aramaic sense. | Low to medium | It is also a sensible guess at the Greek. The Peshitta has "from one", following the Greek. | [text]; [Burkitt 1] |

@@ -113,7 +113,7 @@ Three things pull different ways.
 
 ### Luke
 
-Luke has **two** cases that may show a Semitic text behind the Greek, 6:22 and 12:46, with 14:18 as a possible third. That is short of the
+Luke has **two** cases that may show a Semitic text behind the Greek, 6:22 (not firm either way) and 12:46, with 14:18 as a possible third. That is short of the
 [count of three](evidence/old-syriac-test.md#luke-and-the-count-of-three) set beforehand. It is recorded here as
 **Aramaic behind some sayings**, not behind the whole book, because:
 
@@ -206,7 +206,7 @@ used such forms in real speech.
    [`peshitta-greek-slips.tsv`](evidence/peshitta-greek-slips.tsv) carry most of B.
 2. **Done 2026-12-24:** [the less familiar control](evidence/less-familiar.md). Reading more verses this way would add little. Single
    passages, weighed one by one, are now the better evidence on A. [Three are set out for your view](evidence/three-passages.md):
-   Luke 23:54 is decided; Luke 6:22, and Matt 24:51 with Luke 12:46, are open.
+   Luke 23:54 is set aside and Luke 6:22 is judged not firm either way; Matt 24:51 with Luke 12:46 is open.
 3. Smaller points: the first edition of P49 at Ephesians 4:19; 1 Peter 1:13 in the full apparatus, especially GA 044;
    Brock's full collation of Hebrews 2:9. See the [access record](evidence/second-pass.md).
 
