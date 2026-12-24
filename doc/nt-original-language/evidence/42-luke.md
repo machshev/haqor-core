@@ -582,7 +582,7 @@ the printed SEDRA text in Hebrew letters.
 - **Luke 12:46**
   - Greek: ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει.
   - Syriac: נאתא מרה דעבדא הו ביומא דלא סבר ובשעתא דלא ידע ונפלגיוהי ונסים מנתה עם הנון דלא מהימנין
-  - English of the Syriac: the master of that servant will come on a day that he does not expect, and at an hour that he does not know, and will cut him apart and assign his portion with those who are not faithful.
+  - English of the Syriac: the master of that servant will come on a day that he does not expect, and at an hour that he does not know, and will divide him and assign his portion with those who are not faithful.
 - **Luke 14:34**
   - Greek: Καλὸν τὸ ἅλας· ἐὰν δὲ τὸ ἅλας μωρανθῇ, ἐν τίνι ἀρτυθήσεται;
   - Syriac: שפירא הי מלחא אן דין אף מלחא תפכה במנא תתמלח
@@ -605,11 +605,11 @@ the printed SEDRA text in Hebrew letters.
 - **Luke 12:46**
   - Greek: ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει.
   - Syriac: נאתא מרה דעבדא הו ביומא דלא סבר ובשעתא דלא ידע ונפלגיוהי ונסים מנתה עם הנון דלא מהימנין
-  - English of the Syriac: the master of that servant will come on a day that he does not expect, and at an hour that he does not know, and will cut him apart and assign his portion with those who are not faithful.
+  - English of the Syriac: the master of that servant will come on a day that he does not expect, and at an hour that he does not know, and will divide him and assign his portion with those who are not faithful.
 - **Matthew 24:51**
   - Greek: καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
   - Syriac: ונפלגיוהי ונסים מנתה עם נסבי באפא תמן נהוא בכיא וחורק שנא
-  - English of the Syriac: and will cut him apart and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
+  - English of the Syriac: and will divide him and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
 
 **Observation or claim:** "He will *cut him in two* and set his portion with..." does not fit a man who then has a portion. Aramaic *palleg* is "divide" and perhaps "assign". S has "divide his portion".
 

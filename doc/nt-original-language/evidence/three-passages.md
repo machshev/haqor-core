@@ -257,16 +257,25 @@ there in full and was not checked. The Targums were written down later than the 
 
 ### The Peshitta's own usage
 
-Haqor's English has "will cut him apart" in both verses. It is not separate evidence: it translates the Syriac, with Murdock ("cut him asunder", "cut him in two") as a
+Haqor's English had "will cut him apart" in both verses, changed 2026-12-24 to "will divide him". It is not separate evidence: it translates the Syriac, with Murdock ("cut him asunder", "cut him in two") as a
 reference. What matters is how the Peshitta New Testament uses the verb elsewhere. [read]
 
 - **The same simple stem means "allot" of God's gifts**: Rom 12:3, 1 Cor 7:17, 2 Cor 10:13. Each time the person is marked with ל, "to him" or "to us".
 - **It means "divide" an inheritance at Luke 12:13**, in the same chapter.
 - **Only at Matt 24:51 and Luke 12:46 is one person its plain object.** So by New Testament usage the Syriac most naturally says "divide him". Isa 53:12 shows that "allot him" is
   possible.
-- **"Cut" is narrower than the verb.** "Divide him" would keep both senses open in English. [mine]
+- **"Cut" is narrower than the verb.** "Divide him" keeps both senses open in English. [mine]
 - **So the Peshitta has the same oddity as the Greek**, and does not keep a clear "allot him". That fits a Syriac made from the Greek, and equally an ambiguous Aramaic
   that the Greek took literally. [mine]
+
+### "Those who put on a false face"
+
+The Peshitta's word for "hypocrites" in Matt 24:51 is the idiom נסבי באפא, literally "those who take by the face". "False" is supplied by Haqor's English. [read]
+
+- **In the Syriac Old Testament it means to show partiality**: Lev 19:15, Deut 10:17, Job 34:19. Acts 10:34 has that sense too.
+- **In the Gospels it means pretence**, as the contexts show: Matt 6:16, 23:27–28. The Old Syriac has the same idiom.
+- **It is also how Syriac translates the Greek for "pretend"**, at 2 Macc 6:24–25. [Syriac read; Greek from memory]
+- **So it does not help decide the question.** It is good Syriac for the Greek word, and could also be an old Aramaic expression.
 
 ### Result of these checks
 

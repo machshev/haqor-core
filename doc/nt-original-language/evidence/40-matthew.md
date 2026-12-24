@@ -822,11 +822,11 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 24:51**
   - Greek: καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
   - Syriac: ונפלגיוהי ונסים מנתה עם נסבי באפא תמן נהוא בכיא וחורק שנא
-  - English of the Syriac: and will cut him apart and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
+  - English of the Syriac: and will divide him and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
 - **Luke 12:46**
   - Greek: ἥξει ὁ κύριος τοῦ δούλου ἐκείνου ἐν ἡμέρᾳ ᾗ οὐ προσδοκᾷ καὶ ἐν ὥρᾳ ᾗ οὐ γινώσκει καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ἀπίστων θήσει.
   - Syriac: נאתא מרה דעבדא הו ביומא דלא סבר ובשעתא דלא ידע ונפלגיוהי ונסים מנתה עם הנון דלא מהימנין
-  - English of the Syriac: the master of that servant will come on a day that he does not expect, and at an hour that he does not know, and will cut him apart and assign his portion with those who are not faithful.
+  - English of the Syriac: the master of that servant will come on a day that he does not expect, and at an hour that he does not know, and will divide him and assign his portion with those who are not faithful.
 
 **Observation or claim:** The bad servant is "cut in two" (*dichotomēsei*) and then given a share with others. Aramaic פלג is "divide, share"; "assign him his portion" would fit. The Peshitta's נפלגיוהי fits both.
 
@@ -841,7 +841,7 @@ the printed SEDRA text in Hebrew letters.
 - **Matthew 24:51**
   - Greek: καὶ διχοτομήσει αὐτὸν καὶ τὸ μέρος αὐτοῦ μετὰ τῶν ὑποκριτῶν θήσει· ἐκεῖ ἔσται ὁ κλαυθμὸς καὶ ὁ βρυγμὸς τῶν ὀδόντων.
   - Syriac: ונפלגיוהי ונסים מנתה עם נסבי באפא תמן נהוא בכיא וחורק שנא
-  - English of the Syriac: and will cut him apart and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
+  - English of the Syriac: and will divide him and assign his portion with those who put on a false face; there will be weeping and gnashing of teeth.
 
 **Observation or claim:** נפלגיוהי reads better than the Greek.
 
