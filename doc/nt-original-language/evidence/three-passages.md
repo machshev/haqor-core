@@ -277,9 +277,33 @@ The Peshitta's word for "hypocrites" in Matt 24:51 is the idiom נסבי באפ�
 - **It is also how Syriac translates the Greek for "pretend"**, at 2 Macc 6:24–25. [Syriac read; Greek from memory]
 - **So it does not help decide the question.** It is good Syriac for the Greek word, and could also be an old Aramaic expression.
 
+### The wicked servant as the leaders judged in AD 70
+
+Your reading, 2026-12-24: the wicked servant is the Jewish leaders, who should have brought out food for the household but used it themselves and struck the
+servants. In AD 70 they were judged. "Cut up" may then be an accurate prediction, and their portion is the grave.
+
+**For**
+
+- **Scripture puts the sword and the "portion" together.** Ps 63:10, "they will be given over to the sword; the portion (מנת) of foxes they will be". The slain do have a
+  portion, so the two halves of the saying need not clash. Job 20:29 also calls the end of the wicked their portion from God. [read]
+- **Jeremiah has the same judgement on the same kind of people.** Jer 34:18–20: the officials of Judah and Jerusalem and the priests broke the covenant made by cutting a
+  calf in two. They are to be given to their enemies and their corpses left to the birds. [read]
+- **Ezek 5:1–2, 12 "divides" Jerusalem for judgement**, partly by the sword. The Syriac there has the same verb, פלג, but of the hair that stands for the people. [read]
+- **The setting in Matthew fits.** The scribes and Pharisees are called hypocrites through chapter 23, judgement is to come on "this generation" (23:36), and the temple is to
+  fall (24:2). In 21:33–45 the tenants beat the servants and are destroyed, and the chief priests know it is about them. [read]
+- **Gnashing of teeth can go with perishing**: Ps 112:10, the wicked "will gnash his teeth and melt away". [read]
+
+**Against**
+
+- **Luke's setting is wider.** Peter asks whether the parable is for the disciples or for all (12:41), and the answer speaks of any steward, with many or few
+  blows (12:47–48). [read]
+- **The portion is "with the hypocrites".** If the servant is himself one of the leaders called hypocrites, this must mean that he shares the fate of his own kind. [mine]
+
+If this reading is right, the Greek makes sense as it stands and no misunderstanding is needed. It does not show that the saying was first in Greek.
+
 ### Result of these checks
 
-The misunderstanding is possible in Jewish Aramaic, but by a slightly different route from the Syriac one, and it is not proved. [mine]
+The Greek can be read as it stands, through Ps 63:10 and Jer 34. The misunderstanding is still possible in Jewish Aramaic, but by a slightly different route from the Syriac one, and it is not proved. [mine]
 
 ### What it would show
 
@@ -292,7 +316,10 @@ The misunderstanding is possible in Jewish Aramaic, but by a slightly different 
 **What would settle it:** I first asked for an Aramaic text where פלג takes a person as its object and means "give him his share", with no word for "to
 him". Isa 53:12 in Syriac is one. None was found in the Targums.
 
-**Your view (2026-12-24):** A clear misunderstanding of the original Semitic words. It seems a big mistake for an inspired original, assuming the
+**Your view (2026-12-24, revised):** Less certain now. From the context, "cut up" may be an accurate prediction of the judgement on the Jewish leaders in AD 70,
+whose portion is the grave.
+
+**Your first view, the same day:** A clear misunderstanding of the original Semitic words. It seems a big mistake for an inspired original, assuming the
 Greek cannot be translated closer to the original sense. (The dictionaries give no independent support for a closer sense.) This view was given before the Targums were checked.
 
 ## What follows for Luke
@@ -300,7 +327,7 @@ Greek cannot be translated closer to the original sense. (The dictionaries give 
 Luke [reached a count of three](old-syriac-test.md#luke-and-the-count-of-three) with 6:22, 12:46 and 23:54. The count was set
 beforehand as a sign of a Semitic text behind the Greek. With 23:54 set aside:
 
-- two remain, with 14:18 as a possible third. 12:46 is judged a clear misunderstanding, and 6:22 not firm either way;
+- two remain, with 14:18 as a possible third. Neither is firm: 12:46 may make sense as it stands, and 6:22 could go either way;
 - **all of them are sayings of Jesus**, and Matthew shares one;
 - this test then has nothing from Luke's narrative.
 
