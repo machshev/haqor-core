@@ -255,7 +255,22 @@ there in full and was not checked. The Targums were written down later than the 
 - **2 Kgs 19:7 is not used.** The edition has ואפליגיה בחרבא, "divide him with the sword", but the same verse at Isa 37:7 has another verb, "make him fall", so it looks like a
   copying error.
 
-**Result:** the misunderstanding is possible in Jewish Aramaic, but by a slightly different route from the Syriac one, and it is not proved. [mine]
+### The Peshitta's own usage
+
+Haqor's English has "will cut him apart" in both verses. It is not separate evidence: it translates the Syriac, with Murdock ("cut him asunder", "cut him in two") as a
+reference. What matters is how the Peshitta New Testament uses the verb elsewhere. [read]
+
+- **The same simple stem means "allot" of God's gifts**: Rom 12:3, 1 Cor 7:17, 2 Cor 10:13. Each time the person is marked with ל, "to him" or "to us".
+- **It means "divide" an inheritance at Luke 12:13**, in the same chapter.
+- **Only at Matt 24:51 and Luke 12:46 is one person its plain object.** So by New Testament usage the Syriac most naturally says "divide him". Isa 53:12 shows that "allot him" is
+  possible.
+- **"Cut" is narrower than the verb.** "Divide him" would keep both senses open in English. [mine]
+- **So the Peshitta has the same oddity as the Greek**, and does not keep a clear "allot him". That fits a Syriac made from the Greek, and equally an ambiguous Aramaic
+  that the Greek took literally. [mine]
+
+### Result of these checks
+
+The misunderstanding is possible in Jewish Aramaic, but by a slightly different route from the Syriac one, and it is not proved. [mine]
 
 ### What it would show
 
