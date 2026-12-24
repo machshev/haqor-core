@@ -15,7 +15,7 @@ How each fact was checked:
 | Passage | New evidence | Which way it points |
 |---|---|---|
 | Luke 23:54 | A pagan Greek horoscope calls a date "dawning" at the *third hour of the night* | Strongly against needing Aramaic |
-| Luke 6:22 | Bezae has the verbs in another order, in its Greek and its Latin, which may ease the odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first is unclear, the second mixed |
+| Luke 6:22 | Bezae's order, "cast out" first, is shared by eight other Old Latin copies and Cyprian. Two of these plainly say "cast *you* out", which has no odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first against, if that order is older; the second mixed |
 | Matt 24:51, Luke 12:46 | The Greek Psalter has "set your portion with". The Peshitta passages checked use other verbs for cutting up a person | Both ways |
 
 ## 1. Luke 23:54: the sabbath "dawning" at evening
@@ -114,8 +114,9 @@ Jesus used the idiom for slander, "bring out a bad name about you". The Aramaic 
 - **The Septuagint could be a model after all.** Deut 22:19 has "brought out a bad name", so a Greek writer who knew it could
   have varied the verb. [mine]
 - **The Old Syriac may be the translator's own idiom.** That version of Luke [shows Greek behind it](old-syriac-greek-slips.md).
-- **Bezae's order may give easier Greek**: "cast [you] out, and revile your name as evil". If that were the older order, the odd phrase could disappear. But the
-  other six copies agree against it, and it could be a smoothing. The name can also be read as the object of *both* verbs, which leaves the odd phrase in place. [mine]
+- **Another form of the verse has no odd phrase**: "cast *you* out, and revile your name as evil". Bezae's Greek can be read so, and
+  [much of the Old Latin](#the-other-old-latin-copies) has the same order. If that form is older, the proposal has nothing to explain. But every other early Greek copy
+  checked is against it, and it could be a smoothing.
 
 ### Bezae's Latin column
 
@@ -128,13 +129,47 @@ Read in two machine transcriptions of Scrivener's edition of 1864, which agree h
 | Bezae, Latin | reproach (*exprobabunt*) | cast out (*eicient*) | **reject your name** (*reprobent*) |
 
 - **The Latin supports Bezae's Greek on the main point.** In both, "cast out" comes earlier and another verb stands next to "your name".
-- **It is not a second, separate witness.** The two columns were copied side by side, so one may have been fitted to the other. Which
+- **It is not a second, separate witness to Bezae's Greek.** The two columns were copied side by side, so one may have been fitted to the other. Which
   way cannot be told from this verse.
 - **It is not a plain translation of the Greek beside it.** It has no "separate". Its first two verbs, "reproach" and "cast out", are in the *ordinary*
   order, and then a third verb is added. That may be a trace of the ordinary text, later adjusted. [mine]
 - **It shows no sign of the Hebrew idiom.** Nothing in it means "put out a bad name about you".
 
-So the Latin does little to raise the claim of Bezae's order to be the older one, and gives no help to the Aramaic proposal.
+### The other Old Latin copies
+
+Checked 2026-12-24 in printed editions, mostly through machine transcriptions. The order was compared with the notes of Wordsworth
+and White's edition, which agree. [read]
+
+| Witness | Text after "separate you" | Order |
+|---|---|---|
+| **a**, Vercelli | et cum eiecerint *uos*, et cum exprobrauerint nomen uestrum tamquam nequam | cast **you** out, then revile your name |
+| **Cyprian**, about 250, four times | et expulerint et maledixerint *nomini* uestro quasi nequam | expel, then curse your name |
+| **b**, Verona; **ff2**, Corbie; **i**, Vienna; **q**, Munich; **r1**, Dublin; **aur**, Stockholm | (et cum) eicient et exprobrabunt nomen uestrum tamquam malum (q: malignum) | cast out, then revile your name |
+| **c**, Colbert | et cum eiecerint et exprobrauerint nomen uestrum quasi nequam | the same |
+| **d**, Bezae | et eicient et reprobent nomen uestrum sicut malum | the same, as above |
+| **Tertullian**, about 207, *Against Marcion* 4.14 | et exprobrabunt et eicient nomen uestrum uelut nequam (or malum) | **ordinary**: cast out your name |
+| **e**, Trent (Palatinus) | et maledixerint et expellent nomen uestrum quasi malum | **ordinary** |
+| **f**, Brescia; Vulgate | et exprobrauerint et eiecerint nomen uestrum tamquam malum | **ordinary** |
+
+The verb endings vary a little among the copies grouped together. **l** (Rehdiger) was not found in a readable edition.
+
+- **Bezae is not alone.** Nine Old Latin copies, counting its own Latin, have its order, against two with the ordinary one.
+- **In two witnesses the easy sense is certain.** Copy **a** writes "cast *you* out". In Cyprian the grammar ties "your name" only to "curse". In the
+  others the name could still go with both verbs.
+- **Both forms are early.** Cyprian's is from about 250. Tertullian's ordinary form is a generation or two older, and he was arguing from Marcion's gospel, so it may
+  be older still. The Greek papyrus P75, from about the same period, is ordinary too.
+- **They are not nine separate votes.** Old Latin copies are related, and may go back to one translation or one Greek text.
+- **None has the Hebrew idiom**, "put out a bad name *about you*".
+- **The Old Syriac has the ordinary order**: separate, revile, put out a name. So the idiom there does not rest on the Western order. [read]
+
+**Which form is older?** The evidence can be read two ways. [mine]
+
+- *The ordinary form is older.* It is in all the early Greek copies but Bezae, in both Syriac versions and in Tertullian. It is also the harder one: a copyist would
+  more readily turn "cast out your name" into "cast you out" than the reverse.
+- *The Western form is older.* It is widespread and early in Latin, and it makes a natural series: hated, separated, cast out, reviled. A slip in the order
+  of two verbs could then have made the odd phrase by accident.
+
+I think the first is better supported, but the objection is stronger than it looked when Bezae seemed to stand alone.
 
 ### What it would show
 
@@ -216,7 +251,7 @@ None of this shows that the Peshitta was made from Greek, since that is question
 - Burkitt's and Turner's articles on the verb "dawn" (*Journal of Theological Studies* 14).
 - The Hebrew of Community Rule 2:16–17.
 - The end of the Ahiqar story, where a wicked steward dies, often compared with Matt 24:51.
-- The other Old Latin copies at Luke 6:22.
+- Old Latin copy l at Luke 6:22, and later Greek copies in the full apparatus.
 - Greek authors cited by dictionaries for cutting a body in two, such as Plutarch, *Pyrrhus* 24.
 
 ## Sources
@@ -225,6 +260,11 @@ None of this shows that the Peshitta was made from Greek, since that is question
   The British Library also gives [the third hour of the night](https://searcharchives.bl.uk/catalog/041-003780502).
 - Moulton and Milligan, *Vocabulary of the Greek Testament*, under ἐπιφώσκω: [archive.org](https://archive.org/details/vocabularyofgree00mouluoft).
 - Bezae's Latin: Scrivener, *Bezae Codex Cantabrigiensis* (1864).
+- Other Old Latin copies: [a](https://archive.org/details/codexvercellensi02gasq), [b](https://archive.org/details/codexveronensis00italgoog),
+  [c](https://archive.org/details/MN41417ucmf_6), [e](https://archive.org/details/evangeliumpalat00natigoog), [ff2](https://archive.org/details/fourgospelsfromc00buchuoft),
+  [i](https://archive.org/details/codexvindobonens0000unse), [q](https://archive.org/details/oldlatinbiblica00wordgoog), [r1](https://archive.org/details/evangeliorumvers02abbo),
+  [aur](https://archive.org/details/codexaureussive00belsgoog); f and the notes in [Wordsworth and White](https://archive.org/details/nouumtestamentum01whit).
+- Cyprian: [Hartel's edition](https://archive.org/details/sthascicaecilic01hartgoog), and Sabatier's note for the works. Tertullian: [Evans's edition](https://www.tertullian.org/articles/evans_marc/evans_marc_09book4.htm).
 - Luke 6:22: [ICC](https://biblehub.com/commentaries/icc/luke/6.htm), [Expositor's Greek Testament](https://biblehub.com/commentaries/egt/luke/6.htm),
   [Thayer](https://biblehub.com/thayers/1544.htm).
 - [3 Baruch](https://greekdoc.com/DOCUMENTS/pseudepigrapha/3baruch.html).

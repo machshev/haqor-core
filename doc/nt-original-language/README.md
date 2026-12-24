@@ -149,7 +149,7 @@ Luke has **two** cases that may show a Semitic text behind the Greek, 6:22 and 1
 | Matt 6:12, Luke 11:4 | *Ḥoba* covers debts and sins. Luke retains “indebted” in the same verse, so “sins” could clarify the metaphor in Greek | a saying |
 | Matt 24:51, Luke 12:46 | "Cut him in two and give him his portion"; Aramaic פלג is "divide" or "allot" | a saying |
 | Mark 2:27-28 | "Man" and "son of man", if both were *bar nasha*, make the "so" follow | a saying |
-| Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander. The [Old Syriac has the idiom](evidence/old-syriac-test.md#luke-622-the-new-case); the Peshitta follows the Greek | a saying |
+| Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander. The [Old Syriac has the idiom](evidence/old-syriac-test.md#luke-622-the-new-case); the Peshitta follows the Greek. Bezae and [most Old Latin copies](evidence/three-passages.md#the-other-old-latin-copies) have an order that may remove the odd phrase | a saying |
 | Acts 3:16 | Awkward "his name made strong"; the same letters can be "he made him" | a source |
 | 1 Thess 5:3, Luke 21:34-35 | "Birth pangs" and "snare" may both be חבל | a saying |
 | Hebrews | Clement says it was written in Hebrew and translated by Luke | a book |
