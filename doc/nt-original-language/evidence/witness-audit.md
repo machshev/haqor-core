@@ -43,7 +43,7 @@ search. Each row gives the reading that matters and what it can establish.
   manuscripts. This is not a complete ECM or NA apparatus collation.
 * **K** gives the page and starting line printed in S. P. Silver’s
   *Khabouris Codex Transcription* (2006), local file
-  `Khabouris-with-Hebrew-font-Levistam.pdf`, SHA-256
+  `khabouris-levistam/Khabouris-with-Hebrew-font-Levistam.pdf`, SHA-256
   `0c0d03d8200ad0800cc300d41ee33aa411b27e6c22022fb917ecb757b03e8443`.
   The number locates the beginning of the verse. Hebrew letters represent
   Syriac consonants. The PDF is a transcription, not a facsimile. Compare

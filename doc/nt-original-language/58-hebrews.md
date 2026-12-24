@@ -15,7 +15,7 @@ case is stronger than against *Aramaic*.)
 **B, route of the Syriac:** through Greek; confidence high.
 
 Sources: [text] = looked up in the repo; [Jastrow] = the repo's copy;
-[Khabouris] = the transcription in `src_texts/ReferenceScans`; [SBLGNT] = the
+[Khabouris] = the transcription in `src_texts/ReferenceScans/khabouris-levistam`; [SBLGNT] = the
 SBL Greek text and its list of editions; [Pesh OT] = ETCBC Peshitta text on
 GitHub; [Bruce] = F. F. Bruce, "Textual Problems in the Epistle to the
 Hebrews", 1992 (biblicalstudies.org.uk); [web: ...] = page read; [memory] =

@@ -16,7 +16,7 @@ evidence is strongest in 13-28 and thinner, though pointing the same way, in 1-1
 
 Sources are marked: [text] checked in the repo with v.sh; [Khab.] checked in the
 2005 transcription of the Khabouris codex by S. P. Silver
-(`src_texts/ReferenceScans`), a Peshitta manuscript; [Ropes] J. H. Ropes, *The
+(`src_texts/ReferenceScans/khabouris-levistam`), a Peshitta manuscript; [Ropes] J. H. Ropes, *The
 Text of Acts* (1926), including H. J. Cadbury's table of Peshitta variants and
 the translation of Ephrem's commentary, and [Torrey] C. C. Torrey, *Composition
 and Date of Acts* (1916), both read online as rough OCR; [web: URL]; [memory]
