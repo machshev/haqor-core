@@ -46,12 +46,32 @@ my %sn = (T=>'OT Torah (from Hebrew)', H=>'OT Joshua-Kings (from Hebrew)', P=>'O
   while (1) { my %r; for my $f (keys %h) { $r{$f} = readline $h{$f}; last unless defined $r{$f}; $r{$f} =~ s/\r?\n// } last unless defined $r{word}; for (values %r) { die "node gap: $_" if defined && /^\d+\t/ } my $o = $ot{$r{book}} or next; next unless $r{verse} =~ /^\d+$/; my $k = "$r{book} $r{chapter}:$r{verse}"; $v{$k} //= [$sn{$o->[1]}, [], []]; push @{$v{$k}[1]}, [$r{word}, $r{lex_utf8}] } }
 for my $b (keys %ot) { open my $h, '<', "$P/plain/0.2/$ot{$b}[0].txt" or die $b; my ($c, $vv) = (0, 0); while (<$h>) { chomp; if (/^Chapter (\d+)/) { $c = $1; $vv = 0; next } $vv = $1 if s/^(\d+)\s//; next unless $vv; my $k = "$b $c:$vv"; next unless $v{$k}; for my $w (split) { my $x = heb($w); push @{$v{$k}[2]}, [$x, syl($x, $v{$k}[0])] if $x ne '' } } }
 # daniel mode: both Greek Daniels, keyed by the Peshitta (and Aramaic) numbering
-my $DAN = ($ARGV[3] // '') =~ /^(?:daniel|nt)$/; my %dan;
+my $DAN = ($ARGV[3] // '') =~ /^(?:daniel|nt|less)$/; my %dan;
 sub danmt { my ($c, $n) = @_; $c == 3 && $n > 23 ? ($n > 90 ? (3, $n - 67) : ()) : $c == 4 ? ($n < 4 ? (3, $n + 30) : (4, $n - 3)) : ($c, $n) }
 if ($DAN) { my %h; for my $f (qw(word lex_utf8 book chapter verse)) { open $h{$f}, '<', "$L/$f.tf" or die; while (defined(my $x = readline $h{$f})) { last if $x =~ /^\r?$/ } }
   while (1) { my %r; for my $f (keys %h) { $r{$f} = readline $h{$f}; last unless defined $r{$f}; $r{$f} =~ s/\r?\n// } last unless defined $r{word}; next unless $r{verse} =~ /^\d+$/ && $r{book} =~ /^Dan(Th)?$/; my $th = $1; next if !$th && $r{chapter} !~ /^[237]$/; my ($c, $n) = danmt($r{chapter}, $r{verse}) or next;
     my $aram = $c == 2 ? $n >= 4 : $c > 2 && $c < 8; next if !$th && !$aram; my $k = ($th ? 'DanTh' : 'DanOG') . " $c:$n"; $v{$k} //= [$th ? $aram ? 'Daniel Theodotion (from Aramaic)' : 'Daniel Theodotion (from Hebrew)' : 'Daniel Old Greek (from Aramaic)', [], []]; push @{$v{$k}[1]}, [$r{word}, $r{lex_utf8}] }
   open my $h, '<', "$P/plain/0.2/Daniel.txt" or die; my ($c, $vv) = (0, 0); while (<$h>) { chomp; if (/^Chapter (\d+)/) { $c = $1; $vv = 0; next } $vv = $1 if s/^(\d+)\s//; next unless $vv; next if $c == 3 && $vv > 33; for my $w (split) { my $x = heb($w); next if $x eq ''; for my $b (qw(DanTh DanOG)) { my $k = "$b $c:$vv"; push @{$v{$k}[2]}, [$x, syl($x, $v{$k}[0])] if $v{$k} } } } }
+# less mode: less familiar books whose route is known, see evidence/less-familiar.md
+my $LESS = ($ARGV[3] // q()) eq "less"; my (%aram1, %grp1);
+if ($LESS) {
+  # units of 1 Esdras (right) that answer to Aramaic Ezra (left)
+  my @u = map { [split /=/] } qw(4:12=2:14 4:13=2:15 4:14=2:16 4:15=2:17 4:16=2:18 4:17=2:19 4:18-19=2:20-21 4:20=2:22 4:21=2:23 4:22=2:24 4:23=2:25 4:24=2:26
+    5:1=6:1 5:2=6:2 5:3-4=6:3-4 5:5=6:5-6 5:7-8=6:8-9 5:9=6:10 5:10=6:11 5:11=6:12-13 5:12=6:14-15 5:13=6:16 5:14=6:17 5:15=6:18 5:16=6:19 5:17=6:20-21
+    6:1-4=6:22-24 6:5=6:25 6:6-7=6:26 6:8=6:27-28 6:9=6:29 6:10=6:30 6:11=6:31 6:12=6:32-33 6:13=7:1 6:14=7:2-4 6:15=7:5 6:16=7:6 6:17=7:7-8 6:18=7:9
+    7:12=8:9 7:13=8:10 7:14=8:11-12 7:15-17=8:13-15 7:18=8:16 7:19=8:17 7:20=8:18 7:21=8:19 7:22=8:20 7:23=8:21 7:24=8:22 7:25=8:23 7:26=8:24);
+  my (%g1, %s1); for (@u) { my ($e, $g) = @$_; for ([$e, \%s1], [$g, \%g1]) { my ($c, $a, $b) = $_->[0] =~ /^(\d+):(\d+)(?:-(\d+))?$/ or die; my $t = $_->[1]; $t->{"$c:$_"} = "1Esdr/Ezra $e" for $a..($b // $a) } }
+  my $isar = sub { my ($c, $n) = @_; $c == 4 && $n >= 8 || $c == 5 || $c == 6 && $n <= 18 || $c == 7 && $n >= 12 && $n <= 26 };
+  my $heb = sub { my ($c, $n) = @_; $c <= 10 ? $c == 1 || $c == 3 || $c == 4 && $n < 8 || $c == 6 && $n > 18 || $c == 7 && ($n >= 6 && $n < 12 || $n > 26) || $c == 8 && $n > 14 || $c == 9 || $c == 10 && $n < 18 : (grep { $c - 10 == $_ } 1, 2, 4, 5, 6, 8, 9, 13) };
+  my %h; for my $f (qw(word lex_utf8 book chapter verse)) { open $h{$f}, "<", "$L/$f.tf" or die; while (defined(my $x = readline $h{$f})) { last if $x =~ /^\r?$/ } }
+  while (1) { my %r; for my $f (keys %h) { $r{$f} = readline $h{$f}; last unless defined $r{$f}; $r{$f} =~ s/\r?\n// } last unless defined $r{word}; next unless $r{verse} =~ /^\d+$/ && $r{book} =~ /^(?:[12]Esdr|1Mac)$/; my ($c, $n) = @r{qw(chapter verse)}; my ($k, $s);
+    if ($r{book} eq "1Mac") { next if $c > 12; ($k, $s) = ("1Mac $c:$n", "M1 1 Maccabees") }
+    elsif ($r{book} eq "1Esdr") { $k = $g1{"$c:$n"} or next; $s = "E3 1 Esdras (from Aramaic)" }
+    else { if ($c <= 10 && $isar->($c, $n)) { $s = "E1 Ezra (from Aramaic)" } elsif ($heb->($c, $n)) { $s = "H1 Ezra-Nehemiah (from Hebrew)" } else { next } $k = $c <= 10 ? "Ezra $c:$n" : "Neh " . ($c - 10) . ":$n" }
+    $v{$k} //= [$s, [], []]; push @{$v{$k}[1]}, [$r{word}, $r{lex_utf8}] }
+  for my $q (["Ezra", "Ezra"], ["Nehemia", "Neh"], ["Maccabees_1_A", "1Mac"]) { open my $h, "<", "$P/plain/0.2/$q->[0].txt" or die; my ($c, $vv) = (0, 0); while (<$h>) { chomp; if (/^Chapter (\d+)/) { $c = $1; $vv = 0; next } $vv = $1 if s/^(\d+)\s//; next unless $vv;
+      for my $w (split) { my $x = heb($w); next if $x eq ""; for my $k ("$q->[1] $c:$vv", $q->[1] eq "Ezra" ? $s1{"$c:$vv"} // () : ()) { push @{$v{$k}[2]}, [$x, syl($x, $v{$k}[0])] if $v{$k} } } } }
+}
 # drop verses with one side missing or lengths far apart (numbering differs)
 for my $k (keys %v) { my ($g, $s) = (scalar @{$v{$k}[1]}, scalar @{$v{$k}[2]}); delete $v{$k} if !$g || !$s || $s/$g > 1.6 || $s/$g < .35 }
 @order = sort keys %v;
@@ -79,7 +99,7 @@ sub kin { my ($a, $b) = @_; for my $p ([$a, $b], [stem($a), stem($b)], [stem($a)
 # Greek word left unexplained fits another sense of a leftover Syriac word, or
 # another word with the same consonants or the same root. Writes three blind
 # packets: the reverse screen (C), the old senses items (A) and whole verses (B).
-if (($ARGV[3] // '') =~ /^(?:reverse|daniel|nt)$/) {
+if (($ARGV[3] // '') =~ /^(?:reverse|daniel|nt|less)$/) {
   my %stop = map { $_ => 1 } qw(the and for with from that this into upon one not make have give take thing things person become used also any all its his her out off away aphel pael ethpaal ethpeel plural part);
   my $wd = sub { map { s/(?:ing|ed|es|s|ness|ment|ly|er)$//r } grep { length > 2 && !$stop{$_} } split /[^a-z]+/, lc($_[0] // '') };
   my (%root, %byroot); for (q_("select lexeme_id,root_id from syriac_lexeme")) { next unless $_->[1]; $root{$_->[0]} = $_->[1]; push @{$byroot{$_->[1]}}, $_->[0] }
@@ -102,6 +122,13 @@ if (($ARGV[3] // '') =~ /^(?:reverse|daniel|nt)$/) {
   my $emit = sub { my ($f, @r) = @_; open my $p, '>', "$W/$f.packet.tsv" or die; open my $q, '>', "$W/$f.key.tsv" or die; my $n = 0; for (shuffle @r) { $n++; print $p join("\t", "$f$n", @{$_->[1]}), "\n"; print $q join("\t", "$f$n", @{$_->[0]}), "\n" } close $p; close $q; print "packet $f: $n items\n" };
   # nt mode: every New Testament verse, with Theodotion scattered through as calibration
   if ($ARGV[3] eq 'nt') { srand(83); $emit->('N', map { my ($s, $G, $Y) = @{$v{$_}}; [[$s, $_], [$line->($G, \%prop), $line->($Y, \%pn)]] } grep { $v{$_}[0] =~ /^NT|Theodotion \(from Aramaic/ } @order); exit }
+  if ($LESS) { srand(97); my (@d, %by1, %mt); my %nm = map { heb($_) => 1 } qw(רחומ שמשי ארתחששתא ארתחשסתא ארתחששסתא ירושלמ יהודיא יהודיא ישראל דריוש כורש חגי זכריה עדוא זרבבל שאלתיאל ישוע יוצדק תתני שתרבוזני נבוכדנצר בבל ששבצר עזרא פרס יהוד אחמתא מדי אסנפר שמרינ דינא ארכוי בבליא שושנכיא דהוא עלמיא מצרינ לויא כסדאה אפרסיא טרפליא אפרסתכיא אפרסכיא);
+    for (q_("select ((ref>>8)&255)||q||(ref&255), cons from (select ref, position, cons, char(58) q from word join surface using(surface_id) where ref>>16=36) order by ref, position")) { my $w = heb($_->[1]); (my $b = $w) =~ s/^[ולבדמ](?=...)//; push @{$mt{$_->[0]}}, $nm{$w} || $nm{$b} ? "[name]" : $w }
+    for my $k (@order) { my $s = $v{$k}[0]; my $t = $s =~ /^(?:E1|E3|H1|M1)/ ? $s : $s =~ /Theodotion \(from Aramaic/ ? "Th Theodotion" : $k =~ /^(?:Judg|Ruth|2Sam|2Kgs) / ? "H2 Judges-Kings (from Hebrew)" : $k =~ /^(?:[234]Mac|Wis) / ? "G1 2-4 Maccabees, Wisdom (Greek)" : $s =~ /^NT (?!later)/ ? "NT 22 books" : next; push @{$by1{$t}}, $k }
+    for my $t (sort keys %by1) { my @k = @{$by1{$t}}; @k = (shuffle @k)[0..min(399, $#k)] if $t =~ /^(?:H2|M1|G1|NT)/; print "$t: ", scalar @k, " of ", scalar @{$by1{$t}}, "\n";
+      push @d, map { [[$t, $_], [$line->($v{$_}[1], \%prop), $line->($v{$_}[2], \%pn)]] } @k;
+      push @d, map { /(\d+:\d+)/; [["E2 Ezra v the Aramaic itself", $_], [$line->($v{$_}[1], \%prop), join " ", @{$mt{$1} || die $_}]] } @k if $t =~ /^E1/ }
+    $emit->("L", @d); exit }
   if ($DAN) { srand(71); my @d; my %nm = map { $_ => 1 } qw(דניאל נבוכדנצר נבכדנצר שׁדרכ שדרכ מישׁכ מישכ עבד עבדנגו נגו בלטשאצר בלטשצר בלשאצר דריוש כורש חנניה מישאל עזריה בבל בבלה בבליא כשדאי כשדיא כשדיא כשׂדימ כשׂדאינ אריוכ ארמית יהוד יהודיא ירושלמ מדי ופרס מדיא); my %mt;
     for (q_("select ((ref>>8)&255)||':'||(ref&255), cons from word join surface using(surface_id) where ref>>16=35 order by ref, position")) { my $w = $_->[1]; (my $b = $w) =~ s/^[ולבדמ](?=...)//; push @{$mt{$_->[0]}}, $nm{$w} || $nm{$b} ? '[name]' : heb($w) }
     for my $k (@order) { next unless $k =~ /^Dan(Th|OG) (.*)/; my ($t, $r) = ($1, $2); my ($s, $G, $Y) = @{$v{$k}}; push @d, [[$s, $k, 'Peshitta'], [$line->($G, \%prop), $line->($Y, \%pn)]];

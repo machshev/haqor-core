@@ -196,3 +196,42 @@ gospels, which came up in the [Old Syriac check](old-syriac-greek-slips.md), but
 * **What it cannot show.** A Syriac text made from Greek and one revised against Greek can carry the same slips.
   It says nothing directly on the language a book was written in.
 * **Expected:** about a third survive, as in the Old Syriac (15 of 56), with the strong ones mostly in the letters.
+
+## Less familiar books as controls, fixed before reading
+
+24 December 2026. The blind readers could recognise Daniel and the New Testament, and may have found what they expected.
+Repeat the reverse test on books less often quoted, whose route is known. The *Acts of Thomas* was considered and
+dropped: whether its Greek or its Syriac came first is itself disputed, so it cannot be a control.
+
+* **Sets.** All read beside the Peshitta, except the second.
+
+  | Set | Greek | Syriac | Verses |
+  |---|---|---|---|
+  | E1 | Ezra 4:8–6:18, 7:12–26, literal version (2 Esdras) | from the Aramaic | all |
+  | E2 | the same Greek | *the Aramaic itself* | all |
+  | E3 | the same passages in 1 Esdras, a free version | from the Aramaic | all that line up |
+  | H1 | Hebrew parts of Ezra and Nehemiah, without the lists | from the Hebrew | all |
+  | H2 | Judges, Ruth, 2 Samuel, 2 Kings | from the Hebrew | 400 at random |
+  | M1 | 1 Maccabees 1–12, held to be from a lost Hebrew book | held to be *from the Greek* | 400 at random |
+  | G1 | 2–4 Maccabees and Wisdom, written in Greek | from the Greek | 400 at random |
+  | NT | the 22 books, a fresh sample | the question | 400 at random |
+  | Th | Theodotion's Daniel 2:4b–7:28 | from the Aramaic | all |
+
+* **Same test.** Same prompt (kind D), model, batch size, length filter and two blind readers. All sets shuffled together.
+  If both readers flag fewer than 3 of Theodotion's verses, everything scores zero.
+* **Measures**, on verses both readers flag R, Fisher's exact test.
+  1. Known Semitic, less familiar (E1, E3, H1, H2 together) against G1. *Does the test work without famous texts?*
+  2. The same against NT. *Does the New Testament still look different?*
+  3. M1 against NT and against H1 with H2. *Would the test notice a translated book if its Syriac had been made from the Greek?*
+* **Recognition**, measured afterwards. Two fresh readers see the same items and name the work, if they can, and the language
+  they think was written first. Count measure 1 again on verses neither reader placed in the right book.
+* **Checks.** Look up every verse flagged R by both. The checks are those used for the whole New Testament.
+* **What follows.**
+  - Measure 1 below p = 0.05, and still in the same direction on unrecognised verses: the test does not depend on
+    recognition. The low weight against a Greek New Testament made from Aramaic near the Syriac stands.
+  - Measure 1 not below 0.05: the test is not shown to work on less familiar books. That weight is withdrawn to zero.
+  - Measure 1 passes and measure 2 does not: likewise zero.
+  - M1 no higher than NT: the test cannot see a translated book through a Syriac made from its Greek. The low weight then holds
+    only for books where the Syriac did not come through Greek, and must be marked so.
+* **Expected:** E1 about 3%, H1 and H2 1–2%, G1 and NT about 0.3%, M1 near the NT. So I expect the
+  test to pass, and its weight to be limited by the last point.
