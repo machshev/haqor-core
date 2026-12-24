@@ -113,19 +113,19 @@ Three things pull different ways.
 
 ### Luke
 
-Luke reached the [count of three](evidence/old-syriac-test.md#luke-and-the-count-of-three) set beforehand for a Semitic
-text behind the Greek: 6:22, 12:46 and 23:54, with 14:18 as a possible fourth. It is recorded here as
+Luke has **two** cases that may show a Semitic text behind the Greek, 6:22 and 12:46, with 14:18 as a possible third. That is short of the
+[count of three](evidence/old-syriac-test.md#luke-and-the-count-of-three) set beforehand. It is recorded here as
 **Aramaic behind some sayings**, not behind the whole book, because:
 
-- all but 23:54 are sayings of Jesus, and Matthew shares 12:46;
-- 23:54, the sabbath "dawning" at evening, is narrative, but an author who thought in Aramaic could have written it, and a pagan horoscope [now shows the same usage in Greek](evidence/three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening). Without it the count is two, both sayings;
+- all of these are sayings of Jesus, and Matthew shares 12:46;
+- 23:54, the sabbath "dawning" at evening, was the only one in the narrative. It was **set aside 2026-12-24**, because a pagan horoscope [has the same usage in Greek](evidence/three-passages.md#1-luke-2354-the-sabbath-dawning-at-evening);
 - few cases were found. That now counts for little, since [translated narrative can show as few](evidence/less-familiar.md).
 
 ## What the tests showed
 
 | Question | Test | Result |
 |---|---|---|
-| Does the Greek misread Aramaic? | [Every verse read blind](evidence/whole-nt.md) beside the Peshitta, with Theodotion's Daniel hidden among them | 19 of 7,420 flagged, against 9 of 198. Two cases survive: Luke 23:54 with Matt 28:1, and Matt 24:51 with Luke 12:46 |
+| Does the Greek misread Aramaic? | [Every verse read blind](evidence/whole-nt.md) beside the Peshitta, with Theodotion's Daniel hidden among them | 19 of 7,420 flagged, against 9 of 198. Two cases survived: Luke 23:54 with Matt 28:1, and Matt 24:51 with Luke 12:46. Luke 23:54 has since been [set aside](#luke) |
 | Does the older Syriac hide more? | [The gospels again](evidence/old-syriac-test.md), with the Old Syriac | No more than the Peshitta: 18 against 15. It adds Luke 6:22, and perhaps 14:18 |
 | Does the Peshitta misread Greek? | [120 verses checked](evidence/peshitta-greek-slips.md), with later books as a yardstick | 12 verses strong, making 9 cases; 25 arguable |
 | Does the Old Syriac misread Greek? | [56 verses checked](evidence/old-syriac-greek-slips.md) | 6 verses strong, making 4 cases, 3 of them in Luke; 9 arguable |
@@ -206,7 +206,7 @@ used such forms in real speech.
    [`peshitta-greek-slips.tsv`](evidence/peshitta-greek-slips.tsv) carry most of B.
 2. **Done 2026-12-24:** [the less familiar control](evidence/less-familiar.md). Reading more verses this way would add little. Single
    passages, weighed one by one, are now the better evidence on A. [Three are set out for your view](evidence/three-passages.md):
-   Luke 23:54, Luke 6:22, and Matt 24:51 with Luke 12:46.
+   Luke 23:54 is decided; Luke 6:22, and Matt 24:51 with Luke 12:46, are open.
 3. Smaller points: the first edition of P49 at Ephesians 4:19; 1 Peter 1:13 in the full apparatus, especially GA 044;
    Brock's full collation of Hebrews 2:9. See the [access record](evidence/second-pass.md).
 

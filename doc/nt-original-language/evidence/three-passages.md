@@ -2,7 +2,7 @@
 
 Prepared 2026-12-24. Reading many verses at once [could not settle question A](less-familiar.md), so these three are set out
 singly: Luke 23:54, Luke 6:22, and Matthew 24:51 with Luke 12:46. In each, the Greek is odd and an Aramaic or Hebrew
-expression might explain it. **The weighing is left to you.** Each part ends with a space for your view.
+expression might explain it. **The weighing is left to you.** Each part ends with a space for your view. Your view on Luke 23:54 is recorded; the other two are open.
 
 How each fact was checked:
 
@@ -15,7 +15,7 @@ How each fact was checked:
 | Passage | New evidence | Which way it points |
 |---|---|---|
 | Luke 23:54 | A pagan Greek horoscope calls a date "dawning" at the *third hour of the night* | Strongly against needing Aramaic |
-| Luke 6:22 | Bezae has the verbs in another order, which removes the odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first is unclear, the second mixed |
+| Luke 6:22 | Bezae has the verbs in another order, in its Greek and its Latin, which may ease the odd phrase. The Septuagint has "brought *out* a bad name" at Deut 22:19 | The first is unclear, the second mixed |
 | Matt 24:51, Luke 12:46 | The Greek Psalter has "set your portion with". The Peshitta passages checked use other verbs for cutting up a person | Both ways |
 
 ## 1. Luke 23:54: the sabbath "dawning" at evening
@@ -71,7 +71,7 @@ gave the literal Greek.
 **What would settle it:** more dated Greek papyri with this verb and an hour. One is enough to show the usage existed, but not
 how common it was.
 
-**Your view:**
+**Your view (2026-12-24):** Luke 23:54 no longer counts as evidence for Aramaic behind Luke. Matt 28:1 was not part of the question.
 
 ## 2. Luke 6:22: "cast out your name as evil"
 
@@ -80,7 +80,8 @@ how common it was.
 | Witness | Text | Meaning |
 |---|---|---|
 | Greek: P75, Sinaiticus, Alexandrinus, Vaticanus, Washington, GA 029 | καὶ ὀνειδίσωσιν καὶ ἐκβάλωσιν τὸ ὄνομα ὑμῶν ὡς πονηρόν | and revile, and cast out your name as evil |
-| Greek: Bezae | καὶ ἐκβάλωσιν καὶ ὀνειδίσωσιν τὸ ὄνομα ὑμῶν ὡς πονηρόν | and cast out, and revile your name as evil |
+| Greek: Bezae | καὶ ἐκβάλωσιν καὶ ὀνειδίσωσιν τὸ ὄνομα ὑμῶν ὡς πονηρόν | and cast out and revile your name as evil |
+| Latin: Bezae's facing column | et cum exprobabunt et eicient et reprobent nomen uestrum sicut malum | and when they reproach and cast out and reject your name as evil |
 | Old Syriac | ומפקין עליכון שמא דביש | and put out *about you* a name that is evil |
 | Peshitta | ומפקין שמכון איך בישא | and put out *your name* as evil |
 | Matt 5:11 | εἴπωσιν πᾶν πονηρὸν ῥῆμα καθ᾽ ὑμῶν | say every evil word against you |
@@ -113,8 +114,27 @@ Jesus used the idiom for slander, "bring out a bad name about you". The Aramaic 
 - **The Septuagint could be a model after all.** Deut 22:19 has "brought out a bad name", so a Greek writer who knew it could
   have varied the verb. [mine]
 - **The Old Syriac may be the translator's own idiom.** That version of Luke [shows Greek behind it](old-syriac-greek-slips.md).
-- **Bezae's order gives easy Greek**: "cast [you] out, and revile your name as evil". If that were the older order, there would be no odd phrase to explain. But the
-  other six copies agree against it, and it could be a smoothing. I have not checked Bezae's Latin column here. [mine]
+- **Bezae's order may give easier Greek**: "cast [you] out, and revile your name as evil". If that were the older order, the odd phrase could disappear. But the
+  other six copies agree against it, and it could be a smoothing. The name can also be read as the object of *both* verbs, which leaves the odd phrase in place. [mine]
+
+### Bezae's Latin column
+
+Read in two machine transcriptions of Scrivener's edition of 1864, which agree here. [read]
+
+| | 1 | 2 | 3 |
+|---|---|---|---|
+| Ordinary Greek | separate you | revile | **cast out your name** |
+| Bezae, Greek | separate | cast out | **revile your name** |
+| Bezae, Latin | reproach (*exprobabunt*) | cast out (*eicient*) | **reject your name** (*reprobent*) |
+
+- **The Latin supports Bezae's Greek on the main point.** In both, "cast out" comes earlier and another verb stands next to "your name".
+- **It is not a second, separate witness.** The two columns were copied side by side, so one may have been fitted to the other. Which
+  way cannot be told from this verse.
+- **It is not a plain translation of the Greek beside it.** It has no "separate". Its first two verbs, "reproach" and "cast out", are in the *ordinary*
+  order, and then a third verb is added. That may be a trace of the ordinary text, later adjusted. [mine]
+- **It shows no sign of the Hebrew idiom.** Nothing in it means "put out a bad name about you".
+
+So the Latin does little to raise the claim of Bezae's order to be the older one, and gives no help to the Aramaic proposal.
 
 ### What it would show
 
@@ -179,16 +199,16 @@ Two forms have been suggested:
 
 **Your view:**
 
-## If you agree about Luke 23:54
+## What follows for Luke
 
 Luke [reached a count of three](old-syriac-test.md#luke-and-the-count-of-three) with 6:22, 12:46 and 23:54. The count was set
-beforehand as a sign of a Semitic text behind the Greek. Without 23:54:
+beforehand as a sign of a Semitic text behind the Greek. With 23:54 set aside:
 
 - two remain, with 14:18 as a possible third;
 - **all of them are sayings of Jesus**, and Matthew shares one;
 - this test then has nothing from Luke's narrative.
 
-The current reading of Luke, "Aramaic behind some sayings", would stand. The case for a wholly Aramaic Luke would be weaker.
+The current reading of Luke, "Aramaic behind some sayings", stands. The case for a wholly Aramaic Luke is weaker.
 None of this shows that the Peshitta was made from Greek, since that is question B.
 
 ## Not checked
@@ -196,6 +216,7 @@ None of this shows that the Peshitta was made from Greek, since that is question
 - Burkitt's and Turner's articles on the verb "dawn" (*Journal of Theological Studies* 14).
 - The Hebrew of Community Rule 2:16–17.
 - The end of the Ahiqar story, where a wicked steward dies, often compared with Matt 24:51.
+- The other Old Latin copies at Luke 6:22.
 - Greek authors cited by dictionaries for cutting a body in two, such as Plutarch, *Pyrrhus* 24.
 
 ## Sources
@@ -203,6 +224,7 @@ None of this shows that the Peshitta was made from Greek, since that is question
 - Kenyon, *Greek Papyri in the British Museum* 1 (1893), pp. 132–134: [archive.org](https://archive.org/details/greekpapyriinbri01brit_0).
   The British Library also gives [the third hour of the night](https://searcharchives.bl.uk/catalog/041-003780502).
 - Moulton and Milligan, *Vocabulary of the Greek Testament*, under ἐπιφώσκω: [archive.org](https://archive.org/details/vocabularyofgree00mouluoft).
+- Bezae's Latin: Scrivener, *Bezae Codex Cantabrigiensis* (1864).
 - Luke 6:22: [ICC](https://biblehub.com/commentaries/icc/luke/6.htm), [Expositor's Greek Testament](https://biblehub.com/commentaries/egt/luke/6.htm),
   [Thayer](https://biblehub.com/thayers/1544.htm).
 - [3 Baruch](https://greekdoc.com/DOCUMENTS/pseudepigrapha/3baruch.html).
