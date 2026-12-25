@@ -1,116 +1,131 @@
-# Every Greek variant beside the Aramaic texts
+# The Greek variants beside the Aramaic texts
 
-Run 2026-12-24 under [rules fixed beforehand](variant-review-plan.md). It asks whether one Aramaic word explains why Greek copies differ. It
-replaces the [first check](variants.md), which used a dictionary, the Peshitta only, and one word swapped for one word.
+Run 2026-12-24 under [rules fixed beforehand](variant-review-plan.md), and **corrected 2026-12-25** after an [independent review by
+Codex](variant-review-codex.md). It asks whether one Aramaic word explains why Greek copies differ. It replaces the [first check](variants.md).
 
 ## Result
 
-- **One Aramaic text is not a general explanation of the Greek variants.** Real variants fit one Aramaic word *less* often than made-up
-  ones do: 2.1% against 3.5%.
-- **But the count cannot rule it out either.** Two Greek versions of Daniel, which do come from one Aramaic text, score 4.3%. That is not
-  clearly more than the made-up variants (p = 0.3). So only single cases can be weighed.
-- **Ten places are strong single cases.** The best is Mark 6:22, "her daughter" or "his daughter".
-- **Such cases also come up by chance.** By the same standard, 8 of the 1,431 made-up variants are strong. Of 8,010 real ones of the same kind, 5 are.
-- **Acts meets the mark set beforehand for looking again**, with three strong cases. That mark did not allow for chance, and it should have.
-
-## What was covered
-
-| | Readings |
-|---|---:|
-| Read by a reader beside every Syriac text of the verse | 27,310 |
-| Listed only: article, word order, spelling, forms that are not words, sound-alikes in one copy | about 11,000 |
-| Made-up variants mixed in | 1,431 |
-| Daniel 2–7, the old Greek against Theodotion | 277 |
-
-- **Greek:** 191 transcribed early witnesses, with the Byzantine and Westcott-Hort editions, against the Textus Receptus.
-- **Aramaic:** the Peshitta throughout, and the Curetonian and Sinaitic in the gospels. Readers could also name a Jewish Aramaic word.
-- **Look-alikes were all kept.** A plain Greek slip was scored apart, and did not stop the Aramaic being checked.
-- Nine readings went unanswered.
+- **The count is inconclusive.** One Aramaic word fits 2.1% of real variants, 3.6% of made-up ones, and 4.8% in Daniel, where an Aramaic text
+  really does lie behind the Greek. Daniel is not clearly above the made-up variants (p = 0.3), so this test cannot see an Aramaic source even where there is one.
+- **It neither supports nor rules out an Aramaic original.** The first version said that one Aramaic text "is not a general explanation". That
+  went further than the rules allow, and is withdrawn.
+- **Two places are strong single cases, not ten: Mark 1:41 and Acts 19:10.** Both variants are in Bezae alone, and Codex doubted both when it judged them blind.
+- **No book reaches the mark set for looking again.** Acts did in the first version, with three. It now has one.
 
 ## The count
 
-"Fits" means the readings differ in sense, and one named Aramaic word or spelling gives both (first reader).
+"Fits" means the readings differ in sense, and one named Aramaic word or spelling gives both.
 
-| Kind of change | Real variants | Made up | Daniel |
+| Kind of change | Real variants | Made up | Daniel, repaired |
 |---|---:|---:|---:|
-| Another form of the same word | 51 of 3,366 (1.5%) | 22 of 659 (3.3%) | 0 of 70 |
-| A word that looks alike | 38 of 1,910 (2.0%) | 9 of 322 (2.8%) | 0 of 15 |
-| Another word | 77 of 2,734 (2.8%) | 19 of 450 (4.2%) | 12 of 192 (6.2%) |
-| **Together** | **166 of 8,010 (2.1%)** | **50 of 1,431 (3.5%)** | **12 of 277 (4.3%)** |
+| Another form of the same word | 52 of 3,367 | 22 of 659 | 1 of 75 |
+| A word that looks alike | 38 of 1,910 | 10 of 323 | 0 of 14 |
+| Another word | 78 of 2,735 | 19 of 450 | 13 of 202 |
+| **Together, first reader** | **168 of 8,012 (2.1%)** | **51 of 1,432 (3.6%)** | **14 of 291 (4.8%)** |
+| **Codex, blind, on a sample** | **9 of 480 (1.9%)** | **14 of 480 (2.9%)** | **8 of 287 (2.8%)** |
 
-- Real variants are not higher for any kind of change, with or without Bezae, or with each pair of words counted once.
-- **Why made-up ones do better:** a random change more often alters the sense. Copyists mostly swap words that mean the same.
+- **Two different AI models agree.** For Codex too, none of the differences is clear.
 - This is the third outcome in the rules: "the count means nothing either way".
-- **The lesson is how easy it is.** Unpointed Aramaic does not mark "his" or "her", or active and passive in many forms, and its small words
-  have several uses. So a published list of such cases proves little unless it also says how many come up by chance.
+- **The gap between real and made-up variants proves nothing either.** The two are not alike enough. Readers saw a plain Greek slip in 81% of
+  the real ones, but only 45% of the made-up ones, which also change the sense more often.
 
-A second reader, not told the first score, agreed on 282 of 371 real readings, 35 of 50 made-up ones and 11 of 12 in Daniel.
+## The single cases
 
-## The ten strong places
+Two readers found 289 readings that fit one Aramaic word. Codex, not told this, agreed on 117. Each was then judged by the rules: **strong** needs both senses
+attested, a real difference in sense, and no plain Greek slip.
 
-Both senses are attested, they differ, and neither reader saw a plain Greek slip. "Supplied" means the word is not in the Syriac verse.
+### Strong
 
-| Passage | Greek readings | Aramaic | Notes |
-|---|---|---|---|
-| **Mark 6:22** | "the daughter of Herodias herself" / "**his** daughter Herodias" (01 03 05) | ברתה דהרודיא | **The best case.** Aramaic says "her-daughter of Herodias". The same letters can be "his daughter". That explains both the odd "his", which clashes with the story, and the heavy "herself". In both Syriac texts, in narrative, in three early copies. But αὐτοῦ and αὐτῆς are easily swapped by a copyist |
-| Mark 1:41 | "had compassion" / "was angry" (05) | אתרחם / אתרעם, the second supplied | Known already. See [published claims](published-claims.md#passes) |
-| Luke 2:3 | "city" / "region" (04) | מדינתא | "City" in Syriac, "province" or "city" in Jewish Aramaic. Narrative. One copy; Bezae has "homeland" |
-| Luke 21:36 | "be counted worthy" / "have strength" (01 03 032) | זכא, supplied | "Be found worthy" in Jewish Aramaic, "overcome" in Syriac. The Greek words also look somewhat alike. The Syriac texts have another word. A saying |
-| Matt 8:12 | "will be thrown out" / "will go out" (01) | נפקון | "They will go out", or "they will put out". All three Syriac texts. One Greek copy. A saying |
-| Acts 19:10 | "so that all heard" / "until all heard" (05) | עדמא ד | The Peshitta uses it for both. Bezae's Latin differs, so it is not the cause. Narrative |
-| Acts 14:27 | "with them" / "with their souls" (05) | נפשהון, supplied | "Themselves" or "their souls". Bezae's Latin agrees but does not explain it. Narrative |
-| Acts 28:21 | letters "about you" / "against you" (01) | עליך | Both senses are common. One copy |
-| 1 Cor 9:15 | "than that anyone should..." / "than... no one will..." (01 03 P46) | ולא | Syriac says "better... *and not*" for "better than", as at Matt 5:29. Read plainly it is "and no one". It explains a well-known break in the Greek |
-| 2 John 9 | "transgresses" / "goes ahead" (01 02 03) | עבר | "Pass on" or "transgress". But this Syriac is a later version made from Greek |
+| Passage | Greek readings | Aramaic | For | Against |
+|---|---|---|---|---|
+| **Mark 1:41** | "had compassion" / "was angry" (05) | אתרחם / אתרעם | **Payne Smith gives this very form as "to be angry, enraged, indignant".** The first version said "angry" was a stretch; it is not. Narrative | The second word is in no Syriac copy. Copyists had reason to soften "angry". Some Old Latin copies have it too |
+| **Acts 19:10** | "so that all heard" / "until all heard" (05) | עדמא ד | The Peshitta has the word, and uses it for both. Bezae's Latin has "so that", so it is not the cause. Narrative | Bezae rewords the whole clause. After "two years", a Greek writer could easily put "until" |
 
-Mark has two, Luke two, Acts three. **1 Corinthians has one as well**, though it was our control for a letter written in Greek.
+In its blind test Codex failed both. Its reasons were partly mistaken: it took אתרעם to mean only "grumbled", and it was not shown that Bezae also changes the
+verb in Acts 19:10. Its full review, with the dictionaries and manuscripts open, called both strong, "with reservations" and "provisionally".
 
-### The rest
+### Called strong before, and now not
 
-- **43 verses are arguable:** the senses are close, one is not in our dictionaries, or Bezae may have followed its Latin or a Syriac text.
-- **178 verses fit the Aramaic, but a Greek slip is plain or likely.** Look-alikes that also fit an Aramaic word are here. Luke 19:13, "until I come" or
-  "while I come", with עד for both, is among the best of them.
-- **9 fail** on checking.
+| Passage | Greek readings | Aramaic | Now | Why |
+|---|---|---|---|---|
+| Mark 6:22 | "the daughter of Herodias herself" / "his daughter Herodias" (01 03 05) | ברתה דהרודיא | Arguable | The word can be "her" or "his daughter". But the Aramaic goes on "*of* Herodias", so "his daughter, Herodias" does not follow easily. Bezae makes a like change at Matt 14:6 |
+| Matt 8:12 | "will be thrown out" / "will go out" (01) | נפקון | Arguable | "They will put out" needs an object that is not there. "Throw into the outer darkness" is Matthew's own phrase (22:13; 25:30) |
+| Luke 2:3 | "city" / "region" (04) | מדינתא | Arguable | "Own city", "own region" and "own homeland" (05) vary naturally in Greek. The two senses are from two dialects |
+| Luke 21:36 | "be counted worthy" / "have strength" (01 03 029 032) | זכא, supplied | Arguable | The senses are from two dialects. Luke 20:35 already has "counted worthy" |
+| Acts 28:21 | letters "about you" / "against you" (01) | עליך | Arguable | The verse goes on to "anything evil about you" |
+| 1 Cor 9:15 | "than that anyone should..." / "than... no one will..." (01 03 P46; 02 differs a little) | ולא דאנש | Arguable | The Aramaic has "*that* anyone", which does not easily become "no one". A broken Greek sentence invites repairs |
+| 2 John 9 | "transgresses" / "goes ahead" (01 02 03) | עבר | Arguable | This Syriac was made from Greek |
+| Acts 14:27 | "with them" / "with their souls" (05) | נפשהון, supplied | **Fails** | The Peshitta spells "their souls" נפשתהון (14:22; 15:26). Nor does it explain Bezae's added "to them" |
 
-All are in [`variant-review-cases.tsv`](variant-review-cases.tsv), with a column for your view.
+### All of them
+
+| | Verses |
+|---|---:|
+| Strong | 2 |
+| Arguable: the senses are close, one is not in our dictionaries, or another cause is as likely | 51 |
+| Fit the Aramaic, but a Greek slip is plain or likely, such as Luke 19:13, "until" or "while" | 183 |
+| Fail on checking | 10 |
+
+A few verses are in two rows. All are in [`variant-review-cases.tsv`](variant-review-cases.tsv), with Codex's scores and a column for your view.
+
+**How often a strong case comes up by chance is not known.** The first version said that eight made-up variants were strong. Judged blind by the same strict
+standard, none of the 20 best was, so that claim is withdrawn. Of the 73 best real readings, one (Acts 20:21) was called strong, in one of two passes.
 
 ## Which reading the Syriac supports
 
-Where a Syriac text decides between the two:
+Gospel readings where the Peshitta and an Old Syriac copy both decide between the two:
 
-| Greek reading found in | Peshitta agrees with it | Old Syriac agrees with it |
-|---|---:|---:|
-| Bezae alone | 20% | **31%** |
-| Sinaiticus and Vaticanus together | 35% | **43%** |
-| the Byzantine edition, but not those two | 40% | 43% |
-| one other witness | 16% | 21% |
+| Greek reading found in | Readings | Peshitta agrees with it | Old Syriac agrees with it |
+|---|---:|---:|---:|
+| Bezae alone | 2,685 | 17% | **29%** |
+| Sinaiticus and Vaticanus together | 1,075 | 31% | **43%** |
+| one other witness | 3,473 | 15% | 22% |
 
-- **The Old Syriac sides more with Bezae and the oldest copies; the Peshitta sides more with the later standard Greek.** That fits a
-  revision of the Syriac towards the Greek of its day.
-- Neither Syriac text stands apart from the Greek division. They usually take one Greek side or the other.
+- **The Old Syriac sides with Bezae and the oldest copies more often than the Peshitta does.** Codex counted this for itself, with the same result.
+- That fits a revision of the gospels towards later Greek, which other tests point to. By itself it does not show who changed what, or when.
 
 ## What it means
 
-- **For A, the original language:** no book's assessment changes. The strong cases fit an Aramaic source, spoken Aramaic behind the Greek, or chance.
-- **Acts:** the rules said that three strong cases, not all from Bezae and one in narrative, would reopen the question. Acts has them.
-  But they are from two single copies, and two of the three turn on a small word. Made-up variants reach that level more often. I would not
-  move Acts on this, but that is your decision.
-- **For B:** it supports what was found before, that the gospels were revised towards the Greek.
+- **For A, the original language:** nothing changes. This test cannot decide it.
+- **For B, the Syriac's route:** it agrees with what was found before, but adds little.
+
+## What the independent review changed
+
+Codex did two things: it scored 1,526 readings blind, and it audited the method with every file open.
+
+| Fault it found | Checked | What was done |
+|---|---|---|
+| 45 of the 277 Daniel readings had the wrong Aramaic verse, because Greek Daniel numbers chapters 3 and 4 differently | True | **Repaired, and Daniel read again** |
+| The headline claimed more than the rules allow | True | Withdrawn |
+| Nine answers were dropped for lacking a score. All had found an Aramaic fit | True | Read again and added. None is strong |
+| "5 of 8,010 real, 8 of 1,431 made up" was miscounted, and the eight do not fit their verses | True | Withdrawn |
+| The made-up variants are not like the real ones | True | Stated above. Not repaired |
+| Most of the ten strong places are not strong | Mostly accepted | Regraded above |
+| Payne Smith supports "angry" at Mark 1:41 | True | Corrected |
+| The Syriac table compared unlike sets of verses | True | Replaced |
+
+I weighed Codex's gradings case by case, knowing them. So the new grades are not blind either.
 
 ## Limits
 
-- **The hand check was not blind.** I knew which cases were real and which were made up. I counted these made-up ones as strong: Matt 2:3; 19:2; Luke 1:72; 17:5;
-  1 Cor 16:8; Gal 1:18; 1 Tim 5:4; 2 Tim 4:21.
-- **One AI model did all the reading.** Readers know these texts and the famous variants.
-- Later minuscules, the Harklean margin and Christian Palestinian Aramaic were not available. The Old Syriac text is machine-read and not all checked by eye.
-- The Daniel control is small, and matches the two versions by machine.
-- The Greek explanation was judged from the letters and context, not from a full history of each reading.
+- **It is not every variant.** About 11,000 differences were listed and not read: article, word order, spelling, non-words, and sound-alikes in one copy.
+  Whole verses left out, such as John 7:53–8:11, are not even listed. Nor are some long gaps at the edge of a verse.
+- **The collation has known faults.** A sacred abbreviation of "God" is counted 146 times as a variant. "Or" (ἤ) was sometimes taken for the article. Some reordered
+  clauses look like changed words. Witness lists are a guide, and should be checked before they are quoted.
+- **Some Syriac verses are numbered differently** and were compared with the wrong Greek: Matt 23:13–14, Rom 16:25–27, 3 John 14 and Mark 10:11–12 are known.
+- **A small trial of 283 readings was run a minute before the rules were committed.** The first version did not say so.
+- The Daniel repair was made after the results were known. It is small, and three of its fits are one phrase, "third" or "a third part", in chapter 5.
+- All the reading was done by AI models, which know these texts and the famous variants.
+- Later minuscules, the Harklean margin and Christian Palestinian Aramaic were not available.
+
+**A better test** would need made-up variants as close to copyists' real changes as possible, a larger text known to come from Aramaic, and blind judging of the strong cases.
 
 ## Files
 
-- [`variant-review-readings.tsv`](variant-review-readings.tsv): all 27,310 readings with the witnesses, the reading each Syriac text supports, and both scores.
-  In the support column, p is the printed Greek, v the other reading, b both alike, n neither, one letter for each Syriac text: Peshitta, then Curetonian, then Sinaitic.
-- [`variant-review-cases.tsv`](variant-review-cases.tsv): the 282 both readers thought fitted one Aramaic word.
+- [`variant-review-readings.tsv`](variant-review-readings.tsv): all 27,318 readings with witnesses, the reading each Syriac text supports, and the first reader's scores.
+  In the support column, p is the printed Greek, v the other reading, b both alike, n neither, one letter for each Syriac text: Peshitta, then Old Syriac (one or two).
+- [`variant-review-cases.tsv`](variant-review-cases.tsv): the 289 that both readers thought fitted one Aramaic word.
+- [`variant-review-codex.md`](variant-review-codex.md): the independent review in full.
 - Manuscript readings are from the Center for New Testament Restoration transcriptions, © Alan Bunning, CC BY-SA 4.0,
   github.com/Center-for-New-Testament-Restoration/transcriptions. Word forms: STEPBible TAGNT, CC BY 4.0.
 - Scripts, in order: `nt-collate.pl`, `nt-variant-packet.pl` with `nt-variant-prompt.txt`, `nt-variant-score.pl`, `nt-variant-second.pl`.

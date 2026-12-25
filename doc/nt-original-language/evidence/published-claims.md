@@ -1,6 +1,6 @@
 # Published claims: one Aramaic word behind two Greek readings
 
-Checked 2026-12-24 under the [rules](variant-review-plan.md). The claims are from Raphael Lataster, *Was the New Testament Really Written in
+Checked 2026-12-24 under the [rules](variant-review-plan.md), and corrected 2026-12-25 after a [review by Codex](variant-review-codex.md). The claims are from Raphael Lataster, *Was the New Testament Really Written in
 Greek?* ([archive.org](https://archive.org/details/WastheNewTestamentReallyWritteninGreek1e)), who collects those of Paul Younan and
 others. Torrey's *Our Translated Gospels* could not be read in full; cases from it that others report are in the book files.
 
@@ -19,7 +19,7 @@ editions, "TR" the Textus Receptus.
 
 | Passage | Greek readings | Aramaic | A | G | Notes |
 |---|---|---|---|---|---|
-| Mark 1:41 | "had compassion" / "was angry" (Bezae only) | אתרחם / אתרעם, ח for ע | 2 | 1 | Targums use אתרעם for "murmur, be rebellious", and Syriac has the noun "complaint". "Angry" stretches that a little. Peshitta and Old Syriac both have "had compassion". Copyists had reason to soften "angry"; 1:43 is stern. Some Old Latin copies have "angry" too, so it is not only Bezae's slip. **A narrative case** |
+| Mark 1:41 | "had compassion" / "was angry" (Bezae only) | אתרחם / אתרעם, ח for ע | 2 | 1 | **Payne Smith gives אתרעם as "to be angry, enraged, indignant"**; Targums use it for "murmur, be rebellious". Peshitta and Old Syriac both have "had compassion". Copyists had reason to soften "angry"; 1:43 is stern. Some Old Latin copies have "angry" too, so it is not only Bezae's slip. **A narrative case** |
 
 ## Arguable
 
@@ -32,7 +32,7 @@ editions, "TR" the Textus Receptus.
 | John 12:41 | "when" / "because" (01 02 03 P66 WH) / "since" (032) | כד | 1 | 2 | *Hote* and *hoti* differ by a letter. "Because" is not a sense given in our dictionaries |
 | Rom 8:24 | "hopes" / "waits for" (01 02) | סכא | 2 | 1 | The Syriac verb is "expect, look for", and in Jewish Aramaic also "hope". "Patience" stands in the next verse. He gives the wrong Greek verb |
 | 1 Pet 3:13 | "imitators" / "zealous" (01 02 03 04 P72 WH) | טננא | 1 | 1 | "Zealous" is sure. "Imitate" rests on the lexicon he quotes; ours have only "zeal, jealousy" |
-| 2 Thess 2:13 | "from the beginning" / "as firstfruits" (03) | רשיתא | 2 | 2 | Both senses are sure. But the Greek is the same letters, divided differently, and the Syriac has "*from* the beginning" |
+| 2 Thess 2:13 | "from the beginning" / "as firstfruits" (03) | רשיתא | 2 | 2 | Both senses are sure. But the Greek differs by one letter and where the words divide, and the Syriac has "*from* the beginning" |
 | Matt 16:16 | "living" / "saving" (05) | חיא, "living" or "salvation" | 2 | 2 | Both senses are sure. But τουζωντοσ and τοσωζοντοσ are nearly the same letters, and Bezae's Latin has "saviour" too |
 | Luke 7:45 | "I came in" / "she came in" | עלת, both | 2 | 2 | The spelling really is both. The Greek differs by one letter. The second reading is not in any copy transcribed here |
 | Acts 3:14 | "denied" / "weighed down" (05) | כפרתון / *כברתון* | 2 | 1 | He proposes כדר, which has no such sense. **Chase's older proposal is better**: כבר, "be heavy; grieve", one letter from the Peshitta's word. But Jastrow marks that root as doubtful. Bezae's Latin and Irenaeus agree with Bezae |
@@ -46,7 +46,8 @@ the number, and Greek copyists change it all the time.
 |---|---|---|
 | 1 Cor 13:3 | יקד "burn" or "boast" | "Boast" is in none of our dictionaries for this word. The [full review](variant-review.md) found **a better pair**: יקד "burn" and יקר "be heavy, be honoured", which differ only in the dot of ד and ר. That is near "boast", not the same. The Greek also differs by one letter, so it would be arguable at most |
 | 1 Cor 11:10 | שולטנא "power" or "veil" | No Greek copy differs. "Covering" is not a sense of the word |
-| Col 3:6–7 | "children" or "deeds" of disobedience | No Greek copy differs |
+| Col 3:6–7 | "children" or "deeds" of disobedience | No Greek copy has "deeds". Vaticanus and P46 leave the clause out |
+| Luke 13:24 | תרעא "gate" or "door" (01 03 05 P75 WH) | The word does cover both, but they mean much the same here. *Missed in the first version* |
 | Mark 4:30; Rev 6:15; 14:6; 14:18; Matt 10:23; Jas 5:16; Rev 2:20 | one word for two synonyms | The readings mean much the same. In Revelation the Syriac is a later version made from Greek |
 | John 3:15; 1 Cor 15:49; 2 Cor 2:1; John 12:12; Titus 3:9 | Aramaic does not mark the difference | True of any translation. Cannot show which came first |
 | Mark 6:11 | מן for "place" and "who" | The Aramaic has no word for "place"; the variant adds one |
@@ -59,7 +60,7 @@ the number, and Greek copyists change it all the time.
 | Matt 15:6 | "commandment", "word" (03 05), "law" (01 04) | The Syriac is "word". "Commandment" comes from 15:3 |
 | Phlm 1:1 | one word for "prisoner, servant, apostle" | אסירא never means "apostle". Other letters open with "servant" and "apostle" |
 | Phlm 1:2 | "beloved" or "sister" | Needs letters to be skipped. "Brother" stands in 1:1 |
-| Rev 13:15 | "to him" or "to her" | True of the spelling, but this Syriac was made from Greek |
+| Rev 13:15 | "to him", "to it" or "to her" | True of the spelling, but this Syriac was made from Greek |
 | Matt 23:25 | one word with seven senses | עולא is "iniquity", which covers "unrighteousness" (04 Byz) only. The Sinaitic has "uncleanness", another Greek reading |
 | Matt 22:10 | "wedding" or "wedding hall" (01 03 WH) | Much the same sense here |
 | Jas 4:12 | קריבא "neighbour" or "other" | "Other" is not a sense of it |
@@ -67,7 +68,7 @@ the number, and Greek copyists change it all the time.
 
 ## Where Greek copies agree
 
-He also lists 27 places where every Greek copy has what he takes to be a wrong sense. They are not variants, but these are worth weighing:
+He also lists 27 places where no Greek copy has the sense he thinks right. They are not variants, but these are worth weighing:
 
 | Passage | Claim | View |
 |---|---|---|
@@ -77,11 +78,11 @@ He also lists 27 places where every Greek copy has what he takes to be a wrong s
 | Acts 11:28 | "world" / "land", ארעא | Possible. Acts uses the same Greek word widely elsewhere |
 | Luke 13:33 | "walk" / "work" | The verb differs only in the Peshitta; the Old Syriac agrees with the Greek |
 
-The others fail. "Rope" for camel rests on a tenth-century dictionary. "Spared" at Matt 27:46 goes against Psalm 22:1. "Believer" for eunuch, "put aside"
+**The rest were judged together, not one by one as the rules promised.** None looked better than these. "Rope" for camel rests on a tenth-century dictionary. "Spared" at Matt 27:46 goes against Psalm 22:1. "Believer" for eunuch, "put aside"
 for hate, and "potter" for leper have no need or no early support. Several, such as "generation" and "family", are senses the Greek word has as well.
 
 ## What follows
 
 - **Most of the list shows only that Aramaic words are broad**, as words in any language are.
 - **The good cases are few and scattered**, one or two to a book, mostly in the gospels. No book has three that pass.
-- **The [full review](variant-review.md) asks the fairer question**: whether real variants fit one Aramaic word more often than made-up ones do.
+- **The [full review](variant-review.md) asked whether real variants fit one Aramaic word more often than made-up ones do.** It was inconclusive.

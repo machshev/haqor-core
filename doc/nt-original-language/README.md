@@ -23,8 +23,8 @@ Two questions are kept apart: **A**, the language the book was written in;
   from that. But then the Peshitta is not that original, at least where it misreads Greek.
 - **The number of misreadings cannot settle A.** A [control](evidence/less-familiar.md) shows that Greek translated from Hebrew can have as
   few as the New Testament.
-- **One Aramaic text does not explain the Greek variants in general.** All 27,310 were [read beside every Syriac text](evidence/variant-review.md). Ten places are strong
-  single cases, best of all Mark 6:22, but made-up variants give such cases too.
+- **The Greek variants do not settle it.** 27,318 were [read beside the Syriac texts](evidence/variant-review.md), but the test could not pick out even Daniel, which does come
+  from Aramaic. Two places are strong single cases, Mark 1:41 and Acts 19:10.
 - **Neither text comes first as a rule.** Judge each passage on its own evidence.
 
 ## Three routes for the Syriac
@@ -132,7 +132,7 @@ Luke has **two** cases that may show a Semitic text behind the Greek, 12:46 and 
 | Does the Peshitta misread Greek? | [120 verses checked](evidence/peshitta-greek-slips.md), with later books as a yardstick | 12 verses strong, making 9 cases; 25 arguable |
 | Does the Old Syriac misread Greek? | [56 verses checked](evidence/old-syriac-greek-slips.md) | 6 verses strong, making 4 cases, 3 of them in Luke; 9 arguable |
 | Do such cases arise by chance? | [Look-alikes](evidence/ot-control.md) and [wrong senses](evidence/ot-control-senses.md) in the Syriac Torah, made from Hebrew | Look-alikes: as often as in the New Testament, so medium at most. Wrong senses: 1 against 17, so they do count |
-| Does one Aramaic word explain why Greek copies differ? | [Every variant read](evidence/variant-review.md) beside the Peshitta and Old Syriac, with made-up variants and Daniel mixed in | Fits 2.1% of real variants, 3.5% of made-up ones, 4.3% in Daniel. The count decides nothing; ten strong places |
+| Does one Aramaic word explain why Greek copies differ? | [27,318 variants read](evidence/variant-review.md) beside the Peshitta and Old Syriac, with made-up variants and Daniel mixed in; checked by Codex | **Inconclusive.** Fits 2.1% of real variants, 3.6% of made-up ones, 4.8% in Daniel. Two strong places |
 | Would the first test notice a translated book? | [Less familiar books](evidence/less-familiar.md) whose route is known | In Ezra and Nehemiah, yes: 14 of 386. In Judges to Kings, 2 of 400, and in 1 Maccabees, 2 of 400. The New Testament sample gave none |
 
 - **The first two results have no weight against an Aramaic original.** They were first given low weight. A
@@ -153,10 +153,10 @@ Luke has **two** cases that may show a Semitic text behind the Greek, 12:46 and 
 | Matt 24:51, Luke 12:46 | "Cut him in two and give him his portion"; Aramaic פלג is "divide" or "allot". The Syriac of Isa 53:12 has [the same form for "allot him a share"](evidence/three-passages.md#3-matthew-2451-and-luke-1246-cut-him-in-two-and-set-his-portion). [The Targums](evidence/three-passages.md#the-targums) write "allot *to* him", so a misunderstanding is possible but not proved. The Greek may also [make sense as it stands](evidence/three-passages.md#the-wicked-servant-as-the-leaders-judged-in-ad-70), of the judgement in AD 70. Both Gospels share the odd Greek word, so they may share a Greek source | a saying |
 | Mark 2:27-28 | "Man" and "son of man", if both were *bar nasha*, make the "so" follow | a saying |
 | Luke 6:22 | "Cast out your name as evil", a Hebrew idiom for slander. The [Old Syriac has the idiom](evidence/old-syriac-test.md#luke-622-the-new-case); the Peshitta follows the Greek. Bezae and [most Old Latin copies](evidence/three-passages.md#the-other-old-latin-copies) have an order that may remove the odd phrase | a saying |
-| Mark 6:22 | "His daughter" or "her daughter" in Greek copies; ברתה is both. The [strongest variant](evidence/variant-review.md#the-ten-strong-places) of all those read. A copyist could also swap the Greek words | narrative |
-| Mark 1:41 | "Had compassion" or, in Bezae, "was angry"; אתרחם and אתרעם differ by one letter. The second word is supplied | narrative |
-| Luke 21:36 | "Counted worthy" or "have strength"; זכא has both senses, in different dialects | a saying |
-| Acts 14:27, 19:10, 28:21 | Three [variants](evidence/variant-review.md#the-ten-strong-places) that one Aramaic word covers, each in one copy | a source |
+| Mark 6:22 | "His daughter" or "her daughter" in Greek copies; ברתה is both. [Arguable](evidence/variant-review.md#called-strong-before-and-now-not): the Aramaic goes on "of Herodias", and a copyist could swap the Greek words | narrative |
+| Mark 1:41 | "Had compassion" or, in Bezae, "was angry"; אתרחם and אתרעם differ by one letter, and Payne Smith gives both senses. The second word is supplied. [One of two strong variants](evidence/variant-review.md#strong) | narrative |
+| Luke 21:36 | "Counted worthy" or "have strength"; זכא has both senses, in different dialects. Arguable: Luke 20:35 has "counted worthy" | a saying |
+| Acts 19:10 | "So that all heard" or, in Bezae, "until all heard"; the Peshitta's עדמא ד is both. [The other strong variant](evidence/variant-review.md#strong), but Bezae rewords the whole clause | narrative |
 | Acts 3:16 | Awkward "his name made strong"; the same letters can be "he made him" | a source |
 | 1 Thess 5:3, Luke 21:34-35 | "Birth pangs" and "snare" may both be חבל | a saying |
 | Hebrews | Clement says it was written in Hebrew and translated by Luke | a book |
@@ -214,8 +214,8 @@ used such forms in real speech.
 2. **Done 2026-12-24:** [the less familiar control](evidence/less-familiar.md). Reading more verses this way would add little. Single
    passages, weighed one by one, are now the better evidence on A. [Three are set out for your view](evidence/three-passages.md):
    Luke 23:54 and Matt 28:1 are set aside, Luke 6:22 is judged not firm either way, and Matt 24:51 with Luke 12:46 is less certain than first thought.
-3. **Done 2026-12-24:** [the published claims](evidence/published-claims.md) in Lataster's book, and [every Greek variant](evidence/variant-review.md) beside the Aramaic texts. The
-   282 cases in [`variant-review-cases.tsv`](evidence/variant-review-cases.tsv) await your view. **To decide:** Acts met the mark set for looking at question A again, but made-up variants reach it too.
+3. **Done 2026-12-24:** [the published claims](evidence/published-claims.md) in Lataster's book, and [the Greek variants](evidence/variant-review.md) beside the Aramaic texts, corrected 2026-12-25 after [Codex's review](evidence/variant-review-codex.md). The
+   289 cases in [`variant-review-cases.tsv`](evidence/variant-review-cases.tsv) await your view. Acts no longer meets the mark for looking at question A again.
 4. Smaller points: the first edition of P49 at Ephesians 4:19; 1 Peter 1:13 in the full apparatus, especially GA 044;
    Brock's full collation of Hebrews 2:9. See the [access record](evidence/second-pass.md).
 

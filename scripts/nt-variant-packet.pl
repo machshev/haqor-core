@@ -37,12 +37,14 @@ for my $o((shuffle sort{$a->[0]<=>$b->[0]||$a->[1].$a->[2] cmp $b->[1].$b->[2]}@
   next unless @c;@c=sort @c;my $z=$c[rand @c];$busy{"$v $_"}=1 for $i-1..$i+1;push @{$u{$v}},{a=>$w,b=>$z,p=>$i,k=>'decoy',c=>$kind,w=>''};$made++;$dk{$kind}++;last TRY}}
 # Daniel: Theodotion printed, the old Greek as the variant
 my(@d,%dan);{my @bk=tf('book');my @ch=tf('chapter');my @vs=tf('verse');my @lx=tf('lex_utf8');for(0..$#lw){next unless $bk[$_]=~/^Dan(Th)?$/;push @{$dan{$bk[$_]}{"$ch[$_]:$vs[$_]"}},[$lw[$_],nf($lw[$_]),$lx[$_]]}}
-my %mt;open my $m,'<',"$W/mt.txt" or die;while(<$m>){chomp;my($ch,$v,$t)=split /\|/;$mt{"$ch:$v"}=$t}
-for my $k(sort{my($a1,$a2)=split /:/,$a;my($b1,$b2)=split /:/,$b;$a1<=>$b1||$a2<=>$b2}keys %{$dan{DanTh}}){my($ch,$v)=split /:/,$k;next unless $ch=~/^[2-7]$/&&$v=~/^\d+$/&&($ch>2||$v>4)&&$mt{$k}&&$dan{Dan}{$k};my($A,$B)=($dan{DanTh}{$k},$dan{Dan}{$k});my @d2;my($n,$q)=(scalar @$A,scalar @$B);$d2[$_][0]=-$_ for 0..$n;$d2[0][$_]=-$_ for 0..$q;
+# Greek Daniel numbers its verses differently: 3:91-97 is Aramaic 3:24-30, 4:1-3 is 3:31-33, and 4:4 on runs three ahead
+sub mtref {my($ch,$v)=@_;return $ch==3&&$v>=24?($v>=91&&$v<=97?"3:".($v-67):"none"):$ch==4?($v<=3?"3:".($v+30):"4:".($v-3)):"$ch:$v"}
+my %mt;open my $m,"<","$W/mt.txt" or die;while(<$m>){chomp;my($ch,$v,$t)=split /\|/;$mt{"$ch:$v"}=$t}
+for my $k(sort{my($a1,$a2)=split /:/,$a;my($b1,$b2)=split /:/,$b;$a1<=>$b1||$a2<=>$b2}keys %{$dan{DanTh}}){my($ch,$v)=split /:/,$k;next unless $ch=~/^[2-7]$/&&$v=~/^\d+$/&&($ch>2||$v>4)&&$mt{mtref($ch,$v)}&&$dan{Dan}{$k};my($A,$B)=($dan{DanTh}{$k},$dan{Dan}{$k});my @d2;my($n,$q)=(scalar @$A,scalar @$B);$d2[$_][0]=-$_ for 0..$n;$d2[0][$_]=-$_ for 0..$q;
  my $e=sub{my($x,$y)=@_;$x->[1] eq $y->[1]?2:$x->[2] eq $y->[2]?1:-.6};for my $x(1..$n){for my $y(1..$q){$d2[$x][$y]=max($d2[$x-1][$y-1]+$e->($A->[$x-1],$B->[$y-1]),$d2[$x-1][$y]-1,$d2[$x][$y-1]-1)}}
  my($x,$y)=($n,$q);my @al;while($x||$y){if($x&&$y&&abs($d2[$x][$y]-$d2[$x-1][$y-1]-$e->($A->[$x-1],$B->[$y-1]))<1e-6){$x--;$y--;unshift @al,[$x,$y];next}if($x&&abs($d2[$x][$y]-$d2[$x-1][$y]+1)<1e-6){unshift @al,[--$x,undef];next}unshift @al,[undef,--$y]}
  my @r;my $ok=sub{my $z=$al[$_[0]]||return 1;defined $z->[0]&&defined $z->[1]&&$e->($A->[$z->[0]],$B->[$z->[1]])>0};for my $i(0..$#al){my $z=$al[$i];next unless defined $z->[0]&&defined $z->[1];my($s,$t)=($A->[$z->[0]],$B->[$z->[1]]);next if $s->[1] eq $t->[1]||$art{$s->[1]}||$art{$t->[1]};next unless $ok->($i-1)&&$ok->($i+1);push @r,{a=>$s->[1],b=>$t->[1],p=>$z->[0],k=>'daniel',c=>$s->[2] eq $t->[2]?'same word':alike($s->[1],$t->[1])?'look-alike':'other word',w=>''}}
- push @d,["Dan $k",join(' ',map{$_->[0]}@$A),$mt{$k},\@r] if @r}
+ push @d,["Dan $k",join(' ',map{$_->[0]}@$A),$mt{mtref($ch,$v)},\@r] if @r}
 # blocks of verses in order, about 45 readings each
 my(@bl,$cur);open my $key,'>',"$W/key.tsv";my $id=0;my $n=0;my $end=sub{push @bl,$cur if $cur;$cur='';$n=0};$cur='';
 my $emit=sub{my($name,$gk,$syr,$rs)=@_;my @w=split / /,$gk;$cur.="\n== $name\nGreek: $gk\n$syr";for my $v(sort{$a->{p}<=>$b->{p}||$a->{b} cmp $b->{b}}@$rs){$id++;my $at=int($v->{p});my $t=$v->{a} eq ''?"adds: $v->{b} (".($v->{p}<0?'at the start':"after word ".($at+1)." $w[$at]").')':$v->{b} eq ''?"leaves out: $v->{a} (word ".($at+1).')':"$v->{a} (word ".($at+1).") > $v->{b}";$cur.="$id. $t\n";$n++;print $key join("\t",$id,$name,$v->{k},$v->{c},$v->{a},$v->{b},$v->{w},scalar(@bl)+1),"\n"}$end->() if $n>=45};
