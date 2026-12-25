@@ -1,5 +1,7 @@
 # Original language of the New Testament, book by book: summary
 
+See the [25 December case for Semitic originals](evidence/semitic-case.md) for new tests across all 27 books and the limits of Peshitta preservation.
+
 Rewritten 2026-12-24, after the checks planned under [the criteria](../nt-original-language.md)
 were finished. Each book has its own file here, and
 [the evidence to review](evidence/README.md) has its own introduction. The verdicts
