@@ -23,7 +23,7 @@ Two questions are kept apart: **A**, the language the book was written in;
   from that. But then the Peshitta is not that original, at least where it misreads Greek.
 - **The number of misreadings cannot settle A.** A [control](evidence/less-familiar.md) shows that Greek translated from Hebrew can have as
   few as the New Testament.
-- **The Greek variants do not settle it.** 27,318 were [read beside the Syriac texts](evidence/variant-review.md), but the test could not pick out even Daniel, which does come
+- **The Greek variants do not settle it.** 27,817 were [read beside the Syriac texts](evidence/variant-review.md), but the test could not pick out even Daniel, which does come
   from Aramaic. Two places are strong single cases, Mark 1:41 and Acts 19:10.
 - **Neither text comes first as a rule.** Judge each passage on its own evidence.
 
@@ -132,7 +132,7 @@ Luke has **two** cases that may show a Semitic text behind the Greek, 12:46 and 
 | Does the Peshitta misread Greek? | [120 verses checked](evidence/peshitta-greek-slips.md), with later books as a yardstick | 12 verses strong, making 9 cases; 25 arguable |
 | Does the Old Syriac misread Greek? | [56 verses checked](evidence/old-syriac-greek-slips.md) | 6 verses strong, making 4 cases, 3 of them in Luke; 9 arguable |
 | Do such cases arise by chance? | [Look-alikes](evidence/ot-control.md) and [wrong senses](evidence/ot-control-senses.md) in the Syriac Torah, made from Hebrew | Look-alikes: as often as in the New Testament, so medium at most. Wrong senses: 1 against 17, so they do count |
-| Does one Aramaic word explain why Greek copies differ? | [27,318 variants read](evidence/variant-review.md) beside the Peshitta and Old Syriac, with made-up variants and Daniel mixed in; checked by Codex | **Inconclusive.** Fits 2.1% of real variants, 3.6% of made-up ones, 4.8% in Daniel. Two strong places |
+| Does one Aramaic word explain why Greek copies differ? | [27,817 variants read](evidence/variant-review.md) beside the Peshitta and Old Syriac, with made-up variants and Daniel mixed in; checked by Codex | **Inconclusive.** Fits 2.2% of real variants, 3.6% of made-up ones, 4.8% in Daniel. Two strong places |
 | Would the first test notice a translated book? | [Less familiar books](evidence/less-familiar.md) whose route is known | In Ezra and Nehemiah, yes: 14 of 386. In Judges to Kings, 2 of 400, and in 1 Maccabees, 2 of 400. The New Testament sample gave none |
 
 - **The first two results have no weight against an Aramaic original.** They were first given low weight. A

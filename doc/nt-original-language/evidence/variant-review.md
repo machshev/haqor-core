@@ -1,11 +1,11 @@
 # The Greek variants beside the Aramaic texts
 
 Run 2026-12-24 under [rules fixed beforehand](variant-review-plan.md), and **corrected 2026-12-25** after an [independent review by
-Codex](variant-review-codex.md). It asks whether one Aramaic word explains why Greek copies differ. It replaces the [first check](variants.md).
+Codex](variant-review-codex.md). Verse numbering and manuscript lists were then [repaired](#the-repair-of-verses-and-witnesses). It asks whether one Aramaic word explains why Greek copies differ. It replaces the [first check](variants.md).
 
 ## Result
 
-- **The count is inconclusive.** One Aramaic word fits 2.1% of real variants, 3.6% of made-up ones, and 4.8% in Daniel, where an Aramaic text
+- **The count is inconclusive.** One Aramaic word fits 2.2% of real variants, 3.6% of made-up ones, and 4.8% in Daniel, where an Aramaic text
   really does lie behind the Greek. Daniel is not clearly above the made-up variants (p = 0.3), so this test cannot see an Aramaic source even where there is one.
 - **It neither supports nor rules out an Aramaic original.** The first version said that one Aramaic text "is not a general explanation". That
   went further than the rules allow, and is withdrawn.
@@ -18,20 +18,20 @@ Codex](variant-review-codex.md). It asks whether one Aramaic word explains why G
 
 | Kind of change | Real variants | Made up | Daniel, repaired |
 |---|---:|---:|---:|
-| Another form of the same word | 52 of 3,367 | 22 of 659 | 1 of 75 |
-| A word that looks alike | 38 of 1,910 | 10 of 323 | 0 of 14 |
-| Another word | 78 of 2,735 | 19 of 450 | 13 of 202 |
-| **Together, first reader** | **168 of 8,012 (2.1%)** | **51 of 1,432 (3.6%)** | **14 of 291 (4.8%)** |
+| Another form of the same word | 47 of 3,070 | 22 of 659 | 1 of 75 |
+| A word that looks alike | 38 of 1,736 | 10 of 322 | 0 of 14 |
+| Another word | 75 of 2,324 | 19 of 450 | 13 of 202 |
+| **Together, first reader** | **160 of 7,130 (2.2%)** | **51 of 1,431 (3.6%)** | **14 of 291 (4.8%)** |
 | **Codex, blind, on a sample** | **9 of 480 (1.9%)** | **14 of 480 (2.9%)** | **8 of 287 (2.8%)** |
 
-- **Two different AI models agree.** For Codex too, none of the differences is clear.
+- **Two different AI models agree.** For Codex too, none of the differences is clear. Its sample was drawn before the repair of verses and witnesses.
 - This is the third outcome in the rules: "the count means nothing either way".
 - **The gap between real and made-up variants proves nothing either.** The two are not alike enough. Readers saw a plain Greek slip in 81% of
   the real ones, but only 45% of the made-up ones, which also change the sense more often.
 
 ## The single cases
 
-Two readers found 289 readings that fit one Aramaic word. Codex, not told this, agreed on 117. Each was then judged by the rules: **strong** needs both senses
+Two readers found 289 readings that fit one Aramaic word. Codex, not told this, scored 277 of them and agreed on 106. Each was then judged by the rules: **strong** needs both senses
 attested, a real difference in sense, and no plain Greek slip.
 
 ### Strong
@@ -62,9 +62,9 @@ verb in Acts 19:10. Its full review, with the dictionaries and manuscripts open,
 | | Verses |
 |---|---:|
 | Strong | 2 |
-| Arguable: the senses are close, one is not in our dictionaries, or another cause is as likely | 51 |
-| Fit the Aramaic, but a Greek slip is plain or likely, such as Luke 19:13, "until" or "while" | 183 |
-| Fail on checking | 10 |
+| Arguable: the senses are close, one is not in our dictionaries, or another cause is as likely | 50 |
+| Fit the Aramaic, but a Greek slip is plain or likely, such as Luke 19:13, "until" or "while" | 188 |
+| Fail on checking | 9 |
 
 A few verses are in two rows. All are in [`variant-review-cases.tsv`](variant-review-cases.tsv), with Codex's scores and a column for your view.
 
@@ -77,11 +77,11 @@ Gospel readings where the Peshitta and an Old Syriac copy both decide between th
 
 | Greek reading found in | Readings | Peshitta agrees with it | Old Syriac agrees with it |
 |---|---:|---:|---:|
-| Bezae alone | 2,685 | 17% | **29%** |
-| Sinaiticus and Vaticanus together | 1,075 | 31% | **43%** |
-| one other witness | 3,473 | 15% | 22% |
+| Bezae alone | 2,584 | 17% | **29%** |
+| Sinaiticus and Vaticanus together | 1,065 | 31% | **45%** |
+| one other witness | 3,432 | 14% | 21% |
 
-- **The Old Syriac sides with Bezae and the oldest copies more often than the Peshitta does.** Codex counted this for itself, with the same result.
+- **The Old Syriac sides with Bezae and the oldest copies more often than the Peshitta does.** Codex counted this for itself before the repair, with the same result.
 - That fits a revision of the gospels towards later Greek, which other tests point to. By itself it does not show who changed what, or when.
 
 ## What it means
@@ -103,16 +103,37 @@ Codex did two things: it scored 1,526 readings blind, and it audited the method 
 | Most of the ten strong places are not strong | Mostly accepted | Regraded above |
 | Payne Smith supports "angry" at Mark 1:41 | True | Corrected |
 | The Syriac table compared unlike sets of verses | True | Replaced |
+| Some Syriac verses were beside the wrong Greek, and some manuscript lists were wrong | True, and wider than it found | **Repaired**, as below |
 
 I weighed Codex's gradings case by case, knowing them. So the new grades are not blind either.
 
+## The repair of verses and witnesses
+
+Both faults were mended at their source, and every reading that changed was read again: about 4,700. The rest keep their first scores.
+
+- **Verses.** All of the Peshitta and Old Syriac was tested against the Greek by shared vocabulary. Two AI models judged the 362 doubtful verse breaks without
+  seeing the present ones. I decided the few they differed on. The Syriac of 68 verses is now matched differently, as listed in
+  [`verse-alignment.tsv`](verse-alignment.tsv). Most are a clause on the wrong side of a verse break. At Phil 1:16–17, too, the Peshitta has the two verses in the other order.
+- **Verses left out** by a copy are now recorded: 103 verses, among them Mark 16:9–20 and John 7:53–8:11.
+- **Long gaps at the edge of a verse** are recorded where the copy runs on undamaged into the next verse, as with Vaticanus and P46 at Col 3:6.
+- **The line that stands for a final ν**, and the short forms of "God" and "son", no longer make false variants. That removed most of the sound-alikes.
+- **"Or" (ἤ) and "who"** are no longer taken for the article. **A change made twice in a verse** is listed twice.
+- **Passages moved or renumbered** in some copies, such as Rom 16:25–27 and 2 Cor 13:12–14, are no longer counted as left out and added.
+- **Rare forms** once set aside as "not a word" were read too.
+
+**A check from outside:** STEPBible marks which editions have each word. Of 206 gaps of four or more words it gives for Westcott-Hort, the collation finds 190.
+Fourteen of the others are the closing notes or greetings of letters, which our printed text lacks or numbers otherwise. The last two are Matt 15:6 and Luke 10:22, where the editions divide or word the verse differently.
+
+**No grading changed.** Mark 10:12, where Bezae has "leaves her husband" for "divorces her husband", is now beside the right Old Syriac verse, and שבק does stand there. The two
+senses are close, so it stays arguable.
+
 ## Limits
 
-- **It is not every variant.** About 11,000 differences were listed and not read: article, word order, spelling, non-words, and sound-alikes in one copy.
-  Whole verses left out, such as John 7:53–8:11, are not even listed. Nor are some long gaps at the edge of a verse.
-- **The collation has known faults.** A sacred abbreviation of "God" is counted 146 times as a variant. "Or" (ἤ) was sometimes taken for the article. Some reordered
-  clauses look like changed words. Witness lists are a guide, and should be checked before they are quoted.
-- **Some Syriac verses are numbered differently** and were compared with the wrong Greek: Matt 23:13–14, Rom 16:25–27, 3 John 14 and Mark 10:11–12 are known.
+- **It is not every variant.** About 5,000 differences were listed and not read: article, word order, spelling, and sound-alikes in one copy.
+- **The witness lists are still made by machine.** Damaged words are left out, so a copy that is not named may be damaged there. A gap beside a reworded phrase is one entry.
+  Check a list against the transcription before quoting it.
+- **A shift of only a word or two between Syriac verses** may have been missed.
+- **The Peshitta text used here** has passages that old Peshitta copies lack, such as John 7:53–8:11.
 - **A small trial of 283 readings was run a minute before the rules were committed.** The first version did not say so.
 - The Daniel repair was made after the results were known. It is small, and three of its fits are one phrase, "third" or "a third part", in chapter 5.
 - All the reading was done by AI models, which know these texts and the famous variants.
@@ -122,9 +143,10 @@ I weighed Codex's gradings case by case, knowing them. So the new grades are not
 
 ## Files
 
-- [`variant-review-readings.tsv`](variant-review-readings.tsv): all 27,318 readings with witnesses, the reading each Syriac text supports, and the first reader's scores.
+- [`variant-review-readings.tsv`](variant-review-readings.tsv): all 27,817 readings with witnesses, the reading each Syriac text supports, and the first reader's scores.
   In the support column, p is the printed Greek, v the other reading, b both alike, n neither, one letter for each Syriac text: Peshitta, then Old Syriac (one or two).
 - [`variant-review-cases.tsv`](variant-review-cases.tsv): the 289 that both readers thought fitted one Aramaic word.
+- [`verse-alignment.tsv`](verse-alignment.tsv): where the Syriac verses are divided or numbered unlike the Greek.
 - [`variant-review-codex.md`](variant-review-codex.md): the independent review in full.
 - Manuscript readings are from the Center for New Testament Restoration transcriptions, © Alan Bunning, CC BY-SA 4.0,
   github.com/Center-for-New-Testament-Restoration/transcriptions. Word forms: STEPBible TAGNT, CC BY 4.0.

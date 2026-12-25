@@ -16,6 +16,8 @@ push @{$p{$_->[0]}},heb($_->[1]) for q_('select ref,word from nt_word join syria
 my %b3=(MAT=>40,MRK=>41,LUK=>42,JHN=>43);
 # the base text is the Curetonian where the notes name it, otherwise the Sinaitic; differing Sinaitic verses are apart
 for(['burkitt',\%c],['sinaitic-from-notes',\%s]){my($n,$t)=@$_;open my $f,'<',"src_texts/OldSyriac/$n.tsv" or die;while(<$f>){next if /^#/;chomp;my($r,$x)=split /\t/;my($k,$ch,$v)=$r=~/^(\w+) (\d+):(\d+)/ or next;my $q=($b3{$k}<<16)|($ch<<8)|$v;$t->{$q}=defined $t->{$q}?"$t->{$q} ".heb($x):heb($x)}}
+# where the Syriac verses are divided or numbered unlike the Greek
+{my %bn;@bn{@bn}=(40..66);my $rf=sub{my($b,$c,$v)=$_[0]=~/^(\S+) (\d+):(\d+)/ or die "@_";($bn{$b}<<16)|($c<<8)|$v};my %t=("Peshitta"=>\%p,"Old Syriac"=>\%c,"Sinaitic"=>\%s);my %n;open my $f,"<","doc/nt-original-language/evidence/verse-alignment.tsv" or die;while(<$f>){next if /^#|^text\t/;chomp;my($k,$g,$x)=split /\t/;my @o;for(split / \+ /,$x){next if $_ eq "-";my($v,$a,$b)=/^(\S+ \S+)(?: (\d+)-(\d+|end))?$/ or die $_;my $y=$t{$k}{$rf->($v)};my @w=ref $y?@$y:split " ",$y//"";push @o,$a?@w[$a-1..($b eq "end"?$#w:$b-1)]:@w}$n{$k}{$rf->($g)}=[@o]}for my $k(keys %n){for my $g(keys %{$n{$k}}){my @o=@{$n{$k}{$g}};if($k eq "Peshitta"){$p{$g}=\@o}elsif(@o){$t{$k}{$g}="@o"}else{delete $t{$k}{$g}}}}}
 my(%voc,%gl,%by,%f);# form -> lemma,parse ; parse -> forms ; lemma -> forms
 for my $x(glob("'$T/*.txt'")){open my $f,'<',$x;while(<$f>){next unless /^\w{3}\.\d/;chomp;my @c=split /\t/;my($w)=split / /,$c[1];my($k)=split / /,$c[3]//'';my($g,$m)=split /=/,$k;next unless $m;my $n=nf($w);$voc{$n}=1;my($le)=split /=/,$c[4]//'';my $en=lc($c[2]//'');$en=~s/\[.*?\]//g;$m=~s/-[A-Z]$// if $m=~/^N-...-/;$f{$n}={g=>$g,m=>$m,w=>$w,le=>$le} if !$f{$n};$by{$m}{$n}=$g;for my $e(($c[4]=~/=(.*)/)?split(m![/ ,]+!,lc $1):()){$gl{$g}{$e}=1 if length $e>2&&$e!~/^(the|and|not|for|from|with)$/}while(($c[6]//'')=~/(\S+) \(/g){$voc{nf($1)}=1}}}
 sub tf {my($n)=@_;open my $f,'<',"$L/$n.tf" or die;my @r;while(<$f>){next if /^\@/;s/\r?\n$//;push @r,$_}shift @r if @r&&$r[0] eq '';map{(split /\t/,$_,-1)[-1]}@r}
@@ -23,13 +25,13 @@ my @lw=tf('word');$voc{nf($_)}=1 for @lw;
 my(%u,%why,@one);open my $cf,'<',$C or die;open my $ls,'>',"$W/listed.tsv";my %art=map{$_=>1}qw(ο η το του τησ τω τη τον την οι αι τα των τοισ ταισ τουσ τασ);
 while(<$cf>){chomp;my($r,$cl,$a,$b,$pos,$w)=split /\t/;my %w=map{$_=>1}split / /,$w;my $n=keys %w;
  my $x=$cl;$x='article' if $cl eq 'sound-alike'&&$art{$a}&&$art{$b};
- $x='not a word' if $cl eq 'one word, alike'&&!$voc{$b}&&$n==1;
+ # a form no printed text has may still be good Greek, so it is read too
  $x='sound-alike, one witness' if $x eq 'sound-alike'&&$n==1&&"$a $b"!~/^[ηυ]μ(εισ|ων|ιν|ασ) [ηυ]μ(εισ|ων|ιν|ασ)$/;
- my $read=$x!~/^(article|spelling|order|not a word|sound-alike, one witness)$/;$why{$x}++;
+ my $read=$x!~/^(article|spelling|order|sound-alike, one witness)$/;$why{$x}++;
  print $ls join("\t",nm($r),$r,$read?'read':'listed',$x,$a,$b,$pos,join(' ',sort keys %w)),"\n";next unless $read;
  push @{$u{$r}},{a=>$a,b=>$b,p=>$pos,k=>'real',c=>$x,w=>join(' ',sort keys %w)};push @one,[$r,$a,$b,$x] if $x=~/^one word|^sound/&&$f{$a}&&$f{$b}}
 # decoys, one for every eleventh or so real one-word reading, of the same kind and the same part of speech
-my @kn=keys %f;my %lem;push @{$lem{$f{$_}{g}}},$_ for sort @kn;my @rf=sort{$a<=>$b}grep{$p{$_}}keys %g;my %busy;for my $r(keys %u){for my $v(@{$u{$r}}){my $n=()=$v->{a}=~/\S+/g;$busy{"$r ".int($v->{p}+$_)}=1 for -1..max(1,$n)}}
+my @kn=keys %f;my %lem;push @{$lem{$f{$_}{g}}},$_ for sort @kn;my @rf=sort{$a<=>$b}keys %g;my %busy;for my $r(keys %u){for my $v(@{$u{$r}}){my $n=()=$v->{a}=~/\S+/g;$busy{"$r ".int($v->{p}+$_)}=1 for -1..max(1,$n)}}
 my %bk;push @{$bk{$_>>16}},$_ for @rf;my($made,%dk)=(0);
 for my $o((shuffle sort{$a->[0]<=>$b->[0]||$a->[1].$a->[2] cmp $b->[1].$b->[2]}@one)[0..1599]){my($r,$a,$b)=@$o;my $kind=$f{$a}{g} eq $f{$b}{g}?'same word':alike($a,$b)?'look-alike':'other word';my($pa)=$f{$a}{m}=~/^([A-Z]+)/;
  TRY:for(1..400){my $v=$bk{$r>>16}[rand @{$bk{$r>>16}}];my $i=int rand @{$g{$v}};next if $busy{"$v $i"};my $w=nf($g{$v}[$i]);my $q=$f{$w} or next;my($pq)=$q->{m}=~/^([A-Z]+)/;next if $pq ne $pa;
@@ -47,8 +49,8 @@ for my $k(sort{my($a1,$a2)=split /:/,$a;my($b1,$b2)=split /:/,$b;$a1<=>$b1||$a2<
  push @d,["Dan $k",join(' ',map{$_->[0]}@$A),$mt{mtref($ch,$v)},\@r] if @r}
 # blocks of verses in order, about 45 readings each
 my(@bl,$cur);open my $key,'>',"$W/key.tsv";my $id=0;my $n=0;my $end=sub{push @bl,$cur if $cur;$cur='';$n=0};$cur='';
-my $emit=sub{my($name,$gk,$syr,$rs)=@_;my @w=split / /,$gk;$cur.="\n== $name\nGreek: $gk\n$syr";for my $v(sort{$a->{p}<=>$b->{p}||$a->{b} cmp $b->{b}}@$rs){$id++;my $at=int($v->{p});my $t=$v->{a} eq ''?"adds: $v->{b} (".($v->{p}<0?'at the start':"after word ".($at+1)." $w[$at]").')':$v->{b} eq ''?"leaves out: $v->{a} (word ".($at+1).')':"$v->{a} (word ".($at+1).") > $v->{b}";$cur.="$id. $t\n";$n++;print $key join("\t",$id,$name,$v->{k},$v->{c},$v->{a},$v->{b},$v->{w},scalar(@bl)+1),"\n"}$end->() if $n>=45};
-my $pb=0;for my $r(@rf){next unless $u{$r};$end->() if $r>>8!=$pb&&$n>=38;$pb=$r>>8;my $lat=(($r>>16)==61||($r>>16)>=63&&($r>>16)!=62);my $y=($lat?'Later Syriac: ':'Peshitta: ')."@{$p{$r}}\n";$y.=($s{$r}?'Curetonian: ':'Old Syriac: ')."$c{$r}\n" if $c{$r};$y.="Sinaitic: $s{$r}\n" if $s{$r};$emit->(nm($r),"@{$g{$r}}",$y,$u{$r})}$end->();
+my $emit=sub{my($name,$gk,$syr,$rs)=@_;my @w=split / /,$gk;$cur.="\n== $name\nGreek: $gk\n$syr";for my $v(sort{$a->{p}<=>$b->{p}||$a->{b} cmp $b->{b}}@$rs){$id++;my $at=int($v->{p});my $t=($v->{c}||"") eq "whole verse"?"leaves out the whole verse":$v->{a} eq ''?"adds: $v->{b} (".($v->{p}<0?'at the start':"after word ".($at+1)." $w[$at]").')':$v->{b} eq ''?"leaves out: $v->{a} (word ".($at+1).')':"$v->{a} (word ".($at+1).") > $v->{b}";$cur.="$id. $t\n";$n++;print $key join("\t",$id,$name,$v->{k},$v->{c},$v->{a},$v->{b},$v->{w},scalar(@bl)+1),"\n"}$end->() if $n>=45};
+my $pb=0;for my $r(@rf){next unless $u{$r};$end->() if $r>>8!=$pb&&$n>=38;$pb=$r>>8;my $lat=(($r>>16)==61||($r>>16)>=63&&($r>>16)!=62);my $y=($lat?'Later Syriac: ':'Peshitta: ').(@{$p{$r}||[]}?"@{$p{$r}}":"(nothing)")."\n";$y.=($s{$r}?'Curetonian: ':'Old Syriac: ')."$c{$r}\n" if $c{$r};$y.="Sinaitic: $s{$r}\n" if $s{$r};$emit->(nm($r),"@{$g{$r}}",$y,$u{$r})}$end->();
 my $real=@bl;$emit->($_->[0],$_->[1],"Aramaic: $_->[2]\n",$_->[3]) for @d;$end->();
 mkdir "$W/b";for(0..$#bl){open my $o,'>',"$W/b/".($_+1) or die;print $o $bl[$_]}
 print "$_\t$why{$_}\n" for sort keys %why;print "decoys $made: ",join(', ',map{"$_ $dk{$_}"}sort keys %dk),"\nreadings in packet $id; blocks: New Testament $real, Daniel ",@bl-$real,"\n";
