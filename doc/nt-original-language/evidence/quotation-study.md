@@ -1,107 +1,68 @@
-# NT–LXX quotation screen
+# Which Scriptures does the NT quotation follow?
 
-## Frozen plan
+The strongest positive results are the **singular son in Matthew 2:15**
+and **piercing in John 19:37**. Each preserves a specific Hebrew feature
+lost in the compared Greek OT. Greek NT and Syriac agree in both places,
+so either could transmit that feature to the other.
 
-Before inspecting the output, the test was fixed as an exact normalized Greek
-four-word screen. Accents, breathing marks and final sigma are removed. Runs
-must stay within one NT verse and one LXX verse. Runs occurring in more than 12
-LXX verses are excluded as ordinary formulae. Every remaining hit is reported,
-with the aligned Hebrew surface words from MACULA-LXX. The screen is a candidate
-generator, not a quotation classifier. A strong candidate requires a coherent
-contextual quotation, a distinctive Greek form, and a directional comparison
-with the Hebrew and Peshitta. One quotation is not treated as evidence for the
-composition language of its NT book.
+## Correcting the experiment
 
-## Run
+The plan was exact Greek runs of four words within a single verse on
+each side, excluding runs in over twelve Greek OT verses. The first
+implementation allowed crossing NT verse boundaries. Its correction
+still took Greek words from the MACULA Hebrew alignment in Hebrew order.
+That resource drops unaligned Greek words and can manufacture adjacency.
+Discard the earlier 2,581 and 2,347 counts. The final screen uses the
+[continuous Greek text](semitic-case.md#reproduction-and-independent-review)
+and counts distinct OT verse IDs per run. This also expands coverage to
+books and parallel editions outside the Hebrew alignment.
 
+The [screen](quotation-screen.tsv) has 10,029 location pairs in 2,054 NT
+verses, at 4,659 NT starting positions, against 30,637 Greek OT verse
+IDs. It keeps 1-based positions. Common phrases, parallel recensions and
+overlapping windows contribute many hits. This is a retrieval index.
+It gives no estimate of quotation frequency. A screen requiring agreement
+will miss precisely the passages most favourable to the working thesis.
+
+## Readings where Greek diverges
+
+These four probes were picked from known proposals independently of exact
+overlap. [All nine comparisons](quotation-counter.tsv) include MorphGNT,
+local Peshitta, Rahlfs and UXLC readings. Here MT denotes the Hebrew text
+in that edition. A different Greek recension remains possible throughout.
+
+| Passage | Diagnostic feature | Limits |
+|---|---|---|
+| Matthew 2:15 and Hosea 11:1 | Hebrew לבני and Syriac לברי have “my son”, matching Greek υἱόν μου. Greek Hosea has τέκνα αὐτοῦ, “his children”. | Strong for a Hebrew-like quotation. A Greek writer could have translated or adapted Hosea. |
+| Matthew 8:17 and Isaiah 53:4 | Hebrew illness and pain correspond to Greek ἀσθενείας and νόσους, Syriac כאבין and כורהנין. Greek Isaiah leads with sins, ἁμαρτίας. | Supports the physical sense of the Hebrew. The nouns and their sequence are not a literal copy. Healing in context also motivates adaptation. |
+| John 19:37 and Zechariah 12:10 | דקרו and Syriac דדקרו share the piercing verb, matching ἐξεκέντησαν. Greek Zechariah has κατωρχήσαντο. | John omits the Hebrew first-person “to me”. Shared Semitic vocabulary matters, but Greek also transmits the sense. |
+| Romans 11:35 and Job 41:3 | Job 41:11 in common English numbering was initially misindexed. Hebrew הקדימני ואשלם speaks of preceding and repayment. Greek Job has resisting and enduring. Romans προέδωκεν and Syriac קדם יהב make giving first explicit. | A plausible allusion with a change of person. Syriac continues with receiving from him. This is looser than Matthew's citations. |
+
+## Checks where the Greek agrees
+
+- 2 Corinthians 6:2 agrees for the whole citation with Isaiah 49:8, including
+  ἐπήκουσά σου. Syriac עניתכ “I answered you” also fits Hebrew עניתיך.
+- Hebrews 1:5 quotes Psalm 2:7. The son declaration and “today” are shared
+  across the witnesses, including ברי and יומנא. Low discrimination.
+- Hebrews 1:9 follows Psalm 44:8 (MT 45:8) extensively. Syriac עולא fits
+  both ἀνομία and the Greek NT alternative ἀδικία. Quotation harmonisation
+  can account for the former independently of Syriac.
+- 1 Peter 2:7 reproduces most of Psalm 117:22 (MT 118:22), with nominative
+  λίθος against accusative λίθον. The [local Syriac lacks that line](../60-1-peter.md).
+  The nearby stone language in 2:6 and 2:8 makes accidental skipping possible.
+- Hebrews 8:11 shares πολίτην with Jeremiah 38:34 (MT 31:34). Syriac
+  בר מדינתה, a fellow citizen, agrees specifically with that choice where
+  Hebrew says his neighbour. Stronger evidence of Greek contact than an
+  ordinary shared image, still compatible with revision at the citation.
+
+The counterexamples support access to Semitic wording at the quotation.
+The inherited Greek choices show why a single route for every citation
+would be too simple. These nine probes are a case series without a
+population denominator. No exhaustive Greek OT apparatus was collated.
+
+Run with the pinned folders in the [register report](semitic-case.md).
+
+```sh
+python3 scripts/nt-quotation-study.py "$MORPH" "$LXX" > quotation-screen.tsv
+python3 scripts/nt-quotation-counter.py "$MORPH" "$LXX" > quotation-counter.tsv
 ```
-python3 scripts/nt-quotation-study.py /tmp/sabbath-morph src_texts/MACULA-LXX doc/nt-original-language/evidence/quotation-screen.tsv
-```
-
-The checked-in script is reproducible against the local MorphGNT and aligned
-MACULA-LXX snapshots. It prints the 40 rarest hits and writes the full TSV.
-
-The run on the checked-in snapshots found 27 NT files, 22,933 distinct LXX
-verses, 270,957 indexed four-grams and 2,347 retained hits. This is a broad
-screen, not 2,347 independent quotations. Luke contributes 589 hits and Acts
-442, while
-shorter books contribute few. Repeated Psalm and prophetic wording creates many
-overlapping rows.
-
-## Close review of the strongest hits
-
-| NT | LXX | Greek span | Hebrew alignment | assessment |
-|---|---|---|---|---|
-| 2 Cor 6:2 | Isa 49:8 | καιρω δεκτω ... ημερα σωτηριας | עת רצון ... ביום ישועה | A clear extended citation. It follows the LXX's “acceptable time” and “day of salvation”. This is evidence that the Greek text used the Greek Bible for this citation. It does not decide the language of 2 Corinthians outside the quotation. |
-| Heb 1:5 | Ps 2:7 | υιος μου ει συ εγω σημερον γεγεννηκα σε | בן ... ילד | A direct LXX-shaped citation. The Syriac follows the same inherited wording. It is strong evidence for a Greek-scriptural source at this point. |
-| Heb 1:9 | Ps 45:8 | ηγαπησας δικαιοσυνην και εμισησας ανομιαν | אהב צדק ושנא רשע | The four-word runs continue across the complete clause. The alignment is close to the LXX and the Peshitta's wording is a translation of that inherited citation. |
-| 1 Pet 2:7 | Ps 118:22 | εγενηθη εις κεφαλην γωνιας | היה לראש פנה | The Greek is the conventional LXX form. A Semitic author could quote a Greek liturgical text, so this is source evidence rather than composition-language evidence. |
-| Heb 8:11 | Jer 31:34 | πολιτην αυτου ... γνωσονται | Hebrew has “his neighbour” | The distinctive Greek *politēs* is carried by the Syriac as “son of his city” in the checked Peshitta. This is a particularly useful preservation case, but it points to a Greek choice already present in the source quotation. |
-
-The review therefore supplies a positive result for Greek-scriptural contact and a
-small preservation result for the Peshitta. It does not support the stronger claim
-that all NT books were first composed in a Semitic language. The strongest
-Semitic-friendly interpretation is that Semitic authors could quote a Greek
-scriptural form while composing speeches, sayings or surrounding prose in a
-Semitic setting. That remains a possibility, not a result of this screen.
-
-## Counter-screen against the LXX
-
-The requested counterexamples were checked with the same local MorphGNT,
-MACULA-LXX and Peshitta JSON sources. The full diagnostic rows are in
-`quotation-counter.tsv`, generated by `scripts/nt-quotation-counter.py`.
-
-Matt 2:15 has Greek `ἐξ Αἰγύπτου ἐκάλεσα τὸν υἱόν μου`, while the LXX Hos 11:1
-has `ἐξ Αἰγύπτου μετεκάλεσα τὰ τέκνα αὐτοῦ`. The exact pointed Syriac row is in
-the TSV and glosses “from Egypt I called my son”, closely preserving Matthew's
-singular and verb,
-not the LXX wording. This is a genuine against-LXX diagnostic and is compatible
-with Matthew having access to a Semitic form of Hosea, although a Greek author
-could also deliberately adapt the quotation.
-
-Matt 8:17 quotes Isa 53:4 as `αὐτὸς τὰς ἀσθενείας ἡμῶν ἔλαβεν ...`, while the
-MACULA LXX row has `ἡμῶν φέρει ... ἡμεῖς ... πληγῇ`. The exact pointed Syriac
-row is in the TSV and glosses “he took our pains and bore our diseases”,
-matching Matthew's “took/bore” more closely than the displayed LXX. This is a
-second positive counter-screen result, though the Hebrew itself also supports
-Matthew's semantic direction.
-
-John 19:37 has `ὄψονται εἰς ὃν ἐξεκέντησαν`. The LXX Zech 12:10 in the local
-edition reads `ἐπιβλέψονται πρός με ὧν κατωρχήσαντο`, with different pronoun,
-verb and preposition. The exact pointed Syriac row is in the TSV and glosses
-“they will look at him whom they pierced”, agreeing with John's wording. This is strong evidence of a
-Semitic-compatible tradition for the quotation, but it could also be a Greek
-revision toward the Hebrew sense.
-
-Rom 11:35 is printed as `τίς προέδωκεν αὐτῷ ... ἀνταποδοθήσεται αὐτῷ` and the
-Peshitta is `ומנו קדם יהב לה ... נסב מנה` (“who gave to him first ... it will be
-repaid to him”). The MACULA file's Job 41:11 versification contains a different
-Leviathan sentence and does not provide the cited Greek clause. This is a source
-and versification failure, not evidence. The result is retained as a negative
-control and is not used in the positive count.
-
-These four controls show why exact LXX agreement cannot be the only test. Two
-clear counter-LXX quotations have Syriac wording that tracks the NT. They support
-the user's Semitic-origin thesis as possibilities for particular quotations, but
-they do not establish that every NT book was composed in a Semitic language.
-
-## Interpretation rules
-
-An exact Greek/LXX run is expected when a Greek author quotes the Greek Bible,
-and it can also arise when a Semitic author or translator works from a Greek
-Bible. Therefore the screen tests the source used for a quotation, not directly
-the language in which the NT book was composed. Hebrew alignment identifies
-whether the same span is close to the Hebrew, while the Peshitta must be checked
-from its actual Syriac wording for each promising case. Existing close checks
-include Acts 15:16–18 (Amos), Hebrews 12:15 (Deuteronomy), 1 Peter 4:18
-(Proverbs), and Matthew's mixed quotation set. Those checks remain mixed and
-do not form a book-wide positive result.
-
-## Limits
-
-The screen has no apparatus for LXX textual variants, does not include
-non-contiguous quotations or reordered syntax, and cannot tell whether an NT
-author translated a Hebrew text into Greek. MACULA's tokenization and MorphGNT's
-edition are fixed inputs. A negative result has no weight. The Aramaic/Peshitta
-side requires manual lexical alignment, so this first pass reports Hebrew spans
-for targeted review rather than manufacturing Syriac evidence.

@@ -1,38 +1,42 @@
-#!/usr/bin/env python3
-"""Print fixed NT quotations whose Greek wording diverges from the LXX."""
-import csv, json
+"""Compare nine specific citations, including places missed by exact matching."""
+
+import json
+import runpy
+import sys
 from pathlib import Path
-from unicodedata import normalize
+from xml.etree import ElementTree
 
-ROOT=Path(__file__).resolve().parents[1]
-MORPH=Path('/tmp/sabbath-morph')
-LXX=ROOT/'src_texts/MACULA-LXX/lxx.tsv'
-SYR=ROOT/'src_texts/Haqor-Review/peshitta'
-
-CASES=[
- ('Matt 2:15','010215','40','2','15','HOS 11:1','quotation cited as Hos 11:1'),
- ('Matt 8:17','010817','40','8','17','ISA 53:4','quotation cited as Isa 53:4'),
- ('John 19:37','041937','43','19','37','ZEC 12:10','quotation cited as Zech 12:10'),
- ('Rom 11:35','061135','45','11','35','JOB 41:11','quotation cited as Job 41:11'),
+study = runpy.run_path(str(Path(__file__).with_name("nt-quotation-study.py")))
+nt = {code: words for (_, code), words in study["morph"](Path(sys.argv[1])).items()}
+ot = study["lxx"](Path(sys.argv[2]))
+cases = [
+    ("Matt 2:15", "010215", "Hos.11.1", "Hosea.11.1"),
+    ("Matt 8:17", "010817", "Isa.53.4", "Isaiah.53.4"),
+    ("John 19:37", "041937", "Zech.12.10", "Zechariah.12.10"),
+    ("Rom 11:35", "061135", "Job.41.3", "Job.41.3"),
+    ("2Cor 6:2", "080602", "Isa.49.8", "Isaiah.49.8"),
+    ("Heb 1:5", "190105", "Ps.2.7", "Psalms.2.7"),
+    ("Heb 1:9", "190109", "Ps.44.8", "Psalms.45.8"),
+    ("1Pet 2:7", "210207", "Ps.117.22", "Psalms.118.22"),
+    ("Heb 8:11", "190811", "Jer.38.34", "Jeremiah.31.34"),
 ]
-def gr(s):
-    s=normalize('NFD',s.lower()).replace('ς','σ')
-    return ''.join(c for c in s if 'α'<=c<='ω')
-def nt(ref):
-    files={'01':'Mt','02':'Mk','03':'Lk','04':'Jn','05':'Ac','06':'Ro'}
-    path=next(MORPH.glob(f'*-{files[ref[:2]]}-morphgnt.txt'))
-    return ' '.join(c[4] for line in path.read_text(encoding='utf8').splitlines() if (c:=line.split()) and c[0]==ref)
-def ot(ref):
-    rows=[]
-    with LXX.open(encoding='utf8') as f:
-        for c in csv.reader(f,delimiter='\t'):
-            if len(c)>=6 and c[0]==ref: rows.append(c)
-    return ' '.join(c[4] for c in rows), ' '.join(c[2] for c in rows)
-def syr(book,ch,verse):
-    p=SYR/book/ch/f'{verse}.json'
-    data=json.loads(p.read_text(encoding='utf8'))
-    return ' '.join(w['surface'] for w in data['words'])
-print('case\tGreek NT\tPeshitta Syriac\tLXX Greek\tHebrew\tnote')
-for label,ref,b,ch,v,otref,note in CASES:
-    og,he=ot(otref)
-    print('\t'.join([label,nt(ref),syr(b,ch,v),og,he,note]))
+
+
+def hebrew(key):
+    name, c, v = key.split(".")
+    tree = ElementTree.parse(f"src_texts/UXLC/Books/{name}.xml")
+    node = tree.find(f'.//c[@n="{c}"]/v[@n="{v}"]')
+    return " ".join(w.text.replace("/", "") for w in node if w.tag in ("w", "k"))
+
+
+def sy(code):
+    b, c, v = (int(code[i : i + 2]) for i in (0, 2, 4))
+    doc = json.loads(
+        Path(f"src_texts/Haqor-Review/peshitta/{b + 39}/{c}/{v}.json").read_text()
+    )
+    return " ".join(w["surface"] for w in doc["words"])
+
+
+print("NT", "Greek", "Syriac", "LXX", "Greek_OT", "MT", "Hebrew", sep="\t")
+for name, ref, l, h in cases:
+    print(name, " ".join(nt[ref]), sy(ref), l, " ".join(ot[l]), h, hebrew(h), sep="\t")
