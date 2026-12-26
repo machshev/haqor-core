@@ -214,7 +214,7 @@ if __name__ == "__main__":
         )
         for r in results:
             if r[8] == "mapped" and (r[10] or r[11]):
-                print(*r, sep="\t", file=f)
+                print(*r[:-1], r[-1] or "-", sep="\t", file=f)
     strict = list(study(strict=True))
     print(
         "scope",
