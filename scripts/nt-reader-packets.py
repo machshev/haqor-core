@@ -53,3 +53,11 @@ for book in ("Mark", "Col", "1John", "Rev"):
                 for v in refs[i : i + 115]
             ],
         )
+
+discovery = sheet("all-evidence")
+for i in range(0, len(discovery), 86):
+    send(
+        "prior"+str(i),
+        """Re-examine every observation as a critical advocate of Semitic originals. For each, can a Semitic base subsequently revised toward Greek explain it? Output a single row per original ID, no headings. ID|label|specific 6-12 word reason. Labels: G Greek contact compatible with translation or revision, R actual older contrasting reading favours revision, S positive Semitic lead, N nondiagnostic or other. Use R only if older wording explicitly supplied. Do not infer direction from style alone. Do not invent testimony. Include every ID in order.""",
+        [" ".join(r[k] for k in ["id","book","passage","observation or claim","reply"]) for r in discovery[i:i+86]]
+    )
