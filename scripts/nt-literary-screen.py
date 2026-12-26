@@ -5,6 +5,7 @@ import csv
 import random
 import runpy
 import sqlite3
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
@@ -13,6 +14,11 @@ from unicodedata import normalize
 BASE = runpy.run_path(str(Path(__file__).with_name("nt-direction.py")))
 E = BASE["E"]
 BOOKS = ["Mark", "Col", "1John", "Rev"]
+
+
+def remaining():
+    first = ["Rom", "Heb", "Acts", "Matt"]
+    return first + [b for b in BASE["BOOKS"] if b not in BOOKS + first]
 
 
 def aligned():
@@ -26,7 +32,18 @@ def aligned():
         "select ref,word,sr.root from nt_word join syriac_word using(word_id) join syriac_lexeme using(lexeme_id) join syriac_root sr using(root_id) order by ref,ord"
     ):
         sy[BASE["ref"](ref)].append((word, l))
+    assert (
+        sum(map(len, gr.values()))
+        == db.execute("select count(*) from greek_word").fetchone()[0]
+    )
+    assert (
+        sum(map(len, sy.values()))
+        == db.execute("select count(*) from nt_word").fetchone()[0]
+    )
     db.close()
+    # Repairs move existing tuples. Track identities so identical spellings
+    # at different positions cannot mask a duplicate plus a dropped token.
+    tokens = Counter(id(token) for words in sy.values() for token in words)
     fixes = {}
     for kind, v, parts in BASE["rows"]("verse-alignment.tsv"):
         if kind != "Peshitta":
@@ -41,6 +58,11 @@ def aligned():
                 words = words[int(a) - 1 : None if b == "end" else int(b)]
             fixes[v].extend(words)
     sy.update(fixes)
+    # Both Syriac closing verses are already included in the final TR verse.
+    extra = sy.pop("3John 1:15")
+    assert extra and fixes["3John 1:14"][-len(extra) :] == extra
+    assert tokens == Counter(id(token) for words in sy.values() for token in words)
+    assert sy.keys() == gr.keys()
     return sy, gr
 
 
@@ -85,6 +107,8 @@ def measure(chapters, detail=None):
 
 
 def main():
+    extension = sys.argv[1:] == ["--remaining"]
+    prefix = "continuous" if extension else "literary"
     texts = aligned()
     common = [
         {
@@ -98,8 +122,8 @@ def main():
     randomizer = random.Random(26122026)
     print("book", "metric", "observed", "null_mean", "null_ge", "p_upper", sep="\t")
     with (
-        (E / "literary-ledger.tsv").open("w") as f,
-        (E / "literary-runs.tsv").open("w") as out,
+        (E / f"{prefix}-ledger.tsv").open("w") as f,
+        (E / f"{prefix}-runs.tsv").open("w") as out,
     ):
         writer = csv.writer(f, delimiter="\t", lineterminator="\n")
         writer.writerow(
@@ -117,7 +141,7 @@ def main():
         print(
             "chapter", "language", "type", "first", "last", "length", sep="\t", file=out
         )
-        for book in BOOKS:
+        for book in remaining() if extension else BOOKS:
             keys = [v for v in texts[1] if v.startswith(book + " ")]
             assert not ({v for v in texts[0] if v.startswith(book + " ")} - set(keys))
             chapters = defaultdict(list)

@@ -1,4 +1,4 @@
-"""Rebuild the 28 tool-free reader inputs in a supplied local folder."""
+"""Rebuild the tool-free reader inputs in a supplied local folder."""
 
 import csv
 import pathlib
@@ -17,6 +17,10 @@ def sheet(name):
 
 
 def send(label, prompt, rows):
+    if sys.argv[2:] == ["--remaining"]:
+        if label.startswith(("audit", "prior")):
+            return
+        print(label)
     (pathlib.Path(sys.argv[1]) / (label + ".in")).write_text(
         prompt + "\n" + "\n".join(rows) + "\n"
     )
@@ -37,13 +41,15 @@ for i in range(0, len(r), 44):
         "Reassess each claim for whether the local evidence requires Greek contact vs a surviving Semitic explanation. Greek influence could be later revision, Greek source, or a Greek copyist. Specific reason for EVERY item incl duplicates. No inventions. No other text. Return one row per input strictly ID|contact or open or neutral|a specific 10-20 word reason including the diagnostic word. contact means positive evidence for Greek mediation, open means genuinely ambiguous, neutral means ordinary language or uninformative. Do not claim independent witness verification.",
         r[i : i + 44],
     )
-sy, gr = runpy.run_path("scripts/nt-literary-screen.py")["aligned"]()
-for book in ("Mark", "Col", "1John", "Rev"):
+screen = runpy.run_path("scripts/nt-literary-screen.py")
+sy, gr = screen["aligned"]()
+extension = sys.argv[2:] == ["--remaining"]
+for book in screen["remaining"]() if extension else screen["BOOKS"]:
     refs = [v for v in gr if v.split()[0] == book]
     for i in range(0, len(refs), 115):
         send(
             book + str(i),
-            """Read every paired verse as a Semitic-origin advocate and critical philologist. Greek TR / unpointed Syriac in Hebrew letters (Revelation is later Syriac). Look especially for sustained Syriac literary effects disrupted in Greek, alternate parsing that resolves a real Greek difficulty or the reverse. Discount ordinary idioms, shared repetition, Greek variants or missing text. Do not invent. Output ONE compact row per verse: chapter:verse|S or G or E or X|specific observation in 4-10 words, citing diagnostic form where useful. S or G = concrete directional lead, E=even or weak, X=alignment concern. No headings. ID is mandatory.""",
+            f"""Read every paired verse as a Semitic-origin advocate and critical philologist. Greek TR / unpointed Syriac in Hebrew letters ({"Revelation is later Syriac" if not extension else book + (" is later Syriac" if book in screen["BASE"]["LATE"] else " is Peshitta")}). Look especially for sustained Syriac literary effects disrupted in Greek, alternate parsing that resolves a real Greek difficulty or the reverse. Discount ordinary idioms, shared repetition, Greek variants or missing text. Do not invent. Output ONE compact row per verse: chapter:verse|S or G or E or X|specific observation in 4-10 words, citing diagnostic form where useful. S or G = concrete directional lead, E=even or weak, X=alignment concern. No headings. ID is mandatory.""",
             [
                 v.split()[1]
                 + " "
