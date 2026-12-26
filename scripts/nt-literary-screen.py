@@ -21,17 +21,17 @@ def remaining():
     return first + [b for b in BASE["BOOKS"] if b not in BOOKS + first]
 
 
-def aligned():
+def aligned(*, lexemes=False):
     db = sqlite3.connect("file:data/haqor.db?mode=ro", uri=True)
     gr, sy = defaultdict(list), defaultdict(list)
     for ref, word, l in db.execute(
         "select ref,word,lemma from greek_word left join greek_lemma using(lemma_id) order by ref,position"
     ):
         gr[BASE["ref"](ref)].append((word, l))
-    for ref, word, l in db.execute(
-        "select ref,word,sr.root from nt_word join syriac_word using(word_id) join syriac_lexeme using(lexeme_id) join syriac_root sr using(root_id) order by ref,ord"
+    for ref, word, l, lexeme, num in db.execute(
+        "select ref,word,sr.root,syriac_lexeme.lexeme,lexeme_id from nt_word join syriac_word using(word_id) join syriac_lexeme using(lexeme_id) join syriac_root sr using(root_id) order by ref,ord"
     ):
-        sy[BASE["ref"](ref)].append((word, l))
+        sy[BASE["ref"](ref)].append((word, f"{lexeme}#{num}" if lexemes else l))
     assert (
         sum(map(len, gr.values()))
         == db.execute("select count(*) from greek_word").fetchone()[0]
