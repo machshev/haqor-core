@@ -36,7 +36,9 @@ hits=[]
 for path in sorted(MORPH.glob('*-morphgnt.txt')):
     words=nt_words(path)
     for i in range(len(words)-n+1):
-        if words[i][0][:4] != words[i+n-1][0][:4]: continue
+        # MorphGNT's six-digit location is book/chapter/verse.  Keep all four
+        # tokens inside one verse, not merely one chapter.
+        if words[i][0][:6] != words[i+n-1][0][:6]: continue
         key=tuple(words[j][1] for j in range(i,i+n))
         places=index.get(key, [])
         if not places or len(places)>12: continue
@@ -47,5 +49,5 @@ hits.sort(key=lambda x:(x[0],x[1],x[2],x[4]))
 OUT.parent.mkdir(parents=True, exist_ok=True)
 with OUT.open('w',encoding='utf8',newline='') as f:
     w=csv.writer(f,delimiter='\t'); w.writerow(['lxx_count','book','nt_ref','greek_4gram','lxx_ref','hebrew_span']); w.writerows(hits)
-print(f'nt_files={len(list(MORPH.glob("*-morphgnt.txt")))} lxx_verses={len({x[0] for x in ot})} indexed_4grams={len(index)} hits={len(hits)} output={OUT}')
+print(f'nt_files={len(list(MORPH.glob("*-morphgnt.txt")))} distinct_lxx_verses={len({x[0] for x in ot})} indexed_4grams={len(index)} hits={len(hits)} output={OUT}')
 for row in hits[:40]: print('\t'.join(map(str,row)))
