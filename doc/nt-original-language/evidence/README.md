@@ -2,6 +2,7 @@
 
 The raw material behind [the summary](../README.md), set out so it can be
 weighed afresh. Verdicts and strength ratings are left out.
+The [continuous review](continuous.md) covers all 27 books and links to the per-verse reader notes.
 
 ## Witness review
 
