@@ -1,5 +1,7 @@
 # Evidence to review
 
+[Aphrahat across all 23 Demonstrations](aphrahat.md) compares quotation wording at Greek variants.
+
 [Six manuscript and quotation checks](six.md) follow up the strongest literary readings.
 
 The raw material behind [the summary](../README.md), set out so it can be

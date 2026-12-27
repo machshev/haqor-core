@@ -1,5 +1,7 @@
 # Original language of the New Testament, book by book: summary
 
+[Aphrahat across all 23 Demonstrations](evidence/aphrahat.md) finds early parallels to individual Syriac readings, including burning in 1 Corinthians 13:3.
+
 The [six manuscript and quotation checks](evidence/six.md) follow up the continuous review.
 
 See the [continuous comparison across all 27 books](evidence/continuous.md) and [coverage table](evidence/continuous-coverage.tsv).
