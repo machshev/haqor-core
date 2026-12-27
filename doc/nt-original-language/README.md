@@ -1,5 +1,7 @@
 # Original language of the New Testament, book by book: summary
 
+The [six manuscript and quotation checks](evidence/six.md) follow up the continuous review.
+
 See the [continuous comparison across all 27 books](evidence/continuous.md) and [coverage table](evidence/continuous-coverage.tsv).
 
 See the [26 December tests of translation direction](evidence/direction.md) and [27-book ledger](evidence/direction-ledger.tsv).
