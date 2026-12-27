@@ -88,9 +88,11 @@ sub show { my ($name, $t, $keys) = @_; my ($h, $pl, $avg, $best) = place([pairs(
   printf "%-34s hers %.3f, mean key %.3f, best %.3f; place %.2f%%\n", $name, $h, $avg, $best, $pl; $pl }
 
 print $opt{'--final'} ? "Verse-final silluq only\n\n" : "Every silluq-shaped mark counted\n\n";
+my (@K1, @TW);
 print "K1 smoothness (not evidence for the key)\n";
 for my $p (0, 1) { my %t;
   for my $r (grep { $_->{p} == $p } @V) { my $s = $r->{seq}; for my $i (1 .. $#$s) { $t{"$s->[$i-1],$s->[$i]"}++ if $s->[$i - 1] != $s->[$i] } }
+  $K1[$p] = [pairs(\%t)];
   show($p ? '  Psalms, Proverbs, Job' : '  prose books', \%t, $p ? \@K7 : \@K8) }
 
 sub words { my ($spec) = @_; my ($b, $c1, $v1, $c2, $v2) = $spec =~ /^(\w+) (\d+):(\d+)-(\d+):(\d+)$/ or die $spec; my @o;
@@ -105,6 +107,7 @@ sub align { my ($x, $y) = @_; my @a = words($x); my @b = words($y); my @L = map 
   printf "  %-24s %-24s %4d words matched, %3.0f%% on the same sign\n", $x, $y, $n, 100 * ($same // 0) / ($n || 1); \%t }
 sub twins { my ($name, @pr) = @_; print "\n$name\n"; my @t = map { align(@$_) } @pr;
   my $add = sub { my %s; for my $t (@_) { $s{$_} += $t->{$_} for keys %$t } \%s };
+  push @TW, [$name, [pairs($add->(@t))]];
   my $pl = show('  all together', $add->(@t), \@K8);
   my @lo = map { my $d = $_; (place([pairs($add->(@t[grep { $_ != $d } 0 .. $#t]))], \@K8))[1] } 0 .. $#t;
   printf "  leaving out one pair at a time: place %.2f%% to %.2f%%\n", min(@lo), max(@lo);
@@ -134,3 +137,17 @@ my %fit; for my $c (1 .. 150) { my @v = usable(grep { $_->{b} eq 'Ps' && $_->{c}
 my $better = grep { $fit{$_} <= $fit{114} + 1e-9 } keys %fit; my $share = 100 * $better / keys %fit;
 printf "  under her key, Ps 114 is number %d of %d psalms for closeness to the melody (top %.0f%%)\n", $better, scalar keys %fit, $share;
 print '  => ', $pl4 > 1 ? 'fail' : $share <= 10 ? 'PASS' : 'generic', "\n";
+
+# Added after the first results: do the near misses only repeat K1?
+print "\nAfter the fact: her key against keys that are also smooth\n";
+my @s8 = map { score($_, $K1[0]) } @K8; my $h8 = score(\@HERS, $K1[0]);
+printf "  prose keys at least as smooth as hers: %d of %d\n", scalar(grep { $_ <= $h8 + 1e-9 } @s8), scalar @K8;
+my @o8 = sort { $s8[$a] <=> $s8[$b] } 0 .. $#K8;
+for my $n (400, 2000) { my @sub = @K8[@o8[0 .. $n - 1]];
+  for my $t (@TW) { my ($h, $pl) = place($t->[1], \@sub); printf "  %-38s place among the %d smoothest: %.0f%%\n", $t->[0], $n, $pl } }
+my $h7 = score(\@HERS, $K1[1]); my @sm = grep { score($_, $K1[1]) <= $h7 + 1e-9 } @K7;
+my $T = table(\@ps, sort keys %TRAD); my $hf = fit(\@HERS, $T);
+my $among = sub { my ($name, @k) = @_; printf "  K4 among %-44s %d of %d\n", $name, scalar(grep { fit($_, $T) <= $hf + 1e-9 } @k), scalar @k };
+$among->('poetic keys at least as smooth as hers:', @sm);
+$among->('keys with silluq, atnah and munah as hers:', grep { $_->[2] == 0 && $_->[5] == 3 && $_->[6] == 4 } @K7);
+$among->('keys with silluq and atnah as hers:', grep { $_->[2] == 0 && $_->[5] == 3 } @K7);
