@@ -62,6 +62,16 @@ N1 decides. N2 shows what her own wording adds, and N3 whether shapes do as well
 independent people. They may have met her book. Twelve items can show a strong fit
 but not a slight one.
 
+## Change, 2026-12-27, before any rating was scored or read
+
+The first nine judges were helpers started from within this project. One reported
+that its starting context named Haïk-Vantoura's ornaments and the question of the
+names, so none of the nine was blind. All are void and none has been scored. They
+are replaced by nine fresh sessions of `claude -p`, started in an empty folder
+with no tools, settings or project context. A first question, unrelated to the
+ratings, checks that nothing about the project reaches them. Questions, orders
+and rules are unchanged.
+
 ## Running it
 
     perl scripts/accent-names.pl --prompt N1 1   # one judge's question
