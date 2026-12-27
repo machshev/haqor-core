@@ -62,6 +62,9 @@ pub struct ChantNote {
 pub struct ChantSyllable {
     /// The word's lexical position in the verse, as the reader counts words.
     pub word: u32,
+    /// Its letters as written, with their points and accents. A letter that
+    /// both closes one syllable and opens the next goes with the next.
+    pub text: String,
     /// Romanized as [`crate::romanize`] does: the consonants before the vowel,
     /// the vowel (one of a, e, i, o, u) and the consonants closing it.
     pub onset: String,
@@ -266,7 +269,7 @@ fn accent_names(text: &str, names: &[(String, String)]) -> String {
         .join(" ")
 }
 
-/// A consonant with its marks.
+/// A consonant with its marks and whatever punctuation follows it.
 struct Cluster {
     letter: char,
     marks: Vec<char>,
@@ -301,6 +304,7 @@ fn syllables(word: &[Cluster], position: u32) -> Vec<(ChantSyllable, Vec<usize>)
     let mut out: Vec<(ChantSyllable, Vec<usize>)> = Vec::new();
     let open = |onset: String, vowel: char, light: bool| ChantSyllable {
         word: position,
+        text: String::new(),
         onset,
         vowel,
         coda: String::new(),
@@ -446,6 +450,10 @@ pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<Cha
         let mut stress = None;
         for (n, (syllable, carried)) in sung.iter_mut().enumerate() {
             carried.sort_unstable();
+            for &k in carried.iter() {
+                syllable.text.push(letters[k].letter);
+                syllable.text.extend(&letters[k].marks);
+            }
             for &k in carried.iter() {
                 let marks = &letters[k].marks;
                 let opens = k == carried[0];
@@ -660,6 +668,15 @@ mod tests {
         let s = chant_verse("מֶ֙לֶךְ֙", false, false);
         assert_eq!([s[0].stressed, s[1].stressed], [true, false]);
         assert_eq!(ornate("מֶ֙לֶךְ֙", false), ["F", "EF"]);
+    }
+
+    #[test]
+    fn each_syllable_keeps_its_letters() {
+        let text = "וַֽיְהִי־ א֑וֹר וּבֵ֣ין לְקָדְשׁ֑וֹ ר֣וּחַ בְּרֵאשִׁ֖ית אֶחָֽד׃";
+        let sung = chant_verse(text, false, false);
+        let written: Vec<_> = sung.iter().map(|s| s.text.as_str()).collect();
+        assert_eq!(written.concat(), text.replace(' ', ""));
+        assert_eq!(written[written.len() - 5..], ["בְּ", "רֵא", "שִׁ֖ית", "אֶ", "חָֽד׃"]);
     }
 
     fn spoken(text: &str) -> Vec<String> {
