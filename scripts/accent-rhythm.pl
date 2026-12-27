@@ -6,12 +6,15 @@ use Unicode::Normalize; use List::Util qw(sum shuffle);
 binmode STDOUT, ':utf8';
 my %opt = map { $_ => 1 } @ARGV; srand(20261227);
 my ($SHUF, $BOOT, $A) = (200, 10_000, 0.0125);
+my ($MAX) = (map({ /^--max=(\d+)$/ } @ARGV), 6);
 
 my %PROSE = map { $_ => 1 } qw(Gen Exod Lev Num Deut Josh Judg Ruth 1Sam 2Sam 1Kgs 2Kgs 1Chr 2Chr Ezra Neh Esth);
 my %SONG = map { $_ => 1 } qw(Gen.49 Exod.15 Num.21 Num.23 Num.24 Deut.32 Deut.33 Judg.5 1Sam.2 2Sam.1 2Sam.22 2Sam.23 1Chr.16);
 sub group { my ($b, $c, $v) = @_;
   if ($b eq 'Ps') { return $v == 1 || ($v == 2 && $c =~ /^(51|52|54|60)$/) ? undef : 'Psalms' }
   return 'poetry' if $b eq 'Lam' || $b eq 'Song' || ($b eq 'Isa' && $c >= 40 && $c <= 55);
+  return "Proverbs" if $opt{"--after"} && $b eq "Prov" && $c >= 10;
+  return "Job" if $opt{"--after"} && $b eq "Job" && $c >= 4 && $c <= 41;
   return $PROSE{$b} && !$SONG{"$b.$c"} ? 'prose' : undef }
 
 my $M = qr{[^\x{05D0}-\x{05EA}]*};
@@ -52,7 +55,7 @@ for my $f (glob 'src_texts/morphhb/wlc/*.xml') { next if $f =~ /VerseMap/;
 my (%G, %how, %show);
 for my $r (@raw) { my ($bk, $c, $v, $w) = @$r; my $g = group($bk, $c, $v); my (@line, $pre, $open); $pre = 0; my @lines;
   for my $i (0 .. $#$w) { my ($t, $mq, $n, $st) = @{ $w->[$i] };
-    if ($mq || ($t !~ /[\x{0591}-\x{05AE}]/ && $i < $#$w)) { $pre += $n; next }
+    if (($mq && !$opt{"--split"}) || ($t !~ /[\x{0591}-\x{05AE}]/ && $i < $#$w && !($opt{"--split"} && $mq))) { $pre += $n; next }
     if (defined $st) { $how{$g}{accent}++ }
     elsif (my $k = $known{ bare($t) }) { my ($e) = sort { $k->{$b} <=> $k->{$a} || $a <=> $b } keys %$k; $st = $n - 1 - $e; $st = 0 if $st < 0; $how{$g}{same_word}++ }
     else { $st = $n - 1; $how{$g}{last}++ }
@@ -69,7 +72,7 @@ sub ss { return 0 unless @_; my $m = sum(@_) / @_; sum(map { ($_ - $m)**2 } @_) 
 sub quant { my ($a, $q) = @_; $a->[int($q * $#$a + 0.5)] }
 # Per chapter: spread of the real intervals, and the mean over shuffles.
 sub spacing { my ($ch, $plant) = @_; my @o;
-  for my $k (sort keys %$ch) { my @l = grep { @$_ >= 2 && @$_ <= 6 } @{ $ch->{$k} }; next if @l < 4;
+  for my $k (sort keys %$ch) { my @l = grep { @$_ >= 2 && @$_ <= $MAX } @{ $ch->{$k} }; next if @l < 4;
     if ($plant) { my $mean = do { my @g = map { gaps($_) } @l; sum(@g) / @g };
       @l = map { my $l = $_; my @try = map { [shuffle(@$l[0 .. $#$l - 1]), $l->[-1]] } 1 .. 3;
         my ($best) = sort { $a->[0] <=> $b->[0] } map { my $t = $_; [sum(map { ($_ - $mean)**2 } gaps($t)), $t] } @try; $best->[1] } @l }
@@ -89,6 +92,16 @@ if ($opt{'--check'}) {
     my $got = join ",", word($_->[1], 0); print "$_->[0]: $got ", $got eq $_->[2] ? "ok" : "WRONG, want $_->[2]", "\n" }
   my @p = spacing($G{Psalms}, 1); printf "planted beat: spread reduced %.1f%% (%.1f to %.1f)\n", boot(sub { red(@{ $_[0] }) }, \@p); exit }
 
+# Added after the first results: other explanations for B1 and B2.
+if ($opt{"--after"}) {
+  printf "lines of 2 to %d beats, joined words %s\n", $MAX, $opt{"--split"} ? "counted as separate beats" : "kept as one beat"; my %s;
+  for my $g (qw(Psalms Job Proverbs prose poetry)) { my @s = @{ $s{$g} = [spacing($G{$g})] };
+    my (%r, %q, $nr, $nq); for my $ls (values %{ $G{$g} }) { my @l = grep { @$_ >= 2 && @$_ <= $MAX } @$ls; next if @l < 4;
+      for (map { gaps($_) } @l) { $r{ $_ > 4 ? 4 : $_ }++; $nr++ } for (1 .. 20) { for (map { gaps($_) } shuffled(\@l)) { $q{ $_ > 4 ? 4 : $_ }++; $nq++ } } }
+    printf "  %-8s %+.1f%% (%.1f to %.1f); intervals real/shuffled: %s\n", $g, boot(sub { red(@{ $_[0] }) }, \@s),
+      join ", ", map { sprintf "%s %.1f/%.1f%%", $_ == 4 ? "4+" : $_, 100 * ($r{$_} // 0) / $nr, 100 * ($q{$_} // 0) / $nq } 1 .. 4 }
+  for my $g (qw(prose Job Proverbs)) { printf "  Psalms less %-8s %+.1f points (%.1f to %.1f)\n", $g, boot(sub { red(@{ $_[0] }) - red(@{ $_[1] }) }, $s{Psalms}, $s{$g}) }
+  exit }
 print $opt{'--shewa'} ? "Vocal shewa and hatef counted\n\n" : "Full vowels only\n\n"; my %S;
 for my $g (qw(Psalms prose poetry)) { $S{$g} = [spacing($G{$g})]; my @s = @{ $S{$g} }; my $n = sum(map { $_->[2] } @s);
   printf "%-7s mean interval %.2f syllables, spread %.2f; reduction against shuffles %+.1f%% (%.1f to %.1f)\n", $g, sum(map { $_->[2] * $_->[3] } @s) / $n,
