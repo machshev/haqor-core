@@ -5,8 +5,9 @@ use strict; use warnings; use utf8;
 use Unicode::Normalize; use List::Util qw(sum shuffle max);
 binmode STDOUT, ':utf8';
 my %opt = map { $_ => 1 } @ARGV;
-srand(20261226);
-my $BOOT = 10_000; my $SETS = 1000; my $SHUF = 100_000; my $ALPHA = 0.0125;
+my ($seed) = map { /^--seed=(\d+)$/ } @ARGV; srand($seed // 20261226);
+my ($sets) = map { /^--sets=(\d+)$/ } @ARGV;
+my $BOOT = 10_000; my $SETS = $sets // 1000; my $SHUF = 100_000; my $ALPHA = 0.0125;
 my $dir = 'src_texts/morphhb';
 
 my %HASTE = map { $_ => 1 } qw(4116 7323 5127 1272 2648);
@@ -140,6 +141,8 @@ if ($opt{'--mapm'}) {
     my ($id, $t) = ($1, $2); my $r = $V{$id} or next;
     $t =~ s{<note.*?</note>}{}sg;
     $t =~ s{<seg type="x-(?:paseq|legarmeh)">.*?</seg>}{ \x{05C0} }sg;
+    # Songs are laid out with line and space tags between words.
+    $t =~ s{<(?:lb|l|lg|p|row|cell|table|seg type="x-space")\b[^>]*>|</(?:l|lg|p|row|cell|table)>}{ }g;
     $t =~ s/<[^>]+>//g; $t =~ s/\x{05BE}/\x{05BE} /g; $t =~ s/[\x{05C0}|]/ \x{05C0} /g;
     my @w;
     for my $s (split ' ', $t) {
@@ -153,7 +156,7 @@ if ($opt{'--mapm'}) {
   %V = map { ("$_->{b}.$_->{c}.$_->{v}" => $_) } @V;
   printf "Second edition: %d of %d verses matched by reference\n", scalar @V, $n;
 }
-for my $r (@V) { $r->{flow} = $r->{m}{syl} / $r->{m}{breaks}; $r->{patter} = $r->{m}{syl} / $r->{m}{beats}; }
+for my $r (@V) { $r->{flow} = $r->{m}{syl} / $r->{m}{breaks}; $r->{patter} = $r->{m}{syl} / $r->{m}{beats}; $r->{run} = $r->{m}{beats} / $r->{m}{breaks}; }
 
 if ($opt{'--check'}) {
   printf "%d verses, %d beats, %d breaks, %d syllables\n", scalar @V, map { my $k = $_; sum(map { $_->{m}{$k} } @V) } qw(beats breaks syl);
@@ -185,8 +188,8 @@ sub residuals {
     }
   }
 }
-for my $k (qw(flow patter early)) { residuals($k, "r_$k", 1); residuals($k, "g_$k", 0) }
-my %avg; for my $p (0, 1) { for my $k (qw(flow patter early)) { $avg{$p}{$k} = mean(map { $_->{$k} } grep { $_->{p} == $p } @V) } }
+for my $k (qw(flow patter early run)) { residuals($k, "r_$k", 1); residuals($k, "g_$k", 0) }
+my %avg; for my $p (0, 1) { for my $k (qw(flow patter early run)) { $avg{$p}{$k} = mean(map { $_->{$k} } grep { $_->{p} == $p } @V) } }
 
 sub quant { my ($a, $q) = @_; $a->[int($q * $#$a + 0.5)] }
 sub has { my ($r, $set) = @_; for (keys %{ $r->{lem} }) { return 1 if $set->{$_} } 0 }
@@ -235,7 +238,8 @@ for my $t (['P1 haste v matched', 0, 1], ['P2 grief v joy', 0, -1], ['P3 grief v
   printf "%s: %d v %d verses, %d chapters\n  flow %+.1f%% (%.1f to %.1f); random words %.1f to %.1f (pool %d) => %s\n", $name, scalar @A, scalar @B, $nc,
     map({ $_ * $u } $e, $lo, $hi, $cl, $ch), $np, verdict($e * $u, $lo * $u, $hi * $u, $pass, $sign);
   printf "  mean beats per verse %.1f v %.1f\n", mean(map { $_->{m}{beats} } @A), mean(map { $_->{m}{beats} } @B);
-  for my $k (qw(patter early)) { next if $k eq 'early' && $opt{'--mapm'}; my ($x, $l, $h) = contrast(\@A, \@B, "r_$k"); printf "  %s %+.1f%% (%.1f to %.1f)\n", $k, map { 100 * $_ / $avg{$p}{$k} } $x, $l, $h }
+  # "run" (beats per break) was added after the first results.
+  for my $k (qw(patter early run)) { next if $k eq "early" && $opt{"--mapm"}; my ($x, $l, $h) = contrast(\@A, \@B, "r_$k"); printf "  %s %+.1f%% (%.1f to %.1f)\n", $k, map { 100 * $_ / $avg{$p}{$k} } $x, $l, $h }
   # Each group against its own matched verses, for reading the contrast.
   if (@B) { printf "  grief alone %+.1f%%, joy alone %+.1f%%\n", map { my $g = $_; $u * mean(grep { defined } map { $_->{r_flow} } @$g) } \@A, \@B }
 }
@@ -245,7 +249,7 @@ print "\nP4 passages, flow against prose-system verses of equal length\n";
 my (@val, @n, %sec); my $u = 100 / $avg{0}{flow};
 for my $i (0, 1) { for my $ps (@{ (\@LAMENT, \@SONG)[$i] }) {
   my @r = passage($ps); my $m = $u * mean(grep { defined } map { $_->{g_flow} } @r);
-  push @{ $val[$i] }, $m; push @{ $sec{$_}[$i] }, 100 / ($avg{0}{$_} || 1) * mean(grep { defined } map { $_->{"g_$_"} } @r) for qw(patter early);
+  push @{ $val[$i] }, $m; for my $k (qw(patter early)) { push @{ $sec{$k}[$i] }, 100 / ($avg{0}{$k} || 1) * mean(grep { defined } map { $_->{"g_$k"} } @r) }
   printf "  %-7s %-14s %3d verses %+6.1f%%\n", $i ? 'song' : 'lament', $ps->[0], scalar @r, $m } }
 my $est = mean(@{ $val[0] }) - mean(@{ $val[1] });
 my @all = (@{ $val[0] }, @{ $val[1] }); my $na = @{ $val[0] }; my $hit = 0;
