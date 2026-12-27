@@ -105,3 +105,8 @@ distinct (1 Cor 14:7, 15). Ecclesias taught each other by psalms (Col 3:16; Eph
   procession (Ps 68; 118), a lament (2 Sam 1:19-27; Lam), a prayer alone (Ps 77).
 - Next is a refrain answered by many voices (Ps 136; 118:1-4).
 - Selah can fairly be given a gap or playing, as a choice of ours.
+
+The player offers all of these: kinds of song to start from, many voices at the
+refrain wherever its three words stand (41 verses), and a pause or the harp at
+selah. Their speeds, and what the harp plays (the notes of the phrase just sung),
+are invented.

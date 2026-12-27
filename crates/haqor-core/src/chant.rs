@@ -75,6 +75,12 @@ pub struct ChantSyllable {
     /// A vocal sheva or hataf vowel, sung short.
     pub light: bool,
     pub pause: ChantBreak,
+    /// Whether its word is selah, a direction to the singers of unknown meaning.
+    pub selah: bool,
+    /// Whether it belongs to "for his kindness is for ever", which Scripture
+    /// has the people answer with (Ezra 3:11, Ps 118:1-4; see
+    /// `doc/singing-in-scripture.md`).
+    pub refrain: bool,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -98,6 +104,11 @@ const MAQAF: char = '\u{05BE}';
 const YAHWEH: &str = "\u{05D9}\u{05B7}\u{05D4}\u{05B0}\u{05D5}\u{05B6}\u{05D4}";
 const YAHWEH_YOD: &str = "\u{05D9}\u{05B7}";
 const HE: &str = "\u{05D4}";
+/// "For his kindness is for ever", by its consonants; Ps 136:3 has it without
+/// the vav.
+const REFRAINS: [[&str; 3]; 2] = [["כי", "לעולם", "חסדו"], ["כי", "לעלם", "חסדו"]];
+const SELAH: &str = "סלה";
+const SEGOL: char = '\u{05B6}';
 const PSALMS: u8 = 27;
 const PROVERBS: u8 = 28;
 const JOB: u8 = 29;
@@ -298,6 +309,8 @@ fn syllables(word: &[Cluster], position: u32) -> Vec<(ChantSyllable, Vec<usize>)
         stressed: false,
         light,
         pause: ChantBreak::None,
+        selah: false,
+        refrain: false,
     };
     // Vowelless consonants waiting to see whether a vowel letter follows.
     let mut waiting: Vec<usize> = Vec::new();
@@ -410,6 +423,7 @@ pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<Cha
     let words: Vec<&str> = text.split_whitespace().collect();
     let last_word = words.iter().rposition(|w| w.chars().any(is_letter));
     let mut position = 0;
+    let mut bare: Vec<String> = Vec::new();
     // An oleh whose merkha is on the next word breaks after that word.
     let mut oleh = false;
     for (i, word) in words.iter().enumerate() {
@@ -426,6 +440,9 @@ pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<Cha
         let final_silluq = letters.iter().rposition(|c| is_last && c.has(SILLUQ));
         let mut sung = syllables(&letters, position);
         position += 1;
+        bare.push(word.chars().filter(|&c| is_letter(c)).collect());
+        // Pointed otherwise, the same letters are "he trampled" (Lam 1:15).
+        let selah = bare.last().is_some_and(|w| w == SELAH) && word.contains(SEGOL);
         let mut stress = None;
         for (n, (syllable, carried)) in sung.iter_mut().enumerate() {
             carried.sort_unstable();
@@ -496,10 +513,20 @@ pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<Cha
         let count = sung.len();
         for (n, (mut syllable, _)) in sung.into_iter().enumerate() {
             syllable.stressed = !joined && n == stress.unwrap_or(count - 1);
+            syllable.selah = selah;
             if n + 1 == count {
                 syllable.pause = pause;
             }
             out.push(syllable);
+        }
+    }
+    for (at, _) in bare
+        .windows(3)
+        .enumerate()
+        .filter(|(_, w)| REFRAINS.iter().any(|r| *w == r))
+    {
+        for s in out.iter_mut() {
+            s.refrain |= (at..at + 3).contains(&(s.word as usize));
         }
     }
     out
@@ -734,6 +761,24 @@ mod tests {
             (name[1].stressed, name[1].signs[0]),
             (true, ChantSign::Merkha)
         );
+    }
+
+    #[test]
+    fn the_refrain_and_selah_are_known_by_their_words() {
+        let words = |text: &str, wanted: fn(&ChantSyllable) -> bool| {
+            let mut words: Vec<u32> = chant_verse(text, true, false)
+                .iter()
+                .filter(|s| wanted(s))
+                .map(|s| s.word)
+                .collect();
+            words.dedup();
+            words
+        };
+        let psalm = "הוֹד֣וּ לַיַהְוֶה כִּי־ ט֑וֹב כִּ֖י לְעוֹלָ֣ם חַסְדּֽוֹ׃";
+        assert_eq!(words(psalm, |s| s.refrain), [4, 5, 6]);
+        assert_eq!(words("אֵ֤ין יְֽשׁוּעָ֓תָה לּ֬וֹ בֵֽאלֹהִ֬ים סֶֽלָה׃", |s| s.selah), [4]);
+        // "He trampled" (Lam 1:15), and "rock".
+        assert!(words("סִלָּ֨ה כׇל־אַבִּירַ֤י סֶ֥לַע", |s| s.selah).is_empty());
     }
 
     #[test]
