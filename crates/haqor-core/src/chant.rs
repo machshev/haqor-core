@@ -6,7 +6,11 @@
 //! and not their notes, so a caller can sing them in her key or any other. The
 //! rules and their sources are in `doc/accents-key.md`. That study found no
 //! independent support for her key, so what is sung from this is an
-//! experiment, not a recovered melody. Signs above the text are left out.
+//! experiment, not a recovered melody.
+//!
+//! Signs above the text are ornaments of the note already sounding, lasting no
+//! longer than their syllable. Their figures are from her own account of them
+//! (*The Music of the Bible Revealed*, pp. 233-243, 259-278 and 329-346).
 
 use std::collections::HashMap;
 
@@ -44,6 +48,15 @@ pub enum ChantBreak {
     Verse = 4,
 }
 
+/// One note of a syllable: a sign's note, or an ornament's step from it.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct ChantNote {
+    pub sign: ChantSign,
+    /// How far from the sign's note, in half degrees of the scale: 2 is the
+    /// next degree up, and an odd number a semitone above the degree below it.
+    pub offset: i8,
+}
+
 /// One syllable to sing.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct ChantSyllable {
@@ -54,8 +67,10 @@ pub struct ChantSyllable {
     pub onset: String,
     pub vowel: char,
     pub coda: String,
-    /// The signs sung on it, one after another; mostly one.
+    /// The signs below the text sung on it, one after another; mostly one.
     pub signs: Vec<ChantSign>,
+    /// The same with the ornaments of the signs above the text.
+    pub ornate: Vec<ChantNote>,
     pub stressed: bool,
     /// A vocal sheva or hataf vowel, sung short.
     pub light: bool,
@@ -108,15 +123,53 @@ fn is_accent(c: char) -> bool {
 fn sign(c: char, poetic: bool) -> Option<ChantSign> {
     Some(match (c, poetic) {
         (SILLUQ, _) => ChantSign::Silluq,
-        ('\u{05A5}', _) => ChantSign::Merkha,
+        ('\u{05A5}', _) | ('\u{05A6}', false) => ChantSign::Merkha,
         ('\u{0596}', _) | ('\u{05AD}', true) => ChantSign::Tipeha,
         (ATNAH, _) => ChantSign::Atnah,
         ('\u{05A3}', _) => ChantSign::Munah,
         ('\u{05A4}', _) | ('\u{059A}', false) => ChantSign::Mahpakh,
         ('\u{05A7}', false) => ChantSign::Darga,
-        ('\u{059B}', false) | ('\u{05AA}' | '\u{05A2}', true) => ChantSign::Tevir,
+        ('\u{059B}', false) | ('\u{05AA}', _) | ('\u{05A2}', true) => ChantSign::Tevir,
         _ => return None,
     })
+}
+
+/// The figure of a sign above the text, in half degrees from the note it
+/// adorns. The double merkha, though below, also has one.
+fn ornament(c: char, poetic: bool, on: ChantSign) -> &'static [i8] {
+    match (c, poetic) {
+        // Qadma and pashta are one shape, and so are geresh and its early form.
+        ('\u{05A8}' | '\u{0599}', _) => &[2],
+        ('\u{059C}' | '\u{059D}', _) => &[4],
+        ('\u{0594}', _) | ('\u{0597}', true) => &[-2],
+        ('\u{0597}', false) => &[0, -2],
+        ('\u{059E}', _) => &[4, 0, 4],
+        ('\u{0595}', _) => &[-2, -4],
+        ('\u{05A1}', _) => &[4, 2],
+        ('\u{05A9}', _) => &[2, 4, 6],
+        ('\u{05A0}', _) => &[6, 4, 2],
+        ('\u{059F}', _) => &[6, 4, 2, 0, 2, 4, 6],
+        // Zarqa and tsinnor.
+        ('\u{0598}' | '\u{05AE}', _) => &[-2, 2],
+        ('\u{0592}', _) => &[-2, 0, -2],
+        ('\u{0593}', _) => &[-4, -3, -2],
+        ('\u{05AB}', _) => &[6, 0],
+        // Iluy leaps a fifth up, or from a note already high a fourth down. She
+        // does not say how high; munah and mahpakh are taken as high here.
+        ('\u{05AC}', _) if matches!(on, ChantSign::Munah | ChantSign::Mahpakh) => &[-6],
+        ('\u{05AC}', _) => &[8],
+        ('\u{05A6}', false) => &[0, 2],
+        _ => &[],
+    }
+}
+
+/// Signs written before their word, sung before any sign below its first
+/// letter, and those written after it.
+fn prepositive(c: char) -> bool {
+    matches!(c, '\u{059D}' | '\u{05A0}')
+}
+fn postpositive(c: char) -> bool {
+    matches!(c, '\u{0592}' | '\u{0599}' | '\u{05A9}' | '\u{05AE}')
 }
 
 /// Whether an accent stands on the stressed syllable, rather than at the edge
@@ -179,8 +232,8 @@ fn name_accents(book: u8, chapter: u8) -> HashMap<u8, Vec<(String, String)>> {
         .collect()
 }
 
-/// Puts the divine name's accents back on it: on the yod, or on the stressed
-/// last syllable.
+/// Puts the divine name's accents back on it: on the yod, on the stressed last
+/// syllable, or on the final he for those written after their word.
 fn accent_names(text: &str, names: &[(String, String)]) -> String {
     let mut names = names.iter();
     text.split_whitespace()
@@ -190,8 +243,10 @@ fn accent_names(text: &str, names: &[(String, String)]) -> String {
                     let name = &word[at..at + YAHWEH.len()];
                     let (ya, ve) = name.split_at(YAHWEH_YOD.len());
                     let (ve, he) = ve.split_at(ve.len() - HE.len());
+                    let (end, rest): (String, String) =
+                        rest.chars().partition(|&c| postpositive(c));
                     let after = &word[at + YAHWEH.len()..];
-                    format!("{}{ya}{yod}{ve}{rest}{he}{after}", &word[..at])
+                    format!("{}{ya}{yod}{ve}{rest}{he}{end}{after}", &word[..at])
                 }
                 None => word.to_string(),
             },
@@ -239,6 +294,7 @@ fn syllables(word: &[Cluster], position: u32) -> Vec<(ChantSyllable, Vec<usize>)
         vowel,
         coda: String::new(),
         signs: Vec::new(),
+        ornate: Vec::new(),
         stressed: false,
         light,
         pause: ChantBreak::None,
@@ -374,23 +430,55 @@ pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<Cha
         for (n, (syllable, carried)) in sung.iter_mut().enumerate() {
             carried.sort_unstable();
             for &k in carried.iter() {
-                let mut signs: Vec<(bool, ChantSign)> = letters[k]
-                    .marks
+                let marks = &letters[k].marks;
+                let opens = k == carried[0];
+                let adorn = |notes: &mut Vec<ChantNote>, m: char, sign: ChantSign| {
+                    let mut figure = ornament(m, poetic, sign);
+                    let plain = ChantNote { sign, offset: 0 };
+                    // Past the syllable's first letter, the plain note is heard
+                    // before the ornament.
+                    if notes.is_empty() && !opens && figure.first().is_some_and(|&f| f != 0) {
+                        notes.push(plain);
+                    }
+                    if notes.last() == Some(&plain) && figure.first() == Some(&0) {
+                        figure = &figure[1..];
+                    }
+                    notes.extend(figure.iter().map(|&offset| ChantNote { sign, offset }));
+                };
+                for &m in marks.iter().filter(|&&m| prepositive(m)) {
+                    adorn(&mut syllable.ornate, m, now);
+                }
+                let mut signs: Vec<(bool, ChantSign)> = marks
                     .iter()
                     .filter(|&&m| m != SILLUQ || !final_silluq_only || final_silluq == Some(k))
                     .filter_map(|&m| sign(m, poetic).map(|s| (m == SILLUQ, s)))
                     .collect();
                 // Where silluq shares a syllable it is sung last.
                 signs.sort_by_key(|&(silluq, _)| silluq);
-                syllable.signs.extend(signs.into_iter().map(|(_, s)| s));
-                if letters[k].marks.iter().any(|&m| marks_stress(m)) || final_silluq == Some(k) {
+                for (_, sign) in signs {
+                    now = sign;
+                    syllable.signs.push(sign);
+                    syllable.ornate.push(ChantNote { sign, offset: 0 });
+                }
+                for &m in marks.iter().filter(|&&m| !prepositive(m)) {
+                    adorn(&mut syllable.ornate, m, now);
+                }
+                // A sign written after its word is written twice where the
+                // stress falls earlier, first on the stress.
+                let doubled =
+                    |m: char| postpositive(m) && letters[k + 1..].iter().any(|after| after.has(m));
+                if marks.iter().any(|&m| marks_stress(m) || doubled(m)) || final_silluq == Some(k) {
                     stress = Some(n);
                 }
             }
             if syllable.signs.is_empty() {
                 syllable.signs.push(now);
-            } else if let Some(&s) = syllable.signs.last() {
-                now = s;
+            }
+            if syllable.ornate.is_empty() {
+                syllable.ornate.push(ChantNote {
+                    sign: now,
+                    offset: 0,
+                });
             }
         }
         let joined = word.contains(MAQAF) || !(is_last || word.chars().any(is_accent));
@@ -467,6 +555,84 @@ mod tests {
             }
         }
         out
+    }
+
+    /// The notes of each syllable with its ornaments, in the white-note scale
+    /// from low C, `#` for a half degree.
+    fn ornate(text: &str, poetic: bool) -> Vec<String> {
+        chant_verse(text, poetic, false)
+            .iter()
+            .map(|s| {
+                s.ornate
+                    .iter()
+                    .map(|n| {
+                        let half = 2 * n.sign as i8 + n.offset;
+                        let name = b"ABCDEFGabcdefg"[(half.div_euclid(2) + 2) as usize] as char;
+                        format!("{name}{}", if half % 2 != 0 { "#" } else { "" })
+                    })
+                    .collect()
+            })
+            .collect()
+    }
+
+    /// Mitchell's staves of Gen 22:11, Exod 3:4 and Ps 114:2 (JSOT 36.3, pp.
+    /// 367, 368 and 373).
+    #[test]
+    fn ornaments_are_sung_as_published() {
+        assert_eq!(
+            ornate("וַיִּקְרָ֨א אֵלָ֜יו מַלְאַ֤ךְ יְהוָה֙ מִן־ הַשָּׁמַ֔יִם וַיֹּ֖אמֶר", false),
+            [
+                "E", "E", "F", "E", "G", "E", "c", "c", "cd", "c", "c", "c", "b", "c", "c", "G",
+                "G"
+            ]
+        );
+        let s = ornate("לִרְא֑וֹת וַיִּקְרָא֩ אֵלָ֨יו אֱלֹהִ֜ים מִתּ֣וֹךְ הַסְּנֶ֗ה", false);
+        assert_eq!(
+            s,
+            [
+                "E", "a", "a", "a", "abcd", "a", "b", "a", "a", "c", "a", "b", "b", "b", "ba"
+            ]
+        );
+        assert_eq!(ornate("לְקָדְשׁ֑וֹ יִ֝שְׂרָאֵ֗ל מַמְשְׁלוֹתָֽיו׃", true)[4..7], ["c", "a", "G"]);
+    }
+
+    /// Figures from Haïk-Vantoura's own examples: pp. 280, 283, 267, 270, 272,
+    /// 274, 275, 277, 341, 343 and 344, here on munah (b) or as she has them.
+    #[test]
+    fn each_sign_above_has_its_figure() {
+        let on = |sign: char, poetic| ornate(&format!("בָ֣ בָ{sign}"), poetic)[1].clone();
+        for (sign, figure) in [
+            ('\u{059E}', "dbd"),
+            ('\u{0595}', "aG"),
+            ('\u{05A1}', "dc"),
+            ('\u{05A9}', "cde"),
+            ('\u{05A0}', "edc"),
+            ('\u{059F}', "edcbcde"),
+            ('\u{05AE}', "ac"),
+            ('\u{0592}', "aba"),
+            ('\u{0593}', "GG#a"),
+            ('\u{0597}', "ba"),
+        ] {
+            assert_eq!(on(sign, false), figure, "{:04X}", sign as u32);
+        }
+        assert_eq!(on('\u{0597}', true), "a");
+        assert_eq!(on('\u{05AB}', true), "eb");
+        assert_eq!(on('\u{05AC}', true), "F");
+        assert_eq!(ornate("בָ֖ בָ֬", true)[1], "d");
+        assert_eq!(ornate("בָ֦", false), ["FG"]);
+    }
+
+    #[test]
+    fn an_early_geresh_comes_before_the_sign_below_it() {
+        // Mitchell's note 46: C from the atnah before, then E.
+        assert_eq!(ornate("בָ֑ בָֽ֝", true), ["a", "cE"]);
+    }
+
+    #[test]
+    fn a_doubled_pashta_marks_the_stress() {
+        let s = chant_verse("מֶ֙לֶךְ֙", false, false);
+        assert_eq!([s[0].stressed, s[1].stressed], [true, false]);
+        assert_eq!(ornate("מֶ֙לֶךְ֙", false), ["F", "EF"]);
     }
 
     fn spoken(text: &str) -> Vec<String> {
