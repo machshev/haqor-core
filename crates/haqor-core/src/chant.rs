@@ -12,6 +12,7 @@
 //! longer than their syllable. Their figures are from her own account of them
 //! (*The Music of the Bible Revealed*, pp. 233-243, 259-278 and 329-346).
 
+use std::borrow::Cow;
 use std::collections::HashMap;
 
 use crate::bible::Bible;
@@ -57,6 +58,36 @@ pub struct ChantNote {
     pub offset: i8,
 }
 
+/// How the consonants are said. The divine name is Yahweh either way.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum ChantSpeech {
+    /// As in modern Hebrew.
+    #[default]
+    Modern,
+    /// With the older sounds modern Hebrew has lost, written `w ḥ ʿ ṭ ṣ q`, and
+    /// the soft `ḡ ḏ ṯ`: the values of the Tiberian pointing, but for vav, which
+    /// is the still older w. A letter that stood for two sounds (ʿ and ġ, ḥ and
+    /// ḫ) has the one the pointing knows.
+    Old,
+}
+
+impl ChantSpeech {
+    fn consonant(self, letter: char, dagesh: bool, sin_dot: bool) -> &'static str {
+        match (self, letter) {
+            (Self::Old, '\u{05D5}') => "w",
+            (Self::Old, '\u{05D7}') => "ḥ",
+            (Self::Old, '\u{05D8}') => "ṭ",
+            (Self::Old, '\u{05E2}') => "ʿ",
+            (Self::Old, '\u{05E5}' | '\u{05E6}') => "ṣ",
+            (Self::Old, '\u{05E7}') => "q",
+            (Self::Old, '\u{05D2}') if !dagesh => "ḡ",
+            (Self::Old, '\u{05D3}') if !dagesh => "ḏ",
+            (Self::Old, '\u{05EA}') if !dagesh => "ṯ",
+            _ => consonant(letter, dagesh, sin_dot),
+        }
+    }
+}
+
 /// One syllable to sing.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct ChantSyllable {
@@ -65,7 +96,7 @@ pub struct ChantSyllable {
     /// Its letters as written, with their points and accents. A letter that
     /// both closes one syllable and opens the next goes with the next.
     pub text: String,
-    /// Romanized as [`crate::romanize`] does: the consonants before the vowel,
+    /// Romanized as [`crate::romanize`] does, or see [`ChantSpeech::Old`]: the consonants before the vowel,
     /// the vowel (one of a, e, i, o, u) and the consonants closing it.
     pub onset: String,
     pub vowel: char,
@@ -246,11 +277,31 @@ fn name_accents(book: u8, chapter: u8) -> HashMap<u8, Vec<(String, String)>> {
         .collect()
 }
 
+/// A word with the divine name pointed as it was spoken, where the text has it
+/// pointed for the word read instead: databases built before the import knew
+/// every prefix have two such (Jer 8:19, Ps 144:15).
+fn respoken(word: &str) -> Option<String> {
+    let letters: Vec<_> = word.char_indices().filter(|&(_, c)| is_letter(c)).collect();
+    let name = letters.last_chunk::<4>()?;
+    if name.map(|(_, c)| c) != ['\u{05D9}', '\u{05D4}', '\u{05D5}', '\u{05D4}'] {
+        return None;
+    }
+    let after: String = word[name[3].0 + HE.len()..]
+        .chars()
+        .filter(|&c| !is_accent(c) && c != SILLUQ)
+        .collect();
+    Some(format!("{}{YAHWEH}{after}", &word[..name[0].0]))
+}
+
 /// Puts the divine name's accents back on it: on the yod, on the stressed last
 /// syllable, or on the final he for those written after their word.
 fn accent_names(text: &str, names: &[(String, String)]) -> String {
     let mut names = names.iter();
     text.split_whitespace()
+        .map(|word| {
+            let respoken = (!word.contains(YAHWEH)).then(|| respoken(word)).flatten();
+            respoken.map_or(Cow::Borrowed(word), Cow::Owned)
+        })
         .map(
             |word| match word.find(YAHWEH).and_then(|at| Some((at, names.next()?))) {
                 Some((at, (yod, rest))) => {
@@ -262,7 +313,7 @@ fn accent_names(text: &str, names: &[(String, String)]) -> String {
                     let after = &word[at + YAHWEH.len()..];
                     format!("{}{ya}{yod}{ve}{rest}{he}{end}{after}", &word[..at])
                 }
-                None => word.to_string(),
+                None => word.into_owned(),
             },
         )
         .collect::<Vec<_>>()
@@ -299,8 +350,23 @@ fn clusters(word: &str) -> Vec<Cluster> {
     out
 }
 
+/// Where the vav of the divine name is in a word, if it has the name.
+fn name_vav(word: &[Cluster]) -> Option<usize> {
+    let name = clusters(YAHWEH);
+    let at = word.windows(name.len()).position(|w| {
+        w.iter()
+            .zip(&name)
+            .all(|(a, b)| a.letter == b.letter && a.point() == b.point())
+    })?;
+    Some(at + 2)
+}
+
 /// A word's syllables, each with the clusters whose signs it carries.
-fn syllables(word: &[Cluster], position: u32) -> Vec<(ChantSyllable, Vec<usize>)> {
+fn syllables(
+    word: &[Cluster],
+    position: u32,
+    speech: ChantSpeech,
+) -> Vec<(ChantSyllable, Vec<usize>)> {
     let mut out: Vec<(ChantSyllable, Vec<usize>)> = Vec::new();
     let open = |onset: String, vowel: char, light: bool| ChantSyllable {
         word: position,
@@ -318,8 +384,12 @@ fn syllables(word: &[Cluster], position: u32) -> Vec<(ChantSyllable, Vec<usize>)
     };
     // Vowelless consonants waiting to see whether a vowel letter follows.
     let mut waiting: Vec<usize> = Vec::new();
+    let name_vav = name_vav(word);
     let sound = |k: usize| {
-        consonant(
+        if name_vav == Some(k) {
+            return "w";
+        }
+        speech.consonant(
             word[k].letter,
             word[k].has('\u{05BC}'),
             word[k].has('\u{05C2}'),
@@ -421,7 +491,12 @@ fn close(
 /// The syllables of one pointed and accented verse. With `final_silluq_only`,
 /// the silluq-shaped mark inside a verse is taken as meteg and not sung;
 /// Haïk-Vantoura sings every one.
-pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<ChantSyllable> {
+pub fn chant_verse(
+    text: &str,
+    poetic: bool,
+    final_silluq_only: bool,
+    speech: ChantSpeech,
+) -> Vec<ChantSyllable> {
     let mut out: Vec<ChantSyllable> = Vec::new();
     let mut now = ChantSign::Silluq;
     let words: Vec<&str> = text.split_whitespace().collect();
@@ -442,7 +517,7 @@ pub fn chant_verse(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<Cha
         let is_last = Some(i) == last_word;
         let letters = clusters(word);
         let final_silluq = letters.iter().rposition(|c| is_last && c.has(SILLUQ));
-        let mut sung = syllables(&letters, position);
+        let mut sung = syllables(&letters, position, speech);
         position += 1;
         bare.push(word.chars().filter(|&c| is_letter(c)).collect());
         // Pointed otherwise, the same letters are "he trampled" (Lam 1:15).
@@ -548,6 +623,7 @@ impl Bible {
         book: u8,
         chapter: u8,
         final_silluq_only: bool,
+        speech: ChantSpeech,
     ) -> rusqlite::Result<Vec<ChantVerse>> {
         if book > 39 {
             return Ok(Vec::new());
@@ -565,7 +641,7 @@ impl Bible {
                 ChantVerse {
                     verse,
                     poetic,
-                    syllables: chant_verse(&text, poetic, final_silluq_only),
+                    syllables: chant_verse(&text, poetic, final_silluq_only, speech),
                 }
             })
             .collect())
@@ -576,10 +652,14 @@ impl Bible {
 mod tests {
     use super::*;
 
+    fn sing(text: &str, poetic: bool, final_silluq_only: bool) -> Vec<ChantSyllable> {
+        chant_verse(text, poetic, final_silluq_only, ChantSpeech::Modern)
+    }
+
     /// Notes with E for silluq, light syllables left out, `|` at atnah.
     fn notes(text: &str, poetic: bool) -> String {
         let mut out = String::new();
-        for s in chant_verse(text, poetic, false) {
+        for s in sing(text, poetic, false) {
             if !s.light {
                 for &sign in &s.signs {
                     out.push(b"CDEFGABc"[sign as usize] as char);
@@ -595,7 +675,7 @@ mod tests {
     /// The notes of each syllable with its ornaments, in the white-note scale
     /// from low C, `#` for a half degree.
     fn ornate(text: &str, poetic: bool) -> Vec<String> {
-        chant_verse(text, poetic, false)
+        sing(text, poetic, false)
             .iter()
             .map(|s| {
                 s.ornate
@@ -665,7 +745,7 @@ mod tests {
 
     #[test]
     fn a_doubled_pashta_marks_the_stress() {
-        let s = chant_verse("מֶ֙לֶךְ֙", false, false);
+        let s = sing("מֶ֙לֶךְ֙", false, false);
         assert_eq!([s[0].stressed, s[1].stressed], [true, false]);
         assert_eq!(ornate("מֶ֙לֶךְ֙", false), ["F", "EF"]);
     }
@@ -673,14 +753,14 @@ mod tests {
     #[test]
     fn each_syllable_keeps_its_letters() {
         let text = "וַֽיְהִי־ א֑וֹר וּבֵ֣ין לְקָדְשׁ֑וֹ ר֣וּחַ בְּרֵאשִׁ֖ית אֶחָֽד׃";
-        let sung = chant_verse(text, false, false);
+        let sung = sing(text, false, false);
         let written: Vec<_> = sung.iter().map(|s| s.text.as_str()).collect();
         assert_eq!(written.concat(), text.replace(' ', ""));
         assert_eq!(written[written.len() - 5..], ["בְּ", "רֵא", "שִׁ֖ית", "אֶ", "חָֽד׃"]);
     }
 
     fn spoken(text: &str) -> Vec<String> {
-        chant_verse(text, true, false)
+        sing(text, true, false)
             .iter()
             .map(|s| {
                 format!(
@@ -692,6 +772,31 @@ mod tests {
                 )
             })
             .collect()
+    }
+
+    #[test]
+    fn the_old_sounds_are_told_apart_and_the_name_is_always_yahweh() {
+        let said = |text: &str, speech| {
+            chant_verse(text, false, false, speech)
+                .iter()
+                .map(|s| format!("{}{}{}", s.onset, s.vowel, s.coda))
+                .collect::<Vec<_>>()
+                .join("-")
+        };
+        for (text, modern, old) in [
+            ("יַהְוֶה", "yah-we", "yah-we"),
+            ("וַיהִי לַיַהְוֶה־", "vay-hi-la-yah-we", "way-hi-la-yah-we"),
+            ("חֶסֶד", "che-sed", "ḥe-seḏ"),
+            ("קֹדֶשׁ", "ko-desh", "qo-ḏesh"),
+            ("צַדִּיק", "tsa-dik", "ṣa-diq"),
+            ("טוֹב", "tov", "ṭov"),
+            ("שָׁמַע", "sha-ma", "sha-maʿ"),
+            ("רוּחַ", "ru-ach", "ru-aḥ"),
+            ("בֵּית", "bet", "beṯ"),
+        ] {
+            assert_eq!(said(text, ChantSpeech::Modern), modern, "{text}");
+            assert_eq!(said(text, ChantSpeech::Old), old, "{text}");
+        }
     }
 
     /// Mitchell's staves of Ps 114:2-4 (JSOT 36.3, p. 373), in full vowels.
@@ -726,7 +831,7 @@ mod tests {
 
     #[test]
     fn joined_words_are_not_stressed_and_breaks_follow_the_accents() {
-        let s = chant_verse("וַֽיְהִי־ א֑וֹר וְלַחֹ֖שֶׁךְ אֶחָֽד׃", false, false);
+        let s = sing("וַֽיְהִי־ א֑וֹר וְלַחֹ֖שֶׁךְ אֶחָֽד׃", false, false);
         assert!(s.iter().filter(|s| s.word == 0).all(|s| !s.stressed));
         let breaks: Vec<_> = s
             .iter()
@@ -742,7 +847,7 @@ mod tests {
     #[test]
     fn meteg_can_be_left_unsung() {
         let sung = |last_only| {
-            chant_verse("הֶֽ֭הָרִים צֹֽאן׃", true, last_only)
+            sing("הֶֽ֭הָרִים צֹֽאן׃", true, last_only)
                 .into_iter()
                 .flat_map(|s| s.signs)
                 .collect::<Vec<_>>()
@@ -754,7 +859,7 @@ mod tests {
 
     #[test]
     fn a_standing_paseq_is_not_a_word() {
-        let s = chant_verse("אֱלֹהִ֤ים ׀ לָאוֹר֙", false, false);
+        let s = sing("אֱלֹהִ֤ים ׀ לָאוֹר֙", false, false);
         assert_eq!(s.last().map(|s| s.word), Some(1));
         assert_eq!(
             s.iter().rfind(|s| s.word == 0).map(|s| s.pause),
@@ -767,7 +872,7 @@ mod tests {
         let names = name_accents(1, 2);
         assert_eq!(names[&4], [(String::new(), "\u{05A5}".to_string())]);
         let text = accent_names("עֲשׂ֛וֹת יַהְוֶה אֱלֹהִ֖ים", &names[&4]);
-        let s = chant_verse(&text, false, false);
+        let s = sing(&text, false, false);
         let name: Vec<_> = s.iter().filter(|s| s.word == 1).collect();
         assert_eq!(name.len(), 2);
         assert_eq!(
@@ -781,9 +886,27 @@ mod tests {
     }
 
     #[test]
+    fn the_name_is_yahweh_after_any_prefix() {
+        for (book, chapter, verse, text) in [(13, 8, 19, "הַֽיהוָה֙"), (27, 144, 15, "שֶׁיֲהוָ֥ה")]
+        {
+            let text = format!(
+                "{} אָֽב",
+                accent_names(text, &name_accents(book, chapter)[&verse])
+            );
+            let s = sing(&text, false, false);
+            let said: Vec<_> = s
+                .iter()
+                .map(|s| format!("{}{}{}", s.onset, s.vowel, s.coda))
+                .collect();
+            assert_eq!(said[1..3], ["yah", "we"]);
+            assert!(s[2].stressed);
+        }
+    }
+
+    #[test]
     fn the_refrain_and_selah_are_known_by_their_words() {
         let words = |text: &str, wanted: fn(&ChantSyllable) -> bool| {
-            let mut words: Vec<u32> = chant_verse(text, true, false)
+            let mut words: Vec<u32> = sing(text, true, false)
                 .iter()
                 .filter(|s| wanted(s))
                 .map(|s| s.word)

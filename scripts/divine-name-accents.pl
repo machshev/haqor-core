@@ -17,7 +17,7 @@ for my $n (0 .. $#books) {
   while ($x =~ m{<c n="(\d+)">(.*?)</c>}sg) { my ($c, $body) = ($1, $2); my @out;
     while ($body =~ m{<v n="(\d+)">(.*?)</v>}sg) { my ($v, $t) = ($1, $2); my @names;
       while ($t =~ m{<(w|q)>(.*?)</\1>}sg) { my $w = $2; $w =~ s{<x>.*?</x>}{}sg; $w =~ s/<[^>]+>//g; $w = NFD($w);
-        next unless $w =~ /^(?:[\x{05D5}\x{05DC}\x{05D1}\x{05DB}\x{05DE}]$M){0,2}\x{05D9}($M)(\x{05D4}$M\x{05D5}$M\x{05D4}$M)$/;
+        next unless $w =~ /^(?:[\x{05D5}\x{05DC}\x{05D1}\x{05DB}\x{05DE}\x{05D4}\x{05E9}]$M){0,2}\x{05D9}($M)(\x{05D4}$M\x{05D5}$M\x{05D4}$M)$/;
         my @m = map { my $s = $_; join '', map { sprintf '%02X', ord($_) & 0xFF } $s =~ /[\x{0591}-\x{05AE}\x{05BD}]/g } $1, $2;
         push @names, $m[0] eq '' ? $m[1] : "$m[0]/$m[1]" }
       push @out, "$v:" . join(',', @names) if @names }

@@ -58,8 +58,9 @@ Re-point the divine name to its reconstructed pronunciation **יַהְוֶה**
 source-normalisations.
 
 Detection is by consonant skeleton: the four name-consonants יהוה, optionally
-behind one or two proclitics (conjunctive vav and the inseparable prepositions
-lamed / bet / kaf / mem). The proclitic letters and their pointing are kept; only
+behind one or two proclitics (conjunctive vav, the inseparable prepositions
+lamed / bet / kaf / mem, the interrogative he of Jer 8:19 and the relative shin
+of Ps 144:15). The proclitic letters and their pointing are kept; only
 the four name-consonants are re-pointed; a word-joining maqaf is preserved. The
 match is exact — יְהוּדָה "Judah" (with a dalet) and the short form יָהּ "Yah"
 (two consonants) do not match. In the Masoretic text the bare consonant string

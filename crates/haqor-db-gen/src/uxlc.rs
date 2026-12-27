@@ -122,8 +122,11 @@ const YHWH: [char; 4] = ['\u{05D9}', '\u{05D4}', '\u{05D5}', '\u{05D4}'];
 
 /// Proclitic consonants that may attach to the front of the divine name: the
 /// conjunction vav and the inseparable prepositions lamed / bet / kaf / mem
-/// (one or two of them, e.g. וּבַ in וּבַיהוָה).
-const PROCLITICS: [char; 5] = ['\u{05D5}', '\u{05DC}', '\u{05D1}', '\u{05DB}', '\u{05DE}'];
+/// (one or two of them, e.g. וּבַ in וּבַיהוָה), the he that asks a question
+/// (Jer 8:19) and the relative shin (Ps 144:15).
+const PROCLITICS: [char; 7] = [
+    '\u{05D5}', '\u{05DC}', '\u{05D1}', '\u{05DB}', '\u{05DE}', '\u{05D4}', '\u{05E9}',
+];
 
 /// The reconstructed pronunciation pointing of the divine name, "Yahweh"
 /// (yod-patah, he-sheva, vav-segol, he).
@@ -493,6 +496,8 @@ mod tests {
     #[test]
     fn repoints_proclitic_forms_keeping_the_prefix() {
         // The proclitic and its vowel survive; only the name is re-pointed.
+        assert_eq!(repoint_divine_name("הַיהוָה").as_deref(), Some("הַיַהְוֶה"));
+        assert_eq!(repoint_divine_name("שֶׁיֲהוָה").as_deref(), Some("שֶׁיַהְוֶה"));
         assert_eq!(repoint_divine_name("לַיהוָה").as_deref(), Some("לַיַהְוֶה"));
         assert_eq!(repoint_divine_name("וַיהוָה").as_deref(), Some("וַיַהְוֶה"));
         assert_eq!(repoint_divine_name("בַּיהוָה").as_deref(), Some("בַּיַהְוֶה"));
