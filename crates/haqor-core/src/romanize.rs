@@ -27,7 +27,7 @@ fn is_base(c: char) -> bool {
 
 /// A vowel point's collapsed word-level value (one of a/e/i/o/u), or "" for a
 /// non-vowel mark.
-fn vowel(c: char) -> &'static str {
+pub(crate) fn vowel(c: char) -> &'static str {
     match c {
         '\u{05B0}' // sheva (voiced approximation)
         | '\u{05B1}' // hataf segol
@@ -68,7 +68,7 @@ pub fn vowel_vocalisation(c: char) -> &'static str {
     }
 }
 
-fn consonant(c: char, dagesh: bool, sin_dot: bool) -> &'static str {
+pub(crate) fn consonant(c: char, dagesh: bool, sin_dot: bool) -> &'static str {
     match c {
         '\u{05D0}' | '\u{05E2}' => "'", // alef / ayin — glottal stop
         '\u{05D1}' => {

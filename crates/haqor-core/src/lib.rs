@@ -12,6 +12,9 @@ pub use haqor_morphology as morphology;
 pub mod archaeology;
 pub mod bible;
 
+/// The syllables, signs and breaks the accents give a singer.
+pub mod chant;
+
 /// The Greek New Testament (the Textus Receptus, from STEP Bible's TAGNT),
 /// as `haqor.db` stores it.
 pub mod greek;
