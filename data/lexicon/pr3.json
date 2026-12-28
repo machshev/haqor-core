@@ -3,7 +3,7 @@
   "root": "פרע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "let loose, Pirathonite",
   "summary": "To allow restraint to lapse. Aaron lets the people run loose, and Pharaoh accuses Moses and Aaron of drawing people away from work.",
   "words": [
@@ -48,6 +48,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-pra",
+            "mand-pra-free",
+            "ar-faragha"
           ]
         }
       ]
@@ -72,6 +77,11 @@
               "ref": "Num.6.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-far",
+            "arc-perua",
+            "akk-pertu"
           ]
         },
         {
@@ -83,6 +93,9 @@
               "ref": "Deu.32.42",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-far"
           ]
         }
       ]
@@ -114,7 +127,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-parau"
+        "akk-parau",
+        "ar-far",
+        "sab-fr"
       ]
     },
     {
@@ -170,6 +185,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pra",
+        "mand-pra-pay"
       ]
     },
     {
@@ -195,6 +214,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pra",
+        "mand-pra-pay"
       ]
     },
     {
@@ -220,6 +243,10 @@
             "syriac-repay-reward"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pra",
+        "mand-pra-pay"
       ]
     }
   ],
@@ -235,6 +262,140 @@
         {
           "source": "oracc",
           "locator": "armep x000044120, parāʾu [sprout]"
+        }
+      ]
+    },
+    {
+      "id": "arc-pra",
+      "lang": "arc",
+      "form": "פְּרַע",
+      "translit": "pəraʿ",
+      "gloss": "disarrange; tear open, uncover; pay, retribute",
+      "relation": "cognate",
+      "note": "One Aramaic verb holds both loosening or uncovering and paying back.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַע I (Q01944), Targums to Numbers 5:18, Leviticus 13:45 and Psalm 7:5"
+        }
+      ]
+    },
+    {
+      "id": "arc-perua",
+      "lang": "arc",
+      "form": "פֵּרוּעַ",
+      "translit": "pērûaʿ",
+      "gloss": "wild, neglected growth of the hair",
+      "relation": "possible",
+      "note": "It stands in the Targums where the Hebrew has this root (Leviticus 10:6; Ezekiel 44:20), so it may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פֵּרוּעַ (Q01722), Targums to Leviticus 10:6 and Ezekiel 44:20"
+        }
+      ]
+    },
+    {
+      "id": "mand-pra-free",
+      "lang": "arc",
+      "form": "ࡐࡓࡀ",
+      "translit": "pra",
+      "gloss": "Mandaic: let free; above all, open up the jordan, let its water flow freely",
+      "relation": "cognate",
+      "note": "The dictionary lists beside it a verb of the same letters, “destroy, disarrange, mar”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 377–378, PRA IV; p. 378, PRA V"
+        }
+      ]
+    },
+    {
+      "id": "mand-pra-pay",
+      "lang": "arc",
+      "form": "ࡐࡓࡀ",
+      "translit": "pra",
+      "gloss": "Mandaic: pay back, requite, return",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 377, PRA III"
+        }
+      ]
+    },
+    {
+      "id": "ar-faragha",
+      "lang": "ar",
+      "form": "فَرَغَ",
+      "translit": "faraġa",
+      "gloss": "be empty, vacant; be unoccupied, free of a thing",
+      "relation": "possible",
+      "note": "Being left free is near to letting loose, but the Arabic speaks of emptiness and leisure, not of loosening what was bound.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2381, art. فرغ, فَرَغَ (n33635)"
+        }
+      ]
+    },
+    {
+      "id": "ar-far",
+      "lang": "ar",
+      "form": "فَرْعٌ",
+      "translit": "farʿ",
+      "gloss": "uppermost part of a thing; branch; a woman’s hair, full hair; the noble or eminent man of a people",
+      "relation": "cognate",
+      "note": "One Arabic noun has both of the meanings of פֶּרַע, abundant hair and the leading men, from the thought of what is uppermost. The branch belongs with sprouting.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2379, art. فرع, فَرْعٌ (n33616)"
+        }
+      ]
+    },
+    {
+      "id": "akk-pertu",
+      "lang": "akk",
+      "form": "pērtu",
+      "translit": "pērtu, pēretu",
+      "gloss": "hair of the head",
+      "relation": "possible",
+      "note": "The meaning fits, but Akkadian writing has lost the guttural, so the third root letter is not shown.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "pērtu I",
+          "url": "https://www.ebl.lmu.de/api/words/p%C4%93rtu%20I",
+          "note": "hair (of head) of humans"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000110780, pērtu [hair]"
+        }
+      ]
+    },
+    {
+      "id": "sab-fr",
+      "lang": "sem",
+      "form": "𐩰𐩧𐩲",
+      "translit": "frʿ",
+      "gloss": "Sabaic: crops, first-fruits; as a verb, render tribute of first-fruits; be cultivated, caused to grow",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 410, FRʿ I",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

@@ -47,7 +47,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-betsar"
+            "arc-betsar",
+            "akk-basaru"
           ]
         },
         {
@@ -112,6 +113,9 @@
               "ref": "Lev.26.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-basaru"
           ]
         },
         {
@@ -123,6 +127,9 @@
               "ref": "Zec.11.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-busr"
           ]
         }
       ],
@@ -218,6 +225,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-batsorta"
       ]
     },
     {
@@ -263,7 +273,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-batsorta"
+      ]
     },
     {
       "word_id": 8,
@@ -302,6 +315,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betsar",
+        "mand-bsar"
       ]
     },
     {
@@ -328,6 +345,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betsar",
+        "mand-bsar"
       ]
     },
     {
@@ -359,6 +380,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betsar",
+        "mand-bsar"
       ]
     },
     {
@@ -379,6 +404,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betsar",
+        "mand-bsar"
       ]
     }
   ],
@@ -397,6 +426,74 @@
           "source": "jastrow-1903",
           "locator": "B01107",
           "note": "Jastrow B01107 records בְּצַר as cut off, lessened, small, or wanting, with Targum Proverbs 14:28 בציר עמא, population diminishing."
+        }
+      ]
+    },
+    {
+      "id": "akk-basaru",
+      "lang": "akk",
+      "form": "baṣāru",
+      "translit": "baṣāru",
+      "gloss": "tear off, harvest (grapes); in the doubled stem, tear apart",
+      "relation": "cognate",
+      "note": "Used of grapes, as the Hebrew verb and בָּצִיר are.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "baṣāru I",
+          "url": "https://www.ebl.lmu.de/api/words/ba%E1%B9%A3%C4%81ru%20I",
+          "note": "to tear off; of grapes; D tear apart"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000002400, baṣāru [tear off], sense “harvest (grapes)”"
+        }
+      ]
+    },
+    {
+      "id": "mand-bsar",
+      "lang": "arc",
+      "form": "ࡁࡑࡓ",
+      "translit": "bṣar",
+      "gloss": "Mandaic: lack, lessen, be diminished; fail, be of poor quality; take away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 68, BṢR; also bṣir, bṣira “diminished, less, least”"
+        }
+      ]
+    },
+    {
+      "id": "arc-batsorta",
+      "lang": "arc",
+      "form": "בַּצּוֹרְתָא",
+      "translit": "baṣṣōrtā",
+      "gloss": "dearth, scarcity of provision",
+      "relation": "possible",
+      "note": "The Targum has it in Jeremiah 14:1 and 17:8, where the Hebrew has בַּצֹּרֶת, so it may be taken from the Hebrew. The Babylonian Talmud also uses it, of a place that must bring in its food by river.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בַּצּוֹרְתָא (B01083), Targum of Jeremiah 14:1 and 17:8; Taanit 19b"
+        }
+      ]
+    },
+    {
+      "id": "ar-busr",
+      "lang": "ar",
+      "form": "بُصْرٌ",
+      "translit": "buṣr",
+      "gloss": "thickness, as of the sky, the skin or a cloth",
+      "relation": "possible",
+      "note": "Near to the dense forest of Zechariah 11:2. The usual meaning of the Arabic root is seeing, which the Hebrew does not share.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 210, art. بصر, بُصْرٌ (n2643)"
         }
       ]
     }

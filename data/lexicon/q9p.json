@@ -52,6 +52,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s01833",
+        "phn-naqsapu"
       ]
     },
     {
@@ -73,6 +77,10 @@
               "ref": "Psa.38.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-s01833",
+            "phn-naqsapu"
           ]
         },
         {
@@ -84,6 +92,9 @@
               "ref": "Hos.10.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-qasafa"
           ]
         }
       ]
@@ -109,6 +120,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qasafa"
       ]
     },
     {
@@ -138,6 +152,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-s01833",
+        "phn-naqsapu"
       ]
     },
     {
@@ -162,7 +180,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-s01833",
+        "phn-naqsapu"
+      ]
     }
   ],
   "note": "Drafted for Psalm 38 coverage.\n\nMerged 2026-12-28: קֶ֫צֶף is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: s.cu.ac.",
@@ -178,6 +200,44 @@
         {
           "source": "jastrow-1903",
           "locator": "קִצְפָּא (S01833)"
+        }
+      ]
+    },
+    {
+      "id": "phn-naqsapu",
+      "lang": "phn",
+      "form": "naqṣapu",
+      "translit": "naqṣapū, naqṣapti",
+      "gloss": "be angry, upset (niphal)",
+      "relation": "cognate",
+      "note": "Canaanite forms in the Amarna letters, in syllabic writing: “I am angry at what you have said” (EA 93.4–6).",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 430, Q-Ṣ-P, EA 82.93 and 93.4/6"
+        }
+      ]
+    },
+    {
+      "id": "ar-qasafa",
+      "lang": "ar",
+      "form": "قَصَفَ",
+      "translit": "qaṣafa",
+      "gloss": "break (a stick or the like); of wind, break the trees it passes",
+      "relation": "cognate",
+      "note": "Its noun قَصِيفٌ is the broken bits of trees. It has nothing of anger.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "cairo-arabic-academy",
+          "locator": "root قصف, قَصَفَ, انْقَصَفَ and القَصِيفُ",
+          "url": "https://www.arabicacademy.gov.eg/ar/search_engine/roots/قصف"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2989, art. قصف, نَبَاتٌ قَصِيفٌ, a weak or fragile plant"
         }
       ]
     }

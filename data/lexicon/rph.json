@@ -13,6 +13,69 @@
       "lang": "arc",
       "relation": "cognate",
       "translit": "rəpē"
+    },
+    {
+      "id": "mand-rpa",
+      "lang": "arc",
+      "form": "ࡓࡐࡀ",
+      "translit": "rpa",
+      "gloss": "Mandaic: loosen, relax, slacken, weaken, undo",
+      "relation": "possible",
+      "note": "The dictionary finds it only in late texts and takes it as a by-form of the root rpp.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 436–437, RPA"
+        }
+      ]
+    },
+    {
+      "id": "mand-rapia",
+      "lang": "arc",
+      "form": "ࡓࡀࡐࡉࡀ",
+      "translit": "rapia",
+      "gloss": "Mandaic: effeminate, dissolute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 421, rapia"
+        }
+      ]
+    },
+    {
+      "id": "phn-rpm",
+      "lang": "phn",
+      "form": "𐤓𐤐𐤀𐤌",
+      "translit": "rpʾm",
+      "gloss": "the deified dead, the gods below",
+      "relation": "cognate",
+      "note": "Kin to רְפָאִים itself. It is written with aleph, as the Hebrew is, and so does not show the root of slackness.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 447, RPʾM, KAI 13.6/8"
+        }
+      ]
+    },
+    {
+      "id": "uga-rpum",
+      "lang": "uga",
+      "form": "𐎗𐎔𐎜𐎎",
+      "translit": "rpum, rpim",
+      "gloss": "gods of the world below; ghosts",
+      "relation": "cognate",
+      "note": "Kin to רְפָאִים itself. Its third letter is aleph, and so it does not show the root of slackness.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 201, §93 Glossary, rpu, plural rpim, KTU 1.22:II:3"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "rpum, KTU 1.22:I:21, “netherworld shades” (read from the OCR; grammar section, scan leaf 50)"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -22,7 +85,7 @@
   "root": "רפה",
   "status": "draft",
   "summary": "To slacken or leave off anger and wrath.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -30,7 +93,8 @@
         "t.dx.aa"
       ],
       "cognate_ids": [
-        "arc-t00945"
+        "arc-t00945",
+        "mand-rpa"
       ],
       "gloss": "slacken, cease, let go",
       "lemma": "רָפָה",
@@ -107,6 +171,10 @@
           "gloss": "weak, slack",
           "id": "weak-slack"
         }
+      ],
+      "cognate_ids": [
+        "arc-t00945",
+        "mand-rpa"
       ]
     },
     {
@@ -130,6 +198,10 @@
           "gloss": "slackness",
           "id": "slackness"
         }
+      ],
+      "cognate_ids": [
+        "arc-t00945",
+        "mand-rpa"
       ]
     },
     {
@@ -157,6 +229,10 @@
           "gloss": "the dead",
           "id": "the-dead"
         }
+      ],
+      "cognate_ids": [
+        "phn-rpm",
+        "uga-rpum"
       ]
     },
     {
@@ -184,6 +260,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00945",
+        "mand-rpa"
       ]
     },
     {
@@ -205,6 +285,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rapia"
       ]
     }
   ]

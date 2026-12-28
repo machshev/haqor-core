@@ -3,7 +3,7 @@
   "root": "טבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "water",
     "authority"
@@ -86,7 +86,8 @@
       ],
       "cognate_ids": [
         "akk-tebu",
-        "arc-teba"
+        "arc-teba",
+        "mand-tba"
       ]
     },
     {
@@ -113,7 +114,12 @@
               "ref": "Est.8.8"
             }
           ],
-          "id": "signet"
+          "id": "signet",
+          "cognate_ids": [
+            "ar-tabaa",
+            "phn-tbt",
+            "egy-dbawt"
+          ]
         },
         {
           "id": "ring-for-holding-a",
@@ -197,7 +203,13 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "akk-tebu",
+        "arc-teba",
+        "mand-tba",
+        "ar-tabaa"
+      ]
     },
     {
       "word_id": 3,
@@ -224,7 +236,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-tabaa",
+        "phn-tbt"
+      ]
     }
   ],
   "cognates": [
@@ -258,6 +274,86 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "ar-tabaa",
+      "lang": "ar",
+      "form": "طَبَعَ",
+      "translit": "ṭabaʿa; ṭābaʿ",
+      "gloss": "seal, stamp, impress; (ṭābaʿ) a signet, seal or stamp",
+      "relation": "cognate",
+      "note": "Its noun طِبْعٌ is also a place where water sinks into the earth, so sinking and pressing in stand together in one root.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1823, art. طبع, طَبَعَ (n26313) and طِبْعٌ (n26319); p. 1824, طَابَعٌ (n26330)"
+        }
+      ]
+    },
+    {
+      "id": "phn-tbt",
+      "lang": "phn",
+      "form": "𐤈𐤁𐤏𐤕",
+      "translit": "ṭbʿt",
+      "gloss": "stamped seal on a signet ring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 201, ṬBʿT, KAI 51 verso 9/10"
+        }
+      ]
+    },
+    {
+      "id": "mand-tba",
+      "lang": "arc",
+      "form": "ࡈࡁࡀ",
+      "translit": "ṭba",
+      "gloss": "Mandaic: plunge, dip, sink, drown",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 176, ṬBA I"
+        }
+      ]
+    },
+    {
+      "id": "gez-tabea",
+      "lang": "gez",
+      "form": "ጠብዐ",
+      "translit": "ṭabʿa",
+      "gloss": "be inborn, set in one by nature",
+      "relation": "possible",
+      "note": "From the thought of what is stamped in. It means neither sinking nor sealing, and is named on no word.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጠብዐ III, stem I.1 (TraCES L58147b77ba4544c0bf24c69a70f95de1)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L58147b77ba4544c0bf24c69a70f95de1"
+        }
+      ]
+    },
+    {
+      "id": "egy-dbawt",
+      "lang": "egy",
+      "form": "ḏbꜥ.wt",
+      "translit": "ḏbꜥ.wt",
+      "gloss": "seal, seal impression",
+      "relation": "possible",
+      "note": "It has been taken as the source of טַבַּעַת. But Arabic and Phoenician have the root with the meaning of sealing, so the Hebrew noun need not be borrowed.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla183530, ḏbꜥ.wt “seal; seal impression” (Wb 5, 566.5–11)"
+        }
+      ]
     }
   ],
   "doctrine": [],

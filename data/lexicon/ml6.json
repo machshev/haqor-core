@@ -3,7 +3,7 @@
   "root": "מלט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "escape",
     "rescue"
@@ -118,6 +118,9 @@
             "arc-mlata"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-milat"
       ]
     }
   ],
@@ -133,6 +136,52 @@
         {
           "source": "ids-aramaic",
           "locator": "215-7-630-1 (mortar)"
+        }
+      ]
+    },
+    {
+      "id": "ar-milat",
+      "lang": "ar",
+      "form": "مِلَاطٌ",
+      "translit": "milāṭ",
+      "gloss": "the mud, clay or gypsum with which a wall is plastered",
+      "relation": "possible",
+      "note": "The letters and the meaning agree. A builder’s word may pass from one language to another, so a loan cannot be ruled out.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1630, art. شيد, شِيدٌ (n23493), where مِلَاط is explained as mud or clay; p. 2737, art. ملط, مِلَاطٌ (n38944), gypsum"
+        }
+      ]
+    },
+    {
+      "id": "ar-amlata",
+      "lang": "ar",
+      "form": "أَمْلَطَتْ",
+      "translit": "ʾamlaṭat",
+      "gloss": "(of a she-camel) cast her young before its hair has grown",
+      "relation": "possible",
+      "note": "The hiphil of מלט is used of giving birth in Isaiah 66:7. But the Arabic root is about being hairless or smooth, so the likeness may be chance; it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2737, art. ملط, أَمْلَطَتْ"
+        }
+      ]
+    },
+    {
+      "id": "gez-malata",
+      "lang": "gez",
+      "form": "መለጠ",
+      "translit": "malaṭa",
+      "gloss": "scrape, strip off, make bare of hair; graze the skin",
+      "relation": "possible",
+      "note": "The dictionary sets it beside the Hebrew niphal as slipping away, from the thought of what is smooth. No Ge’ez passage shows escape, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "መለጠ I, stem I.1, Numbers 22:25 (TraCES Ld5e175be9c9443f3970636ca674aa28b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld5e175be9c9443f3970636ca674aa28b"
         }
       ]
     }

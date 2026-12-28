@@ -3,7 +3,7 @@
   "root": "סחר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "turn around",
   "summary": "To move about or be restless.",
   "words": [
@@ -45,6 +45,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-o00466",
+            "akk-saharu",
+            "mand-shr"
           ]
         },
         {
@@ -94,7 +99,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-o00466",
+        "akk-sahiru",
+        "phn-shr"
+      ]
     },
     {
       "word_id": 2,
@@ -117,7 +127,14 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-o00466",
+        "akk-sahiru",
+        "akk-sahertu",
+        "phn-shr",
+        "phn-shrt"
+      ]
     },
     {
       "word_id": 3,
@@ -163,7 +180,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-o00466",
+        "akk-sahiru",
+        "phn-shr"
+      ]
     },
     {
       "word_id": 5,
@@ -186,7 +208,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-sehru"
+      ]
     }
   ],
   "note": "The qal sense is supported by the trading examples in Genesis and Ezekiel. The Psalm's סְחַרְחַר is the pealal pounding form. The Aramaic trading sense supports the qal.",
@@ -202,6 +227,150 @@
         {
           "source": "jastrow-1903",
           "locator": "סְחַר, O00466, Targum Song 3:2 and Genesis Rabbah 52"
+        }
+      ]
+    },
+    {
+      "id": "akk-saharu",
+      "lang": "akk",
+      "form": "saḫāru",
+      "translit": "saḫāru",
+      "gloss": "go around, turn; seek; tarry; surround",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sahāru I",
+          "url": "https://www.ebl.lmu.de/api/words/sah%C4%81ru%20I",
+          "note": "to go around, turn; search; tarry"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000016640, saḫāru [go around]"
+        }
+      ]
+    },
+    {
+      "id": "akk-sahiru",
+      "lang": "akk",
+      "form": "sāḫiru",
+      "translit": "sāḫiru",
+      "gloss": "one who turns or goes about; a petty merchant, pedlar",
+      "relation": "cognate",
+      "note": "Formed from saḫāru, “go around”: the trader is the one who goes about, as with the Hebrew.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sāhiru I, sense 3",
+          "url": "https://www.ebl.lmu.de/api/words/s%C4%81hiru%20I",
+          "note": "petty merchant, peddler"
+        }
+      ]
+    },
+    {
+      "id": "akk-sahertu",
+      "lang": "akk",
+      "form": "saḫertu",
+      "translit": "saḫertu, saḫartu",
+      "gloss": "goods on the market",
+      "relation": "cognate",
+      "note": "Old Assyrian and Old Babylonian, formed from saḫāru, “go around”.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sahertu I",
+          "url": "https://www.ebl.lmu.de/api/words/sahertu%20I",
+          "note": "(goods on the market) OA, OB"
+        }
+      ]
+    },
+    {
+      "id": "akk-sehru",
+      "lang": "akk",
+      "form": "seḫru",
+      "translit": "seḫru, siḫru",
+      "gloss": "bend, turn; rim, setting for gems; a stone",
+      "relation": "possible",
+      "note": "One of its meanings is a kind of stone, which is not further identified, so its sameness with the paving stone of Esther 1:6 is not shown.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sehru I, sense 5",
+          "url": "https://www.ebl.lmu.de/api/words/sehru%20I",
+          "note": "(a stone); derived from sahāru"
+        }
+      ]
+    },
+    {
+      "id": "phn-shr",
+      "lang": "phn",
+      "form": "𐤎𐤇𐤓",
+      "translit": "sḥr, feminine sḥrt",
+      "gloss": "Punic: merchant",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 341, SḤR"
+        }
+      ]
+    },
+    {
+      "id": "phn-shrt",
+      "lang": "phn",
+      "form": "𐤎𐤇𐤓𐤕",
+      "translit": "sḥrt",
+      "gloss": "Punic: merchandise (queried)",
+      "relation": "possible",
+      "note": "The context of its one occurrence is unclear.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 342, SḤRT"
+        }
+      ]
+    },
+    {
+      "id": "mand-shr",
+      "lang": "arc",
+      "form": "ࡎࡄࡓ",
+      "translit": "shr",
+      "gloss": "Mandaic: go around, move about",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 320, SHR II"
+        }
+      ]
+    },
+    {
+      "id": "ar-sahara",
+      "lang": "ar",
+      "form": "سَحَرَ",
+      "translit": "saḥara",
+      "gloss": "turn a person or thing from its course; enchant",
+      "relation": "possible",
+      "note": "Turning is shared, but the Arabic has ḥ where Akkadian saḫāru shows ḫ, so the two cannot both answer to the Hebrew. It is named on no word.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1316, art. سحر, سَحَرَهُ (n19070)"
         }
       ]
     }

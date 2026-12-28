@@ -3,7 +3,7 @@
   "root": "נחמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -106,7 +106,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00504"
+        "arc-n00504",
+        "uga-mnhm",
+        "phn-mnhm"
       ]
     },
     {
@@ -132,7 +134,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-n00504"
+        "arc-n00504",
+        "uga-mnhm",
+        "phn-mnhm"
       ]
     },
     {
@@ -161,7 +165,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-n00504"
+        "arc-n00504",
+        "uga-mnhm",
+        "phn-mnhm"
       ]
     },
     {
@@ -190,7 +196,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-n00504"
+        "arc-n00504",
+        "uga-mnhm",
+        "phn-mnhm"
       ]
     },
     {
@@ -249,6 +257,56 @@
         {
           "source": "jastrow-1903",
           "locator": "נְחַם (N00504), Targums to Genesis 50:21 and Isaiah 61:2"
+        }
+      ]
+    },
+    {
+      "id": "uga-mnhm",
+      "lang": "uga",
+      "form": "𐎎𐎐𐎈𐎎",
+      "translit": "mnḥm, in syllabic writing mu-na-ḫi-mu",
+      "gloss": "a personal name, “comforter”; from a doubled-stem verb n-ḥ-m, comfort",
+      "relation": "cognate",
+      "note": "The same participle as the name Menahem.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 43, table of noun patterns, prefix mu-, mnḥm; p. 67, §54.41, /n-ḥ-m/ “to comfort”"
+        }
+      ]
+    },
+    {
+      "id": "phn-mnhm",
+      "lang": "phn",
+      "form": "𐤌𐤍𐤇𐤌",
+      "translit": "mnḥm",
+      "gloss": "a personal name, “Comforter”, Phoenician and Punic",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 294, MNḤM"
+        }
+      ]
+    },
+    {
+      "id": "ar-nahama",
+      "lang": "ar",
+      "form": "نَحَمَ",
+      "translit": "naḥama",
+      "gloss": "(of a horse) breathe hard, with a sound from the chest",
+      "relation": "possible",
+      "note": "The letters agree exactly. That comfort or regret grew from deep breathing is a conjecture, and the Arabic has neither meaning, so it is named on no word.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3029, art. نحم, نَحَمَ and نَحِيمٌ"
         }
       ]
     }
