@@ -3,7 +3,7 @@
   "root": "אתונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "furnace",
   "summary": "An enclosure heated with fire. The king orders the three men thrown into it and later calls them out.",
   "words": [
@@ -67,7 +67,11 @@
         }
       ],
       "cognate_ids": [
-        "akk-utunu"
+        "akk-utunu",
+        "arc-attuna",
+        "mand-atuna",
+        "ar-attun",
+        "gez-eton"
       ]
     }
   ],
@@ -88,6 +92,69 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܐܬܘܢܐ, noun, oven or furnace"
+        }
+      ]
+    },
+    {
+      "id": "arc-attuna",
+      "lang": "arc",
+      "form": "אַתּוּנָא",
+      "translit": "attūnā",
+      "gloss": "fireplace, stove, furnace",
+      "relation": "loan",
+      "note": "The same Aramaic word as Daniel’s, in later use.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַתּוּנָא II (A03408), Targum to Exodus 19:18, Ketubbot 67b"
+        }
+      ]
+    },
+    {
+      "id": "mand-atuna",
+      "lang": "arc",
+      "form": "ࡀࡕࡅࡍࡀ",
+      "translit": "atuna",
+      "gloss": "Mandaic: furnace, oven",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 43, atuna"
+        }
+      ]
+    },
+    {
+      "id": "ar-attun",
+      "lang": "ar",
+      "form": "أَتُّونٌ",
+      "translit": "attūn, atūn",
+      "gloss": "the furnace of a bath, or of a lime or brick kiln",
+      "relation": "loan",
+      "note": "Arabic took the word from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 14, أَتُونٌ (n149)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 43, atuna, calling the Arabic a loan"
+        }
+      ]
+    },
+    {
+      "id": "gez-eton",
+      "lang": "gez",
+      "form": "እቶን",
+      "translit": "ʾəton",
+      "gloss": "oven, furnace",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እቶን (TraCES L17573bb653f64c8882a2c62fa616b8f0), Genesis 15:17, Exodus 9:8",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L17573bb653f64c8882a2c62fa616b8f0"
         }
       ]
     }

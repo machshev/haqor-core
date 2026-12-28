@@ -3,7 +3,7 @@
   "root": "חתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "dig through, row hard",
   "summary": "A thief digs through a house to gain entry. At sea the same verb describes the sailors rowing hard to reach land.",
   "words": [
@@ -28,7 +28,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-h01911"
+            "arc-h01911",
+            "mand-htr-breach"
           ]
         }
       ]
@@ -57,7 +58,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-h01911"
+                "arc-h01911",
+                "mand-htr-breach"
               ]
             },
             {
@@ -95,6 +97,9 @@
                   "ref": "Luk.1.51",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-htr-pride"
               ]
             }
           ]
@@ -117,6 +122,9 @@
               "ref": "Rom.1.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-htr-pride"
           ]
         }
       ]
@@ -139,6 +147,9 @@
               "ref": "2Co.12.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-htr-pride"
           ]
         }
       ]
@@ -156,6 +167,36 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲתַר (H01911), Targum Jonathan on Ezekiel 8:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-htr-breach",
+      "lang": "arc",
+      "form": "ࡄࡕࡓ",
+      "translit": "HTR II",
+      "gloss": "Mandaic: breach, break into",
+      "relation": "possible",
+      "note": "Read in one passage only, and the dictionary marks it doubtful.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 155, HTR II"
+        }
+      ]
+    },
+    {
+      "id": "mand-htr-pride",
+      "lang": "arc",
+      "form": "ࡄࡕࡓ",
+      "translit": "HTR I",
+      "gloss": "Mandaic: show pride in one’s bearing, exult, rejoice",
+      "relation": "cognate",
+      "note": "The kin of the Syriac words for pride. Nothing joins this meaning to digging through, and Mandaic too has it as a separate verb.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 155, HTR I"
         }
       ]
     }

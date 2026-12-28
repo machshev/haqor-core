@@ -3,7 +3,7 @@
   "root": "קיא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "vomit out, vomit",
   "summary": "To expel what was within. The land is pictured vomiting out its inhabitants because their conduct has defiled it.",
   "words": [
@@ -39,7 +39,11 @@
                 }
               ],
               "cognate_ids": [
-                "ar-n36423"
+                "akk-qu-vomit",
+                "ar-n36423",
+                "gez-qea",
+                "jibbali-vomit",
+                "mehri-vomit"
               ]
             }
           ]
@@ -59,7 +63,11 @@
                 }
               ],
               "cognate_ids": [
-                "ar-n36423"
+                "akk-qu-vomit",
+                "ar-n36423",
+                "gez-qea",
+                "jibbali-vomit",
+                "mehri-vomit"
               ]
             }
           ]
@@ -87,7 +95,11 @@
             }
           ],
           "cognate_ids": [
-            "ar-n36423"
+            "akk-qu-vomit",
+            "ar-n36423",
+            "gez-qea",
+            "jibbali-vomit",
+            "mehri-vomit"
           ]
         }
       ]
@@ -105,6 +117,69 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2575, قَآءَ under قيا (n36423)"
+        }
+      ]
+    },
+    {
+      "id": "akk-qu-vomit",
+      "lang": "akk",
+      "form": "qû",
+      "translit": "qû",
+      "gloss": "vomit",
+      "relation": "cognate",
+      "note": "Recorded only in an ancient word list, beside the variants gâʾu and kâʾu, to spew, to vomit.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G, p. 59, gâʾu v., Erimhuš IV 58, with qû in the discussion"
+        }
+      ]
+    },
+    {
+      "id": "gez-qea",
+      "lang": "gez",
+      "form": "ቄአ",
+      "translit": "qeʾa",
+      "gloss": "vomit, spew out; reject. The noun, vomit, is ቅያእ (qəyāʾ)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቄአ (TraCES L0049ec355d764da5ba40a8a8c4cfbaa1), Proverbs 25:16",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L0049ec355d764da5ba40a8a8c4cfbaa1"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቅያእ (TraCES Le57cf8d17f1b4ba8a8273d443612aea1), Proverbs 26:11",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le57cf8d17f1b4ba8a8273d443612aea1"
+        }
+      ]
+    },
+    {
+      "id": "mehri-vomit",
+      "lang": "sem",
+      "form": "ḳáwya",
+      "translit": "ḳáwya",
+      "gloss": "Mehri vomit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 231, §7.4.8, SED I no. 39v"
+        }
+      ]
+    },
+    {
+      "id": "jibbali-vomit",
+      "lang": "sem",
+      "form": "ḳéʾ",
+      "translit": "ḳéʾ",
+      "gloss": "Jibbali vomit; Soqotri has the same form",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 231, §7.4.8, SED I no. 39v"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "פתנ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "adder, viper",
   "summary": "פֶּתֶן is a venomous snake, used in Scripture as an image of deadly poison and danger.",
   "words": [
@@ -36,7 +36,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-patan"
+        "arc-patan",
+        "uga-bthn",
+        "akk-bashmu"
       ]
     },
     {
@@ -78,6 +80,45 @@
         {
           "source": "jastrow-1903",
           "locator": "פֶּתֶן II, Q02191, Targum to Isaiah 11:8"
+        }
+      ]
+    },
+    {
+      "id": "uga-bthn",
+      "lang": "uga",
+      "form": "𐎁𐎘𐎐",
+      "translit": "bṯn",
+      "gloss": "snake",
+      "relation": "possible",
+      "note": "The t of the Aramaic and Hebrew words answers to ṯ if Hebrew took the word from Aramaic, but b for p is not regular.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, bṯn"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 211, §5.4.2, Snake, SED II no. 63"
+        }
+      ]
+    },
+    {
+      "id": "akk-bashmu",
+      "lang": "akk",
+      "form": "bašmu",
+      "translit": "bašmu",
+      "gloss": "poisonous snake, horned viper; also a mythical serpent",
+      "relation": "possible",
+      "note": "It goes with Ugaritic bṯn, and has the same irregular b, with m for n.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "bašmu I",
+          "url": "https://www.ebl.lmu.de/dictionary/ba%C5%A1mu%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000040580, bašmu [(mythical poisonous) snake]"
         }
       ]
     }

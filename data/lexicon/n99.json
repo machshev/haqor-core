@@ -23,6 +23,10 @@
               "ref": "Gen.40.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nets",
+            "arc-netsats"
           ]
         },
         {
@@ -67,6 +71,10 @@
               "ref": "Job.15.33",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nets",
+            "arc-netsats"
           ]
         }
       ]
@@ -97,6 +105,10 @@
               ],
               "kin": [
                 "blossom"
+              ],
+              "cognate_ids": [
+                "arc-nets",
+                "arc-netsats"
               ]
             }
           ]
@@ -122,6 +134,10 @@
               "ref": "Sng.2.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nets",
+            "arc-netsats"
           ]
         }
       ]
@@ -145,6 +161,9 @@
               "ref": "Isa.1.31",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nitsotsa"
           ]
         }
       ]
@@ -168,6 +187,9 @@
                   "ref": "Ezk.1.7",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-netsats"
               ]
             }
           ]
@@ -190,6 +212,59 @@
         {
           "source": "ids-aramaic",
           "locator": "215-3-585-1 (hawk)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nets",
+      "lang": "arc",
+      "form": "נֵץ",
+      "translit": "nēṣ",
+      "gloss": "blossom",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נֵץ (N01091), Targum Onkelos to Genesis 40:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-netsats",
+      "lang": "arc",
+      "form": "נְצַץ",
+      "translit": "nəṣaṣ",
+      "gloss": "sprout, grow forth, bloom; sparkle",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "One verb holds both meanings, to bloom and to sparkle. Sparkle rests on a variant reading in the Targum to Ezekiel 1:7.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְצַץ (N01140), Targum to Psalms 92:8 and 72:16 and Ezekiel 1:7"
+        }
+      ]
+    },
+    {
+      "id": "arc-nitsotsa",
+      "lang": "arc",
+      "form": "נִיצוֹצָא",
+      "translit": "nīṣōṣā",
+      "gloss": "spark",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Found in the Targum to the very verse where the Hebrew has נִיצוֹץ, so it may be taken over from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נִיצוֹצָא (N00752), Targum to Isaiah 1:31"
         }
       ]
     }

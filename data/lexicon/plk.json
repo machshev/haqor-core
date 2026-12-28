@@ -34,7 +34,10 @@
         }
       ],
       "cognate_ids": [
-        "uga-plk"
+        "uga-plk",
+        "ar-falka",
+        "arc-pilka",
+        "akk-pilaqqu"
       ]
     }
   ],
@@ -52,8 +55,56 @@
           "locator": "Ugaritic 𐎔𐎍𐎋, noun (plk)"
         }
       ]
+    },
+    {
+      "id": "ar-falka",
+      "lang": "ar",
+      "form": "فَلْكَةٌ",
+      "translit": "falka",
+      "gloss": "the whorl of a spindle, so called from its roundness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2444, فَلْكَةٌ (n34571)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pilka",
+      "lang": "arc",
+      "form": "פילכא",
+      "translit": "pilkā",
+      "gloss": "distaff, spindle; also district",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פֶּלֶךְ ² (Q01071), sense 2, Ketubbot 72b, Megillah 14b"
+        }
+      ]
+    },
+    {
+      "id": "akk-pilaqqu",
+      "lang": "akk",
+      "form": "pilaqqu",
+      "translit": "pilaqqu, pilakku",
+      "gloss": "spindle",
+      "relation": "possible",
+      "note": "The meaning is the same, but the word is usually read with a doubled q, where Hebrew, Arabic and Ugaritic have k.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000007840, pilaqqu [spindle], including the form pilakku"
+        },
+        {
+          "source": "ebl",
+          "locator": "pilaqqu I",
+          "url": "https://www.ebl.lmu.de/dictionary/pilaqqu%20I"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

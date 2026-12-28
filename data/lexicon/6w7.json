@@ -3,7 +3,7 @@
   "root": "טוח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cover, inward parts",
   "summary": "The inner parts, hidden from outward sight.",
   "words": [
@@ -72,7 +72,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-i00141"
+                "ar-mutayyakh",
+                "arc-i00141",
+                "phn-mth",
+                "uga-tkh"
               ]
             }
           ]
@@ -90,6 +93,12 @@
                   "ref": "Lev.14.43",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-mutayyakh",
+                "arc-i00141",
+                "phn-mth",
+                "uga-tkh"
               ]
             }
           ]
@@ -115,6 +124,11 @@
               "ref": "Ezk.13.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-mutayyakh",
+            "arc-i00141",
+            "phn-mth"
           ]
         }
       ]
@@ -133,6 +147,59 @@
         {
           "source": "jastrow-1903",
           "locator": "טוּחַ (I00141)"
+        }
+      ]
+    },
+    {
+      "id": "uga-tkh",
+      "lang": "uga",
+      "form": "𐎉𐎃",
+      "translit": "ṭḫ",
+      "gloss": "plaster (a roof)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 187, §93 Glossary, ṭḫ"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 268, item 16; KTU 1.17 II 6, “who plasters his roof in a dirty day”"
+        }
+      ]
+    },
+    {
+      "id": "phn-mth",
+      "lang": "phn",
+      "form": "𐤌𐤈𐤇",
+      "translit": "mṭḥ",
+      "gloss": "Punic: plastering",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 278, MṬḤ I, KAI 137.2–4"
+        }
+      ]
+    },
+    {
+      "id": "ar-mutayyakh",
+      "lang": "ar",
+      "form": "مُطَيَّخٌ",
+      "translit": "muṭayyaḫ",
+      "gloss": "smeared with tar; also bad, corrupt",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "From the verb ṭāḫa, which is mostly used of charging a man with something foul.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1903, مُطَيَّخٌ (n27447) and طَاخَ (n27440)"
         }
       ]
     }

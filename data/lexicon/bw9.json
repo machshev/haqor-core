@@ -3,7 +3,7 @@
   "root": "בוצ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "egg, fine linen",
   "summary": "An egg in a bird’s nest, distinguished from a hatched nestling. The law describes the mother brooding over either. The same spelling also covers fine linen. Its relationship to the word for an egg is uncertain.",
   "words": [
@@ -26,6 +26,11 @@
               "ref": "Deu.22.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-bayda",
+            "arc-bea",
+            "mand-bita"
           ]
         }
       ]
@@ -55,7 +60,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000023000"
+            "akk-x000023000",
+            "phn-bs"
           ]
         }
       ]
@@ -79,7 +85,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000023000"
+            "akk-x000023000",
+            "phn-bs"
           ]
         }
       ]
@@ -101,6 +108,70 @@
         }
       ],
       "note": "The name of the textile may have reached Hebrew and Aramaic through Akkadian."
+    },
+    {
+      "id": "ar-bayda",
+      "lang": "ar",
+      "form": "بَيْضَةٌ",
+      "translit": "bayḍa",
+      "gloss": "egg, of an ostrich or any bird",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "The Arabic lexicographers derive it from the root’s other sense, to be white.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 282, بَيْضَةٌ (n3630)"
+        }
+      ]
+    },
+    {
+      "id": "arc-bea",
+      "lang": "arc",
+      "form": "בֵּיעָא",
+      "translit": "bēʿā",
+      "gloss": "egg",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Aramaic ʿ where Hebrew has ts and Arabic ḍ is the regular outcome of the older ṣ́.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בֵּיעָא (B00668), Targum to Job 6:6, Targum Onkelos to Deuteronomy 22:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-bita",
+      "lang": "arc",
+      "form": "ࡁࡉࡕࡀ",
+      "translit": "bita",
+      "gloss": "Mandaic: egg",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 64, bita 1"
+        }
+      ]
+    },
+    {
+      "id": "phn-bs",
+      "lang": "phn",
+      "form": "𐤁𐤑",
+      "translit": "bṣ",
+      "gloss": "byssus, fine linen; a garment or cloth of it",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 123, BṢ, KAI 24.12–13 and KAI 76 A 3–6"
+        }
+      ]
     }
   ],
   "doctrine": []

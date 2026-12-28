@@ -3,7 +3,7 @@
   "root": "יצע",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "couch",
   "summary": "יצע denotes a couch or bed.",
   "words": [
@@ -76,6 +76,11 @@
                   "ref": "Psa.139.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-wussu",
+                "ar-wadaa",
+                "arc-yetsa"
               ]
             }
           ]
@@ -122,6 +127,55 @@
         {
           "source": "jastrow-1903",
           "locator": "מַצָּעָא (M02343), Targum Jonathan on Exodus 22:26"
+        }
+      ]
+    },
+    {
+      "id": "ar-wadaa",
+      "lang": "ar",
+      "form": "وَضَعَ",
+      "translit": "waḍaʿa",
+      "gloss": "put, lay, put down",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ́",
+        "ע": "ʿ"
+      },
+      "note": "The consonants agree, with first w for Hebrew y, but it is the general word for putting down and says nothing of spreading. The Aramaic words of this root have ts, where the older ṣ́ would give ʿ, so either they came from Hebrew or this is another root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3055, وَضَعَهُ (n44628)"
+        }
+      ]
+    },
+    {
+      "id": "akk-wussu",
+      "lang": "akk",
+      "form": "wuṣṣû",
+      "translit": "wuṣṣû, muṣṣû",
+      "gloss": "spread out",
+      "relation": "possible",
+      "note": "The meaning fits. Akkadian has lost the last consonant, so that it was ʿ cannot be shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000070790, wuṣṣû [spread out]"
+        }
+      ]
+    },
+    {
+      "id": "arc-yetsa",
+      "lang": "arc",
+      "form": "יְצַע",
+      "translit": "yəṣaʿ",
+      "gloss": "spread, lay out, prepare a bed",
+      "relation": "possible",
+      "note": "Found in the later Targums and possibly taken over from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְצַע (J00541), with the senses of יָצַע (J00540), Palestinian Targum to Deuteronomy 34:6"
         }
       ]
     }

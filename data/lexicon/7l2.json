@@ -3,7 +3,7 @@
   "root": "חלא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "diseases; fall ill, rust, encrustation",
   "summary": "Illnesses or afflictions. A later generation sees the diseases by which Yahweh has made the land sick. Asa fell ill in his feet and the disease grew severe. In the image of Jerusalem as a cooking pot, חֶלְאָה is the crust that clings to the metal.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "mand-hla"
+        "mand-hla",
+        "arc-hali"
       ]
     },
     {
@@ -61,7 +62,8 @@
         }
       ],
       "cognate_ids": [
-        "mand-hla"
+        "mand-hla",
+        "arc-hali"
       ]
     },
     {
@@ -88,6 +90,9 @@
               "ref": "Ezk.24.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-tihli"
           ]
         }
       ],
@@ -109,6 +114,39 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. HLA II, AM 169:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-hali",
+      "lang": "arc",
+      "form": "חֲלִי",
+      "translit": "ḥălī",
+      "gloss": "be sick, grieve",
+      "relation": "possible",
+      "note": "Aramaic writes final aleph and final yod alike in such verbs, so this may be kin to Hebrew חלה rather than to חלא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲלִי (H01029), sense 2, Yoma 22b and Bava Kamma 20b"
+        }
+      ]
+    },
+    {
+      "id": "ar-tihli",
+      "lang": "ar",
+      "form": "تِحْلِىءٌ",
+      "translit": "tiḥliʾ",
+      "gloss": "the hair, dirt and blackness on the surface of a hide; what is pared off from it",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The consonants are those of חֶלְאָה, and the thing is likewise a foul crust to be scraped away, but on a hide, not on metal.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 623, تِحْلِىءٌ (n8781), and p. 622, the verb حَلَأَ (n8774)"
         }
       ]
     }

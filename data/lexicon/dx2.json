@@ -14,6 +14,62 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000066580.html"
         }
       ]
+    },
+    {
+      "id": "akk-dishu",
+      "lang": "akk",
+      "form": "dīšu",
+      "translit": "dīšu",
+      "gloss": "spring growth, grass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000066560, dīšu [(spring) growth]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000066560.html"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 200, §4.1.2, Grass"
+        }
+      ]
+    },
+    {
+      "id": "arc-ditha",
+      "lang": "arc",
+      "form": "דִּיתְאָה",
+      "translit": "dīṯʾā",
+      "gloss": "sprouting growth, plants, grass",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Aramaic t where Hebrew has sh shows the older sound ṯ, as in Daniel’s דֶּתֶא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דִּיתְאָה (D00750), Targum Onkelos to Genesis 1:11, Targum to Psalm 23:2"
+        }
+      ]
+    },
+    {
+      "id": "sab-dth",
+      "lang": "sem",
+      "form": "𐩵𐩻𐩱",
+      "translit": "dṯʾ",
+      "gloss": "Sabaic: spring, the season; spring harvest",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "The season of rain and new growth, and its crops, rather than the grass itself.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 86–87, DṮʾ",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -27,7 +83,7 @@
   "tags": [
     "psalms-21-30"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -48,7 +104,11 @@
             }
           ],
           "gloss": "grass",
-          "id": "grass"
+          "id": "grass",
+          "cognate_ids": [
+            "akk-dishu",
+            "arc-ditha"
+          ]
         },
         {
           "definition": "Plant growth taken collectively.",
@@ -60,7 +120,11 @@
             }
           ],
           "gloss": "vegetation",
-          "id": "vegetation"
+          "id": "vegetation",
+          "cognate_ids": [
+            "akk-dishu",
+            "arc-ditha"
+          ]
         }
       ]
     },
@@ -139,6 +203,10 @@
               "ref": "Dan.4.20",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-dishu",
+            "arc-ditha"
           ]
         }
       ]

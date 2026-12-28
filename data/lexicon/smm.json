@@ -3,7 +3,7 @@
   "root": "סממ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "aromatic ingredient",
   "summary": "A fragrant substance used in making the incense burned before Yahweh.",
   "words": [
@@ -38,6 +38,9 @@
               "ref": "Exo.40.27",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-shammu"
           ]
         }
       ]
@@ -62,8 +65,11 @@
             }
           ],
           "cognate_ids": [
-            "mt-semmem",
-            "mt-semm"
+            "ar-samm",
+            "arc-samma",
+            "mand-sama",
+            "mt-semm",
+            "mt-semmem"
           ]
         }
       ]
@@ -99,6 +105,63 @@
         }
       ],
       "note": "Maltese."
+    },
+    {
+      "id": "arc-samma",
+      "lang": "arc",
+      "form": "סַמָּא",
+      "translit": "sammā",
+      "gloss": "drug, medicine, poison; also the mineral pigment orpiment",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַמָּא I (O01050), with its senses under סַם (O01049); Shabbat 104b, Yoma 72b"
+        }
+      ]
+    },
+    {
+      "id": "mand-sama",
+      "lang": "arc",
+      "form": "ࡎࡀࡌࡀ",
+      "translit": "sama",
+      "gloss": "Mandaic: drug, poison, medicine; plural, healing herbs",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 312, sama and its plural samania"
+        }
+      ]
+    },
+    {
+      "id": "ar-samm",
+      "lang": "ar",
+      "form": "سَمّ",
+      "translit": "samm, also summ",
+      "gloss": "deadly poison",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root سمم"
+        }
+      ]
+    },
+    {
+      "id": "akk-shammu",
+      "lang": "akk",
+      "form": "šammu",
+      "translit": "šammu",
+      "gloss": "plant, herb, grass; drug",
+      "relation": "possible",
+      "note": "The meaning is near, but Akkadian š does not regularly answer to Hebrew and Aramaic s. If the words belong together, one side probably borrowed from the other.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "asbp x000007030, šammu [plant(s)]"
+        }
+      ]
     }
   ],
   "doctrine": []

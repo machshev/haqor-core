@@ -3,7 +3,7 @@
   "root": "זנב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "tail",
   "summary": "The end of the serpent that Moses grasps before it becomes a staff again. The Syriac דֻּונבָּא is the tail of the locusts and of the dragon (Rev 9:10; 12:4).",
   "words": [
@@ -28,8 +28,15 @@
             }
           ],
           "cognate_ids": [
+            "akk-zibbatu",
             "ar-n14086",
-            "gez-zanab"
+            "arc-danba",
+            "gez-zanab",
+            "jibbali-tail",
+            "mand-dinabta",
+            "mehri-tail",
+            "mt-denb",
+            "uga-dhnb"
           ]
         }
       ]
@@ -56,6 +63,9 @@
                   "ref": "Deu.25.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-danneb"
               ]
             }
           ]
@@ -104,8 +114,15 @@
             "tail"
           ],
           "cognate_ids": [
+            "akk-zibbatu",
             "ar-n14086",
-            "gez-zanab"
+            "arc-danba",
+            "gez-zanab",
+            "jibbali-tail",
+            "mand-dinabta",
+            "mehri-tail",
+            "mt-denb",
+            "uga-dhnb"
           ]
         }
       ]
@@ -141,6 +158,142 @@
           "source": "dillmann-1865",
           "locator": "s.v. ዘነብ (TraCES Lfdb6453700c9400cae7002f23acbe6c1)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lfdb6453700c9400cae7002f23acbe6c1"
+        }
+      ]
+    },
+    {
+      "id": "akk-zibbatu",
+      "lang": "akk",
+      "form": "zibbatu",
+      "translit": "zibbatu",
+      "gloss": "tail; rear part, rearguard",
+      "relation": "cognate",
+      "note": "The n has been taken into the b, and a feminine ending added.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000020550, zibbatu [tail]"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225, §6.4, SED I no. 64"
+        }
+      ]
+    },
+    {
+      "id": "uga-dhnb",
+      "lang": "uga",
+      "form": "𐎏𐎐𐎁",
+      "translit": "ḏnb",
+      "gloss": "tail",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 184, §93 Glossary, ḏnb"
+        }
+      ]
+    },
+    {
+      "id": "arc-danba",
+      "lang": "arc",
+      "form": "דַּנְבָא",
+      "translit": "danbā",
+      "gloss": "tail; the last in a row",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּנְבָא (D00922), Targum to Judges 15:4, Sanhedrin 37a"
+        }
+      ]
+    },
+    {
+      "id": "mand-dinabta",
+      "lang": "arc",
+      "form": "ࡃࡉࡍࡀࡁࡕࡀ",
+      "translit": "dinabta, danipta, dinipta",
+      "gloss": "Mandaic: tail; the short form dinba is also end",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 108, dinabta and dinba"
+        }
+      ]
+    },
+    {
+      "id": "mt-denb",
+      "lang": "sem",
+      "form": "denb",
+      "translit": "denb",
+      "gloss": "Maltese tail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "denb (5200a36ee36f2379880000d3)"
+        }
+      ]
+    },
+    {
+      "id": "mehri-tail",
+      "lang": "sem",
+      "form": "ḏənūb",
+      "translit": "ḏənūb",
+      "gloss": "Mehri tail",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225, §6.4, SED I no. 64"
+        }
+      ]
+    },
+    {
+      "id": "jibbali-tail",
+      "lang": "sem",
+      "form": "ḏúnúb",
+      "translit": "ḏúnúb",
+      "gloss": "Jibbali tail",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225, §6.4, SED I no. 64"
+        }
+      ]
+    },
+    {
+      "id": "syc-danneb",
+      "lang": "syc",
+      "form": "ܕܢܒ",
+      "translit": "danneb",
+      "gloss": "make to be the tail, put last; dock the tail, smite the hindmost",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "A verb made from the noun tail in the same doubled stem as the Hebrew piel.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 95, ܕܢܒ, pael (read from the page image)"
         }
       ]
     }

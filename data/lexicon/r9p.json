@@ -51,6 +51,9 @@
               "ref": "2Ki.16.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-rasafa"
           ]
         }
       ]
@@ -74,6 +77,9 @@
               "ref": "2Ch.7.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-rasafa"
           ]
         }
       ]
@@ -100,6 +106,10 @@
                   "ref": "Sng.3.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-rasafa",
+                "arc-retsaf"
               ]
             }
           ]
@@ -122,6 +132,9 @@
               "ref": "Jhn.19.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-rasafa"
           ]
         }
       ]
@@ -144,8 +157,58 @@
       "sounds": {
         "צ": "ṣ́"
       }
+    },
+    {
+      "id": "ar-rasafa",
+      "lang": "ar",
+      "form": "رَصَفَ",
+      "translit": "raṣafa",
+      "gloss": "put or join stones together in building; a noun of the root, raṣaf, is stones so joined",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Its ṣ differs from the ḍ of raḍf, heated stones, so Arabic keeps two roots apart where Hebrew spells one.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1094, رَصَفَهُ (n15676) and رَصَفٌ (n15680)"
+        }
+      ]
+    },
+    {
+      "id": "akk-rasapu",
+      "lang": "akk",
+      "form": "raṣāpu",
+      "translit": "raṣāpu",
+      "gloss": "build, erect",
+      "relation": "cognate",
+      "note": "Used of raising a building. It has the laying together of stones in common with the Hebrew, but not the pavement.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025670, raṣāpu [build]"
+        }
+      ]
+    },
+    {
+      "id": "arc-retsaf",
+      "lang": "arc",
+      "form": "רְצַף",
+      "translit": "rəṣaf",
+      "gloss": "join; weld by hammering",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְצַף (T00996), Zevahim 95a"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }
