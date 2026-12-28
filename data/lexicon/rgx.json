@@ -3,7 +3,7 @@
   "root": "רגש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "crowd",
     "speech",
@@ -83,7 +83,9 @@
               ],
               "cognate_ids": [
                 "ar-rajasa",
-                "arc-regash"
+                "arc-regash",
+                "mand-rgsh",
+                "akk-ragashu"
               ]
             }
           ]
@@ -180,7 +182,9 @@
               ],
               "cognate_ids": [
                 "ar-rajasa",
-                "arc-regash"
+                "arc-regash",
+                "mand-rgsh",
+                "akk-ragashu"
               ]
             },
             {
@@ -195,7 +199,10 @@
                   "ref": "Act.5.2"
                 }
               ],
-              "id": "perceive"
+              "id": "perceive",
+              "cognate_ids": [
+                "mand-rgsh"
+              ]
             }
           ]
         },
@@ -288,6 +295,39 @@
           "locator": "s.v. רְגַשׁ, Targum Psalms 72:16"
         }
       ]
+    },
+    {
+      "id": "mand-rgsh",
+      "lang": "arc",
+      "form": "ࡓࡂࡔ",
+      "translit": "rgš",
+      "gloss": "Mandaic: trouble, make an uproar, shake, tremble; feel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 425, RGŠ"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "akk-ragashu",
+      "lang": "akk",
+      "form": "ragāšu",
+      "translit": "ragāšu",
+      "gloss": "be excited, disturbed (?), of the storm god Adad",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ragāšu I",
+          "url": "https://www.ebl.lmu.de/api/words/rag%C4%81%C5%A1u%20I"
+        }
+      ],
+      "note": "An Old Babylonian verb whose meaning the dictionary marks with a query. The sounds agree."
     }
   ],
   "doctrine": [],

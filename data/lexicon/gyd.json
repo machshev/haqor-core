@@ -3,7 +3,7 @@
   "root": "גיד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "sinew",
   "summary": "A band of tissue at a joint. Genesis identifies the sinew at the hip in its account of Jacob’s injury and the resulting dietary custom.",
   "words": [
@@ -26,7 +26,11 @@
           ],
           "cognate_ids": [
             "arc-c00627",
-            "akk-x000023860"
+            "akk-x000023860",
+            "syc-gyada",
+            "mand-giada",
+            "uga-gd",
+            "jib-giyod"
           ]
         }
       ],
@@ -64,6 +68,78 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000023860.html"
         }
       ]
+    },
+    {
+      "id": "syc-gyada",
+      "lang": "syc",
+      "form": "ܓܝܕܐ",
+      "translit": "gyāḏā",
+      "gloss": "nerve, tendon, sinew; fibre of a tree; string of an instrument",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 68, ܓܝܕܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-giada",
+      "lang": "arc",
+      "form": "ࡂࡉࡀࡃࡀ",
+      "translit": "giada",
+      "gloss": "Mandaic: nerve, sinew, tendon, muscle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 88, giada"
+        }
+      ]
+    },
+    {
+      "id": "uga-gd",
+      "lang": "uga",
+      "form": "𐎂𐎄",
+      "translit": "gd",
+      "gloss": "sinew",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "watson-2004",
+          "locator": "p. 137, §14, gdm brumm, “sinews from wild bulls”"
+        }
+      ],
+      "note": "The sinews are among the materials of the composite bow in the story of Aqhat."
+    },
+    {
+      "id": "jib-giyod",
+      "lang": "sem",
+      "form": "giyod",
+      "translit": "giyod",
+      "gloss": "Shehri (Jibbali): nerve; Soqotri žid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 14, under גיד (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jid",
+      "lang": "ar",
+      "form": "جِيدٌ",
+      "translit": "ǧīd",
+      "gloss": "neck",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 493, جِيدٌ (n6806)"
+        }
+      ],
+      "note": "The sounds agree, but the meaning is neck and never sinew, so it is named on no word."
     }
   ],
   "doctrine": []

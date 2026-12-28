@@ -2,7 +2,7 @@
   "id": "sbk",
   "root": "סבכ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "entwine, thicket",
   "summary": "Branches and roots interlace to form a dense growth. The ram caught by its horns shows how a thicket can hold an animal fast.",
   "words": [
@@ -32,6 +32,10 @@
               "ref": "Isa.9.17",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-sabaku",
+            "mand-sbk"
           ]
         }
       ]
@@ -58,6 +62,12 @@
                   "ref": "Nam.1.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-weave",
+                "akk-sabaku",
+                "mand-sbk",
+                "syc-sbek"
               ]
             }
           ]
@@ -81,7 +91,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-weave"
+        "arc-weave",
+        "akk-sabaku",
+        "mand-sbk"
       ]
     },
     {
@@ -122,6 +134,49 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. סְבַךְ, pael, Targum Proverbs 30:28"
+        }
+      ]
+    },
+    {
+      "id": "akk-sabaku",
+      "lang": "akk",
+      "form": "sabāku",
+      "translit": "sabāku",
+      "gloss": "interweave, plait",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sabāku I",
+          "url": "https://www.ebl.lmu.de/api/words/sab%C4%81ku%20I"
+        }
+      ]
+    },
+    {
+      "id": "mand-sbk",
+      "lang": "arc",
+      "form": "ࡎࡁࡊ",
+      "translit": "sbk",
+      "gloss": "Mandaic: interweave, interlace; in the causative, mix, infuse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 316, SBK"
+        }
+      ]
+    },
+    {
+      "id": "syc-sbek",
+      "lang": "syc",
+      "form": "ܣܒܟ",
+      "translit": "sbk",
+      "gloss": "fasten upon, assail; cling, catch hold, as thorns catch in a dress",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "pp. 357–358, ܣܒܟ (read from the page image)"
         }
       ]
     }

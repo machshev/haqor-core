@@ -3,7 +3,7 @@
   "root": "מוכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "grow poor",
   "summary": "To lose one's means of support. The impoverished person may sell family land or enter service, and the law provides for aid and redemption.",
   "words": [
@@ -51,7 +51,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-muk"
+        "arc-muk",
+        "akk-maku"
       ]
     }
   ],
@@ -70,6 +71,26 @@
           "locator": "מוּךְ ² (M00471), Targum to Habakkuk 3:6"
         }
       ]
+    },
+    {
+      "id": "akk-maku",
+      "lang": "akk",
+      "form": "makû",
+      "translit": "makû",
+      "gloss": "destitute, weak",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000012650, makû [destitute]; armep x000012640, makûtu [destitution]"
+        },
+        {
+          "source": "ebl",
+          "locator": "makû I",
+          "url": "https://www.ebl.lmu.de/api/words/mak%C3%BB%20I"
+        }
+      ],
+      "note": "The meaning is the Hebrew one, but the weak consonant stands last in the Akkadian and in the middle in the Hebrew."
     }
   ],
   "doctrine": []

@@ -3,7 +3,7 @@
   "root": "רבד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "neck chain, coverlet",
   "summary": "A chain worn around the neck. Pharaoh places a gold chain on Joseph when giving him authority in Egypt. In Proverbs a coverlet is spread on a couch.",
   "words": [
@@ -28,6 +28,9 @@
       ],
       "bdb": [
         "t.ag.ab"
+      ],
+      "cognate_ids": [
+        "ar-rabada"
       ]
     },
     {
@@ -87,7 +90,12 @@
           ]
         }
       ],
-      "summary": "The speaker uses the verb alongside its related noun for the coverings."
+      "summary": "The speaker uses the verb alongside its related noun for the coverings.",
+      "cognate_ids": [
+        "uga-mrbd",
+        "phn-rbd",
+        "arc-robeda"
+      ]
     }
   ],
   "cognates": [
@@ -108,6 +116,51 @@
           "locator": "Hebrew מרבד, noun (marvád)"
         }
       ]
+    },
+    {
+      "id": "phn-rbd",
+      "lang": "phn",
+      "form": "𐤓𐤁𐤃",
+      "translit": "rbd",
+      "gloss": "Neo-Punic: pave",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 440, R-B-D"
+        }
+      ],
+      "note": "Said of paving a forum. Spreading a covering over a couch and laying a pavement over the ground may be one action, but the Punic is found only of stone."
+    },
+    {
+      "id": "arc-robeda",
+      "lang": "arc",
+      "form": "רוֹבֵדָא",
+      "translit": "rōḇēḏā",
+      "gloss": "pavement",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רוֹבֵדָא (T00300), Targum to 2 Chronicles 7:3"
+        }
+      ],
+      "note": "It agrees with the Punic verb, pave."
+    },
+    {
+      "id": "ar-rabada",
+      "lang": "ar",
+      "form": "رَبَدَ",
+      "translit": "rabada",
+      "gloss": "confine, keep close; tie camels; also remain in a place",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1009, رَبَدَ (n14454)"
+        }
+      ],
+      "note": "Tying might lie behind a chain for the neck, but no Arabic word of the root names a chain or necklace."
     }
   ],
   "doctrine": []

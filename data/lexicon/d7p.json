@@ -32,6 +32,9 @@
                   "ref": "Est.6.12",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d00433"
               ]
             }
           ]
@@ -53,6 +56,10 @@
                   "ref": "Est.8.14",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d00433",
+                "akk-daapu"
               ]
             }
           ]
@@ -80,7 +87,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-d00433"
+            "arc-d00433",
+            "akk-daapu"
           ]
         }
       ]
@@ -100,8 +108,28 @@
           "locator": "דְּחַף (D00433), Targum Jonathan on Leviticus 24:23"
         }
       ]
+    },
+    {
+      "id": "akk-daapu",
+      "lang": "akk",
+      "form": "daʾāpu",
+      "translit": "daʾāpu",
+      "gloss": "push, push away, knock down; of troops, push ahead",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000043800, daʾāpu [push (away)]"
+        },
+        {
+          "source": "ebl",
+          "locator": "da'āpu I",
+          "url": "https://www.ebl.lmu.de/api/words/da'%C4%81pu%20I"
+        }
+      ],
+      "note": "Akkadian lost the sound ḥ, which can leave the glottal stop written here, but the spelling alone does not show that ḥ once stood there."
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

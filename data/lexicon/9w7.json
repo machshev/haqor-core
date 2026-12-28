@@ -3,7 +3,7 @@
   "root": "צוח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "outcry",
   "summary": "A loud cry of distress heard in public. A peaceful city has no such cry in its squares, while a city in mourning cries out.",
   "words": [
@@ -32,6 +32,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-swah",
+        "ar-n25299",
+        "syc-swah",
+        "mand-sihua",
+        "uga-sh"
       ]
     },
     {
@@ -59,7 +66,11 @@
               ],
               "cognate_ids": [
                 "arc-swah",
-                "ar-n25299"
+                "ar-n25299",
+                "syc-swah",
+                "mand-sihua",
+                "uga-sh",
+                "gez-sawwea"
               ]
             }
           ]
@@ -99,6 +110,72 @@
         "ח": "ḥ",
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "syc-swah",
+      "lang": "syc",
+      "form": "ܨܘܚ",
+      "translit": "ṣwaḥ",
+      "gloss": "scream, as an eagle; with the noun ܨܘܚܬܐ, an outcry, a shrill cry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 475, ܨܘܚ and ܨܘܚܬܐ (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "mand-sihua",
+      "lang": "arc",
+      "form": "ࡑࡉࡄࡅࡀ",
+      "translit": "ṣihua",
+      "gloss": "Mandaic: outcry, revilement",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 393, ṣihua 2"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "uga-sh",
+      "lang": "uga",
+      "form": "𐎕𐎈",
+      "translit": "ṣḥ",
+      "gloss": "exclaim, claim",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005160, ṣḥ, exclaim (V)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "gez-sawwea",
+      "lang": "gez",
+      "form": "ጸውዐ",
+      "translit": "ṣawwəʿa",
+      "gloss": "call, summon, invite; name",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸውዐ, Genesis 3:9 and Exodus 34:5 (TraCES Ld77e419a4a0f4edca01141e62f52d83c)"
+        }
+      ],
+      "note": "The last consonant is ʿ where the Hebrew has ח, which is not the regular match."
     }
   ],
   "doctrine": []

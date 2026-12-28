@@ -3,7 +3,7 @@
   "root": "ברמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "however, multicolored cloth",
   "summary": "Introduces a qualification. After recounting the temple's destruction, the elders turn to Cyrus's order to rebuild it. The Hebrew plural בְּרֹמִים occurs in Tyre’s list of costly textiles.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bram"
       ]
     },
     {
@@ -49,7 +52,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-birmu"
+            "akk-birmu",
+            "ar-barim"
           ]
         }
       ],
@@ -83,6 +87,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bram"
       ]
     }
   ],
@@ -99,6 +106,35 @@
           "source": "oracc",
           "locator": "armep, birmu [multicoloured cloth], x000022870",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000022870.html"
+        }
+      ]
+    },
+    {
+      "id": "ar-barim",
+      "lang": "ar",
+      "form": "بَرِيمٌ",
+      "translit": "barīm",
+      "gloss": "rope or string twisted of two strands, often of two different colours",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 195, root برم, بَرِيمٌ (n2390); the verb, twist of two strands, ابرمهُ (n2384)"
+        }
+      ],
+      "note": "Lane records it of white and black, red and yellow, and red and white threads. The Arabic root means twist, where the Akkadian root means be of many colours; thread of two colours twisted together has both."
+    },
+    {
+      "id": "arc-bram",
+      "lang": "arc",
+      "form": "בְּרַם",
+      "translit": "bəram",
+      "gloss": "however; only, but",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּרַם (B01299), Targum to Psalms 58:3 and Genesis 7:23"
         }
       ]
     }

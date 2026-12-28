@@ -3,7 +3,7 @@
   "root": "צפח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wafer",
   "summary": "A food made with honey used to describe the taste of manna.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-safiha"
       ]
     },
     {
@@ -65,7 +68,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-sahfa"
+        "ar-sahfa",
+        "syc-sepha"
       ]
     },
     {
@@ -134,6 +138,58 @@
           "locator": "R00654 צַפַּחַת"
         }
       ]
+    },
+    {
+      "id": "ar-safiha",
+      "lang": "ar",
+      "form": "صَفِيحَةٌ",
+      "translit": "ṣafīḥa",
+      "gloss": "wide, broad stone; anything wide and flat, as a plank or a plate of metal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1696, root صفح, صَفِيحَةٌ (n24434); p. 1695, صفّح, make wide or broad (n24421)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "note": "The Hebrew wafer is formed on the same pattern, and would be the flat thing. The Arabic word is not used of food."
+    },
+    {
+      "id": "syc-sepha",
+      "lang": "syc",
+      "form": "ܨܦܚܐ",
+      "translit": "ṣep̄ḥā",
+      "gloss": "plate, dish",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 483, ܨܦܚܐ, sense b (read from the page image)"
+        }
+      ],
+      "note": "Both are household vessels, but the Syriac one is open and flat and the Hebrew one held water on a journey."
+    },
+    {
+      "id": "gez-sefh",
+      "lang": "gez",
+      "form": "ጽፍሕ",
+      "translit": "ṣəfḥ",
+      "gloss": "breadth, width",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጽፍሕ, Exodus 25:10 and Zechariah 5:2 (TraCES Ld27dd592d12e4d699b9d95c9a331c60d)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "It names a measurement and no object, so it is named on no word. With the Arabic it shows the root meaning broad."
     }
   ],
   "doctrine": []
