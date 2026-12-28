@@ -348,36 +348,37 @@ struct SyriacLetter {
 /// of אֵשתַּמ_עו), so the letters it truly silences are picked out here.
 fn linea_silences(letter: char, next: Option<char>, first: bool) -> bool {
     if next == Some(letter) {
-        return true; // written twice, said once: עַמ_מֵא → "'ame'"
+        return true; // written twice, said once: עַמ_מֵא → "'ame"
     }
     match letter {
         'ה' => next != Some('ר'),       // not אֵזדַּה_ר
         'א' => next != Some('ל'),       // not אֵשתַּא_ל
         'נ' => next != Some('ש'),       // not אֵתכַּנ_שו
-        'ד' | 'ר' => next == Some('ת'), // חַד_תָא → "chata'", בַּר_ת → "bat"
+        'ד' | 'ר' => next == Some('ת'), // חַד_תָא → "chata", בַּר_ת → "bat"
         'ח' => first,                   // the enclitic ח_נַנ → "nan"
         'ל' | 'ו' => true,              // אֵזַל_ת → "'ezat"
         _ => false,
     }
 }
 
-/// Romanize the Peshitta New Testament, whose words are stored as pointed
-/// Hebrew letters but are spelled as Syriac is. Consonants and vowels are
+/// Romanize the Peshitta New Testament as it is spoken. Its words are stored as
+/// pointed Hebrew letters but are spelled as Syriac is. Consonants and vowels are
 /// written as [`romanize`] writes them, except that a consonantal vav is "w".
 /// What differs is how the bare letters are read:
 ///
 /// - a vav after qubuts, and a yod after hiriq or tsere, only lengthen it
 ///   (יֵשֻוע → "yeshu'"), and a vav after qamats makes it "o" (פֵּטרָוס →
-///   "petros"); after another vowel they close a diphthong (יַומָא → "yawma'",
-///   בַּיתָא → "bayta'");
-/// - an opening vav, the prefix "and", is "u" (ולָא → "ula'"), and "w" when it
-///   carries a vowel itself (וַהוָא → "wahwa'");
-/// - a closing vav or yod after a vowelless consonant is read as the vowel it
-///   once was (שׁמַעו → "shma'u", קֻומי → "kumi"), though later Syriac leaves it
-///   silent;
+///   "petros"); after another vowel they close a diphthong (יַומָא → "yawma",
+///   בַּיתָא → "bayta");
+/// - an opening vav, the prefix "and", is "u" (ולָא → "ula"), and "w" when it
+///   carries a vowel itself (וַהוָא → "wahwa");
+/// - a closing vav or yod after a vowelless consonant is written but not said
+///   (שׁמַעו → "shma'", קֻומי → "kum", מָרי → "mar");
+/// - an aleph without a vowel only carries the one before it and is not said
+///   (מֵלתָא → "melta", וֵאמַר → "wemar"), so an apostrophe is always a sound;
 /// - letters silenced by a linea occultans are dropped, as is the whole ־הי of
-///   the suffix "his" (אִיתַוה_י → "'itaw"). The enclitic ה_וָא is so "wa'" and
-///   the full verb הוָא "hwa'".
+///   the suffix "his" (אִיתַוה_י → "'itaw"). The enclitic ה_וָא is so "wa" and
+///   the full verb הוָא "hwa".
 ///
 /// Give it the *stored* text, which has the linea: the display form
 /// ([`crate::transliterate::hebrew_display`]) has lost it, and reads the same
@@ -413,8 +414,8 @@ pub fn romanize_peshitta(text: &str) -> String {
 }
 
 /// Whether the letters after a qamats open with a bare vav that spells "o",
-/// past a bare aleph (תָּאומַא → "to'ma'"). Before a yod the vav is a consonant
-/// instead (הָויָא → "hawya'").
+/// past a bare aleph (תָּאומַא → "toma"). Before a yod the vav is a consonant
+/// instead (הָויָא → "hawya").
 fn vav_spells_o(rest: &[SyriacLetter]) -> bool {
     let bare = |l: &SyriacLetter, base| l.base == base && l.vowel.is_empty();
     let rest = match rest {
@@ -445,7 +446,7 @@ fn romanize_syriac_word(word: &[SyriacLetter], out: &mut String) {
     };
 
     // The vowel still sounding: a bare aleph or a silenced letter does not
-    // close it (בֻּאורכָא → "bu'rkha'").
+    // close it (בֻּאורכָא → "burcha").
     let mut last_vowel = "";
     let start = out.len();
     for (k, letter) in word.iter().enumerate() {
@@ -468,9 +469,16 @@ fn romanize_syriac_word(word: &[SyriacLetter], out: &mut String) {
                 ('ו', _) if first => Some(if next.is_some() { "u" } else { "w" }),
                 ('ו', "u") => Some(""),
                 ('ו', "o") => Some(""),
-                ('ו', "") if next.is_none() => Some("u"),
+                ('ו', "") if next.is_none() => Some(""),
                 ('י', "i" | "e") => Some(""),
-                ('י', "") if next.is_none() && !first => Some("i"),
+                ('י', "") if next.is_none() && !first => Some(""),
+                // One with a line here is the marhetana's, and is sounded.
+                // Before a vav that is itself "u" it parts two vowels.
+                ('א', _)
+                    if !letter.linea && !next.is_some_and(|n| n.base == 'ו' && n.vowel == "u") =>
+                {
+                    Some("")
+                }
                 _ => None,
             };
             if let Some(sound) = sound {
@@ -625,16 +633,16 @@ mod tests {
         for (word, sound) in [
             ("יֵשֻוע", "yeshu'"),
             ("להֻון", "lhun"),
-            ("רֻוחָא", "rucha'"),
-            ("מַלכֻּותָא", "malkuta'"),
-            ("קֻומי", "kumi"),
-            ("יַומָנָא", "yawmana'"),
+            ("רֻוחָא", "rucha"),
+            ("מַלכֻּותָא", "malkuta"),
+            ("קֻומי", "kum"),
+            ("יַומָנָא", "yawmana"),
             ("הֻו", "hu"),
             ("פֵּטרָוס", "petros"),
-            ("מֵלתָא", "melta'"),
-            ("אַלָהָא", "'alaha'"),
-            ("לַחמָא", "lachma'"),
-            ("ולָא", "ula'"),
+            ("מֵלתָא", "melta"),
+            ("אַלָהָא", "'alaha"),
+            ("לַחמָא", "lachma"),
+            ("ולָא", "ula"),
             ("אִיתַוהי", "'itaw"),
             ("דֵּין", "den"),
         ] {
@@ -645,19 +653,19 @@ mod tests {
     #[test]
     fn peshitta_vowel_letters() {
         for (word, sound) in [
-            ("OeAMaR", "we'mar"),   // "and" with a vowel of its own
+            ("OeAMaR", "wemar"),    // "and" with a vowel of its own
             ("OC,aD,", "ukhad"),    // and without
             ("NeHOuON", "nehwun"),  // a consonantal vav, then a silent one
             ("NeHO;oN", "nehwyan"), // a bare vav that is no vowel
-            ("HoO;oA", "hawya'"),   // nor is one before a yod
-            ("T'oAOMaA", "to'ma'"), // the vowel letter past a bare aleph
-            ("B'uAORKoA", "bu'rcha'"),
+            ("HoO;oA", "hawya"),    // nor is one before a yod
+            ("T'oAOMaA", "toma"),   // the vowel letter past a bare aleph
+            ("B'uAORKoA", "burcha"),
             ("KZaAOuH_;", "chza'u"), // qubuts on the vav that spells it
             ("HoNaO", "hanaw"),
             ("Ho;", "hay"),
-            ("WMaEO", "shma'u"), // the plural verb's ending
-            ("B'iA;D,eH", "bi'deh"),
-            ("B'aR-;oONaA", "bar-yona'"),
+            ("WMaEO", "shma'"), // the plural verb's silent ending
+            ("B'iA;D,eH", "bideh"),
+            ("B'aR-;oONaA", "bar-yona"),
         ] {
             assert_eq!(peshitta(word), sound, "{word}");
         }
@@ -666,22 +674,22 @@ mod tests {
     #[test]
     fn peshitta_linea_occultans() {
         for (word, sound) in [
-            ("H_OoA", "wa'"), // the enclitic "was"
-            ("HOoA", "hwa'"), // the full verb
+            ("H_OoA", "wa"), // the enclitic "was"
+            ("HOoA", "hwa"), // the full verb
             ("H_uO", "u"),
             ("H_O", "w"),
             ("H_;", "y"),
-            ("A_NoWoA", "nasha'"),
+            ("A_NoWoA", "nasha"),
             ("AaN_T'uON", "'atun"),
-            ("MD,i;N_T'oA", "mdita'"),
+            ("MD,i;N_T'oA", "mdita"),
             ("T'aLMi;D,aOH_;", "talmidaw"),
             ("NeKZe;OH_;", "nechzew"),
             ("KZo;H_;", "chzay"),
-            ("AaLoH;", "'alahi"), // "my God": that he is sounded
-            ("EaM_MeA", "'ame'"),
+            ("AaLoH;", "'alah"), // "my God": its he is sounded
+            ("EaM_MeA", "'ame"),
             ("B'aR_T,", "bat"),
-            ("AeWT'aM_EO", "'eshtam'u"), // a marhetana: the mem is sounded
-            ("AeZD'aH_RO", "'ezdahru"),
+            ("AeWT'aM_EO", "'eshtam'"), // a marhetana: the mem is sounded
+            ("AeZD'aH_RO", "'ezdahr"),
         ] {
             assert_eq!(peshitta(word), sound, "{word}");
         }
@@ -697,8 +705,8 @@ mod tests {
         let voiced = |b, c, v| bible.verse_translit(b, c, v).expect("a verse");
         assert_eq!(
             voiced(43, 1, 1),
-            "brishit 'itaw wa' melta' uhu melta' 'itaw wa' lwat 'alaha' \
-             wa'laha' 'itaw wa' hu melta'"
+            "brishit 'itaw wa melta uhu melta 'itaw wa lwat 'alaha \
+             walaha 'itaw wa hu melta"
         );
         // The Old Testament reads as it always has.
         assert_eq!(

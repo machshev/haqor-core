@@ -3417,7 +3417,7 @@ mod tests {
                 .collect())
         };
         let john = sounds(43, false, 1, 1)?;
-        assert_eq!(john[..4], ["brishit", "'itaw", "wa'", "melta'"]);
+        assert_eq!(john[..4], ["brishit", "'itaw", "wa", "melta"]);
         assert_eq!(john.join(" "), bible.verse_translit(43, 1, 1)?);
         assert_eq!(sounds(1, false, 1, 1)?[0], "bere'shit");
         if bible.has_greek()? {
