@@ -94,11 +94,13 @@ pub struct GreekVerse {
 }
 
 impl GreekVerse {
-    /// The verse as running text.
+    /// The verse as running text, one space between words, so that splitting it
+    /// on spaces gives them back by position. The few tagged as one but written
+    /// as two (καὶ ἐγὼ) are joined by a no-break space.
     pub fn text(&self) -> String {
         self.words
             .iter()
-            .map(|w| w.text.as_str())
+            .map(|w| w.text.replace(' ', "\u{a0}"))
             .collect::<Vec<_>>()
             .join(" ")
     }

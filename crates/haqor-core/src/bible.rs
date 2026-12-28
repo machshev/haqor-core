@@ -7591,6 +7591,21 @@ impl Bible {
             .collect()
     }
 
+    /// Every word of the Greek New Testament naming a person, place or other
+    /// named thing, in canonical order: positions in the Greek text, where
+    /// [`Bible::name_occurrences`] gives the Peshitta's. Empty for a database
+    /// built before the Greek was.
+    pub fn greek_name_occurrences(&self, id: u32) -> rusqlite::Result<Vec<crate::names::WordAt>> {
+        if !self.has_greek()? {
+            return Ok(Vec::new());
+        }
+        let mut stmt = self.db.prepare_cached(
+            "SELECT ref, position FROM data.greek_word WHERE entity_id = ?1 ORDER BY ref, position",
+        )?;
+        stmt.query_map([id], |row| Ok(word_at(row.get(0)?, row.get(1)?)))?
+            .collect()
+    }
+
     /// The New Testament verses naming a person, place or other named thing,
     /// in canonical order. Not every word of the New Testament is tagged, so
     /// unlike [`Bible::name_occurrences`] these say which verse but not which
@@ -9819,6 +9834,64 @@ mod tests {
             bible.haqor_lexicon_entry("עכר", "עָכַר", "").unwrap(),
             Some(("akar".into(), "{}".into()))
         );
+    }
+
+    /// A name's words in the Greek are its own positions there, which index
+    /// the words of the verse's running text.
+    #[test]
+    fn greek_name_occurrences_index_the_running_text() {
+        let db = Connection::open_in_memory().unwrap();
+        db.execute_batch("ATTACH DATABASE ':memory:' AS data;")
+            .unwrap();
+        let bible = Bible {
+            db,
+            blobs: BlobReader::Plain,
+            runtime_lexicon_entries: RefCell::new(HashMap::new()),
+        };
+        // A database built before the Greek was.
+        assert!(bible.greek_name_occurrences(7).unwrap().is_empty());
+        bible
+            .db
+            .execute_batch(
+                "CREATE TABLE data.greek_word(ref INTEGER, position INTEGER, word TEXT,
+                     lemma_id INTEGER, grammar_id INTEGER, english_id INTEGER, entity_id INTEGER);
+                 CREATE TABLE data.greek_english(english_id INTEGER, text TEXT);
+                 CREATE TABLE data.greek_lemma(lemma_id INTEGER, lemma TEXT, gloss TEXT);
+                 CREATE TABLE data.greek_grammar(grammar_id INTEGER, code TEXT);",
+            )
+            .unwrap();
+        // Revelation 22:8 opens with two words tagged as one.
+        for (position, word, entity) in [
+            (0, "καὶ ἐγὼ", None),
+            (1, "Ἰωάννης", Some(7)),
+            (2, "ὁ", None),
+            (3, "βλέπων", Some(8)),
+        ] {
+            bible
+                .db
+                .execute(
+                    "INSERT INTO data.greek_word(ref, position, word, entity_id) \
+                     VALUES (?1, ?2, ?3, ?4)",
+                    rusqlite::params![pack_ref(66, 22, 8), position, word, entity],
+                )
+                .unwrap();
+        }
+        let at = bible.greek_name_occurrences(7).unwrap();
+        assert_eq!(
+            at,
+            [crate::names::WordAt {
+                book: 66,
+                chapter: 22,
+                verse: 8,
+                position: 1
+            }]
+        );
+        let text = bible.greek_chapter(66, 22).unwrap()[0].text();
+        assert_eq!(
+            text.split(' ').nth(at[0].position as usize),
+            Some("Ἰωάννης")
+        );
+        assert!(bible.greek_name_occurrences(9).unwrap().is_empty());
     }
 
     #[test]
