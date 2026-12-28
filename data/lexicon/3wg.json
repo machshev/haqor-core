@@ -3,7 +3,7 @@
   "root": "עוג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -59,7 +59,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-p00191"
+        "arc-p00191",
+        "ar-ujja"
       ]
     },
     {
@@ -90,7 +91,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-p00191"
+        "arc-p00191",
+        "ar-ujja"
       ]
     }
   ],
@@ -107,6 +109,42 @@
         {
           "source": "jastrow-1903",
           "locator": "עוּגָּא (P00191), Fragment Targum to Numbers 11:8, plural עוּגִּין"
+        }
+      ]
+    },
+    {
+      "id": "ar-ujja",
+      "lang": "ar",
+      "form": "عُجَّةٌ",
+      "translit": "ʿuǧǧa",
+      "gloss": "flour kneaded with clarified butter and fried; an omelette",
+      "relation": "possible",
+      "note": "A late word of Syrian Arabic, so it may be borrowed from Aramaic rather than kin.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1955, عُجَّةٌ (n28084)"
+        }
+      ]
+    },
+    {
+      "id": "ar-awija",
+      "lang": "ar",
+      "form": "عَوِجَ",
+      "translit": "ʿawiǧa",
+      "gloss": "be crooked, curved, bent",
+      "relation": "possible",
+      "note": "The letters agree. The cake would be named for its round shape, which no verse says.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2187, عَوِجَ (n30915)"
         }
       ]
     }

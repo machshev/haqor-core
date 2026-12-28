@@ -3,7 +3,7 @@
   "root": "משש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "feel, search by touch",
   "summary": "To identify someone by touch. Isaac feels Jacob’s arms when he doubts the identity of the son standing before him.",
   "words": [
@@ -60,7 +60,9 @@
         "m.dz.aa"
       ],
       "cognate_ids": [
-        "ar-massa"
+        "ar-massa",
+        "arc-mashash",
+        "gez-marsasa"
       ]
     }
   ],
@@ -77,6 +79,51 @@
         {
           "source": "lane",
           "locator": "p. 2711, root مس, مَسَّهُ (n38541)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mashash",
+      "lang": "arc",
+      "form": "מְשַׁשׁ",
+      "translit": "məšaš",
+      "gloss": "feel, grope, search; in the intensive",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְשַׁשׁ I (M02985), Onkelos Genesis 31:34 and 31:37"
+        }
+      ]
+    },
+    {
+      "id": "gez-marsasa",
+      "lang": "gez",
+      "form": "መርሰሰ",
+      "translit": "marsasa",
+      "gloss": "feel with the hand, seek by groping",
+      "relation": "possible",
+      "note": "It is the word for the blind groping at noonday in Deuteronomy 28:29. Its r would stand for a first s, m-s-s made into four letters.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መርሰሰ, Deuteronomy 28:29 (TraCES L558a0becfc9b4656ac75b651af17edf5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L558a0becfc9b4656ac75b651af17edf5"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashashu",
+      "lang": "akk",
+      "form": "mašāšu",
+      "translit": "mašāšu",
+      "gloss": "wipe off",
+      "relation": "possible",
+      "note": "The letters agree. The Akkadian moves the hand over a thing to clean it, not to find out what it is.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000084400, mašāšu [wipe off]"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "נכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "scheme against",
   "summary": "To devise a deceitful plan against another. Joseph’s brothers plot against him as they see him approaching.",
   "words": [
@@ -51,6 +51,9 @@
       ],
       "bdb": [
         "n.dm.aa"
+      ],
+      "cognate_ids": [
+        "akk-nakalu"
       ]
     },
     {
@@ -72,6 +75,10 @@
               "ref": "Num.25.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-niklu",
+            "arc-nekhal"
           ]
         }
       ]
@@ -119,6 +126,10 @@
               "ref": "Mat.26.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-niklu",
+            "arc-nekhal"
           ]
         }
       ]
@@ -214,7 +225,9 @@
             }
           ],
           "cognate_ids": [
-            "mand-nikla"
+            "mand-nikla",
+            "akk-niklu",
+            "arc-nekhal"
           ]
         }
       ]
@@ -248,6 +261,64 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. nkila"
+        }
+      ]
+    },
+    {
+      "id": "akk-nakalu",
+      "lang": "akk",
+      "form": "nakālu",
+      "translit": "nakālu",
+      "gloss": "be skilful, be artful; conceive, devise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044080, nakālu [be(come) skilful]"
+        }
+      ]
+    },
+    {
+      "id": "akk-niklu",
+      "lang": "akk",
+      "form": "niklu",
+      "translit": "niklu",
+      "gloss": "skill, device; trick, deception",
+      "relation": "cognate",
+      "note": "The Akkadian is as often praise for clever work; the Hebrew keeps only its use for harm.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000025890, niklu [skill]; also nikiltu, cunning, scheming, skill, armep x000049330"
+        }
+      ]
+    },
+    {
+      "id": "arc-nekhal",
+      "lang": "arc",
+      "form": "נְכַל",
+      "translit": "nəḵal",
+      "gloss": "deceit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְכַל (N00834), Targum Psalms 24:4 and Onkelos Numbers 25:18"
+        }
+      ]
+    },
+    {
+      "id": "ar-nakal",
+      "lang": "ar",
+      "form": "نَكَالٌ",
+      "translit": "nakāl",
+      "gloss": "punishment that serves as a warning to others",
+      "relation": "possible",
+      "note": "The letters agree, but nothing here speaks of scheming or deceit.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3038, نَكَالٌ (n44139)"
         }
       ]
     }

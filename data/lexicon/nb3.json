@@ -3,7 +3,7 @@
   "root": "נבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "water"
@@ -62,7 +62,10 @@
         }
       ],
       "cognate_ids": [
-        "syc-nba"
+        "syc-nba",
+        "ar-nabaa",
+        "arc-neba",
+        "sab-nb"
       ]
     },
     {
@@ -94,7 +97,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "syc-nba"
+        "syc-nba",
+        "ar-nabaa",
+        "arc-mabbua",
+        "akk-nambau"
       ]
     },
     {
@@ -138,7 +144,12 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-nabaa",
+        "arc-neba",
+        "sab-nb"
+      ]
     },
     {
       "word_id": 3,
@@ -155,6 +166,11 @@
               "ref": "Jas.3.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-nabaa",
+            "arc-mabbua",
+            "akk-nambau"
           ]
         }
       ],
@@ -181,6 +197,11 @@
           "kin": [
             "spring-of-water",
             "spring"
+          ],
+          "cognate_ids": [
+            "ar-nabaa",
+            "arc-mabbua",
+            "akk-nambau"
           ]
         }
       ]
@@ -203,6 +224,100 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "ar-nabaa",
+      "lang": "ar",
+      "form": "نَبَعَ",
+      "translit": "nabaʿa",
+      "gloss": "of water: well up, issue forth",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3027, نَبَعَ (n43803)"
+        }
+      ]
+    },
+    {
+      "id": "arc-neba",
+      "lang": "arc",
+      "form": "נְבַע",
+      "translit": "nəḇaʿ",
+      "gloss": "spring forth, flow; in the causative, pour out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְבַע (N00102), Targum Yerushalmi Genesis 26:21; causative in Targum Proverbs 1:23"
+        }
+      ]
+    },
+    {
+      "id": "arc-mabbua",
+      "lang": "arc",
+      "form": "מַבּוּעַ",
+      "translit": "mabbūaʿ",
+      "gloss": "well, spring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַבּוּעַ (M00082), Targum Isaiah 49:10"
+        }
+      ]
+    },
+    {
+      "id": "akk-nambau",
+      "lang": "akk",
+      "form": "nambaʾu",
+      "translit": "nambaʾu",
+      "gloss": "source of water, spring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000108400, nambaʾu [source]"
+        }
+      ]
+    },
+    {
+      "id": "sab-nb",
+      "lang": "sem",
+      "form": "𐩬𐩨𐩲",
+      "translit": "nbʿ",
+      "gloss": "Sabaic: cause water to flow, gush out",
+      "relation": "cognate",
+      "note": "Known only from a title of the god ʿAthtar, he who returns and causes water to flow.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 291, NBʿ, R4194/5",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-anbe",
+      "lang": "gez",
+      "form": "አንብዕ",
+      "translit": "ʾanbəʿ",
+      "gloss": "tears",
+      "relation": "cognate",
+      "note": "The water that wells up is here that of the eyes, as in Jeremiah 9:1.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አንብዕ (TraCES Lbee67b7d006f499ab7ab2819a8d13b98); its verb s.v. ነብዐ (TraCES L9a140e2deac343b1a7954552cffec3b8)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lbee67b7d006f499ab7ab2819a8d13b98"
+        }
+      ]
     }
   ],
   "doctrine": [],

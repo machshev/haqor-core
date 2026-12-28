@@ -3,7 +3,7 @@
   "root": "שגע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "madness, be driven mad",
   "summary": "The noun names madness among the curses. The verb describes someone losing their senses at what they see.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-shegu"
+        "akk-shegu",
+        "ar-shaji",
+        "gez-zangea"
       ]
     },
     {
@@ -61,7 +63,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-shegu"
+        "akk-shegu",
+        "ar-shaji",
+        "gez-zangea"
       ]
     }
   ],
@@ -78,6 +82,56 @@
         {
           "source": "oracc",
           "locator": "armep x000080100, šegû [be(come) wild] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-sajaa",
+      "lang": "ar",
+      "form": "سَجَعَ",
+      "translit": "saǧaʿa",
+      "gloss": "keep an even, unbroken course; of a pigeon or she-camel: cry on in one tone; speak in rhymed prose",
+      "relation": "possible",
+      "note": "The letters agree regularly. The Arabic is of unbroken crying and chant-like speech, not of madness.",
+      "sounds": {
+        "ש": "š",
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1309, سَجَعَ (n18951)"
+        }
+      ]
+    },
+    {
+      "id": "ar-shaji",
+      "lang": "ar",
+      "form": "شَجِعٌ",
+      "translit": "šaǧiʿ",
+      "gloss": "of a camel: mad",
+      "relation": "possible",
+      "note": "The meaning agrees, but Arabic š does not regularly answer to this Hebrew letter, and the root’s common meaning is courage.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1508, شَجِعٌ (n21759)"
+        }
+      ]
+    },
+    {
+      "id": "gez-zangea",
+      "lang": "gez",
+      "form": "ዘንግዐ",
+      "translit": "zangəʿa",
+      "gloss": "be out of one’s mind, rave; talk wildly",
+      "relation": "possible",
+      "note": "It would have an added n, and its z does not regularly answer to the Hebrew sh.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዘንግዐ (TraCES La74d0c1a7fc64272b58f18a3ee345297)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La74d0c1a7fc64272b58f18a3ee345297"
         }
       ]
     }

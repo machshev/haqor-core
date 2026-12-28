@@ -3,7 +3,7 @@
   "root": "נגר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "pour out",
   "summary": "נגר describes pouring or flowing.",
   "words": [
@@ -58,6 +58,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-negar"
       ]
     },
     {
@@ -110,7 +113,9 @@
             }
           ],
           "cognate_ids": [
-            "phn-ngr"
+            "phn-ngr",
+            "akk-nagaru",
+            "mand-nangara"
           ]
         }
       ]
@@ -155,7 +160,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-nugra"
+            "arc-nugra",
+            "arc-negar"
           ]
         }
       ]
@@ -233,6 +239,49 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 325, s.v. ngr, CIS I 354.2"
+        }
+      ]
+    },
+    {
+      "id": "arc-negar",
+      "lang": "arc",
+      "form": "נְגַר",
+      "translit": "nəḡar",
+      "gloss": "run along, flow; be prolonged; also scrape, saw",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְגַר (N00185), Targum Job 40:23 and Targum Yerushalmi Exodus 16:21 for flowing, Targum Proverbs 28:16 for prolonging"
+        }
+      ]
+    },
+    {
+      "id": "akk-nagaru",
+      "lang": "akk",
+      "form": "nagāru",
+      "translit": "nagāru",
+      "gloss": "carpenter, joiner",
+      "relation": "loan",
+      "note": "A trade name shared across the ancient Near East. It is likely the source of the Aramaic word, and so no evidence for the Hebrew verb of pouring.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021220, nagāru [joiner]; also naggāru, cmawro x000012080"
+        }
+      ]
+    },
+    {
+      "id": "mand-nangara",
+      "lang": "arc",
+      "form": "ࡍࡀࡍࡂࡀࡓࡀ",
+      "translit": "nangara, nagara",
+      "gloss": "Mandaic: carpenter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 283, nangara"
         }
       ]
     }

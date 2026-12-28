@@ -3,7 +3,7 @@
   "root": "חרט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "diviner, court magician, engraving tool",
   "summary": "A specialist summoned by Pharaoh to explain dreams. Pharaoh recounts his dreams to the diviners of Egypt, who cannot interpret them for him. Aaron uses a tool of this name in making the gold calf. The bag in which Naaman tied silver has an uncertain connection with these words.",
   "words": [
@@ -27,6 +27,10 @@
               "ref": "Gen.41.24",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "egy-hrj-tp",
+            "akk-hartibu"
           ]
         }
       ],
@@ -53,6 +57,10 @@
               "ref": "Exo.32.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-kharata",
+            "phn-hrtyt"
           ]
         }
       ]
@@ -119,6 +127,10 @@
               "ref": "Dan.5.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "egy-hrj-tp",
+            "akk-hartibu"
           ]
         }
       ]
@@ -139,6 +151,69 @@
         {
           "source": "lane",
           "locator": "p. 723, root خرط, خَرِيطَةٌ (n10358)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kharata",
+      "lang": "ar",
+      "form": "خَرَطَ",
+      "translit": "ḫaraṭa",
+      "gloss": "strip leaves or bark off by drawing the hand along; plane a piece of wood smooth",
+      "relation": "cognate",
+      "note": "The iron tool that scrapes and planes the wood is a مِخْرَط (miḫraṭ), from this verb.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 723, خَرَطَ (n10353); مِخْرَطٌ, the iron tool that does it, p. 724 (n10361)"
+        }
+      ]
+    },
+    {
+      "id": "phn-hrtyt",
+      "lang": "phn",
+      "form": "𐤇𐤓𐤈𐤉𐤕",
+      "translit": "ḥrṭyt",
+      "gloss": "Punic: sculpture, carved work",
+      "relation": "cognate",
+      "note": "It is counted among the things inside new sanctuaries dedicated to two goddesses.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 196, ḤRṬYT, KAI 81.2"
+        }
+      ]
+    },
+    {
+      "id": "egy-hrj-tp",
+      "lang": "egy",
+      "form": "ẖr.j-ḥꜣb.t-ḥr.j-tp",
+      "translit": "ẖr.j-ḥꜣb.t-ḥr.j-tp",
+      "gloss": "chief lector priest",
+      "relation": "loan",
+      "note": "The Hebrew names Pharaoh’s own priests, and is likely this Egyptian title, shortened to its last part. How its closing p became the Hebrew m is not shown.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla850117, ẖr.j-ḥꜣb.t-ḥr.j-tp, Wb 3, 395.9"
+        }
+      ]
+    },
+    {
+      "id": "akk-hartibu",
+      "lang": "akk",
+      "form": "harṭibu",
+      "translit": "harṭibu",
+      "gloss": "Egyptian diviner, interpreter of dreams",
+      "relation": "loan",
+      "note": "The Assyrians’ name for the Egyptian diviners, who interpret dreams as Pharaoh’s and Nebuchadnezzar’s are called on to do. It is likely borrowed from the same Egyptian title as the Hebrew.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000043350, harṭibu [(Egyptian) diviner]"
         }
       ]
     }

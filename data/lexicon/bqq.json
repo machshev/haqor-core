@@ -30,7 +30,9 @@
       ],
       "cognate_ids": [
         "arc-b00321",
-        "syc-bagbuga"
+        "syc-bagbuga",
+        "ar-baqbaqa",
+        "mlt-baqbuqa"
       ]
     },
     {
@@ -80,6 +82,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-baqqa"
       ]
     },
     {
@@ -108,6 +113,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-baqqa"
       ]
     }
   ],
@@ -141,8 +149,53 @@
           "locator": "discussion of b-q, s.v. Hebrew baqbūq and Syriac bagbūgā"
         }
       ]
+    },
+    {
+      "id": "ar-baqqa",
+      "lang": "ar",
+      "form": "بَقَّ",
+      "translit": "baqqa",
+      "gloss": "slit open a bag; take out what is in a thing; scatter one’s property; of a plant: come forth; of a woman: bear many children",
+      "relation": "cognate",
+      "note": "One Arabic verb holds both Hebrew meanings: emptying a thing out, and the plentiful growth of the vine in Hosea 10:1.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 233, بَقَّ (n2973)"
+        }
+      ]
+    },
+    {
+      "id": "ar-baqbaqa",
+      "lang": "ar",
+      "form": "بَقْبَقَ",
+      "translit": "baqbaqa",
+      "gloss": "of a mug: gurgle as it fills or pours; of a pot: bubble",
+      "relation": "possible",
+      "note": "Both may imitate the sound of poured water separately, so common descent is not sure.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 233, بَقْبَقَ الكُوزُ (n2974)"
+        }
+      ]
+    },
+    {
+      "id": "mlt-baqbuqa",
+      "lang": "sem",
+      "form": "baqbuqa",
+      "translit": "baqbuqa",
+      "gloss": "Maltese: water jug with a narrow neck; bubble on the water",
+      "relation": "possible",
+      "note": "From the Maltese verb for bubbling and gurgling. A name made from the sound could arise in each language by itself.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "baqbuqa (5647c791a4db05c30738e288)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

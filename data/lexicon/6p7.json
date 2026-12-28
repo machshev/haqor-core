@@ -3,7 +3,7 @@
   "root": "טפח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "spread out, handbreadth",
   "summary": "A handbreadth measures the rim around the table and the thickness of the bronze sea. Counting a life in handbreadths makes its brevity felt.",
@@ -106,6 +106,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tpah",
+        "akk-tepu"
       ]
     },
     {
@@ -170,6 +174,40 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-340-3 (spread out)"
+        }
+      ]
+    },
+    {
+      "id": "akk-tepu",
+      "lang": "akk",
+      "form": "ṭepû",
+      "translit": "ṭepû",
+      "gloss": "extend, expand; add",
+      "relation": "possible",
+      "note": "Akkadian loses ḥ and leaves e in its place, so the form can answer to ṭ-p-ḥ, but the lost letter cannot be seen.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000049390, ṭepû [extend]"
+        }
+      ]
+    },
+    {
+      "id": "gez-tafha",
+      "lang": "gez",
+      "form": "ጠፍሐ",
+      "translit": "ṭafḥa",
+      "gloss": "clap the hands or wings",
+      "relation": "cognate",
+      "note": "Its meaning is the blow of the flat hand, not the measure of its breadth nor spreading out, so it supports no one word here.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጠፍሐ (TraCES Ld395476570764a4e8a679294403a5a85)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld395476570764a4e8a679294403a5a85"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "גדפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "gloss": "blaspheme",
   "summary": "The root is associated with blaspheme.",
   "words": [
@@ -33,6 +33,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gadaph",
+        "mand-gdp",
+        "ar-jaddafa"
       ]
     },
     {
@@ -54,6 +59,10 @@
               "ref": "Ezk.5.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gadaph",
+            "mand-gdp"
           ]
         }
       ]
@@ -83,6 +92,10 @@
             {
               "ref": "Zep.2.8"
             }
+          ],
+          "cognate_ids": [
+            "arc-gadaph",
+            "mand-gdp"
           ]
         }
       ]
@@ -119,6 +132,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gadaph",
+        "mand-gdp",
+        "ar-jaddafa"
       ]
     },
     {
@@ -145,6 +163,10 @@
               "ref": "Mat.26.65",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-gadaph",
+            "mand-gdp"
           ]
         }
       ]
@@ -170,6 +192,10 @@
               "ref": "2Ti.3.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-gadaph",
+            "mand-gdp"
           ]
         }
       ]
@@ -187,6 +213,51 @@
         {
           "source": "jastrow-1903",
           "locator": "C00238"
+        }
+      ]
+    },
+    {
+      "id": "mand-gdp",
+      "lang": "arc",
+      "form": "ࡂࡃࡐ",
+      "translit": "GDP",
+      "gloss": "Mandaic: scrape, cut away; blaspheme, revile, reproach",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 81, GDP"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaddafa",
+      "lang": "ar",
+      "form": "جَدَّفَ",
+      "translit": "ǧaddafa",
+      "gloss": "deny benefits received, be ungrateful; think the gifts of God small",
+      "relation": "possible",
+      "note": "The letters agree. As a word of religion it may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 391, جدّف (n5234); the simple verb جَدَفَ, cut off (n5233)"
+        }
+      ]
+    },
+    {
+      "id": "gez-gadafa",
+      "lang": "gez",
+      "form": "ገደፈ",
+      "translit": "gadafa",
+      "gloss": "throw, throw away; reject, forsake",
+      "relation": "possible",
+      "note": "The letters agree, but the verb is not used of speech.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ገደፈ (TraCES Lcc225c3aec5f46b19eccaebecb13ae11)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lcc225c3aec5f46b19eccaebecb13ae11"
         }
       ]
     }
