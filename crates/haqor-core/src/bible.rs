@@ -7379,12 +7379,30 @@ impl Bible {
         .collect()
     }
 
+    /// The SQL counting the New Testament verses that name the record whose id
+    /// is the column `entity`, for [`crate::names::NameSummary`]: a lookup in
+    /// the table's primary key, or 0 in a database built without it.
+    pub(crate) fn new_testament_verses_sql(&self, entity: &str) -> rusqlite::Result<String> {
+        Ok(if self.has_table("name_verse")? {
+            // The New Testament from book 40, packed as
+            // `book << 16 | chapter << 8 | verse`.
+            format!(
+                "(SELECT COUNT(*) FROM data.name_verse nv \
+                  WHERE nv.entity_id = {entity} AND nv.ref >= {})",
+                40 << 16
+            )
+        } else {
+            "0".to_string()
+        })
+    }
+
     fn name_summary(&self, id: u32) -> rusqlite::Result<Option<crate::names::NameSummary>> {
         self.db
-            .prepare_cached(
-                "SELECT name, kind, description, origin, occurrences, key FROM data.name_entity \
-                 WHERE entity_id = ?1",
-            )?
+            .prepare_cached(&format!(
+                "SELECT e.name, e.kind, e.description, e.origin, e.occurrences, e.key, {} \
+                 FROM data.name_entity e WHERE e.entity_id = ?1",
+                self.new_testament_verses_sql("e.entity_id")?
+            ))?
             .query_row([id], |row| {
                 Ok(crate::names::NameSummary {
                     id,
@@ -7394,6 +7412,7 @@ impl Bible {
                     description: row.get(2)?,
                     origin: row.get(3)?,
                     occurrences: row.get(4)?,
+                    new_testament_verses: row.get(6)?,
                 })
             })
             .optional()
@@ -7603,6 +7622,7 @@ impl Bible {
         } else {
             ("", "")
         };
+        let new_testament = self.new_testament_verses_sql("o.entity_id")?;
         self.db
             .prepare_cached(&format!(
                 "WITH mine(name) AS ( \
@@ -7611,7 +7631,7 @@ impl Bible {
                    SELECT entity_id FROM data.name_entity \
                    WHERE name COLLATE NOCASE IN (SELECT name FROM mine) {theirs}) \
                  SELECT o.entity_id, o.name, o.kind, o.description, o.origin, o.occurrences, \
-                   o.key \
+                   o.key, {new_testament} \
                  FROM data.name_entity e JOIN data.name_entity o \
                    ON o.entity_id IN (SELECT id FROM theirs) AND o.entity_id <> e.entity_id \
                  WHERE e.entity_id = ?1 \
@@ -7626,6 +7646,7 @@ impl Bible {
                     description: row.get(3)?,
                     origin: row.get(4)?,
                     occurrences: row.get(5)?,
+                    new_testament_verses: row.get(7)?,
                 })
             })?
             .collect()
@@ -7814,11 +7835,12 @@ impl Bible {
         }
         let mut stmt = self.db.prepare(&format!(
             "SELECT e.entity_id, e.name, e.description, e.origin, e.occurrences, \
-               l.latitude, l.longitude, l.confidence, l.kind, l.label, {}, e.key \
+               l.latitude, l.longitude, l.confidence, l.kind, l.label, {}, e.key, {} \
              FROM data.name_entity e JOIN data.name_location l \
                ON l.entity_id = e.entity_id AND l.ord = 0 \
              WHERE e.kind = 'place' ORDER BY e.name, e.entity_id",
-            self.location_extras("l.")?
+            self.location_extras("l.")?,
+            self.new_testament_verses_sql("e.entity_id")?
         ))?;
         let mut places = stmt
             .query_map([], |row| {
@@ -7831,6 +7853,7 @@ impl Bible {
                         description: row.get(2)?,
                         origin: row.get(3)?,
                         occurrences: row.get(4)?,
+                        new_testament_verses: row.get(13)?,
                     },
                     location: PlaceLocation {
                         latitude: row.get(5)?,
@@ -8707,6 +8730,44 @@ mod tests {
                 .expect("compressing");
             assert_eq!(&reader.decode(stored).expect("decoding"), verse);
         }
+    }
+
+    /// A summary counts the New Testament's verses, and only those, however
+    /// it is come by; a database without `name_verse` counts none.
+    #[test]
+    fn a_summary_counts_its_new_testament_verses() {
+        let db = Connection::open_in_memory().unwrap();
+        db.execute_batch(
+            "ATTACH DATABASE ':memory:' AS data;
+             CREATE TABLE data.name_entity(entity_id INTEGER PRIMARY KEY, name, kind,
+               description, origin, occurrences, key);
+             INSERT INTO data.name_entity VALUES
+               (1, 'Paul', 'person', '', '', 0, 'paul'),
+               (2, 'Paul', 'place', '', '', 3, 'other');",
+        )
+        .unwrap();
+        let bible = Bible {
+            db,
+            blobs: BlobReader::Plain,
+            runtime_lexicon_entries: RefCell::new(HashMap::new()),
+        };
+        let counts = || {
+            let paul = bible.name_summary(1).unwrap().unwrap();
+            let namesake = bible.namesakes(2).unwrap().remove(0);
+            assert_eq!(paul, namesake);
+            (paul.occurrences, paul.new_testament_verses)
+        };
+        assert_eq!(counts(), (0, 0));
+        bible
+            .db
+            .execute_batch(
+                "CREATE TABLE data.name_verse(entity_id, ref, words, PRIMARY KEY(entity_id, ref));
+                 INSERT INTO data.name_verse VALUES
+                   (1, (39 << 16) | 257, 1), (1, (40 << 16) | 257, 2), (1, (44 << 16) | 257, 0),
+                   (2, (44 << 16) | 257, 1);",
+            )
+            .unwrap();
+        assert_eq!(counts(), (0, 2));
     }
 
     #[test]

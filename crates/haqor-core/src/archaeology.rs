@@ -149,13 +149,19 @@ fn summary_of(row: &Row, at: usize) -> rusqlite::Result<NameSummary> {
         description: row.get(at + 3)?,
         origin: row.get(at + 4)?,
         occurrences: row.get(at + 5)?,
+        new_testament_verses: row.get(at + 7)?,
     })
 }
 
-const SUMMARY_COLUMNS: &str =
-    "e.entity_id, e.name, e.kind, e.description, e.origin, e.occurrences, e.key";
-
 impl Bible {
+    /// The columns [`summary_of`] reads, of `data.name_entity e`.
+    fn summary_columns(&self) -> rusqlite::Result<String> {
+        Ok(format!(
+            "e.entity_id, e.name, e.kind, e.description, e.origin, e.occurrences, e.key, {}",
+            self.new_testament_verses_sql("e.entity_id")?
+        ))
+    }
+
     fn has_artifacts(&self) -> rusqlite::Result<bool> {
         self.conn().query_row(
             "SELECT EXISTS(SELECT 1 FROM data.sqlite_master \
@@ -191,9 +197,10 @@ impl Bible {
     /// The finds `ids` names (all of them for `None`), oldest first.
     fn query_artifacts(&self, ids: Option<&[u32]>) -> rusqlite::Result<Vec<Artifact>> {
         let conn = self.conn();
+        let columns = self.summary_columns()?;
         let mut attestations: HashMap<u32, Vec<ArtifactAttestation>> = HashMap::new();
         let mut stmt = conn.prepare_cached(&format!(
-            "SELECT t.artifact_id, t.strength, t.how, t.source, {SUMMARY_COLUMNS} \
+            "SELECT t.artifact_id, t.strength, t.how, t.source, {columns} \
              FROM data.artifact_attestation t JOIN data.name_entity e USING(entity_id) \
              ORDER BY t.artifact_id, t.ord"
         ))?;
@@ -231,7 +238,7 @@ impl Bible {
             passages.entry(id).or_default().push(passage);
         }
         let mut place = conn.prepare_cached(&format!(
-            "SELECT {SUMMARY_COLUMNS} FROM data.name_entity e WHERE e.entity_id = ?1"
+            "SELECT {columns} FROM data.name_entity e WHERE e.entity_id = ?1"
         ))?;
         let mut stmt = conn.prepare_cached(
             "SELECT artifact_id, key, name, other_names, kind, date, year, script, found_site, \
@@ -327,8 +334,9 @@ impl Bible {
         // is named in some 700 chapters, and a find naming it belongs on its
         // page rather than in each.
         let mut people: BTreeMap<u32, Vec<NameSummary>> = BTreeMap::new();
+        let columns = self.summary_columns()?;
         let mut stmt = conn.prepare_cached(&format!(
-            "SELECT t.artifact_id, {SUMMARY_COLUMNS} FROM data.artifact_attestation t \
+            "SELECT t.artifact_id, {columns} FROM data.artifact_attestation t \
              JOIN data.name_entity e USING(entity_id) \
              WHERE e.kind = 'person' \
                AND (EXISTS(SELECT 1 FROM data.word_name w WHERE w.entity_id = t.entity_id \

@@ -62,6 +62,10 @@ pub struct NameSummary {
     pub origin: String,
     /// Words of the Hebrew text naming it.
     pub occurrences: u32,
+    /// New Testament verses naming it, which [`Self::occurrences`] leaves
+    /// out: not all its words are tagged, so it is counted by verse. 0 in a
+    /// database built before they were.
+    pub new_testament_verses: u32,
 }
 
 /// One Hebrew form of a name.
