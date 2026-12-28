@@ -13,13 +13,94 @@
           "locator": "עַרְעֵר I (P01419)"
         }
       ]
+    },
+    {
+      "id": "uga-rr-tamarisk",
+      "lang": "uga",
+      "form": "𐎓𐎗𐎓𐎗",
+      "translit": "ʿrʿr",
+      "gloss": "tamarisk",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 197, §93 Glossary, ʿrʿr"
+        }
+      ]
+    },
+    {
+      "id": "ar-arar-tree",
+      "lang": "ar",
+      "form": "عَرْعَرٌ",
+      "translit": "ʿarʿar",
+      "gloss": "an evergreen tree, juniper or cypress",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The Arabic is a mountain tree. Some Arabic writers called the word Persian, but the Ugaritic form shows it is old in Semitic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1990, عَرْعَرٌ (n28521)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ar-enemy",
+      "lang": "arc",
+      "form": "עָר",
+      "translit": "ʿār",
+      "gloss": "adversary",
+      "relation": "cognate",
+      "note": "The same word as Daniel’s, in later Jewish Aramaic, set in parallel with “the one who hates you”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עָר ² (P01234), Leviticus Rabbah 26"
+        }
+      ]
+    },
+    {
+      "id": "gez-dar-enemy",
+      "lang": "gez",
+      "form": "ፀር",
+      "translit": "ḍar",
+      "gloss": "enemy, adversary",
+      "relation": "cognate",
+      "note": "Ge’ez ḍ answers Aramaic ʿayin and Hebrew ṣade, so the Hebrew word of this kin is צַר, not a word with ʿayin.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፀር, Daniel 4:16; Lamentations 1:9 (TraCES L92323006348a4727bd21016bc8c7eb6a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L92323006348a4727bd21016bc8c7eb6a"
+        }
+      ]
+    },
+    {
+      "id": "uga-srt-enmity",
+      "lang": "uga",
+      "form": "𐎕𐎗𐎚",
+      "translit": "ṣrt",
+      "gloss": "enmity; enemy",
+      "relation": "cognate",
+      "note": "Ugaritic ṣ answers the Aramaic ʿayin of this word.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 199, §93 Glossary, ṣrt, KTU 1.2:IV:9"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
   "doctrine": [],
   "gloss": "childless, strip bare, desert shrub",
   "id": "3rr",
-  "note": "The passage establishes the adjective's sense. Its semantic relationship to the verb ערר is uncertain.\n\nRoot (2026-11-21): Kept under the geminate ערר: scripture's verb עֹרְרוּ, עֹרָה \"strip bare\" (Isa 23:13; 32:11; Jer 51:58) gives \"stripped, bereft (of children)\".",
+  "note": "The passage establishes the adjective's sense. Its semantic relationship to the verb ערר is uncertain.\n\nRoot (2026-11-21): Kept under the geminate ערר: scripture's verb עֹרְרוּ, עֹרָה \"strip bare\" (Isa 23:13; 32:11; Jer 51:58) gives \"stripped, bereft (of children)\".\n\nCognates (2026-12-28): the Aramaic “adversary” has an ʿayin that stands for an older ṣ́ (Ge’ez ḍ, Hebrew צ). It is not kin to “strip bare”. No cognate was found for “childless” beyond those of stripping.",
   "root": "ערר",
   "status": "draft",
   "summary": "Abram uses עֲרִירִי to describe himself while he has no offspring. He expects someone from his household to inherit from him. Aramaic עָר names an adversary in Daniel’s wish that the dream might apply to the king’s foes.",
@@ -27,7 +108,7 @@
     "family",
     "inheritance"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -148,6 +229,10 @@
               "ref": "Jer.48.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "uga-rr-tamarisk",
+            "ar-arar-tree"
           ]
         }
       ]
@@ -172,6 +257,11 @@
               "ref": "Dan.4.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-ar-enemy",
+            "gez-dar-enemy",
+            "uga-srt-enmity"
           ]
         }
       ]

@@ -3,7 +3,7 @@
   "root": "חקר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "search out",
   "summary": "The root is associated with search out.",
   "words": [
@@ -29,6 +29,11 @@
                   "ref": "Psa.44.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-chaqar",
+                "mand-hqr",
+                "akk-haqaru"
               ]
             }
           ]
@@ -69,6 +74,11 @@
             {
               "ref": "Job.38.16"
             }
+          ],
+          "cognate_ids": [
+            "arc-chaqar",
+            "mand-hqr",
+            "akk-haqaru"
           ]
         }
       ]
@@ -109,6 +119,53 @@
         {
           "source": "jastrow-1903",
           "locator": "H01566, Targum Psalm 139:23"
+        }
+      ]
+    },
+    {
+      "id": "mand-hqr",
+      "lang": "arc",
+      "form": "ࡄࡒࡓ",
+      "translit": "HQR",
+      "gloss": "Mandaic: investigate, examine carefully, search, make inquiry, study diligently",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 152, HQR II"
+        }
+      ]
+    },
+    {
+      "id": "akk-haqaru",
+      "lang": "akk",
+      "form": "haqāru",
+      "translit": "haqāru",
+      "gloss": "investigate (uncertain)",
+      "relation": "possible",
+      "note": "Rare and late, with an uncertain meaning, and perhaps borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "haqāru I"
+        }
+      ]
+    },
+    {
+      "id": "ar-haqura",
+      "lang": "ar",
+      "form": "حَقُرَ",
+      "translit": "ḥaqura",
+      "gloss": "be contemptible, mean, paltry",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The consonants agree but the meaning is far off, and no step from one to the other is shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 611, حَقُرَ (n8612)"
         }
       ]
     }

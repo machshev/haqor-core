@@ -3,7 +3,7 @@
   "root": "משכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "duration"
@@ -130,7 +130,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-meshakh"
+        "arc-meshakh",
+        "gez-masaka",
+        "sem-selti-masaka"
       ]
     },
     {
@@ -209,6 +211,10 @@
               "ref": "Mat.3.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-mashku",
+            "arc-mashka"
           ]
         }
       ]
@@ -231,6 +237,87 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "gez-masaka",
+      "lang": "gez",
+      "form": "መሰከ",
+      "translit": "masaka",
+      "gloss": "draw, bend (a bow)",
+      "relation": "cognate",
+      "note": "Used of drawing the bow, as the Hebrew verb also is at 1 Kings 22:34.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መሰከ, 1 Kings 22:34; Zechariah 9:13 (TraCES L4e2d7ebcea304927b153d24d1fe6a3a1)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4e2d7ebcea304927b153d24d1fe6a3a1"
+        }
+      ]
+    },
+    {
+      "id": "sem-selti-masaka",
+      "lang": "sem",
+      "form": "mäsäkä",
+      "translit": "mäsäkä",
+      "gloss": "Selti and Wolane (Gurage): pull",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 32, under משׁך"
+        }
+      ]
+    },
+    {
+      "id": "ar-amsaka",
+      "lang": "ar",
+      "form": "أَمْسَكَ",
+      "translit": "ʾamsaka",
+      "gloss": "hold fast, grasp, seize; retain, withhold",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The consonants agree, but the Arabic is of holding a thing still, not of drawing it along.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3019, أَمْسَكَ (n43582)"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashku",
+      "lang": "akk",
+      "form": "mašku",
+      "translit": "mašku",
+      "gloss": "skin, hide, leather",
+      "relation": "cognate",
+      "note": "Kin to the Syriac word for leather. Nothing shown here joins skin with the verb of drawing.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000005730, mašku [skin]"
+        }
+      ]
+    },
+    {
+      "id": "arc-mashka",
+      "lang": "arc",
+      "form": "מַשְׁכָּא",
+      "translit": "maškā",
+      "gloss": "hide, skin",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Kin to the Syriac word for leather.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְשַׁךְ II (M02893), Targum of Leviticus 13:8; Targum Onqelos of Numbers 31:20"
+        }
+      ]
     }
   ],
   "doctrine": [],

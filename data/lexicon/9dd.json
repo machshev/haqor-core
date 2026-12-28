@@ -13,6 +13,28 @@
           "locator": "צֵיד (R00305), Targum Jonathan on Leviticus 18:19"
         }
       ]
+    },
+    {
+      "id": "ar-sudd",
+      "lang": "ar",
+      "form": "صُدٌّ، صَدَدٌ",
+      "translit": "ṣudd, ṣadad",
+      "gloss": "side of a valley, mountain or road; side, adjacent part, vicinity",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The noun ṣadad covers both the side and the place near by.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1659, صُدٌّ (n23901)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1659, صَدَدٌ (n23902)"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -23,7 +45,7 @@
   "status": "draft",
   "summary": "צַד denotes a side of an object or structure. In Genesis 6:16 it identifies the part of the ark where Noah is to put the doorway.",
   "tags": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -44,7 +66,8 @@
           ],
           "gloss": "side",
           "cognate_ids": [
-            "arc-r00305"
+            "arc-r00305",
+            "ar-sudd"
           ]
         }
       ]
@@ -75,7 +98,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-r00305"
+            "arc-r00305",
+            "ar-sudd"
           ]
         }
       ]
@@ -97,10 +121,14 @@
               "ref": "Jhn.13.29",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-r00305",
+            "ar-sudd"
           ]
         }
       ]
     }
   ],
-  "note": "Root (2026-11-21): Kept under the geminate צדד: the biblical Aramaic צַד \"side\" (Dan 6:5; 7:25) is the same word and goes in the same entry."
+  "note": "Root (2026-11-21): Kept under the geminate צדד: the biblical Aramaic צַד \"side\" (Dan 6:5; 7:25) is the same word and goes in the same entry.\n\nCognates (2026-12-28): Arabic ضِدّ, “contrary, opposite”, has ḍ, which Aramaic would show as ʿayin, and is not entered."
 }

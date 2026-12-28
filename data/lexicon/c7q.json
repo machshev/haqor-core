@@ -3,7 +3,7 @@
   "root": "שׂחק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "joy",
     "speech"
@@ -41,7 +41,11 @@
                 "laughter"
               ],
               "cognate_ids": [
-                "gez-sahaqa"
+                "gez-sahaqa",
+                "mand-shq",
+                "arc-hatra-shq",
+                "sem-tigrinya-sahaqa",
+                "ar-dahika"
               ]
             },
             {
@@ -64,7 +68,8 @@
                 "derision"
               ],
               "cognate_ids": [
-                "gez-sahaqa"
+                "gez-sahaqa",
+                "ar-dahika"
               ]
             }
           ]
@@ -91,6 +96,9 @@
                 {
                   "ref": "2Sa.6.21"
                 }
+              ],
+              "cognate_ids": [
+                "mand-shq"
               ]
             }
           ]
@@ -144,7 +152,11 @@
               "ref": "Ecc.7.6"
             }
           ],
-          "id": "laughter"
+          "id": "laughter",
+          "cognate_ids": [
+            "gez-sahaq-noun",
+            "mand-shq"
+          ]
         },
         {
           "gloss": "derision",
@@ -159,7 +171,10 @@
               "to": "Jer.48.27"
             }
           ],
-          "id": "derision"
+          "id": "derision",
+          "cognate_ids": [
+            "gez-sahaq-noun"
+          ]
         }
       ],
       "gender": "m"
@@ -183,6 +198,10 @@
               "ref": "Hab.1.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-sahaq-noun",
+            "ar-dahika"
           ]
         }
       ],
@@ -202,6 +221,90 @@
           "source": "dillmann-1865",
           "locator": "s.v. ሠሐቀ (TraCES La584a5c7547a41749001de57e21782b9)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/La584a5c7547a41749001de57e21782b9"
+        }
+      ]
+    },
+    {
+      "id": "mand-shq",
+      "lang": "arc",
+      "form": "ࡎࡄࡒ",
+      "translit": "SHQ",
+      "gloss": "Mandaic: laugh, jest, be merry, sport, leap with joy, rejoice",
+      "relation": "cognate",
+      "note": "Joins laughing with sport and play, as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 320, SHQ I"
+        }
+      ]
+    },
+    {
+      "id": "arc-hatra-shq",
+      "lang": "arc",
+      "form": "šḥq",
+      "translit": "šḥq",
+      "gloss": "Aramaic of Hatra: laugh",
+      "relation": "cognate",
+      "note": "The first letter is transcribed š, as sin and shin share one letter.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 78, citing DNWSI p. 1121"
+        }
+      ]
+    },
+    {
+      "id": "gez-sahaq-noun",
+      "lang": "gez",
+      "form": "ሠሐቅ",
+      "translit": "śaḥaq",
+      "gloss": "laughter; mockery, a laughing-stock",
+      "relation": "cognate",
+      "note": "The noun of the verb ሠሐቀ. It covers both laughter and the person laughed at.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሠሐቅ, Ecclesiastes 2:2; Job 8:21; Lamentations 3:14 (TraCES La98225021ad24117a797cea64d00624b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La98225021ad24117a797cea64d00624b"
+        }
+      ]
+    },
+    {
+      "id": "sem-tigrinya-sahaqa",
+      "lang": "sem",
+      "form": "säḥaqä",
+      "translit": "säḥaqä",
+      "gloss": "Tigrinya: laugh",
+      "relation": "cognate",
+      "note": "Amharic has saqä in the same sense.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 51, under שׂחק"
+        }
+      ]
+    },
+    {
+      "id": "ar-dahika",
+      "lang": "ar",
+      "form": "ضَحِكَ",
+      "translit": "ḍaḥika",
+      "gloss": "laugh; (ḍuḥka) one who is laughed at",
+      "relation": "possible",
+      "note": "Its ḍ answers Hebrew ṣade, as in צחק, and its k is not q. It is kin here only if both Hebrew verbs come from one older root whose consonants shifted in different ways.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1771, ضَحِكَ (n25591)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1772, ضُحْكَةٌ (n25597)"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 78"
         }
       ]
     }

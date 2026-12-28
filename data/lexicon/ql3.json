@@ -38,6 +38,10 @@
               "ref": "Exo.39.40",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-qila-curtain",
+            "sem-tigrinya-aqellat"
           ]
         },
         {
@@ -71,7 +75,8 @@
           ],
           "cognate_ids": [
             "arc-qelaa",
-            "ar-n42801"
+            "ar-n42801",
+            "gez-maqle"
           ]
         }
       ]
@@ -98,7 +103,8 @@
               ],
               "cognate_ids": [
                 "arc-qelaa",
-                "ar-n42801"
+                "ar-n42801",
+                "gez-maqle"
               ]
             }
           ]
@@ -198,6 +204,11 @@
               "ref": "2Ki.3.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qelaa",
+            "ar-n42801",
+            "gez-maqle"
           ]
         }
       ]
@@ -234,8 +245,90 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "arc-qila-curtain",
+      "lang": "arc",
+      "form": "קִלְעָא",
+      "translit": "qilʿā",
+      "gloss": "curtain, sail; curtained enclosure",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, for a hung cloth and for the space it closes off.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְלַע ³ (S01397), Targum of Isaiah 33:23; Eruvin 63b"
+        }
+      ]
+    },
+    {
+      "id": "sem-tigrinya-aqellat",
+      "lang": "sem",
+      "form": "ʾa-qəlləʿat",
+      "translit": "ʾa-qəlləʿat",
+      "gloss": "Tigrinya: curtains (plural)",
+      "relation": "possible",
+      "note": "It may come instead from an Ethiopic verb meaning uncover, and so have arisen apart from the Hebrew.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 47, under קלע II"
+        }
+      ]
+    },
+    {
+      "id": "gez-maqle",
+      "lang": "gez",
+      "form": "መቅልዕ",
+      "translit": "maqləʿ",
+      "gloss": "sling",
+      "relation": "cognate",
+      "note": "Known from one book, and formed as the Arabic miqlāʿ is, so it may have come from Arabic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መቅልዕ (TraCES Lde94aff1fd0f4ad48e78eac105e86718)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lde94aff1fd0f4ad48e78eac105e86718"
+        }
+      ]
+    },
+    {
+      "id": "uga-ql-shield",
+      "lang": "uga",
+      "form": "𐎖𐎍𐎓",
+      "translit": "qlʿ",
+      "gloss": "shield",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The consonants agree, but how a shield would be named from slinging or from a hanging is not shown.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "aemw/ugarit, qlʿ[shield]N, x000002310"
+        }
+      ]
+    },
+    {
+      "id": "ar-qalaa",
+      "lang": "ar",
+      "form": "قَلَعَ",
+      "translit": "qalaʿa",
+      "gloss": "pull out, tear off, uproot, detach",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The consonants agree. The sling hurls its stone away, but the Arabic verb is of wrenching a thing from its place.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2992, قَلَعَ (n42793)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: קֶלַע is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: s.bt.ab."
+  "note": "Merged 2026-12-28: קֶלַע is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: s.bt.ab.\n\nCognates (2026-12-28): none was found for carving. Jewish Aramaic קְלַע also means plait."
 }

@@ -3,7 +3,7 @@
   "root": "שלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms"
   ],
@@ -37,7 +37,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-selya"
+                "arc-selya",
+                "uga-slw",
+                "arc-shelei",
+                "mand-shla",
+                "ar-salwa"
               ]
             }
           ]
@@ -64,7 +68,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-selya"
+            "arc-selya",
+            "uga-slw",
+            "arc-shelei",
+            "mand-shla",
+            "ar-salwa"
           ]
         }
       ]
@@ -90,6 +98,13 @@
             {
               "ref": "Pro.1.32"
             }
+          ],
+          "cognate_ids": [
+            "arc-selya",
+            "uga-slw",
+            "arc-shelei",
+            "mand-shla",
+            "ar-salwa"
           ]
         }
       ]
@@ -112,6 +127,10 @@
               "ref": "Psa.30.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shelei",
+            "ar-salwa"
           ]
         }
       ]
@@ -134,6 +153,12 @@
               "ref": "Job.21.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-selya",
+            "uga-slw",
+            "arc-shelei",
+            "mand-shla"
           ]
         }
       ]
@@ -156,6 +181,9 @@
               "ref": "Job.21.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shalei-draw"
           ]
         }
       ]
@@ -178,6 +206,13 @@
               "ref": "Job.3.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shilyeta",
+            "mand-shulita",
+            "ar-salan",
+            "akk-silitu",
+            "sem-tigrinya-shelat"
           ]
         }
       ]
@@ -206,6 +241,11 @@
               "ref": "Ezr.6.9",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-shelei",
+            "arc-shaluta",
+            "ar-sala"
           ]
         }
       ]
@@ -229,6 +269,12 @@
               "ref": "Dan.4.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-slw",
+            "arc-shelei",
+            "mand-shla",
+            "ar-salwa"
           ]
         }
       ]
@@ -253,6 +299,10 @@
               "ref": "Dan.4.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shelei",
+            "ar-salwa"
           ]
         }
       ]
@@ -270,6 +320,220 @@
         {
           "source": "ids-aramaic",
           "locator": "215-15-460-5 (quiet, silence)"
+        }
+      ]
+    },
+    {
+      "id": "uga-slw",
+      "lang": "uga",
+      "form": "𐎌𐎍𐎆",
+      "translit": "šlw",
+      "gloss": "rest, repose",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, š-l-w, KTU 1.14:III:45"
+        }
+      ]
+    },
+    {
+      "id": "arc-shelei",
+      "lang": "arc",
+      "form": "שְׁלֵי",
+      "translit": "šəlē",
+      "gloss": "be at ease, quiet, unconcerned; neglect, forget; err unawares",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Jewish Aramaic. The one verb runs from ease to carelessness and so to neglect.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁלֵי ² (U01293), Targum of Job 3:17 and Psalm 9:13"
+        }
+      ]
+    },
+    {
+      "id": "arc-shaluta",
+      "lang": "arc",
+      "form": "שָׁלוּתָא",
+      "translit": "šālūṯā",
+      "gloss": "neglect, error, forgetfulness",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שָׁלוּתָא (U01263), Targum of Leviticus 4:2 and Numbers 15:24"
+        }
+      ]
+    },
+    {
+      "id": "mand-shla",
+      "lang": "arc",
+      "form": "ࡔࡋࡀ",
+      "translit": "ŠLA",
+      "gloss": "Mandaic: be quiet, still, at rest, at ease; (causative) abandon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 466, ŠLA I"
+        }
+      ]
+    },
+    {
+      "id": "ar-sala",
+      "lang": "ar",
+      "form": "سَلَا عَنْهُ",
+      "translit": "salā ʿanhu",
+      "gloss": "be forgetful, unmindful or neglectful of a thing; be content without it",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1417, سَلَا عَنْهُ (n20569)"
+        }
+      ]
+    },
+    {
+      "id": "ar-salwa",
+      "lang": "ar",
+      "form": "سَلْوَةٌ",
+      "translit": "salwa",
+      "gloss": "content, comfort; an ample and pleasant state of life",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1417, سَلْوَةٌ (n20574)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shelu",
+      "lang": "akk",
+      "form": "šelû",
+      "translit": "šelû",
+      "gloss": "be neglectful, disregard",
+      "relation": "loan",
+      "note": "Late Babylonian, borrowed from Aramaic, so no separate witness to the root.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "asbp/x000034110, šelû [be(come) neglectful]"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 163, no. 53, citing CAD Š/2 p. 274"
+        }
+      ]
+    },
+    {
+      "id": "arc-shalei-draw",
+      "lang": "arc",
+      "form": "שָׁלֵי נוּנָא",
+      "translit": "šālē nūnā",
+      "gloss": "one that draws out fish, the name of a bird",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Jewish Aramaic. The bird is named from the verb of drawing fish out of the water.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁלֵי (U01291), Targum of Leviticus 11:17 and Deuteronomy 14:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-shilyeta",
+      "lang": "arc",
+      "form": "שִׁלְיְתָא",
+      "translit": "šilyəṯā",
+      "gloss": "afterbirth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁלְיְתָא (U01338), Targum Pseudo-Jonathan of Deuteronomy 28:57"
+        }
+      ]
+    },
+    {
+      "id": "mand-shulita",
+      "lang": "arc",
+      "form": "ࡔࡅࡋࡉࡕࡀ",
+      "translit": "šulita",
+      "gloss": "Mandaic: membrane around the unborn child, afterbirth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 454, šulita 1"
+        }
+      ]
+    },
+    {
+      "id": "ar-salan",
+      "lang": "ar",
+      "form": "سَلًى",
+      "translit": "salan",
+      "gloss": "membrane in which the unborn young lies, afterbirth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1418, سَلًى (n20587)"
+        }
+      ]
+    },
+    {
+      "id": "akk-silitu",
+      "lang": "akk",
+      "form": "silītu",
+      "translit": "silītu, šelītu",
+      "gloss": "afterbirth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000083070, silītu [afterbirth], including the form šelītu"
+        }
+      ]
+    },
+    {
+      "id": "sem-tigrinya-shelat",
+      "lang": "sem",
+      "form": "šəlät",
+      "translit": "šəlät",
+      "gloss": "Tigrinya: afterbirth, placenta",
+      "relation": "cognate",
+      "note": "Tigre has səlet.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 54, under שׁליה"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "רבצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -61,7 +61,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-rabasu"
+        "akk-rabasu",
+        "ar-rabada",
+        "arc-reba",
+        "mand-rba"
       ]
     },
     {
@@ -86,7 +89,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-rabasu"
+        "akk-rabasu",
+        "ar-rabad",
+        "akk-narbasu"
       ]
     },
     {
@@ -110,6 +115,13 @@
             {
               "ref": "Zep.2.15"
             }
+          ],
+          "cognate_ids": [
+            "ar-rabad",
+            "uga-trbs",
+            "akk-tarbasu",
+            "akk-narbasu",
+            "sab-mrbd"
           ]
         }
       ],
@@ -128,6 +140,136 @@
         {
           "source": "oracc",
           "locator": "armep/x000009730, rabāṣu [lie down]"
+        }
+      ]
+    },
+    {
+      "id": "ar-rabada",
+      "lang": "ar",
+      "form": "رَبَضَ",
+      "translit": "rabaḍa",
+      "gloss": "(of sheep, goats, cattle, dogs) lie down on the breast; (arbaḍa) make to lie down",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1011, رَبَضَ (n14485)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1012, اربض (n14486)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rabad",
+      "lang": "ar",
+      "form": "رَبَضٌ، مَرْبِضٌ",
+      "translit": "rabaḍ, marbiḍ",
+      "gloss": "place where sheep, goats or wild animals lie down; place of abode, refuge and rest",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1012, رَبَضٌ (n14490)"
+        }
+      ]
+    },
+    {
+      "id": "arc-reba",
+      "lang": "arc",
+      "form": "רְבַע",
+      "translit": "rəḇaʿ",
+      "gloss": "lie down, couch",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Aramaic ʿayin here answers Hebrew ṣade and Arabic ḍ. It renders this Hebrew verb at Numbers 22:27.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְבַע (T00129), Targum of Numbers 22:27; Targum of Psalm 104:22"
+        }
+      ]
+    },
+    {
+      "id": "mand-rba",
+      "lang": "arc",
+      "form": "ࡓࡁࡀ",
+      "translit": "RBA",
+      "gloss": "Mandaic: lie down, recline; (marba) lair",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 422, RBA II; p. 252, marba 3 (the noun read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "uga-trbs",
+      "lang": "uga",
+      "form": "𐎚𐎗𐎁𐎕",
+      "translit": "trbṣ",
+      "gloss": "stable, animal yard",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "pp. 203–204, §93 Glossary, trbṣ, KTU 1.14:III:25"
+        }
+      ]
+    },
+    {
+      "id": "akk-tarbasu",
+      "lang": "akk",
+      "form": "tarbaṣu",
+      "translit": "tarbaṣu",
+      "gloss": "animal stall, cattle pen, courtyard",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000016530, tarbaṣu [animal stall]"
+        }
+      ]
+    },
+    {
+      "id": "akk-narbasu",
+      "lang": "akk",
+      "form": "narbaṣu",
+      "translit": "narbaṣu",
+      "gloss": "lair of an animal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000108640, narbaṣu [lair (of an animal)]"
+        }
+      ]
+    },
+    {
+      "id": "sab-mrbd",
+      "lang": "sem",
+      "form": "𐩣𐩧𐩨𐩳",
+      "translit": "mrbḍ",
+      "gloss": "Sabaic: sheepfold, pen for grazing animals",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 478, RBḌ, Gl 1142/7",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

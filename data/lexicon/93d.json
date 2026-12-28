@@ -59,7 +59,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-saida"
+        "ar-saida",
+        "uga-sgd"
       ]
     },
     {
@@ -91,7 +92,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-saida"
+        "ar-saida",
+        "uga-sgd"
       ]
     },
     {
@@ -115,6 +117,10 @@
             {
               "ref": "1Ch.14.15"
             }
+          ],
+          "cognate_ids": [
+            "ar-saida",
+            "uga-sgd"
           ]
         },
         {
@@ -152,6 +158,10 @@
             {
               "ref": "Pro.20.24"
             }
+          ],
+          "cognate_ids": [
+            "ar-saida",
+            "uga-sgd"
           ]
         }
       ],
@@ -202,8 +212,26 @@
         "צ": "ṣ",
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-sgd",
+      "lang": "uga",
+      "form": "𐎕𐎙𐎄",
+      "translit": "ṣġd",
+      "gloss": "go, march",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The meaning fits, but its ġ does not match the ʿ of Arabic ṣaʿida, so the two cannot both be regular kin of the Hebrew.",
+      "evidence": [
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000467 ṣʿd [go] V, UGC003864 ṣġd [go]"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Arabic specifies upward motion. Hebrew can describe movement across level ground. The relationship of the ornament words to stepping is uncertain.\n\nMerged 2026-12-28: צְעָדָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: r.cy.ab."
+  "note": "Arabic specifies upward motion. Hebrew can describe movement across level ground. The relationship of the ornament words to stepping is uncertain.\n\nMerged 2026-12-28: צְעָדָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: r.cy.ab.\n\nCognates (2026-12-28): none was found for the chain or the armlet. Arabic مِعْضَد, “armlet”, is from ʿaḍud, “upper arm”, and its consonants stand in another order."
 }

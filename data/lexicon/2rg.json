@@ -3,7 +3,7 @@
   "root": "ארג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "weave, weaving, web",
   "summary": "To make cloth by interlacing threads. A weaver makes the reinforced opening of the robe.",
   "words": [
@@ -44,7 +44,8 @@
               ],
               "cognate_ids": [
                 "arc-arag",
-                "phn-2rg"
+                "phn-2rg",
+                "arc-arag-jewish"
               ]
             }
           ]
@@ -67,6 +68,11 @@
               "ref": "Jdg.16.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-arag",
+            "arc-arag-jewish",
+            "phn-2rg"
           ]
         }
       ],
@@ -103,7 +109,23 @@
           "locator": "p. 71, s.v. ʾrg, see also the occupational noun ʾrg"
         }
       ]
+    },
+    {
+      "id": "arc-arag-jewish",
+      "lang": "arc",
+      "form": "אֲרַג",
+      "translit": "ʾărag",
+      "gloss": "weave (a garment)",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, there of weaving a garment for the dead.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲרַג (A02977), Sanhedrin 48b"
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Cognates (2026-12-28): Arabic أَرِجَ is said of a scent spreading, not of weaving, and is not entered. No Akkadian, Ugaritic, Ge’ez or Mandaic form was found."
 }

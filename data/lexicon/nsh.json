@@ -3,7 +3,7 @@
   "root": "נסה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "testing",
     "faith"
@@ -105,7 +105,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-nesse"
+        "arc-nesse",
+        "mand-nsa",
+        "gez-mansut"
       ]
     },
     {
@@ -134,7 +136,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-nesse"
+        "arc-nesse",
+        "mand-nsa",
+        "gez-mansut"
       ]
     },
     {
@@ -181,7 +185,9 @@
       "lang": "syc",
       "root": "נסא",
       "cognate_ids": [
-        "arc-nesse"
+        "arc-nesse",
+        "mand-nsa",
+        "gez-mansut"
       ]
     },
     {
@@ -209,7 +215,9 @@
       "lang": "syc",
       "root": "נסא",
       "cognate_ids": [
-        "arc-nesse"
+        "arc-nesse",
+        "mand-nsa",
+        "gez-mansut"
       ]
     },
     {
@@ -234,7 +242,9 @@
       "lang": "syc",
       "root": "נסא",
       "cognate_ids": [
-        "arc-nesse"
+        "arc-nesse",
+        "mand-nsa",
+        "gez-mansut"
       ]
     },
     {
@@ -259,7 +269,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-nesse"
+        "arc-nesse",
+        "mand-nsa"
       ]
     }
   ],
@@ -275,6 +286,36 @@
         {
           "source": "jastrow-1903",
           "locator": "נְסֵי (N00927), pael sense 2, Targums to Exodus 16:4 and Esther 5:14, Sanhedrin 107a"
+        }
+      ]
+    },
+    {
+      "id": "mand-nsa",
+      "lang": "arc",
+      "form": "ࡍࡎࡀ",
+      "translit": "NSA",
+      "gloss": "Mandaic: test, try, attempt, examine, make trial",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 301, NSA I"
+        }
+      ]
+    },
+    {
+      "id": "gez-mansut",
+      "lang": "gez",
+      "form": "መንሱት",
+      "translit": "mansut",
+      "gloss": "trial, temptation; danger, affliction",
+      "relation": "cognate",
+      "note": "The noun of a root n-s-w. At Exodus 17:7 it renders the name Massah.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መንሱት, Matthew 6:13; 26:41; Exodus 17:7 (TraCES L6252a5da6f094f77bd0cd5e254bb7b3b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6252a5da6f094f77bd0cd5e254bb7b3b"
         }
       ]
     }

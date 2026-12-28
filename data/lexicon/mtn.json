@@ -3,7 +3,7 @@
   "root": "מתנ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "loins, waist",
   "summary": "מתנ names the loins or waist, the body's middle around which garments and burdens are secured.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-matn"
+        "ar-matn",
+        "uga-mtntm",
+        "sem-mehri-moten"
       ]
     }
   ],
@@ -51,6 +53,82 @@
         {
           "source": "lane",
           "locator": "p. 3017, root متن, مَتْنُ الظَّهْرِ (n43492)"
+        }
+      ]
+    },
+    {
+      "id": "uga-mtntm",
+      "lang": "uga",
+      "form": "𐎎𐎚𐎐𐎚𐎎",
+      "translit": "mtntm",
+      "gloss": "loins (dual)",
+      "relation": "cognate",
+      "note": "A dual, as the Hebrew is, but of a feminine form. Ugaritic also has mtn, “tendon, loin”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 193, §93 Glossary, mtntm, KTU 1.109:7"
+        }
+      ]
+    },
+    {
+      "id": "sem-mehri-moten",
+      "lang": "sem",
+      "form": "mōtən",
+      "translit": "mōtən",
+      "gloss": "Mehri: small of the back, loins",
+      "relation": "cognate",
+      "note": "Jibbali mútun and Soqotri móten have the same meaning.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 215, §6.1.5, Tendon, sinew, SED I nos. 191–192"
+        }
+      ]
+    },
+    {
+      "id": "akk-matnu",
+      "lang": "akk",
+      "form": "matnu",
+      "translit": "matnu",
+      "gloss": "sinew; bowstring",
+      "relation": "cognate",
+      "note": "Names the sinew, not the loins. The strong sinews along the lower back may join the two meanings.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000027470, matnu [sinew]"
+        }
+      ]
+    },
+    {
+      "id": "gez-matn",
+      "lang": "gez",
+      "form": "መትን",
+      "translit": "matn",
+      "gloss": "sinew, tendon, nerve",
+      "relation": "cognate",
+      "note": "Names the sinew, as Akkadian does, not the loins.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መትን (TraCES Lc378e036cd8045f1926698793239ca55)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc378e036cd8045f1926698793239ca55"
+        }
+      ]
+    },
+    {
+      "id": "arc-mitna",
+      "lang": "arc",
+      "form": "מִתְנָא",
+      "translit": "miṯnā",
+      "gloss": "cord, strap, rope",
+      "relation": "possible",
+      "note": "Jewish Aramaic. A cord could be named from the sinew it was made of, as the Akkadian bowstring is, but that step is not shown.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִתְנָא (M03086), Menahot 35b; Bava Metzia 113b"
         }
       ]
     }
