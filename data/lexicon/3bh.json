@@ -3,7 +3,7 @@
   "root": "עבה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "grow stout",
   "summary": "To become thick or fat. Moses’ song pictures Jeshurun growing stout on abundance and then forsaking his maker.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l766063b107944130a82a2c9438c7ad73"
+        "gez-l766063b107944130a82a2c9438c7ad73",
+        "akk-ebu",
+        "mand-aba"
       ]
     },
     {
@@ -59,6 +61,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ubya",
+        "mand-aba"
       ]
     },
     {
@@ -82,6 +88,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ubu",
+        "arc-ubya"
       ]
     }
   ],
@@ -99,6 +109,69 @@
           "source": "dillmann-1865",
           "locator": "ዐብየ, stem I.1, Sirach 24:14 and Ezekiel 16:7 (TraCES L766063b107944130a82a2c9438c7ad73)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L766063b107944130a82a2c9438c7ad73"
+        }
+      ]
+    },
+    {
+      "id": "akk-ebu",
+      "lang": "akk",
+      "form": "ebû",
+      "translit": "ebû",
+      "gloss": "be thick, become thick",
+      "relation": "cognate",
+      "note": "Said of a plant, a part of the body and the rim of a pot.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000089570, ebû [be thick]"
+        },
+        {
+          "source": "ebl",
+          "locator": "ebû II",
+          "url": "https://www.ebl.lmu.de/api/words/eb%C3%BB%20II"
+        }
+      ]
+    },
+    {
+      "id": "akk-ubu",
+      "lang": "akk",
+      "form": "ūbu",
+      "translit": "ūbu",
+      "gloss": "thickness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000119380, ūbu [thickness]"
+        }
+      ]
+    },
+    {
+      "id": "arc-ubya",
+      "lang": "arc",
+      "form": "עוּבְיָא",
+      "translit": "ʿuḇyā",
+      "gloss": "thick mass, thick part",
+      "relation": "cognate",
+      "note": "The Targum uses it for both Hebrew nouns: the dense earth of 1 Kings 7:46 and the thickness of the vessels in 2 Chronicles 4:17.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּבְיָא (P00179), Targum to 1 Kings 7:46 and 2 Chronicles 4:17"
+        }
+      ]
+    },
+    {
+      "id": "mand-aba",
+      "lang": "arc",
+      "form": "ࡀࡁࡀ",
+      "translit": "ABA",
+      "gloss": "Mandaic: be thick, become thick, dense, dark",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 1, ABA I (read from the page image)"
         }
       ]
     }

@@ -36,6 +36,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00965",
+        "mand-glm"
       ]
     },
     {
@@ -66,6 +70,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jalmad"
       ]
     },
     {
@@ -94,6 +101,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-glma"
       ]
     },
     {
@@ -117,6 +127,9 @@
       ],
       "bdb": [
         "c.ce.ab"
+      ],
+      "cognate_ids": [
+        "arc-gelim"
       ]
     }
   ],
@@ -149,8 +162,52 @@
           "locator": "s.v. GLM"
         }
       ]
+    },
+    {
+      "id": "syc-glma",
+      "lang": "syc",
+      "form": "ܓܠܡܐ",
+      "translit": "glmʾ",
+      "gloss": "rocky place or ridge; shapeless mass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 71, ܓܠܡܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0080.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-gelim",
+      "lang": "arc",
+      "form": "גְּלִים",
+      "translit": "gəlīm",
+      "gloss": "wrapper, cloak",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּלִים (C00951), Targum Onkelos to Genesis 25:25"
+        }
+      ]
+    },
+    {
+      "id": "ar-jalmad",
+      "lang": "ar",
+      "form": "جَلْمَدٌ",
+      "translit": "jalmad",
+      "gloss": "rock, mass of rock, large stone",
+      "relation": "possible",
+      "note": "The four consonants agree. A land so called is stony, which may stand near barren ground, but the Arabic is not used of a person.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 445, جَلْمَدٌ (n6171); p. 446, جَلْمَدَةٌ, of stony land (n6174)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

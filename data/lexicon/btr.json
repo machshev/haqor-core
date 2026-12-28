@@ -17,6 +17,55 @@
           "locator": "Hebrew בתר, verb (batár)"
         }
       ]
+    },
+    {
+      "id": "akk-butturu",
+      "lang": "akk",
+      "form": "butturu",
+      "translit": "butturu",
+      "gloss": "with a mutilated leg (name of a horse)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "butturu I",
+          "url": "https://www.ebl.lmu.de/api/words/butturu%20I"
+        }
+      ]
+    },
+    {
+      "id": "jib-oter",
+      "lang": "sem",
+      "form": "ōtər",
+      "translit": "ōtər",
+      "gloss": "Jibbali: chop",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 374, item 3, *batr- (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-batr",
+      "lang": "gez",
+      "form": "በትር",
+      "translit": "batr",
+      "gloss": "branch, rod, staff",
+      "relation": "possible",
+      "note": "A rod may be so named as a thing cut off, but the noun itself says nothing of cutting.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በትር, Genesis 30:37 and Exodus 4:3 (TraCES Lb9f216d9b6e549e29e3bfc67aeb6d871)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb9f216d9b6e549e29e3bfc67aeb6d871"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 374, item 3, *batr- (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -28,7 +77,7 @@
   "status": "draft",
   "summary": "Abram cuts the animals down the middle and places their halves opposite each other. The verb names the cut, and the noun names a piece it produces.",
   "tags": [],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -80,7 +129,9 @@
         "phrases": []
       },
       "cognate_ids": [
-        "ar-batara"
+        "ar-batara",
+        "akk-butturu",
+        "jib-oter"
       ]
     },
     {

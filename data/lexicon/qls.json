@@ -3,7 +3,7 @@
   "root": "קלס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "mockery",
   "summary": "The root is associated with mockery.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-tasalaqa"
       ]
     },
     {
@@ -82,6 +85,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-tasalaqa"
       ]
     },
     {
@@ -107,7 +113,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-qallasa"
+        "arc-qallasa",
+        "gez-tasalaqa"
       ]
     },
     {
@@ -163,6 +170,22 @@
         {
           "source": "jastrow-1903",
           "locator": "קַלָּסָא (S01381), Targum to Psalm 44:14, manuscript variant"
+        }
+      ]
+    },
+    {
+      "id": "gez-tasalaqa",
+      "lang": "gez",
+      "form": "ተሳለቀ",
+      "translit": "tasālaqa",
+      "gloss": "joke, play; mock, deride",
+      "relation": "possible",
+      "note": "The meaning is that of the Hebrew, but the consonants stand in another order, s-l-q for q-l-s, so the link is not sure.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ተሳለቀ, stem III.1, Genesis 39:14 and Matthew 20:19 (TraCES L30fdb70a4a134dbdbd75a700adbbee12)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L30fdb70a4a134dbdbd75a700adbbee12"
         }
       ]
     }

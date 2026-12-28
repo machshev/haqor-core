@@ -3,7 +3,7 @@
   "root": "חלד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "time",
     "animals"
@@ -54,7 +54,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-khalada"
+        "ar-khalada",
+        "gez-hallada"
       ]
     },
     {
@@ -80,7 +81,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-khuld"
+        "ar-khuld",
+        "syc-hulda",
+        "phn-hld"
       ]
     },
     {
@@ -167,6 +170,53 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "gez-hallada",
+      "lang": "gez",
+      "form": "ኀለደ",
+      "translit": "ḫallada",
+      "gloss": "last long, accumulate",
+      "relation": "possible",
+      "note": "Known only from word lists, which spell it with ḫ or with ḥ, and not from a text. It may have come from Arabic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀለደ, where the meaning is called uncertain; “last long, accumulate” in the added sense (TraCES L1227e058947f4954a438027b7a67b227)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1227e058947f4954a438027b7a67b227"
+        }
+      ]
+    },
+    {
+      "id": "syc-hulda",
+      "lang": "syc",
+      "form": "ܚܘܠܕܐ",
+      "translit": "ḥuldā",
+      "gloss": "mole",
+      "relation": "cognate",
+      "note": "The saying “blind as a mole” shows which animal is meant in Syriac.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 131, ܚܘܠܕܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0140.jpg"
+        }
+      ]
+    },
+    {
+      "id": "phn-hld",
+      "lang": "phn",
+      "form": "𐤇𐤋𐤃",
+      "translit": "ḥld",
+      "gloss": "Punic personal name, taken as mole or weasel",
+      "relation": "possible",
+      "note": "Found only as a name of people at Carthage, so its meaning is inferred.",
+      "evidence": [
+        {
+          "source": "minunno-2022",
+          "locator": "p. 152, note 158, sixteen attestations from Carthage"
+        }
+      ]
     }
   ],
   "doctrine": [],

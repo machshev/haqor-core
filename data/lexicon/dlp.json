@@ -3,7 +3,7 @@
   "root": "דלפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "drip, weep, drip, dripping",
   "summary": "Job’s eye sheds tears as he turns to God.",
   "words": [
@@ -31,7 +31,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-dlap"
+                "arc-dlap",
+                "syc-dlap",
+                "ar-indalafa"
               ]
             }
           ]
@@ -63,7 +65,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-dlap"
+            "arc-dlap",
+            "syc-delpa"
           ]
         }
       ]
@@ -81,6 +84,86 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-240-2 (drip)"
+        }
+      ]
+    },
+    {
+      "id": "syc-dlap",
+      "lang": "syc",
+      "form": "ܕܠܦ",
+      "translit": "dlap̄",
+      "gloss": "drop, trickle down",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 93, ܕܠܦ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0102.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-delpa",
+      "lang": "syc",
+      "form": "ܕܠܦܐ",
+      "translit": "delpā",
+      "gloss": "dropping, trickling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 93, ܕܠܦܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0102.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-indalafa",
+      "lang": "ar",
+      "form": "اندلف",
+      "translit": "indalafa",
+      "gloss": "pour out upon someone",
+      "relation": "possible",
+      "note": "A rare form of a verb that otherwise means to walk slowly with short steps (دَلَفَ, dalafa). The sense of pouring rests on one authority.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 905, اندلف (n12956); p. 904, دَلَفَ (n12954)"
+        }
+      ]
+    },
+    {
+      "id": "akk-dalapu",
+      "lang": "akk",
+      "form": "dalāpu",
+      "translit": "dalāpu",
+      "gloss": "be sleepless, stay awake; stir up, harass",
+      "relation": "possible",
+      "note": "The consonants agree, but nothing in the Akkadian speaks of dripping. The soul of Psalm 119:28 that melts for grief is the nearest Hebrew use.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000008330, dalāpu [stir up]"
+        },
+        {
+          "source": "ebl",
+          "locator": "dalāpu I",
+          "url": "https://www.ebl.lmu.de/api/words/dal%C4%81pu%20I"
+        }
+      ]
+    },
+    {
+      "id": "uga-dlp",
+      "lang": "uga",
+      "form": "𐎄𐎍𐎔",
+      "translit": "dlp",
+      "gloss": "break up, give way",
+      "relation": "possible",
+      "note": "It stands once, of a god’s frame that does not give way under a blow. A house that gives way and a house that drips (Ecclesiastes 10:18) may be one idea, but the Ugaritic does not speak of water.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 251, item 51, KTU 1.2 IV 17–18, l ydlp tmnh (read from the page image)"
         }
       ]
     }
