@@ -3,7 +3,7 @@
   "root": "נוע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "shaking",
     "movement"
@@ -63,6 +63,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-naana"
           ]
         },
         {
@@ -91,7 +94,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-nua"
+            "arc-nua",
+            "ar-tanawwaa"
           ]
         },
         {
@@ -112,6 +116,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-tanawwaa"
           ]
         }
       ]
@@ -137,7 +144,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-naana"
+      ]
     }
   ],
   "cognates": [
@@ -157,6 +167,58 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "ar-tanawwaa",
+      "lang": "ar",
+      "form": "تَنَوَّعَ",
+      "translit": "tanawwaʿa",
+      "gloss": "of a branch, be shaken by the wind, move much to and fro",
+      "relation": "cognate",
+      "note": "The trees that sway before the wind in Isaiah 7:2 are the same picture.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3039, تَنَوَّعَ (n44182), explained at p. 2866, تنوّس (n40742); p. 3039, نُوَّاعَةٌ, a child’s swing (n44183)"
+        }
+      ]
+    },
+    {
+      "id": "arc-naana",
+      "lang": "arc",
+      "form": "מְנַעְנָה",
+      "translit": "mənaʿnā",
+      "gloss": "shaking (participle of the doubled stem)",
+      "relation": "cognate",
+      "note": "The doubled stem is the one that forms the Hebrew name of the rattle.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נוּעַ II (N00385), Genesis Rabbah 75"
+        }
+      ]
+    },
+    {
+      "id": "gez-naawa",
+      "lang": "gez",
+      "form": "ነዐወ",
+      "translit": "naʿawa",
+      "gloss": "hunt, lie in wait for",
+      "relation": "possible",
+      "note": "The weak letter stands last, not in the middle, and hunting is reached only by way of roaming.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ነዐወ, Genesis 27:3 and Lamentations 3:10 (TraCES Lfa0d8768a4a846a0b56ef9661edefea3)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lfa0d8768a4a846a0b56ef9661edefea3"
+        }
+      ]
     }
   ],
   "doctrine": [],

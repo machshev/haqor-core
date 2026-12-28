@@ -3,7 +3,7 @@
   "root": "פרח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "blossom, fly",
   "summary": "A vine buds and puts forth blossoms. The righteous flourish in the king’s days, just as a plant flowers. The spreading of a skin eruption is also described by this verb. In Ezekiel’s oracle against the women who hunt lives, the flying creatures are an image of escape.",
   "words": [
@@ -67,7 +67,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-bloom"
+        "arc-bloom",
+        "ar-farrakha",
+        "egy-prkh"
       ]
     },
     {
@@ -92,7 +94,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-bloom"
+        "arc-bloom",
+        "akk-peru",
+        "egy-prkh"
       ]
     },
     {
@@ -119,6 +123,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-farkh",
+        "gez-afrekht"
       ]
     },
     {
@@ -164,6 +172,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-pahra",
+            "arc-bloom"
           ]
         },
         {
@@ -224,7 +236,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-parahta"
+      ]
     },
     {
       "word_id": 7,
@@ -252,6 +267,10 @@
       ],
       "bdb": [
         "q.cz.aa"
+      ],
+      "cognate_ids": [
+        "mand-pahra",
+        "arc-bloom"
       ]
     }
   ],
@@ -267,6 +286,130 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. פְּרַח I, Targum Genesis 30:37 and Onqelos Genesis 1:21"
+        }
+      ]
+    },
+    {
+      "id": "ar-farkh",
+      "lang": "ar",
+      "form": "فَرْخٌ",
+      "translit": "farḫ",
+      "gloss": "young one of a bird; also a shoot or sprout of a plant",
+      "relation": "cognate",
+      "note": "The one Arabic word holds both the young bird and the plant’s shoot, with the same older ḫ.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2362, فَرْخٌ (n33418)"
+        }
+      ]
+    },
+    {
+      "id": "ar-farrakha",
+      "lang": "ar",
+      "form": "فَرَّخَ",
+      "translit": "farraḫa",
+      "gloss": "of a bird, have or hatch young; of corn or a tree, put forth shoots",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2362, فَرَّخَتْ, form II (n33415)"
+        }
+      ]
+    },
+    {
+      "id": "akk-peru",
+      "lang": "akk",
+      "form": "perʾu",
+      "translit": "perʾu, perḫu",
+      "gloss": "bud, shoot; offspring, descendant",
+      "relation": "cognate",
+      "note": "The form with ḫ matches the Arabic.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000014730, perʾu [bud]"
+        },
+        {
+          "source": "ebl",
+          "locator": "per'u I, with the form perhu",
+          "url": "https://www.ebl.lmu.de/api/words/per'u%20I"
+        }
+      ]
+    },
+    {
+      "id": "gez-afrekht",
+      "lang": "gez",
+      "form": "አፍርኅት",
+      "translit": "ʾafrəḫt",
+      "gloss": "young birds, chicks (plural)",
+      "relation": "cognate",
+      "note": "It stands in Deuteronomy 22:6, where the Hebrew has אֶפְרֹחִים.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አፍርኅት, Deuteronomy 22:6 and Matthew 23:37 (TraCES L3ea5da1e0981430c997a1c2c9a6ee980)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3ea5da1e0981430c997a1c2c9a6ee980"
+        }
+      ]
+    },
+    {
+      "id": "mand-pahra",
+      "lang": "arc",
+      "form": "ࡐࡀࡄࡓࡀ",
+      "translit": "pahra (root PHR)",
+      "gloss": "Mandaic: flies",
+      "relation": "cognate",
+      "note": "The last two root letters have changed places.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 366, PHR"
+        }
+      ]
+    },
+    {
+      "id": "arc-parahta",
+      "lang": "arc",
+      "form": "פַּרְחֲתָא",
+      "translit": "parḥătā",
+      "gloss": "bird",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פַּרְחֲתָא (Q01762), Targum of Proverbs 1:17 and 26:2"
+        }
+      ]
+    },
+    {
+      "id": "egy-prkh",
+      "lang": "egy",
+      "form": "prḫ",
+      "translit": "prḫ",
+      "gloss": "to blossom, to unfurl; blossom, sprout",
+      "relation": "loan",
+      "note": "Borrowed into Egyptian from a Semitic language. Its ḫ agrees with the Arabic and Akkadian.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla61240, prḫ (verb), Wb 1, 532.7–11; tla61250, prḫ (noun), Wb 1, 532.12"
         }
       ]
     }

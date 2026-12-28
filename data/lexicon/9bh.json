@@ -108,7 +108,9 @@
           ],
           "cognate_ids": [
             "ar-zaby",
-            "syc-tabya"
+            "syc-tabya",
+            "akk-tsabitu",
+            "mand-tabia"
           ]
         },
         {
@@ -120,6 +122,10 @@
               "ref": "2Sa.1.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-tsvei",
+            "akk-tsabu"
           ]
         }
       ]
@@ -134,7 +140,9 @@
       ],
       "cognate_ids": [
         "ar-zaby",
-        "syc-tabya"
+        "syc-tabya",
+        "akk-tsabitu",
+        "mand-tabia"
       ],
       "gender": "f",
       "senses": [
@@ -200,6 +208,75 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܛܒܝܬܐ (ṭaḇyəṯā), noun: gazelle; roe, deer, hind"
+        }
+      ]
+    },
+    {
+      "id": "akk-tsabitu",
+      "lang": "akk",
+      "form": "ṣabītu",
+      "translit": "ṣabītu",
+      "gloss": "gazelle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000019470, ṣabītu [gazelle]"
+        }
+      ]
+    },
+    {
+      "id": "mand-tabia",
+      "lang": "arc",
+      "form": "ࡈࡀࡁࡉࡀ",
+      "translit": "ṭabia",
+      "gloss": "Mandaic: gazelle, deer",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 173, ṭabia"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsvei",
+      "lang": "arc",
+      "form": "צְבֵי",
+      "translit": "ṣəbē",
+      "gloss": "find pleasure in, choose, desire",
+      "relation": "possible",
+      "note": "Splendor would then be what is desired. Aramaic keeps ṣ here but has ṭ in the gazelle, so the two would be different older roots.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְבֵי (R00034), Targum Yerushalmi of Genesis 34:19, Targum of Proverbs 3:31"
+        }
+      ]
+    },
+    {
+      "id": "akk-tsabu",
+      "lang": "akk",
+      "form": "ṣabû",
+      "translit": "ṣabû",
+      "gloss": "wish for, desire",
+      "relation": "possible",
+      "note": "It goes with the Aramaic verb of desiring.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000019520, ṣabû [wish (for)]"
+        },
+        {
+          "source": "ebl",
+          "locator": "ṣabû II",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3ab%C3%BB%20II"
         }
       ]
     }

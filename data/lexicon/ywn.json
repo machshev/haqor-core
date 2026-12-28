@@ -3,7 +3,7 @@
   "root": "יונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "mire, dove, Ionian",
   "summary": "The psalms speak of mire as ground that gives way underfoot. The same consonants also occur in the word for a dove and the name for the Greeks. Their meanings are distinct.",
@@ -39,7 +39,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-dove"
+        "arc-dove",
+        "uga-ynt",
+        "mand-iauna"
       ]
     },
     {
@@ -67,6 +69,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-iauna-clay"
       ]
     },
     {
@@ -126,6 +131,49 @@
         {
           "source": "jastrow-1903",
           "locator": "יוֹנְתָא, J00211, Targum Genesis 8:8"
+        }
+      ]
+    },
+    {
+      "id": "uga-ynt",
+      "lang": "uga",
+      "form": "𐎊𐎐𐎚",
+      "translit": "ynt",
+      "gloss": "dove",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, ynt"
+        }
+      ]
+    },
+    {
+      "id": "mand-iauna",
+      "lang": "arc",
+      "form": "ࡉࡀࡅࡍࡀ",
+      "translit": "iauna",
+      "gloss": "Mandaic: dove",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 185, iauna 1"
+        }
+      ]
+    },
+    {
+      "id": "mand-iauna-clay",
+      "lang": "arc",
+      "form": "ࡉࡀࡅࡍࡀ",
+      "translit": "iauna",
+      "gloss": "Mandaic: apparently clay, slime (of the earth)",
+      "relation": "possible",
+      "note": "The dictionary itself is not sure of this meaning.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 185, iauna 2"
         }
       ]
     }

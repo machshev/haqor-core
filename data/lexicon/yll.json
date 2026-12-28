@@ -3,7 +3,7 @@
   "root": "ילל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "howling",
   "summary": "A cry or wail. The song evokes the sound of a desolate wilderness in which Yahweh found and cared for Israel.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-j00392"
+        "arc-j00392",
+        "mand-ialil",
+        "ar-walwala"
       ]
     },
     {
@@ -97,7 +99,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-j00392"
+        "arc-j00392",
+        "mand-ialil",
+        "ar-walwala"
       ]
     },
     {
@@ -123,7 +127,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-j00392"
+        "arc-j00392",
+        "mand-ialil",
+        "ar-walwala"
       ]
     },
     {
@@ -153,7 +159,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-j00392"
+        "arc-j00392",
+        "mand-ialil",
+        "ar-walwala"
       ]
     }
   ],
@@ -170,6 +178,35 @@
         {
           "source": "jastrow-1903",
           "locator": "יְלֵל (J00392), Lamentations Rabbah on 1.1 and Babylonian Talmud Rosh Hashanah 33b"
+        }
+      ]
+    },
+    {
+      "id": "mand-ialil",
+      "lang": "arc",
+      "form": "ࡉࡀࡋࡉࡋ",
+      "translit": "ialil; haulil (root YLL)",
+      "gloss": "Mandaic: wail, howl, lament",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 192, YLL I"
+        }
+      ]
+    },
+    {
+      "id": "ar-walwala",
+      "lang": "ar",
+      "form": "وَلْوَلَ",
+      "translit": "walwala",
+      "gloss": "of a woman, wail, raise the voice in weeping",
+      "relation": "possible",
+      "note": "The word is doubled throughout and begins with w. Words for wailing imitate the sound and can arise apart.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3059, وَلْوَلَتْ (n44728)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "בחנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "metals",
     "judgment"
@@ -109,7 +109,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-bechan"
+        "arc-bechan",
+        "ar-mihna"
       ]
     },
     {
@@ -141,7 +142,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-bechan"
+        "arc-bechan",
+        "ar-mihna"
       ]
     },
     {
@@ -165,7 +167,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "egy-bekhen"
+      ]
     },
     {
       "word_id": 3,
@@ -218,6 +223,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "egy-bekhen"
       ]
     }
   ],
@@ -233,6 +241,42 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. בְּחַן, Jerusalem Talmud Maaser Sheni V, 55d"
+        }
+      ]
+    },
+    {
+      "id": "ar-mihna",
+      "lang": "ar",
+      "form": "مِحْنَةٌ",
+      "translit": "miḥna",
+      "gloss": "a trial, trying affliction",
+      "relation": "possible",
+      "note": "The meaning agrees, but Arabic has m where the Hebrew and Aramaic have b.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3018, مِحْنَةٌ (n43528)"
+        }
+      ]
+    },
+    {
+      "id": "egy-bekhen",
+      "lang": "egy",
+      "form": "bḫn",
+      "translit": "bḫn",
+      "gloss": "fortified house, castle; country mansion",
+      "relation": "possible",
+      "note": "If the two are the same word, the Hebrew tower is borrowed from Egypt and has nothing to do with testing.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla57030, bḫn, Wb 1, 471.6–8; compare tla57060, bḫn.t “pylon, gateway”, Wb 1, 471.9–11"
         }
       ]
     }

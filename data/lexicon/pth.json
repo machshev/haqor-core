@@ -3,7 +3,7 @@
   "root": "פתה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "wisdom",
     "persuasion"
@@ -37,7 +37,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-q02155"
+            "arc-q02155",
+            "ar-fatan"
           ]
         }
       ]
@@ -122,6 +123,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ptei"
       ]
     },
     {
@@ -150,6 +154,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ptei"
       ]
     },
     {
@@ -211,6 +218,52 @@
         {
           "source": "jastrow-1903",
           "locator": "פַּתְיָא I (Q02155)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ptei",
+      "lang": "arc",
+      "form": "פְּתֵי",
+      "translit": "pətē",
+      "gloss": "be wide, open; widen; persuade, seduce",
+      "relation": "cognate",
+      "note": "One Aramaic verb has both width and seduction. For width the Targum of Isaiah 60:5 uses it where the Hebrew has another word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּתֵי I (Q02152), Targum Onkelos of Genesis 9:27, Targum of Isaiah 60:5 and of Proverbs 7:21"
+        }
+      ]
+    },
+    {
+      "id": "ar-fatan",
+      "lang": "ar",
+      "form": "فَتًى",
+      "translit": "fatan",
+      "gloss": "a youth, young man",
+      "relation": "possible",
+      "note": "The Hebrew adjective is set beside the נַעַר, the youth, in Proverbs 1:4; the Arabic word tells of age and vigour, not of want of sense.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2337, فَتًى (n32989)"
+        }
+      ]
+    },
+    {
+      "id": "gez-fatawa",
+      "lang": "gez",
+      "form": "ፈተወ",
+      "translit": "fatawa",
+      "gloss": "desire, long for, covet",
+      "relation": "possible",
+      "note": "Desiring is not being enticed, though the two lie near each other.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ፈተወ, Exodus 20:17 and Deuteronomy 5:18 (TraCES L9d2b4fbdd0014565b22d65d146481a64)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L9d2b4fbdd0014565b22d65d146481a64"
         }
       ]
     }

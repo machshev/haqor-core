@@ -3,7 +3,7 @@
   "root": "מעה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -39,7 +39,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-m02045"
+            "arc-m02045",
+            "ar-amaa",
+            "gez-amaut"
           ]
         }
       ],
@@ -90,7 +92,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-m02045"
+            "arc-m02045",
+            "ar-amaa",
+            "gez-amaut"
           ]
         }
       ]
@@ -114,6 +118,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-amaa",
+        "gez-amaut"
       ]
     }
   ],
@@ -129,6 +137,60 @@
         {
           "source": "jastrow-1903",
           "locator": "מְעָא II (M02045), Aramaic Targum to Psalms 127:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-amaa",
+      "lang": "ar",
+      "form": "أَمْعَاءٌ",
+      "translit": "ʾamʿāʾ (singular miʿan)",
+      "gloss": "bowels, intestines",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3022, الأَمْعَاءُ (n43656) and مِعًى (n43655)"
+        }
+      ]
+    },
+    {
+      "id": "gez-amaut",
+      "lang": "gez",
+      "form": "አማዑት",
+      "translit": "ʾamāʿut",
+      "gloss": "bowels, intestines",
+      "relation": "cognate",
+      "note": "In Genesis 43:30 the bowels are the seat of tender feeling.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አማዑት, col. 208, Genesis 43:30 and 2 Chronicles 21:15 (TraCES L90b474b4db3f4c2796a3b61cdc48d5fd)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L90b474b4db3f4c2796a3b61cdc48d5fd"
+        }
+      ]
+    },
+    {
+      "id": "arc-maah",
+      "lang": "arc",
+      "form": "מְעָא",
+      "translit": "məʿā",
+      "gloss": "a small coin and weight",
+      "relation": "possible",
+      "note": "A small weight may have been named from a grain, but the Aramaic word is not shown to mean one.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְעָא I (M02044), Targum of 1 Samuel 2:36"
         }
       ]
     }

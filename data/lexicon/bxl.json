@@ -3,7 +3,7 @@
   "root": "בשל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ripen, cook, boiled, cooking places",
   "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes. The Passover instructions use the adjective of meat cooked in water. The Piel describes cooking food.",
   "words": [
@@ -61,6 +61,12 @@
       ],
       "bdb": [
         "b.dk.aa"
+      ],
+      "cognate_ids": [
+        "akk-bashalu",
+        "mand-bshl",
+        "arc-bsal",
+        "gez-basala"
       ]
     },
     {
@@ -83,7 +89,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-basala"
+            "gez-basala",
+            "akk-bashlu",
+            "arc-bsal"
           ]
         }
       ]
@@ -109,6 +117,12 @@
       ],
       "bdb": [
         "b.dk.ac"
+      ],
+      "cognate_ids": [
+        "akk-bashalu",
+        "mand-bshl",
+        "sab-mbsln",
+        "arc-bsal"
       ]
     }
   ],
@@ -139,6 +153,79 @@
           "source": "dillmann-1865",
           "locator": "s.v. በሰለ (TraCES L1a3219ef64e04715aa7e5721c3eb02ff)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L1a3219ef64e04715aa7e5721c3eb02ff"
+        }
+      ]
+    },
+    {
+      "id": "akk-bashalu",
+      "lang": "akk",
+      "form": "bašālu",
+      "translit": "bašālu",
+      "gloss": "be cooked, boil; of dates, ripen; also cook",
+      "relation": "cognate",
+      "note": "Cooking and ripening meet in the one verb, as in the Hebrew.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000032180, bašālu [be(come) cooked]"
+        },
+        {
+          "source": "ebl",
+          "locator": "bašālu I",
+          "url": "https://www.ebl.lmu.de/api/words/ba%C5%A1%C4%81lu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-bashlu",
+      "lang": "akk",
+      "form": "bašlu",
+      "translit": "bašlu",
+      "gloss": "cooked, boiled; ripe",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000007580, bašlu [cooked]"
+        }
+      ]
+    },
+    {
+      "id": "mand-bshl",
+      "lang": "arc",
+      "form": "ࡁࡔࡋ",
+      "translit": "BŠL (pa. nibašil)",
+      "gloss": "Mandaic: boil, cook, roast, burn; ripen",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 71, BŠL"
+        }
+      ]
+    },
+    {
+      "id": "sab-mbsln",
+      "lang": "sem",
+      "form": "𐩣𐩨𐩪𐩡𐩬",
+      "translit": "mbsln",
+      "gloss": "Sabaic: altar for burnt sacrifice",
+      "relation": "cognate",
+      "note": "Formed with m- like the Hebrew cooking places, which are also in the temple, where sacrifices were boiled (Ezekiel 46:23–24).",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 49, BSL, noun mbsln (C434/6)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חממ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "creation",
     "heat"
@@ -38,7 +38,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-ummu"
+      ]
     },
     {
       "word_id": 1,
@@ -119,7 +122,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-comparison"
+        "arc-comparison",
+        "ar-hamma",
+        "akk-ememu",
+        "mand-hmm"
       ]
     },
     {
@@ -145,6 +151,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hamim",
+        "akk-emmu"
       ]
     },
     {
@@ -171,7 +181,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-hamim",
+        "akk-ummu"
+      ]
     },
     {
       "word_id": 4,
@@ -217,6 +231,128 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "ar-hamma",
+      "lang": "ar",
+      "form": "حَمَّ",
+      "translit": "ḥamma",
+      "gloss": "of water, become hot",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 635, حَمَّ (n8985)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hamim",
+      "lang": "ar",
+      "form": "حَمِيمٌ",
+      "translit": "ḥamīm",
+      "gloss": "hot water; the vehement heat of summer",
+      "relation": "cognate",
+      "note": "Its kin حُمَّى (ḥummā) is a fever.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 637, حَمِيمٌ (n9004)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ememu",
+      "lang": "akk",
+      "form": "emēmu",
+      "translit": "emēmu",
+      "gloss": "be or become hot; run a temperature",
+      "relation": "cognate",
+      "note": "Akkadian has lost the first consonant, and its e shows that it was ḥ.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000025600, emēmu [be(come) hot]"
+        },
+        {
+          "source": "ebl",
+          "locator": "emēmu I",
+          "url": "https://www.ebl.lmu.de/api/words/em%C4%93mu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-emmu",
+      "lang": "akk",
+      "form": "emmu",
+      "translit": "emmu",
+      "gloss": "hot",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000023700, emmu [hot]"
+        }
+      ]
+    },
+    {
+      "id": "akk-ummu",
+      "lang": "akk",
+      "form": "ummu",
+      "translit": "ummu",
+      "gloss": "heat, summer heat; fever",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000053090, ummu [heat]"
+        }
+      ]
+    },
+    {
+      "id": "mand-hmm",
+      "lang": "arc",
+      "form": "ࡄࡀࡌ",
+      "translit": "ham (root HMM, HUM)",
+      "gloss": "Mandaic: be hot, grow hot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 149, HMM I, HUM"
+        }
+      ]
+    },
+    {
+      "id": "gez-hamma",
+      "lang": "gez",
+      "form": "ሐመ፣ ሐመመ",
+      "translit": "ḥamma, ḥamama",
+      "gloss": "be ill, feel pain, suffer",
+      "relation": "cognate",
+      "note": "Illness and pain, not warmth. The fever of Arabic ḥummā may join the two.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሐመ, ሐመመ, Luke 4:38 and Isaiah 53:5 (TraCES Lba141241134046d3ae672982a6140dbb)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lba141241134046d3ae672982a6140dbb"
+        }
+      ]
     }
   ],
   "doctrine": [],

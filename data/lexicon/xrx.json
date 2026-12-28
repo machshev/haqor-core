@@ -3,7 +3,7 @@
   "root": "שרש",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "root, take root, uproot",
   "summary": "Roots anchor a plant and draw water. Israel takes root like a transplanted vine, and Isaiah speaks of a root of Jesse to whom the nations turn.",
   "words": [
@@ -101,6 +101,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ashresh"
       ]
     },
     {
@@ -138,7 +141,12 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-root"
+        "akk-root",
+        "uga-shrsh",
+        "phn-shrsh",
+        "mand-shirsha",
+        "arc-shoresh",
+        "gez-serw"
       ]
     },
     {
@@ -169,7 +177,11 @@
       "gender": "m",
       "lang": "arc",
       "cognate_ids": [
-        "akk-root"
+        "akk-root",
+        "uga-shrsh",
+        "phn-shrsh",
+        "mand-shirsha",
+        "arc-shoresh"
       ]
     },
     {
@@ -193,7 +205,10 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-ashresh"
+      ]
     }
   ],
   "note": "The noun and its denominative verb occur together in Psalm 80. Ezra’s penalty may picture banishment as uprooting.",
@@ -209,6 +224,97 @@
         {
           "source": "oracc",
           "locator": "cmawro glossary, šuršu [root], x000021980"
+        }
+      ]
+    },
+    {
+      "id": "uga-shrsh",
+      "lang": "uga",
+      "form": "𐎌𐎗𐎌",
+      "translit": "šrš",
+      "gloss": "root, scion",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 203, §93 Glossary, šrš"
+        }
+      ]
+    },
+    {
+      "id": "phn-shrsh",
+      "lang": "phn",
+      "form": "𐤔𐤓𐤔",
+      "translit": "šrš",
+      "gloss": "root; stock, family",
+      "relation": "cognate",
+      "note": "A root below and fruit above are named together on a coffin at Sidon, as in Isaiah 37:31. It also means a family, as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 482, ŠRŠ, KAI 14.11–12 and KAI 26 A I 10"
+        }
+      ]
+    },
+    {
+      "id": "mand-shirsha",
+      "lang": "arc",
+      "form": "ࡔࡉࡓࡔࡀ",
+      "translit": "širša",
+      "gloss": "Mandaic: root; tribe, family, kind; fountain-head, source",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 463, širša"
+        }
+      ]
+    },
+    {
+      "id": "arc-shoresh",
+      "lang": "arc",
+      "form": "שֹׁרֶשׁ",
+      "translit": "šoreš",
+      "gloss": "root",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שֹׁרֶשׁ (U02037), Targum of Isaiah 53:2 and Job 14:8"
+        }
+      ]
+    },
+    {
+      "id": "arc-ashresh",
+      "lang": "arc",
+      "form": "אַשְׁרֵישׁ",
+      "translit": "ʾašrēš",
+      "gloss": "take root, plant; also uproot, tear out",
+      "relation": "cognate",
+      "note": "Like the Hebrew, the one verb serves for taking root and for uprooting.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרַשׁ (U02039), Babylonian Talmud Menahot 68b, Targum of Ecclesiastes 3:2"
+        }
+      ]
+    },
+    {
+      "id": "gez-serw",
+      "lang": "gez",
+      "form": "ሥርው",
+      "translit": "śərw",
+      "gloss": "sinew, nerve; root; stock, origin",
+      "relation": "possible",
+      "note": "The meaning agrees, but the first consonant is not the one expected and the last is w, not š.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሥርው, col. 242, Isaiah 53:2 and 37:31 (TraCES L93963ce0b24f413cbec343418acd1064)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L93963ce0b24f413cbec343418acd1064"
         }
       ]
     }
