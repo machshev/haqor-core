@@ -3,7 +3,7 @@
   "root": "נתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "leap, natron, soda",
   "summary": "To spring off the ground. The permitted winged insects have legs suited to leaping. נֶתֶר names the soda on which vinegar is poured. In Daniel the watcher orders the tree stripped of its foliage.",
   "words": [
@@ -94,6 +94,10 @@
           "id": "natron-soda",
           "gloss": "natron, soda",
           "definition": "An alkaline mineral substance. Pouring vinegar on it illustrates the ill fit of cheerful singing to a grieving heart.",
+          "cognate_ids": [
+            "akk-nitiru",
+            "ar-natrun"
+          ],
           "evidence": [
             {
               "ref": "Pro.25.20",
@@ -126,6 +130,10 @@
               "id": "strip-off",
               "gloss": "strip off",
               "definition": "To remove what a tree bears. The command to strip its foliage accompanies the cutting of its branches.",
+              "cognate_ids": [
+                "arc-netar",
+                "mand-ntr"
+              ],
               "evidence": [
                 {
                   "ref": "Dan.4.11",
@@ -167,6 +175,94 @@
         {
           "source": "tla",
           "locator": "TLA 90510, Wb 2, 366.8–11, Harris, Minerals, pp. 193–194"
+        }
+      ]
+    },
+    {
+      "id": "arc-netar",
+      "lang": "arc",
+      "form": "נְתַר",
+      "translit": "nəṯar",
+      "gloss": "fall off, drop; in the causative shed, let fall",
+      "relation": "cognate",
+      "note": "It is said of leaves, fruit and tears, as Daniel’s word is of leaves.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְתַר (N01394), Targum to Isaiah 40:7 and Ruth 2:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-ntr",
+      "lang": "arc",
+      "form": "ࡍࡕࡓ",
+      "translit": "ntr",
+      "gloss": "Mandaic: cast off, drop off, fall off; in the causative make leaves fall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 308, NTR"
+        }
+      ]
+    },
+    {
+      "id": "akk-nitiru",
+      "lang": "akk",
+      "form": "nitiru",
+      "translit": "nitiru",
+      "gloss": "natron",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000056670, nitiru [nitre]"
+        }
+      ]
+    },
+    {
+      "id": "ar-natrun",
+      "lang": "ar",
+      "form": "نَطْرُونٌ",
+      "translit": "naṭrūn",
+      "gloss": "natron",
+      "relation": "loan",
+      "note": "The kind found in Egypt is described at length.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2810, نَطْرُونٌ under نطر (n40018)"
+        }
+      ]
+    },
+    {
+      "id": "akk-nataru",
+      "lang": "akk",
+      "form": "natāru",
+      "translit": "natāru",
+      "gloss": "split open, hack out, demolish",
+      "relation": "cognate",
+      "note": "The consonants agree. The meaning is not that of any of the Hebrew words.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000108070, natāru [split open]"
+        }
+      ]
+    },
+    {
+      "id": "ar-natara",
+      "lang": "ar",
+      "form": "نَتَرَ",
+      "translit": "natara",
+      "gloss": "pull hard, with vehemence",
+      "relation": "cognate",
+      "note": "The consonants agree. The meaning is not that of any of the Hebrew words.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2761, نَتَرَ under نتر (n39294)"
         }
       ]
     }

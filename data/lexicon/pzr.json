@@ -3,7 +3,7 @@
   "root": "פזר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "scatter",
   "summary": "To scatter or disperse.",
   "words": [
@@ -41,7 +41,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-fazara"
+        "ar-fazara",
+        "arc-pazzar"
       ]
     }
   ],
@@ -61,6 +62,36 @@
         {
           "source": "lane",
           "locator": "p. 2392, root فزر, فَزَرَ (n33785)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pazzar",
+      "lang": "arc",
+      "form": "פַּזַּר",
+      "translit": "pazzar",
+      "gloss": "scatter",
+      "relation": "possible",
+      "note": "One passage is cited, and the usual Aramaic word there is בדר, so it may be taken from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּזַר (Q00435), pael, Targum to Proverbs 20:8"
+        }
+      ]
+    },
+    {
+      "id": "akk-pazaru",
+      "lang": "akk",
+      "form": "pazāru",
+      "translit": "pazāru",
+      "gloss": "hide, conceal; grant shelter",
+      "relation": "cognate",
+      "note": "The consonants agree, but hiding does not follow from scattering, and nothing yet joins the two.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000049450, pazāru [hide o.s.]; armep x000019130, pazāru [hide]"
         }
       ]
     }

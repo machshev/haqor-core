@@ -3,7 +3,7 @@
   "root": "צהל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cheer, cry aloud, neighing",
   "summary": "To raise a cry of joy. Susa cheers and rejoices when Mordecai comes out dressed in royal garments.",
   "words": [
@@ -24,6 +24,9 @@
               "id": "cheer-cry-aloud",
               "gloss": "cheer, cry aloud",
               "definition": "To raise a cry of joy. Susa cheers and rejoices when Mordecai comes out dressed in royal garments.",
+              "cognate_ids": [
+                "arc-tsehal"
+              ],
               "evidence": [
                 {
                   "ref": "Est.8.15",
@@ -35,6 +38,9 @@
               "id": "neigh",
               "gloss": "neigh",
               "definition": "To give the cry of a horse. Jeremiah compares unfaithful men to stallions neighing for their neighbors’ wives.",
+              "cognate_ids": [
+                "ar-n25094"
+              ],
               "evidence": [
                 {
                   "ref": "Jer.5.8",
@@ -110,6 +116,42 @@
       "sounds": {
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "arc-tsehal",
+      "lang": "arc",
+      "form": "צְהַל",
+      "translit": "ṣəhal",
+      "gloss": "be bright, be glad; shout",
+      "relation": "cognate",
+      "note": "The Targum uses it where the Hebrew has this same verb. The other passage, a face that grew bright, is Aramaic of its own.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְהַל (R00140), Targum to Esther 8:15; Pesikta Rabbati 14"
+        }
+      ]
+    },
+    {
+      "id": "mand-shl",
+      "lang": "arc",
+      "form": "ࡑࡄࡋ",
+      "translit": "ṣhl",
+      "gloss": "Mandaic: shine, be bright, glisten",
+      "relation": "cognate",
+      "note": "It is said of a rose. The word is of light and not of sound.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 390, ṢHL"
+        }
+      ]
     }
   ],
   "doctrine": []

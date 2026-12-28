@@ -3,7 +3,7 @@
   "root": "שחנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "boil",
   "summary": "A skin eruption that breaks out on the people and animals of Egypt.",
   "words": [
@@ -21,6 +21,10 @@
           "id": "boil",
           "gloss": "boil",
           "definition": "A skin eruption that breaks out on the people and animals of Egypt.",
+          "cognate_ids": [
+            "arc-shihna",
+            "mand-shn"
+          ],
           "evidence": [
             {
               "ref": "Exo.9.9",
@@ -65,7 +69,9 @@
               ],
               "cognate_ids": [
                 "arc-shen",
-                "ar-n19242"
+                "ar-n19242",
+                "mand-shn",
+                "akk-shahanu"
               ]
             }
           ]
@@ -83,6 +89,10 @@
           "id": "syriac-ulcer",
           "gloss": "ulcer",
           "definition": "An open sore on the body. Lazarus lies covered with sores, which dogs come to lick.",
+          "cognate_ids": [
+            "arc-shihna",
+            "mand-shn"
+          ],
           "evidence": [
             {
               "ref": "Luk.16.20",
@@ -128,6 +138,52 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "arc-shihna",
+      "lang": "arc",
+      "form": "שִׁחְנָא",
+      "translit": "šiḥnā",
+      "gloss": "boil, sore; the scab on a camel’s back from its load",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁחְנָא (U00678), Targum Onkelos to Exodus 9:9–11 and Deuteronomy 28:27"
+        }
+      ]
+    },
+    {
+      "id": "mand-shn",
+      "lang": "arc",
+      "form": "ࡔࡄࡍ",
+      "translit": "šhn",
+      "gloss": "Mandaic: be hot, grow hot, be inflamed; have ulcers",
+      "relation": "cognate",
+      "note": "One verb covers both heat and ulcers, which joins the boil to the root’s sense of heat.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 451, ŠHN"
+        }
+      ]
+    },
+    {
+      "id": "akk-shahanu",
+      "lang": "akk",
+      "form": "šaḫānu",
+      "translit": "šaḫānu",
+      "gloss": "be or become hot; warm oneself",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000026410, šaḫānu [be(come) hot]"
+        }
+      ]
     }
   ],
   "doctrine": []

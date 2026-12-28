@@ -3,7 +3,7 @@
   "root": "צחח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bright white, bare, parched",
   "summary": "צְחִיחָה describes a dry, parched place. The verb describes the whiteness of the Nazirites, compared to milk.",
   "words": [
@@ -21,6 +21,10 @@
           "id": "parched-place",
           "gloss": "parched place",
           "definition": "The rebellious settle in a parched land.",
+          "cognate_ids": [
+            "ar-sahsah",
+            "ar-dihh"
+          ],
           "evidence": [
             {
               "ref": "Psa.68.7",
@@ -69,6 +73,9 @@
           "id": "bare-rock",
           "gloss": "bare rock",
           "definition": "A bare, scraped rock surface.",
+          "cognate_ids": [
+            "ar-sahsah"
+          ],
           "evidence": [
             {
               "ref": "Ezk.24.7",
@@ -92,6 +99,10 @@
           "id": "scorched-region",
           "gloss": "scorched region",
           "definition": "A scorched region.",
+          "cognate_ids": [
+            "ar-sahsah",
+            "ar-dihh"
+          ],
           "evidence": [
             {
               "ref": "Isa.58.11",
@@ -118,6 +129,9 @@
               "id": "be-white",
               "gloss": "be white",
               "definition": "To be bright white. The poet remembers the Nazirites as whiter than milk before their appearance darkened.",
+              "cognate_ids": [
+                "arc-r00272"
+              ],
               "evidence": [
                 {
                   "ref": "Lam.4.7",
@@ -143,6 +157,63 @@
         {
           "source": "jastrow-1903",
           "locator": "צְחַח (R00272), Aramaic Targum to Song of Songs 5:14"
+        }
+      ]
+    },
+    {
+      "id": "ar-sahsah",
+      "lang": "ar",
+      "form": "صَحْصَحٌ",
+      "translit": "ṣaḥṣaḥ",
+      "gloss": "level land bare of herbage",
+      "relation": "cognate",
+      "note": "It has the doubled form of Hebrew צַחְצָחָה.",
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1651, صَحْصَحٌ under صح (n23765)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sahih",
+      "lang": "ar",
+      "form": "صَحِيحٌ",
+      "translit": "ṣaḥīḥ",
+      "gloss": "healthy, sound; true; free from defect",
+      "relation": "cognate",
+      "note": "The letters agree, but the word speaks of soundness and not of brightness or dryness.",
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1651, صَحِيحٌ under صح (n23764)"
+        }
+      ]
+    },
+    {
+      "id": "ar-dihh",
+      "lang": "ar",
+      "form": "ضِحٌّ",
+      "translit": "ḍiḥḥ",
+      "gloss": "the sun; sunlight on the ground; land that lies open to the sun",
+      "relation": "possible",
+      "note": "The meaning suits ground parched by the sun. But the first letter shows another older sound than the Aramaic verb and Arabic ṣaḥṣaḥ do, and some Arab grammarians derive it from a different root.",
+      "sounds": {
+        "צ": "ṣ́",
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1770, ضِحٌّ under ضح (n25586)"
         }
       ]
     }

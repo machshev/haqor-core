@@ -3,7 +3,7 @@
   "root": "טחח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "plaster over",
   "summary": "To coat a surface so that it is closed. Plastered eyes picture the idol makers' inability to see.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-tuah"
+        "arc-tuah",
+        "uga-th"
       ]
     }
   ],
@@ -52,6 +53,25 @@
         {
           "source": "jastrow-1903",
           "locator": "I00141, Pesahim 30a and Zevahim 95b. Compare HALOT, טחח, referring to טוח."
+        }
+      ]
+    },
+    {
+      "id": "uga-th",
+      "lang": "uga",
+      "form": "𐎉𐎃",
+      "translit": "ṭḫ",
+      "gloss": "plaster (a roof)",
+      "relation": "possible",
+      "note": "The meaning is the same, but the form belongs to a root with a weak middle letter, as Hebrew טוח does. It is kin to this word only if טחח is a by-form of that root.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 187, §93 Glossary, ṭḫ; p. 83, KTU 1.17 II 22, ṭḫ.ggy \"plastering my roof\"",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
         }
       ]
     }

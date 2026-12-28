@@ -3,7 +3,7 @@
   "root": "אשד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "slope",
   "summary": "The sloping ground of the ravines extending toward Ar on Moab’s border.",
   "words": [
@@ -87,7 +87,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-asad"
+                "arc-asad",
+                "arc-ashad",
+                "mand-ashd"
               ]
             }
           ]
@@ -107,6 +109,34 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-350-2 (pour)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ashad",
+      "lang": "arc",
+      "form": "אֲשַׁד",
+      "translit": "ʾăšaḏ",
+      "gloss": "pour out, shed (blood)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲשַׁד (A03262), Targum to Leviticus 17:4, Micah 1:4 and 3:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-ashd",
+      "lang": "arc",
+      "form": "ࡀࡔࡃ",
+      "translit": "ašd",
+      "gloss": "Mandaic: pour down, pour out (water, rain, tears, blood)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 40, AŠD"
         }
       ]
     }

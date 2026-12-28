@@ -3,7 +3,7 @@
   "root": "יקצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wake, awaken",
   "summary": "יקץ describes waking from sleep.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-ayqaza"
+        "ar-ayqaza",
+        "uga-yqg"
       ]
     }
   ],
@@ -55,6 +56,25 @@
         {
           "source": "lane",
           "locator": "p. 2979, root يقظ, ايقظهُ (n42490)"
+        }
+      ]
+    },
+    {
+      "id": "uga-yqg",
+      "lang": "uga",
+      "form": "𐎊𐎖𐎙",
+      "translit": "yqġ",
+      "gloss": "awake, be alert",
+      "relation": "cognate",
+      "note": "The text has the form tqġ. Ugaritic writes ġ here for the sound that Arabic keeps in yaqiẓa.",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 200, §93 Glossary, tqġ, KTU 1.16 VI 42",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
         }
       ]
     }

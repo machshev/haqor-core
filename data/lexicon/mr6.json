@@ -3,7 +3,7 @@
   "root": "מרט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "lose hair, become bald",
   "summary": "To lose hair from the head. The law distinguishes baldness at the front of the head and declares ordinary hair loss clean.",
   "words": [
@@ -35,7 +35,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-n38494"
+                "ar-n38494",
+                "arc-merat"
               ]
             }
           ]
@@ -60,6 +61,9 @@
               "id": "be-plucked-off",
               "gloss": "be plucked off",
               "definition": "To be pulled away. The wings are torn from the lion-like beast.",
+              "cognate_ids": [
+                "arc-merat"
+              ],
               "evidence": [
                 {
                   "ref": "Dan.7.4",
@@ -82,6 +86,10 @@
           "id": "syriac-cloak",
           "gloss": "cloak",
           "definition": "An outer garment that can be given up in addition to a tunic.",
+          "cognate_ids": [
+            "arc-martut",
+            "ar-mirt"
+          ],
           "evidence": [
             {
               "ref": "Mat.5.40",
@@ -108,6 +116,65 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2709, مَرِطَ under مرط (n38494)"
+        }
+      ]
+    },
+    {
+      "id": "arc-merat",
+      "lang": "arc",
+      "form": "מְרַט",
+      "translit": "məraṭ",
+      "gloss": "pluck out hair, make bald; in the passive be laid bare",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַט (M02643), Targum Onkelos to Leviticus 21:5, Targum to Jeremiah 16:6, Isaiah 50:6 and Ezekiel 29:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-martut",
+      "lang": "arc",
+      "form": "מַרְטוּט",
+      "translit": "marṭūṭ",
+      "gloss": "tuft of plucked wool, lint; a coarse woollen garment",
+      "relation": "cognate",
+      "note": "The tuft of plucked wool and the garment made of such wool are one word, which joins the cloak to the verb of plucking.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַרְטוּט (M02645), senses 1 and 2, Targum to Proverbs 25:20 and 27:13"
+        }
+      ]
+    },
+    {
+      "id": "ar-mirt",
+      "lang": "ar",
+      "form": "مِرْطٌ",
+      "translit": "mirṭ",
+      "gloss": "a wrap of wool, silk stuff or linen, worn round the waist or thrown over the head",
+      "relation": "cognate",
+      "note": "It stands under the same root as the verb of losing hair.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2709, مِرْطٌ under مرط (n38500)"
+        }
+      ]
+    },
+    {
+      "id": "akk-maratu",
+      "lang": "akk",
+      "form": "marāṭu",
+      "translit": "marāṭu",
+      "gloss": "scratch, scrape off; be scratched",
+      "relation": "cognate",
+      "note": "The act is scraping a surface. No hair is mentioned, so it is close to the Hebrew without sharing its meaning.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000031680, marāṭu [scratch]"
         }
       ]
     }

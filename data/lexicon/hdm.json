@@ -20,6 +20,10 @@
           "id": "footstool",
           "gloss": "footstool",
           "definition": "A support on which one rests one’s feet. David describes the house he wishes to build for the ark as a footstool for God.",
+          "cognate_ids": [
+            "uga-hdm",
+            "egy-hdmw"
+          ],
           "evidence": [
             {
               "ref": "1Ch.28.2",
@@ -75,8 +79,38 @@
           "locator": "הֲדַם (E00131), Targums to Judges 14:6 and 19:29"
         }
       ]
+    },
+    {
+      "id": "uga-hdm",
+      "lang": "uga",
+      "form": "𐎅𐎄𐎎",
+      "translit": "hdm",
+      "gloss": "footstool",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 184, §93 Glossary, hdm",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "egy-hdmw",
+      "lang": "egy",
+      "form": "hdm.w",
+      "translit": "hdm.w",
+      "gloss": "footstool; throne",
+      "relation": "loan",
+      "note": "The word is shared by Egyptian and the languages of Canaan. Which side borrowed it is not settled here.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla99680, hdm.w, Wb 2, 505.17–19; Hoch, Semitic Words no. 304"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

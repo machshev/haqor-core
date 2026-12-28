@@ -2,7 +2,7 @@
   "id": "gzh",
   "root": "גזה",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "cutting",
     "stone",
@@ -61,6 +61,9 @@
           "id": "hewn-stone",
           "gloss": "hewn stone",
           "definition": "Stone cut and shaped for construction.",
+          "cognate_ids": [
+            "phn-gzt"
+          ],
           "evidence": [
             {
               "ref": "Exo.20.25",
@@ -93,6 +96,21 @@
           "source": "jastrow-1903",
           "locator": "s.v. גְּזֵי, גְּזָא",
           "note": "Jewish Aramaic for cut; Shabbat 150b:9."
+        }
+      ]
+    },
+    {
+      "id": "phn-gzt",
+      "lang": "phn",
+      "form": "𐤂𐤆𐤕",
+      "translit": "gzt",
+      "gloss": "Punic: building of finished stone (uncertain)",
+      "relation": "cognate",
+      "note": "It occurs once, in a late Punic record of a building vowed and restored. The dictionary marks the meaning with a question mark.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 139, GZT, KAI 72 B 1/2"
         }
       ]
     }

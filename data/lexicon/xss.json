@@ -3,7 +3,7 @@
   "root": "שסס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "plunder",
   "summary": "To seize another people’s possessions as spoil. Israel is handed over to raiders who plunder it.",
   "words": [
@@ -12,6 +12,9 @@
       "lemma": "שָׁסַס",
       "pos": "verb",
       "gloss": "plunder, be plundered",
+      "cognate_ids": [
+        "uga-tsh"
+      ],
       "stems": [
         {
           "stem": "qal",
@@ -76,6 +79,27 @@
       ]
     }
   ],
-  "cognates": [],
-  "doctrine": []
+  "cognates": [
+    {
+      "id": "uga-tsh",
+      "lang": "uga",
+      "form": "𐎘𐎌𐎎",
+      "translit": "ṯšm",
+      "gloss": "plunderers (uncertain)",
+      "relation": "possible",
+      "note": "It occurs once, in the charge that a king does not drive out those who prey on the poor. Its root is not settled, and its second letter is not the one that regularly answers to Hebrew ס.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 205, §93 Glossary, ṯš-, plural ṯšm, KTU 1.16 VI 48",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    }
+  ],
+  "doctrine": [],
+  "note": "Cognates sought in Arabic, Akkadian, Mandaic, Ge’ez and Jewish Aramaic: none found."
 }
