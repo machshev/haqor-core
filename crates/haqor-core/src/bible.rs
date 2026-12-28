@@ -3785,6 +3785,36 @@ impl Bible {
         Ok(reviewed)
     }
 
+    /// The words of a New Testament chapter that are names, by verse.
+    ///
+    /// SEDRA marks no names of its own, so a word is one when the lexicon
+    /// article it is assigned is a name's. A verse whose names were reviewed
+    /// has exactly the reviewed ones.
+    fn nt_name_positions(
+        &self,
+        book: u8,
+        chapter: u8,
+    ) -> rusqlite::Result<HashMap<u8, HashSet<u32>>> {
+        let mut names = HashMap::<u8, HashSet<u32>>::new();
+        if self.has_column("nt_word", "entry_id")? && self.has_table("haqor_lexicon_name")? {
+            let (first, last) = chapter_range(book, chapter);
+            let mut stmt = self.db.prepare_cached(
+                "SELECT o.ref, o.ord FROM data.nt_word o \
+                 WHERE o.ref BETWEEN ?1 AND ?2 \
+                   AND EXISTS(SELECT 1 FROM data.haqor_lexicon_name n WHERE n.id = o.entry_id)",
+            )?;
+            let mut rows = stmt.query([first, last])?;
+            while let Some(row) = rows.next()? {
+                names
+                    .entry(ref_verse(row.get(0)?))
+                    .or_default()
+                    .insert(row.get(1)?);
+            }
+        }
+        names.extend(self.reviewed_name_positions(book, chapter)?);
+        Ok(names)
+    }
+
     /// Proper-name flags aligned with the lexical words in a verse.
     ///
     /// The chapter reader uses these to distinguish personal and place names
@@ -3797,7 +3827,17 @@ impl Bible {
         chapter: u8,
         verse: u8,
     ) -> rusqlite::Result<Vec<bool>> {
-        if let Some(positions) = self.reviewed_name_positions(book, chapter)?.get(&verse) {
+        let mut names = if book >= 40 {
+            self.nt_name_positions(book, chapter)?
+        } else {
+            self.reviewed_name_positions(book, chapter)?
+        };
+        // No New Testament word is in `data.word`, so a verse there without a
+        // name still takes its flags from `nt_word`.
+        let positions = names
+            .remove(&verse)
+            .or_else(|| (book >= 40).then(HashSet::new));
+        if let Some(positions) = positions {
             let sql = if book >= 40 {
                 "SELECT ord FROM data.nt_word WHERE ref=? ORDER BY ord"
             } else {
@@ -4038,8 +4078,8 @@ impl Bible {
         let mut stmt = self.db.prepare(sql)?;
         let (first, last) = chapter_range(book, chapter);
         let mut rows = stmt.query([first, last])?;
-        let reviewed = if include_names {
-            self.reviewed_name_positions(book, chapter)?
+        let names = if include_names {
+            self.nt_name_positions(book, chapter)?
         } else {
             HashMap::new()
         };
@@ -4062,12 +4102,11 @@ impl Bible {
                     .push(cell.as_ref().map(morph_summary).unwrap_or_default());
             }
             if include_names {
-                // SEDRA has no dependable proper-name flag. Keep the vector
-                // aligned so the independent reader setting cannot shift
+                // One flag per word, name or not, so the reader cannot shift
                 // styling onto a later word.
                 let pos: u32 = row.get(4)?;
                 verse_metadata.names.push(
-                    reviewed
+                    names
                         .get(&verse)
                         .is_some_and(|positions| positions.contains(&pos)),
                 );
@@ -11787,6 +11826,39 @@ mod tests {
             .position(|word| word == "וְאָהֳלִיאָב")
             .expect("Ex 36:1 contains Oholiab");
         assert!(flags[oholiab]);
+    }
+
+    /// A New Testament word is a name by its lexicon article, except in a
+    /// verse whose names were reviewed, and keeps one flag per word.
+    #[test]
+    fn new_testament_names_are_flagged_by_their_article() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        if !bible.has_column("nt_word", "entry_id").unwrap()
+            || !bible.has_table("haqor_lexicon_name").unwrap()
+        {
+            return;
+        }
+        // Acts 12 names Peter, Herod and others in unreviewed verses; Acts 1
+        // has reviewed ones too.
+        for chapter in [1, 12] {
+            let meta = bible
+                .chapter_reader_metadata(44, chapter, true, false, true, false)
+                .unwrap();
+            for (verse, meta) in &meta {
+                assert_eq!(meta.names.len(), meta.glosses.len());
+                assert_eq!(
+                    bible.verse_name_flags(44, chapter, *verse).unwrap(),
+                    meta.names
+                );
+            }
+        }
+        // The house of Mary, the mother of John who was called Mark.
+        let flagged = |verse| -> Vec<usize> {
+            let flags = bible.verse_name_flags(44, 12, verse).unwrap();
+            (0..flags.len()).filter(|i| flags[*i]).collect()
+        };
+        assert_eq!(flagged(12), [5, 7, 10]);
     }
 
     /// The detailed occurrence scan is the one the Occurrences tab reads, and
