@@ -3,7 +3,7 @@
   "root": "פתת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "break into morsels, piece",
   "summary": "A portion of bread. Abraham offers his visitors a morsel to sustain them before they continue their journey. The verb describes breaking the griddle offering into such pieces.",
   "words": [
@@ -28,6 +28,11 @@
       ],
       "bdb": [
         "q.eg.ab"
+      ],
+      "cognate_ids": [
+        "arc-pitta",
+        "gez-fit",
+        "syc-morsel"
       ]
     },
     {
@@ -60,6 +65,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fatta",
+        "gez-fatata",
+        "mand-ptt"
       ]
     },
     {
@@ -83,6 +93,11 @@
       ],
       "bdb": [
         "q.eg.ac"
+      ],
+      "cognate_ids": [
+        "arc-pitta",
+        "gez-fit",
+        "syc-morsel"
       ]
     }
   ],
@@ -114,6 +129,63 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. PTT"
+        }
+      ]
+    },
+    {
+      "id": "ar-fatta",
+      "lang": "ar",
+      "form": "فَتَّ",
+      "translit": "fatta",
+      "gloss": "break; futāt is what is broken off a thing, and fatīt is crumbled bread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root فتت, فَتَّهُ, فُتَاتُ الشَّيْءِ and الفَتِيتُ, p. 517 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-fit",
+      "lang": "gez",
+      "form": "ፍት",
+      "translit": "fǝt",
+      "gloss": "a piece of food, especially of bread; a portion; a gift",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፍት (TraCES Lb0bad1ccbdfc4a1588f64e3fe5e43e1d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb0bad1ccbdfc4a1588f64e3fe5e43e1d"
+        }
+      ]
+    },
+    {
+      "id": "arc-pitta",
+      "lang": "arc",
+      "form": "פִּיתָּא",
+      "translit": "pittā",
+      "gloss": "piece of bread, bread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּיתָּא (Q00888), Targum Onkelos Genesis 18:5"
+        }
+      ]
+    },
+    {
+      "id": "syc-morsel",
+      "lang": "syc",
+      "form": "ܦܬܬܐ",
+      "translit": "pttʾ (consonants)",
+      "gloss": "morsel, slice, bit of bread or meat; scraps",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 471, ܦܬܬܐ, root ܦܬ (read from the page image)"
         }
       ]
     }

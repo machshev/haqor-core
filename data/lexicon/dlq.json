@@ -3,7 +3,7 @@
   "root": "דלק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "fire",
     "pursuit"
@@ -41,7 +41,9 @@
                 "flame"
               ],
               "cognate_ids": [
-                "arc-delaq"
+                "arc-delaq",
+                "mand-dlq",
+                "akk-dalaqu"
               ]
             },
             {
@@ -62,6 +64,9 @@
                 {
                   "ref": "Lam.4.19"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dalaqa"
               ]
             }
           ]
@@ -84,7 +89,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-delaq"
+                "arc-delaq",
+                "mand-dlq"
               ]
             }
           ]
@@ -112,7 +118,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-deleqta"
+      ]
     },
     {
       "word_id": 2,
@@ -153,7 +162,9 @@
         "syc"
       ],
       "cognate_ids": [
-        "arc-delaq"
+        "arc-delaq",
+        "mand-dlq",
+        "akk-dalaqu"
       ]
     },
     {
@@ -179,7 +190,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-delaq"
+        "arc-delaq",
+        "mand-dlq"
       ]
     }
   ],
@@ -195,6 +207,65 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. דְּלַק, Targum Amos 5:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-dlq",
+      "lang": "arc",
+      "form": "ࡃࡋࡒ",
+      "translit": "DLQ",
+      "gloss": "Mandaic: kindle, be lit, shine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 111, DLQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-deleqta",
+      "lang": "arc",
+      "form": "דְּלֵיקְתָּא",
+      "translit": "dəlēqtā",
+      "gloss": "fire; fever",
+      "relation": "cognate",
+      "note": "The sense fever is Onkelos’s, in the verse where the Hebrew noun stands, Deuteronomy 28:22.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּלֵיקְתָּא (D00837), Targum Exodus 22:5 and Targum Onkelos Deuteronomy 28:22"
+        }
+      ]
+    },
+    {
+      "id": "akk-dalaqu",
+      "lang": "akk",
+      "form": "dalāqu",
+      "translit": "dalāqu",
+      "gloss": "burn",
+      "relation": "possible",
+      "note": "Found five times, all in Assyrian texts of the first millennium, when Aramaic was widely spoken in Assyria, so it may be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000061380, dalāqu [burn] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-dalaqa",
+      "lang": "ar",
+      "form": "دَلَقَ",
+      "translit": "dalaqa",
+      "gloss": "slip or come forth quickly, as a sword from its scabbard; of horsemen, pour out one after another; dalūq is said of raiders rushing vehemently",
+      "relation": "possible",
+      "note": "The consonants agree, and rushing on people comes near to hot pursuit. The Arabic has nothing of fire.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 905, اِنْدَلَقَ with دَلَقَ (n12965) and دَلُوقٌ (n12970)"
         }
       ]
     }

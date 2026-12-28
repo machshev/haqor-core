@@ -3,7 +3,7 @@
   "root": "מקק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "melt, decay",
   "summary": "To decay or waste away.",
   "words": [
@@ -84,7 +84,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-m02444"
+      ]
     }
   ],
   "note": "Drafted for Psalm 38 coverage.",
@@ -100,6 +103,36 @@
         {
           "source": "jastrow-1903",
           "locator": "מְקַק, M02444, Targum Job 14:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-mqq",
+      "lang": "arc",
+      "form": "ࡌࡒࡒ",
+      "translit": "MQQ",
+      "gloss": "Mandaic: yawn, sneeze",
+      "relation": "possible",
+      "note": "The Targum uses the same Aramaic stem of the child who sneezes in 2 Kings 4:35. How that joins with decay is not shown, so no Hebrew word shares its meaning.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 278, MQQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-muqqu",
+      "lang": "akk",
+      "form": "muqqu",
+      "translit": "muqqu",
+      "gloss": "weakened, weak",
+      "relation": "possible",
+      "note": "Near in meaning to wasting away, but it is not settled that the Akkadian word has the same three consonants.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000062230, muqqu [weakened] AJ"
         }
       ]
     }

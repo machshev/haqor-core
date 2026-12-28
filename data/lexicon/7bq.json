@@ -3,7 +3,7 @@
   "root": "חבק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "embrace, folding of the arms",
   "summary": "To take someone into one’s arms. Esau runs to meet Jacob and embraces him.",
   "words": [
@@ -43,7 +43,11 @@
         "h.ah.aa"
       ],
       "cognate_ids": [
-        "uga-hbq"
+        "uga-hbq",
+        "arc-habbeq",
+        "mand-hbq",
+        "gez-haqafa",
+        "akk-epequ"
       ]
     },
     {
@@ -71,6 +75,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-habbeq",
+        "gez-haqafa"
       ]
     }
   ],
@@ -89,6 +97,74 @@
         {
           "source": "wiktionary",
           "locator": "Ugaritic 𐎈𐎁𐎖, verb (ḥbq)"
+        }
+      ]
+    },
+    {
+      "id": "arc-habbeq",
+      "lang": "arc",
+      "form": "חַבֵּק",
+      "translit": "ḥabbēq",
+      "gloss": "embrace; fold the hands",
+      "relation": "cognate",
+      "note": "The Targum of Proverbs uses it for embracing wisdom, and for the folding of the hands in Proverbs 6:10.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲבַק, Pael חַבֵּק (H00105), Targum Proverbs 4:8 and 6:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-hbq",
+      "lang": "arc",
+      "form": "ࡄࡁࡒ",
+      "translit": "HBQ",
+      "gloss": "Mandaic: embrace, cling to, press, clasp",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 130, HBQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-haqafa",
+      "lang": "gez",
+      "form": "ሐቀፈ",
+      "translit": "ḥaqafa",
+      "gloss": "fold the hands; embrace; of a bird, cover its young with its wings",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "It means the same, both of folding the hands (Ecclesiastes 4:5) and of embracing, but the last two consonants stand in the other order, with f for b.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐቀፈ (TraCES L3d6bc43ccbfc453da5b9ab049ea43a99)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3d6bc43ccbfc453da5b9ab049ea43a99"
+        }
+      ]
+    },
+    {
+      "id": "akk-epequ",
+      "lang": "akk",
+      "form": "epēqu",
+      "translit": "epēqu",
+      "gloss": "embrace; grow over, grow round",
+      "relation": "possible",
+      "note": "Akkadian loses the first consonant and leaves e in its place, as expected, but p stands where the other languages have b.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000066870, epēqu [embrace] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "epēqu I",
+          "url": "https://www.ebl.lmu.de/api/words/ep%C4%93qu%20I"
         }
       ]
     }

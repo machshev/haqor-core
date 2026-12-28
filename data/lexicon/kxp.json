@@ -3,7 +3,7 @@
   "root": "כשפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "practice sorcery, sorcerer",
   "summary": "To work sorcery. Pharaoh calls practitioners to imitate the sign performed by Aaron.",
   "words": [
@@ -41,6 +41,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kashapu",
+        "mand-kshp"
       ]
     },
     {
@@ -95,6 +99,9 @@
             "sorcery"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kashshapu"
       ]
     },
     {
@@ -180,6 +187,39 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. KŠP"
+        }
+      ]
+    },
+    {
+      "id": "akk-kashapu",
+      "lang": "akk",
+      "form": "kašāpu",
+      "translit": "kašāpu",
+      "gloss": "cast spells on someone, bewitch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000007190, kašāpu [cast spells] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "kašāpu I",
+          "url": "https://www.ebl.lmu.de/api/words/ka%C5%A1%C4%81pu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-kashshapu",
+      "lang": "akk",
+      "form": "kaššāpu",
+      "translit": "kaššāpu",
+      "gloss": "sorcerer; the feminine kaššāptu is a sorceress",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000007220, kaššāpu [sorcerer] N; cmawro x000007210, kaššāptu [sorceress] N"
         }
       ]
     }

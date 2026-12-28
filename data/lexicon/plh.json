@@ -3,7 +3,7 @@
   "root": "פלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "distinction",
     "speech"
@@ -77,6 +77,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-falaya",
+        "ar-fala"
       ]
     },
     {
@@ -107,7 +111,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-pelan"
+        "arc-pelan",
+        "ar-fulan",
+        "mand-plan"
       ]
     },
     {
@@ -130,6 +136,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pelan",
+        "ar-fulan",
+        "mand-plan"
       ]
     }
   ],
@@ -145,6 +156,79 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּלַן, Jerusalem Talmud Kiddushin III, 63d"
+        }
+      ]
+    },
+    {
+      "id": "gez-falaya",
+      "lang": "gez",
+      "form": "ፈለየ",
+      "translit": "falaya",
+      "gloss": "separate, divide, distinguish",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፈለየ (TraCES L6f4b1fca5ff844449dec1e460a91ef05)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6f4b1fca5ff844449dec1e460a91ef05"
+        }
+      ]
+    },
+    {
+      "id": "ar-fala",
+      "lang": "ar",
+      "form": "فَلَا",
+      "translit": "falā",
+      "gloss": "take a colt or child from the breast, wean; separate it from its mother",
+      "relation": "possible",
+      "note": "The Arabic verb is narrower, and ends in w where the Ge’ez has y.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2445, فَلَاهُ (n34590)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pelei",
+      "lang": "arc",
+      "form": "פְּלֵי",
+      "translit": "pəlē",
+      "gloss": "split, cut open; in the Pael search, glean, remove",
+      "relation": "possible",
+      "note": "Its splitting and searching do not match the Hebrew setting apart, though removing comes nearer.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּלֵי (Q01037), Bava Batra 160b; Pael, Targum Onkelos Deuteronomy 26:13"
+        }
+      ]
+    },
+    {
+      "id": "ar-fulan",
+      "lang": "ar",
+      "form": "فُلَانٌ",
+      "translit": "fulān",
+      "gloss": "such a one, used in place of a person’s name",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2444, فُلَانٌ (n34582)"
+        }
+      ]
+    },
+    {
+      "id": "mand-plan",
+      "lang": "arc",
+      "form": "ࡐࡋࡀࡍ",
+      "translit": "plan",
+      "gloss": "Mandaic: someone, a certain person; the feminine is planita",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 373–374, plan (read from the page image)"
         }
       ]
     }

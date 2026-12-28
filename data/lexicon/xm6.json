@@ -3,7 +3,7 @@
   "root": "שמט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "let lie fallow",
   "summary": "To relinquish the use of the land in the seventh year, leaving its produce for the poor and the animals.",
   "words": [
@@ -33,6 +33,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shemat-rest"
       ]
     },
     {
@@ -68,6 +71,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shemat-rest"
       ]
     },
     {
@@ -96,7 +102,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-u01454"
+        "arc-u01454",
+        "akk-shamatu"
       ]
     }
   ],
@@ -113,6 +120,63 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁמַט (U01454), Palestinian Targum Leviticus 14.40, 43"
+        }
+      ]
+    },
+    {
+      "id": "arc-shemat-rest",
+      "lang": "arc",
+      "form": "שְׁמַט",
+      "translit": "šəmaṭ",
+      "gloss": "rest, lie fallow; in the causative, let lie fallow, remit a debt",
+      "relation": "possible",
+      "note": "The same Aramaic verb as the one for pulling away. The Targums use it so only where the Hebrew speaks of the seventh year, and may be following the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁמַט (U01454), sense 3 and Afel, Targum Onkelos Exodus 23:11 and Leviticus 26:34–35, Targum Deuteronomy 15:2"
+        }
+      ]
+    },
+    {
+      "id": "akk-shamatu",
+      "lang": "akk",
+      "form": "šamāṭu",
+      "translit": "šamāṭu",
+      "gloss": "tear away, tear down, pluck off",
+      "relation": "cognate",
+      "note": "Said of flowers, twigs and dates, and of objects. The Hebrew of the seventh year lets go of a thing, where the Akkadian pulls it away.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000046800, šamāṭu [tear away] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "šamāṭu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1am%C4%81%E1%B9%ADu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-samata",
+      "lang": "ar",
+      "form": "سَمَطَ",
+      "translit": "samaṭa",
+      "gloss": "strip a kid or lamb of its hair or wool with hot water; also hang a thing up",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The consonants agree, and Akkadian šimṭu, plucked wool, from the verb of tearing away, stands near it in meaning. The Hebrew has nothing of this sense.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1426, سَمَطَهُ (n20702)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000124920, šimṭu [plucked wool] N"
         }
       ]
     }

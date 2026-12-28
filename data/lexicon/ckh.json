@@ -3,7 +3,7 @@
   "root": "שׂכה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "image, figured work, imagination",
   "summary": "Israel is told to destroy the figured stones of Canaan. The same word describes what takes shape in a person’s heart.",
   "words": [
@@ -44,7 +44,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-sekhe",
+        "mand-ska"
+      ]
     },
     {
       "word_id": 1,
@@ -92,7 +96,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-skwah"
+        "arc-skwah",
+        "arc-sekhe",
+        "mand-ska"
       ]
     }
   ],
@@ -109,6 +115,66 @@
         {
           "source": "klein-1987",
           "locator": "U00903, שׂכה, comparing Aramaic watch and lookout terms with שׂכיה."
+        }
+      ]
+    },
+    {
+      "id": "arc-sekhe",
+      "lang": "arc",
+      "form": "סְכֵי",
+      "translit": "səḵē",
+      "gloss": "look out, look at; hope",
+      "relation": "cognate",
+      "note": "Aramaic writes s for the Hebrew שׂ. The noun סָכוּתָא is a lookout post. The Hebrew words are taken as a thing looked at.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְכֵי (O00893), Targum 1 Kings 18:43; סָכוּתָא (O00890), Targum Onkelos Numbers 23:14"
+        }
+      ]
+    },
+    {
+      "id": "mand-ska",
+      "lang": "arc",
+      "form": "ࡎࡊࡀ",
+      "translit": "SKA",
+      "gloss": "Mandaic: direct the gaze towards, look at, look for, await, hope for",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 330, SKA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-saki",
+      "lang": "syc",
+      "form": "ܣܟܝ",
+      "translit": "sakkī",
+      "gloss": "wait for, look for, expect; lie in wait",
+      "relation": "cognate",
+      "note": "In Syriac the looking is all towards what is to come, and not at an object.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 376, ܣܟܐ, Pael ܣܟܝ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-maskot",
+      "lang": "gez",
+      "form": "መስኮት",
+      "translit": "maskot",
+      "gloss": "window",
+      "relation": "possible",
+      "note": "It is built like מַשְׂכִּית, and a window is a place to look out of, but no verb of looking is found beside it in Ge’ez.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መስኮት (TraCES L0b0af5b3f5a540f3a685a814347edb44)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L0b0af5b3f5a540f3a685a814347edb44"
         }
       ]
     }

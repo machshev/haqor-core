@@ -3,7 +3,7 @@
   "root": "גרמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bone, crush bones, leave for later",
   "summary": "Bone as the substance of a sturdy frame. Issachar is likened to a strong-boned donkey. The corresponding verb describes crushing an enemy’s bones. A verb of the same spelling describes what evening wolves leave for morning.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-garma"
+            "arc-garma",
+            "mand-girma",
+            "ar-jirm"
           ]
         }
       ],
@@ -59,6 +61,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-garem",
+        "mt-gerrem"
       ]
     },
     {
@@ -83,7 +89,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-garma"
+            "arc-garma",
+            "mand-girma"
           ]
         }
       ]
@@ -135,7 +142,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-garma"
+            "arc-garma",
+            "mand-girma"
           ]
         }
       ]
@@ -181,6 +189,80 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-160-1 (bone)"
+        }
+      ]
+    },
+    {
+      "id": "mand-girma",
+      "lang": "arc",
+      "form": "ࡂࡉࡓࡌࡀ",
+      "translit": "girma",
+      "gloss": "Mandaic: bone, knuckle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 92, girma (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jirm",
+      "lang": "ar",
+      "form": "جِرْمٌ",
+      "translit": "jirm",
+      "gloss": "body; jarīm is large-bodied",
+      "relation": "cognate",
+      "note": "The bony frame and the body it carries stand close together, as in the strong frame of Issachar’s ass in Genesis 49:14.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 413, جِرْمٌ (n5591) and جَرِيمٌ (n5598)"
+        }
+      ]
+    },
+    {
+      "id": "arc-garem",
+      "lang": "arc",
+      "form": "גָּרֵים",
+      "translit": "gārēm",
+      "gloss": "eat up to the bone, pick a bone clean",
+      "relation": "cognate",
+      "note": "A Pael made from the noun bone. The Targum has it of enemies coming to devour flesh.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּרַם II, Pael (C01351), Targum Psalms 27:2"
+        }
+      ]
+    },
+    {
+      "id": "mt-gerrem",
+      "lang": "sem",
+      "form": "gerrem",
+      "translit": "gerrem",
+      "gloss": "Maltese: gnaw, nibble",
+      "relation": "possible",
+      "note": "The meaning is that of the Aramaic verb. The dictionary does not trace the word, and its g is not the usual Maltese ġ for this consonant.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "Maltese lexeme 5200a366e36f237975000cbd, gerrem"
+        }
+      ]
+    },
+    {
+      "id": "ar-jarama",
+      "lang": "ar",
+      "form": "جَرَمَ",
+      "translit": "jarama",
+      "gloss": "cut, cut off, as dates from the palm or wool from a sheep",
+      "relation": "possible",
+      "note": "The consonants agree with the verb in Zephaniah 3:3, but the Arabic is of cutting off and not of leaving over.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 412, جَرَمَهُ (n5586)"
         }
       ]
     }
