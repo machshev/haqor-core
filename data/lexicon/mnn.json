@@ -2,7 +2,7 @@
   "id": "mnn",
   "root": "מננ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "gloss": "share, portion",
   "summary": "A noun “share, portion”, read in one verse only: the last word of Psalm 68:24, where the dogs’ tongues have their share of the enemies. Scripture has no verb of this root: the root מננ is reconstructed from that one word, which keeps its doubled נ (מִנֵּהוּ). The reading is uncertain, since the same letters can be the preposition מִן with a suffix, “from it”.",
   "words": [
@@ -25,10 +25,48 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-mnt",
+        "mand-mnata"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-mnt",
+      "lang": "uga",
+      "form": "𐎎𐎐𐎚",
+      "translit": "mnt",
+      "gloss": "portion",
+      "relation": "possible",
+      "note": "Shares the meaning, but belongs to the root of counting out and allotting, whose third letter is weak (Hebrew מָנָה, מְנָת). It is a cognate of this word only if מֵן is a short form from that root.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 192, §93 Glossary, mnt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“1.17:I:32 ‘portion’ (H. mānā and mənāt)”."
+        }
+      ]
+    },
+    {
+      "id": "mand-mnata",
+      "lang": "arc",
+      "form": "mnata",
+      "translit": "mnata",
+      "gloss": "Mandaic portion, part, lot, share, due",
+      "relation": "possible",
+      "note": "From the Mandaic verb “count, allot”, so the same doubt applies as with the Ugaritic word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 275, mnata (rt. MNA I)",
+          "note": "“portion, part, lot, share, due”."
+        }
+      ]
+    }
+  ],
   "note": "OSHB parses מִנֵּהוּ as a noun with a possessive suffix. Reading the preposition מִן with a suffix gives “from him” or “from it.” The musical term in men-strings and the common preposition in min have other keys. Broad spelling matches in the brief overcount this rare noun.\n\nRoot (2026-11-21): Filed under the geminate root מננ: מִנֵּהוּ (Psa 68:24) keeps the doubled נ. If the word is read as the preposition 'from it', it belongs in mn.json (מנ), where מֵן 'strings' already sits.\n\nReview 2026-12-01: `db lexicon-support` counts 1,404 uses for this word. That is an artifact: m.co.ab shares Strong's 4480 with the preposition (m.cl.aa), and the lexical index keys by the number alone, so every מִן token is counted. OSHB marks only Psa 68:24 as 4480 b (the noun); the true count is 1. mn.json leaves m.co.ab unnamed for the same reason. The key is therefore dropped from the word.",
   "created": "2026-11-19",
   "doctrine": []

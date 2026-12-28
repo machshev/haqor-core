@@ -13,6 +13,119 @@
           "locator": "215-11-210-2 (give)"
         }
       ]
+    },
+    {
+      "id": "ar-wahaba",
+      "lang": "ar",
+      "form": "وَهَبَ",
+      "translit": "wahaba",
+      "gloss": "give, as a free gift and not for any return",
+      "relation": "cognate",
+      "note": "Arabic keeps the older first letter w, which Hebrew and Aramaic turn into y at the head of a word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2968, وَهَبَ لَهُ شَيْئًا (n42383)",
+          "note": "“He gave him a thing; properly, as a free gift, disinterestedly, and not for any compensation”."
+        }
+      ]
+    },
+    {
+      "id": "ar-hiba",
+      "lang": "ar",
+      "form": "هِبَةٌ، مَوْهَبَةٌ",
+      "translit": "hiba, mawhaba",
+      "gloss": "gift, freely given",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2969, هِبَةٌ (n42388)",
+          "note": "“A gift (or thing bestowed); properly, one that is freely and disinterestedly given”."
+        }
+      ]
+    },
+    {
+      "id": "ar-wahib",
+      "lang": "ar",
+      "form": "وَاهِبٌ",
+      "translit": "wāhib",
+      "gloss": "giving; one who gives",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2969, وَاهِبٌ (n42392)"
+        }
+      ]
+    },
+    {
+      "id": "sab-whb",
+      "lang": "sem",
+      "form": "𐩥𐩠𐩨",
+      "translit": "whb",
+      "gloss": "Sabaic give",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 123, WHB",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-wahaba",
+      "lang": "gez",
+      "form": "ወሀበ",
+      "translit": "wahaba",
+      "gloss": "give",
+      "relation": "cognate",
+      "note": "Its imperative ሀብ (hab) drops the first letter, as Hebrew הַב does.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወሀበ (TraCES Ld613e240882246cb8a7229c4cb2d1001)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld613e240882246cb8a7229c4cb2d1001",
+          "note": "“[יָהַב ܝܗܰܒ وَهَبَ] … Imperat. ሀብ … dare”."
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 17, under הב, הבו",
+          "note": "“‘go on! give!’ (223); °G. ወሀበ wahäbä ‘give’; also in the other Ethiopic languages”."
+        }
+      ]
+    },
+    {
+      "id": "gez-habt",
+      "lang": "gez",
+      "form": "ሀብት",
+      "translit": "habt",
+      "gloss": "gift",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሀብት (TraCES Lb6515eb13944409e8d129de191881de9)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb6515eb13944409e8d129de191881de9",
+          "note": "“donum, Gen. 25,6; Num. 3,9 … Matth. 7,11”."
+        }
+      ]
+    },
+    {
+      "id": "mand-yhb",
+      "lang": "arc",
+      "form": "YHB, ʿHB, AHB",
+      "translit": "yhb",
+      "gloss": "Mandaic give to, bestow on, grant; (ethpeel) be given",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 189, YHB",
+          "note": "“to give to, bestow on, vouchsafe, appoint, permit, allow, grant”; Ethpe. ʿthib “was given”."
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -28,7 +141,7 @@
     "creation",
     "worship"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -56,7 +169,11 @@
               "gloss": "give",
               "id": "give",
               "cognate_ids": [
-                "arc-yhab"
+                "arc-yhab",
+                "ar-wahaba",
+                "sab-whb",
+                "gez-wahaba",
+                "mand-yhb"
               ]
             },
             {
@@ -103,7 +220,11 @@
               "gloss": "give",
               "id": "give-2",
               "cognate_ids": [
-                "arc-yhab"
+                "arc-yhab",
+                "ar-wahaba",
+                "sab-whb",
+                "gez-wahaba",
+                "mand-yhb"
               ]
             }
           ],
@@ -129,7 +250,11 @@
             }
           ],
           "gloss": "lot, gift",
-          "id": "lot-gift"
+          "id": "lot-gift",
+          "cognate_ids": [
+            "ar-hiba",
+            "gez-habt"
+          ]
         }
       ]
     },
@@ -152,6 +277,10 @@
               "ref": "Hos.8.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-hiba",
+            "gez-habt"
           ]
         }
       ]
@@ -402,7 +531,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yhab"
+                "arc-yhab",
+                "ar-wahaba",
+                "sab-whb",
+                "gez-wahaba",
+                "mand-yhb"
               ]
             }
           ]
@@ -464,6 +597,9 @@
                   "ref": "Mat.28.18",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-yhb"
               ]
             }
           ]
@@ -486,6 +622,10 @@
               "ref": "Mat.7.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-hiba",
+            "gez-habt"
           ]
         }
       ]
@@ -507,6 +647,9 @@
               "ref": "2Co.9.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-wahib"
           ]
         }
       ]

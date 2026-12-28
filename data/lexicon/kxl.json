@@ -3,7 +3,7 @@
   "root": "כשל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "conduct"
@@ -105,7 +105,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-keshal"
+        "arc-keshal",
+        "mand-kshl"
       ]
     },
     {
@@ -205,7 +206,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-keshal"
+        "arc-keshal",
+        "mand-kshl"
       ]
     },
     {
@@ -229,7 +231,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-kashshila"
+      ]
     },
     {
       "word_id": 5,
@@ -280,7 +285,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-keshal"
+        "arc-keshal",
+        "mand-kshl"
       ]
     },
     {
@@ -379,6 +385,40 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM001194 kšl [stumble] V, ARB032596 kasila [lazy]"
+        }
+      ]
+    },
+    {
+      "id": "mand-kshl",
+      "lang": "arc",
+      "form": "KŠL",
+      "translit": "kšl",
+      "gloss": "Mandaic stumble, fall away, err, offend; (afel) make stumble",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 224, KŠL",
+          "note": "with the noun kšalta “stumbling”."
+        }
+      ]
+    },
+    {
+      "id": "arc-kashshila",
+      "lang": "arc",
+      "form": "כַּשִּׁילָא",
+      "translit": "kaššīlā",
+      "gloss": "axe",
+      "relation": "possible",
+      "note": "The same word in the Targum. Hebrew has it only once and may have taken it from Aramaic, or the Targum from Hebrew, so it is weak evidence for either.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּשִּׁילָא (K01306), Targum Jeremiah 46:22",
+          "note": "pl. כַּשִּׁילִין, for Hebrew קרדמות."
         }
       ]
     }

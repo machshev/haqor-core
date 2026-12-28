@@ -32,7 +32,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-dallu"
+        "akk-dallu",
+        "uga-dl",
+        "ar-dhalla"
       ]
     },
     {
@@ -67,7 +69,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-dalalu"
+        "akk-dalalu",
+        "akk-dullulu",
+        "ar-dhalla"
       ]
     },
     {
@@ -89,6 +93,10 @@
               "ref": "Sng.7.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-delul",
+            "ar-tadaldala"
           ]
         },
         {
@@ -100,6 +108,9 @@
               "ref": "Isa.38.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-tadaldala"
           ]
         },
         {
@@ -115,6 +126,9 @@
               "ref": "2Ki.25.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-dl"
           ]
         }
       ]
@@ -148,6 +162,101 @@
         {
           "source": "oracc",
           "locator": "armep/x000089400"
+        }
+      ]
+    },
+    {
+      "id": "uga-dl",
+      "lang": "uga",
+      "form": "𐎄𐎍",
+      "translit": "dl /dall-/",
+      "gloss": "poor",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 183, §93 Glossary, dl",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“/dall-/ ‘poor’ (H. dal, Akkad. dallu)”."
+        }
+      ]
+    },
+    {
+      "id": "akk-dullulu",
+      "lang": "akk",
+      "form": "dullulu",
+      "translit": "dullulu",
+      "gloss": "oppress; (adjective) wronged, oppressed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D p. 178, dullulu adj. and v.",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_d.pdf",
+          "note": "“wronged, oppressed”; “to oppress”, cf. dallu."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000132480, dullulu [oppressed]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000132480.html"
+        }
+      ]
+    },
+    {
+      "id": "ar-dhalla",
+      "lang": "ar",
+      "form": "ذَلَّ، ذَلِيلٌ",
+      "translit": "ḏalla, ḏalīl",
+      "gloss": "be low, abased, humble, weak; low, brought low, weak",
+      "relation": "possible",
+      "note": "The meaning is close, but Arabic ḏ regularly answers Hebrew z, not d.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 972, ذَلَّ (n13965)",
+          "note": "“was or became, low, base, … abased, humble, and weak”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 973, ذَلِيلٌ (n13975)"
+        }
+      ]
+    },
+    {
+      "id": "gez-delul",
+      "lang": "gez",
+      "form": "ድሉል",
+      "translit": "dəlul",
+      "gloss": "(of hair) curled, hanging in curls",
+      "relation": "cognate",
+      "note": "Used of the beloved’s locks in the Geʿez of Song of Songs 5:11.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ድሉል (TraCES L870ca528e3d3434d971250cfdd00c1b4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L870ca528e3d3434d971250cfdd00c1b4",
+          "note": "“nec non דַּלַּת רֹאשֵׁךְ Cant. 7,6 … de capillis: crispatus”."
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 17, under דלל",
+          "note": "“The G. ድሉል dəlul ‘dangling curls’ … explains well the meaning of דלל ‘dangle,’ but not the meaning of ‘be little, low.’”"
+        }
+      ]
+    },
+    {
+      "id": "ar-tadaldala",
+      "lang": "ar",
+      "form": "تَدَلْدَلَ",
+      "translit": "tadaldala",
+      "gloss": "dangle, hang down loosely",
+      "relation": "possible",
+      "note": "Shares d and l and the hanging, but is a doubled form of two letters, not a verb with the same three.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 901, تَدَلْدَلَ (n12880)",
+          "note": "“it dangled … it hung down loosely”."
         }
       ]
     }

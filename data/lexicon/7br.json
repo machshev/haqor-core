@@ -2,7 +2,7 @@
   "id": "7br",
   "root": "חבר",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "join, bind, associate, stripe",
   "summary": "Curtains are fastened with clasps to make one tent. People also join as companions or allies. Psalm 58 uses the verb and noun together for the binding spell a charmer speaks.",
   "words": [
@@ -35,7 +35,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-h00113"
+        "arc-h00113",
+        "akk-ibru",
+        "uga-hbr",
+        "pun-hbr"
       ]
     },
     {
@@ -59,6 +62,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-hbrta",
+        "ar-ahbara"
       ]
     },
     {
@@ -177,7 +184,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-h00108"
+        "arc-h00108",
+        "mand-hbr",
+        "gez-habara"
       ]
     },
     {
@@ -201,7 +210,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-h00113"
+            "arc-h00113",
+            "akk-ibrutu",
+            "gez-hebr-spell"
           ]
         },
         {
@@ -219,6 +230,11 @@
             {
               "ref": "Isa.47.9"
             }
+          ],
+          "cognate_ids": [
+            "syc-hbr-charmer",
+            "gez-hebr-spell",
+            "sab-hbr"
           ]
         }
       ]
@@ -246,6 +262,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-mahbart"
       ]
     },
     {
@@ -271,6 +290,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-mahbart"
       ]
     },
     {
@@ -318,6 +340,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ibrutu"
       ]
     },
     {
@@ -362,6 +387,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ibru",
+        "pun-hbr"
       ]
     },
     {
@@ -384,6 +413,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ahbara",
+        "gez-hebr-colour"
       ]
     },
     {
@@ -412,7 +445,10 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "arc-h00113"
+        "arc-h00113",
+        "akk-ibru",
+        "uga-hbr",
+        "pun-hbr"
       ]
     },
     {
@@ -436,7 +472,12 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "akk-ibru",
+        "uga-hbr",
+        "pun-hbr"
+      ]
     },
     {
       "word_id": 13,
@@ -461,7 +502,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-h00113"
+        "arc-h00113",
+        "akk-ibru",
+        "uga-hbr",
+        "pun-hbr"
       ]
     }
   ],
@@ -492,6 +536,263 @@
         {
           "source": "jastrow-1903",
           "locator": "חַבְרָא, H00113, Targum Proverbs 10:24"
+        }
+      ]
+    },
+    {
+      "id": "akk-ibru",
+      "lang": "akk",
+      "form": "ibru",
+      "translit": "ibru (ebru)",
+      "gloss": "person of the same standing or trade, comrade, companion",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Akkadian drops an older ḥ but keeps ḫ, so the missing letter points to ḥ.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "I/J pp. 5–7, ibru",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_i-j.pdf"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000017850, ibru [friend]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000017850.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-ibrutu",
+      "lang": "akk",
+      "form": "ibrūtu",
+      "translit": "ibrūtu",
+      "gloss": "relationship between persons of the same status; alliance; body of colleagues",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "I/J p. 7, ibrūtu",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_i-j.pdf",
+          "note": "“1. relationship between persons of the same status or profession, 2. alliance, 3. collegium”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000096000, ibrūtu [friendship]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000096000.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-hbr",
+      "lang": "uga",
+      "form": "𐎈𐎁𐎗",
+      "translit": "ḥbr",
+      "gloss": "companion",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 80, ḥbr",
+          "note": "“ḥbr ‘companion’”."
+        }
+      ]
+    },
+    {
+      "id": "pun-hbr",
+      "lang": "phn",
+      "form": "𐤇𐤁𐤓",
+      "translit": "ḥbr",
+      "gloss": "colleague in an office; fellow member; foreign partner, guest-friend",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 175–176, ḤBR (p. 176 read from the OCR)",
+          "note": "“1. n.m. COLLEAGUE, ASSOCIATE in an office … 2. FELLOW MEMBER of an organization … 3. FOREIGN PARTNER, GUESTFRIEND”."
+        }
+      ]
+    },
+    {
+      "id": "mand-hbr",
+      "lang": "arc",
+      "form": "HBR I",
+      "translit": "hbr",
+      "gloss": "Mandaic join, associate, befriend, fasten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 130, HBR I"
+        }
+      ]
+    },
+    {
+      "id": "gez-habara",
+      "lang": "gez",
+      "form": "ኀበረ",
+      "translit": "ḫabara",
+      "gloss": "be joined, be associated; agree together",
+      "relation": "possible",
+      "note": "The meaning fits closely. But the usual Geʿez spelling has ḫ, where Akkadian and Ugaritic have ḥ in “companion”; the spelling with ḥ is also found.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀበረ (TraCES Le6bb7e53a2284c51a71b59bc91b4795a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le6bb7e53a2284c51a71b59bc91b4795a",
+          "note": "“[חָבֵר conjunctus, consociatus fuit …] connexum esse, concurrere … consociari, se applicare, adjungere ad aliquem, uniri”."
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 80, under Ugaritic ḥbr",
+          "note": "“‘be united, associate with’”, written with either letter."
+        }
+      ]
+    },
+    {
+      "id": "gez-mahbart",
+      "lang": "gez",
+      "form": "ማኅበርት",
+      "translit": "māḫbart",
+      "gloss": "join, seam, place of joining",
+      "relation": "possible",
+      "note": "Used for the joining of the tabernacle curtains in Exodus 36. It shares the doubt about the first letter noted for the verb.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ማኅበርት (TraCES Lb99cc40c655e4ebb9c6743802b851fd6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb99cc40c655e4ebb9c6743802b851fd6",
+          "note": "“junctura, commisura, συμβολή Ex. 36,25; Ex. 36,28”."
+        }
+      ]
+    },
+    {
+      "id": "gez-hebr-spell",
+      "lang": "gez",
+      "form": "ኅብር",
+      "translit": "ḫəbr",
+      "gloss": "rope; stretch of land; band, troop; spell",
+      "relation": "possible",
+      "note": "One word with several meanings. The spell is in Enoch 65:6 and the band in Enoch 89:10. It shares the doubt about the first letter noted for the verb.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኅብር (TraCES Lb723d8eb90084d1e98181d7fdd928ef4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb723d8eb90084d1e98181d7fdd928ef4",
+          "note": "“funis … tractus terrae … caterva Hen. 89,10; Hen. 69,22. fascinatio (חֶבֶר) Hen. 65,6”."
+        }
+      ]
+    },
+    {
+      "id": "syc-hbr-charmer",
+      "lang": "syc",
+      "form": "ܚܒܪܐ",
+      "translit": "ḥbrʾ",
+      "gloss": "conjuror, charmer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 125, ܚܒܪܐ, sense I",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0134.jpg",
+          "note": "“a conjuror, a charmer”."
+        }
+      ]
+    },
+    {
+      "id": "sab-hbr",
+      "lang": "sem",
+      "form": "𐩢𐩨𐩧",
+      "translit": "ḥbr",
+      "gloss": "Sabaic spell, enchantment (?)",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The dictionary queries the meaning and suggests the letters may be misplaced for the word “battle”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 165, ḤBR",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“SPELL, ENCHANTMENT (or metathesis for ḥrb ‘battle’?)”."
+        }
+      ]
+    },
+    {
+      "id": "syc-hbrta",
+      "lang": "syc",
+      "form": "ܚܒܪܬܐ",
+      "translit": "ḥbrtʾ",
+      "gloss": "bruise, sore",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 125, ܚܒܪܬܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0134.jpg",
+          "note": "“a bruise, sore … running sores”."
+        }
+      ]
+    },
+    {
+      "id": "ar-ahbara",
+      "lang": "ar",
+      "form": "أَحْبَرَ، حِبْرٌ",
+      "translit": "ʾaḥbara, ḥibr",
+      "gloss": "(of a blow) leave a mark on the skin; mark; figured work in cloth; ink",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 498, احبرهُ (n6870)",
+          "note": "“The blow made a mark, or marks, upon his skin”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 498, حِبْرٌ (n6872)",
+          "note": "Ink; “the variegation, or figuring, of cloth or of a garment”; “a mark, or sign”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 500, مُحَبَّرٌ (n6900)",
+          "note": "“having his skin marked by the bites of fleas”."
+        }
+      ]
+    },
+    {
+      "id": "gez-hebr-colour",
+      "lang": "gez",
+      "form": "ሕብር",
+      "translit": "ḥəbr",
+      "gloss": "colour; variety of colours, markings",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The Geʿez Bible uses it for the leopard’s markings in Jeremiah 13:23.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐበረ (TraCES L044e999db67c4f59977b7e320aed7d5d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L044e999db67c4f59977b7e320aed7d5d",
+          "note": "“arab. حبر in حِبْرٌ color … חֲבַרְבֻּרוֹת maculae pardi”."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሕብር (TraCES Lf23c7f6d91ce4c4e8ddf7f14d4e268dd)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf23c7f6d91ce4c4e8ddf7f14d4e268dd",
+          "note": "“color … varietas colorum … maculas חֲבַרְבֻּרוֹת Jer. 13,23”."
         }
       ]
     }

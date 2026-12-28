@@ -14,6 +14,37 @@
           "locator": "K00003, Targum Onkelos Genesis 22:5 and Targum Job 38:11. Compare Klein K00131."
         }
       ]
+    },
+    {
+      "id": "akk-kiam",
+      "lang": "akk",
+      "form": "kīam",
+      "translit": "kīam",
+      "gloss": "so, thus, in the following way",
+      "relation": "possible",
+      "note": "Shares the k of “thus” and the meaning. The rest of the word is formed differently, so only the first letter can be compared.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000021860, kīam [so]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000021860.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-k-thus",
+      "lang": "uga",
+      "form": "𐎋",
+      "translit": "k",
+      "gloss": "thus",
+      "relation": "possible",
+      "note": "Shares the k and the meaning. A single written letter does not show how the word ended.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000560, k [thus] AV"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -26,7 +57,7 @@
   "tags": [
     "comparison"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -48,7 +79,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-ka"
+        "arc-ka",
+        "akk-kiam",
+        "uga-k-thus"
       ]
     },
     {

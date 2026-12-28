@@ -13,6 +13,122 @@
           "locator": "215-12-620-1 (narrow)"
         }
       ]
+    },
+    {
+      "id": "akk-qatnu",
+      "lang": "akk",
+      "form": "qatnu",
+      "translit": "qatnu",
+      "gloss": "thin, fine, narrow, small",
+      "relation": "cognate",
+      "note": "Akkadian has t where the West Semitic words have ṭ after q.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000004990, qatnu [thin]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000004990.html"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000050390, the verb qatānu [be(come) thin]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000050390.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "qatnu I",
+          "url": "https://www.ebl.lmu.de/api/words/qatnu%20I"
+        }
+      ]
+    },
+    {
+      "id": "uga-qtn",
+      "lang": "uga",
+      "form": "𐎖𐎉𐎐",
+      "translit": "qṭn (syllabic qa-ṭu-na)",
+      "gloss": "small",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 41, §43.22",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "syllabic “qa-ṭu-na”, “small”."
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 174, qṭn",
+          "note": "“‘small (objects)’ (?)”."
+        }
+      ]
+    },
+    {
+      "id": "sab-qtn",
+      "lang": "sem",
+      "form": "𐩤𐩷𐩬",
+      "translit": "qṭn",
+      "gloss": "Sabaic small; lean (of people and cattle)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "sabaweb",
+          "locator": "root qṭn, lemma qṭn, noun (19 attestations in 18 texts)",
+          "url": "http://sabaweb.uni-jena.de/SabaWeb/Suche/Suche/SearchResultList?idSearchRoot=q%E1%B9%ADn",
+          "note": "“klein; mager (Mensch und Vieh)”; also qṭnt “Kleinvieh”, sheep and goats."
+        }
+      ]
+    },
+    {
+      "id": "pun-qtn",
+      "lang": "phn",
+      "form": "𐤒𐤈𐤍",
+      "translit": "qṭn",
+      "gloss": "thin, small",
+      "relation": "possible",
+      "note": "The translation of the passage is marked as doubtful.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 426, QṬN",
+          "note": "“Translation problematic”."
+        }
+      ]
+    },
+    {
+      "id": "gez-qatin",
+      "lang": "gez",
+      "form": "ቀጢን",
+      "translit": "qaṭin",
+      "gloss": "thin, fine; (verb ቀጠነ qaṭana) grow less, be thin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀጢን (TraCES L6686f8605674415fbda7b77dfae92f33)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6686f8605674415fbda7b77dfae92f33",
+          "note": "“tenuis, subtilis”, of cloth, hair and ears of corn."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀጠነ (TraCES Ld748415aca7c45999f4f3b2906ed6394)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld748415aca7c45999f4f3b2906ed6394",
+          "note": "“diminutus, attenuatus, tenuis fuit (hebr. קָטֹן parvus fuit)”."
+        }
+      ]
+    },
+    {
+      "id": "mand-gtn",
+      "lang": "arc",
+      "form": "GṬN, gaṭin",
+      "translit": "gṭn",
+      "gloss": "Mandaic be fine, thin, narrow, slender",
+      "relation": "cognate",
+      "note": "Mandaic writes g for the older q in this word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 88, GṬN"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -27,7 +143,7 @@
     "size",
     "age"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -46,7 +162,13 @@
             }
           ],
           "gloss": "small, lesser",
-          "id": "small-lesser"
+          "id": "small-lesser",
+          "cognate_ids": [
+            "akk-qatnu",
+            "uga-qtn",
+            "sab-qtn",
+            "pun-qtn"
+          ]
         },
         {
           "definition": "Younger or youngest in relation to others in a family or group.",
@@ -96,6 +218,9 @@
                   "ref": "2Sa.7.19",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-qatin"
               ]
             }
           ]
@@ -146,7 +271,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-qtin"
+            "arc-qtin",
+            "akk-qatnu",
+            "gez-qatin",
+            "mand-gtn"
           ]
         }
       ]
