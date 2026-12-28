@@ -3,7 +3,7 @@
   "root": "אגמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pool, dejected",
   "summary": "A body of standing water, listed with Egypt's rivers and canals.",
   "words": [
@@ -34,7 +34,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-agammu"
+        "akk-agammu",
+        "arc-agma",
+        "mand-agma"
       ]
     },
     {
@@ -58,6 +60,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-agam-grieve",
+        "akk-agamu",
+        "ar-ajima"
       ]
     }
   ],
@@ -78,6 +85,95 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew אגם (agám), noun, lake or swamp"
+        }
+      ]
+    },
+    {
+      "id": "arc-agma",
+      "lang": "arc",
+      "form": "אַגְמָא",
+      "translit": "ʾaḡmā",
+      "gloss": "stagnant water, lake; marshland, meadow",
+      "relation": "loan",
+      "note": "The same wetland word, shared with Akkadian agammu.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַגְמָא (A00311), Targum Isaiah 35:7; Bava Metzia 36b"
+        }
+      ]
+    },
+    {
+      "id": "mand-agma",
+      "lang": "arc",
+      "form": "ࡀࡂࡌࡀ",
+      "translit": "agma, agama",
+      "gloss": "Mandaic: marsh, swamp, pool, lagoon",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 5, agma, compared there with Akkadian agammu"
+        }
+      ]
+    },
+    {
+      "id": "ar-ajama",
+      "lang": "ar",
+      "form": "أَجَمَةٌ",
+      "translit": "ʾajama",
+      "gloss": "thicket; bed of reeds or canes; place of gathered water in which trees grow",
+      "relation": "loan",
+      "note": "It is probably the same travelling wetland word as Akkadian agammu. In Arabic the growth of the marsh, and not its water, is the usual meaning.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 26, أَجَمَةٌ (n316)"
+        }
+      ]
+    },
+    {
+      "id": "arc-agam-grieve",
+      "lang": "arc",
+      "form": "אֲגַם",
+      "translit": "ʾăḡam",
+      "gloss": "be in grief",
+      "relation": "cognate",
+      "note": "Aramaic also has this verb with ayin, עֲגַם.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲגַם I (A00307), Targum Psalms 119:28"
+        }
+      ]
+    },
+    {
+      "id": "akk-agamu",
+      "lang": "akk",
+      "form": "agāmu",
+      "translit": "agāmu",
+      "gloss": "be or become furious",
+      "relation": "possible",
+      "note": "A rare verb. Its feeling is anger, not grief, so the link with “dejected” is not sure.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000083910, agāmu [be(come) furious] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-ajima",
+      "lang": "ar",
+      "form": "أَجِمَ",
+      "translit": "ʾajima",
+      "gloss": "loathe, be disgusted with (food, from having it constantly)",
+      "relation": "possible",
+      "note": "The consonants agree, but loathing food is some way from being dejected.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 26, أَجِمَهُ (n309)"
         }
       ]
     }

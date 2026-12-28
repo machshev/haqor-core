@@ -3,7 +3,7 @@
   "root": "עבט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pledge, borrow, lend, swerve",
   "summary": "A borrower gives a pledge as security. The verb describes borrowing on security and extending a loan. In Joel the Piel describes turning aside from a path.",
   "words": [
@@ -76,6 +76,10 @@
                 "arc-pledge"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-pledge",
+            "akk-ebuttu"
           ]
         },
         {
@@ -100,6 +104,10 @@
                 "arc-pledge"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-pledge",
+            "akk-ebuttu"
           ]
         },
         {
@@ -167,6 +175,54 @@
         {
           "source": "jastrow-1903",
           "locator": "עֲבַט (P00038), Babylonian Talmud Bava Kamma 113b"
+        }
+      ]
+    },
+    {
+      "id": "akk-ebuttu",
+      "lang": "akk",
+      "form": "ebuṭṭu",
+      "translit": "ebuṭṭu",
+      "gloss": "loan of a special type, made without interest or fixed term",
+      "relation": "possible",
+      "note": "Old Assyrian merchants’ word. The spelling does not settle whether its consonant is ṭ or t, and it may instead belong with the Babylonian loan-word ḫubuttu.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "E pp. 20–21, ebuṭṭu"
+        }
+      ]
+    },
+    {
+      "id": "gez-abbata",
+      "lang": "gez",
+      "form": "ዐበጠ",
+      "translit": "ʿabaṭa",
+      "gloss": "force someone to do a task or public service",
+      "relation": "possible",
+      "note": "The consonants agree, and both words are of exacting something from a man, but the Geʿez has nothing of a pledge or a loan.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐበጠ, Matthew 5:41 and 27:32 (TraCES La30499679ab2457b942cb4aeec0a1442)"
+        }
+      ]
+    },
+    {
+      "id": "ar-abata",
+      "lang": "ar",
+      "form": "عَبَطَ",
+      "translit": "ʿabaṭa",
+      "gloss": "take (a thing whole); (of death) take a man in his youth; slaughter a healthy beast",
+      "relation": "possible",
+      "note": "The consonants agree, but the Arabic has nothing of a pledge, a loan or swerving.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1939, عَبَطَ (n27859)"
         }
       ]
     }

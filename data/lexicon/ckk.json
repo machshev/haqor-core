@@ -3,7 +3,7 @@
   "root": "שׂככ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "thorn, splinter",
   "summary": "A sharp object that can lodge in the eye. The image describes the continuing distress caused by hostile inhabitants.",
   "words": [
@@ -28,7 +28,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-sok"
+            "gez-sok",
+            "ar-shawka",
+            "arc-sikka"
           ]
         }
       ]
@@ -54,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shakka"
       ]
     }
   ],
@@ -70,6 +75,51 @@
           "source": "dillmann-1865",
           "locator": "s.v. ሦክ (TraCES L35aa936076da42559d0e6aaf64e17271)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L35aa936076da42559d0e6aaf64e17271"
+        }
+      ]
+    },
+    {
+      "id": "ar-shawka",
+      "lang": "ar",
+      "form": "شَوْكٌ، شَوْكَةٌ",
+      "translit": "šawk, šawka",
+      "gloss": "thorns, prickles; (one) thorn; sting of a scorpion",
+      "relation": "cognate",
+      "note": "Arabic, like Geʿez, has w in the middle where Hebrew doubles the k.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1621, شَوْكٌ (n23357) and شَوْكَةٌ (n23359)"
+        }
+      ]
+    },
+    {
+      "id": "ar-shakka",
+      "lang": "ar",
+      "form": "شَكَّ",
+      "translit": "šakka",
+      "gloss": "pierce, transfix with a spear or arrow",
+      "relation": "cognate",
+      "note": "Arabic has another common sense, to doubt, under the same verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1582, شَكَّ, third group of senses, شَكَكْتُهُ بِالرُّمْحِ (n22783)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sikka",
+      "lang": "arc",
+      "form": "סִכָּא",
+      "translit": "sikkā",
+      "gloss": "thorn; pin, nail; coulter of a plough",
+      "relation": "possible",
+      "note": "Aramaic s may answer to Hebrew שׂ, but the senses pin and nail may come from a separate word for a peg.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִכָּא (O00873), Yerushalmi Taʿanit 2, 65b, on Micah 7:4"
         }
       ]
     }

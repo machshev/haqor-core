@@ -3,7 +3,7 @@
   "root": "צחק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "laughter, laugh, play",
   "summary": "Abraham and Sarah laugh at the news of Isaac’s birth, and Sarah speaks of laughter when he is born. The verb also describes joking and playful behavior.",
   "words": [
@@ -28,6 +28,13 @@
       ],
       "bdb": [
         "r.br.ab"
+      ],
+      "cognate_ids": [
+        "ar-dahika",
+        "uga-shq",
+        "arc-gehak",
+        "mand-ahk",
+        "akk-siahu"
       ]
     },
     {
@@ -111,6 +118,13 @@
       ],
       "bdb": [
         "r.br.aa"
+      ],
+      "cognate_ids": [
+        "ar-dahika",
+        "uga-shq",
+        "arc-gehak",
+        "mand-ahk",
+        "akk-siahu"
       ]
     }
   ],
@@ -126,6 +140,98 @@
         {
           "source": "jastrow-1903",
           "locator": "צְחַק (R00288)"
+        }
+      ]
+    },
+    {
+      "id": "ar-dahika",
+      "lang": "ar",
+      "form": "ضَحِكَ",
+      "translit": "ḍaḥika",
+      "gloss": "laugh",
+      "relation": "cognate",
+      "note": "Its ḍ shows the older sound behind צ. Its k for Hebrew q is explained as a change within this one root, where the two strong sounds stood close together.",
+      "sounds": {
+        "צ": "ṣ́",
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1771, ضَحِكَ (n25591)"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 78"
+        }
+      ]
+    },
+    {
+      "id": "uga-shq",
+      "lang": "uga",
+      "form": "𐎕𐎈𐎖",
+      "translit": "ṣḥq",
+      "gloss": "laugh",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, /ṣ-ḥ-q/: tṣḥq, yṣḥq (read from the OCR)"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 78"
+        }
+      ]
+    },
+    {
+      "id": "arc-gehak",
+      "lang": "arc",
+      "form": "גְּחַךְ",
+      "translit": "gəḥaḵ",
+      "gloss": "laugh, jest; be obscene",
+      "relation": "cognate",
+      "note": "The Targum uses it for this Hebrew verb in the accounts of Sarah, Lot and Ishmael. Its first consonant has been altered from the Aramaic ayin that answers to Hebrew צ here.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּחַךְ (C00590), Targum Yerushalmi Genesis 18:13, 15; 19:14; 21:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-ahk",
+      "lang": "arc",
+      "form": "ࡀࡄࡊ",
+      "translit": "ahk; also ghk",
+      "gloss": "Mandaic: laugh",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 9, AHK; p. 81, GHK, its doublet"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 78"
+        }
+      ]
+    },
+    {
+      "id": "akk-siahu",
+      "lang": "akk",
+      "form": "ṣiāhu, ṣâhu",
+      "translit": "ṣiāḫu, ṣâḫu",
+      "gloss": "laugh; amuse",
+      "relation": "possible",
+      "note": "It has the meaning and the first two consonants, but nothing that answers to the final q.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025400, ṣiāhu [laugh] V"
         }
       ]
     }

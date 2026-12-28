@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-siru"
       ]
     },
     {
@@ -66,6 +69,9 @@
               "ref": "Pro.25.13",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-siru"
           ]
         },
         {
@@ -79,7 +85,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-r00455"
+            "arc-r00455",
+            "ar-sair",
+            "akk-serru"
           ]
         }
       ],
@@ -98,6 +106,53 @@
         {
           "source": "jastrow-1903",
           "locator": "צִירָא II (R00455), Targum Jonathan on I Kings 6:34"
+        }
+      ]
+    },
+    {
+      "id": "ar-sair",
+      "lang": "ar",
+      "form": "صَائِرٌ",
+      "translit": "ṣāʾir",
+      "gloss": "pivot at the top and the heel of a door, turning in a socket",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1755, صَائِرٌ (n25341); p. 1392, سَاكِفٌ (n20242)"
+        }
+      ]
+    },
+    {
+      "id": "akk-serru",
+      "lang": "akk",
+      "form": "ṣerru",
+      "translit": "ṣerru",
+      "gloss": "socket for a doorpost",
+      "relation": "possible",
+      "note": "The meaning is close, but the doubled r does not match the middle y of the Hebrew.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000075950, ṣerru [socket for doorpost] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-siru",
+      "lang": "akk",
+      "form": "ṣīru",
+      "translit": "ṣīru",
+      "gloss": "envoy, emissary",
+      "relation": "possible",
+      "note": "The word is recorded there only in Neo-Assyrian, so one language may have borrowed it from the other.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000037930, ṣīru [envoy] N"
         }
       ]
     }

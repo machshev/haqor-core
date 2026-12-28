@@ -3,7 +3,7 @@
   "root": "ידד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "beloved",
   "summary": "ידיד describes one who is beloved. Psalm 60 asks Yahweh to save his beloved ones.",
   "words": [
@@ -31,7 +31,11 @@
       ],
       "cognate_ids": [
         "ar-wadud",
-        "syc-yaddida"
+        "syc-yaddida",
+        "ar-wadda",
+        "uga-ydd",
+        "uga-yd",
+        "sab-wdd"
       ]
     },
     {
@@ -55,6 +59,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wadda",
+        "uga-yd",
+        "sab-wdd"
       ]
     },
     {
@@ -115,6 +124,63 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܝܕܝܕܐ, adj (yaddīḏā)"
+        }
+      ]
+    },
+    {
+      "id": "ar-wadda",
+      "lang": "ar",
+      "form": "وَدَّ، وُدٌّ، مَوَدَّةٌ",
+      "translit": "wadda, wudd, mawadda",
+      "gloss": "love (a person); wish; love, affection",
+      "relation": "cognate",
+      "note": "Arabic keeps the w that Hebrew has turned to y at the start of a word.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root ودد, وَدِدتُ الرجل … أحببته and المَوَدَّةُ"
+        }
+      ]
+    },
+    {
+      "id": "uga-ydd",
+      "lang": "uga",
+      "form": "𐎊𐎄𐎄",
+      "translit": "ydd",
+      "gloss": "beloved",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, ydd, KTU 1.5:I:8 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "uga-yd",
+      "lang": "uga",
+      "form": "𐎊𐎄",
+      "translit": "yd",
+      "gloss": "love, affection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, yd /yadd-/, KTU 1.4:IV:38 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-wdd",
+      "lang": "sem",
+      "form": "𐩥𐩵𐩵",
+      "translit": "wdd",
+      "gloss": "Sabaic: love",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 121, WDD, D69/1 (read from the OCR)"
         }
       ]
     }

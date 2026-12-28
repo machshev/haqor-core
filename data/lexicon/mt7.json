@@ -3,7 +3,7 @@
   "root": "מתח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "travel sack, spread out",
   "summary": "A bag in which grain or other provisions are carried. Joseph’s brothers find their silver returned at the mouths of their sacks.",
   "words": [
@@ -98,6 +98,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-mtah",
+            "mand-mth",
+            "arc-metah"
           ]
         }
       ]
@@ -127,6 +132,11 @@
                 "arc-mtah"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-mtah",
+            "mand-mth",
+            "arc-metah"
           ]
         }
       ]
@@ -144,6 +154,52 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-320-1 (stretch)"
+        }
+      ]
+    },
+    {
+      "id": "mand-mth",
+      "lang": "arc",
+      "form": "ࡌࡕࡄ",
+      "translit": "mth",
+      "gloss": "Mandaic: stretch out; (passive participle) straight",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 280, MTH, a by-form of MHT and MTA; Left Ginza 115:7 and Right Ginza 264:7"
+        }
+      ]
+    },
+    {
+      "id": "arc-metah",
+      "lang": "arc",
+      "form": "מְתַח",
+      "translit": "mətaḥ",
+      "gloss": "extend, spread; pull (a rope)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְתַח (M03040), Targum Psalms 104:2 and Job 15:29; Bava Metzia 107b"
+        }
+      ]
+    },
+    {
+      "id": "ar-mataha",
+      "lang": "ar",
+      "form": "مَتَحَ",
+      "translit": "mataḥa",
+      "gloss": "draw up water, pull up the bucket by its rope; (of a day) be long",
+      "relation": "cognate",
+      "note": "The Arabic is of hauling on the rope of a well. Jewish Aramaic has the same root both for spreading out and for pulling ropes, which joins the two meanings.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2688, مَتَحَ المَآءَ (n38199)"
         }
       ]
     }

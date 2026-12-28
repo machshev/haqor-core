@@ -3,7 +3,7 @@
   "root": "נהמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "gloss": "groan",
   "summary": "A groan or roaring complaint.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00272"
+        "arc-n00272",
+        "mand-nhm"
       ]
     },
     {
@@ -61,6 +62,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-n00272",
+            "mand-nhm"
           ]
         }
       ]
@@ -90,7 +95,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-n00272",
+        "mand-nhm"
+      ]
     },
     {
       "word_id": 3,
@@ -127,6 +136,10 @@
                 "roar-groan"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-n00272",
+            "mand-nhm"
           ]
         }
       ]
@@ -145,6 +158,39 @@
         {
           "source": "jastrow-1903",
           "locator": "נְהַם, N00272, Targum Proverbs 5:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhm",
+      "lang": "arc",
+      "form": "ࡍࡄࡌ",
+      "translit": "nhm",
+      "gloss": "Mandaic: roar, groan, moan (also as a dove), make an uproar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 291, NHM I; Right Ginza 161:12 and 280:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-nahama",
+      "lang": "ar",
+      "form": "نَهَمَ، نَهِيمٌ",
+      "translit": "nahama, nahīm",
+      "gloss": "shout at camels to make them hurry",
+      "relation": "cognate",
+      "note": "A loud cry, but a driver’s, not the roar of a beast or the groan of a sufferer.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root نهم, نَهَمَ الإبل زجرها وصاح بها"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3039, نَهِيمٌ (n44170)"
         }
       ]
     }

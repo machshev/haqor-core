@@ -3,7 +3,7 @@
   "root": "זוע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "object of horror, tremble, stir",
   "summary": "A sight that makes others shudder. Defeated and scattered Israel will become such a sight to the kingdoms of the earth. In Esther the verb describes trembling before another person.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zoaa"
       ]
     },
     {
@@ -57,6 +60,11 @@
                 "arc-g00218"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-g00218",
+            "mand-zha",
+            "arc-zoaa"
           ]
         },
         {
@@ -77,6 +85,9 @@
                 "arc-g00218"
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-zaza"
           ]
         }
       ]
@@ -113,6 +124,11 @@
                 "arc-g00218"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-g00218",
+            "mand-zha",
+            "arc-zoaa"
           ]
         }
       ]
@@ -130,6 +146,53 @@
         {
           "source": "jastrow-1903",
           "locator": "זוּעַ ² (G00218), Onkelos Exodus 13:17"
+        }
+      ]
+    },
+    {
+      "id": "mand-zha",
+      "lang": "arc",
+      "form": "ࡆࡄࡀ",
+      "translit": "zha, zua, zuh",
+      "gloss": "Mandaic: tremble, shake with fright, quake; flee from fright",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 162, ZHA I, ZUA, ZUH; Right Ginza 160:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-zoaa",
+      "lang": "arc",
+      "form": "זוֹעָא",
+      "translit": "zōʿā",
+      "gloss": "trembling, fear; tempest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוֹעָא (G00219), Targum Yerushalmi Deuteronomy 2:25; Targum Job 37:9"
+        }
+      ]
+    },
+    {
+      "id": "ar-zaza",
+      "lang": "ar",
+      "form": "زَعْزَعَ",
+      "translit": "zaʿzaʿa",
+      "gloss": "shake, agitate, move violently",
+      "relation": "cognate",
+      "note": "It is formed by doubling, as the Hebrew stem “make tremble” is. The two forms agree closely, though Arabic has no w here.",
+      "sounds": {
+        "ז": "z",
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1229, زَعْزَعَةٌ, with زَعْزَعْتُهُ (n17733); p. 1230, تَزَعْزَعَ (n17734)"
         }
       ]
     }

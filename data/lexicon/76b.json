@@ -3,7 +3,7 @@
   "root": "חטב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "chop wood, patterned fabric",
   "summary": "To cut timber. The law describes two men going into the forest and one swinging his axe to cut a tree.",
   "words": [
@@ -39,6 +39,11 @@
                 "gez-hataba"
               ]
             }
+          ],
+          "cognate_ids": [
+            "uga-htb",
+            "gez-hataba",
+            "ar-hataba"
           ]
         }
       ]
@@ -65,7 +70,11 @@
           ]
         }
       ],
-      "summary": "How this textile term relates to cutting wood is uncertain."
+      "summary": "How this textile term relates to cutting wood is uncertain.",
+      "cognate_ids": [
+        "arc-hatab-design",
+        "ar-khutba"
+      ]
     }
   ],
   "cognates": [
@@ -98,6 +107,56 @@
           "source": "dillmann-1865",
           "locator": "s.v. ሐጠበ (TraCES L30be5fcd6e5c44fea34e2f50dce4cb82)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L30be5fcd6e5c44fea34e2f50dce4cb82"
+        }
+      ]
+    },
+    {
+      "id": "ar-hataba",
+      "lang": "ar",
+      "form": "حَطَبَ، حَطَبٌ",
+      "translit": "ḥaṭaba, ḥaṭab",
+      "gloss": "collect firewood; firewood",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 593, حَطَبَ (n8372) and حَطَبٌ (n8375)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hatab-design",
+      "lang": "arc",
+      "form": "חֲטַב",
+      "translit": "ḥăṭaḇ",
+      "gloss": "embroider, design",
+      "relation": "cognate",
+      "note": "The same headword has other senses, to choose and to seize, which do not bear on the woven stuffs.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲטַב (H00591), last sense"
+        }
+      ]
+    },
+    {
+      "id": "ar-khutba",
+      "lang": "ar",
+      "form": "خُطْبَةٌ",
+      "translit": "ḫuṭba",
+      "gloss": "a dusky colour mixed with yellowish red, or a dusty dark colour",
+      "relation": "possible",
+      "note": "If the patterned stuffs are named from their colour, this would be their kin, with an older sound different from that of “chop wood”.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 763, خُطْبَةٌ, last sense (n10978)"
         }
       ]
     }

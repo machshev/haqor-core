@@ -3,7 +3,7 @@
   "root": "שרה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "grape liquid, loose, release",
   "summary": "Liquid made from grapes, included among the products of the vine from which a Nazirite abstains.",
   "words": [
@@ -28,6 +28,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-tharra",
+        "mand-tra"
       ]
     },
     {
@@ -55,6 +59,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sariyam",
+        "uga-tryn"
       ]
     },
     {
@@ -93,6 +101,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-shra",
+            "akk-shurru"
           ]
         },
         {
@@ -124,6 +136,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-sra",
+            "mand-shra",
+            "arc-sherey"
           ]
         },
         {
@@ -141,6 +158,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-shra",
+            "arc-sherey"
           ]
         },
         {
@@ -229,6 +250,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shra",
+        "arc-sherey"
       ]
     },
     {
@@ -346,6 +371,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-shra",
+            "arc-sherey",
+            "gez-saraya"
           ]
         },
         {
@@ -422,6 +452,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-shra",
+            "akk-shurru"
           ]
         }
       ]
@@ -445,6 +479,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sra",
+        "mand-shra"
       ]
     },
     {
@@ -466,6 +504,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shra",
+        "akk-shurru"
       ]
     },
     {
@@ -507,6 +549,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sra",
+        "mand-shra"
       ]
     },
     {
@@ -528,6 +574,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shra",
+        "arc-sherey",
+        "gez-saraya"
       ]
     },
     {
@@ -559,6 +610,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sariyam",
+        "uga-tryn"
       ]
     }
   ],
@@ -574,6 +629,136 @@
         {
           "source": "ids-aramaic",
           "locator": "215-7-110-2 (dwell, live)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shra",
+      "lang": "arc",
+      "form": "ࡔࡓࡀ",
+      "translit": "šra",
+      "gloss": "Mandaic: loosen, untie, let loose, free; begin; dwell, find a dwelling",
+      "relation": "cognate",
+      "note": "One Mandaic verb has all three meanings of the Aramaic of Daniel and the Peshitta.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 474, ŠRA I"
+        }
+      ]
+    },
+    {
+      "id": "arc-sherey",
+      "lang": "arc",
+      "form": "שְׁרֵי",
+      "translit": "šərē",
+      "gloss": "untie, unharness; disengage, dismiss",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרֵי (U01961), Targum Onkelos Genesis 24:32 and Exodus 3:5; Sanhedrin 98a"
+        }
+      ]
+    },
+    {
+      "id": "akk-shurru",
+      "lang": "akk",
+      "form": "šurrû",
+      "translit": "šurrû",
+      "gloss": "begin, start",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000019310, šurrû [begin] V"
+        }
+      ]
+    },
+    {
+      "id": "gez-saraya",
+      "lang": "gez",
+      "form": "ሰረየ",
+      "translit": "saraya",
+      "gloss": "remit, forgive (sins)",
+      "relation": "cognate",
+      "note": "It is the loosing of a debt or sin only, not of a bond or an animal.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰረየ (TraCES Lbf47d77a0ae94699821273f9c4a27006)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tharra",
+      "lang": "ar",
+      "form": "ثَرَّى، ثَرًى",
+      "translit": "ṯarrā, ṯaran",
+      "gloss": "moisten (earth, meal); moisture, moist earth",
+      "relation": "cognate",
+      "note": "Its ṯ shows that the steeped drink comes from a root of wetting, apart from the verb “loose”, which has š.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 336, ثرّى (n4413) and ثَرًى (n4415)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tra",
+      "lang": "arc",
+      "form": "ࡕࡓࡀ",
+      "translit": "tra",
+      "gloss": "Mandaic: wet, moisten, soak, steep in liquid",
+      "relation": "cognate",
+      "note": "Aramaic t answers to the Arabic ṯ of the same root.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 490, TRA II; AM 287:24, “steeped in water”"
+        }
+      ]
+    },
+    {
+      "id": "akk-sariyam",
+      "lang": "akk",
+      "form": "sariyam, siriyam",
+      "translit": "sariyam, siriyam",
+      "gloss": "coat of armour",
+      "relation": "loan",
+      "note": "A word for armour shared by several languages. Its first consonant differs from one to another, which marks it as borrowed; it is not from the verb “loose”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000030530, sariyam [(coat of) armour] N"
+        }
+      ]
+    },
+    {
+      "id": "uga-tryn",
+      "lang": "uga",
+      "form": "𐎘𐎗𐎊𐎐",
+      "translit": "ṯryn",
+      "gloss": "suit of armour",
+      "relation": "loan",
+      "note": "The same borrowed armour word.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ṯryn[(suit of) armor]N x000005360"
         }
       ]
     }
