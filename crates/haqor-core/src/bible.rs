@@ -3028,6 +3028,59 @@ struct Asset;
 /// (`doc/adr/0006-single-runtime-database.md`).
 pub(crate) const RUNTIME_DB: (&str, &str) = ("haqor.db", "data");
 
+/// A name of a New Testament verse, and the first word tagged with it in each
+/// text. The two texts count their own words, so a position in one says
+/// nothing of a position in the other.
+#[derive(Clone, Copy)]
+struct NamedAt {
+    id: u32,
+    peshitta: Option<u32>,
+    greek: Option<u32>,
+}
+
+/// The names of one verse in the order it names them. A text that tags them
+/// all orders them, the Peshitta before the Greek. Failing that the Peshitta
+/// orders those it tags, and each name only the Greek tags goes straight after
+/// the name before it in the Greek, or, opening the Greek, straight before the
+/// next name the Peshitta tags too. Where the texts share no name to
+/// go by, the Greek's follow the Peshitta's. Names neither tags come last, in
+/// the order given.
+fn named_order(names: &[NamedAt]) -> Vec<u32> {
+    let tagged = |position: fn(&NamedAt) -> Option<u32>| -> Vec<u32> {
+        let mut found: Vec<_> = names
+            .iter()
+            .filter_map(|n| position(n).map(|at| (at, n.id)))
+            .collect();
+        found.sort_unstable();
+        found.into_iter().map(|(_, id)| id).collect()
+    };
+    let mut order = tagged(|n| n.peshitta);
+    if order.len() < names.len() {
+        let greek = tagged(|n| n.greek);
+        if greek.len() == names.len() {
+            return greek;
+        }
+        for (i, id) in greek.iter().enumerate() {
+            if order.contains(id) {
+                continue;
+            }
+            let place = |other: &u32| order.iter().position(|o| o == other);
+            // Every earlier Greek name is placed by now.
+            let at = match i.checked_sub(1) {
+                Some(before) => place(&greek[before]).map(|p| p + 1),
+                None => greek[1..].iter().find_map(place),
+            };
+            order.insert(at.unwrap_or(order.len()), *id);
+        }
+        for name in names {
+            if !order.contains(&name.id) {
+                order.push(name.id);
+            }
+        }
+    }
+    order
+}
+
 /// Pack a verse reference the way `haqor.db` keys on it. Chapters and verses
 /// both fit a byte in this corpus, which `gen-runtime`'s tests assert.
 pub(crate) fn pack_ref(book: u8, chapter: u8, verse: u8) -> i64 {
@@ -7638,30 +7691,70 @@ impl Bible {
         .collect()
     }
 
-    /// Who and what a run of chapters of one book names, in order, as
-    /// `((chapter, verse), id)`: the Old Testament word by word, the New
-    /// Testament verse by verse (as [`Bible::name_verses`] gives them).
+    /// Who and what a run of chapters of one book names, in the order the text
+    /// names them, as `((chapter, verse), id)`: the Old Testament word by
+    /// word, so a name repeated in a verse is too; the New Testament once for
+    /// each verse naming it (as [`Bible::name_verses`] gives them), ordered
+    /// within the verse by [`named_order`].
     pub fn chapters_named(
         &self,
         book: u8,
         chapters: RangeInclusive<u8>,
     ) -> rusqlite::Result<Vec<((u8, u8), u32)>> {
         let (first, last) = chapters_range(book, &chapters);
-        let mut named = Vec::new();
-        let (table, order) = if book < 40 {
-            ("word_name", "ref, position")
-        } else {
-            ("name_verse", "ref, entity_id")
-        };
-        if self.has_table(table)? {
-            let mut stmt=self.db.prepare_cached(&format!("SELECT ref, entity_id FROM data.{table} WHERE ref BETWEEN ?1 AND ?2 ORDER BY {order}"))?;
-            for row in stmt.query_map([first, last], |row| {
-                Ok((ref_chapter_verse(row.get(0)?), row.get(1)?))
-            })? {
-                named.push(row?);
+        if book < 40 {
+            if !self.has_table("word_name")? {
+                return Ok(Vec::new());
             }
+            let mut stmt = self.db.prepare_cached(
+                "SELECT ref, entity_id FROM data.word_name \
+                 WHERE ref BETWEEN ?1 AND ?2 ORDER BY ref, position",
+            )?;
+            return stmt
+                .query_map([first, last], |row| {
+                    Ok((ref_chapter_verse(row.get(0)?), row.get(1)?))
+                })?
+                .collect();
         }
-        Ok(named)
+        if !self.has_table("name_verse")? {
+            return Ok(Vec::new());
+        }
+        // Where a text's table first tags the name in the verse, if it does.
+        let position = |table: &str| -> rusqlite::Result<String> {
+            Ok(if self.has_column(table, "entity_id")? {
+                format!(
+                    "(SELECT min(w.position) FROM data.{table} w \
+                      WHERE w.entity_id = n.entity_id AND w.ref = n.ref)"
+                )
+            } else {
+                "NULL".to_string()
+            })
+        };
+        let mut stmt = self.db.prepare_cached(&format!(
+            "SELECT n.ref, n.entity_id, {}, {} FROM data.name_verse n \
+             WHERE n.ref BETWEEN ?1 AND ?2 ORDER BY n.ref, n.entity_id",
+            position("word_name")?,
+            position("greek_word")?
+        ))?;
+        let rows = stmt
+            .query_map([first, last], |row| {
+                Ok((
+                    ref_chapter_verse(row.get(0)?),
+                    NamedAt {
+                        id: row.get(1)?,
+                        peshitta: row.get(2)?,
+                        greek: row.get(3)?,
+                    },
+                ))
+            })?
+            .collect::<rusqlite::Result<Vec<_>>>()?;
+        Ok(rows
+            .chunk_by(|a, b| a.0 == b.0)
+            .flat_map(|verse| {
+                let names: Vec<NamedAt> = verse.iter().map(|(_, name)| *name).collect();
+                named_order(&names).into_iter().map(|id| (verse[0].0, id))
+            })
+            .collect())
     }
 
     /// The places a run of chapters of one book names that have a position,
@@ -9505,6 +9598,89 @@ mod tests {
         // A name has no sense.
         assert!(bible.word_sense(11, 14, 29, 8).unwrap().is_none());
         assert_eq!(bible.word_sense_gloss(11, 14, 29, 8).unwrap(), "");
+    }
+
+    /// A New Testament verse's names come in the order it names them, each
+    /// once, though the ids run otherwise: Matthew 1:1 is Jesus, David,
+    /// Abraham, and 1:3 Judah before his sons.
+    #[test]
+    fn new_testament_names_come_in_the_order_of_the_text() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        let named = bible.chapters_named(40, 1..=1).unwrap();
+        let verse = |verse| -> Vec<u32> {
+            named
+                .iter()
+                .filter(|(at, _)| *at == (1, verse))
+                .map(|(_, id)| *id)
+                .collect()
+        };
+        let names = |ids: &[u32]| -> Vec<String> {
+            ids.iter()
+                .map(|id| bible.name_summary(*id).unwrap().unwrap().name)
+                .collect()
+        };
+        let first = verse(1);
+        assert_eq!(names(&first), ["Jesus", "David", "Abraham"]);
+        assert!(!first.is_sorted(), "the ids happen to run in text order");
+        assert_eq!(
+            names(&verse(3)),
+            ["Judah", "Perez", "Zerah", "Tamar", "Hezron", "Ram"]
+        );
+
+        // Every verse's names, each once, over a whole book.
+        let mut acts = bible.chapters_named(44, 1..=28).unwrap();
+        assert!(acts.windows(2).all(|w| w[0].0 <= w[1].0));
+        acts.sort_unstable();
+        let mut pairs = Vec::new();
+        for chapter in 1..=28 {
+            for (verse, id) in bible.chapter_name_verses(44, chapter).unwrap() {
+                pairs.push(((chapter, verse), id));
+            }
+        }
+        assert_eq!(acts, pairs);
+    }
+
+    /// Names the Peshitta leaves untagged are placed by their neighbours in
+    /// the Greek, never by comparing the two texts' positions.
+    #[test]
+    fn names_tagged_in_one_text_are_placed_among_the_others() {
+        let order = |names: &[(u32, Option<u32>, Option<u32>)]| {
+            let names: Vec<NamedAt> = names
+                .iter()
+                .map(|&(id, peshitta, greek)| NamedAt {
+                    id,
+                    peshitta,
+                    greek,
+                })
+                .collect();
+            named_order(&names)
+        };
+        // All tagged in the Peshitta, then all in the Greek alone.
+        assert_eq!(
+            order(&[(1, Some(5), Some(1)), (2, Some(2), Some(9))]),
+            [2, 1]
+        );
+        assert_eq!(order(&[(1, Some(0), Some(9)), (2, None, Some(4))]), [2, 1]);
+        // 2 and 4 follow 3 in the Greek; 5 opens it; 1 is in neither.
+        assert_eq!(
+            order(&[
+                (1, None, None),
+                (2, None, Some(20)),
+                (3, Some(1), Some(12)),
+                (4, None, Some(22)),
+                (5, None, Some(3)),
+                (6, Some(4), None),
+            ]),
+            [5, 3, 2, 4, 6, 1]
+        );
+        // No name in both: the Greek's follow.
+        assert_eq!(
+            order(&[(1, None, None), (2, None, Some(0)), (3, Some(7), None)]),
+            [3, 2, 1]
+        );
+        // No positions at all, as in a database without the tags.
+        assert_eq!(order(&[(1, None, None), (2, None, None)]), [1, 2]);
     }
 
     /// The TSK's references arrive on the Hebrew numbering: Malachi 4:5 in
