@@ -3,7 +3,7 @@
   "root": "ארב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "concealment",
     "violence"
@@ -203,7 +203,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-irb"
+      ]
     },
     {
       "word_id": 5,
@@ -238,7 +241,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "uga-urbt"
+      ]
     }
   ],
   "cognates": [
@@ -253,6 +259,37 @@
         {
           "source": "jastrow-1903",
           "locator": "אֲרַב, participle אָרְבָּא, Bava Metzia 101b and Bava Kamma 85a"
+        }
+      ]
+    },
+    {
+      "id": "ar-irb",
+      "lang": "ar",
+      "form": "إِرْبٌ",
+      "translit": "ʾirb",
+      "gloss": "cunning, intelligence, sagacity; deceit, guile, artifice",
+      "relation": "cognate",
+      "note": "The related verb آرَبَ means “strive to outwit, deceive”. It does not mean lying in wait.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 45, إِرْبٌ and آرَبَهُ"
+        }
+      ]
+    },
+    {
+      "id": "uga-urbt",
+      "lang": "uga",
+      "form": "𐎜𐎗𐎁𐎚",
+      "translit": "ủrbt",
+      "gloss": "opening, hatch in a horizontal surface",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 180, §93 Glossary, urbt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“not a window in a vertical wall”."
         }
       ]
     }

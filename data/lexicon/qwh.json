@@ -27,6 +27,49 @@
       "lang": "akk",
       "relation": "cognate",
       "translit": "qû"
+    },
+    {
+      "id": "amh-wait",
+      "lang": "sem",
+      "form": "qʷäyyä",
+      "translit": "qʷäyyä",
+      "gloss": "Amharic: wait",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 46, under קוה “wait”"
+        }
+      ]
+    },
+    {
+      "id": "soq-thread",
+      "lang": "sem",
+      "form": "qa",
+      "translit": "qa",
+      "gloss": "Soqotri: thread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 46, under קו “measuring-line”"
+        }
+      ]
+    },
+    {
+      "id": "ar-quwwa",
+      "lang": "ar",
+      "form": "قُوَّةٌ",
+      "translit": "quwwa",
+      "gloss": "strength; a strand, a single twist of a rope or thread",
+      "relation": "cognate",
+      "note": "The strand is the meaning shared with the Hebrew cord. The verb قَوِيَ means “become strong”; neither word means waiting or hoping.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2997, root قوى, the noun قُوَّةٌ and the verb قَوِىَ"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -50,7 +93,8 @@
         "s.aq.aa"
       ],
       "cognate_ids": [
-        "akk-quu-wait"
+        "akk-quu-wait",
+        "amh-wait"
       ],
       "gloss": "wait for, hope in",
       "lemma": "קָוָה",
@@ -177,7 +221,9 @@
           ],
           "gloss": "cord",
           "cognate_ids": [
-            "akk-qu-cord"
+            "akk-qu-cord",
+            "soq-thread",
+            "ar-quwwa"
           ]
         }
       ]
@@ -190,7 +236,9 @@
         "s.aq.ac"
       ],
       "cognate_ids": [
-        "akk-qu-cord"
+        "akk-qu-cord",
+        "soq-thread",
+        "ar-quwwa"
       ],
       "gender": "m",
       "gloss": "measuring line",

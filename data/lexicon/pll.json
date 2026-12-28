@@ -3,7 +3,7 @@
   "root": "פלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "prayer",
     "intercession",
@@ -60,7 +60,8 @@
               ],
               "cognate_ids": [
                 "arc-pelal",
-                "ar-falla"
+                "ar-falla",
+                "tna-fallala"
               ]
             },
             {
@@ -769,6 +770,39 @@
           "source": "lane",
           "locator": "Book I, p. 2433, art. فل, فَلَّهُ (n34412)",
           "note": "“He broke it, or notched it, in its edge … He defeated the army … or by فلّك is meant altercate, or wrangle, with thee.”"
+        }
+      ]
+    },
+    {
+      "id": "akk-palalu",
+      "lang": "akk",
+      "form": "palālu",
+      "translit": "palālu",
+      "gloss": "guard, watch over; be watchful, on guard",
+      "relation": "possible",
+      "note": "The consonants match regularly, but the Akkadian verb is about guarding. It has no sense of judging or praying, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "palālu I",
+          "url": "https://www.ebl.lmu.de/api/words/pal%C4%81lu%20I",
+          "note": "“to guard, watch over”, Old Assyrian and Old Babylonian onward."
+        }
+      ]
+    },
+    {
+      "id": "tna-fallala",
+      "lang": "sem",
+      "form": "fällälä",
+      "translit": "fällälä",
+      "gloss": "Tigrinya: excommunicate, suspend a person, not accept his testimony",
+      "relation": "possible",
+      "note": "Compared with the Hebrew verb for sitting in judgment, but only as a “perhaps” in the source. The Tigrinya verb is about shutting a person out, not about deciding a case.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 42, under פלל",
+          "note": "“perhaps Tna. fällälä ‘excommunicate, suspend a person, not accept his testimony’”."
         }
       ]
     }

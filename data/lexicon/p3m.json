@@ -3,7 +3,7 @@
   "root": "פעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "time",
@@ -35,7 +35,9 @@
           ],
           "id": "step",
           "cognate_ids": [
-            "uga-pn"
+            "uga-pn",
+            "meh-foot",
+            "jib-foot"
           ]
         },
         {
@@ -53,6 +55,9 @@
             {
               "ref": "Jos.6.3"
             }
+          ],
+          "cognate_ids": [
+            "uga-pamt"
           ]
         },
         {
@@ -213,6 +218,110 @@
         {
           "source": "oracc-ugarit",
           "locator": "x000002250, pʿn [foot] N"
+        }
+      ]
+    },
+    {
+      "id": "meh-foot",
+      "lang": "sem",
+      "form": "fε̄m",
+      "translit": "fε̄m",
+      "gloss": "Mehri foot",
+      "relation": "cognate",
+      "note": "Mehri has lost the ʿ that Jibbali keeps in the same word.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 224, §6.3.2, SED I no. 207"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 42, under פעם",
+          "note": "Gives it as Mehri fam."
+        }
+      ]
+    },
+    {
+      "id": "jib-foot",
+      "lang": "sem",
+      "form": "faʿm",
+      "translit": "faʿm",
+      "gloss": "Jibbali foot",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 224, §6.3.2, SED I no. 207"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 42, under פעם",
+          "note": "“Šḥ. faʿam ‘foot’”, Šḥ. being another name for Jibbali."
+        }
+      ]
+    },
+    {
+      "id": "akk-pemu",
+      "lang": "akk",
+      "form": "pēmu",
+      "translit": "pēmu (also pēnu)",
+      "gloss": "(upper) thigh",
+      "relation": "cognate",
+      "note": "The same body-part word with a different meaning: Akkadian uses it higher up the leg. It is therefore named on no word here.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000014740, pēmu",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000014740.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "pēmu I",
+          "url": "https://www.ebl.lmu.de/api/words/p%C4%93mu%20I"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 224, §6.3.2"
+        }
+      ]
+    },
+    {
+      "id": "ar-fauma",
+      "lang": "ar",
+      "form": "فَعُمَ",
+      "translit": "faʿuma",
+      "gloss": "be full (of a forearm or a vessel); be full-formed and thick in the shank",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The consonants match, but the Arabic verb is about fullness of limb and has no sense of stepping or striking. A tie through a word for the thigh is possible, not shown. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2421, فَعُمَ and فَعْمٌ"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 224, §6.3.2"
+        }
+      ]
+    },
+    {
+      "id": "uga-pamt",
+      "lang": "uga",
+      "form": "𐎔𐎀𐎎𐎚",
+      "translit": "pảmt",
+      "gloss": "time(s), in counting repetitions",
+      "relation": "possible",
+      "note": "The meaning is that of Hebrew “seven times”, but Ugaritic writes ʾ where Hebrew has ʿ, and that difference is unexplained.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 250, item 49, KTU 1.43:6–8"
         }
       ]
     }

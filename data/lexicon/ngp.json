@@ -3,7 +3,7 @@
   "root": "נגפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "strike a blow",
   "summary": "A blow can come from a person or an animal. The same verb and its nouns describe a plague from Yahweh.",
   "words": [
@@ -93,7 +93,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-n00182"
+                "arc-n00182",
+                "akk-nakapu"
               ]
             }
           ]
@@ -113,6 +114,44 @@
         {
           "source": "jastrow-1903",
           "locator": "נְגַף (N00182), Aramaic Targum to Psalms 89:24"
+        }
+      ]
+    },
+    {
+      "id": "gez-nagafa",
+      "lang": "gez",
+      "form": "ነገፈ",
+      "translit": "nagafa",
+      "gloss": "shake off, knock off (dust, leaves); throw down",
+      "relation": "possible",
+      "note": "The consonants match, but the usual meaning is shaking something off, as dust from the feet in Matthew 10:14. In Exodus 14:27 it is used of Yahweh throwing the Egyptians into the sea. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ነገፈ, Matthew 10:14 and Exodus 14:27 (TraCES Lb33f230d206c46e9948b412d6e71e25b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb33f230d206c46e9948b412d6e71e25b",
+          "note": "“excutere, decutere”."
+        }
+      ]
+    },
+    {
+      "id": "akk-nakapu",
+      "lang": "akk",
+      "form": "nakāpu",
+      "translit": "nakāpu",
+      "gloss": "push, gore, butt; knock down",
+      "relation": "possible",
+      "note": "The meaning is that of the ox that strikes another in Exodus 21:35, but Akkadian has k where Hebrew has g, which is not a regular match.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000039780, nakāpu",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000039780.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "nakāpu I",
+          "url": "https://www.ebl.lmu.de/api/words/nak%C4%81pu%20I"
         }
       ]
     }

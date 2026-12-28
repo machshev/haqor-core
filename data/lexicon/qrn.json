@@ -3,7 +3,7 @@
   "root": "קרנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "kingship",
@@ -36,6 +36,15 @@
             {
               "ref": "Jos.6.5"
             }
+          ],
+          "cognate_ids": [
+            "uga-qrn",
+            "phn-qrn",
+            "arc-qeran",
+            "mand-qarna",
+            "ar-qarn",
+            "gez-qarn",
+            "meh-horn"
           ]
         },
         {
@@ -50,6 +59,11 @@
             {
               "ref": "Hab.3.4"
             }
+          ],
+          "cognate_ids": [
+            "arc-qeran",
+            "mand-qarna",
+            "gez-qarn"
           ]
         },
         {
@@ -70,6 +84,10 @@
             {
               "ref": "Dan.8.21"
             }
+          ],
+          "cognate_ids": [
+            "arc-qeran",
+            "gez-qarn"
           ]
         }
       ],
@@ -122,6 +140,9 @@
                   "ref": "Psa.69.32",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-qarn"
               ]
             }
           ]
@@ -149,6 +170,9 @@
             {
               "ref": "Dan.3.10"
             }
+          ],
+          "cognate_ids": [
+            "gez-qarn"
           ]
         },
         {
@@ -163,6 +187,12 @@
             {
               "ref": "Dan.7.24"
             }
+          ],
+          "cognate_ids": [
+            "arc-qeran",
+            "uga-qrn",
+            "ar-qarn",
+            "gez-qarn"
           ]
         }
       ],
@@ -191,6 +221,13 @@
             {
               "ref": "1Co.14.8"
             }
+          ],
+          "cognate_ids": [
+            "arc-qeran",
+            "uga-qrn",
+            "ar-qarn",
+            "gez-qarn",
+            "mand-qarna"
           ]
         },
         {
@@ -205,6 +242,11 @@
             {
               "ref": "Act.4.11"
             }
+          ],
+          "cognate_ids": [
+            "arc-qeran",
+            "mand-qarna",
+            "gez-qarn"
           ]
         }
       ],
@@ -237,6 +279,118 @@
         {
           "source": "sedra",
           "locator": "lexeme 2888, glosses 5018–5019; Luke 1:69 and 20:17"
+        }
+      ]
+    },
+    {
+      "id": "uga-qrn",
+      "lang": "uga",
+      "form": "𐎖𐎗𐎐",
+      "translit": "qrn",
+      "gloss": "horn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 200, §93 Glossary, qrn /qarn-/, 1.114:20 and 1.10:II:21–22",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002370, qrn"
+        }
+      ]
+    },
+    {
+      "id": "phn-qrn",
+      "lang": "phn",
+      "form": "𐤒𐤓𐤍",
+      "translit": "qrn",
+      "gloss": "horn",
+      "relation": "cognate",
+      "note": "Punic, in a tariff of offerings, of a calf whose horns have not yet grown.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 432, QRN I, KAI 69.5"
+        }
+      ]
+    },
+    {
+      "id": "arc-qeran",
+      "lang": "arc",
+      "form": "קְרַן",
+      "translit": "qĕran",
+      "gloss": "horn; strength; beam, ray; corner",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְרַן II, Targum 1 Samuel 16:1, Psalms 89:18 and Exodus 29:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-qarna",
+      "lang": "arc",
+      "form": "ࡒࡀࡓࡍࡀ",
+      "translit": "qarna",
+      "gloss": "Mandaic: horn; lock of hair; corner, projection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 403, qarna"
+        }
+      ]
+    },
+    {
+      "id": "ar-qarn",
+      "lang": "ar",
+      "form": "قَرْنٌ",
+      "translit": "qarn",
+      "gloss": "horn; the side of the head, where a horn grows in an animal",
+      "relation": "cognate",
+      "note": "The adjective أَقْرَنُ means “horned”.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225, §6.4, SED I no. 168",
+          "note": "Lists Arabic qarn- among the words for “horn”."
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2987, قَرْنٌ; p. 2988, أَقْرَنُ"
+        }
+      ]
+    },
+    {
+      "id": "gez-qarn",
+      "lang": "gez",
+      "form": "ቀርን",
+      "translit": "qarn",
+      "gloss": "horn; horn as a sign of strength; horn of an altar; trumpet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቀርን, Genesis 22:13, Psalm 74:4, Exodus 27:2 and Isaiah 18:3 (TraCES Lb03ab089a54d471b9cf57b43927089d6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb03ab089a54d471b9cf57b43927089d6"
+        }
+      ]
+    },
+    {
+      "id": "meh-horn",
+      "lang": "sem",
+      "form": "ḳōn",
+      "translit": "ḳōn",
+      "gloss": "Mehri horn",
+      "relation": "cognate",
+      "note": "Mehri has lost the r in this word, as have its neighbours Jibbali and Soqotri.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225, §6.4, SED I no. 168"
         }
       ]
     }

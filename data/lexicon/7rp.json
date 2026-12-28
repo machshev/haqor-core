@@ -3,7 +3,7 @@
   "root": "חרפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "shame",
@@ -172,7 +172,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-kharif"
+        "ar-kharif",
+        "akk-harpu",
+        "sab-xrf",
+        "meh-autumn"
       ],
       "origin": "winter"
     },
@@ -204,7 +207,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-kharif"
+        "ar-kharif",
+        "akk-harpu",
+        "sab-xrf",
+        "meh-autumn"
       ],
       "origin": "winter"
     },
@@ -257,7 +263,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-haraf"
+        "arc-haraf",
+        "mand-hrp"
       ],
       "origin": "reproach"
     },
@@ -280,7 +287,10 @@
         }
       ],
       "lang": "syc",
-      "origin": "reproach"
+      "origin": "reproach",
+      "cognate_ids": [
+        "mand-hrp"
+      ]
     }
   ],
   "cognates": [
@@ -319,6 +329,118 @@
         "ח": "ḫ"
       },
       "origin": "winter"
+    },
+    {
+      "id": "akk-harpu",
+      "lang": "akk",
+      "form": "ḫarpū",
+      "translit": "ḫarpū",
+      "gloss": "(early) autumn, early summer",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "winter",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000024400, written harpū, (early) autumn",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000024400.html"
+        }
+      ]
+    },
+    {
+      "id": "sab-xrf",
+      "lang": "sem",
+      "form": "𐩭𐩧𐩰",
+      "translit": "ḫrf",
+      "gloss": "Sabaic: autumn, autumn harvest; year",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "winter",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 210–211, XRF, C2/13 (meaning read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-harif",
+      "lang": "gez",
+      "form": "ኀሪፍ",
+      "translit": "ḫarif",
+      "gloss": "the present year",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "winter",
+      "note": "The season’s name has come to stand for the year it falls in. Luke 13:8 uses it for “this year”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ኀሪፍ, Luke 13:8 (TraCES L3482aa952a754e61b7b05fcb896bbee2)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3482aa952a754e61b7b05fcb896bbee2",
+          "note": "“annus praesens, vulgo currens”."
+        }
+      ]
+    },
+    {
+      "id": "meh-autumn",
+      "lang": "sem",
+      "form": "ḫarf",
+      "translit": "ḫarf",
+      "gloss": "Mehri autumn",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "winter",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 197, §2.7.2"
+        }
+      ]
+    },
+    {
+      "id": "mand-hrp",
+      "lang": "arc",
+      "form": "ࡄࡓࡐ",
+      "translit": "hrp; harip(a), harup(a)",
+      "gloss": "Mandaic: be early, sharp, hasty; (adjective) sharp, keen, acute; hasty, quick",
+      "relation": "cognate",
+      "origin": "reproach",
+      "note": "Mandaic writes one h for older ḥ and ḫ, so it does not show which stood here.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 153, HRP; p. 127, harip(a) and harup, harupa"
+        }
+      ]
+    },
+    {
+      "id": "ar-harf",
+      "lang": "ar",
+      "form": "حَرْفٌ",
+      "translit": "ḥarf",
+      "gloss": "extremity, edge, side; edge of a sword; sharp summit of a mountain",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "origin": "reproach",
+      "note": "It shares the idea of a sharp edge with the Aramaic words for sharpening. It has no sense of taunting, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 550, حَرْفٌ"
+        }
+      ]
     }
   ],
   "doctrine": [],

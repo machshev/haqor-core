@@ -3,7 +3,7 @@
   "root": "ישנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "sleep",
     "age",
@@ -42,7 +42,14 @@
                 }
               ],
               "cognate_ids": [
-                "arc-shenta"
+                "arc-shenta",
+                "uga-ysn",
+                "uga-snt",
+                "akk-sittu",
+                "ar-sina",
+                "sab-snt",
+                "mand-sinta",
+                "meh-sleep"
               ]
             },
             {
@@ -59,7 +66,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-shenta"
+                "arc-shenta",
+                "uga-ysn"
               ]
             }
           ]
@@ -79,7 +87,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-shenta"
+                "arc-shenta",
+                "uga-ysn"
               ]
             }
           ]
@@ -103,6 +112,9 @@
                 {
                   "ref": "Lev.26.10"
                 }
+              ],
+              "cognate_ids": [
+                "uga-ytn"
               ]
             }
           ]
@@ -137,7 +149,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-shenta"
+        "arc-shenta",
+        "uga-ysn"
       ]
     },
     {
@@ -169,7 +182,13 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-shenta"
+        "arc-shenta",
+        "uga-snt",
+        "akk-sittu",
+        "ar-sina",
+        "sab-snt",
+        "mand-sinta",
+        "meh-sleep"
       ]
     },
     {
@@ -198,6 +217,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-ytn"
       ]
     },
     {
@@ -222,6 +244,15 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shenta",
+        "uga-snt",
+        "akk-sittu",
+        "ar-sina",
+        "sab-snt",
+        "mand-sinta",
+        "meh-sleep"
       ]
     },
     {
@@ -244,6 +275,15 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shenta",
+        "uga-snt",
+        "akk-sittu",
+        "ar-sina",
+        "sab-snt",
+        "mand-sinta",
+        "meh-sleep"
       ]
     }
   ],
@@ -264,6 +304,188 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "uga-ysn",
+      "lang": "uga",
+      "form": "𐎊𐎌𐎐",
+      "translit": "yšn",
+      "gloss": "(go to) sleep",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, y-š-n",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 208, KTU 1.14 i 31–35"
+        }
+      ]
+    },
+    {
+      "id": "uga-snt",
+      "lang": "uga",
+      "form": "𐎌𐎐𐎚",
+      "translit": "šnt",
+      "gloss": "sleep",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, šnt /šinat-/, KTU 1.19:III:45",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "akk-sittu",
+      "lang": "akk",
+      "form": "šittu",
+      "translit": "šittu",
+      "gloss": "sleep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000125020, šittu",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000125020.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "šittu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1ittu%20I"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 229, §7.3.2"
+        }
+      ]
+    },
+    {
+      "id": "akk-suttu",
+      "lang": "akk",
+      "form": "šuttu",
+      "translit": "šuttu",
+      "gloss": "dream",
+      "relation": "cognate",
+      "note": "From the same root as the Akkadian word for sleep, but it means what is seen in sleep. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000019080, šuttu",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000019080.html"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 229, §7.3.2"
+        }
+      ]
+    },
+    {
+      "id": "ar-sina",
+      "lang": "ar",
+      "form": "سِنَةٌ",
+      "translit": "sina",
+      "gloss": "drowsiness, slumber",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 229, §7.3.2"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2815, under نَعَسَ",
+          "note": "Drowsiness is explained there as وَسَنٌ or سِنَةٌ without sleep."
+        }
+      ]
+    },
+    {
+      "id": "sab-snt",
+      "lang": "sem",
+      "form": "𐩪𐩬𐩩",
+      "translit": "s¹nt",
+      "gloss": "Sabaic: sleep",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The inscriptions use it of a god showing something to his servant in his sleep.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 133, WSN, J567/6 and R3929/5",
+          "url": "https://archive.org/details/DOOSA"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 25, under ישן I"
+        }
+      ]
+    },
+    {
+      "id": "mand-sinta",
+      "lang": "arc",
+      "form": "ࡔࡉࡍࡕࡀ",
+      "translit": "šinta",
+      "gloss": "Mandaic: sleep",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 462, šinta"
+        }
+      ]
+    },
+    {
+      "id": "meh-sleep",
+      "lang": "sem",
+      "form": "šənēt",
+      "translit": "šənēt",
+      "gloss": "Mehri sleep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 229, §7.3.2"
+        }
+      ]
+    },
+    {
+      "id": "uga-ytn",
+      "lang": "uga",
+      "form": "𐎊𐎘𐎐",
+      "translit": "yṯn",
+      "gloss": "be or become old",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Used of worn garments and of old figs and raisins. Ugaritic writes ṯ here but š in the word for sleep, so the two Hebrew meanings go back to different sounds.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003380, yṯn"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 263, item 78, KTU 4.168:5–8 and 1.71:27"
+        }
+      ]
     }
   ],
   "doctrine": [],

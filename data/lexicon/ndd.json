@@ -3,7 +3,7 @@
   "root": "נדד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "flee, wander, drive away",
   "summary": "נדד describes movement away from a place, whether a person flees or wanders, or something is driven away. In Psalm 31 the singer's acquaintances are driven far from him.",
   "words": [
@@ -112,7 +112,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00212"
+        "arc-n00212",
+        "ar-nadda",
+        "mand-ndd"
       ]
     },
     {
@@ -143,6 +145,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-nadd-hill"
       ]
     },
     {
@@ -191,6 +196,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-ndd"
       ]
     },
     {
@@ -213,6 +221,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-ndd"
       ]
     },
     {
@@ -242,6 +253,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-nadda",
+        "mand-ndd"
       ]
     }
   ],
@@ -259,6 +274,86 @@
         {
           "source": "jastrow-1903",
           "locator": "נְדַד, N00212, Targum Psalms 55:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-nadda",
+      "lang": "ar",
+      "form": "نَدَّ",
+      "translit": "nadda",
+      "gloss": "(of a camel) take fright and flee, run away at random; (sixth form) disperse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2777, نَدَّ; p. 2778, تنادّوا"
+        }
+      ]
+    },
+    {
+      "id": "mand-ndd",
+      "lang": "arc",
+      "form": "ࡍࡃࡃ",
+      "translit": "ndd; ndid(a)",
+      "gloss": "Mandaic: repulse, be loathsome, abominable; flee away; (adjective) loathsome, filthy",
+      "relation": "cognate",
+      "note": "One Mandaic verb carries both the fleeing of the Hebrew verb and the loathing of נִדָּה.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 290, NDD"
+        }
+      ]
+    },
+    {
+      "id": "uga-ndd",
+      "lang": "uga",
+      "form": "𐎐𐎄𐎄",
+      "translit": "ndd (ydd, tdd)",
+      "gloss": "move suddenly or fast; rise; hurry",
+      "relation": "cognate",
+      "note": "Ugaritic uses the verb for sudden movement, commonly of rising to one’s feet, not of flight. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 193, §93 Glossary, n-d-d",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003080, ndd"
+        }
+      ]
+    },
+    {
+      "id": "akk-nadadu",
+      "lang": "akk",
+      "form": "nadādu",
+      "translit": "nadādu",
+      "gloss": "give way, yield (meaning uncertain)",
+      "relation": "possible",
+      "note": "A rare verb whose meaning is itself marked as doubtful. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "nadādu I",
+          "url": "https://www.ebl.lmu.de/api/words/nad%C4%81du%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-nadd-hill",
+      "lang": "ar",
+      "form": "نَدٌّ",
+      "translit": "nadd",
+      "gloss": "a high hill, rising into the sky",
+      "relation": "possible",
+      "note": "The Arabic noun suits water standing up in a heap. It is reported as a Yemeni usage, and nothing ties it to the verb of fleeing.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2778, نَدٌّ"
         }
       ]
     }

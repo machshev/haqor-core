@@ -3,7 +3,7 @@
   "root": "כסל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "loins, folly",
   "summary": "The loins or flank, and by extension folly in a homographic word.",
   "words": [
@@ -28,6 +28,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-ksl",
+        "akk-kislu",
+        "arc-kisla"
       ]
     },
     {
@@ -175,6 +180,76 @@
         {
           "source": "jastrow-1903",
           "locator": "כְּסִילָא, K00925, Targum Psalms 49:11"
+        }
+      ]
+    },
+    {
+      "id": "uga-ksl",
+      "lang": "uga",
+      "form": "𐎋𐎒𐎍",
+      "translit": "ksl",
+      "gloss": "back (from “loins”)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 190, §93 Glossary, ksl",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
+          "note": "“(loins >) back”."
+        },
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 342, ksl, KTU 1.3 ii 16"
+        }
+      ]
+    },
+    {
+      "id": "akk-kislu",
+      "lang": "akk",
+      "form": "kislu",
+      "translit": "kislu (also kaslu)",
+      "gloss": "a part of the body of people and animals, to the right and left of the backbone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "kislu I",
+          "url": "https://www.ebl.lmu.de/api/words/kislu%20I"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 218",
+          "note": "“transverse process of the vertebra”."
+        }
+      ]
+    },
+    {
+      "id": "arc-kisla",
+      "lang": "arc",
+      "form": "כִּסְלָא",
+      "translit": "kislā",
+      "gloss": "ridge; loin",
+      "relation": "cognate",
+      "note": "The Targum’s plural in Psalm 38:8 stands where the Hebrew has the same word, so that verse alone does not show independent Aramaic use.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כִּסְלָא I, Targum Psalms 38:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-kaslan",
+      "lang": "ar",
+      "form": "كَسْلَانٌ",
+      "translit": "kaslān",
+      "gloss": "heavy, sluggish, lazy, torpid",
+      "relation": "possible",
+      "note": "The consonants match those of the Hebrew fool, but laziness is not folly, and no text joins the two meanings. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3000, كَسْلَانٌ"
         }
       ]
     }
