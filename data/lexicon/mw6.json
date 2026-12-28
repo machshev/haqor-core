@@ -3,7 +3,7 @@
   "root": "מוט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "stability"
@@ -118,7 +118,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-mut"
+        "arc-mut",
+        "ar-mata"
       ]
     },
     {
@@ -171,6 +172,9 @@
               "ref": "Psa.121.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-mut"
           ]
         }
       ],
@@ -220,8 +224,38 @@
           "locator": "מוּט, Targum Leviticus 25:35 and Deuteronomy 32:35"
         }
       ]
+    },
+    {
+      "id": "ar-mata",
+      "lang": "ar",
+      "form": "مَاطَ",
+      "translit": "māṭa",
+      "gloss": "go away to a distance; incline to one side, decline; swerve from the right course, act unjustly; put away",
+      "relation": "possible",
+      "note": "The middle letter is y, where the Hebrew has w, so the link is not sure. Inclining to one side is near the Hebrew slipping; going away and putting away are not.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2748, مَاطَ under ميط (n39103)"
+        }
+      ]
+    },
+    {
+      "id": "gez-meta",
+      "lang": "gez",
+      "form": "ሜጠ",
+      "translit": "meṭa",
+      "gloss": "turn, bend round; turn away; turn towards; bring back",
+      "relation": "possible",
+      "note": "The middle letter is y, as in Arabic. The meaning is turning, not tottering.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሜጠ (TraCES L4817a44defe84dd586decc251784c989)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The pole and bar nouns carry loads or constrain movement. Their exact relationship to the verb for tottering is uncertain."
+  "note": "The pole and bar nouns carry loads or constrain movement. Their exact relationship to the verb for tottering is uncertain.\n\nCognates (2026-12-28): Arabic and Geʿez have only m-y-ṭ, added as possible. Nothing found for the pole or yoke bar."
 }

@@ -3,7 +3,7 @@
   "root": "חגר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "gird, belt",
   "summary": "חגר is to gird or bind around the body. A girdle or belt is the thing used for that binding, and girding can picture readiness and rejoicing.",
   "words": [
@@ -36,6 +36,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hagar-tie"
       ]
     },
     {
@@ -62,6 +65,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hagar-tie"
       ]
     },
     {
@@ -85,6 +91,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hagar-tie"
       ]
     },
     {
@@ -110,6 +119,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hagar-tie"
       ]
     },
     {
@@ -133,6 +145,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hagar-tie"
       ]
     },
     {
@@ -161,7 +176,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hgir"
+            "arc-hgir",
+            "arc-hagar-lame"
           ]
         }
       ]
@@ -184,7 +200,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hgir"
+            "arc-hgir",
+            "arc-hagar-lame"
           ]
         }
       ]
@@ -220,6 +237,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hgir",
+        "arc-hgar",
+        "arc-hagar-lame"
       ]
     }
   ],
@@ -250,6 +272,88 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-451-1 (limp)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hagar-tie",
+      "lang": "arc",
+      "form": "חֲגַר",
+      "translit": "ḥagar",
+      "gloss": "tie round: a rope round a person, a band round the forehead",
+      "relation": "possible",
+      "note": "Two Talmudic uses only, one of them a figure of speech, so the verb may be taken over from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲגַר (H00157), Yerushalmi Nedarim 37d and Bavli Nedarim 49b"
+        }
+      ]
+    },
+    {
+      "id": "arc-hagar-lame",
+      "lang": "arc",
+      "form": "חֲגַר",
+      "translit": "ḥagar",
+      "gloss": "be lame",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targums.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲגַר ² (H00159), Targum 2 Samuel 4:4 and 19:27"
+        }
+      ]
+    },
+    {
+      "id": "phn-hgr",
+      "lang": "phn",
+      "form": "𐤇𐤂𐤓",
+      "translit": "ḥgr",
+      "gloss": "Punic: wall round, enclose an area",
+      "relation": "cognate",
+      "note": "Said of the sacred hill of a temple, not of the body. The Hebrew binds a belt round a man; this puts a wall round a place.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 176, Ḥ-G-R; KAI 81.4"
+        }
+      ]
+    },
+    {
+      "id": "sab-hgr",
+      "lang": "sem",
+      "form": "𐩢𐩴𐩧",
+      "translit": "ḥgr",
+      "gloss": "Sabaic: enclose, set apart land; forbid it to others",
+      "relation": "cognate",
+      "note": "Used of a sheepfold, a valley and a basin set apart. It is the meaning of the Punic and Arabic verbs, not girding.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 166, HGR I (ḤGR) (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-hajara",
+      "lang": "ar",
+      "form": "حَجَرَ، اِحْتَجَرَ",
+      "translit": "ḥajara, iḥtajara",
+      "gloss": "prevent, withhold, forbid; (eighth stem) make an enclosure for camels, mark off land",
+      "relation": "cognate",
+      "note": "The consonants answer exactly, and the meaning is shutting in or keeping off, not girding.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 516–517, حَجَرَ (n7150) and احتجر (n7153)"
         }
       ]
     }

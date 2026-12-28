@@ -3,7 +3,7 @@
   "root": "כלב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -45,7 +45,14 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-kalbu"
+        "akk-kalbu",
+        "ar-kalb",
+        "gez-kalb",
+        "uga-klb",
+        "phn-klb",
+        "arc-kalba",
+        "mand-kalba",
+        "mhr-kawb"
       ]
     },
     {
@@ -71,7 +78,7 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-kalbu"
+        "phn-klb-cage"
       ]
     },
     {
@@ -93,7 +100,17 @@
         }
       ],
       "gender": "m",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "akk-kalbu",
+        "ar-kalb",
+        "gez-kalb",
+        "uga-klb",
+        "phn-klb",
+        "arc-kalba",
+        "mand-kalba",
+        "mhr-kawb"
+      ]
     }
   ],
   "cognates": [
@@ -108,6 +125,121 @@
         {
           "source": "oracc",
           "locator": "armep/x000006870, kalbu [dog]"
+        }
+      ]
+    },
+    {
+      "id": "ar-kalb",
+      "lang": "ar",
+      "form": "كَلْبٌ",
+      "translit": "kalb",
+      "gloss": "dog; any wounding beast of prey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2625, كَلْبٌ (n37142)"
+        }
+      ]
+    },
+    {
+      "id": "gez-kalb",
+      "lang": "gez",
+      "form": "ከልብ",
+      "translit": "kalb",
+      "gloss": "dog",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከልብ (TraCES Le0690f264e104d1a9786e6f793fa8c13)"
+        }
+      ]
+    },
+    {
+      "id": "uga-klb",
+      "lang": "uga",
+      "form": "𐎋𐎍𐎁",
+      "translit": "klb",
+      "gloss": "dog",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000650, klb [dog] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-klb",
+      "lang": "phn",
+      "form": "𐤊𐤋𐤁",
+      "translit": "klb",
+      "gloss": "dog; hound of a god, a faithful worshipper",
+      "relation": "cognate",
+      "note": "The second meaning is found in personal names.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 227, KLB I; KAI 24.10"
+        }
+      ]
+    },
+    {
+      "id": "arc-kalba",
+      "lang": "arc",
+      "form": "כְּלֵב",
+      "translit": "kᵉlēb",
+      "gloss": "dog",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּלֵב (K00678), Targum Psalms 22:17 and 59:7"
+        }
+      ]
+    },
+    {
+      "id": "mand-kalba",
+      "lang": "arc",
+      "form": "ࡊࡀࡋࡁࡀ",
+      "translit": "kalba",
+      "gloss": "Mandaic: dog",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 197, kalba"
+        }
+      ]
+    },
+    {
+      "id": "mhr-kawb",
+      "lang": "sem",
+      "form": "kawb",
+      "translit": "kawb",
+      "gloss": "Mehri: dog, wolf",
+      "relation": "cognate",
+      "note": "Jibbali and Soqotri have the same word.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 207, §5.1.6, SED II no. 115"
+        }
+      ]
+    },
+    {
+      "id": "phn-klb-cage",
+      "lang": "phn",
+      "form": "𐤊𐤋𐤁",
+      "translit": "klb; in cuneiform kilubu",
+      "gloss": "cage; prison",
+      "relation": "cognate",
+      "note": "The cuneiform form is a word of Byblos, set beside the Akkadian for a bird trap in the Amarna letters. Hebrew uses its word of a cage of birds in Jeremiah 5:27.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 227–228, KLB III; EA 74.46 and 79.36, KAI 37 B 7"
         }
       ]
     }

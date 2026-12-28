@@ -3,7 +3,7 @@
   "root": "ברק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "weather",
     "light"
@@ -55,7 +55,15 @@
       "gender": "m",
       "cognate_ids": [
         "ar-barq",
-        "syc-barqa"
+        "syc-barqa",
+        "ar-baraqa",
+        "akk-berqu",
+        "uga-brq",
+        "sab-brq",
+        "gez-mabraq",
+        "arc-beraq",
+        "mand-birqa",
+        "mhr-boreq"
       ]
     },
     {
@@ -87,7 +95,12 @@
       ],
       "cognate_ids": [
         "ar-barq",
-        "syc-barqa"
+        "syc-barqa",
+        "ar-baraqa",
+        "akk-baraqu",
+        "sab-brq",
+        "gez-baraqa",
+        "mand-birqa"
       ]
     },
     {
@@ -188,7 +201,15 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-barq",
+        "ar-baraqa",
+        "akk-baraqu",
+        "sab-brq",
+        "gez-baraqa",
+        "mand-birqa"
+      ]
     },
     {
       "word_id": 5,
@@ -209,7 +230,17 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-barq",
+        "akk-berqu",
+        "uga-brq",
+        "sab-brq",
+        "gez-mabraq",
+        "arc-beraq",
+        "mand-birqa",
+        "mhr-boreq"
+      ]
     }
   ],
   "cognates": [
@@ -240,8 +271,150 @@
           "locator": "lexeme 486, gloss 798; Matthew 28:3; compare verb 485"
         }
       ]
+    },
+    {
+      "id": "ar-baraqa",
+      "lang": "ar",
+      "form": "بَرَقَ",
+      "translit": "baraqa",
+      "gloss": "shine, gleam, glisten, of a sword or the dawn; lighten, of a cloud",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 189, بَرَقَ (n2310)"
+        }
+      ]
+    },
+    {
+      "id": "akk-berqu",
+      "lang": "akk",
+      "form": "berqu, birqu",
+      "translit": "berqu, birqu",
+      "gloss": "lightning, lightning flash",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000022830, berqu [lightning (flash)]"
+        }
+      ]
+    },
+    {
+      "id": "akk-baraqu",
+      "lang": "akk",
+      "form": "barāqu",
+      "translit": "barāqu",
+      "gloss": "lighten, flash; strike with lightning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000094680, barāqu [lighten]"
+        }
+      ]
+    },
+    {
+      "id": "uga-brq",
+      "lang": "uga",
+      "form": "𐎁𐎗𐎖",
+      "translit": "brq",
+      "gloss": "lightning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, brq (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-brq",
+      "lang": "sem",
+      "form": "𐩨𐩧𐩤",
+      "translit": "brq",
+      "gloss": "Sabaic: lightning storm, stormy season; as a verb, send lightning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 58, BRQ (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-baraqa",
+      "lang": "gez",
+      "form": "በረቀ",
+      "translit": "baraqa",
+      "gloss": "flash, shine, glitter; lighten",
+      "relation": "cognate",
+      "note": "Used of the shining sword in Ezekiel 21:10 and the shield in Nahum 3:3.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በረቀ (TraCES Lcdb800a4c59a4302a7967b645d6e7ca3)"
+        }
+      ]
+    },
+    {
+      "id": "gez-mabraq",
+      "lang": "gez",
+      "form": "መብረቅ",
+      "translit": "mabraq",
+      "gloss": "lightning, thunderbolt; rarely, brightness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መብረቅ (TraCES L458570b234f7412f8f3f8303effb0ea1)"
+        }
+      ]
+    },
+    {
+      "id": "arc-beraq",
+      "lang": "arc",
+      "form": "בְּרַק",
+      "translit": "bᵉraq",
+      "gloss": "lightning, a flash",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּרַק III (B01317), Targum Deuteronomy 32:41 and Psalms 18:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-birqa",
+      "lang": "arc",
+      "form": "ࡁࡉࡓࡒࡀ",
+      "translit": "birqa; verb BRQ",
+      "gloss": "Mandaic: flash of lightning, dazzling whiteness; as a verb, flash, shine, lighten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 63, birqa; pp. 70–71, BRQ"
+        }
+      ]
+    },
+    {
+      "id": "mhr-boreq",
+      "lang": "sem",
+      "form": "bōrəḳ",
+      "translit": "bōrəḳ",
+      "gloss": "Mehri: lightning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 194, §2.3.7"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The index key for the plural in Psalm 18 points to the verb, although the form is nominal. The precise gemstone species and the proposed connection of the brier name with lightning are uncertain."
+  "note": "The index key for the plural in Psalm 18 points to the verb, although the form is nominal. The precise gemstone species and the proposed connection of the brier name with lightning are uncertain.\n\nCognates (2026-12-28): none found for the briers or, outside words for shining, the precious stone."
 }

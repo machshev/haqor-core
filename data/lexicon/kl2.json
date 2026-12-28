@@ -3,7 +3,7 @@
   "root": "כלא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "restrain, shut in, withhold",
   "summary": "Calves can be shut up inside and a person kept in prison. David uses restraint twice in Psalm 40. He has freely spoken of Yahweh’s righteousness and asks that Yahweh freely show him compassion.",
@@ -82,7 +82,11 @@
         }
       ],
       "cognate_ids": [
-        "akk-hold"
+        "akk-hold",
+        "ar-kallaa",
+        "gez-kalaa",
+        "arc-kele",
+        "mand-kla"
       ]
     },
     {
@@ -113,7 +117,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-hold"
+        "akk-hold",
+        "akk-kilu"
       ]
     },
     {
@@ -140,6 +145,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-kele",
+        "akk-kilallan",
+        "uga-klat",
+        "ar-kila"
       ]
     },
     {
@@ -166,6 +177,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-kilu"
       ]
     },
     {
@@ -211,7 +225,11 @@
         }
       ],
       "cognate_ids": [
-        "akk-hold"
+        "akk-hold",
+        "ar-kallaa",
+        "gez-kalaa",
+        "arc-kele",
+        "mand-kla"
       ]
     },
     {
@@ -234,7 +252,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-hold"
+        "akk-hold",
+        "gez-kalaa",
+        "arc-kele",
+        "mand-kla"
       ]
     },
     {
@@ -257,7 +278,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-hold"
+        "akk-hold",
+        "gez-kalaa",
+        "arc-kele",
+        "mand-kla"
       ]
     }
   ],
@@ -275,8 +299,136 @@
           "locator": "armep/x000016400"
         }
       ]
+    },
+    {
+      "id": "akk-kilu",
+      "lang": "akk",
+      "form": "kīlu",
+      "translit": "kīlu",
+      "gloss": "enclosure; confinement, captivity, prison",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000011550, kīlu [enclosure]"
+        }
+      ]
+    },
+    {
+      "id": "ar-kallaa",
+      "lang": "ar",
+      "form": "كَلَأَ، كَلَّأَ",
+      "translit": "kalaʾa, kallaʾa",
+      "gloss": "guard, keep safe; (second stem) moor a ship, retain, detain, confine a person",
+      "relation": "cognate",
+      "note": "The second stem shares the Hebrew meaning; the first is keeping safe.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2623, كَلَأَهُ (n37122) and كلّأ (n37123)"
+        }
+      ]
+    },
+    {
+      "id": "gez-kalaa",
+      "lang": "gez",
+      "form": "ከልአ",
+      "translit": "kalʾa",
+      "gloss": "hold back, restrain, keep off; hinder, forbid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከልአ (TraCES L2af2bd7cb15f42c8966bb892fe04aade)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kele",
+      "lang": "arc",
+      "form": "כְּלֵי",
+      "translit": "kᵉlē",
+      "gloss": "keep enclosed, withhold, restrain; lock up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּלֵי (K00716), Targum 1 Samuel 6:10 and Jeremiah 32:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-kla",
+      "lang": "arc",
+      "form": "ࡊࡋࡀ",
+      "translit": "kla",
+      "gloss": "Mandaic: keep enclosed, hold back, restrain, withhold, hinder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, KLA I"
+        }
+      ]
+    },
+    {
+      "id": "gez-kele",
+      "lang": "gez",
+      "form": "ክልኤ",
+      "translit": "kəlʾe",
+      "gloss": "two",
+      "relation": "cognate",
+      "note": "It keeps the aleph and an old dual ending, as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ክልኤ (TraCES L864058eb7bdd4571996801755e48749f)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kilallan",
+      "lang": "akk",
+      "form": "kilallān",
+      "translit": "kilallān",
+      "gloss": "both",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000026380, kilallān [both]"
+        }
+      ]
+    },
+    {
+      "id": "uga-klat",
+      "lang": "uga",
+      "form": "𐎋𐎍𐎀𐎚",
+      "translit": "klat",
+      "gloss": "both",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 54, §53.7, klat; KTU 1.3 I 11 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kila",
+      "lang": "ar",
+      "form": "كِلَا",
+      "translit": "kilā",
+      "gloss": "both",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 245, PS *kilʾā"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The spelling of the prison noun varies in the text. The personal name Chileab has an uncertain first element."
+  "note": "The spelling of the prison noun varies in the text. The personal name Chileab has an uncertain first element.\n\nCognates (2026-12-28): כִּלְאַיִם goes with a word for “two, both” found in four other languages, whose tie to holding back is not shown."
 }

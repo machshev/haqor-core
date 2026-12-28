@@ -3,7 +3,7 @@
   "root": "סופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "gloss": "come to an end, end",
   "summary": "The wicked come to an end in terror. A valley can also have an end, as can a speech. The same spelling names reeds and a rushing storm.",
   "words": [
@@ -60,7 +60,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-end"
+        "arc-end",
+        "ar-safa",
+        "mand-sup"
       ]
     },
     {
@@ -94,7 +96,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-end"
+        "arc-end",
+        "mand-sup"
       ]
     },
     {
@@ -128,7 +131,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-reeds"
+        "arc-reeds",
+        "mand-sup-reed",
+        "egy-twfj"
       ]
     },
     {
@@ -235,7 +240,9 @@
         "syc"
       ],
       "cognate_ids": [
-        "arc-end"
+        "arc-end",
+        "ar-safa",
+        "mand-sup"
       ]
     },
     {
@@ -266,7 +273,8 @@
       "lang": "arc",
       "gender": "m",
       "cognate_ids": [
-        "arc-end"
+        "arc-end",
+        "mand-sup"
       ]
     },
     {
@@ -293,7 +301,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-end"
+        "arc-end",
+        "mand-sup"
       ]
     }
   ],
@@ -325,7 +334,66 @@
           "locator": "s.v. סוּף, Targum Exodus 13:18"
         }
       ]
+    },
+    {
+      "id": "ar-safa",
+      "lang": "ar",
+      "form": "سَافَ، أَسَافَ",
+      "translit": "sāfa, asāfa",
+      "gloss": "perish, die, of men and cattle; (fourth stem) lose one’s cattle by murrain; destroy",
+      "relation": "cognate",
+      "note": "A separate meaning of the Arabic verb from smelling a thing.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1469, سَافَ (n21265) and اساف (n21268); p. 1470, سُوَافٌ (n21273)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sup",
+      "lang": "arc",
+      "form": "ࡎࡅࡐ",
+      "translit": "sup",
+      "gloss": "Mandaic: end, finish, cease, perish, vanish; (af.) destroy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 323, SUP"
+        }
+      ]
+    },
+    {
+      "id": "mand-sup-reed",
+      "lang": "arc",
+      "form": "ࡎࡅࡐ",
+      "translit": "sup",
+      "gloss": "Mandaic: reed, bulrush",
+      "relation": "cognate",
+      "note": "Used in iama ḏ-sup, the sea of reeds, which the Mandaeans took for the sea of the end.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 323, sup 2"
+        }
+      ]
+    },
+    {
+      "id": "egy-twfj",
+      "lang": "egy",
+      "form": "ṯwfj",
+      "translit": "ṯwfj",
+      "gloss": "papyrus; papyrus marsh",
+      "relation": "loan",
+      "note": "The plant of the Nile, and the likely source of the Hebrew word for reeds, which first stands at the river’s edge in Exodus 2:3.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla174970, ṯwfj, Wb 5, 359.6–10"
+        }
+      ]
     }
   ],
-  "note": "The place names Suph (Deu 1:1) and Suphah (Num 21:14) have uncertain meanings. The storm and reed have no established semantic link to the verb meaning cease.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write סוּף alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "The place names Suph (Deu 1:1) and Suphah (Num 21:14) have uncertain meanings. The storm and reed have no established semantic link to the verb meaning cease.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write סוּף alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nCognates (2026-12-28): none found for the storm wind. The likely Egyptian source of the reeds suggests they are not of the root for ending."
 }

@@ -27,6 +27,127 @@
           "locator": "Book I, p. 2363, افرد under فرد (n33431)"
         }
       ]
+    },
+    {
+      "id": "akk-paradu",
+      "lang": "akk",
+      "form": "parādu",
+      "translit": "parādu",
+      "gloss": "(N stem, ippardu) separate oneself",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000134560, parādu [separate oneself], form ippardūma"
+        }
+      ]
+    },
+    {
+      "id": "akk-paradu-fear",
+      "lang": "akk",
+      "form": "parādu",
+      "translit": "parādu",
+      "gloss": "be scared, frightened; be jumbled",
+      "relation": "possible",
+      "note": "Perhaps the same verb, by way of scattering in fright. The meaning is not shared.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000014580, parādu [be(come) scared]"
+        }
+      ]
+    },
+    {
+      "id": "sab-frd",
+      "lang": "sem",
+      "form": "𐩰𐩧𐩵𐩣",
+      "translit": "frdm",
+      "gloss": "Sabaic: sole, unique; solely",
+      "relation": "cognate",
+      "note": "Being alone, where the Hebrew is parting.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 409, FRD (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mhr-ferod",
+      "lang": "sem",
+      "form": "fərōd",
+      "translit": "fərōd",
+      "gloss": "Mehri: stampede, panic; make off, run away",
+      "relation": "cognate",
+      "note": "Jibbali férɔ́d and Soqotri férod mean the same. Fleeing apart in panic is a step on from separating.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 473, item 88"
+        }
+      ]
+    },
+    {
+      "id": "uga-prd",
+      "lang": "uga",
+      "form": "𐎔𐎗𐎄",
+      "translit": "prd",
+      "gloss": "mule",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.3.3, SED II no. 177"
+        }
+      ]
+    },
+    {
+      "id": "akk-perdu",
+      "lang": "akk",
+      "form": "perdu",
+      "translit": "perdu",
+      "gloss": "an animal of the horse and ass kind",
+      "relation": "cognate",
+      "note": "Known from Old Assyrian.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "s.v. perdu I",
+          "url": "https://www.ebl.lmu.de/api/words/perdu%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-pardesa",
+      "lang": "arc",
+      "form": "פַּרְדֵּס",
+      "translit": "pardēs",
+      "gloss": "garden, orchard",
+      "relation": "loan",
+      "note": "The same travelling word, not a word of the root for separating.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פַּרְדֵּס ² (Q01591), Targum Judges 4:5 and Ecclesiastes 2:5"
+        }
+      ]
+    },
+    {
+      "id": "akk-pardesu",
+      "lang": "akk",
+      "form": "pardēsu",
+      "translit": "pardēsu",
+      "gloss": "enclosed garden",
+      "relation": "loan",
+      "note": "A late word in Akkadian, in Neo-Babylonian; borrowed there as in Hebrew.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "s.v. pardēsu I",
+          "url": "https://www.ebl.lmu.de/api/words/pard%C4%93su%20I"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -41,7 +162,7 @@
     "separation",
     "scattering"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -120,6 +241,11 @@
           ],
           "stem": "niphal"
         }
+      ],
+      "cognate_ids": [
+        "arc-q01573",
+        "ar-n33431",
+        "akk-paradu"
       ]
     },
     {
@@ -146,6 +272,10 @@
           "gloss": "mule",
           "id": "mule"
         }
+      ],
+      "cognate_ids": [
+        "uga-prd",
+        "akk-perdu"
       ]
     },
     {
@@ -169,6 +299,10 @@
           "gloss": "she-mule",
           "id": "she-mule"
         }
+      ],
+      "cognate_ids": [
+        "uga-prd",
+        "akk-perdu"
       ]
     },
     {
@@ -195,6 +329,10 @@
           "gloss": "park, orchard",
           "id": "park-orchard"
         }
+      ],
+      "cognate_ids": [
+        "arc-pardesa",
+        "akk-pardesu"
       ]
     },
     {

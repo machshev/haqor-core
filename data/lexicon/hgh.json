@@ -3,7 +3,7 @@
   "root": "הגה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "thought",
@@ -140,6 +140,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hage",
+        "mand-hga"
       ]
     },
     {
@@ -168,7 +172,8 @@
             "ponder"
           ],
           "cognate_ids": [
-            "arc-hage"
+            "arc-hage",
+            "mand-hga"
           ]
         },
         {
@@ -276,7 +281,8 @@
             "ponder"
           ],
           "cognate_ids": [
-            "arc-hage"
+            "arc-hage",
+            "mand-hga"
           ]
         }
       ],
@@ -307,6 +313,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hage",
+        "mand-hga"
       ]
     }
   ],
@@ -324,8 +334,37 @@
           "locator": "s.v. הגי II, participle הָגֵי, Targum Joshua 1:8"
         }
       ]
+    },
+    {
+      "id": "mand-hga",
+      "lang": "arc",
+      "form": "ࡄࡂࡀ",
+      "translit": "hga",
+      "gloss": "Mandaic: meditate, think, plan; read, study, read aloud",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 130, HGA"
+        }
+      ]
+    },
+    {
+      "id": "ar-haja",
+      "lang": "ar",
+      "form": "هَجَا",
+      "translit": "hajā",
+      "gloss": "censure, revile, satirize in verse",
+      "relation": "possible",
+      "note": "Speech, but turned against someone. The Hebrew has no such meaning.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3042, هَجَاهُ (n44246)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The direction in Psalm 9 follows a declaration of judgment. Psalm 92 supplies a musical setting but does not settle whether a pause or instrumental sound is intended in Psalm 9. The Aramaic comparison supports speech and study. The verb of removal stands apart."
+  "note": "The direction in Psalm 9 follows a declaration of judgment. Psalm 92 supplies a musical setting but does not settle whether a pause or instrumental sound is intended in Psalm 9. The Aramaic comparison supports speech and study. The verb of removal stands apart.\n\nCognates (2026-12-28): none found for the verb of removing."
 }

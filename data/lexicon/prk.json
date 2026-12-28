@@ -3,7 +3,7 @@
   "root": "פרכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "harsh labor, dividing curtain",
   "summary": "Egypt imposes harsh labor on Israel. The noun for the sanctuary curtain shares this spelling, although the relationship is unclear.",
   "words": [
@@ -32,6 +32,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-perku",
+        "phn-prk"
       ]
     },
     {
@@ -67,6 +71,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-pariktu",
+        "akk-paraku"
       ]
     },
     {
@@ -96,6 +104,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01845",
+        "ar-farak"
       ]
     }
   ],
@@ -113,7 +125,81 @@
           "locator": "פְּרַךְ I (Q01845), Aramaic Targum to Lamentations 4:8"
         }
       ]
+    },
+    {
+      "id": "akk-pariktu",
+      "lang": "akk",
+      "form": "pariktu",
+      "translit": "pariktu",
+      "gloss": "something lying across: a blockage, a cross wall or fence, a curtain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae/x000036840, pariktu [(a wall or fence)]; armep/x000049730, pariktu [blockage]"
+        }
+      ]
+    },
+    {
+      "id": "akk-paraku",
+      "lang": "akk",
+      "form": "parāku",
+      "translit": "parāku",
+      "gloss": "lie across, bar, block; draw a curtain",
+      "relation": "cognate",
+      "note": "The dividing curtain bars the way into the inner room.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae/x000005960, parāku [lie across]"
+        }
+      ]
+    },
+    {
+      "id": "akk-perku",
+      "lang": "akk",
+      "form": "perku",
+      "translit": "perku",
+      "gloss": "injustice; improper demands",
+      "relation": "possible",
+      "note": "From parāku, to lie across, block. It is near harsh labour in meaning, but the Hebrew may equally be from crushing.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae/x000026820, perku [injustice]"
+        }
+      ]
+    },
+    {
+      "id": "phn-prk",
+      "lang": "phn",
+      "form": "𐤐𐤓𐤊",
+      "translit": "prk",
+      "gloss": "taskmaster in charge of labour",
+      "relation": "possible",
+      "note": "Found once, in a list of temple payments, beside the men in charge of labour. The meaning is argued from the Hebrew.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 407, PRK; KAI 37 A 6"
+        }
+      ]
+    },
+    {
+      "id": "ar-farak",
+      "lang": "ar",
+      "form": "فَرَكَ",
+      "translit": "faraka",
+      "gloss": "rub, rub and press with the hand, as ears of corn to husk them",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2387, فَرْكٌ (n33696)"
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Cognates (2026-12-28): the curtain goes with the Akkadian for lying across, the Syriac verb with the Arabic and Aramaic for rubbing. The Targum’s פָּרוּכְתָּא (Jastrow Q01689) is probably the Hebrew word and was left out."
 }

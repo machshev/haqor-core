@@ -3,7 +3,7 @@
   "root": "גדר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wall",
   "summary": "גדר denotes a wall or fence.",
   "words": [
@@ -27,7 +27,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n5213"
+            "ar-n5213",
+            "phn-gdr",
+            "uga-gdrt",
+            "min-gdr"
           ]
         }
       ]
@@ -56,7 +59,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n5213"
+            "ar-n5213",
+            "uga-gdrt",
+            "ar-jadira"
           ]
         }
       ]
@@ -90,6 +95,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jadara",
+        "arc-gedar"
       ]
     }
   ],
@@ -107,6 +116,93 @@
         {
           "source": "lane",
           "locator": "Book I, p. 389, جَدْرٌ under جدر (n5213)"
+        }
+      ]
+    },
+    {
+      "id": "phn-gdr",
+      "lang": "phn",
+      "form": "𐤂𐤃𐤓",
+      "translit": "gdr",
+      "gloss": "Punic: wall",
+      "relation": "cognate",
+      "note": "It stands for murum, “wall”, in the Latin of the same inscription. The city Gades has its name from the same letters.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 137, GDR I and II"
+        }
+      ]
+    },
+    {
+      "id": "uga-gdrt",
+      "lang": "uga",
+      "form": "𐎂𐎄𐎗𐎚",
+      "translit": "gdrt",
+      "gloss": "hedge, fence",
+      "relation": "cognate",
+      "note": "Found once, in a hard passage: a viper in a hedge.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 171, item 6; KTU 1.19 I 13"
+        }
+      ]
+    },
+    {
+      "id": "min-gdr",
+      "lang": "sem",
+      "form": "𐩴𐩵𐩧",
+      "translit": "gdr",
+      "gloss": "Minaic: wall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "blazek-2014",
+          "locator": "item 2, Minean gdr"
+        }
+      ]
+    },
+    {
+      "id": "ar-jadira",
+      "lang": "ar",
+      "form": "جَدِيرَةٌ",
+      "translit": "jadīra",
+      "gloss": "enclosure for camels, lambs and kids, made of stones",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 390, جَدِيرَةٌ (n5218)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jadara",
+      "lang": "ar",
+      "form": "جَدَرَ",
+      "translit": "jadara",
+      "gloss": "make a wall of enclosure, build a wall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 389, جَدَرَ (n5208)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gedar",
+      "lang": "arc",
+      "form": "גְּדַר",
+      "translit": "gᵉdar",
+      "gloss": "fence in; check",
+      "relation": "possible",
+      "note": "The root is rare in Aramaic, and may be taken over from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּדַר (C00245), Bava Qamma 23b and Yevamot 90b"
         }
       ]
     }

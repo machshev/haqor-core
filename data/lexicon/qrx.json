@@ -3,7 +3,7 @@
   "root": "קרש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "frame",
   "summary": "An upright structural board of acacia wood fitted into bases to form the dwelling.",
   "words": [
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qursha"
       ]
     },
     {
@@ -69,6 +72,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-n35483",
+        "arc-qerash",
+        "arc-qarsha"
       ]
     },
     {
@@ -89,7 +97,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n35483"
+            "ar-n35483",
+            "arc-qerash",
+            "arc-qarsha"
           ]
         }
       ]
@@ -107,6 +117,85 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2513, قَرْسٌ under قرس (n35483)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qerash",
+      "lang": "arc",
+      "form": "קְרַשׁ",
+      "translit": "qᵉraš",
+      "gloss": "congeal, become solid; curdle, freeze",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְרַשׁ (S02200), Targum Jonathan Exodus 14:22 and Targum Job 10:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-qarsha",
+      "lang": "arc",
+      "form": "ḳaršā",
+      "translit": "ḳaršā",
+      "gloss": "cold, catarrh",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-4-843-2 (cold, catarrh)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qursha",
+      "lang": "arc",
+      "form": "קוּרְשָׁא",
+      "translit": "qūršā",
+      "gloss": "board",
+      "relation": "possible",
+      "note": "The board of a wrecked ship, in one midrash. It may be taken over from the Hebrew word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קוּרְשָׁא (S00658), Ecclesiastes Rabbah 11:1"
+        }
+      ]
+    },
+    {
+      "id": "uga-qrsh",
+      "lang": "uga",
+      "form": "𐎖𐎗𐎌",
+      "translit": "qrš",
+      "gloss": "precinct, domain, or perhaps pavilion",
+      "relation": "possible",
+      "note": "The dwelling of the god El. The meaning is disputed; if it is a tent framed with boards it belongs with the boards of the dwelling, but nothing in the text shows the boards.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 200, §93 Glossary, qrš; KTU 1.4 IV 24 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "akk-qershu",
+      "lang": "akk",
+      "form": "qeršu",
+      "translit": "qeršu",
+      "gloss": "strip, as of meat",
+      "relation": "possible",
+      "note": "From qarāšu, to cut up. A board could be named as a piece cut off, but no Akkadian text uses it of wood.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000015220, qeršu [strip]; armep/x000111720, qarāšu [chop up]"
         }
       ]
     }

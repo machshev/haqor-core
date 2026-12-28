@@ -3,7 +3,7 @@
   "root": "אבר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "strength",
     "bull"
@@ -35,7 +35,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "uga-ibr",
+        "akk-abaru"
+      ]
     },
     {
       "word_id": 1,
@@ -61,7 +65,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-abaru"
+      ]
     },
     {
       "word_id": 2,
@@ -87,7 +94,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-x000006900",
+        "arc-evara"
+      ]
     },
     {
       "word_id": 3,
@@ -109,7 +120,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000006900"
+            "akk-x000006900",
+            "arc-evara"
           ]
         }
       ],
@@ -141,6 +153,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-x000006900",
+        "arc-evara",
+        "arc-etevar"
       ]
     }
   ],
@@ -159,8 +176,82 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000006900.html"
         }
       ]
+    },
+    {
+      "id": "uga-ibr",
+      "lang": "uga",
+      "form": "𐎛𐎁𐎗",
+      "translit": "ỉbr",
+      "gloss": "bull; perhaps also stallion",
+      "relation": "cognate",
+      "note": "A strong male beast. The Hebrew word too is used of bulls (Psalm 22:13) and horses (Jeremiah 8:16).",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 228, item 1; KTU 1.12 I 30–32 and 1.10 III 35–36"
+        }
+      ]
+    },
+    {
+      "id": "akk-abaru",
+      "lang": "akk",
+      "form": "abāru",
+      "translit": "abāru",
+      "gloss": "strength",
+      "relation": "possible",
+      "note": "Physical strength, as of wrestlers. The word is spelled like others for lead and a clamp, so its root is not sure.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000006250, abāru [strength]"
+        }
+      ]
+    },
+    {
+      "id": "egy-jbr",
+      "lang": "egy",
+      "form": "jbr",
+      "translit": "jbr",
+      "gloss": "stallion",
+      "relation": "loan",
+      "note": "Borrowed into Egyptian from a Semitic language.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla23790, jbr, Wb 1, 63.15"
+        }
+      ]
+    },
+    {
+      "id": "arc-evara",
+      "lang": "arc",
+      "form": "אֵיבָרָא",
+      "translit": "ʾēḇārā",
+      "gloss": "limb; arm, wing, pinion",
+      "relation": "cognate",
+      "note": "The wings of the eagle in the Targum of Deuteronomy 32:11.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֵיבָרָא (A01133), Targum Deuteronomy 32:11 and Ezekiel 17:3"
+        }
+      ]
+    },
+    {
+      "id": "arc-etevar",
+      "lang": "arc",
+      "form": "אִתְאֲבַר",
+      "translit": "ʾitʾăḇar",
+      "gloss": "be winged, soar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲבַר (A00201), Targum Job 39:29"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": " Added every ordinary word in the brief; the divine title and wing senses remain distinct."
+  "note": " Added every ordinary word in the brief; the divine title and wing senses remain distinct.\n\nCognates (2026-12-28): “strong” and “wing” have separate cognates, but aleph, beth and resh show no difference of older sound."
 }

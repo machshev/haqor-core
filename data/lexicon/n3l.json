@@ -3,7 +3,7 @@
   "root": "נעל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "sandal, shoe, fasten",
   "summary": "A sandal protects the foot and is held by a strap. Removing and handing one over could confirm a transfer of rights. The same consonants also describe bolting a door.",
   "words": [
@@ -39,7 +39,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-nal"
+        "ar-nal",
+        "mand-nala"
       ]
     },
     {
@@ -121,7 +122,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-nal"
+        "ar-nal",
+        "arc-neal"
       ]
     },
     {
@@ -191,7 +193,36 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "mand-nala",
+      "lang": "arc",
+      "form": "ࡍࡀࡋࡀ",
+      "translit": "nala, plural nalia",
+      "gloss": "Mandaic: shoes, sandals",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 283, nala 1"
+        }
+      ]
+    },
+    {
+      "id": "arc-neal",
+      "lang": "arc",
+      "form": "נְעַל",
+      "translit": "nᵉʿal",
+      "gloss": "tie on a shoe; provide with shoes",
+      "relation": "cognate",
+      "note": "The tying is shown by its use of a sandal tied on the foot.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְעַל (N00987), Targum Jonathan Deuteronomy 25:9 and Targum 2 Chronicles 28:15"
+        }
+      ]
     }
   ],
-  "note": "The foot and the door can both be fastened. A common historical derivation remains uncertain."
+  "note": "The foot and the door can both be fastened. A common historical derivation remains uncertain.\n\nCognates (2026-12-28): no language was found with this root for bolting a door. Ugaritic nʿl (KTU 1.4 I 36) stands among pieces of furniture and is not surely a sandal (Kogan p. 177)."
 }

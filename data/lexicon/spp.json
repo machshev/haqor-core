@@ -26,6 +26,11 @@
               "ref": "Exo.12.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-sappu",
+            "uga-sp",
+            "phn-sp"
           ]
         },
         {
@@ -39,7 +44,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-l2e00ec2739e04d4785aa6e7e4e0fab10"
+            "gez-l2e00ec2739e04d4785aa6e7e4e0fab10",
+            "akk-sippu",
+            "arc-sippa"
           ]
         }
       ]
@@ -70,6 +77,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sippu",
+        "arc-sippa"
       ]
     }
   ],
@@ -89,8 +100,80 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/L2e00ec2739e04d4785aa6e7e4e0fab10"
         }
       ]
+    },
+    {
+      "id": "akk-sappu",
+      "lang": "akk",
+      "form": "sappu",
+      "translit": "sappu",
+      "gloss": "a bowl",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000018070, sappu [(a bowl)]"
+        }
+      ]
+    },
+    {
+      "id": "uga-sp",
+      "lang": "uga",
+      "form": "𐎒𐎔",
+      "translit": "sp",
+      "gloss": "bowl",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 195, §93 Glossary, sp (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-sp",
+      "lang": "phn",
+      "form": "𐤎𐤐",
+      "translit": "sp",
+      "gloss": "cup, bowl; basin, cistern",
+      "relation": "cognate",
+      "note": "Two metal cups made for a sanctuary.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 347, SP; KAI 137.5–6"
+        }
+      ]
+    },
+    {
+      "id": "akk-sippu",
+      "lang": "akk",
+      "form": "sippu",
+      "translit": "sippu",
+      "gloss": "door-jamb, door-post, door frame",
+      "relation": "cognate",
+      "note": "The side of the doorway, where the Hebrew is its foot.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000051800, sippu [(door-)jamb]"
+        }
+      ]
+    },
+    {
+      "id": "arc-sippa",
+      "lang": "arc",
+      "form": "סִפָּא",
+      "translit": "sippā",
+      "gloss": "door-sill, door-post",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִפָּא (O01310), Targum 1 Samuel 1:9 and Ezekiel 40:6"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: סַף is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: o.ci.ac."
+  "note": "Merged 2026-12-28: סַף is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: o.ci.ac.\n\nCognates (2026-12-28): Akkadian keeps the bowl (sappu) and the doorway (sippu) as two words, though no sound tells them apart."
 }
