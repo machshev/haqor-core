@@ -13,13 +13,111 @@
           "locator": "דַּרְדָּרָא (D01052), Targum Jerusalem, Genesis 3:18"
         }
       ]
+    },
+    {
+      "id": "akk-daddaru",
+      "lang": "akk",
+      "form": "daddaru",
+      "translit": "daddaru",
+      "gloss": "a thorny plant; an ill-smelling, bitter plant",
+      "relation": "possible",
+      "note": "Sargon’s inscriptions name it beside the thornbush, as Genesis sets the thistle beside the thorn. The first r would have been taken into the d that follows. The bitter plant of other texts may not be the same one.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D pp. 17–18, daddaru (text layer of the scan)"
+        }
+      ]
+    },
+    {
+      "id": "akk-dararu",
+      "lang": "akk",
+      "form": "darāru",
+      "translit": "darāru",
+      "gloss": "move freely, roam free; become free of debt; the noun andurāru, freedom, release from debt",
+      "relation": "possible",
+      "note": "Moving freely suits both the myrrh that flows of itself and the bird on the wing, but the Akkadian is used of neither.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "darāru I"
+        },
+        {
+          "source": "ebl",
+          "locator": "andurāru I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000088550, darāru [move freely]; armep/x000020110, andurāru [freedom]"
+        }
+      ]
+    },
+    {
+      "id": "ar-darra",
+      "lang": "ar",
+      "form": "دَرَّ",
+      "translit": "darra",
+      "gloss": "flow abundantly, of milk, tears and sweat",
+      "relation": "possible",
+      "note": "Said of what flows of itself, as myrrh does from the tree.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 862, دَرَّ (n12319)"
+        }
+      ]
+    },
+    {
+      "id": "ar-durr",
+      "lang": "ar",
+      "form": "دُرٌّ",
+      "translit": "durr",
+      "gloss": "pearls; (دُرَّةٌ, durra) a pearl, a large pearl",
+      "relation": "possible",
+      "note": "Names of jewels travel with trade, so it may be a borrowed word on either side.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 863, دُرٌّ (n12324)"
+        }
+      ]
+    },
+    {
+      "id": "arc-dura",
+      "lang": "arc",
+      "form": "דּוּרָא",
+      "translit": "dūrā",
+      "gloss": "a jewel, perhaps mother of pearl",
+      "relation": "possible",
+      "note": "The Targum puts it for דַּר itself, and the midrash says that in some places a pearl is called dura.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דּוּרָא II (D00348), Targum of Esther 1:6; Esther Rabbah on the verse"
+        }
+      ]
+    },
+    {
+      "id": "mand-dura",
+      "lang": "arc",
+      "form": "ࡃࡅࡓࡀ",
+      "translit": "dura",
+      "gloss": "Mandaic: pearl, crystal",
+      "relation": "possible",
+      "note": "Set beside the Arabic word for pearl, from which it may be borrowed.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 106, dura 3"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
   "doctrine": [],
   "gloss": "thistle, free flow, ornamental inlay, swallow",
   "id": "drr",
-  "note": "Neither passage identifies a botanical species.\n\nRoot (2026-11-21): Filed under the geminate דרר as a reduplicated form (dar-dar), as עַפְעַף is to עוף; how the thistle's sense connects to the root is not clear.\n\nMerged 2026-12-28: דְּרוֹר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.",
+  "note": "Neither passage identifies a botanical species.\n\nRoot (2026-11-21): Filed under the geminate דרר as a reduplicated form (dar-dar), as עַפְעַף is to עוף; how the thistle's sense connects to the root is not clear.\n\nMerged 2026-12-28: דְּרוֹר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.\n\nCognates (2026-12-28): none found for דָּרוֹם “south” or for the bird; Jewish Aramaic דָּרוֹמָא is the same word as the Hebrew and may be borrowed from it.",
   "root": "דרר",
   "status": "draft",
   "summary": "Genesis names the thistle alongside the thorn among the weeds the ground produces. Hosea uses the same pair to describe the growth that will cover Israel’s altars. In the oil recipe a noun of this spelling describes the flow of myrrh. Esther also names an inlay used in the palace pavement. דְּרוֹר also names a bird seen in flight.",
@@ -53,7 +151,8 @@
           ],
           "gloss": "thistle",
           "cognate_ids": [
-            "arc-d01052"
+            "arc-d01052",
+            "akk-daddaru"
           ]
         }
       ],
@@ -84,6 +183,10 @@
               "ref": "Exo.30.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-dararu",
+            "ar-darra"
           ]
         },
         {
@@ -144,7 +247,12 @@
         }
       ],
       "gender": "m",
-      "summary": "The connection of the pavement material with the root's other words is uncertain."
+      "summary": "The connection of the pavement material with the root's other words is uncertain.",
+      "cognate_ids": [
+        "ar-durr",
+        "arc-dura",
+        "mand-dura"
+      ]
     },
     {
       "word_id": 5,
@@ -169,7 +277,8 @@
             "thistle"
           ],
           "cognate_ids": [
-            "arc-d01052"
+            "arc-d01052",
+            "akk-daddaru"
           ]
         }
       ]

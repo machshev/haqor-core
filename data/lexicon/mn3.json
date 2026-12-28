@@ -3,7 +3,7 @@
   "root": "מנע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "restraint",
     "giving"
@@ -82,7 +82,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-manaa"
+        "ar-manaa",
+        "arc-mena",
+        "mand-mna",
+        "sab-mn"
       ]
     },
     {
@@ -129,6 +132,52 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "arc-mena",
+      "lang": "arc",
+      "form": "מְנַע",
+      "translit": "mənaʿ",
+      "gloss": "diminish; withhold; in the passive stems, cease, hold oneself back, refuse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְנַע (M01801), Targum of Genesis 22:16 and 30:2 (withhold) and Exodus 23:2 (hold back)"
+        }
+      ]
+    },
+    {
+      "id": "mand-mna",
+      "lang": "arc",
+      "form": "ࡌࡍࡀ",
+      "translit": "MNA",
+      "gloss": "Mandaic: keep away, withhold, refuse, ward off, forbid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 274, MNA II"
+        }
+      ]
+    },
+    {
+      "id": "sab-mn",
+      "lang": "sem",
+      "form": "𐩣𐩬𐩲",
+      "translit": "mnʿ",
+      "gloss": "Sabaic: repel (a foe); prevent; in the derived stem, defend oneself against",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 280, MNʿ (read in the text layer of the scan)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "doctrine": [],

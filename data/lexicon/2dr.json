@@ -3,7 +3,7 @@
   "root": "אדר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "power",
     "honour",
@@ -51,7 +51,8 @@
         }
       ],
       "cognate_ids": [
-        "phn-adr"
+        "phn-adr",
+        "uga-adr"
       ]
     },
     {
@@ -105,7 +106,8 @@
         }
       ],
       "cognate_ids": [
-        "phn-adr"
+        "phn-adr",
+        "uga-adr"
       ]
     },
     {
@@ -135,7 +137,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "phn-adr"
+        "phn-adr",
+        "uga-adr"
       ]
     },
     {
@@ -201,7 +204,8 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "akk-adru"
+        "akk-adru",
+        "ar-andar"
       ]
     },
     {
@@ -227,7 +231,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-adru"
+        "akk-adru",
+        "ar-andar"
       ]
     }
   ],
@@ -257,6 +262,44 @@
         {
           "source": "oracc",
           "locator": "armep/x000021740, adru [threshing floor]"
+        }
+      ]
+    },
+    {
+      "id": "uga-adr",
+      "lang": "uga",
+      "form": "𐎀𐎄𐎗",
+      "translit": "ʾadr",
+      "gloss": "mighty, magnificent; large; of good quality",
+      "relation": "cognate",
+      "note": "Said of strong rain and, in lists of goods, of the large as against the small.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 178, §93 Glossary, ʾadr “mighty”"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 231, item 6, ʾadr, with KTU 4.4:2–3 on large garments"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003780, ʾadr [wonderful]"
+        }
+      ]
+    },
+    {
+      "id": "ar-andar",
+      "lang": "ar",
+      "form": "أَنْدَرٌ",
+      "translit": "ʾandar",
+      "gloss": "threshing floor; reaped wheat gathered there",
+      "relation": "loan",
+      "note": "Given as a word of the people of Syria, which points to borrowing from Aramaic. The doubled d is written out as nd.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2781, أَنْدَرٌ (n39613)"
         }
       ]
     }

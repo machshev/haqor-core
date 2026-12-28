@@ -3,7 +3,7 @@
   "root": "בלע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "food",
     "destruction"
@@ -40,7 +40,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-balia"
+            "ar-balia",
+            "arc-bela",
+            "mand-bla"
           ]
         },
         {
@@ -64,6 +66,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-bela",
+            "mand-bla",
+            "ar-balia"
           ]
         },
         {
@@ -84,6 +91,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-bela",
+            "mand-bla",
+            "ar-balia"
           ]
         },
         {
@@ -104,6 +116,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-bela",
+            "mand-bla",
+            "ar-balia"
           ]
         },
         {
@@ -164,7 +181,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-bila-noun"
+      ]
     },
     {
       "word_id": 2,
@@ -204,6 +224,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-balia",
+            "arc-bela",
+            "mand-bla"
           ]
         },
         {
@@ -221,6 +246,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-balia",
+            "arc-bela",
+            "mand-bla"
           ]
         }
       ],
@@ -265,6 +295,69 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "arc-bela",
+      "lang": "arc",
+      "form": "בְּלַע",
+      "translit": "bəlaʿ",
+      "gloss": "swallow, absorb; receive blows; in the passive stem, be swallowed up, disappear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּלַע (B00899), Targum of Exodus 7:12; Menaḥot 7a on receiving blows"
+        }
+      ]
+    },
+    {
+      "id": "arc-bila-noun",
+      "lang": "arc",
+      "form": "בלעא",
+      "translit": "blʿʾ; with a suffix bilʿēh",
+      "gloss": "the thing swallowed; a choking fit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּלַע ² (B00902), Koheleth Rabbah to 10:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-bla",
+      "lang": "arc",
+      "form": "ࡁࡋࡀ",
+      "translit": "BLA",
+      "gloss": "Mandaic: swallow up, devour; be wounded, smitten, beaten",
+      "relation": "cognate",
+      "note": "It has both meanings of the Peshitta’s verb, swallowing and taking blows.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 65, BLA I"
+        }
+      ]
+    },
+    {
+      "id": "gez-balea",
+      "lang": "gez",
+      "form": "በልዐ",
+      "translit": "balʿa",
+      "gloss": "eat, consume",
+      "relation": "cognate",
+      "note": "The ordinary Ge’ez verb for eating, its meaning widened from swallowing.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በልዐ (TraCES L390318c4b04b4178ad302cba9873d9f1)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L390318c4b04b4178ad302cba9873d9f1"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 367, on “swallow” widening to “eat”"
+        }
+      ]
     }
   ],
   "doctrine": [],

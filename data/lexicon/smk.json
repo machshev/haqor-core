@@ -3,7 +3,7 @@
   "root": "סמכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "support",
     "trust",
@@ -70,6 +70,11 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-smk",
+            "gez-samaka",
+            "arc-semak"
           ]
         },
         {
@@ -96,6 +101,11 @@
                 "arc-semak"
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-smk",
+            "gez-samaka",
+            "arc-semak"
           ]
         },
         {
@@ -116,6 +126,10 @@
                 "arc-semak"
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-smk",
+            "gez-samaka"
           ]
         }
       ]
@@ -279,7 +293,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-semak"
+        "arc-semak",
+        "mand-smk",
+        "gez-samaka"
       ]
     }
   ],
@@ -295,6 +311,67 @@
         {
           "source": "jastrow-1903",
           "locator": "סְמַךְ, Targum on Exodus 29:10 and Amos 5:19"
+        }
+      ]
+    },
+    {
+      "id": "mand-smk",
+      "lang": "arc",
+      "form": "ࡎࡌࡊ",
+      "translit": "SMK",
+      "gloss": "Mandaic: support, sustain; lean on, rely on; bear up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 333, SMK"
+        }
+      ]
+    },
+    {
+      "id": "gez-samaka",
+      "lang": "gez",
+      "form": "ሰመከ",
+      "translit": "samaka",
+      "gloss": "prop up; lean on",
+      "relation": "cognate",
+      "note": "The simple stem is not itself in use; the meaning is given for the root.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰመከ (TraCES Lf7284d399bca4649b887b3e30ac72ee3)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf7284d399bca4649b887b3e30ac72ee3"
+        }
+      ]
+    },
+    {
+      "id": "ar-samaka",
+      "lang": "ar",
+      "form": "سَمَكَ",
+      "translit": "samaka",
+      "gloss": "rise, be high; raise, lift up; the noun سِمَاكٌ (simāk) is a thing by which a wall or roof is raised",
+      "relation": "cognate",
+      "note": "The Arabic speaks of height and raising, where the Hebrew speaks of leaning and holding up. The prop that raises a roof is the nearest point between them.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1430, سَمَكَ (n20755) and سِمَاكٌ (n20758)"
+        }
+      ]
+    },
+    {
+      "id": "sab-smk",
+      "lang": "sem",
+      "form": "𐩯𐩣𐩫",
+      "translit": "s³mk",
+      "gloss": "Sabaic: go up, or turn towards a place (uncertain); in another stem, raise or sustain",
+      "relation": "possible",
+      "note": "Both meanings are drawn from a few contexts and are not settled.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 506, ŚMK, J576/6 (go up) and C314/12 (raise or sustain)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

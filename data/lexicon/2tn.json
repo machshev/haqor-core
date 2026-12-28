@@ -13,6 +13,52 @@
           "locator": "Book I, p. 14, أَتَانٌ (n147)"
         }
       ]
+    },
+    {
+      "id": "akk-atanu",
+      "lang": "akk",
+      "form": "atānu",
+      "translit": "atānu",
+      "gloss": "female donkey; also mare",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000020330, atānu [she-ass]"
+        },
+        {
+          "source": "ebl",
+          "locator": "atānu I"
+        }
+      ]
+    },
+    {
+      "id": "arc-atna",
+      "lang": "arc",
+      "form": "אַתְנָא",
+      "translit": "ʾatnā",
+      "gloss": "female donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַתְנָא (A03431), Targum of Numbers 22:21 and Genesis 32:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-atana",
+      "lang": "arc",
+      "form": "ࡀࡕࡀࡍࡀ",
+      "translit": "atana",
+      "gloss": "Mandaic: female donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 42, atana 1"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -26,7 +72,7 @@
     "animals",
     "livestock"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -52,7 +98,10 @@
           "gloss": "female donkey",
           "id": "female-donkey",
           "cognate_ids": [
-            "ar-n147"
+            "ar-n147",
+            "akk-atanu",
+            "arc-atna",
+            "mand-atana"
           ]
         }
       ]

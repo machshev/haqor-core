@@ -3,7 +3,7 @@
   "root": "מינ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "creation",
     "appearance"
@@ -95,7 +95,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "uga-tmn",
+        "sem-tigre-minat"
+      ]
     }
   ],
   "cognates": [
@@ -112,8 +116,42 @@
           "locator": "מִינָא I, Ḥullin 79a on the kind to which a mule’s mother belongs"
         }
       ]
+    },
+    {
+      "id": "uga-tmn",
+      "lang": "uga",
+      "form": "𐎚𐎎𐎐",
+      "translit": "tmn",
+      "gloss": "countenance, figure (uncertain)",
+      "relation": "possible",
+      "note": "Found with a suffix, tmnh, in the account of Baal striking Yam. It matches תְּמוּנָה in its consonants, but the meaning is inferred from the context.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 203, §93 Glossary, tmnh, KTU 1.2:IV:26 “countenance”(?)"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 205, tmn “countenance, figure”"
+        }
+      ]
+    },
+    {
+      "id": "sem-tigre-minat",
+      "lang": "sem",
+      "form": "ሚነት",
+      "translit": "mināt",
+      "gloss": "Tigre: nature, figure, appearance, shape",
+      "relation": "possible",
+      "note": "The source derives it from a verb m-n-y, and offers it in support of taking תְּמוּנָה from a like root.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 205, under tmn"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic parallel establishes the classificatory sense of מִין. The derivation of תְּמוּנָה remains uncertain; its biblical uses concern a perceived or represented form."
+  "note": "The Aramaic parallel establishes the classificatory sense of מִין. The derivation of תְּמוּנָה remains uncertain; its biblical uses concern a perceived or represented form.\n\nCognates (2026-12-28): Arabic مَيْن and Ge’ez ሚን (Dillmann) mean falsehood and share no meaning with מִין or תְּמוּנָה; not recorded, as nothing ties them to this root."
 }

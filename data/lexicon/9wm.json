@@ -3,7 +3,7 @@
   "root": "צומ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -32,7 +32,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-r00196"
+        "arc-r00196",
+        "ar-sama",
+        "gez-soma",
+        "mand-sauma",
+        "uga-ysm"
       ]
     },
     {
@@ -65,6 +69,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-r00196",
+        "ar-sama",
+        "gez-soma",
+        "mand-sauma",
+        "uga-ysm"
       ]
     },
     {
@@ -116,6 +127,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-r00196",
+        "ar-sama",
+        "gez-soma",
+        "mand-sauma",
+        "uga-ysm"
       ]
     }
   ],
@@ -131,6 +149,79 @@
         {
           "source": "jastrow-1903",
           "locator": "צוּם, R00196, Targum 2 Samuel 12:16"
+        }
+      ]
+    },
+    {
+      "id": "ar-sama",
+      "lang": "ar",
+      "form": "صَامَ",
+      "translit": "ṣāma",
+      "gloss": "abstain, from food, drink or speech; fast; the noun صَوْمٌ (ṣawm)",
+      "relation": "cognate",
+      "note": "Abstaining is given as its first meaning, and going without food as one kind of it.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1749, صَامَ (n25259), and p. 1750, صَوْمٌ (n25260)"
+        }
+      ]
+    },
+    {
+      "id": "gez-soma",
+      "lang": "gez",
+      "form": "ጾመ",
+      "translit": "ṣoma",
+      "gloss": "fast, abstain from food and drink; the noun ጾም (ṣom), fast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጾመ (TraCES La53375b190e84b029966436fce372756)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La53375b190e84b029966436fce372756"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጾም (TraCES Lc83079c7591646baa54ebb8bde75ba95)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc83079c7591646baa54ebb8bde75ba95"
+        }
+      ]
+    },
+    {
+      "id": "mand-sauma",
+      "lang": "arc",
+      "form": "ࡑࡀࡅࡌࡀ",
+      "translit": "ṣauma",
+      "gloss": "Mandaic: fast, fasting, abstention",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 386, ṣauma"
+        }
+      ]
+    },
+    {
+      "id": "uga-ysm",
+      "lang": "uga",
+      "form": "𐎊𐎕𐎎",
+      "translit": "yṣm",
+      "gloss": "a fast (uncertain)",
+      "relation": "possible",
+      "note": "The source itself marks the root with a question.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 168, *ṣwm(?): yṣm “a fast”"
         }
       ]
     }

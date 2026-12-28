@@ -3,7 +3,7 @@
   "root": "ברד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "weather",
     "animals"
@@ -42,7 +42,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-barad"
+        "ar-barad",
+        "arc-barda",
+        "mand-barda",
+        "gez-barad",
+        "sab-brd"
       ]
     },
     {
@@ -73,7 +77,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-barad"
+        "ar-barad",
+        "arc-barda",
+        "mand-barda",
+        "gez-barad",
+        "sab-brd"
       ]
     },
     {
@@ -102,6 +110,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-abrad"
       ]
     },
     {
@@ -140,6 +151,13 @@
             "hail"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-barad",
+        "arc-barda",
+        "mand-barda",
+        "gez-barad",
+        "sab-brd"
       ]
     }
   ],
@@ -155,6 +173,79 @@
         {
           "source": "lane",
           "locator": "Book I, p. 184, n2219, بَرَدٌ"
+        }
+      ]
+    },
+    {
+      "id": "arc-barda",
+      "lang": "arc",
+      "form": "בַּרְדָּא",
+      "translit": "bardā",
+      "gloss": "hail; hailstone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בַּרְדָּא I (B01176), Targum of Exodus 9:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-barda",
+      "lang": "arc",
+      "form": "ࡁࡀࡓࡃࡀ",
+      "translit": "barda",
+      "gloss": "Mandaic: cold, hail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 50, barda"
+        }
+      ]
+    },
+    {
+      "id": "gez-barad",
+      "lang": "gez",
+      "form": "በረድ",
+      "translit": "barad",
+      "gloss": "hail; also snow, frost, ice",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በረድ (TraCES L816615b709544a02a7d6cd25817695de)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L816615b709544a02a7d6cd25817695de"
+        }
+      ]
+    },
+    {
+      "id": "sab-brd",
+      "lang": "sem",
+      "form": "𐩨𐩧𐩵",
+      "translit": "brd",
+      "gloss": "Sabaic: cold, or hail, as a harm to crops",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 55, BRD I, C74/20",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-abrad",
+      "lang": "ar",
+      "form": "أَبْرَدُ",
+      "translit": "ʾabrad",
+      "gloss": "(of a bull) having spots or patches of white and black; also a name of the leopard",
+      "relation": "cognate",
+      "note": "The bull so described is a usage of Yemen. The same word is also the Arabic for “colder”, from the root of hail; how the spots go with the cold is not explained.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 185, أَبْرَدُ (n2236)"
         }
       ]
     }

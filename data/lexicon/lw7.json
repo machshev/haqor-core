@@ -3,7 +3,7 @@
   "root": "לוח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "slab or board",
   "summary": "A flat piece of material, used of stone tablets bearing writing and of the boards of the altar.",
   "words": [
@@ -41,7 +41,11 @@
           ],
           "cognate_ids": [
             "gez-laweh",
-            "ar-n38109"
+            "ar-n38109",
+            "akk-leu",
+            "uga-lht",
+            "arc-luha",
+            "mand-luha"
           ]
         }
       ]
@@ -64,7 +68,11 @@
             }
           ],
           "cognate_ids": [
-            "gez-laweh"
+            "gez-laweh",
+            "akk-leu",
+            "uga-lht",
+            "arc-luha",
+            "mand-luha"
           ]
         }
       ]
@@ -97,6 +105,73 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2679, لَوْحٌ (n38109)"
+        }
+      ]
+    },
+    {
+      "id": "akk-leu",
+      "lang": "akk",
+      "form": "lēʾu",
+      "translit": "lēʾu",
+      "gloss": "board, writing-board; plate, sheet of metal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000020800, lēʾu [board]; armep/x000101070, lēʾu [writing board]"
+        },
+        {
+          "source": "ebl",
+          "locator": "lē'u I"
+        }
+      ]
+    },
+    {
+      "id": "uga-lht",
+      "lang": "uga",
+      "form": "𐎍𐎈𐎚",
+      "translit": "lḥt",
+      "gloss": "tablet, letter, message",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001090, lḥ [missive], form lḥt"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 119, *lwḥ: lḥ “tablet; a requisition”"
+        }
+      ]
+    },
+    {
+      "id": "arc-luha",
+      "lang": "arc",
+      "form": "לוּחַ",
+      "translit": "lūaḥ; plural lūḥayyā",
+      "gloss": "tablet, board",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לוּחַ (L00234), Targum of Exodus 31:18 (the tablets) and Isaiah 8:1; Jerusalem Targum of Exodus 36:19 (the boards)"
+        }
+      ]
+    },
+    {
+      "id": "mand-luha",
+      "lang": "arc",
+      "form": "ࡋࡅࡄࡀ",
+      "translit": "luha",
+      "gloss": "Mandaic: tablet, plank",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 232, luha"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "כזב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "truth",
     "testimony",
@@ -124,6 +124,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kadhaba",
+        "arc-kedab",
+        "mand-kdb",
+        "akk-kazabu-lie"
       ]
     },
     {
@@ -152,7 +158,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-kadhaba"
+            "ar-kadhaba",
+            "arc-kadba",
+            "akk-kazabu-lie"
           ]
         },
         {
@@ -169,7 +177,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-kadhaba"
+            "ar-kadhaba",
+            "arc-kadba",
+            "akk-kazabu-lie"
           ]
         }
       ],
@@ -198,6 +208,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kadhaba",
+        "arc-kedab",
+        "mand-kdb"
       ]
     },
     {
@@ -221,6 +236,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kadhaba",
+        "arc-kedab",
+        "mand-kdb",
+        "arc-kadba"
       ]
     }
   ],
@@ -241,6 +262,91 @@
       "sounds": {
         "ז": "ḏ"
       }
+    },
+    {
+      "id": "arc-kedab",
+      "lang": "arc",
+      "form": "כְּדַב",
+      "translit": "kədab",
+      "gloss": "be false, lie, deny; in the derived stems, refute, flatter, be proved false",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּדַב (K00103), Targum of Hosea 4:2, Genesis 18:15 and 2 Kings 4:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-kadba",
+      "lang": "arc",
+      "form": "כַּדְבָא",
+      "translit": "kadbā",
+      "gloss": "falsehood, lie",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּדְבָא (K00104), Targum of Judges 16:10 and Psalm 5:7"
+        }
+      ]
+    },
+    {
+      "id": "mand-kdb",
+      "lang": "arc",
+      "form": "ࡊࡃࡁ",
+      "translit": "KDB",
+      "gloss": "Mandaic: lie, speak falsely, deceive, deny; accuse of lying, discredit",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 203, KDB I"
+        }
+      ]
+    },
+    {
+      "id": "akk-kazabu-lie",
+      "lang": "akk",
+      "form": "kazābu",
+      "translit": "kazābu",
+      "gloss": "tell lies; the noun kazbūtu, lies",
+      "relation": "possible",
+      "note": "Known only from the Amarna letters, many of which were written in Canaan, so it may be the scribes’ own Canaanite word and not native Akkadian.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "kazābu II"
+        },
+        {
+          "source": "ebl",
+          "locator": "kazbūtu I"
+        }
+      ]
+    },
+    {
+      "id": "akk-kuzzubu",
+      "lang": "akk",
+      "form": "kazābu",
+      "translit": "kazābu",
+      "gloss": "be attractive, alluring; in the doubled stem, flatter, fawn",
+      "relation": "possible",
+      "note": "Flattery is a meaning of the Jewish Aramaic verb also, but the Akkadian verb begins from charm and not from falsehood.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "kazābu I"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -2,7 +2,7 @@
   "id": "tnn",
   "root": "תננ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "gloss": "sea monster, dragon",
   "summary": "תנין denotes a great serpent or sea monster. The Syriac תַּנִינָא is the great dragon of Revelation, the ancient serpent (Rev 12:9; 20:2).",
   "words": [
@@ -40,7 +40,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-serpent"
+        "arc-serpent",
+        "uga-tnn",
+        "mand-tanina",
+        "ar-tinnin",
+        "gez-taman"
       ]
     },
     {
@@ -88,7 +92,10 @@
           ]
         }
       ],
-      "summary": "The connection between the term for payment and the root's animal terms is uncertain."
+      "summary": "The connection between the term for payment and the root's animal terms is uncertain.",
+      "cognate_ids": [
+        "uga-itnn"
+      ]
     },
     {
       "word_id": 3,
@@ -197,6 +204,13 @@
             "sea-monster-dragon"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-serpent",
+        "uga-tnn",
+        "mand-tanina",
+        "ar-tinnin",
+        "gez-taman"
       ]
     }
   ],
@@ -214,6 +228,95 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. תַּנִּינָא, Targum Onqelos Exodus 7:9 and Targum Isaiah 27:1"
+        }
+      ]
+    },
+    {
+      "id": "uga-tnn",
+      "lang": "uga",
+      "form": "𐎚𐎐𐎐",
+      "translit": "tnn",
+      "gloss": "sea monster, dragon",
+      "relation": "cognate",
+      "note": "The monster that is muzzled among the powers of the sea.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 205, tnn “dragon” (= Leviathan)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 267, on KTU 1.3 iii 40, the muzzling of tnn"
+        }
+      ]
+    },
+    {
+      "id": "mand-tanina",
+      "lang": "arc",
+      "form": "ࡕࡀࡍࡉࡍࡀ",
+      "translit": "tanina",
+      "gloss": "Mandaic: dragon",
+      "relation": "cognate",
+      "note": "Said of a dragon that encircles the world and of one with seven heads.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 480, tanina"
+        }
+      ]
+    },
+    {
+      "id": "ar-tinnin",
+      "lang": "ar",
+      "form": "التِّنِّين",
+      "translit": "tinnīn",
+      "gloss": "a kind of serpent, among the greatest of them; also a constellation",
+      "relation": "loan",
+      "note": "Held to be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. تنن, والتنين ضرب من الحيات من أعظمها",
+          "url": "https://www.islamweb.net/ar/library/content/122/919/"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 480, under tanina, citing Fränkel on Aramaic words in Arabic"
+        }
+      ]
+    },
+    {
+      "id": "gez-taman",
+      "lang": "gez",
+      "form": "ተመን",
+      "translit": "taman",
+      "gloss": "huge serpent, dragon",
+      "relation": "possible",
+      "note": "The m does not answer to the Hebrew n. It is explained as a change made to part two like sounds.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ተመን (TraCES Lf893f12b7ca647328f3278989ed759c7)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf893f12b7ca647328f3278989ed759c7"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 205, under tnn, explaining m for the first n by dissimilation"
+        }
+      ]
+    },
+    {
+      "id": "uga-itnn",
+      "lang": "uga",
+      "form": "𐎛𐎚𐎐𐎐",
+      "translit": "ʾitnn",
+      "gloss": "gift",
+      "relation": "cognate",
+      "note": "The same formation as אֶתְנַן, with a first letter ʾ. Its meaning, a gift, points towards the verb of giving and away from the animal names.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 180, §93 Glossary, ʾitnn “gift”"
         }
       ]
     }

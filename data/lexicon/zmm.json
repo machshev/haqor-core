@@ -3,7 +3,7 @@
   "root": "זממ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "thought",
     "intent"
@@ -240,7 +240,10 @@
           ]
         }
       ],
-      "summary": "The relationship of this sound verb to the words for planning is unclear."
+      "summary": "The relationship of this sound verb to the words for planning is unclear.",
+      "cognate_ids": [
+        "ar-zamzama"
+      ]
     }
   ],
   "cognates": [
@@ -260,6 +263,76 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "ar-zamma",
+      "lang": "ar",
+      "form": "زَمَّ",
+      "translit": "zamma",
+      "gloss": "tie, fasten; put a halter or nose-rein on a camel; restrain oneself or one’s tongue",
+      "relation": "possible",
+      "note": "The same consonants, but nothing in the Arabic means to plan. Whether holding in and forming a purpose go back to one root is not shown.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1248, زَمَّهُ (n18060)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zemam-muzzle",
+      "lang": "arc",
+      "form": "זְמַם",
+      "translit": "zəmam",
+      "gloss": "muzzle (an animal)",
+      "relation": "possible",
+      "note": "Agrees with the Arabic in the sense of holding an animal in, and not with the Hebrew verb of planning.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְמַם (G00529), Jerusalem Targum of Genesis 13:7 and Deuteronomy 25:4; the noun, a bit or nose-ring, is G00534, Targum of Isaiah 37:29"
+        }
+      ]
+    },
+    {
+      "id": "gez-zamama",
+      "lang": "gez",
+      "form": "ዘመመ",
+      "translit": "zamama",
+      "gloss": "hold tight, muzzle",
+      "relation": "possible",
+      "note": "Agrees with the Arabic and Jewish Aramaic in muzzling and holding in, and not with the Hebrew verb of planning.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዘመመ (TraCES L159a7d66c3c44f34aab3f3acc4159252)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L159a7d66c3c44f34aab3f3acc4159252"
+        }
+      ]
+    },
+    {
+      "id": "ar-zamzama",
+      "lang": "ar",
+      "form": "زَمْزَمَةٌ",
+      "translit": "zamzama",
+      "gloss": "a confused, continued sound heard from far off; the sound of thunder",
+      "relation": "possible",
+      "note": "A doubled form that imitates a sound. It stands near the Peshitta’s verb of ringing bronze, and not near the words for planning.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1248, زَمْزَمَةٌ (n18062), and p. 1249, زَمْزَمَةٌ (n18072)"
+        }
+      ]
     }
   ],
   "doctrine": [],
