@@ -91,9 +91,9 @@ fn drop_from(json: &Value, at: &str, records: &mut Vec<Value>) -> Result<Vec<Dro
         let Some(record) = records.iter().find(|r| r["key"] == entry["key"]) else {
             bail!("{at} drops {key}, which is the key of no record");
         };
-        if record["name"] != entry["name"] || record["kind"] == "place" {
+        if record["name"] != entry["name"] {
             bail!(
-                "{at} drops {key} as the person {}, but the record is the {} {}",
+                "{at} drops {key} as {}, but the record is the {} {}",
                 entry["name"],
                 record["kind"].as_str().unwrap_or_default(),
                 record["name"]
@@ -433,6 +433,12 @@ mod tests {
         );
         assert!(free.iter().all(|r| r["key"] != "Eve@Gen.3.20"));
 
+        // A place goes the same way: TIPNR has two records of one mountain.
+        let mut free = records();
+        let place = json!([{"key": "Eden@Gen.2.8", "name": "Eden", "note": "n"}]);
+        drop_from(&json!({ "drops": place }), "the test", &mut free).unwrap();
+        assert!(free.iter().all(|r| r["key"] != "Eden@Gen.2.8"));
+
         // Each needs a known key, its name, a note, and no entry amending it.
         for (people, drops) in [
             (
@@ -444,10 +450,6 @@ mod tests {
                 json!([{"key": "Eve@Gen.3.20", "name": "Eva", "note": "n"}]),
             ),
             (json!([]), json!([{"key": "Eve@Gen.3.20", "name": "Eve"}])),
-            (
-                json!([]),
-                json!([{"key": "Eden@Gen.2.8", "name": "Eden", "note": "n"}]),
-            ),
             (
                 json!([{"key": "Eve@Gen.3.20", "name": "Eve", "description": "d"}]),
                 json!([{"key": "Eve@Gen.3.20", "name": "Eve", "note": "n"}]),

@@ -295,6 +295,22 @@ garden, the four rivers, Havilah and Cush, Assyria, which the Hiddekel goes
 east of (2:14), Ararat, the resting place of the ark, and Noah's altar,
 vineyard and tomb, on the Armenian highlands and the land below them.
 
+## The mountains
+
+TIPNR files several mountains under a town or a land of the same verse, and
+Haqor splits them off: Abarim, Mount Jearim, Mount Zemaraim, the mountain of
+Bashan, the two Zalmons, and the hill country of Ephraim, whose words TIPNR
+tags as Joseph's son. Gilboa and Lebanon had two records each, and have one.
+
+Mount Zion has a record apart from Jerusalem. It is on the eastern hill, since
+the stronghold of Zion is the city of David (2 Samuel 5:7), not on the western
+hill that bears the name today. It takes "mount Zion", and "my holy mountain"
+where the verse or its neighbour names Zion or Jerusalem; Zion alone stays
+Jerusalem's. "The mountain of Yahweh's house" is Moriah (2 Chronicles 3:1).
+
+Where a passage says only "the mountain" and settles which it is (Sinai in
+Exodus 19), `src_texts/Haqor-Names/named_words.json` tags the word.
+
 ## The table of the nations
 
 Genesis 10 names peoples, not places, and TIPNR records them as people: some

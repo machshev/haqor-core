@@ -4,10 +4,470 @@
       "key": "bba3al-zebwwb@2Ki.1.2",
       "name": "Baal-zebub",
       "words": [
-        { "word": "grc:Βεελζεβούλ" },
-        { "word": "syr:441" }
+        {
+          "word": "grc:Βεελζεβούλ"
+        },
+        {
+          "word": "syr:441"
+        },
+        {
+          "word": "cons:אלהי",
+          "only": ["2Ki.1.2", "2Ki.1.3", "2Ki.1.6", "2Ki.1.16"]
+        }
       ],
-      "note": "Beelzebul is the god of Ekron's name in Greek, and the Peshitta writes it Baal-zebub. TIPNR files it under Satan."
+      "note": "Beelzebul is the god of Ekron's name in Greek, and the Peshitta writes it Baal-zebub. TIPNR files it under Satan. \"The god of Ekron\" is he."
+    },
+    {
+      "key": "3axettoraet@1Ki.11.5",
+      "name": "Ashtoreth",
+      "words": [
+        {
+          "word": "cons:אלהי",
+          "only": ["1Ki.11.5", "1Ki.11.33#6"]
+        },
+        {
+          "word": "heb:שִׁקּוּץ|abomination",
+          "only": ["2Ki.23.13#17"]
+        }
+      ],
+      "note": "Ashtoreth, 'the god of the Sidonians'"
+    },
+    {
+      "key": "bba3al@Num.25.3",
+      "name": "Baal",
+      "words": [
+        {
+          "word": "cons:אלהימ",
+          "only": ["Jdg.6.31", "1Ki.18.27"]
+        },
+        {
+          "word": "cons:אלהיכמ",
+          "only": ["1Ki.18.24", "1Ki.18.25"]
+        },
+        {
+          "word": "heb:בֹּ֫שֶׁת|shame",
+          "only": ["Jer.3.24", "Jer.11.13", "Hos.9.10"]
+        }
+      ],
+      "note": "Joash and Elijah speaking of Baal: 'if he is a god', 'the name of your god'. \"The shame\" is Baal in Jeremiah 11:13, by the next words, and in 3:24 likewise; in Hosea 9:10 it is Baal of Peor."
+    },
+    {
+      "key": "bba3al-bberiyt@Jdg.8.33",
+      "name": "Baal-berith",
+      "words": [
+        {
+          "word": "cons:לאלהימ",
+          "only": ["Jdg.8.33"]
+        },
+        {
+          "word": "cons:אלהיהמ",
+          "only": ["Jdg.9.27"]
+        },
+        {
+          "word": "heb:אֵל|El (Berith)",
+          "only": ["Jdg.9.46"]
+        }
+      ],
+      "note": "Israel made Baal-berith their god; 'the house of their god' at Shechem is his house (Judges 9:4). \"El\" of El-berith, the other half of the name already tagged."
+    },
+    {
+      "key": "kkemwox@Num.21.29",
+      "name": "Chemosh",
+      "words": [
+        {
+          "word": "cons:אלהיכ",
+          "only": ["Jdg.11.24"]
+        },
+        {
+          "word": "cons:לאלהיו",
+          "only": ["Jer.48.35"]
+        },
+        {
+          "word": "cons:אלהי",
+          "only": ["1Ki.11.33#9"]
+        },
+        {
+          "word": "heb:שִׁקּוּץ|abomination",
+          "only": ["1Ki.11.7#6", "2Ki.23.13#20"]
+        }
+      ],
+      "note": "Jephthah to the king of Ammon: 'Chemosh your god'. \"His god\", of the Moabite who sacrifices, in a chapter that names Chemosh as Moab's god (48:7, 13, 46). \"The abomination of Moab\" (1 Kings 11:7; 2 Kings 23:13) is left out: the same word stands twice in each verse, for two gods."
+    },
+    {
+      "key": "ddaagwon@Jdg.16.23",
+      "name": "Dagon",
+      "words": [
+        {
+          "word": "cons:אלהיהמ",
+          "only": ["Jdg.16.23", "Jdg.16.24"]
+        },
+        {
+          "word": "cons:אלהינו",
+          "only": ["Jdg.16.23", "Jdg.16.24", "1Sa.5.7"]
+        },
+        {
+          "word": "cons:אלהיכמ",
+          "only": ["1Sa.6.5"]
+        }
+      ],
+      "note": "The Philistines' 'our god'; 1 Samuel 5:7 'Dagon our god', though the source capitalises it. \"Your god\", from whom Yahweh may lighten his hand: 1 Samuel 5:7 says that hand was on Dagon."
+    },
+    {
+      "key": "niseroke@2Ki.19.37",
+      "name": "Nisroch",
+      "words": [
+        {
+          "word": "cons:אלהיו",
+          "only": ["2Ki.19.37", "Isa.37.38", "2Ch.32.21"]
+        }
+      ],
+      "note": "Sennacherib's god; 2 Chronicles 32:21 tells the same murder in 'the house of his god' without the name"
+    },
+    {
+      "key": "molaeke@Lev.18.21",
+      "name": "Molech",
+      "words": [
+        {
+          "word": "heb:שִׁקּוּץ|abomination",
+          "only": ["1Ki.11.5", "1Ki.11.7#14"]
+        },
+        {
+          "word": "heb:תּוֹעֵבַה|abomination",
+          "only": ["2Ki.23.13"]
+        },
+        {
+          "word": "cons:אלהי",
+          "only": ["1Ki.11.33#12"]
+        }
+      ],
+      "note": "\"The abomination of the Ammonites\", in apposition to Milcom. 1 Kings 11:7 is left out: the same word stands there for Chemosh too."
+    },
+    {
+      "key": "2eaxeeraah@Exo.34.13",
+      "name": "Asherah",
+      "words": [
+        {
+          "word": "heb:מִפְלֶ֫צֶת|horror",
+          "only": ["1Ki.15.13", "2Ch.15.16"]
+        },
+        {
+          "word": "heb:פֶּ֫סֶל|idol",
+          "only": ["2Ki.21.7", "2Ch.33.7"]
+        },
+        {
+          "word": "heb:סֶ֫מֶל|idol",
+          "only": ["2Ch.33.7", "2Ch.33.15"]
+        }
+      ],
+      "note": "The horrid image Maacah made for Asherah, and Manasseh's carved image of her in the temple (2 Kings 21:7), which Chronicles tells of as \"the idol\"."
+    },
+    {
+      "key": "3axettaarwot@Jdg.2.13",
+      "name": "Ashtaroth",
+      "words": [
+        {
+          "word": "cons:אלהיהמ",
+          "only": ["1Ch.10.10"]
+        }
+      ],
+      "note": "\"The house of their gods\" where Saul's armour was put is the house of Ashtaroth in 1 Samuel 31:10."
+    },
+    {
+      "key": "bbeel@Isa.46.1",
+      "name": "Bel",
+      "words": [
+        {
+          "word": "cons:אלהי",
+          "only": ["Dan.4.5"]
+        }
+      ],
+      "note": "Nebuchadnezzar's \"my god\", after whose name Daniel was called Belteshazzar. Bel is the god of Babylon with such a name; the text does not spell it out."
+    },
+    {
+      "key": "sikkwwt@Amo.5.26",
+      "name": "Sikkuth",
+      "words": [
+        {
+          "word": "heb:מֶ֫לֶךְ|king",
+          "only": ["Amo.5.26"]
+        }
+      ],
+      "note": "\"Your king\", in apposition to Sikkuth."
+    },
+    {
+      "key": "kkiyywwn@Amo.5.26",
+      "name": "Kiyyun",
+      "words": [
+        {
+          "word": "heb:כּוֹכָב|star",
+          "only": ["Amo.5.26"]
+        },
+        {
+          "word": "cons:אלהיכמ",
+          "only": ["Amo.5.26"]
+        }
+      ],
+      "note": "\"The star of your gods\", in apposition to Kiyyun, and quoted as the star of the god Rephan in Acts 7:43."
+    },
+    {
+      "key": "refanraifanromfaremfan@Act.7.43",
+      "name": "Rephan",
+      "words": [
+        {
+          "word": "grc:ἄστρον",
+          "only": ["Act.7.43"]
+        },
+        {
+          "word": "grc:θεός",
+          "only": ["Act.7.43"]
+        },
+        {
+          "word": "syr:1482",
+          "only": ["Act.7.43"]
+        },
+        {
+          "word": "syr:130",
+          "only": ["Act.7.43"]
+        }
+      ],
+      "note": "\"The star of the god Rephan\", in Greek and in Syriac. 'The star of your god Rephan' (Peshitta 'the star of the god Rephan'): the god is Rephan and the star is his. The 'images' of the verse cover Molech's tabernacle too, and are in nt_idols.json."
+    },
+    {
+      "key": "artemis@Act.19.24",
+      "name": "Artemis",
+      "words": [
+        {
+          "word": "grc:θεά"
+        },
+        {
+          "word": "syr:133"
+        },
+        {
+          "word": "grc:διοπετής"
+        },
+        {
+          "word": "syr:2698",
+          "only": ["Act.19.35"]
+        }
+      ],
+      "note": "Every 'goddess' of the New Testament is Artemis (Acts 19:27, 35, 37). The Peshitta has the word twice in 19:27 and not in 19:35 ('Artemis the great'). In 19:35 the Greek has only 'that fallen from the sky'; the Peshitta says 'her image that came down from heaven', which settles whose it is."
+    },
+    {
+      "key": "zeusdis@Act.14.12",
+      "name": "Zeus",
+      "words": [
+        {
+          "word": "syr:1843",
+          "only": ["Act.14.12", "Act.14.13"]
+        },
+        {
+          "word": "syr:130",
+          "only": ["Act.14.12", "Act.14.13"]
+        }
+      ],
+      "note": "The Peshitta does not name Zeus: in both verses it has 'the lord of the gods' (two words) where the Greek has Zeus."
+    },
+    {
+      "key": "siynay@Exo.3.1",
+      "name": "Sinai",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["Exo.3.12", "Exo.4.27", "Exo.18.5", "Exo.19.2", "Exo.19.3", "Exo.19.12", "Exo.19.13", "Exo.19.14", "Exo.19.16", "Exo.19.17", "Exo.20.18", "Exo.24.4", "Exo.24.12", "Exo.24.13", "Exo.24.15", "Exo.24.17", "Exo.24.18", "Exo.25.40", "Exo.26.30", "Exo.27.8", "Exo.32.1", "Exo.32.15", "Exo.32.19", "Exo.34.3", "Num.10.33", "Deu.4.11", "Deu.5.4", "Deu.5.5", "Deu.5.22", "Deu.5.23", "Deu.9.9", "Deu.9.10", "Deu.9.15", "Deu.9.21", "Deu.10.1", "Deu.10.3", "Deu.10.4", "Deu.10.5", "Deu.10.10"]
+        },
+        {
+          "word": "grc:ὄρος",
+          "only": ["Heb.8.5", "Heb.12.18", "Heb.12.20"]
+        },
+        {
+          "word": "syr:1218",
+          "only": ["Heb.8.5", "Heb.12.20"]
+        }
+      ],
+      "note": "\"The mountain\" and \"the mountain of God\" where the passage is at Sinai (Exodus 3:1; 19:11) or looks back to it. 1 Kings 19:11 is left out: it has other mountains too."
+    },
+    {
+      "key": "moriyyaah@Gen.22.2",
+      "name": "Moriah Mount",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["Gen.22.14", "Isa.2.3", "Jer.26.18", "Mic.3.12", "Mic.4.2", "2Ch.33.15"]
+        }
+      ],
+      "note": "The mountain of Yahweh's house, which Solomon built on Mount Moriah (2 Chronicles 3:1), and the mountain of Genesis 22:14, in the land of Moriah (22:2). Isaiah 2:2 and Micah 4:1 are left out: they have other mountains too."
+    },
+    {
+      "key": "9iyywon@2Ki.19.31",
+      "name": "Mount Zion",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["2Ki.19.31", "Isa.10.12", "Isa.10.32", "Isa.24.23", "Isa.27.13", "Isa.37.32", "Isa.66.20", "Jol.2.1", "Jol.3.5", "Jol.4.17", "Oba.1.16", "Zec.8.3", "Psa.48.2", "Dan.9.16"]
+        },
+        {
+          "word": "grc:ὄρος",
+          "only": ["Heb.12.22", "Rev.14.1"]
+        },
+        {
+          "word": "syr:1218",
+          "only": ["Heb.12.22", "Rev.14.1"]
+        }
+      ],
+      "note": "\"Mount Zion\" where the verse names Jerusalem too, so that Zion itself stays Jerusalem's; and \"my holy mountain\" where the verse or its neighbour names Zion or Jerusalem."
+    },
+    {
+      "key": "zayit@2Sa.15.30",
+      "name": "Olives Mount",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["1Ki.11.7", "2Ki.23.13", "Ezk.11.23"]
+        }
+      ],
+      "note": "The mountain before Jerusalem, on the east (Zechariah 14:4): where Solomon built high places, \"the mount of corruption\" (1 Kings 11:7; 2 Kings 23:13), and where the glory of Yahweh stood (Ezekiel 11:23)."
+    },
+    {
+      "key": "hor@Num.20.22",
+      "name": "Hor Mount",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["Num.20.28"]
+        }
+      ],
+      "note": "Aaron died on the top of the mountain they had gone up, Mount Hor (Numbers 20:27)."
+    },
+    {
+      "key": "kkaremael@1Ki.18.19",
+      "name": "Carmel Mount",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["2Ki.4.27"]
+        }
+      ],
+      "note": "The Shunammite came to Elisha at Mount Carmel (2 Kings 4:25)."
+    },
+    {
+      "key": "ggeriziym@Deu.11.29",
+      "name": "Gerizim Mount",
+      "words": [
+        {
+          "word": "grc:ὄρος",
+          "only": ["Jhn.4.20", "Jhn.4.21"]
+        },
+        {
+          "word": "syr:1218",
+          "only": ["Jhn.4.20", "Jhn.4.21"]
+        }
+      ],
+      "note": "\"This mountain\", where the fathers of the woman of Samaria worshipped: Gerizim, above Jacob's well by Sychar (John 4:5-6). The text does not give its name."
+    },
+    {
+      "key": "mountain-of-the-transfiguration@Mrk.9.2",
+      "name": "Mountain of the transfiguration",
+      "words": [
+        {
+          "word": "grc:ὄρος",
+          "only": ["Mat.17.1", "Mat.17.9", "Mrk.9.2", "Mrk.9.9", "Luk.9.28", "Luk.9.37", "2Pe.1.18"]
+        },
+        {
+          "word": "syr:1218",
+          "only": ["Mat.17.1", "Mat.17.9", "Mrk.9.2", "Mrk.9.9", "Luk.9.28", "Luk.9.37", "2Pe.1.18"]
+        }
+      ],
+      "note": "The mountain Jesus took Peter, James and John up, and came down from; Peter calls it \"the holy mountain\" (2 Peter 1:18)."
+    },
+    {
+      "key": "3eedaen@Gen.2.8",
+      "name": "Eden",
+      "words": [
+        {
+          "word": "heb:הַר|mountain: mount",
+          "only": ["Ezk.28.14", "Ezk.28.16"]
+        }
+      ],
+      "note": "\"The holy mountain of God\", where Ezekiel sets the king of Tyre \"in Eden, the garden of God\" (28:13): Haqor takes Eden as the mountain (PLACE_OVERRIDES.md)."
+    },
+    {
+      "key": "3opael@2Ch.27.3",
+      "name": "Ophel",
+      "words": [
+        {
+          "word": "heb:עֹ֫פֶל|hill",
+          "only": ["Mic.4.8"]
+        }
+      ],
+      "note": "\"Ophel of the daughter of Zion\" (Micah 4:8), at Jerusalem."
+    }
+  ],
+  "unnamed": [
+    {
+      "words": [
+        {
+          "word": "cons:לאלהימ",
+          "only": ["Exo.4.16"]
+        },
+        {
+          "word": "cons:אלהימ",
+          "only": ["Exo.7.1"]
+        }
+      ],
+      "note": "Moses, as a god to Aaron and to Pharaoh"
+    },
+    {
+      "words": [
+        {
+          "word": "cons:האלהימ",
+          "only": ["Exo.22.7", "Exo.22.8"]
+        },
+        {
+          "word": "cons:אלהימ",
+          "only": ["Exo.22.8"]
+        }
+      ],
+      "note": "The judges before whom a case comes, as the source itself reads; the verb 'condemn' is plural"
+    },
+    {
+      "words": [
+        {
+          "word": "cons:אל",
+          "only": ["Deu.3.24", "2Sa.22.32", "Mic.7.18"]
+        },
+        {
+          "word": "cons:אלהימ",
+          "only": ["Deu.4.7", "Deu.4.34", "Deu.32.39", "2Sa.7.22", "1Ki.8.23", "Isa.44.6", "Isa.45.5", "Isa.45.21", "Isa.64.3", "1Ch.17.20", "2Ch.6.14"]
+        }
+      ],
+      "note": "Any god at all: 'what god', 'who is a god like you', 'there is no god besides me'"
+    },
+    {
+      "words": [
+        {
+          "word": "cons:אלהימ",
+          "only": ["Hos.8.6"]
+        }
+      ],
+      "note": "'It is not a god': the calf of Samaria"
+    },
+    {
+      "words": [
+        {
+          "word": "cons:אלהימ",
+          "only": ["Ezk.28.2#28", "Ezk.28.6", "Ezk.28.9"]
+        }
+      ],
+      "note": "The ruler of Tyre, who calls himself a god"
+    },
+    {
+      "words": [
+        {
+          "word": "cons:אלהיו",
+          "only": ["Dan.1.2"]
+        }
+      ],
+      "note": "Nebuchadnezzar's god, whom the passage does not name"
     }
   ]
 }

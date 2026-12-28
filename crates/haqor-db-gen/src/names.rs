@@ -737,8 +737,7 @@ pub fn build_names(
     info!("Linked lands and their peoples by {founders} links");
     let reviewed = haqor_core::reviewed_names::ReviewedNames::read(src_texts)?;
     crate::reviewed_names::extend(&mut records, &reviewed)?;
-    let animals = crate::tagged_words::read(src_texts)?;
-    crate::tagged_words::extend(&mut records, &animals)?;
+    crate::tagged_words::extend(&mut records, &crate::tagged_words::read(src_texts)?)?;
     let places = crate::geocoding::read_prepared(src_texts)?;
     let images = crate::geocoding::read_images(src_texts)?;
     // TIPNR's keys, which OpenBible links its places to.
@@ -1503,6 +1502,36 @@ mod tests {
         .unwrap();
         eprintln!("{summary:?}");
         assert!(summary.name_words > 35_000, "{summary:?}");
+        // TIPNR's Yahweh in most of these: the gods of Judges 16:23 and of 1
+        // Kings 11:33, no one in Exodus 7:1, and an unnamed mountain.
+        let named = |at: &str, word: i64| {
+            let (book, chapter, verse) = crate::journeys::parse_ref(at).unwrap();
+            db.query_row(
+                "SELECT name FROM word_name JOIN name_entity USING(entity_id) \
+                 WHERE ref = ?1 AND position = ?2 - 1",
+                params![
+                    crate::runtime_db::pack_ref(book.into(), chapter.into(), verse.into()),
+                    word
+                ],
+                |r| r.get::<_, String>(0),
+            )
+            .optional()
+            .unwrap()
+        };
+        for (at, word, name) in [
+            ("Jdg.16.23", 8, Some("Dagon")),
+            ("Jdg.16.23", 12, Some("Dagon")),
+            ("1Ki.11.33", 6, Some("Ashtoreth")),
+            ("1Ki.11.33", 9, Some("Chemosh")),
+            ("1Ki.11.33", 12, Some("Molech")),
+            ("Exo.7.1", 7, None),
+            ("Exo.32.4", 7, Some("Aaron's golden calf")),
+            ("Exo.19.3", 9, Some("Sinai")),
+            ("Jos.15.10", 12, Some("Mount Jearim")),
+            ("Amo.1.2", 13, Some("Carmel Mount")),
+        ] {
+            assert_eq!(named(at, word).as_deref(), name, "{at} word {word}");
+        }
         // This fixture has no Haqor articles. The name import supplies no dictionary.
         assert_eq!(summary.sense_words, 0);
         assert_eq!(summary.senses, 0);

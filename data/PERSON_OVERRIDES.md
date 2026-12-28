@@ -46,7 +46,8 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   to add already is.
 
 `drops`, beside `people`, remove records the text has no person for: the
-generations and wives TIPNR infers to make its tree join up. Each names the
+generations and wives TIPNR infers to make its tree join up, a second record of
+one mountain. Each names the
 record by `key` and `name`, with a `note` of why. Nothing may still link to a
 dropped record, be amended in `people`, or have a word tagged as it: unlink it
 on the other side, and retag its words (in `retags`, below), first. Haqor's records need not be
