@@ -3,7 +3,7 @@
   "root": "ריק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "emptiness",
     "speech"
@@ -95,6 +95,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-raqu",
+        "ar-araqa"
       ]
     },
     {
@@ -130,7 +134,8 @@
             "empty"
           ],
           "cognate_ids": [
-            "akk-riqu"
+            "akk-riqu",
+            "ar-raiq"
           ]
         },
         {
@@ -180,7 +185,10 @@
           ],
           "id": "empty",
           "cognate_ids": [
-            "akk-riqu"
+            "akk-riqu",
+            "akk-raqu",
+            "arc-reqa",
+            "mand-riqan"
           ]
         },
         {
@@ -201,6 +209,10 @@
           ],
           "kin": [
             "futile"
+          ],
+          "cognate_ids": [
+            "arc-reqa",
+            "phn-rq"
           ]
         }
       ],
@@ -255,7 +267,10 @@
               "ref": "Act.4.25"
             }
           ],
-          "id": "futile"
+          "id": "futile",
+          "cognate_ids": [
+            "ar-rayq"
+          ]
         }
       ],
       "gender": "m",
@@ -288,6 +303,116 @@
         {
           "source": "oracc",
           "locator": "armep/x000015570, rīqu [empty] AJ"
+        }
+      ]
+    },
+    {
+      "id": "akk-raqu",
+      "lang": "akk",
+      "form": "râqu, riāqu",
+      "translit": "râqu, riāqu",
+      "gloss": "become empty; be free of work, idle; (doubled stem) empty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "R pp. 176–177, râqu v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_r.pdf"
+        },
+        {
+          "source": "ebl",
+          "locator": "riāqu I",
+          "url": "https://www.ebl.lmu.de/api/words/ri%C4%81qu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-araqa",
+      "lang": "ar",
+      "form": "أَرَاقَ",
+      "translit": "ʾarāqa",
+      "gloss": "pour out, pour forth (water, blood)",
+      "relation": "cognate",
+      "note": "The causative form, as the Hebrew hiphil is, and the hiphil too can mean pour out.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1190, root روق, form IV (n17108); p. 1203, root ريق, اراقهُ (n17288)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rayq",
+      "lang": "ar",
+      "form": "رَيْقٌ",
+      "translit": "rayq",
+      "gloss": "false or vain speech or conduct; also a shining, the mirage",
+      "relation": "possible",
+      "note": "The vain sense may have grown within Arabic from the shimmer of the mirage.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1203, رَيْقٌ (n17290)",
+          "note": "“Desist thou from thy false, or vain, speech or conduct.”"
+        }
+      ]
+    },
+    {
+      "id": "ar-raiq",
+      "lang": "ar",
+      "form": "رَائِقٌ",
+      "translit": "rāʾiq",
+      "gloss": "fasting, before breakfast; empty-handed",
+      "relation": "possible",
+      "note": "Arabic may have come to empty-handed by way of rīq, saliva, since to be fasting is to be “on one's saliva”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1203, رَائِقٌ (n17294)",
+          "note": "جَآءَ رَائِقًا, “He came empty[-handed]”."
+        }
+      ]
+    },
+    {
+      "id": "arc-reqa",
+      "lang": "arc",
+      "form": "רֵיקָא",
+      "translit": "rêqā",
+      "gloss": "empty; as a word of contempt, good for nothing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רֵיקָא (T00693), Targum Onqelos to Genesis 37:24; Taanit 20b"
+        }
+      ]
+    },
+    {
+      "id": "mand-riqan",
+      "lang": "arc",
+      "form": "ࡓࡉࡒࡀࡍ",
+      "translit": "riqan, riqin",
+      "gloss": "Mandaic: empty, void, bare, naked",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 434, riqan(a), riqin"
+        }
+      ]
+    },
+    {
+      "id": "phn-rq",
+      "lang": "phn",
+      "form": "𐤓𐤏𐤒𐤉𐤌",
+      "translit": "rʿqym, plural of rq",
+      "gloss": "Neo-Punic: worthless person, criminal",
+      "relation": "cognate",
+      "note": "Written with ʿayin inside the word, a late Punic way of marking a vowel.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 447, RQ II, Mactar B I line 2"
         }
       ]
     }

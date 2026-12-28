@@ -3,7 +3,7 @@
   "root": "גאה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "height",
     "pride"
@@ -54,6 +54,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gei",
+        "mand-gaa",
+        "akk-gau"
       ]
     },
     {
@@ -97,6 +102,10 @@
           ],
           "kin": [
             "triumph"
+          ],
+          "cognate_ids": [
+            "arc-geva",
+            "mand-gaiuta"
           ]
         }
       ],
@@ -132,6 +141,9 @@
           ],
           "kin": [
             "triumph"
+          ],
+          "cognate_ids": [
+            "mand-gaiuta"
           ]
         },
         {
@@ -149,6 +161,11 @@
           ],
           "kin": [
             "pride"
+          ],
+          "cognate_ids": [
+            "uga-gan",
+            "arc-geva",
+            "arc-gei"
           ]
         },
         {
@@ -195,6 +212,9 @@
           ],
           "kin": [
             "rise"
+          ],
+          "cognate_ids": [
+            "arc-gei"
           ]
         },
         {
@@ -212,6 +232,9 @@
           ],
           "kin": [
             "triumph"
+          ],
+          "cognate_ids": [
+            "mand-gaiuta"
           ]
         },
         {
@@ -229,6 +252,10 @@
           ],
           "kin": [
             "pride"
+          ],
+          "cognate_ids": [
+            "arc-geva",
+            "arc-gei"
           ]
         }
       ],
@@ -266,7 +293,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-geva"
+        "arc-geva",
+        "arc-gewtana"
       ]
     },
     {
@@ -355,7 +383,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-geva"
+        "arc-geva",
+        "arc-gewtana"
       ]
     },
     {
@@ -392,6 +421,99 @@
         {
           "source": "jastrow-1903",
           "locator": "גֵּיוָה, Targum Isaiah 3:24"
+        }
+      ]
+    },
+    {
+      "id": "uga-gan",
+      "lang": "uga",
+      "form": "𐎂𐎀𐎐",
+      "translit": "gan",
+      "gloss": "pride",
+      "relation": "cognate",
+      "note": "The same noun as גָּאוֹן.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, gan"
+        }
+      ]
+    },
+    {
+      "id": "arc-gei",
+      "lang": "arc",
+      "form": "גְּאִי",
+      "translit": "gəʾî; Ithpa. ʾitgāʾê",
+      "gloss": "rise, grow; (ithpaal) grow high; be exalted; be proud",
+      "relation": "cognate",
+      "note": "The verb itself in Jewish Aramaic, with the height, the exaltation and the pride all in one stem.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּאִי (C00016), Targum to Job 8:11, Exodus 15:1, 21 and 1 Samuel 2:5"
+        }
+      ]
+    },
+    {
+      "id": "arc-gewtana",
+      "lang": "arc",
+      "form": "גֵּיוְתָנָא",
+      "translit": "gēwtānā",
+      "gloss": "proud; in a good sense, exalted",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גֵּיוְתָנָא (C00674), Targum to Psalm 36:12, Ezekiel 16:49 and Job 22:29"
+        }
+      ]
+    },
+    {
+      "id": "mand-gaa",
+      "lang": "arc",
+      "form": "ࡂࡀࡀ",
+      "translit": "GAA I",
+      "gloss": "Mandaic: rejoice, exult, be elated, be resplendent; be proud of, glory about",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 72, GAA I"
+        }
+      ]
+    },
+    {
+      "id": "mand-gaiuta",
+      "lang": "arc",
+      "form": "ࡂࡀࡉࡅࡕࡀ",
+      "translit": "gaiuta, giuta",
+      "gloss": "Mandaic: excellence, splendour, glory",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 76, gaiuta, giuta"
+        }
+      ]
+    },
+    {
+      "id": "akk-gau",
+      "lang": "akk",
+      "form": "gaʾû",
+      "translit": "gaʾû",
+      "gloss": "be superior (over someone)",
+      "relation": "cognate",
+      "note": "A West Semitic word in Old Babylonian, not a native Akkadian verb.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ga'û I",
+          "url": "https://www.ebl.lmu.de/api/words/ga'%C3%BB%20I",
+          "note": "“to be superior”, Old Babylonian; derived from West Semitic."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000067200, gaʾû [be(come) superior] V"
         }
       ]
     }

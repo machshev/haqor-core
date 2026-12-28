@@ -2,7 +2,7 @@
   "id": "m2n",
   "root": "מאנ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "refuse, decline",
   "summary": "מאן expresses a deliberate refusal or unwillingness.",
   "words": [
@@ -40,6 +40,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-mannana"
       ]
     },
     {
@@ -64,6 +67,9 @@
               "ref": "Exo.7.27",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "gez-mannana"
           ]
         }
       ]
@@ -86,6 +92,9 @@
               "ref": "Jer.13.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-mannana"
           ]
         }
       ]
@@ -117,7 +126,8 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "arc-vessel"
+        "arc-vessel",
+        "mand-mana"
       ]
     },
     {
@@ -141,7 +151,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-vessel"
+        "arc-vessel",
+        "mand-mana"
       ]
     },
     {
@@ -203,6 +214,42 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. מָאן, Targum Psalms 2:9 and Leviticus 11:33"
+        }
+      ]
+    },
+    {
+      "id": "mand-mana",
+      "lang": "arc",
+      "form": "ࡌࡀࡍࡀ",
+      "translit": "mana",
+      "gloss": "Mandaic: vessel, garment, utensil, instrument",
+      "relation": "cognate",
+      "note": "The dictionary derives the vessel word from a root ʾ-n-h, with Akkadian unūtu and Arabic ʾināʾ, vessel, and not from the root of refusing.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 246, mana 1"
+        }
+      ]
+    },
+    {
+      "id": "gez-mannana",
+      "lang": "gez",
+      "form": "መነነ",
+      "translit": "mannana",
+      "gloss": "reject, repudiate, despise",
+      "relation": "possible",
+      "note": "Near in meaning, but it doubles n where the Hebrew has aleph in the middle, which is not a regular match.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "መነነ, Isaiah 7:15, Jeremiah 6:30 and Matthew 21:42 (TraCES L4e1442e7220e4047a6ffaa0dfdc17913)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4e1442e7220e4047a6ffaa0dfdc17913"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 29, מאן, “refuse” (read from the text layer)",
+          "note": "Compares Ge'ez mannana “reject” and Tigrinya mannäwä “be disgusted, reject”."
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -55,7 +55,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-h01029"
+        "arc-h01029",
+        "akk-halu",
+        "mand-hla-sick"
       ]
     },
     {
@@ -76,6 +78,11 @@
               "ref": "Psa.41.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01029",
+            "akk-halu",
+            "mand-hla-sick"
           ]
         }
       ]
@@ -106,6 +113,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hla-sweet"
       ]
     },
     {
@@ -130,6 +140,11 @@
               "ref": "2Ch.21.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01029",
+            "akk-halu",
+            "mand-hla-sick"
           ]
         }
       ]
@@ -156,6 +171,11 @@
               "ref": "2Ch.6.28",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01029",
+            "akk-halu",
+            "mand-hla-sick"
           ]
         }
       ]
@@ -178,6 +198,9 @@
               "ref": "Psa.53.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-mahlet"
           ]
         }
       ]
@@ -204,6 +227,9 @@
               "ref": "Sng.7.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-haly"
           ]
         }
       ]
@@ -226,6 +252,9 @@
               "ref": "Hos.2.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-haly"
           ]
         }
       ]
@@ -248,6 +277,11 @@
               "ref": "2Ch.24.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01029",
+            "akk-halu",
+            "mand-hla-sick"
           ]
         }
       ],
@@ -268,8 +302,95 @@
           "locator": "חֲלִי, H01029, Yoma 22b"
         }
       ]
+    },
+    {
+      "id": "akk-halu",
+      "lang": "akk",
+      "form": "ḫalû",
+      "translit": "ḫalû",
+      "gloss": "be sick",
+      "relation": "cognate",
+      "note": "A West Semitic word written in an Akkadian letter from Mari, not a native Akkadian verb. Cuneiform writes both ḥ and ḫ with ḫ, so it does not show which stands behind the Hebrew ח.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 54, ḫalû v.",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_h.pdf",
+          "note": "“to be sick; Mari; WSem. lw.”, of a lioness “old and sick”."
+        }
+      ]
+    },
+    {
+      "id": "mand-hla-sick",
+      "lang": "arc",
+      "form": "ࡄࡋࡀ",
+      "translit": "HLA II",
+      "gloss": "Mandaic: be weak, sick",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 148, HLA II",
+          "note": "The one form quoted, halian, is of wheat that will be diseased (AM 169:16)."
+        }
+      ]
+    },
+    {
+      "id": "ar-haly",
+      "lang": "ar",
+      "form": "حَلْىٌ، حِلْيَةٌ",
+      "translit": "ḥaly, ḥilya",
+      "gloss": "a woman's ornament, of moulded metal, gold, silver or stones",
+      "relation": "cognate",
+      "note": "It shares the meaning of the two ornament words and not that of sickness.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 635, root حلى, حَلْىٌ (n8974) and حِلْيَةٌ (n8978)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hla-sweet",
+      "lang": "arc",
+      "form": "ࡄࡋࡀ",
+      "translit": "HLA I",
+      "gloss": "Mandaic: be or become sweet; (pael) sweeten, assuage",
+      "relation": "possible",
+      "note": "If it is the same verb, to entreat someone's face is to soften it. That step is argued from the meaning and is not shown in the Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 148, HLA I",
+          "note": "“angels which make violent angels mild” (DC 40. 1003)."
+        }
+      ]
+    },
+    {
+      "id": "gez-mahlet",
+      "lang": "gez",
+      "form": "ማሕሌት",
+      "translit": "māḥlet",
+      "gloss": "song, psalm, chorus; musical instrument",
+      "relation": "possible",
+      "note": "From a verb meaning sing. It would suit a word in a psalm's heading, but the Hebrew word's meaning is not known.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ማሕሌት, Psalm 136:3–4 and 1 Chronicles 15:22 (TraCES L95fa71dad0064b528fd7063ee511f4cf)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L95fa71dad0064b528fd7063ee511f4cf"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "ሐለየ I, canere, cantare, Judges 5:1 and Isaiah 5:1 (TraCES L46e88b26281e44929a4e2c07f97f456a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L46e88b26281e44929a4e2c07f97f456a"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage."
+  "note": "Drafted for Psalm 35 coverage. Cognates (2026-12-28): Arabic shows ḥ for the ornament words. Nothing found shows whether ḥ or ḫ stands behind the sickness words."
 }

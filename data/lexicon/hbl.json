@@ -3,7 +3,7 @@
   "root": "הבל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "vapor, breath, vanity",
   "summary": "הֶבֶל is a breath or vapor and therefore something fleeting and insubstantial. Scripture uses it for the shortness of human life, empty hopes, and idols that cannot profit.",
   "words": [
@@ -63,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-habla"
       ]
     },
     {
@@ -120,7 +123,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted from the lexicon brief. הֶבֶל also has a distinct personal-name key for Abel, which remains separate. Cognate evidence still needs review.",
+  "note": "Drafted from the lexicon brief. הֶבֶל also has a distinct personal-name key for Abel, which remains separate. Cognate evidence still needs review. Cognates (2026-12-28): Lane's هبل has no word for vapour or vanity, and no Akkadian, Ugaritic, Phoenician or Ge'ez cognate was found. Syriac ܗܒܠܐ “vanity, emptiness” (Payne Smith) is not in SEDRA's New Testament.",
   "cognates": [
     {
       "id": "arc-e00041",
@@ -133,6 +136,21 @@
         {
           "source": "jastrow-1903",
           "locator": "הֲבַל, E00041, Targum Job 27:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-habla",
+      "lang": "arc",
+      "form": "ࡄࡀࡁࡋࡀ",
+      "translit": "habla",
+      "gloss": "Mandaic: steam, vapour; figuratively vanity",
+      "relation": "cognate",
+      "note": "It has both of the Hebrew noun's meanings, with vapour as the first.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 115, habla 1"
         }
       ]
     }

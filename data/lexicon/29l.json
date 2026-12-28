@@ -3,7 +3,7 @@
   "root": "אצל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "beside, reserve, noble, armpit, arm joint",
   "summary": "Joseph’s garment lies beside Potiphar’s wife. The verb of the same spelling appears when Esau asks whether Isaac has held a blessing in reserve. The connection between the two uses is uncertain. At Sinai the plural names the leaders of Israel who eat and drink on the mountain.",
   "words": [
@@ -74,6 +74,9 @@
       ],
       "bdb": [
         "a.fj.ac"
+      ],
+      "cognate_ids": [
+        "arc-atsal"
       ]
     },
     {
@@ -128,6 +131,12 @@
               "role": "example",
               "note": "Bands are sewn over the joints of the arms."
             }
+          ],
+          "cognate_ids": [
+            "syc-yassila",
+            "mand-iasila",
+            "phn-yslt",
+            "ar-wisl"
           ]
         },
         {
@@ -139,6 +148,12 @@
               "ref": "Ezk.41.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-yassila",
+            "mand-iasila",
+            "phn-yslt",
+            "ar-wisl"
           ]
         }
       ]
@@ -173,6 +188,93 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 69, s.v. ʾṣl, KAI 9 B 2"
+        }
+      ]
+    },
+    {
+      "id": "syc-yassila",
+      "lang": "syc",
+      "form": "ܝܨܝܠܐ",
+      "translit": "yaṣṣīlā",
+      "gloss": "a joint, the elbow",
+      "relation": "cognate",
+      "note": "It begins with y where the Hebrew has א, as the Mandaic and Punic words do.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 195, ܝܨܝܠܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0204.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-iasila",
+      "lang": "arc",
+      "form": "ࡉࡀࡑࡉࡋࡀ",
+      "translit": "iaṣila",
+      "gloss": "Mandaic: joint, elbow",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 186–187, iaṣila"
+        }
+      ]
+    },
+    {
+      "id": "phn-yslt",
+      "lang": "phn",
+      "form": "𐤉𐤑𐤋𐤕",
+      "translit": "yṣlt",
+      "gloss": "Punic: joint of meat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 214, YṢLT, KAI 69 line 6",
+          "note": "“the qṣrt and the joints … shall belong to the sacrificer”."
+        }
+      ]
+    },
+    {
+      "id": "ar-wisl",
+      "lang": "ar",
+      "form": "وِصْلٌ، مَوْصِلٌ",
+      "translit": "wiṣl, mawṣil",
+      "gloss": "(wiṣl) a limb; (mawṣil) a joint, place of juncture; from waṣala, join, reach",
+      "relation": "possible",
+      "note": "Arabic w at the head of a root answers to y in Aramaic and Punic, so it fits their word for the joint. The Hebrew א is not explained by it.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3055, root وصل, وِصْلٌ (n44616) and مَوْصِلٌ (n44620)"
+        }
+      ]
+    },
+    {
+      "id": "arc-atsal",
+      "lang": "arc",
+      "form": "אֲצַל",
+      "translit": "ʾăṣal",
+      "gloss": "protect, spare, exempt from taxes",
+      "relation": "possible",
+      "note": "Sparing comes near to keeping back, but the word may instead belong with נצל, rescue.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲצַל (A02880), Bava Batra 55a"
         }
       ]
     }
