@@ -3,7 +3,7 @@
   "root": "טלה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "lamb",
   "summary": "A young sheep. Samuel takes a suckling lamb and offers it whole to Yahweh.",
   "words": [
@@ -32,7 +32,11 @@
             }
           ],
           "cognate_ids": [
-            "gez-tali"
+            "gez-tali",
+            "arc-tale",
+            "ar-tala",
+            "ar-taliyy",
+            "sab-tly"
           ]
         }
       ]
@@ -51,6 +55,64 @@
           "source": "dillmann-1865",
           "locator": "s.v. ጠሊ (TraCES L8a60b2f8faca4005a7e33f3d48eb159a)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L8a60b2f8faca4005a7e33f3d48eb159a"
+        }
+      ]
+    },
+    {
+      "id": "arc-tale",
+      "lang": "arc",
+      "form": "טָלֵי",
+      "translit": "ṭālē",
+      "gloss": "tender, young; a youth, servant; also a lamb",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טָלֵי (I00495), sense 2, Targum Pseudo-Jonathan Genesis 30:40 and Targum Psalm 118:27"
+        }
+      ]
+    },
+    {
+      "id": "ar-tala",
+      "lang": "ar",
+      "form": "طَلًا",
+      "translit": "ṭalan",
+      "gloss": "the young of a cloven-hoofed animal; a new-born gazelle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1875, root طلو and طلى, طَلًا (n27011)"
+        }
+      ]
+    },
+    {
+      "id": "ar-taliyy",
+      "lang": "ar",
+      "form": "طَلِىٌّ",
+      "translit": "ṭaliyy",
+      "gloss": "a young lamb or kid",
+      "relation": "cognate",
+      "note": "The Arabic lexicographers explain the word from the tying of the young animal by the leg to a peg.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1876, root طلو and طلى, طَلِىٌّ (n27029)"
+        }
+      ]
+    },
+    {
+      "id": "sab-tly",
+      "lang": "sem",
+      "form": "𐩷𐩡𐩺",
+      "translit": "ṭly",
+      "gloss": "Sabaic: lamb or kid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 219, ṬLY I, C464/9",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

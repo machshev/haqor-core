@@ -3,7 +3,7 @@
   "root": "חסמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "block, muzzle",
   "summary": "An ox is muzzled at the mouth. David makes the muzzle a figure for the restraint he will exercise over his own speech.",
@@ -48,7 +48,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-muzzle"
+        "arc-muzzle",
+        "ar-hasama"
       ]
     },
     {
@@ -74,7 +75,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-muzzle"
+        "arc-muzzle",
+        "ar-hasama"
       ]
     },
     {
@@ -101,6 +103,9 @@
                   "ref": "Act.17.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-hsm"
               ]
             }
           ]
@@ -144,6 +149,9 @@
               "ref": "Mrk.15.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-hsm"
           ]
         }
       ]
@@ -161,6 +169,51 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲסַם, H01398, Sotah 35a"
+        }
+      ]
+    },
+    {
+      "id": "ar-hasama",
+      "lang": "ar",
+      "form": "حَسَمَ",
+      "translit": "ḥasama",
+      "gloss": "cut off; stop the flow of blood by cautery; stop a child from sucking or from food",
+      "relation": "possible",
+      "note": "Keeping a child from its food is close to muzzling the ox. But Sabaic writes the same verb with s¹, the sound that Hebrew regularly has as ש, not ס, so the two roots may be different.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 569–570, root حسم, حَسَمَهُ (n7993) and مَحْسُومٌ (n7999)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hsm",
+      "lang": "sem",
+      "form": "𐩢𐩪𐩣",
+      "translit": "ḥs¹m",
+      "gloss": "Sabaic: cut or hack to pieces in battle",
+      "relation": "possible",
+      "note": "The same verb as Arabic ḥasama, cut off. Its s¹ does not regularly answer Hebrew ס, and it shares no meaning with muzzling.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 181, ḤSM, J643b/5 and J575/7",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-hsm",
+      "lang": "arc",
+      "form": "ࡄࡎࡌ",
+      "translit": "hsm",
+      "gloss": "Mandaic: envy, be jealous",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 151, HSM"
         }
       ]
     }

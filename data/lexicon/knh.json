@@ -3,7 +3,7 @@
   "root": "כנה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "give a flattering title",
   "summary": "Elihu refuses to address people with honorifics meant to win their favor.",
   "words": [
@@ -39,7 +39,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-kunya"
+        "ar-kunya",
+        "mand-kna",
+        "akk-kanu"
       ]
     }
   ],
@@ -56,6 +58,40 @@
         {
           "source": "lane",
           "locator": "p. 3004, root كنى, كُنْيَةٌ (n43146)"
+        }
+      ]
+    },
+    {
+      "id": "mand-kna",
+      "lang": "arc",
+      "form": "ࡊࡍࡀ",
+      "translit": "kna",
+      "gloss": "Mandaic: give a name, call",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 219, KNA I"
+        }
+      ]
+    },
+    {
+      "id": "akk-kanu",
+      "lang": "akk",
+      "form": "kanû",
+      "translit": "kanû, kunnû",
+      "gloss": "care for; in the doubled stem treat kindly, praise, do honour to",
+      "relation": "possible",
+      "note": "The consonants agree, and doing honour is near to giving a title of honour. The Akkadian verb speaks of care and praise, however, and not of naming.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000011750, kanû [care (for)], including the form kunnû"
+        },
+        {
+          "source": "ebl",
+          "locator": "kanû I",
+          "url": "https://www.ebl.lmu.de/api/words/kan%C3%BB%20I"
         }
       ]
     }

@@ -14,6 +14,56 @@
           "locator": "שׁוּף (U00491), Babylonian Talmud Pesahim 25b and Targum 2 Samuel 12.20"
         }
       ]
+    },
+    {
+      "id": "mand-shup",
+      "lang": "arc",
+      "form": "ࡔࡅࡐ",
+      "translit": "šup",
+      "gloss": "Mandaic: rub, smear on, scrape, polish, sharpen, push aside",
+      "relation": "cognate",
+      "note": "One Mandaic text uses it of rubbing the eyes with water.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 455–456, ŠUP I"
+        }
+      ]
+    },
+    {
+      "id": "akk-shipu",
+      "lang": "akk",
+      "form": "šīpu",
+      "translit": "šīpu",
+      "gloss": "a yellow paste",
+      "relation": "possible",
+      "note": "Its use as an eye-paste would make it the Syriac noun's equal, borrowed one way or the other.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "šīpu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1%C4%ABpu%20I"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 455, under ŠUP I, equating šīpu with the Syriac eye-salve"
+        }
+      ]
+    },
+    {
+      "id": "ar-shiyaf",
+      "lang": "ar",
+      "form": "شِيَافٌ",
+      "translit": "šiyāf",
+      "gloss": "medicaments for the eye and the like",
+      "relation": "loan",
+      "note": "Arabic š does not regularly answer Aramaic š, so the word is probably taken from the Aramaic eye-salve. The Arabic lexicographers derive it instead from their own verb šāfa, polish.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1619, root شوف, شِيَافٌ (n23334)"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -27,7 +77,7 @@
   "tags": [
     "conflict"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -89,7 +139,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00491"
+        "arc-u00491",
+        "mand-shup",
+        "akk-shipu",
+        "ar-shiyaf"
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "root": "רתח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "seethe, bring to a boil",
   "summary": "Job feels his inward parts churning in distress. Leviathan makes the deep churn like a boiling pot.",
   "words": [
@@ -29,6 +29,10 @@
                   "ref": "Job.30.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-rtah",
+                "arc-retach"
               ]
             }
           ]
@@ -48,7 +52,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-rtah"
+                "arc-rtah",
+                "arc-retach"
               ]
             }
           ]
@@ -71,6 +76,10 @@
               "ref": "Ezk.24.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-rtah",
+            "arc-retach"
           ]
         }
       ],
@@ -98,6 +107,10 @@
                   "ref": "Act.18.25",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-retach",
+                "arc-ritcha"
               ]
             }
           ]
@@ -120,6 +133,10 @@
               "ref": "Act.28.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-retach",
+            "arc-ritcha"
           ]
         }
       ]
@@ -158,6 +175,34 @@
         {
           "source": "ids-aramaic",
           "locator": "215-5-220-1 (boil (vb))"
+        }
+      ]
+    },
+    {
+      "id": "arc-retach",
+      "lang": "arc",
+      "form": "רְתַח",
+      "translit": "rətaḥ",
+      "gloss": "boil, be hot; be excited, be angry; (causative) make boil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְתַח (T01123), Targum Job 41:23 (causative) and Psalm 39:4 (excited)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ritcha",
+      "lang": "arc",
+      "form": "רִתְחָא",
+      "translit": "riṯḥā",
+      "gloss": "heat; anger, excitement",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִתְחָא (T01125), Targum Psalm 19:7 and 37:8"
         }
       ]
     }

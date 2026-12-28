@@ -3,7 +3,7 @@
   "root": "טל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "shade, shelter",
   "summary": "A shadow covers a place, and a roof or booth shelters its occupants. Peter proposes making three booths on the mountain.",
   "words": [
@@ -25,7 +25,14 @@
             }
           ],
           "cognate_ids": [
-            "arc-tlala"
+            "arc-tlala",
+            "arc-telal",
+            "mand-tula",
+            "mand-tulanita",
+            "ar-zill",
+            "akk-sillu",
+            "uga-zl",
+            "gez-selalot"
           ]
         }
       ]
@@ -50,6 +57,13 @@
               "ref": "Mat.8.20",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-matlela",
+            "mand-tula",
+            "ar-zulla",
+            "akk-sillu",
+            "akk-sululu"
           ]
         }
       ]
@@ -70,6 +84,10 @@
               "ref": "Mat.17.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-matlela",
+            "ar-zulla"
           ]
         }
       ]
@@ -90,6 +108,13 @@
               "ref": "Mrk.2.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-telal",
+            "mand-tula",
+            "ar-zulla",
+            "akk-sululu",
+            "sab-zll"
           ]
         }
       ]
@@ -112,7 +137,14 @@
             }
           ],
           "cognate_ids": [
-            "arc-tlala"
+            "arc-tlala",
+            "arc-telal",
+            "mand-tula",
+            "mand-tulanita",
+            "ar-zill",
+            "akk-sillu",
+            "uga-zl",
+            "gez-selalot"
           ]
         }
       ]
@@ -130,6 +162,162 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-630-1 (shade, shadow)"
+        }
+      ]
+    },
+    {
+      "id": "arc-telal",
+      "lang": "arc",
+      "form": "טְלַל",
+      "translit": "ṭəlal",
+      "gloss": "shade, shadow; cover of twigs or reeds, ceiling, screen",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְלַל III (I00511), Targum Psalm 91:1 and Ecclesiastes 6:12 (shade); Berakhot 19a (ceiling)"
+        }
+      ]
+    },
+    {
+      "id": "arc-matlela",
+      "lang": "arc",
+      "form": "מַטְלָלָא",
+      "translit": "maṭlālā",
+      "gloss": "shelter, hut, booth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַטְלָלָא (M01011), Targum Onkelos Leviticus 23:42 and Targum 2 Samuel 11:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-tula",
+      "lang": "arc",
+      "form": "ࡈࡅࡋࡀ, ࡈࡅࡋࡀࡋࡀ",
+      "translit": "ṭula, ṭulala",
+      "gloss": "Mandaic: shade, shadow, shelter; (ṭulala also) roof",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 177, ṭula and ṭulala 1"
+        }
+      ]
+    },
+    {
+      "id": "mand-tulanita",
+      "lang": "arc",
+      "form": "ࡈࡅࡋࡀࡍࡉࡕࡀ",
+      "translit": "ṭulanita",
+      "gloss": "Mandaic: shade, shadow; spectre, phantom",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 177, ṭulanita"
+        }
+      ]
+    },
+    {
+      "id": "ar-zill",
+      "lang": "ar",
+      "form": "ظِلٌّ",
+      "translit": "ẓill",
+      "gloss": "shade, shadow",
+      "relation": "cognate",
+      "note": "Arabic ẓ answers Aramaic ṭ and Hebrew ṣ, so this is also the root of Hebrew צֵל (ṣēl), shade.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1915, root ظل, ظِلٌّ (n27591)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zulla",
+      "lang": "ar",
+      "form": "ظُلَّةٌ",
+      "translit": "ẓulla",
+      "gloss": "a thing that covers or shades one overhead; a covering",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1916, root ظل, ظُلَّةٌ (n27593)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sillu",
+      "lang": "akk",
+      "form": "ṣillu",
+      "translit": "ṣillu",
+      "gloss": "shade, shadow; shelter, protection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000002820, ṣillu [shade]"
+        }
+      ]
+    },
+    {
+      "id": "akk-sululu",
+      "lang": "akk",
+      "form": "ṣulūlu",
+      "translit": "ṣulūlu",
+      "gloss": "roof, shelter, shade, protection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000059160, ṣulūlu [roof]"
+        }
+      ]
+    },
+    {
+      "id": "uga-zl",
+      "lang": "uga",
+      "form": "𐎑𐎍",
+      "translit": "ẓl",
+      "gloss": "shadow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 196, §2.6.2"
+        }
+      ]
+    },
+    {
+      "id": "gez-selalot",
+      "lang": "gez",
+      "form": "ጽላሎት",
+      "translit": "ṣəlālot",
+      "gloss": "shade, shadow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጽላሎት, Job 7:1 and Acts 5:15 (TraCES Le4652aada6fd4e5990afc89ca32da949)"
+        }
+      ]
+    },
+    {
+      "id": "sab-zll",
+      "lang": "sem",
+      "form": "𐩼𐩡𐩡",
+      "translit": "ẓll",
+      "gloss": "Sabaic: roof over a building; (ẓlt) roofed tomb or chamber; (mẓllt) roof, roofed passage",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 225–226, ẒLL",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }
