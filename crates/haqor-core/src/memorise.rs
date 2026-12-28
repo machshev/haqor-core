@@ -172,6 +172,7 @@ pub struct MemoryWord {
     /// The word's learner gloss, when the verse's glosses align with its
     /// words; empty otherwise.
     pub gloss: String,
+    /// How the word sounds; empty in the Greek.
     pub translit: String,
 }
 
@@ -1538,15 +1539,26 @@ impl Bible {
         if units.len() != v.units.len() {
             units = v.units.clone();
         }
+        // The Peshitta is voiced from its stored text, which marks the silent
+        // letters that the text shown leaves unmarked.
+        let stored = if p.book >= 40 && !p.greek {
+            verse_units(&self.peshitta_stored(p.book, v.chapter, v.verse)?, &[])
+        } else {
+            Vec::new()
+        };
         Ok(units
             .iter()
-            .map(|u| {
+            .enumerate()
+            .map(|(i, u)| {
                 let text = u.text();
                 MemoryWord {
-                    translit: if p.book < 40 {
+                    translit: if p.greek {
+                        String::new()
+                    } else if p.book < 40 {
                         crate::romanize::romanize(&text)
                     } else {
-                        String::new()
+                        let word = stored.get(i).filter(|_| stored.len() == units.len());
+                        crate::romanize::romanize_peshitta(word.map_or(&text, |w| &w.raw))
                     },
                     gloss: u.gloss.clone(),
                     text,
@@ -3385,6 +3397,32 @@ mod tests {
         assert_eq!(learnt(&greek.id), Some(1));
         assert_eq!(learnt(&aramaic.id), Some(0));
         assert_eq!(bible.memory_stats(now, 0, 7, 7)?.verses_learnt, 1);
+        Ok(())
+    }
+
+    #[test]
+    fn a_card_voices_the_hebrew_and_the_peshitta_but_not_the_greek() -> rusqlite::Result<()> {
+        let Some(bible) = test_bible() else {
+            return Ok(());
+        };
+        let sounds = |book, greek, chapter, verse| -> rusqlite::Result<Vec<String>> {
+            let p = bible
+                .add_memory_passage(book, greek, chapter, verse, chapter, verse, "", 1)?
+                .expect("a passage");
+            let plan = bible.memory_plan(&p)?;
+            Ok(bible
+                .memory_card_words(&p, &plan.verses[0])?
+                .into_iter()
+                .map(|w| w.translit)
+                .collect())
+        };
+        let john = sounds(43, false, 1, 1)?;
+        assert_eq!(john[..4], ["brishit", "'itaw", "wa'", "melta'"]);
+        assert_eq!(john.join(" "), bible.verse_translit(43, 1, 1)?);
+        assert_eq!(sounds(1, false, 1, 1)?[0], "bere'shit");
+        if bible.has_greek()? {
+            assert!(sounds(43, true, 1, 1)?.iter().all(String::is_empty));
+        }
         Ok(())
     }
 

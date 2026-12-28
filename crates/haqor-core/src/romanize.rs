@@ -12,8 +12,13 @@
 //! (רוּחַ → "ruach"). Cantillation is ignored; spaces are kept and a maqaf
 //! becomes a hyphen.
 //!
+//! The Peshitta New Testament is Syriac in pointed Hebrew letters and reads by
+//! other rules: see [`romanize_peshitta`].
+//!
 //! Not to be confused with [`crate::transliterate`], the lossless SEDRA↔NT
 //! Hebrew↔Syriac mapping used for storage.
+
+use crate::bible::Bible;
 
 /// Niqqud / dagesh / shin-sin dots we consume; cantillation (U+0591–U+05AF)
 /// and meteg (U+05BD) are intentionally excluded so they're skipped as noise.
@@ -204,6 +209,8 @@ fn is_short_vowel(m: char) -> bool {
     matches!(m, '\u{05B4}' | '\u{05B6}' | '\u{05B7}' | '\u{05BB}')
 }
 
+/// Romanize Hebrew, or the Aramaic of the Old Testament. The New Testament's
+/// words want [`romanize_peshitta`].
 pub fn romanize(text: &str) -> String {
     let clusters = clusters(text);
     let mut out = String::new();
@@ -318,6 +325,213 @@ pub fn romanize(text: &str) -> String {
     out
 }
 
+/// The Syriac linea occultans as the New Testament text stores it (see
+/// [`crate::transliterate`]): it follows the letter it stands under.
+const LINEA: char = '_';
+
+const QAMATS: char = '\u{05B8}';
+
+/// Qamats, the Syriac zqapha: "a", but "o" where a vav follows to spell it.
+const LONG_A: &str = "ā";
+
+/// One letter of a Peshitta word: what it is, its vowel (or ""), its hardening
+/// dot, and whether a linea occultans stands under it.
+struct SyriacLetter {
+    base: char,
+    vowel: &'static str,
+    dagesh: bool,
+    linea: bool,
+}
+
+/// Whether the linea under `letter` leaves it unsounded. SEDRA writes the same
+/// line for the marhetana, which only says that a letter has no vowel (the mem
+/// of אֵשתַּמ_עו), so the letters it truly silences are picked out here.
+fn linea_silences(letter: char, next: Option<char>, first: bool) -> bool {
+    if next == Some(letter) {
+        return true; // written twice, said once: עַמ_מֵא → "'ame'"
+    }
+    match letter {
+        'ה' => next != Some('ר'),       // not אֵזדַּה_ר
+        'א' => next != Some('ל'),       // not אֵשתַּא_ל
+        'נ' => next != Some('ש'),       // not אֵתכַּנ_שו
+        'ד' | 'ר' => next == Some('ת'), // חַד_תָא → "chata'", בַּר_ת → "bat"
+        'ח' => first,                   // the enclitic ח_נַנ → "nan"
+        'ל' | 'ו' => true,              // אֵזַל_ת → "'ezat"
+        _ => false,
+    }
+}
+
+/// Romanize the Peshitta New Testament, whose words are stored as pointed
+/// Hebrew letters but are spelled as Syriac is. Consonants and vowels are
+/// written as [`romanize`] writes them, except that a consonantal vav is "w".
+/// What differs is how the bare letters are read:
+///
+/// - a vav after qubuts, and a yod after hiriq or tsere, only lengthen it
+///   (יֵשֻוע → "yeshu'"), and a vav after qamats makes it "o" (פֵּטרָוס →
+///   "petros"); after another vowel they close a diphthong (יַומָא → "yawma'",
+///   בַּיתָא → "bayta'");
+/// - an opening vav, the prefix "and", is "u" (ולָא → "ula'"), and "w" when it
+///   carries a vowel itself (וַהוָא → "wahwa'");
+/// - a closing vav or yod after a vowelless consonant is read as the vowel it
+///   once was (שׁמַעו → "shma'u", קֻומי → "kumi"), though later Syriac leaves it
+///   silent;
+/// - letters silenced by a linea occultans are dropped, as is the whole ־הי of
+///   the suffix "his" (אִיתַוה_י → "'itaw"). The enclitic ה_וָא is so "wa'" and
+///   the full verb הוָא "hwa'".
+///
+/// Give it the *stored* text, which has the linea: the display form
+/// ([`crate::transliterate::hebrew_display`]) has lost it, and reads the same
+/// but for the letters it would have silenced. [`Bible::verse_translit`] does so
+/// for a whole verse.
+pub fn romanize_peshitta(text: &str) -> String {
+    let mut out = String::new();
+    let mut word: Vec<SyriacLetter> = Vec::new();
+    for c in text.chars() {
+        if is_base(c) {
+            word.push(SyriacLetter {
+                base: c,
+                vowel: "",
+                dagesh: false,
+                linea: false,
+            });
+        } else if c == ' ' || c == '-' || c == '\u{05BE}' {
+            romanize_syriac_word(&word, &mut out);
+            word.clear();
+            out.push(if c == ' ' { ' ' } else { '-' });
+        } else if let Some(letter) = word.last_mut() {
+            match c {
+                LINEA => letter.linea = true,
+                '\u{05BC}' => letter.dagesh = true,
+                QAMATS => letter.vowel = LONG_A,
+                _ if !vowel(c).is_empty() => letter.vowel = vowel(c),
+                _ => {} // rafe and seyame change no sound
+            }
+        }
+    }
+    romanize_syriac_word(&word, &mut out);
+    out
+}
+
+/// Whether the letters after a qamats open with a bare vav that spells "o",
+/// past a bare aleph (תָּאומַא → "to'ma'"). Before a yod the vav is a consonant
+/// instead (הָויָא → "hawya'").
+fn vav_spells_o(rest: &[SyriacLetter]) -> bool {
+    let bare = |l: &SyriacLetter, base| l.base == base && l.vowel.is_empty();
+    let rest = match rest {
+        [aleph, after @ ..] if bare(aleph, 'א') => after,
+        _ => rest,
+    };
+    match rest {
+        [vav, after @ ..] => bare(vav, 'ו') && after.first().is_none_or(|l| l.base != 'י'),
+        [] => false,
+    }
+}
+
+fn romanize_syriac_word(word: &[SyriacLetter], out: &mut String) {
+    // The suffix "his" after a diphthong or long vowel: its he and yod are both
+    // silent. The enclitic ה_י "she is", a word of its own, is not it, nor is
+    // אַלָהי "my God", whose he follows a full consonant.
+    let word = match word {
+        [stem @ .., before, he, yod]
+            if he.base == 'ה'
+                && he.vowel.is_empty()
+                && yod.base == 'י'
+                && yod.vowel.is_empty()
+                && (he.linea || (before.vowel.is_empty() && matches!(before.base, 'ו' | 'י'))) =>
+        {
+            &word[..stem.len() + 1]
+        }
+        _ => word,
+    };
+
+    // The vowel still sounding: a bare aleph or a silenced letter does not
+    // close it (בֻּאורכָא → "bu'rkha'").
+    let mut last_vowel = "";
+    let start = out.len();
+    for (k, letter) in word.iter().enumerate() {
+        let next = word.get(k + 1);
+        if letter.linea && linea_silences(letter.base, next.map(|n| n.base), k == 0) {
+            let sounded = if letter.vowel == LONG_A {
+                "a"
+            } else {
+                letter.vowel
+            };
+            out.push_str(sounded);
+            if !sounded.is_empty() {
+                last_vowel = sounded;
+            }
+            continue;
+        }
+        let first = out.len() == start;
+        if letter.vowel.is_empty() {
+            let sound = match (letter.base, last_vowel) {
+                ('ו', _) if first => Some(if next.is_some() { "u" } else { "w" }),
+                ('ו', "u") => Some(""),
+                ('ו', "o") => Some(""),
+                ('ו', "") if next.is_none() => Some("u"),
+                ('י', "i" | "e") => Some(""),
+                ('י', "") if next.is_none() && !first => Some("i"),
+                _ => None,
+            };
+            if let Some(sound) = sound {
+                out.push_str(sound);
+                continue;
+            }
+        }
+        // The "u" of חזַאוֻה_י is written on the vav that spells it.
+        let spells_u = letter.base == 'ו'
+            && letter.vowel == "u"
+            && k > 0
+            && word[k - 1].base == 'א'
+            && word[k - 1].vowel.is_empty()
+            && next.is_none_or(|n| n.base != 'ו');
+        if !spells_u {
+            out.push_str(match letter.base {
+                'ו' => "w",
+                base => consonant(base, letter.dagesh, false),
+            });
+        }
+        let sounded = match letter.vowel {
+            LONG_A if vav_spells_o(&word[k + 1..]) => "o",
+            LONG_A => "a",
+            v => v,
+        };
+        out.push_str(sounded);
+        if !sounded.is_empty() || letter.base != 'א' {
+            last_vowel = sounded;
+        }
+    }
+}
+
+impl Bible {
+    /// How a verse sounds, for a learner: [`romanize`] for the Old Testament,
+    /// [`romanize_peshitta`] for the New (in the Peshitta, not the Greek). One
+    /// romanized word for each word of [`Bible::get`].
+    pub fn verse_translit(&self, book: u8, chapter: u8, verse: u8) -> rusqlite::Result<String> {
+        if book < 40 {
+            Ok(romanize(&self.get(book, chapter, verse)?))
+        } else {
+            Ok(romanize_peshitta(
+                &self.peshitta_stored(book, chapter, verse)?,
+            ))
+        }
+    }
+
+    /// A New Testament verse as it is stored, linea occultans and all, which
+    /// [`Bible::get`] drops for display. The Syriac text keeps everything, and
+    /// converts back exactly.
+    pub(crate) fn peshitta_stored(
+        &self,
+        book: u8,
+        chapter: u8,
+        verse: u8,
+    ) -> rusqlite::Result<String> {
+        Ok(crate::transliterate::syriac_to_hebrew(
+            &self.get_syriac(book, chapter, verse)?,
+        ))
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -399,6 +613,107 @@ mod tests {
     fn cantillation_is_ignored() {
         // Genesis 1:1 opener with an accent mark on the first word.
         assert_eq!(romanize("בְּרֵאשִׁ֖ית"), "bere'shit");
+    }
+
+    /// Romanize a Peshitta word given in SEDRA's letters, as the text stores it.
+    fn peshitta(sedra: &str) -> String {
+        romanize_peshitta(&crate::transliterate::sedra_to_hebrew(sedra))
+    }
+
+    #[test]
+    fn peshitta_words_as_shown() {
+        for (word, sound) in [
+            ("יֵשֻוע", "yeshu'"),
+            ("להֻון", "lhun"),
+            ("רֻוחָא", "rucha'"),
+            ("מַלכֻּותָא", "malkuta'"),
+            ("קֻומי", "kumi"),
+            ("יַומָנָא", "yawmana'"),
+            ("הֻו", "hu"),
+            ("פֵּטרָוס", "petros"),
+            ("מֵלתָא", "melta'"),
+            ("אַלָהָא", "'alaha'"),
+            ("לַחמָא", "lachma'"),
+            ("ולָא", "ula'"),
+            ("אִיתַוהי", "'itaw"),
+            ("דֵּין", "den"),
+        ] {
+            assert_eq!(romanize_peshitta(word), sound, "{word}");
+        }
+    }
+
+    #[test]
+    fn peshitta_vowel_letters() {
+        for (word, sound) in [
+            ("OeAMaR", "we'mar"),   // "and" with a vowel of its own
+            ("OC,aD,", "ukhad"),    // and without
+            ("NeHOuON", "nehwun"),  // a consonantal vav, then a silent one
+            ("NeHO;oN", "nehwyan"), // a bare vav that is no vowel
+            ("HoO;oA", "hawya'"),   // nor is one before a yod
+            ("T'oAOMaA", "to'ma'"), // the vowel letter past a bare aleph
+            ("B'uAORKoA", "bu'rcha'"),
+            ("KZaAOuH_;", "chza'u"), // qubuts on the vav that spells it
+            ("HoNaO", "hanaw"),
+            ("Ho;", "hay"),
+            ("WMaEO", "shma'u"), // the plural verb's ending
+            ("B'iA;D,eH", "bi'deh"),
+            ("B'aR-;oONaA", "bar-yona'"),
+        ] {
+            assert_eq!(peshitta(word), sound, "{word}");
+        }
+    }
+
+    #[test]
+    fn peshitta_linea_occultans() {
+        for (word, sound) in [
+            ("H_OoA", "wa'"), // the enclitic "was"
+            ("HOoA", "hwa'"), // the full verb
+            ("H_uO", "u"),
+            ("H_O", "w"),
+            ("H_;", "y"),
+            ("A_NoWoA", "nasha'"),
+            ("AaN_T'uON", "'atun"),
+            ("MD,i;N_T'oA", "mdita'"),
+            ("T'aLMi;D,aOH_;", "talmidaw"),
+            ("NeKZe;OH_;", "nechzew"),
+            ("KZo;H_;", "chzay"),
+            ("AaLoH;", "'alahi"), // "my God": that he is sounded
+            ("EaM_MeA", "'ame'"),
+            ("B'aR_T,", "bat"),
+            ("AeWT'aM_EO", "'eshtam'u"), // a marhetana: the mem is sounded
+            ("AeZD'aH_RO", "'ezdahru"),
+        ] {
+            assert_eq!(peshitta(word), sound, "{word}");
+        }
+    }
+
+    #[test]
+    fn whole_verses_are_voiced_by_testament() {
+        let data = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data");
+        if !data.join("haqor.db").exists() {
+            return;
+        }
+        let bible = Bible::open(&data).expect("open data dbs");
+        let voiced = |b, c, v| bible.verse_translit(b, c, v).expect("a verse");
+        assert_eq!(
+            voiced(43, 1, 1),
+            "brishit 'itaw wa' melta' uhu melta' 'itaw wa' lwat 'alaha' \
+             wa'laha' 'itaw wa' hu melta'"
+        );
+        // The Old Testament reads as it always has.
+        assert_eq!(
+            voiced(1, 1, 1),
+            romanize(&bible.get(1, 1, 1).expect("Genesis 1:1"))
+        );
+        assert!(voiced(1, 1, 1).starts_with("bere'shit bara' 'elohim"));
+        // A word for each word of the text shown.
+        for (book, chapter, verse) in [(40, 1, 21), (45, 8, 28), (66, 22, 20)] {
+            let text = bible.get(book, chapter, verse).expect("a verse");
+            assert_eq!(
+                voiced(book, chapter, verse).split(' ').count(),
+                text.split(' ').count()
+            );
+        }
     }
 
     #[test]
