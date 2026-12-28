@@ -3,7 +3,7 @@
   "root": "חדד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "sharp",
   "summary": "חַדָּה is sharp or pointed, describing the tongue of violent enemies.",
   "words": [
@@ -30,7 +30,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-h00176"
+            "arc-h00176",
+            "akk-ededu",
+            "akk-eddu",
+            "ar-hadda"
           ]
         }
       ]
@@ -67,6 +70,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-h00176",
+        "akk-ededu",
+        "akk-eddu",
+        "ar-hadda"
       ]
     },
     {
@@ -87,6 +96,11 @@
               "ref": "Ezk.21.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-h00176",
+            "akk-ededu",
+            "akk-eddu"
           ]
         }
       ]
@@ -105,6 +119,64 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲדַד (H00176), Aramaic Targum to Job 41:22"
+        }
+      ]
+    },
+    {
+      "id": "akk-ededu",
+      "lang": "akk",
+      "form": "edēdu",
+      "translit": "edēdu",
+      "gloss": "be or become pointed",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Akkadian loses the older ḥ at the start of the word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000041650, edēdu [be(come) pointed]"
+        },
+        {
+          "source": "ebl",
+          "locator": "edēdu I",
+          "url": "https://www.ebl.lmu.de/api/words/ed%C4%93du%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-eddu",
+      "lang": "akk",
+      "form": "eddu",
+      "translit": "eddu",
+      "gloss": "pointed",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000060930, eddu [pointed]"
+        }
+      ]
+    },
+    {
+      "id": "ar-hadda",
+      "lang": "ar",
+      "form": "حَدَّ",
+      "translit": "ḥadda",
+      "gloss": "(of a sword) be sharp; the adjective is ḥādd or ḥadīd, and is said of tongues too",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "A sharp sword and a sharp tongue are both named, as in the Psalms.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root حدد, حَدَّ السَّيْفُ يَحِدُّ حِدَّةً"
         }
       ]
     }

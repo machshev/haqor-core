@@ -3,7 +3,7 @@
   "root": "זמנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "time, appoint",
   "summary": "The Aramaic noun marks an occasion. The Hebrew verb describes times fixed in advance. The Hebrew noun marks a time set for a return or an observance.",
   "words": [
@@ -30,7 +30,10 @@
           ],
           "cognate_ids": [
             "arc-g00538",
-            "gez-zaman"
+            "gez-zaman",
+            "mand-zban",
+            "ar-zaman",
+            "akk-simanu"
           ]
         }
       ]
@@ -61,6 +64,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zammen"
       ]
     },
     {
@@ -93,7 +99,10 @@
           ],
           "cognate_ids": [
             "arc-g00538",
-            "gez-zaman"
+            "gez-zaman",
+            "mand-zban",
+            "ar-zaman",
+            "akk-simanu"
           ]
         }
       ]
@@ -151,6 +160,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zammen",
+        "mand-zmn"
       ]
     },
     {
@@ -173,6 +186,10 @@
               "ref": "Mat.22.4",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-zammen",
+            "mand-zmn"
           ]
         }
       ]
@@ -205,6 +222,96 @@
           "source": "dillmann-1865",
           "locator": "s.v. ዘመን (TraCES Lc784361c443c49eeb284367dd60a0575)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lc784361c443c49eeb284367dd60a0575"
+        }
+      ]
+    },
+    {
+      "id": "arc-zammen",
+      "lang": "arc",
+      "form": "זַמֵּין",
+      "translit": "zammēn",
+      "gloss": "invite, appoint, summon, prepare",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְמַן I (G00536), Targum of Micah 3:5 and Exodus 19:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-zmn",
+      "lang": "arc",
+      "form": "ࡆࡌࡍ",
+      "translit": "zmn",
+      "gloss": "Mandaic: bid, summon, invite, gather, prepare",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 169, ZMN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-zban",
+      "lang": "arc",
+      "form": "ࡆࡁࡀࡍ",
+      "translit": "zban",
+      "gloss": "Mandaic: time",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "With b for m, as in Syriac. It is paired with ʿdan: “the time and moment have arrived”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 161, zban (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zaman",
+      "lang": "ar",
+      "form": "زَمَانٌ",
+      "translit": "zamān",
+      "gloss": "a time, short or long; a season",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The form zaman is the same word shortened. It may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1253, n18168, زَمَنٌ, with زَمَانٌ"
+        }
+      ]
+    },
+    {
+      "id": "akk-simanu",
+      "lang": "akk",
+      "form": "simānu",
+      "translit": "simānu",
+      "gloss": "right occasion, season, time",
+      "relation": "possible",
+      "note": "The meaning is the same, but Akkadian s does not answer to Hebrew z in an inherited word. If the two are one word, it was borrowed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000030740, simānu [(right) occasion]"
+        },
+        {
+          "source": "ebl",
+          "locator": "simānu I",
+          "url": "https://www.ebl.lmu.de/api/words/sim%C4%81nu%20I"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חוש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -59,6 +59,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-hsh",
+        "akk-hiashu"
       ]
     },
     {
@@ -92,7 +96,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-hush"
+        "arc-hush",
+        "mand-hush",
+        "ar-hassa"
       ]
     },
     {
@@ -113,6 +119,10 @@
               "ref": "Psa.90.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-hsh",
+            "akk-hiashu"
           ]
         }
       ]
@@ -130,6 +140,101 @@
         {
           "source": "jastrow-1903",
           "locator": "חוּשׁ (H00488), Targum to Psalm 73:21 and Shabbat 140a"
+        }
+      ]
+    },
+    {
+      "id": "uga-hsh",
+      "lang": "uga",
+      "form": "𐎈𐎌",
+      "translit": "ḥš",
+      "gloss": "hurry",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004040, ḥš [hurry]"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, ḥš, root ḥ-w-š, marked “to hurry”(?)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hiashu",
+      "lang": "akk",
+      "form": "ḫiāšu",
+      "translit": "ḫiāšu",
+      "gloss": "hurry, hasten (Babylonian)",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The meaning is the same, but Akkadian ḫ stands for an older ḫ, where Ugaritic has ḥ.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "hiāšu I",
+          "url": "https://www.ebl.lmu.de/api/words/hi%C4%81%C5%A1u%20I"
+        }
+      ]
+    },
+    {
+      "id": "mand-hush",
+      "lang": "arc",
+      "form": "ࡄࡅࡔ",
+      "translit": "huš",
+      "gloss": "Mandaic: feel, be affected, be troubled, suffer, ponder",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Written also hšš. As in Jewish Aramaic, the feeling is usually trouble or anxious thought.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 138, HUŠ, HŠŠ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hassa",
+      "lang": "ar",
+      "form": "أَحَسَّ",
+      "translit": "ʾaḥassa",
+      "gloss": "perceive, feel; the noun ḥawāss is the five senses",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "note": "The Arabic doubles its last consonant, where the Hebrew has a middle w. Mandaic has the verb in both forms.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root حسس, أَحَسَّ الشَّيْءَ and الحَوَاسُّ"
+        }
+      ]
+    },
+    {
+      "id": "gez-hosa",
+      "lang": "gez",
+      "form": "ሖሰ",
+      "translit": "ḥosa",
+      "gloss": "move, shake, agitate",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The sounds fit. The meaning is moving or shaking, neither haste nor feeling, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሖሰ (TraCES Lb68792fb06e446c78c0b97f02ab22acd)"
         }
       ]
     }

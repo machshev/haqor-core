@@ -29,6 +29,96 @@
           "locator": "s.v. pagra"
         }
       ]
+    },
+    {
+      "id": "arc-pigra",
+      "lang": "arc",
+      "form": "פִּגְרָא",
+      "translit": "pigrā",
+      "gloss": "corpse; (contemptuously) body",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּגַר III, פִּגְרָא (Q00095), Targum of Isaiah 14:19 and Leviticus 26:30"
+        }
+      ]
+    },
+    {
+      "id": "arc-paggar",
+      "lang": "arc",
+      "form": "פַּגֵּר",
+      "translit": "paggēr",
+      "gloss": "relax, take a holiday, be idle; make to relax",
+      "relation": "cognate",
+      "note": "The simple verb is glossed be lax, faint. This is the nearest use to the Hebrew verb of men too tired to go on.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּגַר II (Q00092), Babylonian Talmud Shabbat 129b and Ketubbot 103b"
+        }
+      ]
+    },
+    {
+      "id": "arc-paggar-destroy",
+      "lang": "arc",
+      "form": "פַּגֵּר",
+      "translit": "paggēr",
+      "gloss": "break up, destroy, break through",
+      "relation": "cognate",
+      "note": "The consonants are the same, but the meaning is breaking down. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּגַר I (Q00091), Targum of Isaiah 14:17"
+        }
+      ]
+    },
+    {
+      "id": "uga-pgr",
+      "lang": "uga",
+      "form": "𐎔𐎂𐎗",
+      "translit": "pgr",
+      "gloss": "an offering, perhaps for the dead",
+      "relation": "possible",
+      "note": "In KTU 6.13 the word names an offering. Whether it is the same word as the Hebrew for a corpse is uncertain.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, pgr"
+        }
+      ]
+    },
+    {
+      "id": "ar-fajara",
+      "lang": "ar",
+      "form": "فَجَرَ",
+      "translit": "fajara",
+      "gloss": "cleave, break open (a dam), make water flow out",
+      "relation": "cognate",
+      "note": "The consonants correspond regularly, but the meaning is cleaving open, close to the Aramaic “break through” and not to a body or to weariness.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2340, n33042, فَجَرَ"
+        }
+      ]
+    },
+    {
+      "id": "sab-fgr",
+      "lang": "sem",
+      "form": "𐩰𐩴𐩧",
+      "translit": "fgr",
+      "gloss": "Sabaic: make water flow; make a sortie; in one text perhaps destroy",
+      "relation": "cognate",
+      "note": "It goes with the Arabic and with the Aramaic “destroy”, and is named on no word here.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 400, FGR I and II",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -42,7 +132,7 @@
     "body",
     "death"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -69,7 +159,8 @@
           "gloss": "dead body, carcass",
           "id": "dead-body",
           "cognate_ids": [
-            "akk-pagru"
+            "akk-pagru",
+            "arc-pigra"
           ]
         }
       ]
@@ -98,6 +189,9 @@
           ],
           "stem": "piel"
         }
+      ],
+      "cognate_ids": [
+        "arc-paggar"
       ]
     },
     {
@@ -163,7 +257,8 @@
           ],
           "cognate_ids": [
             "akk-pagru",
-            "mand-pagra"
+            "mand-pagra",
+            "arc-pigra"
           ]
         },
         {
@@ -175,6 +270,10 @@
               "ref": "Mat.24.28",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-pagru",
+            "arc-pigra"
           ]
         }
       ]

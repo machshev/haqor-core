@@ -14,13 +14,74 @@
       "lang": "ar",
       "relation": "cognate",
       "translit": "ʿadana"
+    },
+    {
+      "id": "arc-iddan",
+      "lang": "arc",
+      "form": "עִידָּן",
+      "translit": "ʿiddān",
+      "gloss": "time, period, appointed hour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִידָּן ² (P00515), Targum of Ecclesiastes 3:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-dana",
+      "lang": "arc",
+      "form": "ࡏࡃࡀࡍࡀ",
+      "translit": "ʿdana",
+      "gloss": "Mandaic: time, moment, hour, season, epoch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 341, ʿdana 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-iddan",
+      "lang": "ar",
+      "form": "عِدَّانٌ",
+      "translit": "ʿiddān",
+      "gloss": "a time",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The Arab lexicographers disagree whether it comes from ʿadana, stay, or from ʿadda, count. It may instead have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1976, n28360, عِدَّانٌ"
+        }
+      ]
+    },
+    {
+      "id": "akk-adanu",
+      "lang": "akk",
+      "form": "adānu, adannu",
+      "translit": "adānu",
+      "gloss": "fixed date, appointed time, term",
+      "relation": "possible",
+      "note": "The meaning is the same as the Aramaic. Akkadian does not write the first consonant, so the word alone does not show that it began with ʿ, and one language may have borrowed it from the other.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000003950, adānu [fixed date]"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
   "doctrine": [],
   "gloss": "delight; pleasure; Eden",
   "id": "3dn",
-  "note": "Drafted for Psalm 36 coverage. Genesis 2:8 establishes the use of Eden as a place name. Its etymological relation to the noun meaning delight remains uncertain.",
+  "note": "Drafted for Psalm 36 coverage. Genesis 2:8 establishes the use of Eden as a place name. Its etymological relation to the noun meaning delight remains uncertain. No cognate was found for the words of delight; those recorded for time belong to the Aramaic noun.",
   "root": "עדנ",
   "status": "draft",
   "summary": "עדן denotes delight or pleasantness. Psalm 36:9 speaks of being satisfied from Yahweh's delights. In Genesis 2:8, עֵדֶן names the place where Yahweh God planted a garden.",
@@ -28,7 +89,7 @@
     "delight",
     "places"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -178,7 +239,13 @@
               "role": "defining"
             }
           ],
-          "gloss": "time, appointed interval"
+          "gloss": "time, appointed interval",
+          "cognate_ids": [
+            "arc-iddan",
+            "mand-dana",
+            "ar-iddan",
+            "akk-adanu"
+          ]
         }
       ]
     },
@@ -198,6 +265,12 @@
               "ref": "Mat.14.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-iddan",
+            "mand-dana",
+            "ar-iddan",
+            "akk-adanu"
           ]
         }
       ]

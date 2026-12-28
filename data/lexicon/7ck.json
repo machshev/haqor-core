@@ -3,7 +3,7 @@
   "root": "חשׂכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "restraint"
   ],
@@ -78,7 +78,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-hasakh"
+        "arc-hasakh",
+        "ar-hashaka"
       ]
     },
     {
@@ -126,6 +127,43 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "ar-hashaka",
+      "lang": "ar",
+      "form": "حَشَكَ",
+      "translit": "ḥašaka",
+      "gloss": "leave off milking a she-camel until her milk collects; (of milk) collect in the udder",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The sounds are regular: Arabic š answers to Hebrew שׂ. A ḥišāk is a stick tied in a kid’s mouth to keep it from sucking. Both uses have to do with holding back milk, but the verb’s commoner meaning is collecting, so the link is not certain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 576, n8113, حَشَكَتِ الدِّرَّةُ, and n8117, حِشَاكٌ"
+        }
+      ]
+    },
+    {
+      "id": "sab-hshk",
+      "lang": "sem",
+      "form": "𐩢𐩦𐩫",
+      "translit": "ḥs²k",
+      "gloss": "Sabaic: to command; a command; a steward; (ḥs²kt) a wife",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The sounds are regular, but the meaning is command. A first sense of setting a limit has been proposed to join the two.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 193, ḤŠK",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "doctrine": [],

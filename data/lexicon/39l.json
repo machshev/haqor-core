@@ -3,7 +3,7 @@
   "root": "עצל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be sluggish, hang back, lazy, sluggard",
   "summary": "To delay taking action. The returning Danite scouts urge their brothers to stop holding back and go take possession of the land.",
   "words": [
@@ -35,7 +35,9 @@
         "p.ep.aa"
       ],
       "cognate_ids": [
-        "arc-atla"
+        "arc-atla",
+        "akk-eselu",
+        "ar-assala"
       ]
     },
     {
@@ -112,7 +114,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-atla"
+        "arc-atla",
+        "akk-eselu",
+        "ar-assala"
       ]
     },
     {
@@ -138,7 +142,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-atla"
+        "arc-atla",
+        "akk-eselu",
+        "ar-assala"
       ]
     },
     {
@@ -164,7 +170,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-atla"
+        "arc-atla",
+        "akk-eselu",
+        "ar-assala"
       ]
     }
   ],
@@ -181,6 +189,45 @@
         {
           "source": "jastrow-1903",
           "locator": "עַטְלָא (P00458), Targum to Proverbs 10:26, 15:19 and 22:13"
+        }
+      ]
+    },
+    {
+      "id": "akk-eselu",
+      "lang": "akk",
+      "form": "eṣēlu",
+      "translit": "eṣēlu",
+      "gloss": "become sluggish, cramped, paralysed; paralyse",
+      "relation": "cognate",
+      "note": "Said of the body’s stiffness, where the Hebrew speaks of a man’s character.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000073950, eṣēlu [paralyse]; cmawro/x000004970, eṣēlu [paralyse]"
+        },
+        {
+          "source": "ebl",
+          "locator": "eṣēlu I",
+          "url": "https://www.ebl.lmu.de/api/words/e%E1%B9%A3%C4%93lu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-assala",
+      "lang": "ar",
+      "form": "عَصَّلَ",
+      "translit": "ʿaṣṣala",
+      "gloss": "(of a man) be slow, late or backward; (of an arrow) twist in flight",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ"
+      },
+      "note": "The meaning fits. But the Aramaic ṭ in the word for a sluggard calls for ẓ in Arabic, not ṣ, and the root’s main meaning in Arabic is being crooked.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2065, n29354, عصّل"
         }
       ]
     }

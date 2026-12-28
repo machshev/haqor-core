@@ -3,7 +3,7 @@
   "root": "לעג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "contempt"
@@ -94,6 +94,10 @@
                 "arc-laeg"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-laeg",
+            "mand-lag"
           ]
         }
       ]
@@ -164,7 +168,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-laeg"
+            "arc-laeg",
+            "mand-lag"
           ]
         }
       ]
@@ -185,6 +190,21 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. לְעַג, pael, Targum Isaiah 28:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-lag",
+      "lang": "arc",
+      "form": "ࡋࡀࡂ",
+      "translit": "lag",
+      "gloss": "Mandaic: stammer, speak haltingly",
+      "relation": "cognate",
+      "note": "Written also lig and lga. The word is used of stammering speech, not of mocking.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 227, LAG, LIG, LGA (read from the page image)"
         }
       ]
     }

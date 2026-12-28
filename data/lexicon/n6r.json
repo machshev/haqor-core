@@ -3,7 +3,7 @@
   "root": "נטר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "retain resentment",
   "summary": "To hold a wrong against someone over time. The command pairs bearing a grudge with taking revenge and calls for love of one's neighbor.",
   "words": [
@@ -55,6 +55,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ntar",
+        "arc-netar",
+        "mand-ntr",
+        "ar-natara",
+        "akk-nasaru"
       ]
     },
     {
@@ -110,6 +117,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ntar",
+        "arc-netar",
+        "mand-ntr"
       ]
     },
     {
@@ -132,6 +144,9 @@
               "ref": "Mat.24.43",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-mattarta"
           ]
         }
       ]
@@ -152,6 +167,10 @@
               "ref": "Luk.17.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-netar",
+            "mand-ntr"
           ]
         }
       ]
@@ -169,6 +188,79 @@
         {
           "source": "ids-aramaic",
           "locator": "215-11-170-1 (keep, retain)"
+        }
+      ]
+    },
+    {
+      "id": "arc-netar",
+      "lang": "arc",
+      "form": "נְטַר",
+      "translit": "nəṭar",
+      "gloss": "guard, wait, observe, reserve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְטַר (N00584), Targum of Deuteronomy 5:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-mattarta",
+      "lang": "arc",
+      "form": "מַטַּרְתָּא",
+      "translit": "maṭṭartā",
+      "gloss": "service, post, watch, guard",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַטַּרְתָּא (M01071), Targum of Isaiah 21:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-ntr",
+      "lang": "arc",
+      "form": "ࡍࡈࡓ",
+      "translit": "nṭr",
+      "gloss": "Mandaic: watch over, guard, preserve, keep back, retain",
+      "relation": "cognate",
+      "note": "One verb covers both guarding and keeping back.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 295–296, NṬR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-natara",
+      "lang": "ar",
+      "form": "نَطَرَ",
+      "translit": "naṭara",
+      "gloss": "keep or watch vines, palm-trees and crops",
+      "relation": "possible",
+      "note": "Used of watching vines, as the Hebrew is of keeping a vineyard. The noun nāṭūr, a keeper of vines, is called foreign by some of the Arab lexicographers and Arabic by others, so the word may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2809, n40016, نَطَرَ; p. 2810, n40021, نَاطُورٌ"
+        }
+      ]
+    },
+    {
+      "id": "akk-nasaru",
+      "lang": "akk",
+      "form": "naṣāru",
+      "translit": "naṣāru",
+      "gloss": "guard",
+      "relation": "possible",
+      "note": "Akkadian ṣ answers regularly to Aramaic ṭ in this verb, but in Hebrew it answers to the ṣ of נצר. It is kin to נטר only if the Hebrew verb has the Aramaic form of the root.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000007510, naṣāru [guard]"
         }
       ]
     }

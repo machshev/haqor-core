@@ -3,7 +3,7 @@
   "root": "איכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "question",
     "comparison"
@@ -56,7 +56,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-ekh"
+        "arc-ekh",
+        "uga-ik"
       ]
     },
     {
@@ -83,6 +84,10 @@
           ],
           "kin": [
             "how"
+          ],
+          "cognate_ids": [
+            "arc-ekh",
+            "uga-ik"
           ]
         },
         {
@@ -100,6 +105,10 @@
             {
               "ref": "Lam.4.1"
             }
+          ],
+          "cognate_ids": [
+            "arc-ekh",
+            "uga-ik"
           ]
         },
         {
@@ -111,6 +120,10 @@
               "ref": "Sng.1.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-ayyaka",
+            "arc-ekha"
           ]
         }
       ],
@@ -146,7 +159,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-ekh"
+        "arc-ekh",
+        "uga-ik"
       ]
     },
     {
@@ -167,6 +181,10 @@
               "ref": "2Ki.6.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-ayyaka",
+            "arc-ekha"
           ]
         }
       ]
@@ -244,6 +262,55 @@
         {
           "source": "sedra",
           "locator": "lexeme 82, root 65. Compare lexeme 3456, the expanded form in Hebrews 8:6"
+        }
+      ]
+    },
+    {
+      "id": "uga-ik",
+      "lang": "uga",
+      "form": "𐎛𐎋",
+      "translit": "ỉk",
+      "gloss": "how?, why?",
+      "relation": "cognate",
+      "note": "Written also ỉkm. It asks how or why a thing has come about, as אֵיךְ does.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 179, §93 Glossary, ik, ikm; p. 77, §55, “how?” or “why?”"
+        }
+      ]
+    },
+    {
+      "id": "akk-ayyaka",
+      "lang": "akk",
+      "form": "ayyaka",
+      "translit": "ayyaka",
+      "gloss": "where? (Assyrian)",
+      "relation": "cognate",
+      "note": "The question word ay with k added, as in the Hebrew. In Assyrian it asks after a place.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000039060, ayyaka [where?]"
+        },
+        {
+          "source": "ebl",
+          "locator": "ayyaka I",
+          "url": "https://www.ebl.lmu.de/api/words/ayyaka%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-ekha",
+      "lang": "arc",
+      "form": "אֵיכָא",
+      "translit": "ʾēḵā",
+      "gloss": "where now?",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֵיכָא (A01248), Targum Onkelos of Genesis 37:16"
         }
       ]
     }

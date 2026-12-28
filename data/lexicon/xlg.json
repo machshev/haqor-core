@@ -2,7 +2,7 @@
   "id": "xlg",
   "root": "שלג",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "snow, fall as snow",
   "summary": "The whiteness of snow gives the psalmist an image for cleansing. A verb formed from the noun pictures snowfall on Zalmon as kings scatter.",
   "words": [
@@ -56,7 +56,11 @@
       ],
       "cognate_ids": [
         "arc-talg",
-        "ar-thalj"
+        "ar-thalj",
+        "akk-shalgu",
+        "jib-thalg",
+        "uga-glth",
+        "egy-srq"
       ]
     },
     {
@@ -66,7 +70,11 @@
       "gloss": "snow",
       "cognate_ids": [
         "arc-talg",
-        "ar-thalj"
+        "ar-thalj",
+        "akk-shalgu",
+        "jib-thalg",
+        "uga-glth",
+        "egy-srq"
       ],
       "bdb": [
         "v.di.ac"
@@ -111,6 +119,14 @@
               "ref": "Dan.7.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-talg",
+            "ar-thalj",
+            "akk-shalgu",
+            "jib-thalg",
+            "uga-glth",
+            "egy-srq"
           ]
         }
       ]
@@ -146,6 +162,75 @@
         {
           "source": "lane",
           "locator": "p. 350, n4648, ثَلْجٌ"
+        }
+      ]
+    },
+    {
+      "id": "akk-shalgu",
+      "lang": "akk",
+      "form": "šalgu",
+      "translit": "šalgu",
+      "gloss": "snow, sleet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000123360, šalgu [snow]"
+        },
+        {
+          "source": "ebl",
+          "locator": "šalgu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1algu%20I"
+        }
+      ]
+    },
+    {
+      "id": "jib-thalg",
+      "lang": "sem",
+      "form": "ṯalg",
+      "translit": "ṯalg",
+      "gloss": "Jibbali: snow",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 194, §2.3.8 Snow, hail, citing Johnstone, Jibbāli Lexicon, p. 284"
+        }
+      ]
+    },
+    {
+      "id": "uga-glth",
+      "lang": "uga",
+      "form": "𐎂𐎍𐎘",
+      "translit": "glṯ",
+      "gloss": "perhaps snow",
+      "relation": "possible",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "The consonants stand in a different order, and the meaning is not certain.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 194, §2.3.8 Snow, hail"
+        }
+      ]
+    },
+    {
+      "id": "egy-srq",
+      "lang": "egy",
+      "form": "srq",
+      "translit": "srq",
+      "gloss": "snow",
+      "relation": "loan",
+      "note": "A word borrowed into Egyptian from a Semitic language of Canaan. Egyptian writes r for the l.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla139820, srq, Wb 4, 204.14; Hoch, Sem. Words, no. 375"
         }
       ]
     }

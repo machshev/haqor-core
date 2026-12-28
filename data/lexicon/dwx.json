@@ -3,7 +3,7 @@
   "root": "דוש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "threshing",
   "summary": "The work of separating grain at harvest. In the promise of plenty, the threshing season lasts until the grape harvest begins.",
   "words": [
@@ -26,6 +26,12 @@
               "ref": "Lev.26.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-das",
+            "akk-diashu",
+            "akk-dayyashtu",
+            "arc-dayish"
           ]
         }
       ]
@@ -49,6 +55,9 @@
               "ref": "Deu.14.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-dashshu"
           ]
         }
       ]
@@ -82,6 +91,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-das",
+        "akk-diashu",
+        "arc-dush"
       ]
     },
     {
@@ -103,6 +117,12 @@
               "ref": "Isa.21.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-das",
+            "akk-diashu",
+            "arc-dush",
+            "arc-dayish"
           ]
         }
       ]
@@ -137,6 +157,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-n13421",
+        "akk-diashu",
+        "arc-dush",
+        "mand-dush",
+        "ar-dayyatha"
       ]
     },
     {
@@ -187,6 +214,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-n13421",
+        "akk-diashu",
+        "arc-dush",
+        "mand-dush",
+        "ar-dayyatha"
       ]
     }
   ],
@@ -216,6 +250,128 @@
         {
           "source": "lane",
           "locator": "Book I, p. 932, دَاسَ under دوس (n13421)"
+        }
+      ]
+    },
+    {
+      "id": "akk-diashu",
+      "lang": "akk",
+      "form": "diāšu, dâšu",
+      "translit": "diāšu",
+      "gloss": "tread down, trample; thresh barley by trampling it",
+      "relation": "cognate",
+      "note": "One verb covers both threshing and trampling, as in the Hebrew and Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000085550, diāšu [tread down]"
+        },
+        {
+          "source": "ebl",
+          "locator": "diāšu I",
+          "url": "https://www.ebl.lmu.de/api/words/di%C4%81%C5%A1u%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-dayyashtu",
+      "lang": "akk",
+      "form": "dayyaštu",
+      "translit": "dayyaštu",
+      "gloss": "threshing sledge",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000132190, dayyaštu [threshing sledge]"
+        }
+      ]
+    },
+    {
+      "id": "arc-dush",
+      "lang": "arc",
+      "form": "דּוּשׁ",
+      "translit": "dūš",
+      "gloss": "thresh; tread upon, trample to death",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דּוּשׁ ² (D00390), Targum of Ruth 2:17 and 2 Kings 7:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-dayish",
+      "lang": "arc",
+      "form": "דַּיִשׁ, דְּיָשָׁא",
+      "translit": "dayiš, dəyāšā",
+      "gloss": "threshing",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּיִשׁ ² (D00738), Targum Onkelos of Deuteronomy 25:4 and Targum of Isaiah 28:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-dush",
+      "lang": "arc",
+      "form": "ࡃࡅࡔ",
+      "translit": "duš",
+      "gloss": "Mandaic: tread down, trample underfoot",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 106, DUŠ, DIŠ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-dayyatha",
+      "lang": "ar",
+      "form": "دَيَّثَ",
+      "translit": "dayyaṯa",
+      "gloss": "soften, make supple; make a road smooth to walk on; subdue",
+      "relation": "possible",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "A road called mudayyaṯ is beaten or trodden. The Aramaic verb has š, which answers to an older š and not to this ṯ, so the two may be separate roots.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 941, n13539, ديّثهُ, and n13542, مُدَيَّثٌ"
+        }
+      ]
+    },
+    {
+      "id": "akk-dashshu",
+      "lang": "akk",
+      "form": "daššu",
+      "translit": "daššu",
+      "gloss": "buck, of gazelles and goats",
+      "relation": "possible",
+      "note": "A wild grazing animal with a like name, but its middle consonant is doubled, and no link with treading is shown.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D p. 120, daššu A (read from the page image)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000041090, daššu [buck]"
         }
       ]
     }
