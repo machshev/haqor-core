@@ -3,7 +3,7 @@
   "root": "קשר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "bind, be vigorous",
   "summary": "To fasten something, literally or figuratively. The midwife ties a thread on a child’s hand, and Judah describes his father’s life as bound up with Benjamin’s.",
   "words": [
@@ -47,6 +47,10 @@
                   "ref": "Gen.44.30",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "gez-qwatsara",
+                "akk-kasaru"
               ]
             },
             {
@@ -91,6 +95,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-qwatsara"
       ]
     },
     {
@@ -135,6 +142,60 @@
           "locator": "קְטַר (S00826), Qohelet Rabbah on 9.10 and Jerusalem Talmud Eruvin 10, 26c"
         }
       ]
+    },
+    {
+      "id": "gez-qwatsara",
+      "lang": "gez",
+      "form": "ቈጸረ",
+      "translit": "qʷaṣara",
+      "gloss": "tie, bind, knot; devise a plan or plot",
+      "relation": "possible",
+      "note": "The meanings run closely parallel, from tying a knot to plotting. But Ethiopic ṣ does not regularly answer to Hebrew שׁ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቈጸረ, Psalm 16:10, Daniel 11:25 and Exodus 21:14 (TraCES La6fa4072eddc4a639b6d5bbfe779fa98)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La6fa4072eddc4a639b6d5bbfe779fa98"
+        }
+      ]
+    },
+    {
+      "id": "akk-kasaru",
+      "lang": "akk",
+      "form": "kaṣāru",
+      "translit": "kaṣāru",
+      "gloss": "tie, bind, knot; gather, organize",
+      "relation": "possible",
+      "note": "The meaning agrees, but k and ṣ are not the regular Akkadian answers to ק and שׁ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000011880, kaṣāru [tie] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "kaṣāru I",
+          "url": "https://www.ebl.lmu.de/api/words/ka%E1%B9%A3%C4%81ru%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-qasara",
+      "lang": "ar",
+      "form": "قَسَرَ",
+      "translit": "qasara",
+      "gloss": "force, compel",
+      "relation": "possible",
+      "note": "The sounds correspond regularly, but the meaning is compulsion. A link through binding is possible, not proved.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2522, قَسَرَهُ عَلَى الأَمْرِ (n35628)"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
     }
   ],
   "doctrine": []

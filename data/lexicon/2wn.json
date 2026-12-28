@@ -3,7 +3,7 @@
   "root": "אונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "conduct",
     "trouble",
@@ -56,6 +56,9 @@
             {
               "ref": "Psa.90.10"
             }
+          ],
+          "cognate_ids": [
+            "uga-un"
           ]
         }
       ],
@@ -96,6 +99,9 @@
               "ref": "Hos.12.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-unim"
           ]
         }
       ],
@@ -125,7 +131,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-ayn"
+      ]
     },
     {
       "word_id": 3,
@@ -161,6 +170,68 @@
         {
           "source": "halot",
           "locator": "*און, citing Aistleitner 292 with a question mark."
+        }
+      ]
+    },
+    {
+      "id": "phn-unim",
+      "lang": "phn",
+      "form": "unim",
+      "translit": "unim",
+      "gloss": "wealth",
+      "relation": "cognate",
+      "note": "A late Punic plural, written in Latin letters. It matches the Hebrew plural אוֹנִים.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 65, ʾNM, IRT 879",
+          "note": "Neo-Punic in Latin letters: Adom unim, “a person of wealth”."
+        }
+      ]
+    },
+    {
+      "id": "ar-awn",
+      "lang": "ar",
+      "form": "أَوْنٌ",
+      "translit": "ʾawn",
+      "gloss": "rest, ease; a life of ease and plenty",
+      "relation": "possible",
+      "note": "The consonants correspond. Its main sense is rest and ease; plenty comes near to wealth, but nothing shows that one word gave the other.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 129, آنَ, infinitive أَوْنٌ (n1523)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ayn",
+      "lang": "ar",
+      "form": "أَيْنٌ",
+      "translit": "ʾayn",
+      "gloss": "fatigue",
+      "relation": "possible",
+      "note": "Close in meaning to toil, but the middle consonant is y where the Hebrew has w.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 139, أَيْنٌ (n1631); verb p. 138, آنَ (n1629)"
+        }
+      ]
+    },
+    {
+      "id": "uga-un",
+      "lang": "uga",
+      "form": "𐎜𐎐",
+      "translit": "ủn",
+      "gloss": "mourning",
+      "relation": "possible",
+      "note": "Mourning is near to misery, but the word may come from another root, with y as its last consonant.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 179, §93 Glossary, un",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
         }
       ]
     }

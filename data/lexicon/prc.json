@@ -3,7 +3,7 @@
   "root": "פרשׂ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "spread out",
   "summary": "The root is associated with spread out.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Psa.44.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-prs"
               ]
             }
           ]
@@ -52,7 +55,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-farasha"
+        "ar-farasha",
+        "uga-prsh",
+        "arc-peras",
+        "min-frs"
       ]
     },
     {
@@ -122,6 +128,64 @@
         {
           "source": "lane",
           "locator": "p. 2369, root فرش, فَرَشَهُ (n33527)"
+        }
+      ]
+    },
+    {
+      "id": "uga-prsh",
+      "lang": "uga",
+      "form": "𐎔𐎗𐎌",
+      "translit": "prš",
+      "gloss": "spread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "p. 104, no. 8"
+        }
+      ]
+    },
+    {
+      "id": "arc-peras",
+      "lang": "arc",
+      "form": "פְּרַס",
+      "translit": "pəras",
+      "gloss": "spread out, distribute",
+      "relation": "cognate",
+      "note": "The same Aramaic spelling also means “divide, break bread”, which is a different root.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. פְּרַס I (Q01909), sense 3, Targum Job 36:30, 2 Samuel 17:19 and Proverbs 29:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-prs",
+      "lang": "arc",
+      "form": "PRS",
+      "translit": "prs",
+      "gloss": "Mandaic: spread over, extend, stretch out, as arms or wings",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 380, PRS"
+        }
+      ]
+    },
+    {
+      "id": "min-frs",
+      "lang": "sem",
+      "form": "𐩰𐩧𐩦",
+      "translit": "frs²",
+      "gloss": "Minaic: spread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "p. 104, no. 8",
+          "note": "Listed with Mehri and Jibbali verbs of the same meaning, which may be borrowed from Arabic."
         }
       ]
     }

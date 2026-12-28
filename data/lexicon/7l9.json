@@ -3,7 +3,7 @@
   "root": "חלצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "deliverance",
     "clothing",
@@ -64,6 +64,9 @@
                 {
                   "ref": "Deu.3.18"
                 }
+              ],
+              "cognate_ids": [
+                "phn-hls-equip"
               ]
             }
           ]
@@ -103,7 +106,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-khalasa"
+                "ar-khalasa",
+                "phn-hls-rescue"
               ]
             }
           ]
@@ -126,7 +130,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-khalasa"
+                "ar-khalasa",
+                "phn-hls-rescue"
               ]
             },
             {
@@ -139,6 +144,9 @@
                   "to": "Num.32.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "phn-hls-equip"
               ]
             }
           ]
@@ -207,7 +215,11 @@
           ]
         }
       ],
-      "summary": "The association with a person girding himself for action is possible, though the noun’s derivation is uncertain."
+      "summary": "The association with a person girding himself for action is possible, though the noun’s derivation is uncertain.",
+      "cognate_ids": [
+        "mand-halsa",
+        "akk-ilsu"
+      ]
     },
     {
       "word_id": 2,
@@ -266,7 +278,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-khalis"
+      ]
     },
     {
       "word_id": 4,
@@ -342,6 +357,89 @@
           "locator": "s.v. חֲלַץ, Targum 2 Samuel 6:20 and Targum 1 Samuel 31:9"
         }
       ]
+    },
+    {
+      "id": "phn-hls-rescue",
+      "lang": "phn",
+      "form": "חלץ",
+      "translit": "ḥlṣ",
+      "gloss": "rescue, deliver",
+      "relation": "cognate",
+      "note": "Found in personal names asking or thanking a god for deliverance.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 185, Ḥ-L-Ṣ III, in personal names such as ḥlṣbʿl and ʾšmnḥlṣ"
+        }
+      ]
+    },
+    {
+      "id": "phn-hls-equip",
+      "lang": "phn",
+      "form": "חלץ",
+      "translit": "ḥlṣ",
+      "gloss": "equip a soldier; (noun) equipped soldier",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 185, Ḥ-L-Ṣ I and ḤLṢ II, KAI 73:1–6"
+        }
+      ]
+    },
+    {
+      "id": "mand-halsa",
+      "lang": "arc",
+      "form": "halṣa",
+      "translit": "halṣa",
+      "gloss": "Mandaic: hip, loins, back, waist",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 122, halṣa, haṣa"
+        }
+      ]
+    },
+    {
+      "id": "akk-ilsu",
+      "lang": "akk",
+      "form": "ilṣu",
+      "translit": "ilṣu",
+      "gloss": "loins",
+      "relation": "possible",
+      "note": "The meaning matches. If it is the same word, the lost first consonant points to an older ḥ, not ḫ, since Akkadian keeps ḫ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000068320, ilṣu [loins] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "ilṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/il%E1%B9%A3u%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-khalis",
+      "lang": "ar",
+      "form": "خَالِصٌ",
+      "translit": "ḫāliṣ",
+      "gloss": "clear, pure; of a garment, pure white",
+      "relation": "possible",
+      "note": "It is used of clothing, but as a word for its colour. The Hebrew noun may instead be named from taking the robe off.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 786, خَالِصٌ (n11282)",
+          "note": "“ثَوْبٌ خَالِصٌ A garment, or piece of cloth, of a clear, or pure, white.”"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ",
+        "צ": "ṣ"
+      }
     }
   ],
   "doctrine": [],

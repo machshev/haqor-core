@@ -3,7 +3,7 @@
   "root": "צרע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "hornet, skin affliction",
   "summary": "Yahweh promises to send the hornet before Israel. The verb describes the affliction of Moses’ hand. The relation between these uses is uncertain. The noun צָרַעַת also applies to an affliction in clothing and in the walls of a house.",
   "words": [
@@ -191,7 +191,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-sirta"
+        "arc-sirta",
+        "gez-tsernet"
       ]
     }
   ],
@@ -229,6 +230,41 @@
           "locator": "ṣrʿh, ṣrʿtʾ noun; Targum Neofiti Numbers 12:10 variant and Pseudo-Jonathan Leviticus 14:7"
         }
       ]
+    },
+    {
+      "id": "gez-tsernet",
+      "lang": "gez",
+      "form": "ጽርንዕት",
+      "translit": "ṣərnəʿt",
+      "gloss": "itching skin disease, scurf",
+      "relation": "possible",
+      "note": "Close in form and meaning, but the n before the last consonant of the root is unexplained.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጽርንዕት, Leviticus 21:20 and 22:22 (TraCES L5d872d38ec2f41d591bbc7fd1b97c567)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L5d872d38ec2f41d591bbc7fd1b97c567"
+        }
+      ]
+    },
+    {
+      "id": "ar-saraa",
+      "lang": "ar",
+      "form": "صَرَعَ، صَرْعٌ",
+      "translit": "ṣaraʿa, ṣarʿ",
+      "gloss": "throw down, prostrate; (noun) epilepsy",
+      "relation": "possible",
+      "note": "The consonants correspond, and the noun names an illness, but a falling sickness and not a disease of the skin.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1678, صَرَعَهُ (n24192) and صَرْعٌ (n24197)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ע": "ʿ"
+      }
     }
   ],
   "doctrine": []

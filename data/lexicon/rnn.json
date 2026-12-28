@@ -3,7 +3,7 @@
   "root": "רננ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "joy",
     "prayer",
@@ -39,7 +39,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-ranna"
+                "ar-ranna",
+                "uga-rnn",
+                "arc-rannen"
               ]
             }
           ]
@@ -65,7 +67,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-ranna"
+                "ar-ranna",
+                "uga-rnn",
+                "arc-rannen"
               ]
             }
           ]
@@ -91,7 +95,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-ranna"
+                "ar-ranna",
+                "uga-rnn",
+                "arc-rannen"
               ]
             }
           ]
@@ -111,7 +117,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-ranna"
+                "ar-ranna",
+                "uga-rnn",
+                "arc-rannen"
               ]
             }
           ]
@@ -164,7 +172,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-ranna"
+            "ar-ranna",
+            "arc-rannen"
           ]
         },
         {
@@ -213,7 +222,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-ranna"
+        "ar-ranna",
+        "arc-rannen"
       ]
     },
     {
@@ -279,6 +289,40 @@
         {
           "source": "lane",
           "locator": "p. 1164, رن, form I, n16749"
+        }
+      ]
+    },
+    {
+      "id": "uga-rnn",
+      "lang": "uga",
+      "form": "𐎗𐎐𐎐",
+      "translit": "rnn",
+      "gloss": "shout with joy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 73, §54.56, arnn “I shall shout with joy”",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "arc-rannen",
+      "lang": "arc",
+      "form": "רַנֵּין, רְנָנָא",
+      "translit": "rannēn, rənānā",
+      "gloss": "(verb) sing, rejoice; murmur; meditate; (noun) song, joy; murmuring",
+      "relation": "cognate",
+      "note": "Jewish Aramaic of the Targums. The sense of joy may partly follow the Hebrew text; murmuring and meditating are the Aramaic verb’s other uses.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. רְנַן (T00848), Pael sense 3, Targum Psalm 13:5–6 and 14:7"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. רְנָנָא (T00849), sense 3, Targum Job 3:6 and Psalm 92:4"
         }
       ]
     }

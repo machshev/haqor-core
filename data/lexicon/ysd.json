@@ -3,7 +3,7 @@
   "root": "יסד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "building",
     "counsel"
@@ -51,6 +51,10 @@
               ],
               "kin": [
                 "base"
+              ],
+              "cognate_ids": [
+                "uga-ysd",
+                "arc-yesad"
               ]
             },
             {
@@ -85,6 +89,10 @@
               ],
               "kin": [
                 "base"
+              ],
+              "cognate_ids": [
+                "uga-ysd",
+                "arc-yesad"
               ]
             },
             {
@@ -138,6 +146,10 @@
               ],
               "kin": [
                 "base"
+              ],
+              "cognate_ids": [
+                "uga-ysd",
+                "arc-yesad"
               ]
             },
             {
@@ -179,6 +191,10 @@
               ],
               "kin": [
                 "base"
+              ],
+              "cognate_ids": [
+                "uga-ysd",
+                "arc-yesad"
               ]
             }
           ]
@@ -205,6 +221,10 @@
               ],
               "kin": [
                 "base"
+              ],
+              "cognate_ids": [
+                "uga-ysd",
+                "arc-yesad"
               ]
             }
           ]
@@ -252,7 +272,8 @@
           ],
           "id": "base",
           "cognate_ids": [
-            "arc-yesoda"
+            "arc-yesoda",
+            "phn-ysd"
           ]
         }
       ],
@@ -285,7 +306,8 @@
             "base"
           ],
           "cognate_ids": [
-            "arc-yesoda"
+            "arc-yesoda",
+            "uga-ysd"
           ]
         }
       ],
@@ -317,7 +339,8 @@
             "base"
           ],
           "cognate_ids": [
-            "arc-yesoda"
+            "arc-yesoda",
+            "uga-ysd"
           ]
         }
       ],
@@ -370,7 +393,8 @@
             "base"
           ],
           "cognate_ids": [
-            "arc-yesoda"
+            "arc-yesoda",
+            "uga-ysd"
           ]
         }
       ],
@@ -424,7 +448,8 @@
             "base"
           ],
           "cognate_ids": [
-            "arc-yesoda"
+            "arc-yesoda",
+            "uga-ysd"
           ]
         }
       ],
@@ -443,6 +468,64 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. יְסוֹדָא, Onkelos Exodus 29:12"
+        }
+      ]
+    },
+    {
+      "id": "phn-ysd",
+      "lang": "phn",
+      "form": "יסד",
+      "translit": "ysd",
+      "gloss": "base on which an inscribed stone rests",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 211, YSD I, KAI 10:13–16"
+        }
+      ]
+    },
+    {
+      "id": "uga-ysd",
+      "lang": "uga",
+      "form": "𐎊𐎒𐎄, 𐎎𐎒𐎄𐎚",
+      "translit": "ysd, msdt",
+      "gloss": "found; (noun) foundations",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 101, ysd ‘to found’, msdt ‘foundations’"
+        }
+      ]
+    },
+    {
+      "id": "arc-yesad",
+      "lang": "arc",
+      "form": "יְסַד",
+      "translit": "yəsad",
+      "gloss": "found; (passive) be founded, supported",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The passages render the same Hebrew verb, so the use may partly follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. יְסַד (J00453), Targum Psalm 78:69 and 104:5, Job 41:15"
+        }
+      ]
+    },
+    {
+      "id": "ar-wisad",
+      "lang": "ar",
+      "form": "وِسَادٌ",
+      "translit": "wisād",
+      "gloss": "pillow, cushion on which the head rests",
+      "relation": "possible",
+      "note": "The sounds correspond regularly, but the meaning is a pillow. The link through something that supports what lies on it is not proved.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2940, وِسَادٌ (n41931)"
         }
       ]
     }

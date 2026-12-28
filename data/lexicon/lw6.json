@@ -3,7 +3,7 @@
   "root": "לוט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "secret arts, wrap, covering",
   "summary": "The techniques by which the Egyptian magicians try to reproduce the signs.",
   "words": [
@@ -83,7 +83,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-litu"
+        "akk-litu",
+        "akk-latu"
       ]
     },
     {
@@ -108,7 +109,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-litu"
+        "akk-litu",
+        "ar-lit"
       ]
     }
   ],
@@ -125,6 +127,41 @@
         {
           "source": "oracc",
           "locator": "armep x000027000 and tcma x000013420, līṭu [garment]. Klein L00220, s.v. לוט"
+        }
+      ]
+    },
+    {
+      "id": "akk-latu",
+      "lang": "akk",
+      "form": "lâṭu",
+      "translit": "lâṭu",
+      "gloss": "confine, encircle; keep in check",
+      "relation": "possible",
+      "note": "Going round a thing is near to wrapping it, but the Akkadian root may have had a glottal stop as its middle consonant, not w.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000130900, lâṭu [confine] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "lâṭu I",
+          "url": "https://www.ebl.lmu.de/api/words/l%C3%A2%E1%B9%ADu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-lit",
+      "lang": "ar",
+      "form": "لِيطٌ",
+      "translit": "līṭ",
+      "gloss": "bark, rind, skin; the outer covering of a thing",
+      "relation": "possible",
+      "note": "It names a covering, but one that clings, from a verb “cleave, adhere”. The middle consonant of that verb varies between w and y.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2685, لِيطٌ (n38174)"
         }
       ]
     }

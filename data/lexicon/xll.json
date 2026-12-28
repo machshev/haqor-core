@@ -3,7 +3,7 @@
   "root": "שלל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "spoil",
   "summary": "שָׁלָל is spoil taken in victory.",
   "words": [
@@ -28,6 +28,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shallatu",
+        "sab-tll"
       ]
     },
     {
@@ -54,7 +58,9 @@
                 }
               ],
               "cognate_ids": [
-                "uga-sll"
+                "uga-sll",
+                "akk-shalalu",
+                "sab-tll"
               ]
             }
           ]
@@ -104,6 +110,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-salla"
       ]
     },
     {
@@ -146,6 +155,76 @@
         {
           "source": "oracc-ugarit",
           "locator": "šll[plunder]V x000003480"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "akk-shalalu",
+      "lang": "akk",
+      "form": "šalālu",
+      "translit": "šalālu",
+      "gloss": "carry off, plunder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000007380, šalālu [carry off] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "šalālu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1al%C4%81lu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-shallatu",
+      "lang": "akk",
+      "form": "šallatu",
+      "translit": "šallatu",
+      "gloss": "plundered things, booty, captives",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000002090, šallatu [plundered thing(s)] N"
+        }
+      ]
+    },
+    {
+      "id": "sab-tll",
+      "lang": "sem",
+      "form": "𐩻𐩡𐩡",
+      "translit": "ṯll",
+      "gloss": "Sabaic: plunder, take as booty",
+      "relation": "possible",
+      "note": "The meaning is the same, but Sabaic has ṯ where the Ugaritic verb has š. The two cannot both descend from one consonant, so this may be a different root.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 544, ṮLL v. (R3943/2, R3945/13)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "R3945/13: “plundered and took as booty all their herds and livestock”."
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      }
+    },
+    {
+      "id": "ar-salla",
+      "lang": "ar",
+      "form": "سَلَّ",
+      "translit": "salla",
+      "gloss": "draw a thing out gently, as a sword from its sheath or a hair from dough",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1395, سَلَّ الشَّىْءَ (n20281)"
         }
       ],
       "sounds": {

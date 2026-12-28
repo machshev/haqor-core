@@ -34,7 +34,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "akk-shoot"
+        "akk-shoot",
+        "syc-kanna",
+        "mand-kana"
       ]
     },
     {
@@ -62,7 +64,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-stand"
+            "akk-stand",
+            "syc-kanna",
+            "mand-kana",
+            "arc-kanna"
           ]
         },
         {
@@ -114,6 +119,49 @@
         {
           "source": "oracc",
           "locator": "armep, kannu [(vessel)-stand], x000009340"
+        }
+      ]
+    },
+    {
+      "id": "syc-kanna",
+      "lang": "syc",
+      "form": "ܟܢܐ",
+      "translit": "kannā",
+      "gloss": "base, support, stand; stem of a tree, stalk, root of a plant",
+      "relation": "cognate",
+      "note": "One Syriac word has both meanings, the stand and the plant’s stem.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 217, ܟܢܐ, senses a and b (read from the OCR, where the Syriac letters are garbled)"
+        }
+      ]
+    },
+    {
+      "id": "mand-kana",
+      "lang": "arc",
+      "form": "kana",
+      "translit": "kana",
+      "gloss": "Mandaic: stem, branch, twig; base, origin; place; vessel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 198, kana, senses a to g"
+        }
+      ]
+    },
+    {
+      "id": "arc-kanna",
+      "lang": "arc",
+      "form": "כַּנָּא",
+      "translit": "kannā",
+      "gloss": "base, fixed place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. כַּנָּא (K00829), Babylonian Talmud Berakhot 57b"
         }
       ]
     }

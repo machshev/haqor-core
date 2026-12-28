@@ -3,7 +3,7 @@
   "root": "צלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "light",
     "shelter",
@@ -70,7 +70,12 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-zill"
+        "ar-zill",
+        "akk-sillu",
+        "uga-zl",
+        "arc-tulla",
+        "mand-tula",
+        "gez-salala"
       ]
     },
     {
@@ -118,7 +123,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-zill"
+        "ar-zill",
+        "gez-salala"
       ]
     },
     {
@@ -270,6 +276,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-salla",
+        "arc-tselal"
       ]
     },
     {
@@ -293,6 +303,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-salla",
+        "uga-msl",
+        "gez-sanasel"
       ]
     },
     {
@@ -344,6 +359,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-salla",
+        "uga-msl",
+        "gez-sanasel"
       ]
     },
     {
@@ -390,6 +410,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-salla"
       ]
     },
     {
@@ -413,6 +436,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-salla",
+        "gez-sanasel"
       ]
     },
     {
@@ -454,6 +481,184 @@
       "sounds": {
         "צ": "ṯ̣"
       }
+    },
+    {
+      "id": "akk-sillu",
+      "lang": "akk",
+      "form": "ṣillu",
+      "translit": "ṣillu",
+      "gloss": "shade, shadow; shelter, protection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000002820, ṣillu [shade] N"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 196, §2.6.2"
+        }
+      ]
+    },
+    {
+      "id": "uga-zl",
+      "lang": "uga",
+      "form": "𐎑𐎍",
+      "translit": "ẓl",
+      "gloss": "shade; (mẓll) shelter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 97, ẓll = ẓl ‘shade’, mẓll ‘shelter, house’"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 196, §2.6.2"
+        }
+      ],
+      "sounds": {
+        "צ": "ṯ̣"
+      }
+    },
+    {
+      "id": "arc-tulla",
+      "lang": "arc",
+      "form": "טְלַל, טוּלָּא",
+      "translit": "ṭəlal, ṭullā",
+      "gloss": "shade, shadow; cover, ceiling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. טְלַל III (I00511), Targum Psalm 91:1 and Ecclesiastes 6:12"
+        }
+      ],
+      "sounds": {
+        "צ": "ṯ̣"
+      }
+    },
+    {
+      "id": "mand-tula",
+      "lang": "arc",
+      "form": "ṭula",
+      "translit": "ṭula",
+      "gloss": "Mandaic: shade, shadow, shelter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 177, ṭula"
+        }
+      ],
+      "sounds": {
+        "צ": "ṯ̣"
+      }
+    },
+    {
+      "id": "gez-salala",
+      "lang": "gez",
+      "form": "ጸለለ, ጽላሎት",
+      "translit": "ṣallala, ṣəlālot",
+      "gloss": "(verb) cast shade, overshadow, darken; (noun) shade, shadow, shelter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸለለ II, Job 40:17 and Jonah 4:6 (TraCES L83fd2d88f78c470797465afa10c950c5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L83fd2d88f78c470797465afa10c950c5"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "ጽላሎት, Job 7:1 and Psalm 90:1 (TraCES Le4652aada6fd4e5990afc89ca32da949)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le4652aada6fd4e5990afc89ca32da949"
+        }
+      ]
+    },
+    {
+      "id": "ar-salla",
+      "lang": "ar",
+      "form": "صَلَّ، صَلْصَلَ",
+      "translit": "ṣalla, ṣalṣala",
+      "gloss": "make a sound; ring or clash, as iron does when struck",
+      "relation": "cognate",
+      "note": "The older ṣ separates this word for ringing from the word for shade, which has a different first consonant in Arabic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1709, صَلَّ (n24646), with صَلْصَلَ in the same article"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "arc-tselal",
+      "lang": "arc",
+      "form": "צְלַל",
+      "translit": "ṣəlal",
+      "gloss": "vibrate, ring",
+      "relation": "cognate",
+      "note": "The Aramaic keeps ṣ, where the word for shade has ṭ. All three Targum passages render the Hebrew verb, so its wording may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. צְלַל (R00520), sense 1, Targum 1 Samuel 3:11, 2 Kings 21:12 and Jeremiah 19:3"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "uga-msl",
+      "lang": "uga",
+      "form": "𐎎𐎕𐎍",
+      "translit": "mṣl",
+      "gloss": "cymbal player",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001740, mṣl[cymbal player]N, forms ma-ṣi-lu, mṣl"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "gez-sanasel",
+      "lang": "gez",
+      "form": "ጸናጽል",
+      "translit": "ṣanāṣəl",
+      "gloss": "bells on a garment; cymbals",
+      "relation": "possible",
+      "note": "The meanings match, but the word has n where the Hebrew has its first l.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸነጽለት, plural ጸናጽል, Exodus 28:29 and Psalm 150:5 (TraCES L8961449b7e7a480b9fab8f72ab018a7e)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8961449b7e7a480b9fab8f72ab018a7e"
+        }
+      ]
+    },
+    {
+      "id": "gez-salala-float",
+      "lang": "gez",
+      "form": "ጸለለ",
+      "translit": "ṣallala",
+      "gloss": "float on water; hover",
+      "relation": "possible",
+      "note": "The consonants match the Hebrew verb for sinking and both speak of things in water, but the meaning is the opposite: this verb describes the ark and the iron that floated.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸለለ I, Genesis 7:18, 2 Kings 6:6 and Job 24:18 (TraCES L2311deb2bfed459dba767732fe5c9771)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L2311deb2bfed459dba767732fe5c9771"
+        }
+      ]
     }
   ],
   "doctrine": [],

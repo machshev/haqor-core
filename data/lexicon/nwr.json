@@ -3,7 +3,7 @@
   "root": "נור",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "light",
     "sanctuary"
@@ -61,7 +61,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-nuru"
+        "akk-nuru",
+        "ar-nur",
+        "uga-nr",
+        "phn-nr"
       ]
     },
     {
@@ -89,7 +92,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-manara",
+        "arc-menarta"
+      ]
     },
     {
       "word_id": 2,
@@ -118,7 +125,8 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "syc-nura"
+        "syc-nura",
+        "ar-nar"
       ]
     },
     {
@@ -139,7 +147,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-nar"
+      ]
     },
     {
       "word_id": 4,
@@ -160,7 +171,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-manara",
+        "arc-menarta"
+      ]
     }
   ],
   "cognates": [
@@ -189,6 +204,114 @@
         {
           "source": "sedra",
           "locator": "lexeme 1939, Matthew 3:10; lampstand is lexeme 1938"
+        }
+      ]
+    },
+    {
+      "id": "ar-nur",
+      "lang": "ar",
+      "form": "نُورٌ",
+      "translit": "nūr",
+      "gloss": "light; the rays of light",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2865, نُورٌ (n40726); verb p. 2864, انار (n40722), “gave light; or shone”"
+        }
+      ]
+    },
+    {
+      "id": "uga-nr",
+      "lang": "uga",
+      "form": "𐎐𐎗",
+      "translit": "nr",
+      "gloss": "lamp; (verb) shine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001880, nr[sheen]N, sense “lamp”, forms ni-ru, nr; x000001890, nr[shine]V"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, nrt “luminary” (KTU 1.6:II:24); nr (KTU 2.16:9), see /n-w-r/",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "phn-nr",
+      "lang": "phn",
+      "form": "נר",
+      "translit": "nr",
+      "gloss": "lamp, lampstand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 336, NR, Lapethos line 5, “a gold lamp”",
+          "note": "The first letter is restored: [n]r ḥrṣ."
+        }
+      ]
+    },
+    {
+      "id": "ar-manara",
+      "lang": "ar",
+      "form": "مَنَارَةٌ",
+      "translit": "manāra",
+      "gloss": "stand for a lamp",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2866, مَنَارَةٌ (n40738)",
+          "note": "“A stand for a lamp; a thing upon which a lamp is put.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-menarta",
+      "lang": "arc",
+      "form": "מְנָרְתָּא",
+      "translit": "mənārtā",
+      "gloss": "lampstand, lamp",
+      "relation": "cognate",
+      "note": "Jewish Aramaic of the Targum, where it renders the Hebrew word for the lampstand of the tabernacle and temple.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מְנָרְתָּא (M01817), Targum Exodus 25:31 and Jeremiah 52:19"
+        }
+      ]
+    },
+    {
+      "id": "ar-nar",
+      "lang": "ar",
+      "form": "نَارٌ",
+      "translit": "nār",
+      "gloss": "fire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2865, نَارٌ (n40724)"
+        }
+      ]
+    },
+    {
+      "id": "sab-mnrt",
+      "lang": "sem",
+      "form": "𐩣𐩬𐩧𐩩",
+      "translit": "mnrt",
+      "gloss": "Sabaic: altar, perhaps for burnt offering",
+      "relation": "cognate",
+      "note": "Formed like the Hebrew word for a lampstand, but it means an altar where fire burns. It shows the root’s sense of fire, not the meaning lampstand.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 298, NWR, n. mnrt (C276/2), with verb hnr “make a burnt offering” (Ry585)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }
