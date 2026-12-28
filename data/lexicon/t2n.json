@@ -29,6 +29,20 @@
         }
       ],
       "note": "Arabic may have received the fig name through Aramaic."
+    },
+    {
+      "id": "mand-tina",
+      "lang": "arc",
+      "form": "ࡕࡉࡍࡀ",
+      "translit": "tina",
+      "gloss": "Mandaic: fig; also the fig tree",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 486, tina 2; tinta 3, the same word, for the tree"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -43,7 +57,7 @@
     "tree",
     "fruit"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -70,7 +84,8 @@
           "gloss": "fig tree",
           "cognate_ids": [
             "akk-x000145770",
-            "ar-n4261"
+            "ar-n4261",
+            "mand-tina"
           ]
         },
         {
@@ -85,7 +100,8 @@
           ],
           "gloss": "fig",
           "cognate_ids": [
-            "ar-n4261"
+            "ar-n4261",
+            "mand-tina"
           ]
         }
       ]
@@ -107,6 +123,9 @@
               "ref": "Mat.7.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-tina"
           ]
         },
         {
@@ -132,7 +151,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000145770"
+            "akk-x000145770",
+            "mand-tina"
           ]
         }
       ]

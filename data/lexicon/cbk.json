@@ -27,6 +27,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shabaka-verb",
+        "mand-sbk"
       ]
     },
     {
@@ -68,7 +72,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-shabaka"
+        "ar-shabaka",
+        "ar-shabaka-verb",
+        "mand-sbk",
+        "syc-sbaka"
       ]
     },
     {
@@ -89,6 +96,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shabaka-verb",
+        "mand-sbk"
       ]
     },
     {
@@ -142,8 +153,53 @@
           "locator": "Arabic شبكة, noun (šabaka)"
         }
       ]
+    },
+    {
+      "id": "ar-shabaka-verb",
+      "lang": "ar",
+      "form": "شَبَكَ",
+      "translit": "šabaka",
+      "gloss": "insert the parts of a thing into one another, make it like a net or lattice; make intricate, confused",
+      "relation": "cognate",
+      "note": "The noun شَبَكَة is a fisherman’s or fowler’s net, and a net for the head.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1497, شَبَكَهُ (n21603); p. 1498, شَبَكَةٌ (n21609)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sbk",
+      "lang": "arc",
+      "form": "ࡎࡁࡊ",
+      "translit": "SBK",
+      "gloss": "Mandaic: interweave, interlace; (af.) mix, infuse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 316, SBK"
+        }
+      ]
+    },
+    {
+      "id": "syc-sbaka",
+      "lang": "syc",
+      "form": "ܣܒܟܐ",
+      "translit": "sbākā",
+      "gloss": "adhesion; headband, net",
+      "relation": "cognate",
+      "note": "From ܣܒܟ, to cling, catch, as thorns catch in a dress.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 358, ܣܒܟܐ, sense b (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0367.jpg"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

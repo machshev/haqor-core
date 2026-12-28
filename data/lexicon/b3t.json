@@ -3,7 +3,7 @@
   "root": "בעת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "fear",
     "distress"
@@ -72,6 +72,8 @@
         }
       ],
       "cognate_ids": [
+        "ar-baghata",
+        "arc-baata",
         "arc-beet"
       ]
     },
@@ -99,7 +101,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-baata"
+      ]
     },
     {
       "word_id": 2,
@@ -125,7 +130,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-baata"
+      ]
     }
   ],
   "cognates": [
@@ -145,6 +153,43 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "ar-baghata",
+      "lang": "ar",
+      "form": "بَغَتَ",
+      "translit": "baġata",
+      "gloss": "come upon suddenly, surprise, take unawares",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The passive participle مَبْغُوت is one confounded or perplexed. The Hebrew has the fright, the Arabic the suddenness that causes it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 228, بَغَتَهُ (n2913); p. 229, مَبْغُوتٌ (n2915)"
+        }
+      ]
+    },
+    {
+      "id": "arc-baata",
+      "lang": "arc",
+      "form": "בַּעֲתָא",
+      "translit": "baʿăṯā",
+      "gloss": "terror",
+      "relation": "cognate",
+      "note": "It renders the Hebrew בִּעוּתִים in the Targum. The verb’s pael, frighten, is used in the Talmud.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בַּעֲתָא I (B01069), Targum of Psalm 88:17"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּעֵת (B01068), pael, Ketubot 77b and Hullin 53a"
+        }
+      ]
     }
   ],
   "doctrine": [],

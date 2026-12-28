@@ -34,7 +34,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-berata"
+        "akk-burashu",
+        "arc-berata",
+        "syc-bruta"
       ]
     },
     {
@@ -60,7 +62,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-berata"
+        "akk-burashu",
+        "arc-berata",
+        "syc-bruta"
       ]
     }
   ],
@@ -79,8 +83,47 @@
           "locator": "בְּרָתָא (B01342), Second Targum to Esther 2:7"
         }
       ]
+    },
+    {
+      "id": "akk-burashu",
+      "lang": "akk",
+      "form": "burāšu",
+      "translit": "burāšu",
+      "gloss": "a kind of juniper; its resin and its wood",
+      "relation": "cognate",
+      "note": "The tree name may have travelled with the timber, so borrowing in one direction or the other cannot be ruled out.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000002730, burāšu [(species of) juniper] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "burāšu I",
+          "url": "https://www.ebl.lmu.de/api/words/bur%C4%81%C5%A1u%20I"
+        }
+      ]
+    },
+    {
+      "id": "syc-bruta",
+      "lang": "syc",
+      "form": "ܒܪܘܬܐ",
+      "translit": "brūtā",
+      "gloss": "cypress, juniper",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Its ܬ beside the š of Hebrew and Akkadian is the pattern of an older ṯ.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 55, ܒܪܘܬܐ, sense a (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0064.jpg"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

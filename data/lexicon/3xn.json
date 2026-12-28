@@ -3,7 +3,7 @@
   "root": "עשנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "fire",
     "anger"
@@ -65,7 +65,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-athana"
+        "ar-athana",
+        "arc-tenan"
       ]
     },
     {
@@ -113,7 +114,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-athana"
+        "ar-athana",
+        "arc-tenan"
       ]
     },
     {
@@ -141,7 +143,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-athana"
+        "ar-athana",
+        "arc-tenan"
       ]
     },
     {
@@ -168,6 +171,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ashan"
       ]
     },
     {
@@ -203,6 +209,9 @@
             "syriac-peal-prevail"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ashan"
       ]
     },
     {
@@ -237,6 +246,9 @@
             "syriac-peal-prevail"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ashan"
       ]
     }
   ],
@@ -258,6 +270,51 @@
         "ע": "ʿ",
         "ש": "ṯ"
       }
+    },
+    {
+      "id": "arc-tenan",
+      "lang": "arc",
+      "form": "תְּנָן",
+      "translit": "tənān",
+      "gloss": "smoke; also vapour, stench",
+      "relation": "possible",
+      "note": "The ת is what Aramaic has where Arabic has ṯ and Hebrew שׁ, but there is no ע and the נ is doubled in related forms, so the link with this root is not sure.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּנָן (V00753), Targum of Genesis 15:17 and 19:28"
+        },
+        {
+          "source": "ids-aramaic",
+          "locator": "215-1-830-1, tennānā (smoke)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ashan",
+      "lang": "arc",
+      "form": "עֲשַׁן",
+      "translit": "ʿăšan",
+      "gloss": "be substantial, strong; (af.) strengthen",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The adjective is עַשִּׁין, strong, and the noun עָשְׁנָא, strength. Aramaic שׁ here is not the ṯ of the Arabic for smoke, so strength and smoke look like two older roots.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲשַׁן (P01491), Targum of Psalms 52:9 and 89:14"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "עַשִּׁין (P01478), Targum of Psalm 24:8"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "עָשְׁנָא (P01492), Targum of Psalm 21:2"
+        }
+      ]
     }
   ],
   "doctrine": [],

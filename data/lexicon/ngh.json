@@ -3,7 +3,7 @@
   "root": "נגה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "light",
     "time"
@@ -65,6 +65,7 @@
         }
       ],
       "cognate_ids": [
+        "arc-negah",
         "syc-ngah"
       ]
     },
@@ -100,6 +101,7 @@
       ],
       "gender": "f",
       "cognate_ids": [
+        "arc-negah",
         "syc-ngah"
       ]
     },
@@ -124,7 +126,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-negah"
+      ]
     },
     {
       "word_id": 3,
@@ -150,6 +155,9 @@
       "gender": "f",
       "lang": "arc",
       "cognate_ids": [
+        "gez-nagh",
+        "mand-nga",
+        "soq-nigoho",
         "syc-ngah"
       ]
     },
@@ -194,7 +202,12 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "gez-nagh",
+        "mand-nga",
+        "soq-nigoho"
+      ]
     }
   ],
   "cognates": [
@@ -209,6 +222,65 @@
         {
           "source": "sedra",
           "locator": "lexeme 1902, glosses 3330–3331; Matthew 28:1 and Luke 6:12"
+        }
+      ]
+    },
+    {
+      "id": "gez-nagh",
+      "lang": "gez",
+      "form": "ነግህ",
+      "translit": "nagh",
+      "gloss": "first light, dawn, early morning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነግህ (TraCES Le95d32e83e564f43bca893222b059a57)",
+          "note": "“prima lux, diluculum, multum mane, tempus matutinum”.",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le95d32e83e564f43bca893222b059a57"
+        }
+      ]
+    },
+    {
+      "id": "arc-negah",
+      "lang": "arc",
+      "form": "נְגַהּ",
+      "translit": "nəgah",
+      "gloss": "be bright, shine; also get dark, be late",
+      "relation": "cognate",
+      "note": "The second meaning is said of nightfall.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְגַהּ (N00127), Yoma 28b and Taanit 24a"
+        }
+      ]
+    },
+    {
+      "id": "mand-nga",
+      "lang": "arc",
+      "form": "ࡍࡂࡀ",
+      "translit": "NGA",
+      "gloss": "Mandaic: dawn, break through (of light)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 288, NGA I, Gy 118:5"
+        }
+      ]
+    },
+    {
+      "id": "soq-nigoho",
+      "lang": "sem",
+      "form": "nigóho",
+      "translit": "nigóho",
+      "gloss": "Soqotri: become morning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 76, item 41, citing Leslau’s Lexique soqotri, p. 256"
         }
       ]
     }

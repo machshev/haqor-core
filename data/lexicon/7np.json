@@ -3,7 +3,7 @@
   "root": "חנפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -36,7 +36,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-h01322"
+        "akk-hanapu",
+        "arc-h01322",
+        "mand-hanipa"
       ]
     },
     {
@@ -113,7 +115,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-hanapu",
+        "mand-haniputa"
+      ]
     },
     {
       "word_id": 3,
@@ -136,7 +142,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-hanapu",
+        "mand-haniputa"
+      ]
     },
     {
       "word_id": 4,
@@ -164,6 +174,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hanipa"
       ]
     }
   ],
@@ -181,8 +194,55 @@
           "locator": "חֲנֵפָא, H01322, Targum Isaiah 9:16"
         }
       ]
+    },
+    {
+      "id": "akk-hanapu",
+      "lang": "akk",
+      "form": "ḫanāpu, ḫanpu",
+      "translit": "ḫanāpu, ḫanpu",
+      "gloss": "commit villainy; (noun) villainy",
+      "relation": "loan",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "A West Semitic word written in Akkadian, in a letter of Abdi-Ḫepa: “the villainy they committed against me”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 76, ḫanāpu A v.; p. 81, ḫanpu s. (EA 288:7–8) (p. 81 read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_h.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mand-hanipa",
+      "lang": "arc",
+      "form": "ࡄࡀࡍࡉࡐࡀ",
+      "translit": "hanipa",
+      "gloss": "Mandaic: pagan, heathen; in the plural, false gods",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 125, hanipa, Jb 59:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-haniputa",
+      "lang": "arc",
+      "form": "ࡄࡀࡍࡉࡐࡅࡕࡀ",
+      "translit": "haniputa",
+      "gloss": "Mandaic: heathenry, apostasy, worship of false gods",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 125, haniputa, Jb 176:5"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage."
+  "note": "Drafted for Psalm 35 coverage.\n\nCognates (2026-12-28): Arabic حنف “incline, turn aside” has ḥ where the Akkadian writing shows ḫ, so it was not taken."
 }

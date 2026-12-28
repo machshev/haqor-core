@@ -3,7 +3,7 @@
   "root": "שגה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "error",
     "conduct"
@@ -59,7 +59,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-comparison"
+        "arc-comparison",
+        "mand-shga"
       ]
     },
     {
@@ -83,7 +84,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "mand-shga"
+      ]
     },
     {
       "word_id": 2,
@@ -106,7 +110,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "mand-shga"
+      ]
     },
     {
       "word_id": 3,
@@ -141,6 +148,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shga"
       ]
     }
   ],
@@ -161,6 +171,23 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "mand-shga",
+      "lang": "arc",
+      "form": "ࡔࡂࡀ",
+      "translit": "ŠGA",
+      "gloss": "Mandaic: err, go astray, make a mistake, be amiss, wander",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 448, ŠGA, DC 41. 284 and AM 216"
+        }
+      ]
     }
   ],
   "doctrine": [],
