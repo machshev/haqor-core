@@ -3,7 +3,7 @@
   "root": "יגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "heap, afraid",
   "summary": "The first element of Laban’s Aramaic name for the heap of stones. Jacob gives it a Hebrew name that likewise calls it a heap of witness.",
   "words": [
@@ -30,7 +30,10 @@
         "xj.aa.ac"
       ],
       "cognate_ids": [
-        "arc-j00091"
+        "arc-j00091",
+        "syc-yagra",
+        "gez-wagr",
+        "sab-wgr"
       ]
     },
     {
@@ -64,7 +67,10 @@
           ]
         }
       ],
-      "summary": "The Hebrew verb expresses fear. Its connection with the Aramaic word for a heap is uncertain."
+      "summary": "The Hebrew verb expresses fear. Its connection with the Aramaic word for a heap is uncertain.",
+      "cognate_ids": [
+        "ar-wajira"
+      ]
     },
     {
       "word_id": 2,
@@ -93,6 +99,9 @@
             "fear"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wajira"
       ]
     }
   ],
@@ -108,6 +117,67 @@
         {
           "source": "jastrow-1903",
           "locator": "יְגָר (J00091), Targum to Jeremiah 26:18, plural"
+        }
+      ]
+    },
+    {
+      "id": "syc-yagra",
+      "lang": "syc",
+      "form": "ܝܓܪܐ",
+      "translit": "yagrā",
+      "gloss": "heap of stones, barrier",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 186, ܝܓܪ, ܝܓܪܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-wagr",
+      "lang": "gez",
+      "form": "ወግር",
+      "translit": "wagr",
+      "gloss": "mound, hill; heap of rubble",
+      "relation": "cognate",
+      "note": "First w answers to first y in Aramaic and Hebrew. The verb ወገረ (wagara) is to throw, and to pelt with stones. The word renders the heap in Genesis 31:52.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ወግር, tumulus, collis, Genesis 31:52 (TraCES Lc1bf640caf4344469c51830796a11fa2)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc1bf640caf4344469c51830796a11fa2"
+        }
+      ]
+    },
+    {
+      "id": "sab-wgr",
+      "lang": "sem",
+      "form": "𐩥𐩴𐩧",
+      "translit": "wgr",
+      "gloss": "Sabaic: mound, superstructure of a tomb",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 120–121, WGR, noun, C984/1, “tumulus and grave” (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-wajira",
+      "lang": "ar",
+      "form": "وَجِرَ",
+      "translit": "wajira",
+      "gloss": "fear, be anxious over a thing; with the noun وَجْرٌ, fear",
+      "relation": "cognate",
+      "note": "First w in Arabic answers to first y in Hebrew. The heap of stones is a different meaning, and nothing found joins the two.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "وجر, الوجر الخوف and وجرت منه أي خفت",
+          "url": "https://www.islamweb.net/ar/library/content/122/8925/"
         }
       ]
     }

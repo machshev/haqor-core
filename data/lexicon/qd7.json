@@ -3,7 +3,7 @@
   "root": "קדח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fever, gemstone",
   "summary": "A feverish illness. In the covenant warning it accompanies wasting disease in a description of failing eyesight and ebbing life.",
   "words": [
@@ -28,6 +28,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-qdah",
+        "arc-qdah"
       ]
     },
     {
@@ -58,7 +62,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-qadaha"
+        "ar-qadaha",
+        "syc-qdah",
+        "arc-qdah",
+        "phn-qdh"
       ]
     },
     {
@@ -82,6 +89,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qaddaha"
       ]
     }
   ],
@@ -104,6 +114,69 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew קדח, verb (kadákh)"
+        }
+      ]
+    },
+    {
+      "id": "syc-qdah",
+      "lang": "syc",
+      "form": "ܩܕܚ",
+      "translit": "qdaḥ",
+      "gloss": "catch fire, blaze up, and so of a fever, be rekindled; kindle a fire; bore, pierce; tear out the hair",
+      "relation": "cognate",
+      "note": "The one verb holds the fire of the Hebrew verb and the heat of the fever.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 489, ܩܕܚ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qdah",
+      "lang": "arc",
+      "form": "קְדַח",
+      "translit": "qəḏaḥ",
+      "gloss": "bore, perforate; break through, sprout; be inflamed (of an eye, a knee)",
+      "relation": "cognate",
+      "note": "The inflamed eye and knee stand close to the Hebrew fever.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְדַח (S00126), sense 3, Avodah Zarah 28b and Hagigah 5a"
+        }
+      ]
+    },
+    {
+      "id": "phn-qdh",
+      "lang": "phn",
+      "form": "𐤒𐤃𐤇",
+      "translit": "qdḥ",
+      "gloss": "Punic: light a lamp",
+      "relation": "cognate",
+      "note": "Known from the noun mqdḥ, lamplighter.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 424, Q-D-Ḥ (read from the page image), and p. 306, MQDḤ, CIS i 352.3 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qaddaha",
+      "lang": "ar",
+      "form": "قَدَّاحَةٌ",
+      "translit": "qaddāḥa",
+      "gloss": "stone from which fire is struck, flint",
+      "relation": "possible",
+      "note": "From the verb of striking fire. It is a fire-stone, not a jewel; whether the Hebrew gem is named for a like spark is uncertain.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2494, قَدَّاحَةٌ (n35260), and p. 2492, قَدَحَ النَّارَ (n35243)"
         }
       ]
     }

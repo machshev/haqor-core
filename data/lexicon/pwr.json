@@ -3,7 +3,7 @@
   "root": "פור",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cooking pot, lot, winepress",
   "summary": "A vessel in which food is boiled, here used to prepare manna. Esther calls the lot cast before Haman Pur and derives the festival name Purim from it.",
   "words": [
@@ -86,7 +86,8 @@
       "summary": "The connection of the lot with the cooking vessel of the same spelling is uncertain.",
       "cognate_ids": [
         "arc-q00329",
-        "akk-puru"
+        "akk-puru",
+        "mand-pura-lot"
       ]
     },
     {
@@ -136,6 +137,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fara",
+        "mand-pura-rage"
       ]
     }
   ],
@@ -168,7 +173,52 @@
           "locator": "armep x000029550, pūru [lot]"
         }
       ]
+    },
+    {
+      "id": "ar-fara",
+      "lang": "ar",
+      "form": "فَارَ",
+      "translit": "fāra",
+      "gloss": "boil, of water and of a cooking pot; of anger, boil up, be roused",
+      "relation": "cognate",
+      "note": "The boiling anger is the Syriac verb’s meaning. It is said of a pot boiling, but whether the Hebrew cooking pot is named from this verb is not shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2456, فَارَ (n34790)"
+        }
+      ]
+    },
+    {
+      "id": "mand-pura-rage",
+      "lang": "arc",
+      "form": "ࡐࡅࡓࡀ",
+      "translit": "pura 1",
+      "gloss": "Mandaic: rage, passion, heat, fury",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 368, pura 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-pura-lot",
+      "lang": "arc",
+      "form": "ࡐࡅࡓࡀ",
+      "translit": "pura 2",
+      "gloss": "Mandaic: fate, lot, allotment",
+      "relation": "loan",
+      "note": "Cast as a lot, as in Esther; the same borrowed word as the Akkadian lot.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 368, pura 2 (read from the page image)"
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Cognates (2026-12-28): none was found for the winepress or the cooking pot."
 }

@@ -3,7 +3,7 @@
   "root": "דחל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "fear, terrify",
   "summary": "To experience dread or cause it in others. The nations quake before a ruler, and the king is frightened by a dream.",
   "words": [
@@ -78,8 +78,18 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-dhel",
+            "mand-dhl",
+            "arc-zhl",
+            "ar-dahala"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dhel",
+        "mand-dhl"
       ]
     },
     {
@@ -100,6 +110,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dhel",
+        "mand-dhl"
       ]
     },
     {
@@ -188,7 +202,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-dehlta"
+                "arc-dehlta",
+                "arc-dhel",
+                "mand-dhl",
+                "arc-zhl",
+                "ar-dahala"
               ]
             },
             {
@@ -200,6 +218,10 @@
                   "ref": "Mat.15.9",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dhel",
+                "mand-dhl"
               ]
             }
           ]
@@ -232,7 +254,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-dehlta"
+            "arc-dehlta",
+            "arc-dhel",
+            "mand-dhl"
           ]
         }
       ]
@@ -263,6 +287,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dhel",
+        "mand-dhl"
       ]
     }
   ],
@@ -278,6 +306,68 @@
         {
           "source": "ids-aramaic",
           "locator": "215-16-530-1 (fear, fright)"
+        }
+      ]
+    },
+    {
+      "id": "arc-dhel",
+      "lang": "arc",
+      "form": "דְּחֵיל",
+      "translit": "dəḥēl",
+      "gloss": "fear, be afraid of, shun; worship, revere; in the Pael, frighten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דּחֵיל (D00411), Targum to Genesis 18:15 and Psalm 33:8; Pael, Targum to 2 Samuel 14:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-dhl",
+      "lang": "arc",
+      "form": "ࡃࡄࡋ",
+      "translit": "DHL",
+      "gloss": "Mandaic: fear, be afraid, be in awe; in the Pael, frighten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 103, DHL, with dhulta, fear, and dhil, feared, fearsome (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zhl",
+      "lang": "arc",
+      "form": "זחל",
+      "translit": "zḥl",
+      "gloss": "Old Aramaic: be afraid",
+      "relation": "cognate",
+      "note": "“Do not be afraid, for I made you king.” Old Aramaic writes ז where later Aramaic has ד, which shows an older ḏ at the head of the root.",
+      "evidence": [
+        {
+          "source": "deaps",
+          "locator": "Zakkur stele (KAI 202), side A line 13, אל תזחל, the ז damaged",
+          "url": "https://deaps.osu.edu/text_objects/11642"
+        }
+      ]
+    },
+    {
+      "id": "ar-dahala",
+      "lang": "ar",
+      "form": "دَحَلَ",
+      "translit": "daḥala",
+      "gloss": "go into a hollow in the ground; go far from, flee from, hide from, fear a person",
+      "relation": "possible",
+      "note": "The meaning is near, but against the older ḏ of the Aramaic root the regular Arabic would be ذحل, and ذَحْلٌ is rancour or blood revenge. The fear may have grown out of hiding in a hollow (دَحْلٌ).",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 856, دَحَلَ (n12208); p. 956, ذَحْلٌ (n13721)"
         }
       ]
     }

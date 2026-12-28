@@ -3,7 +3,7 @@
   "root": "ניר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "weaver’s beam, tillable ground, break up ground",
   "summary": "A substantial wooden beam used in weaving. Goliath’s spear shaft is likened to a weaver’s beam. In Proverbs נִיר is ground that can yield a crop.",
   "words": [
@@ -32,7 +32,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-n00788"
+            "arc-n00788",
+            "akk-niru-loom",
+            "ar-nir"
           ]
         }
       ]
@@ -119,7 +121,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000014200"
+            "akk-x000014200",
+            "arc-nir-yoke",
+            "mand-nira",
+            "ar-nir"
           ]
         }
       ]
@@ -154,7 +159,66 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000014200.html"
         }
       ]
+    },
+    {
+      "id": "akk-niru-loom",
+      "lang": "akk",
+      "form": "nīru",
+      "translit": "nīru",
+      "gloss": "crosspiece: chiefly the yoke; also part of a door and part of a loom",
+      "relation": "cognate",
+      "note": "The same word as nīru “yoke” above. A Babylonian word list gives it as part of a loom, as the Hebrew has the weaver’s beam.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "N/2 pp. 260–263, nīru A, sense 3b, part of a loom (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nir-yoke",
+      "lang": "arc",
+      "form": "נִיר",
+      "translit": "nīr",
+      "gloss": "yoke; servitude",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נִיר III (N00786), Targum to Deuteronomy 21:3 and Jeremiah 27:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-nira",
+      "lang": "arc",
+      "form": "ࡍࡉࡓࡀ",
+      "translit": "nira",
+      "gloss": "Mandaic: yoke, servitude",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 299, nira (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nir",
+      "lang": "ar",
+      "form": "نِيرٌ",
+      "translit": "nīr",
+      "gloss": "yoke of ploughing oxen; the threads and canes of a loom when put together, and (as نِيرَةٌ) the transverse piece of wood in it; woof of a cloth",
+      "relation": "loan",
+      "note": "Lane’s sources call the yoke a word of the dialect of Syria, so it was probably borrowed from Aramaic and is not a separate witness.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 2870–2871, نِيرٌ (n40785)"
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Cognates (2026-12-28): none was found for the tilled ground or breaking it up; the yoke and the loom’s crosspiece are the only meanings the other languages show."
 }

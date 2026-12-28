@@ -3,7 +3,7 @@
   "root": "חרק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -46,7 +46,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-haraq"
+        "arc-haraq",
+        "ar-haraqa",
+        "mand-hrq"
       ]
     },
     {
@@ -89,7 +91,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-haraq"
+        "arc-haraq",
+        "ar-haraqa",
+        "mand-hrq"
       ]
     },
     {
@@ -118,7 +122,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-haraq"
+        "arc-haraq",
+        "ar-haraqa",
+        "mand-hrq"
       ]
     }
   ],
@@ -134,6 +140,38 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲרַק (H01761), Jerusalem Talmud, Kilayim 9, 32c"
+        }
+      ]
+    },
+    {
+      "id": "ar-haraqa",
+      "lang": "ar",
+      "form": "حَرَقَ",
+      "translit": "ḥaraqa",
+      "gloss": "file, rub one thing on another; with نَابَهُ, grind the teeth so that they grate, in threat or rage",
+      "relation": "cognate",
+      "note": "The grinding of teeth at a man in anger is the Hebrew use. The burning of the same Arabic spelling is another meaning.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 551, حَرَقَ نَابَهُ under حَرَقَهُ (n7703)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hrq",
+      "lang": "arc",
+      "form": "ࡄࡓࡒ",
+      "translit": "HRQ",
+      "gloss": "Mandaic: gnash, grind the teeth; crunch, crush; with the noun hraqa, gnashing of teeth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 153, HRQ, and p. 152, hraqa 1 (read from the page image)"
         }
       ]
     }

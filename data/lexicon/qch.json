@@ -3,7 +3,7 @@
   "root": "קשׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "libation vessel, writing case",
   "summary": "A gold vessel used with the table for pouring a drink offering.",
   "words": [
@@ -32,6 +32,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-qasut",
+        "arc-qaswa"
       ]
     },
     {
@@ -87,6 +91,53 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew קסת, noun (késet)"
+        }
+      ]
+    },
+    {
+      "id": "gez-qasut",
+      "lang": "gez",
+      "form": "ቀሡት",
+      "translit": "qaśut",
+      "gloss": "water jar, pitcher, urn",
+      "relation": "cognate",
+      "note": "The plural ቀሣውት (qaśāwǝt) shows the third consonant w, as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቀሡት, hydria, urceus, urna, Genesis 24:14 and Jeremiah 19:1 (TraCES Lb7a391328caf465e8f00a13a4b0bb22d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb7a391328caf465e8f00a13a4b0bb22d"
+        }
+      ]
+    },
+    {
+      "id": "arc-qaswa",
+      "lang": "arc",
+      "form": "קַסְוָוא",
+      "translit": "qaswā",
+      "gloss": "vessel for libation",
+      "relation": "possible",
+      "note": "The Targums use it only to render this Hebrew word (Exodus 25:29, Numbers 4:7), so it may be the Hebrew word itself in Aramaic dress.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַסְוָוא (S01639), Targum Onkelos to Exodus 25:29, with קִסְוָה (S01638)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qashwa",
+      "lang": "ar",
+      "form": "قَشْوَةٌ",
+      "translit": "qašwa",
+      "gloss": "basket of palm leaves in which a woman keeps her perfume and needments",
+      "relation": "possible",
+      "note": "The consonants answer to the Hebrew, but it is a basket, not a vessel for pouring, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "قشا, والقشوة قفة تجعل فيها المرأة طيبها",
+          "url": "https://www.islamweb.net/ar/library/content/122/6674/"
         }
       ]
     }

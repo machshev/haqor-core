@@ -3,7 +3,7 @@
   "root": "שגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "offspring; (Syriac) heat, kindle",
   "summary": "The young born to livestock, of which the first male belongs to Yahweh. A Syriac verb of the same spelling is to heat a furnace (Rev 9:2).",
   "words": [
@@ -28,6 +28,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-shgr",
+        "arc-shaggar",
+        "mand-shgr-birth"
       ]
     },
     {
@@ -62,7 +67,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00235"
+        "arc-u00235",
+        "mand-shgr-kindle",
+        "ar-sajara"
       ]
     }
   ],
@@ -78,6 +85,86 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁגַר II (U00235), Targum to Ezekiel 39:9 and Shabbat 109b, heating an oven"
+        }
+      ]
+    },
+    {
+      "id": "uga-shgr",
+      "lang": "uga",
+      "form": "𐎌𐎂𐎗",
+      "translit": "šgr",
+      "gloss": "offspring",
+      "relation": "cognate",
+      "note": "In a broken passage of the Baal poem, “numerous offspring”.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 212, item 52, šgr mʾud, KTU 1.5 iii 16–17"
+        }
+      ]
+    },
+    {
+      "id": "arc-shaggar",
+      "lang": "arc",
+      "form": "שַׁגַּר",
+      "translit": "šaggar",
+      "gloss": "send, cast; of beasts, give birth",
+      "relation": "cognate",
+      "note": "The doubled stem. The sense give birth is from the Targum of Exodus 13:12, where the Hebrew has this very noun, but the verb cast is found freely elsewhere.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁגַר I (U00234), Pael, Targum Yerushalmi to Exodus 13:12 and Targum to Jeremiah 22:19"
+        }
+      ]
+    },
+    {
+      "id": "mand-shgr-birth",
+      "lang": "arc",
+      "form": "ࡔࡂࡓ",
+      "translit": "ŠGR I",
+      "gloss": "Mandaic: present oneself, come into existence, be brought to birth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 448, ŠGR I, AM 221:18 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shgr-kindle",
+      "lang": "arc",
+      "form": "ࡔࡂࡓ",
+      "translit": "ŠGR II",
+      "gloss": "Mandaic: burn, kindle, flame up, glow, heat",
+      "relation": "cognate",
+      "note": "Used of kindling an oven, as in Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 448, ŠGR II, AM 134:15 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sajara",
+      "lang": "ar",
+      "form": "سَجَرَ",
+      "translit": "sajara",
+      "gloss": "heat an oven, fill it with fuel; fill a vessel or channel with water",
+      "relation": "cognate",
+      "note": "Its heating of the oven is the Syriac and Aramaic verb’s use.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1308, سَجَرَ التَّنُّورَ under سَجَرَهُ (n18924)"
         }
       ]
     }

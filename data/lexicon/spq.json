@@ -3,7 +3,7 @@
   "root": "ספק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "clap",
   "summary": "To strike the palms together. Balak does so in anger when Balaam blesses Israel.",
   "words": [
@@ -31,7 +31,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-o01403"
+                "arc-o01403",
+                "ar-safaqa",
+                "ar-safaqa-emphatic"
               ]
             }
           ]
@@ -59,6 +61,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-safaqa",
+        "ar-safaqa-emphatic"
       ]
     },
     {
@@ -91,7 +97,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-o01405"
+                "arc-o01405",
+                "akk-sapaqu"
               ]
             },
             {
@@ -186,6 +193,50 @@
         {
           "source": "jastrow-1903",
           "locator": "סְפַק ² (O01405), Targum Jerusalem, Numbers 24:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-safaqa",
+      "lang": "ar",
+      "form": "سَفَقَ",
+      "translit": "safaqa",
+      "gloss": "slap the face; strike hands on a bargain; shut a door",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1373, سَفَقَ وَجْهَهُ under سَفَقَ البَابَ (n19980)"
+        }
+      ]
+    },
+    {
+      "id": "ar-safaqa-emphatic",
+      "lang": "ar",
+      "form": "صَفَقَ",
+      "translit": "ṣafaqa",
+      "gloss": "strike so as to make a sound, strike hand on hand; in the second form, clap the hands, as women do over the dead",
+      "relation": "possible",
+      "note": "The meaning is that of the Hebrew, but its ṣ does not answer to Hebrew ס. Arabic itself has both this and سَفَقَ for the same actions.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1700, صَفْقٌ (n24496) and صَفَّقَ"
+        }
+      ]
+    },
+    {
+      "id": "akk-sapaqu",
+      "lang": "akk",
+      "form": "sapāqu",
+      "translit": "sapāqu",
+      "gloss": "be sufficient, suffice",
+      "relation": "cognate",
+      "note": "Goes with the Aramaic and Syriac suffice, not with the clapping of hands.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000044280, sapāqu [be(come) sufficient]"
         }
       ]
     }
