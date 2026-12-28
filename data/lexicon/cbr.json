@@ -42,6 +42,10 @@
                 "arc-hope"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-sbar",
+            "mand-sibra"
           ]
         },
         {
@@ -97,11 +101,13 @@
         }
       ],
       "cognate_ids": [
-        "arc-hope"
+        "arc-hope",
+        "arc-sbar",
+        "mand-sibra"
       ]
     }
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "cognates": [
     {
       "id": "arc-hope",
@@ -130,6 +136,34 @@
         {
           "source": "lane",
           "locator": "p. 1293, root سبر, سَبَرَ الجُرْحَ (n18701)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sbar",
+      "lang": "arc",
+      "form": "סְבַר",
+      "translit": "səḇar",
+      "gloss": "look out for, hope; plan; imagine, believe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְבַר (O00085), Targum of Psalm 27:14"
+        }
+      ]
+    },
+    {
+      "id": "mand-sibra",
+      "lang": "arc",
+      "form": "ࡎࡉࡁࡓࡀ",
+      "translit": "sibra",
+      "gloss": "Mandaic: hope, faith, belief; insight, teaching",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 324, sibra"
         }
       ]
     }

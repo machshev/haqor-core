@@ -47,7 +47,9 @@
             }
           ],
           "cognate_ids": [
-            "mand-bdaqa"
+            "mand-bdaqa",
+            "arc-bidqa",
+            "akk-batqu"
           ]
         }
       ]
@@ -78,6 +80,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-batqu"
       ]
     },
     {
@@ -122,8 +127,39 @@
           "locator": "s.v. bdaqa"
         }
       ]
+    },
+    {
+      "id": "arc-bidqa",
+      "lang": "arc",
+      "form": "בִּדְקָא",
+      "translit": "biḏqā",
+      "gloss": "burst of water, breaking in; breach, defect",
+      "relation": "cognate",
+      "note": "Used of water that breaks through and keeps widening the gap.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בִּדְקָא (B00158), Babylonian Talmud Bava Metzia 66b and Sanhedrin 7a"
+        }
+      ]
+    },
+    {
+      "id": "akk-batqu",
+      "lang": "akk",
+      "form": "batqu",
+      "translit": "batqu",
+      "gloss": "cut off, damaged; as a noun, damage, and the repair of it",
+      "relation": "possible",
+      "note": "It covers both the damage and its repair, as the Hebrew noun and verb do. Akkadian has t where Hebrew has ד, which is not the regular match.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000040560, batqu [cut (off)]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000040560.html"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

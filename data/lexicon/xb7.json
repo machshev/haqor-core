@@ -3,7 +3,7 @@
   "root": "שבח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "praise, still",
   "summary": "שבח praises Yahweh in Piel and stills the sea in Hiphil.",
   "words": [
@@ -35,6 +35,12 @@
                 "arc-sbaha"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-shbah",
+            "mand-shbh",
+            "gez-sabbeha",
+            "ar-sabbaha"
           ]
         },
         {
@@ -52,6 +58,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-sabkh"
           ]
         }
       ]
@@ -102,6 +111,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shbah",
+        "mand-shbh",
+        "gez-sabbeha",
+        "ar-sabbaha"
       ]
     },
     {
@@ -164,6 +179,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shbah",
+        "mand-shbh",
+        "gez-sabbeha",
+        "ar-sabbaha"
       ]
     },
     {
@@ -288,6 +309,97 @@
         {
           "source": "ids-aramaic",
           "locator": "215-16-790-1 (praise)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shbah",
+      "lang": "arc",
+      "form": "שְׁבַח",
+      "translit": "šəḇaḥ",
+      "gloss": "(pael) praise, sing praise; (peal) improve, rise in value",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁבַח I (U00097), Babylonian Talmud Gittin 80b and Bava Batra 140a"
+        }
+      ]
+    },
+    {
+      "id": "mand-shbh",
+      "lang": "arc",
+      "form": "ࡔࡁࡄ",
+      "translit": "ŠBH",
+      "gloss": "Mandaic: praise, give praise, laud, glorify; (ethpaal) praise oneself, boast",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 447, ŠBH"
+        }
+      ]
+    },
+    {
+      "id": "gez-sabbeha",
+      "lang": "gez",
+      "form": "ሰብሐ",
+      "translit": "sabbəḥa",
+      "gloss": "praise, magnify, celebrate God with prayer and song",
+      "relation": "possible",
+      "note": "A word of worship, and such words pass easily between languages, so it may be borrowed from Aramaic.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰብሐ (TraCES La4ac98548891472bbf53978964fb60d4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La4ac98548891472bbf53978964fb60d4"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabbaha",
+      "lang": "ar",
+      "form": "سَبَّحَ",
+      "translit": "sabbaḥa",
+      "gloss": "declare God free from every imperfection; glorify, praise him",
+      "relation": "possible",
+      "note": "A word of worship, and such words pass easily between languages, so it may be borrowed from Aramaic. The simple Arabic verb means “swim”.",
+      "sounds": {
+        "ש": "š",
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1289, تَسْبِيحٌ (n18663)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabkh",
+      "lang": "ar",
+      "form": "سَبْخ",
+      "translit": "sabḫ",
+      "gloss": "rest, ease of the body in sleep; the doubled verb سَبَّخَ (sabbaḫa), alleviate, as a fever or anxiety",
+      "relation": "possible",
+      "note": "Near the hiphil, which stills the roaring of the seas. The Arabic dictionary takes the alleviating as a figure from loosening cotton, so the match in meaning may be accidental.",
+      "sounds": {
+        "ש": "š",
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1291, سَبِخَتِ الأَرْضُ (n18680), and p. 1292, تَسْبِيخٌ (n18681)"
         }
       ]
     }

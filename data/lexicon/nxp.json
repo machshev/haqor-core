@@ -3,7 +3,7 @@
   "root": "נשפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "blow, owl",
   "summary": "To send forth breath or wind. At Yahweh's breath the sea covers the pursuers. יַנְשׁוּף is also the name of a bird, conventionally an owl. Its connection with the verb is uncertain.",
   "words": [
@@ -35,6 +35,10 @@
                 "arc-nsap"
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-nasafa",
+            "arc-nshaf"
           ]
         }
       ]
@@ -58,6 +62,9 @@
               "ref": "Lev.11.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-eshshebu"
           ]
         }
       ]
@@ -117,6 +124,55 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-380-4 (blow)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nasafa",
+      "lang": "ar",
+      "form": "نَسَفَ",
+      "translit": "nasafa",
+      "gloss": "(of the wind) carry away dust; the noun مِنْسَف (minsaf) is a vessel in which grain or dates are shaken clean of dust",
+      "relation": "cognate",
+      "note": "The wind carries off what is light, as in Isa 40:24. The noun has the winnowing that the Akkadian verb also means.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3032, نَسَفَتْهُ الرِّيحُ (n43949) and مِنْسَفٌ (n43950)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nshaf",
+      "lang": "arc",
+      "form": "נְשַׁף",
+      "translit": "nəšap̄",
+      "gloss": "blow; (ithpeel) be covered with breath, become dim",
+      "relation": "cognate",
+      "note": "In Berakhot 3b the night “blows” and the day comes in, said to explain נֶשֶׁף.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְשַׁף I (N01337), Babylonian Talmud Berakhot 3b and Menahot 50b"
+        }
+      ]
+    },
+    {
+      "id": "akk-eshshebu",
+      "lang": "akk",
+      "form": "eššebu",
+      "translit": "eššebu",
+      "gloss": "a kind of owl",
+      "relation": "possible",
+      "note": "The likeness is of a bird name only: n would have to be lost into the doubled š, and Akkadian has b where Hebrew has פ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000042120, eššebu [(a kind of owl)]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000042120.html"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "אזל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "be gone",
   "summary": "To be spent or exhausted. Yahweh sees that the strength of his people has failed.",
   "words": [
@@ -33,6 +33,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-azal",
+        "arc-aezal",
+        "arc-ezal",
+        "mand-azl"
       ]
     },
     {
@@ -74,6 +80,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ezal",
+        "mand-azl"
       ]
     },
     {
@@ -483,6 +493,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-azal",
+        "arc-ezal",
+        "mand-azl"
       ]
     }
   ],
@@ -512,6 +527,41 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-490-1 (go away, depart)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ezal",
+      "lang": "arc",
+      "form": "אֲזַל",
+      "translit": "ʾăzal",
+      "gloss": "be gone, leave; go",
+      "relation": "cognate",
+      "note": "In Shabbat 116a it is used of writing that is gone, as Hebrew uses it of what has run out.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲזַל I (A00973), Targum of Genesis 32:1; Babylonian Talmud Shabbat 116a"
+        }
+      ]
+    },
+    {
+      "id": "mand-azl",
+      "lang": "arc",
+      "form": "ࡀࡆࡋ",
+      "translit": "AZL",
+      "gloss": "Mandaic: go, move on, leave, depart",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 12, AZL I"
         }
       ]
     }

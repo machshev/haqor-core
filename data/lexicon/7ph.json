@@ -3,7 +3,7 @@
   "root": "חפה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cover",
   "summary": "חפה means to be covered or overlaid.",
   "words": [
@@ -73,6 +73,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hape",
+        "mand-hpa",
+        "ar-khifa"
       ]
     }
   ],
@@ -94,6 +99,53 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "arc-hape",
+      "lang": "arc",
+      "form": "חֲפֵי",
+      "translit": "ḥăp̄ē",
+      "gloss": "cover, overlay",
+      "relation": "cognate",
+      "note": "The Targum uses it of overlaying with gold, as Hebrew uses the piel.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲפֵי (H01441), Targum of Exodus 36:34 and Isaiah 40:19"
+        }
+      ]
+    },
+    {
+      "id": "mand-hpa",
+      "lang": "arc",
+      "form": "ࡄࡐࡀ",
+      "translit": "HPA",
+      "gloss": "Mandaic: cover, hide",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 151, HPA"
+        }
+      ]
+    },
+    {
+      "id": "ar-khifa",
+      "lang": "ar",
+      "form": "خِفَآءٌ",
+      "translit": "ḫifāʾ",
+      "gloss": "a covering, whatever a thing is covered with; a woman’s outer wrap",
+      "relation": "cognate",
+      "note": "The noun has the covering itself, where the verb has come to mean being hidden.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 777, خِفَآءٌ (n11149)"
+        }
+      ]
     }
   ]
 }

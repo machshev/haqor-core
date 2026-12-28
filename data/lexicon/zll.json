@@ -3,7 +3,7 @@
   "root": "זלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "worth",
     "character"
@@ -60,7 +60,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-dhalil"
+        "ar-dhalil",
+        "arc-zlal",
+        "mand-zll",
+        "ar-zall"
       ]
     },
     {
@@ -89,7 +92,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-dhalil"
+        "ar-dhalil",
+        "arc-zlal",
+        "mand-zll",
+        "ar-zall"
       ]
     },
     {
@@ -121,6 +127,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zalzala"
       ]
     },
     {
@@ -164,6 +173,78 @@
       "sounds": {
         "ז": "ḏ"
       }
+    },
+    {
+      "id": "arc-zlal",
+      "lang": "arc",
+      "form": "זְלַל",
+      "translit": "zəlal",
+      "gloss": "be of little value, be disregarded; (palpel) disregard, despise",
+      "relation": "cognate",
+      "note": "Aramaic would have d for an older ḏ, so its z points to an older z.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְלַל (G00499), Targum of Proverbs 3:21 and Targum Yerushalmi of Deuteronomy 27:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-zll",
+      "lang": "arc",
+      "form": "ࡆࡋࡋ",
+      "translit": "ZLL",
+      "gloss": "Mandaic: be of light value, of light weight; despise, slight",
+      "relation": "cognate",
+      "note": "Mandaic too has z, not d.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 168, ZLL"
+        }
+      ]
+    },
+    {
+      "id": "ar-zall",
+      "lang": "ar",
+      "form": "زَالٌّ",
+      "translit": "zāll",
+      "gloss": "deficient in weight, said of a coin",
+      "relation": "possible",
+      "note": "From the verb “slip”. A light coin is one of little worth, but the Arabic word is not used of people.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1243, زَالٌّ (n17966)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zalzala",
+      "lang": "ar",
+      "form": "زَلْزَلَ",
+      "translit": "zalzala",
+      "gloss": "shake, put into violent motion; (passive) of the earth, quake",
+      "relation": "cognate",
+      "note": "A doubled form of the verb “slip”. It is the quaking of the mountains in Isa 64.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1242, زَلْزَلَهُ (n17946) and تَزَلْزَلَ (n17947)"
+        }
+      ]
     }
   ],
   "doctrine": [],

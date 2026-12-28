@@ -3,7 +3,7 @@
   "root": "מגד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "precious gift",
   "summary": "An item of value given as a present. Abraham’s servant gives costly gifts to Rebekah’s mother and brother.",
   "words": [
@@ -68,7 +68,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-m00117"
+        "arc-m00117",
+        "ar-majd",
+        "akk-magadu"
       ]
     }
   ],
@@ -84,6 +86,37 @@
         {
           "source": "jastrow-1903",
           "locator": "מַגְדָּא (M00117), Targum to Job 9:26 and Palestinian Targum to Exodus 15:19"
+        }
+      ]
+    },
+    {
+      "id": "ar-majd",
+      "lang": "ar",
+      "form": "مَجْدٌ",
+      "translit": "majd",
+      "gloss": "glory, honour, nobility; the verb also, of camels, find abundant pasture, and in the doubled stem make a gift large",
+      "relation": "cognate",
+      "note": "The usual meaning, glory, is far from the Hebrew. The abundant pasture and the large gift are near it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2689, مَجَدَ (n38222) and مجّدهُ (n38223)"
+        }
+      ]
+    },
+    {
+      "id": "akk-magadu",
+      "lang": "akk",
+      "form": "magādu",
+      "translit": "magādu",
+      "gloss": "pick fruit",
+      "relation": "possible",
+      "note": "The Hebrew noun is used of choice fruits (Sng 4:13). The Akkadian verb is rare, and its tie to the noun is not shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000047130, magādu [pick fruit]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000047130.html"
         }
       ]
     }

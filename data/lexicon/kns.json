@@ -3,7 +3,7 @@
   "root": "כנס",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "gather, collect",
   "summary": "כנס is to gather or collect into one place.",
   "words": [
@@ -35,7 +35,12 @@
         }
       ],
       "cognate_ids": [
-        "arc-k00861"
+        "arc-k00861",
+        "arc-knash",
+        "mand-knsh",
+        "akk-kanashu",
+        "phn-knsh",
+        "gez-kanasa"
       ]
     },
     {
@@ -79,6 +84,114 @@
         {
           "source": "jastrow-1903",
           "locator": "כְּנַס, K00861, Targum Esther 4:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-knash",
+      "lang": "arc",
+      "form": "כְּנַשׁ",
+      "translit": "kənaš",
+      "gloss": "gather, collect; rake together, sweep",
+      "relation": "possible",
+      "note": "Its last letter is š, where the regular match for Hebrew ס is s, so the two are the same root only if one of them has changed that letter.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּנַשׁ (K00881), Targum of Exodus 35:1 and Isaiah 24:22; Babylonian Talmud Bava Metzia 85a"
+        }
+      ]
+    },
+    {
+      "id": "mand-knsh",
+      "lang": "arc",
+      "form": "ࡊࡍࡔ",
+      "translit": "KNŠ",
+      "gloss": "Mandaic: assemble, gather together, bring together; rake, sweep",
+      "relation": "possible",
+      "note": "Its last letter is š, where the regular match for Hebrew ס is s, so the two are the same root only if one of them has changed that letter.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 220, KNŠ"
+        }
+      ]
+    },
+    {
+      "id": "akk-kanashu",
+      "lang": "akk",
+      "form": "kanāšu",
+      "translit": "kanāšu",
+      "gloss": "gather in, collect",
+      "relation": "possible",
+      "note": "Its last letter is š, where the regular match for Hebrew ס is s, so the two are the same root only if one of them has changed that letter.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000046810, kanāšu [gather in]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000046810.html"
+        }
+      ]
+    },
+    {
+      "id": "phn-knsh",
+      "lang": "phn",
+      "form": "𐤊𐤍𐤔",
+      "translit": "knš",
+      "gloss": "Punic: convenor, the title of the head of a sodality",
+      "relation": "possible",
+      "note": "Its last letter is š, where the regular match for Hebrew ס is s, so the two are the same root only if one of them has changed that letter.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 236, KNŠ I, KAI 159.1 and 160.3"
+        }
+      ]
+    },
+    {
+      "id": "gez-kanasa",
+      "lang": "gez",
+      "form": "ከነሰ",
+      "translit": "kanasa",
+      "gloss": "gather together",
+      "relation": "possible",
+      "note": "The dictionary cites no passage for it, so how it was used is not shown.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከነሰ (TraCES L467fabd937444e1da86a0f2a4cf9cb17)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L467fabd937444e1da86a0f2a4cf9cb17"
+        }
+      ]
+    },
+    {
+      "id": "ar-kanasa",
+      "lang": "ar",
+      "form": "كَنَسَ",
+      "translit": "kanasa",
+      "gloss": "sweep a house or place",
+      "relation": "possible",
+      "note": "A different meaning, though the Aramaic verb has both, raking together and sweeping. Arabic s answers either to Hebrew ס or to the š of the Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2633, كَنَسَ (n37299)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hkns",
+      "lang": "sem",
+      "form": "𐩠𐩫𐩬𐩪",
+      "translit": "hkns",
+      "gloss": "Sabaic: clean out silt from a canal",
+      "relation": "possible",
+      "note": "A different meaning, that of the Arabic “sweep”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 249–250, KNS",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }
