@@ -5628,19 +5628,116 @@ impl Bible {
     /// are matched by spelling, as [`Bible::sedra_root_tree_by_letters`] and
     /// [`Bible::hebrew_bdb_by_syriac_root`] match them for the lexicon, so a
     /// word's list reaches across both testaments whichever it was read in.
+    /// SEDRA files many names under a root of their own (ܒܠܥܡ beside בלע), so
+    /// a name among the root's words brings its tokens of the other testament
+    /// too, and both sides carry the Hebrew article as their `haqor_word`.
     pub fn root_occurrences(&self, root: RootRef) -> rusqlite::Result<Vec<Occurrence>> {
-        let (ot, nt_roots) = match root {
+        let from_hebrew = matches!(root, RootRef::Hebrew(_));
+        let (mut ot, nt_roots) = match root {
             RootRef::Hebrew(root) => (
                 self.hebrew_root_occurrences_detailed(root)?,
                 self.sedra_roots_by_letters(root)?,
             ),
             RootRef::Sedra(key_root) => (self.hebrew_cognate_tokens(key_root)?, vec![key_root]),
         };
-        let mut all = ot;
+        let mut nt = Vec::new();
         for key_root in nt_roots {
-            all.extend(self.sedra_root_tokens(key_root)?);
+            nt.extend(self.sedra_root_tokens(key_root)?);
         }
-        Ok(all)
+        let pairs = self.name_article_pairs()?;
+        if from_hebrew {
+            let wanted = self.name_articles_across(&ot, &pairs)?;
+            add_tokens(&mut nt, self.nt_article_tokens(&wanted)?);
+        } else {
+            let wanted = self.name_articles_across(&nt, &pairs)?;
+            add_tokens(&mut ot, self.ot_article_tokens(&wanted)?);
+        }
+        for token in &mut nt {
+            if let Some((article, _)) = &mut token.haqor_word
+                && let Some((_, hebrew)) = pairs.iter().find(|(syriac, _)| *syriac == *article)
+            {
+                article.clone_from(hebrew);
+            }
+        }
+        ot.extend(nt);
+        Ok(ot)
+    }
+
+    /// The Syriac name articles and the Hebrew ones of the same name, as
+    /// `(syriac, hebrew)`, a Syriac article's most used Hebrew one first.
+    /// Empty for a database built before they were paired.
+    fn name_article_pairs(&self) -> rusqlite::Result<Vec<(String, String)>> {
+        if !self.has_table("haqor_lexicon_name_pair")? {
+            return Ok(Vec::new());
+        }
+        self.db
+            .prepare_cached(
+                "SELECT syriac, hebrew FROM data.haqor_lexicon_name_pair ORDER BY syriac, ord",
+            )?
+            .query_map([], |row| Ok((row.get(0)?, row.get(1)?)))?
+            .collect()
+    }
+
+    /// The name articles `tokens` are assigned, with those `pairs` joins them
+    /// to, as a JSON list.
+    fn name_articles_across(
+        &self,
+        tokens: &[Occurrence],
+        pairs: &[(String, String)],
+    ) -> rusqlite::Result<String> {
+        let articles: HashSet<&str> = tokens
+            .iter()
+            .filter_map(|t| t.haqor_word.as_ref())
+            .map(|(article, _)| article.as_str())
+            .collect();
+        let mut names: HashSet<&str> = HashSet::new();
+        if !articles.is_empty() && self.has_table("haqor_lexicon_name")? {
+            let mut is_name = self
+                .db
+                .prepare_cached("SELECT 1 FROM data.haqor_lexicon_name WHERE id = ?1")?;
+            for article in articles {
+                if is_name.exists([article])? {
+                    names.insert(article);
+                }
+            }
+        }
+        let across: Vec<&str> = pairs
+            .iter()
+            .filter_map(|(syriac, hebrew)| {
+                match (
+                    names.contains(syriac.as_str()),
+                    names.contains(hebrew.as_str()),
+                ) {
+                    (true, false) => Some(hebrew.as_str()),
+                    (false, true) => Some(syriac.as_str()),
+                    _ => None,
+                }
+            })
+            .collect();
+        names.extend(across);
+        Ok(serde_json::json!(names).to_string())
+    }
+
+    /// The OT tokens assigned one of `articles`, a JSON list.
+    fn ot_article_tokens(&self, articles: &str) -> rusqlite::Result<Vec<Occurrence>> {
+        if articles == "[]" || !self.has_column("word_info", "entry_id")? {
+            return Ok(Vec::new());
+        }
+        self.ot_tokens(
+            "wi.entry_id IN (SELECT value FROM json_each(?1))",
+            [articles],
+        )
+    }
+
+    /// The NT tokens assigned one of `articles`, a JSON list.
+    fn nt_article_tokens(&self, articles: &str) -> rusqlite::Result<Vec<Occurrence>> {
+        if articles == "[]" || !self.has_column("nt_word", "entry_id")? {
+            return Ok(Vec::new());
+        }
+        self.nt_tokens(
+            "o.entry_id IN (SELECT value FROM json_each(?1))",
+            [articles],
+        )
     }
 
     /// Full SEDRA lexicon entry for an NT word. `vocalised` is the displayed
@@ -5835,6 +5932,16 @@ impl Bible {
     /// Every NT token of a SEDRA root, in reading order, each with its
     /// lexeme and its parse in the vocabulary the OT tokens use.
     fn sedra_root_tokens(&self, key_root: i64) -> rusqlite::Result<Vec<Occurrence>> {
+        self.nt_tokens("l.root_id = ?1", [key_root])
+    }
+
+    /// The NT tokens `filter` (a condition on `data.nt_word o` and its
+    /// `data.syriac_lexeme l`) admits, in reading order.
+    fn nt_tokens(
+        &self,
+        filter: &str,
+        params: impl rusqlite::Params,
+    ) -> rusqlite::Result<Vec<Occurrence>> {
         let word_link = if self.has_column("nt_word", "review_word_id")? {
             "o.entry_id AS article, o.review_word_id AS word_key, o.sense_id AS assigned_sense"
         } else {
@@ -5847,11 +5954,11 @@ impl Bible {
              FROM data.nt_word o \
              JOIN data.syriac_word w ON o.word_id = w.word_id \
              JOIN data.syriac_lexeme l ON w.lexeme_id = l.lexeme_id \
-             WHERE l.root_id = ?1 \
+             WHERE {filter} \
              ORDER BY o.ref, o.ord",
             category = self.sedra_category_column("l")?,
         ))?;
-        stmt.query_map([key_root], |row| {
+        stmt.query_map(params, |row| {
             let surface = display(row.get(4)?);
             // As a HebrewWord, so the one label and parse the OT is described
             // with describes this token too.
@@ -7432,7 +7539,7 @@ impl Bible {
     }
 
     /// The New Testament verses naming a person, place or other named thing,
-    /// in canonical order. The New Testament is not tagged word by word, so
+    /// in canonical order. Not every word of the New Testament is tagged, so
     /// unlike [`Bible::name_occurrences`] these say which verse but not which
     /// word. Empty for a database built before they were.
     pub fn name_verses(&self, id: u32) -> rusqlite::Result<Vec<VerseRef>> {
@@ -8303,6 +8410,14 @@ impl Bible {
             |row| row.get(0),
         )
     }
+}
+
+/// Add to `tokens` those of `more` it lacks, keeping it in reading order.
+fn add_tokens(tokens: &mut Vec<Occurrence>, more: Vec<Occurrence>) {
+    let place = |o: &Occurrence| (o.book, o.chapter, o.verse, o.position);
+    tokens.extend(more);
+    tokens.sort_by_key(place);
+    tokens.dedup_by_key(|o| place(o));
 }
 
 /// `Bible::default()` only exists with the `embedded` feature, so its test
@@ -10823,6 +10938,85 @@ mod tests {
         // The Hebrew root reaches the same NT tokens from the other side.
         let from_hebrew = bible.root_occurrences(RootRef::Hebrew("כתב")).unwrap();
         assert!(from_hebrew.iter().any(|o| o.book >= 40));
+    }
+
+    /// SEDRA files Balaam under a root of his own, ܒܠܥܡ, not under בלע.
+    #[test]
+    fn a_name_is_found_in_both_testaments() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        if !bible.has_table("haqor_lexicon_name_pair").unwrap() {
+            eprintln!("skipping: data/haqor.db pairs no name articles");
+            return;
+        }
+        let balaam = |root| {
+            let tokens = bible.root_occurrences(root).unwrap();
+            let named: Vec<_> = tokens
+                .iter()
+                .filter(|o| {
+                    o.haqor_word
+                        .as_ref()
+                        .is_some_and(|(id, _)| id == "bbile3aam")
+                })
+                .map(|o| (o.book, o.chapter, o.verse, o.position))
+                .collect();
+            assert!(named.is_sorted());
+            named
+        };
+        let hebrew = balaam(RootRef::Hebrew("בלע"));
+        assert!(hebrew.iter().filter(|o| o.0 < 40).count() > 50);
+        let nt: Vec<_> = hebrew.iter().copied().filter(|o| o.0 >= 40).collect();
+        assert_eq!(nt, [(61, 2, 15, 7), (65, 1, 11, 7), (66, 2, 14, 10)]);
+        let word = &bible.sedra_word_info("דבלעמ").unwrap();
+        let root: i64 = bible
+            .db
+            .query_row(
+                "SELECT root_id FROM data.syriac_root WHERE root = 'בלעמ'",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        assert!(word.iter().all(|w| w.key_root == root));
+        assert_eq!(balaam(RootRef::Sedra(root)), hebrew);
+        // His page knows which words name him.
+        let person = bible.word_name(66, 2, 14, 10).unwrap().unwrap();
+        assert_eq!(person.summary.name, "Balaam");
+        // Jacob's other name is not his own word.
+        let israel = bible.root_occurrences(RootRef::Hebrew("עקב")).unwrap();
+        assert!(!israel.iter().any(|o| {
+            o.haqor_word
+                .as_ref()
+                .is_some_and(|(id, _)| id == "yiceraa2eel")
+        }));
+    }
+
+    /// Each word of Kiriath-huzoth (Num 22:39) and Bethel (Gen 12:8) opens
+    /// its own root, and both words keep the name's article.
+    #[test]
+    fn the_words_of_a_compound_name_have_their_own_roots() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        if !bible.has_table("haqor_lexicon_name_pair").unwrap() {
+            eprintln!("skipping: data/haqor.db files compound names whole");
+            return;
+        }
+        for (book, chapter, verse, position, word, root, article, name) in [
+            (4, 22, 39, 5, "קִרְיַת", "קרה", "qrh", "qireyat-7u9wot"),
+            (4, 22, 39, 6, "חֻצוֹת", "חוצ", "7w9", "qireyat-7u9wot"),
+            (1, 12, 8, 4, "לְבֵית", "בית", "byt", "bbeeyt-2eel"),
+            (1, 12, 8, 5, "אֵל", "אלה", "2lh", "bbeeyt-2eel"),
+        ] {
+            let info = bible
+                .hebrew_word_info_at(word, book, chapter, verse, position as usize)
+                .unwrap();
+            assert_eq!(info.root, root, "{word}");
+            let (entry, _) = bible.haqor_lexicon_entry(root, word, "").unwrap().unwrap();
+            assert_eq!(entry, article, "{word}");
+            let named = bible
+                .haqor_lexicon_name_at(book, chapter, verse, position)
+                .unwrap();
+            assert_eq!(named.map(|(id, _)| id).as_deref(), Some(name), "{word}");
+        }
     }
 
     #[test]

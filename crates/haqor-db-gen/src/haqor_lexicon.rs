@@ -185,9 +185,14 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
         }
     }
     tx.execute_batch(include_str!("dictionary.sql"))?;
+    let tagged = crate::name_words::tag_people(&tx)?;
+    let paired = crate::name_words::pair_names(&tx)?;
+    let filed = crate::name_words::split_compound_roots(&tx)?;
     tx.commit()?;
     info!(
-        "Haqor lexicon: {} entries, {} names",
+        "Haqor lexicon: {} entries, {} names; {tagged} Peshitta names tagged with their bearers, \
+         {paired} pairs of Syriac and Hebrew name articles, \
+         {filed} words of compound names filed under their own roots",
         lexicon.entries.len(),
         lexicon.names.len()
     );

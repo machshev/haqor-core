@@ -120,7 +120,10 @@ impl People {
         let sql = if j.source == "greek" {
             "SELECT position,entity_id FROM greek_word WHERE ref=? AND entity_id IS NOT NULL"
         } else {
-            "SELECT position,entity_id FROM word_name WHERE ref=?"
+            // Not the Peshitta tags worked out from the review itself, which are
+            // no evidence for it (haqor-db-gen's name_words).
+            "SELECT position,entity_id FROM word_name WHERE ref=?1 \
+             AND (ref < (40 << 16) OR ref IN (SELECT ref FROM reviewed_name_verse))"
         };
         for (pos, id) in self
             .corpus
