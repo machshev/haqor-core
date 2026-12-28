@@ -3,7 +3,7 @@
   "root": "קרע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "tearing"
   ],
@@ -39,7 +39,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-s02129"
+        "arc-s02129",
+        "mand-qra"
       ]
     },
     {
@@ -67,7 +68,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-qira"
+      ]
     }
   ],
   "cognates": [
@@ -84,6 +88,73 @@
           "locator": "קְרַע, S02129, Moed Katan 20b"
         }
       ]
+    },
+    {
+      "id": "mand-qra",
+      "lang": "arc",
+      "form": "ࡒࡓࡀ",
+      "translit": "qra",
+      "gloss": "tear, rend, mangle, plough",
+      "relation": "cognate",
+      "note": "Mandaic, which has lost the last consonant ʿ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 415, QRA III"
+        }
+      ]
+    },
+    {
+      "id": "arc-qira",
+      "lang": "arc",
+      "form": "קִרְעָא",
+      "translit": "qirʿā",
+      "gloss": "rent in a garment",
+      "relation": "cognate",
+      "note": "The tear itself; the Hebrew noun is used of the pieces a tear leaves.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קֶרַע ² (S02131), Ketubot 104a"
+        }
+      ]
+    },
+    {
+      "id": "ar-qaraa",
+      "lang": "ar",
+      "form": "قَرَعَ",
+      "translit": "qaraʿa",
+      "gloss": "knock, strike",
+      "relation": "possible",
+      "note": "The consonants match, but the meaning is striking and not tearing. It is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2987, قَرَعَ (n42605)"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "gez-qaraa",
+      "lang": "gez",
+      "form": "ቀርዐ",
+      "translit": "qarʿa",
+      "gloss": "strike the head with a stick",
+      "relation": "possible",
+      "note": "It goes with the Arabic verb of striking, not with tearing, and is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቀርዐ (TraCES Lc711248565344508af2a52c3d79ece71)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc711248565344508af2a52c3d79ece71"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
     }
   ],
   "doctrine": [],

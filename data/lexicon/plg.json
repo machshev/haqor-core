@@ -3,7 +3,7 @@
   "root": "פלג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "water",
     "division"
@@ -46,7 +46,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-falaj"
+        "ar-falaj",
+        "akk-palgu",
+        "uga-plg",
+        "gez-falag"
       ]
     },
     {
@@ -76,7 +79,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             }
           ]
@@ -96,7 +101,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             },
             {
@@ -142,7 +149,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-peluggeta",
+        "mand-plugta"
+      ]
     },
     {
       "word_id": 3,
@@ -167,7 +178,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-falaj"
+        "ar-falaj",
+        "akk-palgu",
+        "uga-plg",
+        "gez-falag"
       ]
     },
     {
@@ -191,7 +205,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-peluggeta",
+        "mand-plugta"
+      ]
     },
     {
       "word_id": 5,
@@ -217,7 +235,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             }
           ]
@@ -247,7 +267,10 @@
         }
       ],
       "gender": "m",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-half"
+      ]
     },
     {
       "word_id": 7,
@@ -271,7 +294,11 @@
         }
       ],
       "gender": "f",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-peluggeta",
+        "mand-plugta"
+      ]
     },
     {
       "word_id": 8,
@@ -299,7 +326,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             }
           ]
@@ -322,7 +351,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             }
           ]
@@ -345,7 +376,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             }
           ]
@@ -369,7 +402,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-falaja"
+                "ar-falaja",
+                "mand-plg",
+                "arc-pelag"
               ]
             },
             {
@@ -450,6 +485,10 @@
             {
               "ref": "Act.11.12"
             }
+          ],
+          "cognate_ids": [
+            "arc-peluggeta",
+            "mand-plugta"
           ]
         }
       ],
@@ -483,7 +522,10 @@
         }
       ],
       "gender": "m",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-half"
+      ]
     },
     {
       "word_id": 12,
@@ -512,7 +554,10 @@
         }
       ],
       "gender": "f",
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-half"
+      ]
     },
     {
       "word_id": 13,
@@ -592,6 +637,149 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2437, n34456"
+        }
+      ]
+    },
+    {
+      "id": "akk-palgu",
+      "lang": "akk",
+      "form": "palgu",
+      "translit": "palgu",
+      "gloss": "ditch, canal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000014660, palgu [ditch]"
+        },
+        {
+          "source": "ebl",
+          "locator": "palgu I",
+          "url": "https://www.ebl.lmu.de/api/words/palgu%20I"
+        }
+      ]
+    },
+    {
+      "id": "uga-plg",
+      "lang": "uga",
+      "form": "𐎔𐎍𐎂",
+      "translit": "plg",
+      "gloss": "canal, stream",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, plg, KTU 1.100:69"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 162, plg"
+        }
+      ]
+    },
+    {
+      "id": "gez-falag",
+      "lang": "gez",
+      "form": "ፈለግ",
+      "translit": "falag",
+      "gloss": "valley, stream, river, canal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ፈለግ (TraCES L7f7eabb873664bd4ae175a3c3d1b13fd)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L7f7eabb873664bd4ae175a3c3d1b13fd"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 162, under plg"
+        }
+      ]
+    },
+    {
+      "id": "phn-plg",
+      "lang": "phn",
+      "form": "𐤐𐤋𐤂",
+      "translit": "plg",
+      "gloss": "district, region",
+      "relation": "cognate",
+      "note": "A division of land, where the Hebrew and Aramaic nouns are divisions of people. It is named on no word.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 396, PLG, KAI 18.1/3"
+        }
+      ]
+    },
+    {
+      "id": "mand-plg",
+      "lang": "arc",
+      "form": "ࡐࡋࡂ",
+      "translit": "plg",
+      "gloss": "divide, split; (pael) distribute, allot",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 373, PLG"
+        }
+      ]
+    },
+    {
+      "id": "arc-pelag",
+      "lang": "arc",
+      "form": "פְּלַג",
+      "translit": "pəlaḡ",
+      "gloss": "divide, share; (pael) distribute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּלַג I (Q00935), Targum to Exodus 21:35"
+        }
+      ]
+    },
+    {
+      "id": "arc-half",
+      "lang": "arc",
+      "form": "פְּלַג",
+      "translit": "pəlaḡ",
+      "gloss": "part, half",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּלַג II (Q00938), Targum Onkelos to Genesis 15:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-peluggeta",
+      "lang": "arc",
+      "form": "פְּלוּגְתָּא",
+      "translit": "pəluggətā",
+      "gloss": "separation; division of priests; contest, dissension",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּלוּגְתָּא (Q00964), Targum to 2 Chronicles 23:8 and 2 Samuel 22:44"
+        }
+      ]
+    },
+    {
+      "id": "mand-plugta",
+      "lang": "arc",
+      "form": "ࡐࡋࡅࡂࡕࡀ",
+      "translit": "plugta",
+      "gloss": "division, faction, schism",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 374, plugta"
         }
       ]
     }

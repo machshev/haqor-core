@@ -3,7 +3,7 @@
   "root": "רקק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "only, surely",
   "summary": "רק is a restrictive particle marking limitation or emphasis.",
   "words": [
@@ -54,7 +54,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-raqqu",
+        "ar-ruqaq",
+        "gez-raqiq"
+      ]
     },
     {
       "word_id": 2,
@@ -81,7 +86,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "uga-rqt"
+      ]
     },
     {
       "word_id": 3,
@@ -108,7 +116,8 @@
               ],
               "cognate_ids": [
                 "arc-raq",
-                "mand-rqq"
+                "mand-rqq",
+                "arc-reqaq"
               ]
             }
           ]
@@ -140,7 +149,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-roq",
+        "ar-riq"
+      ]
     }
   ],
   "doctrine": [],
@@ -172,6 +185,115 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. RQQ"
+        }
+      ]
+    },
+    {
+      "id": "akk-raqqu",
+      "lang": "akk",
+      "form": "raqqu",
+      "translit": "raqqu",
+      "gloss": "thin, fine",
+      "relation": "cognate",
+      "note": "The adjective from the verb raqāqu, be or become thin. A wafer is a thin cake.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000015450, raqqu [thin]; armep/x000053250, raqāqu [be(come) thin]"
+        },
+        {
+          "source": "ebl",
+          "locator": "raqqu I",
+          "url": "https://www.ebl.lmu.de/api/words/raqqu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-ruqaq",
+      "lang": "ar",
+      "form": "رُقَاقٌ",
+      "translit": "ruqāq",
+      "gloss": "thin bread",
+      "relation": "cognate",
+      "note": "A single thin, round cake of it is a رُقَاقَةٌ (ruqāqa).",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1131, رُقَاقٌ (n16279)"
+        }
+      ]
+    },
+    {
+      "id": "gez-raqiq",
+      "lang": "gez",
+      "form": "ረቂቅ",
+      "translit": "raqiq",
+      "gloss": "thin, fine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ረቂቅ, cols. 283–284 (TraCES Lb8df233b140445188856f965b7101230)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb8df233b140445188856f965b7101230"
+        }
+      ]
+    },
+    {
+      "id": "uga-rqt",
+      "lang": "uga",
+      "form": "𐎗𐎖𐎚",
+      "translit": "rqt",
+      "gloss": "temple of the head",
+      "relation": "cognate",
+      "note": "Found once only.",
+      "evidence": [
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 326, rqt, KTU 1.19 ii 38"
+        }
+      ]
+    },
+    {
+      "id": "arc-reqaq",
+      "lang": "arc",
+      "form": "רְקַק",
+      "translit": "rəqaq",
+      "gloss": "spit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְקַק (T01051), Targum Onkelos to Leviticus 15:8"
+        }
+      ]
+    },
+    {
+      "id": "arc-roq",
+      "lang": "arc",
+      "form": "רוֹק",
+      "translit": "rōq",
+      "gloss": "spittle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רוֹק ² (T00434), Targum to Job 7:19"
+        }
+      ]
+    },
+    {
+      "id": "ar-riq",
+      "lang": "ar",
+      "form": "رِيقٌ",
+      "translit": "rīq",
+      "gloss": "saliva, the water of the mouth",
+      "relation": "possible",
+      "note": "The meaning is the same, but the Arabic root is r-y-q, with a weak middle letter where the Hebrew doubles the last.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. ريق, الريق ماء الفم",
+          "url": "https://www.islamweb.net/ar/library/content/122/3363/"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "טרפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "food"
@@ -48,7 +48,8 @@
                 "torn"
               ],
               "cognate_ids": [
-                "arc-teraph"
+                "arc-teraph",
+                "mand-trp"
               ]
             }
           ]
@@ -72,6 +73,9 @@
               ],
               "kin": [
                 "torn"
+              ],
+              "cognate_ids": [
+                "mand-trp"
               ]
             }
           ]
@@ -92,6 +96,9 @@
               ],
               "kin": [
                 "torn"
+              ],
+              "cognate_ids": [
+                "mand-trp"
               ]
             }
           ]
@@ -191,6 +198,9 @@
           "id": "foliage",
           "kin": [
             "leaf"
+          ],
+          "cognate_ids": [
+            "arc-tarpa"
           ]
         }
       ],
@@ -226,7 +236,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "mand-tripa"
+      ]
     },
     {
       "word_id": 3,
@@ -248,6 +261,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-tripa"
       ]
     },
     {
@@ -273,6 +289,10 @@
                 {
                   "ref": "Luk.23.48"
                 }
+              ],
+              "cognate_ids": [
+                "mand-trp",
+                "ar-tarafa"
               ]
             }
           ]
@@ -310,6 +330,9 @@
                 {
                   "ref": "2Co.4.8"
                 }
+              ],
+              "cognate_ids": [
+                "mand-trp"
               ]
             }
           ]
@@ -342,7 +365,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-tarpa"
+      ]
     },
     {
       "word_id": 6,
@@ -381,6 +407,65 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. טְרַף I, Bava Metzia 14a"
+        }
+      ]
+    },
+    {
+      "id": "mand-trp",
+      "lang": "arc",
+      "form": "ࡈࡓࡐ",
+      "translit": "ṭrp",
+      "gloss": "tear off, beat, buffet, smite, clap",
+      "relation": "cognate",
+      "note": "Mandaic. One verb has both the tearing of the Hebrew and the beating of the Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 182–183, ṬRP"
+        }
+      ]
+    },
+    {
+      "id": "mand-tripa",
+      "lang": "arc",
+      "form": "ࡈࡓࡉࡐࡀ",
+      "translit": "ṭripa",
+      "gloss": "mutilated, torn off",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 182, ṭripa"
+        }
+      ]
+    },
+    {
+      "id": "arc-tarpa",
+      "lang": "arc",
+      "form": "טַרְפָא",
+      "translit": "ṭarpā",
+      "gloss": "leaf",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טַרְפָא I (I00864), Targum to Genesis 8:11 and Isaiah 34:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-tarafa",
+      "lang": "ar",
+      "form": "طَرَفَ",
+      "translit": "ṭarafa",
+      "gloss": "blink; strike or hurt the eye; slap, strike on the head",
+      "relation": "possible",
+      "note": "The striking may come from the eye (طَرْف, ṭarf) and not from a root of beating.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1841, طَرَفَ (n26607)"
         }
       ]
     }

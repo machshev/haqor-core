@@ -3,7 +3,7 @@
   "root": "פרצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "breaking",
     "violence"
@@ -39,7 +39,12 @@
                   "ref": "Psa.89.41"
                 }
               ],
-              "id": "break"
+              "id": "break",
+              "cognate_ids": [
+                "arc-perats",
+                "akk-parasu",
+                "mand-prs"
+              ]
             },
             {
               "id": "expand-or-multiply",
@@ -101,6 +106,11 @@
                   "ref": "Neh.1.3",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-perats",
+                "akk-parasu",
+                "mand-prs"
               ]
             }
           ]
@@ -151,6 +161,11 @@
           ],
           "kin": [
             "break"
+          ],
+          "cognate_ids": [
+            "arc-perats",
+            "akk-persu",
+            "mand-prs"
           ]
         },
         {
@@ -206,7 +221,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "mand-prs",
+        "arc-peritsa",
+        "akk-parrisu"
+      ]
     },
     {
       "word_id": 3,
@@ -229,7 +249,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-furda"
+      ]
     }
   ],
   "cognates": [
@@ -248,6 +271,133 @@
       ],
       "sounds": {
         "צ": "ṣ"
+      }
+    },
+    {
+      "id": "akk-parasu",
+      "lang": "akk",
+      "form": "parāṣu",
+      "translit": "parāṣu",
+      "gloss": "breach; lie",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000044130, parāṣu [breach]"
+        },
+        {
+          "source": "ebl",
+          "locator": "parāṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/par%C4%81%E1%B9%A3u%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-persu",
+      "lang": "akk",
+      "form": "perṣu",
+      "translit": "perṣu",
+      "gloss": "breach in a wall or canal bank",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000071970, perṣu [breach]"
+        },
+        {
+          "source": "ebl",
+          "locator": "perṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/per%E1%B9%A3u%20I"
+        }
+      ]
+    },
+    {
+      "id": "mand-prs",
+      "lang": "arc",
+      "form": "ࡐࡓࡑ",
+      "translit": "prṣ",
+      "gloss": "make a breach, break through; be dissolute, lawless",
+      "relation": "cognate",
+      "note": "Mandaic. One verb has both the breaking of a wall and the lawless person.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 380, PRṢ"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "arc-peritsa",
+      "lang": "arc",
+      "form": "פְּרִיצָא",
+      "translit": "pərīṣā",
+      "gloss": "unbridled, licentious; wild, vicious",
+      "relation": "possible",
+      "note": "The Aramaic of the Talmud may have taken this word from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרִיצָא I (Q01824), Berakhot 3b and 54a"
+        }
+      ]
+    },
+    {
+      "id": "akk-parrisu",
+      "lang": "akk",
+      "form": "parriṣu",
+      "translit": "parriṣu",
+      "gloss": "lying; criminal",
+      "relation": "possible",
+      "note": "From the side of parāṣu that means to lie. A liar or criminal is near to the violent man of the Hebrew, but not the same.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae/x000026530, parriṣu [criminal]"
+        },
+        {
+          "source": "ebl",
+          "locator": "parriṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/parri%E1%B9%A3u%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-farasa",
+      "lang": "ar",
+      "form": "فَرَصَ",
+      "translit": "faraṣa",
+      "gloss": "cut, slit or make a hole in skin",
+      "relation": "possible",
+      "note": "The consonants match. The act is a craftsman’s cut and not a breach, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2372, فَرَصَهُ (n33549)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      }
+    },
+    {
+      "id": "ar-furda",
+      "lang": "ar",
+      "form": "فُرْضَةٌ",
+      "translit": "furḍa",
+      "gloss": "gap in a wall; gap in a river bank by which boats come up",
+      "relation": "possible",
+      "note": "The meaning is close to a landing place. Its ḍ answers to another older sound than the ṣ of the verb to break through, so the Hebrew noun may come from a different root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2374, فُرْضَةٌ (n33576)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
       }
     }
   ],

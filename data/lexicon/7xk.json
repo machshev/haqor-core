@@ -3,7 +3,7 @@
   "root": "חשכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "light",
     "creation",
@@ -66,7 +66,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "syc-heshoka"
+        "syc-heshoka",
+        "mand-hshuka",
+        "arc-hashokh"
       ]
     },
     {
@@ -118,7 +120,9 @@
         }
       ],
       "cognate_ids": [
-        "syc-heshoka"
+        "syc-heshoka",
+        "mand-hshk",
+        "arc-hashakh"
       ]
     },
     {
@@ -147,7 +151,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "syc-heshoka"
+        "syc-heshoka",
+        "mand-hshuka",
+        "arc-hashokh"
       ]
     },
     {
@@ -176,7 +182,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "syc-heshoka"
+        "syc-heshoka",
+        "mand-hshuka",
+        "arc-hashokh"
       ]
     },
     {
@@ -199,6 +207,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-reduced"
       ]
     },
     {
@@ -225,7 +236,9 @@
       "gender": "m",
       "lang": "arc",
       "cognate_ids": [
-        "syc-heshoka"
+        "syc-heshoka",
+        "mand-hshuka",
+        "arc-hashokh"
       ]
     },
     {
@@ -249,7 +262,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "mand-hshuka",
+        "arc-hashokh"
+      ]
     },
     {
       "word_id": 7,
@@ -309,7 +326,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "mand-hshk",
+        "arc-hashakh"
+      ]
     }
   ],
   "cognates": [
@@ -330,6 +351,91 @@
         "ח": "ḥ",
         "ש": "š"
       }
+    },
+    {
+      "id": "mand-hshuka",
+      "lang": "arc",
+      "form": "ࡄࡔࡅࡊࡀ",
+      "translit": "hšuka",
+      "gloss": "darkness",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 154, hšuka"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "mand-hshk",
+      "lang": "arc",
+      "form": "ࡄࡔࡊ",
+      "translit": "hšk",
+      "gloss": "be dark, gloomy",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 154, HŠK"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-hashokh",
+      "lang": "arc",
+      "form": "חֲשׁוֹךְ",
+      "translit": "ḥăšōḵ",
+      "gloss": "darkness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲשׁוֹךְ ² (H01822), Targum to Exodus 10:21"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-hashakh",
+      "lang": "arc",
+      "form": "חֲשַׁךְ",
+      "translit": "ḥăšaḵ",
+      "gloss": "be dark; (pael) darken",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲשַׁךְ (H01848), Targum to Exodus 10:15; pael, Targum to Psalms 105:28"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-reduced",
+      "lang": "arc",
+      "form": "חֲשׁוֹךְ",
+      "translit": "ḥăšōḵ",
+      "gloss": "dark; lean, reduced, poor",
+      "relation": "possible",
+      "note": "The second meaning is near to a person of low standing. Whether it grew from darkness or belongs to a separate word is uncertain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲשׁוֹךְ (H01821)"
+        }
+      ]
     }
   ],
   "doctrine": [],

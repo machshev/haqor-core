@@ -3,7 +3,7 @@
   "root": "שחט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "slaughter",
   "summary": "To kill a person or animal with a blade. Abraham takes the knife to slaughter his son, and Joseph’s brothers slaughter a goat.",
   "words": [
@@ -30,6 +30,11 @@
                   "ref": "Gen.37.31",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u00637",
+                "ar-sahata",
+                "uga-shht"
               ]
             },
             {
@@ -80,7 +85,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00637"
+        "arc-u00637",
+        "ar-sahata",
+        "uga-shht"
       ]
     },
     {
@@ -106,7 +113,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00637"
+        "arc-u00637",
+        "ar-sahata",
+        "uga-shht"
       ]
     },
     {
@@ -127,6 +136,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-sahata"
       ]
     }
   ],
@@ -145,6 +157,62 @@
           "locator": "שְׁחַט (U00637), Babylonian Talmud Hullin 28a and Megillah 7b"
         }
       ]
+    },
+    {
+      "id": "ar-sahata",
+      "lang": "ar",
+      "form": "سَحَطَ",
+      "translit": "saḥaṭa",
+      "gloss": "slaughter, cut the throat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. سحط, وهو الذبح",
+          "url": "https://www.islamweb.net/ar/library/content/122/3734/"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      }
+    },
+    {
+      "id": "uga-shht",
+      "lang": "uga",
+      "form": "𐎌𐎈𐎉",
+      "translit": "šḥṭ",
+      "gloss": "slaughterer, butcher",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, šḥṭ, KTU 1.18:IV:24"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      }
+    },
+    {
+      "id": "gez-sahata",
+      "lang": "gez",
+      "form": "ሰሐጠ",
+      "translit": "saḥaṭa",
+      "gloss": "injure, violate, harm",
+      "relation": "possible",
+      "note": "The meaning is near to the Syriac word for one who corrupts. How harming and slaughtering are related is uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሰሐጠ, col. 333 (TraCES L9b9db090de5b46e4b31ae947d7128685)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L9b9db090de5b46e4b31ae947d7128685"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
     }
   ],
   "doctrine": []

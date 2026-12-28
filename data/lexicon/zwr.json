@@ -3,7 +3,7 @@
   "root": "זור",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "be a stranger, turn aside, press",
   "summary": "A stranger can be a foreigner or someone outside a particular household or priestly office. Psalm 69 describes estrangement within a family. Other words of this spelling describe squeezing out liquid, a rim and a sense of revulsion.",
   "words": [
@@ -36,6 +36,10 @@
                   "ref": "Psa.58.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-turn",
+                "ar-izwarra"
               ]
             },
             {
@@ -55,6 +59,10 @@
                   "ref": "Psa.54.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-turn",
+                "phn-zr"
               ]
             }
           ]
@@ -125,6 +133,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-zeru"
       ]
     },
     {
@@ -157,6 +168,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-press"
       ]
     },
     {
@@ -234,6 +248,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-zeru"
       ]
     },
     {
@@ -289,6 +306,108 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. זִירָא, Onkelos Exodus 25:11"
+        }
+      ]
+    },
+    {
+      "id": "ar-izwarra",
+      "lang": "ar",
+      "form": "اِزْوَرَّ",
+      "translit": "izwarra",
+      "gloss": "decline, turn aside from",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1268, ازورّ عَنْهُ (n18382)"
+        }
+      ],
+      "sounds": {
+        "ז": "z"
+      }
+    },
+    {
+      "id": "phn-zr",
+      "lang": "phn",
+      "form": "𐤆𐤓",
+      "translit": "zr",
+      "gloss": "another, different",
+      "relation": "cognate",
+      "note": "Used of another gate and of another statue.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 174, ZR II, KAI 26 A III 16"
+        }
+      ]
+    },
+    {
+      "id": "arc-press",
+      "lang": "arc",
+      "form": "זַיֵּיר",
+      "translit": "zayyēr",
+      "gloss": "tie up, keep as a pledge; press",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוּר, pael זַיֵּיר (G00233), Bava Metzia 16b"
+        }
+      ]
+    },
+    {
+      "id": "ar-ziyar",
+      "lang": "ar",
+      "form": "زِيَارٌ",
+      "translit": "ziyār",
+      "gloss": "instrument with which a farrier twists the lip of a beast",
+      "relation": "possible",
+      "note": "It works by pinching, which is near to pressing, but its meaning is the tool and not the act. It is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1277, زِيَارٌ (n18507)"
+        }
+      ],
+      "sounds": {
+        "ז": "z"
+      }
+    },
+    {
+      "id": "akk-zaru",
+      "lang": "akk",
+      "form": "zâru",
+      "translit": "zâru",
+      "gloss": "twist",
+      "relation": "possible",
+      "note": "Said of twisting the neck, the fingers or a sinew. It may stand behind turning aside or behind squeezing, and is named on neither.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Z p. 72, zâru A v. (text layer of the scan)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000078500, zâru [twist]"
+        }
+      ]
+    },
+    {
+      "id": "akk-zeru",
+      "lang": "akk",
+      "form": "zêru",
+      "translit": "zêru",
+      "gloss": "dislike, hate, avoid",
+      "relation": "possible",
+      "note": "The Akkadian verb is the feeling of the one who dislikes; the Hebrew is said of what is found repulsive. The middle letter of the root is weak in both, so the match is not certain.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Z p. 97, zêru v. (text layer of the scan)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000025280, zêru [hate]"
         }
       ]
     }

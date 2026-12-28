@@ -3,7 +3,7 @@
   "root": "פלט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "rescue",
     "refuge"
@@ -33,6 +33,12 @@
                   "ref": "Ezk.7.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-pallet",
+                "mand-plt",
+                "arc-pelat",
+                "ar-aflata"
               ]
             }
           ]
@@ -59,6 +65,12 @@
                 {
                   "ref": "2Sa.22.2"
                 }
+              ],
+              "cognate_ids": [
+                "syc-pallet",
+                "uga-plt",
+                "phn-plt",
+                "mand-plt"
               ]
             },
             {
@@ -90,6 +102,12 @@
                 {
                   "ref": "Mic.6.14"
                 }
+              ],
+              "cognate_ids": [
+                "syc-pallet",
+                "uga-plt",
+                "phn-plt",
+                "mand-plt"
               ]
             }
           ]
@@ -126,7 +144,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "syc-pallet"
+        "syc-pallet",
+        "mand-plt",
+        "arc-pelat",
+        "ar-aflata"
       ]
     },
     {
@@ -157,7 +178,13 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "syc-pallet",
+        "mand-plt",
+        "arc-pelat",
+        "ar-aflata"
+      ]
     },
     {
       "word_id": 3,
@@ -183,7 +210,14 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "syc-pallet",
+        "uga-plt",
+        "phn-plt",
+        "mand-plt",
+        "arc-pelat"
+      ]
     },
     {
       "word_id": 4,
@@ -206,7 +240,13 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "syc-pallet",
+        "mand-plt",
+        "arc-pelat",
+        "ar-aflata"
+      ]
     },
     {
       "word_id": 5,
@@ -230,6 +270,11 @@
                 {
                   "ref": "Act.23.24"
                 }
+              ],
+              "cognate_ids": [
+                "uga-plt",
+                "phn-plt",
+                "mand-plt"
               ]
             }
           ]
@@ -247,6 +292,11 @@
                   "ref": "2Co.11.33",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-plt",
+                "arc-pelat",
+                "ar-aflata"
               ]
             }
           ]
@@ -267,6 +317,104 @@
         {
           "source": "sedra",
           "locator": "lexeme 2532, glosses 4428–4429; Acts 12:11 and 2 Corinthians 11:33"
+        }
+      ]
+    },
+    {
+      "id": "uga-plt",
+      "lang": "uga",
+      "form": "𐎔𐎍𐎉",
+      "translit": "plṭ",
+      "gloss": "be safe; save",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001840, plṭ [be(come) safe]"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 162, plṭ"
+        }
+      ]
+    },
+    {
+      "id": "phn-plt",
+      "lang": "phn",
+      "form": "𐤐𐤋𐤈",
+      "translit": "plṭ",
+      "gloss": "deliver, save",
+      "relation": "cognate",
+      "note": "Known from personal names, as plṭbʿl, “May Baal save”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 396, P-L-Ṭ and PLṬBʿL"
+        }
+      ]
+    },
+    {
+      "id": "mand-plt",
+      "lang": "arc",
+      "form": "ࡐࡋࡈ",
+      "translit": "plṭ",
+      "gloss": "escape, slip away; (pael) deliver, loosen, detach",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 374, PLṬ"
+        }
+      ]
+    },
+    {
+      "id": "arc-pelat",
+      "lang": "arc",
+      "form": "פְּלַט",
+      "translit": "pəlaṭ",
+      "gloss": "discharge, vomit; escape; detach",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּלַט (Q00998), sense 1, Targum to Proverbs 12:13"
+        }
+      ]
+    },
+    {
+      "id": "ar-aflata",
+      "lang": "ar",
+      "form": "أَفْلَطَ",
+      "translit": "aflaṭa",
+      "gloss": "escape",
+      "relation": "possible",
+      "note": "Reported as the way the tribe of Tamīm said the common أَفْلَتَ (aflata), escape. Its emphatic ṭ may be only their pronunciation of that word’s t.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "s.v. فلط, أفلطني for أفلتني",
+          "url": "https://www.islamweb.net/ar/library/content/122/6334/"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2435, افلت (n34437)"
+        }
+      ]
+    },
+    {
+      "id": "gez-falata",
+      "lang": "gez",
+      "form": "ፈለጠ",
+      "translit": "falaṭa",
+      "gloss": "separate, divide",
+      "relation": "cognate",
+      "note": "The consonants match, but the meaning is separating and not escaping, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ፈለጠ, cols. 1344–1345 (TraCES L1aae27e05718443eaadc39db5f9f1a1b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1aae27e05718443eaadc39db5f9f1a1b"
         }
       ]
     }

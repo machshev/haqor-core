@@ -3,7 +3,7 @@
   "root": "טבח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "slaughter",
   "summary": "To slaughter or kill for sacrifice or judgment.",
   "words": [
@@ -28,7 +28,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-tabahu"
+            "akk-tabahu",
+            "uga-tbh",
+            "sab-tbhm",
+            "gez-tabha"
           ]
         }
       ]
@@ -57,7 +60,10 @@
                 }
               ],
               "cognate_ids": [
-                "akk-tabahu"
+                "akk-tabahu",
+                "uga-tbh",
+                "sab-tbhm",
+                "gez-tabha"
               ]
             }
           ]
@@ -88,7 +94,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-tabahu"
+            "akk-tabahu",
+            "uga-tbh",
+            "sab-tbhm",
+            "gez-tabha"
           ]
         }
       ],
@@ -118,7 +127,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n26301"
+            "ar-n26301",
+            "phn-tbh",
+            "arc-tabbaha",
+            "mand-tabahia"
           ]
         }
       ],
@@ -144,7 +156,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n26301"
+            "ar-n26301",
+            "arc-tabbaha",
+            "mand-tabahia"
           ]
         }
       ],
@@ -171,7 +185,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "phn-mtbh"
+      ]
     },
     {
       "word_id": 6,
@@ -231,6 +248,117 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "uga-tbh",
+      "lang": "uga",
+      "form": "𐎉𐎁𐎃",
+      "translit": "ṭbḫ",
+      "gloss": "slaughter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 187, §93 Glossary, ṭbḫ, KTU 1.80:3"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      }
+    },
+    {
+      "id": "sab-tbhm",
+      "lang": "sem",
+      "form": "𐩷𐩨𐩭𐩣",
+      "translit": "ṭbḫm",
+      "gloss": "animals for butchering",
+      "relation": "cognate",
+      "note": "Sabaic, in a list of provisions for workmen on the Mārib dam.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 215, ṬBḪ, C541/122-3",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      }
+    },
+    {
+      "id": "gez-tabha",
+      "lang": "gez",
+      "form": "ጠብሐ",
+      "translit": "ṭabḥa",
+      "gloss": "cut; slaughter for eating",
+      "relation": "possible",
+      "note": "Written with ḥ, where Arabic, Ugaritic, Sabaic and Akkadian have ḫ, so the sounds do not match exactly.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጠብሐ, cols. 1225–1226 (TraCES La058d6c3bcf042748d91533cf542b0ec)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La058d6c3bcf042748d91533cf542b0ec"
+        }
+      ]
+    },
+    {
+      "id": "phn-tbh",
+      "lang": "phn",
+      "form": "𐤈𐤁𐤇",
+      "translit": "ṭbḥ",
+      "gloss": "butcher",
+      "relation": "cognate",
+      "note": "Punic, a man’s trade. The butcher who dresses the meat stands near to the cook.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 201, ṬBḤ II, CIS i 4876.3"
+        }
+      ]
+    },
+    {
+      "id": "phn-mtbh",
+      "lang": "phn",
+      "form": "𐤌𐤈𐤁𐤇",
+      "translit": "mṭbḥ",
+      "gloss": "butchering table",
+      "relation": "cognate",
+      "note": "Punic. The same noun, for the table where the slaughtering is done.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 278, MṬBḤ, KAI 80.1"
+        }
+      ]
+    },
+    {
+      "id": "arc-tabbaha",
+      "lang": "arc",
+      "form": "טַבָּחָא",
+      "translit": "ṭabbāḥā",
+      "gloss": "butcher, cook",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טַבָּחָא (I00045), Targum to 1 Samuel 9:23; feminine, 1 Samuel 8:13"
+        }
+      ]
+    },
+    {
+      "id": "mand-tabahia",
+      "lang": "arc",
+      "form": "ࡈࡀࡁࡀࡄࡉࡀ",
+      "translit": "ṭabahia",
+      "gloss": "cooks",
+      "relation": "cognate",
+      "note": "Mandaic, plural.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 172, ṭabahia"
+        }
+      ]
     }
   ]
 }

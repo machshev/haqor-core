@@ -3,7 +3,7 @@
   "root": "חמס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "justice",
     "violence"
@@ -65,7 +65,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-chamas"
+        "arc-chamas",
+        "mand-hms"
       ]
     },
     {
@@ -101,7 +102,8 @@
                 "wrong"
               ],
               "cognate_ids": [
-                "arc-chamas"
+                "arc-chamas",
+                "mand-hms"
               ]
             },
             {
@@ -178,6 +180,39 @@
           "locator": "s.v. חֲמַס, Targum Sheni Esther 5:10"
         }
       ]
+    },
+    {
+      "id": "mand-hms",
+      "lang": "arc",
+      "form": "ࡄࡌࡎ",
+      "translit": "hms",
+      "gloss": "do violence, cause great emotion",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 150, HMS"
+        }
+      ]
+    },
+    {
+      "id": "ar-hamisa",
+      "lang": "ar",
+      "form": "حَمِسَ",
+      "translit": "ḥamisa",
+      "gloss": "be hard, strict, vehement in religion or in fight; (of war) be hot",
+      "relation": "possible",
+      "note": "The consonants match, but the word praises zeal and courage and does not mean doing wrong. It is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 643, حَمِسَ (n9102)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
     }
   ],
   "doctrine": [],
