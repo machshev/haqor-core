@@ -3,7 +3,7 @@
   "root": "חמד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "desire"
   ],
@@ -35,6 +35,11 @@
                 {
                   "ref": "Exo.20.17"
                 }
+              ],
+              "cognate_ids": [
+                "arc-comparison",
+                "mand-hmd",
+                "phn-hmdt"
               ]
             }
           ]
@@ -55,6 +60,11 @@
                 {
                   "ref": "Gen.2.9"
                 }
+              ],
+              "cognate_ids": [
+                "arc-comparison",
+                "mand-hmd",
+                "can-hamudu"
               ]
             }
           ]
@@ -78,7 +88,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-comparison"
+        "arc-comparison",
+        "mand-hmd"
       ]
     },
     {
@@ -180,6 +191,9 @@
             {
               "ref": "Ezk.24.16"
             }
+          ],
+          "cognate_ids": [
+            "uga-mhmd"
           ]
         }
       ],
@@ -203,6 +217,9 @@
               "ref": "Lam.1.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-mhmd"
           ]
         }
       ],
@@ -226,6 +243,105 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "uga-mhmd",
+      "lang": "uga",
+      "form": "𐎎𐎈𐎎𐎄",
+      "translit": "mḥmd",
+      "gloss": "a desirable, precious thing",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The same noun as מַחְמָד, said of gold.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 191, §93 Glossary, mḥmd, 1.4:V:16"
+        }
+      ]
+    },
+    {
+      "id": "phn-hmdt",
+      "lang": "phn",
+      "form": "𐤇𐤌𐤃𐤕",
+      "translit": "ḥmdt",
+      "gloss": "love (set against hatred)",
+      "relation": "cognate",
+      "note": "On the gate at Karatepe: whether a man pulls it down “out of love or out of hatred”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 187, ḤMDT, KAI 26 A III 17–18"
+        }
+      ]
+    },
+    {
+      "id": "can-hamudu",
+      "lang": "sem",
+      "form": "ḫa-mu-du",
+      "translit": "ḫamūdu",
+      "gloss": "pleasant, desirable",
+      "relation": "cognate",
+      "note": "Canaanite, in an Akkadian letter from Beirut: what the king sent is “good and pleasant”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 186–187, ḤMD II, EA 138.126"
+        }
+      ]
+    },
+    {
+      "id": "mand-hmd",
+      "lang": "arc",
+      "form": "ࡄࡌࡃ",
+      "translit": "HMD",
+      "gloss": "desire; praise",
+      "relation": "cognate",
+      "note": "Mandaic, which writes one h for ה and ח. The one use cited, itself doubtful, is of praising.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 149, HMD"
+        }
+      ]
+    },
+    {
+      "id": "ar-hamida",
+      "lang": "ar",
+      "form": "حَمِدَ",
+      "translit": "ḥamida",
+      "gloss": "praise, commend, speak well of; approve",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Praise given to what is good, not desire for it: the Arabic has gone another way from the Hebrew, and is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 638, root حمد, حَمِدَهُ (n9032)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hmd",
+      "lang": "sem",
+      "form": "𐩢𐩣𐩵",
+      "translit": "ḥmd",
+      "gloss": "praise (a god); (noun) praise",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Sabaean, with the Arabic sense and not the Hebrew one; named on no word.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 178, ḤMD"
+        }
+      ]
     }
   ],
   "doctrine": [],

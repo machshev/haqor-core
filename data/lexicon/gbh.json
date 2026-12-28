@@ -3,7 +3,7 @@
   "root": "גבה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "height",
     "pride"
@@ -166,6 +166,10 @@
           ],
           "kin": [
             "stand-high"
+          ],
+          "cognate_ids": [
+            "arc-gebah",
+            "akk-gabu"
           ]
         },
         {
@@ -243,6 +247,11 @@
               "ref": "Isa.33.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gobay",
+            "gez-dagobya",
+            "ar-jabi"
           ]
         }
       ]
@@ -267,6 +276,11 @@
               "role": "defining",
               "to": "Amo.7.2"
             }
+          ],
+          "cognate_ids": [
+            "arc-gobay",
+            "gez-dagobya",
+            "ar-jabi"
           ]
         }
       ],
@@ -292,6 +306,11 @@
               "ref": "Nam.3.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gobay",
+            "gez-dagobya",
+            "ar-jabi"
           ]
         }
       ]
@@ -309,6 +328,82 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּבַהּ, Targum Psalms 131:1 and Shabbat 67a"
+        }
+      ]
+    },
+    {
+      "id": "akk-gabu",
+      "lang": "akk",
+      "form": "gabʾu",
+      "translit": "gabʾu (only the plural gabʾāni)",
+      "gloss": "height, of a mountain",
+      "relation": "possible",
+      "note": "Found in Middle Assyrian only, of the “inaccessible heights of the mountain”. The third letter is ʾ where the Hebrew has ה, and its meaning was settled partly by the Hebrew, so it is not an independent witness.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G pp. 6–7, *gabʾu",
+          "note": "“height … only pl. gabʾāni attested”; “Translation based on Heb. etymology.”"
+        }
+      ]
+    },
+    {
+      "id": "ar-jabha",
+      "lang": "ar",
+      "form": "جَبْهَةٌ",
+      "translit": "jabha",
+      "gloss": "forehead; (jabah) width, or prominence, of the forehead",
+      "relation": "possible",
+      "note": "The letters answer to the Hebrew ones, but the word is kept to the forehead and the root has no use for height, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 377, root جبه, جَبْهَةٌ (n5019) and جَبَهٌ (n5018); p. 378, أَجْبَهُ (n5023)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gobay",
+      "lang": "arc",
+      "form": "גּוֹבָאִי",
+      "translit": "gōḇāʾī (mostly gōḇā; also gōḇay)",
+      "gloss": "locust",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוֹבָאִי (C00275), Targums to Psalm 105:34 and Amos 7:1; Hebrew גּוֹבַאי (C00274)"
+        }
+      ]
+    },
+    {
+      "id": "gez-dagobya",
+      "lang": "gez",
+      "form": "ደጎብያ",
+      "translit": "dagobyā",
+      "gloss": "a kind of locust",
+      "relation": "possible",
+      "note": "The letters g and b agree with the Hebrew. The d- at the front is taken as added in forming the noun, and that keeps the tie uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ደጎብያ (TraCES L158b945dc9a14b6ab5617751816dcad7), Joel 1:4; Amos 7:1",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L158b945dc9a14b6ab5617751816dcad7"
+        }
+      ]
+    },
+    {
+      "id": "ar-jabi",
+      "lang": "ar",
+      "form": "جَابِئٌ",
+      "translit": "jābiʾ (also jābin)",
+      "gloss": "the locust, or locusts",
+      "relation": "possible",
+      "note": "In Arabic it is explained from jabaʾa, coming forth suddenly. Its last letter is ʾ, which the Hebrew does not show.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 373, root جبأ, جَابِئٌ (n4930)"
         }
       ]
     }

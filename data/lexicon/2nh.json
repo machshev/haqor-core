@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "אנה",
   "status": "draft",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "ship, cause to happen, occasion, opportunity, mourning, heat, mating time",
   "summary": "אֳנִיָּה is a seagoing ship. Psalm 48 compares the breaking of the enemy to ships of Tarshish broken by the east wind. The verb describes an encounter God brings about in the law on accidental killing.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "uga-anyt"
+        "uga-anyt",
+        "can-anaya"
       ]
     },
     {
@@ -65,7 +66,8 @@
         }
       ],
       "cognate_ids": [
-        "uga-anyt"
+        "uga-anyt",
+        "can-anaya"
       ]
     },
     {
@@ -90,6 +92,9 @@
                   "ref": "Exo.21.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-ana"
               ]
             }
           ]
@@ -112,6 +117,9 @@
               "ref": "Jdg.14.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ana"
           ]
         }
       ],
@@ -236,6 +244,91 @@
         {
           "source": "dulat-2015",
           "locator": "ảnyt, KTU 4.421 (RS 18.291), compare the suffixed form in KTU 2.38.10"
+        }
+      ]
+    },
+    {
+      "id": "can-anaya",
+      "lang": "sem",
+      "form": "a-na-ya",
+      "translit": "a-na-ya (also a-na-yi)",
+      "gloss": "ship",
+      "relation": "cognate",
+      "note": "Canaanite, a word of the land written in an Akkadian letter from el-Amarna.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 179, §93 Glossary, any, anyt “ship”, citing EA 245:28 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ina",
+      "lang": "ar",
+      "form": "إِنَآءٌ",
+      "translit": "ʾināʾ",
+      "gloss": "vessel, receptacle, for water and the like",
+      "relation": "possible",
+      "note": "A vessel to hold things, never a ship. The two would be one word only if “vessel” came to be said of a ship, which no text read shows, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 119, root انى, إِنَآءٌ (n1412)"
+        }
+      ]
+    },
+    {
+      "id": "gez-neway",
+      "lang": "gez",
+      "form": "ንዋይ",
+      "translit": "nəwāy",
+      "gloss": "vessel, utensil, instrument; goods",
+      "relation": "possible",
+      "note": "It has no ʾ at the front and does not mean a ship.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ንዋይ (TraCES L316ccb65d43a4a48925b1fae88f897bd), Psalm 30:16 in the Ge’ez numbering",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L316ccb65d43a4a48925b1fae88f897bd"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 11, אני II"
+        }
+      ]
+    },
+    {
+      "id": "akk-unutu",
+      "lang": "akk",
+      "form": "unūtu",
+      "translit": "unūtu",
+      "gloss": "tools, utensils, household goods, equipment",
+      "relation": "possible",
+      "note": "Goods and gear, among them a ship’s, but not the ship itself.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017300, unūtu [tools] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "unūtu I",
+          "url": "https://www.ebl.lmu.de/api/words/unūtu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-ana",
+      "lang": "ar",
+      "form": "أَنَى",
+      "translit": "ʾanā",
+      "gloss": "(of a thing) its time came or drew near; reach its full time, be ripe; (ʾānin, of water) hot to the utmost",
+      "relation": "cognate",
+      "note": "What has come to its time is an opening for the one who waits for it, and what comes near can be made to meet a man. The heat of the she-ass in Jeremiah may belong here too, as her time or as heat, but the text does not settle which.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 118, root انى, أَنَى (n1403); p. 120, آنٍ (n1418)"
         }
       ]
     }

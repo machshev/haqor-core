@@ -33,7 +33,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-j00498"
+            "arc-j00498",
+            "uga-yar",
+            "phn-yar",
+            "syc-yara"
           ]
         },
         {
@@ -48,6 +51,9 @@
             {
               "ref": "Sng.5.1"
             }
+          ],
+          "cognate_ids": [
+            "gez-maar"
           ]
         }
       ]
@@ -70,6 +76,9 @@
               "ref": "Pro.5.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-maar"
           ]
         }
       ]
@@ -87,6 +96,86 @@
         {
           "source": "jastrow-1903",
           "locator": "יַעְרָא I (J00498), Onkelos Exodus 2:3"
+        }
+      ]
+    },
+    {
+      "id": "uga-yar",
+      "lang": "uga",
+      "form": "𐎊𐎓𐎗",
+      "translit": "yʿr",
+      "gloss": "forest",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 101, yʿr"
+        }
+      ]
+    },
+    {
+      "id": "phn-yar",
+      "lang": "phn",
+      "form": "𐤉𐤏𐤓",
+      "translit": "yʿr",
+      "gloss": "wood; forest",
+      "relation": "cognate",
+      "note": "Punic: craftsmen “of wood”, and a place called the Isle of Forests. Augustine writes it iar, and gives it as Latin lignum, wood.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 212, YʿR I, KAI 100.5–6 and 116.2–5"
+        }
+      ]
+    },
+    {
+      "id": "syc-yara",
+      "lang": "syc",
+      "form": "ܝܥܪܐ",
+      "translit": "yaʿrā",
+      "gloss": "thicket, tangle of thorns or briars; sucker of a vine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 194, ܝܥܪܐ"
+        }
+      ]
+    },
+    {
+      "id": "ar-war",
+      "lang": "ar",
+      "form": "وَعْرٌ",
+      "translit": "waʿr",
+      "gloss": "rugged, difficult, of a place, road or mountain; a place fearful and desolate",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic keeps the first w that Hebrew and its neighbours turn to y. It is of rough ground hard to pass, and not of trees, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2953, root وعر, وَعْرٌ (n42127)"
+        }
+      ]
+    },
+    {
+      "id": "gez-maar",
+      "lang": "gez",
+      "form": "መዓር",
+      "translit": "maʿār",
+      "gloss": "honey; honeycomb",
+      "relation": "possible",
+      "note": "It would have to be a noun formed with m- from a root that began with w or y, and nothing in Ge’ez shows that.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መዓር (TraCES Lddc71d9fc21a43539768aa8a90d3b951), 1 Samuel 14:26; of the comb, Psalm 117:12 in the Ge’ez numbering",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lddc71d9fc21a43539768aa8a90d3b951"
         }
       ]
     }

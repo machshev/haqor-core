@@ -3,7 +3,7 @@
   "root": "צלח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "success",
     "movement",
@@ -251,6 +251,10 @@
             {
               "ref": "Pro.26.15"
             }
+          ],
+          "cognate_ids": [
+            "gez-tsahl",
+            "arc-tselochit"
           ]
         }
       ],
@@ -300,6 +304,9 @@
               "to": "2Ki.2.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-tselochit"
           ]
         }
       ],
@@ -338,6 +345,65 @@
           "source": "jastrow-1903",
           "locator": "s.v. צְלַח, Targum 1 Chronicles 11:18",
           "note": "The men break through on their way to draw water."
+        }
+      ]
+    },
+    {
+      "id": "syc-tslah-cleave",
+      "lang": "syc",
+      "form": "ܨܠܚ",
+      "translit": "ṣlaḥ",
+      "gloss": "cleave wood, crack the head; (pael) hew down, rip up",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Syriac has this verb beside “prosper”, spelled with the same letters. It is of splitting a thing, not of passing through, and is named on no word.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 479, ܨܠܚ, the first of two verbs"
+        }
+      ]
+    },
+    {
+      "id": "arc-tselochit",
+      "lang": "arc",
+      "form": "צְלוֹחִית",
+      "translit": "ṣəlōḥīṯ",
+      "gloss": "flask, bottle; the Targum’s word for the dish of 2 Kings 21:13",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "It may be the Hebrew word taken over: the kindred Syriac word for a water-pot is held to be from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְלוֹחִית ² (R00494), Targums to 2 Kings 2:20 and 21:13"
+        },
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 479, the water-pot, horse-trough marked “Heb.”"
+        }
+      ]
+    },
+    {
+      "id": "gez-tsahl",
+      "lang": "gez",
+      "form": "ጻሕል",
+      "translit": "ṣāḥl",
+      "gloss": "dish, bowl, platter",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The last two letters stand the other way round from the Hebrew, which is what leaves it uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጻሕል (TraCES L34379655533d4304b28e556711dcfaa3), Matthew 14:8; Numbers 7:14",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L34379655533d4304b28e556711dcfaa3"
         }
       ]
     }

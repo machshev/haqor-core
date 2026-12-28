@@ -3,7 +3,7 @@
   "root": "שננ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "teaching",
@@ -38,7 +38,12 @@
             }
           ],
           "cognate_ids": [
-            "ar-sinn"
+            "ar-sinn",
+            "akk-shinnu",
+            "gez-senn",
+            "uga-shnn",
+            "arc-shen",
+            "mand-shina"
           ]
         },
         {
@@ -51,6 +56,10 @@
               "to": "1Sa.14.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shen",
+            "mand-shina"
           ]
         },
         {
@@ -68,7 +77,11 @@
               "ref": "Amo.6.4"
             }
           ],
-          "id": "ivory"
+          "id": "ivory",
+          "cognate_ids": [
+            "akk-shinnu",
+            "phn-shn"
+          ]
         }
       ],
       "gender": "f"
@@ -103,7 +116,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-masnun"
+                "ar-masnun",
+                "arc-shenan"
               ]
             }
           ]
@@ -198,6 +212,10 @@
           ],
           "kin": [
             "ivory"
+          ],
+          "cognate_ids": [
+            "akk-shinnu",
+            "phn-shn"
           ]
         }
       ],
@@ -224,6 +242,14 @@
             {
               "ref": "Dan.7.19"
             }
+          ],
+          "cognate_ids": [
+            "ar-sinn",
+            "akk-shinnu",
+            "gez-senn",
+            "uga-shnn",
+            "arc-shen",
+            "mand-shina"
           ]
         }
       ],
@@ -254,7 +280,12 @@
             }
           ],
           "cognate_ids": [
-            "ar-sinn"
+            "ar-sinn",
+            "akk-shinnu",
+            "gez-senn",
+            "uga-shnn",
+            "arc-shen",
+            "mand-shina"
           ]
         },
         {
@@ -269,6 +300,10 @@
           ],
           "kin": [
             "ivory"
+          ],
+          "cognate_ids": [
+            "akk-shinnu",
+            "phn-shn"
           ]
         }
       ],
@@ -309,6 +344,127 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "akk-shinnu",
+      "lang": "akk",
+      "form": "šinnu",
+      "translit": "šinnu",
+      "gloss": "tooth; ivory; the blade or point of a tool",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000006200, šinnu [tooth] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "šinnu I",
+          "note": "“š. (pīri) ‘elephant tooth, ivory’.”",
+          "url": "https://www.ebl.lmu.de/api/words/šinnu%20I"
+        }
+      ]
+    },
+    {
+      "id": "gez-senn",
+      "lang": "gez",
+      "form": "ስን",
+      "translit": "sənn",
+      "gloss": "tooth, of men and beasts; prong of a fork, tooth of a saw",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ስን (TraCES L3f09b585552d4b2683226aa40d8fed9b), Exodus 21:27",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3f09b585552d4b2683226aa40d8fed9b"
+        }
+      ]
+    },
+    {
+      "id": "uga-shnn",
+      "lang": "uga",
+      "form": "𐎌𐎐𐎐",
+      "translit": "šnn",
+      "gloss": "gnash the teeth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Ugaritic, which keeps š and ṯ apart, has š here: a verb made from the tooth.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, /š-n-n/, D yšnn"
+        }
+      ]
+    },
+    {
+      "id": "phn-shn",
+      "lang": "phn",
+      "form": "𐤔𐤍",
+      "translit": "šn",
+      "gloss": "ivory",
+      "relation": "cognate",
+      "note": "Written on an ivory box given to Astarte.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 473, ŠN, KAI 29.1"
+        }
+      ]
+    },
+    {
+      "id": "arc-shen",
+      "lang": "arc",
+      "form": "שֵׁן",
+      "translit": "šēn, šinnā",
+      "gloss": "tooth; peak or cliff of a mountain",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Talmud’s “tooth of the mountain” is the jutting rock of 1 Samuel 14:4, where the Targum has this word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שֵׁן ² (U01557), Targums to Exodus 21:24 and 1 Samuel 14:4; Gittin 68b"
+        }
+      ]
+    },
+    {
+      "id": "mand-shina",
+      "lang": "arc",
+      "form": "ࡔࡉࡍࡀ",
+      "translit": "šina",
+      "gloss": "tooth; (figure) peak, spike",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Mandaic: “I stand on the peak of the mountain”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 462, šina 1"
+        }
+      ]
+    },
+    {
+      "id": "arc-shenan",
+      "lang": "arc",
+      "form": "שְׁנַן",
+      "translit": "šənan",
+      "gloss": "sharpen; (passive participle) sharp; (ithpaal) be sharpened, polished",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁנַן (U01602), Targums to Proverbs 25:18, Jeremiah 51:11 and Ezekiel 21:15"
+        }
+      ]
     }
   ],
   "doctrine": [],

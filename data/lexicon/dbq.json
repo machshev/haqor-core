@@ -3,7 +3,7 @@
   "root": "דבק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -95,7 +95,11 @@
         }
       ],
       "cognate_ids": [
-        "sem-dabaq"
+        "sem-dabaq",
+        "ar-dabiqa",
+        "arc-debeq",
+        "mand-dbq",
+        "gez-tabqa"
       ]
     },
     {
@@ -123,7 +127,10 @@
         }
       ],
       "cognate_ids": [
-        "sem-dabaq"
+        "sem-dabaq",
+        "ar-dabiqa",
+        "arc-debeq",
+        "mand-dbq"
       ]
     },
     {
@@ -177,6 +184,13 @@
                   "ref": "Dan.2.43",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "sem-dabaq",
+                "ar-dabiqa",
+                "arc-debeq",
+                "mand-dbq",
+                "gez-tabqa"
               ]
             }
           ]
@@ -244,6 +258,71 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000041 dbq[join]V"
+        }
+      ]
+    },
+    {
+      "id": "ar-dabiqa",
+      "lang": "ar",
+      "form": "دَبِقَ",
+      "translit": "dabiqa",
+      "gloss": "stick to a thing; be attached or devoted to it, so as not to quit it",
+      "relation": "cognate",
+      "note": "The same two uses as the Hebrew, of things that stick and of one who will not leave. The noun dibq is bird-lime.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 849, root دبق, دَبِقَ بِهِ (n12056), أدبقه (n12058) and دِبْقٌ (n12060)"
+        }
+      ]
+    },
+    {
+      "id": "arc-debeq",
+      "lang": "arc",
+      "form": "דְּבֵק",
+      "translit": "dəḇēq",
+      "gloss": "adhere, cleave; (pael) paste, glue; (afel) reach, overtake",
+      "relation": "cognate",
+      "note": "The afel “overtake” renders another Hebrew verb in the Targum of Genesis 31:23, and matches the Hebrew hiphil.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּבֵק (D00073), Targums to Psalm 44:26, Ruth 1:14 and Genesis 31:23"
+        }
+      ]
+    },
+    {
+      "id": "mand-dbq",
+      "lang": "arc",
+      "form": "ࡃࡁࡒ",
+      "translit": "DBQ",
+      "gloss": "cleave to, stick to; snatch, seize",
+      "relation": "cognate",
+      "note": "Mandaic; its noun dubqa or dibqa is glue, adhesion.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 101–102, DBQ; p. 103, dubqa"
+        }
+      ]
+    },
+    {
+      "id": "gez-tabqa",
+      "lang": "gez",
+      "form": "ጠበቀ",
+      "translit": "ṭabaqa",
+      "gloss": "be fixed to, adhere; overtake, press close on",
+      "relation": "possible",
+      "note": "The meanings match the Hebrew closely, but the first letter is ṭ where d is looked for; it may have taken its ṭ from the q that follows.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጠበቀ (TraCES L212ed7d0796841d99f73611f025a950e), Job 15:27; 27:20; 41:17",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L212ed7d0796841d99f73611f025a950e"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 16, דבק"
         }
       ]
     }

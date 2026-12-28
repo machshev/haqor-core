@@ -3,7 +3,7 @@
   "root": "פרש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "horseman, dung, make clear, detailed account, sting, pierce",
   "summary": "A mounted rider. Horsemen accompany the chariots in the procession to bury Jacob. The law for the consecration offering uses the noun for the bull’s dung. The verb פָּרַשׁ describes making a decision clear to those awaiting it. The noun פָּרָשָׁה denotes a detailed statement. In the comparison with a viper, the verb describes its sting.",
   "words": [
@@ -23,6 +23,12 @@
               "ref": "Gen.50.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-faras",
+            "sab-frs",
+            "gez-faras",
+            "arc-parash-horseman"
           ]
         }
       ],
@@ -49,6 +55,11 @@
               "ref": "Exo.29.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-farth",
+            "syc-perta",
+            "akk-parshu"
           ]
         }
       ]
@@ -75,6 +86,10 @@
                   "ref": "Lev.24.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-prsh",
+                "phn-prsh"
               ]
             }
           ]
@@ -104,6 +119,10 @@
                   "ref": "Ezr.4.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-prsh",
+                "phn-prsh"
               ]
             }
           ]
@@ -159,6 +178,9 @@
                   "ref": "Pro.23.32",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-perasha-goad"
               ]
             }
           ]
@@ -344,7 +366,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-q02022"
+                "arc-q02022",
+                "mand-prsh"
               ]
             }
           ]
@@ -362,6 +385,9 @@
                   "ref": "Mat.16.3",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-prsh"
               ]
             }
           ]
@@ -389,6 +415,12 @@
               "ref": "Act.23.32",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-faras",
+            "sab-frs",
+            "gez-faras",
+            "arc-parash-horseman"
           ]
         }
       ]
@@ -429,6 +461,9 @@
               "ref": "1Co.12.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-prsh"
           ]
         }
       ]
@@ -473,6 +508,9 @@
           ],
           "kin": [
             "syriac-discern"
+          ],
+          "cognate_ids": [
+            "mand-prsh"
           ]
         }
       ]
@@ -513,6 +551,177 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּרַשׁ (Q02022), Targum Jonathan on Numbers 6:3"
+        }
+      ]
+    },
+    {
+      "id": "ar-faras",
+      "lang": "ar",
+      "form": "فَرَسٌ",
+      "translit": "faras; fāris",
+      "gloss": "horse, mare; (fāris) horseman, rider on a horse",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2367, root فرس, فَرَسٌ (n33495); p. 2368, فَارِسٌ (n33513)"
+        }
+      ]
+    },
+    {
+      "id": "sab-frs",
+      "lang": "sem",
+      "form": "𐩰𐩧𐩪",
+      "translit": "frs, plural ʾfrs",
+      "gloss": "horse, mare; (ʾfrs) horsemen, cavalry",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Sabaean: “a thousand soldiers and forty horsemen”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 410, FRS, n¹ and n²"
+        }
+      ]
+    },
+    {
+      "id": "gez-faras",
+      "lang": "gez",
+      "form": "ፈረስ",
+      "translit": "faras, plural ʾafrās",
+      "gloss": "horse; (plural) horses, and also horsemen",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፈረስ (TraCES L6675081fd7cd430bbfd62885fc586846), Genesis 49:17; of horsemen, Isaiah 22:7",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6675081fd7cd430bbfd62885fc586846"
+        }
+      ]
+    },
+    {
+      "id": "arc-parash-horseman",
+      "lang": "arc",
+      "form": "פָּרָשׁ",
+      "translit": "pārāš",
+      "gloss": "horseman",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פָּרָשׁ ² (Q02026), Targum to Nahum 3:3; Shabbat 109b"
+        }
+      ]
+    },
+    {
+      "id": "ar-farth",
+      "lang": "ar",
+      "form": "فَرْثٌ",
+      "translit": "farṯ",
+      "gloss": "the dung that is still in the stomach of a ruminant",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "The same thing as in the law of the offerings, what is found in the slaughtered animal; and its ṯ parts this word from the horseman and from “separate”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2358, root فرث, فَرْثٌ (n33361)"
+        }
+      ]
+    },
+    {
+      "id": "syc-perta",
+      "lang": "syc",
+      "form": "ܦܪܬܐ",
+      "translit": "pertā",
+      "gloss": "undigested food in the stomach, dung",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Syriac has ܬ where the Hebrew has שׁ, as it does when the older sound was ṯ.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 466, ܦܪܬܐ (short e), root ܦܪܬ"
+        }
+      ]
+    },
+    {
+      "id": "akk-parshu",
+      "lang": "akk",
+      "form": "paršu",
+      "translit": "paršu",
+      "gloss": "excrement, of animals; intestines",
+      "relation": "cognate",
+      "note": "Akkadian writes š for the older ṯ and š alike.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000110670, paršu [excrement] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "paršu I",
+          "url": "https://www.ebl.lmu.de/api/words/paršu%20I"
+        }
+      ]
+    },
+    {
+      "id": "mand-prsh",
+      "lang": "arc",
+      "form": "ࡐࡓࡔ",
+      "translit": "PRŠ",
+      "gloss": "separate, set apart; discern, understand; (afel) teach, explain",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Mandaic. Parting one thing from another, telling them apart and explaining them are one verb here.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 381, PRŠ"
+        }
+      ]
+    },
+    {
+      "id": "phn-prsh",
+      "lang": "phn",
+      "form": "purša",
+      "translit": "purša",
+      "gloss": "explain! translate!",
+      "relation": "cognate",
+      "note": "Punic, in Latin letters in Plautus: one man bids another put a Punic speech into words he can follow.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 408, P-R-Š, Poenulus 1010"
+        }
+      ]
+    },
+    {
+      "id": "arc-perasha-goad",
+      "lang": "arc",
+      "form": "פְּרָשָׁא",
+      "translit": "pərāšā",
+      "gloss": "goad",
+      "relation": "possible",
+      "note": "The Targum’s word for Shamgar’s ox-goad. Akkadian has paruššu, a sharp stick or goad, held to be from Sumerian; the Aramaic may be that word borrowed, and not of this root.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרָשָׁא I (Q02027), Targum to Judges 3:31"
         }
       ]
     }
