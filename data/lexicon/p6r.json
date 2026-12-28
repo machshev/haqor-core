@@ -3,7 +3,7 @@
   "root": "פטר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "open",
     "release"
@@ -37,6 +37,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-fatara",
+        "akk-pataru",
+        "uga-ptr",
+        "mand-ptr",
+        "arc-petar"
       ]
     },
     {
@@ -60,7 +67,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-fatara",
+        "mand-ptr"
+      ]
     },
     {
       "word_id": 2,
@@ -83,7 +94,11 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-fatara",
+        "mand-ptr"
+      ]
     },
     {
       "word_id": 3,
@@ -103,6 +118,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pattira",
+        "ar-fatir"
       ]
     },
     {
@@ -127,7 +146,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-ptar"
+                "arc-ptar",
+                "akk-pataru",
+                "mand-ptr"
               ]
             }
           ]
@@ -147,6 +168,120 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-490-2 (go away, depart)"
+        }
+      ]
+    },
+    {
+      "id": "ar-fatara",
+      "lang": "ar",
+      "form": "فَطَرَ",
+      "translit": "faṭara",
+      "gloss": "cleave, split, rend; of a camel’s tooth, break through the flesh and come out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2415, فَطَرَهُ (n34127)"
+        }
+      ]
+    },
+    {
+      "id": "akk-pataru",
+      "lang": "akk",
+      "form": "paṭāru",
+      "translit": "paṭāru",
+      "gloss": "loosen, untie, release; open; depart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000131570, paṭāru [untie] V; tcma/x000002910, paṭāru [loosen] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-ptr",
+      "lang": "uga",
+      "form": "𐎔𐎉𐎗",
+      "translit": "pṭr",
+      "gloss": "release",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "pṭr [release], x000005770"
+        }
+      ]
+    },
+    {
+      "id": "arc-petar",
+      "lang": "arc",
+      "form": "פְּטַר",
+      "translit": "pəṭar",
+      "gloss": "free, dismiss, let go; divorce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּטַר (Q00548), Targum Genesis 43:14"
+        }
+      ]
+    },
+    {
+      "id": "mand-ptr",
+      "lang": "arc",
+      "form": "ࡐࡈࡓ",
+      "translit": "pṭr",
+      "gloss": "Mandaic: open up, open apart, separate; leave, discharge, break away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 369, PṬR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pattira",
+      "lang": "arc",
+      "form": "פַּטִּירָא",
+      "translit": "paṭṭīrā",
+      "gloss": "unleavened; unleavened bread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פַּטִּיר, פַּטִּירָא (Q00523), Targum Exodus 12:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-fatir",
+      "lang": "ar",
+      "form": "فَطِيرٌ",
+      "translit": "faṭīr",
+      "gloss": "unleavened dough; anything made in haste, fresh",
+      "relation": "possible",
+      "note": "The Feast of Unleavened Bread is عِيدُ الفَطِيرِ, so this use may be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2417, فَطِيرٌ (n34139)"
+        }
+      ]
+    },
+    {
+      "id": "gez-fatara",
+      "lang": "gez",
+      "form": "ፈጠረ",
+      "translit": "faṭara",
+      "gloss": "create, form, of God",
+      "relation": "cognate",
+      "note": "Creating is not a meaning of the Hebrew, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1384, ፈጠረ (TraCES L7a19e61b8daf414f890e8923007bc366)"
         }
       ]
     }

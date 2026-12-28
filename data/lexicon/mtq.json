@@ -3,7 +3,7 @@
   "root": "מתק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "taste",
     "food"
@@ -39,7 +39,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-matqu"
+        "akk-matqu",
+        "uga-mtq",
+        "gez-metuq"
       ]
     },
     {
@@ -85,6 +87,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mataqu",
+        "arc-mtaq"
       ]
     },
     {
@@ -111,7 +117,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-mutqu",
+        "gez-metqat"
+      ]
     },
     {
       "word_id": 3,
@@ -134,7 +144,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-mutqu",
+        "gez-metqat"
+      ]
     },
     {
       "word_id": 4,
@@ -160,7 +174,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-muttaqu"
+      ]
     }
   ],
   "cognates": [
@@ -175,6 +192,106 @@
         {
           "source": "oracc",
           "locator": "armep x000012520, matqu [sweet] AJ"
+        }
+      ]
+    },
+    {
+      "id": "akk-mataqu",
+      "lang": "akk",
+      "form": "matāqu",
+      "translit": "matāqu",
+      "gloss": "be or become sweet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000069970, matāqu [be(come) sweet] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-mutqu",
+      "lang": "akk",
+      "form": "mutqu",
+      "translit": "mutqu",
+      "gloss": "sweetness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000070620, mutqu [sweet thing] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-muttaqu",
+      "lang": "akk",
+      "form": "muttāqu",
+      "translit": "muttāqu",
+      "gloss": "confectionery",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tcma/x000015250, muttāqu [confectionery] N"
+        }
+      ]
+    },
+    {
+      "id": "uga-mtq",
+      "lang": "uga",
+      "form": "𐎎𐎚𐎖",
+      "translit": "mtq",
+      "gloss": "sweet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 193, §93 Glossary, mtq, KTU 1.23:50 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-metuq",
+      "lang": "gez",
+      "form": "ምጡቅ",
+      "translit": "məṭuq",
+      "gloss": "sweet",
+      "relation": "cognate",
+      "note": "The t has become ṭ beside the q.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምጡቅ, part., dulcis (TraCES L2f56fb3e430b4846a657b84eb2dd306e), under the root መጠቀ II (L96a02bf20f074d7195c5552bc3bb0e9e)"
+        }
+      ]
+    },
+    {
+      "id": "gez-metqat",
+      "lang": "gez",
+      "form": "ምጥቀት",
+      "translit": "məṭqat",
+      "gloss": "sweetness",
+      "relation": "cognate",
+      "note": "It stands in the fig tree’s answer in Judges 9:11, where the Hebrew has מָתְקִי. The t has become ṭ beside the q.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምጥቀት, dulcedo (TraCES Ldfbf7ebd20bf4934ac8808653d164906), Judges 9:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-mtaq",
+      "lang": "arc",
+      "form": "מְתַק",
+      "translit": "məṯaq",
+      "gloss": "become sweet; taste, suck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְתַק (M03100), Targum 2 Chronicles 13:5"
         }
       ]
     }

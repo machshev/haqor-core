@@ -3,7 +3,7 @@
   "root": "צוצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "blossom, flower, peer",
   "summary": "A rod puts forth a blossom, and a crown of flowers fades. The noun also names the gold ornament worn on the high priest’s forehead.",
   "words": [
@@ -93,7 +93,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-plate"
+        "arc-plate",
+        "akk-sissatu"
       ]
     },
     {
@@ -116,6 +117,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sissatu"
       ]
     }
   ],
@@ -145,6 +149,22 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. צִיצָא, Targum Exodus 28:36"
+        }
+      ]
+    },
+    {
+      "id": "akk-sissatu",
+      "lang": "akk",
+      "form": "ṣiṣṣatu",
+      "translit": "ṣiṣṣatu",
+      "gloss": "a floral ornament (at Qatna)",
+      "relation": "loan",
+      "note": "Recorded only from Qatna in Syria and borrowed from West Semitic, so it shows the word for a flower ornament in Syria early on.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣiṣṣatu I, given as from West Semitic",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3i%E1%B9%A3%E1%B9%A3atu%20I"
         }
       ]
     }

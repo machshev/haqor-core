@@ -3,7 +3,7 @@
   "root": "פשׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "spread",
   "summary": "To extend over a larger area. The priest compares an affected patch with its earlier appearance to see whether it has spread.",
   "words": [
@@ -103,7 +103,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-fasha"
+        "ar-fasha",
+        "ar-tafashsha"
       ]
     }
   ],
@@ -120,6 +121,36 @@
         {
           "source": "lane",
           "locator": "p. 2402, root فشو, فَشَا (n33942)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tafashsha",
+      "lang": "ar",
+      "form": "تَفَشَّى",
+      "translit": "tafaššā",
+      "gloss": "become wide, of a sore; spread among people, of a disease",
+      "relation": "cognate",
+      "note": "Said of an ulcer that widens, which is the use the Hebrew verb has. The verb is also recorded with a final hamza when used of a disease.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2402, تفشّى (n33944)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pisyona",
+      "lang": "arc",
+      "form": "פִּסְיוֹנָא",
+      "translit": "pisyōnā",
+      "gloss": "spreading, of a leprous spot",
+      "relation": "loan",
+      "note": "Found in the Targum of the same laws and formed like the rabbinic Hebrew פִּסָּיוֹן, so it is probably taken from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּסְיוֹנָא (Q01280), Targum Pseudo-Jonathan Leviticus 13:5"
         }
       ]
     }

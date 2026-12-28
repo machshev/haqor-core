@@ -3,7 +3,7 @@
   "root": "באש",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "stink, become offensive",
   "summary": "To become foul or offensive.",
   "words": [
@@ -33,6 +33,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-baasu",
+        "akk-bisu"
       ]
     },
     {
@@ -59,7 +63,9 @@
             }
           ],
           "cognate_ids": [
-            "akk-buasu"
+            "akk-buasu",
+            "akk-baasu",
+            "akk-bisu"
           ]
         }
       ],
@@ -86,7 +92,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-bisu"
+      ]
     },
     {
       "word_id": 3,
@@ -113,7 +122,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-bisu"
+      ]
     },
     {
       "word_id": 4,
@@ -142,6 +154,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-beesh",
+        "gez-beesa"
       ]
     },
     {
@@ -165,6 +181,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bish",
+        "mand-bis",
+        "gez-beesa",
+        "akk-bisu"
       ]
     },
     {
@@ -195,6 +217,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-beesh"
       ]
     },
     {
@@ -343,6 +368,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bish",
+        "mand-bis",
+        "gez-beesa",
+        "akk-bisu"
       ]
     },
     {
@@ -379,6 +410,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bish",
+        "mand-bis"
       ]
     },
     {
@@ -399,6 +434,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-bish",
+        "mand-bis"
       ]
     }
   ],
@@ -416,6 +455,128 @@
           "source": "oracc",
           "locator": "armep, buʾšu [stench], x000088020",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000088020.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-baasu",
+      "lang": "akk",
+      "form": "baʾāšu",
+      "translit": "baʾāšu",
+      "gloss": "smell bad, stink; besmirch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000022820, baʾāšu [smell bad] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-bisu",
+      "lang": "akk",
+      "form": "bīšu",
+      "translit": "bīšu, biʾšu",
+      "gloss": "bad, evil; stinking, malodorous",
+      "relation": "cognate",
+      "note": "One adjective covers both the foul smell and the evil, as the Hebrew and the Aramaic words do between them.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000007770, bīšu [bad] AJ, including the forms biʾšu and biʾšūti"
+        }
+      ]
+    },
+    {
+      "id": "arc-beesh",
+      "lang": "arc",
+      "form": "בְּאֵישׁ",
+      "translit": "bəʾēš",
+      "gloss": "be bad, displeasing; be ill; do evil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּאֵישׁ (B00027), Targum Genesis 21:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-bish",
+      "lang": "arc",
+      "form": "בִּישׁ",
+      "translit": "bīš",
+      "gloss": "bad, wrong, ill; as a noun, evil, wickedness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בִּישׁ I (B00740), Targum Genesis 6:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-bis",
+      "lang": "arc",
+      "form": "ࡁࡉࡔ",
+      "translit": "biš, biša",
+      "gloss": "Mandaic: bad, evil, wicked",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 63, BIŠ and biš, biša (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-beesa",
+      "lang": "gez",
+      "form": "ብእሰ",
+      "translit": "bəʾsa",
+      "gloss": "be bad, become worse; displease; harm",
+      "relation": "cognate",
+      "note": "Badness and displeasure, as in the Aramaic words, with nothing of smell.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ብእሰ (TraCES Lb7b4b24d9cdd4e9097134c0ecc2a0e72)"
+        }
+      ]
+    },
+    {
+      "id": "sab-bs",
+      "lang": "sem",
+      "form": "𐩨𐩱𐩪",
+      "translit": "bʾs¹",
+      "gloss": "Sabaic: do harm, injure; as a noun, harm, evil",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Harm done, not stench or displeasure, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 34, BʾS I (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "ar-baisa",
+      "lang": "ar",
+      "form": "بَئِسَ",
+      "translit": "baʾisa",
+      "gloss": "be in distress, in poverty or want",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Arabic has gone over to misery, so it is named on no word here. The set word بِئْسَ (biʾsa), “very evil is he”, under the same article, keeps the badness.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 146, بَؤُسَ and بَئِسَ (n1667)"
         }
       ]
     }

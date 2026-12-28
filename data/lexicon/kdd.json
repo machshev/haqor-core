@@ -3,7 +3,7 @@
   "root": "כדד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "water jar, precious stone",
   "summary": "A portable vessel for drawing and carrying water. Rebekah lowers her jar to give the servant a drink and empties it into a trough for his camels.",
   "words": [
@@ -57,7 +57,10 @@
             }
           ],
           "cognate_ids": [
-            "uga-kd"
+            "uga-kd",
+            "arc-kadda",
+            "phn-kd",
+            "akk-kandu"
           ]
         }
       ],
@@ -125,6 +128,65 @@
         {
           "source": "oracc-ugarit",
           "locator": "kd[jar]N x000000600"
+        }
+      ]
+    },
+    {
+      "id": "arc-kadda",
+      "lang": "arc",
+      "form": "כַּדָּא",
+      "translit": "kaddā",
+      "gloss": "pitcher, jar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּדָּא (K00100), Targum 1 Kings 18:34 and Targum Judges 7:20"
+        },
+        {
+          "source": "ebl",
+          "locator": "kandu I, “jar” NB for tar, wine",
+          "url": "https://www.ebl.lmu.de/api/words/kandu%20I"
+        }
+      ]
+    },
+    {
+      "id": "phn-kd",
+      "lang": "phn",
+      "form": "𐤊𐤃",
+      "translit": "kd, in Greek and Latin letters kados, cadus",
+      "gloss": "Punic: jar for water",
+      "relation": "cognate",
+      "note": "Known only through the Greek and Latin forms of the word, not from a Punic text.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 224, KD"
+        },
+        {
+          "source": "ebl",
+          "locator": "kandu I, “jar” NB for tar, wine",
+          "url": "https://www.ebl.lmu.de/api/words/kandu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-kandu",
+      "lang": "akk",
+      "form": "kandu",
+      "translit": "kandu",
+      "gloss": "jar, for tar or wine",
+      "relation": "possible",
+      "note": "The nd may stand for an older dd. The word is late in Akkadian and may be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000054160, kandu [jar] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "kandu I, “jar” NB for tar, wine",
+          "url": "https://www.ebl.lmu.de/api/words/kandu%20I"
         }
       ]
     }

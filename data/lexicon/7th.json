@@ -3,7 +3,7 @@
   "root": "חתה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "take away",
   "summary": "To take away or snatch away.",
   "words": [
@@ -70,7 +70,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-rake"
+        "arc-rake",
+        "arc-mahtita"
       ]
     }
   ],
@@ -88,6 +89,39 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲתִי (H01884), Targum Isaiah 30.14 and Babylonian Talmud Avodah Zarah 38b"
+        }
+      ]
+    },
+    {
+      "id": "arc-mahtita",
+      "lang": "arc",
+      "form": "מַחְתִּיתָא",
+      "translit": "maḥtīṯā",
+      "gloss": "coal-pan, censer",
+      "relation": "cognate",
+      "note": "It renders the Hebrew noun in the Targums. It has an Aramaic ending and the Aramaic verb beside it, but its use may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַחְתִּיתָא (M00955), Targum Onkelos Numbers 17:11"
+        }
+      ]
+    },
+    {
+      "id": "gez-hatawa",
+      "lang": "gez",
+      "form": "ኀተወ",
+      "translit": "ḫatawa",
+      "gloss": "be lit, burn and give light, of a lamp",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The consonants agree and both words belong to fire, but the Ethiopic is the burning of a lamp and the Hebrew the taking up of coals. The link is not shown.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀተወ (TraCES Le4f2ebcb7cad4687b215ad919f5e901a), Psalm 17:10 in its numbering and Isaiah 62:1"
         }
       ]
     }

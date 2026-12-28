@@ -3,7 +3,7 @@
   "root": "ירק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "green plant",
   "summary": "Green vegetation quickly withers under heat.",
   "words": [
@@ -32,7 +32,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-j00658"
+        "arc-j00658",
+        "akk-warqu",
+        "sab-wrq"
       ]
     },
     {
@@ -55,6 +57,12 @@
       ],
       "bdb": [
         "j.do.ag"
+      ],
+      "cognate_ids": [
+        "akk-warqu",
+        "akk-waraqu",
+        "uga-yrq",
+        "mand-yrq"
       ]
     },
     {
@@ -82,7 +90,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-warqu",
+        "sab-wrq",
+        "arc-j00658"
+      ]
     },
     {
       "word_id": 3,
@@ -105,7 +118,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-warqu",
+        "sab-wrq",
+        "ar-wariq"
+      ]
     },
     {
       "word_id": 4,
@@ -132,7 +150,13 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-yaraqan",
+        "arc-yarqona",
+        "akk-waraqu",
+        "mand-yrq"
+      ]
     },
     {
       "word_id": 5,
@@ -164,6 +188,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yraq-spit",
+        "gez-waraqa"
       ]
     },
     {
@@ -184,6 +212,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-warqu",
+        "sab-wrq",
+        "arc-j00658"
       ]
     }
   ],
@@ -200,6 +233,164 @@
         {
           "source": "jastrow-1903",
           "locator": "יַרְקָא, J00658, Targum 1 Kings 21:2"
+        }
+      ]
+    },
+    {
+      "id": "akk-warqu",
+      "lang": "akk",
+      "form": "warqu",
+      "translit": "warqu, arqu",
+      "gloss": "yellow-green, green, pale; as a noun, greens, vegetables",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000006660, warqu [yellow-green] AJ; armep/x000130530, warqu [yellow thing] N, “vegetable”"
+        }
+      ]
+    },
+    {
+      "id": "akk-waraqu",
+      "lang": "akk",
+      "form": "warāqu",
+      "translit": "warāqu",
+      "gloss": "be or become green-yellow; become pale",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000120220, warāqu [be(come) green-yellow] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-yrq",
+      "lang": "uga",
+      "form": "𐎊𐎗𐎖",
+      "translit": "yrq",
+      "gloss": "yellow; yellow or pale gold",
+      "relation": "cognate",
+      "note": "Used of gold, as יְרַקְרַק is in Psalm 68:14.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, yrq, KTU 1.14 III 22 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-wrq",
+      "lang": "sem",
+      "form": "𐩥𐩧𐩤",
+      "translit": "wrq",
+      "gloss": "Sabaic: greenstuff, vegetables; also gold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 149, WRQ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-warq",
+      "lang": "gez",
+      "form": "ወርቅ",
+      "translit": "warq",
+      "gloss": "gold",
+      "relation": "cognate",
+      "note": "Gold is probably named from its yellow colour. It is named on no word here, since the Hebrew words are not used for the metal itself.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወርቅ (TraCES L187412c2e8ac4c0b8079d9932ef1b8ae)"
+        }
+      ]
+    },
+    {
+      "id": "ar-wariq",
+      "lang": "ar",
+      "form": "شَجَرٌ وَارِقٌ",
+      "translit": "šaǧar wāriq",
+      "gloss": "trees having many leaves, leafy trees",
+      "relation": "cognate",
+      "note": "The Arabic root is the leaf.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3052, شَجَرٌ وَارِقٌ (n44528)"
+        }
+      ]
+    },
+    {
+      "id": "ar-yaraqan",
+      "lang": "ar",
+      "form": "يَرَقَانٌ",
+      "translit": "yaraqān",
+      "gloss": "blight that attacks a crop; jaundice, which turns a man yellow",
+      "relation": "cognate",
+      "note": "The one word has both meanings of יֵרָקוֹן, the blight on the grain and the paleness of the face. The Arabic keeps y where its own root has w, so it may be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 50, أَرَقَانٌ, given as the same as يَرَقَانٌ (n610); p. 3063, يَرَقَانٌ (n44791)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yarqona",
+      "lang": "arc",
+      "form": "יַרְקוֹנָא",
+      "translit": "yarqōnā",
+      "gloss": "jaundice; mildew",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יַרְקוֹנָא (J00661), Targum Jeremiah 30:6 and Targum 1 Kings 8:37"
+        }
+      ]
+    },
+    {
+      "id": "mand-yrq",
+      "lang": "arc",
+      "form": "ࡉࡓࡒ",
+      "translit": "yrq",
+      "gloss": "Mandaic: be yellow, pallid, green",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 193, YRQ I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yraq-spit",
+      "lang": "arc",
+      "form": "יְרַק",
+      "translit": "yəraq",
+      "gloss": "spit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְרַק (J00654), Targum Pseudo-Jonathan Deuteronomy 25:9"
+        }
+      ]
+    },
+    {
+      "id": "gez-waraqa",
+      "lang": "gez",
+      "form": "ወረቀ",
+      "translit": "waraqa",
+      "gloss": "spit, spit out, spit upon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወረቀ I,1 (TraCES Lf74dcced310b4a85bcb20c2d593d39bb), John 9:6"
         }
       ]
     }

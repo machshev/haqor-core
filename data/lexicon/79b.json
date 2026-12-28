@@ -3,7 +3,7 @@
   "root": "חצב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalms",
     "creation",
@@ -44,7 +44,9 @@
       ],
       "cognate_ids": [
         "akk-hasabu",
-        "arc-hatsab"
+        "arc-hatsab",
+        "phn-hsb",
+        "sab-hsb"
       ]
     },
     {
@@ -70,7 +72,10 @@
       ],
       "cognate_ids": [
         "akk-hasabu",
-        "arc-hatsab"
+        "arc-hatsab",
+        "phn-hsb",
+        "phn-mhsb",
+        "sab-hsb"
       ]
     }
   ],
@@ -102,6 +107,53 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲצַב (H01490), Targum to Isaiah 51:1"
+        }
+      ]
+    },
+    {
+      "id": "phn-hsb",
+      "lang": "phn",
+      "form": "𐤇𐤑𐤁",
+      "translit": "ḥṣb",
+      "gloss": "Punic: quarry stone, dress stone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 194, Ḥ-Ṣ-B"
+        }
+      ]
+    },
+    {
+      "id": "phn-mhsb",
+      "lang": "phn",
+      "form": "𐤌𐤇𐤑𐤁",
+      "translit": "mḥṣb",
+      "gloss": "Punic: stone quarry",
+      "relation": "cognate",
+      "note": "The same formation as the Hebrew noun, for the place the stone is cut from.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 277, MḤṢB, KAI 62.7"
+        }
+      ]
+    },
+    {
+      "id": "sab-hsb",
+      "lang": "sem",
+      "form": "𐩭𐩮𐩨",
+      "translit": "ḫṣb",
+      "gloss": "Sabaic: cut, hew wood or stone",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ",
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 208, ḪṢB (read from the OCR)"
         }
       ]
     }

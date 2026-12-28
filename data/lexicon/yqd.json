@@ -3,7 +3,7 @@
   "root": "יקד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "burn, hearth",
   "summary": "The priest keeps the altar fire burning. The hearth is the place where the offering lies through the night.",
   "words": [
@@ -58,6 +58,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waqada",
+        "akk-qadu",
+        "arc-yeqad",
+        "mand-yqd"
       ]
     },
     {
@@ -81,6 +87,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-mawqid",
+        "arc-moqeda",
+        "arc-yeqeda"
       ]
     },
     {
@@ -108,6 +119,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-moqeda",
+        "arc-yeqeda"
       ]
     },
     {
@@ -131,6 +146,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waqada",
+        "arc-yeqeda"
       ]
     },
     {
@@ -186,7 +205,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yqad"
+                "arc-yqad",
+                "ar-waqada",
+                "arc-yeqad",
+                "mand-yqd"
               ]
             }
           ]
@@ -215,6 +237,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waqada",
+        "arc-yeqeda"
       ]
     },
     {
@@ -241,6 +267,10 @@
                   "ref": "Mat.22.7",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-qadu",
+                "arc-yeqad"
               ]
             }
           ]
@@ -264,7 +294,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yqad"
+                "arc-yqad",
+                "ar-waqada",
+                "arc-yeqad",
+                "mand-yqd"
               ]
             }
           ]
@@ -313,6 +346,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-waqada",
+        "arc-yeqad",
+        "mand-yqd"
       ]
     },
     {
@@ -337,6 +375,10 @@
             "syriac-burn"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yeqeda",
+        "ar-waqada"
       ]
     }
   ],
@@ -352,6 +394,106 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-851-1 (burn (vb trans))"
+        }
+      ]
+    },
+    {
+      "id": "ar-waqada",
+      "lang": "ar",
+      "form": "وَقَدَ",
+      "translit": "waqada",
+      "gloss": "burn, blaze, flame, of a fire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2959, وَقَدَتِ النَّارُ (n42218)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mawqid",
+      "lang": "ar",
+      "form": "مَوْقِدٌ",
+      "translit": "mawqid",
+      "gloss": "fireplace, place where a fire is lit",
+      "relation": "cognate",
+      "note": "The same formation as מוֹקֵד and מוֹקְדָה.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2959, مَوْقِدٌ (n42225)"
+        }
+      ]
+    },
+    {
+      "id": "akk-qadu",
+      "lang": "akk",
+      "form": "qâdu",
+      "translit": "qâdu",
+      "gloss": "set fire to, kindle, burn down",
+      "relation": "cognate",
+      "note": "The first consonant of the root does not appear in the Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000015220, qâdu [ignite] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-yeqad",
+      "lang": "arc",
+      "form": "יְקַד",
+      "translit": "yəqaḏ",
+      "gloss": "burn; set on fire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְקַד (J00557), Targum Isaiah 10:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-yeqeda",
+      "lang": "arc",
+      "form": "יְקֵידָא",
+      "translit": "yəqēḏā",
+      "gloss": "fireplace, fire, conflagration",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְקֵידָא (J00568), Targum Amos 4:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-moqeda",
+      "lang": "arc",
+      "form": "מוֹקְדָא",
+      "translit": "mōqəḏā",
+      "gloss": "hearth, fire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוֹקֵד ², מוֹקְדָא I (M00582), Babylonian Talmud Sanhedrin 33b"
+        }
+      ]
+    },
+    {
+      "id": "mand-yqd",
+      "lang": "arc",
+      "form": "ࡉࡒࡃ",
+      "translit": "yqd",
+      "gloss": "Mandaic: burn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 193, YQD (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "אלמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "be silent, mute, sheaf",
   "summary": "אלם describes silence or muteness, including silence imposed on people who oppose Yahweh. Joseph also uses the noun for a bound sheaf of grain. Its relationship to silence is unclear. The paired expression for an unnamed person or place may allude to leaving the name unspoken.",
   "words": [
@@ -41,6 +41,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-alam"
       ]
     },
     {
@@ -92,6 +95,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-alam"
       ]
     },
     {
@@ -115,6 +121,9 @@
       ],
       "bdb": [
         "a.dr.ac"
+      ],
+      "cognate_ids": [
+        "arc-alumma"
       ]
     },
     {
@@ -162,6 +171,35 @@
         {
           "source": "jastrow-1903",
           "locator": "אִלְּמָא, A01907, Targum Exodus 4:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-alam",
+      "lang": "arc",
+      "form": "אֲלַם",
+      "translit": "ʾălam",
+      "gloss": "become mute, be silenced (in the Ithpaal); in other stems, be strong, tie",
+      "relation": "cognate",
+      "note": "The Targum uses it for this same Hebrew verb. The headword also holds “be strong” and “tie”, which may be other roots.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲלַם (A01905), Ithpaal, Targum Psalm 39:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-alumma",
+      "lang": "arc",
+      "form": "אֲלוּמָּא",
+      "translit": "ʾălummā",
+      "gloss": "sheaf",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲלוּמָּא (A01814), Targum Ruth 2:7"
         }
       ]
     }

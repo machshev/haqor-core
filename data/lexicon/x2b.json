@@ -3,7 +3,7 @@
   "root": "שאב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "draw water, watering place",
   "summary": "To lift water from its source for use. Rebekah repeatedly draws water at the well for the servant’s camels.",
   "words": [
@@ -52,7 +52,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-u00004"
+                "arc-u00004",
+                "uga-sab",
+                "sab-stb",
+                "akk-sabu"
               ]
             }
           ]
@@ -83,6 +86,11 @@
       ],
       "bdb": [
         "v.ac.ab"
+      ],
+      "cognate_ids": [
+        "arc-u00004",
+        "uga-sab",
+        "sab-stb"
       ]
     }
   ],
@@ -98,6 +106,74 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁאֵב (U00004), Targum of I Chronicles 20:2"
+        }
+      ]
+    },
+    {
+      "id": "uga-sab",
+      "lang": "uga",
+      "form": "𐎌𐎛𐎁𐎚",
+      "translit": "šỉbt",
+      "gloss": "draw water (feminine plural participle, women drawing water)",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 201, §93 Glossary, /š-ʾ-b/ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-stb",
+      "lang": "sem",
+      "form": "𐩪𐩩𐩱𐩨",
+      "translit": "s¹tʾb",
+      "gloss": "Sabaic: draw water",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "In a stem with -t-.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 239, §9.4, Provision of water"
+        }
+      ]
+    },
+    {
+      "id": "akk-sabu",
+      "lang": "akk",
+      "form": "sâbu",
+      "translit": "sâbu",
+      "gloss": "draw water",
+      "relation": "possible",
+      "note": "The meaning is exact, but Akkadian should have š, not s. A few other Akkadian words show the same irregular s.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000072880, sâbu [draw water] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-saiba",
+      "lang": "ar",
+      "form": "سَئِبَ",
+      "translit": "saʾiba",
+      "gloss": "be satisfied with drinking",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The consonants agree and the words belong to drink and its vessels, but drawing water is not recorded. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1281, سَأَبَهُ (n18556), and سَأْبٌ, a large skin for wine (n18557)"
         }
       ]
     }
