@@ -2,8 +2,9 @@
   "id": "n2",
   "created": "2026-11-13",
   "root": "נא",
-  "status": "draft",
-  "updated": "2026-12-03",
+  "status": "reviewed",
+  "reviewed": "2026-12-28",
+  "updated": "2026-12-28",
   "tags": [
     "grammar",
     "request",
@@ -20,12 +21,8 @@
       "bdb": [
         "n.ab.aa"
       ],
-      "cognate_ids": [
-        "uga-energic",
-        "syc-ne"
-      ],
-      "gloss": "please, I pray; now",
-      "summary": "Never inflected and never first in its clause: it leans on the word before it, most often a verb of command or wish (about 400 times, nearly three quarters of them in the narrative books, Genesis alone 74). English \"now\" is the older rendering; the verses show a request, not a time, and where a time is meant the text adds עַתָּה (Jdg 9:38; 1Sa 15:25). How it came to be is not known: it has no verb or noun behind it in Hebrew, and its likeness to the energic -n(a) that Ugaritic adds to the same wishing forms of the verb is only possible.",
+      "gloss": "please, I pray; now; (as adjective) raw",
+      "summary": "Never inflected and never first in its clause: it leans on the word before it, most often a verb of command or wish (about 400 times, nearly three quarters of them in the narrative books, Genesis alone 74). English \"now\" is the older rendering; the verses show a request, not a time, and where a time is meant the text adds עַתָּה (Jdg 9:38; 1Sa 15:25). How it came to be is not known: it has no verb or noun behind it in Hebrew, and its likeness to the energic -n(a) that Ugaritic adds to the same wishing forms of the verb is only possible.\n\nOnce it is an adjective, “raw”, of meat that has yet to be cooked: the Passover lamb is to be roasted over fire. How this use is connected with the particle is uncertain.",
       "senses": [
         {
           "id": "please-command",
@@ -68,6 +65,10 @@
               "role": "defining",
               "note": "אָנָּא יַהְוֶה הוֹשִׁיעָה נָּא אָנָּא יַהְוֶה הַצְלִיחָה נָּא, \"Ah, Yahweh, save, please! Ah, Yahweh, prosper, please!\": the cry the crowds raise to Jesus as ὡσαννά (Mat 21:9)."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
           ]
         },
         {
@@ -105,6 +106,10 @@
               "ref": "Isa.5.1",
               "note": "אָשִׁירָה נָּא לִידִידִי, \"let me sing, please, for my beloved\": the song that asks its hearers to judge (Isa 5:3)."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
           ]
         },
         {
@@ -134,6 +139,10 @@
               "ref": "Gen.44.18",
               "note": "Judah to Joseph: \"let your servant speak, please, a word in my lord's ears\"."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
           ]
         },
         {
@@ -163,6 +172,10 @@
               "ref": "Jon.1.14",
               "note": "The sailors: \"ah, Yahweh, do not let us perish, please, for this man's life\"."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
           ]
         },
         {
@@ -188,6 +201,10 @@
               "ref": "Job.40.15",
               "note": "Yahweh to Job: הִנֵּה־נָא בְהֵמוֹת, \"see now Behemoth, which I made as I made you\"."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
           ]
         },
         {
@@ -213,6 +230,10 @@
               "ref": "Gen.24.42",
               "note": "אִם־יֶשְׁךָ־נָּא מַצְלִיחַ דַּרְכִּי, \"if, please, you are prospering my way\"."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
           ]
         },
         {
@@ -247,6 +268,25 @@
               "ref": "Lam.5.16",
               "note": "\"The crown of our head has fallen; woe now to us, for we have sinned\"."
             }
+          ],
+          "cognate_ids": [
+            "uga-energic",
+            "syc-ne"
+          ]
+        },
+        {
+          "id": "raw",
+          "gloss": "raw",
+          "definition": "Describes meat that has yet to be cooked. The Passover lamb is to be roasted over fire.",
+          "evidence": [
+            {
+              "ref": "Exo.12.9",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "ar-nia",
+            "gez-naat"
           ]
         }
       ],
@@ -617,33 +657,6 @@
       "cognate_ids": [
         "syc-ne"
       ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "נָא",
-      "pos": "adjective",
-      "gloss": "raw",
-      "bdb": [
-        "n.df.ab"
-      ],
-      "summary": "Describes meat that has yet to be cooked. The Passover lamb is to be roasted over fire. The connection to the other words of this root is uncertain.",
-      "senses": [
-        {
-          "id": "raw",
-          "gloss": "raw",
-          "definition": "Describes meat that has yet to be cooked. The Passover lamb is to be roasted over fire.",
-          "evidence": [
-            {
-              "ref": "Exo.12.9",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-nia",
-        "gez-naat"
-      ]
     }
   ],
   "cognates": [
@@ -790,5 +803,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Num 10:31 (אַל־נָא תַּעֲזֹב אֹתָנוּ). Root investigation, as asked: (1) Hebrew: no verb or noun of these letters gives a sense the particle could grow from, as עַל from עלה. נאה \"be fitting\" (נָאוֶה) has no use that bridges to a request; נוא, the hiphil \"hinder, frustrate\" (Num 30:6; 32:7; Psa 33:10), is the opposite of asking. (2) Cognates: Wiktionary's Hebrew entry sets נָא under נ־ו־א and calls Arabic نِيَّة \"intention\" probably related, but that word is from نوى, whose third radical is y, not ʾ, and Hebrew נוא does not mean \"intend\"; rejected. Ge'ez naʿā \"come!\" (a lead from another lexicon) has an ʿ the Hebrew lacks; not followed. Lane's ن article notes only a redundant final نّ in verse; Lane does not describe the Arabic energic -an(na) in a citable place found here. Akkadian enna, inanna \"now\" (Oracc atae x000015470) were considered for the English \"now\" but scripture's use is a request, not a time (עַתָּה is added where a time is meant), so not recorded. The one trace is the Ugaritic energic -n(a) on the same wishing forms (Segert §54.23, p. 62, table, whose Hebrew column has \"-na (-nna) (?)\"); kept as possible. (3) Aramaic/Syriac: Biblical Aramaic has no counterpart; Jastrow's Aramaic נָא is \"I\" (= אֲנָא), another word; Syriac ܢܹܐ is from Wiktionary only (Payne Smith and SEDRA not checked; SEDRA's lexeme table has no ܢܐ). So no root is viable and the entry is keyed by its own consonants. Segert's page is read from the OCR's running heads (the table falls between the heads for pp. 62 and 64). Left out: נָא \"raw\" (Exo 12:9, n.df.ab), filed under ניא and matching Arabic نِيء \"raw\" (Wiktionary), another root; its key is left unclaimed. The corpus files every נָא token under both n.ab.aa and n.df.ab by spelling, so n.ab.aa's 405 tokens include Exo 12:9's adjective; the particle has 404. נֹא \"No, Thebes\" (n.ab.ac) is a place and another word. BDB's redirect keys n.ab.ab (see ניא) and a.ee.ad (אָנָּה, see אָנָּא) have no tokens and are left unclaimed. BDB files אָנָּא (a.ea.as) beside אָן, with the database root אמר from its page section; it is kept here as אָהּ + נָא, read from its form. Senses are illustrated, not exhaustive. Open leads: Payne Smith and Brockelmann for Syriac ܢܐ; Leslau for Ge'ez; DULAT and Huehnergard on the Ugaritic energic; a grammar on the Hebrew energic nun (-ennu) as kin of the particle. The Syriac particle is known only from Wiktionary's Assyrian Neo-Aramaic entry; no Syriac dictionary has been checked. Cognates (2026-12-03): Arabic نِىْءٌ “raw, undercooked meat” (Lane p. 2869) added as a cognate on נָא “raw”, and Ge'ez ናእት “unleavened bread” (Dillmann col. 679; Leslau 1958 p. 32) as possible, through Dillmann’s unused root “be raw”. Syriac ܢܹܐ “please” is now named on אָנָּא as well. No further cognate of the particle was found: Jastrow’s נָא and אָנָּא “I pray” are Mishnaic Hebrew. The Arabic now counts against the particle and אָנָּא in lexicon-support: rightly, since נָא “raw” is a homograph of another root (ניא, BDB n.df.ab), and moving it to an entry of its own would end that."
+  "note": "Drafted 2026-11-13 for Num 10:31 (אַל־נָא תַּעֲזֹב אֹתָנוּ). Root investigation, as asked: (1) Hebrew: no verb or noun of these letters gives a sense the particle could grow from, as עַל from עלה. נאה \"be fitting\" (נָאוֶה) has no use that bridges to a request; נוא, the hiphil \"hinder, frustrate\" (Num 30:6; 32:7; Psa 33:10), is the opposite of asking. (2) Cognates: Wiktionary's Hebrew entry sets נָא under נ־ו־א and calls Arabic نِيَّة \"intention\" probably related, but that word is from نوى, whose third radical is y, not ʾ, and Hebrew נוא does not mean \"intend\"; rejected. Ge'ez naʿā \"come!\" (a lead from another lexicon) has an ʿ the Hebrew lacks; not followed. Lane's ن article notes only a redundant final نّ in verse; Lane does not describe the Arabic energic -an(na) in a citable place found here. Akkadian enna, inanna \"now\" (Oracc atae x000015470) were considered for the English \"now\" but scripture's use is a request, not a time (עַתָּה is added where a time is meant), so not recorded. The one trace is the Ugaritic energic -n(a) on the same wishing forms (Segert §54.23, p. 62, table, whose Hebrew column has \"-na (-nna) (?)\"); kept as possible. (3) Aramaic/Syriac: Biblical Aramaic has no counterpart; Jastrow's Aramaic נָא is \"I\" (= אֲנָא), another word; Syriac ܢܹܐ is from Wiktionary only (Payne Smith and SEDRA not checked; SEDRA's lexeme table has no ܢܐ). So no root is viable and the entry is keyed by its own consonants. Segert's page is read from the OCR's running heads (the table falls between the heads for pp. 62 and 64). Left out: נָא \"raw\" (Exo 12:9, n.df.ab), filed under ניא and matching Arabic نِيء \"raw\" (Wiktionary), another root; its key is left unclaimed. The corpus files every נָא token under both n.ab.aa and n.df.ab by spelling, so n.ab.aa's 405 tokens include Exo 12:9's adjective; the particle has 404. נֹא \"No, Thebes\" (n.ab.ac) is a place and another word. BDB's redirect keys n.ab.ab (see ניא) and a.ee.ad (אָנָּה, see אָנָּא) have no tokens and are left unclaimed. BDB files אָנָּא (a.ea.as) beside אָן, with the database root אמר from its page section; it is kept here as אָהּ + נָא, read from its form. Senses are illustrated, not exhaustive. Open leads: Payne Smith and Brockelmann for Syriac ܢܐ; Leslau for Ge'ez; DULAT and Huehnergard on the Ugaritic energic; a grammar on the Hebrew energic nun (-ennu) as kin of the particle. The Syriac particle is known only from Wiktionary's Assyrian Neo-Aramaic entry; no Syriac dictionary has been checked. Cognates (2026-12-03): Arabic نِىْءٌ “raw, undercooked meat” (Lane p. 2869) added as a cognate on נָא “raw”, and Ge'ez ናእት “unleavened bread” (Dillmann col. 679; Leslau 1958 p. 32) as possible, through Dillmann’s unused root “be raw”. Syriac ܢܹܐ “please” is now named on אָנָּא as well. No further cognate of the particle was found: Jastrow’s נָא and אָנָּא “I pray” are Mishnaic Hebrew. The Arabic now counts against the particle and אָנָּא in lexicon-support: rightly, since נָא “raw” is a homograph of another root (ניא, BDB n.df.ab), and moving it to an entry of its own would end that.\n\nMerged 2026-12-28: נָא is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: n.df.ab."
 }

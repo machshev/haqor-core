@@ -162,16 +162,16 @@
   "doctrine": [],
   "gloss": "what, why, how",
   "id": "mh",
-  "note": "The Hebrew interrogative is a rootless key in the corpus index. Many Aramaic-key surface matches occur in Hebrew contexts. SEDRA lexeme 1696 is the short Syriac form, while the longer interrogative מָנָא is filed under מנ.\n\nAdded 2026-12-02 from mn.json, where they had been filed for their spelling: Hebrew מָן \"what?\" (Exo 16:15), מָן \"manna\" (BDB m.ck.au; m.ck.av lists the same 14 tokens and is left unnamed) and the Peshitta's מַננָא \"manna\". The Hebrew words carry the root מנ, the stem with נ that the Peshitta's מָנָא \"what?\" (filed here under מנ) and Aramaic מַן \"who?\" (my.json) also show.\n\nCognates (2026-12-03): the short stem is Ugaritic mh /mah/ \"what?\" with lm \"why?\" (Segert), Phoenician-Punic m, Punic mu \"what?\" and relative \"that which\" (Krahmalkov), Arabic مَا \"what?\" and exclamatory \"how…!\" (Lane, Wiktionary) and Mandaic ma, mahu \"what\" with lma- \"wherefore\", the counterpart of לָמָּה (Drower–Macuch). The stem with n is Ugaritic mn \"which?\" and mnm \"whatever\" (Segert), Akkadian mīnu \"what? why?\" (Oracc) and Ge'ez ምንት mənt \"what?\" with ለምንት \"why?\" and በምንት \"in what? by what means?\", which Dillmann cites at Gen 15:8, the verse of בַּמָּה אֵדַע; Sabaean mhn \"what thing?\" (Biella) has both the h and the n. The n-forms are linked to מָן as well as to מָה. Akkadian mā \"what!\" (Oracc) is left out: the word is mainly the quotation particle, and only some instances are exclamatory.",
+  "note": "The Hebrew interrogative is a rootless key in the corpus index. Many Aramaic-key surface matches occur in Hebrew contexts. SEDRA lexeme 1696 is the short Syriac form, while the longer interrogative מָנָא is filed under מנ.\n\nAdded 2026-12-02 from mn.json, where they had been filed for their spelling: Hebrew מָן \"what?\" (Exo 16:15), מָן \"manna\" (BDB m.ck.au; m.ck.av lists the same 14 tokens and is left unnamed) and the Peshitta's מַננָא \"manna\". The Hebrew words carry the root מנ, the stem with נ that the Peshitta's מָנָא \"what?\" (filed here under מנ) and Aramaic מַן \"who?\" (my.json) also show.\n\nCognates (2026-12-03): the short stem is Ugaritic mh /mah/ \"what?\" with lm \"why?\" (Segert), Phoenician-Punic m, Punic mu \"what?\" and relative \"that which\" (Krahmalkov), Arabic مَا \"what?\" and exclamatory \"how…!\" (Lane, Wiktionary) and Mandaic ma, mahu \"what\" with lma- \"wherefore\", the counterpart of לָמָּה (Drower–Macuch). The stem with n is Ugaritic mn \"which?\" and mnm \"whatever\" (Segert), Akkadian mīnu \"what? why?\" (Oracc) and Ge'ez ምንት mənt \"what?\" with ለምንት \"why?\" and በምንት \"in what? by what means?\", which Dillmann cites at Gen 15:8, the verse of בַּמָּה אֵדַע; Sabaean mhn \"what thing?\" (Biella) has both the h and the n. The n-forms are linked to מָן as well as to מָה. Akkadian mā \"what!\" (Oracc) is left out: the word is mainly the quotation particle, and only some instances are exclamatory.\n\nMerged 2026-12-28: מָן is one word (8), its meanings its senses; no cognate shows them different older sounds. Retired: word 9.",
   "root": "מה",
   "status": "reviewed",
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-28",
   "summary": "מָה asks what something is, and with לְ it asks why. With בְּ it can ask by what means. It can also express wonder, as when Psalm 8 celebrates the majesty of Yahweh’s name. A form with נ, מָן, asks once in the wilderness, מָן הוּא \"what is it?\", and the verse explains it by מַה; from that question the manna was named (Exo 16:15, 31).",
   "tags": [
     "questions",
     "speech"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -788,9 +788,9 @@
     {
       "word_id": 8,
       "lemma": "מָן",
-      "pos": "pronoun",
-      "gloss": "what?",
-      "summary": "Only in the Israelites' question at the manna, מָן הוּא, which the verse itself explains: \"for they did not know what (מַה) it was\" (Exo 16:15). A form of the question word with נ, like the Peshitta's מָנָא \"what?\"; it gives the manna its name (Exo 16:31).",
+      "pos": "noun",
+      "gloss": "manna; what?",
+      "summary": "The bread from heaven of the wilderness years, named from the people's question מָן הוּא \"what is it?\" (Exo 16:15, 31).\n\nIn the Israelites' question at the manna, מָן הוּא, it is “what?”, which the verse itself explains: \"for they did not know what (מַה) it was\" (Exo 16:15). A form of the question word with נ, like the Peshitta's מָנָא \"what?\"; it gives the manna its name (Exo 16:31).",
       "senses": [
         {
           "id": "what-is-it",
@@ -809,21 +809,7 @@
               "role": "defining"
             }
           ]
-        }
-      ],
-      "root": "מנ"
-    },
-    {
-      "word_id": 9,
-      "bdb": [
-        "m.ck.au"
-      ],
-      "gender": "m",
-      "gloss": "manna",
-      "lemma": "מָן",
-      "pos": "noun",
-      "summary": "The bread from heaven of the wilderness years, named from the people's question מָן הוּא \"what is it?\" (Exo 16:15, 31).",
-      "senses": [
+        },
         {
           "definition": "Yahweh rained down manna for Israel to eat, food from heaven.",
           "evidence": [
@@ -841,7 +827,11 @@
           "id": "manna"
         }
       ],
-      "root": "מנ"
+      "root": "מנ",
+      "bdb": [
+        "m.ck.au"
+      ],
+      "gender": "m"
     },
     {
       "word_id": 10,

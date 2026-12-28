@@ -3,8 +3,8 @@
   "created": "2026-11-13",
   "root": "אלפ",
   "status": "reviewed",
-  "reviewed": "2026-12-17",
-  "updated": "2026-12-01",
+  "reviewed": "2026-12-28",
+  "updated": "2026-12-28",
   "tags": [
     "number",
     "thousand",
@@ -23,20 +23,12 @@
       "lemma": "אֶלֶף",
       "pos": "numeral",
       "gender": "m",
-      "gloss": "thousand; a tribe’s “thousand”, a clan or its muster",
+      "gloss": "thousand; a tribe’s “thousand”, a clan or its muster; cattle, oxen (plural)",
       "bdb": [
-        "a.dt.aa"
+        "a.dt.aa",
+        "a.ds.ab"
       ],
-      "cognate_ids": [
-        "ar-alf",
-        "uga-alp-thousand",
-        "phn-alp-thousand",
-        "moab-alpn",
-        "sab-alf",
-        "gez-elf",
-        "arc-alaf-thousand"
-      ],
-      "summary": "The numeral a thousand, with the dual אַלְפַּיִם two thousand and the plural for thousands; and by a use the Pentateuch, Joshua, Judges, Samuel and Micah share, a “thousand” of a tribe: a clan, the division a tribe is mustered by, under its own head.",
+      "summary": "The numeral a thousand, with the dual אַלְפַּיִם two thousand and the plural for thousands; and by a use the Pentateuch, Joshua, Judges, Samuel and Micah share, a “thousand” of a tribe: a clan, the division a tribe is mustered by, under its own head.\n\nIt is also cattle, always plural אֲלָפִים, in blessings on the herd and in the ox that ploughs; the same word as the Akkadian, Ugaritic and Phoenician ox. These few uses are mostly set beside צֹאן, the flock. How this sense stands to the numeral is not shown by the text.",
       "senses": [
         {
           "id": "thousand-count",
@@ -94,6 +86,15 @@
               "ref": "Ezr.2.64",
               "note": "The whole assembly of the return: 42,360."
             }
+          ],
+          "cognate_ids": [
+            "ar-alf",
+            "uga-alp-thousand",
+            "phn-alp-thousand",
+            "moab-alpn",
+            "sab-alf",
+            "gez-elf",
+            "arc-alaf-thousand"
           ]
         },
         {
@@ -204,6 +205,15 @@
             {
               "ref": "Rom.11.4"
             }
+          ],
+          "cognate_ids": [
+            "ar-alf",
+            "uga-alp-thousand",
+            "phn-alp-thousand",
+            "moab-alpn",
+            "sab-alf",
+            "gez-elf",
+            "arc-alaf-thousand"
           ]
         },
         {
@@ -280,6 +290,15 @@
               "ref": "Mat.2.6",
               "note": "Matthew gives Mic 5:1 as “not the least among the ἡγεμόσιν (princes) of Judah”: the thousands named by their heads (see אַלּוּף, chief)."
             }
+          ],
+          "cognate_ids": [
+            "ar-alf",
+            "uga-alp-thousand",
+            "phn-alp-thousand",
+            "moab-alpn",
+            "sab-alf",
+            "gez-elf",
+            "arc-alaf-thousand"
           ]
         },
         {
@@ -330,6 +349,55 @@
             {
               "ref": "2Sa.18.4"
             }
+          ],
+          "cognate_ids": [
+            "ar-alf",
+            "uga-alp-thousand",
+            "phn-alp-thousand",
+            "moab-alpn",
+            "sab-alf",
+            "gez-elf",
+            "arc-alaf-thousand"
+          ]
+        },
+        {
+          "id": "cattle",
+          "gloss": "cattle, oxen",
+          "definition": "Cattle of the herd, the plough-ox among them, beside the sheep and goats of the flock.",
+          "evidence": [
+            {
+              "ref": "Pro.14.4",
+              "role": "defining",
+              "note": "“Where there are no אֲלָפִים the crib is clean, but much increase comes by the strength of the ox (שׁוֹר).”"
+            },
+            {
+              "ref": "Psa.8.8",
+              "role": "defining",
+              "note": "“Sheep and אֲלָפִים, all of them, and the beasts of the field” are put under man’s feet."
+            },
+            {
+              "ref": "Deu.7.13",
+              "role": "defining",
+              "note": "He will bless “the increase of your אֲלָפִים and the young of your flock”. Also Deu 28:4, 18, 51."
+            },
+            {
+              "ref": "Deu.28.4"
+            },
+            {
+              "ref": "Deu.28.18"
+            },
+            {
+              "ref": "Deu.28.51"
+            },
+            {
+              "ref": "Isa.30.24",
+              "note": "“The oxen and the young donkeys that work the ground shall eat seasoned fodder.”"
+            }
+          ],
+          "cognate_ids": [
+            "akk-alpu",
+            "uga-alp-ox",
+            "phn-alp-ox"
           ]
         }
       ],
@@ -391,6 +459,16 @@
             {
               "ref": "Act.21.31",
               "note": "The χιλίαρχος of the cohort in Jerusalem."
+            }
+          ]
+        },
+        {
+          "lemma": "βοῦς",
+          "gloss": "ox",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Deu.7.13, אֲלָפֶיךָ → βοῶν; Psa.8.8, אֲלָפִים → βόας; Deu.28.4 the same"
             }
           ]
         }
@@ -456,6 +534,32 @@
               },
               {
                 "ref": "Jos.22.14"
+              }
+            ]
+          },
+          {
+            "lemma": "צֹאן",
+            "note": "The flock, beside the herd: “the increase of your cattle and the young of your flock”.",
+            "evidence": [
+              {
+                "ref": "Deu.7.13",
+                "role": "defining"
+              },
+              {
+                "ref": "Deu.28.4"
+              },
+              {
+                "ref": "Psa.8.8"
+              }
+            ]
+          },
+          {
+            "lemma": "שׁוֹר",
+            "note": "The single ox, whose strength brings the increase.",
+            "evidence": [
+              {
+                "ref": "Pro.14.4",
+                "role": "defining"
               }
             ]
           }
@@ -560,6 +664,25 @@
                 "ref": "Jer.32.18"
               }
             ]
+          },
+          {
+            "phrase": "שְׁגַר אֲלָפֶיךָ",
+            "gloss": "the increase of your cattle",
+            "evidence": [
+              {
+                "ref": "Deu.7.13",
+                "role": "defining"
+              },
+              {
+                "ref": "Deu.28.4"
+              },
+              {
+                "ref": "Deu.28.18"
+              },
+              {
+                "ref": "Deu.28.51"
+              }
+            ]
           }
         ]
       }
@@ -608,135 +731,15 @@
       ]
     },
     {
-      "word_id": 2,
-      "lemma": "אֶלֶף",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "cattle, oxen (plural)",
-      "bdb": [
-        "a.ds.ab"
-      ],
-      "cognate_ids": [
-        "akk-alpu",
-        "uga-alp-ox",
-        "phn-alp-ox"
-      ],
-      "summary": "Cattle, always plural אֲלָפִים, in blessings on the herd and in the ox that ploughs; the same word as the Akkadian, Ugaritic and Phoenician ox. Its few uses are mostly set beside צֹאן, the flock. How it stands to the numeral is not shown by the text.",
-      "senses": [
-        {
-          "id": "cattle",
-          "gloss": "cattle, oxen",
-          "definition": "Cattle of the herd, the plough-ox among them, beside the sheep and goats of the flock.",
-          "evidence": [
-            {
-              "ref": "Pro.14.4",
-              "role": "defining",
-              "note": "“Where there are no אֲלָפִים the crib is clean, but much increase comes by the strength of the ox (שׁוֹר).”"
-            },
-            {
-              "ref": "Psa.8.8",
-              "role": "defining",
-              "note": "“Sheep and אֲלָפִים, all of them, and the beasts of the field” are put under man’s feet."
-            },
-            {
-              "ref": "Deu.7.13",
-              "role": "defining",
-              "note": "He will bless “the increase of your אֲלָפִים and the young of your flock”. Also Deu 28:4, 18, 51."
-            },
-            {
-              "ref": "Deu.28.4"
-            },
-            {
-              "ref": "Deu.28.18"
-            },
-            {
-              "ref": "Deu.28.51"
-            },
-            {
-              "ref": "Isa.30.24",
-              "note": "“The oxen and the young donkeys that work the ground shall eat seasoned fodder.”"
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "βοῦς",
-          "gloss": "ox",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Deu.7.13, אֲלָפֶיךָ → βοῶν; Psa.8.8, אֲלָפִים → βόας; Deu.28.4 the same"
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "צֹאן",
-            "note": "The flock, beside the herd: “the increase of your cattle and the young of your flock”.",
-            "evidence": [
-              {
-                "ref": "Deu.7.13",
-                "role": "defining"
-              },
-              {
-                "ref": "Deu.28.4"
-              },
-              {
-                "ref": "Psa.8.8"
-              }
-            ]
-          },
-          {
-            "lemma": "שׁוֹר",
-            "note": "The single ox, whose strength brings the increase.",
-            "evidence": [
-              {
-                "ref": "Pro.14.4",
-                "role": "defining"
-              }
-            ]
-          }
-        ],
-        "phrases": [
-          {
-            "phrase": "שְׁגַר אֲלָפֶיךָ",
-            "gloss": "the increase of your cattle",
-            "evidence": [
-              {
-                "ref": "Deu.7.13",
-                "role": "defining"
-              },
-              {
-                "ref": "Deu.28.4"
-              },
-              {
-                "ref": "Deu.28.18"
-              },
-              {
-                "ref": "Deu.28.51"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
       "word_id": 3,
       "lemma": "אַלּוּף",
       "pos": "noun",
       "gender": "m",
-      "gloss": "chief, head of a clan",
+      "gloss": "chief, head of a clan; familiar, tame; (as noun) close companion, intimate friend",
       "bdb": [
         "a.dt.ac"
       ],
-      "cognate_ids": [
-        "phn-alp-leader",
-        "uga-ulp"
-      ],
-      "summary": "The head of a clan, the title of Edom’s and the Horites’ chiefs in Gen 36 and 1Ch 1, of Edom’s chiefs at the Red Sea, and in Zechariah of Judah’s clan heads; it is the man over a “thousand”, אֶלֶף, of a tribe.",
+      "summary": "The head of a clan, the title of Edom’s and the Horites’ chiefs in Gen 36 and 1Ch 1, of Edom’s chiefs at the Red Sea, and in Zechariah of Judah’s clan heads; it is the man over a “thousand”, אֶלֶף, of a tribe.\n\nIt is also one who is used to another: as a noun the close friend or companion of one’s youth, whom slander separates; as an adjective a tame animal, the lamb that goes unknowing to the slaughter and the oxen laden for work. Arabic ʾilf and ʾalīf, “a familiar companion; tame”, from ʾalifa “keep to, grow used to”, are the same word.",
       "senses": [
         {
           "id": "alluph-chief",
@@ -789,75 +792,12 @@
               "ref": "Jer.13.21",
               "note": "Jerusalem had taught her lovers to be “chiefs (אַלֻּפִים) for head” over her; may also be read “companions”."
             }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἡγεμών",
-          "gloss": "leader, governor, prince",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Gen.36.15, אַלּוּף → ἡγεμών; Exo.15.15, אַלּוּפֵי → ἡγεμόνες; ἡγεμών renders אַלּוּף ×52"
-            },
-            {
-              "ref": "Mat.2.6",
-              "role": "defining",
-              "note": "Matthew gives Mic 5:1, “little among the thousands (אַלְפֵי) of Judah”, as “by no means least among the ἡγεμόσιν of Judah”: the clans named by their chiefs."
-            }
+          ],
+          "cognate_ids": [
+            "phn-alp-leader",
+            "uga-ulp"
           ]
         },
-        {
-          "lemma": "χιλίαρχος",
-          "gloss": "captain of a thousand",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Zec.12.5, אַלֻּפֵי → χιλίαρχοι; Zec.9.7, כְּאַלֻּף → χιλίαρχος"
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "אַיִל",
-            "note": "“Ram”, the strong leaders of Moab beside Edom’s chiefs.",
-            "evidence": [
-              {
-                "ref": "Exo.15.15",
-                "role": "defining"
-              }
-            ]
-          },
-          {
-            "lemma": "מִשְׁפָּחָה",
-            "note": "The clan the chief is named by.",
-            "evidence": [
-              {
-                "ref": "Gen.36.40",
-                "role": "defining"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 4,
-      "lemma": "אַלּוּף",
-      "pos": "adjective",
-      "gloss": "familiar, tame; (as noun) close companion, intimate friend",
-      "bdb": [
-        "a.ds.ac"
-      ],
-      "cognate_ids": [
-        "ar-ilf",
-        "ar-alifa"
-      ],
-      "summary": "One who is used to another: as a noun the close friend or companion of one’s youth, whom slander separates; as an adjective a tame animal, the lamb that goes unknowing to the slaughter and the oxen laden for work. Arabic ʾilf and ʾalīf, “a familiar companion; tame”, from ʾalifa “keep to, grow used to”, are the same word.",
-      "senses": [
         {
           "id": "alluph-friend",
           "gloss": "close companion, intimate friend",
@@ -895,6 +835,10 @@
               "ref": "Jer.3.4",
               "note": "Israel calls to Yahweh, “My father, you are the אַלּוּף of my youth”."
             }
+          ],
+          "cognate_ids": [
+            "ar-ilf",
+            "ar-alifa"
           ]
         },
         {
@@ -914,10 +858,39 @@
               "ref": "Psa.144.14",
               "note": "“Our אַלּוּפִים laden”: oxen bearing their load, beside the flocks of 144:13; the same plural is “chiefs” in Gen 36, and could be read so here."
             }
+          ],
+          "cognate_ids": [
+            "ar-ilf",
+            "ar-alifa"
           ]
         }
       ],
       "greek": [
+        {
+          "lemma": "ἡγεμών",
+          "gloss": "leader, governor, prince",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Gen.36.15, אַלּוּף → ἡγεμών; Exo.15.15, אַלּוּפֵי → ἡγεμόνες; ἡγεμών renders אַלּוּף ×52"
+            },
+            {
+              "ref": "Mat.2.6",
+              "role": "defining",
+              "note": "Matthew gives Mic 5:1, “little among the thousands (אַלְפֵי) of Judah”, as “by no means least among the ἡγεμόσιν of Judah”: the clans named by their chiefs."
+            }
+          ]
+        },
+        {
+          "lemma": "χιλίαρχος",
+          "gloss": "captain of a thousand",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Zec.12.5, אַלֻּפֵי → χιλίαρχοι; Zec.9.7, כְּאַלֻּף → χιλίαρχος"
+            }
+          ]
+        },
         {
           "lemma": "φίλος",
           "gloss": "friend",
@@ -941,6 +914,26 @@
       ],
       "usage": {
         "parallels": [
+          {
+            "lemma": "אַיִל",
+            "note": "“Ram”, the strong leaders of Moab beside Edom’s chiefs.",
+            "evidence": [
+              {
+                "ref": "Exo.15.15",
+                "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "מִשְׁפָּחָה",
+            "note": "The clan the chief is named by.",
+            "evidence": [
+              {
+                "ref": "Gen.36.40",
+                "role": "defining"
+              }
+            ]
+          },
           {
             "lemma": "רֵעַ",
             "note": "“Neighbour, friend”, beside it in Micah’s warning.",
@@ -1404,7 +1397,7 @@
       "lang": "syc",
       "root": "ילפ",
       "pos": "noun",
-      "gloss": "teacher",
+      "gloss": "teacher; taught",
       "senses": [
         {
           "id": "syriac-teacher",
@@ -1416,17 +1409,7 @@
               "role": "defining"
             }
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 14,
-      "lemma": "מַלפָֿא",
-      "lang": "syc",
-      "root": "ילפ",
-      "pos": "adjective",
-      "gloss": "taught",
-      "senses": [
+        },
         {
           "id": "syriac-taught",
           "gloss": "taught",
@@ -1930,5 +1913,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (אַלְפֵי יִשְׂרָאֵל, Num 10:4, 36). The database keys the root אלפ, as asked. Counts: the brief maps tokens by spelling, so a.dt.aa (thousand) and a.ds.ab (cattle) share many tokens (the true cattle uses are Deu 7:13; 28:4, 18, 51; Psa 8:8; Pro 14:4; Isa 30:24); the Aramaic key xa.ar.ab counts 224 tokens, nearly all Hebrew אֶלֶף mapped by spelling, but its own uses are Dan 5:1 (twice) and Dan 7:10 (twice); a.ds.ac (tame, friend) and a.dt.ac (chief) list the same 69 tokens: the friend uses are Jer 3:4; Mic 7:5; Psa 55:14; Pro 2:17; 16:28; 17:9, the tame Jer 11:19 and Psa 144:14 (which may be “chiefs”), the rest chiefs; Jer 13:21 is uncertain between chief and companion. The hiphil מַאֲלִיפוֹת (Psa 144:13) is filed by BDB under a.dt.aa, so its word has no bdb key of its own. Left out: הָאֶלֶף (a.dt.ab), a town of Benjamin (Jos 18:28), a place, so no name entry; BDB’s other two tokens under that key (Exo 38:28; Sng 8:12) are the numeral. Greek ἄλφα (Rev 1:8 etc.) is the Greek letter name, itself from the Semitic ʾalp, but no Greek lexicon in the sources derives it from the Hebrew or Aramaic, so it is not recorded as a loan; the Peshitta’s Alaph is kept as a Syriac word. The Syriac ship ʾelpā (and ʾalpārā sailor) is filed by SEDRA under this root but may be a separate word (Akkadian eleppu). The link of the numeral to the ox, and of either to the verb “become used to”, is not shown by the text; Arabic ʾalifa (keep to, become familiar) covers verb and companion, and Fisher records Ugaritic ulp “chief” beside alp “ox”. Not yet consulted: Dillmann for Ge’ez ʾəlf (cited from Fisher only), CAL for Aramaic ʾlp, Payne Smith for the Syriac ship and Alaph. Fisher’s pages read from OCR page markers; Krahmalkov p. 54 and Biella p. 18 from the local OCR text only; page images unverified (no PDF renderer available).\n\nSyriac added 2026-12-01 for Revelation: אֵלפָֿרָא “sailor, mariner” (SEDRA lexeme 153, root 116 אלפ; Rev 18:17)."
+  "note": "Drafted 2026-11-13 for Numbers 10 (אַלְפֵי יִשְׂרָאֵל, Num 10:4, 36). The database keys the root אלפ, as asked. Counts: the brief maps tokens by spelling, so a.dt.aa (thousand) and a.ds.ab (cattle) share many tokens (the true cattle uses are Deu 7:13; 28:4, 18, 51; Psa 8:8; Pro 14:4; Isa 30:24); the Aramaic key xa.ar.ab counts 224 tokens, nearly all Hebrew אֶלֶף mapped by spelling, but its own uses are Dan 5:1 (twice) and Dan 7:10 (twice); a.ds.ac (tame, friend) and a.dt.ac (chief) list the same 69 tokens: the friend uses are Jer 3:4; Mic 7:5; Psa 55:14; Pro 2:17; 16:28; 17:9, the tame Jer 11:19 and Psa 144:14 (which may be “chiefs”), the rest chiefs; Jer 13:21 is uncertain between chief and companion. The hiphil מַאֲלִיפוֹת (Psa 144:13) is filed by BDB under a.dt.aa, so its word has no bdb key of its own. Left out: הָאֶלֶף (a.dt.ab), a town of Benjamin (Jos 18:28), a place, so no name entry; BDB’s other two tokens under that key (Exo 38:28; Sng 8:12) are the numeral. Greek ἄλφα (Rev 1:8 etc.) is the Greek letter name, itself from the Semitic ʾalp, but no Greek lexicon in the sources derives it from the Hebrew or Aramaic, so it is not recorded as a loan; the Peshitta’s Alaph is kept as a Syriac word. The Syriac ship ʾelpā (and ʾalpārā sailor) is filed by SEDRA under this root but may be a separate word (Akkadian eleppu). The link of the numeral to the ox, and of either to the verb “become used to”, is not shown by the text; Arabic ʾalifa (keep to, become familiar) covers verb and companion, and Fisher records Ugaritic ulp “chief” beside alp “ox”. Not yet consulted: Dillmann for Ge’ez ʾəlf (cited from Fisher only), CAL for Aramaic ʾlp, Payne Smith for the Syriac ship and Alaph. Fisher’s pages read from OCR page markers; Krahmalkov p. 54 and Biella p. 18 from the local OCR text only; page images unverified (no PDF renderer available).\n\nSyriac added 2026-12-01 for Revelation: אֵלפָֿרָא “sailor, mariner” (SEDRA lexeme 153, root 116 אלפ; Rev 18:17).\n\nMerged 2026-12-28: אֶלֶף is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2.\n\nMerged 2026-12-28: אַלּוּף is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: a.ds.ac.\n\nMerged 2026-12-28: מַלפָֿא is one word (13), its meanings its senses; no cognate shows them different older sounds. Retired: word 14."
 }

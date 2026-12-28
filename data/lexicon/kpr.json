@@ -3,8 +3,8 @@
   "created": "2026-11-09",
   "root": "כפר",
   "status": "reviewed",
-  "reviewed": "2026-11-12",
-  "updated": "2026-11-12",
+  "reviewed": "2026-12-28",
+  "updated": "2026-12-28",
   "tags": [
     "covering",
     "ransom",
@@ -569,7 +569,7 @@
       "lemma": "כֹּפֶר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "ransom, the price of a life",
+      "gloss": "ransom, the price of a life; pitch; village; henna",
       "bdb": [
         "k.ct.ab"
       ],
@@ -655,6 +655,69 @@
           "kin": [
             "ransom-appease"
           ]
+        },
+        {
+          "id": "pitch-bitumen",
+          "gloss": "pitch, bitumen",
+          "definition": "The waterproof coating put on the ark inside and out.",
+          "evidence": [
+            {
+              "ref": "Gen.6.14",
+              "role": "defining",
+              "note": "“Coat it inside and outside with pitch (בַּכֹּפֶר).”"
+            }
+          ],
+          "kin": [
+            "coat-pitch"
+          ],
+          "cognate_ids": [
+            "akk-kupru",
+            "arc-kupra",
+            "ar-kufr-pitch"
+          ]
+        },
+        {
+          "id": "village-2",
+          "gloss": "village",
+          "definition": "An open country settlement, as against a fortified city.",
+          "evidence": [
+            {
+              "ref": "1Sa.6.18",
+              "role": "defining",
+              "note": "“From the fortified city to the village of the open country (כֹּפֶר הַפְּרָזִי).”"
+            }
+          ],
+          "kin": [
+            "village"
+          ],
+          "cognate_ids": [
+            "akk-kapru",
+            "phn-kpr-town",
+            "uga-kpr",
+            "syc-kapra",
+            "ar-kafr"
+          ]
+        },
+        {
+          "id": "henna-blossoms",
+          "gloss": "henna (blossoms)",
+          "definition": "A shrub whose clusters of blossoms are prized for their scent, named among spices.",
+          "evidence": [
+            {
+              "ref": "Sng.1.14",
+              "role": "defining",
+              "note": "“My beloved is to me a cluster of henna in the vineyards of En Gedi.”"
+            },
+            {
+              "ref": "Sng.4.13",
+              "role": "defining",
+              "note": "Henna with nard among the fruits of the garden."
+            }
+          ],
+          "cognate_ids": [
+            "arc-kephora-henna",
+            "ar-kafara"
+          ]
         }
       ],
       "greek": [
@@ -709,40 +772,8 @@
             ]
           }
         ]
-      }
-    },
-    {
-      "word_id": 4,
-      "lemma": "כֹּפֶר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "pitch",
-      "bdb": [
-        "k.cu.ab"
-      ],
-      "summary": "Once, with its verb, for the coat of the ark. Akkadian, Aramaic and Arabic all have this noun for pitch or bitumen.",
-      "senses": [
-        {
-          "id": "pitch-bitumen",
-          "gloss": "pitch, bitumen",
-          "definition": "The waterproof coating put on the ark inside and out.",
-          "evidence": [
-            {
-              "ref": "Gen.6.14",
-              "role": "defining",
-              "note": "“Coat it inside and outside with pitch (בַּכֹּפֶר).”"
-            }
-          ],
-          "kin": [
-            "coat-pitch"
-          ],
-          "cognate_ids": [
-            "akk-kupru",
-            "arc-kupra",
-            "ar-kufr-pitch"
-          ]
-        }
-      ]
+      },
+      "summary": "The ransom, the price of a life.\n\nOnce it is pitch, with its verb, for the coat of the ark. Akkadian, Aramaic and Arabic all have this noun for pitch or bitumen.\n\nOnce, in construct, it is a village, as another form of כָּפָר.\n\nIt is also henna, a fragrant flowering shrub of the garden and vineyard, spoken of as a cluster (אֶשְׁכֹּל) of blossom. Aramaic has the same word. Arabic كَافُور is the sheath that covers a palm’s blossom and the calyx that covers a vine’s unopened cluster, “because it covers what is within it”, and henna is itself a paste smeared on as a dye, as the qal smears pitch; either may give the name. Scripture does not show the link, and it is not certain."
     },
     {
       "word_id": 5,
@@ -874,41 +905,6 @@
       ]
     },
     {
-      "word_id": 7,
-      "lemma": "כֹּפֶר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "village",
-      "bdb": [
-        "k.cv.ae"
-      ],
-      "summary": "Once, in construct, as another form of כָּפָר.",
-      "senses": [
-        {
-          "id": "village-2",
-          "gloss": "village",
-          "definition": "An open country settlement, as against a fortified city.",
-          "evidence": [
-            {
-              "ref": "1Sa.6.18",
-              "role": "defining",
-              "note": "“From the fortified city to the village of the open country (כֹּפֶר הַפְּרָזִי).”"
-            }
-          ],
-          "kin": [
-            "village"
-          ],
-          "cognate_ids": [
-            "akk-kapru",
-            "phn-kpr-town",
-            "uga-kpr",
-            "syc-kapra",
-            "ar-kafr"
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 8,
       "lemma": "כְּפִירִים",
       "pos": "noun",
@@ -933,49 +929,15 @@
       ]
     },
     {
-      "word_id": 9,
-      "lemma": "כֹּפֶר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "henna",
-      "bdb": [
-        "k.cv.ac"
-      ],
-      "summary": "A fragrant flowering shrub of the garden and vineyard, spoken of as a cluster (אֶשְׁכֹּל) of blossom. Aramaic has the same word. Arabic كَافُور is the sheath that covers a palm’s blossom and the calyx that covers a vine’s unopened cluster, “because it covers what is within it”, and henna is itself a paste smeared on as a dye, as the qal smears pitch; either may give the name. Scripture does not show the link, and it is not certain.",
-      "senses": [
-        {
-          "id": "henna-blossoms",
-          "gloss": "henna (blossoms)",
-          "definition": "A shrub whose clusters of blossoms are prized for their scent, named among spices.",
-          "evidence": [
-            {
-              "ref": "Sng.1.14",
-              "role": "defining",
-              "note": "“My beloved is to me a cluster of henna in the vineyards of En Gedi.”"
-            },
-            {
-              "ref": "Sng.4.13",
-              "role": "defining",
-              "note": "Henna with nard among the fruits of the garden."
-            }
-          ],
-          "cognate_ids": [
-            "arc-kephora-henna",
-            "ar-kafara"
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 10,
       "lemma": "כְּפוֹר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "hoarfrost",
+      "gloss": "hoarfrost; bowl",
       "bdb": [
         "k.cw.ac"
       ],
-      "summary": "The thin white frost lying on the ground. Scripture sets it on the earth, on the face of the wilderness (Exo 16:14), and scattered like ashes (Psa 147:16): a thin covering over the ground. Aramaic has the same word. The link to covering is drawn from how the frost lies, not stated, and is not certain.",
+      "summary": "The thin white frost lying on the ground. Scripture sets it on the earth, on the face of the wilderness (Exo 16:14), and scattered like ashes (Psa 147:16): a thin covering over the ground. Aramaic has the same word. The link to covering is drawn from how the frost lies, not stated, and is not certain.\n\nIt is also a gold or silver bowl among the temple vessels, in the later books only. Aramaic has the same word. Scripture only counts and weighs the bowls and never describes their use or shape, so nothing shows whether they were covered, or spread wide; the link of this sense to the root’s is not clear.",
       "senses": [
         {
           "id": "hoarfrost",
@@ -1001,20 +963,7 @@
           "cognate_ids": [
             "arc-kephora-frost"
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 11,
-      "lemma": "כְּפוֹר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "bowl",
-      "bdb": [
-        "k.cw.ab"
-      ],
-      "summary": "A gold or silver bowl among the temple vessels, in the later books only. Aramaic has the same word. Scripture only counts and weighs the bowls and never describes their use or shape, so nothing shows whether they were covered, or spread wide; the link to the root’s sense is not clear.",
-      "senses": [
+        },
         {
           "id": "bowl",
           "gloss": "bowl",
@@ -1787,5 +1736,5 @@
       ]
     }
   ],
-  "note": "USER 2026-11-12 (Christadelphian reading): the skins in the garden covered their nakedness, the flesh which had been changed, not the sin itself directly; עוֹר is singular, coats of a skin: one lamb covering both, as Christ covers all; the lamb is read from the pattern of three worlds (2Pe 3), each founded with a lamb: garden, Passover (Exo 12), Christ our Passover (1Co 5:7), with Rev 13:8; Jesus was made sin (mortal human flesh) and did no sin. Recorded as the covering-the-flesh doctrine; Gen 3:21 does not use כפר or name the animal, and the entry says so. Drafted 2026-11-09 from the brief, for the Lev 23 feasts. USER 2026-11-12: כפר is literally covering, and the usual English theological term is not to be used anywhere; the entry is re-centred on “cover”, with the wiping, cleansing and ransom words as what the covering achieves. EARLIER ANALYSIS (2026-11-09, which led with “wipe away”): The piel’s parallels are מָחָה (Jer 18:23), סוּר (Isa 6:7; 27:9), טָהֵר/חִטֵּא (Ezk 43:20, 26; Lev 16:30), “not stand” (Isa 28:18); never כָּסָה. Its tie to כֹּפֶר is explicit (Exo 30:12–16; Num 35:31–33; 2Sa 21:3–6). Literal covering is only the qal, Gen 6:14 (pitch). Cognates: Akkadian kapāru covers both “wipe clean” (also cultic) and “smear/coat”; Punic kpr “wipe away, forgive”; Aramaic pael “wipe out, efface; forgive”; Arabic kafara “cover”, kaffara “efface/expiate a sin”. So the gloss leads with “wipe away guilt, ransom”; USER 2026-11-12: the word is covering; it is literally covering, and the usual English theological term is not to be used anywhere. BDB KEYS: k.ct.ac and k.cu.ac list the same 109 tokens (spelling-based), so only k.ct.ac is used, on the one verb; its count includes the 7 כִּפֻּרִים tokens the brief shows as “no stem”. The four כֹּפֶר keys (k.ct.ab ransom, k.cu.ab pitch, k.cv.ac henna, k.cv.ae village) each count all 17 כֹּפֶר tokens, k.cw.ab/ac (bowl/frost) both count 12, so per-word use counts overstate for these homographs. k.cv.ah (כְּפִירִים Neh 6:2) counts the 32 כְּפִיר tokens, so it is left off that word. QAL: kept as a stem of the one verb (BDB’s separate denominative k.cu.ac has the same tokens); whether “coat with pitch” and the piel are one verb or two is open. LEFT OUT: proper names כְּפִירָה (Kephirah, k.cv.ag) and כְּפַר הָעַמּוֹנִי (Jos 18:24, k.cv.af) for name entries. כְּפִירִים Neh 6:2 kept as a word, though it may be a place name (Kephirim, perhaps Kephirah). USER 2026-11-12 asked whether lion, village, henna, frost, bowl and deny are covering too: lion linked through its covert (Psa 17:12; Job 38:40; Jer 25:38) and Lane’s كَافِر “one staying in a place and hiding himself” (no direct cognate for the lion itself found: Lane, Oracc, Krahmalkov, Segert, Fisher searched); village through the Arabic sower who covers seed; henna through Arabic كَافُور calyx or the smeared dye; frost through lying on the ground; bowl left unclear (no evidence); deny as covering over, with Peter shielding himself. All marked not certain. henna, frost and bowl rest on Aramaic only; the village word’s tie to the root is not shown (Lane’s sources link village to “earth, grave” as things that cover, which is their etymology, not evidence). Arabic kaffara/kaffāra may owe its religious sense to Jewish or Christian Aramaic use; recorded as Lane gives it. Ugaritic kpr “village” is from Anderson–Moser only; Ge’ez kapar “village” (Anderson–Moser, id GEZ000000) and Ge’ez for the other words not checked (Dillmann, Leslau not consulted). Klein’s Akkadian “kapru, bowl” was not found in Oracc. Ugaritic kpr “henna” (Baal texts) not checked: not in Segert’s glossary or Fisher. Krahmalkov page numbers read from the local text extraction (no PDF renderer here); check against the scan. Syriac “wipe” (Payne Smith) not consulted; the Peshitta’s כּוּפָּרָא (1Co 4:13, for περίψημα) is the scripture witness to it. Peshitta words found through SEDRA’s BFBS word list (lexemes 1569–1573, 3536; כַּפְרָא 1572 has no NT token). The Peshitta renders ἱλαστήριον and λύτρον with other roots; not recorded here. LXX renders כִּפֶּר by ἐξιλάσκομαι, which the NT does not use, so no Greek is given for the verb."
+  "note": "USER 2026-11-12 (Christadelphian reading): the skins in the garden covered their nakedness, the flesh which had been changed, not the sin itself directly; עוֹר is singular, coats of a skin: one lamb covering both, as Christ covers all; the lamb is read from the pattern of three worlds (2Pe 3), each founded with a lamb: garden, Passover (Exo 12), Christ our Passover (1Co 5:7), with Rev 13:8; Jesus was made sin (mortal human flesh) and did no sin. Recorded as the covering-the-flesh doctrine; Gen 3:21 does not use כפר or name the animal, and the entry says so. Drafted 2026-11-09 from the brief, for the Lev 23 feasts. USER 2026-11-12: כפר is literally covering, and the usual English theological term is not to be used anywhere; the entry is re-centred on “cover”, with the wiping, cleansing and ransom words as what the covering achieves. EARLIER ANALYSIS (2026-11-09, which led with “wipe away”): The piel’s parallels are מָחָה (Jer 18:23), סוּר (Isa 6:7; 27:9), טָהֵר/חִטֵּא (Ezk 43:20, 26; Lev 16:30), “not stand” (Isa 28:18); never כָּסָה. Its tie to כֹּפֶר is explicit (Exo 30:12–16; Num 35:31–33; 2Sa 21:3–6). Literal covering is only the qal, Gen 6:14 (pitch). Cognates: Akkadian kapāru covers both “wipe clean” (also cultic) and “smear/coat”; Punic kpr “wipe away, forgive”; Aramaic pael “wipe out, efface; forgive”; Arabic kafara “cover”, kaffara “efface/expiate a sin”. So the gloss leads with “wipe away guilt, ransom”; USER 2026-11-12: the word is covering; it is literally covering, and the usual English theological term is not to be used anywhere. BDB KEYS: k.ct.ac and k.cu.ac list the same 109 tokens (spelling-based), so only k.ct.ac is used, on the one verb; its count includes the 7 כִּפֻּרִים tokens the brief shows as “no stem”. The four כֹּפֶר keys (k.ct.ab ransom, k.cu.ab pitch, k.cv.ac henna, k.cv.ae village) each count all 17 כֹּפֶר tokens, k.cw.ab/ac (bowl/frost) both count 12, so per-word use counts overstate for these homographs. k.cv.ah (כְּפִירִים Neh 6:2) counts the 32 כְּפִיר tokens, so it is left off that word. QAL: kept as a stem of the one verb (BDB’s separate denominative k.cu.ac has the same tokens); whether “coat with pitch” and the piel are one verb or two is open. LEFT OUT: proper names כְּפִירָה (Kephirah, k.cv.ag) and כְּפַר הָעַמּוֹנִי (Jos 18:24, k.cv.af) for name entries. כְּפִירִים Neh 6:2 kept as a word, though it may be a place name (Kephirim, perhaps Kephirah). USER 2026-11-12 asked whether lion, village, henna, frost, bowl and deny are covering too: lion linked through its covert (Psa 17:12; Job 38:40; Jer 25:38) and Lane’s كَافِر “one staying in a place and hiding himself” (no direct cognate for the lion itself found: Lane, Oracc, Krahmalkov, Segert, Fisher searched); village through the Arabic sower who covers seed; henna through Arabic كَافُور calyx or the smeared dye; frost through lying on the ground; bowl left unclear (no evidence); deny as covering over, with Peter shielding himself. All marked not certain. henna, frost and bowl rest on Aramaic only; the village word’s tie to the root is not shown (Lane’s sources link village to “earth, grave” as things that cover, which is their etymology, not evidence). Arabic kaffara/kaffāra may owe its religious sense to Jewish or Christian Aramaic use; recorded as Lane gives it. Ugaritic kpr “village” is from Anderson–Moser only; Ge’ez kapar “village” (Anderson–Moser, id GEZ000000) and Ge’ez for the other words not checked (Dillmann, Leslau not consulted). Klein’s Akkadian “kapru, bowl” was not found in Oracc. Ugaritic kpr “henna” (Baal texts) not checked: not in Segert’s glossary or Fisher. Krahmalkov page numbers read from the local text extraction (no PDF renderer here); check against the scan. Syriac “wipe” (Payne Smith) not consulted; the Peshitta’s כּוּפָּרָא (1Co 4:13, for περίψημα) is the scripture witness to it. Peshitta words found through SEDRA’s BFBS word list (lexemes 1569–1573, 3536; כַּפְרָא 1572 has no NT token). The Peshitta renders ἱλαστήριον and λύτρον with other roots; not recorded here. LXX renders כִּפֶּר by ἐξιλάσκομαι, which the NT does not use, so no Greek is given for the verb.\n\nMerged 2026-12-28: כְּפוֹר is one word (10), its meanings its senses; no cognate shows them different older sounds. Retired: word 11. BDB keys not named, their tokens being those of the key kept: k.cw.ab.\n\nMerged 2026-12-28: כֹּפֶר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4, 7, 9. BDB keys not named, their tokens being those of the key kept: k.cu.ab, k.cv.ae, k.cv.ac."
 }

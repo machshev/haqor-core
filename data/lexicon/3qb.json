@@ -2,9 +2,9 @@
   "id": "3qb",
   "root": "עקב",
   "status": "reviewed",
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-28",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "succession"
@@ -19,7 +19,7 @@
         "p.eu.ab"
       ],
       "pos": "noun",
-      "gloss": "heel, footprint",
+      "gloss": "heel, footprint; one following at the heel, a supplanter",
       "senses": [
         {
           "gloss": "heel",
@@ -44,7 +44,14 @@
               "ref": "Jhn.13.18"
             }
           ],
-          "id": "heel"
+          "id": "heel",
+          "cognate_ids": [
+            "ar-aqib",
+            "syc-eqba",
+            "arc-iqba",
+            "akk-eqbu",
+            "uga-aqb"
+          ]
         },
         {
           "gloss": "footprint or track",
@@ -62,17 +69,31 @@
               "note": "צְאִי־לָךְ בְּעִקְבֵי הַצֹּאן: go out by the footsteps of the flock, following behind."
             }
           ],
-          "id": "track"
+          "id": "track",
+          "cognate_ids": [
+            "ar-aqib",
+            "syc-eqba",
+            "arc-iqba",
+            "akk-eqbu",
+            "uga-aqb"
+          ]
+        },
+        {
+          "id": "one-pursuing-or-circumventing",
+          "gloss": "one pursuing or circumventing",
+          "definition": "One who follows at the heel, as Jacob followed Esau. The expression in Psalm 49 can refer to people dogging the speaker’s steps, or to wrongdoing at his heels. Psalm 56 likewise pictures men watching his heels.",
+          "evidence": [
+            {
+              "ref": "Psa.49.6",
+              "role": "defining"
+            },
+            {
+              "ref": "Psa.56.7"
+            }
+          ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "ar-aqib",
-        "syc-eqba",
-        "arc-iqba",
-        "akk-eqbu",
-        "uga-aqb"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 1,
@@ -200,7 +221,7 @@
         "p.eu.ae"
       ],
       "pos": "adjective",
-      "gloss": "overreaching, supplanting; heel-tracked",
+      "gloss": "overreaching, supplanting; heel-tracked; steep, hilly",
       "senses": [
         {
           "id": "overreaching",
@@ -232,21 +253,7 @@
           "kin": [
             "track"
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "עָקֹב",
-      "bdb": [
-        "p.eu.af"
-      ],
-      "pos": "adjective",
-      "gloss": "steep, hilly",
-      "cognate_ids": [
-        "ar-aqabah"
-      ],
-      "senses": [
+        },
         {
           "id": "uneven-or-rugged",
           "gloss": "steep, hilly",
@@ -257,34 +264,9 @@
               "to": "Isa.40.4",
               "role": "defining"
             }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 5,
-      "lemma": "עָקֵב",
-      "bdb": [
-        "p.eu.ad"
-      ],
-      "pos": "adjective",
-      "gloss": "one following at the heel, a supplanter",
-      "senses": [
-        {
-          "id": "one-pursuing-or-circumventing",
-          "gloss": "one pursuing or circumventing",
-          "definition": "One who follows at the heel, as Jacob followed Esau. The expression in Psalm 49 can refer to people dogging the speaker’s steps, or to wrongdoing at his heels. Psalm 56 likewise pictures men watching his heels.",
-          "evidence": [
-            {
-              "ref": "Psa.49.6",
-              "role": "defining"
-            },
-            {
-              "ref": "Psa.56.7"
-            }
           ],
-          "kin": [
-            "heel"
+          "cognate_ids": [
+            "ar-aqabah"
           ]
         }
       ]
@@ -742,5 +724,5 @@
       ]
     }
   ],
-  "note": "Genesis gives two wordplays on Jacob’s name, the heel (Gen 25:26) and supplanting (Gen 27:36), both with Jacob the subject of the verb. The qal verb occurs only in those and in Hos 12:4 and Jer 9:3, which look back to Jacob, so “supplant” rests on Esau’s reading; Arabic ʿaqaba “come after, succeed, take the place of” gives the plain sense, of which supplanting is the grievance. Ge’ez ʿaqaba “guard, keep” may be a separate root (anderson-moser-2024 lists ʿqb “guard” apart from ʿqb “heel” and files Jacob under it); in the Ge’ez Bible it renders Yahweh’s “I will keep you” to Jacob at Bethel (Gen 28:15, 20, cited by Dillmann). No Hebrew verse uses עקב for “guard”, so that reading is left as a lead. BDB keeps the steep ground of Isa 40:4 apart from the overreaching heart of Jer 17:9 and the heel-tracked Gilead of Hos 6:8; the doctrine uses only the shared spelling. Arabic ʿaqabah, a steep mountain road, ties the steep ground to the root, though how it comes from the heel is not recorded. Israel, the other name given to Jacob, has its own entry (names/yiceraa2eel.json)."
+  "note": "Genesis gives two wordplays on Jacob’s name, the heel (Gen 25:26) and supplanting (Gen 27:36), both with Jacob the subject of the verb. The qal verb occurs only in those and in Hos 12:4 and Jer 9:3, which look back to Jacob, so “supplant” rests on Esau’s reading; Arabic ʿaqaba “come after, succeed, take the place of” gives the plain sense, of which supplanting is the grievance. Ge’ez ʿaqaba “guard, keep” may be a separate root (anderson-moser-2024 lists ʿqb “guard” apart from ʿqb “heel” and files Jacob under it); in the Ge’ez Bible it renders Yahweh’s “I will keep you” to Jacob at Bethel (Gen 28:15, 20, cited by Dillmann). No Hebrew verse uses עקב for “guard”, so that reading is left as a lead. BDB keeps the steep ground of Isa 40:4 apart from the overreaching heart of Jer 17:9 and the heel-tracked Gilead of Hos 6:8; the doctrine uses only the shared spelling. Arabic ʿaqabah, a steep mountain road, ties the steep ground to the root, though how it comes from the heel is not recorded. Israel, the other name given to Jacob, has its own entry (names/yiceraa2eel.json).\n\nMerged 2026-12-28: עָקֵב is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 5. BDB keys not named, their tokens being those of the key kept: p.eu.ad.\n\nMerged 2026-12-28: עָקֹב is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: p.eu.af."
 }

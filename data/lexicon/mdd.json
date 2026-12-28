@@ -2,9 +2,9 @@
   "id": "mdd",
   "root": "מדד",
   "status": "reviewed",
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-28",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "measure, measured extent",
   "summary": "An omer measures gathered manna and a line measures land. David asks what measure has been assigned to his days.",
@@ -13,7 +13,7 @@
       "word_id": 0,
       "lemma": "מִדָּה",
       "pos": "noun",
-      "gloss": "measure, dimension, allotted span",
+      "gloss": "measure, dimension, allotted span; tribute",
       "bdb": [
         "m.al.ac"
       ],
@@ -32,6 +32,10 @@
               "ref": "Psa.39.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-measure",
+            "arc-midda"
           ]
         },
         {
@@ -43,12 +47,26 @@
               "ref": "Lev.19.35",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-measure",
+            "arc-midda"
+          ]
+        },
+        {
+          "id": "tribute",
+          "gloss": "tribute",
+          "definition": "The people borrow money against fields and vineyards for the king’s levy.",
+          "evidence": [
+            {
+              "ref": "Neh.5.4",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "akk-maddattu"
           ]
         }
-      ],
-      "cognate_ids": [
-        "akk-measure",
-        "arc-midda"
       ]
     },
     {
@@ -203,32 +221,6 @@
       "cognate_ids": [
         "akk-measure",
         "arc-midda"
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "מִדָּה",
-      "pos": "noun",
-      "gloss": "tribute",
-      "bdb": [
-        "m.al.af"
-      ],
-      "gender": "f",
-      "senses": [
-        {
-          "id": "tribute",
-          "gloss": "tribute",
-          "definition": "The people borrow money against fields and vineyards for the king’s levy.",
-          "evidence": [
-            {
-              "ref": "Neh.5.4",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "akk-maddattu"
       ]
     },
     {
@@ -395,5 +387,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The assessment in Nehemiah and the ordinary measurement share spellings in the surface index. Middin is a town.\n\nCognates 2026-12-03: the tribute word (Hebrew מִדָּה, Aramaic מִנְדָּה) is the Akkadian loan maddattu/mandattu, from nadānu “give”, and so is not a word of מדד. It stays filed here until it gets its own entry or one under נדנ. Arabic madda “stretch” matches the hithpolel “stretch oneself out” and the tall man’s stature, which supports “measure” as stretching out a line."
+  "note": "The assessment in Nehemiah and the ordinary measurement share spellings in the surface index. Middin is a town.\n\nCognates 2026-12-03: the tribute word (Hebrew מִדָּה, Aramaic מִנְדָּה) is the Akkadian loan maddattu/mandattu, from nadānu “give”, and so is not a word of מדד. It stays filed here until it gets its own entry or one under נדנ. Arabic madda “stretch” matches the hithpolel “stretch oneself out” and the tall man’s stature, which supports “measure” as stretching out a line.\n\nMerged 2026-12-28: מִדָּה is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: m.al.af."
 }

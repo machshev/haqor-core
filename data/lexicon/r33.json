@@ -3,8 +3,8 @@
   "created": "2026-11-13",
   "root": "רעע",
   "status": "reviewed",
-  "reviewed": "2026-12-08",
-  "updated": "2026-12-07",
+  "reviewed": "2026-12-28",
+  "updated": "2026-12-28",
   "tags": [
     "evil",
     "sin",
@@ -21,15 +21,11 @@
       "word_id": 0,
       "lemma": "רַע",
       "pos": "adjective",
-      "gloss": "bad, poor; displeasing; sad; harmful; evil, wicked",
+      "gloss": "bad, poor; displeasing; sad; harmful; evil, wicked; (as noun) evil, wrong; harm, trouble",
       "bdb": [
         "t.dq.ac"
       ],
-      "cognate_ids": [
-        "phn-ra",
-        "ar-raa"
-      ],
-      "summary": "Bad in every way a thing or a person can be: poor in quality, displeasing to someone, sad of face, hurtful, and morally evil. What decides which is the thing it is said of and, often, the phrase “in the eyes of” someone.",
+      "summary": "Bad in every way a thing or a person can be: poor in quality, displeasing to someone, sad of face, hurtful, and morally evil. What decides which is the thing it is said of and, often, the phrase “in the eyes of” someone.\n\nIt is also used as a noun: evil as what is done, the wrong Israel was to purge from among them and to turn away from; and evil as what is suffered, harm and trouble. With טוֹב it forms “good and evil”, the knowledge of which the first man took to himself.",
       "senses": [
         {
           "id": "bad-quality",
@@ -80,6 +76,10 @@
               "ref": "Deu.15.21",
               "note": "A firstling with “any מוּם רָע”, lame or blind, is not to be sacrificed."
             }
+          ],
+          "cognate_ids": [
+            "phn-ra",
+            "ar-raa"
           ]
         },
         {
@@ -112,6 +112,10 @@
           ],
           "kin": [
             "qal-displeasing"
+          ],
+          "cognate_ids": [
+            "phn-ra",
+            "ar-raa"
           ]
         },
         {
@@ -145,6 +149,10 @@
           "kin": [
             "roa-sadness",
             "qal-sad"
+          ],
+          "cognate_ids": [
+            "phn-ra",
+            "ar-raa"
           ]
         },
         {
@@ -199,6 +207,10 @@
               "ref": "Jdg.9.23",
               "note": "“God sent a רוּחַ רָעָה between Abimelech and the lords of Shechem, and they dealt treacherously.”"
             }
+          ],
+          "cognate_ids": [
+            "phn-ra",
+            "ar-raa"
           ]
         },
         {
@@ -253,9 +265,213 @@
             }
           ],
           "kin": [
-            "evil-done",
             "wickedness",
             "hiphil-do-evil"
+          ],
+          "cognate_ids": [
+            "phn-ra",
+            "ar-raa"
+          ]
+        },
+        {
+          "id": "evil-done",
+          "gloss": "evil, wrongdoing",
+          "definition": "What is morally bad, done by men: the evil Yahweh sees and condemns, which those who fear him hate and turn from.",
+          "evidence": [
+            {
+              "ref": "Jdg.2.11",
+              "role": "defining",
+              "note": "“The sons of Israel did הָרַע in the eyes of Yahweh, and served the Baals.”"
+            },
+            {
+              "ref": "Deu.4.25",
+              "note": "Making a carved image “and doing הָרַע in the eyes of Yahweh your God”."
+            },
+            {
+              "ref": "Deu.17.7",
+              "role": "defining",
+              "note": "After the idolater is stoned on two or three witnesses, “you shall purge הָרָע from your midst”."
+            },
+            {
+              "ref": "Deu.13.6",
+              "note": "The prophet who speaks rebellion against Yahweh is to die: “so you shall purge הָרָע from your midst”."
+            },
+            {
+              "ref": "Psa.34.15",
+              "role": "defining",
+              "note": "“סוּר מֵרָע and do good; seek peace and pursue it.”"
+            },
+            {
+              "ref": "Psa.34.17",
+              "note": "“The face of Yahweh is against עֹשֵׂי רָע, to cut off their memory from the earth.”"
+            },
+            {
+              "ref": "Pro.8.13",
+              "role": "defining",
+              "note": "“The fear of Yahweh is to hate רָע.”"
+            },
+            {
+              "ref": "Job.28.28",
+              "role": "defining",
+              "note": "“The fear of the Lord, that is wisdom, and to depart מֵרָע is understanding.”"
+            },
+            {
+              "ref": "Job.1.1",
+              "note": "Job “whole and upright, fearing God and turning away מֵרָע”."
+            },
+            {
+              "ref": "Amo.5.14",
+              "role": "defining",
+              "note": "“Seek good and not רָע, that you may live.”"
+            },
+            {
+              "ref": "Amo.5.15",
+              "role": "defining",
+              "note": "“Hate רָע and love good, and establish justice in the gate.”"
+            },
+            {
+              "ref": "Isa.5.20",
+              "role": "defining",
+              "note": "“Woe to those who call רָע good and good רָע, who put darkness for light.”"
+            },
+            {
+              "ref": "Mic.3.2",
+              "note": "Israel’s rulers, “haters of good and lovers of רָע”."
+            },
+            {
+              "ref": "Pro.3.7",
+              "note": "“Fear Yahweh and turn away מֵרָע.”"
+            },
+            {
+              "ref": "Psa.37.27",
+              "note": "“Depart מֵרָע and do good, and dwell for ever.”"
+            }
+          ],
+          "kin": [
+            "wickedness",
+            "hiphil-do-evil"
+          ],
+          "cognate_ids": [
+            "phn-ra"
+          ]
+        },
+        {
+          "id": "good-and-evil",
+          "gloss": "(with טוֹב) good and evil",
+          "definition": "“Good and evil” together: to know them is to judge what is good and what is bad, a discernment children do not yet have and the old lose, which kings and judges need; to speak “from good to evil” is to say anything at all.",
+          "evidence": [
+            {
+              "ref": "Gen.2.9",
+              "role": "defining",
+              "note": "“The tree of the knowledge of טוֹב וָרָע” in the midst of the garden."
+            },
+            {
+              "ref": "Gen.2.17",
+              "role": "defining",
+              "note": "“Of the tree of the knowledge of טוֹב וָרָע you shall not eat, for in the day you eat of it, dying you shall die.”"
+            },
+            {
+              "ref": "Gen.3.5",
+              "note": "The serpent: “you will be like God, knowing טוֹב וָרָע”."
+            },
+            {
+              "ref": "Gen.3.22",
+              "role": "defining",
+              "note": "“The man has become like one of us, to know טוֹב וָרָע”; and he is sent from the tree of life."
+            },
+            {
+              "ref": "Deu.1.39",
+              "role": "defining",
+              "note": "“Your sons who today do not know טוֹב וָרָע” shall go into the land."
+            },
+            {
+              "ref": "Isa.7.15",
+              "note": "The child will eat curds and honey “until he knows to refuse בָּרָע and choose the good”. Also Isa 7:16."
+            },
+            {
+              "ref": "Isa.7.16"
+            },
+            {
+              "ref": "2Sa.19.36",
+              "role": "defining",
+              "note": "Barzillai at eighty: “Can I know between good and רָע? Can your servant taste what I eat?”"
+            },
+            {
+              "ref": "1Ki.3.9",
+              "role": "defining",
+              "note": "Solomon asks “a hearing heart to judge your people, to discern between good and רָע”."
+            },
+            {
+              "ref": "2Sa.14.17",
+              "note": "“As the angel of God, so is my lord the king, to hear הַטּוֹב וְהָרָע.”"
+            },
+            {
+              "ref": "Gen.31.24",
+              "role": "defining",
+              "note": "God to Laban: “take heed that you speak not to Jacob מִטּוֹב עַד רָע”: say nothing at all against him. Also Gen 31:29."
+            },
+            {
+              "ref": "Gen.31.29"
+            },
+            {
+              "ref": "2Sa.13.22",
+              "note": "“Absalom spoke to Amnon neither לְמֵרָע nor to good.”"
+            }
+          ],
+          "cognate_ids": [
+            "phn-ra"
+          ]
+        },
+        {
+          "id": "harm",
+          "gloss": "harm, trouble, calamity",
+          "definition": "Evil as suffered: harm done to someone, and the trouble and calamity that come on a man or a people, which Yahweh both sends and keeps his own from.",
+          "evidence": [
+            {
+              "ref": "Isa.45.7",
+              "role": "defining",
+              "note": "“Forming light and creating darkness, making שָׁלוֹם and creating רָע: I am Yahweh, doing all these.”"
+            },
+            {
+              "ref": "Job.2.10",
+              "role": "defining",
+              "note": "“Shall we receive good from God, and not receive הָרָע?” In all this Job did not sin with his lips."
+            },
+            {
+              "ref": "Gen.31.29",
+              "note": "Laban: “It is in the power of my hand to do you רָע.”"
+            },
+            {
+              "ref": "Psa.23.4",
+              "role": "defining",
+              "note": "“Though I walk through the valley of deep darkness, I will fear no רָע, for you are with me.”"
+            },
+            {
+              "ref": "Psa.121.7",
+              "note": "“Yahweh will keep you from all רָע; he will keep your life.”"
+            },
+            {
+              "ref": "Gen.48.16",
+              "note": "“The angel who redeemed me from all רָע, bless the lads.”"
+            },
+            {
+              "ref": "Pro.12.21",
+              "note": "“No harm happens to the righteous, but the wicked are filled with רָע.”"
+            },
+            {
+              "ref": "Jer.42.6",
+              "note": "“Whether טוֹב or רָע, we will obey the voice of Yahweh our God.”"
+            },
+            {
+              "ref": "Pro.20.22",
+              "note": "“Do not say, I will repay רָע; wait for Yahweh, and he will save you.”"
+            }
+          ],
+          "kin": [
+            "calamity"
+          ],
+          "cognate_ids": [
+            "phn-ra"
           ]
         }
       ],
@@ -284,7 +500,7 @@
         "opposites": [
           {
             "lemma": "טוֹב",
-            "note": "Good, in each of its senses: good and bad figs, a good and a bad animal, good and bad in someone’s eyes.",
+            "note": "Good, in each of its senses: good and bad figs, a good and a bad animal, good and bad in someone’s eyes. Good, set against it as what to love and seek, and as the good that comes from God.",
             "evidence": [
               {
                 "ref": "Jer.24.2",
@@ -299,6 +515,30 @@
               },
               {
                 "ref": "2Ki.2.19"
+              },
+              {
+                "ref": "Amo.5.15",
+                "role": "defining"
+              },
+              {
+                "ref": "Isa.5.20",
+                "role": "defining"
+              },
+              {
+                "ref": "Job.2.10"
+              },
+              {
+                "ref": "Gen.2.9"
+              }
+            ]
+          },
+          {
+            "lemma": "שָׁלוֹם",
+            "note": "Peace, wellbeing, set against the רָע Yahweh creates.",
+            "evidence": [
+              {
+                "ref": "Isa.45.7",
+                "role": "defining"
               }
             ]
           }
@@ -386,277 +626,7 @@
                 "ref": "Pro.25.20"
               }
             ]
-          }
-        ]
-      },
-      "greek": [
-        {
-          "lemma": "πονηρός",
-          "gloss": "bad, evil, wicked",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Gen.2.9, וָרָע → πονηροῦ; Jer.24.2, רָעוֹת → πονηρά; Gen.37.20, רָעָה → πονηρόν; πονηρός renders רַע ×200"
-            },
-            {
-              "ref": "Mat.7.11",
-              "role": "defining",
-              "note": "“If you, being πονηροί, know how to give good gifts to your children”: the evil in men, as Gen 8:21."
-            },
-            {
-              "ref": "Mat.15.19",
-              "note": "“Out of the heart come διαλογισμοὶ πονηροί”: the heart’s evil thoughts, as Gen 6:5."
-            },
-            {
-              "ref": "Heb.3.12",
-              "note": "“Lest there be in any of you a καρδία πονηρά of unbelief”: the evil heart of Jer 16:12."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "רַע",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "evil, wrong; harm, trouble",
-      "bdb": [
-        "t.dq.ad"
-      ],
-      "cognate_ids": [
-        "phn-ra"
-      ],
-      "summary": "The adjective used as a noun: evil as what is done, the wrong Israel was to purge from among them and to turn away from; and evil as what is suffered, harm and trouble. With טוֹב it forms “good and evil”, the knowledge of which the first man took to himself.",
-      "senses": [
-        {
-          "id": "evil-done",
-          "gloss": "evil, wrongdoing",
-          "definition": "What is morally bad, done by men: the evil Yahweh sees and condemns, which those who fear him hate and turn from.",
-          "evidence": [
-            {
-              "ref": "Jdg.2.11",
-              "role": "defining",
-              "note": "“The sons of Israel did הָרַע in the eyes of Yahweh, and served the Baals.”"
-            },
-            {
-              "ref": "Deu.4.25",
-              "note": "Making a carved image “and doing הָרַע in the eyes of Yahweh your God”."
-            },
-            {
-              "ref": "Deu.17.7",
-              "role": "defining",
-              "note": "After the idolater is stoned on two or three witnesses, “you shall purge הָרָע from your midst”."
-            },
-            {
-              "ref": "Deu.13.6",
-              "note": "The prophet who speaks rebellion against Yahweh is to die: “so you shall purge הָרָע from your midst”."
-            },
-            {
-              "ref": "Psa.34.15",
-              "role": "defining",
-              "note": "“סוּר מֵרָע and do good; seek peace and pursue it.”"
-            },
-            {
-              "ref": "Psa.34.17",
-              "note": "“The face of Yahweh is against עֹשֵׂי רָע, to cut off their memory from the earth.”"
-            },
-            {
-              "ref": "Pro.8.13",
-              "role": "defining",
-              "note": "“The fear of Yahweh is to hate רָע.”"
-            },
-            {
-              "ref": "Job.28.28",
-              "role": "defining",
-              "note": "“The fear of the Lord, that is wisdom, and to depart מֵרָע is understanding.”"
-            },
-            {
-              "ref": "Job.1.1",
-              "note": "Job “whole and upright, fearing God and turning away מֵרָע”."
-            },
-            {
-              "ref": "Amo.5.14",
-              "role": "defining",
-              "note": "“Seek good and not רָע, that you may live.”"
-            },
-            {
-              "ref": "Amo.5.15",
-              "role": "defining",
-              "note": "“Hate רָע and love good, and establish justice in the gate.”"
-            },
-            {
-              "ref": "Isa.5.20",
-              "role": "defining",
-              "note": "“Woe to those who call רָע good and good רָע, who put darkness for light.”"
-            },
-            {
-              "ref": "Mic.3.2",
-              "note": "Israel’s rulers, “haters of good and lovers of רָע”."
-            },
-            {
-              "ref": "Pro.3.7",
-              "note": "“Fear Yahweh and turn away מֵרָע.”"
-            },
-            {
-              "ref": "Psa.37.27",
-              "note": "“Depart מֵרָע and do good, and dwell for ever.”"
-            }
-          ],
-          "kin": [
-            "wicked",
-            "wickedness",
-            "hiphil-do-evil"
-          ]
-        },
-        {
-          "id": "good-and-evil",
-          "gloss": "(with טוֹב) good and evil",
-          "definition": "“Good and evil” together: to know them is to judge what is good and what is bad, a discernment children do not yet have and the old lose, which kings and judges need; to speak “from good to evil” is to say anything at all.",
-          "evidence": [
-            {
-              "ref": "Gen.2.9",
-              "role": "defining",
-              "note": "“The tree of the knowledge of טוֹב וָרָע” in the midst of the garden."
-            },
-            {
-              "ref": "Gen.2.17",
-              "role": "defining",
-              "note": "“Of the tree of the knowledge of טוֹב וָרָע you shall not eat, for in the day you eat of it, dying you shall die.”"
-            },
-            {
-              "ref": "Gen.3.5",
-              "note": "The serpent: “you will be like God, knowing טוֹב וָרָע”."
-            },
-            {
-              "ref": "Gen.3.22",
-              "role": "defining",
-              "note": "“The man has become like one of us, to know טוֹב וָרָע”; and he is sent from the tree of life."
-            },
-            {
-              "ref": "Deu.1.39",
-              "role": "defining",
-              "note": "“Your sons who today do not know טוֹב וָרָע” shall go into the land."
-            },
-            {
-              "ref": "Isa.7.15",
-              "note": "The child will eat curds and honey “until he knows to refuse בָּרָע and choose the good”. Also Isa 7:16."
-            },
-            {
-              "ref": "Isa.7.16"
-            },
-            {
-              "ref": "2Sa.19.36",
-              "role": "defining",
-              "note": "Barzillai at eighty: “Can I know between good and רָע? Can your servant taste what I eat?”"
-            },
-            {
-              "ref": "1Ki.3.9",
-              "role": "defining",
-              "note": "Solomon asks “a hearing heart to judge your people, to discern between good and רָע”."
-            },
-            {
-              "ref": "2Sa.14.17",
-              "note": "“As the angel of God, so is my lord the king, to hear הַטּוֹב וְהָרָע.”"
-            },
-            {
-              "ref": "Gen.31.24",
-              "role": "defining",
-              "note": "God to Laban: “take heed that you speak not to Jacob מִטּוֹב עַד רָע”: say nothing at all against him. Also Gen 31:29."
-            },
-            {
-              "ref": "Gen.31.29"
-            },
-            {
-              "ref": "2Sa.13.22",
-              "note": "“Absalom spoke to Amnon neither לְמֵרָע nor to good.”"
-            }
-          ]
-        },
-        {
-          "id": "harm",
-          "gloss": "harm, trouble, calamity",
-          "definition": "Evil as suffered: harm done to someone, and the trouble and calamity that come on a man or a people, which Yahweh both sends and keeps his own from.",
-          "evidence": [
-            {
-              "ref": "Isa.45.7",
-              "role": "defining",
-              "note": "“Forming light and creating darkness, making שָׁלוֹם and creating רָע: I am Yahweh, doing all these.”"
-            },
-            {
-              "ref": "Job.2.10",
-              "role": "defining",
-              "note": "“Shall we receive good from God, and not receive הָרָע?” In all this Job did not sin with his lips."
-            },
-            {
-              "ref": "Gen.31.29",
-              "note": "Laban: “It is in the power of my hand to do you רָע.”"
-            },
-            {
-              "ref": "Psa.23.4",
-              "role": "defining",
-              "note": "“Though I walk through the valley of deep darkness, I will fear no רָע, for you are with me.”"
-            },
-            {
-              "ref": "Psa.121.7",
-              "note": "“Yahweh will keep you from all רָע; he will keep your life.”"
-            },
-            {
-              "ref": "Gen.48.16",
-              "note": "“The angel who redeemed me from all רָע, bless the lads.”"
-            },
-            {
-              "ref": "Pro.12.21",
-              "note": "“No harm happens to the righteous, but the wicked are filled with רָע.”"
-            },
-            {
-              "ref": "Jer.42.6",
-              "note": "“Whether טוֹב or רָע, we will obey the voice of Yahweh our God.”"
-            },
-            {
-              "ref": "Pro.20.22",
-              "note": "“Do not say, I will repay רָע; wait for Yahweh, and he will save you.”"
-            }
-          ],
-          "kin": [
-            "calamity"
-          ]
-        }
-      ],
-      "usage": {
-        "opposites": [
-          {
-            "lemma": "טוֹב",
-            "note": "Good, set against it as what to love and seek, and as the good that comes from God.",
-            "evidence": [
-              {
-                "ref": "Amo.5.15",
-                "role": "defining"
-              },
-              {
-                "ref": "Isa.5.20",
-                "role": "defining"
-              },
-              {
-                "ref": "Job.2.10"
-              },
-              {
-                "ref": "Gen.2.9"
-              }
-            ]
           },
-          {
-            "lemma": "שָׁלוֹם",
-            "note": "Peace, wellbeing, set against the רָע Yahweh creates.",
-            "evidence": [
-              {
-                "ref": "Isa.45.7",
-                "role": "defining"
-              }
-            ]
-          }
-        ],
-        "phrases": [
           {
             "phrase": "עָשָׂה הָרַע בְּעֵינֵי יַהְוֶה",
             "gloss": "do the evil in the eyes of Yahweh",
@@ -749,6 +719,46 @@
       },
       "greek": [
         {
+          "lemma": "πονηρός",
+          "gloss": "bad, evil, wicked; (neuter) the evil",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Gen.2.9, וָרָע → πονηροῦ; Jer.24.2, רָעוֹת → πονηρά; Gen.37.20, רָעָה → πονηρόν; πονηρός renders רַע ×200"
+            },
+            {
+              "ref": "Mat.7.11",
+              "role": "defining",
+              "note": "“If you, being πονηροί, know how to give good gifts to your children”: the evil in men, as Gen 8:21."
+            },
+            {
+              "ref": "Mat.15.19",
+              "note": "“Out of the heart come διαλογισμοὶ πονηροί”: the heart’s evil thoughts, as Gen 6:5."
+            },
+            {
+              "ref": "Heb.3.12",
+              "note": "“Lest there be in any of you a καρδία πονηρά of unbelief”: the evil heart of Jer 16:12."
+            },
+            {
+              "source": "macula-lxx",
+              "locator": "Deu.17.7, הָרָע → τὸν πονηρόν; Amo.5.15, רָע → πονηρά; Gen.2.17, רָע → πονηρόν"
+            },
+            {
+              "ref": "1Co.5.13",
+              "role": "defining",
+              "note": "“Put away τὸν πονηρόν from among yourselves”: Deuteronomy’s “purge הָרָע from your midst” (Deu 17:7), applied to a member of the ecclesia living in sin."
+            },
+            {
+              "ref": "Rom.12.9",
+              "note": "“Abhorring τὸ πονηρόν, cleaving to the good”: Amo 5:15’s “hate רָע and love good”."
+            },
+            {
+              "ref": "Mat.6.13",
+              "note": "“Deliver us ἀπὸ τοῦ πονηροῦ”, from evil: the prayer of Gen 48:16 and Psa 121:7, to be kept from all evil."
+            }
+          ]
+        },
+        {
           "lemma": "κακός",
           "gloss": "bad, evil; (neuter) evil, harm",
           "evidence": [
@@ -783,29 +793,6 @@
             {
               "ref": "Rom.16.19",
               "note": "“Wise as to the good, innocent εἰς τὸ κακόν”: the reverse of Jer 4:22, “wise to do evil, but to do good they do not know”."
-            }
-          ]
-        },
-        {
-          "lemma": "πονηρός",
-          "gloss": "evil; (neuter) the evil",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Deu.17.7, הָרָע → τὸν πονηρόν; Amo.5.15, רָע → πονηρά; Gen.2.17, רָע → πονηρόν"
-            },
-            {
-              "ref": "1Co.5.13",
-              "role": "defining",
-              "note": "“Put away τὸν πονηρόν from among yourselves”: Deuteronomy’s “purge הָרָע from your midst” (Deu 17:7), applied to a member of the ecclesia living in sin."
-            },
-            {
-              "ref": "Rom.12.9",
-              "note": "“Abhorring τὸ πονηρόν, cleaving to the good”: Amo 5:15’s “hate רָע and love good”."
-            },
-            {
-              "ref": "Mat.6.13",
-              "note": "“Deliver us ἀπὸ τοῦ πονηροῦ”, from evil: the prayer of Gen 48:16 and Psa 121:7, to be kept from all evil."
             }
           ]
         }
@@ -2318,5 +2305,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 and Numbers 10 (Ahira אֲחִירַע, Num 10:27). The corpus keys the root רעע, as the task gave it. BDB keys t.dq.ac (adjective רַע), t.dq.ad (noun רַע) and t.dq.ae (רָעָה) are given the same 670 tokens by the database, which maps them by spelling; t.dq.af (רָעַע “be evil”) and t.dr.aa (רָעַע “break”) share about 229 tokens; so each of these words’ use counts is too high, and which use is which word was read from the sense. The Syriac רְעַע is SEDRA root 1773, lexemes 3042 “broken” and 3043 ܪܥܝܥܐ “bruised”. מֵרַע (Dan 11:27) has no bdb key here. Left out: t.dh.ac and t.dm.ae, zero-token cross-references to רֹעַ and רֹעָה; Ahira a.ck.ba goes to names/ahira.json; Beriah בְּרִיעָה (1Ch 7:23, “because it was בְּרָעָה in his house”), whose name the text itself explains from רָעָה, has no name entry yet (it is not in Lev 23 or Num 10). Words of other roots kept out: רֵעַ “friend” and רָעָה “shepherd, pasture” (root רעה); רֵעַ/רוּעַ “shout” (entry rua). The brief files Mic 3:2 רָע under רוע by spelling: it is “evil” and is cited here; 1Ki 16:25 וַיָּרַע (filed under רוע) is the hiphil “did evil” (see rua.json’s note). Two older roots in one spelling: “be bad, evil” (Phoenician rʿ, with which Arabic رعاع may go) and “break” (Aramaic רעע, Syriac ܪܥ, Arabic رضّ raḍḍa, Hebrew רצץ: *ṣ́ behind the Aramaic ע). The `sounds` field allows only ʿ or ġ for ע, so the ṣ́ of ar-radda is stated in its note, not recorded; lexicon-splits will not show the split. Anderson–Moser SEM000381 lists rʿʿ “bad” for Hebrew and Aramaic only (Aramaic ARM028784 “evil”); Jewish Aramaic’s ordinary word for “bad” is בִּישׁ (Jastrow), and the Peshitta’s is ܒܝܫ, so no Aramaic cognate for “evil” is entered. Lane’s تَرَعْرَعَتِ السِّنُّ “the tooth became loose and wobbled” (p. 1103, n15831) might bear on Pro 25:19 שֵׁן רֹעָה; not entered. Not found or not consulted: Ugaritic (Segert’s glossary OCR shows no rʿ “bad” or “break”), Akkadian (Oracc gave only unrelated r- words; Akkadian “evil” is lemnu), Sabaean (Biella OCR gave nothing), Ge’ez (Dillmann, Leslau not consulted). The Septuagint read Psa 2:9 תְּרֹעֵם as from רעה “shepherd” (ποιμανεῖς), and Revelation keeps that reading; the Hebrew’s parallel תְּנַפְּצֵם supports “break”. Open for review: (1) Pro 18:24 לְהִתְרֹעֵעַ and Isa 8:9 רֹעוּ are placed under “break” and marked uncertain; (2) the Biblical Aramaic מְרָעַע is entered as pael though the database tags it peal; (3) the doctrine items “evil-from-god” and “the-heart-of-man” state that scripture names no second power or outside tempter as the source of evil, from Isa 45:5–7, Gen 6:5, 8:21, Mat 15:19 and Jas 1:13–14; (4) the kingdom-of-god item identifies the stone with Christ from Mat 21:42–44 and does not name the fourth kingdom.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write רְעַע alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "Drafted 2026-11-13 for Leviticus 23 and Numbers 10 (Ahira אֲחִירַע, Num 10:27). The corpus keys the root רעע, as the task gave it. BDB keys t.dq.ac (adjective רַע), t.dq.ad (noun רַע) and t.dq.ae (רָעָה) are given the same 670 tokens by the database, which maps them by spelling; t.dq.af (רָעַע “be evil”) and t.dr.aa (רָעַע “break”) share about 229 tokens; so each of these words’ use counts is too high, and which use is which word was read from the sense. The Syriac רְעַע is SEDRA root 1773, lexemes 3042 “broken” and 3043 ܪܥܝܥܐ “bruised”. מֵרַע (Dan 11:27) has no bdb key here. Left out: t.dh.ac and t.dm.ae, zero-token cross-references to רֹעַ and רֹעָה; Ahira a.ck.ba goes to names/ahira.json; Beriah בְּרִיעָה (1Ch 7:23, “because it was בְּרָעָה in his house”), whose name the text itself explains from רָעָה, has no name entry yet (it is not in Lev 23 or Num 10). Words of other roots kept out: רֵעַ “friend” and רָעָה “shepherd, pasture” (root רעה); רֵעַ/רוּעַ “shout” (entry rua). The brief files Mic 3:2 רָע under רוע by spelling: it is “evil” and is cited here; 1Ki 16:25 וַיָּרַע (filed under רוע) is the hiphil “did evil” (see rua.json’s note). Two older roots in one spelling: “be bad, evil” (Phoenician rʿ, with which Arabic رعاع may go) and “break” (Aramaic רעע, Syriac ܪܥ, Arabic رضّ raḍḍa, Hebrew רצץ: *ṣ́ behind the Aramaic ע). The `sounds` field allows only ʿ or ġ for ע, so the ṣ́ of ar-radda is stated in its note, not recorded; lexicon-splits will not show the split. Anderson–Moser SEM000381 lists rʿʿ “bad” for Hebrew and Aramaic only (Aramaic ARM028784 “evil”); Jewish Aramaic’s ordinary word for “bad” is בִּישׁ (Jastrow), and the Peshitta’s is ܒܝܫ, so no Aramaic cognate for “evil” is entered. Lane’s تَرَعْرَعَتِ السِّنُّ “the tooth became loose and wobbled” (p. 1103, n15831) might bear on Pro 25:19 שֵׁן רֹעָה; not entered. Not found or not consulted: Ugaritic (Segert’s glossary OCR shows no rʿ “bad” or “break”), Akkadian (Oracc gave only unrelated r- words; Akkadian “evil” is lemnu), Sabaean (Biella OCR gave nothing), Ge’ez (Dillmann, Leslau not consulted). The Septuagint read Psa 2:9 תְּרֹעֵם as from רעה “shepherd” (ποιμανεῖς), and Revelation keeps that reading; the Hebrew’s parallel תְּנַפְּצֵם supports “break”. Open for review: (1) Pro 18:24 לְהִתְרֹעֵעַ and Isa 8:9 רֹעוּ are placed under “break” and marked uncertain; (2) the Biblical Aramaic מְרָעַע is entered as pael though the database tags it peal; (3) the doctrine items “evil-from-god” and “the-heart-of-man” state that scripture names no second power or outside tempter as the source of evil, from Isa 45:5–7, Gen 6:5, 8:21, Mat 15:19 and Jas 1:13–14; (4) the kingdom-of-god item identifies the stone with Christ from Mat 21:42–44 and does not name the fourth kingdom.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write רְעַע alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: רַע is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: t.dq.ad."
 }

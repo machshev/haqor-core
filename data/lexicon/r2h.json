@@ -3,8 +3,8 @@
   "created": "2026-11-13",
   "root": "ראה",
   "status": "reviewed",
-  "reviewed": "2026-12-08",
-  "updated": "2026-12-01",
+  "reviewed": "2026-12-28",
+  "updated": "2026-12-28",
   "tags": [
     "sight",
     "perception",
@@ -1636,8 +1636,8 @@
       "lemma": "רֹאֶה",
       "pos": "noun",
       "gender": "m",
-      "gloss": "seer",
-      "summary": "The qal participle used as a title: the old name of the prophet, the man to whom one went to inquire of God.",
+      "gloss": "seer; vision, seeing",
+      "summary": "The qal participle used as a title: the old name of the prophet, the man to whom one went to inquire of God.\n\nOnce, in Isa 28:7, it is read as the act of seeing: the priest and prophet “err in vision”.",
       "bdb": [
         "t.ab.ac"
       ],
@@ -1686,6 +1686,21 @@
               "ref": "Isa.30.10",
               "role": "defining",
               "note": "The plural participle: “who say to the seers (לָרֹאִים), Do not see.”"
+            }
+          ]
+        },
+        {
+          "id": "vision-of-a-prophet",
+          "gloss": "vision (of a prophet)",
+          "definition": "The seeing a prophet does, which drunkenness corrupts, set beside judgment.",
+          "kin": [
+            "raah-vision"
+          ],
+          "evidence": [
+            {
+              "ref": "Isa.28.7",
+              "role": "defining",
+              "note": "“Priest and prophet reel with strong drink … they err in vision (בָּרֹאֶה), they stumble in judgment.”"
             }
           ]
         }
@@ -1809,31 +1824,6 @@
               "ref": "Ecc.5.10",
               "role": "defining",
               "note": "“When goods increase, they increase who eat them; and what profit is there to their owner, except the seeing (רְאוּת) of his eyes?”"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 7,
-      "lemma": "רֹאֶה",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "vision, seeing",
-      "summary": "Once, in Isa 28:7, the same letters as רֹאֶה “seer” but read as the act of seeing: the priest and prophet “err in vision”.",
-      "senses": [
-        {
-          "id": "vision-of-a-prophet",
-          "gloss": "vision (of a prophet)",
-          "definition": "The seeing a prophet does, which drunkenness corrupts, set beside judgment.",
-          "kin": [
-            "raah-vision"
-          ],
-          "evidence": [
-            {
-              "ref": "Isa.28.7",
-              "role": "defining",
-              "note": "“Priest and prophet reel with strong drink … they err in vision (בָּרֹאֶה), they stumble in judgment.”"
             }
           ]
         }
@@ -2277,5 +2267,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. BDB keys claimed: t.ab.aa (verb), t.ab.am (מַרְאֶה), t.ab.ak (מַרְאָה), t.ab.ac (רֹאֶה seer), t.ab.ai (רֳאִי), t.ab.ah (רְאִי), t.ab.ag (רְאוּת, no tokens: Ecc 5:10 רְאוּת is untagged in the database), xt.aa.ab (Aramaic רֵו). Left unclaimed because their tokens are the same as another key’s: t.ab.al (מַרְאָה “mirror”, the same 11 tokens as t.ab.ak; Exo 38:8 is cited under the mirror sense of מַרְאָה); t.ab.ad (רֹאֶה “vision”, the same 14 tokens as t.ab.ac; the word is kept without a key, Isa 28:7); t.ab.ab (adjective רָאֶה, whose 32 tokens are all the verb’s imperative וּרְאֵה; the word is kept without a key, Job 10:15). Names left for name entries: רְאוּבֵן and gentilic רְאוּבֵנִי (t.ab.ap, t.ab.aq; names/reuben.json), רְאָיָה Reaiah (t.ab.ao), יִרְאִיָּיה Irijah (t.ab.an), הָרֹאֶה Haroeh (t.ab.ae, 1Ch 2:52); places: בְּאֵר לַחַי רֹאִי (Gen 16:14; 24:62; 25:11, counted in t.ab.ai). Zero-token cross-references: t.ab.af רַאֲוָה (Ezk 28:17 לְרַאֲוָה, entered as a qal infinitive), t.ab.aj, t.ab.ar, j.dg.ab, m.di.af, xt.af.ab. Left out as belonging to other roots: הָרָאָה, an unclean bird (Deu 14:13), filed under דאה (d.ad.ab); מֻרְאָה “crop” (Lev 1:16), filed under מרא (m.di.ac); the brief’s וַיִּרְאוּ tokens analysed as ירא. Ezk 40:4 and Exo 25:9 מַרְאֶה are hiphil participles of the verb, not the noun. The niphal “appear before Yahweh” (Exo 23:17; 34:23; Deu 16:16; Isa 1:12; Psa 42:3) is read as the text is pointed; the consonants could be qal “see the face of Yahweh”, as Psa 42:3 (וְאֵרָאֶה) and Isa 1:12 (לֵרָאוֹת) may have been read; not settled here. Cognate gaps: no Ugaritic word for “see” from this root in Segert or Fisher (Ugaritic uses phy, ḥdy); none in Krahmalkov for Phoenician; Akkadian sees with amāru, naṭālu, and no cognate was found; Syriac and Jewish Aramaic see with ḥzā, so the Peshitta has no word of the root and the Aramaic רֵו is the only Aramaic form. Arabic رِئَة “lung” (Lane n14336) is under the same Arabic letters but answers to no word in scripture. Leads not followed: Leslau’s Comparative Dictionary of Ge’ez for rəʾya (page not checked). Open questions: (1) the hophal מָרְאֶה (Exo 25:40) and hiphil participle מַרְאֶה (Exo 25:9; Ezk 40:4) are pointed like the noun; the brief counts some under both; (2) whether רֳאִי in Gen 16:13 is the noun “seeing” or the participle “who sees me” (both readings sit in the verse); (3) the doctrine “seeing-god” states God-manifestation through the angel and the Son: check the framing."
+  "note": "Drafted 2026-11-13. BDB keys claimed: t.ab.aa (verb), t.ab.am (מַרְאֶה), t.ab.ak (מַרְאָה), t.ab.ac (רֹאֶה seer), t.ab.ai (רֳאִי), t.ab.ah (רְאִי), t.ab.ag (רְאוּת, no tokens: Ecc 5:10 רְאוּת is untagged in the database), xt.aa.ab (Aramaic רֵו). Left unclaimed because their tokens are the same as another key’s: t.ab.al (מַרְאָה “mirror”, the same 11 tokens as t.ab.ak; Exo 38:8 is cited under the mirror sense of מַרְאָה); t.ab.ad (רֹאֶה “vision”, the same 14 tokens as t.ab.ac; the word is kept without a key, Isa 28:7); t.ab.ab (adjective רָאֶה, whose 32 tokens are all the verb’s imperative וּרְאֵה; the word is kept without a key, Job 10:15). Names left for name entries: רְאוּבֵן and gentilic רְאוּבֵנִי (t.ab.ap, t.ab.aq; names/reuben.json), רְאָיָה Reaiah (t.ab.ao), יִרְאִיָּיה Irijah (t.ab.an), הָרֹאֶה Haroeh (t.ab.ae, 1Ch 2:52); places: בְּאֵר לַחַי רֹאִי (Gen 16:14; 24:62; 25:11, counted in t.ab.ai). Zero-token cross-references: t.ab.af רַאֲוָה (Ezk 28:17 לְרַאֲוָה, entered as a qal infinitive), t.ab.aj, t.ab.ar, j.dg.ab, m.di.af, xt.af.ab. Left out as belonging to other roots: הָרָאָה, an unclean bird (Deu 14:13), filed under דאה (d.ad.ab); מֻרְאָה “crop” (Lev 1:16), filed under מרא (m.di.ac); the brief’s וַיִּרְאוּ tokens analysed as ירא. Ezk 40:4 and Exo 25:9 מַרְאֶה are hiphil participles of the verb, not the noun. The niphal “appear before Yahweh” (Exo 23:17; 34:23; Deu 16:16; Isa 1:12; Psa 42:3) is read as the text is pointed; the consonants could be qal “see the face of Yahweh”, as Psa 42:3 (וְאֵרָאֶה) and Isa 1:12 (לֵרָאוֹת) may have been read; not settled here. Cognate gaps: no Ugaritic word for “see” from this root in Segert or Fisher (Ugaritic uses phy, ḥdy); none in Krahmalkov for Phoenician; Akkadian sees with amāru, naṭālu, and no cognate was found; Syriac and Jewish Aramaic see with ḥzā, so the Peshitta has no word of the root and the Aramaic רֵו is the only Aramaic form. Arabic رِئَة “lung” (Lane n14336) is under the same Arabic letters but answers to no word in scripture. Leads not followed: Leslau’s Comparative Dictionary of Ge’ez for rəʾya (page not checked). Open questions: (1) the hophal מָרְאֶה (Exo 25:40) and hiphil participle מַרְאֶה (Exo 25:9; Ezk 40:4) are pointed like the noun; the brief counts some under both; (2) whether רֳאִי in Gen 16:13 is the noun “seeing” or the participle “who sees me” (both readings sit in the verse); (3) the doctrine “seeing-god” states God-manifestation through the angel and the Son: check the framing.\n\nMerged 2026-12-28: רֹאֶה is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 7."
 }
