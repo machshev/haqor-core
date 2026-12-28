@@ -3,7 +3,7 @@
   "root": "עטפ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "be faint, cover",
   "summary": "עטף describes becoming faint or weak and, in a related use, covering or enveloping.",
   "words": [
@@ -48,6 +48,11 @@
                 {
                   "ref": "Psa.73.6"
                 }
+              ],
+              "cognate_ids": [
+                "arc-p00471",
+                "ar-itaf",
+                "gez-asf"
               ]
             }
           ]
@@ -127,6 +132,11 @@
               "ref": "Isa.3.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-p00471",
+            "ar-itaf",
+            "gez-asf"
           ]
         }
       ]
@@ -162,11 +172,15 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-p00471",
+        "ar-itaf"
       ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalms 61–70 coverage. The shared Hebrew spelling has related faintness and covering senses. Arabic عطف and Syriac ܥܛܦ are cognate leads requiring source-registry citation review.",
+  "note": "Drafted for Psalms 61–70 coverage. The shared Hebrew spelling has related faintness and covering senses. Arabic عطف and Syriac ܥܛܦ are cognate leads requiring source-registry citation review. 2026-12-28: both are now settled. The Arabic is recorded as a cognate, and the Syriac is a word of the entry. No cognate was found for growing faint.",
   "cognates": [
     {
       "id": "arc-p00471",
@@ -179,6 +193,73 @@
         {
           "source": "jastrow-1903",
           "locator": "עֲטַף I (P00471), Targum Jonathan on Jeremiah 43:12"
+        }
+      ]
+    },
+    {
+      "id": "ar-itaf",
+      "lang": "ar",
+      "form": "عِطَافٌ",
+      "translit": "ʿiṭāf",
+      "gloss": "a cloak or wrapper; the verb taʿaṭṭafa, clothe oneself with it",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2081, عِطَافٌ (n29587); p. 2080, تَعَطَّفَ"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "ar-atafa",
+      "lang": "ar",
+      "form": "عَطَفَ",
+      "translit": "ʿaṭafa",
+      "gloss": "incline, bend; be kindly disposed towards",
+      "relation": "cognate",
+      "note": "The Arabic verb is of bending. It speaks neither of covering nor of growing faint.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2079, عَطَفَ (n29576)"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "gez-etuf",
+      "lang": "gez",
+      "form": "ዕጡፍ",
+      "translit": "ʿəṭuf",
+      "gloss": "woven; woven cloth, a web",
+      "relation": "cognate",
+      "note": "The Ethiopic word is of weaving the cloth, not of wrapping oneself in it.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዕጡፍ (TraCES L7c63897233cf4013897a0692ae028092), Isaiah 38:12; s.v. ዐጠፈ (TraCES Ld5fe0d07b4c44583acda365d32c56101)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L7c63897233cf4013897a0692ae028092"
+        }
+      ]
+    },
+    {
+      "id": "gez-asf",
+      "lang": "gez",
+      "form": "ዐጽፍ",
+      "translit": "ʿaṣf",
+      "gloss": "cloak, mantle; the verb, wrap oneself in a garment",
+      "relation": "possible",
+      "note": "The meaning agrees, but the middle letter is ṣ where Hebrew has ṭ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐጽፍ (TraCES L838c9b9c00b24fa390c124e51a2b59a4), 1 Samuel 18:4 and 2 Samuel 13:18",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L838c9b9c00b24fa390c124e51a2b59a4"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שלפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "draw out",
   "summary": "To pull a weapon from its sheath. The angel stands in Balaam’s path holding a drawn sword.",
   "words": [
@@ -41,6 +41,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u01371",
+        "mand-shlp",
+        "akk-shalapu"
       ]
     }
   ],
@@ -71,6 +76,56 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. ŠLP"
+        }
+      ]
+    },
+    {
+      "id": "akk-shalapu",
+      "lang": "akk",
+      "form": "šalāpu",
+      "translit": "šalāpu",
+      "gloss": "pull out, draw, unsheathe, as a sword; tear out; rescue",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025340, šalāpu [pull out]"
+        },
+        {
+          "source": "ebl",
+          "locator": "šalāpu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1al%C4%81pu%20I"
+        }
+      ]
+    },
+    {
+      "id": "gez-salaba",
+      "lang": "gez",
+      "form": "ሰለበ",
+      "translit": "salaba",
+      "gloss": "draw off, take off a garment; strip, despoil",
+      "relation": "possible",
+      "note": "Taking off is close to the Hebrew drawing off of a sandal, but the last letter is b where Hebrew has p.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰለበ (TraCES L701d2f990cfb4730af53857e2351c1c4), Ezekiel 26:16 and Genesis 37:23",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L701d2f990cfb4730af53857e2351c1c4"
+        }
+      ]
+    },
+    {
+      "id": "ar-salaba",
+      "lang": "ar",
+      "form": "سَلَبَ",
+      "translit": "salaba",
+      "gloss": "seize or carry off by force; take a man’s garment from him",
+      "relation": "possible",
+      "note": "The last letter is b where Hebrew has p, and force is part of the meaning.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1398, سَلَبَهُ (n20320)"
         }
       ]
     }

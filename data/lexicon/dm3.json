@@ -3,7 +3,7 @@
   "root": "דמע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "grief",
     "water"
@@ -53,7 +53,9 @@
       "gender": "f",
       "cognate_ids": [
         "ar-dam",
-        "akk-dimtu"
+        "akk-dimtu",
+        "uga-udmt",
+        "mand-dimihta"
       ],
       "greek": [
         {
@@ -102,7 +104,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-dam"
+        "ar-dam",
+        "arc-dema"
       ],
       "usage": {
         "parallels": [
@@ -176,7 +179,9 @@
       "gender": "f",
       "cognate_ids": [
         "ar-dam",
-        "akk-dimtu"
+        "akk-dimtu",
+        "uga-udmt",
+        "mand-dimihta"
       ]
     }
   ],
@@ -209,6 +214,57 @@
         {
           "source": "oracc",
           "locator": "armep/x000016600, dimtu [tear]"
+        }
+      ]
+    },
+    {
+      "id": "uga-udmt",
+      "lang": "uga",
+      "form": "𐎜𐎄𐎎𐎓𐎚",
+      "translit": "udmʿt",
+      "gloss": "tears",
+      "relation": "cognate",
+      "note": "The singular dmʿt is also found.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 178, §93 Glossary, udmʿt",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        },
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 339, dmʕt, with KTU 1.6 I 10 and the plural in 1.14 I 28"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "mand-dimihta",
+      "lang": "arc",
+      "form": "ࡃࡉࡌࡉࡄࡕࡀ",
+      "translit": "dimihta, dimita",
+      "gloss": "Mandaic: tear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 107, dimihta, dimita (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "arc-dema",
+      "lang": "arc",
+      "form": "דְּמַע",
+      "translit": "dəmaʿ",
+      "gloss": "shed tears, drip",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּמַע (D00907), Targum of Jeremiah 13:17 and Lamentations 2:18"
         }
       ]
     }

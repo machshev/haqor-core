@@ -3,7 +3,7 @@
   "root": "רקע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "sky",
     "creation",
@@ -97,7 +97,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-reqa"
+        "arc-reqa",
+        "sem-raqqe"
       ]
     },
     {
@@ -125,6 +126,11 @@
             {
               "ref": "Ezk.1.22"
             }
+          ],
+          "cognate_ids": [
+            "arc-reqa",
+            "ar-raqi",
+            "mand-rqiha"
           ]
         }
       ],
@@ -152,6 +158,10 @@
               "to": "Num.17.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-reqa",
+            "phn-mrq"
           ]
         }
       ],
@@ -178,7 +188,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-raqaa"
+      ]
     },
     {
       "word_id": 4,
@@ -218,6 +231,87 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "phn-mrq",
+      "lang": "phn",
+      "form": "𐤌𐤓𐤒𐤏",
+      "translit": "mrqʿ",
+      "gloss": "hammered metal plate, ingot",
+      "relation": "cognate",
+      "note": "A thing of gold presented to a god at Kition. The noun is formed from this root with m-.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 313, MRQʿ, KAI 38.1–2 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sem-raqqe",
+      "lang": "sem",
+      "form": "räqqəʿe",
+      "translit": "räqqəʿe",
+      "gloss": "Tigrinya: stamp the pavement",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 51, under רקע (read from the page image)",
+          "url": "https://escholarship.org/uc/item/96b6m3md"
+        }
+      ]
+    },
+    {
+      "id": "ar-raqaa",
+      "lang": "ar",
+      "form": "رَقَعَ، رُقْعَةٌ",
+      "translit": "raqaʿa, ruqʿa",
+      "gloss": "patch or piece a garment, close up a hole; a patch",
+      "relation": "cognate",
+      "note": "The sense is that of the Syriac word for a patch. It does not share the Hebrew verb’s sense of beating out.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1136, رَقَعَهُ (n16370); p. 1137, رُقْعَةٌ (n16376)"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "ar-raqi",
+      "lang": "ar",
+      "form": "الرَّقِيعُ",
+      "translit": "al-raqīʿ",
+      "gloss": "the first heaven; the sky; each of the seven heavens",
+      "relation": "possible",
+      "note": "The Arabic writers explain it as the heaven patched with stars. It may instead have been taken over from the Hebrew or Aramaic word for the expanse.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1137, رَقِيعٌ (n16377)"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "mand-rqiha",
+      "lang": "arc",
+      "form": "ࡓࡒࡉࡄࡀ",
+      "translit": "rqiha",
+      "gloss": "Mandaic: sky, firmament",
+      "relation": "possible",
+      "note": "It may go back to the biblical word for the expanse rather than being an independent witness.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 437, rqiha (read from the OCR)"
+        }
+      ]
     }
   ],
   "doctrine": [],

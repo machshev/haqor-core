@@ -3,7 +3,7 @@
   "root": "ענב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "grape",
   "summary": "The fruit of the vine. Pharaoh’s cupbearer takes grapes and presses them into the cup.",
   "words": [
@@ -34,7 +34,8 @@
           ],
           "cognate_ids": [
             "arc-aenba",
-            "ar-n30678"
+            "ar-n30678",
+            "uga-ghnb"
           ]
         }
       ],
@@ -74,6 +75,64 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "uga-ghnb",
+      "lang": "uga",
+      "form": "𐎙𐎐𐎁",
+      "translit": "ġnb",
+      "gloss": "grape",
+      "relation": "cognate",
+      "note": "The first letter is ġ, where Arabic has ʿ.",
+      "evidence": [
+        {
+          "source": "watson-2004",
+          "locator": "p. 118, §6, ġnb, KTU 1.19 I 42 and 1.23:26",
+          "url": "https://www.ub.edu/ipoa/wp-content/uploads/2021/09/20041AuOrWatson.pdf"
+        }
+      ],
+      "sounds": {
+        "ע": "ġ"
+      }
+    },
+    {
+      "id": "sab-nb",
+      "lang": "sem",
+      "form": "𐩱𐩲𐩬𐩨",
+      "translit": "ʾʿnb",
+      "gloss": "Sabaic: vineyards",
+      "relation": "cognate",
+      "note": "A plural. The word names the planted vines rather than the fruit.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 373, ʿNB, J620/12 and G1441/3",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "akk-inbu",
+      "lang": "akk",
+      "form": "inbu",
+      "translit": "inbu",
+      "gloss": "fruit, flower; fruit tree; sexual appeal",
+      "relation": "cognate",
+      "note": "The Akkadian word is for fruit in general, not for the grape.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025620, inbu [fruit]"
+        },
+        {
+          "source": "ebl",
+          "locator": "inbu I",
+          "url": "https://www.ebl.lmu.de/api/words/inbu%20I"
+        }
+      ]
     }
   ],
   "doctrine": []

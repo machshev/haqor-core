@@ -3,7 +3,7 @@
   "root": "אוי",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "woe",
   "summary": "A cry over the calamity that has overtaken someone, here addressed to defeated Moab.",
   "words": [
@@ -33,7 +33,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-ua"
+        "akk-ua",
+        "ar-awhi",
+        "arc-way",
+        "gez-way"
       ]
     },
     {
@@ -62,7 +65,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-ua"
+        "akk-ua",
+        "ar-awhi",
+        "arc-way",
+        "gez-way"
       ]
     }
   ],
@@ -79,6 +85,52 @@
         {
           "source": "oracc",
           "locator": "armep x000017220, ūʾa [woe!] J"
+        }
+      ]
+    },
+    {
+      "id": "ar-awhi",
+      "lang": "ar",
+      "form": "أَوْهِ، آهِ",
+      "translit": "ʾawhi, ʾāhi",
+      "gloss": "ah! alas! a cry of pain or grief",
+      "relation": "possible",
+      "note": "Cries of this kind can arise separately in each language.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 129–130, آهِ and أَوْهِ (n1532)"
+        }
+      ]
+    },
+    {
+      "id": "arc-way",
+      "lang": "arc",
+      "form": "וַי",
+      "translit": "way",
+      "gloss": "woe! oh!",
+      "relation": "possible",
+      "note": "It has no aleph, and cries of this kind can arise separately in each language.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "וַי (F00031), Targum of Proverbs 23:29 and Psalm 120:5"
+        }
+      ]
+    },
+    {
+      "id": "gez-way",
+      "lang": "gez",
+      "form": "ወይ",
+      "translit": "way",
+      "gloss": "alas! woe!",
+      "relation": "possible",
+      "note": "It has no aleph, and cries of this kind can arise separately in each language.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወይ (TraCES L49f9dd30f8a647a7b065476acb1a768a), Jeremiah 22:18 and Matthew 11:21",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L49f9dd30f8a647a7b065476acb1a768a"
         }
       ]
     }

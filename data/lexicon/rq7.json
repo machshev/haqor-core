@@ -3,7 +3,7 @@
   "root": "רקח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "blend aromatics, perfume, spice mixture",
   "summary": "A perfumer combines fragrant ingredients to make incense and anointing oil. Related nouns name the preparations.",
   "words": [
@@ -68,6 +68,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-x000145160"
       ]
     },
     {
@@ -116,6 +119,11 @@
               "ref": "1Sa.8.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-rqh",
+            "phn-mrqh",
+            "akk-raqqu"
           ]
         }
       ]
@@ -139,6 +147,11 @@
               "ref": "Neh.3.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-rqh",
+            "phn-mrqh",
+            "akk-raqqu"
           ]
         }
       ]
@@ -162,6 +175,9 @@
               "ref": "Job.41.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-rqh"
           ]
         }
       ]
@@ -188,7 +204,8 @@
           ],
           "cognate_ids": [
             "uga-rqh",
-            "akk-x000145160"
+            "akk-x000145160",
+            "phn-rqh"
           ]
         }
       ]
@@ -238,7 +255,8 @@
           ],
           "cognate_ids": [
             "uga-rqh",
-            "akk-x000145160"
+            "akk-x000145160",
+            "phn-rqh"
           ]
         }
       ]
@@ -276,6 +294,66 @@
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000145160.html"
         }
       ]
+    },
+    {
+      "id": "phn-rqh",
+      "lang": "phn",
+      "form": "𐤓𐤒𐤇",
+      "translit": "rqḥ",
+      "gloss": "Punic: ointment mixer, perfumer; also ointment, perfume",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 447, RQḤ II (CIS i 3784.6) and RQḤ III (CIS i 3056.2) (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-mrqh",
+      "lang": "phn",
+      "form": "𐤌𐤓𐤒𐤇",
+      "translit": "mrqḥ",
+      "gloss": "Punic: ointment mixer, perfumer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 313, MRQḤ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "akk-raqqu",
+      "lang": "akk",
+      "form": "raqqû",
+      "translit": "raqqû",
+      "gloss": "oil-perfumer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000112450, raqqû [oil-perfumer]"
+        }
+      ]
+    },
+    {
+      "id": "ar-raqqaha",
+      "lang": "ar",
+      "form": "رَقَّحَ، رَقَاحَةٌ",
+      "translit": "raqqaḥa, raqāḥa",
+      "gloss": "manage property or cattle well; gain, trade",
+      "relation": "possible",
+      "note": "The consonants agree, but nothing in the Arabic speaks of mixing or perfume.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1134, رقّح (n16319) and رَقَاحَةٌ (n16321)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
     }
   ],
   "doctrine": []

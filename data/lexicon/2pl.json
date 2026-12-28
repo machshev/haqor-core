@@ -3,7 +3,7 @@
   "root": "אפל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "light",
     "darkness"
@@ -200,6 +200,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-uppulu",
+        "arc-aphela"
       ]
     }
   ],
@@ -215,6 +219,55 @@
         {
           "source": "jastrow-1903",
           "locator": "אֲפַל, pael אַפֵּיל, Bava Batra 7a"
+        }
+      ]
+    },
+    {
+      "id": "akk-uppulu",
+      "lang": "akk",
+      "form": "uppulu",
+      "translit": "uppulu",
+      "gloss": "late, of a cereal crop, and of an animal born late in the season",
+      "relation": "cognate",
+      "note": "From apālu, be late. The Akkadian verb and adjective speak of lateness only, never of darkness.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000118530, uppulu [late]"
+        },
+        {
+          "source": "ebl",
+          "locator": "uppulu I and apālu II",
+          "url": "https://www.ebl.lmu.de/api/words/uppulu%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-aphela",
+      "lang": "arc",
+      "form": "אֲפֵילָא",
+      "translit": "ʾăphēlā",
+      "gloss": "late in growing, of seeds, crops and clouds",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲפֵילָא (A02683), Targum of Ecclesiastes 11:2"
+        }
+      ]
+    },
+    {
+      "id": "ar-afala",
+      "lang": "ar",
+      "form": "أَفَلَ",
+      "translit": "ʾafala",
+      "gloss": "be hidden or absent; set, of the sun, moon and stars",
+      "relation": "possible",
+      "note": "The setting of the sun could stand beside darkness, but the Arabic word itself means going out of sight, not being dark.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 70, أَفَلَ (n965)"
         }
       ]
     }

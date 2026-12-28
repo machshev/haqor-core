@@ -3,7 +3,7 @@
   "root": "סוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "assembly"
@@ -35,6 +35,10 @@
             {
               "ref": "Jer.23.22"
             }
+          ],
+          "cognate_ids": [
+            "uga-sd",
+            "sab-mswd"
           ]
         },
         {
@@ -55,6 +59,10 @@
             {
               "ref": "Pro.25.9"
             }
+          ],
+          "cognate_ids": [
+            "syc-swada",
+            "ar-sawada"
           ]
         }
       ],
@@ -90,6 +98,50 @@
         {
           "source": "dulat-2015",
           "locator": "p. 742, sd, KTU 1.20 I 4"
+        }
+      ]
+    },
+    {
+      "id": "sab-mswd",
+      "lang": "sem",
+      "form": "𐩣𐩯𐩥𐩵",
+      "translit": "ms³wd",
+      "gloss": "Sabaic: council or assembly of clan-heads; in the plural, clan-heads, counsellors",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 502, ŚWD II, R3951/2–4 and J2115/2–3",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "syc-swada",
+      "lang": "syc",
+      "form": "ܣܘܕܐ",
+      "translit": "swādā",
+      "gloss": "conversation, especially the quiet and intimate talk of those sitting together",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 363, ܣܘܕܐ"
+        }
+      ]
+    },
+    {
+      "id": "ar-sawada",
+      "lang": "ar",
+      "form": "سَاوَدَ، سُوَادٌ",
+      "translit": "sāwada, suwād",
+      "gloss": "speak secretly with someone; secret speech",
+      "relation": "cognate",
+      "note": "The Arabic writers derive it from سَوَاد, a man’s person, as brought near to the one he speaks to.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1461, سَاْوَدَ; p. 1462, سُوَادٌ (n21180)"
         }
       ]
     }

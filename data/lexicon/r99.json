@@ -2,7 +2,7 @@
   "id": "r99",
   "root": "רצצ",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "crush, break in pieces",
   "summary": "Crushing breaks reeds or bones. When people exercise power over others the same verb can describe oppression. The rare noun in Psalm 68 names pieces of silver.",
   "words": [
@@ -12,7 +12,9 @@
       "pos": "verb",
       "gloss": "crush, oppress",
       "cognate_ids": [
-        "arc-crush"
+        "arc-crush",
+        "ar-radda",
+        "arc-reaa"
       ],
       "bdb": [
         "t.ej.aa"
@@ -200,6 +202,41 @@
           "locator": "s.v. רְצַץ, Targum Lamentations 3:16"
         }
       ]
+    },
+    {
+      "id": "ar-radda",
+      "lang": "ar",
+      "form": "رَضَّ",
+      "translit": "raḍḍa",
+      "gloss": "bruise, pound, crush, break",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1095, رَضَّهُ (n15702)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      }
+    },
+    {
+      "id": "arc-reaa",
+      "lang": "arc",
+      "form": "רְעַע",
+      "translit": "rəʿaʿ",
+      "gloss": "shatter, break; in the passive participle, crushed",
+      "relation": "cognate",
+      "note": "Aramaic has ʿayin where Hebrew ṣade stands for the older ṣ́.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְעַע (T00915), Targum of Judges 9:53 and Isaiah 42:3"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      }
     }
   ],
   "created": "2026-11-19",

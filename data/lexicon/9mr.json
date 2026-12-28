@@ -3,7 +3,7 @@
   "root": "צמר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wool, treetop",
   "summary": "The animal fiber from which cloth is made. The priest examines wool as well as linen for patches that spread. In Ezekiel’s image of the cedar, צַמֶּרֶת is its topmost growth.",
   "words": [
@@ -40,7 +40,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-damer"
+            "gez-damer",
+            "arc-amar",
+            "mand-aqamra"
           ]
         }
       ]
@@ -100,6 +102,42 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/Ld753a05763cc46ef92004e87058b89d0"
         }
       ]
+    },
+    {
+      "id": "arc-amar",
+      "lang": "arc",
+      "form": "עֲמַר",
+      "translit": "ʿămar",
+      "gloss": "wool",
+      "relation": "cognate",
+      "note": "Aramaic has ʿayin where Hebrew ṣade stands for the older ṣ́.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲמַר III (P00931), Targum of Deuteronomy 22:11 and Leviticus 13:48"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      }
+    },
+    {
+      "id": "mand-aqamra",
+      "lang": "arc",
+      "form": "ࡀࡒࡀࡌࡓࡀ",
+      "translit": "aqamra, also amra",
+      "gloss": "Mandaic: wool, fleece",
+      "relation": "cognate",
+      "note": "The q keeps the older Aramaic spelling of the sound that later became ʿayin.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 33, aqamra; p. 23, amra 1 (read from the OCR)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      }
     }
   ],
   "doctrine": []
