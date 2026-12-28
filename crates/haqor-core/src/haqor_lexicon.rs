@@ -1828,12 +1828,12 @@ impl Checker<'_> {
             } else if let Some(people) = people {
                 match people.get(key) {
                     None => self.fault(&at, format_args!("`{key}` is the key of no named record")),
-                    // A month or title may also have a registered alternate name.
+                    // A month, a title or another thing may also have a registered alternate name.
                     Some((entity_id, kind, category))
                         if kind != "person"
                             && kind != "place"
-                            && category != "Supernatural"
-                            && !(matches!(category.as_str(), "Title" | "Time")
+                            && !matches!(category.as_str(), "God" | "False god" | "Angel")
+                            && !(matches!(category.as_str(), "Title" | "Time" | "Other")
                                 && (key.split_once('@').is_some_and(|(id, _)| id == name.id)
                                     || registered_forms
                                         .contains(&(*entity_id, name.id.clone()))))
@@ -1871,7 +1871,7 @@ pub fn check_runtime_lexicon(
 ) -> Result<LexiconSummary> {
     let mut query = db.prepare(
         "SELECT entity_id, hebrew FROM name_form JOIN name_entity USING(entity_id)
-         WHERE category IN ('Title', 'Time')",
+         WHERE category IN ('Title', 'Time', 'Other')",
     )?;
     let mut forms = HashSet::new();
     for row in query.query_map([], |r| Ok((r.get::<_, i64>(0)?, r.get::<_, String>(1)?)))? {

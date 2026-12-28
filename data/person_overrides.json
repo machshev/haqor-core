@@ -1,5 +1,6 @@
 {
   "retags": [
+    { "from": "caa6aan@Deu.13.13", "name": "Satan", "refs": ["Zec.3.1", "Zec.3.2", "Psa.109.6", "Job.1.6", "Job.1.7", "Job.1.8", "Job.1.9", "Job.1.12", "Job.2.1", "Job.2.2", "Job.2.3", "Job.2.4", "Job.2.6", "Job.2.7", "1Ch.21.1"], "note": "The noun 'adversary', not a name or a title: see the record under drops." },
     { "from": "simwn@Act.8.13", "name": "Simon", "refs": ["Act.8.13"], "note": "Acts 8:13 is Simon the sorcerer (8:9), who has the verse already; TIPNR's record keyed by it is Simon the tanner of Joppa (9:43; 10:6, 17, 32)." },
     { "from": "sane7eeriyb@2Ki.18.13", "name": "Sennacherib", "refs": ["Isa.20.1"], "note": "Sargon king of Assyria, who sent the Tartan against Ashdod. The text names him once and does not join him to Sennacherib; no record is kept of him." },
     { "from": "yehwo2aa7aaz@2Ki.23.30", "name": "Jehoahaz", "refs": ["1Ch.3.15"], "note": "Johanan, Josiah's firstborn. Jehoahaz was younger than Jehoiakim, the second son (2 Kings 23:31, 36); he is the fourth, Shallum." },
@@ -25,6 +26,7 @@
     { "from": "yehwwdaah@Gen.29.35", "name": "Judah", "to": "yehudiyyaah@1Ch.4.18", "refs": ["1Ch.4.18"], "note": "\"His wife the Judahite\" (הַיְהֻדִיָּה), Mered's wife, the mother of Jered, Heber and Jekuthiel; not the patriarch. The record of her had no word." }
   ],
   "drops": [
+    { "key": "caa6aan@Deu.13.13", "name": "Satan", "note": "Hebrew satan and Greek satanas are the noun 'adversary', which the text uses of more than one opponent; it is neither a name nor a title. TIPNR's record also gathers belial ('worthlessness') and Beelzebul under it." },
     { "key": "father-of-hilkiah@Jer.32.7", "name": "father of Hilkiah", "note": "A father TIPNR inferred for Hilkiah and Shallum, to make them brothers. Shallum is Jeremiah's uncle (Jeremiah 32:7); his father and Hilkiah's is not named." },
     { "key": "elisabet@Luk.1.5b", "name": "father of Elizabeth", "note": "A father TIPNR inferred for Elizabeth, and for the wife it inferred for Heli, from Mary being Elizabeth's relative (Luke 1:36). Elizabeth is \"of the daughters of Aaron\" (Luke 1:5); her father is not named." },
     { "key": "father-of-barnabas@Col.4.10", "name": "father of Barnabas", "note": "A father TIPNR inferred for Barnabas and Mary the mother of Mark, to make them siblings. Colossians 4:10 calls Mark the cousin of Barnabas, and says no more." },
@@ -1250,7 +1252,8 @@
       "key": "yhwh@Gen.1.1",
       "name": "LORD",
       "names": [{"name": "Yah", "kind": "spelling", "note": "the short form (Exodus 15:2; Psalm 68:4)"}, {"name": "God", "kind": "also", "note": "Elohim (Genesis 1:1)"}, {"name": "God Almighty", "kind": "also", "note": "El Shaddai (Genesis 17:1; Exodus 6:3)"}, {"name": "Most High", "kind": "also", "note": "Elyon (Genesis 14:18-22)"}, {"name": "Lord", "kind": "also", "note": "Adonai (Genesis 15:2)"}],
-      "note": "The two the text calls 'of God' by name in a line of descent: Adam, whom he formed (Luke 3:38; flag m), and Jesus, his Son (Luke 1:35). Only links are given; TIPNR's description and summary stand.",
+      "note": "The two the text calls 'of God' by name in a line of descent: Adam, whom he formed (Luke 3:38; flag m), and Jesus, his Son (Luke 1:35). TIPNR files him as Supernatural with the gods of the nations and the angels; he is given a category of his own. TIPNR's description and summary stand.",
+      "category": "God",
       "links": [
         ["child", "2aadaam@Gen.2.19", "m"],
         ["child", "ihsous@Mat.1.1", ""]
@@ -3729,9 +3732,9 @@
       "link": [["father", "xe2alettiy2eel@1Ch.3.17", ""], ["father", "ppedaayaahww@1Ch.3.18", ""]]
     },
     { "key": "2aabiyb@Exo.13.4", "name": "Abib", "names": [{"name": "Nisan", "kind": "later", "note": "the name of the first month after the exile: \"the first month, which is the month Nisan\" (Esther 3:7; also Nehemiah 2:1)"}] },
-    { "key": "bba3al@Num.25.3", "name": "Baal", "names": [{"name": "Baal of Peor", "kind": "also", "note": "the Baal worshipped at Peor in Moab, to whom Israel joined itself (Numbers 25:3; Psalm 106:28)"}] },
-    { "key": "heeyleel@Isa.14.12", "name": "Lucifer", "note": "TIPNR calls the record an angel. Isaiah 14 is a taunt against the king of Babylon (14:4), who is called a man (14:16); the text speaks of no angel.", "description": "The \"shining one, son of the dawn\" of Isaiah 14:12: the king of Babylon", "summary": ["\"How you are fallen from heaven, shining one, son of the dawn!\" (Isaiah 14:12): a line of the taunt Israel is to take up against the king of Babylon (Isaiah 14:4).", "The one addressed is a man: \"Is this the man who made the earth tremble, who shook kingdoms?\" (14:16). He said in his heart that he would ascend to heaven and make himself like the Most High (14:13-14); he is brought down to the grave, and lies without burial (14:15, 19-20).", "Lucifer, \"light-bearer\", is the Latin Vulgate's word for the Hebrew helel, \"shining one\". That the passage tells of the fall of an angel is a later reading; the text does not give it."], "names": [{"name": "Day Star", "kind": "also", "note": "helel, \"shining one\", as some translations render it (Isaiah 14:12)"}] },
-    { "key": "molaeke@Lev.18.21", "name": "Molech", "names": [{"name": "Moloch", "kind": "spelling", "note": "from the Greek (Acts 7:43)"}, {"name": "Milcom", "kind": "perhaps", "note": "1 Kings 11:5, 33 call Milcom \"the abomination of the Ammonites\", and 11:7 calls Molech \"the abomination of the sons of Ammon\". 2 Kings 23:10, 13 name them apart: Molech at Topheth, Milcom on the high place Solomon built"}] },
+    { "key": "bba3al@Num.25.3", "name": "Baal", "category": "False god", "names": [{"name": "Baal of Peor", "kind": "also", "note": "the Baal worshipped at Peor in Moab, to whom Israel joined itself (Numbers 25:3; Psalm 106:28)"}] },
+    { "key": "heeyleel@Isa.14.12", "name": "Lucifer", "category": "Title", "note": "TIPNR calls the record an angel. Isaiah 14 is a taunt against the king of Babylon (14:4), who is called a man (14:16); the text speaks of no angel.", "description": "The \"shining one, son of the dawn\" of Isaiah 14:12: the king of Babylon", "summary": ["\"How you are fallen from heaven, shining one, son of the dawn!\" (Isaiah 14:12): a line of the taunt Israel is to take up against the king of Babylon (Isaiah 14:4).", "The one addressed is a man: \"Is this the man who made the earth tremble, who shook kingdoms?\" (14:16). He said in his heart that he would ascend to heaven and make himself like the Most High (14:13-14); he is brought down to the grave, and lies without burial (14:15, 19-20).", "Lucifer, \"light-bearer\", is the Latin Vulgate's word for the Hebrew helel, \"shining one\". That the passage tells of the fall of an angel is a later reading; the text does not give it."], "names": [{"name": "Day Star", "kind": "also", "note": "helel, \"shining one\", as some translations render it (Isaiah 14:12)"}] },
+    { "key": "molaeke@Lev.18.21", "name": "Molech", "category": "False god", "names": [{"name": "Moloch", "kind": "spelling", "note": "from the Greek (Acts 7:43)"}, {"name": "Milcom", "kind": "perhaps", "note": "1 Kings 11:5, 33 call Milcom \"the abomination of the Ammonites\", and 11:7 calls Molech \"the abomination of the sons of Ammon\". 2 Kings 23:10, 13 name them apart: Molech at Topheth, Milcom on the high place Solomon built"}] },
     {
       "key": "yo2xiyyaahww@1Ki.13.2",
       "name": "Josiah",
@@ -5973,7 +5976,7 @@
     },
     {
       "key": "2eabaddwon@Job.26.6",
-      "name": "Abaddon",
+      "name": "Abaddon", "syriac_form": "עַבַֿדֻּו", "category": "Other",
       "description": "\"Destruction\": the place of the dead, and the name of the angel of the abyss, in Greek Apollyon",
       "summary": [
         "אֲבַדּוֹן, \"destruction\", stands beside Sheol as the place of the dead: \"Sheol is naked before him, and Abaddon has no covering\" (Job 26:6; Proverbs 15:11; Psalm 88:11).",
@@ -6228,6 +6231,7 @@
     {
       "key": "artemis@Act.19.24",
       "name": "Artemis",
+      "category": "False god",
       "description": "Goddess of the Ephesians, whose silver shrines Demetrius made",
       "summary": [
         "Demetrius the silversmith made silver shrines of Artemis, and stirred up the craftsmen against Paul, whose teaching endangered her temple (Acts 19:24-27).",
@@ -6622,6 +6626,7 @@
     {
       "key": "ermhs@Act.14.12",
       "name": "Hermes",
+      "category": "False god",
       "description": "Greek god, for whom the people of Lystra took Paul, the chief speaker",
       "summary": [
         "The Greek god, for whom the people of Lystra took Paul, \"because he was the chief speaker\", after he healed the man lame from birth (Acts 14:8-12).",
@@ -7733,6 +7738,7 @@
     {
       "key": "zeusdis@Act.14.12",
       "name": "Zeus",
+      "category": "False god",
       "description": "Greek god, for whom the people of Lystra took Barnabas; his priest brought oxen to sacrifice",
       "summary": [
         "The Greek god, for whom the people of Lystra took Barnabas, saying, \"The gods have come down to us in the likeness of men\" (Acts 14:11-12).",
@@ -9362,7 +9368,7 @@
       "key": "2aderammaelaeke@2Ki.17.31",
       "name": "Adrammelech",
       "note": "TIPNR made him a man. 2 Kings 17:31 names Adrammelech and Anammelech the gods of Sepharvaim.",
-      "category": "Supernatural",
+      "category": "False god",
       "description": "A god of Sepharvaim, to whom its people burned their children in Samaria",
       "summary": [
         "One of the gods of Sepharvaim. The Sepharvites whom the king of Assyria settled in Samaria burned their children in the fire to Adrammelech and Anammelech (2 Kings 17:31). Rabshakeh asked where the gods of Sepharvaim were (18:34)."
@@ -9372,7 +9378,7 @@
       "key": "3eanammaelaeke@2Ki.17.31",
       "name": "Anammelech",
       "note": "TIPNR made him a man. 2 Kings 17:31 names Adrammelech and Anammelech the gods of Sepharvaim.",
-      "category": "Supernatural",
+      "category": "False god",
       "description": "A god of Sepharvaim, to whom its people burned their children in Samaria",
       "summary": [
         "One of the gods of Sepharvaim. The Sepharvites whom the king of Assyria settled in Samaria burned their children in the fire to Adrammelech and Anammelech (2 Kings 17:31)."
@@ -9515,7 +9521,7 @@
       "key": "miykaa2eel@Dan.10.13",
       "name": "Michael",
       "note": "TIPNR made him a man. Daniel calls him \"one of the chief princes\" and \"your prince\" (Daniel 10:13, 21), and Jude \"the archangel\" (Jude 9).",
-      "category": "Supernatural",
+      "category": "Angel",
       "description": "Michael the archangel, \"the great prince who stands for your people\"",
       "summary": [
         "\"One of the chief princes\", who came to help the one who spoke to Daniel when the prince of the kingdom of Persia withstood him twenty-one days; none held with him against them but \"Michael your prince\" (Daniel 10:13, 21). At the time of the end \"Michael shall stand up, the great prince who stands for the children of your people\", and there will be a time of trouble such as never was (12:1).",
@@ -26233,10 +26239,12 @@
     {
       "key": "bba3al-zebwwb@2Ki.1.2",
       "name": "Baal-zebub",
-      "category": "Supernatural",
+      "names": [{"name": "Beelzebul", "kind": "spelling", "note": "from the Greek (Matthew 12:24; Mark 3:22; Luke 11:15); the Peshitta has Baal-zebub there"}],
+      "category": "False god",
       "description": "The god of Ekron, of whom Ahaziah sent to inquire",
       "summary": [
-        "Ahaziah, injured, sent messengers: \"Go, inquire of Baal-zebub, the god of Ekron, whether I shall recover\". Elijah met them: \"Is it because there is no God in Israel that you are going to inquire of Baal-zebub?\" and Ahaziah died (2 Kings 1:2-17)."
+        "Ahaziah, injured, sent messengers: \"Go, inquire of Baal-zebub, the god of Ekron, whether I shall recover\". Elijah met them: \"Is it because there is no God in Israel that you are going to inquire of Baal-zebub?\" and Ahaziah died (2 Kings 1:2-17).",
+        "The scribes and Pharisees said that Jesus cast out demons \"by Beelzebul, the prince of the demons\" (Matthew 12:24; Mark 3:22; Luke 11:15). He answered, \"If I by Beelzebul cast out demons, by whom do your sons cast them out?\" (Matthew 12:27; Luke 11:19), and told his disciples that those who called the master of the house Beelzebul would say so all the more of his household (Matthew 10:25)."
       ]
     },
     {
@@ -27224,6 +27232,7 @@
     {
       "key": "3axettaarwot@Jdg.2.13",
       "name": "Ashtaroth",
+      "category": "False god",
       "description": "The Ashtoreths, female deities of Canaan whom Israel served with the Baals",
       "summary": [
         "Israel forsook Yahweh and served the Baals and the Ashtaroth (Judges 2:13; 10:6).",
@@ -27344,6 +27353,7 @@
     {
       "key": "3axettoraet@1Ki.11.5",
       "name": "Ashtoreth",
+      "category": "False god",
       "description": "The goddess of the Sidonians, whom Solomon followed",
       "summary": [
         "\"Solomon went after Ashtoreth the goddess of the Sidonians\" in his old age, turned by his wives (1 Kings 11:4-5, 33).",
@@ -27604,6 +27614,89 @@
       "description": "A people who came out of Egypt with Shishak against Rehoboam",
       "summary": [
         "Shishak king of Egypt came up against Jerusalem with 1,200 chariots and 60,000 horsemen, and people without number from Egypt: Libyans, Sukkiim and Cushites (2 Chronicles 12:2-3)."
+      ]
+    },
+    { "key": "2aamwon@Jer.46.25", "name": "Amon", "category": "False god" },
+    { "key": "2eaxeeraah@Exo.34.13", "name": "Asherah", "category": "False god" },
+    { "key": "2eaxiymaa2@2Ki.17.30", "name": "Ashima", "category": "False god" },
+    { "key": "bba3al-bberiyt@Jdg.8.33", "name": "Baal-berith", "category": "False god" },
+    { "key": "bbeel@Isa.46.1", "name": "Bel", "category": "False god" },
+    { "key": "kkemwox@Num.21.29", "name": "Chemosh", "category": "False god" },
+    { "key": "ddaagwon@Jdg.16.23", "name": "Dagon", "category": "False god" },
+    { "key": "meniy@Isa.65.11", "name": "Destiny", "category": "False god" },
+    { "key": "ggad@Isa.65.11", "name": "Fortune", "category": "False god" },
+    { "key": "kkiyywwn@Amo.5.26", "name": "Kiyyun", "category": "False god" },
+    { "key": "merodaake@Jer.50.2", "name": "Merodach", "category": "False god" },
+    { "key": "nebwo@Isa.46.1", "name": "Nebo", "category": "False god" },
+    { "key": "neereggaal@2Ki.17.30", "name": "Nergal", "category": "False god" },
+    { "key": "nibe7az@2Ki.17.31", "name": "Nibhaz", "category": "False god" },
+    { "key": "niseroke@2Ki.19.37", "name": "Nisroch", "category": "False god" },
+    { "key": "refanraifanromfaremfan@Act.7.43", "name": "Rephan", "category": "False god" },
+    { "key": "rimmwon@2Ki.5.18", "name": "Rimmon", "category": "False god" },
+    { "key": "sikkwwt@Amo.5.26", "name": "Sikkuth", "category": "False god" },
+    { "key": "sukkwot-bbenwot@2Ki.17.30", "name": "Succoth-benoth", "category": "False god" },
+    { "key": "ttammwwz@Ezk.8.14", "name": "Tammuz", "category": "False god" },
+    { "key": "ttarettaaq@2Ki.17.31", "name": "Tartak", "category": "False god" },
+    {
+      "key": "bbeheemwot@Job.40.15",
+      "name": "Behemoth",
+      "note": "TIPNR calls it a monster. God speaks of it as a beast he made, among the animals he shows Job (Job 38:39-41:34).",
+      "category": "Animal",
+      "description": "The great beast that God shows Job, which eats grass as an ox",
+      "summary": [
+        "God shows Job Behemoth, \"which I made as well as you. He eats grass as an ox\": his strength is in his loins, his tail like a cedar, his bones like tubes of bronze. He lies under the lotus trees in the marsh, and is not alarmed though the river overflows (Job 40:15-24)."
+      ]
+    },
+    {
+      "key": "liweyaataan@Job.3.8",
+      "name": "Leviathan",
+      "note": "TIPNR calls it a monster. Psalm 104:26 names it among the creatures God made, and Job 41 describes it as one.",
+      "category": "Animal",
+      "description": "The great sea creature God made, which no one can catch or tame",
+      "summary": [
+        "God asks Job whether he can draw out Leviathan with a fishhook. His scales are his pride, shut up together as with a close seal, and on earth there is not his equal, made without fear (Job 41).",
+        "He is among the creatures of the sea, \"which you formed to play there\" (Psalm 104:26). Job speaks of those ready to rouse him (Job 3:8).",
+        "The prophets and psalms also use him as a figure: God broke the heads of Leviathan in pieces (Psalm 74:14), and will punish \"Leviathan the fleeing serpent\" (Isaiah 27:1)."
+      ]
+    },
+    {
+      "key": "ggaberiy2eel@Dan.8.16",
+      "name": "Gabriel",
+      "category": "Angel",
+      "description": "The angel sent to Daniel, to Zechariah and to Mary",
+      "summary": [
+        "Gabriel was told to make Daniel understand the vision of the ram and the goat (Daniel 8:16-17), and came to him again at the time of the evening offering with the word of the seventy weeks (9:21-27).",
+        "He told Zechariah in the temple that Elizabeth would bear John: \"I am Gabriel, who stand in the presence of God\" (Luke 1:11-19). In the sixth month he was sent to Mary in Nazareth, to tell her that she would bear Jesus (1:26-38)."
+      ]
+    },
+    {
+      "key": "legewn@Mrk.5.9",
+      "name": "Legion",
+      "note": "TIPNR has \"Group of demons\". It is the answer the man gave when asked his name.",
+      "category": "Other",
+      "description": "The name given by the man of the tombs, \"for we are many\"",
+      "summary": [
+        "Jesus asked the man who lived among the tombs his name, and he said, \"My name is Legion, for we are many\" (Mark 5:9; Luke 8:30). Afterwards he was found sitting, clothed and in his right mind (Mark 5:15)."
+      ]
+    },
+    {
+      "key": "3eazaa2zeel@Lev.16.8",
+      "name": "Azazel",
+      "note": "TIPNR calls it a male deity or angel; the text says neither. It is the word on the lot of the goat that was sent away.",
+      "category": "Other",
+      "description": "The word on the lot of the goat sent away into the wilderness",
+      "summary": [
+        "Aaron cast lots over two goats, one lot for Yahweh and the other for Azazel (Leviticus 16:8). The goat on which the lot for Azazel fell was presented alive before Yahweh, and sent away into the wilderness (16:10), bearing all Israel's iniquities to a solitary land (16:21-22). The man who let it go washed before he came back to the camp (16:26)."
+      ]
+    },
+    {
+      "key": "ne7uxettaan@2Ki.18.4",
+      "name": "Nehushtan",
+      "note": "TIPNR calls it a male deity. It is the bronze serpent Moses made.",
+      "category": "Other",
+      "description": "The bronze serpent Moses made, which Hezekiah broke in pieces",
+      "summary": [
+        "Moses made a bronze serpent and set it on a pole, and anyone bitten who looked at it lived (Numbers 21:8-9). In later days the children of Israel burned incense to it, and Hezekiah broke it in pieces; it was called Nehushtan (2 Kings 18:4)."
       ]
     }
   ]

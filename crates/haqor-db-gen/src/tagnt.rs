@@ -1246,6 +1246,8 @@ pub fn build_greek(db: &Connection, src_texts: &Path) -> Result<GreekSummary> {
         }
         crate::reviewed_names::apply(&tx, &reviewed, "greek", &ids, &scoped)?;
     }
+    crate::names::drop_unknown_names(&tx)?;
+    crate::tagged_words::tag_new_testament(&tx, src_texts)?;
     tx.commit()?;
     crate::greek_lexicon::build(db, &dir)?;
     // The Peshitta's words' Greek equivalents, where the database has both.

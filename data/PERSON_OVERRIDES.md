@@ -24,8 +24,11 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
   two of what the text says, with the verses that say it.
 - `category`, if given, replaces TIPNR's class of the record: `Male`,
   `Female` or `Group` for a person, or one of its classes of other things
-  (`Musical`, `Other`, `Star`, `Supernatural`, `Time`, `Title`). The app
-  shows it on the name's page.
+  (`Musical`, `Other`, `Star`, `Time`, `Title`), or one of
+  Haqor's own: `God`, which is Yahweh's alone, `False god`, for the gods of
+  the nations and their idols, `Angel` and `Animal`. TIPNR's `Supernatural`
+  is not used: every record it files so is given another category. The app shows it on the name's
+  page.
 - `names`, if given, replace the other names the record goes by (see below):
   each a `name`, a `kind` and a `note` saying where the text gives the name
   and on what the identification rests. An empty list says it has none.
@@ -46,7 +49,7 @@ Each entry of `people` amends one TIPNR record, a person or other named thing
 generations and wives TIPNR infers to make its tree join up. Each names the
 record by `key` and `name`, with a `note` of why. Nothing may still link to a
 dropped record, be amended in `people`, or have a word tagged as it: unlink it
-on the other side, and retag its words, first. Haqor's records need not be
+on the other side, and retag its words (in `retags`, below), first. Haqor's records need not be
 TIPNR's, one for one.
 
 `retags`, beside `people`, move words TIPNR tags to the wrong record. Each

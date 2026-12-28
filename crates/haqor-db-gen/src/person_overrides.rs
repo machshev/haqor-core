@@ -17,15 +17,21 @@ const RELATIONS: [&str; 5] = ["father", "mother", "sibling", "partner", "child"]
 /// Luke 3:23).
 const FLAGS: [&str; 7] = ["", "a", "d", "f", "?", "m", "s"];
 
-/// The categories a person or other named thing may be given: TIPNR's own.
-const CATEGORIES: [&str; 9] = [
+/// The categories a person or other named thing may be given: TIPNR's own, and
+/// Haqor's `God`, for Yahweh alone, `False god`, `Angel` and `Animal`. TIPNR's
+/// `Supernatural`, which files Yahweh with the idols, is not one: each of its
+/// records is given another.
+const CATEGORIES: [&str; 12] = [
+    "Animal",
+    "Angel",
+    "God",
+    "False god",
     "Male",
     "Female",
     "Group",
     "Musical",
     "Other",
     "Star",
-    "Supernatural",
     "Time",
     "Title",
 ];
@@ -66,9 +72,10 @@ pub fn amend(path: &Path, records: &mut Vec<Value>) -> Result<(usize, Vec<Retag>
     let dropped = drop_from(&json, &at, records)?;
     if let Some(retag) = retags
         .iter()
-        .find(|r| dropped.iter().any(|d| d.id == r.from || Some(d.id) == r.to))
+        .find(|r| dropped.iter().any(|d| Some(d.id) == r.to))
     {
-        bail!("{at} retags {}, to or from a record it drops", retag.key);
+        // From one is right: its words are to name no one, or another.
+        bail!("{at} retags {} to a record it drops", retag.key);
     }
     Ok((amended, retags, dropped))
 }

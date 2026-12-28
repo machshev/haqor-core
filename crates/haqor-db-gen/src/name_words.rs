@@ -67,6 +67,7 @@ pub fn tag_people(db: &Connection, src_texts: &Path) -> Result<usize> {
             .and_then(|text| tag_words(db, &text))
             .with_context(|| format!("reading {}", path.display()))?;
     }
+    crate::tagged_words::tag_new_testament(db, src_texts)?;
     Ok(db.query_row(
         "SELECT count(*) FROM word_name \
          WHERE ref >= ?1 AND ref NOT IN (SELECT ref FROM reviewed_name_verse)",
@@ -440,6 +441,7 @@ mod tests {
         let db = db()?;
         db.execute_batch(
             "CREATE TABLE syriac_word(word_id, word);
+             CREATE TABLE verse(ref);
              CREATE TABLE name_entity(entity_id, key);
              DROP TABLE nt_word; DROP TABLE name_verse;
              CREATE TABLE nt_word(ref, ord, entry_id, word_id);

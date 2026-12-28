@@ -40,7 +40,7 @@ DROP TABLE IF EXISTS word_sense;
 -- which anything kept outside the database names it by (see
 -- haqor_core::name_keys); `entity_id` is this build's own, and may change
 -- with the next. `kind` is person, place or other; `category` TIPNR's finer type (Male, Female, Group, Place,
--- Supernatural, …); `description` a few words saying who or what it is;
+-- Title, …), or Haqor's God (Yahweh alone), False god, Angel and Animal; `description` a few words saying who or what it is;
 -- `summary` what the text says of it, a line a sentence; `origin` a
 -- person's tribe or nation, a place's region. `occurrences` counts the Old
 -- Testament words naming it (the New Testament's are in `name_verse`).
@@ -737,6 +737,8 @@ pub fn build_names(
     info!("Linked lands and their peoples by {founders} links");
     let reviewed = haqor_core::reviewed_names::ReviewedNames::read(src_texts)?;
     crate::reviewed_names::extend(&mut records, &reviewed)?;
+    let animals = crate::tagged_words::read(src_texts)?;
+    crate::tagged_words::extend(&mut records, &animals)?;
     let places = crate::geocoding::read_prepared(src_texts)?;
     let images = crate::geocoding::read_images(src_texts)?;
     // TIPNR's keys, which OpenBible links its places to.
@@ -1151,7 +1153,8 @@ pub fn build_names(
     if crate::translation::has_table(&tx, "greek_word")? {
         crate::reviewed_names::apply(&tx, &reviewed, "greek", &ids, &scoped)?;
     }
-    if !reviewed.verses.is_empty() {
+    let tagged = crate::tagged_words::tag_hebrew(&tx, src_texts, &dir, &tags)?;
+    if !reviewed.verses.is_empty() || tagged > 0 {
         tx.execute_batch("CREATE TEMP TABLE reviewed_counts AS SELECT entity_id,count(*) AS n FROM word_name WHERE ref < (40<<16) GROUP BY entity_id;
             CREATE UNIQUE INDEX temp.reviewed_counts_id ON reviewed_counts(entity_id);
             UPDATE name_entity SET occurrences=coalesce((SELECT n FROM reviewed_counts WHERE reviewed_counts.entity_id=name_entity.entity_id),0);
@@ -1162,6 +1165,8 @@ pub fn build_names(
             r.get::<_, u32>(0)
         })? as usize;
     }
+    drop_unknown_names(&tx)?;
+    crate::tagged_words::tag_new_testament(&tx, src_texts)?;
     // Each record's key is in name_entity now.
     tx.execute_batch("DROP TABLE IF EXISTS name_record_key")?;
     let place_keys: HashMap<String, (u32, String)> = records
@@ -1210,6 +1215,20 @@ pub fn build_names(
         summary.word_senses
     );
     Ok(summary)
+}
+
+/// Leave the Greek words TAGNT tags with a record Haqor does not keep naming
+/// no one.
+pub(crate) fn drop_unknown_names(db: &Connection) -> Result<()> {
+    let has = |table| crate::translation::has_table(db, table);
+    if has("greek_word")? && has("name_entity")? {
+        db.execute(
+            "UPDATE greek_word SET entity_id = NULL WHERE entity_id IS NOT NULL \
+             AND entity_id NOT IN (SELECT entity_id FROM name_entity)",
+            [],
+        )?;
+    }
+    Ok(())
 }
 
 /// `db name-keys`: give a Haqor key to every TIPNR record that has none in
@@ -1463,7 +1482,8 @@ mod tests {
              INSERT INTO verse SELECT ref FROM src.verse;
              CREATE TABLE nt_word AS SELECT ref,ord,word_id FROM src.nt_word;
              CREATE INDEX nt_positions ON nt_word(ref,ord);
-             CREATE TABLE syriac_word AS SELECT word_id,word,vocalised FROM src.syriac_word;
+             CREATE TABLE syriac_word AS
+               SELECT word_id,word,vocalised,lexeme_id FROM src.syriac_word;
              CREATE UNIQUE INDEX syriac_words ON syriac_word(word_id);
              DETACH DATABASE src;",
         )
@@ -1802,10 +1822,35 @@ mod tests {
         );
         assert_eq!(
             count(
-                "SELECT count(*) FROM name_entity WHERE name IN ('Michael', \
-                 'Adrammelech', 'Anammelech') AND category = 'Supernatural'"
+                "SELECT count(*) FROM name_entity WHERE name IN ('Baal', \
+                 'Dagon', 'Zeus', 'Adrammelech', 'Anammelech') AND category = 'False god'"
             ),
-            3
+            5
+        );
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE name = 'Michael' \
+                 AND category = 'Angel'"
+            ),
+            1
+        );
+        // TIPNR's class for gods, angels and Yahweh alike is not used, and
+        // the adversary is no one's name.
+        assert_eq!(
+            count(
+                "SELECT count(*) FROM name_entity WHERE category = 'Supernatural' \
+                 OR name = 'Satan'"
+            ),
+            0
+        );
+        // Yahweh is not classed with them, and none is classed with him.
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE category = 'God'"),
+            1
+        );
+        assert_eq!(
+            count("SELECT count(*) FROM name_entity WHERE name = 'Yahweh' AND category = 'God'"),
+            1
         );
         // David's mighty men (2 Samuel 23; 1 Chronicles 11), the men who came
         // to him at Ziklag (1 Chronicles 12) and the officers of his kingdom

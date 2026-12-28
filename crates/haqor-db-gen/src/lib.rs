@@ -44,6 +44,7 @@ mod sefaria;
 mod sequences;
 mod stepbible;
 mod syntax;
+mod tagged_words;
 mod tagnt;
 mod tipnr;
 mod translation;

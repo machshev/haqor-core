@@ -219,7 +219,8 @@ pub struct OtherName {
 #[derive(Clone, Debug, PartialEq)]
 pub struct NameEntity {
     pub summary: NameSummary,
-    /// TIPNR's type: Male, Female, Group, Place, Supernatural, Title, …
+    /// TIPNR's type: Male, Female, Group, Place, Title, …; or
+    /// Haqor's God, for Yahweh alone, False god, Angel and Animal.
     pub category: String,
     /// What the text says of it, a sentence a line.
     pub text: String,

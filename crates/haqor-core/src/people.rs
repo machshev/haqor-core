@@ -54,6 +54,28 @@ pub struct PersonEntry {
     pub family: u32,
 }
 
+/// One entry of [`Bible::encyclopedia`].
+#[derive(Clone, Debug, PartialEq)]
+pub struct EncyclopediaEntry {
+    pub name: NameSummary,
+    /// As [`crate::names::NameEntity::category`].
+    pub category: String,
+    /// As [`PersonEntry::first`].
+    pub first: Option<(u8, u8, u8)>,
+    /// As [`PersonEntry::other_names`].
+    pub other_names: Vec<String>,
+}
+
+/// The names `others` gives besides `name`, each once.
+fn besides(name: &str, others: Option<Vec<String>>) -> Vec<String> {
+    let mut seen = HashSet::from([String::new(), name.to_string()]);
+    others
+        .unwrap_or_default()
+        .into_iter()
+        .filter(|n| seen.insert(n.clone()))
+        .collect()
+}
+
 /// The verse a record's key (`no7a@Gen.5.29`, `maria@Mat.27.56a`) names.
 fn key_verse(key: &str) -> Option<(u8, u8, u8)> {
     let reference = key.split_once('@')?.1;
@@ -96,30 +118,15 @@ impl Bible {
                 })
             })?
             .collect::<rusqlite::Result<Vec<_>>>()?;
+        let mut other_names = self.other_names()?;
         let index: HashMap<u32, usize> = people
             .iter()
             .enumerate()
             .map(|(i, p)| (p.person.id, i))
             .collect();
-        let mut forms = conn.prepare(
-            "SELECT entity_id, hebrew, english FROM data.name_form ORDER BY entity_id, ord",
-        )?;
-        let mut rows = forms.query([])?;
-        while let Some(row) = rows.next()? {
-            let Some(&i) = index.get(&row.get::<_, u32>(0)?) else {
-                continue;
-            };
-            let english: String = row.get(2)?;
-            let hebrew: String = row.get(1)?;
-            let person = &mut people[i];
-            for name in english.split("; ").chain([hebrew.as_str()]) {
-                if !name.is_empty()
-                    && name != person.person.name
-                    && !person.other_names.iter().any(|n| n == name)
-                {
-                    person.other_names.push(name.to_string());
-                }
-            }
+        for person in &mut people {
+            person.other_names =
+                besides(&person.person.name, other_names.remove(&person.person.id));
         }
         let mut links = conn.prepare(
             "SELECT entity_id, COUNT(*) FROM data.name_link \
@@ -133,6 +140,67 @@ impl Bible {
             }
         }
         Ok(people)
+    }
+
+    /// The English names translations give each record and its Hebrew
+    /// spellings, by record, in the order of its forms.
+    fn other_names(&self) -> rusqlite::Result<HashMap<u32, Vec<String>>> {
+        let mut names: HashMap<u32, Vec<String>> = HashMap::new();
+        let mut forms = self.conn().prepare(
+            "SELECT entity_id, hebrew, english FROM data.name_form ORDER BY entity_id, ord",
+        )?;
+        let mut rows = forms.query([])?;
+        while let Some(row) = rows.next()? {
+            let hebrew: String = row.get(1)?;
+            let english: String = row.get(2)?;
+            let own = names.entry(row.get(0)?).or_default();
+            own.extend(english.split("; ").map(str::to_string));
+            own.push(hebrew);
+        }
+        Ok(names)
+    }
+
+    /// Everything named that is neither a person, a people nor a place, by
+    /// name: God, the false gods, feasts, months, musical terms, stars,
+    /// parties and the rest. Empty for a database built before names were.
+    pub fn encyclopedia(&self) -> rusqlite::Result<Vec<EncyclopediaEntry>> {
+        if !self.has_table("name_entity")? {
+            return Ok(Vec::new());
+        }
+        let mut other_names = self.other_names()?;
+        // TIPNR files a few under persons which are none: Baal-zebub, Michael,
+        // the book of Jashar.
+        self.conn()
+            .prepare(&format!(
+                "SELECT e.entity_id, e.key, e.name, e.kind, e.category, e.description, \
+                   e.origin, e.occurrences, {} \
+                 FROM data.name_entity e WHERE e.kind = 'other' \
+                   OR e.category IN ('God', 'False god', 'Angel', 'Animal', 'Musical', \
+                     'Star', 'Time', 'Title', 'Other') \
+                 ORDER BY e.name, e.entity_id",
+                self.new_testament_verses_sql("e.entity_id")?
+            ))?
+            .query_map([], |row| {
+                let id: u32 = row.get(0)?;
+                let key: String = row.get(1)?;
+                let name: String = row.get(2)?;
+                Ok(EncyclopediaEntry {
+                    first: key_verse(&key),
+                    other_names: besides(&name, other_names.remove(&id)),
+                    category: row.get(4)?,
+                    name: NameSummary {
+                        id,
+                        key,
+                        name,
+                        kind: NameKind::parse(&row.get::<_, String>(3)?),
+                        description: row.get(5)?,
+                        origin: row.get(6)?,
+                        occurrences: row.get(7)?,
+                        new_testament_verses: row.get(8)?,
+                    },
+                })
+            })?
+            .collect()
     }
 }
 
@@ -389,6 +457,50 @@ mod tests {
             assert_eq!(&entity.summary, person);
         }
         assert!(people.iter().filter(|p| p.first.is_some()).count() * 100 > people.len() * 99);
+    }
+
+    /// What is neither a person nor a place is listed once, by name, under
+    /// its category, with the names a search finds it by.
+    #[test]
+    fn the_encyclopedia_lists_what_is_no_person_or_place() {
+        let data = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../data");
+        if !data.join("haqor.db").exists() {
+            eprintln!("skipping: data/haqor.db not generated in this checkout");
+            return;
+        }
+        let entries = Bible::open(data).unwrap().encyclopedia().unwrap();
+        if entries.is_empty() {
+            eprintln!("skipping: haqor.db has no names");
+            return;
+        }
+        assert!(entries.len() > 100, "{}", entries.len());
+        assert!(entries.windows(2).all(|w| w[0].name.name <= w[1].name.name));
+        assert!(entries.iter().all(|e| {
+            e.name.kind != NameKind::Place
+                && !matches!(e.category.as_str(), "Male" | "Female" | "Place")
+        }));
+        let category = |name: &str| {
+            let found = entries.iter().find(|e| e.name.name == name);
+            found
+                .unwrap_or_else(|| panic!("no {name}"))
+                .category
+                .as_str()
+        };
+        assert_eq!(category("Yahweh"), "God");
+        // Filed under persons, but none.
+        assert_eq!(category("Baal-zebub"), "False god");
+        assert_eq!(category("Dagon"), "False god");
+        assert_eq!(category("Passover"), "Time");
+        assert_eq!(category("Leviathan"), "Animal");
+        // A party, not a people.
+        assert_eq!(category("Pharisee"), "Group");
+        assert!(!entries.iter().any(|e| e.name.name == "Kenites"));
+        let selah = entries.iter().find(|e| e.name.name == "Selah").unwrap();
+        assert!(
+            selah.other_names.iter().any(|n| n.contains('ס')),
+            "{selah:?}"
+        );
+        assert!(selah.first.is_some());
     }
 
     /// The line runs from Adam to Christ by Luke's genealogy, through the
