@@ -3,7 +3,7 @@
   "root": "פזז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "wealth"
   ],
@@ -36,7 +36,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-q00607"
+        "arc-q00607",
+        "uga-pd"
       ]
     },
     {
@@ -81,6 +82,23 @@
         {
           "source": "jastrow-1903",
           "locator": "פִּיזָּא (Q00607), Babylonian Talmud Gittin 58a"
+        }
+      ]
+    },
+    {
+      "id": "uga-pd",
+      "lang": "uga",
+      "form": "𐎔𐎏",
+      "translit": "pḏ",
+      "gloss": "gold",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000294 pḏ [refined] N, UGC003264 pḏ [gold] N"
         }
       ]
     }

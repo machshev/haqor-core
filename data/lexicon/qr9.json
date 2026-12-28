@@ -3,7 +3,7 @@
   "root": "קרצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -42,7 +42,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-s02142"
+                "arc-s02142",
+                "ar-qarasa",
+                "akk-karasu"
               ]
             }
           ]
@@ -67,6 +69,11 @@
               "ref": "Jer.46.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-qaris",
+            "uga-qrs",
+            "arc-s02142"
           ]
         }
       ],
@@ -95,6 +102,10 @@
               "ref": "Dan.6.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-karsu",
+            "arc-qeras-slander"
           ]
         }
       ],
@@ -120,6 +131,10 @@
               "ref": "Mat.27.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-karsu",
+            "arc-qeras-slander"
           ]
         }
       ]
@@ -137,6 +152,125 @@
         {
           "source": "jastrow-1903",
           "locator": "קְרַץ I (S02142)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qarasa",
+      "lang": "ar",
+      "form": "قَرَصَ",
+      "translit": "qaraṣa",
+      "gloss": "pinch with two fingers; scratch or press with the nails so as to pain",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The pinching that a wink is to the eye.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2514, قَرَصَهُ (n35488)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qaris",
+      "lang": "ar",
+      "form": "قَارِصٌ",
+      "translit": "qāriṣ",
+      "gloss": "pinching; biting, as of a flea; a certain insect that bites",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The participle of the verb to pinch, used as the name of a biting insect like the bug.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2514, قَارِصٌ (n35496)"
+        }
+      ]
+    },
+    {
+      "id": "akk-karasu",
+      "lang": "akk",
+      "form": "karāṣu",
+      "translit": "karāṣu",
+      "gloss": "break off, pinch off; slander",
+      "relation": "cognate",
+      "note": "Akkadian has k where the other languages have q, as it often does beside another emphatic sound. The meaning pinch off is that of Job 33:6, a man pinched off from clay.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000011470, karāṣu [break off] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "karāṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/kar%C4%81%E1%B9%A3u%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-karsu",
+      "lang": "akk",
+      "form": "karṣu",
+      "translit": "karṣu",
+      "gloss": "slander, calumny",
+      "relation": "cognate",
+      "note": "Akkadian slanders a man by eating his pieces, karṣa akālu, the very phrase of Daniel 3:8. One language may have taken the phrase from the other.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000011270, karṣu [slander] N; armep x000150090, karṣa akālu [slander]"
+        }
+      ]
+    },
+    {
+      "id": "arc-qeras-slander",
+      "lang": "arc",
+      "form": "קְרַץ",
+      "translit": "qəraṣ",
+      "gloss": "biting, cutting; with the verb eat, inform against someone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְרַץ III (S02145), Targum Proverbs 11:13"
+        }
+      ]
+    },
+    {
+      "id": "uga-qrs",
+      "lang": "uga",
+      "form": "𐎖𐎗𐎕",
+      "translit": "qrṣ",
+      "gloss": "bite",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 181, qrṣ I (read from the page image)"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000331 qrṣ [pinch] V, Ugaritic qrṣ [nibble] V"
+        }
+      ]
+    },
+    {
+      "id": "gez-qarasa",
+      "lang": "gez",
+      "form": "ቀረጸ",
+      "translit": "qaraṣa",
+      "gloss": "cut into, engrave",
+      "relation": "cognate",
+      "note": "Ge'ez keeps the cutting and not the pinching.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀረጸ (TraCES Lef11a733a05348b28d2f1145d12353aa)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lef11a733a05348b28d2f1145d12353aa"
         }
       ]
     }

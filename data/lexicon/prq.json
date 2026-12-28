@@ -3,7 +3,7 @@
   "root": "פרק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "deliverance",
     "separation"
@@ -45,7 +45,8 @@
               ],
               "cognate_ids": [
                 "arc-peraq",
-                "ar-faraqa"
+                "ar-faraqa",
+                "mand-prq"
               ]
             }
           ]
@@ -72,7 +73,8 @@
               ],
               "cognate_ids": [
                 "arc-peraq",
-                "ar-faraqa"
+                "ar-faraqa",
+                "mand-prq"
               ]
             }
           ]
@@ -123,6 +125,10 @@
               "ref": "Oba.1.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-mafraq",
+            "arc-pirqa"
           ]
         },
         {
@@ -157,6 +163,9 @@
               "ref": "1Sa.4.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-pirqa"
           ]
         }
       ],
@@ -180,6 +189,9 @@
               "ref": "Isa.65.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-prq"
           ]
         }
       ],
@@ -227,6 +239,11 @@
               ],
               "kin": [
                 "release"
+              ],
+              "cognate_ids": [
+                "gez-faraqa",
+                "sab-frq",
+                "mand-prq"
               ]
             },
             {
@@ -258,6 +275,11 @@
                 {
                   "ref": "1Pe.1.18"
                 }
+              ],
+              "cognate_ids": [
+                "gez-faraqa",
+                "sab-frq",
+                "mand-prq"
               ]
             }
           ]
@@ -275,6 +297,11 @@
                   "ref": "Act.23.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-faraqa",
+                "sab-frq",
+                "mand-prq"
               ]
             }
           ]
@@ -348,6 +375,12 @@
           "id": "release",
           "kin": [
             "free"
+          ],
+          "cognate_ids": [
+            "arc-peraq",
+            "gez-faraqa",
+            "sab-frq",
+            "mand-prq"
           ]
         }
       ],
@@ -368,6 +401,12 @@
               "ref": "Luk.2.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-peraq",
+            "gez-faraqa",
+            "sab-frq",
+            "mand-prq"
           ]
         }
       ],
@@ -400,6 +439,94 @@
         {
           "source": "lane",
           "locator": "p. 2383, فَرَقَ بَيْنَ الشَّيْئَيْنِ n33656"
+        }
+      ]
+    },
+    {
+      "id": "ar-mafraq",
+      "lang": "ar",
+      "form": "مَفْرَقٌ",
+      "translit": "mafraq, mafriq",
+      "gloss": "place where the hair is parted; place where one road branches off from another",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2386, مَفْرَقٌ (n33685)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pirqa",
+      "lang": "arc",
+      "form": "פִּרְקָא",
+      "translit": "pirqā",
+      "gloss": "crossroad; joint; neck; section, chapter",
+      "relation": "cognate",
+      "note": "One noun has both the parting of roads and the joint of the body, which links the Hebrew words for crossroads and neck.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּרְקָא (Q01983), Targum Obadiah 14; joint, Targum Pseudo-Jonathan Leviticus 8:23; neck, Tosefta Negaim 4:12"
+        }
+      ]
+    },
+    {
+      "id": "gez-faraqa",
+      "lang": "gez",
+      "form": "ፈረቀ",
+      "translit": "faraqa",
+      "gloss": "free, redeem",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፈረቀ (TraCES L6821a0cc04d841778a0d0c9b25b5f65f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6821a0cc04d841778a0d0c9b25b5f65f"
+        }
+      ]
+    },
+    {
+      "id": "sab-frq",
+      "lang": "sem",
+      "form": "𐩰𐩧𐩤",
+      "translit": "frq",
+      "gloss": "Sabaic: save, deliver from danger (said of a god); in a derived stem leave, escape",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 411, FRQ",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-prq",
+      "lang": "arc",
+      "form": "ࡐࡓࡒ",
+      "translit": "prq",
+      "gloss": "Mandaic: free, save, ransom; remove, sever, detach; break into fragments",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 380, PRQ"
+        }
+      ]
+    },
+    {
+      "id": "uga-prq",
+      "lang": "uga",
+      "form": "𐎔𐎗𐎖",
+      "translit": "prq",
+      "gloss": "open, perhaps from sever",
+      "relation": "cognate",
+      "note": "Used of the mouth or throat opened wide to laugh.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, /p-r-q/, KTU 1.4:IV:28"
         }
       ]
     }

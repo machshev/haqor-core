@@ -3,7 +3,7 @@
   "root": "עלצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "joy",
     "praise"
@@ -62,7 +62,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-elesu"
+        "akk-elesu",
+        "phn-ls"
       ]
     },
     {
@@ -88,7 +89,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "akk-elesu"
+        "akk-elesu",
+        "phn-ls",
+        "akk-ulsu"
       ]
     }
   ],
@@ -105,6 +108,35 @@
         {
           "source": "oracc",
           "locator": "armep x000060880, elēṣu [swell] V"
+        }
+      ]
+    },
+    {
+      "id": "phn-ls",
+      "lang": "phn",
+      "form": "𐤏𐤋𐤑",
+      "translit": "ʿlṣ",
+      "gloss": "Punic: exult (in personal names, of the god Milqart)",
+      "relation": "cognate",
+      "note": "The initial ʿ, which Akkadian has lost, is written here as in Hebrew.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 373, ʿ-L-Ṣ II, in the names mlqrtʿlṣ and qrtʿlṣ"
+        }
+      ]
+    },
+    {
+      "id": "akk-ulsu",
+      "lang": "akk",
+      "form": "ulṣu",
+      "translit": "ulṣu",
+      "gloss": "pleasure, rejoicing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000053060, ulṣu [pleasure] N"
         }
       ]
     }

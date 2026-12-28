@@ -3,7 +3,7 @@
   "root": "חרשׂ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -69,7 +69,9 @@
       ],
       "summary": "The relation of the skin affliction to earthenware is uncertain.",
       "cognate_ids": [
-        "arc-h01727"
+        "arc-h01727",
+        "syc-hersa",
+        "ar-harash"
       ]
     },
     {
@@ -132,8 +134,42 @@
           "locator": "p. 198, ḤRŠ I, Akko inscription lines 1–2a (IEJ 35, p. 83) and Plautus, Poenulus 947"
         }
       ]
+    },
+    {
+      "id": "syc-hersa",
+      "lang": "syc",
+      "form": "ܚܪܣܐ",
+      "translit": "ḥersā",
+      "gloss": "scab, mange",
+      "relation": "cognate",
+      "note": "From the verb ܚܪܣ, to roughen, or to harden by rubbing. The scab is named from the roughness of the skin.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 158, ܚܪܣܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0167.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-harash",
+      "lang": "ar",
+      "form": "حَرَشٌ",
+      "translit": "ḥaraš",
+      "gloss": "roughness, especially of the skin",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic š answers to the Hebrew sin and the Syriac s.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 547, حَرَشٌ (n7641); compare the fourth stem of the verb, make a camel break out with small pustules (n7637)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The sin in חֶרֶשׂ distinguishes the pottery word from חֶרֶשׁ with shin. The texts show both a whole vessel and a broken piece.\n\nRoot (2026-11-21): Kept under חרשׂ with sin: the sin keeps it apart from חרש with shin \"plough, engrave; be silent\" (7rx.json), and no verb of חרשׂ is attested."
+  "note": "The sin in חֶרֶשׂ distinguishes the pottery word from חֶרֶשׁ with shin. The texts show both a whole vessel and a broken piece.\n\nRoot (2026-11-21): Kept under חרשׂ with sin: the sin keeps it apart from חרש with shin \"plough, engrave; be silent\" (7rx.json), and no verb of חרשׂ is attested.\n\nCognates (2026-12-28): No cognate outside Phoenician was found for the pottery word. The Arabic خَرَشَ (scratch) shows ḫ, where the Arabic for rough skin shows ḥ, and is not claimed."
 }

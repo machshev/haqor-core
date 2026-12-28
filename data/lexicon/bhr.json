@@ -3,7 +3,7 @@
   "root": "בהר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bright spot",
   "summary": "A conspicuous light patch of skin. The priest examines its color, its depth and the hair within it when deciding how to classify it.",
   "words": [
@@ -68,7 +68,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-b00195"
+            "arc-b00195",
+            "akk-biaru"
           ]
         }
       ]
@@ -91,6 +92,12 @@
               "ref": "Job.37.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-bahara",
+            "mand-bhr",
+            "gez-barha",
+            "arc-shabhar"
           ]
         }
       ]
@@ -111,6 +118,9 @@
               "ref": "Mrk.7.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shabhar"
           ]
         }
       ]
@@ -135,6 +145,9 @@
                   "ref": "Jhn.5.35",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shabhar"
               ]
             }
           ]
@@ -157,6 +170,9 @@
               "ref": "Rom.1.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shabhar"
           ]
         }
       ]
@@ -185,6 +201,9 @@
               "ref": "Rom.15.17",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-shabhar"
           ]
         }
       ]
@@ -202,6 +221,80 @@
         {
           "source": "jastrow-1903",
           "locator": "בַּהַרְתָּא (B00195), Onkelos Leviticus 13:2"
+        }
+      ]
+    },
+    {
+      "id": "ar-bahara",
+      "lang": "ar",
+      "form": "بَهَرَ",
+      "translit": "bahara",
+      "gloss": "overcome, surpass; of the moon, outshine the stars; of the sun, overspread the earth with light",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 265, بَهَرَهُ (n3408); p. 266, بَاهِرٌ, overcoming in light (n3419)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bhr",
+      "lang": "arc",
+      "form": "ࡁࡄࡓ",
+      "translit": "bhr",
+      "gloss": "Mandaic: shine brightly, be illumined",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 54, BHR II"
+        }
+      ]
+    },
+    {
+      "id": "gez-barha",
+      "lang": "gez",
+      "form": "በርሀ",
+      "translit": "barha",
+      "gloss": "be bright, shine, give light",
+      "relation": "possible",
+      "note": "The meaning is the same, but the last two consonants stand in the other order.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በርሀ (TraCES L189ce777709341bc835fa8d10f465852)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L189ce777709341bc835fa8d10f465852"
+        }
+      ]
+    },
+    {
+      "id": "akk-biaru",
+      "lang": "akk",
+      "form": "biʾāru",
+      "translit": "biʾāru",
+      "gloss": "spot on the skin, blotch",
+      "relation": "possible",
+      "note": "The Akkadian ʾ can stand for a lost h, but also for other throat sounds, so the match of the middle consonant is not proved.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000050030, biʾāru [spot on the skin] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-shabhar",
+      "lang": "arc",
+      "form": "שַׁבְהַר",
+      "translit": "šabhar",
+      "gloss": "brighten, glorify; in the reflexive be brightened, and glory, boast",
+      "relation": "cognate",
+      "note": "A causative of the root, showing how to be bright becomes to boast.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁבְהַר (U00070), Targum Job 26:13 and Proverbs 25:6, 25:14, 27:1"
         }
       ]
     }

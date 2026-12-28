@@ -37,7 +37,9 @@
       "gender": "f",
       "cognate_ids": [
         "uga-hmat",
-        "akk-himetu"
+        "akk-himetu",
+        "sab-hmt",
+        "syc-hewta"
       ]
     },
     {
@@ -58,6 +60,11 @@
               "ref": "Psa.55.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-hmat",
+            "akk-himetu",
+            "sab-hmt"
           ]
         }
       ],
@@ -84,6 +91,13 @@
               "ref": "Mat.10.35",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-hamah",
+            "akk-emetu",
+            "gez-hamat",
+            "arc-hamata",
+            "mand-hamata"
           ]
         }
       ]
@@ -133,6 +147,13 @@
               "ref": "Jhn.18.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ham",
+            "akk-emu",
+            "gez-ham",
+            "arc-hama",
+            "mand-ham"
           ]
         }
       ]
@@ -167,6 +188,202 @@
         {
           "source": "oracc",
           "locator": "asbp/x000043550, ḫimētu [butter] N"
+        }
+      ]
+    },
+    {
+      "id": "sab-hmt",
+      "lang": "sem",
+      "form": "𐩭𐩣𐩱𐩩𐩣",
+      "translit": "ḫmʾtm",
+      "gloss": "Sabaic: butter or curds",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "In the phrase honey and butter.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 204, XMʾ, C540/96–97",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "syc-hewta",
+      "lang": "syc",
+      "form": "ܚܐܘܬܐ",
+      "translit": "ḥeʾwtā",
+      "gloss": "thickened milk, clotted cream, butter",
+      "relation": "possible",
+      "note": "The meaning is the same, but Syriac has w where the other languages have m.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 121, ܚܐܘܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0130.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-ham",
+      "lang": "ar",
+      "form": "حَمٌ",
+      "translit": "ḥam",
+      "gloss": "a husband's male relation, especially his father; also a wife's father",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 650, حَمٌ (n9207)"
+        }
+      ]
+    },
+    {
+      "id": "akk-emu",
+      "lang": "akk",
+      "form": "emu",
+      "translit": "emu",
+      "gloss": "father-in-law; a male relative by marriage",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Akkadian loses ḥ and keeps ḫ, so the lost consonant was ḥ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000023390, emu [father-in-law] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-ham",
+      "lang": "gez",
+      "form": "ሐም",
+      "translit": "ḥam",
+      "gloss": "father-in-law; son-in-law",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐም, Genesis 38:13 (TraCES L9b469180989e4378ab5359f4afdbe70c)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L9b469180989e4378ab5359f4afdbe70c"
+        }
+      ]
+    },
+    {
+      "id": "arc-hama",
+      "lang": "arc",
+      "form": "חָמָא",
+      "translit": "ḥāmā",
+      "gloss": "father-in-law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חָמָא I (H01137), Targum Genesis 38:13"
+        }
+      ]
+    },
+    {
+      "id": "mand-ham",
+      "lang": "arc",
+      "form": "ࡄࡀࡌ",
+      "translit": "ham",
+      "gloss": "Mandaic: father-in-law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 122, ham 2"
+        }
+      ]
+    },
+    {
+      "id": "ar-hamah",
+      "lang": "ar",
+      "form": "حَمَاةٌ",
+      "translit": "ḥamāh",
+      "gloss": "husband's mother",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 650, under حَمٌ (n9207); p. 651, حَمَاةٌ (n9212)"
+        }
+      ]
+    },
+    {
+      "id": "akk-emetu",
+      "lang": "akk",
+      "form": "emētu",
+      "translit": "emētu",
+      "gloss": "mother-in-law",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000089950, emētu [mother-in-law] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-hamat",
+      "lang": "gez",
+      "form": "ሐማት",
+      "translit": "ḥamāt",
+      "gloss": "mother-in-law; also daughter-in-law",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐማት, Ruth 1:14 (TraCES Led703fff00cf4626a1f16c061fc15cce)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Led703fff00cf4626a1f16c061fc15cce"
+        }
+      ]
+    },
+    {
+      "id": "arc-hamata",
+      "lang": "arc",
+      "form": "חֲמָתָא",
+      "translit": "ḥămātā",
+      "gloss": "mother-in-law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲמָתָא (H01243), Targum Onkelos Deuteronomy 27:23"
+        }
+      ]
+    },
+    {
+      "id": "mand-hamata",
+      "lang": "arc",
+      "form": "ࡄࡀࡌࡀࡕࡀ",
+      "translit": "hamata",
+      "gloss": "Mandaic: mother-in-law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 123, hamata"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "דומ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "silence",
     "waiting"
@@ -37,7 +37,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-dwm"
+        "arc-dwm",
+        "ar-dama",
+        "uga-dm",
+        "mand-dum"
       ]
     },
     {
@@ -66,7 +69,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-dwm"
+        "arc-dwm",
+        "mand-dum"
       ]
     },
     {
@@ -95,7 +99,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-dwm"
+        "arc-dwm",
+        "mand-dum"
       ]
     }
   ],
@@ -112,6 +117,51 @@
         {
           "source": "klein-1987",
           "locator": "D00251, Jewish Aramaic דום. Compare HALOT דום I on the disputed derivation."
+        }
+      ]
+    },
+    {
+      "id": "ar-dama",
+      "lang": "ar",
+      "form": "دَامَ",
+      "translit": "dāma",
+      "gloss": "continue, last; of water, be still, motionless",
+      "relation": "possible",
+      "note": "The main sense is to last. Stillness is said of standing water and of a pot that stops boiling, and Lane marks it as a figure.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 935, دَامَ (n13465); p. 937, دَائِمٌ, still, of water (n13482)"
+        }
+      ]
+    },
+    {
+      "id": "uga-dm",
+      "lang": "uga",
+      "form": "𐎄𐎎",
+      "translit": "dm",
+      "gloss": "stand still (imperative)",
+      "relation": "possible",
+      "note": "The form may belong to this root or to דממ.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 183, §93 Glossary, /d-m-m/ (or /d-w-m/?), KTU 1.14:III:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-dum",
+      "lang": "arc",
+      "form": "ࡃࡅࡌ",
+      "translit": "dum",
+      "gloss": "Mandaic: be quiet, be silenced",
+      "relation": "possible",
+      "note": "The dictionary marks the word as doubtful and leaves the root open between dwm and dmm.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 104, DUM, DMM"
         }
       ]
     }
