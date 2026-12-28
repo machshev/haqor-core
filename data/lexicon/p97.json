@@ -3,7 +3,7 @@
   "root": "פצח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "break apart, burst out",
   "summary": "Micah uses the verb of breaking bones. In calls to praise it describes the moment when the earth or its inhabitants break into song.",
   "words": [
@@ -55,6 +55,11 @@
                 "gez-faseha"
               ]
             }
+          ],
+          "cognate_ids": [
+            "gez-faseha",
+            "ar-fadakha",
+            "arc-petsah"
           ]
         }
       ]
@@ -121,6 +126,57 @@
           "source": "dillmann-1865",
           "locator": "s.v. ፈጽሐ (TraCES L9194ee27f4c5495fb90f34fa982c2c07)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L9194ee27f4c5495fb90f34fa982c2c07"
+        }
+      ]
+    },
+    {
+      "id": "ar-fadakha",
+      "lang": "ar",
+      "form": "فَضَخَ",
+      "translit": "faḍaḫa",
+      "gloss": "break or crush a hollow thing, such as a head or a melon; burst open an eye or a belly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2410, root فضخ, فَضَخَ (n34068)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́",
+        "ח": "ḫ"
+      }
+    },
+    {
+      "id": "ar-fasuha",
+      "lang": "ar",
+      "form": "فَصُحَ",
+      "translit": "faṣuḥa",
+      "gloss": "become clear, of milk freed from froth; be clear in speech",
+      "relation": "possible",
+      "note": "Its sounds differ from those of Arabic faḍaḫa, “break”. It could be kin to the glad, clear cry of the qal and to the Syriac “be cheerful”, but the step from clear to joyful is not shown in Arabic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2403, root فصح, فَصُحَ (n33965)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "arc-petsah",
+      "lang": "arc",
+      "form": "פְּצַח",
+      "translit": "pəṣaḥ",
+      "gloss": "burst, open; sparkle, be bright; in the intensive, brighten the eyesight",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּצַח (Q01423)"
         }
       ]
     }

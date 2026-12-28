@@ -3,7 +3,7 @@
   "root": "זיו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "splendor, countenance",
   "summary": "The visible brilliance of the statue or a ruler's majesty. Of a face it denotes the appearance or color altered by terror.",
   "words": [
@@ -58,7 +58,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-g00300"
+        "arc-g00300",
+        "syc-ziwa",
+        "mand-ziua",
+        "akk-zimu"
       ]
     }
   ],
@@ -74,6 +77,53 @@
         {
           "source": "jastrow-1903",
           "locator": "זִיו ² (G00300), Leviticus Rabbah 18, features of the face, and Palestinian Targum to Exodus 33:11"
+        }
+      ]
+    },
+    {
+      "id": "syc-ziwa",
+      "lang": "syc",
+      "form": "ܙܝܘܐ",
+      "translit": "zīwā",
+      "gloss": "shining, brightness; with “face”, brightness of countenance, cheerfulness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 114, ܙܝܘ, ܙܝܘܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ziua",
+      "lang": "arc",
+      "form": "ࡆࡉࡅࡀ",
+      "translit": "ziua, ziu",
+      "gloss": "Mandaic: brightness, light, brilliance, radiance; in an idiom, countenance",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 166, ziu, ziua"
+        }
+      ]
+    },
+    {
+      "id": "akk-zimu",
+      "lang": "akk",
+      "form": "zīmu",
+      "translit": "zīmu",
+      "gloss": "face, appearance, countenance, luster",
+      "relation": "loan",
+      "note": "The likely source of the Aramaic word, with m between vowels heard as w. It has both of Daniel's meanings, the look of a face and the sheen of a thing.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017770, zīmu [face]"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 166, ziu, ziua, deriving it from Akkadian zīmu"
         }
       ]
     }

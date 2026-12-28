@@ -3,7 +3,7 @@
   "root": "שׂיד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "plaster",
   "summary": "The noun names the coating spread over stones. The verb describes applying that coating before writing on them.",
   "words": [
@@ -39,7 +39,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-shada"
+        "ar-shada",
+        "arc-sud"
       ]
     },
     {
@@ -69,7 +70,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-shid"
+        "ar-shid",
+        "arc-sida",
+        "syc-sayda"
       ]
     }
   ],
@@ -99,6 +102,48 @@
         {
           "source": "lane",
           "locator": "p. 1630, root شيد, شِيدٌ (n23493)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sida",
+      "lang": "arc",
+      "form": "סִידָא",
+      "translit": "sīdā",
+      "gloss": "lime, plaster",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִידָא (O00577), Onkelos Deuteronomy 27:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-sud",
+      "lang": "arc",
+      "form": "סוּד",
+      "translit": "sūd",
+      "gloss": "plaster, whitewash",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּד ² (O00259), Onkelos Deuteronomy 27:2"
+        }
+      ]
+    },
+    {
+      "id": "syc-sayda",
+      "lang": "syc",
+      "form": "ܣܝܕܐ",
+      "translit": "saydā",
+      "gloss": "lime, plaster, any material except mud used for daubing buildings",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 374, ܣܝܕܐ (read from the page image)"
         }
       ]
     }

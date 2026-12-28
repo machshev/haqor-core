@@ -3,7 +3,7 @@
   "root": "חבט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "beat down",
   "summary": "To strike a tree to dislodge its crop. Olive harvesters must leave what remains for others to gather.",
   "words": [
@@ -36,6 +36,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-n9930",
+        "arc-habat",
+        "mand-hbt"
       ]
     },
     {
@@ -66,6 +71,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-habat"
       ]
     }
   ],
@@ -86,6 +94,34 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "arc-habat",
+      "lang": "arc",
+      "form": "חֲבַט",
+      "translit": "ḥăbaṭ",
+      "gloss": "knock, strike; throw down",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲבַט (H00041), Onkelos Deuteronomy 24:20 and Targum of Judges 6:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-hbt",
+      "lang": "arc",
+      "form": "ࡄࡁࡈ",
+      "translit": "HBṬ",
+      "gloss": "Mandaic: cudgel, batter down, beat down, strike upon; trample",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 129, HBṬ"
+        }
+      ]
     }
   ],
   "doctrine": []

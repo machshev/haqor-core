@@ -3,7 +3,7 @@
   "root": "צרח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "gloss": "stronghold, inner refuge, shout",
   "summary": "A defensible enclosure used as a place of refuge. The people of the tower of Shechem take shelter in the stronghold of El-berith’s temple. The verb describes a warrior crying out in battle.",
   "origins": [
@@ -47,7 +47,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-sereh"
+            "gez-sereh",
+            "ar-sarh",
+            "sab-srh"
           ]
         }
       ],
@@ -106,7 +108,15 @@
           ]
         }
       ],
-      "origin": "cry"
+      "origin": "cry",
+      "cognate_ids": [
+        "gez-sareha",
+        "ar-sarakha",
+        "sab-srkh",
+        "arc-tserah",
+        "syc-srah",
+        "mand-srh"
+      ]
     }
   ],
   "cognates": [
@@ -147,6 +157,130 @@
         "ח": "ḥ"
       },
       "origin": "refuge"
+    },
+    {
+      "id": "ar-sarh",
+      "lang": "ar",
+      "form": "صَرْحٌ",
+      "translit": "ṣarḥ",
+      "gloss": "palace, lofty building; a large, lofty house or chamber standing apart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1675, root صرح, صَرْحٌ (n24137)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "origin": "refuge"
+    },
+    {
+      "id": "sab-srh",
+      "lang": "sem",
+      "form": "𐩮𐩧𐩢",
+      "translit": "ṣrḥ",
+      "gloss": "Sabaic: upper chamber, upper story of a building",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 428, ṢRḤ",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḥ"
+      },
+      "origin": "refuge"
+    },
+    {
+      "id": "ar-sarakha",
+      "lang": "ar",
+      "form": "صَرَخَ",
+      "translit": "ṣaraḫa",
+      "gloss": "cry out vehemently, scream; cry for help",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1676, root صرخ, صَرْخَةٌ with the verb صَرَخَ (n24155)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḫ"
+      },
+      "origin": "cry"
+    },
+    {
+      "id": "sab-srkh",
+      "lang": "sem",
+      "form": "𐩮𐩧𐩭",
+      "translit": "ṣrḫ",
+      "gloss": "Sabaic: call for help, summon",
+      "relation": "cognate",
+      "note": "Sabaic writes this verb with ḫ and the upper chamber, ṣrḥ, with ḥ, so it keeps the two roots apart as Arabic and Geʿez do.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 428, ṢRX",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ",
+        "ח": "ḫ"
+      },
+      "origin": "cry"
+    },
+    {
+      "id": "arc-tserah",
+      "lang": "arc",
+      "form": "צְרַח",
+      "translit": "ṣəraḥ",
+      "gloss": "scream; in the causative, call together, growl, of a bear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְרַח I (R00756), Lamentations Rabbah to 1:3"
+        }
+      ],
+      "origin": "cry"
+    },
+    {
+      "id": "syc-srah",
+      "lang": "syc",
+      "form": "ܨܪܚ",
+      "translit": "ṣraḥ",
+      "gloss": "catch fire, crackle, crash; groan, cry out; in the causative, burst out singing or sobbing, scream",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 484, ܨܪܚ (read from the page image)"
+        }
+      ],
+      "origin": "cry"
+    },
+    {
+      "id": "mand-srh",
+      "lang": "arc",
+      "form": "ࡑࡓࡄ",
+      "translit": "ṢRH",
+      "gloss": "Mandaic: squeak; its doublet ṢRK is cry, shout, call out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 397, ṢRA III, ṢRH and ṢRK I"
+        }
+      ],
+      "origin": "cry"
     }
   ],
   "doctrine": []

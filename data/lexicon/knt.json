@@ -3,7 +3,7 @@
   "root": "כנת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "associate",
   "summary": "A colleague who joins others in their business, here in writing to the king.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-kinattu"
+        "akk-kinattu",
+        "arc-knwth"
       ]
     },
     {
@@ -69,7 +70,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-kinattu"
+        "akk-kinattu",
+        "arc-knwth"
       ]
     }
   ],
@@ -86,6 +88,22 @@
         {
           "source": "oracc",
           "locator": "cmawro x000007430, kinattu [colleague] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-knwth",
+      "lang": "arc",
+      "form": "כנותה",
+      "translit": "knwth",
+      "gloss": "Official Aramaic: his colleagues, his companions",
+      "relation": "cognate",
+      "note": "The same plural that Ezra uses of the officials. Letters of the Persian governor Aršama name a man “and his colleagues” in just this way.",
+      "evidence": [
+        {
+          "source": "tad-a",
+          "locator": "A6.7:7, Aršama's letter about Pariyama and his colleagues",
+          "url": "https://blogs.bodleian.ox.ac.uk/wp-content/uploads/sites/116/2013/10/Vol-2-texts1.pdf"
         }
       ]
     }

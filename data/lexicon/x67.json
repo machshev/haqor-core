@@ -3,7 +3,7 @@
   "root": "שטח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "spread out, place for spreading nets",
   "summary": "To lay things out over a surface. The people spread the gathered quail around the camp.",
   "words": [
@@ -36,6 +36,14 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u00742",
+        "ar-sataha",
+        "gez-satha",
+        "akk-shetu",
+        "syc-shtah",
+        "mand-shth"
       ]
     },
     {
@@ -60,7 +68,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-m02863"
+            "arc-m02863",
+            "ar-mistah"
           ]
         }
       ],
@@ -86,7 +95,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-m02863"
+            "arc-m02863",
+            "ar-mistah"
           ]
         }
       ],
@@ -121,6 +131,107 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁטַח (U00742), Onkelos Numbers 11:32"
+        }
+      ]
+    },
+    {
+      "id": "ar-sataha",
+      "lang": "ar",
+      "form": "سَطَحَ",
+      "translit": "saṭaḥa",
+      "gloss": "spread out, expand; spread dates to dry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1357, root سطح, سَطَحَهُ (n19700)"
+        }
+      ],
+      "sounds": {
+        "ש": "š",
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "ar-mistah",
+      "lang": "ar",
+      "form": "مَسْطَحٌ",
+      "translit": "masṭaḥ, also misṭaḥ",
+      "gloss": "level place on which dates are spread and dried",
+      "relation": "cognate",
+      "note": "The same noun of place as the Hebrew: ground kept for spreading things out to dry, dates in the one and nets in the other.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1357, root سطح, مَسْطَحٌ (n19706)"
+        }
+      ],
+      "sounds": {
+        "ש": "š",
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "gez-satha",
+      "lang": "gez",
+      "form": "ሰጥሐ",
+      "translit": "saṭḥa",
+      "gloss": "spread out, expand; expose to view",
+      "relation": "cognate",
+      "note": "It is used of spreading the bones to the sun in Jeremiah 8:2, where the Hebrew has this verb.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰጥሐ (TraCES L6f210477882f40238adc884c4729dd9b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6f210477882f40238adc884c4729dd9b"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "akk-shetu",
+      "lang": "akk",
+      "form": "šeṭû",
+      "translit": "šeṭû",
+      "gloss": "spread out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000061330, šeṭû [spread out]"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      }
+    },
+    {
+      "id": "syc-shtah",
+      "lang": "syc",
+      "form": "ܫܛܚ",
+      "translit": "šṭaḥ",
+      "gloss": "spread out, lay out on the ground; strike down, lay dead",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 573, ܫܛܚ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shth",
+      "lang": "arc",
+      "form": "ࡔࡈࡄ",
+      "translit": "ŠṬH",
+      "gloss": "Mandaic: stretch out, be prostrate, lie full length",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 459, ŠṬH"
         }
       ]
     }
