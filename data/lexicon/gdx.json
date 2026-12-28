@@ -28,7 +28,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-c00253"
+            "arc-c00253",
+            "syc-gdisha",
+            "ar-kuds"
           ]
         },
         {
@@ -40,6 +42,9 @@
               "ref": "Job.21.32",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-jadath"
           ]
         }
       ]
@@ -87,6 +92,56 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּדַשׁ I (C00253), Aramaic Targum to Proverbs 6:8"
+        }
+      ]
+    },
+    {
+      "id": "syc-gdisha",
+      "lang": "syc",
+      "form": "ܓܕܝܫܐ",
+      "translit": "gdīshā",
+      "gloss": "heap, pile of wood, shock of corn; also a chance, casualty",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 60, ܓܕܝܫܐ, sense a (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kuds",
+      "lang": "ar",
+      "form": "كُدْسٌ",
+      "translit": "kuds",
+      "gloss": "reaped grain collected together, a heap of it",
+      "relation": "possible",
+      "note": "The meaning is the same, but Arabic k does not regularly answer to Hebrew g, so it may be a borrowed word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2597, كُدْسٌ (n36762)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jadath",
+      "lang": "ar",
+      "form": "جَدَثٌ",
+      "translit": "jadath",
+      "gloss": "grave, sepulchre",
+      "relation": "possible",
+      "note": "The consonants match regularly if the last goes back to ṯ, and the meaning fits Job 21:32. The heap of grain has š in Aramaic and Syriac, so the grave would be a different older root. Whether Job’s mound is that root, or a heap like the heap of grain, is uncertain.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 388, جَدَثٌ (n5202)"
         }
       ]
     }

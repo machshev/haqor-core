@@ -29,7 +29,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-c01123"
+        "arc-c01123",
+        "mand-ginza",
+        "ar-kanz"
       ]
     },
     {
@@ -64,7 +66,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-c01123"
+        "arc-c01123",
+        "mand-ginza",
+        "ar-kanz"
       ]
     },
     {
@@ -94,7 +98,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-c01123"
+        "arc-c01123",
+        "mand-ginza",
+        "ar-kanz"
       ]
     },
     {
@@ -123,7 +129,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-c01123"
+        "arc-c01123",
+        "mand-ginza",
+        "ar-kanz"
       ]
     },
     {
@@ -161,8 +169,42 @@
           "locator": "גִּנְזָא (C01123), Targums to Psalm 104:13 and Hosea 13:15"
         }
       ]
+    },
+    {
+      "id": "mand-ginza",
+      "lang": "arc",
+      "form": "ࡂࡉࡍࡆࡀ",
+      "translit": "ginza",
+      "gloss": "Mandaic: treasure; library of holy books",
+      "relation": "loan",
+      "note": "An Aramaic form of the Persian word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 90, ginza 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kanz",
+      "lang": "ar",
+      "form": "كَنْزٌ",
+      "translit": "kanz",
+      "gloss": "buried wealth, treasure",
+      "relation": "loan",
+      "note": "Borrowed into Arabic from the same Persian word, with k for its g.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كنز, الكنز المال المدفون (read from the page image)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 90, under ginza 1, which marks كنز a loanword in Arabic"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

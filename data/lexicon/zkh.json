@@ -3,7 +3,7 @@
   "root": "זכה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "be clear, pure",
   "summary": "To be clear or pure, especially after judgment.",
   "words": [
@@ -29,6 +29,12 @@
                   "ref": "Psa.51.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaku",
+                "arc-zekhe",
+                "arc-dekhe",
+                "mand-zka"
               ]
             }
           ]
@@ -49,6 +55,11 @@
                 {
                   "ref": "Psa.119.9"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaku",
+                "arc-dekhe",
+                "mand-dka"
               ]
             }
           ]
@@ -66,6 +77,10 @@
                   "ref": "Isa.1.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dekhe",
+                "mand-dka"
               ]
             }
           ]
@@ -92,6 +107,10 @@
               "ref": "Dan.6.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-zekhe",
+            "mand-zka"
           ]
         }
       ]
@@ -123,6 +142,77 @@
         {
           "source": "oracc",
           "locator": "armep/x000017400, zakû"
+        }
+      ]
+    },
+    {
+      "id": "arc-zekhe",
+      "lang": "arc",
+      "form": "זְכֵי",
+      "translit": "zəkhē",
+      "gloss": "be clear, pure; go unpunished; in the pael, clear, acquit",
+      "relation": "cognate",
+      "note": "The noun זָכוּ, זְכוּתָא is a merit or a verdict in one’s favor, near to innocence in Daniel 6:23.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְכֵי (G00456), Targum to Job 9:15; זְכוּתָא (G00453)"
+        }
+      ]
+    },
+    {
+      "id": "arc-dekhe",
+      "lang": "arc",
+      "form": "דְּכִי",
+      "translit": "dəkhī",
+      "gloss": "be clean, pure; be cleansed from sin; in the pael, purify",
+      "relation": "cognate",
+      "note": "Aramaic has this verb beside זְכֵי. Its d is the regular Aramaic answer to an older ḏ, where the z of זְכֵי answers to z.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּכִי (D00772), Targum to Leviticus 12:7 and 16:30"
+        }
+      ]
+    },
+    {
+      "id": "mand-zka",
+      "lang": "arc",
+      "form": "ࡆࡊࡀ",
+      "translit": "ZKA",
+      "gloss": "Mandaic: be pure, innocent, free of guilt, vindicated; hence be victorious, overcome",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 168, ZKA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-dka",
+      "lang": "arc",
+      "form": "ࡃࡊࡀ",
+      "translit": "DKA",
+      "gloss": "Mandaic: be clean, pure; purify, cleanse",
+      "relation": "cognate",
+      "note": "Used of cleansing the hands.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 109, DKA, ZKA (read from the page image)"
         }
       ]
     }

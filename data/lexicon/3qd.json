@@ -3,7 +3,7 @@
   "root": "עקד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bind, striped",
   "summary": "Abraham binds Isaac for the offering. In the description of Jacob’s goats the adjective designates animals marked with bands.",
   "words": [
@@ -28,7 +28,10 @@
                 }
               ],
               "cognate_ids": [
-                "gez-aaqada"
+                "gez-aaqada",
+                "ar-aqada",
+                "arc-aqad",
+                "mand-aqd"
               ]
             }
           ]
@@ -94,6 +97,52 @@
           "source": "dillmann-1865",
           "locator": "s.v. ዐቀደ (TraCES L39416595b08f47dcae2257ec3c514768)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L39416595b08f47dcae2257ec3c514768"
+        }
+      ]
+    },
+    {
+      "id": "ar-aqada",
+      "lang": "ar",
+      "form": "عَقَدَ",
+      "translit": "ʿaqada",
+      "gloss": "tie a cord, knot it, tie it fast; also conclude a bargain or contract",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2104, عَقَدَ الحَبْلَ (n29868)"
+        }
+      ]
+    },
+    {
+      "id": "arc-aqad",
+      "lang": "arc",
+      "form": "עֲקַד",
+      "translit": "ʿăqad",
+      "gloss": "tie; also bend, bow",
+      "relation": "cognate",
+      "note": "The Targum uses it of the binding of Isaac, following the Hebrew verb there. The sense “bend, bow” is not found in the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲקַד (P01154), Targum Onkelos to Genesis 22:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-aqd",
+      "lang": "arc",
+      "form": "ࡀࡒࡃ",
+      "translit": "AQD",
+      "gloss": "Mandaic: secure to, affix, tie on",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 34, AQD (read from the page image)"
         }
       ]
     }

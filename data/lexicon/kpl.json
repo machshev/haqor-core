@@ -3,7 +3,7 @@
   "root": "כפל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "double over",
   "summary": "To fold material back on itself, as with the sixth curtain and the fabric of the breastpiece.",
   "words": [
@@ -71,7 +71,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-k01027"
+            "arc-k01027",
+            "ar-kifl"
           ]
         }
       ]
@@ -89,6 +90,56 @@
         {
           "source": "jastrow-1903",
           "locator": "כְּפַל (K01027), Aramaic Targum to Song of Songs 8:7"
+        }
+      ]
+    },
+    {
+      "id": "ar-kifl",
+      "lang": "ar",
+      "form": "كِفْلٌ",
+      "translit": "kifl",
+      "gloss": "double, a like amount again; also a share",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كفل, الكِفْلُ الضعف (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kapalu",
+      "lang": "akk",
+      "form": "kapālu",
+      "translit": "kapālu",
+      "gloss": "roll up, wrap up; intertwine",
+      "relation": "cognate",
+      "note": "The Akkadian rolls a mat up or twists things together. It does not mean doubling.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000068700, kapālu [roll up]"
+        },
+        {
+          "source": "ebl",
+          "locator": "kapālu I",
+          "url": "https://www.ebl.lmu.de/api/words/kap%C4%81lu%20I"
+        }
+      ]
+    },
+    {
+      "id": "gez-kafala",
+      "lang": "gez",
+      "form": "ከፈለ",
+      "translit": "kafala",
+      "gloss": "divide, share out; separate",
+      "relation": "possible",
+      "note": "The consonants match, but the meaning is dividing and not doubling, and how the two would be joined is uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከፈለ (TraCES L531305e7ad7e44baae170d7526c16777)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L531305e7ad7e44baae170d7526c16777"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חמת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "waterskin",
   "summary": "A skin container for carrying liquid. Hagar empties the skin and later fills it with water from the well.",
   "words": [
@@ -39,7 +39,8 @@
       ],
       "cognate_ids": [
         "uga-hmt",
-        "akk-himtu"
+        "akk-himtu",
+        "ar-hamit"
       ]
     }
   ],
@@ -71,6 +72,23 @@
         {
           "source": "oracc",
           "locator": "armep x000033300, himtu [leather skin] N"
+        }
+      ]
+    },
+    {
+      "id": "ar-hamit",
+      "lang": "ar",
+      "form": "حَمِيتٌ",
+      "translit": "ḥamīt",
+      "gloss": "skin, or small skin, for clarified butter",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1282, under مِسْأَدٌ (n18565), “the حَمِيت [which is similarly described as a skin, or small skin, of the kind called زِقّ]”; p. 2688, under مَثَّ (n38206), “the butter-skin”"
         }
       ]
     }

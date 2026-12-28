@@ -3,7 +3,7 @@
   "root": "רפס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "trample, tread down",
   "summary": "Feet can trample an enemy or stir mud into clear water. The reflexive verb describes lowering oneself before another.",
   "words": [
@@ -37,7 +37,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-tread"
+            "arc-tread",
+            "ar-rafasa",
+            "syc-rpas",
+            "mand-rps"
           ]
         },
         {
@@ -57,7 +60,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-tread"
+            "arc-tread",
+            "syc-rpas",
+            "mand-rps"
           ]
         },
         {
@@ -90,7 +95,10 @@
       "gloss": "trample",
       "lang": "arc",
       "cognate_ids": [
-        "arc-tread"
+        "arc-tread",
+        "ar-rafasa",
+        "syc-rpas",
+        "mand-rps"
       ],
       "bdb": [
         "xt.an.aa"
@@ -126,7 +134,9 @@
       "gloss": "water muddied by treading",
       "root": "רפשׂ",
       "cognate_ids": [
-        "arc-tread"
+        "arc-tread",
+        "syc-rpas",
+        "mand-rps"
       ],
       "bdb": [
         "t.dy.ab"
@@ -181,6 +191,70 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. רְפַס, Targum Ezekiel 25:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-rafasa",
+      "lang": "ar",
+      "form": "رَفَسَ",
+      "translit": "rafasa",
+      "gloss": "kick, strike with the foot; pound (meat or other food)",
+      "relation": "cognate",
+      "note": "The Arabic keeps the blow of the foot, which in Hebrew and Aramaic is the trampling of ground or water.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1120, رَفَسهُ (n16122)"
+        }
+      ]
+    },
+    {
+      "id": "syc-rpas",
+      "lang": "syc",
+      "form": "ܪܦܣ",
+      "translit": "rpas",
+      "gloss": "beat the ground in dancing, stamp, paw; also fasten, make fast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 548, ܪܦܣ, sense a (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rps",
+      "lang": "arc",
+      "form": "ࡓࡐࡎ",
+      "translit": "RPS",
+      "gloss": "Mandaic: tread upon, stamp upon",
+      "relation": "cognate",
+      "note": "The infinitive is used of the earth made firm for treading on.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 437, RPS (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-rapasu",
+      "lang": "akk",
+      "form": "rapāsu",
+      "translit": "rapāsu",
+      "gloss": "beat, hit; thresh grain",
+      "relation": "cognate",
+      "note": "The consonants match, but the Akkadian beats with an implement or the hand and does not mean treading.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000015550, rapāsu [beat]"
+        },
+        {
+          "source": "ebl",
+          "locator": "rapāsu I",
+          "url": "https://www.ebl.lmu.de/api/words/rap%C4%81su%20I"
         }
       ]
     }

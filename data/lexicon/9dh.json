@@ -3,7 +3,7 @@
   "root": "צדה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "lie in wait, lay waste",
   "summary": "To set oneself to attack someone. The law contrasts premeditation with an unforeseen killing. Another verb of the same spelling describes cities reduced to ruins.",
   "words": [
@@ -96,7 +96,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-tsede-desolate"
+        "arc-tsede-desolate",
+        "mand-sadia"
       ]
     },
     {
@@ -120,7 +121,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-tsede-desolate"
+        "arc-tsede-desolate",
+        "mand-sadia"
       ]
     }
   ],
@@ -151,6 +153,45 @@
         {
           "source": "jastrow-1903",
           "locator": "צְדֵי ² (R00103), Targums to Psalm 9:7 and Leviticus 26:33"
+        }
+      ]
+    },
+    {
+      "id": "mand-sadia",
+      "lang": "arc",
+      "form": "ࡑࡀࡃࡉࡀ",
+      "translit": "ṣadia",
+      "gloss": "Mandaic: desert-like, desolate, waste; a desert, wilderness",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 385, ṣadia 1; p. 389, ṢDA (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sadiya",
+      "lang": "ar",
+      "form": "صَدِىَ",
+      "translit": "ṣadiya",
+      "gloss": "be thirsty, thirst vehemently",
+      "relation": "possible",
+      "note": "The consonants match those of the verb for lying desolate. The link would be dryness, which the Arabic verb does not itself state of land.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1670, صَدِىَ (n24051)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 389, ṢDA, which compares it"
         }
       ]
     }
