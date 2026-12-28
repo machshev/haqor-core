@@ -40,7 +40,12 @@
       ],
       "cognate_ids": [
         "akk-yoke",
-        "arc-join"
+        "arc-join",
+        "ar-midmada",
+        "gez-damada",
+        "gez-demd",
+        "sab-dmd",
+        "uga-smd"
       ]
     },
     {
@@ -84,7 +89,9 @@
           ],
           "cognate_ids": [
             "akk-yoke",
-            "arc-join"
+            "arc-join",
+            "ar-damada",
+            "ar-simad"
           ]
         }
       ]
@@ -160,7 +167,10 @@
       ],
       "cognate_ids": [
         "akk-yoke",
-        "arc-join"
+        "arc-join",
+        "ar-damada",
+        "gez-damada",
+        "sab-dmd"
       ]
     }
   ],
@@ -193,6 +203,127 @@
         {
           "source": "jastrow-1903",
           "locator": "צְמַד R00559, Targum 1 Kings 19:19"
+        }
+      ]
+    },
+    {
+      "id": "ar-damada",
+      "lang": "ar",
+      "form": "ضَمَدَ",
+      "translit": "ḍamada",
+      "gloss": "bind a wound with a bandage; wind a cloth round the head; bind up a load",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1802, ضَمَدَ الجُرْحَ (n26008)"
+        }
+      ]
+    },
+    {
+      "id": "ar-midmada",
+      "lang": "ar",
+      "form": "مِضْمَدَةٌ",
+      "translit": "miḍmada",
+      "gloss": "yoke, the piece of wood laid on the necks of two ploughing bulls",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1803, مِضْمَدَةٌ (n26018)"
+        }
+      ]
+    },
+    {
+      "id": "gez-damada",
+      "lang": "gez",
+      "form": "ፀመደ",
+      "translit": "ḍamada",
+      "gloss": "yoke animals, harness to a wagon, put under a yoke",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ፀመደ, stem I.1, Sirach 30:35 (TraCES Lb222ff3fc73447ab8f47629718e60664)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb222ff3fc73447ab8f47629718e60664"
+        }
+      ]
+    },
+    {
+      "id": "gez-demd",
+      "lang": "gez",
+      "form": "ፅምድ",
+      "translit": "ḍəmd",
+      "gloss": "yoke; pair, team of draught animals",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "It stands in 1 Kings 19:19–21 and Isaiah 5:10, where the Hebrew has צֶמֶד.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ፅምድ, Luke 14:19, Job 1:3 and Isaiah 5:10 (TraCES L1886d37d0afa46879c0a31ae8d0b8814)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1886d37d0afa46879c0a31ae8d0b8814"
+        }
+      ]
+    },
+    {
+      "id": "sab-dmd",
+      "lang": "sem",
+      "form": "𐩳𐩣𐩵",
+      "translit": "ḍmd",
+      "gloss": "Sabaic: yoke, unite; as a noun in the plural, yokes or pairs of oxen or camels",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 435, ḌMD, C315/5 and C540/35",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "uga-smd",
+      "lang": "uga",
+      "form": "𐎕𐎎𐎄",
+      "translit": "ṣmd",
+      "gloss": "pair",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005090, ṣmd [pair]"
+        }
+      ]
+    },
+    {
+      "id": "ar-simad",
+      "lang": "ar",
+      "form": "صِمَادٌ",
+      "translit": "ṣimād",
+      "gloss": "stopper of a flask, or the piece of skin put as a cover over its mouth",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The meaning is that of the fastened cover on a vessel (Num 19:15), but the first letter is not the one the other Arabic, Geʿez and Sabaic words of binding and yoking show. The cover may be from another older root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1727, صِمَادٌ (n24900)"
         }
       ]
     }

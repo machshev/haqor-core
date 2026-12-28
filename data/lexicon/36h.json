@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "עטה",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "clothing",
     "covering"
@@ -30,7 +30,8 @@
               "gloss": "wrap or cover",
               "definition": "To put a covering or garment over oneself or another, including covering the face and being enveloped by clothing.",
               "cognate_ids": [
-                "ar-ghata"
+                "ar-ghata",
+                "mand-ata"
               ],
               "evidence": [
                 {
@@ -72,6 +73,9 @@
                   "role": "defining",
                   "note": "Yahweh says he will hurl the man away, grasping him firmly."
                 }
+              ],
+              "cognate_ids": [
+                "ar-ata"
               ]
             }
           ]
@@ -88,7 +92,8 @@
               "gloss": "cover",
               "definition": "Cause something or someone to be covered over, including with shame.",
               "cognate_ids": [
-                "ar-ghata"
+                "ar-ghata",
+                "mand-ata"
               ],
               "evidence": [
                 {
@@ -159,6 +164,10 @@
               "role": "defining",
               "note": "Yahweh gives a garment of praise instead of a spirit of dullness."
             }
+          ],
+          "cognate_ids": [
+            "ar-ghata",
+            "mand-ata"
           ]
         }
       ]
@@ -180,6 +189,57 @@
           "source": "lane",
           "locator": "s.v. غَطَا الشَّىْءَ, p. 2272",
           "note": "To cover or conceal a thing, and to come over it."
+        }
+      ]
+    },
+    {
+      "id": "mand-ata",
+      "lang": "arc",
+      "form": "ࡀࡈࡀ",
+      "translit": "AṬA",
+      "gloss": "Mandaic: cover, hide",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 13, AṬA I"
+        }
+      ]
+    },
+    {
+      "id": "akk-etu",
+      "lang": "akk",
+      "form": "eṭû",
+      "translit": "eṭû",
+      "gloss": "be or become dark",
+      "relation": "possible",
+      "note": "The Arabic verb of covering is also said of the night growing dark and covering all, which would join the two meanings. The Hebrew is not used of darkness.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000005030, eṭû [be(come) dark]"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2272, غَطَى اللَّيْلُ, under غَطَا الشَّىْءَ (n32079)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ata",
+      "lang": "ar",
+      "form": "عَطَا",
+      "translit": "ʿaṭā",
+      "gloss": "take with the hand, reach up to take",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "This would suit the grasping of Isaiah 22:17, and shows another first letter than the Arabic verb of covering. One Hebrew verse is too little to settle it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2084, عَطَا (n29631); p. 2085, تَعَاطٍ (n29635)"
         }
       ]
     }

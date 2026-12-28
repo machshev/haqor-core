@@ -3,7 +3,7 @@
   "root": "רככ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "soft; gentle",
   "summary": "רכך means to be soft or gentle. Psalm 55 contrasts soft words with a sword-like heart.",
   "words": [
@@ -63,7 +63,8 @@
           ],
           "cognate_ids": [
             "arc-t00767",
-            "mand-rkk"
+            "mand-rkk",
+            "arc-rakkik"
           ]
         }
       ]
@@ -87,6 +88,11 @@
               "ref": "Pro.15.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-t00767",
+            "mand-rkk",
+            "arc-rakkik"
           ]
         }
       ]
@@ -110,6 +116,9 @@
               "ref": "Lev.26.36",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-rakka"
           ]
         }
       ]
@@ -135,6 +144,10 @@
                 {
                   "ref": "Ezk.21.15"
                 }
+              ],
+              "cognate_ids": [
+                "arc-t00767",
+                "mand-rkk"
               ]
             }
           ]
@@ -170,6 +183,34 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. RKK"
+        }
+      ]
+    },
+    {
+      "id": "ar-rakka",
+      "lang": "ar",
+      "form": "رَكَّ",
+      "translit": "rakka",
+      "gloss": "be weak, feeble; be thin; in the reduplicated form rakraka, be cowardly, weak-hearted",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1141, رَكَّ (n16428) and رَكْرَكَ (n16432)"
+        }
+      ]
+    },
+    {
+      "id": "arc-rakkik",
+      "lang": "arc",
+      "form": "רַכִּיךְ",
+      "translit": "rakkīk",
+      "gloss": "soft, tender, young",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רַכִּיךְ (T00762), Targum of 1 Chronicles 22:5"
         }
       ]
     }

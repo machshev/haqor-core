@@ -3,7 +3,7 @@
   "root": "רגמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "company",
   "summary": "רִגְמָה names a gathered company or troop.",
   "words": [
@@ -57,7 +57,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-t00212"
+                "arc-t00212",
+                "ar-rajama",
+                "mand-rgm"
               ]
             }
           ]
@@ -83,6 +85,9 @@
               "ref": "Pro.26.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-mirjama"
           ]
         }
       ]
@@ -113,7 +118,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-t00212"
+                "arc-t00212",
+                "ar-rajama",
+                "mand-rgm"
               ]
             }
           ]
@@ -134,6 +141,102 @@
         {
           "source": "jastrow-1903",
           "locator": "רְגַם (T00212), Onkelos Leviticus 24:16"
+        }
+      ]
+    },
+    {
+      "id": "ar-rajama",
+      "lang": "ar",
+      "form": "رَجَمَ",
+      "translit": "rajama",
+      "gloss": "throw stones at, stone, put to death by stoning; curse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1047, رَجْمٌ (n14968)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mirjama",
+      "lang": "ar",
+      "form": "مِرْجَمَةٌ",
+      "translit": "mirjama",
+      "gloss": "sling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1049, مِرْجَمَةٌ (n14986)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rgm",
+      "lang": "arc",
+      "form": "ࡓࡂࡌ",
+      "translit": "RGM",
+      "gloss": "Mandaic: stone, pelt with stones; in magic texts, paralyse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 424, RGM"
+        }
+      ]
+    },
+    {
+      "id": "gez-ragama",
+      "lang": "gez",
+      "form": "ረገመ",
+      "translit": "ragama",
+      "gloss": "curse",
+      "relation": "cognate",
+      "note": "No Hebrew word of the root means to curse. The Arabic verb is used both of stoning and of cursing, which joins the two.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ረገመ, stem I.1, Genesis 12:3 and Leviticus 24:11 (TraCES L39925162691841a2918eece12d85ccab)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L39925162691841a2918eece12d85ccab"
+        }
+      ]
+    },
+    {
+      "id": "akk-ragamu",
+      "lang": "akk",
+      "form": "ragāmu",
+      "translit": "ragāmu",
+      "gloss": "call out, shout; raise a claim, sue; prophesy",
+      "relation": "cognate",
+      "note": "It has nothing of stones. The meanings may run from speaking out, through accusing and cursing, to stoning. The noun rigmu is voice, noise.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000003040, ragāmu [shout]; armep/x000015740, rigmu [voice]"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 179, item 28, *rgm"
+        }
+      ]
+    },
+    {
+      "id": "uga-rgm",
+      "lang": "uga",
+      "form": "𐎗𐎂𐎎",
+      "translit": "rgm",
+      "gloss": "say; as a noun, word, matter",
+      "relation": "cognate",
+      "note": "It has nothing of stones; see the Akkadian verb.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002440, rgm [say]; x000002450, rgm [word]"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 179, item 28, *rgm"
         }
       ]
     }

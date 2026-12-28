@@ -3,7 +3,7 @@
   "root": "רעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "weather",
     "sound"
@@ -66,7 +66,10 @@
         }
       ],
       "cognate_ids": [
-        "syc-rama"
+        "syc-rama",
+        "arc-raam",
+        "mand-rima",
+        "gez-raam"
       ]
     },
     {
@@ -95,7 +98,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "syc-rama"
+        "syc-rama",
+        "arc-raam",
+        "mand-rima",
+        "gez-raam"
       ]
     },
     {
@@ -136,6 +142,11 @@
               "ref": "Rev.14.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-raam",
+            "mand-rima",
+            "gez-raam"
           ]
         }
       ],
@@ -158,6 +169,10 @@
               "ref": "Col.3.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-itraam",
+            "ar-taraghghama"
           ]
         }
       ]
@@ -180,6 +195,81 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "arc-raam",
+      "lang": "arc",
+      "form": "רַעַם",
+      "translit": "raʿam",
+      "gloss": "thunder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רַעַם ² (T00912), Targum of Isaiah 29:6 and Palestinian Targum of Exodus 19:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-itraam",
+      "lang": "arc",
+      "form": "אִתְרְעִים",
+      "translit": "ʾitrəʿīm",
+      "gloss": "be rebellious, murmur",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְעַם I (T00909), ithpeel, Targum of Numbers 14:2 and Psalm 55:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-rima",
+      "lang": "arc",
+      "form": "ࡓࡉࡌࡀ",
+      "translit": "rima",
+      "gloss": "Mandaic: thunder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 433, rima 1"
+        }
+      ]
+    },
+    {
+      "id": "gez-raam",
+      "lang": "gez",
+      "form": "ረዓም",
+      "translit": "raʿām",
+      "gloss": "thunder; a thundering voice, loud noise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ረዓም, Enoch 20:2 (TraCES L317ed4db514944cea515dc41981c44bd)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L317ed4db514944cea515dc41981c44bd"
+        }
+      ]
+    },
+    {
+      "id": "ar-taraghghama",
+      "lang": "ar",
+      "form": "تَرَغَّمَ",
+      "translit": "taraġġama",
+      "gloss": "become angry, with speech or otherwise",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "This is near the Aramaic and Syriac murmuring and complaint. The root's first meaning in Arabic is of the nose cleaving to the dust, being humbled, and it has nothing of thunder, so the complaint may be another older root than the thunder.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1114, ترغّم (n16029); p. 1113, رَغِمَ الأَنْفُ (n16026)"
+        }
+      ]
     }
   ],
   "doctrine": [],

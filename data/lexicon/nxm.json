@@ -3,7 +3,7 @@
   "root": "נשמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "breath",
     "life",
@@ -78,7 +78,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-nishmeta"
+        "arc-nishmeta",
+        "ar-nasama",
+        "ar-nasim",
+        "mand-nsm"
       ]
     },
     {
@@ -103,6 +106,9 @@
                   "ref": "Isa.42.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-nsm"
               ]
             }
           ]
@@ -167,6 +173,11 @@
               "ref": "Dan.5.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nishmeta",
+            "ar-nasim",
+            "mand-nsm"
           ]
         }
       ]
@@ -189,6 +200,54 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "ar-nasama",
+      "lang": "ar",
+      "form": "نَسَمَةٌ",
+      "translit": "nasama",
+      "gloss": "soul; a human being",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3032, نَسَمَةٌ (n43962)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nasim",
+      "lang": "ar",
+      "form": "نَسِيمٌ",
+      "translit": "nasīm",
+      "gloss": "gentle wind, breeze, the breath of the wind",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3032, نَسِيمٌ (n43963)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nsm",
+      "lang": "arc",
+      "form": "ࡍࡔࡌ",
+      "translit": "NŠM",
+      "gloss": "Mandaic: breathe, blow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 307, NŠM"
+        }
+      ]
     }
   ],
   "doctrine": [],

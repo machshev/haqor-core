@@ -3,7 +3,7 @@
   "root": "פלח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "millstone, piece of millstone",
   "summary": "In the phrase for the upper millstone, the stone or piece of stone that a woman drops from the tower onto Abimelech’s head.",
   "words": [
@@ -23,6 +23,9 @@
               "ref": "Jdg.9.53",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-pilha"
           ]
         },
         {
@@ -38,6 +41,10 @@
               "ref": "Sng.6.7",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-pilha",
+            "ar-falaha"
           ]
         }
       ],
@@ -67,6 +74,10 @@
                   "ref": "2Ki.4.39",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-falaha",
+                "arc-pelah"
               ]
             }
           ]
@@ -93,6 +104,11 @@
               "ref": "Ezr.7.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-pelah",
+            "mand-plh",
+            "akk-palahu"
           ]
         }
       ]
@@ -120,6 +136,11 @@
                   "ref": "Ezr.7.24",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-pelah",
+                "mand-plh",
+                "akk-palahu"
               ]
             }
           ]
@@ -156,7 +177,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-plah"
+                "arc-plah",
+                "arc-pelah",
+                "mand-plh"
               ]
             }
           ]
@@ -179,6 +202,10 @@
               "ref": "Mat.7.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-pelah",
+            "arc-plah"
           ]
         }
       ]
@@ -221,7 +248,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n34488"
+            "ar-n34488",
+            "ar-falaha",
+            "arc-pelah"
           ]
         }
       ]
@@ -298,6 +327,84 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "ar-falaha",
+      "lang": "ar",
+      "form": "فَلَحَ",
+      "translit": "falaḥa",
+      "gloss": "cleave, split, cut; plough and till the ground",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "One verb holds both the cutting and the tilling, which joins the Hebrew slicing to the Aramaic work and service.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2438, فَلَحَ (n34478)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pilha",
+      "lang": "arc",
+      "form": "פִּלְחָא",
+      "translit": "pilḥā",
+      "gloss": "millstone; slice, portion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּלְחָא (Q00993), Targum of Job 41:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-pelah",
+      "lang": "arc",
+      "form": "פְּלַח",
+      "translit": "pəlaḥ",
+      "gloss": "till, work; serve, worship; split, distribute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּלַח (Q00991), Targum of Exodus 20:9 and Genesis 14:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-plh",
+      "lang": "arc",
+      "form": "ࡐࡋࡄ",
+      "translit": "PLH",
+      "gloss": "Mandaic: serve, attend to, tend",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 374, PLH"
+        }
+      ]
+    },
+    {
+      "id": "akk-palahu",
+      "lang": "akk",
+      "form": "palāḫu",
+      "translit": "palāḫu",
+      "gloss": "fear, revere; serve",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Reverence and service of a god stand close to the Aramaic verb, but Akkadian ḫ does not regularly answer to the ḥ of the Arabic, and nothing in the Akkadian speaks of cutting or tilling.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000022090, palāhu [fear]"
+        }
+      ]
     }
   ],
   "doctrine": []

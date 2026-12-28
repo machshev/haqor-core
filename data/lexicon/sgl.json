@@ -3,7 +3,7 @@
   "root": "סגל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "treasured possession",
   "summary": "Property claimed as one's own treasure. Yahweh uses it of Israel among all peoples.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "uga-sglt"
+        "uga-sglt",
+        "arc-segula",
+        "akk-sikiltu"
       ]
     }
   ],
@@ -47,6 +49,36 @@
         {
           "source": "dulat-2015",
           "locator": "pp. 742–743, sglt, KTU 2.39.7, 12"
+        }
+      ]
+    },
+    {
+      "id": "arc-segula",
+      "lang": "arc",
+      "form": "סְגוּלָא",
+      "translit": "səgūlā",
+      "gloss": "acquisition, property",
+      "relation": "possible",
+      "note": "It is found in the Targums, and may have been taken from the Hebrew word. The verb סַגֵּל is to lay by, save.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְגוּלָא (O00111), Palestinian Targum of Genesis 14:21; סְגַל (O00148), pael"
+        }
+      ]
+    },
+    {
+      "id": "akk-sikiltu",
+      "lang": "akk",
+      "form": "sikiltu",
+      "translit": "sikiltu",
+      "gloss": "acquisition, possession, hoarded property",
+      "relation": "possible",
+      "note": "With the verb sakālu, acquire, appropriate. The meaning is close, but Akkadian k does not regularly answer to Hebrew ג.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000072990, sikiltu [acquisition(s)]; armep/x000061470, sakālu [acquire]"
         }
       ]
     }
