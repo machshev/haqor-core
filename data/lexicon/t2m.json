@@ -3,7 +3,7 @@
   "root": "תאמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "twins",
   "summary": "Two children carried in the same pregnancy. Both Rebekah and Tamar are found to have twins when they give birth.",
   "words": [
@@ -32,6 +32,12 @@
       ],
       "bdb": [
         "w.ad.ab"
+      ],
+      "cognate_ids": [
+        "akk-tuaamu",
+        "ar-tawam",
+        "arc-teyoma",
+        "arc-mandaic-tauma"
       ]
     },
     {
@@ -85,6 +91,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tuaamu",
+        "ar-tawam",
+        "arc-teyoma",
+        "arc-mandaic-tauma"
       ]
     },
     {
@@ -114,7 +126,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-tuaamu"
+            "akk-tuaamu",
+            "ar-tawam",
+            "arc-teyoma",
+            "arc-mandaic-tauma"
           ]
         }
       ]
@@ -133,6 +148,48 @@
           "source": "oracc",
           "locator": "armep, tūʾamu [twin], x000016840",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000016840.html"
+        }
+      ]
+    },
+    {
+      "id": "ar-tawam",
+      "lang": "ar",
+      "form": "تَوْءَمٌ",
+      "translit": "tawʾam",
+      "gloss": "a twin, one of two or more young brought forth at one birth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 292, root تأم, تَوْءَمٌ (n3698); the verb أَتْأَمَتْ “she brought forth two at one birth” (n3694)"
+        }
+      ]
+    },
+    {
+      "id": "arc-teyoma",
+      "lang": "arc",
+      "form": "תְּיוֹמָא",
+      "translit": "təyōmā",
+      "gloss": "twin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "V00427, Targum Genesis 25:24; 38:27; Canticles 4:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-tauma",
+      "lang": "arc",
+      "form": "ࡕࡀࡅࡌࡀ",
+      "translit": "tauma",
+      "gloss": "Mandaic: twins",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 478, tauma 3, Gy 243:5"
         }
       ]
     }

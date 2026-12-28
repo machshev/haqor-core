@@ -3,7 +3,7 @@
   "root": "תלה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "quiver, hang up",
   "summary": "Joseph tells the baker he will be hung on wood. Esau’s hunting equipment includes a quiver, a noun filed with the verb for hanging.",
   "words": [
@@ -28,6 +28,9 @@
       ],
       "bdb": [
         "w.as.ab"
+      ],
+      "cognate_ids": [
+        "akk-tillu"
       ]
     },
     {
@@ -67,6 +70,11 @@
       ],
       "bdb": [
         "w.as.aa"
+      ],
+      "cognate_ids": [
+        "phn-tly",
+        "arc-mandaic-tla",
+        "akk-tullu"
       ]
     }
   ],
@@ -82,6 +90,98 @@
         {
           "source": "jastrow-1903",
           "locator": "תְּלֵי (V00587), Targum Jonathan on Exodus 2:16"
+        }
+      ]
+    },
+    {
+      "id": "phn-tly",
+      "lang": "phn",
+      "form": "𐤕𐤋𐤉",
+      "translit": "tly",
+      "gloss": "hang (a person)",
+      "relation": "cognate",
+      "note": "The one Punic text says that a man hanged culprits, the same use as in Genesis 40.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 492, T-L-Y, Mactar B I 2"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-tla",
+      "lang": "arc",
+      "form": "ࡕࡋࡀ",
+      "translit": "tla",
+      "gloss": "Mandaic: lift, hang, suspend; draw, pull",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 487, TLA; “hung up lamps” DC 34.780"
+        }
+      ]
+    },
+    {
+      "id": "akk-tullu",
+      "lang": "akk",
+      "form": "tullû",
+      "translit": "tullû",
+      "gloss": "bedeck, hang on",
+      "relation": "cognate",
+      "note": "One text uses it of the goddess Ishtar with quivers hung at her right and left.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T p. 464, tullû v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "akk-tillu",
+      "lang": "akk",
+      "form": "tillu",
+      "translit": "tillu",
+      "gloss": "a quiver",
+      "relation": "possible",
+      "note": "The meaning is that of the Hebrew noun. Its doubled l is not explained by the Hebrew root, and the word appears only in late Akkadian texts.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T p. 411, tillu C s. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gez-talawa",
+      "lang": "gez",
+      "form": "ተለወ",
+      "translit": "talawa",
+      "gloss": "adhere, cling to; follow",
+      "relation": "possible",
+      "note": "The consonants agree, but following is a different meaning from hanging, so the link is uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ተለወ, Tobit 6:18 and Matthew 4:20 (TraCES L756925c8f4724fa18b0558ae53cb5e26)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L756925c8f4724fa18b0558ae53cb5e26"
+        }
+      ]
+    },
+    {
+      "id": "ar-tala",
+      "lang": "ar",
+      "form": "تَلَا",
+      "translit": "talā",
+      "gloss": "follow, go behind",
+      "relation": "possible",
+      "note": "The consonants agree, but following is a different meaning from hanging, so the link is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 313, root تلو (n4056)"
         }
       ]
     }

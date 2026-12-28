@@ -3,7 +3,7 @@
   "root": "גלח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "shave",
   "summary": "To remove hair with a blade. Joseph shaves and changes clothes before appearing before Pharaoh.",
   "words": [
@@ -35,7 +35,8 @@
         "c.cb.aa"
       ],
       "cognate_ids": [
-        "arc-gallah"
+        "arc-gallah",
+        "ar-jaliha"
       ]
     }
   ],
@@ -51,6 +52,24 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּלַח (C00922), pael, Targum Onkelos to Leviticus 13:33 and Moed Katan 17b"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaliha",
+      "lang": "ar",
+      "form": "جَلِحَ",
+      "translit": "jaliḥa",
+      "gloss": "be bald at the sides or front of the head",
+      "relation": "cognate",
+      "note": "A longer form of the same Arabic root, with an added m, means to shave the head.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 441, root جلح (n6082); جَلْمَحَ “he shaved his head” (n6084)"
         }
       ]
     }

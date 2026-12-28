@@ -3,7 +3,7 @@
   "root": "מחה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "judgment",
     "writing"
@@ -103,7 +103,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-maha"
+        "ar-maha",
+        "phn-mhy",
+        "arc-mehi-wipe"
       ]
     },
     {
@@ -134,7 +136,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-meha"
+        "arc-meha",
+        "arc-mandaic-mha"
       ]
     },
     {
@@ -161,7 +164,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-meha"
+        "arc-meha",
+        "arc-mandaic-mha"
       ]
     },
     {
@@ -265,7 +269,8 @@
         "syc"
       ],
       "cognate_ids": [
-        "arc-meha"
+        "arc-meha",
+        "arc-mandaic-mha"
       ]
     },
     {
@@ -289,7 +294,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-mahoza",
+        "akk-mahazu"
+      ]
     },
     {
       "word_id": 6,
@@ -317,7 +326,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-meha"
+        "arc-meha",
+        "arc-mandaic-mha"
       ]
     }
   ],
@@ -355,6 +365,102 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "phn-mhy",
+      "lang": "phn",
+      "form": "𐤌𐤇𐤉",
+      "translit": "mḥy",
+      "gloss": "erase, wipe away; eradicate",
+      "relation": "cognate",
+      "note": "Phoenician inscriptions curse whoever erases a name, and ask the gods to blot out that person in turn.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 274–275, M-Ḥ-Y I, KAI 26 A III 12–IV 1; KAI 76 A 4 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mehi-wipe",
+      "lang": "arc",
+      "form": "מְחִי",
+      "translit": "məḥī",
+      "gloss": "wipe off, blot out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M00858, Targum Isaiah 25:8; Exodus 32:32"
+        }
+      ]
+    },
+    {
+      "id": "gez-mahawa",
+      "lang": "gez",
+      "form": "መሐወ",
+      "translit": "maḥawa",
+      "gloss": "pull up, pluck out, tear away",
+      "relation": "possible",
+      "note": "The consonants agree, but the Ge’ez verb is used of uprooting plants. Whether it is the same root as wiping is disputed.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "መሐወ, Matthew 13:29 and Deuteronomy 23:25 (TraCES L90f6a723b0c741a08db67654475ca369)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L90f6a723b0c741a08db67654475ca369"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 99, item 18"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-mha",
+      "lang": "arc",
+      "form": "ࡌࡄࡀ",
+      "translit": "mha",
+      "gloss": "Mandaic: strike, smite, beat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 258–259, MHA"
+        }
+      ]
+    },
+    {
+      "id": "arc-mahoza",
+      "lang": "arc",
+      "form": "מָחוֹזָא",
+      "translit": "māḥōzā",
+      "gloss": "harbour, trading place; large town",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M00817, Targum Psalms 107:30"
+        }
+      ]
+    },
+    {
+      "id": "akk-mahazu",
+      "lang": "akk",
+      "form": "māḫāzu",
+      "translit": "māḫāzu",
+      "gloss": "shrine, temple; city; quay, harbour",
+      "relation": "possible",
+      "note": "The Akkadian noun comes from a verb for taking, so it may be of another root. The Hebrew word may also have been borrowed.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 pp. 85–88, māḫāzu s., sense 5 (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_m1.pdf"
+        }
+      ]
     }
   ],
   "doctrine": [],

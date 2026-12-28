@@ -14,6 +14,36 @@
           "locator": "p. 323, n4214 فَلَاةٌ تُوهٌ and n4210 تَاهَ"
         }
       ]
+    },
+    {
+      "id": "uga-thw",
+      "lang": "uga",
+      "form": "𐎚𐎅𐎆",
+      "translit": "thw",
+      "gloss": "steppe, open wilderness",
+      "relation": "cognate",
+      "note": "The Ugaritic word is the home of the lion in a line of poetry. The Hebrew noun also names a wilderness in Deuteronomy 32:10.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 276, item 3, KTU 1.5 I 14–16"
+        }
+      ]
+    },
+    {
+      "id": "arc-tehe",
+      "lang": "arc",
+      "form": "תְּהֵי",
+      "translit": "təhē",
+      "gloss": "gaze, be astonished, be waste; pause, regret",
+      "relation": "cognate",
+      "note": "The sense of pausing matches the Syriac words for delay. The Targum also uses the verb for the waste earth of Genesis 1:2.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "V00123, Targum Yerushalmi Genesis 1:2; Leviticus 5:5"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -28,7 +58,7 @@
     "earth",
     "creation"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -80,7 +110,8 @@
         ]
       },
       "cognate_ids": [
-        "ar-tuh"
+        "ar-tuh",
+        "uga-thw"
       ]
     },
     {
@@ -131,6 +162,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tehe"
       ]
     },
     {
@@ -152,6 +186,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tehe"
       ]
     }
   ]

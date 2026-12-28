@@ -13,6 +13,60 @@
       "lang": "arc",
       "relation": "cognate",
       "translit": "zīzā"
+    },
+    {
+      "id": "akk-zizu",
+      "lang": "akk",
+      "form": "zīzu",
+      "translit": "zīzu",
+      "gloss": "teat",
+      "relation": "cognate",
+      "note": "This fits the picture in Isaiah 66:11, where Jerusalem’s children suck and are satisfied.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000020400, zīzu [teat]"
+        },
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 333, under ḏd (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "uga-dd",
+      "lang": "uga",
+      "form": "𐎏𐎄",
+      "translit": "ḏd",
+      "gloss": "breast, bosom",
+      "relation": "possible",
+      "note": "The meaning fits Isaiah 66:11, but the last consonant is d where Hebrew has z.",
+      "evidence": [
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 333, ḏd, KTU 1.23:59, 61 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "akk-manzazu",
+      "lang": "akk",
+      "form": "manzāzu",
+      "translit": "manzāzu, also mazzāzu",
+      "gloss": "stand, socle, socket of a door; position, station",
+      "relation": "possible",
+      "note": "The Akkadian noun comes from a verb for standing. The Hebrew word may share that root or may have been borrowed from Akkadian.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 234, manzāzu s. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_m1.pdf"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 282, item 23"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -24,7 +78,7 @@
   "status": "draft",
   "summary": "In both psalms the creatures of the open country are mentioned with other wild animals. Isaiah uses the same noun for something a nursing child can draw from in abundance. Genesis names the Zuzim as a people defeated at Ham. The two doorposts stand on either side of a doorway beneath its lintel. They receive the blood at Pesach and are a place where Israel is told to write Yahweh’s words.",
   "tags": [],
-  "updated": "2026-11-21",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -63,7 +117,11 @@
             }
           ],
           "gloss": "abundance, fullness",
-          "id": "abundance-fullness"
+          "id": "abundance-fullness",
+          "cognate_ids": [
+            "akk-zizu",
+            "uga-dd"
+          ]
         }
       ]
     },
@@ -100,6 +158,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-manzazu"
       ]
     }
   ]

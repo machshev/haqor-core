@@ -2,7 +2,7 @@
   "id": "hlm",
   "root": "הלמ",
   "status": "draft",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "strike, hammer",
   "summary": "הלם is to strike or hammer forcefully.",
   "words": [
@@ -34,7 +34,8 @@
         }
       ],
       "cognate_ids": [
-        "phn-hlm"
+        "phn-hlm",
+        "uga-hlm"
       ]
     },
     {
@@ -64,6 +65,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-halumma",
+        "uga-hlm-there"
       ]
     },
     {
@@ -88,7 +93,9 @@
         }
       ],
       "cognate_ids": [
-        "phn-hlm"
+        "phn-hlm",
+        "uga-hlm",
+        "uga-hlmt"
       ]
     },
     {
@@ -117,7 +124,8 @@
         }
       ],
       "cognate_ids": [
-        "phn-hlm"
+        "phn-hlm",
+        "uga-hlm"
       ]
     },
     {
@@ -158,6 +166,74 @@
         {
           "source": "krahmalkov-2000",
           "locator": "s.v. H-L-M, qal, cross-reference to MHLM for the mint or coinage"
+        }
+      ]
+    },
+    {
+      "id": "uga-hlm",
+      "lang": "uga",
+      "form": "𐎅𐎍𐎎",
+      "translit": "hlm",
+      "gloss": "strike",
+      "relation": "cognate",
+      "note": "A Ugaritic poem has a man struck twice on the crown of the head, as Jael strikes Sisera’s head in Judges 5:26.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 184, §93 Glossary, h-l-m (read from the text layer)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 243, item 30, KTU 1.18 IV 22–23"
+        }
+      ]
+    },
+    {
+      "id": "uga-hlmt",
+      "lang": "uga",
+      "form": "𐎅𐎍𐎎𐎚",
+      "translit": "hlmt",
+      "gloss": "perhaps a hammer",
+      "relation": "possible",
+      "note": "The Ugaritic meaning is itself uncertain.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000006100, hlmt [hammer?]"
+        }
+      ]
+    },
+    {
+      "id": "ar-halumma",
+      "lang": "ar",
+      "form": "هَلُمَّ",
+      "translit": "halumma",
+      "gloss": "come; bring",
+      "relation": "cognate",
+      "note": "The Arabic word is a call to come here, while the Hebrew one is an adverb of place.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3044, هَلُمَّ (n44339)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 154, item 20"
+        }
+      ]
+    },
+    {
+      "id": "uga-hlm-there",
+      "lang": "uga",
+      "form": "𐎅𐎍𐎎",
+      "translit": "hlm",
+      "gloss": "there; behold; as soon as",
+      "relation": "possible",
+      "note": "The sense “there” rests on one passage, and other uses of the word are not about place.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 184, §93 Glossary, hlm, KTU 1.100:6 (read from the text layer)"
         }
       ]
     }

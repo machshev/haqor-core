@@ -3,7 +3,7 @@
   "root": "רוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -81,7 +81,11 @@
         }
       ],
       "cognate_ids": [
-        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636",
+        "ar-rawiya",
+        "arc-rewe",
+        "arc-mandaic-rwa",
+        "sem-sabaic-rwy"
       ]
     },
     {
@@ -107,7 +111,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636",
+        "ar-rawiya",
+        "arc-rewe",
+        "arc-mandaic-rwa"
       ]
     },
     {
@@ -135,7 +142,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636",
+        "ar-rawiya",
+        "sem-sabaic-rwy"
       ]
     },
     {
@@ -161,7 +170,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "gez-l3d042fbbbd344f5aad6b1a14e947e636"
+        "gez-l3d042fbbbd344f5aad6b1a14e947e636",
+        "ar-rawiya",
+        "sem-sabaic-rwy"
       ]
     }
   ],
@@ -178,6 +189,67 @@
           "source": "dillmann-1865",
           "locator": "ረወየ, stem I.1, Genesis 24:22, Haggai 1:6 and Amos 4:8 (TraCES L3d042fbbbd344f5aad6b1a14e947e636)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L3d042fbbbd344f5aad6b1a14e947e636"
+        }
+      ]
+    },
+    {
+      "id": "ar-rawiya",
+      "lang": "ar",
+      "form": "رَوِىَ",
+      "translit": "rawiya",
+      "gloss": "drink enough to quench thirst; (of plants) be well watered",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1194, root روى (n17159)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 79, item 53"
+        }
+      ]
+    },
+    {
+      "id": "arc-rewe",
+      "lang": "arc",
+      "form": "רְוֵי",
+      "translit": "rəwē",
+      "gloss": "drink one’s fill, be drunk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "T00359, Targum Haggai 1:6; Genesis 9:21"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-rwa",
+      "lang": "arc",
+      "form": "ࡓࡅࡀ",
+      "translit": "rwa",
+      "gloss": "Mandaic: drink one’s fill, become drunk, be refreshed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 427, RWA I"
+        }
+      ]
+    },
+    {
+      "id": "sem-sabaic-rwy",
+      "lang": "sem",
+      "form": "𐩧𐩥𐩺",
+      "translit": "rwy",
+      "gloss": "Sabaic: provide with irrigation; a well, watering place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 482, rwy (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

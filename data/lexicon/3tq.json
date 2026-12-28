@@ -3,7 +3,7 @@
   "root": "עתק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "time",
     "movement",
@@ -37,6 +37,9 @@
                 {
                   "ref": "Job.18.4"
                 }
+              ],
+              "cognate_ids": [
+                "akk-etequ"
               ]
             },
             {
@@ -57,7 +60,8 @@
               ],
               "cognate_ids": [
                 "arc-ataq",
-                "ar-atiq"
+                "ar-atiq",
+                "arc-mandaic-atiqa"
               ]
             }
           ]
@@ -84,6 +88,9 @@
                 {
                   "ref": "Job.32.15"
                 }
+              ],
+              "cognate_ids": [
+                "akk-etequ"
               ]
             },
             {
@@ -95,6 +102,9 @@
                   "ref": "Pro.25.1",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-etequ"
               ]
             }
           ]
@@ -150,6 +160,9 @@
               "ref": "Isa.28.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-etequ"
           ]
         },
         {
@@ -167,7 +180,8 @@
           ],
           "cognate_ids": [
             "ar-atiq",
-            "arc-ataq"
+            "arc-ataq",
+            "arc-mandaic-atiqa"
           ]
         }
       ]
@@ -250,7 +264,8 @@
       "root": "עתיק",
       "cognate_ids": [
         "ar-atiq",
-        "arc-ataq"
+        "arc-ataq",
+        "arc-mandaic-atiqa"
       ]
     },
     {
@@ -303,7 +318,8 @@
       "lang": "syc",
       "cognate_ids": [
         "arc-ataq",
-        "ar-atiq"
+        "ar-atiq",
+        "arc-mandaic-atiqa"
       ]
     },
     {
@@ -331,7 +347,8 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-atiq",
-        "arc-ataq"
+        "arc-ataq",
+        "arc-mandaic-atiqa"
       ]
     },
     {
@@ -355,7 +372,8 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-atiq",
-        "arc-ataq"
+        "arc-ataq",
+        "arc-mandaic-atiqa"
       ]
     }
   ],
@@ -388,6 +406,35 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. עֲתַק, Targum Lamentations 3:4"
+        }
+      ]
+    },
+    {
+      "id": "akk-etequ",
+      "lang": "akk",
+      "form": "etēqu",
+      "translit": "etēqu",
+      "gloss": "go past, pass along, cross over; (causative) move on, transfer",
+      "relation": "cognate",
+      "note": "The Akkadian verb keeps the sense of moving on that the Hebrew verb has when Abram moves his camp.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000008800, etēqu [go past]; armep x000023530, etēqu [proceed]"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-atiqa",
+      "lang": "arc",
+      "form": "ࡀࡕࡉࡒࡀ",
+      "translit": "atiqa",
+      "gloss": "Mandaic: old, ancient",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 43, atiqa"
         }
       ]
     }

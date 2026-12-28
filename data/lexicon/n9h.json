@@ -3,7 +3,7 @@
   "root": "נצה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "contend, fight",
   "summary": "Two men striking each other illustrate the verb for a quarrel. The heading of Psalm 60 applies it to David’s conflict with Aram. The spelling also occurs of taking flight and of cities laid waste.",
   "words": [
@@ -216,7 +216,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-nasu"
+      ]
     },
     {
       "word_id": 6,
@@ -312,6 +315,64 @@
         {
           "source": "jastrow-1903",
           "locator": "נְצֵי, N01120, sense 2"
+        }
+      ]
+    },
+    {
+      "id": "akk-nasu",
+      "lang": "akk",
+      "form": "nāṣu",
+      "translit": "nāṣu",
+      "gloss": "plumage, feathers",
+      "relation": "cognate",
+      "note": "An Akkadian story uses it of the feathers of the eagle’s wing.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "N/2 p. 53, nāṣu s. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_n2.pdf"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225"
+        }
+      ]
+    },
+    {
+      "id": "ar-nasiya",
+      "lang": "ar",
+      "form": "نَاصِيَةٌ",
+      "translit": "nāṣiya",
+      "gloss": "hair over the forehead, forelock",
+      "relation": "cognate",
+      "note": "This matches the Hebrew word for plumage in form, but it means hair and not feathers.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3033, نَاصِيَةٌ (n43991)"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 225"
+        }
+      ]
+    },
+    {
+      "id": "gez-nasaya",
+      "lang": "gez",
+      "form": "ነጸየ",
+      "translit": "naṣaya",
+      "gloss": "pluck, pull out hair",
+      "relation": "possible",
+      "note": "Plucking hair may belong with the words for plumage and forelock, but the meaning is not that of any Hebrew word here.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ነጸየ, 1 Esdras 8:68 (TraCES Ld35eb28404584ba9bc0892da268c8db8)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld35eb28404584ba9bc0892da268c8db8"
         }
       ]
     }

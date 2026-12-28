@@ -3,7 +3,7 @@
   "root": "נזמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "ornamental ring",
   "summary": "A ring worn as jewelry. The servant puts a ring on Rebekah’s nose, and Jacob’s household gives up the rings in their ears.",
   "words": [
@@ -42,7 +42,9 @@
         "n.cm.ab"
       ],
       "cognate_ids": [
-        "ar-zimam"
+        "ar-zimam",
+        "gez-zemam",
+        "arc-zemama"
       ]
     }
   ],
@@ -63,6 +65,52 @@
         {
           "source": "klein-1987",
           "locator": "s.v. נֶזֶם, N00474"
+        }
+      ]
+    },
+    {
+      "id": "gez-zemam",
+      "lang": "gez",
+      "form": "ዝማም",
+      "translit": "zəmām",
+      "gloss": "ring through the nostrils of a beast, with its cord; bridle",
+      "relation": "possible",
+      "note": "The meaning is close to a nose ring, but the first n of the Hebrew word is not explained.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ዝማም, Isaiah 37:29 (TraCES L8d7c9d90041b4d7ab2f68af9eea97e1d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8d7c9d90041b4d7ab2f68af9eea97e1d"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-zmama",
+      "lang": "arc",
+      "form": "ࡆࡌࡀࡌࡀ",
+      "translit": "zmama",
+      "gloss": "Mandaic: bridle, curb, muzzle",
+      "relation": "possible",
+      "note": "The first n of the Hebrew word is not explained.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 168–169, zmama"
+        }
+      ]
+    },
+    {
+      "id": "arc-zemama",
+      "lang": "arc",
+      "form": "זְמָמָא",
+      "translit": "zəmāmā",
+      "gloss": "bit; the ring or staff through a camel’s nose",
+      "relation": "possible",
+      "note": "The meaning is close to a nose ring, but the first n of the Hebrew word is not explained.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "G00534, Targum Isaiah 37:29"
         }
       ]
     }
