@@ -13,6 +13,123 @@
       "lang": "phn",
       "relation": "cognate",
       "translit": "ʾy"
+    },
+    {
+      "id": "uga-iy",
+      "lang": "uga",
+      "form": "𐎛𐎊",
+      "translit": "ʾiy",
+      "gloss": "where?",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 37, §38.41, iy “where?”, KTU 1.6:IV:4, and iyṯr “where is Bull?”, a personal name"
+        }
+      ]
+    },
+    {
+      "id": "phn-where",
+      "lang": "phn",
+      "form": "𐤀𐤉",
+      "translit": "ʾy",
+      "gloss": "where?",
+      "relation": "cognate",
+      "note": "Found only in personal names, such as ʾybʿl “Where is Baal?”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 46, ʾY III WHERE? (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ayy",
+      "lang": "ar",
+      "form": "أَىٌّ",
+      "translit": "ʾayy",
+      "gloss": "who? which? what?",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 132, أَىٌّ (n1559)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ay",
+      "lang": "gez",
+      "form": "አይ",
+      "translit": "ʾay",
+      "gloss": "which? of what kind?",
+      "relation": "cognate",
+      "note": "With a further ending it makes አይቴ (ʾayte), “where?”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አይ, interrogative, Job 38:19 (TraCES L94117dfa1e41471e9ddee0f0a3373573)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L94117dfa1e41471e9ddee0f0a3373573"
+        }
+      ]
+    },
+    {
+      "id": "akk-ay-where",
+      "lang": "akk",
+      "form": "aj, ē",
+      "translit": "ayy, ē",
+      "gloss": "where?",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "A/1 p. 220, aj (ē) interr."
+        }
+      ]
+    },
+    {
+      "id": "phn-not",
+      "lang": "phn",
+      "form": "𐤀𐤉",
+      "translit": "ʾy",
+      "gloss": "not (before a finite verb)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 45, ʾY II NOT, KAI 13.3/5 and 14.4/5 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-i",
+      "lang": "gez",
+      "form": "ኢ",
+      "translit": "ʾi",
+      "gloss": "not; un- (set before verbs and nouns)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኢ, negative particle, Psalms 1:1 (TraCES L7f707c9d7e2e40b19bfd009029127b49)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L7f707c9d7e2e40b19bfd009029127b49"
+        }
+      ]
+    },
+    {
+      "id": "akk-aja",
+      "lang": "akk",
+      "form": "aja",
+      "translit": "aya",
+      "gloss": "alas!",
+      "relation": "possible",
+      "note": "A cry of grief. Such cries may arise separately in each language, so the likeness proves little.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "A/1 p. 220, aja s., in the expression uʾa aja"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -75,6 +192,10 @@
               "ref": "Job.22.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-not",
+            "gez-i"
           ]
         },
         {
@@ -90,6 +211,9 @@
               "ref": "Ecc.10.16",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-aja"
           ]
         }
       ],
@@ -111,7 +235,14 @@
             }
           ],
           "gloss": "where?",
-          "id": "where"
+          "id": "where",
+          "cognate_ids": [
+            "uga-iy",
+            "phn-where",
+            "ar-ayy",
+            "gez-ay",
+            "akk-ay-where"
+          ]
         }
       ],
       "summary": "This particle asks about location. Its historical relationship to the noun אִי is unclear."
@@ -140,7 +271,14 @@
             }
           ],
           "gloss": "ask where someone is",
-          "id": "ask-where-someone-is"
+          "id": "ask-where-someone-is",
+          "cognate_ids": [
+            "uga-iy",
+            "phn-where",
+            "ar-ayy",
+            "gez-ay",
+            "akk-ay-where"
+          ]
         }
       ]
     }

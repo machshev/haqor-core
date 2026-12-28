@@ -3,7 +3,7 @@
   "root": "נקד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "speckled, sheep breeder, stud",
   "summary": "Having small spots of a different color. The speckled animals are singled out as Jacob’s wages. Mesha is called a sheep breeder. The account does not explain the relation between that title and the markings of an animal.",
   "words": [
@@ -101,7 +101,9 @@
             }
           ],
           "cognate_ids": [
-            "akk-naqidu"
+            "akk-naqidu",
+            "uga-nqd",
+            "ar-naqqad"
           ]
         }
       ]
@@ -163,6 +165,35 @@
           "source": "oracc",
           "locator": "armep, nāqidu [stock-breeder], x000013500",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000013500.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-nqd",
+      "lang": "uga",
+      "form": "𐎐𐎖𐎄",
+      "translit": "nqd",
+      "gloss": "head shepherd",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001870, nqd [head shepherd] N, plural nqdm"
+        }
+      ]
+    },
+    {
+      "id": "ar-naqqad",
+      "lang": "ar",
+      "form": "نَقَّادٌ",
+      "translit": "naqqād",
+      "gloss": "shepherd of the small sheep called naqad",
+      "relation": "cognate",
+      "note": "Named from نَقَد (naqad), a breed of small, short-legged sheep whose wool was held the best.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2837, نَقَّادٌ (n40367); p. 2836, نَقَدٌ (n40363)"
         }
       ]
     }

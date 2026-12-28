@@ -3,7 +3,7 @@
   "root": "כסס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "reckon shares",
   "summary": "Households count the people who will share each Passover lamb. The allotted number depends on what each person eats.",
   "words": [
@@ -101,7 +101,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-miksu"
+        "akk-miksu",
+        "arc-miksa",
+        "ar-maks",
+        "phn-mks"
       ]
     }
   ],
@@ -124,6 +127,81 @@
         }
       ],
       "note": "The Akkadian tax name is the source of the Northwest Semitic levy term."
+    },
+    {
+      "id": "arc-miksa",
+      "lang": "arc",
+      "form": "מִכְסָא",
+      "translit": "miksā",
+      "gloss": "toll, tax; custom-house",
+      "relation": "loan",
+      "note": "From the same Akkadian tax name.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִכְסָא (M01420), Avodah Zarah 4a"
+        }
+      ]
+    },
+    {
+      "id": "ar-maks",
+      "lang": "ar",
+      "form": "مَكْسٌ",
+      "translit": "maks",
+      "gloss": "tax taken from sellers in the markets",
+      "relation": "loan",
+      "note": "Used of the time before Islam. The word goes back to the Akkadian tax name.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2729, مَكْسٌ (n38821)"
+        }
+      ]
+    },
+    {
+      "id": "phn-mks",
+      "lang": "phn",
+      "form": "𐤌𐤊𐤎",
+      "translit": "mks",
+      "gloss": "customs official (uncertain)",
+      "relation": "possible",
+      "note": "Punic, from one inscription at Carthage whose translation is itself uncertain.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 281, MKS II (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kasasu",
+      "lang": "akk",
+      "form": "kasāsu",
+      "translit": "kasāsu",
+      "gloss": "chew, gnaw",
+      "relation": "cognate",
+      "note": "None of the Hebrew words shares this meaning. Whether reckoning out shares comes from biting or cutting a thing into pieces is not shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000061570, kasāsu [chew] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-kesas",
+      "lang": "arc",
+      "form": "כְּסַס",
+      "translit": "kəsas",
+      "gloss": "cut, chew",
+      "relation": "cognate",
+      "note": "As with the Akkadian, its meaning is not that of the Hebrew verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּסַס (K00950), Yoma 81b"
+        }
+      ]
     }
   ],
   "doctrine": []

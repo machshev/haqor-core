@@ -128,7 +128,10 @@
               "ref": "Job.36.8"
             }
           ],
-          "id": "chain"
+          "id": "chain",
+          "cognate_ids": [
+            "akk-is-qati"
+          ]
         },
         {
           "id": "firebrand",
@@ -139,6 +142,10 @@
               "ref": "Pro.26.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-ziqa",
+            "akk-ziqtu"
           ]
         }
       ],
@@ -172,7 +179,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-is-qati"
+      ]
     }
   ],
   "cognates": [
@@ -192,6 +202,58 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "arc-ziqa",
+      "lang": "arc",
+      "form": "זִיקָא",
+      "translit": "zīqā",
+      "gloss": "shooting star, comet",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Its second sense is a blast of wind.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זִיקָא I (G00404), sense 1, Jerusalem Talmud, Berakhot 9, 13c"
+        }
+      ]
+    },
+    {
+      "id": "akk-ziqtu",
+      "lang": "akk",
+      "form": "zīqtu",
+      "translit": "zīqtu",
+      "gloss": "torch",
+      "relation": "cognate",
+      "note": "The long vowel and single q point to a root z-y-q, with which the spelling זִיקוֹת in Isaiah 50:11 agrees.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000053980, zīqtu [torch] N; armep x000032680, zīqu [torch] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-is-qati",
+      "lang": "akk",
+      "form": "iṣ qātī, izqātu",
+      "translit": "iṣ qātī, izqātu",
+      "gloss": "fetters, handcuffs",
+      "relation": "possible",
+      "note": "Literally “wood of the hands”, later written as one word, izqātu. If the Hebrew words for bonds were borrowed from it, they have no tie to the verb “refine”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "I/J p. 205, iṣ qātī"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000061520, izqātu [fetters] N"
+        }
+      ]
     }
   ],
   "doctrine": [],

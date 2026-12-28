@@ -3,7 +3,7 @@
   "root": "פרא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wild donkey",
   "summary": "A free-ranging donkey. The messenger uses the wild donkey as an image for the life Ishmael will lead.",
   "words": [
@@ -25,7 +25,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-n33344"
+            "ar-n33344",
+            "akk-paru"
           ]
         }
       ],
@@ -46,6 +47,21 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2357, فَرَأْ (n33344)"
+        }
+      ]
+    },
+    {
+      "id": "akk-paru",
+      "lang": "akk",
+      "form": "parû",
+      "translit": "parû",
+      "gloss": "mule",
+      "relation": "possible",
+      "note": "Another animal of the donkey kind. Akkadian loses aleph, so the letters agree, but the shift from wild donkey to mule is not explained.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000054070, parû [mule] N"
         }
       ]
     }

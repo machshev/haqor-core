@@ -3,7 +3,7 @@
   "root": "געה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "low, bellow",
   "summary": "The cry of cattle. The milk cows low as they pull the ark along the road to Beth-shemesh.",
   "words": [
@@ -39,7 +39,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-gei"
+        "arc-gei",
+        "uga-gt"
       ]
     },
     {
@@ -67,6 +68,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mandaic-gaa"
       ]
     },
     {
@@ -107,6 +111,38 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּעִי (C01186), Targum to 1 Samuel 6:12 and Jerusalem Talmud, Berakhot 2, 5a"
+        }
+      ]
+    },
+    {
+      "id": "uga-gt",
+      "lang": "uga",
+      "form": "𐎂𐎓𐎚",
+      "translit": "gʿt",
+      "gloss": "lowing",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, gʿt (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-gaa",
+      "lang": "arc",
+      "form": "ࡂࡀࡀ",
+      "translit": "gaa",
+      "gloss": "cry, howl",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 72, GAA II"
         }
       ]
     }

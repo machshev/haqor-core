@@ -2,7 +2,7 @@
   "id": "dwh",
   "root": "דוה",
   "status": "draft",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be sick, languish, ink",
   "summary": "דוה describes sickness and languishing weakness.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-dawan"
+        "ar-dawan",
+        "gez-dawaya",
+        "uga-dw"
       ]
     },
     {
@@ -49,6 +51,11 @@
               "ref": "Lam.1.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-dawaya",
+            "uga-dw",
+            "ar-dawan"
           ]
         },
         {
@@ -88,6 +95,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-dawaya",
+        "uga-dw",
+        "ar-dawan"
       ]
     },
     {
@@ -114,6 +126,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-dawaya",
+        "uga-dw",
+        "ar-dawan"
       ]
     },
     {
@@ -166,6 +183,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-deyuta",
+        "arc-mandaic-diuta",
+        "ar-dawah"
       ]
     },
     {
@@ -187,6 +209,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-deway",
+        "arc-mandaic-dwa"
       ]
     },
     {
@@ -208,6 +234,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mandaic-dwa"
       ]
     },
     {
@@ -235,6 +264,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mandaic-dwa"
       ]
     }
   ],
@@ -253,6 +285,126 @@
         {
           "source": "lane",
           "locator": "p. 940, root دوى, دَوًى (n13515)"
+        }
+      ]
+    },
+    {
+      "id": "gez-dawaya",
+      "lang": "gez",
+      "form": "ደወየ",
+      "translit": "dawaya",
+      "gloss": "be sick, fall ill",
+      "relation": "cognate",
+      "note": "Its noun ደዌ (dawe) is “sickness, disease”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ደወየ I,1, Isaiah 38:1 and Genesis 42:38 (TraCES Ld588697b551745e4b4c3957a4e762081)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld588697b551745e4b4c3957a4e762081"
+        }
+      ]
+    },
+    {
+      "id": "uga-dw",
+      "lang": "uga",
+      "form": "𐎄𐎆",
+      "translit": "dw",
+      "gloss": "sick",
+      "relation": "cognate",
+      "note": "The noun mdw “illness” is formed as Hebrew מַדְוֶה is.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 65, dw “sick”, mdw “illness”"
+        }
+      ]
+    },
+    {
+      "id": "arc-deway",
+      "lang": "arc",
+      "form": "דְּוַי",
+      "translit": "dəway",
+      "gloss": "grief, affliction",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּוַי (D00236), Targum to Genesis 35:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-dwa",
+      "lang": "arc",
+      "form": "ࡃࡅࡀ",
+      "translit": "dwa",
+      "gloss": "be wretched, miserable; mourn",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 103, DWA"
+        }
+      ]
+    },
+    {
+      "id": "akk-dawu",
+      "lang": "akk",
+      "form": "dawû",
+      "translit": "dawû",
+      "gloss": "jerk, convulse",
+      "relation": "possible",
+      "note": "Said of the body, limbs and eyes. The letters agree, but whether the jerking of a sick body joins it to “be sick” is uncertain.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "dawû I",
+          "url": "https://www.ebl.lmu.de/api/words/daw%C3%BB%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-deyuta",
+      "lang": "arc",
+      "form": "דְּיוּתָא",
+      "translit": "dəyūtā",
+      "gloss": "ink",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּיוּתָא (D00545), Targum to Jeremiah 36:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-diuta",
+      "lang": "arc",
+      "form": "ࡃࡉࡅࡕࡀ",
+      "translit": "diuta",
+      "gloss": "ink, black fluid",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 107, diuta"
+        }
+      ]
+    },
+    {
+      "id": "ar-dawah",
+      "lang": "ar",
+      "form": "دَوَاةٌ",
+      "translit": "dawāh",
+      "gloss": "ink-bottle, inkhorn",
+      "relation": "possible",
+      "note": "The vessel, not the ink. It may be a borrowing from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 940, دَوَاةٌ (n13517)"
         }
       ]
     }

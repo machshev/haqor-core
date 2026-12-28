@@ -3,7 +3,7 @@
   "root": "חספ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "form in flakes, earthenware",
   "summary": "Describes the fine substance left on the ground when the dew lifts, compared with frost. Aramaic חֲסַף names the brittle material mixed with iron in the statue’s feet.",
   "words": [
@@ -33,6 +33,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hasap"
       ]
     },
     {
@@ -81,7 +84,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-h01406"
+            "arc-h01406",
+            "arc-mandaic-haspa",
+            "ar-khazaf",
+            "akk-hasbu"
           ]
         }
       ]
@@ -106,7 +112,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-h01406"
+            "arc-h01406",
+            "arc-mandaic-haspa",
+            "ar-khazaf",
+            "akk-hasbu"
           ]
         }
       ]
@@ -124,6 +133,72 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲסַף II (H01406), Onkelos Leviticus 11:33"
+        }
+      ]
+    },
+    {
+      "id": "arc-mandaic-haspa",
+      "lang": "arc",
+      "form": "ࡄࡀࡎࡐࡀ",
+      "translit": "haspa",
+      "gloss": "clay, potsherd, clay pot",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 125, haspa 1"
+        }
+      ]
+    },
+    {
+      "id": "arc-hasap",
+      "lang": "arc",
+      "form": "חֲסַף",
+      "translit": "ḥăsap̄",
+      "gloss": "peel off; be scaly, rough",
+      "relation": "cognate",
+      "note": "The dictionary compares the manna’s מְחֻסְפָּס (Exo 16:14).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲסַף I (H01405)"
+        }
+      ]
+    },
+    {
+      "id": "ar-khazaf",
+      "lang": "ar",
+      "form": "خَزَفٌ",
+      "translit": "ḫazaf",
+      "gloss": "pottery; clay vessels",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Arabic z, or ṣ in the dialect form, does not regularly answer Aramaic s, so it may be a borrowed word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 732, خَزَفٌ (n10507); p. 750, خَصَفٌ, a dialect form of it (n10784)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hasbu",
+      "lang": "akk",
+      "form": "ḫaṣbu",
+      "translit": "ḫaṣbu",
+      "gloss": "pottery; potsherd; shell, rind",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The first two letters fit the Syriac form חֵצפָּא, but its b does not regularly answer p.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000025670, ḫaṣbu [pottery] N"
         }
       ]
     }

@@ -15,6 +15,50 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/L95a65b4fd18d4d6ba2674e10ba0d1177"
         }
       ]
+    },
+    {
+      "id": "arc-tebuta",
+      "lang": "arc",
+      "form": "תֵּיבוּתָא",
+      "translit": "tēḇūtā",
+      "gloss": "chest, box; ark",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תֵּיבוּתָא (V00411), Targum to Exodus 2:3 and Genesis 6:14"
+        }
+      ]
+    },
+    {
+      "id": "ar-tabut",
+      "lang": "ar",
+      "form": "تَابُوتٌ",
+      "translit": "tābūt",
+      "gloss": "chest, box",
+      "relation": "loan",
+      "note": "Arab scholars disagreed over which Arabic root it belongs to, as is usual with a borrowed word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 321, تَابُوتٌ (n4174)"
+        }
+      ]
+    },
+    {
+      "id": "egy-dbt",
+      "lang": "egy",
+      "form": "ḏbꜣ.t",
+      "translit": "ḏbꜣ.t",
+      "gloss": "shrine; coffin",
+      "relation": "loan",
+      "note": "The likely source of the Hebrew word, though not certain.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla183310, Wb 5, 561.8–12"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -28,7 +72,7 @@
   "tags": [
     "water"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -103,7 +147,9 @@
         "phrases": []
       },
       "cognate_ids": [
-        "gez-l95a65b4fd18d4d6ba2674e10ba0d1177"
+        "gez-l95a65b4fd18d4d6ba2674e10ba0d1177",
+        "arc-tebuta",
+        "ar-tabut"
       ]
     }
   ]

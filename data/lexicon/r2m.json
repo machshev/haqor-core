@@ -3,7 +3,7 @@
   "root": "ראמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -36,7 +36,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-rimu"
+        "akk-rimu",
+        "uga-rum",
+        "gez-reem",
+        "syc-rayma",
+        "arc-remana"
       ]
     },
     {
@@ -65,6 +69,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-raim"
       ]
     },
     {
@@ -106,6 +113,94 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000377 rʾm[bull]N; AKK010007 rīmu[wild bull]N"
+        }
+      ]
+    },
+    {
+      "id": "uga-rum",
+      "lang": "uga",
+      "form": "𐎗𐎜𐎎",
+      "translit": "rʾum",
+      "gloss": "wild ox, buffalo",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 200, §93 Glossary, rʾum, plural rʾumm"
+        }
+      ]
+    },
+    {
+      "id": "ar-rim",
+      "lang": "ar",
+      "form": "رِئْمٌ",
+      "translit": "riʾm",
+      "gloss": "white antelope",
+      "relation": "cognate",
+      "note": "The Arabic names a different horned animal of the wild.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 998, رِئْمٌ (n14315; the headword is misprinted رِثْمٌ in the digital text)"
+        }
+      ]
+    },
+    {
+      "id": "gez-reem",
+      "lang": "gez",
+      "form": "ርኤም",
+      "translit": "rəʾem",
+      "gloss": "wild bull, rhinoceros, unicorn",
+      "relation": "possible",
+      "note": "Known from a later version of the Psalms and from a copyist’s note, so it may be the Hebrew word taken over.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ርኤም, Psalms 28:6 in the later version (TraCES Laec819fbc65d4cfa825d8d8934f758dc)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Laec819fbc65d4cfa825d8d8934f758dc"
+        }
+      ]
+    },
+    {
+      "id": "syc-rayma",
+      "lang": "syc",
+      "form": "ܪܝܡܐ",
+      "translit": "raymā",
+      "gloss": "wild bull, buffalo, unicorn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 539, ܪܝܡܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-remana",
+      "lang": "arc",
+      "form": "רֵימָנָא",
+      "translit": "rēmānā",
+      "gloss": "wild ox",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רֵימָנָא (T00647), Targum to Job 39:9 and Psalms 92:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-raim",
+      "lang": "arc",
+      "form": "רָאִם",
+      "translit": "rāʾim",
+      "gloss": "be high",
+      "relation": "cognate",
+      "note": "A by-form of רוּם “be high”, as the Hebrew verb appears to be. Nothing in it points to the wild ox.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רָאִם (T00023), Targum to Hosea 13:6 and Isaiah 52:13"
         }
       ]
     }

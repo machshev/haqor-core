@@ -3,7 +3,7 @@
   "root": "תלל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cheat, deceive, curls, lofty",
   "summary": "To deal dishonestly with someone. Jacob accuses Laban of cheating him by repeatedly changing his wages.",
   "words": [
@@ -56,7 +56,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n4005"
+            "ar-n4005",
+            "akk-tilu",
+            "arc-tilla",
+            "syc-tella"
           ]
         }
       ],
@@ -144,6 +147,63 @@
         {
           "source": "lane",
           "locator": "Book I, p. 311, تَلٌّ (n4005)"
+        }
+      ]
+    },
+    {
+      "id": "akk-tilu",
+      "lang": "akk",
+      "form": "tīlu",
+      "translit": "tīlu",
+      "gloss": "mound, ruin mound",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000016650, tīlu [(ruin) mound] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-tilla",
+      "lang": "arc",
+      "form": "תִּלָּא",
+      "translit": "tillā",
+      "gloss": "mound, ruins",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תֵּל ², תִּלָּא (V00564), Targum to Deuteronomy 13:17 and Jeremiah 49:2"
+        }
+      ]
+    },
+    {
+      "id": "syc-tella",
+      "lang": "syc",
+      "form": "ܬܠܐ",
+      "translit": "tellā",
+      "gloss": "hill, mound, pile, earthwork",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 613, ܬܠܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-talla",
+      "lang": "ar",
+      "form": "تَلَّ",
+      "translit": "talla",
+      "gloss": "throw down, prostrate",
+      "relation": "cognate",
+      "note": "The Arabic verb of the same letters. Some Arabic scholars explain it as throwing a man down upon a tall, a mound. None of the Hebrew words shares its meaning.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 310, تَلَّهُ (n4002)"
         }
       ]
     }
