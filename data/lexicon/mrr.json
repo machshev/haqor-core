@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "מרר",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "bitterness",
     "grief",
@@ -20,17 +20,12 @@
       "word_id": 0,
       "lemma": "מַר",
       "pos": "adjective",
-      "gloss": "bitter; bitterness, bitterly",
+      "gloss": "bitter; bitterness, bitterly; (as noun) drop",
       "bdb": [
-        "m.dq.ab"
+        "m.dq.ab",
+        "m.dr.ab"
       ],
-      "cognate_ids": [
-        "ar-murr",
-        "akk-marru",
-        "arc-marir",
-        "gez-merar"
-      ],
-      "summary": "Bitter of taste, and so of grief, of a fierce temper, and of a calamity; used also as a noun, “bitterness”, and as an adverb, “bitterly”. Ruth 1:20’s מָרָא, Naomi’s new name, is this word in an Aramaic-looking spelling.",
+      "summary": "Bitter of taste, and so of grief, of a fierce temper, and of a calamity; used also as a noun, “bitterness”, and as an adverb, “bitterly”. Ruth 1:20’s מָרָא, Naomi’s new name, is this word in an Aramaic-looking spelling.\n\nOnce it is a drop. The link to “bitter” is not clear: Arabic marra is to pass, and of water to flow, so it may be a drop that runs off a bucket, but this rests on one use and a possible cognate only.",
       "senses": [
         {
           "id": "bitter-taste",
@@ -67,6 +62,12 @@
             {
               "ref": "Num.5.27"
             }
+          ],
+          "cognate_ids": [
+            "ar-murr",
+            "akk-marru",
+            "arc-marir",
+            "gez-merar"
           ]
         },
         {
@@ -133,6 +134,12 @@
               "role": "defining",
               "note": "“Do not call me נָעֳמִי (pleasant); call me מָרָא, for Shaddai has made it very bitter for me.”"
             }
+          ],
+          "cognate_ids": [
+            "ar-murr",
+            "akk-marru",
+            "arc-marir",
+            "gez-merar"
           ]
         },
         {
@@ -167,6 +174,12 @@
               "ref": "Ezk.3.14",
               "note": "The prophet, lifted by the spirit, went מַר בַּחֲמַת רוּחִי, bitter in the heat of his spirit, with the scroll of “lamentations, mourning and woe” (Ezk 2:10) in him."
             }
+          ],
+          "cognate_ids": [
+            "ar-murr",
+            "akk-marru",
+            "arc-marir",
+            "gez-merar"
           ]
         },
         {
@@ -209,6 +222,27 @@
               "ref": "Hab.1.6",
               "note": "The Chaldeans, הַגּוֹי הַמַּר וְהַנִּמְהָר, the bitter and hasty nation."
             }
+          ],
+          "cognate_ids": [
+            "ar-murr",
+            "akk-marru",
+            "arc-marir",
+            "gez-merar"
+          ]
+        },
+        {
+          "id": "drop",
+          "gloss": "drop",
+          "definition": "A drop that runs from a bucket: a thing too small to count.",
+          "evidence": [
+            {
+              "ref": "Isa.40.15",
+              "role": "defining",
+              "note": "“Behold, the nations are כְּמַר מִדְּלִי, as a drop from a bucket, and counted as the dust on the scales.”"
+            }
+          ],
+          "cognate_ids": [
+            "ar-marra"
           ]
         }
       ],
@@ -1248,34 +1282,6 @@
       ]
     },
     {
-      "word_id": 13,
-      "lemma": "מַר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "drop",
-      "bdb": [
-        "m.dr.ab"
-      ],
-      "cognate_ids": [
-        "ar-marra"
-      ],
-      "summary": "A drop, once only. Its link to the root’s “bitter” is not clear; it may be a second older root in the same letters, “pass, flow”, as Arabic marra is to pass and of water to flow, so a drop that runs off a bucket. One use and a possible cognate only.",
-      "senses": [
-        {
-          "id": "drop",
-          "gloss": "drop",
-          "definition": "A drop that runs from a bucket: a thing too small to count.",
-          "evidence": [
-            {
-              "ref": "Isa.40.15",
-              "role": "defining",
-              "note": "“Behold, the nations are כְּמַר מִדְּלִי, as a drop from a bucket, and counted as the dust on the scales.”"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 14,
       "lemma": "מְרַר",
       "lang": "syc",
@@ -1972,5 +1978,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. Root key מרר, as the corpus keys it. Corpus faults: the database gives root מרר to the rest of BDB’s page after מרר, which are other roots and are not claimed here: מָרֵשָׁה (m.dr.ac, place), מְרָתַיִם (m.dr.af, the place Merathaim, Jer 50:21, a play on ‘double bitterness’ or ‘double rebellion’), מַשָּׂא (m.dr.ag, of נשׂא; Massa son of Ishmael), מְשׂוּרָה (m.dr.am, measure), מַשְׂרֵת (m.dr.az, pan), מַשׁ (m.dr.ba), מֵשָׁא (m.dr.bc), מִשְׁאָל (m.dr.bg, place), מִשְׁאֶרֶת (m.dr.bi, kneading trough, of שׁאר). Not claimed: מָרָה Marah (m.dq.ae), a place, named in Exo 15:23 from the adjective (cited there); the corpus also files adjective tokens under it by spelling. מְרָרִי Merari (m.dq.ap) and the gentilic הַמְּרָרִי (m.dq.aq) are on names/merari.json. m.dr.aa (מרר II “pass, flow”) has no tokens. Cross-references with no tokens, not claimed: m.bc.ac, m.ck.ao, m.dg.ah, m.dg.ai, m.dk.ad, m.dm.ai, w.ba.ai. The corpus files 1Sa 30:6 מָרָה and Exo 23:21 under מרה “rebel”; 1Sa 30:6 is cited here as the qal (feminine perfect, “was bitter”), and Exo 23:21 תַּמֵּר as the hiphil, a judgment call. Jer 31:21 תַּמְרוּרִים “signposts” is תמר (w.ba.ag), not claimed. Many tokens under m.dq.aa and m.dq.ac are the adjective by spelling; uses counted by lexicon-support will overlap. Doctrine ‘the-pierced-one’ places the bitter mourning of Zec 12:10 at Christ’s return by Rev 1:7, following the user’s scheme (Revelation = the return); check. Greek: Thayer derives σμύρνα from Hebrew מֹר and calls μύρον perhaps ‘akin’; Abbott-Smith gives no etymology; Thayer’s (“Hebr. מֹר, מוֹר”) is cited, so σμύρνα is recorded as a loan. Leads not followed: Dillmann for Ge’ez መረረ; Ugaritic mr ‘bitter’ (Wiktionary only); Old South Arabic not checked; Peshitta ܡܡܪܡܪܢܐ (Heb 3:8, for παραπικρασμός of Psa 95:8, where the Hebrew is מְרִיבָה) not added as a word."
+  "note": "Drafted 2026-11-13. Root key מרר, as the corpus keys it. Corpus faults: the database gives root מרר to the rest of BDB’s page after מרר, which are other roots and are not claimed here: מָרֵשָׁה (m.dr.ac, place), מְרָתַיִם (m.dr.af, the place Merathaim, Jer 50:21, a play on ‘double bitterness’ or ‘double rebellion’), מַשָּׂא (m.dr.ag, of נשׂא; Massa son of Ishmael), מְשׂוּרָה (m.dr.am, measure), מַשְׂרֵת (m.dr.az, pan), מַשׁ (m.dr.ba), מֵשָׁא (m.dr.bc), מִשְׁאָל (m.dr.bg, place), מִשְׁאֶרֶת (m.dr.bi, kneading trough, of שׁאר). Not claimed: מָרָה Marah (m.dq.ae), a place, named in Exo 15:23 from the adjective (cited there); the corpus also files adjective tokens under it by spelling. מְרָרִי Merari (m.dq.ap) and the gentilic הַמְּרָרִי (m.dq.aq) are on names/merari.json. m.dr.aa (מרר II “pass, flow”) has no tokens. Cross-references with no tokens, not claimed: m.bc.ac, m.ck.ao, m.dg.ah, m.dg.ai, m.dk.ad, m.dm.ai, w.ba.ai. The corpus files 1Sa 30:6 מָרָה and Exo 23:21 under מרה “rebel”; 1Sa 30:6 is cited here as the qal (feminine perfect, “was bitter”), and Exo 23:21 תַּמֵּר as the hiphil, a judgment call. Jer 31:21 תַּמְרוּרִים “signposts” is תמר (w.ba.ag), not claimed. Many tokens under m.dq.aa and m.dq.ac are the adjective by spelling; uses counted by lexicon-support will overlap. Doctrine ‘the-pierced-one’ places the bitter mourning of Zec 12:10 at Christ’s return by Rev 1:7, following the user’s scheme (Revelation = the return); check. Greek: Thayer derives σμύρνα from Hebrew מֹר and calls μύρον perhaps ‘akin’; Abbott-Smith gives no etymology; Thayer’s (“Hebr. מֹר, מוֹר”) is cited, so σμύρνα is recorded as a loan. Leads not followed: Dillmann for Ge’ez መረረ; Ugaritic mr ‘bitter’ (Wiktionary only); Old South Arabic not checked; Peshitta ܡܡܪܡܪܢܐ (Heb 3:8, for παραπικρασμός of Psa 95:8, where the Hebrew is מְרִיבָה) not added as a word.\n\nMerged 2026-12-28: מַר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 13."
 }

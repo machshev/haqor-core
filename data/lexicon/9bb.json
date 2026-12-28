@@ -3,7 +3,7 @@
   "root": "צבב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "large lizard, litter",
   "summary": "A ground creature counted with the mouse among the unclean animals. The phrase “according to its kind” includes related creatures.",
   "words": [
@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "צָב",
       "pos": "noun",
-      "gloss": "large lizard",
+      "gloss": "large lizard; litter, transport wagon",
       "bdb": [
         "r.ae.ab"
       ],
@@ -30,20 +30,7 @@
           "cognate_ids": [
             "ar-n25428"
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "צָב",
-      "pos": "noun",
-      "gloss": "litter, transport wagon",
-      "bdb": [
-        "r.ad.ab"
-      ],
-      "gender": "m",
-      "summary": "The connection between this word and the other words of this root is uncertain.",
-      "senses": [
+        },
         {
           "id": "litter-transport-wagon",
           "gloss": "litter, transport wagon",
@@ -55,7 +42,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "Once an unclean creature, a large lizard, and elsewhere a litter or covered wagon. How the wagon is connected with the lizard, or with the root's other words, is uncertain."
     }
   ],
   "cognates": [
@@ -77,5 +65,6 @@
       }
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: צָב is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: r.ad.ab."
 }

@@ -3,7 +3,7 @@
   "root": "אנק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "voice",
     "distress"
@@ -69,10 +69,11 @@
       "word_id": 1,
       "lemma": "אֲנָקָה",
       "bdb": [
-        "a.en.ab"
+        "a.en.ab",
+        "a.en.ac"
       ],
       "pos": "noun",
-      "gloss": "groaning, sigh",
+      "gloss": "groaning, sigh; a creeping animal, possibly the gecko",
       "senses": [
         {
           "id": "groan-of-distress",
@@ -95,23 +96,11 @@
           ],
           "kin": [
             "groan"
+          ],
+          "cognate_ids": [
+            "arc-anaq"
           ]
-        }
-      ],
-      "gender": "f",
-      "cognate_ids": [
-        "arc-anaq"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "אֲנָקָה",
-      "bdb": [
-        "a.en.ac"
-      ],
-      "pos": "noun",
-      "gloss": "a creeping animal, possibly the gecko",
-      "senses": [
+        },
         {
           "id": "a-creeping-animal-possibly",
           "gloss": "a creeping animal, possibly the gecko",
@@ -145,5 +134,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic participle expresses the grieved condition in the Ezekiel passage. The Levitical animal may have been named for a sound, but Leviticus supplies no such explanation."
+  "note": "The Aramaic participle expresses the grieved condition in the Ezekiel passage. The Levitical animal may have been named for a sound, but Leviticus supplies no such explanation.\n\nMerged 2026-12-28: אֲנָקָה is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2."
 }

@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נסע",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "journey",
     "wilderness",
@@ -631,14 +631,14 @@
       "lemma": "מַסָּע",
       "pos": "noun",
       "gender": "m",
-      "gloss": "quarrying; stone as quarried",
+      "gloss": "quarrying; stone as quarried; dart, missile",
       "bdb": [
         "n.dz.ac"
       ],
       "cognate_ids": [
         "ar-naza"
       ],
-      "summary": "Once, of the temple's stones: they were dressed where they were quarried, so no iron tool was heard in the house. The hiphil “pull out” stones from the rock (1Ki 5:31; Ecc 10:9) ties it to the root.",
+      "summary": "Once, of the temple's stones: they were dressed where they were quarried, so no iron tool was heard in the house. The hiphil “pull out” stones from the rock (1Ki 5:31; Ecc 10:9) ties this to the root.\n\nOnce it is a dart, in a list of weapons that cannot pierce Leviathan. The link of this sense to the root is not clear: it may be a weapon drawn or let fly, as Arabic nazaʿa is used of drawing a bow, but nothing in the text shows it.",
       "senses": [
         {
           "id": "quarry",
@@ -658,23 +658,7 @@
           "kin": [
             "remove"
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "מַסָּע",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "dart, missile",
-      "bdb": [
-        "n.ea.ab"
-      ],
-      "cognate_ids": [
-        "ar-naza"
-      ],
-      "summary": "Once, in a list of weapons that cannot pierce Leviathan. Its link to the root is not clear: it may be a weapon drawn or let fly, as Arabic nazaʿa is used of drawing a bow, but nothing in the text shows it.",
-      "senses": [
+        },
         {
           "id": "dart",
           "gloss": "dart",
@@ -840,5 +824,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (נָסַע, Num 10:5–35; מַסַּע, Num 10:2, 6, 12, 28). The database keys the root נסע, as the task gave it. BDB keys: n.dz.aa (verb), n.dz.ab (מַסַּע), n.dz.ac (מַסָּע quarry) and n.ea.ab (מַסָּע dart, under BDB's second root n.ea.aa); n.dz.ac and n.ea.ab each count both 1Ki 6:7 and Job 41:18, so each מַסָּע shows two uses where it has one. Zero-token cross-references m.cs.ae and m.cs.af are left out. No proper names of people from this root. No Biblical Aramaic or Peshitta word: the Peshitta has no cognate root (SEDRA), rendering the Greek with other verbs. Not entered: Ugaritic KTU 1.6 VI 27 (l ysʿ alt ṯbtk, “he will surely pull up the support of your seat”), often read with this root, is not in Segert's selected texts and no other Ugaritic dictionary is available; Geʿez nazʿa “pull out” (Dillmann, Leslau) not consulted, no page to cite, and it shares Arabic's irregular z; Sabaic NSʿ “undertake (a campaign), take away” in Biella pp. 318–319 (OCR only, root letter unreadable, and Biella compares Arabic našaʾa and Geʿez naśʾa, so probably the root of נשׂא); Punic N-S-ʾ in Krahmalkov p. 336 is נשׂא. Greek: ἀπαίρω and ἐξαίρω are the Septuagint's words, but no New Testament verse quotes or expounds a verse with נסע, so their New Testament verses are uses only. Open questions for review: (1) whether Arabic نزع should stand as a possible cognate given z for ס; (2) whether the dart belongs to the root at all; (3) the mortality doctrine's reach from Job 4:21 and Isa 38:12."
+  "note": "Drafted 2026-11-13 for Numbers 10 (נָסַע, Num 10:5–35; מַסַּע, Num 10:2, 6, 12, 28). The database keys the root נסע, as the task gave it. BDB keys: n.dz.aa (verb), n.dz.ab (מַסַּע), n.dz.ac (מַסָּע quarry) and n.ea.ab (מַסָּע dart, under BDB's second root n.ea.aa); n.dz.ac and n.ea.ab each count both 1Ki 6:7 and Job 41:18, so each מַסָּע shows two uses where it has one. Zero-token cross-references m.cs.ae and m.cs.af are left out. No proper names of people from this root. No Biblical Aramaic or Peshitta word: the Peshitta has no cognate root (SEDRA), rendering the Greek with other verbs. Not entered: Ugaritic KTU 1.6 VI 27 (l ysʿ alt ṯbtk, “he will surely pull up the support of your seat”), often read with this root, is not in Segert's selected texts and no other Ugaritic dictionary is available; Geʿez nazʿa “pull out” (Dillmann, Leslau) not consulted, no page to cite, and it shares Arabic's irregular z; Sabaic NSʿ “undertake (a campaign), take away” in Biella pp. 318–319 (OCR only, root letter unreadable, and Biella compares Arabic našaʾa and Geʿez naśʾa, so probably the root of נשׂא); Punic N-S-ʾ in Krahmalkov p. 336 is נשׂא. Greek: ἀπαίρω and ἐξαίρω are the Septuagint's words, but no New Testament verse quotes or expounds a verse with נסע, so their New Testament verses are uses only. Open questions for review: (1) whether Arabic نزع should stand as a possible cognate given z for ס; (2) whether the dart belongs to the root at all; (3) the mortality doctrine's reach from Job 4:21 and Isa 38:12.\n\nMerged 2026-12-28: מַסָּע is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: n.ea.ab."
 }

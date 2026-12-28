@@ -91,14 +91,14 @@
   "doctrine": [],
   "gloss": "female, specify, blaspheme, hammer, mallet, quarry hollow, socket, setting",
   "id": "nqb",
-  "note": "Root (2026-11-21): Filed under נקב 'pierce, bore': the verb is scripture's own (2Ki 12:10 וַיִּקֹּב חֹר, Hag 1:6), Arabic نَقَبَ 'perforated, bored' (Lane p. 2833), and נְקֵבָה is its feminine qᵉṭēlā form; how 'female' comes from piercing is not shown by the verses. Other words of the root (נֶקֶב, מַקֶּבֶת if so filed) would join this entry.",
+  "note": "Root (2026-11-21): Filed under נקב 'pierce, bore': the verb is scripture's own (2Ki 12:10 וַיִּקֹּב חֹר, Hag 1:6), Arabic نَقَبَ 'perforated, bored' (Lane p. 2833), and נְקֵבָה is its feminine qᵉṭēlā form; how 'female' comes from piercing is not shown by the verses. Other words of the root (נֶקֶב, מַקֶּבֶת if so filed) would join this entry.\n\nMerged 2026-12-28: מַקֶּבֶת is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 5. BDB keys not named, their tokens being those of the key kept: n.fa.af.",
   "root": "נקב",
   "status": "draft",
   "summary": "נְקֵבָה designates a female. Genesis pairs it with זָכָר, ‘male,’ both for humankind at creation and for the animals entering the ark. The verb also means to specify something, as when Laban asks Jacob to name his wages. With the divine Name as its object, the verb describes the offense for which a man is brought before Moses. The verb also describes the physical act of boring a hole through the lid of Jehoiada’s chest.",
   "tags": [
     "body"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -213,7 +213,7 @@
       "word_id": 3,
       "lemma": "מַקֶּבֶת",
       "pos": "noun",
-      "gloss": "hammer, mallet",
+      "gloss": "hammer, mallet; quarry hollow",
       "gender": "f",
       "senses": [
         {
@@ -223,6 +223,17 @@
           "evidence": [
             {
               "ref": "Jdg.4.21",
+              "role": "defining"
+            }
+          ]
+        },
+        {
+          "id": "quarry-hollow",
+          "gloss": "quarry hollow",
+          "definition": "An opening left by cutting or digging. Israel is told to look back to the rock and quarry from which it was taken.",
+          "evidence": [
+            {
+              "ref": "Isa.51.1",
               "role": "defining"
             }
           ]
@@ -262,29 +273,6 @@
                 "mt-naqqab",
                 "ar-n40327"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 5,
-      "lemma": "מַקֶּבֶת",
-      "pos": "noun",
-      "gloss": "quarry hollow",
-      "bdb": [
-        "n.fa.af"
-      ],
-      "gender": "f",
-      "senses": [
-        {
-          "id": "quarry-hollow",
-          "gloss": "quarry hollow",
-          "definition": "An opening left by cutting or digging. Israel is told to look back to the rock and quarry from which it was taken.",
-          "evidence": [
-            {
-              "ref": "Isa.51.1",
-              "role": "defining"
             }
           ]
         }

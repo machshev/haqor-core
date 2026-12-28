@@ -3,7 +3,7 @@
   "root": "צעד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "ornaments"
@@ -101,7 +101,7 @@
         "r.cx.ac"
       ],
       "pos": "noun",
-      "gloss": "marching",
+      "gloss": "marching; chain or ornament",
       "senses": [
         {
           "id": "marching",
@@ -114,6 +114,17 @@
             },
             {
               "ref": "1Ch.14.15"
+            }
+          ]
+        },
+        {
+          "id": "chain-or-ornament",
+          "gloss": "chain or ornament",
+          "definition": "Isaiah includes these items in the list of ornaments taken from the daughters of Zion. The location on the body is uncertain.",
+          "evidence": [
+            {
+              "ref": "Isa.3.20",
+              "role": "defining"
             }
           ]
         }
@@ -145,29 +156,6 @@
         }
       ],
       "gender": "m"
-    },
-    {
-      "word_id": 4,
-      "lemma": "צְעָדָה",
-      "bdb": [
-        "r.cy.ab"
-      ],
-      "pos": "noun",
-      "gloss": "chain or ornament",
-      "senses": [
-        {
-          "id": "chain-or-ornament",
-          "gloss": "chain or ornament",
-          "definition": "Isaiah includes these items in the list of ornaments taken from the daughters of Zion. The location on the body is uncertain.",
-          "evidence": [
-            {
-              "ref": "Isa.3.20",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "gender": "f"
     },
     {
       "word_id": 5,
@@ -217,5 +205,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Arabic specifies upward motion. Hebrew can describe movement across level ground. The relationship of the ornament words to stepping is uncertain."
+  "note": "Arabic specifies upward motion. Hebrew can describe movement across level ground. The relationship of the ornament words to stepping is uncertain.\n\nMerged 2026-12-28: צְעָדָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: r.cy.ab."
 }

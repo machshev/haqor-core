@@ -3,7 +3,7 @@
   "root": "כננ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "stock, base, fixed support",
   "summary": "In the lament for Israel the vine stock is the one God’s right hand planted. The base of the sanctuary basin illustrates a fixed support.",
   "words": [
@@ -41,10 +41,11 @@
       "word_id": 1,
       "lemma": "כֵּן",
       "bdb": [
-        "k.ca.ab"
+        "k.ca.ab",
+        "k.cb.ab"
       ],
       "pos": "noun",
-      "gloss": "base, station",
+      "gloss": "base, station; gnat, small biting insect",
       "senses": [
         {
           "id": "base-station",
@@ -59,23 +60,11 @@
               "ref": "Gen.40.13",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-stand"
           ]
-        }
-      ],
-      "gender": "m",
-      "cognate_ids": [
-        "akk-stand"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "כֵּן",
-      "bdb": [
-        "k.cb.ab"
-      ],
-      "pos": "noun",
-      "gloss": "gnat, small biting insect",
-      "senses": [
+        },
         {
           "id": "gnat-small-biting-insect",
           "gloss": "gnat, small biting insect",
@@ -129,5 +118,5 @@
       ]
     }
   ],
-  "note": "The stock’s relation to the base or pedestal is possible. The insect has no demonstrated connection. For כֵּן meaning “thus” or “right” see ken under כונ."
+  "note": "The stock’s relation to the base or pedestal is possible. The insect has no demonstrated connection. For כֵּן meaning “thus” or “right” see ken under כונ.\n\nMerged 2026-12-28: כֵּן is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2."
 }

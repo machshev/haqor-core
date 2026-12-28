@@ -3,7 +3,7 @@
   "root": "סרנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Philistine lord",
   "summary": "The ruler of a Philistine city. Joshua counts five such rulers and identifies each by his city.",
   "words": [
@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "סֶרֶן",
       "pos": "noun",
-      "gloss": "Philistine lord",
+      "gloss": "Philistine lord; axle",
       "gender": "m",
       "senses": [
         {
@@ -24,16 +24,7 @@
               "role": "defining"
             }
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "סֶרֶן",
-      "pos": "noun",
-      "gloss": "axle",
-      "gender": "m",
-      "senses": [
+        },
         {
           "id": "axle",
           "gloss": "axle",
@@ -43,14 +34,14 @@
               "ref": "1Ki.7.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-sarna"
           ]
         }
       ],
       "bdb": [
         "o.cn.af"
-      ],
-      "cognate_ids": [
-        "syc-sarna"
       ]
     }
   ],
@@ -70,5 +61,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: סֶרֶן is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1."
 }

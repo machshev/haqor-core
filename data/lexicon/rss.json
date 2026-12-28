@@ -3,7 +3,7 @@
   "root": "רסס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "drops, moisten, fragments",
   "summary": "Dew settles in drops on the beloved's hair. Oil moistens flour for an offering. A noun of the same spelling describes pieces of a shattered house.",
   "words": [
@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "רָסִיס",
       "pos": "noun",
-      "gloss": "dew drop",
+      "gloss": "dew drop; fragment",
       "bdb": [
         "t.dg.ab"
       ],
@@ -26,12 +26,24 @@
               "ref": "Sng.5.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-rashash"
+          ]
+        },
+        {
+          "id": "shattered-fragment",
+          "gloss": "fragment",
+          "definition": "A piece left when something is struck and broken. The great house is smashed into fragments.",
+          "evidence": [
+            {
+              "ref": "Amo.6.11",
+              "role": "defining"
+            }
           ]
         }
       ],
-      "cognate_ids": [
-        "ar-rashash"
-      ]
+      "summary": "A drop of dew, and once the fragments of a shattered house. How the two senses are connected is uncertain."
     },
     {
       "word_id": 1,
@@ -63,30 +75,6 @@
       "cognate_ids": [
         "ar-rashsha"
       ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "רָסִיס",
-      "pos": "noun",
-      "gloss": "fragment",
-      "bdb": [
-        "t.dh.ab"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "shattered-fragment",
-          "gloss": "fragment",
-          "definition": "A piece left when something is struck and broken. The great house is smashed into fragments.",
-          "evidence": [
-            {
-              "ref": "Amo.6.11",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "summary": "Its connection with the word for a drop is uncertain."
     },
     {
       "word_id": 3,
@@ -209,5 +197,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: רָסִיס is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: t.dh.ab."
 }

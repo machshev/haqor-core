@@ -3,7 +3,7 @@
   "root": "צבה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "swollen, female gazelle",
   "summary": "Distended, describing the belly in the wording of the priest’s oath.",
   "words": [
@@ -78,13 +78,9 @@
       "word_id": 2,
       "lemma": "צְבִי",
       "pos": "noun",
-      "gloss": "gazelle",
+      "gloss": "gazelle; splendor",
       "bdb": [
         "r.ah.ab"
-      ],
-      "cognate_ids": [
-        "ar-zaby",
-        "syc-tabya"
       ],
       "gender": "mf",
       "senses": [
@@ -109,17 +105,12 @@
               "ref": "Deu.15.22",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-zaby",
+            "syc-tabya"
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "צְבִי",
-      "pos": "noun",
-      "gloss": "splendor",
-      "gender": "m",
-      "senses": [
+        },
         {
           "id": "splendor",
           "gloss": "splendor",
@@ -131,9 +122,6 @@
             }
           ]
         }
-      ],
-      "bdb": [
-        "r.ag.ab"
       ]
     },
     {
@@ -217,5 +205,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Gazelle cognates added 2026-12-03 for the Peshitta name Tabitha (ܛܒܝܬܐ, Act 9:36), whose Aramaic root טבי answers to this צבי; the name links here by root צבה. No cognate has yet been found for swelling (צָבָה, צָבֶה) or for צְבִי “splendor”, so these now count the gazelle cognates against them; whether gazelle (ṯ̣) and swell or splendor share an older root is unexamined."
+  "note": "Gazelle cognates added 2026-12-03 for the Peshitta name Tabitha (ܛܒܝܬܐ, Act 9:36), whose Aramaic root טבי answers to this צבי; the name links here by root צבה. No cognate has yet been found for swelling (צָבָה, צָבֶה) or for צְבִי “splendor”, so these now count the gazelle cognates against them; whether gazelle (ṯ̣) and swell or splendor share an older root is unexamined.\n\nMerged 2026-12-28: צְבִי is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: r.ag.ab."
 }

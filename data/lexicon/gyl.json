@@ -3,7 +3,7 @@
   "root": "גיל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "joy",
     "age"
@@ -65,7 +65,7 @@
         "c.bw.ab"
       ],
       "pos": "noun",
-      "gloss": "rejoicing",
+      "gloss": "rejoicing; age, generation",
       "senses": [
         {
           "gloss": "joy made evident",
@@ -80,19 +80,7 @@
             }
           ],
           "id": "joy"
-        }
-      ],
-      "gender": "m"
-    },
-    {
-      "word_id": 2,
-      "lemma": "גִּיל",
-      "bdb": [
-        "c.bw.ac"
-      ],
-      "pos": "noun",
-      "gloss": "age, generation",
-      "senses": [
+        },
         {
           "id": "age-generation",
           "gloss": "age, generation",
@@ -102,13 +90,13 @@
               "ref": "Dan.1.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-jil"
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "ar-jil"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 3,
@@ -155,5 +143,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Daniel’s age noun has the same spelling as the joy noun. Arabic confirms the age or generation sense but does not explain how the two Hebrew uses are related. The origin of the place name Giloh is uncertain."
+  "note": "Daniel’s age noun has the same spelling as the joy noun. Arabic confirms the age or generation sense but does not explain how the two Hebrew uses are related. The origin of the place name Giloh is uncertain.\n\nMerged 2026-12-28: גִּיל is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: c.bw.ac."
 }

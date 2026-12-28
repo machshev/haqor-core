@@ -3,7 +3,7 @@
   "root": "עוב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "weather",
     "darkness"
@@ -15,10 +15,11 @@
       "word_id": 0,
       "lemma": "עָב",
       "bdb": [
-        "p.ba.ab"
+        "p.ba.ab",
+        "p.ab.ab"
       ],
       "pos": "noun",
-      "gloss": "cloud, cloud mass, thicket",
+      "gloss": "cloud, cloud mass, thicket; canopy",
       "senses": [
         {
           "id": "cloud",
@@ -33,6 +34,9 @@
             {
               "ref": "Psa.77.18"
             }
+          ],
+          "cognate_ids": [
+            "arc-eba"
           ]
         },
         {
@@ -51,6 +55,9 @@
             {
               "ref": "2Sa.22.12"
             }
+          ],
+          "cognate_ids": [
+            "arc-eba"
           ]
         },
         {
@@ -62,13 +69,24 @@
               "ref": "Jer.4.29",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-eba"
+          ]
+        },
+        {
+          "id": "canopy",
+          "gloss": "canopy",
+          "definition": "A projecting cover at the front of the Hall of Pillars, mentioned alongside the pillars of the porch.",
+          "evidence": [
+            {
+              "ref": "1Ki.7.6",
+              "role": "defining"
+            }
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "arc-eba"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 1,
@@ -100,29 +118,6 @@
       "cognate_ids": [
         "arc-eba"
       ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "עָב",
-      "pos": "noun",
-      "gloss": "canopy",
-      "bdb": [
-        "p.ab.ab"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "canopy",
-          "gloss": "canopy",
-          "definition": "A projecting cover at the front of the Hall of Pillars, mentioned alongside the pillars of the porch.",
-          "evidence": [
-            {
-              "ref": "1Ki.7.6",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
     }
   ],
   "cognates": [
@@ -145,5 +140,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The reading “thicket” is confined to Jeremiah 4:29. Density supplies a possible connection to the usual meaning cloud."
+  "note": "The reading “thicket” is confined to Jeremiah 4:29. Density supplies a possible connection to the usual meaning cloud.\n\nMerged 2026-12-28: עָב is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2."
 }

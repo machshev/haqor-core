@@ -3,7 +3,7 @@
   "root": "נער",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "youth",
     "child",
@@ -21,15 +21,11 @@
       "lemma": "נַעַר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "boy, child; young man, youth; attendant, servant; (plural) young men, fighting men",
+      "gloss": "boy, child; young man, youth; attendant, servant; (plural) young men, fighting men; (once) the scattered (?), or the young of the flock",
       "bdb": [
         "n.ei.ab"
       ],
-      "cognate_ids": [
-        "uga-nar",
-        "phn-nar"
-      ],
-      "summary": "About 240 times. The word names a male not yet an elder, whatever his age, from an unborn or newborn child to a young man of seventeen or a king newly crowned; it is set against זָקֵן “old man”. Because the young serve the old, it also names an attendant, a man who serves another, whatever his age. In the Pentateuch the written text also spells the girl נַעַר (read נַעֲרָה; Deu 22:15–29); those uses belong to נַעֲרָה.",
+      "summary": "About 240 times. The word names a male not yet an elder, whatever his age, from an unborn or newborn child to a young man of seventeen or a king newly crowned; it is set against זָקֵן “old man”. Because the young serve the old, it also names an attendant, a man who serves another, whatever his age. In the Pentateuch the written text also spells the girl נַעַר (read נַעֲרָה; Deu 22:15–29); those uses belong to נַעֲרָה.\n\nOnce (Zec 11:16) its sense is open. Among the sheep the foolish shepherd will neglect, “the perishing he will not visit, הַנַּעַר he will not seek, the broken he will not heal”, it stands where Ezk 34:4, 16 has “the driven away” and “the lost”: so read as what is shaken out, scattered. It may as well be the young of the flock.",
       "senses": [
         {
           "id": "boy-child",
@@ -97,6 +93,10 @@
               "ref": "Gen.48.16",
               "note": "Jacob over Ephraim and Manasseh: “the messenger who redeemed me from all evil, bless the boys.”"
             }
+          ],
+          "cognate_ids": [
+            "uga-nar",
+            "phn-nar"
           ]
         },
         {
@@ -227,6 +227,10 @@
               "ref": "Mat.2.15",
               "note": "Hos 11:1 quoted of Jesus, brought back from Egypt: “Out of Egypt I called my son.”"
             }
+          ],
+          "cognate_ids": [
+            "uga-nar",
+            "phn-nar"
           ]
         },
         {
@@ -329,6 +333,10 @@
             {
               "ref": "Isa.37.6"
             }
+          ],
+          "cognate_ids": [
+            "uga-nar",
+            "phn-nar"
           ]
         },
         {
@@ -367,6 +375,32 @@
               "ref": "1Sa.25.5",
               "note": "David sent ten young men to Nabal."
             }
+          ],
+          "cognate_ids": [
+            "uga-nar",
+            "phn-nar"
+          ]
+        },
+        {
+          "id": "the-scattered-sheep-or",
+          "gloss": "the scattered (sheep); or the young",
+          "definition": "In the list of the sheep a shepherd should care for: one that is to be sought.",
+          "evidence": [
+            {
+              "ref": "Zec.11.16",
+              "role": "defining",
+              "note": "“The perishing he will not visit, הַנַּעַר he will not seek, the broken he will not heal, the standing he will not sustain.”"
+            },
+            {
+              "ref": "Ezk.34.4",
+              "note": "Comparison, without the word: “the driven away (הַנִּדַּחַת) you have not brought back, and the lost you have not sought”; and 34:16, where Yahweh will seek the lost and bring back the driven away."
+            },
+            {
+              "ref": "Ezk.34.16"
+            }
+          ],
+          "kin": [
+            "shake-out"
           ]
         }
       ],
@@ -1313,38 +1347,6 @@
       ]
     },
     {
-      "word_id": 6,
-      "lemma": "נַעַר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "the scattered (?); or the young (of the flock)",
-      "summary": "Once (Zec 11:16), if it is a separate word. Among the sheep the foolish shepherd will neglect, “the perishing he will not visit, הַנַּעַר he will not seek, the broken he will not heal”, it stands where Ezk 34:4, 16 has “the driven away” and “the lost”: so read as what is shaken out, scattered. It may as well be נַעַר “young” of the young of the flock.",
-      "senses": [
-        {
-          "id": "the-scattered-sheep-or",
-          "gloss": "the scattered (sheep); or the young",
-          "definition": "In the list of the sheep a shepherd should care for: one that is to be sought.",
-          "evidence": [
-            {
-              "ref": "Zec.11.16",
-              "role": "defining",
-              "note": "“The perishing he will not visit, הַנַּעַר he will not seek, the broken he will not heal, the standing he will not sustain.”"
-            },
-            {
-              "ref": "Ezk.34.4",
-              "note": "Comparison, without the word: “the driven away (הַנִּדַּחַת) you have not brought back, and the lost you have not sought”; and 34:16, where Yahweh will seek the lost and bring back the driven away."
-            },
-            {
-              "ref": "Ezk.34.16"
-            }
-          ],
-          "kin": [
-            "shake-out"
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 7,
       "lemma": "נָעַר",
       "pos": "verb",
@@ -1639,5 +1641,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key נער, the brief's key. BDB keys: n.ei.ab (נַעַר) is named; n.eh.ab (נַעַר “shaking, scattered ones”) counts 63 tokens that are נַעַר “boy” by spelling, while BDB itself gives it only Zec 11:16, so the word is kept without its key. n.ei.af (נְעוּרוֹת) lists the same 47 tokens as n.ei.ae; n.ei.ae is named, and Jer 32:30 is cited under נְעוּרִים. The Pentateuch's written נַעַר for the girl (read נַעֲרָה, Deu 22) is counted by the database under n.ei.ad. Names: names/naarah.json (n.ei.ah, left off it because it counts the 14 tokens spelled נַעֲרָה, the girl, as well), names/neariah.json (n.ei.aj), names/naarai.json (n.ei.ai). Places left out: נַעֲרָה Naarah (n.ei.ag, Jos 16:7; its key also counts the girl) and נַעֲרָן Naaran (n.ei.ak, 1Ch 7:28), probably the same town (TIPNR na3earaan@Jos.16.7). Left out: נֶפֶג Nepheg (n.ei.am), filed here only by alphabetical position; its root is נפג. Open questions: (1) whether נַעַר “boy” and נָעַר “shake” are one root. Ugaritic has both with ʿ (Segert p. 194), so the cognates do not split them; a link (the boy as one “stirred up”, or the shaken-off?) has no evidence. (2) Whether נָעַר “growl” (Jer 51:38) is a separate root; Arabic naʿara and Akkadian naʾāru support the sound sense, but the Arabic ʿ is the same as the others. (3) Zec 11:16: “the scattered” or “the young”. Leads not followed: Ugaritic nʿrt “maidservant” (Wiktionary's link from Hebrew נַעֲרָה, not in Segert's glossary; DULAT not consulted); Egyptian n-ꜥ-r-n (Semitic loan for “young soldiers” in New Kingdom texts) not looked up in TLA; Lane's نَاعُور “water-wheel”, which Wiktionary derives from Syriac, not followed; Syriac has no nʿr in SEDRA. Jewish Aramaic נְעַר and the post-biblical Hebrew נָעַר “bray” (Jastrow) are leads for the growl verb but the latter is Hebrew, not a cognate. נְעוּרוֹת names no key: n.ei.af lists the same 47 tokens as נְעוּרִים' n.ei.ae, though it occurs once."
+  "note": "Drafted 2026-11-18. Root key נער, the brief's key. BDB keys: n.ei.ab (נַעַר) is named; n.eh.ab (נַעַר “shaking, scattered ones”) counts 63 tokens that are נַעַר “boy” by spelling, while BDB itself gives it only Zec 11:16, so the word is kept without its key. n.ei.af (נְעוּרוֹת) lists the same 47 tokens as n.ei.ae; n.ei.ae is named, and Jer 32:30 is cited under נְעוּרִים. The Pentateuch's written נַעַר for the girl (read נַעֲרָה, Deu 22) is counted by the database under n.ei.ad. Names: names/naarah.json (n.ei.ah, left off it because it counts the 14 tokens spelled נַעֲרָה, the girl, as well), names/neariah.json (n.ei.aj), names/naarai.json (n.ei.ai). Places left out: נַעֲרָה Naarah (n.ei.ag, Jos 16:7; its key also counts the girl) and נַעֲרָן Naaran (n.ei.ak, 1Ch 7:28), probably the same town (TIPNR na3earaan@Jos.16.7). Left out: נֶפֶג Nepheg (n.ei.am), filed here only by alphabetical position; its root is נפג. Open questions: (1) whether נַעַר “boy” and נָעַר “shake” are one root. Ugaritic has both with ʿ (Segert p. 194), so the cognates do not split them; a link (the boy as one “stirred up”, or the shaken-off?) has no evidence. (2) Whether נָעַר “growl” (Jer 51:38) is a separate root; Arabic naʿara and Akkadian naʾāru support the sound sense, but the Arabic ʿ is the same as the others. (3) Zec 11:16: “the scattered” or “the young”. Leads not followed: Ugaritic nʿrt “maidservant” (Wiktionary's link from Hebrew נַעֲרָה, not in Segert's glossary; DULAT not consulted); Egyptian n-ꜥ-r-n (Semitic loan for “young soldiers” in New Kingdom texts) not looked up in TLA; Lane's نَاعُور “water-wheel”, which Wiktionary derives from Syriac, not followed; Syriac has no nʿr in SEDRA. Jewish Aramaic נְעַר and the post-biblical Hebrew נָעַר “bray” (Jastrow) are leads for the growl verb but the latter is Hebrew, not a cognate. נְעוּרוֹת names no key: n.ei.af lists the same 47 tokens as נְעוּרִים' n.ei.ae, though it occurs once.\n\nMerged 2026-12-28: נַעַר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 6."
 }

@@ -3,7 +3,7 @@
   "root": "חבל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "work",
     "birth",
@@ -164,7 +164,7 @@
         "h.af.ab"
       ],
       "pos": "noun",
-      "gloss": "cord, measured portion, company",
+      "gloss": "cord, measured portion, company; destruction",
       "senses": [
         {
           "gloss": "cord or measuring line",
@@ -182,7 +182,10 @@
               "to": "Psa.18.6"
             }
           ],
-          "id": "cord"
+          "id": "cord",
+          "cognate_ids": [
+            "ar-habl"
+          ]
         },
         {
           "id": "allotted-portion",
@@ -196,6 +199,9 @@
             {
               "ref": "Psa.16.6"
             }
+          ],
+          "cognate_ids": [
+            "ar-habl"
           ]
         },
         {
@@ -210,11 +216,25 @@
             {
               "ref": "1Sa.10.10"
             }
+          ],
+          "cognate_ids": [
+            "ar-habl"
+          ]
+        },
+        {
+          "id": "destruction",
+          "gloss": "destruction",
+          "definition": "Micah intensifies the prediction of destruction with a noun from the same consonants.",
+          "evidence": [
+            {
+              "ref": "Mic.2.10",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "arc-habal"
           ]
         }
-      ],
-      "cognate_ids": [
-        "ar-habl"
       ]
     },
     {
@@ -271,31 +291,6 @@
       ],
       "cognate_ids": [
         "ar-habl"
-      ]
-    },
-    {
-      "word_id": 5,
-      "lemma": "חֶבֶל",
-      "bdb": [
-        "h.ag.ab"
-      ],
-      "pos": "noun",
-      "gloss": "destruction",
-      "senses": [
-        {
-          "id": "destruction",
-          "gloss": "destruction",
-          "definition": "Micah intensifies the prediction of destruction with a noun from the same consonants.",
-          "evidence": [
-            {
-              "ref": "Mic.2.10",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-habal"
       ]
     },
     {
@@ -833,5 +828,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The cords of death in Psalm 18 can also suggest pangs. The placement beside snares favours cords. The flower belongs to chavatselet. Habazziniah in Jeremiah 35:3 has additional consonants and no demonstrated connection with this family."
+  "note": "The cords of death in Psalm 18 can also suggest pangs. The placement beside snares favours cords. The flower belongs to chavatselet. Habazziniah in Jeremiah 35:3 has additional consonants and no demonstrated connection with this family.\n\nMerged 2026-12-28: חֶבֶל is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 5. BDB keys not named, their tokens being those of the key kept: h.ag.ab."
 }

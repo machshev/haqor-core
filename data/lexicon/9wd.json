@@ -3,7 +3,7 @@
   "root": "צוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "hunting",
     "refuge",
@@ -79,7 +79,7 @@
         "r.ax.ab"
       ],
       "pos": "noun",
-      "gloss": "hunting, game",
+      "gloss": "hunting, game; provisions",
       "senses": [
         {
           "id": "hunting-game",
@@ -97,17 +97,34 @@
             {
               "ref": "Gen.27.3"
             }
+          ],
+          "cognate_ids": [
+            "ar-sayd",
+            "arc-tsud",
+            "phn-sd",
+            "sab-syd",
+            "uga-swd"
+          ]
+        },
+        {
+          "id": "provisions",
+          "gloss": "provisions",
+          "definition": "Israel’s leaders inspect the Gibeonites’ provisions. In the psalm Yahweh promises to bless Zion’s food supply and satisfy its poor with bread.",
+          "evidence": [
+            {
+              "ref": "Jos.9.14",
+              "role": "defining"
+            },
+            {
+              "ref": "Psa.132.15"
+            }
+          ],
+          "cognate_ids": [
+            "akk-siditu"
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "ar-sayd",
-        "arc-tsud",
-        "phn-sd",
-        "sab-syd",
-        "uga-swd"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 2,
@@ -170,35 +187,6 @@
       ]
     },
     {
-      "word_id": 4,
-      "lemma": "צַיִד",
-      "bdb": [
-        "r.ay.ab"
-      ],
-      "pos": "noun",
-      "gloss": "provisions",
-      "senses": [
-        {
-          "id": "provisions",
-          "gloss": "provisions",
-          "definition": "Israel’s leaders inspect the Gibeonites’ provisions. In the psalm Yahweh promises to bless Zion’s food supply and satisfy its poor with bread.",
-          "evidence": [
-            {
-              "ref": "Jos.9.14",
-              "role": "defining"
-            },
-            {
-              "ref": "Psa.132.15"
-            }
-          ]
-        }
-      ],
-      "gender": "m",
-      "cognate_ids": [
-        "akk-siditu"
-      ]
-    },
-    {
       "word_id": 5,
       "lemma": "צֵידָה",
       "bdb": [
@@ -235,7 +223,7 @@
         "r.ax.ai"
       ],
       "pos": "noun",
-      "gloss": "fortress, stronghold",
+      "gloss": "fortress, stronghold; net",
       "senses": [
         {
           "id": "fortress-stronghold",
@@ -253,13 +241,34 @@
             {
               "ref": "Psa.31.3"
             }
+          ],
+          "cognate_ids": [
+            "arc-metsudta"
+          ]
+        },
+        {
+          "id": "net",
+          "gloss": "net",
+          "definition": "Ezekiel describes a captured ruler taken in Yahweh’s net. Ecclesiastes compares an unforeseen disaster to the net that catches fish. The second example has the form מְצוֹדָה.",
+          "evidence": [
+            {
+              "ref": "Ezk.12.13",
+              "role": "defining"
+            },
+            {
+              "ref": "Ezk.17.20"
+            },
+            {
+              "ref": "Ecc.9.12"
+            }
+          ],
+          "cognate_ids": [
+            "ar-sayd",
+            "arc-metsudta"
           ]
         }
       ],
-      "gender": "f",
-      "cognate_ids": [
-        "arc-metsudta"
-      ]
+      "gender": "f"
     },
     {
       "word_id": 7,
@@ -289,40 +298,6 @@
         }
       ],
       "gender": "f"
-    },
-    {
-      "word_id": 8,
-      "lemma": "מְצוּדָה",
-      "bdb": [
-        "r.ax.ah",
-        "r.ax.ag"
-      ],
-      "pos": "noun",
-      "gloss": "net",
-      "senses": [
-        {
-          "id": "net",
-          "gloss": "net",
-          "definition": "Ezekiel describes a captured ruler taken in Yahweh’s net. Ecclesiastes compares an unforeseen disaster to the net that catches fish. The second example has the form מְצוֹדָה.",
-          "evidence": [
-            {
-              "ref": "Ezk.12.13",
-              "role": "defining"
-            },
-            {
-              "ref": "Ezk.17.20"
-            },
-            {
-              "ref": "Ecc.9.12"
-            }
-          ]
-        }
-      ],
-      "gender": "f",
-      "cognate_ids": [
-        "ar-sayd",
-        "arc-metsudta"
-      ]
     },
     {
       "word_id": 9,
@@ -536,5 +511,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Arabic comparison supports the hunting words. Whether the stronghold nouns and the siegeworks of Ecclesiastes share their origin with the hunting terms is less certain.\n\nCognates (2026-12-03): the hunting words now have Ugaritic, Sabaean, Phoenician and Aramaic support, all with ṣ. The provisions words (צִיד, צַיִד, צֵידָה) are tied to Akkadian ṣidītu “(travel) provisions”, which supports their place under this root. Aramaic מְצוּדְתָּא has both “net” and “stronghold”, so the two מְצוּדָה nouns share one word outside Hebrew too; the stronghold sense of מְצָד and the siegeworks of מָצוֹד still lack a cognate of their own. Ugaritic ṣd “give a banquet”(?) (Segert) may bear on the provisions sense. The Segert and Biella page numbers are read from the OCR."
+  "note": "The Arabic comparison supports the hunting words. Whether the stronghold nouns and the siegeworks of Ecclesiastes share their origin with the hunting terms is less certain.\n\nCognates (2026-12-03): the hunting words now have Ugaritic, Sabaean, Phoenician and Aramaic support, all with ṣ. The provisions words (צִיד, צַיִד, צֵידָה) are tied to Akkadian ṣidītu “(travel) provisions”, which supports their place under this root. Aramaic מְצוּדְתָּא has both “net” and “stronghold”, so the two מְצוּדָה nouns share one word outside Hebrew too; the stronghold sense of מְצָד and the siegeworks of מָצוֹד still lack a cognate of their own. Ugaritic ṣd “give a banquet”(?) (Segert) may bear on the provisions sense. The Segert and Biella page numbers are read from the OCR.\n\nMerged 2026-12-28: מְצוּדָה is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 8. BDB keys not named, their tokens being those of the key kept: r.ax.ag, r.ax.ah.\n\nMerged 2026-12-28: צַיִד is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: r.ay.ab."
 }

@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "רעה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "shepherd",
     "kingship",
@@ -648,15 +648,12 @@
       "lemma": "רֵעַ",
       "pos": "noun",
       "gender": "m",
-      "gloss": "friend, companion; neighbour, fellow; another",
+      "gloss": "friend, companion; neighbour, fellow; another; thought, purpose",
       "bdb": [
-        "t.dl.ab"
+        "t.dl.ab",
+        "t.dm.ab"
       ],
-      "cognate_ids": [
-        "akk-ruu",
-        "uga-ra"
-      ],
-      "summary": "About 190 uses. The man one lives and deals with: a close friend, a fellow, the neighbour whose goods and wife and good name the law guards, and, with אִישׁ, simply “the other”, as English says “one another”.",
+      "summary": "About 190 uses. The man one lives and deals with: a close friend, a fellow, the neighbour whose goods and wife and good name the law guards, and, with אִישׁ, simply “the other”, as English says “one another”.\n\nTwice, in Psalm 139, it is a man’s thought and God’s thoughts. Jewish Aramaic רַעְיוֹנָא “thought” and scripture’s own Aramaic רַעְיוֹן (Dan 2:30) give this sense. How it is tied to the root’s “tend, graze” is not shown; Arabic raʿā “be mindful of, regard” is a possible bridge.",
       "senses": [
         {
           "id": "friend",
@@ -724,6 +721,10 @@
               "ref": "Sng.5.16",
               "note": "“This is my beloved, and this is my friend.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-ruu",
+            "uga-ra"
           ]
         },
         {
@@ -798,6 +799,10 @@
               "ref": "1Sa.15.28",
               "note": "Yahweh has given the kingdom “to your neighbour, who is better than you”."
             }
+          ],
+          "cognate_ids": [
+            "akk-ruu",
+            "uga-ra"
           ]
         },
         {
@@ -831,6 +836,10 @@
               "ref": "Mal.3.16",
               "note": "“Those who feared Yahweh spoke with one another.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-ruu",
+            "uga-ra"
           ]
         },
         {
@@ -855,6 +864,34 @@
             {
               "ref": "Lam.1.2",
               "note": "“All her friends have dealt treacherously with her; they have become her enemies.”"
+            }
+          ],
+          "cognate_ids": [
+            "akk-ruu",
+            "uga-ra"
+          ]
+        },
+        {
+          "id": "thought",
+          "gloss": "thought",
+          "definition": "What is in a man’s mind, known to God before it is spoken; and God’s own purposes.",
+          "cognate_ids": [
+            "arc-rayona",
+            "ar-raa-regard"
+          ],
+          "kin": [
+            "thoughts-of-heart"
+          ],
+          "evidence": [
+            {
+              "ref": "Psa.139.2",
+              "role": "defining",
+              "note": "“You know my sitting down and my rising up; you understand my thought (לְרֵעִי) from afar.”"
+            },
+            {
+              "ref": "Psa.139.17",
+              "role": "defining",
+              "note": "“How precious to me are your thoughts (רֵעֶיךָ), God! How great is their sum!”"
             }
           ]
         }
@@ -942,6 +979,21 @@
             },
             {
               "ref": "Mat.20.13"
+            }
+          ]
+        },
+        {
+          "lemma": "διαλογισμός",
+          "gloss": "thought, reasoning",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "PSA 139:2 word 6",
+              "note": "לְרֵעִי → διαλογισμούς."
+            },
+            {
+              "ref": "Luk.2.35",
+              "note": "“That the thoughts of many hearts may be revealed.”"
             }
           ]
         }
@@ -1404,14 +1456,12 @@
       "lemma": "רְעוּת",
       "pos": "noun",
       "gender": "f",
-      "gloss": "striving, desire (after wind)",
+      "gloss": "striving, desire (after wind); companion, fellow (woman); (with אִשָּׁה) one another",
       "bdb": [
-        "t.dm.ac"
+        "t.dm.ac",
+        "t.dl.ag"
       ],
-      "cognate_ids": [
-        "arc-rayona"
-      ],
-      "summary": "Only in Ecclesiastes, in “רְעוּת רוּחַ”: what a man reaches after, which turns out to be wind. Ezra’s Aramaic רְעוּת “will, pleasure” (Ezr 5:17; 7:18), which answers to Hebrew רָצָה “be pleased”, supports “desire, striving”, and if so the word belongs with that root (see the entry רצה); Hosea’s “Ephraim feeds on wind” (Hos 12:2) suggests “feeding on wind” from the verb. Which the Preacher meant the text does not settle.",
+      "summary": "In Ecclesiastes, in “רְעוּת רוּחַ”, it is what a man reaches after, which turns out to be wind. Ezra’s Aramaic רְעוּת “will, pleasure” (Ezr 5:17; 7:18), which answers to Hebrew רָצָה “be pleased”, supports “desire, striving”, and if so this sense belongs with that root (see the entry רצה); Hosea’s “Ephraim feeds on wind” (Hos 12:2) suggests “feeding on wind” from the verb. Which the Preacher meant the text does not settle.\n\nElsewhere it is the feminine of רֵעַ, used as it is with אִישׁ: “each woman … her neighbour”, and of animals, “each with her mate”.",
       "senses": [
         {
           "id": "striving-wind",
@@ -1448,6 +1498,47 @@
               "ref": "Ecc.6.9",
               "note": "“Better the sight of the eyes than the wandering of desire (נָפֶשׁ); this too is vapour and רְעוּת רוּחַ.”"
             }
+          ],
+          "cognate_ids": [
+            "arc-rayona"
+          ]
+        },
+        {
+          "id": "fellow-woman-neighbour-mate",
+          "gloss": "fellow woman, neighbour; mate",
+          "definition": "Another woman, a woman’s neighbour; and, of birds, each one’s mate.",
+          "kin": [
+            "friend",
+            "neighbour"
+          ],
+          "evidence": [
+            {
+              "ref": "Exo.11.2",
+              "role": "defining",
+              "note": "“Let every man ask of his neighbour (רֵעֵהוּ) and every woman of her neighbour (רְעוּתָהּ).”"
+            },
+            {
+              "ref": "Jer.9.19",
+              "note": "“Teach your daughters a lament, and each woman her neighbour a dirge.”"
+            },
+            {
+              "ref": "Est.1.19",
+              "role": "defining",
+              "note": "“Let the king give her royal place to her רְעוּת who is better than she.”"
+            },
+            {
+              "ref": "Zec.11.9",
+              "note": "“Let those that are left eat each one the flesh of her fellow.”"
+            },
+            {
+              "ref": "Isa.34.15",
+              "to": "Isa.34.16",
+              "note": "The birds of prey gathered “each with her mate … none shall lack her mate”."
+            }
+          ],
+          "cognate_ids": [
+            "akk-ruu",
+            "uga-ra"
           ]
         }
       ],
@@ -1495,113 +1586,6 @@
           }
         ]
       }
-    },
-    {
-      "word_id": 7,
-      "lemma": "רְעוּת",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "companion, fellow (woman); (with אִשָּׁה) one another",
-      "bdb": [
-        "t.dl.ag"
-      ],
-      "cognate_ids": [
-        "akk-ruu",
-        "uga-ra"
-      ],
-      "summary": "The feminine of רֵעַ, used as it is with אִישׁ: “each woman … her neighbour”, and of animals, “each with her mate”.",
-      "senses": [
-        {
-          "id": "fellow-woman-neighbour-mate",
-          "gloss": "fellow woman, neighbour; mate",
-          "definition": "Another woman, a woman’s neighbour; and, of birds, each one’s mate.",
-          "kin": [
-            "friend",
-            "neighbour"
-          ],
-          "evidence": [
-            {
-              "ref": "Exo.11.2",
-              "role": "defining",
-              "note": "“Let every man ask of his neighbour (רֵעֵהוּ) and every woman of her neighbour (רְעוּתָהּ).”"
-            },
-            {
-              "ref": "Jer.9.19",
-              "note": "“Teach your daughters a lament, and each woman her neighbour a dirge.”"
-            },
-            {
-              "ref": "Est.1.19",
-              "role": "defining",
-              "note": "“Let the king give her royal place to her רְעוּת who is better than she.”"
-            },
-            {
-              "ref": "Zec.11.9",
-              "note": "“Let those that are left eat each one the flesh of her fellow.”"
-            },
-            {
-              "ref": "Isa.34.15",
-              "to": "Isa.34.16",
-              "note": "The birds of prey gathered “each with her mate … none shall lack her mate”."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 8,
-      "lemma": "רֵעַ",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "thought, purpose",
-      "bdb": [
-        "t.dm.ab"
-      ],
-      "cognate_ids": [
-        "arc-rayona"
-      ],
-      "summary": "Twice, in Psalm 139, a man’s thought and God’s thoughts. It has the same letters as רֵעַ “friend”; Jewish Aramaic רַעְיוֹנָא “thought” and scripture’s own Aramaic רַעְיוֹן (Dan 2:30) give its sense. How it is tied to the root’s “tend, graze” is not shown; Arabic raʿā “be mindful of, regard” is a possible bridge.",
-      "senses": [
-        {
-          "id": "thought",
-          "gloss": "thought",
-          "definition": "What is in a man’s mind, known to God before it is spoken; and God’s own purposes.",
-          "cognate_ids": [
-            "ar-raa-regard"
-          ],
-          "kin": [
-            "thoughts-of-heart"
-          ],
-          "evidence": [
-            {
-              "ref": "Psa.139.2",
-              "role": "defining",
-              "note": "“You know my sitting down and my rising up; you understand my thought (לְרֵעִי) from afar.”"
-            },
-            {
-              "ref": "Psa.139.17",
-              "role": "defining",
-              "note": "“How precious to me are your thoughts (רֵעֶיךָ), God! How great is their sum!”"
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "διαλογισμός",
-          "gloss": "thought, reasoning",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "PSA 139:2 word 6",
-              "note": "לְרֵעִי → διαλογισμούς."
-            },
-            {
-              "ref": "Luk.2.35",
-              "note": "“That the thoughts of many hearts may be revealed.”"
-            }
-          ]
-        }
-      ]
     },
     {
       "word_id": 9,
@@ -2506,5 +2490,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (רְעוּאֵל, Num 10:29). The corpus keys the root רעה. BDB splits it into three roots (t.dk.* “pasture”, t.dl.* “associate, friend”, t.dm.* “desire, thought”); this entry keeps them as one spelling, and the cognates for the shepherd and friend words (Arabic raʿā, Ugaritic rʿ, Sabaic rʿy) show ʿ throughout, with no split behind ע. The verb’s three BDB keys t.dk.aa, t.dl.aa and t.dl.ad count the same 189 tokens (the verb’s 174 plus Reu and four רָעָה “evil” tokens filed by spelling), so the verb names t.dk.aa only and t.dl.aa is left unclaimed. A second verb word (piel “act as a companion”, Jdg 14:20 only) was later added under t.dl.ad; it duplicates the first verb’s piel stem (sense attend-as-companion), and its definition had been pasted into the root summary (removed 2026-12-01). Whether to merge it into the first verb is for review: ids are kept, so neither was removed. DATABASE FAULT: the word_info rows for about 163 of the verb’s tokens carry root בית (from the place name בֵּית עֵקֶד הָרֹעִים, b.bp.bn, 2Ki 10:12), so lexicon-brief lists them as another root’s verb and lexicon-support counts the verb at 21 uses; the senses here were written from the full list of tokens. Overlaps: t.dl.ab (רֵעַ friend) and t.dm.ab (רֵעַ thought) share four surfaces (Psa 139:17; Pro 6:3; Job 35:4; 42:7); only Psa 139:2, 17 are “thought”. t.dl.al (מֵרֵעַ) shares eight surfaces with רֵעַ plus מִן (Gen 31:49; Jer 9:3; Pro 12:26; Job 6:14; Ecc 4:4 etc.), which are not this noun. Ezra’s Aramaic רְעוּת “will” (xt.al.ab, Ezr 5:17; 7:18) and the Peshitta’s ܪܥܐ “reconcile” and ܬܪܥܘܬܐ “reconciliation” (SEDRA root 1775) are in ratson.json under רצה, where Aramaic ע answers to the older ṣ́ (Arabic raḍiya); the Phoenician rʿt “resolution” (Krahmalkov p. 445, KAI 60) is a lead for that entry, not cited here. Whether the Hebrew “thought, striving” words (רֵעַ, רְעוּת, רַעְיוֹן) and Daniel’s רַעְיוֹן also go back to ṣ́ “be pleased, desire”, or with ʿ to Arabic raʿā “be mindful of”, the evidence gathered does not settle; they stay here by spelling, with Arabic raʿā “be mindful of” as a possible cognate only. Brief tokens of רֵעַ include Mic 4:9 (“why do you cry aloud”, רֵעַ “shout”), which rua.json takes; Exo 32:17 likewise. Pro 18:24 לְהִתְרֹעֵעַ is רעע (“be broken”), playing on רֵעִים. Psa 2:9 תְּרֹעֵם is רעע “break”; the Greek’s ποιμανεῖς (Rev 2:27; 12:5; 19:15) reads it as רעה. רָעָה “evil” and רַע (root רעע) are not this root. Zero-token cross-reference keys m.dm.at, m.dm.au, t.br.ac, t.cm.ao, t.dh.ae, t.dk.ab, t.dk.ad, t.dm.aa, xt.al.aa are left out. Names of the root: רְעוּאֵל (names/reuel.json); רוּת Ruth (t.dl.ah), רְעוּ Reu (t.dl.ai) and רֵעִי Rei (t.dl.ak) have no name entries yet. The Greek-loans section of the brief offers διαλογισμός from רַעְיוֹן; that is Thayer saying the Septuagint uses it for the Aramaic word, not a loan, and it is entered only as a rendering. Peshitta words (SEDRA root 1774 ܪܥܐ: lexemes 3044 ܡܪܥܝܬܐ, 3045 ܪܥܐ, 3046 ܪܥܝܐ, 3047 ܪܥܝܐ; root 1777 ܪܥܐ: 3051 ܪܥܐ, 3052 ܪܥܝܢܐ, 3053 ܬܪܥܝܬܐ) were found by the database’s Peshitta tagging; their verses were not read in Syriac beyond the tagging. Not consulted: Payne Smith (Syriac senses), DULAT for Ugaritic rʿy “shepherd” (Segert’s glossary has only “friend”), Ge’ez rəʿya “pasture” (Dillmann, Leslau), CAD. Segert p. 201 and Biella p. 491 read from the scans’ text layers only. Open questions for review: (1) whether רְעוּת רוּחַ is “striving after wind” or “feeding on wind” (Hos 12:2), and whether the thought words belong under רצה; (2) Psa 37:3 “feed on faithfulness” or “befriend faithfulness”; (3) the reading of Ezk 34:23 and 37:24 in the first doctrine item as the kingdom at Christ’s return. Several tokens counted under the friend key are רֵעַ with מִן, so its own uses are about half the count. The verb names only t.dk.aa and the later piel word none: t.dl.aa and t.dl.ad list the same 189 tokens, so naming them counted the verb two and three times."
+  "note": "Drafted 2026-11-13 for Numbers 10 (רְעוּאֵל, Num 10:29). The corpus keys the root רעה. BDB splits it into three roots (t.dk.* “pasture”, t.dl.* “associate, friend”, t.dm.* “desire, thought”); this entry keeps them as one spelling, and the cognates for the shepherd and friend words (Arabic raʿā, Ugaritic rʿ, Sabaic rʿy) show ʿ throughout, with no split behind ע. The verb’s three BDB keys t.dk.aa, t.dl.aa and t.dl.ad count the same 189 tokens (the verb’s 174 plus Reu and four רָעָה “evil” tokens filed by spelling), so the verb names t.dk.aa only and t.dl.aa is left unclaimed. A second verb word (piel “act as a companion”, Jdg 14:20 only) was later added under t.dl.ad; it duplicates the first verb’s piel stem (sense attend-as-companion), and its definition had been pasted into the root summary (removed 2026-12-01). Whether to merge it into the first verb is for review: ids are kept, so neither was removed. DATABASE FAULT: the word_info rows for about 163 of the verb’s tokens carry root בית (from the place name בֵּית עֵקֶד הָרֹעִים, b.bp.bn, 2Ki 10:12), so lexicon-brief lists them as another root’s verb and lexicon-support counts the verb at 21 uses; the senses here were written from the full list of tokens. Overlaps: t.dl.ab (רֵעַ friend) and t.dm.ab (רֵעַ thought) share four surfaces (Psa 139:17; Pro 6:3; Job 35:4; 42:7); only Psa 139:2, 17 are “thought”. t.dl.al (מֵרֵעַ) shares eight surfaces with רֵעַ plus מִן (Gen 31:49; Jer 9:3; Pro 12:26; Job 6:14; Ecc 4:4 etc.), which are not this noun. Ezra’s Aramaic רְעוּת “will” (xt.al.ab, Ezr 5:17; 7:18) and the Peshitta’s ܪܥܐ “reconcile” and ܬܪܥܘܬܐ “reconciliation” (SEDRA root 1775) are in ratson.json under רצה, where Aramaic ע answers to the older ṣ́ (Arabic raḍiya); the Phoenician rʿt “resolution” (Krahmalkov p. 445, KAI 60) is a lead for that entry, not cited here. Whether the Hebrew “thought, striving” words (רֵעַ, רְעוּת, רַעְיוֹן) and Daniel’s רַעְיוֹן also go back to ṣ́ “be pleased, desire”, or with ʿ to Arabic raʿā “be mindful of”, the evidence gathered does not settle; they stay here by spelling, with Arabic raʿā “be mindful of” as a possible cognate only. Brief tokens of רֵעַ include Mic 4:9 (“why do you cry aloud”, רֵעַ “shout”), which rua.json takes; Exo 32:17 likewise. Pro 18:24 לְהִתְרֹעֵעַ is רעע (“be broken”), playing on רֵעִים. Psa 2:9 תְּרֹעֵם is רעע “break”; the Greek’s ποιμανεῖς (Rev 2:27; 12:5; 19:15) reads it as רעה. רָעָה “evil” and רַע (root רעע) are not this root. Zero-token cross-reference keys m.dm.at, m.dm.au, t.br.ac, t.cm.ao, t.dh.ae, t.dk.ab, t.dk.ad, t.dm.aa, xt.al.aa are left out. Names of the root: רְעוּאֵל (names/reuel.json); רוּת Ruth (t.dl.ah), רְעוּ Reu (t.dl.ai) and רֵעִי Rei (t.dl.ak) have no name entries yet. The Greek-loans section of the brief offers διαλογισμός from רַעְיוֹן; that is Thayer saying the Septuagint uses it for the Aramaic word, not a loan, and it is entered only as a rendering. Peshitta words (SEDRA root 1774 ܪܥܐ: lexemes 3044 ܡܪܥܝܬܐ, 3045 ܪܥܐ, 3046 ܪܥܝܐ, 3047 ܪܥܝܐ; root 1777 ܪܥܐ: 3051 ܪܥܐ, 3052 ܪܥܝܢܐ, 3053 ܬܪܥܝܬܐ) were found by the database’s Peshitta tagging; their verses were not read in Syriac beyond the tagging. Not consulted: Payne Smith (Syriac senses), DULAT for Ugaritic rʿy “shepherd” (Segert’s glossary has only “friend”), Ge’ez rəʿya “pasture” (Dillmann, Leslau), CAD. Segert p. 201 and Biella p. 491 read from the scans’ text layers only. Open questions for review: (1) whether רְעוּת רוּחַ is “striving after wind” or “feeding on wind” (Hos 12:2), and whether the thought words belong under רצה; (2) Psa 37:3 “feed on faithfulness” or “befriend faithfulness”; (3) the reading of Ezk 34:23 and 37:24 in the first doctrine item as the kingdom at Christ’s return. Several tokens counted under the friend key are רֵעַ with מִן, so its own uses are about half the count. The verb names only t.dk.aa and the later piel word none: t.dl.aa and t.dl.ad list the same 189 tokens, so naming them counted the verb two and three times.\n\nMerged 2026-12-28: רְעוּת is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7.\n\nMerged 2026-12-28: רֵעַ is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 8."
 }

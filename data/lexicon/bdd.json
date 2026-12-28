@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "בדד",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "separation",
     "solitude",
@@ -21,17 +21,17 @@
       "lemma": "בַּד",
       "pos": "noun",
       "gender": "m",
-      "gloss": "a part; (לְבַד) alone, by itself, only; (מִלְּבַד) besides; pole, limb, branch",
+      "gloss": "a part; (לְבַד) alone, by itself, only; (מִלְּבַד) besides; pole, limb, branch; linen, linen garments; empty talk, boasting; (pl.) empty talkers",
       "bdb": [
         "b.af.ab",
         "l.ai.ai",
         "m.bz.ak",
-        "b.ae.al"
+        "b.ae.al",
+        "b.ae.ak",
+        "b.ag.ab",
+        "b.ag.aa"
       ],
-      "cognate_ids": [
-        "ar-badda"
-      ],
-      "summary": "A part, one taken apart from the rest. Without a preposition it is used of portions and of the parts that stand out from a thing: the poles that carry the ark and altars, the limbs of a body, the branches of a vine. Nearly all its uses are with a preposition: לְבַד “by itself, alone, only” and מִלְּבַד “apart from, besides”, the commonest words of scripture for “alone” and “besides”.",
+      "summary": "A part, one taken apart from the rest. Without a preposition it is used of portions and of the parts that stand out from a thing: the poles that carry the ark and altars, the limbs of a body, the branches of a vine. Nearly all its uses are with a preposition: לְבַד “by itself, alone, only” and מִלְּבַד “apart from, besides”, the commonest words of scripture for “alone” and “besides”.\n\nIt is also the linen of the priests’ garments, and of the man clothed in linen in Ezekiel and Daniel. How this sense comes from the root of separation is not known: nothing in scripture or the cognates ties it to “part, alone”.\n\nIn a third sense it is talk made up out of one’s own heart, with nothing behind it: the boasting of Moab and of Job’s friend, and in the plural the talkers who give such speech out as signs. This goes with the verb בָּדָא, “invent”, and Syriac bdā “feign”, more than with the root’s sense of being apart; how the two meet is not clear.",
       "senses": [
         {
           "id": "alone",
@@ -135,6 +135,9 @@
           ],
           "kin": [
             "dwell-alone"
+          ],
+          "cognate_ids": [
+            "ar-badda"
           ]
         },
         {
@@ -202,6 +205,9 @@
           ],
           "kin": [
             "yahweh-alone-led"
+          ],
+          "cognate_ids": [
+            "ar-badda"
           ]
         },
         {
@@ -265,6 +271,9 @@
               "ref": "Ezr.2.65",
               "note": "The congregation numbered “besides their servants and their maids”; also Neh 7:67."
             }
+          ],
+          "cognate_ids": [
+            "ar-badda"
           ]
         },
         {
@@ -299,6 +308,9 @@
               "ref": "Jdg.7.5",
               "note": "“Everyone who laps the water with his tongue … you shall set him by himself.”"
             }
+          ],
+          "cognate_ids": [
+            "ar-badda"
           ]
         },
         {
@@ -367,6 +379,133 @@
               "ref": "Hos.11.6",
               "note": "“The sword shall whirl in his cities and consume his בַּדָּיו”: beside “his cities”, likely the bars of their gates; but the word could be read as the empty talkers of Isa 44:25."
             }
+          ],
+          "cognate_ids": [
+            "ar-badda"
+          ]
+        },
+        {
+          "id": "linen-of-priestly-garments",
+          "gloss": "linen (of priestly garments)",
+          "definition": "The cloth of the priests’ undergarments and of the high priest’s garments on the day of coverings: linen, made of fine twined שֵׁשׁ.",
+          "evidence": [
+            {
+              "ref": "Exo.39.28",
+              "role": "defining",
+              "note": "“The linen breeches (מִכְנְסֵי הַבָּד) of fine twined linen (שֵׁשׁ מָשְׁזָר)”: the בַּד garment made of שֵׁשׁ."
+            },
+            {
+              "ref": "Exo.28.42",
+              "role": "defining",
+              "note": "“Linen breeches (מִכְנְסֵי־בָד) to cover the flesh of their nakedness, from the loins to the thighs.”"
+            },
+            {
+              "ref": "Lev.16.4",
+              "role": "defining",
+              "note": "On the day of coverings the high priest puts on “the holy linen coat, the linen breeches, the linen sash and the linen turban; these are holy garments”."
+            },
+            {
+              "ref": "Lev.16.23",
+              "note": "He takes off the linen garments when he comes out of the holy place; also Lev 16:32."
+            },
+            {
+              "ref": "Lev.6.3",
+              "note": "The priest puts on “his linen garment (מִדּוֹ בַד) and linen breeches” to take up the ashes of the altar."
+            },
+            {
+              "ref": "1Sa.2.18",
+              "note": "“Samuel ministered before Yahweh, a boy girded with a linen ephod.”"
+            },
+            {
+              "ref": "1Sa.22.18",
+              "note": "Doeg kills eighty-five men “who wore a linen ephod”: priests."
+            },
+            {
+              "ref": "2Sa.6.14",
+              "note": "David danced before Yahweh “girded with a linen ephod”; also 1Ch 15:27 with בּוּץ."
+            }
+          ]
+        },
+        {
+          "id": "clothed-in-linen-of",
+          "gloss": "(clothed in) linen, of a messenger from God",
+          "definition": "The dress of the man in Ezekiel’s and Daniel’s visions who marks, judges and reveals, clothed as a priest.",
+          "evidence": [
+            {
+              "ref": "Ezk.9.2",
+              "role": "defining",
+              "note": "Among the six men with weapons, “one man clothed in linen (לָבֻשׁ בַּדִּים), with a writer’s inkhorn at his side”, who marks the foreheads of those who sigh (Ezk 9:4)."
+            },
+            {
+              "ref": "Ezk.9.11",
+              "note": "The man clothed in linen reports, “I have done as you commanded me.”"
+            },
+            {
+              "ref": "Ezk.10.2",
+              "note": "He takes coals of fire from between the cherubim; also Ezk 10:6, 7."
+            },
+            {
+              "ref": "Dan.10.5",
+              "role": "defining",
+              "note": "“A man clothed in linen (לָבוּשׁ בַּדִּים), his loins girded with gold of Uphaz”, his face as lightning and eyes as torches of fire."
+            },
+            {
+              "ref": "Dan.12.6",
+              "note": "“How long to the end of these wonders?” asked of the man clothed in linen; also Dan 12:7."
+            }
+          ]
+        },
+        {
+          "id": "empty-talk",
+          "gloss": "empty talk, boasting",
+          "definition": "Words that claim more than is so; boasts with no truth or deed behind them.",
+          "evidence": [
+            {
+              "ref": "Isa.16.6",
+              "role": "defining",
+              "note": "“We have heard of the pride of Moab … his pride and his arrogance and his wrath; his בַּדָּיו are not so”: his boasts are not true."
+            },
+            {
+              "ref": "Jer.48.30",
+              "role": "defining",
+              "note": "“I know his wrath, says Yahweh, that it is not so; his בַּדָּיו have done not so”: boasts not matched by deeds."
+            },
+            {
+              "ref": "Job.11.3",
+              "role": "defining",
+              "note": "Zophar to Job: “Should your בַּדֶּיךָ make men hold their peace? And when you mock, shall no one make you ashamed?”"
+            }
+          ],
+          "kin": [
+            "invent"
+          ],
+          "cognate_ids": [
+            "syc-bdy",
+            "arc-beda"
+          ]
+        },
+        {
+          "id": "pl-empty-talkers-false",
+          "gloss": "(pl.) empty talkers, false diviners",
+          "definition": "Those whose words are invented: men who give out signs and counsel that Yahweh brings to nothing.",
+          "evidence": [
+            {
+              "ref": "Isa.44.25",
+              "role": "defining",
+              "note": "Yahweh “frustrates the signs of the בַּדִּים and makes diviners (קֹסְמִים) mad, turns the wise backward and makes their knowledge foolish”."
+            },
+            {
+              "ref": "Jer.50.36",
+              "role": "defining",
+              "note": "“A sword is upon the בַּדִּים, and they shall become fools”: among Babylon’s princes and wise men (Jer 50:35)."
+            }
+          ],
+          "kin": [
+            "invent"
+          ],
+          "cognate_ids": [
+            "syc-bdy",
+            "arc-beda"
           ]
         }
       ],
@@ -413,6 +552,40 @@
               "note": "The scribe: “there is one God, and there is none other but him (πλὴν αὐτοῦ)”, the confession of Deu 4:35, אֵין עוֹד מִלְבַדּוֹ."
             }
           ]
+        },
+        {
+          "lemma": "ποδήρης",
+          "gloss": "(a robe) reaching to the feet",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Ezk.9.2, בַּדִּים → ποδήρη; ποδήρης renders בַּד ×3"
+            },
+            {
+              "ref": "Rev.1.13",
+              "role": "defining",
+              "note": "One like the son of man “clothed with a garment down to the foot (ποδήρη), and girded about the breasts with a golden girdle”, with eyes as a flame of fire and feet like bronze (Rev 1:14–15): Daniel’s man clothed in linen (Dan 10:5–6), in the Septuagint’s word for Ezekiel’s."
+            }
+          ]
+        },
+        {
+          "lemma": "βύσσινος",
+          "gloss": "of fine linen",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Dan.10.5, בַּדִּים → βύσσινα; βύσσινος renders בַּד ×4"
+            },
+            {
+              "ref": "Rev.19.8",
+              "role": "defining",
+              "note": "The bride is given “to be clothed in fine linen (βύσσινον), clean and white; for the fine linen is the righteousness of the saints”."
+            },
+            {
+              "ref": "Rev.19.14",
+              "note": "The armies in heaven follow him “clothed in fine linen, white and clean”."
+            }
+          ]
         }
       ],
       "usage": {
@@ -424,6 +597,39 @@
               {
                 "ref": "Deu.4.35",
                 "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "שֵׁשׁ",
+            "note": "Fine linen, the stuff the בַּד breeches are made of.",
+            "evidence": [
+              {
+                "ref": "Exo.39.28",
+                "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "קֹסְמִים",
+            "note": "Diviners, beside the בַּדִּים whose signs Yahweh frustrates.",
+            "evidence": [
+              {
+                "ref": "Isa.44.25",
+                "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "גַּאֲוָה",
+            "note": "Pride, of which Moab’s boasts are the voice.",
+            "evidence": [
+              {
+                "ref": "Isa.16.6",
+                "role": "defining"
+              },
+              {
+                "ref": "Jer.48.29"
               }
             ]
           }
@@ -496,6 +702,51 @@
               {
                 "ref": "Exo.30.34",
                 "role": "defining"
+              }
+            ]
+          },
+          {
+            "phrase": "אֵפוֹד בָּד",
+            "gloss": "a linen ephod",
+            "evidence": [
+              {
+                "ref": "1Sa.2.18",
+                "role": "defining"
+              },
+              {
+                "ref": "1Sa.22.18"
+              },
+              {
+                "ref": "2Sa.6.14"
+              }
+            ]
+          },
+          {
+            "phrase": "לָבֻשׁ בַּדִּים",
+            "gloss": "clothed in linen",
+            "evidence": [
+              {
+                "ref": "Ezk.9.2",
+                "role": "defining"
+              },
+              {
+                "ref": "Dan.10.5"
+              },
+              {
+                "ref": "Dan.12.7"
+              }
+            ]
+          },
+          {
+            "phrase": "לֹא־כֵן בַּדָּיו",
+            "gloss": "his boasts are not so",
+            "evidence": [
+              {
+                "ref": "Isa.16.6",
+                "role": "defining"
+              },
+              {
+                "ref": "Jer.48.30"
               }
             ]
           }
@@ -731,279 +982,6 @@
           ]
         }
       ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "בַּד",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "linen; linen garments",
-      "bdb": [
-        "b.ae.ak"
-      ],
-      "summary": "The linen of the priests’ garments, and of the man clothed in linen in Ezekiel and Daniel. How it comes from the root of separation is not known: nothing in scripture or the cognates ties it to “part, alone”, and it may be another word in the same spelling.",
-      "senses": [
-        {
-          "id": "linen-of-priestly-garments",
-          "gloss": "linen (of priestly garments)",
-          "definition": "The cloth of the priests’ undergarments and of the high priest’s garments on the day of coverings: linen, made of fine twined שֵׁשׁ.",
-          "evidence": [
-            {
-              "ref": "Exo.39.28",
-              "role": "defining",
-              "note": "“The linen breeches (מִכְנְסֵי הַבָּד) of fine twined linen (שֵׁשׁ מָשְׁזָר)”: the בַּד garment made of שֵׁשׁ."
-            },
-            {
-              "ref": "Exo.28.42",
-              "role": "defining",
-              "note": "“Linen breeches (מִכְנְסֵי־בָד) to cover the flesh of their nakedness, from the loins to the thighs.”"
-            },
-            {
-              "ref": "Lev.16.4",
-              "role": "defining",
-              "note": "On the day of coverings the high priest puts on “the holy linen coat, the linen breeches, the linen sash and the linen turban; these are holy garments”."
-            },
-            {
-              "ref": "Lev.16.23",
-              "note": "He takes off the linen garments when he comes out of the holy place; also Lev 16:32."
-            },
-            {
-              "ref": "Lev.6.3",
-              "note": "The priest puts on “his linen garment (מִדּוֹ בַד) and linen breeches” to take up the ashes of the altar."
-            },
-            {
-              "ref": "1Sa.2.18",
-              "note": "“Samuel ministered before Yahweh, a boy girded with a linen ephod.”"
-            },
-            {
-              "ref": "1Sa.22.18",
-              "note": "Doeg kills eighty-five men “who wore a linen ephod”: priests."
-            },
-            {
-              "ref": "2Sa.6.14",
-              "note": "David danced before Yahweh “girded with a linen ephod”; also 1Ch 15:27 with בּוּץ."
-            }
-          ]
-        },
-        {
-          "id": "clothed-in-linen-of",
-          "gloss": "(clothed in) linen, of a messenger from God",
-          "definition": "The dress of the man in Ezekiel’s and Daniel’s visions who marks, judges and reveals, clothed as a priest.",
-          "evidence": [
-            {
-              "ref": "Ezk.9.2",
-              "role": "defining",
-              "note": "Among the six men with weapons, “one man clothed in linen (לָבֻשׁ בַּדִּים), with a writer’s inkhorn at his side”, who marks the foreheads of those who sigh (Ezk 9:4)."
-            },
-            {
-              "ref": "Ezk.9.11",
-              "note": "The man clothed in linen reports, “I have done as you commanded me.”"
-            },
-            {
-              "ref": "Ezk.10.2",
-              "note": "He takes coals of fire from between the cherubim; also Ezk 10:6, 7."
-            },
-            {
-              "ref": "Dan.10.5",
-              "role": "defining",
-              "note": "“A man clothed in linen (לָבוּשׁ בַּדִּים), his loins girded with gold of Uphaz”, his face as lightning and eyes as torches of fire."
-            },
-            {
-              "ref": "Dan.12.6",
-              "note": "“How long to the end of these wonders?” asked of the man clothed in linen; also Dan 12:7."
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ποδήρης",
-          "gloss": "(a robe) reaching to the feet",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Ezk.9.2, בַּדִּים → ποδήρη; ποδήρης renders בַּד ×3"
-            },
-            {
-              "ref": "Rev.1.13",
-              "role": "defining",
-              "note": "One like the son of man “clothed with a garment down to the foot (ποδήρη), and girded about the breasts with a golden girdle”, with eyes as a flame of fire and feet like bronze (Rev 1:14–15): Daniel’s man clothed in linen (Dan 10:5–6), in the Septuagint’s word for Ezekiel’s."
-            }
-          ]
-        },
-        {
-          "lemma": "βύσσινος",
-          "gloss": "of fine linen",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Dan.10.5, בַּדִּים → βύσσινα; βύσσινος renders בַּד ×4"
-            },
-            {
-              "ref": "Rev.19.8",
-              "role": "defining",
-              "note": "The bride is given “to be clothed in fine linen (βύσσινον), clean and white; for the fine linen is the righteousness of the saints”."
-            },
-            {
-              "ref": "Rev.19.14",
-              "note": "The armies in heaven follow him “clothed in fine linen, white and clean”."
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "שֵׁשׁ",
-            "note": "Fine linen, the stuff the בַּד breeches are made of.",
-            "evidence": [
-              {
-                "ref": "Exo.39.28",
-                "role": "defining"
-              }
-            ]
-          }
-        ],
-        "phrases": [
-          {
-            "phrase": "אֵפוֹד בָּד",
-            "gloss": "a linen ephod",
-            "evidence": [
-              {
-                "ref": "1Sa.2.18",
-                "role": "defining"
-              },
-              {
-                "ref": "1Sa.22.18"
-              },
-              {
-                "ref": "2Sa.6.14"
-              }
-            ]
-          },
-          {
-            "phrase": "לָבֻשׁ בַּדִּים",
-            "gloss": "clothed in linen",
-            "evidence": [
-              {
-                "ref": "Ezk.9.2",
-                "role": "defining"
-              },
-              {
-                "ref": "Dan.10.5"
-              },
-              {
-                "ref": "Dan.12.7"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 4,
-      "lemma": "בַּד",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "empty talk, boasting; (pl.) empty talkers",
-      "bdb": [
-        "b.ag.ab",
-        "b.ag.aa"
-      ],
-      "cognate_ids": [
-        "syc-bdy",
-        "arc-beda"
-      ],
-      "summary": "Talk made up out of one’s own heart, with nothing behind it: the boasting of Moab and of Job’s friend, and in the plural the talkers who give such speech out as signs. It goes with the verb בָּדָא, “invent”, and Syriac bdā “feign”, more than with the root’s sense of being apart; how the two meet is not clear.",
-      "senses": [
-        {
-          "id": "empty-talk",
-          "gloss": "empty talk, boasting",
-          "definition": "Words that claim more than is so; boasts with no truth or deed behind them.",
-          "evidence": [
-            {
-              "ref": "Isa.16.6",
-              "role": "defining",
-              "note": "“We have heard of the pride of Moab … his pride and his arrogance and his wrath; his בַּדָּיו are not so”: his boasts are not true."
-            },
-            {
-              "ref": "Jer.48.30",
-              "role": "defining",
-              "note": "“I know his wrath, says Yahweh, that it is not so; his בַּדָּיו have done not so”: boasts not matched by deeds."
-            },
-            {
-              "ref": "Job.11.3",
-              "role": "defining",
-              "note": "Zophar to Job: “Should your בַּדֶּיךָ make men hold their peace? And when you mock, shall no one make you ashamed?”"
-            }
-          ],
-          "kin": [
-            "invent"
-          ]
-        },
-        {
-          "id": "pl-empty-talkers-false",
-          "gloss": "(pl.) empty talkers, false diviners",
-          "definition": "Those whose words are invented: men who give out signs and counsel that Yahweh brings to nothing.",
-          "evidence": [
-            {
-              "ref": "Isa.44.25",
-              "role": "defining",
-              "note": "Yahweh “frustrates the signs of the בַּדִּים and makes diviners (קֹסְמִים) mad, turns the wise backward and makes their knowledge foolish”."
-            },
-            {
-              "ref": "Jer.50.36",
-              "role": "defining",
-              "note": "“A sword is upon the בַּדִּים, and they shall become fools”: among Babylon’s princes and wise men (Jer 50:35)."
-            }
-          ],
-          "kin": [
-            "invent"
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "קֹסְמִים",
-            "note": "Diviners, beside the בַּדִּים whose signs Yahweh frustrates.",
-            "evidence": [
-              {
-                "ref": "Isa.44.25",
-                "role": "defining"
-              }
-            ]
-          },
-          {
-            "lemma": "גַּאֲוָה",
-            "note": "Pride, of which Moab’s boasts are the voice.",
-            "evidence": [
-              {
-                "ref": "Isa.16.6",
-                "role": "defining"
-              },
-              {
-                "ref": "Jer.48.29"
-              }
-            ]
-          }
-        ],
-        "phrases": [
-          {
-            "phrase": "לֹא־כֵן בַּדָּיו",
-            "gloss": "his boasts are not so",
-            "evidence": [
-              {
-                "ref": "Isa.16.6",
-                "role": "defining"
-              },
-              {
-                "ref": "Jer.48.30"
-              }
-            ]
-          }
-        ]
-      }
     },
     {
       "word_id": 5,
@@ -1243,5 +1221,5 @@
       ]
     }
   ],
-  "note": "Root key בדד as the corpus keys it. Linen בַּד (b.ae.ak) is filed in the database under root בגד by BDB’s page order; it is spelled בד and kept here. Its tie to the root is unexplained: Egyptian bḏꜣ “stiff roll of linen (med.); cloth splint, pad” (TLA tla58590, Wb 1, 488.13) has been proposed as its source, but that is a medical term and the sound match (Egyptian ḏ to Hebrew ד) is not checked; recorded here, not as a cognate. The Mishnah’s play that בַּד is flax growing “stalk by stalk” is a later explanation, not evidence. Poles, limbs and branches are kept as a sense of בַּד “part” under BDB’s one key (b.af.ab); they could be a separate homograph. Hos 11:6 בַּדָּיו is read as bars, but could be “empty talkers”. The idle-talk noun (b.ag.ab, with BDB’s root head b.ag.aa) and the verb בָּדָא (b.ae.am, root בדא) are kept together here; if a separate בדא entry is ever written, move בָּדָא and the Syriac בֵּדְיָא there. Token counts overlap: the database files every בַּדִּים/בַּדָּיו under all three בַּד keys by spelling. Left out: בְּדֵי (b.ag.ad) belongs to דַּי; the names Bedad (b.ag.ac, Gen 36:35) and Bedeiah (b.ag.ae, Ezr 10:35) have no name entries yet. Ge'ez bdd is only from the Proto-Semitic root list; check Dillmann or Leslau. Klein’s Jewish Aramaic בַּדָּא “pole” and Arabic badd “olive press” not followed. Akkadian buddudu “squander” (Oracc armep/x000052910) matches Arabic baddada “dissipate” rather than any Hebrew sense; left out."
+  "note": "Root key בדד as the corpus keys it. Linen בַּד (b.ae.ak) is filed in the database under root בגד by BDB’s page order; it is spelled בד and kept here. Its tie to the root is unexplained: Egyptian bḏꜣ “stiff roll of linen (med.); cloth splint, pad” (TLA tla58590, Wb 1, 488.13) has been proposed as its source, but that is a medical term and the sound match (Egyptian ḏ to Hebrew ד) is not checked; recorded here, not as a cognate. The Mishnah’s play that בַּד is flax growing “stalk by stalk” is a later explanation, not evidence. Poles, limbs and branches are kept as a sense of בַּד “part” under BDB’s one key (b.af.ab); they could be a separate homograph. Hos 11:6 בַּדָּיו is read as bars, but could be “empty talkers”. The idle-talk noun (b.ag.ab, with BDB’s root head b.ag.aa) and the verb בָּדָא (b.ae.am, root בדא) are kept together here; if a separate בדא entry is ever written, move בָּדָא and the Syriac בֵּדְיָא there. Token counts overlap: the database files every בַּדִּים/בַּדָּיו under all three בַּד keys by spelling. Left out: בְּדֵי (b.ag.ad) belongs to דַּי; the names Bedad (b.ag.ac, Gen 36:35) and Bedeiah (b.ag.ae, Ezr 10:35) have no name entries yet. Ge'ez bdd is only from the Proto-Semitic root list; check Dillmann or Leslau. Klein’s Jewish Aramaic בַּדָּא “pole” and Arabic badd “olive press” not followed. Akkadian buddudu “squander” (Oracc armep/x000052910) matches Arabic baddada “dissipate” rather than any Hebrew sense; left out.\n\nMerged 2026-12-28: בַּד is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3, 4."
 }

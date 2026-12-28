@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "קצר",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "agriculture",
     "harvest",
@@ -22,14 +22,11 @@
       "lemma": "קָצִיר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "harvest: reaping, the crop reaped, harvest time",
+      "gloss": "harvest: reaping, the crop reaped, harvest time; bough, branches",
       "bdb": [
         "s.cx.ab"
       ],
-      "cognate_ids": [
-        "phn-qsr"
-      ],
-      "summary": "What קָצַר does and what it yields: the work of reaping, the grain cut, and the season of it, which in Israel ran from barley in the spring to wheat at Weeks. It is the frame of the feasts of Lev 23 and a figure of judgment when a people is ripe.",
+      "summary": "What קָצַר does and what it yields: the work of reaping, the grain cut, and the season of it, which in Israel ran from barley in the spring to wheat at Weeks. It is the frame of the feasts of Lev 23 and a figure of judgment when a people is ripe.\n\nIt is also the branches or shoots of a tree or vine, usually as a collective. How this ties to the root is not clear: no cognate found shares the sense. Isa 27:11 (boughs broken off when dry and burned) may point to “what is cut”, but that is not shown.",
       "senses": [
         {
           "id": "harvest-crop",
@@ -89,6 +86,9 @@
               "ref": "Isa.23.3",
               "note": "“The קְצִיר of the Nile was her revenue.”"
             }
+          ],
+          "cognate_ids": [
+            "phn-qsr"
           ]
         },
         {
@@ -113,6 +113,9 @@
               "ref": "Jer.50.16",
               "note": "“Cut off … him that handles the sickle in the time of קָצִיר.”"
             }
+          ],
+          "cognate_ids": [
+            "phn-qsr"
           ]
         },
         {
@@ -212,6 +215,9 @@
               "role": "defining",
               "note": "“The קָצִיר is past, the summer is ended, and we are not saved.”"
             }
+          ],
+          "cognate_ids": [
+            "phn-qsr"
           ]
         },
         {
@@ -240,6 +246,40 @@
             {
               "ref": "Isa.17.5",
               "note": "Israel's glory thinned “as when the reaper gathers the standing grain”."
+            }
+          ],
+          "cognate_ids": [
+            "phn-qsr"
+          ]
+        },
+        {
+          "id": "bough-branches-of-a",
+          "gloss": "bough, branches (of a tree or vine)",
+          "definition": "The growth a tree or vine puts out above its root, which flourishes with water and withers when the root dries.",
+          "evidence": [
+            {
+              "ref": "Job.14.9",
+              "role": "defining",
+              "note": "A felled tree, at the scent of water, “will bud and put forth קָצִיר like a plant”."
+            },
+            {
+              "ref": "Job.18.16",
+              "role": "defining",
+              "note": "“His roots dry up beneath, and above his קָצִיר withers”: set against the root."
+            },
+            {
+              "ref": "Job.29.19",
+              "role": "defining",
+              "note": "“My root was open to the waters, and the dew lay all night on my קָצִיר.”"
+            },
+            {
+              "ref": "Psa.80.12",
+              "role": "defining",
+              "note": "The vine brought out of Egypt “sent out her קָצִיר to the sea, and her shoots to the River”."
+            },
+            {
+              "ref": "Isa.27.11",
+              "note": "“When its קָצִיר is withered, they are broken off; women come and set them on fire.”"
             }
           ]
         }
@@ -276,6 +316,25 @@
             {
               "ref": "Rev.14.15",
               "note": "“Thrust in your sickle and reap … for the θερισμός of the earth is ripe”, taking up Joel 4:13."
+            }
+          ]
+        },
+        {
+          "lemma": "κλῆμα",
+          "gloss": "branch (of a vine)",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Psa.80.12 (LXX 79:12) קְצִירֶהָ → κλήματα"
+            },
+            {
+              "ref": "Jhn.15.2",
+              "note": "“Every κλῆμα in me that does not bear fruit he takes away.”"
+            },
+            {
+              "ref": "Jhn.15.4",
+              "to": "Jhn.15.6",
+              "note": "“I am the vine, you are the κλήματα … if anyone does not abide in me, he is cast out as a κλῆμα and withers, and they gather them and throw them into the fire”, as Isa 27:11."
             }
           ]
         }
@@ -318,6 +377,29 @@
             "evidence": [
               {
                 "ref": "Gen.8.22"
+              }
+            ]
+          },
+          {
+            "lemma": "יוֹנֶקֶת",
+            "note": "Shoot, sucker of a plant.",
+            "evidence": [
+              {
+                "ref": "Psa.80.12"
+              }
+            ]
+          }
+        ],
+        "opposites": [
+          {
+            "lemma": "שֹׁרֶשׁ",
+            "note": "Root, below, against the branch above.",
+            "evidence": [
+              {
+                "ref": "Job.18.16"
+              },
+              {
+                "ref": "Job.29.19"
               }
             ]
           }
@@ -995,98 +1077,6 @@
       }
     },
     {
-      "word_id": 3,
-      "lemma": "קָצִיר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "bough, branches",
-      "bdb": [
-        "s.cx.ac"
-      ],
-      "summary": "The branches or shoots of a tree or vine, usually as a collective. How it ties to the root is not clear: no cognate found shares the sense, and the spelling and forms are those of קָצִיר “harvest”; Isa 27:11 (boughs broken off when dry and burned) may point to “what is cut”, but that is not shown.",
-      "senses": [
-        {
-          "id": "bough-branches-of-a",
-          "gloss": "bough, branches (of a tree or vine)",
-          "definition": "The growth a tree or vine puts out above its root, which flourishes with water and withers when the root dries.",
-          "evidence": [
-            {
-              "ref": "Job.14.9",
-              "role": "defining",
-              "note": "A felled tree, at the scent of water, “will bud and put forth קָצִיר like a plant”."
-            },
-            {
-              "ref": "Job.18.16",
-              "role": "defining",
-              "note": "“His roots dry up beneath, and above his קָצִיר withers”: set against the root."
-            },
-            {
-              "ref": "Job.29.19",
-              "role": "defining",
-              "note": "“My root was open to the waters, and the dew lay all night on my קָצִיר.”"
-            },
-            {
-              "ref": "Psa.80.12",
-              "role": "defining",
-              "note": "The vine brought out of Egypt “sent out her קָצִיר to the sea, and her shoots to the River”."
-            },
-            {
-              "ref": "Isa.27.11",
-              "note": "“When its קָצִיר is withered, they are broken off; women come and set them on fire.”"
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "κλῆμα",
-          "gloss": "branch (of a vine)",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Psa.80.12 (LXX 79:12) קְצִירֶהָ → κλήματα"
-            },
-            {
-              "ref": "Jhn.15.2",
-              "note": "“Every κλῆμα in me that does not bear fruit he takes away.”"
-            },
-            {
-              "ref": "Jhn.15.4",
-              "to": "Jhn.15.6",
-              "note": "“I am the vine, you are the κλήματα … if anyone does not abide in me, he is cast out as a κλῆμα and withers, and they gather them and throw them into the fire”, as Isa 27:11."
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "opposites": [
-          {
-            "lemma": "שֹׁרֶשׁ",
-            "note": "Root, below, against the branch above.",
-            "evidence": [
-              {
-                "ref": "Job.18.16"
-              },
-              {
-                "ref": "Job.29.19"
-              }
-            ]
-          }
-        ],
-        "parallels": [
-          {
-            "lemma": "יוֹנֶקֶת",
-            "note": "Shoot, sucker of a plant.",
-            "evidence": [
-              {
-                "ref": "Psa.80.12"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
       "word_id": 4,
       "lemma": "קָצֵר",
       "pos": "adjective",
@@ -1535,5 +1525,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (קָצַר, קָצִיר, Lev 23:10, 22). The database keys the root קצר, as the brief does. One entry for both BDB roots (קצר I “reap”, קצר II “be short”), per one spelling, one entry. BDB keys claimed: s.cx.ab (קָצִיר harvest), s.cx.ac (קָצִיר bough), s.cx.aa (קָצַר reap), s.cw.aa (קָצֵר be short), s.cw.ab (adjective), s.cw.ac (קֹצֶר). The brief files tokens by spelling, so s.cx.ab and s.cx.ac hold the same 54 tokens, and s.cx.aa and s.cw.aa the same 47; each key is given to its own word by reading (as erev.json does), so lexicon-support's use counts for each pair are the combined total, not the word's own. By reading: bough = Job 14:9; 18:16; 29:19; Psa 80:12; Isa 27:11 (5 of the 54); be short = Num 11:23; 21:4; Jdg 10:16; 16:16; Isa 28:20; 50:2 ×2; 59:1; Ezk 42:5; Mic 2:7; Zec 11:8; Pro 10:27; Job 21:4; Psa 89:46; 102:24 (15 of the 47). Pro 22:8 יִקְצָר and Job 24:6 (K יַקְצִירוּ hiphil, Q יִקְצוֹרוּ) carry no BDB key in the database and are cited uncounted. Left unclaimed: s.cp.ac קְצָוֹת, a zero-token cross-reference to קָצָת, which belongs to קצה. No proper names are formed from the root. No Biblical Aramaic or Peshitta word of the root (SEDRA has none; the Peshitta reaps with ḥṣd). Open questions: (1) Whether reaping and shortness are one older root. Arabic, Ugaritic and Aramaic all show ṣ for “short”; for “reap” only Phoenician (which merges the sounds) and Hebrew attest it, so the sound behind צ in “reap” is unknown. Arabic qaṣara “clip (hair)” is recorded as possible on the reap verb. (2) The bough has no cognate and no tie to either sense shown; lexicon-support counts the root's cognates against it. (3) Doctrine “days-cut-short” takes Heb 1:10–12 as answering Psa 102:24; and “harvest-of-judgment” sets Rev 14 at Christ's coming but leaves the timing of Mat 13:39 (“end of the age”) unstated: check against the reviewer's reading. Leads not followed: Akkadian qaṣāru (Wiktionary only; not in Oracc, CAD not checked); the Gezer calendar's yrḥ qṣr šʿrm “month of barley harvest” (Hebrew, not a cognate; no source registered); Syriac ܩܨܪܐ “fuller” and Jewish Aramaic קַצָּר “fuller” with Arabic قَصَّار (a third use of the root's consonants with no Hebrew word; Payne Smith not checked); Ge'ez not checked in Dillmann or Leslau. Job 24:6 and Pro 22:8 are not keyed in the database."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (קָצַר, קָצִיר, Lev 23:10, 22). The database keys the root קצר, as the brief does. One entry for both BDB roots (קצר I “reap”, קצר II “be short”), per one spelling, one entry. BDB keys claimed: s.cx.ab (קָצִיר harvest), s.cx.ac (קָצִיר bough), s.cx.aa (קָצַר reap), s.cw.aa (קָצֵר be short), s.cw.ab (adjective), s.cw.ac (קֹצֶר). The brief files tokens by spelling, so s.cx.ab and s.cx.ac hold the same 54 tokens, and s.cx.aa and s.cw.aa the same 47; each key is given to its own word by reading (as erev.json does), so lexicon-support's use counts for each pair are the combined total, not the word's own. By reading: bough = Job 14:9; 18:16; 29:19; Psa 80:12; Isa 27:11 (5 of the 54); be short = Num 11:23; 21:4; Jdg 10:16; 16:16; Isa 28:20; 50:2 ×2; 59:1; Ezk 42:5; Mic 2:7; Zec 11:8; Pro 10:27; Job 21:4; Psa 89:46; 102:24 (15 of the 47). Pro 22:8 יִקְצָר and Job 24:6 (K יַקְצִירוּ hiphil, Q יִקְצוֹרוּ) carry no BDB key in the database and are cited uncounted. Left unclaimed: s.cp.ac קְצָוֹת, a zero-token cross-reference to קָצָת, which belongs to קצה. No proper names are formed from the root. No Biblical Aramaic or Peshitta word of the root (SEDRA has none; the Peshitta reaps with ḥṣd). Open questions: (1) Whether reaping and shortness are one older root. Arabic, Ugaritic and Aramaic all show ṣ for “short”; for “reap” only Phoenician (which merges the sounds) and Hebrew attest it, so the sound behind צ in “reap” is unknown. Arabic qaṣara “clip (hair)” is recorded as possible on the reap verb. (2) The bough has no cognate and no tie to either sense shown; lexicon-support counts the root's cognates against it. (3) Doctrine “days-cut-short” takes Heb 1:10–12 as answering Psa 102:24; and “harvest-of-judgment” sets Rev 14 at Christ's coming but leaves the timing of Mat 13:39 (“end of the age”) unstated: check against the reviewer's reading. Leads not followed: Akkadian qaṣāru (Wiktionary only; not in Oracc, CAD not checked); the Gezer calendar's yrḥ qṣr šʿrm “month of barley harvest” (Hebrew, not a cognate; no source registered); Syriac ܩܨܪܐ “fuller” and Jewish Aramaic קַצָּר “fuller” with Arabic قَصَّار (a third use of the root's consonants with no Hebrew word; Payne Smith not checked); Ge'ez not checked in Dillmann or Leslau. Job 24:6 and Pro 22:8 are not keyed in the database.\n\nMerged 2026-12-28: קָצִיר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: s.cx.ac."
 }

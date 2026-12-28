@@ -3,7 +3,7 @@
   "root": "צמד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "bind together, pair, fitting",
   "summary": "A pair of oxen pull together and a bracelet fastens around an arm. Israel binds itself to Baal Peor. Psalm 50 accuses a speaker whose tongue couples words of deceit.",
@@ -47,7 +47,7 @@
       "word_id": 1,
       "lemma": "צָמִיד",
       "pos": "noun",
-      "gloss": "bracelet",
+      "gloss": "bracelet; fastened cover",
       "bdb": [
         "r.ci.ac"
       ],
@@ -70,6 +70,21 @@
               "ref": "Ezk.16.11",
               "role": "defining"
             }
+          ]
+        },
+        {
+          "id": "fastened-cover",
+          "gloss": "fastened cover",
+          "definition": "A vessel without a cover bound down upon it stands open to defilement.",
+          "evidence": [
+            {
+              "ref": "Num.19.15",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "akk-yoke",
+            "arc-join"
           ]
         }
       ]
@@ -147,33 +162,6 @@
         "akk-yoke",
         "arc-join"
       ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "צָמִיד",
-      "pos": "noun",
-      "gloss": "fastened cover",
-      "bdb": [
-        "r.ci.ad"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "fastened-cover",
-          "gloss": "fastened cover",
-          "definition": "A vessel without a cover bound down upon it stands open to defilement.",
-          "evidence": [
-            {
-              "ref": "Num.19.15",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "akk-yoke",
-        "arc-join"
-      ]
     }
   ],
   "cognates": [
@@ -210,5 +198,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The fastened cover and the bracelet share an apparent idea of binding. Psalm 50 supplies the only hiphil use and its exact image is less certain."
+  "note": "The fastened cover and the bracelet share an apparent idea of binding. Psalm 50 supplies the only hiphil use and its exact image is less certain.\n\nMerged 2026-12-28: צָמִיד is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: r.ci.ad."
 }

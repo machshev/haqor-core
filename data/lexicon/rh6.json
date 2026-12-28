@@ -3,7 +3,7 @@
   "root": "רהט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "watering trough, rafter, tress",
   "summary": "A channel or basin from which animals drink. Jacob places the peeled rods at the troughs where the flock comes to drink.",
   "words": [
@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "רַהַט",
       "pos": "noun",
-      "gloss": "watering trough",
+      "gloss": "watering trough; tress",
       "gender": "m",
       "senses": [
         {
@@ -28,11 +28,23 @@
               "role": "example"
             }
           ]
+        },
+        {
+          "id": "tress",
+          "gloss": "tress",
+          "definition": "A flowing lock of hair. After likening the woman's hair to purple wool, the speaker pictures a king held captive in its tresses.",
+          "evidence": [
+            {
+              "ref": "Sng.7.6",
+              "role": "defining"
+            }
+          ]
         }
       ],
       "bdb": [
         "t.bg.ab"
-      ]
+      ],
+      "summary": "A trough where flocks are watered, and once a tress of hair. How the two senses are connected is uncertain."
     },
     {
       "word_id": 1,
@@ -52,30 +64,6 @@
           "evidence": [
             {
               "ref": "Sng.1.17",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "רַהַט",
-      "pos": "noun",
-      "gloss": "tress",
-      "bdb": [
-        "t.bh.ab"
-      ],
-      "gender": "m",
-      "summary": "The connection with the other words of this spelling is uncertain.",
-      "senses": [
-        {
-          "id": "tress",
-          "gloss": "tress",
-          "definition": "A flowing lock of hair. After likening the woman's hair to purple wool, the speaker pictures a king held captive in its tresses.",
-          "evidence": [
-            {
-              "ref": "Sng.7.6",
               "role": "defining"
             }
           ]
@@ -156,5 +144,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: רַהַט is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: t.bh.ab."
 }

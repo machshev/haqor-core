@@ -3,7 +3,7 @@
   "root": "ספח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "skin eruption, self-sown growth, bloodshed, veil",
   "summary": "Two nouns describe eruptions that the priest examines on the skin. A third designates grain that sprouts after harvest. Their historical connection is uncertain.",
   "words": [
@@ -69,7 +69,7 @@
       "word_id": 2,
       "lemma": "סָפִיחַ",
       "pos": "noun",
-      "gloss": "self-sown produce",
+      "gloss": "self-sown produce; outpouring",
       "bdb": [
         "o.cf.ac"
       ],
@@ -87,6 +87,17 @@
             {
               "ref": "Lev.25.11",
               "role": "example"
+            }
+          ]
+        },
+        {
+          "id": "outpouring",
+          "gloss": "outpouring",
+          "definition": "A rush of water strong enough to carry away the soil.",
+          "evidence": [
+            {
+              "ref": "Job.14.19",
+              "role": "defining"
             }
           ]
         }
@@ -166,29 +177,6 @@
                   "role": "defining"
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "סָפִיחַ",
-      "pos": "noun",
-      "gloss": "outpouring",
-      "bdb": [
-        "o.cf.ab"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "outpouring",
-          "gloss": "outpouring",
-          "definition": "A rush of water strong enough to carry away the soil.",
-          "evidence": [
-            {
-              "ref": "Job.14.19",
-              "role": "defining"
             }
           ]
         }
@@ -293,5 +281,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: סָפִיחַ is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: o.cf.ab."
 }

@@ -3,7 +3,7 @@
   "root": "עתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "entreat, answer prayer, be profuse, abundance, fragrance",
   "summary": "To appeal earnestly to God. Isaac pleads with Yahweh on behalf of Rebekah, who has borne no children. A second verb of this spelling describes the profusion of an enemy’s kisses.",
   "words": [
@@ -111,7 +111,7 @@
       "word_id": 3,
       "lemma": "עָתָר",
       "pos": "noun",
-      "gloss": "fragrance",
+      "gloss": "fragrance; suppliant, worshipper",
       "gender": "m",
       "senses": [
         {
@@ -123,26 +123,11 @@
               "ref": "Ezk.8.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-itr"
           ]
-        }
-      ],
-      "bdb": [
-        "p.go.ab"
-      ],
-      "cognate_ids": [
-        "ar-itr"
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "עָתָר",
-      "pos": "noun",
-      "gloss": "suppliant, worshipper",
-      "bdb": [
-        "p.gm.ab"
-      ],
-      "gender": "m",
-      "senses": [
+        },
         {
           "id": "suppliant",
           "gloss": "suppliant, worshipper",
@@ -154,6 +139,9 @@
             }
           ]
         }
+      ],
+      "bdb": [
+        "p.go.ab"
       ]
     }
   ],
@@ -181,5 +169,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: עָתָר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: p.gm.ab."
 }

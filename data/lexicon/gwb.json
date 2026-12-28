@@ -10,7 +10,7 @@
       "word_id": 0,
       "lemma": "גֵּב",
       "pos": "noun",
-      "gloss": "roof beam",
+      "gloss": "roof beam; pit, ditch",
       "gender": "m",
       "senses": [
         {
@@ -23,19 +23,7 @@
               "role": "defining"
             }
           ]
-        }
-      ],
-      "bdb": [
-        "c.ay.ad"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "גֵּב",
-      "pos": "noun",
-      "gloss": "pit, ditch",
-      "gender": "m",
-      "senses": [
+        },
         {
           "id": "pit-ditch",
           "gloss": "pit, ditch",
@@ -45,14 +33,14 @@
               "ref": "2Ki.3.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-jubb"
           ]
         }
       ],
       "bdb": [
-        "c.ay.ab"
-      ],
-      "cognate_ids": [
-        "ar-jubb"
+        "c.ay.ad"
       ]
     }
   ],
@@ -73,5 +61,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28",
+  "note": "Merged 2026-12-28: גֵּב is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: c.ay.ab."
 }

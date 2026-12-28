@@ -3,7 +3,7 @@
   "root": "משל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "rule",
     "dominion",
@@ -1313,14 +1313,11 @@
       "lemma": "מֹשֶׁל",
       "pos": "noun",
       "gender": "m",
-      "gloss": "dominion",
+      "gloss": "dominion; likeness, equal",
       "bdb": [
         "m.dw.ab"
       ],
-      "cognate_ids": [
-        "phn-mshl-rule"
-      ],
-      "summary": "Twice, with the suffix מָשְׁלוֹ “his dominion”.",
+      "summary": "Twice, with the suffix מָשְׁלוֹ, “his dominion”. Once, with the suffix, it is “its like”: this sense rests on the one verse, and on Arabic miṯl “a like” and Phoenician mšl “likeness”.",
       "senses": [
         {
           "id": "moshel-dominion",
@@ -1339,27 +1336,11 @@
           ],
           "kin": [
             "rule-over"
+          ],
+          "cognate_ids": [
+            "phn-mshl-rule"
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 6,
-      "lemma": "מֹשֶׁל",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "likeness, equal",
-      "bdb": [
-        "m.dv.ad"
-      ],
-      "cognate_ids": [
-        "ar-mathal",
-        "akk-mashalu",
-        "phn-mshl-like",
-        "gez-masala"
-      ],
-      "summary": "Once, with the suffix: “its like”. Same spelling as מֹשֶׁל “dominion”; the sense rests on the one verse, and on Arabic miṯl “a like” and Phoenician mšl “likeness”.",
-      "senses": [
+        },
         {
           "id": "moshel-like",
           "gloss": "its like, equal",
@@ -1373,6 +1354,12 @@
           ],
           "kin": [
             "be-likened"
+          ],
+          "cognate_ids": [
+            "ar-mathal",
+            "akk-mashalu",
+            "phn-mshl-like",
+            "gez-masala"
           ]
         }
       ]
@@ -1858,5 +1845,5 @@
       ]
     }
   ],
-  "note": "Two older roots may stand behind ש: the likeness words show ṯ (Arabic مثل, Aramaic and Syriac מתל), but the rule words have only Phoenician mšl, whose š merges both, so their sound is unknown; no Arabic, Ugaritic or South Arabian “rule” cognate was found (Lane art. مسل has nothing; Ugaritic glossary has no mšl or mṯl). Open question: is “rule” a separate root, or does it grow from “be like” (a governor who stands for his lord)? Nothing yet shows the step. BDB m.dv.ac (the denominative “use a proverb”) lists the same tokens as m.dv.aa and is left unnamed; m.ck.ar (a zero-token cross-reference) is named on מֶמְשָׁלָה. m.dw.ah מִשֶּׁלָּנוּ is שֶׁ + לְ + suffix, not this root, and is left out. The brief's 1Ch 6:59 מָשָׁל is the town Mashal (= Mishal, TIPNR mixe2aal@Jos.19.26, root משאל); no personal name is formed from this root, so no name file. Jol 2:17 לִמְשָׁל־בָּם גּוֹיִם can be “that nations rule over them” or “make them a byword among the nations”; filed under rule. Job 17:6 מְשֹׁל may be the qal infinitive. Dillmann columns read from the OCR's column numbers (cols. 171, 173); check against the scan. The Septuagint of Psa 8:7 (κατέστησας) is not in the MACULA alignment; Heb 2:7 quotes it. The brief's ten stemless tokens of the verb “rule” are the noun מָשָׁל; it also lists under מֶמְשָׁל the forms מֶמְשַׁלְתּוֹ, which are מֶמְשָׁלָה."
+  "note": "Two older roots may stand behind ש: the likeness words show ṯ (Arabic مثل, Aramaic and Syriac מתל), but the rule words have only Phoenician mšl, whose š merges both, so their sound is unknown; no Arabic, Ugaritic or South Arabian “rule” cognate was found (Lane art. مسل has nothing; Ugaritic glossary has no mšl or mṯl). Open question: is “rule” a separate root, or does it grow from “be like” (a governor who stands for his lord)? Nothing yet shows the step. BDB m.dv.ac (the denominative “use a proverb”) lists the same tokens as m.dv.aa and is left unnamed; m.ck.ar (a zero-token cross-reference) is named on מֶמְשָׁלָה. m.dw.ah מִשֶּׁלָּנוּ is שֶׁ + לְ + suffix, not this root, and is left out. The brief's 1Ch 6:59 מָשָׁל is the town Mashal (= Mishal, TIPNR mixe2aal@Jos.19.26, root משאל); no personal name is formed from this root, so no name file. Jol 2:17 לִמְשָׁל־בָּם גּוֹיִם can be “that nations rule over them” or “make them a byword among the nations”; filed under rule. Job 17:6 מְשֹׁל may be the qal infinitive. Dillmann columns read from the OCR's column numbers (cols. 171, 173); check against the scan. The Septuagint of Psa 8:7 (κατέστησας) is not in the MACULA alignment; Heb 2:7 quotes it. The brief's ten stemless tokens of the verb “rule” are the noun מָשָׁל; it also lists under מֶמְשָׁל the forms מֶמְשַׁלְתּוֹ, which are מֶמְשָׁלָה.\n\nMerged 2026-12-28: מֹשֶׁל is one word (5), its meanings its senses; no cognate shows them different older sounds. Retired: word 6. BDB keys not named, their tokens being those of the key kept: m.dv.ad."
 }

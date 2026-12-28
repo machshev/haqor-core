@@ -20,19 +20,19 @@
   "doctrine": [],
   "gloss": "dread, dismay, terror",
   "id": "7tt",
-  "note": "Root (2026-11-21): Kept under the geminate חתת: scripture's verb חָתַת \"be shattered, dismayed\" (Isa 8:9; Jer 1:17) has the same sense.",
+  "note": "Root (2026-11-21): Kept under the geminate חתת: scripture's verb חָתַת \"be shattered, dismayed\" (Isa 8:9; Jer 1:17) has the same sense.\n\nMerged 2026-12-28: חַת is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3.",
   "root": "חתת",
   "status": "draft",
   "summary": "The root expresses dread or dismay. In Genesis 9:2 its noun חַת describes the dread that creatures feel toward humans. The related noun חִתָּה describes the terror that kept the surrounding towns from pursuing Jacob’s family.",
   "tags": [
     "fear"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
       "gender": "m",
-      "gloss": "dread",
+      "gloss": "dread; shattered",
       "greek": [],
       "lemma": "חַת",
       "pos": "noun",
@@ -47,11 +47,24 @@
             }
           ],
           "gloss": "dread",
-          "id": "dread"
+          "id": "dread",
+          "cognate_ids": [
+            "akk-hattu"
+          ]
+        },
+        {
+          "id": "shattered",
+          "gloss": "shattered",
+          "definition": "Broken or put out of action. Hannah contrasts the broken bows of warriors with the strength given to those who stumbled.",
+          "evidence": [
+            {
+              "ref": "1Sa.2.4",
+              "role": "defining"
+            }
+          ]
         }
       ],
       "usage": {
-        "opposites": [],
         "parallels": [
           {
             "evidence": [
@@ -62,11 +75,10 @@
             "lemma": "מוֹרָא",
             "note": "Fear and dread have the same object and are experienced by the same creatures."
           }
-        ],
-        "phrases": []
+        ]
       },
-      "cognate_ids": [
-        "akk-hattu"
+      "bdb": [
+        "h.hf.ac"
       ]
     },
     {
@@ -145,28 +157,6 @@
       ],
       "cognate_ids": [
         "akk-hattu"
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "חַת",
-      "pos": "adjective",
-      "gloss": "shattered",
-      "bdb": [
-        "h.hf.ac"
-      ],
-      "senses": [
-        {
-          "id": "shattered",
-          "gloss": "shattered",
-          "definition": "Broken or put out of action. Hannah contrasts the broken bows of warriors with the strength given to those who stumbled.",
-          "evidence": [
-            {
-              "ref": "1Sa.2.4",
-              "role": "defining"
-            }
-          ]
-        }
       ]
     },
     {

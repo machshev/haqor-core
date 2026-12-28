@@ -33,7 +33,7 @@
   "doctrine": [],
   "gloss": "wait, hope, cord, gathering",
   "id": "qwh",
-  "note": "The shared spelling does not establish that hoping derives from twisting a cord. The reading of Psalm 19:5 is especially important: Hebrew has their line, while Romans cites the Greek expression for their sound.",
+  "note": "The shared spelling does not establish that hoping derives from twisting a cord. The reading of Psalm 19:5 is especially important: Hebrew has their line, while Romans cites the Greek expression for their sound.\n\nMerged 2026-12-28: מִקְוֶה is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7. BDB keys not named, their tokens being those of the key kept: s.ar.ab.\n\nMerged 2026-12-28: תִּקְוָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: s.aq.af.",
   "root": "קוה",
   "status": "draft",
   "summary": "Hoping looks toward an outcome that has yet to occur. Psalm 9 speaks of the afflicted person’s expectation of help. Elsewhere the same spelling designates the scarlet cord that Rahab ties to her window.",
@@ -42,7 +42,7 @@
     "water",
     "measurement"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -138,11 +138,8 @@
         "s.aq.ag",
         "w.bn.af"
       ],
-      "cognate_ids": [
-        "akk-quu-wait"
-      ],
       "gender": "f",
-      "gloss": "hope, ground for expectation",
+      "gloss": "hope, ground for expectation; cord",
       "lemma": "תִּקְוָה",
       "pos": "noun",
       "senses": [
@@ -161,23 +158,11 @@
               "ref": "Pro.23.18"
             }
           ],
-          "gloss": "hope, ground for expectation"
-        }
-      ]
-    },
-    {
-      "word_id": 3,
-      "bdb": [
-        "s.aq.af"
-      ],
-      "cognate_ids": [
-        "akk-qu-cord"
-      ],
-      "gender": "f",
-      "gloss": "cord",
-      "lemma": "תִּקְוָה",
-      "pos": "noun",
-      "senses": [
+          "gloss": "hope, ground for expectation",
+          "cognate_ids": [
+            "akk-quu-wait"
+          ]
+        },
         {
           "id": "cord",
           "definition": "The spies instruct Rahab to tie the scarlet cord at the window through which she lowered them. She fastens it there after they leave.",
@@ -190,7 +175,10 @@
               "ref": "Jos.2.21"
             }
           ],
-          "gloss": "cord"
+          "gloss": "cord",
+          "cognate_ids": [
+            "akk-qu-cord"
+          ]
         }
       ]
     },
@@ -267,13 +255,11 @@
     {
       "word_id": 6,
       "bdb": [
-        "s.aq.ae"
-      ],
-      "cognate_ids": [
-        "akk-quu-wait"
+        "s.aq.ae",
+        "m.df.am"
       ],
       "gender": "m",
-      "gloss": "hope, one in whom hope is placed",
+      "gloss": "hope, one in whom hope is placed; collection of water",
       "lemma": "מִקְוֶה",
       "pos": "noun",
       "senses": [
@@ -289,21 +275,11 @@
               "ref": "Jer.17.13"
             }
           ],
-          "gloss": "hope, one in whom hope is placed"
-        }
-      ]
-    },
-    {
-      "word_id": 7,
-      "bdb": [
-        "s.ar.ab",
-        "m.df.am"
-      ],
-      "gender": "m",
-      "gloss": "collection of water",
-      "lemma": "מִקְוֶה",
-      "pos": "noun",
-      "senses": [
+          "gloss": "hope, one in whom hope is placed",
+          "cognate_ids": [
+            "akk-quu-wait"
+          ]
+        },
         {
           "id": "collection-of-water",
           "definition": "God calls the gathering of the waters Seas. A spring or cistern holding a collection of water is distinguished in the purity laws.",

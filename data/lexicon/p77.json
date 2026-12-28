@@ -3,7 +3,7 @@
   "root": "פחח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "hunting",
     "metalwork"
@@ -18,7 +18,7 @@
         "q.bd.ab"
       ],
       "pos": "noun",
-      "gloss": "snare, bird trap",
+      "gloss": "snare, bird trap; sheet or plate of metal",
       "senses": [
         {
           "gloss": "trap for catching birds",
@@ -35,7 +35,10 @@
               "ref": "Pro.7.23"
             }
           ],
-          "id": "snare"
+          "id": "snare",
+          "cognate_ids": [
+            "syc-pahha"
+          ]
         },
         {
           "id": "hidden-danger-or-means",
@@ -58,13 +61,28 @@
             {
               "ref": "Rom.11.9"
             }
+          ],
+          "cognate_ids": [
+            "syc-pahha"
+          ]
+        },
+        {
+          "id": "sheet-or-plate-of",
+          "gloss": "sheet or plate of metal",
+          "definition": "Gold is beaten into thin sheets and cut into threads for weaving. The censers of Korah’s company are hammered into a covering for the altar.",
+          "evidence": [
+            {
+              "ref": "Exo.39.3",
+              "role": "defining"
+            },
+            {
+              "ref": "Num.17.3",
+              "to": "Num.17.4"
+            }
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "syc-pahha"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 1,
@@ -129,33 +147,6 @@
       "cognate_ids": [
         "syc-pahha"
       ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "פַּח",
-      "bdb": [
-        "q.bd.ad"
-      ],
-      "pos": "noun",
-      "gloss": "sheet or plate of metal",
-      "senses": [
-        {
-          "id": "sheet-or-plate-of",
-          "gloss": "sheet or plate of metal",
-          "definition": "Gold is beaten into thin sheets and cut into threads for weaving. The censers of Korah’s company are hammered into a covering for the altar.",
-          "evidence": [
-            {
-              "ref": "Exo.39.3",
-              "role": "defining"
-            },
-            {
-              "ref": "Num.17.3",
-              "to": "Num.17.4"
-            }
-          ]
-        }
-      ],
-      "gender": "m"
     }
   ],
   "cognates": [
@@ -178,5 +169,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The metal plate has a distinct material use. Its derivation from the bird trap is uncertain. The Masoretic reading of Psalm 11:6 is snares, though its association with fire has also suggested burning coals."
+  "note": "The metal plate has a distinct material use. Its derivation from the bird trap is uncertain. The Masoretic reading of Psalm 11:6 is snares, though its association with fire has also suggested burning coals.\n\nMerged 2026-12-28: פַּח is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: q.bd.ad."
 }

@@ -3,7 +3,7 @@
   "root": "חמר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "foam, wine, clay, heap, donkey",
   "summary": "The waters in Psalm 46 roar and foam. Wine can foam in a cup, and the song of Moses calls grape juice wine. The same Hebrew consonants also occur in words for clay, a heap, a measure of grain and the donkey.",
@@ -35,9 +35,10 @@
       "word_id": 0,
       "lemma": "חֲמוֹר",
       "pos": "noun",
-      "gloss": "donkey",
+      "gloss": "donkey; heap",
       "bdb": [
-        "h.dq.ab"
+        "h.dq.ab",
+        "h.dp.ad"
       ],
       "gender": "m",
       "senses": [
@@ -58,11 +59,22 @@
               "ref": "Exo.13.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-donkey"
+          ]
+        },
+        {
+          "id": "heap-2",
+          "gloss": "heap",
+          "definition": "Samson plays on the sound of donkey and heap as he describes the men he struck with a donkey’s jawbone.",
+          "evidence": [
+            {
+              "ref": "Jdg.15.16",
+              "role": "defining"
+            }
           ]
         }
-      ],
-      "cognate_ids": [
-        "ar-donkey"
       ],
       "origin": "donkey"
     },
@@ -70,7 +82,7 @@
       "word_id": 1,
       "lemma": "חֹמֶר",
       "pos": "noun",
-      "gloss": "clay, mortar",
+      "gloss": "clay, mortar; homer, a dry measure; heap",
       "bdb": [
         "h.do.ad"
       ],
@@ -105,20 +117,7 @@
               "role": "defining"
             }
           ]
-        }
-      ],
-      "origin": "uncertain"
-    },
-    {
-      "word_id": 2,
-      "lemma": "חֹמֶר",
-      "pos": "noun",
-      "gloss": "homer, a dry measure",
-      "bdb": [
-        "h.dp.ac"
-      ],
-      "gender": "m",
-      "senses": [
+        },
         {
           "id": "homer-a-dry-measure",
           "gloss": "homer, a dry measure",
@@ -134,6 +133,21 @@
             },
             {
               "ref": "Lev.27.16",
+              "role": "defining"
+            }
+          ]
+        },
+        {
+          "id": "heap",
+          "gloss": "heap",
+          "definition": "The dead frogs are gathered into heaps and the land stinks. Habakkuk pictures the sea’s waters massed together.",
+          "evidence": [
+            {
+              "ref": "Exo.8.10",
+              "role": "defining"
+            },
+            {
+              "ref": "Hab.3.15",
               "role": "defining"
             }
           ]
@@ -254,34 +268,6 @@
       "origin": "uncertain"
     },
     {
-      "word_id": 6,
-      "lemma": "חֹמֶר",
-      "pos": "noun",
-      "gloss": "heap",
-      "bdb": [
-        "h.dp.ab"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "heap",
-          "gloss": "heap",
-          "definition": "The dead frogs are gathered into heaps and the land stinks. Habakkuk pictures the sea’s waters massed together.",
-          "evidence": [
-            {
-              "ref": "Exo.8.10",
-              "role": "defining"
-            },
-            {
-              "ref": "Hab.3.15",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "origin": "uncertain"
-    },
-    {
       "word_id": 7,
       "lemma": "חֶמֶר",
       "pos": "noun",
@@ -307,30 +293,6 @@
         "ar-wine"
       ],
       "origin": "wine"
-    },
-    {
-      "word_id": 8,
-      "lemma": "חֲמוֹר",
-      "pos": "noun",
-      "gloss": "heap",
-      "bdb": [
-        "h.dp.ad"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "heap-2",
-          "gloss": "heap",
-          "definition": "Samson plays on the sound of donkey and heap as he describes the men he struck with a donkey’s jawbone.",
-          "evidence": [
-            {
-              "ref": "Jdg.15.16",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "origin": "uncertain"
     },
     {
       "word_id": 9,
@@ -471,5 +433,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The doubled forms describe inward churning in Lamentations 1:20 and 2:11 and a face reddened with weeping in Job 16:16. The source calls their stem pealal. The spelling of the donkey is also Hamor’s name. Hamran (1Ch 1:41) corresponds to Hemdan (Gen 36:26), so its derivation is uncertain. SEDRA 1073 and 1075 distinguish the donkey and wine. An historical connection between the measure, heaping, clay and fermentation is uncertain."
+  "note": "The doubled forms describe inward churning in Lamentations 1:20 and 2:11 and a face reddened with weeping in Job 16:16. The source calls their stem pealal. The spelling of the donkey is also Hamor’s name. Hamran (1Ch 1:41) corresponds to Hemdan (Gen 36:26), so its derivation is uncertain. SEDRA 1073 and 1075 distinguish the donkey and wine. An historical connection between the measure, heaping, clay and fermentation is uncertain.\n\nMerged 2026-12-28: חֲמוֹר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 8.\n\nMerged 2026-12-28: חֹמֶר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2, 6. BDB keys not named, their tokens being those of the key kept: h.dp.ac, h.dp.ab."
 }

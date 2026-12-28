@@ -19,14 +19,14 @@
   "doctrine": [],
   "gloss": "thistle, free flow, ornamental inlay, swallow",
   "id": "drr",
-  "note": "Neither passage identifies a botanical species.\n\nRoot (2026-11-21): Filed under the geminate דרר as a reduplicated form (dar-dar), as עַפְעַף is to עוף; how the thistle's sense connects to the root is not clear.",
+  "note": "Neither passage identifies a botanical species.\n\nRoot (2026-11-21): Filed under the geminate דרר as a reduplicated form (dar-dar), as עַפְעַף is to עוף; how the thistle's sense connects to the root is not clear.\n\nMerged 2026-12-28: דְּרוֹר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.",
   "root": "דרר",
   "status": "draft",
   "summary": "Genesis names the thistle alongside the thorn among the weeds the ground produces. Hosea uses the same pair to describe the growth that will cover Israel’s altars. In the oil recipe a noun of this spelling describes the flow of myrrh. Esther also names an inlay used in the palace pavement. דְּרוֹר also names a bird seen in flight.",
   "tags": [
     "plants"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -67,12 +67,13 @@
       "word_id": 1,
       "lemma": "דְּרוֹר",
       "pos": "noun",
-      "gloss": "free flow",
+      "gloss": "free flow; swallow",
       "bdb": [
-        "d.cl.ac"
+        "d.cl.ac",
+        "d.cl.ad"
       ],
-      "summary": "Describes the myrrh selected as the first ingredient in the anointing oil. The connection to the root's other words is uncertain.",
-      "gender": "m",
+      "summary": "Of the myrrh selected as the first ingredient in the anointing oil it describes a free flow. It is also the name of a bird, the swallow. How the two senses, or either and the root's other words, are connected is uncertain.",
+      "gender": "mf",
       "senses": [
         {
           "id": "free-flow",
@@ -81,6 +82,17 @@
           "evidence": [
             {
               "ref": "Exo.30.23",
+              "role": "defining"
+            }
+          ]
+        },
+        {
+          "id": "swallow",
+          "gloss": "swallow",
+          "definition": "A small bird in flight. Its swift movement is paired with the flitting of a sparrow.",
+          "evidence": [
+            {
+              "ref": "Pro.26.2",
               "role": "defining"
             }
           ]
@@ -133,30 +145,6 @@
       ],
       "gender": "m",
       "summary": "The connection of the pavement material with the root's other words is uncertain."
-    },
-    {
-      "word_id": 4,
-      "lemma": "דְּרוֹר",
-      "pos": "noun",
-      "gloss": "swallow",
-      "bdb": [
-        "d.cl.ad"
-      ],
-      "gender": "f",
-      "senses": [
-        {
-          "id": "swallow",
-          "gloss": "swallow",
-          "definition": "A small bird in flight. Its swift movement is paired with the flitting of a sparrow.",
-          "evidence": [
-            {
-              "ref": "Pro.26.2",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "summary": "The connection between the bird name and the other words of this spelling is uncertain."
     },
     {
       "word_id": 5,

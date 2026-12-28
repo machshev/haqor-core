@@ -3,7 +3,7 @@
   "root": "נוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -17,7 +17,7 @@
         "n.bx.ab"
       ],
       "pos": "noun",
-      "gloss": "abode, pasture",
+      "gloss": "abode, pasture; dwelling, staying at home",
       "senses": [
         {
           "id": "abode-pasture",
@@ -33,15 +33,27 @@
             }
           ],
           "cognate_ids": [
+            "akk-nawu",
             "syc-nawita",
             "sab-nwy"
           ]
+        },
+        {
+          "id": "the-woman-who-stays",
+          "gloss": "the woman who stays at home",
+          "definition": "While the kings and their armies flee, the woman at home divides the spoils. The feminine construct is followed by “house.”",
+          "evidence": [
+            {
+              "ref": "Psa.68.13",
+              "role": "defining"
+            }
+          ],
+          "cognate_ids": [
+            "syc-nawita"
+          ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "akk-nawu"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 1,
@@ -137,31 +149,6 @@
                 "ar-nawwaha"
               ]
             }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "נָוֶה",
-      "pos": "adjective",
-      "gloss": "dwelling, staying at home",
-      "bdb": [
-        "n.bx.ad"
-      ],
-      "senses": [
-        {
-          "id": "the-woman-who-stays",
-          "gloss": "the woman who stays at home",
-          "definition": "While the kings and their armies flee, the woman at home divides the spoils. The feminine construct is followed by “house.”",
-          "evidence": [
-            {
-              "ref": "Psa.68.13",
-              "role": "defining"
-            }
-          ],
-          "cognate_ids": [
-            "syc-nawita"
           ]
         }
       ]
@@ -267,5 +254,5 @@
     }
   ],
   "doctrine": [],
-  "note": "In Psalm 23:2 the feminine plural names pastures. The verb form in Exodus 15:2 is variously understood as glorifying God or preparing a habitation; the parallel is “I will exalt him”. Cognates (2026-12-03): Syriac nāwītā “fold, pasture, resting place” (CAL) added on the pasture and dwelling words; Arabic nawwaha “render famous, magnify” (Lane p. 3040) as possible on “glorify” and נֹהַּ; Sabaic nwy “watering place (?)” (Biella) as possible on the pasture nouns. Rejected: Arabic nawā “intend”, whose stem VIII “betake oneself to an abode” is a derived use of aiming at a place."
+  "note": "In Psalm 23:2 the feminine plural names pastures. The verb form in Exodus 15:2 is variously understood as glorifying God or preparing a habitation; the parallel is “I will exalt him”. Cognates (2026-12-03): Syriac nāwītā “fold, pasture, resting place” (CAL) added on the pasture and dwelling words; Arabic nawwaha “render famous, magnify” (Lane p. 3040) as possible on “glorify” and נֹהַּ; Sabaic nwy “watering place (?)” (Biella) as possible on the pasture nouns. Rejected: Arabic nawā “intend”, whose stem VIII “betake oneself to an abode” is a derived use of aiming at a place.\n\nMerged 2026-12-28: נָוֶה is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: n.bx.ad."
 }

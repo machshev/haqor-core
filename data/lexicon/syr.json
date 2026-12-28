@@ -3,7 +3,7 @@
   "root": "סיר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cooking pot, thorn",
   "summary": "A pot is set on the fire and filled with water and meat. The same spelling also names a thorn, and Ecclesiastes plays on the sound of thorns crackling beneath a pot.",
   "words": [
@@ -14,7 +14,7 @@
         "o.az.as"
       ],
       "pos": "noun",
-      "gloss": "pot, basin",
+      "gloss": "pot, basin; thorn, hook",
       "senses": [
         {
           "id": "pot-basin",
@@ -34,23 +34,11 @@
             {
               "ref": "Psa.60.10"
             }
+          ],
+          "cognate_ids": [
+            "gez-lcfb4ab94aa034036954a7d8a7ca6ca01"
           ]
-        }
-      ],
-      "gender": "mf",
-      "cognate_ids": [
-        "gez-lcfb4ab94aa034036954a7d8a7ca6ca01"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "סִיר",
-      "bdb": [
-        "o.az.at"
-      ],
-      "pos": "noun",
-      "gloss": "thorn, hook",
-      "senses": [
+        },
         {
           "id": "thorn-hook",
           "gloss": "thorn, hook",
@@ -69,7 +57,7 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "mf"
     }
   ],
   "cognates": [
@@ -90,5 +78,5 @@
       ]
     }
   ],
-  "note": "The indexing groups the vessel with סחר, travel and trade. Neither the form nor the passages show that derivation. The verse in Ecclesiastes deliberately brings the two nouns together.\n\nRoot (2026-11-21): Filed under the hollow root סיר: both the pot and סִירִים 'thorns' (Ecc 7:6, Hos 2:8) keep ī in every form, so the root is written with י and is not סור 'turn aside' (swr.json). No Hebrew verb of the root is attested."
+  "note": "The indexing groups the vessel with סחר, travel and trade. Neither the form nor the passages show that derivation. The verse in Ecclesiastes deliberately brings the two nouns together.\n\nRoot (2026-11-21): Filed under the hollow root סיר: both the pot and סִירִים 'thorns' (Ecc 7:6, Hos 2:8) keep ī in every form, so the root is written with י and is not סור 'turn aside' (swr.json). No Hebrew verb of the root is attested.\n\nMerged 2026-12-28: סִיר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: o.az.at."
 }

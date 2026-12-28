@@ -3,7 +3,7 @@
   "root": "עצב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "grief",
     "work",
@@ -165,10 +165,10 @@
       "word_id": 2,
       "lemma": "עֶצֶב",
       "bdb": [
-        "p.ei.ab"
+        "p.ej.ab"
       ],
       "pos": "noun",
-      "gloss": "pain, toil",
+      "gloss": "pain, toil; vessel",
       "senses": [
         {
           "id": "pain-toil",
@@ -188,13 +188,24 @@
           ],
           "kin": [
             "hurt"
+          ],
+          "cognate_ids": [
+            "arc-atsab"
+          ]
+        },
+        {
+          "id": "vessel",
+          "gloss": "vessel",
+          "definition": "Jeremiah compares Coniah to a despised and broken vessel.",
+          "evidence": [
+            {
+              "ref": "Jer.22.28",
+              "role": "defining"
+            }
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "arc-atsab"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 3,
@@ -203,7 +214,7 @@
         "p.ei.ac"
       ],
       "pos": "noun",
-      "gloss": "pain, distress",
+      "gloss": "pain, distress; idol",
       "senses": [
         {
           "id": "pain-distress",
@@ -220,13 +231,24 @@
           ],
           "kin": [
             "hurt"
+          ],
+          "cognate_ids": [
+            "arc-atsab"
+          ]
+        },
+        {
+          "id": "idol",
+          "gloss": "idol",
+          "definition": "Isaiah anticipates a claim that an idol had brought about the events Yahweh foretold.",
+          "evidence": [
+            {
+              "ref": "Isa.48.5",
+              "role": "defining"
+            }
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "arc-atsab"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 4,
@@ -394,52 +416,6 @@
       "gender": "m"
     },
     {
-      "word_id": 9,
-      "lemma": "עֹצֶב",
-      "bdb": [
-        "p.ej.ac"
-      ],
-      "pos": "noun",
-      "gloss": "idol",
-      "senses": [
-        {
-          "id": "idol",
-          "gloss": "idol",
-          "definition": "Isaiah anticipates a claim that an idol had brought about the events Yahweh foretold.",
-          "evidence": [
-            {
-              "ref": "Isa.48.5",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "gender": "m"
-    },
-    {
-      "word_id": 10,
-      "lemma": "עֶצֶב",
-      "bdb": [
-        "p.ej.ab"
-      ],
-      "pos": "noun",
-      "gloss": "vessel",
-      "senses": [
-        {
-          "id": "vessel",
-          "gloss": "vessel",
-          "definition": "Jeremiah compares Coniah to a despised and broken vessel.",
-          "evidence": [
-            {
-              "ref": "Jer.22.28",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "gender": "m"
-    },
-    {
       "word_id": 11,
       "lemma": "עֲצַב",
       "bdb": [
@@ -528,5 +504,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The relation between suffering and shaping is uncertain. The Syriac action of binding a wound gives a third attested use of the consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write עֲצַב alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "The relation between suffering and shaping is uncertain. The Syriac action of binding a wound gives a third attested use of the consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write עֲצַב alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: עֶצֶב is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 10. BDB keys not named, their tokens being those of the key kept: p.ei.ab.\n\nMerged 2026-12-28: עֹצֶב is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 9. BDB keys not named, their tokens being those of the key kept: p.ej.ac."
 }

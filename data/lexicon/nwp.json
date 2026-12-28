@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "נופ",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "offering",
@@ -405,11 +405,11 @@
       "lemma": "נָפָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "sieve",
+      "gloss": "sieve; height, ridge (?)",
       "bdb": [
         "n.ce.ab"
       ],
-      "summary": "Once, beside the hiphil “sift” in the same line (Isa 30:28). Akkadian has napû “sift” and nappītu “sieve” from a root npy, so the sieve may come from that root rather than from נוּף; scripture’s own pairing keeps it here.",
+      "summary": "Once, beside the hiphil “sift” in the same line (Isa 30:28). Akkadian has napû “sift” and nappītu “sieve” from a root npy, so the sieve may come from that root rather than from נוּף; scripture’s own pairing keeps it here.\n\nOf Dor it is a height or district, נָפוֹת דּוֹר / נָפַת דּוֹר, nearly a place name. This sense rests on נוֹף and the Arabic; the text does not fix it.",
       "senses": [
         {
           "id": "sieve",
@@ -428,6 +428,32 @@
           "cognate_ids": [
             "akk-napu",
             "akk-nappitu"
+          ]
+        },
+        {
+          "id": "height-upland-district",
+          "gloss": "height, upland district",
+          "definition": "The high ground or district of Dor on the coast.",
+          "evidence": [
+            {
+              "ref": "Jos.11.2",
+              "role": "defining",
+              "note": "Kings in the hill country, the Arabah, the lowland, “and in the נָפוֹת of Dor on the west.”"
+            },
+            {
+              "ref": "Jos.12.23",
+              "note": "The king of Dor in נָפַת דּוֹר."
+            },
+            {
+              "ref": "1Ki.4.11",
+              "note": "Ben-Abinadab over all נָפַת דּוֹר."
+            }
+          ],
+          "kin": [
+            "height"
+          ],
+          "cognate_ids": [
+            "ar-munif"
           ]
         }
       ]
@@ -453,45 +479,6 @@
               "role": "defining",
               "note": "“Beautiful in height, the joy of all the earth, is Mount Zion.”"
             }
-          ],
-          "cognate_ids": [
-            "ar-munif"
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "נָפָה",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "height, ridge (?)",
-      "bdb": [
-        "n.cf.ac"
-      ],
-      "summary": "Only of Dor, as נָפוֹת דּוֹר / נָפַת דּוֹר, the district or heights of Dor, nearly a place name. Its sense rests on נוֹף and the Arabic; the text does not fix it.",
-      "senses": [
-        {
-          "id": "height-upland-district",
-          "gloss": "height, upland district",
-          "definition": "The high ground or district of Dor on the coast.",
-          "evidence": [
-            {
-              "ref": "Jos.11.2",
-              "role": "defining",
-              "note": "Kings in the hill country, the Arabah, the lowland, “and in the נָפוֹת of Dor on the west.”"
-            },
-            {
-              "ref": "Jos.12.23",
-              "note": "The king of Dor in נָפַת דּוֹר."
-            },
-            {
-              "ref": "1Ki.4.11",
-              "note": "Ben-Abinadab over all נָפַת דּוֹר."
-            }
-          ],
-          "kin": [
-            "height"
           ],
           "cognate_ids": [
             "ar-munif"
@@ -733,5 +720,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-09 from the brief, for the Lev 23 sheaf and loaves. WAVE OR LIFT: scripture’s use shows both a to-and-fro motion (sickle, saw, tool on stone, sieve, hand as signal) and lifting (Isa 10:15 parallel הֵרִים; Isa 13:2 beside נָשָׂא); the offering use extends to presenting the Levites and gold, so the offering sense is glossed “present”, with “wave” kept as the motion. The Septuagint renders תְּנוּפָה with ἀφόρισμα, ἐπίθεμα, ἀφαίρεμα, none in the NT (ἀπαρχή once, Exo 38:24); no Greek recorded. BDB KEYS: n.ce.ab (sieve) and n.cf.ac (height) both count the same 4 נָפָה tokens; each word keeps its own key, so their use counts overstate. The brief’s “no stem” token (Isa 30:28 לַהֲנָפָה) is the hiphil infinitive, cited under hiphil “sift”. SIEVE: Akkadian napû/nappītu point to a III-weak root npy; kept here because Isa 30:28 pairs לַהֲנָפָה with נָפַת, and Aramaic נוּף aphel includes winnowing; review whether the sieve should move to a נפה entry. HEIGHT: נוֹף, נָפָה (Dor) and נֶפֶת rest on Psa 48:3 and Arabic مُنِيف (Lane’s only word under نوف); their tie to the verb is not shown. QAL Pro 7:17 “sprinkle” has no cognate checked (a lead points to Arabic نفّ, not in Lane’s text here); lexicon-support counts the root’s cognates against it. Not checked: Syriac lexicons beyond SEDRA (root נפ, lexeme 1937 “beckon; wave”), Ge’ez nafaya “sift” (Dillmann, Leslau not consulted), Ugaritic and Phoenician (no np- verb or sieve found in Segert, Fisher or Krahmalkov’s text). Peshitta occurrences from SEDRA’s BFBS list: Act 12:17; 13:16; 19:33; 28:5. Left out: the name מֻפִּים (BDB lists it near this root) and Egyptian נֹף (Memphis), a place name of another origin; נֹפֶת “honey” is another root. Doctrine: the firstfruits link to 1Co 15 rests on the sheaf of Lev 23:10–11, which is also the עֹמֶר and רֵאשִׁית entries’ material; keep the three consistent.\n\nAdded 2026-11-21: נֹפֶת, from its former one-word entry. Filed under the hollow root נוף: נֹפֶת is the root with feminine ־ת, as בֹּשֶׁת is from בּוֹשׁ, and the verb's own qal 'sprinkle, drip' (Pro 7:17 נַפְתִּי מִשְׁכָּבִי) matches 'dripping honey' (Psa 19:11 נֹפֶת צוּפִים, Song 4:11 נֹפֶת תִּטֹּפְנָה). Ugaritic nbt 'honey' (Oracc aemw/ugarit x000001810) and Akkadian nūbtu 'honey-bee' (Oracc armep x000081780) show the same n + t shape, with b for p.\n\nIts former note: The consonants of נֹפֶת support treating it separately from נֶפֶשׁ. Whether the noun originally referred to the comb or to the honey flowing from it remains open."
+  "note": "Drafted 2026-11-09 from the brief, for the Lev 23 sheaf and loaves. WAVE OR LIFT: scripture’s use shows both a to-and-fro motion (sickle, saw, tool on stone, sieve, hand as signal) and lifting (Isa 10:15 parallel הֵרִים; Isa 13:2 beside נָשָׂא); the offering use extends to presenting the Levites and gold, so the offering sense is glossed “present”, with “wave” kept as the motion. The Septuagint renders תְּנוּפָה with ἀφόρισμα, ἐπίθεμα, ἀφαίρεμα, none in the NT (ἀπαρχή once, Exo 38:24); no Greek recorded. BDB KEYS: n.ce.ab (sieve) and n.cf.ac (height) both count the same 4 נָפָה tokens; each word keeps its own key, so their use counts overstate. The brief’s “no stem” token (Isa 30:28 לַהֲנָפָה) is the hiphil infinitive, cited under hiphil “sift”. SIEVE: Akkadian napû/nappītu point to a III-weak root npy; kept here because Isa 30:28 pairs לַהֲנָפָה with נָפַת, and Aramaic נוּף aphel includes winnowing; review whether the sieve should move to a נפה entry. HEIGHT: נוֹף, נָפָה (Dor) and נֶפֶת rest on Psa 48:3 and Arabic مُنِيف (Lane’s only word under نوف); their tie to the verb is not shown. QAL Pro 7:17 “sprinkle” has no cognate checked (a lead points to Arabic نفّ, not in Lane’s text here); lexicon-support counts the root’s cognates against it. Not checked: Syriac lexicons beyond SEDRA (root נפ, lexeme 1937 “beckon; wave”), Ge’ez nafaya “sift” (Dillmann, Leslau not consulted), Ugaritic and Phoenician (no np- verb or sieve found in Segert, Fisher or Krahmalkov’s text). Peshitta occurrences from SEDRA’s BFBS list: Act 12:17; 13:16; 19:33; 28:5. Left out: the name מֻפִּים (BDB lists it near this root) and Egyptian נֹף (Memphis), a place name of another origin; נֹפֶת “honey” is another root. Doctrine: the firstfruits link to 1Co 15 rests on the sheaf of Lev 23:10–11, which is also the עֹמֶר and רֵאשִׁית entries’ material; keep the three consistent.\n\nAdded 2026-11-21: נֹפֶת, from its former one-word entry. Filed under the hollow root נוף: נֹפֶת is the root with feminine ־ת, as בֹּשֶׁת is from בּוֹשׁ, and the verb's own qal 'sprinkle, drip' (Pro 7:17 נַפְתִּי מִשְׁכָּבִי) matches 'dripping honey' (Psa 19:11 נֹפֶת צוּפִים, Song 4:11 נֹפֶת תִּטֹּפְנָה). Ugaritic nbt 'honey' (Oracc aemw/ugarit x000001810) and Akkadian nūbtu 'honey-bee' (Oracc armep x000081780) show the same n + t shape, with b for p.\n\nIts former note: The consonants of נֹפֶת support treating it separately from נֶפֶשׁ. Whether the noun originally referred to the comb or to the honey flowing from it remains open.\n\nMerged 2026-12-28: נָפָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: n.cf.ac."
 }

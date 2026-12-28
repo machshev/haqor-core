@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "גדד",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "war",
     "mourning",
@@ -18,14 +18,12 @@
       "word_id": 0,
       "lemma": "גְּדוּד",
       "pos": "noun",
-      "gender": "m",
-      "gloss": "band, troop; raiding band; raid",
-      "summary": "A band of armed men: most often one that makes inroads into a land and carries off spoil and captives, and also a troop of a king’s army, or the hosts at God’s command. Its tie to the root is through the verb’s “gather in bands” (Jer 5:7; Mic 4:14); how that joins the root’s “cut” scripture does not show.",
+      "gender": "mf",
+      "gloss": "band, troop; raiding band; raid; cutting, gash; ridge (of ploughed land)",
+      "summary": "A band of armed men: most often one that makes inroads into a land and carries off spoil and captives, and also a troop of a king’s army, or the hosts at God’s command. Its tie to the root is through the verb’s “gather in bands” (Jer 5:7; Mic 4:14); how that joins the root’s “cut” scripture does not show.\n\nIt is also a cut: the gashes of mourners on their hands (feminine plural גְּדֻדֹת), and the ridges of a field between the furrows the plough has cut (masculine plural).",
       "bdb": [
-        "c.ao.ab"
-      ],
-      "cognate_ids": [
-        "akk-gududu"
+        "c.ao.ab",
+        "c.ao.ac"
       ],
       "senses": [
         {
@@ -91,6 +89,9 @@
               "ref": "Gen.49.19",
               "note": "“Gad, a גְּדוּד will raid him, but he will raid at their heel.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-gududu"
           ]
         },
         {
@@ -103,6 +104,9 @@
               "role": "defining",
               "note": "Joab and David’s servants came “from the גְּדוּד” and brought much spoil with them."
             }
+          ],
+          "cognate_ids": [
+            "akk-gududu"
           ]
         },
         {
@@ -169,6 +173,44 @@
           ],
           "kin": [
             "gadad-gather-in-bands"
+          ],
+          "cognate_ids": [
+            "akk-gududu"
+          ]
+        },
+        {
+          "id": "gedudah-gash",
+          "gloss": "gash, cutting (in the flesh)",
+          "definition": "A cut made in one’s own flesh in mourning.",
+          "evidence": [
+            {
+              "ref": "Jer.48.37",
+              "role": "defining",
+              "note": "Over Moab, “every head bald and every beard clipped; on all hands גְּדֻדֹת, and on the loins sackcloth”."
+            }
+          ],
+          "kin": [
+            "gadad-gash-oneself"
+          ],
+          "cognate_ids": [
+            "ar-jadda",
+            "arc-gedad"
+          ]
+        },
+        {
+          "id": "ridge-between-furrows",
+          "gloss": "ridge between furrows",
+          "definition": "The ridge of a ploughed field, set beside the furrows that are watered: what the plough’s cut leaves standing.",
+          "evidence": [
+            {
+              "ref": "Psa.65.11",
+              "role": "defining",
+              "note": "“You water its furrows (תְּלָמֶיהָ), you settle its גְּדוּדִים, you soften it with showers.”"
+            }
+          ],
+          "cognate_ids": [
+            "ar-jadda",
+            "arc-gedad"
           ]
         }
       ],
@@ -199,6 +241,16 @@
             "evidence": [
               {
                 "ref": "Hos.7.1",
+                "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "תֶּלֶם",
+            "note": "The furrows beside the ridges.",
+            "evidence": [
+              {
+                "ref": "Psa.65.11",
                 "role": "defining"
               }
             ]
@@ -488,77 +540,15 @@
       }
     },
     {
-      "word_id": 3,
-      "lemma": "גְּדוּד",
-      "pos": "noun",
-      "gender": "mf",
-      "gloss": "cutting, gash; ridge (of ploughed land)",
-      "summary": "A cut: the gashes of mourners on their hands (feminine plural גְּדֻדֹת), and the ridges of a field between the furrows the plough has cut (masculine plural).",
-      "bdb": [
-        "c.ao.ac"
-      ],
-      "cognate_ids": [
-        "ar-jadda",
-        "arc-gedad"
-      ],
-      "senses": [
-        {
-          "id": "gedudah-gash",
-          "gloss": "gash, cutting (in the flesh)",
-          "definition": "A cut made in one’s own flesh in mourning.",
-          "evidence": [
-            {
-              "ref": "Jer.48.37",
-              "role": "defining",
-              "note": "Over Moab, “every head bald and every beard clipped; on all hands גְּדֻדֹת, and on the loins sackcloth”."
-            }
-          ],
-          "kin": [
-            "gadad-gash-oneself"
-          ]
-        },
-        {
-          "id": "ridge-between-furrows",
-          "gloss": "ridge between furrows",
-          "definition": "The ridge of a ploughed field, set beside the furrows that are watered: what the plough’s cut leaves standing.",
-          "evidence": [
-            {
-              "ref": "Psa.65.11",
-              "role": "defining",
-              "note": "“You water its furrows (תְּלָמֶיהָ), you settle its גְּדוּדִים, you soften it with showers.”"
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "תֶּלֶם",
-            "note": "The furrows beside the ridges.",
-            "evidence": [
-              {
-                "ref": "Psa.65.11",
-                "role": "defining"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
       "word_id": 4,
       "lemma": "גַּד",
       "pos": "noun",
       "gender": "m",
-      "gloss": "fortune, good fortune; Fortune (a god)",
-      "summary": "Good fortune, and Fortune worshipped as a god. Arabic جَدٌّ “fortune, one’s lot” and Phoenician gd “good luck” are the same word, and Arabic files it under جدّ “cut”; scripture does not show how fortune joins the root’s cutting. The tribe and the prophet named Gad have their own name entry.",
+      "gloss": "fortune, good fortune; Fortune (a god); coriander",
+      "summary": "Good fortune, and Fortune worshipped as a god. Arabic جَدٌّ “fortune, one’s lot” and Phoenician gd “good luck” are the same word, and Arabic files it under جدّ “cut”; scripture does not show how fortune joins the root’s cutting. The tribe and the prophet named Gad have their own name entry.\n\nIt is also coriander, whose small round seed the manna resembled. Punic gd is the same plant; the tie of this sense to the root’s is not known.",
       "bdb": [
-        "c.ao.ae"
-      ],
-      "cognate_ids": [
-        "ar-jadd",
-        "arc-gadda",
-        "phn-gd-fortune"
+        "c.ao.ae",
+        "c.ao.ad"
       ],
       "senses": [
         {
@@ -571,6 +561,11 @@
               "role": "defining",
               "note": "“Leah said, בָּא גָד, fortune has come, and called his name גָּד.” The written text has one word, בְּגָד, “with fortune”."
             }
+          ],
+          "cognate_ids": [
+            "ar-jadd",
+            "arc-gadda",
+            "phn-gd-fortune"
           ]
         },
         {
@@ -587,6 +582,31 @@
               "ref": "Isa.65.12",
               "note": "Yahweh answers with Meni’s own verb: “I will number (וּמָנִיתִי) you to the sword.”"
             }
+          ],
+          "cognate_ids": [
+            "ar-jadd",
+            "arc-gadda",
+            "phn-gd-fortune"
+          ]
+        },
+        {
+          "id": "coriander-seed",
+          "gloss": "coriander (seed)",
+          "definition": "The plant whose seed the manna was like in size and shape; white, as the manna was.",
+          "evidence": [
+            {
+              "ref": "Exo.16.31",
+              "role": "defining",
+              "note": "“It was like זֶרַע גַּד, white, and its taste like wafers with honey.”"
+            },
+            {
+              "ref": "Num.11.7",
+              "role": "defining",
+              "note": "“The manna was like זֶרַע גַּד, and its look like the look of bdellium.”"
+            }
+          ],
+          "cognate_ids": [
+            "phn-gd-coriander"
           ]
         }
       ],
@@ -624,39 +644,6 @@
           }
         ]
       }
-    },
-    {
-      "word_id": 5,
-      "lemma": "גַּד",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "coriander",
-      "summary": "Coriander, whose small round seed the manna resembled. Punic gd is the same plant; its tie to the root’s sense is not known, and it may be a separate word of the same spelling.",
-      "bdb": [
-        "c.ao.ad"
-      ],
-      "cognate_ids": [
-        "phn-gd-coriander"
-      ],
-      "senses": [
-        {
-          "id": "coriander-seed",
-          "gloss": "coriander (seed)",
-          "definition": "The plant whose seed the manna was like in size and shape; white, as the manna was.",
-          "evidence": [
-            {
-              "ref": "Exo.16.31",
-              "role": "defining",
-              "note": "“It was like זֶרַע גַּד, white, and its taste like wafers with honey.”"
-            },
-            {
-              "ref": "Num.11.7",
-              "role": "defining",
-              "note": "“The manna was like זֶרַע גַּד, and its look like the look of bdellium.”"
-            }
-          ]
-        }
-      ]
     },
     {
       "word_id": 6,
@@ -895,5 +882,5 @@
       ]
     }
   ],
-  "note": "Root key גדד, as the database keys it. BDB keys with no tokens (c.an.af, e.ai.ac, m.aj.ae) are cross-references and are not listed. Left out for name entries: גָּד Gad (c.ao.af, names/gad.json, which also takes the gentilic גָּדִי, c.ao.ag); גָּדִי Gadi (c.ao.ah, 2Ki 15:14, 17), גַּדִּי Gaddi (c.ao.aj, Num 13:11) and גַּדִּיאֵל Gaddiel (c.ao.ak, Num 13:10), all names of the fortune word (“my fortune”, “El is my fortune”), not yet written. Places, which cannot be name entries: מְגִדּוֹ Megiddo (c.ao.an; Armageddon, Rev 16:16), גֻּדְגֹּדָה Gudgodah and חֹר הַגִּדְגָּד Hor-haggidgad (c.ao.am, c.ao.al), and בַּעַל גָּד Baal-gad (Jos 11:17; 12:7; 13:5) and מִגְדַּל־גָּד Migdal-gad (Jos 15:37), whose tokens BDB files under the name Gad’s key c.ao.af. חֲצַר גַּדָּה Hazar-gaddah is filed under חצר. The verb גּוּד “raid, press upon” (c.az.aa; Gen 49:19 יְגוּדֶנּוּ … יָגֻד; Hab 3:16) is another root key and is left for its own entry, though Gen 49:19 joins it to גְּדוּד in the blessing of Gad; Psa 94:21 יָגוֹדּוּ, filed here as the qal, could be read under it. The Syriac גַּדּוּדָא “young man” (SEDRA lexeme 512, root GD; only Act 2:17 in the NT) is kept with its link marked unclear; SEDRA’s verb ܓܕ “cut” (lexeme 511) has no NT use, and the Peshitta’s Gad (lexeme 510) is the name (Rev 7:5). Stems: the database parses Jer 41:5 as hithpoel and the other six as hithpolel; they are one reflexive. Not consulted: Payne Smith and Brockelmann for Syriac ܓܕܐ “fortune” and ܓܕܘܕܐ (Wiktionary gives ܓܕܐ “lot, fortune, luck … god of fortune”); CAD for gudūdu and gadādu; Dillmann/Leslau for Ge’ez (Anderson–Moser list a Ge’ez noun gEddu “piece” in the set gdd “cut”, SEM000720/GEZ001862; not entered, its Ge’ez form unverified); Ugaritic gd “coriander” and gdy “kid” (Wiktionary only; not in Segert’s glossary). גְּדִי “kid” is a separate root (גדי, Akkadian gadû, Arabic jady) and is not here. Open: (1) whether “troop” and “fortune” belong to the root “cut” at all: the Arabic root جدّ holds “cut” and “fortune” together, Akkadian gudūdu is the troop; the step between them is not shown. (2) Mic 4:14 is read as “gather in troops” for the wordplay with גְּדוּד; “gash yourself” is possible. (3) The Greek λῃστής note sets Luk 10:30 beside Hos 6:9 and 7:1 as a verbal echo only; review whether to keep it. The Akkadian gdd “cut” is from a Proto-Semitic root set; it is not in the Oracc glossaries and not checked in CAD."
+  "note": "Root key גדד, as the database keys it. BDB keys with no tokens (c.an.af, e.ai.ac, m.aj.ae) are cross-references and are not listed. Left out for name entries: גָּד Gad (c.ao.af, names/gad.json, which also takes the gentilic גָּדִי, c.ao.ag); גָּדִי Gadi (c.ao.ah, 2Ki 15:14, 17), גַּדִּי Gaddi (c.ao.aj, Num 13:11) and גַּדִּיאֵל Gaddiel (c.ao.ak, Num 13:10), all names of the fortune word (“my fortune”, “El is my fortune”), not yet written. Places, which cannot be name entries: מְגִדּוֹ Megiddo (c.ao.an; Armageddon, Rev 16:16), גֻּדְגֹּדָה Gudgodah and חֹר הַגִּדְגָּד Hor-haggidgad (c.ao.am, c.ao.al), and בַּעַל גָּד Baal-gad (Jos 11:17; 12:7; 13:5) and מִגְדַּל־גָּד Migdal-gad (Jos 15:37), whose tokens BDB files under the name Gad’s key c.ao.af. חֲצַר גַּדָּה Hazar-gaddah is filed under חצר. The verb גּוּד “raid, press upon” (c.az.aa; Gen 49:19 יְגוּדֶנּוּ … יָגֻד; Hab 3:16) is another root key and is left for its own entry, though Gen 49:19 joins it to גְּדוּד in the blessing of Gad; Psa 94:21 יָגוֹדּוּ, filed here as the qal, could be read under it. The Syriac גַּדּוּדָא “young man” (SEDRA lexeme 512, root GD; only Act 2:17 in the NT) is kept with its link marked unclear; SEDRA’s verb ܓܕ “cut” (lexeme 511) has no NT use, and the Peshitta’s Gad (lexeme 510) is the name (Rev 7:5). Stems: the database parses Jer 41:5 as hithpoel and the other six as hithpolel; they are one reflexive. Not consulted: Payne Smith and Brockelmann for Syriac ܓܕܐ “fortune” and ܓܕܘܕܐ (Wiktionary gives ܓܕܐ “lot, fortune, luck … god of fortune”); CAD for gudūdu and gadādu; Dillmann/Leslau for Ge’ez (Anderson–Moser list a Ge’ez noun gEddu “piece” in the set gdd “cut”, SEM000720/GEZ001862; not entered, its Ge’ez form unverified); Ugaritic gd “coriander” and gdy “kid” (Wiktionary only; not in Segert’s glossary). גְּדִי “kid” is a separate root (גדי, Akkadian gadû, Arabic jady) and is not here. Open: (1) whether “troop” and “fortune” belong to the root “cut” at all: the Arabic root جدّ holds “cut” and “fortune” together, Akkadian gudūdu is the troop; the step between them is not shown. (2) Mic 4:14 is read as “gather in troops” for the wordplay with גְּדוּד; “gash yourself” is possible. (3) The Greek λῃστής note sets Luk 10:30 beside Hos 6:9 and 7:1 as a verbal echo only; review whether to keep it. The Akkadian gdd “cut” is from a Proto-Semitic root set; it is not in the Oracc glossaries and not checked in CAD.\n\nMerged 2026-12-28: גְּדוּד is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3.\n\nMerged 2026-12-28: גַּד is one word (4), its meanings its senses; no cognate shows them different older sounds. Retired: word 5."
 }

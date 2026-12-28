@@ -53,6 +53,12 @@ Further reading:
   (`cognate_ids`), whose `sounds` record the older sound behind the merged
   letter. `db lexicon-splits` lists these across the lexicon. Two roots that
   share a spelling are one entry too, with no numbering to tell them apart.
+- **One pointed spelling, one word.** Within an entry, and within one language,
+  a pointed spelling is likewise one word: its different meanings are its
+  senses, each naming its own cognates, and one the text does not settle is
+  marked "(uncertain)". Two words may share a spelling only where cognates
+  show different older sounds behind them (פַּחַד "dread", ḥ, and "thigh", ḫ),
+  or where one is a verb, which holds `stems` and not `senses`.
 - **Hebrew and Aramaic together.** Scripture's Aramaic words are words of the
   entry, marked by `lang`, with their own `root` where the spelling differs
   (Aramaic דְּהַב under Hebrew זָהָב). Their meaning is shown from their own

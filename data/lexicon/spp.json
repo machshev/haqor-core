@@ -3,7 +3,7 @@
   "root": "ספפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "basin, threshold",
   "summary": "A vessel holding the blood into which the bunch of hyssop is dipped. The sill at the foot of a doorway. The woman lies at the entrance with her hands on the threshold.",
   "words": [
@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "סַף",
       "pos": "noun",
-      "gloss": "basin",
+      "gloss": "basin; threshold",
       "bdb": [
         "o.ci.ab"
       ],
@@ -27,16 +27,7 @@
               "role": "defining"
             }
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "סַף",
-      "pos": "noun",
-      "gloss": "threshold",
-      "gender": "m",
-      "senses": [
+        },
         {
           "id": "threshold",
           "gloss": "threshold",
@@ -46,14 +37,11 @@
               "ref": "Jdg.19.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-l2e00ec2739e04d4785aa6e7e4e0fab10"
           ]
         }
-      ],
-      "bdb": [
-        "o.ci.ac"
-      ],
-      "cognate_ids": [
-        "gez-l2e00ec2739e04d4785aa6e7e4e0fab10"
       ]
     },
     {
@@ -103,5 +91,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: סַף is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: o.ci.ac."
 }

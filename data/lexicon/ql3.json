@@ -3,7 +3,7 @@
   "root": "קלע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "hanging, sling",
   "summary": "A textile panel suspended between pillars to enclose the courtyard. To hurl a stone with a sling. The selected Benjaminites can aim at a hair and hit it.",
   "words": [
@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "קֶלַע",
       "pos": "noun",
-      "gloss": "hanging",
+      "gloss": "hanging; sling",
       "bdb": [
         "s.bt.ad"
       ],
@@ -50,6 +50,29 @@
               "role": "defining"
             }
           ]
+        },
+        {
+          "id": "stone-sling",
+          "gloss": "sling",
+          "definition": "A device for casting a stone. David carries one with his staff and stones, and Abigail compares his enemies to objects hurled from its hollow.",
+          "evidence": [
+            {
+              "ref": "1Sa.17.40",
+              "role": "defining"
+            },
+            {
+              "ref": "1Sa.17.50",
+              "role": "example"
+            },
+            {
+              "ref": "1Sa.25.29",
+              "role": "example"
+            }
+          ],
+          "cognate_ids": [
+            "arc-qelaa",
+            "ar-n42801"
+          ]
         }
       ]
     },
@@ -83,41 +106,6 @@
       ],
       "bdb": [
         "s.bt.aa"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "קֶלַע",
-      "pos": "noun",
-      "gloss": "sling",
-      "gender": "m",
-      "bdb": [
-        "s.bt.ab"
-      ],
-      "senses": [
-        {
-          "id": "stone-sling",
-          "gloss": "sling",
-          "definition": "A device for casting a stone. David carries one with his staff and stones, and Abigail compares his enemies to objects hurled from its hollow.",
-          "evidence": [
-            {
-              "ref": "1Sa.17.40",
-              "role": "defining"
-            },
-            {
-              "ref": "1Sa.17.50",
-              "role": "example"
-            },
-            {
-              "ref": "1Sa.25.29",
-              "role": "example"
-            }
-          ],
-          "cognate_ids": [
-            "arc-qelaa",
-            "ar-n42801"
-          ]
-        }
       ]
     },
     {
@@ -248,5 +236,6 @@
       }
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: קֶלַע is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: s.bt.ab."
 }

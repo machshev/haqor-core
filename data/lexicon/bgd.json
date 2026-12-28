@@ -3,7 +3,7 @@
   "root": "בגד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "clothing",
     "priesthood",
@@ -20,14 +20,11 @@
       "lemma": "בֶּגֶד",
       "pos": "noun",
       "gender": "m",
-      "gloss": "garment, clothes; cloth, covering",
+      "gloss": "garment, clothes; cloth, covering; treachery",
       "bdb": [
         "b.ae.ae"
       ],
-      "cognate_ids": [
-        "ar-bijad"
-      ],
-      "summary": "About two hundred times, mostly in the plural, and the general word for what is worn: beside it stand לְבוּשׁ and מְעִיל, and the particular garments (כֻּתֹּנֶת, מְעִיל, אֵפוֹד) are its kinds. It is torn in grief, washed after uncleanness, taken in pledge, and laid off and put on at the changing of the priests.",
+      "summary": "About two hundred times, mostly in the plural, and the general word for what is worn: beside it stand לְבוּשׁ and מְעִיל, and the particular garments (כֻּתֹּנֶת, מְעִיל, אֵפוֹד) are its kinds. It is torn in grief, washed after uncleanness, taken in pledge, and laid off and put on at the changing of the priests.\n\nTwice it is treachery, both times as the object of the verb, “deal treacherously with treachery”.",
       "senses": [
         {
           "id": "garment-clothes",
@@ -123,6 +120,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "ar-bijad"
           ]
         },
         {
@@ -169,6 +169,9 @@
             {
               "ref": "Ezk.44.19"
             }
+          ],
+          "cognate_ids": [
+            "ar-bijad"
           ]
         },
         {
@@ -203,6 +206,9 @@
               "ref": "Ezk.16.16",
               "note": "Jerusalem took of her garments and made for herself high places of patches."
             }
+          ],
+          "cognate_ids": [
+            "ar-bijad"
           ]
         },
         {
@@ -270,6 +276,30 @@
               "ref": "Job.13.28",
               "note": "Man wastes away “like a garment the moth has eaten”."
             }
+          ],
+          "cognate_ids": [
+            "ar-bijad"
+          ]
+        },
+        {
+          "id": "treachery-noun",
+          "gloss": "treachery",
+          "definition": "Faith broken, as the thing the treacherous do.",
+          "evidence": [
+            {
+              "ref": "Isa.24.16",
+              "role": "defining",
+              "note": "“Yes, with treachery (וּבֶגֶד) the treacherous have dealt treacherously.”"
+            },
+            {
+              "ref": "Jer.12.1",
+              "role": "defining",
+              "note": "“All who deal treacherously with treachery (בֹּגְדֵי בָגֶד).”"
+            }
+          ],
+          "kin": [
+            "deal-treacherously",
+            "treacherous-one"
           ]
         }
       ],
@@ -786,37 +816,6 @@
       }
     },
     {
-      "word_id": 2,
-      "lemma": "בֶּגֶד",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "treachery",
-      "summary": "Twice, both times as the object of the verb, “deal treacherously with treachery”. Spelled as the noun “garment”.",
-      "senses": [
-        {
-          "id": "treachery-noun",
-          "gloss": "treachery",
-          "definition": "Faith broken, as the thing the treacherous do.",
-          "evidence": [
-            {
-              "ref": "Isa.24.16",
-              "role": "defining",
-              "note": "“Yes, with treachery (וּבֶגֶד) the treacherous have dealt treacherously.”"
-            },
-            {
-              "ref": "Jer.12.1",
-              "role": "defining",
-              "note": "“All who deal treacherously with treachery (בֹּגְדֵי בָגֶד).”"
-            }
-          ],
-          "kin": [
-            "deal-treacherously",
-            "treacherous-one"
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 3,
       "lemma": "בָּגוֹד",
       "pos": "adjective",
@@ -951,5 +950,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key בגד (b.ae.aa as BDB's root heading). Assigned: b.ae.ae בֶּגֶד garment, b.ae.aa verb, b.ae.ab בֶּגֶד treachery, b.ae.ad בָּגוֹד, b.ae.ac בֹּגְדוֹת. Shared tokens: the database files every בֶּגֶד/בִּגְדֵי under both noun keys by spelling (219 each), so b.ae.ab's use count is the garment's; treachery is only Isa 24:16 and Jer 12:1. Exo 21:8 בְּבִגְדוֹ־בָהּ, tagged qal under the noun keys, is the verb's infinitive; Gen 39:12 בְּבִגְדוֹ, filed under the verb with no stem, is the garment. Left in other entries: בַּד linen (b.ae.ak) and the verb בָּדָא (b.ae.am), filed under this root by BDB's page order, are already in bad (root בדד/בדא). Names left without name entries: בִּגְוַי Bigvai (b.ae.af), בִּגְתָן/בִּגְתָנָא Bigthan(a) (b.ae.ai, b.ae.aj) and בִּגְתָא Bigtha (b.ae.ah) are Persian names (Persian baga- “god”, the sense of the other lexicons' guess “gift of God”), not formed from the Hebrew root; if they are given entries they need a Persian source, not this root. Open questions: (1) whether the verb and the noun “garment” are one root at all: the proposed path (cover, conceal, hence act deceitfully; compare מָעַל beside מְעִיל) rests on no verse or cognate found, and the rabbinic play on בְּגָדָיו/בּוֹגְדָיו (Gen 27:27) is a later reading, not evidence; the verb therefore has no cognate and the Arabic garment word counts against it. (2) Bijād stands alone in its Arabic root; it could be a loan from Aramaic or Hebrew rather than a cognate, which would leave the noun with no independent support. Leads not followed: Ugaritic, Akkadian (none found in Oracc for bgd), Ge'ez, Old Aramaic (CAL, Hoftijzer–Jongeling) and Syriac (no ܒܓܕ in SEDRA; Payne Smith not checked). No Biblical Aramaic or Peshitta word of the root. The Septuagint renders Isa 24:16's treacherous as “those who set aside the law”; not used. No sounds recorded: ב ג ד are not merged letters. The noun בֶּגֶד \"treachery\" names no key: b.ae.ab lists the 219 tokens of בֶּגֶד \"garment\", though treachery occurs twice (Isa 24:16; Jer 12:1)."
+  "note": "Drafted 2026-11-18. Root key בגד (b.ae.aa as BDB's root heading). Assigned: b.ae.ae בֶּגֶד garment, b.ae.aa verb, b.ae.ab בֶּגֶד treachery, b.ae.ad בָּגוֹד, b.ae.ac בֹּגְדוֹת. Shared tokens: the database files every בֶּגֶד/בִּגְדֵי under both noun keys by spelling (219 each), so b.ae.ab's use count is the garment's; treachery is only Isa 24:16 and Jer 12:1. Exo 21:8 בְּבִגְדוֹ־בָהּ, tagged qal under the noun keys, is the verb's infinitive; Gen 39:12 בְּבִגְדוֹ, filed under the verb with no stem, is the garment. Left in other entries: בַּד linen (b.ae.ak) and the verb בָּדָא (b.ae.am), filed under this root by BDB's page order, are already in bad (root בדד/בדא). Names left without name entries: בִּגְוַי Bigvai (b.ae.af), בִּגְתָן/בִּגְתָנָא Bigthan(a) (b.ae.ai, b.ae.aj) and בִּגְתָא Bigtha (b.ae.ah) are Persian names (Persian baga- “god”, the sense of the other lexicons' guess “gift of God”), not formed from the Hebrew root; if they are given entries they need a Persian source, not this root. Open questions: (1) whether the verb and the noun “garment” are one root at all: the proposed path (cover, conceal, hence act deceitfully; compare מָעַל beside מְעִיל) rests on no verse or cognate found, and the rabbinic play on בְּגָדָיו/בּוֹגְדָיו (Gen 27:27) is a later reading, not evidence; the verb therefore has no cognate and the Arabic garment word counts against it. (2) Bijād stands alone in its Arabic root; it could be a loan from Aramaic or Hebrew rather than a cognate, which would leave the noun with no independent support. Leads not followed: Ugaritic, Akkadian (none found in Oracc for bgd), Ge'ez, Old Aramaic (CAL, Hoftijzer–Jongeling) and Syriac (no ܒܓܕ in SEDRA; Payne Smith not checked). No Biblical Aramaic or Peshitta word of the root. The Septuagint renders Isa 24:16's treacherous as “those who set aside the law”; not used. No sounds recorded: ב ג ד are not merged letters. The noun בֶּגֶד \"treachery\" names no key: b.ae.ab lists the 219 tokens of בֶּגֶד \"garment\", though treachery occurs twice (Isa 24:16; Jer 12:1).\n\nMerged 2026-12-28: בֶּגֶד is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2."
 }

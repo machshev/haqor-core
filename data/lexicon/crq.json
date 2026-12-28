@@ -3,7 +3,7 @@
   "root": "שׂרק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "choice vine, combed flax, sorrel",
   "summary": "A grapevine of choice stock. Jacob pictures Judah tethering a donkey’s colt to such a vine.",
   "words": [
@@ -63,9 +63,10 @@
       "word_id": 2,
       "lemma": "שָׂרֹק",
       "pos": "adjective",
-      "gloss": "choice vine shoots",
+      "gloss": "choice vine shoots; sorrel",
       "bdb": [
-        "u.cl.ac"
+        "u.cl.ac",
+        "u.cl.ab"
       ],
       "senses": [
         {
@@ -77,11 +78,22 @@
               "ref": "Isa.16.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-l2a14b2f74f5b4b10b6ad29b3e97aa49d"
+          ]
+        },
+        {
+          "id": "sorrel",
+          "gloss": "sorrel",
+          "definition": "A coat colour of horses in the night vision, listed between red and white. The precise shade is uncertain.",
+          "evidence": [
+            {
+              "ref": "Zec.1.8",
+              "role": "defining"
+            }
           ]
         }
-      ],
-      "cognate_ids": [
-        "gez-l2a14b2f74f5b4b10b6ad29b3e97aa49d"
       ]
     },
     {
@@ -100,28 +112,6 @@
           "evidence": [
             {
               "ref": "Isa.19.9",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "שָׂרֹק",
-      "pos": "adjective",
-      "gloss": "sorrel",
-      "bdb": [
-        "u.cl.ab"
-      ],
-      "senses": [
-        {
-          "id": "sorrel",
-          "gloss": "sorrel",
-          "definition": "A coat colour of horses in the night vision, listed between red and white. The precise shade is uncertain.",
-          "evidence": [
-            {
-              "ref": "Zec.1.8",
               "role": "defining"
             }
           ]
@@ -147,5 +137,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Merged 2026-12-28: שָׂרֹק is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4."
 }

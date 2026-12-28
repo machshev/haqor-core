@@ -3,7 +3,7 @@
   "root": "ברר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "purity",
     "choice",
@@ -135,10 +135,11 @@
       "word_id": 1,
       "lemma": "בַּר",
       "bdb": [
-        "b.dg.ab"
+        "b.dg.ab",
+        "b.dg.ac"
       ],
       "pos": "adjective",
-      "gloss": "pure, clear, choice, favorite",
+      "gloss": "pure, clear, choice, favorite; grain",
       "senses": [
         {
           "id": "pure-clear",
@@ -152,6 +153,9 @@
             {
               "ref": "Psa.24.4"
             }
+          ],
+          "cognate_ids": [
+            "arc-berar"
           ]
         },
         {
@@ -163,22 +167,37 @@
               "ref": "Sng.6.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-berar"
+          ]
+        },
+        {
+          "id": "grain",
+          "gloss": "grain",
+          "definition": "Joseph stores grain from the harvest; his brothers go to Egypt to purchase it during the famine.",
+          "evidence": [
+            {
+              "ref": "Gen.41.49",
+              "role": "defining"
+            },
+            {
+              "ref": "Gen.42.3"
+            }
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "arc-berar"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 2,
       "lemma": "בֹּר",
       "bdb": [
-        "b.dg.ae"
+        "b.dg.ae",
+        "b.dg.ad"
       ],
       "pos": "noun",
-      "gloss": "cleanness",
+      "gloss": "cleanness; cleansing alkali",
       "senses": [
         {
           "id": "cleanness",
@@ -195,23 +214,11 @@
             {
               "ref": "2Sa.22.21"
             }
+          ],
+          "cognate_ids": [
+            "arc-berar"
           ]
-        }
-      ],
-      "gender": "m",
-      "cognate_ids": [
-        "arc-berar"
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "בֹּר",
-      "bdb": [
-        "b.dg.ad"
-      ],
-      "pos": "noun",
-      "gloss": "cleansing alkali",
-      "senses": [
+        },
         {
           "id": "cleansing-alkali",
           "gloss": "cleansing alkali",
@@ -254,32 +261,6 @@
         }
       ],
       "gender": "f"
-    },
-    {
-      "word_id": 5,
-      "lemma": "בַּר",
-      "bdb": [
-        "b.dg.ac"
-      ],
-      "pos": "noun",
-      "gloss": "grain",
-      "senses": [
-        {
-          "id": "grain",
-          "gloss": "grain",
-          "definition": "Joseph stores grain from the harvest; his brothers go to Egypt to purchase it during the famine.",
-          "evidence": [
-            {
-              "ref": "Gen.41.49",
-              "role": "defining"
-            },
-            {
-              "ref": "Gen.42.3"
-            }
-          ]
-        }
-      ],
-      "gender": "m"
     },
     {
       "word_id": 6,
@@ -415,5 +396,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The grain, open-country and bird words share consonants with the purity family; their derivation from the verb is uncertain. The Aramaic word for son is separate."
+  "note": "The grain, open-country and bird words share consonants with the purity family; their derivation from the verb is uncertain. The Aramaic word for son is separate.\n\nMerged 2026-12-28: בַּר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 5.\n\nMerged 2026-12-28: בֹּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3."
 }

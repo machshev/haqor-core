@@ -3,7 +3,7 @@
   "root": "זקק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "purity",
     "metalwork"
@@ -111,7 +111,7 @@
         "g.cg.ab"
       ],
       "pos": "noun",
-      "gloss": "fetter",
+      "gloss": "fetter; firebrand",
       "senses": [
         {
           "gloss": "chain or shackle",
@@ -129,9 +129,21 @@
             }
           ],
           "id": "chain"
+        },
+        {
+          "id": "firebrand",
+          "gloss": "firebrand",
+          "definition": "A burning projectile, listed alongside arrows in the picture of someone hurling deadly things at random.",
+          "evidence": [
+            {
+              "ref": "Pro.26.18",
+              "role": "defining"
+            }
+          ]
         }
       ],
-      "gender": "m"
+      "gender": "mf",
+      "summary": "A fetter, and in the plural burning missiles, firebrands. The connection of the firebrand with the verb for refining is uncertain."
     },
     {
       "word_id": 2,
@@ -161,30 +173,6 @@
         }
       ],
       "gender": "m"
-    },
-    {
-      "word_id": 3,
-      "lemma": "זֵק",
-      "pos": "noun",
-      "gloss": "firebrand",
-      "bdb": [
-        "g.cc.af"
-      ],
-      "gender": "mf",
-      "senses": [
-        {
-          "id": "firebrand",
-          "gloss": "firebrand",
-          "definition": "A burning projectile, listed alongside arrows in the picture of someone hurling deadly things at random.",
-          "evidence": [
-            {
-              "ref": "Pro.26.18",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "summary": "The connection with the verb for refining is uncertain."
     }
   ],
   "cognates": [
@@ -207,5 +195,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The fetter nouns denote restraints. Their historical relationship to the refining verb remains uncertain. The firebrands of Isaiah 50:11 are distinguished by context from the chains."
+  "note": "The fetter nouns denote restraints. Their historical relationship to the refining verb remains uncertain. The firebrands of Isaiah 50:11 are distinguished by context from the chains.\n\nMerged 2026-12-28: זֵק is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: g.cc.af."
 }

@@ -3,7 +3,7 @@
   "root": "שׂבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "food",
     "abundance"
@@ -325,7 +325,7 @@
       "word_id": 6,
       "lemma": "סַבְעָא",
       "pos": "adjective",
-      "gloss": "full",
+      "gloss": "full; fullness, plenty",
       "senses": [
         {
           "id": "full",
@@ -339,24 +339,15 @@
           ],
           "kin": [
             "sated"
+          ],
+          "cognate_ids": [
+            "syc-sba",
+            "ar-shabia",
+            "akk-sebu",
+            "uga-sbc",
+            "mand-sba"
           ]
-        }
-      ],
-      "cognate_ids": [
-        "syc-sba",
-        "ar-shabia",
-        "akk-sebu",
-        "uga-sbc",
-        "mand-sba"
-      ],
-      "lang": "syc"
-    },
-    {
-      "word_id": 7,
-      "lemma": "סַבְעָא",
-      "pos": "noun",
-      "gloss": "fullness, plenty",
-      "senses": [
+        },
         {
           "id": "fullness-plenty",
           "gloss": "fullness, plenty",
@@ -369,16 +360,16 @@
           ],
           "kin": [
             "sated"
+          ],
+          "cognate_ids": [
+            "syc-sba",
+            "ar-shabia",
+            "akk-sebu",
+            "uga-sbc",
+            "mand-sba",
+            "phn-sba"
           ]
         }
-      ],
-      "cognate_ids": [
-        "syc-sba",
-        "ar-shabia",
-        "akk-sebu",
-        "uga-sbc",
-        "mand-sba",
-        "phn-sba"
       ],
       "lang": "syc"
     }
@@ -495,5 +486,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The distinct root שבע with shin gives seven and the oath vocabulary. The Peshitta parallels for fullness use samekh."
+  "note": "The distinct root שבע with shin gives seven and the oath vocabulary. The Peshitta parallels for fullness use samekh.\n\nMerged 2026-12-28: סַבְעָא is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7."
 }

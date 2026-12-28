@@ -3,7 +3,7 @@
   "root": "שבר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "breaking",
     "ruin",
@@ -937,11 +937,12 @@
       "origin": "break",
       "pos": "noun",
       "gender": "m",
-      "gloss": "breaking, fracture; ruin, disaster; wound (of a people); (once) interpretation of a dream",
+      "gloss": "breaking, fracture; ruin, disaster; wound (of a people); (once) interpretation of a dream; grain (as food bought and sold)",
       "bdb": [
-        "v.ay.ab"
+        "v.ay.ab",
+        "v.ay.ah"
       ],
-      "summary": "About forty-five times. A broken bone or limb, and then the breaking of a people or a city: the cry of “breaking upon breaking” as the land is laid waste, the wound of the daughter of my people that false prophets heal lightly and Yahweh alone heals. Once, in Jdg 7:15, it is the interpretation of a dream; how that comes from the root's sense is not clear. The grain (Gen 42; Amo 8:5; Neh 10:32) and the name Sheber (1Ch 2:48) are spelled alike but are separate words.",
+      "summary": "About forty-five times it is a breaking: of a bone or limb, and then of a people or a city: the cry of “breaking upon breaking” as the land is laid waste, the wound of the daughter of my people that false prophets heal lightly and Yahweh alone heals. Once, in Jdg 7:15, it is the interpretation of a dream; how that comes from the root's sense is not clear. The name Sheber (1Ch 2:48) is spelled alike.\n\nNine times it is grain: what Jacob heard was in Egypt, which his sons bought and carried home in the famine, and what was sold in the market (Amo 8:5; Neh 10:32). It is grain as food, bought and sold. Its tie to “break” is not shown: no verse and no cognate found so far uses this root for grain; the reading “broken, threshed grain” is a guess. The verb שָׁבַר “buy grain” is formed from it.",
       "senses": [
         {
           "id": "fracture",
@@ -1162,52 +1163,7 @@
               "note": "“When Gideon heard the telling of the dream and its interpretation (שִׁבְרוֹ), he bowed down.”"
             }
           ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ταλαιπωρία",
-          "gloss": "misery, distress",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Isa.59.7, שֶׁבֶר → ταλαιπωρία (with σύντριμμα for שֹׁד)"
-            },
-            {
-              "ref": "Rom.3.16",
-              "role": "defining",
-              "note": "“Destruction and misery are in their ways”: Isa 59:7, שֹׁד וָשֶׁבֶר."
-            }
-          ]
         },
-        {
-          "lemma": "σύντριμμα",
-          "gloss": "breaking, destruction",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "σύντριμμα renders שֶׁבֶר ×10, e.g. Jer.4.20; Lam.2.11"
-            },
-            {
-              "ref": "Rom.3.16",
-              "note": "σύντριμμα in Paul's quotation of Isa 59:7."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "שֶׁבֶר",
-      "origin": "grain",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "grain (as food bought and sold)",
-      "bdb": [
-        "v.ay.ah"
-      ],
-      "summary": "Nine times: the grain Jacob heard was in Egypt, which his sons bought and carried home in the famine, and the grain sold in the market (Amo 8:5; Neh 10:32). It is grain as food, bought and sold. Its tie to “break” is not shown: no verse and no cognate found so far uses this root for grain, and the root's cognates all mean break or destroy; the reading “broken, threshed grain” is a guess. Its kin is the verb שָׁבַר “buy grain”, formed from it.",
-      "senses": [
         {
           "id": "grain",
           "gloss": "grain, food grain",
@@ -1264,6 +1220,35 @@
         }
       ],
       "greek": [
+        {
+          "lemma": "ταλαιπωρία",
+          "gloss": "misery, distress",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Isa.59.7, שֶׁבֶר → ταλαιπωρία (with σύντριμμα for שֹׁד)"
+            },
+            {
+              "ref": "Rom.3.16",
+              "role": "defining",
+              "note": "“Destruction and misery are in their ways”: Isa 59:7, שֹׁד וָשֶׁבֶר."
+            }
+          ]
+        },
+        {
+          "lemma": "σύντριμμα",
+          "gloss": "breaking, destruction",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "σύντριμμα renders שֶׁבֶר ×10, e.g. Jer.4.20; Lam.2.11"
+            },
+            {
+              "ref": "Rom.3.16",
+              "note": "σύντριμμα in Paul's quotation of Isa 59:7."
+            }
+          ]
+        },
         {
           "lemma": "σῖτος",
           "gloss": "grain, wheat",
@@ -1960,5 +1945,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write תְּבַר alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write תְּבַר alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: שֶׁבֶר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2."
 }

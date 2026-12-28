@@ -3,7 +3,7 @@
   "root": "כבד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "glory",
     "honour",
@@ -1433,16 +1433,12 @@
       "word_id": 2,
       "lemma": "כָּבֵד",
       "pos": "adjective",
-      "gloss": "heavy; grievous; great, numerous; rich; dull, slow",
+      "gloss": "heavy; grievous; great, numerous; rich; dull, slow; (as noun) liver",
       "bdb": [
-        "k.af.ab"
+        "k.af.ab",
+        "k.af.ac"
       ],
-      "cognate_ids": [
-        "akk-kabtu",
-        "gez-kabda",
-        "ar-kabad"
-      ],
-      "summary": "Heavy, and so in the same range as the verb: a heavy weight, a grievous famine or plague, a great company or army, a man rich in cattle, a mouth or tongue slow of speech, a heart unyielding. Construct כְּבַד, כִּבְדֵי, כֶּבֶד.",
+      "summary": "Heavy, and so in the same range as the verb: a heavy weight, a grievous famine or plague, a great company or army, a man rich in cattle, a mouth or tongue slow of speech, a heart unyielding. Construct כְּבַד, כִּבְדֵי, כֶּבֶד.\n\nAs a noun it is the liver, the heaviest organ. Every Semitic language with the root has this noun: Akkadian kabattu, Ugaritic kbd, Arabic kabid, Ge'ez kabd, Aramaic and Syriac kabdā. Most of its uses are the lobe (יֹתֶרֶת) above the liver burnt on the altar.",
       "senses": [
         {
           "id": "heavy-weight",
@@ -1467,6 +1463,11 @@
               "ref": "Exo.17.12",
               "note": "“Moses' hands were heavy (כְּבֵדִים).”"
             }
+          ],
+          "cognate_ids": [
+            "akk-kabtu",
+            "gez-kabda",
+            "ar-kabad"
           ]
         },
         {
@@ -1523,6 +1524,11 @@
               "ref": "Exo.19.16",
               "note": "“A heavy cloud on the mountain.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-kabtu",
+            "gez-kabda",
+            "ar-kabad"
           ]
         },
         {
@@ -1570,6 +1576,11 @@
               "ref": "Isa.32.2",
               "note": "“The shadow of a heavy (great) rock in a weary land.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-kabtu",
+            "gez-kabda",
+            "ar-kabad"
           ]
         },
         {
@@ -1592,6 +1603,68 @@
               "role": "defining",
               "note": "“Pharaoh's heart is heavy (כָּבֵד); he refuses to let the people go.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-kabtu",
+            "gez-kabda",
+            "ar-kabad"
+          ]
+        },
+        {
+          "id": "liver",
+          "gloss": "liver",
+          "definition": "The organ: in sacrifice, the lobe above it was taken off with the kidneys and burnt; a man pierced through it dies; the king of Babylon divined by looking at it.",
+          "evidence": [
+            {
+              "ref": "Exo.29.13",
+              "role": "defining",
+              "note": "“The lobe above the liver (הַיֹּתֶרֶת עַל־הַכָּבֵד) and the two kidneys … burn them on the altar.”"
+            },
+            {
+              "ref": "Lev.3.4",
+              "note": "In the peace offering; also Lev 3:10, 15; 4:9; 7:4; 8:16, 25; 9:10, 19."
+            },
+            {
+              "ref": "Lev.9.10"
+            },
+            {
+              "ref": "Pro.7.23",
+              "role": "defining",
+              "note": "The young man led astray, “until an arrow splits his liver … and he does not know that it is for his life”."
+            },
+            {
+              "ref": "Ezk.21.26",
+              "role": "defining",
+              "note": "The king of Babylon at the parting of the ways: “he shook the arrows, he consulted the teraphim, he looked at the liver”."
+            }
+          ],
+          "cognate_ids": [
+            "akk-kabattu",
+            "uga-kbd-liver",
+            "ar-kabid",
+            "gez-kabd",
+            "arc-kabda",
+            "syc-kabda"
+          ]
+        },
+        {
+          "id": "liver-as-the-seat",
+          "gloss": "liver, as the seat of grief",
+          "definition": "Poured out in the extremity of grief, beside the eyes and the inward parts.",
+          "evidence": [
+            {
+              "ref": "Lam.2.11",
+              "role": "defining",
+              "note": "“My eyes fail with tears, my inward parts (מֵעַי) churn, my liver is poured out to the ground for the breaking of the daughter of my people.”"
+            }
+          ],
+          "cognate_ids": [
+            "akk-kabattu",
+            "uga-kbd-liver",
+            "ar-kabid",
+            "gez-kabd",
+            "arc-kabda",
+            "syc-kabda"
           ]
         }
       ],
@@ -1603,6 +1676,16 @@
             {
               "source": "macula-lxx",
               "locator": "Pro.27.3, כָּבֵד → βαρυτέρα, כֹּבֶד → βαρύ; βαρύς renders כָּבֵד ×21 in the aligned text"
+            }
+          ]
+        },
+        {
+          "lemma": "ἧπαρ",
+          "gloss": "liver",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Exo.29.13, הַכָּבֵד → ἥπατος; ἧπαρ renders the liver ×11; not in the New Testament"
             }
           ]
         }
@@ -1658,80 +1741,6 @@
           }
         ]
       }
-    },
-    {
-      "word_id": 3,
-      "lemma": "כָּבֵד",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "liver",
-      "bdb": [
-        "k.af.ac"
-      ],
-      "cognate_ids": [
-        "akk-kabattu",
-        "uga-kbd-liver",
-        "ar-kabid",
-        "gez-kabd",
-        "arc-kabda",
-        "syc-kabda"
-      ],
-      "summary": "The liver, the heaviest organ, a noun of the same spelling as the adjective. Every Semitic language with the root has the noun: Akkadian kabattu, Ugaritic kbd, Arabic kabid, Ge'ez kabd, Aramaic and Syriac kabdā. Most of its uses are the lobe (יֹתֶרֶת) above the liver burnt on the altar.",
-      "senses": [
-        {
-          "id": "liver",
-          "gloss": "liver",
-          "definition": "The organ: in sacrifice, the lobe above it was taken off with the kidneys and burnt; a man pierced through it dies; the king of Babylon divined by looking at it.",
-          "evidence": [
-            {
-              "ref": "Exo.29.13",
-              "role": "defining",
-              "note": "“The lobe above the liver (הַיֹּתֶרֶת עַל־הַכָּבֵד) and the two kidneys … burn them on the altar.”"
-            },
-            {
-              "ref": "Lev.3.4",
-              "note": "In the peace offering; also Lev 3:10, 15; 4:9; 7:4; 8:16, 25; 9:10, 19."
-            },
-            {
-              "ref": "Lev.9.10"
-            },
-            {
-              "ref": "Pro.7.23",
-              "role": "defining",
-              "note": "The young man led astray, “until an arrow splits his liver … and he does not know that it is for his life”."
-            },
-            {
-              "ref": "Ezk.21.26",
-              "role": "defining",
-              "note": "The king of Babylon at the parting of the ways: “he shook the arrows, he consulted the teraphim, he looked at the liver”."
-            }
-          ]
-        },
-        {
-          "id": "liver-as-the-seat",
-          "gloss": "liver, as the seat of grief",
-          "definition": "Poured out in the extremity of grief, beside the eyes and the inward parts.",
-          "evidence": [
-            {
-              "ref": "Lam.2.11",
-              "role": "defining",
-              "note": "“My eyes fail with tears, my inward parts (מֵעַי) churn, my liver is poured out to the ground for the breaking of the daughter of my people.”"
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἧπαρ",
-          "gloss": "liver",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Exo.29.13, הַכָּבֵד → ἥπατος; ἧπαρ renders the liver ×11; not in the New Testament"
-            }
-          ]
-        }
-      ]
     },
     {
       "word_id": 4,
@@ -2358,5 +2367,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key כבד as the database and the brief key it; no other entry has it. Shared tokens: k.af.aa's 30 tokens with no stem are the adjective (all shared with k.af.ab); k.af.ab includes the 11 liver tokens of k.af.ac, and k.af.ac includes three adjective tokens (1Ki 3:9; 12:4; 2Ch 10:4); k.af.ae (adjective כָּבוּד) and k.af.ag (noun כְּבוּדָּה) list the same three tokens (Jdg 18:21; Ezk 23:41; Psa 45:14), so the uses are counted twice; they are kept as two words because the verses show two words (Psa 45:14 and Ezk 23:41 adjectival, Jdg 18:21 a noun), against the rule to name one key. k.af.af includes the two כָבוֹד of the name at 1Sa 4:21 (also keyed a.cw.ab). Hag 1:8 (ketiv ואכבד, qere וְאֶכָּבְדָה) is not under any key but is cited. Psalms cited by Hebrew verse numbers. Names drafted: Ichabod (names/ichabod.json, BDB a.cw.ab, filed under אי; eyn.json's note suggested it go with אִי, but its meaning is given by 1Sa 4:21 with כָּבוֹד, so it is linked here) and Jochebed (names/jochebed.json, BDB e.az.bo, filed under יהו). The Peshitta says “glory” with ܫܘܒܚܐ and “honour, heavy” with ܐܝܩܪܐ, ܝܩܝܪ (roots שׁבח, יקר), which are not words of this entry; only ܟܒܕܐ (Act 8:23) is. Leads not followed: CAD K for kabātu, kabtu, kabattu (Oracc glossaries used); DULAT s.v. kbd (Segert only, read from OCR); Leslau and Dillmann for Ge'ez (Fisher's typescript only, Ge'ez letters read from the scan); Payne Smith for ܟܒܕܐ; CAL for Old and Imperial Aramaic kbd; Sabaic (Biella has no kbd entry). Jewish Aramaic Pa. כַּבֵּד “sweep” (Jastrow) not recorded: its tie to the root is not shown. Wiktionary's statement that the liver is named as “the heavy one” is not cited from any dictionary; the summary says only that the noun is the liver in every language that has the root. Open questions: (1) the poetic “my glory” = the self (Gen 49:6; Psa 16:9; 57:9) beside Akkadian kabattu “liver; mind, mood” and Lam 2:11 may be one use with the liver as seat of feeling; not asserted, no cognate named on that sense. (2) Arabic kabad “hardship” and kabida “bulky” are named as sharing the sense “heavy, grievous”; a reviewer may judge this a stretch. (3) Doctrine statements on Jhn 1:14 and on the son's received glory are reasoned conclusions to review."
+  "note": "Drafted 2026-11-15. Root key כבד as the database and the brief key it; no other entry has it. Shared tokens: k.af.aa's 30 tokens with no stem are the adjective (all shared with k.af.ab); k.af.ab includes the 11 liver tokens of k.af.ac, and k.af.ac includes three adjective tokens (1Ki 3:9; 12:4; 2Ch 10:4); k.af.ae (adjective כָּבוּד) and k.af.ag (noun כְּבוּדָּה) list the same three tokens (Jdg 18:21; Ezk 23:41; Psa 45:14), so the uses are counted twice; they are kept as two words because the verses show two words (Psa 45:14 and Ezk 23:41 adjectival, Jdg 18:21 a noun), against the rule to name one key. k.af.af includes the two כָבוֹד of the name at 1Sa 4:21 (also keyed a.cw.ab). Hag 1:8 (ketiv ואכבד, qere וְאֶכָּבְדָה) is not under any key but is cited. Psalms cited by Hebrew verse numbers. Names drafted: Ichabod (names/ichabod.json, BDB a.cw.ab, filed under אי; eyn.json's note suggested it go with אִי, but its meaning is given by 1Sa 4:21 with כָּבוֹד, so it is linked here) and Jochebed (names/jochebed.json, BDB e.az.bo, filed under יהו). The Peshitta says “glory” with ܫܘܒܚܐ and “honour, heavy” with ܐܝܩܪܐ, ܝܩܝܪ (roots שׁבח, יקר), which are not words of this entry; only ܟܒܕܐ (Act 8:23) is. Leads not followed: CAD K for kabātu, kabtu, kabattu (Oracc glossaries used); DULAT s.v. kbd (Segert only, read from OCR); Leslau and Dillmann for Ge'ez (Fisher's typescript only, Ge'ez letters read from the scan); Payne Smith for ܟܒܕܐ; CAL for Old and Imperial Aramaic kbd; Sabaic (Biella has no kbd entry). Jewish Aramaic Pa. כַּבֵּד “sweep” (Jastrow) not recorded: its tie to the root is not shown. Wiktionary's statement that the liver is named as “the heavy one” is not cited from any dictionary; the summary says only that the noun is the liver in every language that has the root. Open questions: (1) the poetic “my glory” = the self (Gen 49:6; Psa 16:9; 57:9) beside Akkadian kabattu “liver; mind, mood” and Lam 2:11 may be one use with the liver as seat of feeling; not asserted, no cognate named on that sense. (2) Arabic kabad “hardship” and kabida “bulky” are named as sharing the sense “heavy, grievous”; a reviewer may judge this a stretch. (3) Doctrine statements on Jhn 1:14 and on the son's received glory are reasoned conclusions to review.\n\nMerged 2026-12-28: כָּבֵד is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3."
 }

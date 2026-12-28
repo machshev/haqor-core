@@ -3,7 +3,7 @@
   "root": "מלח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "gloss": "salt, season with salt",
   "summary": "Salt gives taste to food and accompanies the offerings. It names the valley of Joab’s victory, and salt land is the opposite of fruitful ground.",
   "words": [
@@ -11,10 +11,11 @@
       "word_id": 0,
       "lemma": "מֶלַח",
       "bdb": [
-        "m.cb.ab"
+        "m.cb.ab",
+        "m.ca.ab"
       ],
       "pos": "noun",
-      "gloss": "salt",
+      "gloss": "salt; rag",
       "senses": [
         {
           "id": "salt",
@@ -31,13 +32,27 @@
             {
               "ref": "Psa.60.2"
             }
+          ],
+          "cognate_ids": [
+            "ar-milh"
+          ]
+        },
+        {
+          "id": "rag",
+          "gloss": "rag",
+          "definition": "Old scraps of cloth pad Jeremiah’s armpits against the ropes used to pull him out. Their connection with salt is unclear.",
+          "evidence": [
+            {
+              "ref": "Jer.38.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Jer.38.11"
+            }
           ]
         }
       ],
-      "gender": "m",
-      "cognate_ids": [
-        "ar-milh"
-      ]
+      "gender": "m"
     },
     {
       "word_id": 1,
@@ -207,31 +222,6 @@
                   "role": "defining"
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 6,
-      "lemma": "מֶלַח",
-      "bdb": [
-        "m.ca.ab"
-      ],
-      "pos": "noun",
-      "gloss": "rag",
-      "senses": [
-        {
-          "id": "rag",
-          "gloss": "rag",
-          "definition": "Old scraps of cloth pad Jeremiah’s armpits against the ropes used to pull him out. Their connection with salt is unclear.",
-          "evidence": [
-            {
-              "ref": "Jer.38.12",
-              "role": "defining"
-            },
-            {
-              "ref": "Jer.38.11"
             }
           ]
         }
@@ -437,5 +427,5 @@
       }
     }
   ],
-  "note": "The worn cloth and dispersing heavens have no demonstrated link to seasoning. The four Peshitta lexemes are SEDRA 1775–1778.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְלַח alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "The worn cloth and dispersing heavens have no demonstrated link to seasoning. The four Peshitta lexemes are SEDRA 1775–1778.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְלַח alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: מֶלַח is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 6."
 }

@@ -3,7 +3,7 @@
   "root": "זמר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "music",
     "praise",
@@ -445,16 +445,13 @@
       "lemma": "זִמְרָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "song, music",
+      "gloss": "song, music; choice produce",
       "bdb": [
         "g.bq.ab",
-        "g.bq.ac"
+        "g.bq.ac",
+        "g.bs.ab"
       ],
-      "cognate_ids": [
-        "akk-zamaru",
-        "arc-zammer"
-      ],
-      "summary": "Music, sung or played (“the music of your harps”, Amo 5:23). In the confession “Yah is my strength and my זִמְרָת” (Exo 15:2; Isa 12:2; Psa 118:14), sung by Moses and Israel at the sea, Yahweh is himself the theme of the song; a reading “my protection” from an older ḏmr is possible but rests on cognates only.",
+      "summary": "Music, sung or played (“the music of your harps”, Amo 5:23). In the confession “Yah is my strength and my זִמְרָת” (Exo 15:2; Isa 12:2; Psa 118:14), sung by Moses and Israel at the sea, Yahweh is himself the theme of the song; a reading “my protection” from an older ḏmr is possible but rests on cognates only.\n\nOnce it is produce: “the זִמְרָה of the land”, the gift Israel sent down to Egypt. The link of this sense to the root is not clear: it may be what the land is praised for, or what is cut from the vine and tree. No cognate yet ties it to either.",
       "senses": [
         {
           "id": "song-music",
@@ -483,6 +480,10 @@
           "kin": [
             "play-music",
             "songs"
+          ],
+          "cognate_ids": [
+            "akk-zamaru",
+            "arc-zammer"
           ]
         },
         {
@@ -490,6 +491,8 @@
           "gloss": "(Yah is) my song",
           "definition": "In the confession עָזִּי וְזִמְרָת יָהּ “Yah is my strength and my song”: Yahweh, who saved his people, is the subject of their song. Its setting is a song (Exo 15:1, אָשִׁירָה), and Psa 59:18 says “my strength, to you I will make music”.",
           "cognate_ids": [
+            "akk-zamaru",
+            "arc-zammer",
             "ar-dhimar"
           ],
           "evidence": [
@@ -513,6 +516,18 @@
             {
               "ref": "Psa.59.18",
               "note": "“My strength (עֻזִּי), to you I will make music (אֲזַמֵּרָה)”: strength and song side by side again."
+            }
+          ]
+        },
+        {
+          "id": "choice-produce",
+          "gloss": "choice produce (of the land)",
+          "definition": "The best of what the land yields, sent as a gift: balm, honey, gum, myrrh, pistachios and almonds.",
+          "evidence": [
+            {
+              "ref": "Gen.43.11",
+              "role": "defining",
+              "note": "“Take of מִזִּמְרַת הָאָרֶץ in your vessels and carry down a gift to the man: a little balm and a little honey, gum and myrrh, pistachio nuts and almonds.”"
             }
           ]
         }
@@ -557,15 +572,12 @@
       "lemma": "זָמִיר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "song",
+      "gloss": "song; pruning (time), or song",
       "bdb": [
-        "g.bq.ad"
+        "g.bq.ad",
+        "g.br.ab"
       ],
-      "cognate_ids": [
-        "akk-zamaru",
-        "arc-zammer"
-      ],
-      "summary": "Songs, always plural but once (Isa 25:5): the songs of Israel of which David was the delight, songs God gives in the night, Yahweh's statutes as songs.",
+      "summary": "Songs, always plural but once (Isa 25:5): the songs of Israel of which David was the delight, songs God gives in the night, Yahweh's statutes as songs.\n\nOnce its sense is open, in “the time of הַזָּמִיר has come” (Sng 2:12). The vines are in flower beside it (Sng 2:13) and “the voice of the turtledove” follows, so it may be the time of pruning or the time of song; the text does not decide.",
       "senses": [
         {
           "id": "songs",
@@ -602,6 +614,29 @@
           "kin": [
             "song-music",
             "sing-praise"
+          ],
+          "cognate_ids": [
+            "akk-zamaru",
+            "arc-zammer"
+          ]
+        },
+        {
+          "id": "pruning-time",
+          "gloss": "pruning; or singing",
+          "definition": "The season that comes in spring, when the flowers appear and the vines blossom: the pruning of the vines, or the singing of birds.",
+          "evidence": [
+            {
+              "ref": "Sng.2.12",
+              "role": "defining",
+              "note": "“The blossoms appear in the land, the time of הַזָּמִיר has come, and the voice of the turtledove is heard in our land.”"
+            },
+            {
+              "ref": "Sng.2.13",
+              "note": "“The vines in blossom give their fragrance.”"
+            }
+          ],
+          "kin": [
+            "prune"
           ]
         }
       ]
@@ -868,64 +903,6 @@
               "kin": [
                 "pruning-hook"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 9,
-      "lemma": "זָמִיר",
-      "pos": "noun",
-      "gender": "m",
-      "gloss": "pruning (time); or song",
-      "bdb": [
-        "g.br.ab"
-      ],
-      "summary": "Once, in “the time of הַזָּמִיר has come” (Sng 2:12). The vines are in flower beside it (Sng 2:13) and “the voice of the turtledove” follows, so it may be the time of pruning or the time of song; the text does not decide.",
-      "senses": [
-        {
-          "id": "pruning-time",
-          "gloss": "pruning; or singing",
-          "definition": "The season that comes in spring, when the flowers appear and the vines blossom: the pruning of the vines, or the singing of birds.",
-          "evidence": [
-            {
-              "ref": "Sng.2.12",
-              "role": "defining",
-              "note": "“The blossoms appear in the land, the time of הַזָּמִיר has come, and the voice of the turtledove is heard in our land.”"
-            },
-            {
-              "ref": "Sng.2.13",
-              "note": "“The vines in blossom give their fragrance.”"
-            }
-          ],
-          "kin": [
-            "prune",
-            "songs"
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 10,
-      "lemma": "זִמְרָה",
-      "pos": "noun",
-      "gender": "f",
-      "gloss": "choice produce",
-      "bdb": [
-        "g.bs.ab"
-      ],
-      "summary": "Once: “the זִמְרָה of the land”, the gift Israel sent down to Egypt. Its link to the root is not clear: it may be what the land is praised for, or what is cut from the vine and tree. No cognate yet ties it to either.",
-      "senses": [
-        {
-          "id": "choice-produce",
-          "gloss": "choice produce (of the land)",
-          "definition": "The best of what the land yields, sent as a gift: balm, honey, gum, myrrh, pistachios and almonds.",
-          "evidence": [
-            {
-              "ref": "Gen.43.11",
-              "role": "defining",
-              "note": "“Take of מִזִּמְרַת הָאָרֶץ in your vessels and carry down a gift to the man: a little balm and a little honey, gum and myrrh, pistachio nuts and almonds.”"
             }
           ]
         }
@@ -1466,5 +1443,5 @@
       ]
     }
   ],
-  "note": "Two meanings in one spelling, “make music” (g.bq) and “prune” (g.br), and BDB's third root (g.bs) for Gen 43:11 זִמְרָה, Deu 14:5 זֶמֶר and the names. Sounds: Arabic زمر and Aramaic זמר (which would be דמר from an older ḏ) show z for “sing”, and Aramaic אַזְמֵיר and possibly Ugaritic zbr show z for “prune”; so the two meanings may be one root (pruning and music not yet explained as one) or two roots of the same sound. Against this, the Proto-Semitic list sets “sing” under ḏmr from Ugaritic ḏmr (uga-dmr, marked possible); check KTU 1.108:3 and the Ugaritic attestations in DULAT, and whether Arabic زمر is a loan from Aramaic. The Septuagint renders Exo 15:2 זִמְרָת by σκεπαστής “protector”, a lead for the ḏmr “protect” reading (Arabic ذِمَار, Old South Arabian ḏmr “protect”, Amorite names in zimri-), not followed to Sabaic dictionaries; entered as possible only. Klein's Arabic zabara “prune” is not in Lane's art. زبر (which has casing a well, writing, chiding), so not used; uga-zbr cited from DULAT by its well-known KTU 1.23 passage, page not checked. Klein's Arabic zamara of an antelope bounding (for זֶמֶר) is not in Lane's art. زمر, so זֶמֶר and Gen 43:11 זִמְרָה have no cognate. Sng 2:12 זָמִיר is kept as its own word (BDB g.br.ab) with both readings. Left out: זַן “kind” (g.bs.ah; 2Ch 16:14; Psa 144:13; and Aramaic זְנֵי in Dan 3:5), a loan from Old Persian zana by the Aramaic, not this root; and g.bs.ae, the gentilic זִמְרִי of Jer 25:25 (“the kings of Zimri”), a people, not a person, so in no name file. The names זִמְרִי, זִמְרָן, זְמִירָה are in names/zimri, zimran, zemirah. Peshitta words from SEDRA root 569 (lexemes 891–895): ܙܡܪ, ܡܙܡܘܪܐ, ܙܡܪܐ “music; revelry” (κῶμος in Rom 13:13; Gal 5:21; 1Pe 4:3), ܙܡܪܐ “piper”, ܙܡܝܪܬܐ; their stems (peal zmar, zomrin; pael ezammar, mzammar; ethpaal mezdammar) are from SEDRA's vocalisation and should be checked against the BFBS text. Ge'ez not yet checked in Dillmann."
+  "note": "Two meanings in one spelling, “make music” (g.bq) and “prune” (g.br), and BDB's third root (g.bs) for Gen 43:11 זִמְרָה, Deu 14:5 זֶמֶר and the names. Sounds: Arabic زمر and Aramaic זמר (which would be דמר from an older ḏ) show z for “sing”, and Aramaic אַזְמֵיר and possibly Ugaritic zbr show z for “prune”; so the two meanings may be one root (pruning and music not yet explained as one) or two roots of the same sound. Against this, the Proto-Semitic list sets “sing” under ḏmr from Ugaritic ḏmr (uga-dmr, marked possible); check KTU 1.108:3 and the Ugaritic attestations in DULAT, and whether Arabic زمر is a loan from Aramaic. The Septuagint renders Exo 15:2 זִמְרָת by σκεπαστής “protector”, a lead for the ḏmr “protect” reading (Arabic ذِمَار, Old South Arabian ḏmr “protect”, Amorite names in zimri-), not followed to Sabaic dictionaries; entered as possible only. Klein's Arabic zabara “prune” is not in Lane's art. زبر (which has casing a well, writing, chiding), so not used; uga-zbr cited from DULAT by its well-known KTU 1.23 passage, page not checked. Klein's Arabic zamara of an antelope bounding (for זֶמֶר) is not in Lane's art. زمر, so זֶמֶר and Gen 43:11 זִמְרָה have no cognate. Sng 2:12 זָמִיר is kept as its own word (BDB g.br.ab) with both readings. Left out: זַן “kind” (g.bs.ah; 2Ch 16:14; Psa 144:13; and Aramaic זְנֵי in Dan 3:5), a loan from Old Persian zana by the Aramaic, not this root; and g.bs.ae, the gentilic זִמְרִי of Jer 25:25 (“the kings of Zimri”), a people, not a person, so in no name file. The names זִמְרִי, זִמְרָן, זְמִירָה are in names/zimri, zimran, zemirah. Peshitta words from SEDRA root 569 (lexemes 891–895): ܙܡܪ, ܡܙܡܘܪܐ, ܙܡܪܐ “music; revelry” (κῶμος in Rom 13:13; Gal 5:21; 1Pe 4:3), ܙܡܪܐ “piper”, ܙܡܝܪܬܐ; their stems (peal zmar, zomrin; pael ezammar, mzammar; ethpaal mezdammar) are from SEDRA's vocalisation and should be checked against the BFBS text. Ge'ez not yet checked in Dillmann.\n\nMerged 2026-12-28: זִמְרָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 10.\n\nMerged 2026-12-28: זָמִיר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 9."
 }

@@ -3,7 +3,7 @@
   "root": "עול",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "injustice",
     "judgment",
@@ -633,13 +633,11 @@
       "pos": "noun",
       "gender": "m",
       "bdb": [
-        "p.bh.ab"
+        "p.bh.ab",
+        "p.bi.ae"
       ],
-      "cognate_ids": [
-        "arc-ula"
-      ],
-      "gloss": "young child",
-      "summary": "Only in Job, and only twice; it answers to עוּל “suckling”.",
+      "gloss": "young child; wrongdoer",
+      "summary": "Only in Job. Twice it is a young child, answering to עוּל “suckling”. Once, in Job 16:11, the parallel “wicked” shows that it is עַוָּל “wrongdoer” in another form.",
       "senses": [
         {
           "id": "young-child",
@@ -658,6 +656,40 @@
             {
               "ref": "Job.19.18",
               "note": "“Even עֲוִילִים despise me”: the least of all now scorn Job."
+            }
+          ],
+          "cognate_ids": [
+            "arc-ula"
+          ]
+        },
+        {
+          "id": "wrongdoer-2",
+          "gloss": "wrongdoer",
+          "definition": "An unjust man, parallel to the wicked.",
+          "kin": [
+            "wrongdoer"
+          ],
+          "evidence": [
+            {
+              "ref": "Job.16.11",
+              "role": "defining",
+              "note": "“God delivers me to the עֲוִיל, and casts me into the hands of the wicked (רְשָׁעִים).”"
+            }
+          ]
+        }
+      ],
+      "greek": [
+        {
+          "lemma": "ἄδικος",
+          "gloss": "unjust",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Job.16.11, עֲוִיל → ἀδίκου"
+            },
+            {
+              "ref": "Act.24.15",
+              "note": "“A resurrection of the dead, both of the righteous and of the unrighteous (ἀδίκων; Peshitta ʿawwālē).”"
             }
           ]
         }
@@ -699,50 +731,6 @@
                   "note": "“Deliver me from the hand of the wicked, from the grasp of the one acting wrongly (מְעַוֵּל) and the ruthless.”"
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 7,
-      "lemma": "עֲוִיל",
-      "pos": "noun",
-      "gender": "m",
-      "bdb": [
-        "p.bi.ae"
-      ],
-      "gloss": "wrongdoer",
-      "summary": "Once, in Job 16:11; spelled as the noun “young child”, but the parallel “wicked” shows it is עַוָּל in another form.",
-      "senses": [
-        {
-          "id": "wrongdoer-2",
-          "gloss": "wrongdoer",
-          "definition": "An unjust man, parallel to the wicked.",
-          "kin": [
-            "wrongdoer"
-          ],
-          "evidence": [
-            {
-              "ref": "Job.16.11",
-              "role": "defining",
-              "note": "“God delivers me to the עֲוִיל, and casts me into the hands of the wicked (רְשָׁעִים).”"
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἄδικος",
-          "gloss": "unjust",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Job.16.11, עֲוִיל → ἀδίκου"
-            },
-            {
-              "ref": "Act.24.15",
-              "note": "“A resurrection of the dead, both of the righteous and of the unrighteous (ἀδίκων; Peshitta ʿawwālē).”"
             }
           ]
         }
@@ -1189,5 +1177,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Two groups in one spelling: injustice (Arabic ʿāla, ʿ) and suckling/young (Ugaritic ʿl per Anderson–Moser, ʿ). Both show ʿ, so the split is in meaning only, unless Arabic غيل ġayl “milk of a woman suckling while pregnant” (Lane p. 2318, n32763, n32767), a lead with ġ, is the suckling cognate; it is left out because the Ugaritic writes ʿ. Check Ugaritic ʿl in DULAT (not consulted) and decide whether Arabic ʿāla “sustain one's household” is the true suckling cognate. Left in other entries: עוֹלֵל/עוֹלָל “little child” and the Peshitta's עֻולָא “baby” (Luk 1:41; 2:12) stay in alal.json, with the Punic ʿl there too; this entry cites the Punic again for עוּל. עֹל “yoke” stays in alal.json. BDB key overlaps: p.bi.ab (עָוֶל) and p.bi.ad (עַוְלָה) list largely the same tokens, so their counts include each other and are not word totals; p.bi.ad also gathers Gen 36:40, 1Ch 1:51 (the Edomite chief Alvah/Aliah, root unclear, no name file) and Deu 27:6 (עֹלֹת “burnt offerings”, of עלה). The noun עוּל's key p.bg.ab gathers 500+ tokens of the preposition עַל and is left off; its real uses are Isa 49:15 and 65:20, and BDB would read it at Job 24:9 (“they take the suckling of the poor in pledge”), where the translation reads the preposition וְעַל; not cited. Isa 61:8 בְּעוֹלָה is pointed “with burnt offering”; MACULA lemmatizes it עַוְלָה (“robbery with wrong”); not cited. SEDRA's verb lexeme 2271 also tags עֻול “enter!” at Mat 6:6; 25:21, 23; Act 9:6, which belong to עלל (alal); only Mat 20:13, 2Co 7:2 and Rev 22:11 are this root's aphel. Ge'ez ዕዋል cited by entry, column not checked in the print. Payne Smith not consulted for Syriac outside the Peshitta. No clear personal name from the root. Luk 18:11 was dropped from עַוָּלָא (2026-12-01): its Peshitta word is עָלֻובֵֿא “extortioners” (root עלב), not this root; Rom 1:29 has both."
+  "note": "Drafted 2026-11-18. Two groups in one spelling: injustice (Arabic ʿāla, ʿ) and suckling/young (Ugaritic ʿl per Anderson–Moser, ʿ). Both show ʿ, so the split is in meaning only, unless Arabic غيل ġayl “milk of a woman suckling while pregnant” (Lane p. 2318, n32763, n32767), a lead with ġ, is the suckling cognate; it is left out because the Ugaritic writes ʿ. Check Ugaritic ʿl in DULAT (not consulted) and decide whether Arabic ʿāla “sustain one's household” is the true suckling cognate. Left in other entries: עוֹלֵל/עוֹלָל “little child” and the Peshitta's עֻולָא “baby” (Luk 1:41; 2:12) stay in alal.json, with the Punic ʿl there too; this entry cites the Punic again for עוּל. עֹל “yoke” stays in alal.json. BDB key overlaps: p.bi.ab (עָוֶל) and p.bi.ad (עַוְלָה) list largely the same tokens, so their counts include each other and are not word totals; p.bi.ad also gathers Gen 36:40, 1Ch 1:51 (the Edomite chief Alvah/Aliah, root unclear, no name file) and Deu 27:6 (עֹלֹת “burnt offerings”, of עלה). The noun עוּל's key p.bg.ab gathers 500+ tokens of the preposition עַל and is left off; its real uses are Isa 49:15 and 65:20, and BDB would read it at Job 24:9 (“they take the suckling of the poor in pledge”), where the translation reads the preposition וְעַל; not cited. Isa 61:8 בְּעוֹלָה is pointed “with burnt offering”; MACULA lemmatizes it עַוְלָה (“robbery with wrong”); not cited. SEDRA's verb lexeme 2271 also tags עֻול “enter!” at Mat 6:6; 25:21, 23; Act 9:6, which belong to עלל (alal); only Mat 20:13, 2Co 7:2 and Rev 22:11 are this root's aphel. Ge'ez ዕዋል cited by entry, column not checked in the print. Payne Smith not consulted for Syriac outside the Peshitta. No clear personal name from the root. Luk 18:11 was dropped from עַוָּלָא (2026-12-01): its Peshitta word is עָלֻובֵֿא “extortioners” (root עלב), not this root; Rom 1:29 has both.\n\nMerged 2026-12-28: עֲוִיל is one word (5), its meanings its senses; no cognate shows them different older sounds. Retired: word 7."
 }

@@ -3,7 +3,7 @@
   "root": "כוס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-29",
+  "updated": "2026-12-28",
   "tags": [
     "vessel",
     "allotment"
@@ -18,7 +18,7 @@
         "k.aw.am"
       ],
       "pos": "noun",
-      "gloss": "cup, allotted drink",
+      "gloss": "cup, allotted drink; owl, possibly the little owl",
       "senses": [
         {
           "gloss": "drinking vessel or its contents",
@@ -33,7 +33,10 @@
               "ref": "2Sa.12.3"
             }
           ],
-          "id": "cup"
+          "id": "cup",
+          "cognate_ids": [
+            "syc-kasa"
+          ]
         },
         {
           "gloss": "allotted experience",
@@ -53,13 +56,24 @@
               "ref": "Isa.51.17"
             }
           ],
-          "id": "lot"
+          "id": "lot",
+          "cognate_ids": [
+            "syc-kasa"
+          ]
+        },
+        {
+          "id": "owl-possibly-the-little-owl",
+          "gloss": "owl, possibly the little owl",
+          "definition": "A bird listed alongside the cormorant and another owl among those excluded from food. The list gives no distinguishing features.",
+          "evidence": [
+            {
+              "ref": "Lev.11.17",
+              "role": "defining"
+            }
+          ]
         }
       ],
-      "gender": "f",
-      "cognate_ids": [
-        "syc-kasa"
-      ]
+      "gender": "mf"
     },
     {
       "word_id": 1,
@@ -107,29 +121,6 @@
       "cognate_ids": [
         "syc-kasa"
       ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "כּוֹס",
-      "pos": "noun",
-      "gloss": "owl, possibly the little owl",
-      "bdb": [
-        "k.aw.an"
-      ],
-      "gender": "m",
-      "senses": [
-        {
-          "id": "owl-possibly-the-little-owl",
-          "gloss": "owl, possibly the little owl",
-          "definition": "A bird listed alongside the cormorant and another owl among those excluded from food. The list gives no distinguishing features.",
-          "evidence": [
-            {
-              "ref": "Lev.11.17",
-              "role": "defining"
-            }
-          ]
-        }
-      ]
     }
   ],
   "cognates": [
@@ -149,5 +140,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The bird called כּוֹס in Leviticus 11:17 and Psalm 102:7 has a separate sense and no established derivation from the drinking vessel. No derivation from כון is assumed by the noun key כוס."
+  "note": "The bird called כּוֹס in Leviticus 11:17 and Psalm 102:7 has a separate sense and no established derivation from the drinking vessel. No derivation from כון is assumed by the noun key כוס.\n\nMerged 2026-12-28: כּוֹס is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: k.aw.an."
 }
