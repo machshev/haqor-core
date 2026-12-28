@@ -4,7 +4,8 @@
 //!   Bible does not tag the Peshitta word by word, but TIPNR lists who each
 //!   verse names (`name_verse`) and the review gives each name its article,
 //!   which lists its bearers: a word names the one bearer of its article whom
-//!   its verse names. Where none or several are, it stays untagged.
+//!   its verse names. Where none or several are, `NT_WORDS` says whom the
+//!   word names.
 //! - `haqor_lexicon_name_pair` joins a Syriac name article to the Hebrew one
 //!   of the same name (ܒܠܥܡ and בִּלְעָם), so a name's occurrences reach
 //!   across both testaments however SEDRA files it.
@@ -14,13 +15,18 @@
 //!   A name of one word filed under its letters goes under its article's root.
 
 use std::collections::{BTreeMap, HashSet};
+use std::path::Path;
 
-use anyhow::Result;
+use anyhow::{Context, Result, bail, ensure};
 use haqor_core::data_support::fold_consonants;
-use rusqlite::{Connection, params};
+use rusqlite::{Connection, OptionalExtension, params};
 use serde_json::Value;
 
 const NT_START: i64 = 40 << 16;
+
+/// The words of the New Testament whose bearers are told one by one: verse,
+/// position, word and the bearer's key, tab-separated.
+const NT_WORDS: &str = "Haqor-Names/nt_words.tsv";
 
 const PAIR_SCHEMA: &str = "
 DROP TABLE IF EXISTS haqor_lexicon_name_pair;
@@ -38,13 +44,14 @@ CREATE INDEX idx_haqor_lexicon_name_pair_hebrew ON haqor_lexicon_name_pair(hebre
 /// Tag the Peshitta's names with the people they name, replacing the tags an
 /// earlier build gave. The verses whose names were reviewed one by one
 /// (`reviewed_name_verse`) keep the review's. Returns how many were tagged.
-pub fn tag_people(db: &Connection) -> Result<usize> {
+pub fn tag_people(db: &Connection, src_texts: &Path) -> Result<usize> {
+    db.execute("DELETE FROM name_verse WHERE words = 0", [])?;
     // Every tag of an unreviewed New Testament verse is this function's.
     db.execute(
         "DELETE FROM word_name WHERE ref >= ?1 AND ref NOT IN (SELECT ref FROM reviewed_name_verse)",
         [NT_START],
     )?;
-    Ok(db.execute(
+    db.execute(
         "INSERT INTO word_name(ref, position, entity_id) \
          SELECT n.ref, n.ord, min(p.entity_id) FROM nt_word n \
          JOIN haqor_lexicon_person p ON p.id = n.entry_id \
@@ -52,7 +59,68 @@ pub fn tag_people(db: &Connection) -> Result<usize> {
          WHERE n.ref NOT IN (SELECT ref FROM reviewed_name_verse) \
          GROUP BY n.ref, n.ord HAVING count(*) = 1",
         [],
-    )?)
+    )?;
+    let path = src_texts.join(NT_WORDS);
+    if path.exists() {
+        std::fs::read_to_string(&path)
+            .map_err(Into::into)
+            .and_then(|text| tag_words(db, &text))
+            .with_context(|| format!("reading {}", path.display()))?;
+    }
+    Ok(db.query_row(
+        "SELECT count(*) FROM word_name \
+         WHERE ref >= ?1 AND ref NOT IN (SELECT ref FROM reviewed_name_verse)",
+        [NT_START],
+        |r| r.get::<_, u32>(0),
+    )? as usize)
+}
+
+/// Tag the words `text` (`NT_WORDS`) lists, each checked against the
+/// Peshitta, over what their articles say; a verse whose names are reviewed
+/// keeps the review's. A verse TIPNR does not have naming the bearer, where
+/// only the Peshitta does, joins `name_verse` with no words of TIPNR's.
+fn tag_words(db: &Connection, text: &str) -> Result<()> {
+    let mut word_at = db.prepare(
+        "SELECT s.word, EXISTS(SELECT 1 FROM reviewed_name_verse r WHERE r.ref = n.ref) \
+         FROM nt_word n JOIN syriac_word s USING(word_id) WHERE n.ref = ?1 AND n.ord = ?2",
+    )?;
+    let mut entity = db.prepare("SELECT entity_id FROM name_entity WHERE key = ?1")?;
+    let mut tag = db.prepare(
+        "INSERT OR REPLACE INTO word_name(ref, position, entity_id) VALUES (?1, ?2, ?3)",
+    )?;
+    let mut verse = db.prepare(
+        "INSERT INTO name_verse(entity_id, ref, words) VALUES (?1, ?2, 0) ON CONFLICT DO NOTHING",
+    )?;
+    for line in text
+        .lines()
+        .filter(|l| !l.is_empty() && !l.starts_with('#'))
+    {
+        let fields: Vec<&str> = line.split('\t').collect();
+        let [at, position, word, key] = fields[..] else {
+            bail!("`{line}` is not a verse, position, word and key");
+        };
+        let (book, chapter, number) =
+            crate::journeys::parse_ref(at).with_context(|| format!("no verse {at}"))?;
+        let reference = crate::runtime_db::pack_ref(book.into(), chapter.into(), number.into());
+        let position: i64 = position.parse().with_context(|| format!("`{line}`"))?;
+        let (found, reviewed): (String, bool) = word_at
+            .query_row(params![reference, position], |r| Ok((r.get(0)?, r.get(1)?)))
+            .optional()?
+            .with_context(|| format!("{at} has no word {position}"))?;
+        ensure!(
+            found == word,
+            "word {position} of {at} is {found}, not {word}"
+        );
+        let id: i64 = entity
+            .query_row([key], |r| r.get(0))
+            .optional()?
+            .with_context(|| format!("{at} names {key}, which is no record"))?;
+        if !reviewed {
+            tag.execute(params![reference, position, id])?;
+            verse.execute(params![id, reference])?;
+        }
+    }
+    Ok(())
 }
 
 struct Article {
@@ -357,12 +425,58 @@ mod tests {
         db.execute("INSERT INTO word_name VALUES (65793, 0, 9)", [])?;
         db.execute("INSERT INTO word_name VALUES (?1, 5, 9)", [v(2)])?;
         for _ in 0..2 {
-            assert_eq!(tag_people(&db)?, 1);
+            assert_eq!(tag_people(&db, Path::new("no such directory"))?, 1);
             let tags = db
                 .prepare("SELECT ref, entity_id FROM word_name ORDER BY ref")?
                 .query_map([], |r| Ok((r.get(0)?, r.get(1)?)))?
                 .collect::<rusqlite::Result<Vec<(i64, i64)>>>()?;
             assert_eq!(tags, [(65793, 9), (v(0), 1), (v(3), 2)]);
+        }
+        Ok(())
+    }
+
+    #[test]
+    fn a_name_is_tagged_with_the_bearer_told() -> Result<()> {
+        let db = db()?;
+        db.execute_batch(
+            "CREATE TABLE syriac_word(word_id, word);
+             CREATE TABLE name_entity(entity_id, key);
+             DROP TABLE nt_word; DROP TABLE name_verse;
+             CREATE TABLE nt_word(ref, ord, entry_id, word_id);
+             CREATE TABLE name_verse(entity_id, ref, words, PRIMARY KEY(entity_id, ref));
+             INSERT INTO syriac_word VALUES (1, 'שמעונ');
+             INSERT INTO name_entity VALUES (7, 'petros@Mat.4.18');",
+        )?;
+        let v = |n: i64| NT_START + 257 + n;
+        for n in 0..3 {
+            db.execute("INSERT INTO nt_word VALUES (?1, 4, 'simeon', 1)", [v(n)])?;
+        }
+        db.execute("INSERT INTO name_verse VALUES (7, ?1, 2)", [v(0)])?;
+        db.execute("INSERT INTO reviewed_name_verse VALUES (?1)", [v(2)])?;
+        let src = std::env::temp_dir().join(format!("haqor-nt-words-{}", std::process::id()));
+        std::fs::create_dir_all(src.join("Haqor-Names"))?;
+        let line = |at: &str, word: &str| format!("{at}\t4\t{word}\tpetros@Mat.4.18\n");
+        // The third verse is reviewed, and names no one.
+        let told = ["Mat.1.1", "Mat.1.2", "Mat.1.3"].map(|at| line(at, "שמעונ"));
+        std::fs::write(src.join(NT_WORDS), format!("# told\n{}", told.concat()))?;
+        for _ in 0..2 {
+            assert_eq!(tag_people(&db, &src)?, 2);
+            let count = |sql: &str| db.query_row(sql, [], |r| r.get::<_, i64>(0));
+            assert_eq!(
+                count("SELECT count(*) FROM word_name WHERE entity_id = 7")?,
+                2
+            );
+            // TIPNR's own count stands, and the verse it lacks counts none.
+            assert_eq!(count("SELECT sum(words) FROM name_verse")?, 2);
+            assert_eq!(count("SELECT count(*) FROM name_verse")?, 2);
+        }
+        std::fs::remove_dir_all(&src)?;
+        // Another word, no such record.
+        for wrong in [
+            line("Mat.1.2", "פטרוס"),
+            line("Mat.1.2", "שמעונ").replace("petros", "paulos"),
+        ] {
+            assert!(tag_words(&db, &wrong).is_err(), "{wrong}");
         }
         Ok(())
     }

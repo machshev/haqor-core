@@ -11382,6 +11382,53 @@ mod tests {
         }
     }
 
+    /// A Peshitta name whose article or verse leaves its bearer open is tagged
+    /// one by one, and a verse only the Peshitta names someone in is his.
+    #[test]
+    fn a_shared_name_of_the_new_testament_names_its_own_bearer() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        let told: bool = bible
+            .db
+            .query_row(
+                "SELECT EXISTS(SELECT 1 FROM data.name_verse WHERE words = 0)",
+                [],
+                |r| r.get(0),
+            )
+            .unwrap();
+        if !told {
+            eprintln!("skipping: data/haqor.db tags no names one by one");
+            return;
+        }
+        for (book, chapter, verse, position, key) in [
+            (44, 12, 12, 5, "maria@Act.12.12"),
+            (44, 12, 12, 7, "markos@Act.12.12"),
+            (41, 5, 37, 6, "petros@Mat.4.18"),
+            (41, 5, 37, 9, "iwannhs@Mat.4.21"),
+            (41, 1, 9, 11, "iwannhs@Mat.3.1"),
+            (43, 14, 22, 2, "ioudas@Mat.10.3"),
+            (41, 4, 11, 2, "ihsous@Mat.1.1"),
+        ] {
+            let named = bible.word_name(book, chapter, verse, position).unwrap();
+            let id = named.expect("a tagged name").summary.id;
+            let found: String = bible
+                .db
+                .query_row(
+                    "SELECT key FROM data.name_entity WHERE entity_id = ?1",
+                    [id],
+                    |r| r.get(0),
+                )
+                .unwrap();
+            assert_eq!(found, key);
+            let verses = bible.name_verses(id).unwrap();
+            assert!(
+                verses
+                    .iter()
+                    .any(|v| (v.book, v.chapter, v.verse) == (book, chapter, verse))
+            );
+        }
+    }
+
     /// A one-word name opens the root its article gives, not its own letters,
     /// and stands in that root's list.
     #[test]

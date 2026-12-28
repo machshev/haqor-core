@@ -153,7 +153,8 @@ CREATE TABLE word_name(
 -- TIPNR lists them. Haqor's New Testament is the Peshitta, which STEP Bible
 -- does not tag word by word: `word_name` has the words the review's name
 -- articles settle (see name_words.rs), and of the rest only the verse is
--- known. `words` counts those TIPNR lists in it.
+-- known. `words` counts those TIPNR lists in it, none where only the Peshitta
+-- names it there.
 CREATE TABLE name_verse(
     entity_id INTEGER NOT NULL,
     ref       INTEGER NOT NULL,
@@ -1189,7 +1190,7 @@ pub fn build_names(
             r.get::<_, u32>(0)
         })? as usize;
         summary.word_senses = summary.sense_words;
-        summary.name_words += crate::name_words::tag_people(&tx)?;
+        summary.name_words += crate::name_words::tag_people(&tx, src_texts)?;
     }
     tx.commit()?;
     info!(

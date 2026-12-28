@@ -141,7 +141,7 @@ impl People {
         if j.source == "peshitta" {
             for id in self
                 .corpus
-                .prepare_cached("SELECT entity_id FROM name_verse WHERE ref=?")?
+                .prepare_cached("SELECT entity_id FROM name_verse WHERE ref=? AND words>0")?
                 .query_map([j.reference], |r| r.get::<_, u32>(0))?
             {
                 if let Some(key) = self.ids.get(&id?) {

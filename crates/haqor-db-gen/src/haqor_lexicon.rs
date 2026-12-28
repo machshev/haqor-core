@@ -185,7 +185,7 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
         }
     }
     tx.execute_batch(include_str!("dictionary.sql"))?;
-    let tagged = crate::name_words::tag_people(&tx)?;
+    let tagged = crate::name_words::tag_people(&tx, src_texts)?;
     let paired = crate::name_words::pair_names(&tx)?;
     let filed = crate::name_words::split_compound_roots(&tx)?;
     let single = crate::name_words::file_single_names(&tx)?;
