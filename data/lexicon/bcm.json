@@ -3,7 +3,7 @@
   "root": "בשׂמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "aromatic spice",
   "summary": "A fragrant substance used in the anointing oil or the incense.",
   "words": [
@@ -42,7 +42,10 @@
         }
       ],
       "cognate_ids": [
-        "gez-l3804016261544664966fdad2bce8800e"
+        "gez-l3804016261544664966fdad2bce8800e",
+        "ar-basham",
+        "arc-busma",
+        "mand-busma"
       ]
     }
   ],
@@ -60,6 +63,49 @@
           "source": "dillmann-1865",
           "locator": "ቤስም, Jubilees 21 (TraCES L3804016261544664966fdad2bce8800e)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L3804016261544664966fdad2bce8800e"
+        }
+      ]
+    },
+    {
+      "id": "ar-basham",
+      "lang": "ar",
+      "form": "بَشَامٌ",
+      "translit": "bašām",
+      "gloss": "the balsam tree of Mecca, a sweet-smelling tree",
+      "relation": "cognate",
+      "note": "Arabic š is the regular answer to Hebrew שׂ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 209, بَشَامٌ (n2625)"
+        }
+      ]
+    },
+    {
+      "id": "arc-busma",
+      "lang": "arc",
+      "form": "בּוּסְמָא",
+      "translit": "busmā",
+      "gloss": "spice, perfume",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בּוּסְמָא, בּוּשְׂמָא (B00289), Targum Exodus 30:25"
+        }
+      ]
+    },
+    {
+      "id": "mand-busma",
+      "lang": "arc",
+      "form": "ࡁࡅࡎࡌࡀ",
+      "translit": "busma",
+      "gloss": "Mandaic: fragrance, pleasantness, delight; in the plural, sweet odours, perfumes, spices",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 56, busma"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "כחד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "conceal, wipe out",
   "summary": "To conceal something is to keep it from being known. Destruction makes someone disappear from among the living. The psalmist gives public testimony because he has kept nothing hidden about Yahweh’s faithfulness.",
@@ -55,6 +55,9 @@
                   "ref": "Exo.9.15",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-khad"
               ]
             }
           ]
@@ -117,6 +120,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-khd"
       ]
     }
   ],
@@ -137,6 +143,73 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "gez-kehda",
+      "lang": "gez",
+      "form": "ክሕደ",
+      "translit": "kəḥda",
+      "gloss": "deny, disown; refuse",
+      "relation": "cognate",
+      "note": "To deny is to keep back what is true, which is near the Hebrew piel. But the word means denying, not hiding, so it is named on no word.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ክሕደ (TraCES L6bf8805898234c7faca38b4b4ea794e4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6bf8805898234c7faca38b4b4ea794e4"
+        }
+      ]
+    },
+    {
+      "id": "ar-jahada",
+      "lang": "ar",
+      "form": "جَحَدَ",
+      "translit": "ǧaḥada",
+      "gloss": "deny, disacknowledge",
+      "relation": "possible",
+      "note": "Dillmann compares it with the Ge'ez word. Arabic ǧ for k is not regular, and the meaning is denying.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 381, جَحَدَ (n5095)"
+        }
+      ]
+    },
+    {
+      "id": "arc-khad",
+      "lang": "arc",
+      "form": "כְּחַד",
+      "translit": "kəḥaḏ",
+      "gloss": "be destroyed",
+      "relation": "cognate",
+      "note": "The Targum uses it where the Hebrew verse has this same verb, so it may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּחַד (K00453), Targum Job 4:7"
+        }
+      ]
+    },
+    {
+      "id": "mand-khd",
+      "lang": "arc",
+      "form": "ࡊࡄࡃ",
+      "translit": "khd",
+      "gloss": "Mandaic: respect, revere, be in awe of",
+      "relation": "cognate",
+      "note": "It has the Syriac sense.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 205, KHD"
+        }
+      ]
     }
   ],
   "doctrine": [],

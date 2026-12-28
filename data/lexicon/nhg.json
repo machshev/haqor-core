@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "נהג",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "guide, moan in grief",
   "summary": "נָהַג means to guide or lead. Yahweh guides his people continually, even beyond death. A second verb of this spelling describes the mourning cry of the maids.",
   "words": [
@@ -55,7 +55,10 @@
           ]
         }
       ],
-      "origin": "lead"
+      "origin": "lead",
+      "cognate_ids": [
+        "gez-nahaga"
+      ]
     },
     {
       "word_id": 1,
@@ -111,7 +114,11 @@
           ]
         }
       ],
-      "origin": "moan"
+      "origin": "moan",
+      "cognate_ids": [
+        "syc-nhag",
+        "ar-nahija"
+      ]
     }
   ],
   "cognates": [
@@ -129,6 +136,88 @@
         }
       ],
       "origin": "lead"
+    },
+    {
+      "id": "gez-nahaga",
+      "lang": "gez",
+      "form": "ነሀገ",
+      "translit": "nahaga",
+      "gloss": "drive a flock",
+      "relation": "cognate",
+      "note": "The causative አንሀገ (ʾanhaga) is likewise to drive or lead a flock.",
+      "origin": "lead",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነሀገ (TraCES Leee4613e226a4567b079a0d7b9963ffe); አንሀገ (TraCES L19587884d71a427286a491ddcd544246)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Leee4613e226a4567b079a0d7b9963ffe"
+        }
+      ]
+    },
+    {
+      "id": "ar-nahaja",
+      "lang": "ar",
+      "form": "نَهَجَ",
+      "translit": "nahaǧa",
+      "gloss": "go along a road; make a road plain",
+      "relation": "cognate",
+      "note": "The Arabic word is of the road itself, not of driving or leading, so it is named on no word.",
+      "origin": "lead",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2856, نَهَجَ (n40610); نَهْجٌ (n40612), an open road"
+        }
+      ]
+    },
+    {
+      "id": "arc-minhaga",
+      "lang": "arc",
+      "form": "מִנְהָגָא",
+      "translit": "minhāḡā",
+      "gloss": "custom, usage",
+      "relation": "loan",
+      "note": "Formed as the Hebrew noun is, and probably taken from it. It means custom, not the driving of a chariot, so it is named on no word.",
+      "origin": "lead",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִנְהָגָא (M01728), Targum Ruth 4:7"
+        }
+      ]
+    },
+    {
+      "id": "syc-nhag",
+      "lang": "syc",
+      "form": "ܢܗܓ",
+      "translit": "nhag",
+      "gloss": "groan, roar",
+      "relation": "cognate",
+      "note": "Its noun is used of the groaning of camels.",
+      "origin": "moan",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 329, ܢܗܓ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0338.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-nahija",
+      "lang": "ar",
+      "form": "نَهِجَ",
+      "translit": "nahiǧa",
+      "gloss": "be out of breath, pant",
+      "relation": "possible",
+      "note": "Heavy breathing is near moaning, but the Arabic word is of a man or beast spent with running.",
+      "origin": "moan",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2856, نَهَجَ (n40610), sense A4"
+        }
+      ]
     }
   ],
   "note": "Targumic נְהַג denotes customary practice (Jastrow N00251), alongside the Hebrew senses of leading and conduct.",

@@ -3,7 +3,7 @@
   "root": "שוח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "bow down, sink; (Syriac) melt",
   "summary": "שׁוּחַ describes sinking or bowing down. Psalm 44 uses its form for the nation's inner being bowed to the dust under oppression. The Syriac verb is also to melt: the elements will melt as they burn in the day of God.",
   "words": [
@@ -33,6 +33,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shuah",
+        "ar-sakha"
       ]
     },
     {
@@ -58,7 +62,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00368"
+        "arc-u00368",
+        "arc-shiha"
       ]
     },
     {
@@ -88,7 +93,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00368"
+        "arc-u00368",
+        "arc-shiha"
       ]
     },
     {
@@ -197,6 +203,53 @@
         {
           "source": "jastrow-1903",
           "locator": "שׁוּחָה ² (U00368), Targum to Psalm 94:13, manuscript variant šaḥtā"
+        }
+      ]
+    },
+    {
+      "id": "arc-shuah",
+      "lang": "arc",
+      "form": "שׁוּחַ",
+      "translit": "šūaḥ",
+      "gloss": "bend, be lowered, sink down",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁוַח, שׁוּחַ (U00344), Targum Psalm 10:10; שׁוּחַ, שְׁיַח (U00362), Targum Psalm 44:26; Targum Job 9:13"
+        }
+      ]
+    },
+    {
+      "id": "ar-sakha",
+      "lang": "ar",
+      "form": "سَاخَ",
+      "translit": "sāḫa",
+      "gloss": "sink into the ground (of the legs); sink in water, subside",
+      "relation": "possible",
+      "note": "The consonants answer regularly. The meaning is sinking in, not bowing. Lane gives ثَاخَتْ (ṯāḫat) as a like word, so the first sound is not certain.",
+      "sounds": {
+        "ש": "š",
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1460, سَاخَتْ قَوَائِمُهُ (n21153)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shiha",
+      "lang": "arc",
+      "form": "שִׁיחָא",
+      "translit": "šīḥā",
+      "gloss": "pit, cavity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁיחַ, שִׁיחָא (U00859), Targum Psalm 35:7; Targum Zechariah 14:10"
         }
       ]
     }

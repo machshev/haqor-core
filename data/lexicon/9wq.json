@@ -3,7 +3,7 @@
   "root": "צוק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "distress",
     "oppression"
@@ -56,7 +56,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-daqa"
+        "ar-daqa",
+        "uga-sq"
       ]
     },
     {
@@ -88,7 +89,10 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-daqa"
+        "ar-daqa",
+        "uga-msqt",
+        "arc-uq",
+        "mand-aquta"
       ]
     },
     {
@@ -117,7 +121,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-daqa"
+        "ar-daqa",
+        "arc-uq",
+        "akk-siaqu",
+        "gez-toqa"
       ]
     },
     {
@@ -201,7 +208,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-daqa"
+        "ar-daqa",
+        "mand-aquta"
       ]
     },
     {
@@ -277,8 +285,103 @@
           "locator": "p. 1815, root ضيق, ضَاقَ (n26230)"
         }
       ]
+    },
+    {
+      "id": "uga-msqt",
+      "lang": "uga",
+      "form": "𐎎𐎑𐎖𐎚",
+      "translit": "mṣqt",
+      "gloss": "difficult situation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001770, mṣqt [difficult situation]"
+        }
+      ]
+    },
+    {
+      "id": "uga-sq",
+      "lang": "uga",
+      "form": "𐎑𐎖",
+      "translit": "ṣq",
+      "gloss": "put pressure on, grasp",
+      "relation": "cognate",
+      "note": "The one form is causative, like the Hebrew hiphil.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003660, ṣq [grasp], form šṣq"
+        }
+      ]
+    },
+    {
+      "id": "arc-uq",
+      "lang": "arc",
+      "form": "עוּק",
+      "translit": "ʿūq",
+      "gloss": "be narrow, pressed; be in distress",
+      "relation": "cognate",
+      "note": "Aramaic ʿ answers to Arabic ḍ (ضَاقَ) and Hebrew צ.",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּק (P00327), Targum Isaiah 49:20; Targum Judges 16:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-aquta",
+      "lang": "arc",
+      "form": "ࡀࡒࡅࡕࡀ",
+      "translit": "aquta",
+      "gloss": "Mandaic: distress, adversity, harm",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 34, aquta, root AUQ, ʿUQ"
+        }
+      ]
+    },
+    {
+      "id": "akk-siaqu",
+      "lang": "akk",
+      "form": "siāqu",
+      "translit": "siāqu",
+      "gloss": "be or become narrow; constrict",
+      "relation": "possible",
+      "note": "The first consonant is s, not the expected ṣ. The q beside it may have changed it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000053640, siāqu [be(come) narrow]; armep x000030620, sīqu [narrow]"
+        }
+      ]
+    },
+    {
+      "id": "gez-toqa",
+      "lang": "gez",
+      "form": "ጦቀ",
+      "translit": "ṭoqa",
+      "gloss": "be narrow, pressed; press together",
+      "relation": "possible",
+      "note": "Dillmann compares the Hebrew and Arabic words, but ṭ is not the regular Ge'ez answer to Arabic ḍ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጦቀ (TraCES L6dcc6898c5f143b089deb36cdd17d721)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L6dcc6898c5f143b089deb36cdd17d721"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal."
+  "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal.\n\nCognates (2026-12-28): none was found for “pour out” or “pillar”."
 }

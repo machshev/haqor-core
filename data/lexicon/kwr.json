@@ -3,7 +3,7 @@
   "root": "כור",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "camel saddle, weapon, basin, stove, place of origin, brazier",
   "summary": "Rachel hides the teraphim in the furnishings of a camel saddle. The term in Jacob’s words about Simeon and Levi designates an instrument of violence whose precise sense and relationship to the saddle are uncertain. In the sanctuary instructions the bronze basin holds water for washing. כִּיר is paired with an oven as a cooking installation. מְכֹרָה denotes a birthplace or origin in the accounts of Jerusalem and the Babylonians.",
   "words": [
@@ -23,6 +23,9 @@
               "ref": "Gen.31.34",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-kur-saddle"
           ]
         }
       ],
@@ -84,6 +87,10 @@
               "ref": "Exo.40.30",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-kiuru",
+            "arc-kiyora"
           ]
         },
         {
@@ -95,6 +102,9 @@
               "ref": "Zec.12.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "sab-kwr"
           ]
         }
       ]
@@ -143,7 +153,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-k00366"
+            "arc-k00366",
+            "ar-kur-forge",
+            "akk-kuru",
+            "syc-kura",
+            "gez-kawr"
           ]
         }
       ]
@@ -168,6 +182,12 @@
               "ref": "Ezr.7.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-kurru",
+            "arc-kora",
+            "mand-kura",
+            "ar-kurr"
           ]
         }
       ]
@@ -216,6 +236,186 @@
         {
           "source": "jastrow-1903",
           "locator": "כּוּרָא I (K00366), Onkelos Deuteronomy 4:20"
+        }
+      ]
+    },
+    {
+      "id": "ar-kur-saddle",
+      "lang": "ar",
+      "form": "كُورٌ",
+      "translit": "kūr",
+      "gloss": "camel's saddle, or the saddle with its gear",
+      "relation": "possible",
+      "note": "The meaning is the same, but the vowels do not agree: Arabic has a long u, Hebrew a short a.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2637, كُورٌ (n37361), sense A2"
+        }
+      ]
+    },
+    {
+      "id": "ar-kur-forge",
+      "lang": "ar",
+      "form": "كُورٌ",
+      "translit": "kūr",
+      "gloss": "blacksmith's fire-place, built of clay",
+      "relation": "loan",
+      "note": "An Arabic authority quoted in the article calls the word arabicized, that is, borrowed. The bellows are named apart, كِيرٌ (kīr).",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2637, كُورٌ (n37361), sense A3; p. 2639, كِيرٌ (n37395)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kuru",
+      "lang": "akk",
+      "form": "kūru",
+      "translit": "kūru",
+      "gloss": "kiln",
+      "relation": "cognate",
+      "note": "A craft word common to the region. Which language had it first is not shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000026650, kūru [kiln]; asbp x000017080, kūru [kiln]"
+        }
+      ]
+    },
+    {
+      "id": "syc-kura",
+      "lang": "syc",
+      "form": "ܟܘܪܐ",
+      "translit": "kūrā",
+      "gloss": "fire, furnace, kiln, crucible, refining-pot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 211, ܟܘܪܐ, first article",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0220.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gez-kawr",
+      "lang": "gez",
+      "form": "ከውር",
+      "translit": "kawr",
+      "gloss": "furnace in which metals are smelted and refined",
+      "relation": "loan",
+      "note": "Used in the Ge'ez Bible at Proverbs 17:3 and Ezekiel 22:20. Leslau thinks the Ge'ez word probably borrowed.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከውር (TraCES L116e9b4f5a4949c3af410a8bf5ff3377)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L116e9b4f5a4949c3af410a8bf5ff3377"
+        }
+      ]
+    },
+    {
+      "id": "sab-kwr",
+      "lang": "sem",
+      "form": "𐩫𐩥𐩧",
+      "translit": "kwr",
+      "gloss": "Sabaic: fire altar",
+      "relation": "possible",
+      "note": "The dictionary compares Arabic kūr “forge, furnace”. A second sense, “village”, is marked doubtful there.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 244, KWR, sense 1",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "akk-kiuru",
+      "lang": "akk",
+      "form": "kiūru",
+      "translit": "kiūru",
+      "gloss": "a metal basin",
+      "relation": "loan",
+      "note": "The two words name the same vessel, and one is taken to be borrowed. Which way, or whether both come from a third language, is not settled.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000135310, kiūru [(a metal basin)]; rinap x000017250, kiūru [(a metal basin)]"
+        }
+      ]
+    },
+    {
+      "id": "arc-kiyora",
+      "lang": "arc",
+      "form": "כִּיּוֹרָא",
+      "translit": "kīyōrā",
+      "gloss": "basin",
+      "relation": "loan",
+      "note": "The Targum keeps the Hebrew word for the basin, so this is probably borrowed from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כִּיוֹרָא (K00513), Targum Exodus 30:18"
+        }
+      ]
+    },
+    {
+      "id": "akk-kurru",
+      "lang": "akk",
+      "form": "kurru",
+      "translit": "kurru",
+      "gloss": "a measure of dry capacity",
+      "relation": "loan",
+      "note": "The name of the measure passed from Mesopotamia into Aramaic and Hebrew.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000100240, kurru [(a measure of dry capacity)]; adsd x000001490, kurru [kor (180 litres)]"
+        }
+      ]
+    },
+    {
+      "id": "arc-kora",
+      "lang": "arc",
+      "form": "כּוֹרָא",
+      "translit": "kōrā",
+      "gloss": "cor, a measure",
+      "relation": "loan",
+      "note": "It renders Hebrew חֹמֶר there.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כּוֹר, כּוֹרָא (K00363), Targum Leviticus 27:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-kura",
+      "lang": "arc",
+      "form": "ࡊࡅࡓࡀ",
+      "translit": "kura",
+      "gloss": "Mandaic: a dry measure",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 209, kura"
+        }
+      ]
+    },
+    {
+      "id": "ar-kurr",
+      "lang": "ar",
+      "form": "كُرٌّ",
+      "translit": "kurr",
+      "gloss": "a large measure of capacity for wheat, used in Iraq",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2601, كُرٌّ (n36802)"
         }
       ]
     }

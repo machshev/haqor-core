@@ -3,7 +3,7 @@
   "root": "שוט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "go about, scourge, despise, row",
   "summary": "To move from place to place, as the people do while gathering manna. An instrument for striking. Joshua compares the nations that remain in the land to a whip against Israel’s sides. In the lament over Tyre the sailors row with oak oars. Elsewhere in Ezekiel the same spelling expresses contempt for another people.",
   "words": [
@@ -50,6 +50,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shut-roam",
+        "mand-shut-move"
       ]
     },
     {
@@ -76,6 +80,10 @@
             "arc-u00380"
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-shawta",
+        "gez-sawt"
       ]
     },
     {
@@ -106,6 +114,10 @@
             "ar-n21236"
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-shawta",
+        "gez-sawt"
       ]
     },
     {
@@ -166,6 +178,12 @@
       ],
       "bdb": [
         "v.bt.aa"
+      ],
+      "cognate_ids": [
+        "akk-shatu-despise",
+        "arc-shut-despise",
+        "syc-shat",
+        "mand-shut-despise"
       ]
     },
     {
@@ -197,6 +215,12 @@
       ],
       "bdb": [
         "v.bt.ab"
+      ],
+      "cognate_ids": [
+        "akk-shetutu",
+        "arc-shut-despise",
+        "syc-shat",
+        "mand-shut-despise"
       ]
     },
     {
@@ -220,6 +244,10 @@
       ],
       "bdb": [
         "v.bs.ag"
+      ],
+      "cognate_ids": [
+        "uga-mtt",
+        "arc-meshota"
       ]
     },
     {
@@ -252,6 +280,9 @@
       ],
       "bdb": [
         "v.bs.ae"
+      ],
+      "cognate_ids": [
+        "arc-shut-roam"
       ]
     },
     {
@@ -275,6 +306,10 @@
       ],
       "bdb": [
         "v.bs.af"
+      ],
+      "cognate_ids": [
+        "uga-mtt",
+        "arc-meshota"
       ]
     }
   ],
@@ -304,6 +339,169 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1467, سَوْطٌ (n21236)"
+        }
+      ]
+    },
+    {
+      "id": "uga-mtt",
+      "lang": "uga",
+      "form": "𐎎𐎘𐎉",
+      "translit": "mṯṭ",
+      "gloss": "oar",
+      "relation": "cognate",
+      "note": "Its ṯ is a different older sound from the one in Arabic sawṭ “whip”, so the oar and the whip may come from two roots.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001800, mṯṭ [oar], form mṯṭm"
+        }
+      ]
+    },
+    {
+      "id": "arc-meshota",
+      "lang": "arc",
+      "form": "מְשׁוֹטָא",
+      "translit": "məšōṭā",
+      "gloss": "oar",
+      "relation": "loan",
+      "note": "Aramaic should have t where Ugaritic has ṯ. Its š points to a word taken from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מָשׁוֹט, מְשׁוֹטָא (M02826), Targum Ezekiel 27:29; 27:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-shut-roam",
+      "lang": "arc",
+      "form": "שׁוּט",
+      "translit": "šūṭ",
+      "gloss": "roam, fly, swim, row",
+      "relation": "cognate",
+      "note": "The sense of rowing may owe something to Hebrew, since a native Aramaic word for it should have t.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּט (U00373), Targum Lamentations 3:54; Targum Onkelos Numbers 11:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-shut-move",
+      "lang": "arc",
+      "form": "ࡔࡅࡈ",
+      "translit": "šuṭ",
+      "gloss": "Mandaic: draw, move hither and thither, fly, flow; strike, beat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 454, ŠUṬ II"
+        }
+      ]
+    },
+    {
+      "id": "syc-shawta",
+      "lang": "syc",
+      "form": "ܫܘܛܐ",
+      "translit": "šawṭā",
+      "gloss": "whip, lash, scourge, stroke",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 564, ܫܘܛܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0573.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gez-sawt",
+      "lang": "gez",
+      "form": "ሰውጥ",
+      "translit": "sawṭ",
+      "gloss": "whip, scourge",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰውጥ (TraCES L7c8169ca3c454bf99510efa646eab267), Proverbs 26:3",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L7c8169ca3c454bf99510efa646eab267"
+        }
+      ]
+    },
+    {
+      "id": "akk-shatu-despise",
+      "lang": "akk",
+      "form": "šâṭu",
+      "translit": "šâṭu",
+      "gloss": "despise, ignore, neglect",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000012090, šâṭu [despise]; armep x000095740, šêṭu [miss (accidentally)], also disdain, disregard"
+        }
+      ]
+    },
+    {
+      "id": "akk-shetutu",
+      "lang": "akk",
+      "form": "šēṭūtu",
+      "translit": "šēṭūtu",
+      "gloss": "scorn, neglect",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000039060, šēṭūtu [scorn]"
+        }
+      ]
+    },
+    {
+      "id": "arc-shut-despise",
+      "lang": "arc",
+      "form": "שׁוּט",
+      "translit": "šūṭ",
+      "gloss": "despise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּט ² (U00375), Targum Genesis 25:34; Targum 1 Samuel 10:27"
+        }
+      ]
+    },
+    {
+      "id": "syc-shat",
+      "lang": "syc",
+      "form": "ܫܛ",
+      "translit": "šāṭ",
+      "gloss": "treat with contempt, neglect",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 564, ܫܘܛ, ܫܛ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0573.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-shut-despise",
+      "lang": "arc",
+      "form": "ࡔࡅࡈ",
+      "translit": "šuṭ",
+      "gloss": "Mandaic: take lightly, despise, bring contempt",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 454, ŠUṬ I"
         }
       ]
     }

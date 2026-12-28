@@ -2,7 +2,7 @@
   "id": "6wr",
   "root": "טור",
   "status": "draft",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "row, encampment",
   "summary": "The stones of the priest’s breastpiece stand in ordered rows. The feminine noun can designate a camp of tents or a built enclosure.",
   "words": [
@@ -36,7 +36,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-l54536cfdb4444b038c5897fd3b872ab0"
+        "gez-l54536cfdb4444b038c5897fd3b872ab0",
+        "ar-tawar"
       ]
     },
     {
@@ -70,6 +71,9 @@
               "ref": "Act.1.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-tur-yard"
           ]
         },
         {
@@ -104,6 +108,36 @@
           "source": "dillmann-1865",
           "locator": "ጠውር, Ezekiel 46:23, later version (TraCES L54536cfdb4444b038c5897fd3b872ab0)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L54536cfdb4444b038c5897fd3b872ab0"
+        }
+      ]
+    },
+    {
+      "id": "ar-tawar",
+      "lang": "ar",
+      "form": "طَوَارٌ",
+      "translit": "ṭawār",
+      "gloss": "what is equal in length to a thing or runs along beside it",
+      "relation": "possible",
+      "note": "Said of a rope the length of a wall, and of one house whose wall runs on from the next “in one rank, or series”. That is near a row, but the word does not itself mean one.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1890, طَوْرٌ (n27274), latter part; طَوَارٌ (n27280)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tur-yard",
+      "lang": "ar",
+      "form": "طُورٌ",
+      "translit": "ṭūr",
+      "gloss": "yard of a house",
+      "relation": "possible",
+      "note": "An enclosure beside a dwelling is near the Hebrew encampment. The link is not proved.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1890, طُورٌ (n27275)"
         }
       ]
     }

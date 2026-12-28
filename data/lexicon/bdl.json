@@ -14,6 +14,50 @@
           "locator": "בְּדַל (B00151), Babylonian Talmud Hullin 116b"
         }
       ]
+    },
+    {
+      "id": "mand-bdl",
+      "lang": "arc",
+      "form": "ࡁࡃࡋ",
+      "translit": "bdl",
+      "gloss": "Mandaic: set apart, distinguish, abstain from",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 52, BDL"
+        }
+      ]
+    },
+    {
+      "id": "ar-badal",
+      "lang": "ar",
+      "form": "بَدَلٌ",
+      "translit": "badal",
+      "gloss": "a substitute, a thing given in exchange for another",
+      "relation": "possible",
+      "note": "The consonants agree, but the meaning is exchange, not separation, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 168, بَدَلٌ (n2009)"
+        }
+      ]
+    },
+    {
+      "id": "uga-bdl",
+      "lang": "uga",
+      "form": "𐎁𐎄𐎍",
+      "translit": "bdl",
+      "gloss": "substitute; reserve personnel",
+      "relation": "possible",
+      "note": "It goes with the Arabic word for a substitute. No sense of separating is shown.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000020, bdl [substitute]"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -26,7 +70,7 @@
   "tags": [
     "separation"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -54,7 +98,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-separate"
+        "arc-separate",
+        "mand-bdl"
       ]
     },
     {
@@ -126,5 +171,6 @@
         }
       ]
     }
-  ]
+  ],
+  "note": "Cognates (2026-12-28): none was found for the tin word. Ugaritic br “tin” is of another root (brr)."
 }

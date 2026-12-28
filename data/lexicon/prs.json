@@ -2,7 +2,7 @@
   "id": "prs",
   "root": "פרס",
   "status": "draft",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "gloss": "divide, split",
   "summary": "Bread is divided to feed someone else, and an animal’s split hoof marks its kind. Daniel uses the Aramaic verb to explain the writing that foretells the division of a kingdom.",
   "words": [
@@ -35,6 +35,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-parsta",
+        "ar-firsin"
       ]
     },
     {
@@ -43,7 +47,8 @@
       "pos": "verb",
       "gloss": "divide, have a divided hoof",
       "cognate_ids": [
-        "akk-cut"
+        "akk-cut",
+        "arc-pras-break"
       ],
       "bdb": [
         "q.de.aa"
@@ -180,6 +185,9 @@
                   "ref": "Luk.19.36",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-prs"
               ]
             }
           ]
@@ -194,7 +202,8 @@
       "gloss": "division, portion",
       "lang": "arc",
       "cognate_ids": [
-        "akk-cut"
+        "akk-cut",
+        "akk-persu"
       ],
       "bdb": [
         "xq.ae.ab"
@@ -257,6 +266,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pras-fare"
       ]
     }
   ],
@@ -272,6 +284,108 @@
         {
           "source": "oracc",
           "locator": "armep x000038610, parāsu, cut off"
+        }
+      ]
+    },
+    {
+      "id": "syc-parsta",
+      "lang": "syc",
+      "form": "ܦܪܣܬܐ",
+      "translit": "parstā",
+      "gloss": "sole of the foot, hoof of men and beasts; footstep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 462, ܦܪܣܬܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0471.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-firsin",
+      "lang": "ar",
+      "form": "فِرْسِنٌ",
+      "translit": "firsin",
+      "gloss": "foot of the camel, answering to the hoof of the horse",
+      "relation": "possible",
+      "note": "The Arab grammarian quoted there takes the final n as an addition and derives the word from the verb farasa. Without it the consonants are the Hebrew ones.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2368, الفِرْسِنُ (n33500)"
+        }
+      ]
+    },
+    {
+      "id": "ar-farasa",
+      "lang": "ar",
+      "form": "فَرَسَ",
+      "translit": "farasa",
+      "gloss": "break or crush the neck of prey; kill",
+      "relation": "cognate",
+      "note": "Used of a lion or wolf with its prey. It may bear on the bird פֶּרֶס as a “breaker”, but Arabic has no such bird name here, and the Hebrew verb means to break up food, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2366, فَرَسَهُ (n33487)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pras-break",
+      "lang": "arc",
+      "form": "פְּרַס",
+      "translit": "pəras",
+      "gloss": "split, divide, break, especially break bread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַס I (Q01909), Targum 2 Kings 4:39; Targum 1 Samuel 9:13"
+        }
+      ]
+    },
+    {
+      "id": "arc-pras-fare",
+      "lang": "arc",
+      "form": "פְּרַס",
+      "translit": "pəras",
+      "gloss": "a serf's fare, his allowance",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַס II (Q01912), Targum 2 Samuel 8:2"
+        }
+      ]
+    },
+    {
+      "id": "akk-persu",
+      "lang": "akk",
+      "form": "persu",
+      "translit": "persu",
+      "gloss": "division, section",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000110770, persu [division]"
+        }
+      ]
+    },
+    {
+      "id": "mand-prs",
+      "lang": "arc",
+      "form": "ࡐࡓࡎ",
+      "translit": "prs",
+      "gloss": "Mandaic: spread over, extend, stretch out",
+      "relation": "cognate",
+      "note": "The dictionary compares Hebrew פרשׂ “spread”, whose last letter Aramaic writes as s.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 380, PRS"
         }
       ]
     }

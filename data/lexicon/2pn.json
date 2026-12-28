@@ -3,7 +3,7 @@
   "root": "אפנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wheel, fitting occasion",
   "summary": "The part of a chariot on which it rolls. The Egyptian chariots become hard to drive when their wheels fail.",
   "words": [
@@ -28,7 +28,8 @@
             }
           ],
           "cognate_ids": [
-            "uga-aapn"
+            "uga-aapn",
+            "arc-ofana"
           ]
         }
       ]
@@ -70,6 +71,36 @@
         {
           "source": "oracc-ugarit",
           "locator": "ʾapn[wheel]N x000003940"
+        }
+      ]
+    },
+    {
+      "id": "arc-ofana",
+      "lang": "arc",
+      "form": "אוֹפַנָּא",
+      "translit": "ʾōpannā",
+      "gloss": "wheel of the divine chariot",
+      "relation": "loan",
+      "note": "The Targum keeps Ezekiel's own word, so it is borrowed from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹפַנָּא (A00813), Targum Ezekiel 10:13"
+        }
+      ]
+    },
+    {
+      "id": "arc-ofna",
+      "lang": "arc",
+      "form": "אוֹפְנָא",
+      "translit": "ʾōpnā",
+      "gloss": "turn; interpretation, qualification",
+      "relation": "possible",
+      "note": "It may be borrowed from Hebrew. A turn or manner of taking a thing is near אֹפֶן, but no sense of a fitting time is shown.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹפְנָא (A00814), Jerusalem Talmud Demai 6, 25b"
         }
       ]
     }

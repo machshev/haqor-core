@@ -128,7 +128,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-berar"
+        "arc-berar",
+        "uga-brr"
       ]
     },
     {
@@ -155,7 +156,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-berar"
+            "arc-berar",
+            "uga-brr"
           ]
         },
         {
@@ -184,6 +186,10 @@
             {
               "ref": "Gen.42.3"
             }
+          ],
+          "cognate_ids": [
+            "ar-burr",
+            "sab-brm"
           ]
         }
       ],
@@ -216,7 +222,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-berar"
+            "arc-berar",
+            "uga-brr"
           ]
         },
         {
@@ -280,6 +287,12 @@
               "ref": "Job.39.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "sab-brr-country",
+            "ar-barriyy",
+            "arc-bara",
+            "akk-baru"
           ]
         }
       ],
@@ -352,6 +365,11 @@
               "ref": "Dan.4.29",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "sab-brr-country",
+            "ar-barriyy",
+            "arc-bara"
           ]
         }
       ]
@@ -393,8 +411,143 @@
           "locator": "בְּרַר, Targum 1 Chronicles 21:13 and Isaiah 1:25; Bekhorot 57a"
         }
       ]
+    },
+    {
+      "id": "uga-brr",
+      "lang": "uga",
+      "form": "𐎁𐎗𐎗",
+      "translit": "brr",
+      "gloss": "be or remain pure, clean, free",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000120, br(r) [be(come) or remain pure, clean, free]"
+        }
+      ]
+    },
+    {
+      "id": "ar-barr",
+      "lang": "ar",
+      "form": "بَرٌّ",
+      "translit": "barr",
+      "gloss": "pious, dutiful, good, just, true",
+      "relation": "cognate",
+      "note": "Uprightness of conduct, not cleanness, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 176, بَرٌّ (n2143)"
+        }
+      ]
+    },
+    {
+      "id": "gez-berur",
+      "lang": "gez",
+      "form": "ብሩር",
+      "translit": "bərur",
+      "gloss": "silver",
+      "relation": "possible",
+      "note": "Dillmann sets it under a root he compares with Hebrew בָּרַר “pure”; the verb itself is not used in Ge'ez. The meaning is the metal, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ብሩር (TraCES L4b4b287c3b64488aa0874bfa4901e494); root በረረ (TraCES L2b85749f15b44716a35eaa7c8ff5aece)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4b4b287c3b64488aa0874bfa4901e494"
+        }
+      ]
+    },
+    {
+      "id": "ar-burr",
+      "lang": "ar",
+      "form": "بُرٌّ",
+      "translit": "burr",
+      "gloss": "wheat, grain of wheat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 176, بُرٌّ (n2144)"
+        }
+      ]
+    },
+    {
+      "id": "sab-brm",
+      "lang": "sem",
+      "form": "𐩨𐩧𐩣",
+      "translit": "brm",
+      "gloss": "Sabaic: wheat",
+      "relation": "cognate",
+      "note": "The final m is an ending, not part of the root.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 59, BRR III",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "sab-brr-country",
+      "lang": "sem",
+      "form": "𐩨𐩧𐩧",
+      "translit": "brr",
+      "gloss": "Sabaic: open country",
+      "relation": "cognate",
+      "note": "One inscription sets it beside the settled land, to mean everywhere.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 60, BRR IV",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-barriyy",
+      "lang": "ar",
+      "form": "بَرِّىٌّ",
+      "translit": "barrī",
+      "gloss": "of the dry land, of the desert or waste; wild, uncultivated",
+      "relation": "cognate",
+      "note": "With أَرْض (land) it means uncultivated land.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 177, بَرِّىٌّ (n2149)"
+        }
+      ]
+    },
+    {
+      "id": "arc-bara",
+      "lang": "arc",
+      "form": "בָּרָא",
+      "translit": "bārā",
+      "gloss": "forest, prairie; the outside",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בַּר, בָּרָא (B01153), Targum Psalm 50:10; Targum Onkelos Genesis 3:1"
+        }
+      ]
+    },
+    {
+      "id": "akk-baru",
+      "lang": "akk",
+      "form": "bāru",
+      "translit": "bāru",
+      "gloss": "a synonym for open country",
+      "relation": "possible",
+      "note": "Known as a synonym for the usual Akkadian word, so it may have been taken from a western language.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000086830, bāru [(a synonym for open country)]"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The grain, open-country and bird words share consonants with the purity family; their derivation from the verb is uncertain. The Aramaic word for son is separate.\n\nMerged 2026-12-28: בַּר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 5.\n\nMerged 2026-12-28: בֹּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3."
+  "note": "The grain, open-country and bird words share consonants with the purity family; their derivation from the verb is uncertain. The Aramaic word for son is separate.\n\nMerged 2026-12-28: בַּר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 5.\n\nMerged 2026-12-28: בֹּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3.\n\nCognates (2026-12-28): none was found for the alkali words or for the fattened birds."
 }
