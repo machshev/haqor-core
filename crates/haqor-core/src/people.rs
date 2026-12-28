@@ -487,6 +487,8 @@ mod tests {
                 .as_str()
         };
         assert_eq!(category("Yahweh"), "God");
+        assert_eq!(category("Elohim"), "Title");
+        assert_eq!(category("Angels (Elohim)"), "Angel");
         // Filed under persons, but none.
         assert_eq!(category("Baal-zebub"), "False god");
         assert_eq!(category("Dagon"), "False god");

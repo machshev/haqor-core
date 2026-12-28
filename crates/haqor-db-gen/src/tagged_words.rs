@@ -4,9 +4,10 @@
 //! is Sinai).
 //!
 //! TIPNR names no animal but Leviathan and Behemoth, and only the false gods
-//! with a name of their own. The rest are Haqor's (`animals.json` and
-//! `false_gods.json` of `src_texts/Haqor-Names`, see `RECORDS.md` beside them):
-//! each names its words, as `named_words.json` does for a record of any kind: a
+//! with a name of their own. The rest are Haqor's, as are the Elohim,
+//! "mighty ones", and the angels so called (`animals.json`, `false_gods.json`,
+//! `elohim.json` and `angels.json` of `src_texts/Haqor-Names`, see `RECORDS.md`
+//! beside them): each names its words, as `named_words.json` does for a record of any kind: a
 //! Hebrew or Aramaic word in one of its senses (`heb:אֲרִי|lion`), the Old
 //! Testament's words written with certain consonants (`cons:אלהיהמ`), a lemma
 //! of the Greek New Testament (`grc:λέων`) or a SEDRA lexeme of the Peshitta
@@ -24,9 +25,11 @@ use crate::stepbible::WordTag;
 
 /// The files of Haqor's own records: the category each is of, and the first
 /// `entity_id` of its records, clear of TIPNR's and of the reviewed names'.
-const RECORDS: [(&str, &str, u32); 2] = [
+const RECORDS: [(&str, &str, u32); 4] = [
     ("Haqor-Names/animals.json", "Animal", FIRST_ID),
     ("Haqor-Names/false_gods.json", "False god", FIRST_GOD),
+    ("Haqor-Names/elohim.json", "Title", 400_000),
+    ("Haqor-Names/angels.json", "Angel", 500_000),
 ];
 
 /// The further words naming records there are already.
@@ -35,7 +38,7 @@ pub const NAMED_WORDS: &str = "Haqor-Names/named_words.json";
 /// Every id from here to [`LAST_ID`] is one of [`RECORDS`]', the animals' first.
 const FIRST_ID: u32 = 200_000;
 const FIRST_GOD: u32 = 300_000;
-const LAST_ID: u32 = 399_999;
+const LAST_ID: u32 = 599_999;
 
 /// Yahweh's record, which TIPNR gives nearly every אֱלֹהִים.
 const YAHWEH: &str = "yhwh@Gen.1.1";

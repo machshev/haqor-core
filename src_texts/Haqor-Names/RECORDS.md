@@ -1,4 +1,4 @@
-# The animals and false gods of scripture
+# The animals, false gods and Elohim of scripture
 
 `animals.json` gives a record to every animal the Bible names, and says which
 words name it. `false_gods.json` does the same for the false gods and idols with
@@ -7,7 +7,15 @@ heaven), and has one record, Idols, for the common words. Those with a name are
 TIPNR's, described in `data/person_overrides.json`, and `named_words.json` tags
 the other words for them (see `NAMED_WORDS.md`).
 
-Both files have the one layout. TIPNR has only Leviathan and Behemoth, which are described in
+`elohim.json` and `angels.json` have one record each, for the standalone word
+אֱלֹהִים, "mighty ones". It is no name of Yahweh by itself. `angels.json` has the
+places where Scripture shows that angels are meant, with Genesis 1-3 and
+a few more by the project's own reading (see its `note`); `elohim.json` has the set phrases ("the house of the
+Elohim") and the places the passage leaves open. The word stays Yahweh's where
+the passage says so or is a prayer to him, beside his name outside Genesis 2-3,
+and in "my God", "your God" and the like.
+
+The files have the one layout. TIPNR has only Leviathan and Behemoth, which are described in
 `data/person_overrides.json`; the rest are Haqor's own. The app lists them in
 the Bible encyclopedia, and on the sheet of each word naming one.
 
