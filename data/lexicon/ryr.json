@@ -3,7 +3,7 @@
   "root": "ריר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "flow, run",
   "summary": "Of a bodily discharge, to flow out. The law applies whether the discharge flows freely or obstructs its outlet.",
   "words": [
@@ -14,6 +14,10 @@
       "gloss": "flow, run",
       "bdb": [
         "t.cp.aa"
+      ],
+      "cognate_ids": [
+        "arc-rir",
+        "arc-rira"
       ],
       "stems": [
         {
@@ -58,7 +62,10 @@
         }
       ],
       "cognate_ids": [
-        "syc-rira"
+        "syc-rira",
+        "arc-rira",
+        "mand-rira",
+        "ar-rayr"
       ]
     }
   ],
@@ -74,6 +81,63 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܪܝܪܐ, noun"
+        }
+      ]
+    },
+    {
+      "id": "arc-rir",
+      "lang": "arc",
+      "form": "רִיר",
+      "translit": "rīr",
+      "gloss": "run, flow (of a discharge)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִיר (T00713), Targum Onkelos Leviticus 15:3, with רִיר I (T00712)"
+        }
+      ]
+    },
+    {
+      "id": "arc-rira",
+      "lang": "arc",
+      "form": "רִירָא",
+      "translit": "rīrā",
+      "gloss": "slaver, spittle; discharge of a sore eye or a broken bone",
+      "relation": "cognate",
+      "note": "It covers both spittle and a bodily discharge, and so joins the noun to the verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִירָא (T00715), Targum 1 Samuel 21:14 and Job 6:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-rira",
+      "lang": "arc",
+      "form": "ࡓࡉࡓࡀ",
+      "translit": "rira",
+      "gloss": "Mandaic: spittle, slaver, saliva",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 434, rira (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rayr",
+      "lang": "ar",
+      "form": "رَيْرٌ",
+      "translit": "rayr, rīr",
+      "gloss": "water that comes from the mouth of a child; marrow that has become thin and fluid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1200, رَيْرٌ (n17242)"
         }
       ]
     }

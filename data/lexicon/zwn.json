@@ -3,7 +3,7 @@
   "root": "זונ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "provisions, kind or variety, be well fed",
   "summary": "Food supplied for a journey. Joseph sends grain, bread and other provisions for his father on the road. The noun זַן distinguishes the kinds of aromatics on Asa’s burial bed. Its relationship to מָזוֹן, “provisions,” is uncertain.",
   "words": [
@@ -13,6 +13,12 @@
       "pos": "noun",
       "gloss": "provisions",
       "gender": "m",
+      "cognate_ids": [
+        "arc-zun",
+        "mand-zun",
+        "uga-znt",
+        "akk-zananu"
+      ],
       "senses": [
         {
           "id": "provisions",
@@ -63,6 +69,12 @@
       "gloss": "be well fed",
       "bdb": [
         "g.aw.aa"
+      ],
+      "cognate_ids": [
+        "arc-zun",
+        "mand-zun",
+        "uga-znt",
+        "akk-zananu"
       ],
       "stems": [
         {
@@ -136,6 +148,12 @@
         "xg.ad.ab"
       ],
       "gender": "m",
+      "cognate_ids": [
+        "arc-zun",
+        "mand-zun",
+        "uga-znt",
+        "akk-zananu"
+      ],
       "senses": [
         {
           "id": "food",
@@ -162,6 +180,12 @@
       "lang": "arc",
       "bdb": [
         "xg.ad.aa"
+      ],
+      "cognate_ids": [
+        "arc-zun",
+        "mand-zun",
+        "uga-znt",
+        "akk-zananu"
       ],
       "stems": [
         {
@@ -225,6 +249,73 @@
         {
           "source": "jastrow-1903",
           "locator": "זַן (G00558), Targums to Genesis 1:11 and Leviticus 11:14, after its kind"
+        }
+      ]
+    },
+    {
+      "id": "arc-zun",
+      "lang": "arc",
+      "form": "זוּן",
+      "translit": "zūn",
+      "gloss": "support, nourish",
+      "relation": "cognate",
+      "note": "In the Targum it is Joseph who feeds his father and brothers.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוּן I (G00192), Targum Genesis 47:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-zun",
+      "lang": "arc",
+      "form": "ࡆࡅࡍ",
+      "translit": "zun",
+      "gloss": "Mandaic: sustain, supply, feed",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 165, ZUN, ZWN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-znt",
+      "lang": "uga",
+      "form": "𐎇𐎐𐎚",
+      "translit": "znt",
+      "gloss": "sustenance",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003390, znt [sustenance]"
+        }
+      ]
+    },
+    {
+      "id": "akk-zananu",
+      "lang": "akk",
+      "form": "zanānu",
+      "translit": "zanānu",
+      "gloss": "provide, provision (people, temples, cities)",
+      "relation": "possible",
+      "note": "The meaning agrees, but the Akkadian verb doubles its n where the other languages have a weak middle letter.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000095600, zanānu [provision]"
         }
       ]
     }

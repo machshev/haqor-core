@@ -3,7 +3,7 @@
   "root": "קפא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "congeal, settle, frost",
   "summary": "To become firm or thick. The song depicts the depths of the sea setting in place. Zephaniah compares complacent men to wine that has settled on its lees.",
   "words": [
@@ -31,7 +31,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-curdle"
+                "arc-curdle",
+                "syc-qap"
               ]
             },
             {
@@ -43,6 +44,9 @@
                   "ref": "Zep.1.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-qap"
               ]
             }
           ]
@@ -86,6 +90,53 @@
         {
           "source": "jastrow-1903",
           "locator": "Jastrow קְפֵי (S01731), Babylonian Talmud Hullin 93b"
+        }
+      ]
+    },
+    {
+      "id": "syc-qap",
+      "lang": "syc",
+      "form": "ܩܦ",
+      "translit": "qap",
+      "gloss": "settle down, subside, condense; sit on eggs, brood",
+      "relation": "possible",
+      "note": "It is used of the deeps being congealed, as in the song at the sea. It doubles its second consonant where the Hebrew ends in aleph.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 512, ܩܦ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0521.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-qpa",
+      "lang": "syc",
+      "form": "ܩܦܐ",
+      "translit": "qpā",
+      "gloss": "collect, gather in heaps; float as scum; skim off",
+      "relation": "cognate",
+      "note": "It tells of what gathers on the surface of a liquid, such as froth or scum, and not of the liquid setting. The Jewish Aramaic verb has both meanings, floating and curdling.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 512, ܩܦܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0521.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-qpa",
+      "lang": "arc",
+      "form": "ࡒࡐࡀ",
+      "translit": "qpa",
+      "gloss": "Mandaic: float on the surface, swim; gather together, huddle",
+      "relation": "cognate",
+      "note": "It has the sense of floating and gathering, and not that of setting.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 414, QPA (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "צד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "catch; gaze at",
   "summary": "Fishermen use nets to catch fish. Jesus’ opponents try to catch him in his words. A Syriac verb of the same spelling is to gaze at (Rev 11:12).",
   "words": [
@@ -14,6 +14,11 @@
       "pos": "verb",
       "sedra_root": 1590,
       "gloss": "catch",
+      "cognate_ids": [
+        "ar-sada",
+        "arc-tsud",
+        "uga-swd"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -67,7 +72,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-misyada"
+        "ar-misyada",
+        "arc-metsudta"
       ]
     },
     {
@@ -95,7 +101,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-sayyad"
+        "ar-sayyad",
+        "arc-tsud",
+        "mand-saida"
       ]
     },
     {
@@ -105,6 +113,10 @@
       "pos": "noun",
       "sedra_root": 1590,
       "gloss": "catch of fish",
+      "cognate_ids": [
+        "ar-sayd",
+        "phn-sd"
+      ],
       "senses": [
         {
           "id": "syriac-catch-of-fish",
@@ -192,6 +204,123 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܨܝܕܐ, noun"
+        }
+      ]
+    },
+    {
+      "id": "ar-sada",
+      "lang": "ar",
+      "form": "صَادَ",
+      "translit": "ṣāda, yaṣīdu",
+      "gloss": "take, catch, snare or hunt game, birds or fish",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1752, صَادَهُ (n25308)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sayd",
+      "lang": "ar",
+      "form": "صَيْد",
+      "translit": "ṣayd",
+      "gloss": "hunting, fishing; game taken in the hunt",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1753, صَيْدٌ (n25311)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsud",
+      "lang": "arc",
+      "form": "צוּד, צָיֵיד",
+      "translit": "ṣūd, part. ṣāyēd",
+      "gloss": "hunt, catch, fish; as a participle, hunter",
+      "relation": "cognate",
+      "note": "It is used, as the Syriac verb is, of catching a person: “if a man catches his neighbor in the street”, for a debt.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צוּד ² (R00162), Targum Genesis 27:3 and Proverbs 6:26"
+        }
+      ]
+    },
+    {
+      "id": "arc-metsudta",
+      "lang": "arc",
+      "form": "מְצוּדְתָּא",
+      "translit": "məṣūdtā",
+      "gloss": "net, trap; stronghold",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְצוּדְתָּא (M02283), Jerusalem Talmud Kilayim 27a"
+        }
+      ]
+    },
+    {
+      "id": "mand-saida",
+      "lang": "arc",
+      "form": "ࡑࡀࡉࡃࡀ",
+      "translit": "ṣaida",
+      "gloss": "Mandaic: fisherman, hunter; also the hunted prey",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 387, ṣaida (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-swd",
+      "lang": "uga",
+      "form": "𐎕𐎄",
+      "translit": "ṣd (/ṣ-w-d/), tṣdn",
+      "gloss": "hunt",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 198, §93 Glossary, /ṣ-w-d/ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-sd",
+      "lang": "phn",
+      "form": "𐤑𐤃",
+      "translit": "ṣd",
+      "gloss": "Punic: wild game",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 411–412, ṢD I (read from the OCR)"
         }
       ]
     }

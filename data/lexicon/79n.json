@@ -32,7 +32,10 @@
           ],
           "cognate_ids": [
             "ar-n8338",
-            "gez-heden"
+            "gez-heden",
+            "arc-hena",
+            "mand-hana",
+            "akk-hasanu"
           ]
         }
       ]
@@ -71,8 +74,53 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/Le014ea03ebcd4702beca0c283c9d5ed2"
         }
       ]
+    },
+    {
+      "id": "arc-hena",
+      "lang": "arc",
+      "form": "חֵנָא",
+      "translit": "ḥēnā",
+      "gloss": "lap, bosom",
+      "relation": "possible",
+      "note": "In Isaiah 40:11 the shepherd carries the lambs in it. The middle consonant of the Hebrew and Arabic words is missing. It may have weakened to ʿ and been lost, but no fuller Aramaic form is known here to show it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֵנָא (H01251), Targum Isaiah 40:11 and 2 Samuel 12:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-hana",
+      "lang": "arc",
+      "form": "ࡄࡀࡍࡀ",
+      "translit": "hana",
+      "gloss": "Mandaic: lap, loins, embrace",
+      "relation": "possible",
+      "note": "The same word as the Aramaic חֵנָא, with the same consonant missing.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 124, hana (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hasanu",
+      "lang": "akk",
+      "form": "ḫaṣānu",
+      "translit": "ḫaṣānu",
+      "gloss": "embrace; take under one’s protection",
+      "relation": "possible",
+      "note": "The meaning agrees, but Arabic and Ge’ez have ḥ, which Akkadian should have lost and not kept as ḫ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000026120, ḫaṣānu [hug]; armep x000039300, haṣānu [hug]"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

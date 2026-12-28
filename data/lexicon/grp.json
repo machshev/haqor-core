@@ -3,7 +3,7 @@
   "root": "גרפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "fist, sweep away, clod",
   "summary": "The closed hand used to strike another in a quarrel. To carry off in a rush of water. In Deborah’s song the Kishon sweeps away the enemy. In Joel a rare noun may denote clods of earth covering seeds.",
   "words": [
@@ -51,7 +51,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-grap"
+                "arc-grap",
+                "ar-jarafa",
+                "syc-grap",
+                "mand-grp"
               ]
             }
           ]
@@ -98,6 +101,65 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-370-1 (sweep)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jarafa",
+      "lang": "ar",
+      "form": "جَرَفَ",
+      "translit": "jarafa",
+      "gloss": "carry away or remove the whole or greater part of a thing; sweep away, as a torrent does",
+      "relation": "cognate",
+      "note": "A جُرَاف (jurāf) is a torrent that carries away everything, as the Kishon does in Deborah’s song.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 411, جَرَفَهُ (n5566) and جُرَافٌ (n5572)"
+        }
+      ]
+    },
+    {
+      "id": "syc-grap",
+      "lang": "syc",
+      "form": "ܓܪܦ",
+      "translit": "grap",
+      "gloss": "rush as a torrent or flood, overflow, overwhelm, carry away; draw water; wipe clean",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 79, ܓܪܦ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0088.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-grp",
+      "lang": "arc",
+      "form": "ࡂࡓࡐ",
+      "translit": "grp",
+      "gloss": "Mandaic: scrape clean, carry away, scoop up, remove; of water, rush away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 97, GRP I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mijrafa",
+      "lang": "ar",
+      "form": "مِجْرَفَةٌ",
+      "translit": "mijrafa",
+      "gloss": "broom; a tool for sweeping mud off the ground; later a shovel, hoe or rake",
+      "relation": "cognate",
+      "note": "It is built from the verb of sweeping as the noun in Joel is, but it names a tool and not a clod of earth.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 412, مِجْرَفَةٌ (n5580)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מיצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pressing, squeezing",
   "summary": "Applying pressure to bring something out. Working milk yields butter, wringing a nose brings blood, and pressing anger produces strife.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-mss"
+        "arc-mss",
+        "akk-masu",
+        "arc-muts"
       ]
     },
     {
@@ -70,6 +72,40 @@
         {
           "source": "jastrow-1903",
           "locator": "M02350, מצץ, pael. Compare Klein M01869 and HALOT מיץ."
+        }
+      ]
+    },
+    {
+      "id": "akk-masu",
+      "lang": "akk",
+      "form": "mâṣu",
+      "translit": "mâṣu",
+      "gloss": "churn, make butter (uncertain)",
+      "relation": "possible",
+      "note": "If the meaning is right, churning is the very act of Proverbs 30:33, where the מִיץ of milk brings out butter.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "mâṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/m%C3%A2%E1%B9%A3u%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-muts",
+      "lang": "arc",
+      "form": "מוּץ, מָיֵיץ",
+      "translit": "mūṣ, part. māyēṣ",
+      "gloss": "suck",
+      "relation": "cognate",
+      "note": "Used of an infant sucking and of drawing blood out of a wound. It has the same weak middle letter as the Hebrew, and tells of drawing out by the mouth, not by the hand.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוּץ (M00568), Babylonian Talmud Shabbat 133b and 134a"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "רחש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "well up, cooking pan",
   "summary": "The verb describes the heart welling up with a good word. The noun מַרְחֶשֶׁת names a pan for a grain offering. Its connection with the verb is uncertain.",
   "words": [
@@ -29,6 +29,10 @@
                   "ref": "Psa.45.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-rhash",
+                "mand-rhs"
               ]
             }
           ]
@@ -84,7 +88,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-t00543"
+            "arc-t00543",
+            "arc-rhash",
+            "mand-rhs"
           ]
         }
       ]
@@ -102,6 +108,42 @@
         {
           "source": "jastrow-1903",
           "locator": "רְחֵשׁ (T00543), Onkelos Genesis 1:20"
+        }
+      ]
+    },
+    {
+      "id": "arc-rhash",
+      "lang": "arc",
+      "form": "רְחַשׁ",
+      "translit": "rəḥaš",
+      "gloss": "move, creep, swarm; move the lips; be moved",
+      "relation": "cognate",
+      "note": "It is said of creeping things, of lips moving in speech, and of being moved. The stirring heart of Psalm 45 stands closest to the last two.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְחַשׁ (T00541), Targum Genesis 1:26 and Lamentations 1:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-rhs",
+      "lang": "arc",
+      "form": "ࡓࡄࡔ",
+      "translit": "rhš",
+      "gloss": "Mandaic: creep, crawl, move, stir, pullulate, bring forth",
+      "relation": "cognate",
+      "note": "Said also of the mind and the soul stirring.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 427, RHŠ (read from the page image)"
         }
       ]
     }
