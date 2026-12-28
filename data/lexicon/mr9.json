@@ -34,7 +34,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-marasu"
+        "akk-marasu",
+        "arc-mera"
       ]
     }
   ],
@@ -53,8 +54,78 @@
           "locator": "armep x000037220, marāṣu [be(come) ill] V"
         }
       ]
+    },
+    {
+      "id": "arc-mera",
+      "lang": "arc",
+      "form": "מְרַע",
+      "translit": "məraʿ",
+      "gloss": "Jewish Aramaic: be weak, fall sick; make sick, afflict; (participle) grievous, of a wound",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Aramaic ע for Hebrew צ is regular where the older sound was ṣ́. The Targum uses the participle for a grievous wound in Jeremiah 14:17 and Nahum 3:19.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַע I (M02729), Targum to Isaiah 14:10, Jeremiah 14:17 and Nahum 3:19"
+        }
+      ]
+    },
+    {
+      "id": "ar-marida",
+      "lang": "ar",
+      "form": "مَرِضَ",
+      "translit": "mariḍa",
+      "gloss": "be or become sick, ill",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Bodily sickness, not the grievousness of a curse or a word, for which the Hebrew is used.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2708, مَرِضَ (n38477)"
+        }
+      ]
+    },
+    {
+      "id": "sab-mrd",
+      "lang": "sem",
+      "form": "𐩣𐩧𐩳",
+      "translit": "mrḍ",
+      "gloss": "Sabaic: suffer a sickness; (noun) sickness",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Bodily sickness, as in Arabic.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 284, MRḌ (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "uga-mrs",
+      "lang": "uga",
+      "form": "𐎎𐎗𐎕",
+      "translit": "mrṣ",
+      "gloss": "be ill",
+      "relation": "cognate",
+      "note": "Bodily sickness, as in Arabic.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 229, §7.4, *mrṣ́"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

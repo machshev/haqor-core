@@ -26,7 +26,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n8538"
+            "ar-n8538",
+            "arc-yahef",
+            "syc-hepyaya",
+            "mand-hipia"
           ]
         }
       ]
@@ -49,8 +52,54 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "arc-yahef",
+      "lang": "arc",
+      "form": "יָחֵף",
+      "translit": "yāḥēp̄",
+      "gloss": "Jewish Aramaic: barefoot",
+      "relation": "cognate",
+      "note": "It stands in the Targum where the Hebrew has the same word, so its use there may lean on the Hebrew. The Aramaic verb יְחֵף, be rubbed, sore, worn out, is used apart from it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יָחֵף (J00306), Targum to 2 Samuel 15:30 and Isaiah 20:2; the verb יְחֵף (J00308), Targum to Deuteronomy 8:4"
+        }
+      ]
+    },
+    {
+      "id": "syc-hepyaya",
+      "lang": "syc",
+      "form": "ܚܦܝܝܐ",
+      "translit": "ḥepyāyā",
+      "gloss": "barefoot, unshod",
+      "relation": "cognate",
+      "note": "The weak letter stands last, as in Arabic, where the Hebrew has it first.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 153, ܚܦܝܝܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0162.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-hipia",
+      "lang": "arc",
+      "form": "ࡄࡉࡐࡉࡀ",
+      "translit": "hipia",
+      "gloss": "Mandaic: (with b-) barefoot, in mourning",
+      "relation": "possible",
+      "note": "The dictionary gives both renderings and allows, for one passage, a different word meaning violence.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 147, hipia 2 (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

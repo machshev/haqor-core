@@ -32,7 +32,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-kapna"
+            "arc-kapna",
+            "arc-kafna"
           ]
         }
       ]
@@ -57,6 +58,9 @@
                   "ref": "Ezk.17.7",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-kefin-bent"
               ]
             }
           ]
@@ -116,7 +120,8 @@
                 }
               ],
               "cognate_ids": [
-                "mand-kapina"
+                "mand-kapina",
+                "arc-kefan"
               ]
             }
           ]
@@ -141,7 +146,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-kapna"
+            "arc-kapna",
+            "arc-kafna"
           ]
         },
         {
@@ -188,6 +194,64 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. kapina"
+        }
+      ]
+    },
+    {
+      "id": "arc-kafna",
+      "lang": "arc",
+      "form": "כַּפְנָא",
+      "translit": "kap̄nā",
+      "gloss": "Jewish Aramaic: hunger, famine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּפַן II, כַּפְנָא (K01035), Targum to Genesis 12:10 and Ruth 1:1"
+        }
+      ]
+    },
+    {
+      "id": "arc-kefan",
+      "lang": "arc",
+      "form": "כְּפַן",
+      "translit": "kəp̄an",
+      "gloss": "Jewish Aramaic: hunger, starve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּפַן I (K01034), Targum to Genesis 41:55 and Psalm 34:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-kefin-bent",
+      "lang": "arc",
+      "form": "כָּפִין",
+      "translit": "kāp̄īn",
+      "gloss": "Jewish Aramaic: bent",
+      "relation": "possible",
+      "note": "One reading of the Targum to Job 40:17; others there have כפיף or כפף, the common word for bent, so the form may be a copyist’s.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּפַן I (K01034), passive participle, Targum to Job 40:17"
+        }
+      ]
+    },
+    {
+      "id": "ar-kafan",
+      "lang": "ar",
+      "form": "الكَفَنُ",
+      "translit": "al-kafan",
+      "gloss": "the shroud; (verb, kaffana) wrap the dead in a shroud",
+      "relation": "possible",
+      "note": "The letters agree. Neither hunger nor bending is in the Arabic, and how wrapping would join them is not shown.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كفن, الكَفَنُ معروف … لفه بالكفن (read from the page image)"
         }
       ]
     }

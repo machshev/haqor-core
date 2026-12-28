@@ -2,7 +2,7 @@
   "id": "gbn",
   "root": "גבנ",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "mountain peak, hump, curd",
   "summary": "The mountains of Bashan rise in a series of peaks. Other words of the same consonants describe a bodily feature and the curds that form from milk.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-gbn"
       ]
     },
     {
@@ -53,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gebin"
       ]
     },
     {
@@ -62,7 +68,9 @@
       "gloss": "cheese, curd",
       "gender": "f",
       "cognate_ids": [
-        "ar-cheese"
+        "ar-cheese",
+        "syc-gbetta",
+        "gez-gebnat"
       ],
       "bdb": [
         "c.ak.ac"
@@ -100,6 +108,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gebina",
+        "mand-gbina",
+        "ar-jabin"
       ]
     }
   ],
@@ -116,6 +129,115 @@
         {
           "source": "lane",
           "locator": "p. 376, n5004"
+        }
+      ]
+    },
+    {
+      "id": "arc-gebin",
+      "lang": "arc",
+      "form": "גְּבִין",
+      "translit": "gəḇīn",
+      "gloss": "Jewish Aramaic: hump-backed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּבִין I (C00090), Targum to Leviticus 21:20 and Ecclesiastes 7:13"
+        }
+      ]
+    },
+    {
+      "id": "arc-gebina",
+      "lang": "arc",
+      "form": "גְּבִינָא",
+      "translit": "gəḇīnā",
+      "gloss": "Jewish Aramaic: eyebrow, eyelash",
+      "relation": "cognate",
+      "note": "The brow of a hill is named from the brow over the eye.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּבִינָא I (C00092), Targum to Leviticus 14:9 and Bava Qamma 117a"
+        }
+      ]
+    },
+    {
+      "id": "mand-gbina",
+      "lang": "arc",
+      "form": "ࡂࡁࡉࡍࡀ",
+      "translit": "gbina",
+      "gloss": "Mandaic: brow, eyebrow, eyelash",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 79, gbina (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jabin",
+      "lang": "ar",
+      "form": "جَبِينٌ",
+      "translit": "jabīn",
+      "gloss": "side of the forehead, above the temple",
+      "relation": "cognate",
+      "note": "The same form as the Aramaic for the eyebrow, naming the part just above it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 377, جَبِينٌ (n5009)"
+        }
+      ]
+    },
+    {
+      "id": "uga-gbn",
+      "lang": "uga",
+      "form": "gabīni",
+      "translit": "gabīni",
+      "gloss": "hillock (uncertain)",
+      "relation": "possible",
+      "note": "Found once, spelt out in syllables (ga-BI-ni), and its meaning is itself marked as doubtful.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "aemw/ugarit, gbn[hillock?]N, x000005450"
+        }
+      ]
+    },
+    {
+      "id": "syc-gbetta",
+      "lang": "syc",
+      "form": "ܓܒܬܐ",
+      "translit": "gḇettā",
+      "gloss": "cheese, curd",
+      "relation": "cognate",
+      "note": "Shortened from ܓܒܢܬܐ, so the n of the root is there.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 60, ܓܒܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0069.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gez-gebnat",
+      "lang": "gez",
+      "form": "ግብነት",
+      "translit": "gəbnat",
+      "gloss": "curdled milk, cheese",
+      "relation": "possible",
+      "note": "It stands in Job 10:10 itself, where the Hebrew has גְּבִינָה. It may be borrowed from Arabic, which is not settled.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ግብነት, Job 10:10 (TraCES L498d43fd37a647739d5ba20eca806c71)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L498d43fd37a647739d5ba20eca806c71"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 171, item 5, on whether the word is borrowed"
         }
       ]
     }

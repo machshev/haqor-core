@@ -3,7 +3,7 @@
   "root": "מככ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be brought low",
   "summary": "People rise high for a little while and then sink and are cut off like heads of grain.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-m01376"
+        "arc-m01376",
+        "mand-mkk"
       ]
     }
   ],
@@ -51,6 +52,35 @@
         {
           "source": "jastrow-1903",
           "locator": "מַכִּיךְ (M01376), Targum to Isaiah 57:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-mkk",
+      "lang": "arc",
+      "form": "ࡌࡊࡊ",
+      "translit": "MKK",
+      "gloss": "Mandaic: lie down, go flat, make level, spread out; become lowly, humble; lower",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 271, MKK (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-makaku",
+      "lang": "akk",
+      "form": "makāku",
+      "translit": "makāku",
+      "gloss": "spread out, extend",
+      "relation": "possible",
+      "note": "Mandaic has both spreading out and lying low under one root, which is what suggests the link. The Akkadian is not used of being brought low.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000106020, makāku [spread out] V; armep x000131370, makāku [extend] V"
         }
       ]
     }

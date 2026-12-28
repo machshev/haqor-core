@@ -3,7 +3,7 @@
   "root": "רחל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ewe",
   "summary": "An adult female sheep. Jacob distinguishes his ewes from the rams sent to Esau.",
   "words": [
@@ -30,7 +30,9 @@
           ],
           "cognate_ids": [
             "arc-t00515",
-            "ar-n15134"
+            "ar-n15134",
+            "akk-lahru",
+            "soq-rehloh"
           ]
         }
       ],
@@ -70,6 +72,42 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "akk-lahru",
+      "lang": "akk",
+      "form": "laḫru",
+      "translit": "laḫru",
+      "gloss": "ewe; flock",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The same three consonants with r and l changed about. The ḫ agrees with the Arabic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000024840, laḫru [sheep] N"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 205, §5.1.2.1, *raḫil- (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "soq-rehloh",
+      "lang": "sem",
+      "form": "réḥloh",
+      "translit": "réḥloh",
+      "gloss": "Soqotri: ewe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 205, §5.1.2.1, *raḫil- (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": []

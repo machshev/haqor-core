@@ -3,7 +3,7 @@
   "root": "פדע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "deliver",
   "summary": "To spare a life from going down into the pit when a ransom has been found.",
   "words": [
@@ -36,6 +36,40 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-peda",
+      "lang": "arc",
+      "form": "פְּדַע",
+      "translit": "pəḏaʿ",
+      "gloss": "Jewish Aramaic: split, wound",
+      "relation": "possible",
+      "note": "The same letters, but wounding, not the delivering Job 33:24 speaks of. Nothing shows that the Hebrew word belongs with it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּדַע I (Q00131), Targum to 1 Kings 20:37; the noun פְּדַע II (Q00132), blow, wound, Targum to Exodus 21:25"
+        }
+      ]
+    },
+    {
+      "id": "ar-fada",
+      "lang": "ar",
+      "form": "فَدْعٌ",
+      "translit": "fadʿ",
+      "gloss": "a breaking or crushing; a slight splitting",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "It agrees with the Aramaic for splitting and wounding, not with deliver.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2352, فَدْعٌ (n33255)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

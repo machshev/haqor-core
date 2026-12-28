@@ -3,7 +3,7 @@
   "root": "זחל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "crawl",
   "summary": "To move along the ground. The song speaks of venom from creatures that crawl in the dust.",
   "words": [
@@ -33,6 +33,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zehal-creep",
+        "syc-zahla"
       ]
     },
     {
@@ -59,7 +63,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-n17543"
+                "ar-n17543",
+                "arc-dehel"
               ]
             }
           ]
@@ -85,6 +90,60 @@
         "ח": "ḥ",
         "ז": "z"
       }
+    },
+    {
+      "id": "arc-zehal-creep",
+      "lang": "arc",
+      "form": "זְחַל",
+      "translit": "zəḥal",
+      "gloss": "Jewish Aramaic: creep; flow",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Aramaic keeps ז here, where an older ḏ would have given ד. The noun זַחֲלָא is a locust, and also a worm or moth.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְחַל I (G00247), Targum to Jeremiah 46:22; זַחֲלָא (G00250), Targum to Amos 4:9 and Job 4:19"
+        }
+      ]
+    },
+    {
+      "id": "syc-zahla",
+      "lang": "syc",
+      "form": "ܙܚܠܐ",
+      "translit": "zāḥlā",
+      "gloss": "a crawling locust, a locust before its wings are grown",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 114, ܙܚܠܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0123.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-dehel",
+      "lang": "arc",
+      "form": "דְּחֵיל",
+      "translit": "dəḥēl",
+      "gloss": "Jewish Aramaic: fear, be afraid of; revere",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Aramaic ד for Hebrew ז is regular where the older sound was ḏ. Job 32:6 sets the Hebrew verb beside וָאִירָא, and I was afraid. On this showing the word is not the one for crawling, whose Aramaic keeps ז.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דּחֵיל (D00411), Targum to Genesis 18:15 and Psalm 33:8"
+        }
+      ]
     }
   ],
   "doctrine": []

@@ -13,6 +13,50 @@
           "locator": "Book I, p. 1542, شِرَاكٌ under شرك (n22230)"
         }
       ]
+    },
+    {
+      "id": "arc-serak",
+      "lang": "arc",
+      "form": "סְרַךְ",
+      "translit": "səraḵ",
+      "gloss": "Jewish Aramaic: interweave, twist; (figuratively) confound, wrong, pervert",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְרַךְ I (O01634), Targum to Lamentations 3:59 and Ecclesiastes 1:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-srk",
+      "lang": "arc",
+      "form": "ࡎࡓࡊ",
+      "translit": "SRK",
+      "gloss": "Mandaic: adhere, hold fast to, fasten to, interweave, intertwine; catch fire",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 337, SRK (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-srek",
+      "lang": "syc",
+      "form": "ܣܪܟ",
+      "translit": "srek",
+      "gloss": "adhere, stick, cohere; be addicted to",
+      "relation": "cognate",
+      "note": "Only the clinging is found in Syriac, not the twisting or the strap.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 392, ܣܪܟ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0401.jpg"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -25,7 +69,7 @@
   "tags": [
     "clothing"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -82,6 +126,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-serak",
+        "mand-srk"
       ]
     }
   ],
