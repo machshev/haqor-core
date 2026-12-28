@@ -3,7 +3,7 @@
   "root": "חנכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms"
   ],
@@ -31,6 +31,9 @@
             {
               "ref": "Num.7.10"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01303"
           ]
         }
       ],
@@ -88,6 +91,10 @@
               "ref": "Gen.14.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-hanaka",
+            "arc-h01303"
           ]
         }
       ]
@@ -118,6 +125,9 @@
             {
               "ref": "Dan.3.2"
             }
+          ],
+          "cognate_ids": [
+            "arc-h01303"
           ]
         }
       ]
@@ -167,7 +177,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n9351"
+            "ar-n9351",
+            "syc-hekka",
+            "mand-hinka"
           ]
         }
       ]
@@ -227,6 +239,74 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "ar-hanaka",
+      "lang": "ar",
+      "form": "حَنَكَ",
+      "translit": "ḥanaka",
+      "gloss": "make experienced, train, discipline (said of age, affairs or time)",
+      "relation": "cognate",
+      "note": "The same Arabic verb means to rub a child's palate, or to put a rope in a horse's mouth, and its sense of training is explained from that. It ties the Hebrew words for training to חֵךְ, the palate.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 659, حَنَكَ under حنك, حَنَكَتْهُ السِّنُّ and حَنَكَتْهُ الأُمُورُ (n9344)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hanaka",
+      "lang": "gez",
+      "form": "ሐነከ",
+      "translit": "ḥanaka",
+      "gloss": "understand, perceive",
+      "relation": "possible",
+      "note": "The consonants correspond. Understanding is near to being trained but is not the same.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 109, ሐነከ II, Proverbs 3:13 and Luke 9:45 (TraCES Lb46e27f1cfdc4705a6f14560a0046119)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb46e27f1cfdc4705a6f14560a0046119"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 21, under חנך (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "syc-hekka",
+      "lang": "syc",
+      "form": "ܚܟܐ",
+      "translit": "ḥekkā",
+      "gloss": "palate",
+      "relation": "cognate",
+      "note": "The dictionary explains it as shortened from ܚܢܟܐ, which keeps the n lost in the Hebrew word.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 141, ܚܟܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0150.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-hinka",
+      "lang": "arc",
+      "form": "ࡄࡉࡍࡊࡀ",
+      "translit": "hinka",
+      "gloss": "Mandaic: palate, throat, jaw",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 147, hinka"
+        }
+      ]
     }
   ],
   "doctrine": [],

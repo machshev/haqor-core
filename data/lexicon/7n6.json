@@ -3,7 +3,7 @@
   "root": "חנט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "embalming, wheat, embalm",
   "summary": "Joseph has his father’s body embalmed, and the narrative specifies the time the treatment takes. The wheat harvest in the story of Reuben supplies a separate agricultural use under this filing key.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-hanata"
+            "gez-hanata",
+            "arc-hanat",
+            "ar-hannata"
           ]
         }
       ],
@@ -52,7 +54,10 @@
             }
           ],
           "cognate_ids": [
-            "uga-htt"
+            "uga-htt",
+            "ar-hinta",
+            "arc-hinta",
+            "sem-soq-hinteh"
           ]
         }
       ],
@@ -85,7 +90,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-hanata"
+                "gez-hanata",
+                "arc-hanat",
+                "ar-hannata"
               ]
             },
             {
@@ -97,6 +104,9 @@
                   "ref": "Sng.2.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-hanata"
               ]
             }
           ]
@@ -132,7 +142,10 @@
             }
           ],
           "cognate_ids": [
-            "uga-htt"
+            "uga-htt",
+            "ar-hinta",
+            "arc-hinta",
+            "sem-soq-hinteh"
           ]
         }
       ]
@@ -168,7 +181,10 @@
             }
           ],
           "cognate_ids": [
-            "uga-htt"
+            "uga-htt",
+            "ar-hinta",
+            "arc-hinta",
+            "sem-soq-hinteh"
           ]
         }
       ]
@@ -189,6 +205,9 @@
               "ref": "Jhn.19.39",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-hanut"
           ]
         }
       ]
@@ -224,6 +243,139 @@
           "source": "dillmann-1865",
           "locator": "s.v. ሐነጠ (TraCES L8c875380f4c547c089c182862c212206)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L8c875380f4c547c089c182862c212206"
+        }
+      ]
+    },
+    {
+      "id": "ar-hinta",
+      "lang": "ar",
+      "form": "حِنْطَةٌ",
+      "translit": "ḥinṭa",
+      "gloss": "wheat",
+      "relation": "cognate",
+      "note": "It keeps the n that Hebrew has absorbed into the doubled ṭ.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 657, حِنْطَةٌ under حنط (n9316)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hinta",
+      "lang": "arc",
+      "form": "חִנְטָא",
+      "translit": "ḥinṭā",
+      "gloss": "wheat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חִנְטָא (H01277), plural in Targum Job 31:40"
+        }
+      ]
+    },
+    {
+      "id": "sem-soq-hinteh",
+      "lang": "sem",
+      "form": "ḥinṭeh",
+      "translit": "ḥinṭeh",
+      "gloss": "Soqotri: wheat",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 203, §4.4.1, Cereals"
+        }
+      ]
+    },
+    {
+      "id": "akk-uttatu",
+      "lang": "akk",
+      "form": "uṭṭatu",
+      "translit": "uṭṭatu",
+      "gloss": "grain, barley",
+      "relation": "cognate",
+      "note": "Akkadian has lost the first consonant and absorbed the n. It names grain in general or barley, where the western languages mean wheat.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000010890, uṭṭatu [grain] N"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 203, §4.4.1, Cereals"
+        }
+      ]
+    },
+    {
+      "id": "arc-hanat",
+      "lang": "arc",
+      "form": "חֲנַט",
+      "translit": "ḥănaṭ",
+      "gloss": "embalm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲנַט (H01274), Targum Onkelos Genesis 50:2 and Taanit 5b"
+        }
+      ]
+    },
+    {
+      "id": "ar-hannata",
+      "lang": "ar",
+      "form": "حَنَّطَ",
+      "translit": "ḥannaṭa",
+      "gloss": "prepare a dead person for burial with aromatics",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 657, حنّطهُ under حنط (n9312)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hanut",
+      "lang": "ar",
+      "form": "حَنُوطٌ",
+      "translit": "ḥanūṭ",
+      "gloss": "aromatics mixed for a corpse or its grave-clothes",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 657, حَنُوطٌ under حنط (n9319)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hanata",
+      "lang": "ar",
+      "form": "حَنَطَ",
+      "translit": "ḥanaṭa",
+      "gloss": "reach the time for reaping; become mature (of seed or a tree)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 657, حَنَطَ under حنط (n9311)"
         }
       ]
     }

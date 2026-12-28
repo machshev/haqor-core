@@ -3,7 +3,7 @@
   "root": "שׂטנ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "oppose, accuse",
   "summary": "To oppose or act as an adversary.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-l05b60561f8ef40f485de122b824b81f6"
+        "gez-l05b60561f8ef40f485de122b824b81f6",
+        "ar-shatana"
       ]
     },
     {
@@ -55,6 +56,10 @@
                   "ref": "Psa.38.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-shatana",
+                "arc-setan"
               ]
             }
           ]
@@ -100,6 +105,51 @@
           "source": "dillmann-1865",
           "locator": "ሰይጣን, 1 Kings 11:14 and Matthew 16:23 (TraCES L05b60561f8ef40f485de122b824b81f6)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L05b60561f8ef40f485de122b824b81f6"
+        }
+      ]
+    },
+    {
+      "id": "ar-shatana",
+      "lang": "ar",
+      "form": "شَطَنَ",
+      "translit": "šaṭana",
+      "gloss": "turn against a companion in his aim or course, oppose him",
+      "relation": "cognate",
+      "note": "The same Arabic spelling also means to be distant and to bind with a rope.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1551, شَطَنَ under شطن, شَطَنَهُ explained as خَالَفَهُ عَنْ نِيَّتِهِ وَوَجْهِهِ (n22368)"
+        }
+      ]
+    },
+    {
+      "id": "ar-shaytan",
+      "lang": "ar",
+      "form": "شَيْطَانٌ",
+      "translit": "šayṭān",
+      "gloss": "a devil; any rebellious and insolent man, spirit or beast; (with the article) Satan",
+      "relation": "loan",
+      "note": "It has the same ay as the Ge’ez word and is taken here as borrowed. Some Arabic writers derive it from šaṭana, “be distant”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1552, شَيْطَانٌ under شطن (n22376)"
+        }
+      ]
+    },
+    {
+      "id": "arc-setan",
+      "lang": "arc",
+      "form": "סְטַן",
+      "translit": "səṭan",
+      "gloss": "oppose, accuse",
+      "relation": "possible",
+      "note": "The Targums use it where the Hebrew has this verb, so it may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְטַן (O00498), Targum Psalms 38:21 and 109:4"
         }
       ]
     }

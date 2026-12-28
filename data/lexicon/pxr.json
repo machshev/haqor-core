@@ -3,7 +3,7 @@
   "root": "פשר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "interpretation",
   "summary": "The wise person knows the meaning of a matter. Daniel uses the corresponding Aramaic word for the explanation of a dream or a mysterious inscription.",
   "words": [
@@ -33,7 +33,8 @@
         }
       ],
       "cognate_ids": [
-        "akkadian-interpretation"
+        "akkadian-interpretation",
+        "arc-pishra"
       ]
     },
     {
@@ -75,7 +76,8 @@
         }
       ],
       "cognate_ids": [
-        "akkadian-interpretation"
+        "akkadian-interpretation",
+        "arc-pishra"
       ]
     },
     {
@@ -130,7 +132,11 @@
         }
       ],
       "cognate_ids": [
-        "akkadian-interpretation"
+        "akkadian-interpretation",
+        "akk-pasharu",
+        "arc-peshar",
+        "syc-pshar",
+        "ar-fasara"
       ]
     },
     {
@@ -167,6 +173,97 @@
         {
           "source": "oracc",
           "locator": "armep x000141010, pišru [interpretation] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-pasharu",
+      "lang": "akk",
+      "form": "pašāru",
+      "translit": "pašāru",
+      "gloss": "release, loosen, undo; solve, explain",
+      "relation": "cognate",
+      "note": "The verb behind pišru. Interpreting is one use of a word for loosing.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000014630, pašāru [release] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-peshar",
+      "lang": "arc",
+      "form": "פְּשַׁר",
+      "translit": "pəšar",
+      "gloss": "melt, dissolve; solve a riddle, interpret a dream",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּשַׁר I (Q02099), Targum Genesis 40:16 and 41:12"
+        }
+      ]
+    },
+    {
+      "id": "arc-pishra",
+      "lang": "arc",
+      "form": "פִּישְׁרָא",
+      "translit": "pišrā",
+      "gloss": "solution, interpretation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּישְׁרָא (Q00887), Targum Judges 7:15 and Ecclesiastes 8:1"
+        }
+      ]
+    },
+    {
+      "id": "syc-pshar",
+      "lang": "syc",
+      "form": "ܦܫܪ",
+      "translit": "pšar",
+      "gloss": "interpret a dream, solve a riddle; melt, dissolve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 469, ܦܫܪ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0478.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-pshr",
+      "lang": "arc",
+      "form": "ࡐࡔࡓ",
+      "translit": "pšr",
+      "gloss": "Mandaic: melt, dissolve, solve, loosen, exorcize",
+      "relation": "cognate",
+      "note": "In Mandaic the word is used mostly of loosing spells. Interpreting is not among the meanings listed.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 383, PŠR"
+        }
+      ]
+    },
+    {
+      "id": "ar-fasara",
+      "lang": "ar",
+      "form": "فَسَرَ",
+      "translit": "fasara",
+      "gloss": "disclose, explain, interpret",
+      "relation": "possible",
+      "note": "The consonants correspond, but the word may have been borrowed from Aramaic.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2397, فَسَرَ under فسر (n33860)"
         }
       ]
     }

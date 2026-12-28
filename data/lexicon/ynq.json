@@ -3,7 +3,7 @@
   "root": "ינק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "family",
     "plants"
@@ -74,7 +74,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-enequ"
+        "akk-enequ",
+        "uga-ynq",
+        "arc-yenaq",
+        "mand-ynq"
       ],
       "greek": [
         {
@@ -203,7 +206,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-enequ"
+        "akk-enequ",
+        "arc-yenaq",
+        "mand-ynq"
       ]
     }
   ],
@@ -219,6 +224,48 @@
         {
           "source": "oracc",
           "locator": "armep/x000066850, enēqu [suck]"
+        }
+      ]
+    },
+    {
+      "id": "uga-ynq",
+      "lang": "uga",
+      "form": "𐎊𐎐𐎖",
+      "translit": "ynq",
+      "gloss": "suck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 188, §93 Glossary, /y-n-q/: ynqm, participle, KTU 1.23:24"
+        }
+      ]
+    },
+    {
+      "id": "arc-yenaq",
+      "lang": "arc",
+      "form": "יְנַק",
+      "translit": "yənaq",
+      "gloss": "suck; (aphel) give suck",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְנַק (J00446), Genesis Rabbah 56; aphel, Targum Exodus 2:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-ynq",
+      "lang": "arc",
+      "form": "ࡉࡍࡒ",
+      "translit": "ynq",
+      "gloss": "Mandaic: suck, suckle; be small, be a little child",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 192, YNQ"
         }
       ]
     }

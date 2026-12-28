@@ -3,7 +3,7 @@
   "root": "נגנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "music",
     "worship",
@@ -120,7 +120,10 @@
               "ref": "Lam.3.14"
             }
           ],
-          "id": "song"
+          "id": "song",
+          "cognate_ids": [
+            "akk-nigutu"
+          ]
         }
       ],
       "gender": "f"
@@ -164,6 +167,26 @@
         {
           "source": "jastrow-1903",
           "locator": "נְגַן, Targum Jonathan on 2 Kings 3:15"
+        }
+      ]
+    },
+    {
+      "id": "akk-nigutu",
+      "lang": "akk",
+      "form": "nigûtu",
+      "translit": "nigûtu",
+      "gloss": "joyful song, music, merrymaking",
+      "relation": "possible",
+      "note": "It comes from nagû, “sing joyfully”, which has a weak last consonant where Hebrew has a second n, so the likeness may be no more than that.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000049180, nigûtu [joyful song] N; the verb, armep x000096420, nagû [sing joyfully] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "nigûtu I, from nagû II",
+          "url": "https://www.ebl.lmu.de/api/words/nigûtu%20I"
         }
       ]
     }

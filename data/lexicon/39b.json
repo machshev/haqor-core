@@ -123,7 +123,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-atsab"
+        "arc-atsab",
+        "ar-ghadiba"
       ]
     },
     {
@@ -190,7 +191,8 @@
             "hurt"
           ],
           "cognate_ids": [
-            "arc-atsab"
+            "arc-atsab",
+            "gez-asaba"
           ]
         },
         {
@@ -202,6 +204,9 @@
               "ref": "Jer.22.28",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-adaba"
           ]
         }
       ],
@@ -245,6 +250,9 @@
               "ref": "Isa.48.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-adaba"
           ]
         }
       ],
@@ -280,7 +288,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-atsab"
+        "arc-atsab",
+        "gez-asaba"
       ]
     },
     {
@@ -384,6 +393,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-adaba"
       ]
     },
     {
@@ -413,7 +425,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-adaba"
+      ]
     },
     {
       "word_id": 11,
@@ -451,6 +466,9 @@
                   "ref": "Luk.10.34",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-asaba"
               ]
             }
           ]
@@ -501,6 +519,79 @@
         "ע": "ʿ",
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "gez-asaba",
+      "lang": "gez",
+      "form": "ዐጸበ",
+      "translit": "ʿaṣaba",
+      "gloss": "be hard, difficult, troublesome; suffer hardship or pain",
+      "relation": "cognate",
+      "note": "It is used of Rachel's hard labour in the Ge'ez of Genesis 35:16, close to the pain and toil of the Hebrew nouns.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1020, ዐጸበ, Luke 12:26 and Genesis 35:16 (TraCES L8d783d5a85b34cc6916cb87892962da8)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8d783d5a85b34cc6916cb87892962da8"
+        }
+      ]
+    },
+    {
+      "id": "ar-ghadiba",
+      "lang": "ar",
+      "form": "غَضِبَ",
+      "translit": "ġaḍiba",
+      "gloss": "be angry",
+      "relation": "possible",
+      "note": "It would match the Hebrew letter for letter, but its meaning is anger and not grief, and its first and second sounds are not those of the Ge'ez word.",
+      "sounds": {
+        "ע": "ġ",
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2265, غَضِبَ عَلَيْهِ under غضب (n31945)"
+        }
+      ]
+    },
+    {
+      "id": "ar-adaba",
+      "lang": "ar",
+      "form": "عَضَبَ",
+      "translit": "ʿaḍaba",
+      "gloss": "cut, cut off",
+      "relation": "possible",
+      "note": "Shaping by cutting would explain the words for a fashioned thing, but the Arabic is used of cutting off and not of carving.",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2071, عَضَبَهُ under عضب (n29421)"
+        }
+      ]
+    },
+    {
+      "id": "ar-asaba",
+      "lang": "ar",
+      "form": "عَصَبَ",
+      "translit": "ʿaṣaba",
+      "gloss": "twist, wind round, bind",
+      "relation": "cognate",
+      "note": "It goes with the Syriac use of the verb for bandaging. Its second stem is used of bandaging a broken limb or a wound.",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2057, عَصَبَ under عصب (n29265)"
+        }
+      ]
     }
   ],
   "doctrine": [],

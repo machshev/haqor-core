@@ -36,7 +36,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-eba"
+            "arc-eba",
+            "sem-deir-alla-b",
+            "syc-ayba",
+            "mand-aiba"
           ]
         },
         {
@@ -57,7 +60,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-eba"
+            "arc-eba",
+            "sem-deir-alla-b",
+            "syc-ayba",
+            "mand-aiba"
           ]
         },
         {
@@ -71,7 +77,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-eba"
+            "arc-eba",
+            "ar-ghaba"
           ]
         },
         {
@@ -116,7 +123,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-eba"
+        "arc-eba",
+        "sem-deir-alla-b",
+        "syc-ayba",
+        "mand-aiba"
       ]
     }
   ],
@@ -137,6 +147,67 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "sem-deir-alla-b",
+      "lang": "sem",
+      "form": "ʿb",
+      "translit": "ʿb",
+      "gloss": "Deir ʿAlla plaster text: cloud",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 345, item 3, Deir ʿAlla combination I line 6"
+        }
+      ]
+    },
+    {
+      "id": "syc-ayba",
+      "lang": "syc",
+      "form": "ܥܝܒܐ",
+      "translit": "ʿaybā",
+      "gloss": "thick clouds",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 411, ܥܝܒܐ, sense b (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0420.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-aiba",
+      "lang": "arc",
+      "form": "ࡀࡉࡁࡀ",
+      "translit": "aiba",
+      "gloss": "Mandaic: cloud, fog, mist, darkness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 14, aiba"
+        }
+      ]
+    },
+    {
+      "id": "ar-ghaba",
+      "lang": "ar",
+      "form": "غَابَةٌ",
+      "translit": "ġāba",
+      "gloss": "thicket, wood; bed of reeds",
+      "relation": "possible",
+      "note": "It is explained in Arabic as so called because it hides what is in it, from ġāba, “be hidden”. If it is kin, the thicket of Jeremiah 4:29 is a hiding place and need not come from the word for cloud.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2313, غَابَةٌ under غيب (n32686)"
+        }
+      ]
     }
   ],
   "doctrine": [],

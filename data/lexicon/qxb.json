@@ -3,7 +3,7 @@
   "root": "קשב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "listening",
     "prayer",
@@ -129,7 +129,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-qeshav"
+            "arc-qeshav",
+            "syc-qashba"
           ]
         }
       ],
@@ -195,6 +196,9 @@
               "ref": "Psa.130.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-qeshav"
           ]
         }
       ]
@@ -217,6 +221,43 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "syc-qashba",
+      "lang": "syc",
+      "form": "ܩܫܒܐ",
+      "translit": "qšbʾ",
+      "gloss": "sign, beckoning",
+      "relation": "possible",
+      "note": "A signal given would answer to the sign of attention looked for in Hebrew, but no Syriac verb of listening is recorded beside it.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 522, ܩܫܒܐ, sense a (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0531.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-qasb",
+      "lang": "ar",
+      "form": "قَسْبٌ",
+      "translit": "qasb",
+      "gloss": "hard; hard and dry",
+      "relation": "possible",
+      "note": "The consonants correspond, but the meaning is far from listening. A link through stiffening the ears is only a guess.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2521, قَسْبٌ under قسب (n35610)"
+        }
+      ]
     }
   ],
   "doctrine": [],

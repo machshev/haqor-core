@@ -30,6 +30,44 @@
       "lang": "arc",
       "relation": "cognate",
       "translit": "ʿisbā"
+    },
+    {
+      "id": "akk-eshebu",
+      "lang": "akk",
+      "form": "ešēbu",
+      "translit": "ešēbu",
+      "gloss": "grow luxuriantly, flourish",
+      "relation": "possible",
+      "note": "The only likely trace of the root in Akkadian, and rarely found. It speaks of growth and not of grass.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000090370, ešēbu [flourish] V"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 150, item 9, *ʿVŝb-"
+        }
+      ]
+    },
+    {
+      "id": "akk-ishbabtu",
+      "lang": "akk",
+      "form": "išbabtu",
+      "translit": "išbabtu",
+      "gloss": "a grass or weed",
+      "relation": "possible",
+      "note": "The meaning fits, but the shape of the word, with its second b, is not explained by the root.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000096940, išbabtu [(a grass or weed)] N"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 150, item 9, *ʿVŝb-"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -38,7 +76,7 @@
   "root": "עשׂב",
   "status": "draft",
   "summary": "עֵשֶׂב names grass and other herbaceous plants. In Genesis 1:12 it collectively designates the seed-bearing plants that the earth produces alongside fruit-bearing trees.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -47,7 +85,8 @@
       ],
       "cognate_ids": [
         "ar-grass",
-        "arc-grass"
+        "arc-grass",
+        "akk-ishbabtu"
       ],
       "gender": "m",
       "gloss": "herbage",
@@ -128,6 +167,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-grass",
+        "arc-grass",
+        "akk-ishbabtu"
       ]
     }
   ],

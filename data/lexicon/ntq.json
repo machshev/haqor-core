@@ -3,7 +3,7 @@
   "root": "נתק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "binding",
     "freedom"
@@ -41,7 +41,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-atteq"
+                "arc-atteq",
+                "ar-nataqa",
+                "gez-nataqa"
               ]
             }
           ]
@@ -67,7 +69,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-atteq"
+                "arc-atteq",
+                "ar-nataqa"
               ]
             },
             {
@@ -85,6 +88,9 @@
                 {
                   "ref": "Job.17.11"
                 }
+              ],
+              "cognate_ids": [
+                "arc-natteq"
               ]
             }
           ]
@@ -115,6 +121,10 @@
                 {
                   "ref": "Ezk.17.9"
                 }
+              ],
+              "cognate_ids": [
+                "arc-natteq",
+                "gez-nataqa"
               ]
             }
           ]
@@ -188,6 +198,9 @@
               "ref": "Lev.13.35",
               "to": "Lev.13.37"
             }
+          ],
+          "cognate_ids": [
+            "arc-nitqa"
           ]
         }
       ],
@@ -207,6 +220,81 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. נְתַק, aphel, Targum Jeremiah 12:3"
+        }
+      ]
+    },
+    {
+      "id": "ar-nataqa",
+      "lang": "ar",
+      "form": "نَتَقَ",
+      "translit": "nataqa",
+      "gloss": "pull, pull out; shake",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "root نتق, ونَتَقَ الشيءَ يَنْتِقُه ويَنْتُقُه نَتْقاً: جذبه واقتلعه (read in the text at Arabic Wikisource)",
+          "url": "https://ar.wikisource.org/wiki/لسان_العرب/نشف_-_نيفق"
+        }
+      ]
+    },
+    {
+      "id": "gez-nataqa",
+      "lang": "gez",
+      "form": "ነተቀ",
+      "translit": "nataqa",
+      "gloss": "tear, pull off",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 35, under נתק"
+        }
+      ]
+    },
+    {
+      "id": "gez-nataga",
+      "lang": "gez",
+      "form": "ነተገ",
+      "translit": "nataga",
+      "gloss": "take away from; decrease, fail, cease",
+      "relation": "possible",
+      "note": "Its last consonant is g where Hebrew has q, so the match is not regular.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 661, ነተገ, Deuteronomy 4:2 and Genesis 8:8 (TraCES Lf26c7ca3f79d4afda1213db1c78ade4c)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf26c7ca3f79d4afda1213db1c78ade4c"
+        }
+      ]
+    },
+    {
+      "id": "arc-natteq",
+      "lang": "arc",
+      "form": "נַתֵּיק",
+      "translit": "nattēq",
+      "gloss": "tear, sever; snatch away",
+      "relation": "cognate",
+      "note": "The Talmud uses it of an ox tearing its rope.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְתַק (N01388), pael, Bava Qamma 9b and Yoma 46b"
+        }
+      ]
+    },
+    {
+      "id": "arc-nitqa",
+      "lang": "arc",
+      "form": "נִתְקָא",
+      "translit": "nitqā",
+      "gloss": "affected patch of scalp or beard",
+      "relation": "possible",
+      "note": "The Targum's word for the Hebrew one in the same chapter. It may have been taken from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נִתְקָא (N01390), Targum Leviticus 13:30"
         }
       ]
     }
