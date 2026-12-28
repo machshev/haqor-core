@@ -3,7 +3,7 @@
   "root": "שינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "urinate",
   "summary": "To pass urine. The expression for one who urinates against a wall denotes a male in David’s oath against Nabal’s household.",
   "words": [
@@ -41,6 +41,15 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-satanu",
+        "arc-stan",
+        "uga-tyn",
+        "syc-tan",
+        "mand-tina",
+        "gez-sena",
+        "akk-shianu"
       ]
     },
     {
@@ -67,6 +76,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-tan",
+        "mand-tina",
+        "gez-sena",
+        "akk-shinatu"
       ]
     },
     {
@@ -87,6 +102,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shaina"
       ]
     },
     {
@@ -113,6 +131,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shaina"
       ]
     }
   ],
@@ -143,6 +164,134 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-650-2 (urinate)"
+        }
+      ]
+    },
+    {
+      "id": "uga-tyn",
+      "lang": "uga",
+      "form": "𐎊𐎘𐎚𐎐",
+      "translit": "yṯtn",
+      "gloss": "urinate",
+      "relation": "cognate",
+      "note": "From a verb ṯyn with t set in after its first letter. The same inserted t may be what made the Hebrew verb שָׁתַן out of the root of שַׁיִן.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 207, *ṯyn, Gt yṯtn (read from the page image)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-lexical-relationship_fisher-milton-charles_1969-04"
+        }
+      ]
+    },
+    {
+      "id": "syc-tan",
+      "lang": "syc",
+      "form": "ܬܢ",
+      "translit": "tān",
+      "gloss": "make water; the noun ܬܘܢܐ is urine",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 608, ܬܘܢ, ܬܢ and ܬܘܢܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tina",
+      "lang": "arc",
+      "form": "ࡕࡉࡍࡀ",
+      "translit": "tina",
+      "gloss": "Mandaic: urine; the verb tun is urinate",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 486, tina 1; p. 483, TUN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sena",
+      "lang": "gez",
+      "form": "ሤነ",
+      "translit": "śena",
+      "gloss": "urinate; the noun ሽንት is urine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሤነ, stem I.1 (TraCES L8ad472ae07ad4ebb99abb410dbdc91c7)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shinatu",
+      "lang": "akk",
+      "form": "šīnātu",
+      "translit": "šīnātu",
+      "gloss": "urine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000035070, šīnātu [urine]"
+        }
+      ]
+    },
+    {
+      "id": "akk-shianu",
+      "lang": "akk",
+      "form": "šiānu",
+      "translit": "šiānu",
+      "gloss": "urinate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000082580, šiānu [urinate]"
+        }
+      ]
+    },
+    {
+      "id": "ar-mathana",
+      "lang": "ar",
+      "form": "المَثَانَةُ",
+      "translit": "al-mathāna",
+      "gloss": "the bladder, the place of urine",
+      "relation": "cognate",
+      "note": "A noun of place from the same root, though Arabic files it under m-th-n. No word of the entry means the bladder.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root مثن, المَثَانَةُ موضع البول (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shaina",
+      "lang": "arc",
+      "form": "ࡔࡀࡉࡍࡀ",
+      "translit": "šaina, šaiana",
+      "gloss": "Mandaic: peace, calm",
+      "relation": "loan",
+      "note": "Taken from an Iranian word, Avestan šayana, as its Syriac fellow is. The peace words are then no kin of the Hebrew words of this entry.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 441, šai(a)na and šaina 1 (read from the page image)"
         }
       ]
     }

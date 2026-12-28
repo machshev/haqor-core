@@ -3,7 +3,7 @@
   "root": "צפפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "chirp, peep, willow",
   "summary": "To make a small, high sound like a bird. Isaiah uses the sound both for a bird's call and for the murmuring of spiritists. The noun צַפְצָפָה names a tree planted beside water. Its connection to the verb is uncertain.",
   "words": [
@@ -45,6 +45,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-safsafa",
+        "arc-tsaftsef"
       ]
     },
     {
@@ -86,6 +90,41 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1694, صَفْصَافٌ (n24416)"
+        }
+      ]
+    },
+    {
+      "id": "ar-safsafa",
+      "lang": "ar",
+      "form": "صَفْصَفَةٌ",
+      "translit": "ṣafṣafa",
+      "gloss": "the cry of the sparrow, which some dialects call صُفْصُف",
+      "relation": "cognate",
+      "note": "The words copy the sound, so each language could have made its own.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1693, root صف, صَفْصَفَةٌ under صَفْصَفَ (n24405)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsaftsef",
+      "lang": "arc",
+      "form": "צַפְצֵף",
+      "translit": "ṣafṣēf",
+      "gloss": "squeak, of mice",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צַפְצֵף ² (R00709), Yerushalmi Demai 22a"
         }
       ]
     }

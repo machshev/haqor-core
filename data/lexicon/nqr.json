@@ -3,7 +3,7 @@
   "root": "נקר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "gouge out, cleft",
   "summary": "An opening in the rock in which Moses can stand sheltered. Dathan and Abiram use the verb for gouging out eyes.",
   "words": [
@@ -28,7 +28,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-n01246"
+            "arc-n01246",
+            "ar-nuqra"
           ]
         }
       ]
@@ -59,6 +60,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-naqwara",
+        "arc-neqar"
       ]
     },
     {
@@ -85,6 +90,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-naqara",
+        "arc-neqar"
       ]
     },
     {
@@ -103,6 +112,10 @@
               "ref": "Luk.23.53",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-naqara",
+            "arc-neqar"
           ]
         }
       ]
@@ -120,6 +133,93 @@
         {
           "source": "jastrow-1903",
           "locator": "נִקְרָא (N01246), Targum Jonathan on Numbers 24:21"
+        }
+      ]
+    },
+    {
+      "id": "ar-naqara",
+      "lang": "ar",
+      "form": "نَقَرَ",
+      "translit": "naqara",
+      "gloss": "peck, as a bird does; strike with a pointed tool, work and roughen a millstone with a pick",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2837, root نقر, نَقَرَ (n40376)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nuqra",
+      "lang": "ar",
+      "form": "نُقْرَةٌ",
+      "translit": "nuqra",
+      "gloss": "small hollow or cavity in the ground; the socket of the eye",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2838, root نقر, نُقْرَةٌ (n40380)"
+        }
+      ]
+    },
+    {
+      "id": "gez-naqwara",
+      "lang": "gez",
+      "form": "ነቈረ",
+      "translit": "naqʷara",
+      "gloss": "be dug out, put out, of an eye",
+      "relation": "cognate",
+      "note": "The adjective ነቋር is “one-eyed”, as in Mark 9:47.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ነቈረ, stem I.1, Zechariah 11:17 (TraCES L1ab59d4cc795477795604682218fae13); ነቋር (TraCES L9e75cacc27824c4daf4ee24279cfd578)"
+        }
+      ]
+    },
+    {
+      "id": "arc-neqar",
+      "lang": "arc",
+      "form": "נְקַר",
+      "translit": "nəqar",
+      "gloss": "pick out (an eye), peck, bite; chisel stones and millstones",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְקַר (N01242), Targum to 1 Samuel 11:2 and Yerushalmi Shabbat 13c"
+        }
+      ]
+    },
+    {
+      "id": "mand-naqura",
+      "lang": "arc",
+      "form": "ࡍࡀࡒࡅࡓࡀ",
+      "translit": "naqura",
+      "gloss": "Mandaic: beak, pick",
+      "relation": "cognate",
+      "note": "Named from what the beak does. No word of the entry has this meaning.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 286, naqura; p. 306, NQR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-naqaru",
+      "lang": "akk",
+      "form": "naqāru",
+      "translit": "naqāru",
+      "gloss": "demolish, tear down; scratch",
+      "relation": "cognate",
+      "note": "The same root turned to pulling down buildings, a sense no word of the entry has.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000025050, naqāru [demolish]"
         }
       ]
     }

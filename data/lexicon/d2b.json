@@ -3,7 +3,7 @@
   "root": "דאב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "anguish",
   "summary": "A wasting grief of the spirit, paired with a trembling heart and failing eyes in the description of exile.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "mand-languish"
+        "mand-languish",
+        "arc-deabona"
       ]
     },
     {
@@ -54,6 +55,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-deabona"
       ]
     },
     {
@@ -88,7 +92,8 @@
         }
       ],
       "cognate_ids": [
-        "mand-languish"
+        "mand-languish",
+        "ar-daaba"
       ]
     }
   ],
@@ -105,6 +110,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "DAB and DUB, CP 455:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-daaba",
+      "lang": "ar",
+      "form": "دَأَبَ",
+      "translit": "daʾaba",
+      "gloss": "toil, exert oneself, weary oneself or become wearied; keep on in a thing",
+      "relation": "possible",
+      "note": "The consonants agree. The Arabic is about long effort and the weariness it brings, the Hebrew about wasting with grief.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 839, root دأب, دَأَبَ (n11922)"
+        }
+      ]
+    },
+    {
+      "id": "arc-deabona",
+      "lang": "arc",
+      "form": "דָּאבוֹנָא",
+      "translit": "dāʾbōnā",
+      "gloss": "languor, weariness",
+      "relation": "possible",
+      "note": "It stands in the Targums where the Hebrew has this root’s own nouns, so it may have been taken from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דָּאבוֹנָא (D00007), Targum to Job 41:14; דְּאִב (D00006), Targum Yerushalmi II to Deuteronomy 28:65"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "גיח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "emerge",
     "birth"
@@ -42,7 +42,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l22ffcaa41b2045a4997c9cca6a6b1090"
+        "gez-l22ffcaa41b2045a4997c9cca6a6b1090",
+        "syc-gah",
+        "arc-giah"
       ]
     },
     {
@@ -72,6 +74,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-giah"
       ]
     }
   ],
@@ -89,6 +94,52 @@
           "source": "dillmann-1865",
           "locator": "ጎሐ, stem I.1, Isaiah 58:8 (TraCES L22ffcaa41b2045a4997c9cca6a6b1090)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L22ffcaa41b2045a4997c9cca6a6b1090"
+        }
+      ]
+    },
+    {
+      "id": "syc-gah",
+      "lang": "syc",
+      "form": "ܓܚ",
+      "translit": "gāḥ",
+      "gloss": "gush out, pour forth, as water; rush out eagerly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 63, ܓܘܚ, ܓܚ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-giah",
+      "lang": "arc",
+      "form": "גִּיחַ",
+      "translit": "gīaḥ",
+      "gloss": "break forth, stir up; low, of oxen; in the aphel, make war",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּיחַ (C00690), Targum to Job 38:8 and 6:5, Targum Onkelos to Exodus 1:10"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaha",
+      "lang": "ar",
+      "form": "جَاحَ",
+      "translit": "jāḥa",
+      "gloss": "destroy utterly, sweep away property or cattle, as a calamity does",
+      "relation": "possible",
+      "note": "The consonants agree. The Arabic has no sense of breaking out, only of the ruin that a blight, drought or war brings, so the link is not shown.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 480, root جوح, جَاحَ (n6639)"
         }
       ]
     }

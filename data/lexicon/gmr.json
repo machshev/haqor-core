@@ -3,7 +3,7 @@
   "root": "גמר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "completion",
     "work"
@@ -59,7 +59,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira",
+        "gez-agmara"
       ],
       "greek": [
         {
@@ -100,7 +103,10 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira",
+        "gez-agmara"
       ]
     },
     {
@@ -181,7 +187,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira",
+        "gez-agmara"
       ]
     },
     {
@@ -204,7 +213,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira"
       ]
     },
     {
@@ -233,7 +244,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira"
       ]
     },
     {
@@ -259,7 +272,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "mand-gmira",
+        "gez-agmara"
       ]
     },
     {
@@ -285,7 +300,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira"
       ]
     },
     {
@@ -311,7 +328,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "akk-gamaru"
+        "akk-gamaru",
+        "arc-gemar",
+        "mand-gmira",
+        "uga-tgmr"
       ]
     },
     {
@@ -335,7 +355,12 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-jamra",
+        "mand-gumra",
+        "akk-gumaru"
+      ]
     }
   ],
   "cognates": [
@@ -350,6 +375,139 @@
         {
           "source": "oracc",
           "locator": "armep/x000067310, gamāru, also armep/x000003810 gamru [complete]"
+        }
+      ]
+    },
+    {
+      "id": "arc-gemar",
+      "lang": "arc",
+      "form": "גְּמַר",
+      "translit": "gəmar",
+      "gloss": "finish; consume, destroy; end, cease; be perfect",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּמַר II (C01064), Targum to Psalm 57:3 and 12:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-gmira",
+      "lang": "arc",
+      "form": "ࡂࡌࡉࡓࡀ",
+      "translit": "gmira",
+      "gloss": "Mandaic: perfect; the verb means finish, complete, make perfect, bring to an end",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 94, gmir, gmira and GMR I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-agmara",
+      "lang": "gez",
+      "form": "አግመረ",
+      "translit": "ʾagmara",
+      "gloss": "complete, finish off; do wholly or altogether",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አግመረ, stem II.1, Exodus 22:4 and Wisdom 1:7 (TraCES L354264007277425fa80f5ce2e92e53df)"
+        }
+      ]
+    },
+    {
+      "id": "uga-tgmr",
+      "lang": "uga",
+      "form": "𐎚𐎂𐎎𐎗",
+      "translit": "tgmr",
+      "gloss": "totality, total",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "tgmr[totality]N x000002710"
+        }
+      ]
+    },
+    {
+      "id": "ar-jamra",
+      "lang": "ar",
+      "form": "جَمْرَةٌ",
+      "translit": "jamra",
+      "gloss": "live coal, a piece of burning fire without smoke",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 453, root جمر, جَمْرَةٌ (n6273)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gumra",
+      "lang": "arc",
+      "form": "ࡂࡅࡌࡓࡀ",
+      "translit": "gumra",
+      "gloss": "Mandaic: coal, glowing coal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 83, gumra 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-gumaru",
+      "lang": "akk",
+      "form": "gumāru",
+      "translit": "gumāru",
+      "gloss": "ember, charcoal",
+      "relation": "possible",
+      "note": "A late Assyrian word. It is plainly the coal word of Aramaic and Arabic, but which language lent it to which is not settled, and it is not thought to belong with gamāru, “finish”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000042550, gumāru [carbonized wood]"
+        },
+        {
+          "source": "cad",
+          "locator": "G p. 133, gumāru (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jammara",
+      "lang": "ar",
+      "form": "جَمَّرَ",
+      "translit": "jammara",
+      "gloss": "collect together, of people or of anything",
+      "relation": "possible",
+      "note": "The consonants agree. Gathering a whole and completing it are near in thought, but the Arabic verb does not mean finish.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 452, root جمر, جمّر (n6267)"
+        }
+      ]
+    },
+    {
+      "id": "phn-gmr",
+      "lang": "phn",
+      "form": "𐤂𐤌𐤓",
+      "translit": "gmr",
+      "gloss": "Punic: be gracious to, spare",
+      "relation": "possible",
+      "note": "Said of the goddess Astarte in one Punic inscription. It is compared there with Akkadian gamālu, “spare”, so it may be another root.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 141, G-M-R I, CIS i 3918.2 (read from the page image)"
         }
       ]
     }

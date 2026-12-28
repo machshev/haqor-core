@@ -3,7 +3,7 @@
   "root": "מסה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "water",
     "grief"
@@ -24,7 +24,9 @@
           "stem": "hiphil",
           "gloss": "make melt or waste away",
           "cognate_ids": [
-            "syc-msa"
+            "syc-msa",
+            "arc-msei",
+            "gez-masawa"
           ],
           "senses": [
             {
@@ -149,6 +151,35 @@
           "source": "payne-smith-1903",
           "locator": "s.v. ܡܣܐ, peal and aphel, pp. 283–284",
           "note": "Includes a melting heart, dissolving or washing away, and wetting with tears. The entry also gives thickening or curdling."
+        }
+      ]
+    },
+    {
+      "id": "arc-msei",
+      "lang": "arc",
+      "form": "מְסֵי",
+      "translit": "məsē",
+      "gloss": "flow, melt away; in the pael, cause to melt or fall away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְסֵי (M01911), Targum to 2 Samuel 17:10 and Psalm 39:12"
+        }
+      ]
+    },
+    {
+      "id": "gez-masawa",
+      "lang": "gez",
+      "form": "መሰወ",
+      "translit": "masawa",
+      "gloss": "melt, make liquid; dissolve, cause to waste away",
+      "relation": "cognate",
+      "note": "Cited from the verse of Psalm 147 on the melting ice, where the Hebrew has this verb.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "መሰወ, stem I.1, Psalm 147:7 in the Ethiopic numbering and Job 23:16 (TraCES Lc0a619c138c84e6e83dc9c5b0ccd3c45)"
         }
       ]
     }
