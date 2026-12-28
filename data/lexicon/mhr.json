@@ -50,7 +50,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-mahr"
+        "ar-mahr",
+        "uga-mhr",
+        "arc-mohara"
       ]
     },
     {
@@ -85,7 +87,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-mahr"
+        "ar-mahr",
+        "uga-mhr",
+        "arc-mohara"
       ]
     },
     {
@@ -122,7 +126,10 @@
                   "note": "The psalm calls for God’s compassion to meet his people quickly. The form may be understood as an imperative, “hasten”, or adverbially."
                 }
               ],
-              "id": "hurry"
+              "id": "hurry",
+              "cognate_ids": [
+                "phn-mhr"
+              ]
             }
           ]
         },
@@ -172,6 +179,9 @@
           ],
           "kin": [
             "hurry"
+          ],
+          "cognate_ids": [
+            "phn-mhr"
           ]
         },
         {
@@ -193,6 +203,9 @@
           ],
           "kin": [
             "hurry"
+          ],
+          "cognate_ids": [
+            "phn-mhr"
           ]
         }
       ]
@@ -224,7 +237,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "phn-mhr"
+      ]
     },
     {
       "word_id": 6,
@@ -249,6 +265,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-mhr-able",
+        "ar-mahir",
+        "gez-mehur"
       ]
     }
   ],
@@ -264,6 +285,123 @@
         {
           "source": "lane",
           "locator": "p. 2740, مَهْرٌ"
+        }
+      ]
+    },
+    {
+      "id": "uga-mhr",
+      "lang": "uga",
+      "form": "𐎎𐎅𐎗",
+      "translit": "mhr",
+      "gloss": "bride-price",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 191, §93 Glossary, mhr (first entry); KTU 1.100:73, 74"
+        }
+      ]
+    },
+    {
+      "id": "arc-mohara",
+      "lang": "arc",
+      "form": "מוֹהֲרָא",
+      "translit": "mohărā",
+      "gloss": "(Jewish Aramaic) bride-price",
+      "relation": "possible",
+      "note": "Quoted only from Targums translating the Hebrew word itself, so it may simply repeat the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M00432 מוֹהֲרָא",
+          "note": "Targum Jonathan Gen 34:12; Onkelos Exod 22:16; Targum 1 Sam 18:25."
+        }
+      ]
+    },
+    {
+      "id": "phn-mhr",
+      "lang": "phn",
+      "form": "𐤌𐤄𐤓",
+      "translit": "mhr",
+      "gloss": "be quick, make haste",
+      "relation": "cognate",
+      "note": "Known only within personal names, whose meaning has to be inferred.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 272, M-H-R I",
+          "note": "Known from personal names, as mhrbʿl, Maharbaal, “Make haste, O Baal!”"
+        }
+      ]
+    },
+    {
+      "id": "phn-mhr-able",
+      "lang": "phn",
+      "form": "𐤌𐤄𐤓",
+      "translit": "mhr",
+      "gloss": "efficient, quick, intelligent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 273, MHR II"
+        }
+      ]
+    },
+    {
+      "id": "ar-mahir",
+      "lang": "ar",
+      "form": "مَاهِرٌ",
+      "translit": "māhir",
+      "gloss": "skilled, expert",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2740, مَاهِرٌ (n38994); مَهَرَ “was, or became, skilled, or expert” (n38987)"
+        }
+      ]
+    },
+    {
+      "id": "gez-mehur",
+      "lang": "gez",
+      "form": "ምሁር",
+      "translit": "məhur",
+      "gloss": "learned, expert, skilled",
+      "relation": "cognate",
+      "note": "From the verb mahara, “teach”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምሁር (TraCES L434da81af5644d6ea3186e60ca4bf237)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L434da81af5644d6ea3186e60ca4bf237",
+          "note": "“peritus, sciens, gnarus”; Song of Songs 3:8, men “expert in war”."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መሀረ (TraCES Lc0e3a9f3b35f412988c314b9ef3c7088)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc0e3a9f3b35f412988c314b9ef3c7088",
+          "note": "The verb mahara, “teach”."
+        }
+      ]
+    },
+    {
+      "id": "uga-mhr-soldier",
+      "lang": "uga",
+      "form": "𐎎𐎅𐎗",
+      "translit": "mhr, plural mhrm",
+      "gloss": "soldier",
+      "relation": "cognate",
+      "note": "A trained fighting man: a different meaning from any of the Hebrew words, and near to “skilled”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 191, §93 Glossary, mhr (second entry); KTU 1.17:VI:40"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 73, no. 36",
+          "note": "Groups Ugaritic “trained warrior”, Hebrew “hasten” and “skilful”, Arabic “be skilled” and Ge’ez “teach” under one root."
         }
       ]
     }

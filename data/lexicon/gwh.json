@@ -13,6 +13,103 @@
       "lang": "arc",
       "relation": "cognate",
       "translit": "gəwīṯā"
+    },
+    {
+      "id": "phn-gw",
+      "lang": "phn",
+      "form": "𐤂𐤅",
+      "translit": "gw",
+      "gloss": "community",
+      "relation": "cognate",
+      "note": "A body of people acting as one. It lacks the final y of גּוֹי.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 137, GW I; KAI 60.1–5",
+          "note": "“[OSA gw] n.m. COMMUNITY (Greek τὸ κοινόν)”: “whom the community elected in charge of the temple” (KAI 60, a decree of the Sidonians)."
+        }
+      ]
+    },
+    {
+      "id": "sab-gwy",
+      "lang": "sem",
+      "form": "𐩴𐩥𐩺",
+      "translit": "gwy, gw",
+      "gloss": "(Sabaic) community; an association of tribes bound together by a shared worship",
+      "relation": "cognate",
+      "note": "Written with the same three letters as גּוֹי.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 67, GWY"
+        }
+      ]
+    },
+    {
+      "id": "akk-gau",
+      "lang": "akk",
+      "form": "gāʾu",
+      "translit": "gāʾu",
+      "gloss": "group, gang (of workmen); people, tribe",
+      "relation": "loan",
+      "note": "Found at Mari, and taken into Akkadian from a West Semitic language, so it shows the word in the West rather than an Akkadian form of it.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G p. 59, gâʾu s.",
+          "note": "“group, gang (of workmen); Mari; WSem. lw. … Connect with Heb. gôy.”"
+        },
+        {
+          "source": "ebl",
+          "locator": "gā'u I",
+          "url": "https://www.ebl.lmu.de/api/words/g%C4%81%27u%20I"
+        }
+      ]
+    },
+    {
+      "id": "phn-bgw",
+      "lang": "phn",
+      "form": "𐤁𐤂𐤅",
+      "translit": "bgw",
+      "gloss": "in the midst of, inside",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 97, BGW (B- + GW)",
+          "note": "Trip. 51 (86) lines 3–4 (Neo-Punic): a field “in the midst of the city”. He compares Aramaic bᵉgō."
+        }
+      ]
+    },
+    {
+      "id": "arc-gaua",
+      "lang": "arc",
+      "form": "ࡂࡀࡅࡀ",
+      "translit": "gaua",
+      "gloss": "(Mandaic) inside, interior, innermost part",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 74, gaua 1; gauaia “inner, interior”"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaww",
+      "lang": "ar",
+      "form": "جَوٌّ",
+      "translit": "jaww",
+      "gloss": "the inside of a house or of anything; the air; a wide valley floor",
+      "relation": "possible",
+      "note": "The sense “inside” is marked as belonging to the speech of Syria, so it may have come from Aramaic; “air” and “valley floor” are the wider Arabic meanings.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 478–479, جَوٌّ (n6608); جَوَّانِىٌّ “inner, interior” (n6610)",
+          "note": "“The inside, or interior, of a house or tent; and of anything; of the dial. of Syria.”"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -77,7 +174,12 @@
             }
           ],
           "gloss": "a people counted as a nation",
-          "id": "a-people-counted-as"
+          "id": "a-people-counted-as",
+          "cognate_ids": [
+            "phn-gw",
+            "sab-gwy",
+            "akk-gau"
+          ]
         },
         {
           "definition": "Other peoples are addressed collectively when the psalms speak of the nations assembling against Yahweh, receiving the king’s rule or hearing praise of Yahweh among them.",
@@ -104,7 +206,12 @@
             }
           ],
           "gloss": "the nations surrounding Israel",
-          "id": "the-nations-surrounding-israel"
+          "id": "the-nations-surrounding-israel",
+          "cognate_ids": [
+            "phn-gw",
+            "sab-gwy",
+            "akk-gau"
+          ]
         },
         {
           "definition": "Joel likens the host that strips the vines and fig trees to a mighty people invading the land.",
@@ -205,7 +312,12 @@
             }
           ],
           "gloss": "midst",
-          "id": "midst"
+          "id": "midst",
+          "cognate_ids": [
+            "phn-bgw",
+            "arc-gaua",
+            "ar-jaww"
+          ]
         }
       ]
     },
@@ -284,7 +396,12 @@
             }
           ],
           "gloss": "midst, inside",
-          "id": "midst-inside"
+          "id": "midst-inside",
+          "cognate_ids": [
+            "phn-bgw",
+            "arc-gaua",
+            "ar-jaww"
+          ]
         }
       ]
     },
@@ -334,7 +451,12 @@
             }
           ],
           "gloss": "within",
-          "id": "within"
+          "id": "within",
+          "cognate_ids": [
+            "phn-bgw",
+            "arc-gaua",
+            "ar-jaww"
+          ]
         }
       ]
     },
@@ -357,7 +479,12 @@
             }
           ],
           "gloss": "inside",
-          "id": "inside"
+          "id": "inside",
+          "cognate_ids": [
+            "phn-bgw",
+            "arc-gaua",
+            "ar-jaww"
+          ]
         }
       ]
     },
@@ -382,7 +509,11 @@
             }
           ],
           "gloss": "inner",
-          "id": "inner"
+          "id": "inner",
+          "cognate_ids": [
+            "arc-gaua",
+            "ar-jaww"
+          ]
         }
       ]
     },

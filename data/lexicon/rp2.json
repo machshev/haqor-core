@@ -3,7 +3,7 @@
   "root": "רפא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "health",
     "restoration"
@@ -51,7 +51,8 @@
                 "health"
               ],
               "cognate_ids": [
-                "phn-rpa"
+                "phn-rpa",
+                "uga-rpa"
               ]
             },
             {
@@ -107,7 +108,8 @@
                 "recovery"
               ],
               "cognate_ids": [
-                "phn-rpa"
+                "phn-rpa",
+                "uga-rpa"
               ]
             }
           ]
@@ -137,7 +139,8 @@
                 "medicine"
               ],
               "cognate_ids": [
-                "phn-rpa"
+                "phn-rpa",
+                "uga-rpa"
               ]
             },
             {
@@ -151,7 +154,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rafaa"
+                "ar-rafaa",
+                "gez-rafa"
               ]
             }
           ]
@@ -177,7 +181,8 @@
                 }
               ],
               "cognate_ids": [
-                "phn-rpa"
+                "phn-rpa",
+                "uga-rpa"
               ]
             }
           ]
@@ -235,7 +240,9 @@
             "medicine"
           ],
           "cognate_ids": [
-            "phn-rpa"
+            "phn-rpa",
+            "uga-rpa",
+            "akk-riputu"
           ]
         },
         {
@@ -288,7 +295,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "phn-rpa"
+        "phn-rpa",
+        "uga-rpa",
+        "akk-riputu"
       ]
     },
     {
@@ -319,7 +328,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "phn-rpa"
+        "phn-rpa",
+        "uga-rpa",
+        "akk-riputu"
       ]
     }
   ],
@@ -356,8 +367,80 @@
           "locator": "SEM000367 rpʾ [heal] V, PUN001886 rpʾ [heal] V"
         }
       ]
+    },
+    {
+      "id": "uga-rpa",
+      "lang": "uga",
+      "form": "𐎗𐎔𐎜",
+      "translit": "rpʾ",
+      "gloss": "heal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 100, no. 25, Ugaritic, citing DUL p. 742"
+        }
+      ]
+    },
+    {
+      "id": "akk-riputu",
+      "lang": "akk",
+      "form": "ripûtu",
+      "translit": "ripûtu",
+      "gloss": "healing, cure",
+      "relation": "loan",
+      "note": "Found in the Amarna letters, whose scribes in Canaan mixed their own words into Akkadian: a Canaanite word, not an Akkadian one.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ripûtu I",
+          "url": "https://www.ebl.lmu.de/api/words/rip%C3%BBtu%20I"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 100, no. 25, EA ri-pu-ú-ti “cure, medication”, citing CAD R p. 367"
+        }
+      ]
+    },
+    {
+      "id": "sab-rfa",
+      "lang": "sem",
+      "form": "𐩧𐩰𐩱",
+      "translit": "rfʾ",
+      "gloss": "(Sabaic) heal, or favour",
+      "relation": "cognate",
+      "note": "The root is the same; whether the Sabaic verb means “heal” or “favour, protect” is not settled.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 492, RFʾ"
+        }
+      ]
+    },
+    {
+      "id": "gez-rafa",
+      "lang": "gez",
+      "form": "ረፍአ",
+      "translit": "rafʾa",
+      "gloss": "sew, mend",
+      "relation": "cognate",
+      "note": "As in Arabic, the everyday meaning is mending cloth. The noun rafāʾi, “mender”, is also used of one who restores the weak.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ረፍአ (TraCES Lf294483d8c4144c0a75975d08a950867)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf294483d8c4144c0a75975d08a950867",
+          "note": "Ecclesiastes 3:7."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ረፋኢ (TraCES La458ee2d4e9f4f5f934df2ab99f56e6d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La458ee2d4e9f4f5f934df2ab99f56e6d",
+          "note": "“sartor, deinde transl. reparator, restitutor (medicus)”: used of God at Judith 9:11."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The Peshitta root spelled רפא means slacken or let go, answering to Hebrew רפה. It is distinct from healing. The Arabic use for repairing cloth supports the repair sense in 1 Kings 18:30. The shorter names Rapha and Raphu permit a connection with healing, although their stories offer no explanation.\n\nCognates (2026-12-03): Phoenician-Punic rpʾ “heal” and rpʾ “physician” (Krahmalkov) now support the healing senses; the Arabic رَفَأَ “repair a torn garment” is named on the piel “repair” sense, which it alone fits. Anderson and Moser list a Ugaritic rpʾ “heal” (UGC003656), but Segert's glossary has only rpu, the netherworld god and the rpum shades, so it is not entered; check DULAT. Aramaic heals with אסי, and no Akkadian, Ge'ez or Sabaean cognate was found. Whether healing grew from Arabic's “mend, repair”, or the reverse, is open. The sense “calm composure” of מַרְפֵּא and “restore a people” have no cognate."
+  "note": "The Peshitta root spelled רפא means slacken or let go, answering to Hebrew רפה. It is distinct from healing. The Arabic use for repairing cloth supports the repair sense in 1 Kings 18:30. The shorter names Rapha and Raphu permit a connection with healing, although their stories offer no explanation.\n\nCognates (2026-12-03): Phoenician-Punic rpʾ “heal” and rpʾ “physician” (Krahmalkov) now support the healing senses; the Arabic رَفَأَ “repair a torn garment” is named on the piel “repair” sense, which it alone fits. Anderson and Moser list a Ugaritic rpʾ “heal” (UGC003656), but Segert's glossary has only rpu, the netherworld god and the rpum shades, so it is not entered; check DULAT. Aramaic heals with אסי, and no Akkadian, Ge'ez or Sabaean cognate was found. Whether healing grew from Arabic's “mend, repair”, or the reverse, is open. The sense “calm composure” of מַרְפֵּא and “restore a people” have no cognate.\n\nCognates (2026-12-28): this replaces the statement above that no Ge’ez or Sabaean cognate was found: both are now entered. The Akkadian word entered is a Canaanite word in the Amarna letters. The Ugaritic verb is cited through Kogan; DULAT itself has not been read."
 }

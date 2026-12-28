@@ -3,7 +3,7 @@
   "root": "חמה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wall, mother-in-law",
   "summary": "A wall enclosing and protecting a city. The same spelling also groups a kinship term for a woman’s mother-in-law. Its connection to the word for wall is unclear.",
   "words": [
@@ -28,6 +28,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-hmt",
+        "phn-hmyt"
       ]
     },
     {
@@ -60,7 +64,10 @@
           ],
           "cognate_ids": [
             "arc-h01168",
-            "akk-x000089950"
+            "akk-x000089950",
+            "ar-hamah",
+            "gez-hamat",
+            "arc-hamata"
           ]
         }
       ]
@@ -94,6 +101,116 @@
           "source": "oracc",
           "locator": "armep, emētu [mother-in-law], x000089950",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000089950.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-hmt",
+      "lang": "uga",
+      "form": "𐎈𐎎𐎚",
+      "translit": "ḥmt, plural ḥmyt",
+      "gloss": "wall",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The plural keeps the y of the root.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, ḥmt; §43.23, p. 41",
+          "note": "Syllabic spelling ḫa-mi-ti; KTU 1.119:27."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005510, ḥmt [wall] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-hmyt",
+      "lang": "phn",
+      "form": "𐤇𐤌𐤉𐤕",
+      "translit": "ḥmyt (plural)",
+      "gloss": "walls, protective fortresses",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 189, ḤMT; KAI 26 A I 13–14, 17–18"
+        }
+      ]
+    },
+    {
+      "id": "ar-hama",
+      "lang": "ar",
+      "form": "حَمَى",
+      "translit": "ḥamā",
+      "gloss": "protect, guard, defend; prohibit",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "A verb, “protect”, and not a word for a wall: it shows the meaning from which the wall is probably named.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 651, root حمى (n9217); حِمًى “a place prohibited, protected” (n9225)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 244, no. 35",
+          "note": "Derives the Canaanite word for “wall” from *ḥmy “to watch, to protect”."
+        }
+      ]
+    },
+    {
+      "id": "ar-hamah",
+      "lang": "ar",
+      "form": "حَمَاةٌ",
+      "translit": "ḥamāh",
+      "gloss": "a woman’s husband’s mother",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 650–651, حَمٌ (n9207), حَمَاةٌ (n9212)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hamat",
+      "lang": "gez",
+      "form": "ሐማት",
+      "translit": "ḥamāt",
+      "gloss": "mother-in-law",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐማት (TraCES Led703fff00cf4626a1f16c061fc15cce)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Led703fff00cf4626a1f16c061fc15cce",
+          "note": "Ruth 1:14; Matthew 8:14. Also used of a daughter-in-law."
+        }
+      ]
+    },
+    {
+      "id": "arc-hamata",
+      "lang": "arc",
+      "form": "ࡄࡀࡌࡀࡕࡀ",
+      "translit": "hamata",
+      "gloss": "(Mandaic) mother-in-law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 123, hamata"
         }
       ]
     }

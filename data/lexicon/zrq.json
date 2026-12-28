@@ -3,7 +3,7 @@
   "root": "זרק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "toss, splash",
   "summary": "Moses throws soot into the air and splashes blood on the people. A related noun names a basin among the altar utensils.",
   "words": [
@@ -47,7 +47,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-zaraqum"
+        "akk-zaraqum",
+        "arc-zeraq"
       ]
     },
     {
@@ -75,6 +76,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mizraq"
       ]
     }
   ],
@@ -98,6 +102,55 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew זרק, verb (zarák)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zeraq",
+      "lang": "arc",
+      "form": "זְרַק",
+      "translit": "zəraq",
+      "gloss": "(Jewish Aramaic) throw, sprinkle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "G00735 זְרַק",
+          "note": "Onkelos Exod 24:6, of the blood; Genesis Rabbah 53, of throwing a stick."
+        }
+      ]
+    },
+    {
+      "id": "arc-mizraq",
+      "lang": "arc",
+      "form": "מִזְרַק",
+      "translit": "mizraq",
+      "gloss": "(Jewish Aramaic) bowl",
+      "relation": "possible",
+      "note": "Quoted from a Targum where it translates the Hebrew word itself, so it may simply repeat the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M00788",
+          "note": "Onkelos Num 7:13."
+        }
+      ]
+    },
+    {
+      "id": "ar-zaraqa",
+      "lang": "ar",
+      "form": "زَرَقَ",
+      "translit": "zaraqa",
+      "gloss": "cast (a javelin) at, pierce with a spear",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The shared idea is throwing; Arabic uses it of a javelin and not of scattering or splashing. The noun mizrāq, “javelin”, is built like מִזְרָק, “basin”, but names a different thing thrown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1227, root زرق, form I (n17685); مِزْرَاقٌ “a javelin”, p. 1228 (n17703)"
         }
       ]
     }

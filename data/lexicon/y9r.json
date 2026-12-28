@@ -3,7 +3,7 @@
   "root": "יצר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "creation",
     "pottery",
@@ -50,7 +50,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yetsar"
+                "arc-yetsar",
+                "uga-ysr",
+                "phn-ysr",
+                "akk-eseru"
               ]
             },
             {
@@ -65,6 +68,10 @@
               ],
               "kin": [
                 "design"
+              ],
+              "cognate_ids": [
+                "akk-eseru",
+                "akk-usurtu"
               ]
             }
           ]
@@ -84,7 +91,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yetsar"
+                "arc-yetsar",
+                "uga-ysr",
+                "phn-ysr",
+                "akk-eseru"
               ]
             }
           ]
@@ -121,7 +131,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yetsar"
+                "arc-yetsar",
+                "uga-ysr",
+                "phn-ysr",
+                "akk-eseru"
               ]
             }
           ]
@@ -151,7 +164,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-yetsar"
+            "arc-yetsar",
+            "uga-ysr",
+            "phn-ysr",
+            "akk-eseru"
           ]
         },
         {
@@ -169,7 +185,10 @@
               "ref": "1Ch.29.18"
             }
           ],
-          "id": "design"
+          "id": "design",
+          "cognate_ids": [
+            "akk-usurtu"
+          ]
         }
       ],
       "gender": "m"
@@ -215,6 +234,82 @@
       "sounds": {
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "uga-ysr",
+      "lang": "uga",
+      "form": "𐎊𐎕𐎗",
+      "translit": "yṣr",
+      "gloss": "potter",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The same formation as Hebrew יוֹצֵר, “potter”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "§43.23, p. 41, yṣr",
+          "note": "Syllabic plural ya-ṣí-ru-ma."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003320, yṣr [potter] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-ysr",
+      "lang": "phn",
+      "form": "𐤉𐤑𐤓",
+      "translit": "yṣr",
+      "gloss": "potter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 214, YṢR II"
+        }
+      ]
+    },
+    {
+      "id": "akk-eseru",
+      "lang": "akk",
+      "form": "eṣēru",
+      "translit": "eṣēru",
+      "gloss": "draw, design, plan, shape",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000023580, eṣēru [draw] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "eṣēru I",
+          "url": "https://www.ebl.lmu.de/api/words/e%E1%B9%A3%C4%93ru%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-usurtu",
+      "lang": "akk",
+      "form": "uṣurtu",
+      "translit": "uṣurtu",
+      "gloss": "drawing, design, plan; ordinance",
+      "relation": "cognate",
+      "note": "The noun of eṣēru, “draw”. It is used of a plan of the gods as well as of a drawing.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017450, uṣurtu [drawing] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "uṣurtu I",
+          "url": "https://www.ebl.lmu.de/api/words/u%E1%B9%A3urtu%20I"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -3,7 +3,7 @@
   "root": "זיד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "pride",
     "food"
@@ -139,6 +139,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zida"
       ]
     },
     {
@@ -214,6 +217,38 @@
         {
           "source": "jastrow-1903",
           "locator": "G00074, זְדוֹנָא, Targum Jonathan to Habakkuk 1:3"
+        }
+      ]
+    },
+    {
+      "id": "arc-zida",
+      "lang": "arc",
+      "form": "ࡆࡉࡃࡀ",
+      "translit": "zida",
+      "gloss": "(Mandaic) wrath, rage, fury, malice",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 165, zida; zidana “angry”"
+        }
+      ]
+    },
+    {
+      "id": "ar-zada",
+      "lang": "ar",
+      "form": "زَادَ",
+      "translit": "zāda",
+      "gloss": "increase, exceed, go beyond",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The sounds fit, and going beyond the limit could lie behind presumption; but the Arabic word means simply “increase”, so the link is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1275, زَادَ (n18485)"
         }
       ]
     }

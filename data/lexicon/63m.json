@@ -3,7 +3,7 @@
   "root": "טעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "taste",
     "judgment"
@@ -41,6 +41,12 @@
               "ref": "1Sa.21.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-tam",
+            "gez-taam",
+            "akk-temu",
+            "arc-tama"
           ]
         },
         {
@@ -52,6 +58,9 @@
               "ref": "Jon.3.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-temu"
           ]
         }
       ],
@@ -85,7 +94,9 @@
       ],
       "gloss": "taste",
       "cognate_ids": [
-        "arc-i00610"
+        "arc-i00610",
+        "ar-taima",
+        "gez-tema"
       ]
     },
     {
@@ -116,6 +127,9 @@
               "role": "example",
               "note": "Darius closes his decree with “I, Darius, have issued this order.”"
             }
+          ],
+          "cognate_ids": [
+            "akk-temu"
           ]
         },
         {
@@ -127,6 +141,13 @@
               "ref": "Dan.5.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-taima",
+            "ar-tam",
+            "gez-tema",
+            "gez-taam",
+            "arc-tama"
           ]
         }
       ],
@@ -186,6 +207,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-taima",
+        "sab-tam"
       ]
     },
     {
@@ -219,10 +244,16 @@
                   "ref": "Mat.27.34",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-taima"
               ]
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-tema"
       ]
     }
   ],
@@ -238,6 +269,148 @@
         {
           "source": "jastrow-1903",
           "locator": "טְעַם, I00610, Targum 1 Samuel 14:24"
+        }
+      ]
+    },
+    {
+      "id": "ar-taima",
+      "lang": "ar",
+      "form": "طَعِمَ",
+      "translit": "ṭaʿima",
+      "gloss": "eat, taste; (form IV, aṭʿama) feed",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1853, طَعِمَهُ (n26726); اطعمهُ, form IV, “he fed him” (n26728)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tam",
+      "lang": "ar",
+      "form": "طَعْمٌ",
+      "translit": "ṭaʿm",
+      "gloss": "taste, flavour; (of a man) good sense",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Arabic makes the same step as Hebrew from the taste of food to a person’s good sense.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1854, طَعْمٌ (n26732)",
+          "note": "رَجُلٌ ذُو طَعْمٍ “a man possessing intelligence, and prudence, or discretion”."
+        }
+      ]
+    },
+    {
+      "id": "ar-taam",
+      "lang": "ar",
+      "form": "طَعَامٌ",
+      "translit": "ṭaʿām",
+      "gloss": "food",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Food of any kind, where מַטְעָם is a tasty dish.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1854, طَعَامٌ (n26738)"
+        }
+      ]
+    },
+    {
+      "id": "gez-tema",
+      "lang": "gez",
+      "form": "ጥዕመ",
+      "translit": "ṭəʿma",
+      "gloss": "taste",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጥዕመ (TraCES L0c37988ba0be40bda952556271b055fb)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L0c37988ba0be40bda952556271b055fb",
+          "note": "1 Samuel 14:24; Matthew 16:28 and Hebrews 2:9, “taste death”."
+        }
+      ]
+    },
+    {
+      "id": "gez-taam",
+      "lang": "gez",
+      "form": "ጣዕም",
+      "translit": "ṭāʿm",
+      "gloss": "taste, flavour; judgment",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጣዕም (TraCES Lf48115a42db6447184971e69fe4fc39d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf48115a42db6447184971e69fe4fc39d"
+        }
+      ]
+    },
+    {
+      "id": "akk-temu",
+      "lang": "akk",
+      "form": "ṭēmu",
+      "translit": "ṭēmu",
+      "gloss": "report, order, decision; reason, understanding",
+      "relation": "cognate",
+      "note": "Akkadian has the senses “reason” and “order” but not “taste”. The sense “royal order” in Aramaic, and in Hebrew at Jonah 3:7, may owe something to Akkadian government.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000130190, ṭēmu [report] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "ṭēmu I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%AD%C4%93mu%20I"
+        }
+      ]
+    },
+    {
+      "id": "sab-tam",
+      "lang": "sem",
+      "form": "𐩷𐩲𐩣",
+      "translit": "ṭʿm",
+      "gloss": "(Sabaic) cause to taste, feed",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 220, ṬʿM"
+        }
+      ]
+    },
+    {
+      "id": "arc-tama",
+      "lang": "arc",
+      "form": "ࡈࡀࡌࡀ",
+      "translit": "ṭama",
+      "gloss": "(Mandaic) taste, flavour; judgement, perception",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 174, ṭama; ṬAM “taste, try, discern”"
         }
       ]
     }

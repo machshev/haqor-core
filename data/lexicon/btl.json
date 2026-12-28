@@ -3,7 +3,7 @@
   "root": "בתל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "virgin, maiden",
   "summary": "Rebekah is called a virgin and the narrator explains that no man had known her. The word also names the bride’s young companions in a wedding procession and personifies cities and peoples.",
@@ -54,7 +54,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-maiden"
+        "arc-maiden",
+        "akk-batultu",
+        "uga-btlt",
+        "ar-batul",
+        "arc-ptula"
       ]
     },
     {
@@ -85,6 +89,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betulin"
       ]
     },
     {
@@ -112,7 +119,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-maiden"
+        "arc-maiden",
+        "akk-batultu",
+        "uga-btlt",
+        "ar-batul",
+        "arc-ptula"
       ]
     },
     {
@@ -136,7 +147,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-maiden"
+        "arc-maiden",
+        "arc-ptula"
       ]
     },
     {
@@ -157,6 +169,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betulin"
       ]
     }
   ],
@@ -172,6 +187,102 @@
         {
           "source": "jastrow-1903",
           "locator": "בְּתוּלְתָּא I B01386, Targum Genesis 24:16"
+        }
+      ]
+    },
+    {
+      "id": "akk-batultu",
+      "lang": "akk",
+      "form": "batultu",
+      "translit": "batultu",
+      "gloss": "adolescent girl, girl of marriageable age",
+      "relation": "cognate",
+      "note": "The Akkadian word names an age of life.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000022730, batultu [adolescent] N; armep x000040680, batultu [nubile girl] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "batultu I",
+          "url": "https://www.ebl.lmu.de/api/words/batultu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-batulu",
+      "lang": "akk",
+      "form": "batūlu",
+      "translit": "batūlu",
+      "gloss": "boy, young man",
+      "relation": "cognate",
+      "note": "The masculine of batultu. It means a youth, not a man who has kept himself from women, so it is not named on the Syriac word for that.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000087170, batūlu [boy] N; armep x000037340, batūlu [young man] N"
+        }
+      ]
+    },
+    {
+      "id": "uga-btlt",
+      "lang": "uga",
+      "form": "𐎁𐎚𐎍𐎚",
+      "translit": "btlt",
+      "gloss": "girl, maiden; a title of the goddess Anat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, btlt; KTU 1.17:VI:34"
+        }
+      ]
+    },
+    {
+      "id": "ar-batul",
+      "lang": "ar",
+      "form": "بَتُولٌ",
+      "translit": "batūl",
+      "gloss": "virgin; a woman who keeps apart from men",
+      "relation": "possible",
+      "note": "Used especially as a title of Mary, so it may have come from Aramaic; Arabic writers explain it from their own verb “cut off”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 150, بَتُولٌ (n1733)",
+          "note": "Used with the article of the Virgin Mary. Also an offshoot of a palm cut off from its mother-tree."
+        }
+      ]
+    },
+    {
+      "id": "arc-ptula",
+      "lang": "arc",
+      "form": "ࡐࡕࡅࡋࡀ",
+      "translit": "ptula, feminine ptulta",
+      "gloss": "(Mandaic) virgin, celibate, unmarried person",
+      "relation": "cognate",
+      "note": "The b has become p before t.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 384, ptula"
+        }
+      ]
+    },
+    {
+      "id": "arc-betulin",
+      "lang": "arc",
+      "form": "בְּתוּלִין",
+      "translit": "bətulin",
+      "gloss": "(Jewish Aramaic) virginity",
+      "relation": "possible",
+      "note": "Quoted from a Targum where it translates the Hebrew word itself, so it may simply repeat the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "B01385",
+          "note": "Onkelos Deut 22:14."
         }
       ]
     }
