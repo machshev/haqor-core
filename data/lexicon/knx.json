@@ -3,7 +3,7 @@
   "root": "כנש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "gather, assemble",
   "summary": "To bring a group together or meet as a group. The king summons provincial officials and they gather before the image.",
   "words": [
@@ -32,7 +32,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-knas"
+                "arc-knas",
+                "mand-knsh",
+                "phn-knsh",
+                "akk-kanashu",
+                "gez-kanasa"
               ]
             }
           ]
@@ -54,6 +58,12 @@
                   "ref": "Dan.3.27",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-knsh",
+                "phn-knsh",
+                "akk-kanashu",
+                "gez-kanasa"
               ]
             }
           ]
@@ -108,6 +118,11 @@
               "ref": "Mat.23.34",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-knisha",
+            "mand-knishta",
+            "ar-kanisa"
           ]
         },
         {
@@ -183,6 +198,12 @@
                   "ref": "Mat.25.43",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-knsh",
+                "phn-knsh",
+                "akk-kanashu",
+                "gez-kanasa"
               ]
             }
           ]
@@ -234,7 +255,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-knas"
+                "arc-knas",
+                "mand-knsh",
+                "phn-knsh",
+                "akk-kanashu",
+                "gez-kanasa"
               ]
             }
           ]
@@ -276,6 +301,12 @@
                   "ref": "Mat.28.12",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-knsh",
+                "phn-knsh",
+                "akk-kanashu",
+                "gez-kanasa"
               ]
             }
           ]
@@ -478,6 +509,10 @@
               "ref": "Mat.27.24",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-knisha",
+            "mand-kinsha"
           ]
         }
       ]
@@ -498,6 +533,12 @@
               "ref": "Act.19.39",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-knisha",
+            "mand-kinsha",
+            "mand-knishta",
+            "akk-kinishtu"
           ]
         }
       ]
@@ -515,6 +556,187 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-210-1 (collect, gather)"
+        }
+      ]
+    },
+    {
+      "id": "mand-knsh",
+      "lang": "arc",
+      "form": "ࡊࡍࡔ",
+      "translit": "KNŠ",
+      "gloss": "Mandaic: assemble, gather together, bring together; rake, sweep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 220, KNŠ"
+        }
+      ]
+    },
+    {
+      "id": "arc-knisha",
+      "lang": "arc",
+      "form": "כְּנִישָׁא",
+      "translit": "kənīšā",
+      "gloss": "gathering, assembly; synagogue",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּנִישָׁא (K00857), Targum of Joel 1:14, assembly, and of Ezekiel 11:16, synagogue"
+        }
+      ]
+    },
+    {
+      "id": "mand-kinsha",
+      "lang": "arc",
+      "form": "ࡊࡉࡍࡔࡀ",
+      "translit": "kinša",
+      "gloss": "Mandaic: assembly, congregation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 214, kinša, Ginza Yamina 105:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-knishta",
+      "lang": "arc",
+      "form": "ࡊࡍࡉࡔࡕࡀ",
+      "translit": "kništa",
+      "gloss": "Mandaic: assembly, congregation, place of assembly, synagogue, church",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 219, kništa"
+        }
+      ]
+    },
+    {
+      "id": "phn-knsh",
+      "lang": "phn",
+      "form": "𐤊𐤍𐤔",
+      "translit": "knš",
+      "gloss": "Punic: convenor, the title of the head of a sodality",
+      "relation": "cognate",
+      "note": "The one who calls the fellowship together.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 236, KNŠ I, KAI 159.1 and 160.3"
+        }
+      ]
+    },
+    {
+      "id": "akk-kanashu",
+      "lang": "akk",
+      "form": "kanāšu",
+      "translit": "kanāšu",
+      "gloss": "in the doubled stem, gather in, of people and of harvest",
+      "relation": "loan",
+      "note": "Found only in late Assyrian and Babylonian, and taken from Aramaic. It is apart from the older Akkadian kanāšu, bow down.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000046810, kanāšu [gather in]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000046810.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "kanāšu II",
+          "url": "https://www.ebl.lmu.de/api/words/kan%C4%81%C5%A1u%20II"
+        }
+      ]
+    },
+    {
+      "id": "akk-kinishtu",
+      "lang": "akk",
+      "form": "kiništu",
+      "translit": "kiništu",
+      "gloss": "priesthood, temple staff; assembly",
+      "relation": "loan",
+      "note": "Babylonian, from the verb kanāšu which came from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000055450, kiništu [priesthood]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000055450.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "kiništu I",
+          "url": "https://www.ebl.lmu.de/api/words/kini%C5%A1tu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-kanisa",
+      "lang": "ar",
+      "form": "كَنِيسَةٌ",
+      "translit": "kanīsa",
+      "gloss": "church; synagogue",
+      "relation": "loan",
+      "note": "An arabicized word, taken from the Aramaic name of the place of assembly.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2634, كَنِيسَةٌ (n37302)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kanasa",
+      "lang": "ar",
+      "form": "كَنَسَ",
+      "translit": "kanasa",
+      "gloss": "sweep a house or place",
+      "relation": "possible",
+      "note": "A different meaning, though the Aramaic and Mandaic verb is also used of sweeping. Arabic s is the regular match for the š of the Aramaic.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2633, كَنَسَ (n37299)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hkns",
+      "lang": "sem",
+      "form": "𐩠𐩫𐩬𐩪",
+      "translit": "hkns",
+      "gloss": "Sabaic: clean out silt from a canal",
+      "relation": "possible",
+      "note": "A different meaning, that of the Arabic “sweep”.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 249–250, KNS (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-kanasa",
+      "lang": "gez",
+      "form": "ከነሰ",
+      "translit": "kanasa",
+      "gloss": "gather together",
+      "relation": "possible",
+      "note": "The dictionary cites no passage for it, so how it was used is not shown.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከነሰ (TraCES L467fabd937444e1da86a0f2a4cf9cb17)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L467fabd937444e1da86a0f2a4cf9cb17"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מגר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "overthrow",
   "summary": "To bring down a ruler or people. Darius invokes God against anyone who tries to destroy the temple.",
   "words": [
@@ -36,7 +36,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-m00207"
+        "arc-m00207",
+        "akk-mugguru"
       ]
     },
     {
@@ -101,6 +102,27 @@
         {
           "source": "jastrow-1903",
           "locator": "מְגַר (M00207), Targum 2 Kings 9.33 and Psalm 89.45"
+        }
+      ]
+    },
+    {
+      "id": "akk-mugguru",
+      "lang": "akk",
+      "form": "mugguru",
+      "translit": "mugguru",
+      "gloss": "tear down, of a building",
+      "relation": "loan",
+      "note": "Found only in Neo-Assyrian, and taken from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000052920, mugguru [tear down]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000052920.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "mugguru I",
+          "url": "https://www.ebl.lmu.de/api/words/mugguru%20I"
         }
       ]
     }

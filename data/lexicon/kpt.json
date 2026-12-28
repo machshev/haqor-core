@@ -3,7 +3,7 @@
   "root": "כפת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bind",
   "summary": "To fasten someone with bonds. The three men are bound before being thrown into the furnace.",
   "words": [
@@ -41,7 +41,8 @@
               ],
               "cognate_ids": [
                 "arc-kpat",
-                "phn-kpt"
+                "phn-kpt",
+                "mand-kpt"
               ]
             }
           ]
@@ -59,6 +60,11 @@
                   "ref": "Dan.3.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-kpat",
+                "phn-kpt",
+                "mand-kpt"
               ]
             }
           ]
@@ -92,6 +98,76 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 240, s.v. kpt, CIS I 5510.4–6"
+        }
+      ]
+    },
+    {
+      "id": "mand-kpt",
+      "lang": "arc",
+      "form": "ࡊࡐࡕ",
+      "translit": "KPT",
+      "gloss": "Mandaic: tie, bind, fetter",
+      "relation": "cognate",
+      "note": "The noun kiputa is a bond, fetter or knot.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 222, KPT; p. 215, kiputa"
+        }
+      ]
+    },
+    {
+      "id": "syc-kpat",
+      "lang": "syc",
+      "form": "ܟܦܬ",
+      "translit": "kpat",
+      "gloss": "form into a pod or seed-vessel; in the doubled stem, thicken, form into a knot",
+      "relation": "possible",
+      "note": "The letters match, but the meaning is of what swells and closes into a ball. Whether tying a knot joins it to the Aramaic verb of binding is not shown.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 223, ܟܦܬ"
+        }
+      ]
+    },
+    {
+      "id": "akk-kapatu",
+      "lang": "akk",
+      "form": "kapātu",
+      "translit": "kapātu",
+      "gloss": "in the doubled stem, bring together, collect; roll into a ball",
+      "relation": "possible",
+      "note": "The letters match. The meaning is of drawing together into one, not of putting in bonds.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000099840, kapātu [bring together]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000099840.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "kapātu I",
+          "url": "https://www.ebl.lmu.de/api/words/kap%C4%81tu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-kafata",
+      "lang": "ar",
+      "form": "كَفَتَ",
+      "translit": "kafata",
+      "gloss": "draw a thing to oneself, gather it in",
+      "relation": "possible",
+      "note": "The letters match. A كِفَات (kifāt) is a place in which things are drawn together. Binding draws the limbs together, but the Arabic is not said of bonds.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "كفت, كَفَتَهُ ضمه إليه"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2619, كِفَاتٌ (n37085)"
         }
       ]
     }

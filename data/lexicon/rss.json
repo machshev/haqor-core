@@ -28,7 +28,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-rashash"
+            "ar-rashash",
+            "arc-resas-drop",
+            "arc-resisa"
           ]
         },
         {
@@ -40,6 +42,11 @@
               "ref": "Amo.6.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-resas-crush",
+            "mand-rss",
+            "arc-resisa"
           ]
         }
       ],
@@ -73,7 +80,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-rashsha"
+        "ar-rashsha",
+        "arc-resas-drop"
       ]
     },
     {
@@ -129,7 +137,8 @@
       ],
       "cognate_ids": [
         "ar-rashash",
-        "ar-rashsha"
+        "ar-rashsha",
+        "arc-resas-drop"
       ]
     },
     {
@@ -161,7 +170,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-rashash"
+        "ar-rashash",
+        "arc-resas-drop"
       ]
     }
   ],
@@ -193,6 +203,66 @@
         {
           "source": "lane",
           "locator": "p. 1087, root رش, رَشَّ (n15545)"
+        }
+      ]
+    },
+    {
+      "id": "arc-resas-crush",
+      "lang": "arc",
+      "form": "רְסַס",
+      "translit": "rəsas",
+      "gloss": "crush, crack",
+      "relation": "cognate",
+      "note": "The Hebrew of the rabbis has the same verb, for breaking into small pieces.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְסַס (T00860), Targum Onkelos of Leviticus 22:24; and רָסַס (T00859), Mishnah Uktzin 2:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-rss",
+      "lang": "arc",
+      "form": "ࡓࡎࡎ",
+      "translit": "RSS",
+      "gloss": "Mandaic: crush, break to pieces, crumple up",
+      "relation": "cognate",
+      "note": "Said of breaking bones into pieces.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 436, RSS, Ginza Yamina 84:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-resas-drop",
+      "lang": "arc",
+      "form": "רְסַס",
+      "translit": "rəsas",
+      "gloss": "distil, drop, moisten",
+      "relation": "cognate",
+      "note": "The Targum of Proverbs 7:17 uses it for this same Hebrew verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְסַס (T00860), Targum of Proverbs 7:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-resisa",
+      "lang": "arc",
+      "form": "רְסִיסָא",
+      "translit": "rəsīsā",
+      "gloss": "drop",
+      "relation": "cognate",
+      "note": "In the Targum of Deuteronomy 32:2 and Jeremiah 3:3 it is the drops of rain. The same word is also a building broken down by breaches, so the Aramaic has both meanings of the Hebrew noun.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְסִיסָא (T00856), Targum of Jeremiah 3:3 and Deuteronomy 32:2; Leviticus Rabbah 19, of a building"
         }
       ]
     }

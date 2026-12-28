@@ -3,7 +3,7 @@
   "root": "פחז",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "recklessness, turbulence, act recklessly",
   "summary": "Uncontrolled behavior compared to surging water. Jacob rebukes Reuben for going up to his father’s bed.",
   "words": [
@@ -30,7 +30,9 @@
         "q.bc.ab"
       ],
       "cognate_ids": [
-        "arc-a02654"
+        "arc-a02654",
+        "mand-pahza",
+        "ar-fakhaza"
       ]
     },
     {
@@ -61,7 +63,9 @@
         "q.bc.aa"
       ],
       "cognate_ids": [
-        "arc-a02654"
+        "arc-a02654",
+        "mand-pahza",
+        "ar-fakhaza"
       ]
     },
     {
@@ -91,7 +95,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-a02654"
+        "arc-a02654",
+        "mand-pahza",
+        "ar-fakhaza"
       ]
     },
     {
@@ -115,7 +121,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-a02654"
+        "arc-a02654",
+        "mand-pahza"
       ]
     }
   ],
@@ -132,6 +139,40 @@
         {
           "source": "jastrow-1903",
           "locator": "A02654, אַפְחֲזָא, Arukh reading of Babylonian Talmud, Sanhedrin 57a"
+        }
+      ]
+    },
+    {
+      "id": "mand-pahza",
+      "lang": "arc",
+      "form": "ࡐࡀࡄࡆࡀ",
+      "translit": "pahza",
+      "gloss": "Mandaic: wanton, of the heart",
+      "relation": "cognate",
+      "note": "From the verb PHZ, be reckless, heedless, wanton.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 360, pahza, Ginza Yamina 209:8; p. 366, PHZ"
+        }
+      ]
+    },
+    {
+      "id": "ar-fakhaza",
+      "lang": "ar",
+      "form": "فَخَزَ",
+      "translit": "faḫaza",
+      "gloss": "boast, be proud, magnify oneself",
+      "relation": "cognate",
+      "note": "The man called مُتَفَخِّز (mutafaḫḫiz) magnifies himself and is shameless in speech. The Arabic is of pride and empty boasting, the Hebrew of acting without restraint.",
+      "sounds": {
+        "ח": "ḫ",
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "فخز, الفخز والتفخز التعظم, and رجل متفخز أي متعظم متفحش"
         }
       ]
     }

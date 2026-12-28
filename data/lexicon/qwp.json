@@ -29,7 +29,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-s00489"
+        "arc-s00489",
+        "akk-uqupu",
+        "syc-qupa",
+        "mand-qupa",
+        "egy-gjf"
       ]
     }
   ],
@@ -47,8 +51,72 @@
           "locator": "קוֹף (S00489), Aramaic narrative in Bava Kamma 101a, of an ape dyeing wool"
         }
       ]
+    },
+    {
+      "id": "akk-uqupu",
+      "lang": "akk",
+      "form": "uqūpu",
+      "translit": "uqūpu",
+      "gloss": "ape",
+      "relation": "loan",
+      "note": "A travelling name for a foreign animal. The Akkadian is known from the first millennium, and has a vowel before the q which the Hebrew and Aramaic lack.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000119730, uqūpu [ape]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000119730.html"
+        },
+        {
+          "source": "ebl",
+          "locator": "uqūpu I",
+          "url": "https://www.ebl.lmu.de/api/words/uq%C5%ABpu%20I"
+        }
+      ]
+    },
+    {
+      "id": "syc-qupa",
+      "lang": "syc",
+      "form": "ܩܘܦܐ",
+      "translit": "quppā",
+      "gloss": "ape",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 497, ܩܘܦܐ, an ape"
+        }
+      ]
+    },
+    {
+      "id": "mand-qupa",
+      "lang": "arc",
+      "form": "ࡒࡅࡐࡀ",
+      "translit": "qupa",
+      "gloss": "Mandaic: ape",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 409, qupa 1, AM 123:1 and Ginza Yamina 225:7"
+        }
+      ]
+    },
+    {
+      "id": "egy-gjf",
+      "lang": "egy",
+      "form": "gjf",
+      "translit": "gjf",
+      "gloss": "a small long-tailed monkey, the vervet",
+      "relation": "loan",
+      "note": "The same travelling name, it seems. The words do not show which language had it first.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "Lemma 166670, Wb 5, 158.12–16"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }
