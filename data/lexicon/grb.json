@@ -3,7 +3,7 @@
   "root": "גרב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "scab, skin ailment",
   "summary": "A skin condition listed among bodily blemishes. The word applies both to a priest and to an animal examined for sacrifice.",
   "words": [
@@ -33,7 +33,10 @@
           ],
           "cognate_ids": [
             "ar-n5424",
-            "ar-n5430"
+            "ar-n5430",
+            "akk-garabu",
+            "arc-garab",
+            "mand-girba"
           ]
         }
       ]
@@ -86,6 +89,10 @@
               "ref": "Mat.8.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-garabu",
+            "mand-girba"
           ]
         }
       ]
@@ -117,6 +124,55 @@
         {
           "source": "lane",
           "locator": "Book I, p. 403, جَرَبٌ under جرب (n5430)"
+        }
+      ]
+    },
+    {
+      "id": "akk-garabu",
+      "lang": "akk",
+      "form": "garābu",
+      "translit": "garābu",
+      "gloss": "mange, scab",
+      "relation": "cognate",
+      "note": "The adjective garbu is “leprous”, and “the one of garābu” is a leper.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000000460, garābu [mange] N; armep x000091370, garbu [leprous] AJ"
+        },
+        {
+          "source": "ebl",
+          "locator": "garābu I",
+          "url": "https://www.ebl.lmu.de/api/words/gar%C4%81bu%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-garab",
+      "lang": "arc",
+      "form": "גָּרָב, גַּרְבָּא",
+      "translit": "gārāḇ, garbā",
+      "gloss": "itch, scurf",
+      "relation": "cognate",
+      "note": "The Targum uses it for the Hebrew word itself in Deuteronomy 28:27. The man who has it is a גַּרְבָּן (garbān).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גָּרָב, גַּרְבָּא II (C01235), Targum Deuteronomy 28:27"
+        }
+      ]
+    },
+    {
+      "id": "mand-girba",
+      "lang": "arc",
+      "form": "ࡂࡉࡓࡁࡀ",
+      "translit": "girba",
+      "gloss": "Mandaic: leprosy, scurf",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 92, girba 2"
         }
       ]
     }

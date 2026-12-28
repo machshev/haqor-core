@@ -83,7 +83,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-qadaba"
+        "ar-qadaba",
+        "ar-qasaba"
       ]
     }
   ],
@@ -104,8 +105,44 @@
           "locator": "p. 2537, root قضب, قَضَبَهُ (n35822)"
         }
       ]
+    },
+    {
+      "id": "ar-qasaba",
+      "lang": "ar",
+      "form": "قَصَبَ",
+      "translit": "qaṣaba",
+      "gloss": "cut; cut up a sheep or goat into joints",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic has two verbs of cutting, this one with ṣ and قَضَبَ (qaḍaba) with ḍ. Hebrew writes both sounds with צ, so either or both may stand behind it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2528, قَصَبَهُ (n35718)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qassaba",
+      "lang": "arc",
+      "form": "קַצָּבָא",
+      "translit": "qaṣṣāḇā",
+      "gloss": "butcher",
+      "relation": "possible",
+      "note": "The cutter-up of meat, but the same trade name is used in later Hebrew, so it may be borrowed from there.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַצָּבָא (S01785), Betzah 25b"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

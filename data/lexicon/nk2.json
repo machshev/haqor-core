@@ -3,7 +3,7 @@
   "root": "נכא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "aromatic gum, spice, crushed, stricken",
   "summary": "An aromatic commodity carried to Egypt. It appears among the caravan’s goods and the gifts Jacob sends with his sons. The adjective נָכֵא describes a spirit crushed by grief.",
   "words": [
@@ -27,6 +27,9 @@
               "ref": "Gen.43.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-nukkatu"
           ]
         }
       ],
@@ -90,7 +93,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-neke"
+            "arc-neke",
+            "gez-nakaya"
           ]
         }
       ]
@@ -110,6 +114,52 @@
           "locator": "s.v. נְכֵי, נְכָא (ch.)",
           "url": "https://www.sefaria.org/Jastrow,_%D7%A0%D6%B0%D7%9B%D6%B5%D7%99.1",
           "note": "“Pa. to deduct … Ithpe. to be injured, suffer. Y. Ab. Zar. II, 41d top: the first drank and did not die, but were sick … let him cross, he shall not be injured … Af. to harm. Y. Sabb. III, 6a bot.: can he harm her in any manner?”"
+        }
+      ]
+    },
+    {
+      "id": "ar-nakaa",
+      "lang": "ar",
+      "form": "نَكَأَ",
+      "translit": "nakaʾa",
+      "gloss": "peel the scab off a sore before it is healed",
+      "relation": "possible",
+      "note": "The consonants agree exactly. The meaning is narrower than the Hebrew: a wound made raw again.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2844, نَكَأَ القَرْحَةَ (n40445)"
+        }
+      ]
+    },
+    {
+      "id": "gez-nakaya",
+      "lang": "gez",
+      "form": "ነከየ",
+      "translit": "nakaya",
+      "gloss": "harm, injure",
+      "relation": "possible",
+      "note": "Its last consonant is y and not aleph, so it may belong rather with נָכָה “strike”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነከየ (TraCES L17b789a2e7034c08a575834b55edb370)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L17b789a2e7034c08a575834b55edb370"
+        }
+      ]
+    },
+    {
+      "id": "akk-nukkatu",
+      "lang": "akk",
+      "form": "nukkatu",
+      "translit": "nukkatu",
+      "gloss": "an aromatic plant",
+      "relation": "possible",
+      "note": "Like the Hebrew word it names an aromatic, but the plant is not identified and nothing in the spelling shows an aleph.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000077200, nukkatu [(an aromatic plant)] N"
         }
       ]
     }

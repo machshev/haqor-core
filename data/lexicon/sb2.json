@@ -3,7 +3,7 @@
   "root": "סבא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "drink to excess, drunkards",
   "summary": "To indulge in drink. The participle names the rebellious son a drunkard alongside the charge of gluttony.",
   "words": [
@@ -57,6 +57,10 @@
               "ref": "Isa.1.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-sibu",
+            "ar-sabaa"
           ]
         }
       ]
@@ -98,6 +102,41 @@
         {
           "source": "jastrow-1903",
           "locator": "סְבָא (O00029), Onkelos Deuteronomy 21:20"
+        }
+      ]
+    },
+    {
+      "id": "akk-sibu",
+      "lang": "akk",
+      "form": "sību",
+      "translit": "sību",
+      "gloss": "brew (of beer)",
+      "relation": "cognate",
+      "note": "The noun of the verb sabû, “brew beer”, which also gives sābû, the brewer or innkeeper. The Akkadian drink is beer. The Hebrew noun stands beside wine in Isaiah 1:22.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sību I, sabû I and sābû I",
+          "url": "https://www.ebl.lmu.de/api/words/s%C4%ABbu%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000113800, sabû [brew beer] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabaa",
+      "lang": "ar",
+      "form": "سَبَأَ",
+      "translit": "sabaʾa",
+      "gloss": "buy wine, in order to drink it",
+      "relation": "possible",
+      "note": "Said of wine only. A word that belongs so closely to the wine trade may have been borrowed into Arabic along with the wine.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1286, سَبَأَ الخَمْرَ (n18631)"
         }
       ]
     }

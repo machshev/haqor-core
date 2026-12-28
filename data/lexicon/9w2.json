@@ -3,7 +3,7 @@
   "root": "צוא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "excrement, filthy",
   "summary": "Human waste. A person relieving himself outside the camp must dig a hole and cover what he leaves.",
   "words": [
@@ -26,6 +26,10 @@
               "ref": "Deu.23.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-siat",
+            "akk-zu"
           ]
         }
       ]
@@ -49,6 +53,10 @@
               "ref": "2Ki.18.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-siat",
+            "akk-zu"
           ]
         }
       ]
@@ -75,6 +83,10 @@
               "ref": "Zec.3.4",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-saa",
+            "ar-wasia"
           ]
         }
       ]
@@ -104,6 +116,10 @@
           ],
           "kin": [
             "filthy"
+          ],
+          "cognate_ids": [
+            "mand-saa",
+            "ar-wasia"
           ]
         }
       ]
@@ -137,7 +153,9 @@
             "syriac-filthy"
           ],
           "cognate_ids": [
-            "arc-r00014"
+            "arc-r00014",
+            "gez-siat",
+            "mand-saa"
           ]
         }
       ]
@@ -155,6 +173,73 @@
         {
           "source": "jastrow-1903",
           "locator": "צָאתָא (R00014), Aramaic Targum to Proverbs 30:12"
+        }
+      ]
+    },
+    {
+      "id": "gez-siat",
+      "lang": "gez",
+      "form": "ጺአት",
+      "translit": "ṣiʾat",
+      "gloss": "stench; excrement; dross",
+      "relation": "cognate",
+      "note": "From the verb ጼአ (ṣeʾa), “stink, rot”, said of the river in Exodus 7:18. Another noun of the root, ጺእ (ṣiʾ), is “filth, foulness”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጺአት (TraCES L4703f36e61be436698c84ceb040854b1), with ጼአ (TraCES Lc8104deac143476683e6faad9fe83bd2) and ጺእ (TraCES Lf52c1ccddecc4c2d8984251965c1b8e7)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4703f36e61be436698c84ceb040854b1"
+        }
+      ]
+    },
+    {
+      "id": "mand-saa",
+      "lang": "arc",
+      "form": "ࡑࡀࡀ",
+      "translit": "ṣaa",
+      "gloss": "Mandaic: be filthy, foul; pollute, defile",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 385, ṢAA"
+        }
+      ]
+    },
+    {
+      "id": "ar-wasia",
+      "lang": "ar",
+      "form": "وَصِئَ، صَئِئَ",
+      "translit": "waṣiʾa, ṣaʾiʾa",
+      "gloss": "be or become dirty (of a garment)",
+      "relation": "possible",
+      "note": "Close in sound and meaning, but the two Arabic forms place the weak consonant differently from the Hebrew, and the word is thinly recorded.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2944, وَصِئَ, as also صَئِئَ (n41982)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zu",
+      "lang": "akk",
+      "form": "zû",
+      "translit": "zû",
+      "gloss": "excrement, dung; waste matter",
+      "relation": "possible",
+      "note": "The meaning is the same, but Akkadian z does not regularly answer to ṣ.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "zû I",
+          "url": "https://www.ebl.lmu.de/api/words/z%C3%BB%20I"
         }
       ]
     }

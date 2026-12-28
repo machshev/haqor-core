@@ -3,7 +3,7 @@
   "root": "רקב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "rot, decay",
   "summary": "Job describes a body wasting away like material eaten by moths. In the account of Leviathan, even bronze has the strength of rotten wood.",
   "words": [
@@ -26,6 +26,10 @@
               "ref": "Job.13.28",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-t01012",
+            "akk-raqabu"
           ]
         }
       ]
@@ -49,6 +53,10 @@
               "ref": "Job.41.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-t01012",
+            "akk-raqabu"
           ]
         }
       ]
@@ -78,7 +86,8 @@
               ],
               "cognate_ids": [
                 "arc-t01010",
-                "arc-t01012"
+                "arc-t01012",
+                "akk-raqabu"
               ]
             }
           ]
@@ -112,6 +121,26 @@
         {
           "source": "jastrow-1903",
           "locator": "רִקְבָּא (T01012), Targum Jonathan on Isaiah 40:20"
+        }
+      ]
+    },
+    {
+      "id": "akk-raqabu",
+      "lang": "akk",
+      "form": "raqābu",
+      "translit": "raqābu",
+      "gloss": "decay",
+      "relation": "cognate",
+      "note": "The verb is recorded only in Neo-Assyrian, where an Aramaic loan is conceivable. The noun ruqbūtu, “decay”, is recorded in literary Babylonian.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "raqābu I and ruqbūtu I",
+          "url": "https://www.ebl.lmu.de/api/words/raq%C4%81bu%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000015900, ruqbūtu [decay(ed)] N"
         }
       ]
     }

@@ -28,6 +28,9 @@
                   "ref": "2Sa.24.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-ntal"
               ]
             }
           ]
@@ -53,6 +56,9 @@
               "ref": "Pro.27.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-ntal"
           ]
         }
       ]
@@ -124,6 +130,9 @@
               "ref": "Zep.1.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-ntal"
           ]
         }
       ]
@@ -143,8 +152,44 @@
           "locator": "נְטַל (N00572), Onkelos Exodus 10:13"
         }
       ]
+    },
+    {
+      "id": "syc-ntal",
+      "lang": "syc",
+      "form": "ܢܛܠ",
+      "translit": "nṭal",
+      "gloss": "turn the scale, weigh heavy, be weighty; (Pael) make heavy, lay a burden upon; also draw water",
+      "relation": "cognate",
+      "note": "The Pael, laying a burden on someone, is close to the Hebrew verb in 2 Samuel 24:12 and Lamentations 3:28.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 337, ܢܛܠ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0346.jpg"
+        }
+      ]
+    },
+    {
+      "id": "akk-natalu",
+      "lang": "akk",
+      "form": "naṭālu",
+      "translit": "naṭālu",
+      "gloss": "look, see",
+      "relation": "possible",
+      "note": "The consonants agree but the meaning does not. A link through lifting up the eyes is only a suggestion, so no word here is said to share its meaning.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025810, naṭālu [look] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "naṭālu I",
+          "url": "https://www.ebl.lmu.de/api/words/na%E1%B9%AD%C4%81lu%20I"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }
