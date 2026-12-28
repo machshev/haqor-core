@@ -3,7 +3,7 @@
   "root": "נשק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "affection",
     "equipment"
@@ -110,6 +110,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nashaqu",
+        "uga-nshq",
+        "arc-neshaq",
+        "mand-nshq"
       ]
     },
     {
@@ -136,7 +142,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "uga-nthq"
+      ]
     },
     {
       "word_id": 2,
@@ -161,7 +170,10 @@
           ],
           "id": "kiss",
           "cognate_ids": [
-            "akk-nashaqu"
+            "akk-nashaqu",
+            "uga-nshq",
+            "arc-neshaq",
+            "mand-nshq"
           ]
         }
       ],
@@ -219,7 +231,13 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "akk-nashaqu",
+        "uga-nshq",
+        "arc-neshaq",
+        "mand-nshq"
+      ]
     },
     {
       "word_id": 4,
@@ -243,7 +261,10 @@
       "gender": "f",
       "lang": "syc",
       "cognate_ids": [
-        "akk-nashaqu"
+        "akk-nashaqu",
+        "uga-nshq",
+        "arc-neshaq",
+        "mand-nshq"
       ]
     }
   ],
@@ -264,6 +285,90 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "uga-nshq",
+      "lang": "uga",
+      "form": "𐎐𐎌𐎖",
+      "translit": "nšq",
+      "gloss": "kiss",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, /n-š-q/, yšq and nšq"
+        }
+      ]
+    },
+    {
+      "id": "arc-neshaq",
+      "lang": "arc",
+      "form": "נְשַׁק",
+      "translit": "nəšaq",
+      "gloss": "kiss; touch",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְשַׁק (N01342), Targum Genesis 29:11 and Job 31:27"
+        }
+      ]
+    },
+    {
+      "id": "mand-nshq",
+      "lang": "arc",
+      "form": "ࡍࡔࡒ",
+      "translit": "NŠQ",
+      "gloss": "Mandaic: kiss",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 307, NŠQ"
+        }
+      ]
+    },
+    {
+      "id": "uga-nthq",
+      "lang": "uga",
+      "form": "𐎐𐎘𐎖",
+      "translit": "nṯq",
+      "gloss": "missiles",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Its ṯ is not the š of Ugaritic nšq, kiss, so the weapons and the kiss seem to be two older roots.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002090, nṯq [missiles] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-nasaqa",
+      "lang": "gez",
+      "form": "ነሰቀ",
+      "translit": "nasaqa",
+      "gloss": "set in order, string together",
+      "relation": "possible",
+      "note": "Setting things in a row, one touching the next, may stand near the Hebrew hiphil, make contact, but the meaning is not that of kissing or of weapons.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነሰቀ (TraCES L6a63fa62978e423abba7931691fffe21)"
+        }
+      ]
     }
   ],
   "doctrine": [],

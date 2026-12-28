@@ -3,7 +3,7 @@
   "root": "פשט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "strip off, make a raid",
   "summary": "To remove a garment from someone. Joseph’s brothers strip him of his distinctive tunic. To rush out against a target. Zebul tells Abimelech to move against the city at sunrise, and the attacking companies rush against the people in the field.",
   "words": [
@@ -28,6 +28,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-peshat"
           ]
         },
         {
@@ -94,7 +97,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-basata"
+        "ar-basata",
+        "arc-peshat",
+        "mand-pshat"
       ]
     },
     {
@@ -135,6 +140,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-peshita"
       ]
     },
     {
@@ -158,6 +166,9 @@
             "syriac-simplicity-sincerity"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-peshita"
       ]
     }
   ],
@@ -173,6 +184,63 @@
         {
           "source": "wiktionary",
           "locator": "Arabic بسط, verb (basaṭa)"
+        }
+      ]
+    },
+    {
+      "id": "arc-peshat",
+      "lang": "arc",
+      "form": "פְּשַׁט",
+      "translit": "pəšaṭ",
+      "gloss": "stretch out, straighten; strip, tear, flay; explain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּשַׁט (Q02064), Targum Proverbs 31:19; “strip” Targum Yerushalmi II Numbers 23:24"
+        }
+      ]
+    },
+    {
+      "id": "mand-pshat",
+      "lang": "arc",
+      "form": "ࡐࡔࡈ",
+      "translit": "PŠṬ",
+      "gloss": "Mandaic: stretch out, extend, straighten, reach out; separate, tear apart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 382, PŠṬ"
+        }
+      ]
+    },
+    {
+      "id": "arc-peshita",
+      "lang": "arc",
+      "form": "פְּשִׁיטָא",
+      "translit": "pəšīṭā",
+      "gloss": "plain, self-evident",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּשִׁיטָא (Q02072), Megillah 3b"
+        }
+      ]
+    },
+    {
+      "id": "akk-pashatu",
+      "lang": "akk",
+      "form": "pašāṭu",
+      "translit": "pašāṭu",
+      "gloss": "efface, erase, obliterate",
+      "relation": "possible",
+      "note": "The sounds agree. Rubbing out writing may be a stripping of the surface, but it is not said of clothes or skins.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "oimea/x000006060, pašāṭu [efface] V"
         }
       ]
     }

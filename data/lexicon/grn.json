@@ -3,7 +3,7 @@
   "root": "גרנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "threshing floor",
   "summary": "An open place where grain is threshed. Jacob’s funeral party stops at the threshing floor of Atad for mourning.",
   "words": [
@@ -29,7 +29,10 @@
             }
           ],
           "cognate_ids": [
-            "uga-grn"
+            "uga-grn",
+            "ar-jarin",
+            "sab-grn",
+            "gez-gwern"
           ]
         }
       ],
@@ -50,6 +53,50 @@
         {
           "source": "oracc-ugarit",
           "locator": "grn[threshing-floor]N x000000320"
+        }
+      ]
+    },
+    {
+      "id": "ar-jarin",
+      "lang": "ar",
+      "form": "جَرِينٌ",
+      "translit": "jarīn, jurn",
+      "gloss": "the floor for grain; the place where dates are gathered and dried",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 414, جَرِينٌ (n5612), with جُرْنٌ (n5609)"
+        }
+      ]
+    },
+    {
+      "id": "sab-grn",
+      "lang": "sem",
+      "form": "𐩴𐩧𐩬",
+      "translit": "grn",
+      "gloss": "Sabaic: threshing floor",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 77, GRN, grnh",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-gwern",
+      "lang": "gez",
+      "form": "ጕርን",
+      "translit": "gʷərn, gorn, gurn",
+      "gloss": "threshing floor",
+      "relation": "possible",
+      "note": "A rare word, met chiefly in the account of Ornan’s threshing floor in Chronicles. It may be an old word or one borrowed from abroad.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጕርን (TraCES La66c3d6f35ca4d53b92921b678c886d3), 1 Chronicles 21:15"
         }
       ]
     }

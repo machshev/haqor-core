@@ -3,7 +3,7 @@
   "root": "קרח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "make bald; bald, ice",
   "summary": "קרח covers making the head bald, baldness and bald people, and the separate noun ice or frost. Personal names formed from the baldness sense are kept in dedicated name entries.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qerah"
       ]
     },
     {
@@ -57,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-qarhu"
       ]
     },
     {
@@ -148,6 +154,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-qerah"
       ]
     },
     {
@@ -199,7 +208,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-qrah"
+            "arc-qrah",
+            "arc-qerah"
           ]
         }
       ]
@@ -219,6 +229,55 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-930-1 (bald)"
+        }
+      ]
+    },
+    {
+      "id": "akk-qarhu",
+      "lang": "akk",
+      "form": "qarhu",
+      "translit": "qarḫu",
+      "gloss": "ice",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000050470, qarhu [ice] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-qerah",
+      "lang": "arc",
+      "form": "קְרַח",
+      "translit": "qəraḥ",
+      "gloss": "make bald, become bald; as an adjective, bald",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְרַח I (S01969), Pesahim 110a; קְרַח II (S01973), Targum 2 Kings 2:23"
+        }
+      ]
+    },
+    {
+      "id": "ar-qarah",
+      "lang": "ar",
+      "form": "قَرَاحٌ",
+      "translit": "qarāḥ",
+      "gloss": "clear, unmixed (of water); open land with no trees, buildings or herbage",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Bare land is near to a bald head, but the word is first of what is clear and unmixed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2511, قَرَاحٌ (n35450)"
         }
       ]
     }

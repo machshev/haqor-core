@@ -3,7 +3,7 @@
   "root": "אוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "distress",
     "fire",
@@ -42,7 +42,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-ada"
+      ]
     },
     {
       "word_id": 1,
@@ -73,7 +76,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-ud"
+        "arc-ud",
+        "mand-auda"
       ]
     },
     {
@@ -129,7 +133,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-edu"
+      ]
     }
   ],
   "cognates": [
@@ -144,6 +151,50 @@
         {
           "source": "jastrow-1903",
           "locator": "אוּד II, Targum Amos 4:11 and Isaiah 7:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-auda",
+      "lang": "arc",
+      "form": "ࡀࡅࡃࡀ",
+      "translit": "auda, ʿuda",
+      "gloss": "Mandaic: kindling-wood, firebrand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 10, auda 2"
+        }
+      ]
+    },
+    {
+      "id": "ar-ada",
+      "lang": "ar",
+      "form": "آدَهُ",
+      "translit": "ʾāda",
+      "gloss": "it (a load) weighed him down; it (an affair) oppressed, distressed or afflicted him",
+      "relation": "possible",
+      "note": "The distress that weighs a man down is near to calamity, but the Arabic root is first of bending, and the Hebrew noun has ē where this root has w.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 124, آدَهُ under أَوِدَ (n1480)"
+        }
+      ]
+    },
+    {
+      "id": "akk-edu",
+      "lang": "akk",
+      "form": "edû",
+      "translit": "edû",
+      "gloss": "flood, wave",
+      "relation": "possible",
+      "note": "The meaning fits water rising over the ground. If the two belong together the Hebrew word may have been borrowed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000066740, edû [flood] N"
         }
       ]
     }

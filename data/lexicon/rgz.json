@@ -3,7 +3,7 @@
   "root": "רגז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "agitation",
     "anger",
@@ -85,6 +85,10 @@
                 "arc-regaz"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-regaz",
+            "phn-rgz"
           ]
         },
         {
@@ -112,6 +116,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-regaz",
+        "ar-rajaz"
       ]
     },
     {
@@ -143,7 +151,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-regaz"
+        "arc-regaz",
+        "ar-rijz",
+        "mand-rugza"
       ]
     },
     {
@@ -169,7 +179,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-regaz"
+        "arc-regaz",
+        "ar-rijz",
+        "ar-rajaz"
       ]
     },
     {
@@ -194,7 +206,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-regaz"
+        "arc-regaz",
+        "ar-rajaz"
       ]
     },
     {
@@ -224,7 +237,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-rijaza"
+      ]
     },
     {
       "word_id": 5,
@@ -256,7 +272,10 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "arc-regaz"
+      ]
     },
     {
       "word_id": 6,
@@ -282,7 +301,8 @@
       "gender": "m",
       "lang": "arc",
       "cognate_ids": [
-        "arc-regaz"
+        "arc-regaz",
+        "mand-rugza"
       ]
     },
     {
@@ -336,7 +356,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-regaz"
+      ]
     },
     {
       "word_id": 8,
@@ -363,7 +386,8 @@
       "gender": "m",
       "lang": "syc",
       "cognate_ids": [
-        "arc-regaz"
+        "arc-regaz",
+        "mand-rugza"
       ]
     }
   ],
@@ -384,6 +408,89 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "phn-rgz",
+      "lang": "phn",
+      "form": "𐤓𐤂𐤆",
+      "translit": "rgz",
+      "gloss": "disturb (a grave, the bones in it, a stele)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 442, R-G-Z; KAI 9 A 5 and 13.6–7, CIS i 4945.4–6"
+        }
+      ]
+    },
+    {
+      "id": "ar-rijz",
+      "lang": "ar",
+      "form": "رِجْزٌ",
+      "translit": "rijz",
+      "gloss": "commotion, agitation, convulsion; hence punishment that agitates by its vehemence",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1036, رِجْزٌ (n14852)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rajaz",
+      "lang": "ar",
+      "form": "رَجَزٌ",
+      "translit": "rajaz",
+      "gloss": "a disease of camels in which the thighs tremble when the beast rises",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1036, رَجَزٌ (n14853)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rijaza",
+      "lang": "ar",
+      "form": "رِجَازَةٌ",
+      "translit": "rijāza",
+      "gloss": "a vehicle for women, smaller than the camel litter; or a cloth holding stones, hung on one side of the litter to balance it",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Said to be named from its commotion. Like the Hebrew box it is a thing put beside a load on a journey, but it is not said to be a chest.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1036, رِجَازَةٌ (n14854)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rugza",
+      "lang": "arc",
+      "form": "ࡓࡅࡂࡆࡀ",
+      "translit": "rugza",
+      "gloss": "Mandaic: anger, wrath, resentment, fury, commotion, excitement",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 428, rugza 1 (root RGZ)"
+        }
+      ]
     }
   ],
   "doctrine": [],

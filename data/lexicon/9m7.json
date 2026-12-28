@@ -3,7 +3,7 @@
   "root": "צמח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "sprout, grow",
   "summary": "צמח is growth emerging from the ground or developing like a plant. Scripture also uses the sprout as a figure for righteousness and the promised Branch.",
   "words": [
@@ -85,6 +85,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-r00566"
       ]
     },
     {
@@ -111,6 +114,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-smh",
+        "arc-simha"
       ]
     },
     {
@@ -133,7 +140,10 @@
           ]
         }
       ],
-      "summary": "In Hebrews the noun denotes light. Its relationship to the Hebrew words for sprouting is uncertain."
+      "summary": "In Hebrews the noun denotes light. Its relationship to the Hebrew words for sprouting is uncertain.",
+      "cognate_ids": [
+        "arc-r00566"
+      ]
     }
   ],
   "note": "The figurative Branch sense is kept with the same spelling and root.",
@@ -149,6 +159,38 @@
         {
           "source": "jastrow-1903",
           "locator": "צְמַח (R00566), Onkelos Genesis 2:5"
+        }
+      ]
+    },
+    {
+      "id": "phn-smh",
+      "lang": "phn",
+      "form": "𐤑𐤌𐤇",
+      "translit": "ṣmḥ",
+      "gloss": "shoot, offspring, son; with ṣdq, the lawful heir to a throne",
+      "relation": "cognate",
+      "note": "KAI 43 has ṣmḥ ṣdq of the heir apparent, the same pair of words as the righteous Branch of Jeremiah 23:5.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 417–418, ṢMḤ and ṢMḤ ṢDQ; KAI 163.2–3 and 43.10–12"
+        }
+      ]
+    },
+    {
+      "id": "arc-simha",
+      "lang": "arc",
+      "form": "צִמְחָא",
+      "translit": "ṣimḥā",
+      "gloss": "growth, sprout, plant; a growth or blister on the body",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צִמְחָא (R00570), Targum Genesis 19:25 and Psalm 65:11"
         }
       ]
     }

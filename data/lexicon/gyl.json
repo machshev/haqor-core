@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-gyl"
       ]
     },
     {
@@ -79,7 +82,10 @@
               "ref": "Jer.48.33"
             }
           ],
-          "id": "joy"
+          "id": "joy",
+          "cognate_ids": [
+            "uga-gyl"
+          ]
         },
         {
           "id": "age-generation",
@@ -92,7 +98,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-jil"
+            "ar-jil",
+            "sab-gyl"
           ]
         }
       ],
@@ -123,7 +130,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "uga-gyl"
+      ]
     }
   ],
   "cognates": [
@@ -138,6 +148,36 @@
         {
           "source": "lane",
           "locator": "Book I, p. 494, n6830"
+        }
+      ]
+    },
+    {
+      "id": "uga-gyl",
+      "lang": "uga",
+      "form": "𐎐𐎂𐎍𐎐",
+      "translit": "ngln (g-y-l)",
+      "gloss": "rejoice, jubilate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, /g-y-l/, ngln; KTU 1.16:I:15"
+        }
+      ]
+    },
+    {
+      "id": "sab-gyl",
+      "lang": "sem",
+      "form": "𐩴𐩺𐩡",
+      "translit": "gyl",
+      "gloss": "Sabaic: course, period (of a year)",
+      "relation": "possible",
+      "note": "Found once, of the course of a year. A stretch of time lies near to age or generation, but the Sabaic word is explained from going round and is not used of people.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 71, GYL, gyl",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

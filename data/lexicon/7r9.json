@@ -29,7 +29,8 @@
           ],
           "cognate_ids": [
             "akk-hurasu",
-            "uga-hrs"
+            "uga-hrs",
+            "phn-hrs"
           ]
         },
         {
@@ -101,6 +102,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-harasa",
+        "arc-haras",
+        "gez-harasa"
       ]
     },
     {
@@ -123,6 +129,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-harasa",
+        "arc-haras",
+        "arc-harisa",
+        "uga-hrs-furrow"
       ]
     },
     {
@@ -145,6 +157,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-harsanita"
       ]
     },
     {
@@ -205,6 +220,121 @@
         "ח": "ḫ",
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "phn-hrs",
+      "lang": "phn",
+      "form": "𐤇𐤓𐤑",
+      "translit": "ḥrṣ",
+      "gloss": "gold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 197, ḤRṢ I; KAI 11 and 13.4–5, CIS i 327.4–5"
+        }
+      ]
+    },
+    {
+      "id": "ar-harasa",
+      "lang": "ar",
+      "form": "حَرَصَهُ",
+      "translit": "ḥaraṣa",
+      "gloss": "rend, cleave; strip or scrape off the surface",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "note": "Its ḥ is not the ḫ of Ugaritic ḫrṣ, gold.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 547, حَرَصَهُ (n7646)"
+        }
+      ]
+    },
+    {
+      "id": "arc-haras",
+      "lang": "arc",
+      "form": "חֲרַץ",
+      "translit": "ḥăraṣ",
+      "gloss": "cut into",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַץ (H01750), Gittin 20a and Bekhorot 41a"
+        }
+      ]
+    },
+    {
+      "id": "arc-harisa",
+      "lang": "arc",
+      "form": "חֲרִיצָא",
+      "translit": "ḥărīṣā",
+      "gloss": "channel",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרִיצָא (H01691), Targum Job 38:25"
+        }
+      ]
+    },
+    {
+      "id": "uga-hrs-furrow",
+      "lang": "uga",
+      "form": "ha-ar-ṣa-ti",
+      "translit": "ḥrṣ",
+      "gloss": "furrowed area",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "note": "Known only from a spelling in syllables, which does not fix the first consonant for certain.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005480, ḥrṣ [furrowed area] N, ha-ar-ṣa-ti"
+        }
+      ]
+    },
+    {
+      "id": "gez-harasa",
+      "lang": "gez",
+      "form": "ኀረጸ",
+      "translit": "ḫaraṣa",
+      "gloss": "cut into, engrave",
+      "relation": "possible",
+      "note": "A rare word, given as equal to ቀረጸ (qaraṣa), engrave. Ge’ez copies often exchange ḫ and ḥ, so its first letter does not settle the older sound.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀረጸ (TraCES L204040bbea084714adbdef286328ba9c)"
+        }
+      ]
+    },
+    {
+      "id": "arc-harsanita",
+      "lang": "arc",
+      "form": "חַרְצָנִיתָא",
+      "translit": "ḥarṣānītā",
+      "gloss": "stones of a fruit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חַרְצָנִיתָא (H01758), Tanhuma Vaera 14, of the pomegranate"
+        }
+      ]
     }
   ]
 }

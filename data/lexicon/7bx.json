@@ -3,7 +3,7 @@
   "root": "חבש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "saddle, bind up",
   "summary": "Abraham saddles his donkey for a journey. In Hosea, binding up an injury parallels healing those who have been torn.",
   "words": [
@@ -62,6 +62,10 @@
       ],
       "bdb": [
         "h.aj.aa"
+      ],
+      "cognate_ids": [
+        "arc-h00126",
+        "uga-hbsh"
       ]
     },
     {
@@ -92,6 +96,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-habasa",
+        "mand-hbsh"
       ]
     },
     {
@@ -112,7 +120,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n6906"
+            "ar-n6906",
+            "ar-habasa",
+            "mand-hbsh"
           ]
         }
       ]
@@ -149,6 +159,60 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "ar-habasa",
+      "lang": "ar",
+      "form": "حَبَسَهُ",
+      "translit": "ḥabasa",
+      "gloss": "confine, restrict, shut up, imprison, hold back",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 500, حَبَسَهُ (n6902)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hbsh",
+      "lang": "arc",
+      "form": "ࡄࡁࡔ",
+      "translit": "HBŠ",
+      "gloss": "Mandaic: imprison, keep fastened, enclose, shut in",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 130, HBŠ"
+        }
+      ]
+    },
+    {
+      "id": "uga-hbsh",
+      "lang": "uga",
+      "form": "𐎈𐎁𐎌",
+      "translit": "ḥbš",
+      "gloss": "belt, sash (uncertain)",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "note": "A band bound round the body would suit the Hebrew verb, but the meaning of the Ugaritic word is itself in doubt.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 185, §93 Glossary, ḥbš"
+        }
+      ]
     }
   ],
   "doctrine": []

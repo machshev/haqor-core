@@ -3,7 +3,7 @@
   "root": "נשכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "lending",
     "animals"
@@ -65,7 +65,11 @@
         }
       ],
       "cognate_ids": [
-        "akk-nashaku"
+        "akk-nashaku",
+        "uga-nthk",
+        "gez-nasaka",
+        "arc-nekat",
+        "mand-nkt"
       ]
     },
     {
@@ -195,6 +199,72 @@
         "ש": "ṯ"
       },
       "note": "Ugaritic nṯk also preserves the dental corresponding to the Hebrew and Akkadian sibilant."
+    },
+    {
+      "id": "uga-nthk",
+      "lang": "uga",
+      "form": "𐎐𐎘𐎋",
+      "translit": "nṯk",
+      "gloss": "bite, biting (of a snake)",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, /n-ṯ-k/, nṯk; KTU 1.100:4"
+        }
+      ]
+    },
+    {
+      "id": "gez-nasaka",
+      "lang": "gez",
+      "form": "ነሰከ",
+      "translit": "nasaka",
+      "gloss": "bite (of a snake or dog)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነሰከ (TraCES L5cb010d4059c45cb82ab4d5c0a507f43), Genesis 49:17 and Numbers 21:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-nekat",
+      "lang": "arc",
+      "form": "נְכַת",
+      "translit": "nəkat",
+      "gloss": "bite, wound, injure",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "The last two consonants have changed places; its t answers to the ṯ of Ugaritic nṯk.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְכַת (N00852), Targum Numbers 21:6 and 9"
+        }
+      ]
+    },
+    {
+      "id": "mand-nkt",
+      "lang": "arc",
+      "form": "ࡍࡊࡕ",
+      "translit": "NKT",
+      "gloss": "Mandaic: bite, sting, peck, wound",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 301, NKT"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -3,7 +3,7 @@
   "root": "דממ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "silence",
     "stillness"
@@ -117,6 +117,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-dmm",
+        "uga-dm-still"
       ]
     },
     {
@@ -186,6 +190,66 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. DMM"
+        }
+      ]
+    },
+    {
+      "id": "uga-dm-still",
+      "lang": "uga",
+      "form": "𐎄𐎎",
+      "translit": "dm",
+      "gloss": "stand still (a command)",
+      "relation": "possible",
+      "note": "The short form may come from d-m-m or from d-w-m.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 183, §93 Glossary, /d-m-m/ (or /d-w-m/?), dm; KTU 1.14:III:10"
+        }
+      ]
+    },
+    {
+      "id": "gez-tadamma",
+      "lang": "gez",
+      "form": "ተደመ",
+      "translit": "tadamma, tadamama",
+      "gloss": "be stunned, amazed, wonder",
+      "relation": "cognate",
+      "note": "From a simple verb no longer used, taken to mean fall silent. The Ge’ez words themselves mean amazement and not silence.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ተደመ (TraCES Lb1114b87a8f8452cbb46481ac567f4bf), under ደመመ (TraCES Lc011552174ab441ab5ca9d262089f35d)"
+        }
+      ]
+    },
+    {
+      "id": "uga-dmm-wail",
+      "lang": "uga",
+      "form": "𐎚𐎄𐎎",
+      "translit": "tdm (d-m-m)",
+      "gloss": "wail, grieve",
+      "relation": "possible",
+      "note": "The same consonants with the opposite meaning. It may be another root, of moaning.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 183, §93 Glossary, /d-m-m/, tdm; KTU 1.16:I:26 and 30"
+        }
+      ]
+    },
+    {
+      "id": "akk-damamu",
+      "lang": "akk",
+      "form": "damāmu",
+      "translit": "damāmu",
+      "gloss": "wail, moan",
+      "relation": "possible",
+      "note": "It goes with Ugaritic d-m-m, wail, and not with the Hebrew sense of silence.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000066510, damāmu [wail] V"
         }
       ]
     }

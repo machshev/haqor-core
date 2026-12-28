@@ -3,7 +3,7 @@
   "root": "כבס",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wash",
   "summary": "To wash clothing or a person so that uncleanness is removed.",
   "words": [
@@ -86,7 +86,8 @@
         }
       ],
       "cognate_ids": [
-        "uga-kbs"
+        "uga-kbs",
+        "phn-kbs"
       ]
     }
   ],
@@ -121,6 +122,20 @@
         {
           "source": "oracc-ugarit",
           "locator": "x000005630, kbst [laundering?] N, ku-ub-sa₃-ti"
+        }
+      ]
+    },
+    {
+      "id": "phn-kbs",
+      "lang": "phn",
+      "form": "𐤊𐤁𐤎",
+      "translit": "kbs",
+      "gloss": "Punic: fuller, launderer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 223, KBS, citing Semitica 26 (1976), 81–91"
         }
       ]
     }
