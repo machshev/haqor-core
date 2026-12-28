@@ -3,7 +3,7 @@
   "root": "חלש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "defeat, weak",
   "summary": "Joshua overcomes Amalek in battle. At Sinai Moses distinguishes the sound he hears from a cry of defeat. Joel sets the weak man opposite the warrior.",
   "words": [
@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-halash"
       ]
     },
     {
@@ -78,7 +81,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-halas"
+            "arc-halas",
+            "arc-halash",
+            "mand-hlsh"
           ]
         }
       ]
@@ -105,7 +110,9 @@
             "weak"
           ],
           "cognate_ids": [
-            "arc-halas"
+            "arc-halas",
+            "arc-halash",
+            "mand-hlsh"
           ]
         }
       ]
@@ -123,6 +130,35 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-820-3 (weak)"
+        }
+      ]
+    },
+    {
+      "id": "arc-halash",
+      "lang": "arc",
+      "form": "חֲלַשׁ",
+      "translit": "ḥălaš",
+      "gloss": "be weak, become ill; (doubled stem) weaken, reduce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲלַשׁ (H01124), Targum of Isaiah 2:9 and Job 12:21"
+        }
+      ],
+      "note": "Its doubled stem, to weaken, comes near the Hebrew verb of defeating an enemy."
+    },
+    {
+      "id": "mand-hlsh",
+      "lang": "arc",
+      "form": "ࡄࡋࡔ",
+      "translit": "hlš",
+      "gloss": "Mandaic: be weak, weaken, enfeeble",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 149, HLŠ (read from the page image)"
         }
       ]
     }

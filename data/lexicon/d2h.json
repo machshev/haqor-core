@@ -3,7 +3,7 @@
   "root": "דאה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "birds",
     "movement"
@@ -46,6 +46,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-day"
       ]
     },
     {
@@ -72,7 +75,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-dayeta"
+        "arc-dayeta",
+        "syc-dayta",
+        "mand-dita"
       ]
     },
     {
@@ -101,7 +106,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-dayeta"
+        "arc-dayeta",
+        "syc-dayta",
+        "mand-dita"
       ]
     }
   ],
@@ -119,6 +126,66 @@
           "locator": "דַּיְּיתָא, Targum Leviticus 11:14 and Deuteronomy 14:13"
         }
       ]
+    },
+    {
+      "id": "syc-dayta",
+      "lang": "syc",
+      "form": "ܕܝܬܐ",
+      "translit": "daytā",
+      "gloss": "an unclean bird, perhaps a kite or vulture",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 91, ܕܝܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0100.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-dita",
+      "lang": "arc",
+      "form": "ࡃࡉࡕࡀ",
+      "translit": "dita",
+      "gloss": "Mandaic: kite, vulture",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 109, dita, Jb 134:7 (read from the page image)"
+        }
+      ],
+      "note": "In the passage cited, kites and a hawk circle together."
+    },
+    {
+      "id": "uga-day",
+      "lang": "uga",
+      "form": "dʾy",
+      "translit": "dʾy",
+      "gloss": "fly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "anderson-moser-2024",
+          "locator": "SEM000070 dʾy [fly] V: UGC001327 dʾy [fly]; HEB001561 daʾah [fly]"
+        }
+      ],
+      "note": "Known here only from a list of shared Semitic roots; not checked in a Ugaritic dictionary."
+    },
+    {
+      "id": "ar-daa",
+      "lang": "ar",
+      "form": "دَأَى",
+      "translit": "daʾā",
+      "gloss": "deceive, outwit; of a wolf, go stealthily towards a gazelle",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 840, دَأَى (n11938)"
+        }
+      ],
+      "note": "The consonants agree and a hunter closing on its prey is in view, but the Arabic speaks of deceit and stealth, not of flight. It shares its meaning with no word listed here."
     }
   ],
   "doctrine": [],

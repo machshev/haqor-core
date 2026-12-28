@@ -3,7 +3,7 @@
   "root": "חבה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "hide oneself",
   "summary": "To remain out of sight. Rahab tells the two spies to hide in the hills until their pursuers return.",
   "words": [
@@ -35,7 +35,11 @@
         }
       ],
       "cognate_ids": [
-        "gez-l1d263cc180f94d7c8fdac4a12073f0d5"
+        "gez-l1d263cc180f94d7c8fdac4a12073f0d5",
+        "ar-khabaa",
+        "sab-khb",
+        "arc-habe",
+        "mand-hba"
       ]
     },
     {
@@ -61,7 +65,11 @@
         }
       ],
       "cognate_ids": [
-        "gez-l1d263cc180f94d7c8fdac4a12073f0d5"
+        "gez-l1d263cc180f94d7c8fdac4a12073f0d5",
+        "ar-khabaa",
+        "sab-khb",
+        "arc-habe",
+        "mand-hba"
       ]
     }
   ],
@@ -78,6 +86,70 @@
           "source": "dillmann-1865",
           "locator": "ኀብአ, stem I.1, Joshua 6:25 and Exodus 2:3 (TraCES L1d263cc180f94d7c8fdac4a12073f0d5)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L1d263cc180f94d7c8fdac4a12073f0d5"
+        }
+      ]
+    },
+    {
+      "id": "ar-khabaa",
+      "lang": "ar",
+      "form": "خَبَأَ",
+      "translit": "ḫabaʾa",
+      "gloss": "hide, conceal; store up; (form VIII) hide oneself",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 692, خَبَأَهُ (n9842) and اختبأ (n9844)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Its last consonant is a glottal stop, as in the Hebrew by-form חבא."
+    },
+    {
+      "id": "sab-khb",
+      "lang": "sem",
+      "form": "𐩭𐩨𐩱",
+      "translit": "ḫbʾ",
+      "gloss": "Sabaic: hide, conceal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 195, XBʾ (= ḪBʾ), R3956/5 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      }
+    },
+    {
+      "id": "arc-habe",
+      "lang": "arc",
+      "form": "חֲבֵי",
+      "translit": "ḥăḇē",
+      "gloss": "hide oneself, be hidden, covered",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲבֵי (H00048), Targum of Lamentations 1:3; Bava Qamma 60b"
+        }
+      ]
+    },
+    {
+      "id": "mand-hba",
+      "lang": "arc",
+      "form": "ࡄࡁࡀ",
+      "translit": "hba",
+      "gloss": "Mandaic: hide, cover, cower, conceal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 128, HBA (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "כשר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "prosperity",
   "summary": "כּוֹשָׁרוֹת names prosperity or good fortune, contrasted with the barren place of the rebellious.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-kasharu"
+        "akk-kasharu",
+        "syc-kushara",
+        "akk-kushiru"
       ]
     },
     {
@@ -55,7 +57,12 @@
         }
       ],
       "cognate_ids": [
-        "akk-kasharu"
+        "akk-kasharu",
+        "syc-kshar",
+        "syc-kushara",
+        "mand-kshr",
+        "akk-kushiru",
+        "uga-ktr"
       ]
     },
     {
@@ -86,7 +93,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-kasharu"
+        "akk-kasharu",
+        "arc-keshar",
+        "syc-kshar",
+        "mand-kshr"
       ]
     },
     {
@@ -129,6 +139,115 @@
           "locator": "armep x000043900, kašāru [restore] V"
         }
       ]
+    },
+    {
+      "id": "arc-keshar",
+      "lang": "arc",
+      "form": "כְּשַׁר",
+      "translit": "kəšar",
+      "gloss": "be right, pleasing, fit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּשַׁר (K01325), Targum of 1 Samuel 18:20 and Judges 14:3"
+        }
+      ]
+    },
+    {
+      "id": "syc-kshar",
+      "lang": "syc",
+      "form": "ܟܫܪ",
+      "translit": "kšar",
+      "gloss": "prosper, succeed, be of use; (participle) diligent, industrious",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 229, ܟܫܪ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0238.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-kushara",
+      "lang": "syc",
+      "form": "ܟܘܫܪܐ",
+      "translit": "kušārā",
+      "gloss": "prosperity, success, advantage; diligence, vigour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 212, ܟܘܫܪܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0221.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-kshr",
+      "lang": "arc",
+      "form": "ࡊࡔࡓ",
+      "translit": "kšr",
+      "gloss": "Mandaic: do well or right, succeed, accomplish, be pleasing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 225, KŠR; p. 224, kšira, diligent, capable (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kushiru",
+      "lang": "akk",
+      "form": "kušīru",
+      "translit": "kušīru",
+      "gloss": "success",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000046170, kušīru [success] N"
+        }
+      ]
+    },
+    {
+      "id": "uga-ktr",
+      "lang": "uga",
+      "form": "𐎋𐎘𐎗",
+      "translit": "kṯr",
+      "gloss": "name of the craftsman god, understood as “skilful”",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 190, §93 Glossary, kṯr /kōṯar-/, KTU 1.2 IV 7 (read from the page image)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Known as a name, so its meaning is inferred. Its ṯ would lead one to expect t in Aramaic, where the word for doing well has š, so either the Aramaic word is borrowed or the name is another root."
+    },
+    {
+      "id": "ar-kathura",
+      "lang": "ar",
+      "form": "كَثُرَ",
+      "translit": "kaṯura",
+      "gloss": "be or become much, many, abundant",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2593, كَثُرَ (n36679)"
+        }
+      ],
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "It has the consonants of the Ugaritic name. It speaks of quantity and not of success or fitness, and shares its meaning with no word listed here."
     }
   ]
 }

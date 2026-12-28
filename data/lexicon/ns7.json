@@ -3,7 +3,7 @@
   "root": "נסח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "tear away",
   "summary": "To tear away or uproot.",
   "words": [
@@ -56,6 +56,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nesah"
       ]
     },
     {
@@ -86,6 +89,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nesah"
       ]
     }
   ],
@@ -120,6 +126,53 @@
           "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000024900.html"
         }
       ]
+    },
+    {
+      "id": "arc-nesah",
+      "lang": "arc",
+      "form": "נְסַח",
+      "translit": "nəsaḥ",
+      "gloss": "remove, take out; (passive) be pulled out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְסַח (N00924), Targum of Judges 14:9 and Esther 7:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-nsa",
+      "lang": "arc",
+      "form": "ࡍࡎࡀ",
+      "translit": "nsa",
+      "gloss": "Mandaic: copy out (a book)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 302, NSA II (read from the page image)"
+        }
+      ],
+      "note": "Used by scribes of copying from another book, which seems to have grown from pulling out. It shares its meaning with no word listed here."
+    },
+    {
+      "id": "ar-nasakha",
+      "lang": "ar",
+      "form": "نَسَخَ",
+      "translit": "nasaḫa",
+      "gloss": "annul, abolish, supersede, take the place of; copy",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2788, نَسَخَ (n39727); p. 2789, نُسْخَةٌ (n39730)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Its ḫ agrees with the Akkadian. The sense of copying may have come from Aramaic. It does not speak of pulling out, and shares its meaning with no word listed here."
     }
   ]
 }

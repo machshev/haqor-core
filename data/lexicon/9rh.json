@@ -3,7 +3,7 @@
   "root": "צרה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "balm",
   "summary": "An aromatic substance transported as a valuable product. Balm travels with the caravan to Egypt and is among Jacob’s gifts for the Egyptian official.",
   "words": [
@@ -35,7 +35,9 @@
       ],
       "cognate_ids": [
         "uga-zrw",
-        "sem-drw"
+        "sem-drw",
+        "ar-dirw",
+        "sem-surwa"
       ]
     }
   ],
@@ -67,6 +69,38 @@
         {
           "source": "maraqten-incense",
           "locator": "South Arabian cuboid incense burner A-20-628, University of Ṣanʿāʾ collection, label ḍrw"
+        }
+      ]
+    },
+    {
+      "id": "ar-dirw",
+      "lang": "ar",
+      "form": "ضِرْوٌ، ضَرْوٌ",
+      "translit": "ḍirw, ḍarw",
+      "gloss": "a sweet-smelling tree of Yemen, by some said to be the terebinth; its leaves are used in perfume and its thickened juice as medicine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1789, ضِرْوٌ (n25824), third meaning"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "The Arabic names the tree, where the Hebrew names what comes from it. The medicine made from it was used for the chest and throat."
+    },
+    {
+      "id": "sem-surwa",
+      "lang": "sem",
+      "form": "ṣurwa",
+      "translit": "zu-ur-wa",
+      "gloss": "Canaanite, in an Amarna letter: balsam, explaining the words “jar of aromatics”",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "watson-2004",
+          "locator": "p. 111, ẓrw, on EA 48:8 (quoting Stol 1979, p. 53)"
         }
       ]
     }

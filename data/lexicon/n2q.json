@@ -3,7 +3,7 @@
   "root": "נאק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "groaning",
   "summary": "The sound of people suffering under bondage, which God hears.",
   "words": [
@@ -34,7 +34,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00278"
+        "arc-n00278",
+        "akk-naqu",
+        "syc-nhaq"
       ]
     },
     {
@@ -65,7 +67,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00278"
+        "arc-n00278",
+        "akk-naqu",
+        "syc-nhaq"
       ]
     }
   ],
@@ -84,6 +88,42 @@
           "locator": "נְהַק (N00278), Targum Job 24.12 and 30.7, manuscript variant at 30.7"
         }
       ]
+    },
+    {
+      "id": "akk-naqu",
+      "lang": "akk",
+      "form": "nâqu",
+      "translit": "nâqu",
+      "gloss": "cry out, wail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000070840, nâqu [cry (out)] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "nâqu I",
+          "url": "https://www.ebl.lmu.de/api/words/nâqu%20I"
+        }
+      ],
+      "note": "Akkadian has lost the middle consonant, so the form would also fit the neighbouring root נהק, bray."
+    },
+    {
+      "id": "syc-nhaq",
+      "lang": "syc",
+      "form": "ܢܗܩ",
+      "translit": "nhaq",
+      "gloss": "groan, roar",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 329, ܢܗܩ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0338.jpg"
+        }
+      ],
+      "note": "It has h where the Hebrew has a glottal stop, and so answers directly to נהק. The two roots stand close in sound and sense."
     }
   ],
   "doctrine": []

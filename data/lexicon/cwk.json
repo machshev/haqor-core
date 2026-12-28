@@ -3,7 +3,7 @@
   "root": "שׂוכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "branch, bough",
   "summary": "A limb cut from a tree. The men carry their branches to the stronghold and set it on fire. Abimelech’s own bough is called שׂוֹכָה.",
   "words": [
@@ -28,6 +28,9 @@
       ],
       "bdb": [
         "u.ao.ab"
+      ],
+      "cognate_ids": [
+        "arc-sokha"
       ]
     },
     {
@@ -53,7 +56,8 @@
         "u.ao.ac"
       ],
       "cognate_ids": [
-        "syc-sawkta"
+        "syc-sawkta",
+        "arc-sokha"
       ]
     },
     {
@@ -77,6 +81,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-shawk",
+        "gez-sok",
+        "sab-swk"
       ]
     }
   ],
@@ -94,6 +103,68 @@
           "locator": "Classical Syriac ܣܘܟܬܐ, noun"
         }
       ]
+    },
+    {
+      "id": "arc-sokha",
+      "lang": "arc",
+      "form": "סוֹכָא",
+      "translit": "sōḵā",
+      "gloss": "bough, branch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוֹכָא (O00297), Targum of Judges 9:49 and Isaiah 17:6"
+        }
+      ],
+      "note": "The Targum uses it for the branch that each man cut in Judges 9:49."
+    },
+    {
+      "id": "ar-shawk",
+      "lang": "ar",
+      "form": "شَوْكٌ",
+      "translit": "šawk",
+      "gloss": "thorns, prickles, spines",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1621, شَوْكٌ (n23357) and شَوَّكْتُهُ بِالشَّوْكِ"
+        }
+      ],
+      "note": "A verb made from it, šawwaka, is to put thorns upon a wall, which is how a hedge of thorns, as in Proverbs 15:19, keeps people out. The Arabic noun is the thorn and not the branch."
+    },
+    {
+      "id": "gez-sok",
+      "lang": "gez",
+      "form": "ሦክ",
+      "translit": "śok",
+      "gloss": "thorn, thorns; thornbush, briers",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሦክ, Genesis 3:18 and Proverbs 15:19 (TraCES L35aa936076da42559d0e6aaf64e17271)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L35aa936076da42559d0e6aaf64e17271"
+        }
+      ],
+      "note": "It is used in the Ethiopic of Proverbs 15:19, the verse of the hedge of thorns."
+    },
+    {
+      "id": "sab-swk",
+      "lang": "sem",
+      "form": "𐩯𐩥𐩫",
+      "translit": "s³wk",
+      "gloss": "Sabaic: enclose, fence in; besiege",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 503, ŚWK, R3945/14 and R3943/3 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "note": "The meaning is that of the hedge. But the first letter is the sound that answers to Hebrew ס, not שׂ, so it may belong with the spelling in ס, as in Micah 7:4."
     }
   ],
   "doctrine": []
