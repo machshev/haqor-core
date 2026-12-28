@@ -3,7 +3,7 @@
   "root": "שאג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "roar",
     "speech"
@@ -42,7 +42,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-thaaja"
+        "ar-thaaja",
+        "uga-thigt"
       ]
     },
     {
@@ -71,7 +72,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-thaaja"
+        "ar-thaaja",
+        "uga-thigt"
       ]
     }
   ],
@@ -88,6 +90,24 @@
         {
           "source": "lisan-al-arab",
           "locator": "ثأج, with the verbal noun ثُؤَاج for a sheep's cry"
+        }
+      ]
+    },
+    {
+      "id": "uga-thigt",
+      "lang": "uga",
+      "form": "𐎘𐎛𐎂𐎚",
+      "translit": "ṯỉgt",
+      "gloss": "neighing, bellowing",
+      "relation": "cognate",
+      "note": "The cry of a horse in the Kirta poem. Like the Arabic, it shows an older ṯ behind the Hebrew ש.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 204, §93 Glossary, ṯigt, KTU 1.14:III:16"
         }
       ]
     }

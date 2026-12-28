@@ -3,7 +3,7 @@
   "root": "אשפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "quiver, enchanter",
   "summary": "The case that holds a warrior’s arrows. It rattles against the warhorse as the rider goes into battle. Hebrew אַשָּׁף and Aramaic אָשַׁף name court specialists in Daniel. The verses give no clear connection between their title and the quiver.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "uga-uthpt"
+        "uga-uthpt",
+        "akk-ishpatu",
+        "egy-jspt"
       ]
     },
     {
@@ -145,6 +147,40 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew אשף, noun, wizard or sorcerer"
+        }
+      ]
+    },
+    {
+      "id": "akk-ishpatu",
+      "lang": "akk",
+      "form": "išpatu",
+      "translit": "išpatu",
+      "gloss": "quiver for arrows or javelins",
+      "relation": "cognate",
+      "note": "The sounds match the Hebrew and Ugaritic. The name of a piece of equipment can travel, so borrowing is not ruled out.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000010830, išpatu [quiver]"
+        },
+        {
+          "source": "ebl",
+          "locator": "išpatu I"
+        }
+      ]
+    },
+    {
+      "id": "egy-jspt",
+      "lang": "egy",
+      "form": "jsp.t",
+      "translit": "jsp.t",
+      "gloss": "quiver",
+      "relation": "loan",
+      "note": "Borrowed into Egyptian from a Semitic language.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla31490, jsp.t, Wb 1, 132.14–16"
         }
       ]
     }

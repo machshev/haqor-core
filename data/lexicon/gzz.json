@@ -3,7 +3,7 @@
   "root": "גזז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "work",
     "animals"
@@ -60,7 +60,10 @@
       ],
       "cognate_ids": [
         "ar-shear",
-        "arc-shear"
+        "arc-shear",
+        "akk-gazazu",
+        "uga-gzz",
+        "mand-gzz"
       ]
     },
     {
@@ -87,7 +90,10 @@
       ],
       "cognate_ids": [
         "ar-shear",
-        "arc-shear"
+        "arc-shear",
+        "akk-gizzu",
+        "syc-gezta",
+        "arc-gizta"
       ]
     },
     {
@@ -109,6 +115,11 @@
               "ref": "Deu.18.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-gizzu",
+            "syc-gezta",
+            "arc-gizta"
           ]
         },
         {
@@ -124,6 +135,9 @@
               "ref": "Amo.7.1",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "sab-gzz"
           ]
         }
       ],
@@ -152,6 +166,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-gazazu",
+        "uga-gzz",
+        "mand-gzz"
       ]
     }
   ],
@@ -185,6 +204,128 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. גְּזַז, Targum Genesis 38:13 and Deuteronomy 15:19"
+        }
+      ]
+    },
+    {
+      "id": "akk-gazazu",
+      "lang": "akk",
+      "form": "gazāzu",
+      "translit": "gazāzu",
+      "gloss": "shear (sheep)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000091380, gazāzu [shear]"
+        },
+        {
+          "source": "ebl",
+          "locator": "gazāzu I"
+        }
+      ]
+    },
+    {
+      "id": "akk-gizzu",
+      "lang": "akk",
+      "form": "gizzu",
+      "translit": "gizzu",
+      "gloss": "shearing; the yield of a shearing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000042440, gizzu [shearing]"
+        },
+        {
+          "source": "ebl",
+          "locator": "gizzu I"
+        }
+      ]
+    },
+    {
+      "id": "uga-gzz",
+      "lang": "uga",
+      "form": "𐎂𐎇𐎇",
+      "translit": "gzz",
+      "gloss": "shear",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, /g-z-z/, ygz, plural participle gzzm"
+        }
+      ]
+    },
+    {
+      "id": "syc-gezta",
+      "lang": "syc",
+      "form": "ܓܙܬܐ",
+      "translit": "gezzəṯā",
+      "gloss": "fleece, wool",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 68, ܓܙܬܐ"
+        }
+      ]
+    },
+    {
+      "id": "arc-gizta",
+      "lang": "arc",
+      "form": "גִּיזְּתָא",
+      "translit": "gizzəṯā",
+      "gloss": "fleece",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּיזְּתָא (C00688), Targum of Judges 6:37 and Deuteronomy 18:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-gzz",
+      "lang": "arc",
+      "form": "ࡂࡆࡆ",
+      "translit": "gzz",
+      "gloss": "Mandaic: cut off, shear; pierce",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 86, GZZ, GUZ"
+        }
+      ]
+    },
+    {
+      "id": "sab-gzz",
+      "lang": "sem",
+      "form": "𐩴𐩸𐩸",
+      "translit": "gzz",
+      "gloss": "Sabaic: cut, harvest (?)",
+      "relation": "possible",
+      "note": "One damaged text, where a man is to harvest what the land has produced. The reading of the first letter is restored.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 69, GZZ, R4767/4"
         }
       ]
     }

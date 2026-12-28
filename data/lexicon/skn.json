@@ -3,7 +3,7 @@
   "root": "סכנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "storage, be accustomed, be endangered, be impoverished",
   "summary": "Describes the cities built for Pharaoh to hold supplies. In Balaam’s account the verb describes habitual behavior. Its relation to the storage noun is uncertain. The woodcutter in Ecclesiastes faces the danger of injury.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mashkanu"
       ]
     },
     {
@@ -56,6 +59,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-asken"
       ]
     },
     {
@@ -85,6 +91,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-seken",
+        "uga-skn-danger"
       ]
     },
     {
@@ -152,7 +162,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-miskin"
+        "ar-miskin",
+        "akk-mushkenu",
+        "mand-miskina"
       ]
     },
     {
@@ -179,6 +191,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mushkenu",
+        "mand-miskina"
       ]
     },
     {
@@ -204,6 +220,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mushkenu",
+        "mand-miskina"
       ]
     }
   ],
@@ -224,6 +244,155 @@
         {
           "source": "wiktionary",
           "locator": "Arabic مسكين (miskīn), adjective"
+        }
+      ]
+    },
+    {
+      "id": "arc-seken",
+      "lang": "arc",
+      "form": "סְכֵן",
+      "translit": "səḵēn",
+      "gloss": "be in danger, fall dangerously ill",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְכֵן (O00924), Jerusalem Talmud Shekalim 5, 48d and Avodah Zarah 3, 42c"
+        }
+      ]
+    },
+    {
+      "id": "uga-skn-danger",
+      "lang": "uga",
+      "form": "𐎒𐎋𐎐",
+      "translit": "skn",
+      "gloss": "concern, jeopardy (?)",
+      "relation": "possible",
+      "note": "One text, read as an omen; the meaning is not settled.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 195, §93 Glossary, skn, KTU 1.78:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-asken",
+      "lang": "arc",
+      "form": "אַסְכֵּן",
+      "translit": "ʾasken",
+      "gloss": "arrange; in the reflexive, be trained, prepared",
+      "relation": "possible",
+      "note": "Known from Targum verses where the Hebrew has this same root, so it may only echo the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְכַן (O00922), Targum of Psalm 139:3 and Job 34:9"
+        }
+      ]
+    },
+    {
+      "id": "akk-sakanu",
+      "lang": "akk",
+      "form": "sakānu",
+      "translit": "sakānu",
+      "gloss": "see to, care for",
+      "relation": "cognate",
+      "note": "A West Semitic word in the Amarna letters. It agrees with the steward, סֹכֵן, of Isaiah 22:15 and with the governors of Ugarit and Phoenicia, and with no word listed here.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "sakānu I"
+        }
+      ]
+    },
+    {
+      "id": "uga-skn-governor",
+      "lang": "uga",
+      "form": "𐎒𐎋𐎐",
+      "translit": "skn",
+      "gloss": "prefect, steward, governor",
+      "relation": "cognate",
+      "note": "An office, as in סֹכֵן, the steward of Isaiah 22:15; it shares its meaning with no word listed here.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002580, skn[prefect]N"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 195, §93 Glossary, skn /sākin-/"
+        }
+      ]
+    },
+    {
+      "id": "phn-skn",
+      "lang": "phn",
+      "form": "𐤎𐤊𐤍",
+      "translit": "skn",
+      "gloss": "governor",
+      "relation": "cognate",
+      "note": "The title of the governors of Byblos, Tyre and Carthage; it shares its meaning with no word listed here.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 342–343, SKN I, KAI 1.2 and 31.1 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashkanu",
+      "lang": "akk",
+      "form": "maškanu",
+      "translit": "maškanu",
+      "gloss": "place of putting; site, settlement, threshing floor",
+      "relation": "possible",
+      "note": "Formed on šakānu, to put. If the storage of Exodus 1:11 is this word borrowed, its s for š needs explaining, and the dictionaries read do not give it the sense storehouse.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000004840, maškanu [place of putting]; armep/x000069840, maškanu [threshing floor]"
+        },
+        {
+          "source": "ebl",
+          "locator": "maškanu I"
+        }
+      ]
+    },
+    {
+      "id": "akk-mushkenu",
+      "lang": "akk",
+      "form": "muškēnu",
+      "translit": "muškēnu",
+      "gloss": "dependant, commoner, poor man",
+      "relation": "loan",
+      "note": "Usually taken as the source of the Aramaic word for poor, which would then not be formed from this root. The Akkadian may itself be of West Semitic origin.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000013450, muškēnu [dependant]"
+        },
+        {
+          "source": "ebl",
+          "locator": "muškēnu I"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 268, miskina, deriving the Aramaic from it"
+        }
+      ]
+    },
+    {
+      "id": "mand-miskina",
+      "lang": "arc",
+      "form": "ࡌࡉࡎࡊࡉࡍࡀ",
+      "translit": "miskina",
+      "gloss": "Mandaic: poor, wretched",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 268, miskina"
         }
       ]
     }

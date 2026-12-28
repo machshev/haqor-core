@@ -3,7 +3,7 @@
   "root": "שחק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "sky",
     "dust",
@@ -49,7 +49,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-shehaq"
+        "arc-shehaq",
+        "ar-sahaqa",
+        "mand-shhq"
       ]
     },
     {
@@ -70,6 +72,9 @@
               "ref": "Isa.40.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-sahaqa"
           ]
         },
         {
@@ -119,7 +124,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-sahaqa",
+        "mand-shhq"
+      ]
     },
     {
       "word_id": 3,
@@ -139,7 +148,10 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "mand-shhq"
+      ]
     }
   ],
   "cognates": [
@@ -178,6 +190,41 @@
         "ש": "š",
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "ar-sahaqa",
+      "lang": "ar",
+      "form": "سَحَقَ",
+      "translit": "saḥaqa",
+      "gloss": "bruise, bray, pound; wear out a garment; of the wind, sweep over the ground as though pounding the dust",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1318, سَحَقَهُ (n19109)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shhq",
+      "lang": "arc",
+      "form": "ࡔࡄࡒ",
+      "translit": "šhq",
+      "gloss": "Mandaic: crush, break up, harass, oppress",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 450–451, ŠHQ"
+        }
+      ]
     }
   ],
   "doctrine": [],

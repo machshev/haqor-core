@@ -3,7 +3,7 @@
   "root": "כבה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "go out",
   "summary": "Of a fire, to cease burning. The priest adds wood to the altar each morning so that its fire will continue.",
   "words": [
@@ -56,7 +56,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-k00048"
+        "arc-k00048",
+        "mand-kbh",
+        "ar-kaba"
       ]
     }
   ],
@@ -73,6 +75,36 @@
         {
           "source": "jastrow-1903",
           "locator": "כְּבִי (K00048), Babylonian Talmud Berakhot 60b"
+        }
+      ]
+    },
+    {
+      "id": "mand-kbh",
+      "lang": "arc",
+      "form": "ࡊࡁࡄ",
+      "translit": "kbh",
+      "gloss": "Mandaic: extinguish, grow dim",
+      "relation": "cognate",
+      "note": "Known only from a word formed from it, kabihta.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 202, KBH"
+        }
+      ]
+    },
+    {
+      "id": "ar-kaba",
+      "lang": "ar",
+      "form": "كَبَا",
+      "translit": "kabā",
+      "gloss": "fall on the face; of a fire stick, give out no fire",
+      "relation": "possible",
+      "note": "The main sense is stumbling and falling, and the fire stick that fails may be a figure from it, so the link with fire going out is not sure.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كبأ, كبا الزند لم يخرج ناره"
         }
       ]
     }

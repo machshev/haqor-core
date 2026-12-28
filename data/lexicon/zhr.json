@@ -3,7 +3,7 @@
   "root": "זהר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "instruction",
     "light"
@@ -65,7 +65,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-comparison"
+        "arc-comparison",
+        "ar-izdahara",
+        "mand-zhr-warn"
       ]
     },
     {
@@ -94,6 +96,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zahara",
+        "arc-zehar-shine",
+        "mand-zhr-shine"
       ]
     },
     {
@@ -120,7 +127,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "ar-zahara",
+        "arc-zehar-shine",
+        "mand-zhr-shine"
+      ]
     },
     {
       "word_id": 3,
@@ -149,7 +161,11 @@
           ]
         }
       ],
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "ar-izdahara",
+        "mand-zhr-warn"
+      ]
     },
     {
       "word_id": 4,
@@ -208,6 +224,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-izdahara",
+        "mand-zhr-warn"
       ]
     },
     {
@@ -235,6 +255,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zahara",
+        "arc-zehar-shine",
+        "mand-zhr-shine"
       ]
     },
     {
@@ -256,6 +281,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-izdahara",
+        "mand-zhr-warn"
       ]
     },
     {
@@ -277,6 +306,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-izdahara",
+        "mand-zhr-warn"
       ]
     }
   ],
@@ -297,6 +330,96 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "ar-zahara",
+      "lang": "ar",
+      "form": "زَهَرَ",
+      "translit": "zahara",
+      "gloss": "shine, glisten, give light (of a star, the moon, a lamp, fire)",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1261, زَهَرَ (n18302)"
+        }
+      ]
+    },
+    {
+      "id": "ar-izdahara",
+      "lang": "ar",
+      "form": "اِزْدَهَرَ بِهِ",
+      "translit": "izdahara bihi",
+      "gloss": "take care of a thing, be mindful of it",
+      "relation": "cognate",
+      "note": "The same Arabic root shines and, in this stem, takes care. The Arab dictionaries derive the care from the brightness.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1261, form 8 of زهر, printed under زَهَرَ (n18302) and its derived forms"
+        },
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root زهر, الازدهار بالشيء الاحتفاظ به"
+        }
+      ]
+    },
+    {
+      "id": "arc-zehar-shine",
+      "lang": "arc",
+      "form": "זְהַר",
+      "translit": "zəhar",
+      "gloss": "shine, bloom",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְהַר (G00105), sense 1, Targum of Job 22:28 and Hosea 14:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-zhr-warn",
+      "lang": "arc",
+      "form": "ࡆࡄࡓ",
+      "translit": "zhr",
+      "gloss": "Mandaic: be careful, heedful; in the doubled stem warn, admonish",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 163, ZHR I"
+        }
+      ]
+    },
+    {
+      "id": "mand-zhr-shine",
+      "lang": "arc",
+      "form": "ࡆࡄࡓ",
+      "translit": "zhr",
+      "gloss": "Mandaic: be bright, shine, illumine",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 164, ZHR II"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -14,6 +14,110 @@
           "locator": "x000000860, ktn[a type of tunic]N"
         }
       ]
+    },
+    {
+      "id": "phn-ktn",
+      "lang": "phn",
+      "form": "𐤊𐤕𐤍",
+      "translit": "ktn",
+      "gloss": "tunic",
+      "relation": "cognate",
+      "note": "In the Phoenician text of KAI 24, one who had never owned a tunic from his youth is clothed in fine linen.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 246, KTN I, KAI 24.12–13"
+        }
+      ]
+    },
+    {
+      "id": "arc-kittuna",
+      "lang": "arc",
+      "form": "כִּיתּוּנָא",
+      "translit": "kittūnā",
+      "gloss": "linen coat, undergarment, shirt; also a coat of leather",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כִּיתּוּנָא (K00646), Rosh Hashanah 27b and Nedarim 55b"
+        }
+      ]
+    },
+    {
+      "id": "mand-kituna",
+      "lang": "arc",
+      "form": "ࡊࡉࡕࡅࡍࡀ",
+      "translit": "kituna",
+      "gloss": "Mandaic: shirt, garment, linen robe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitun(a)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kititu",
+      "lang": "akk",
+      "form": "kitītu",
+      "translit": "kitītu, also kitinnu, kitintu",
+      "gloss": "linen robe",
+      "relation": "possible",
+      "note": "Formed on kitû, flax or linen, which is itself taken from Sumerian. The forms with n are close to the Hebrew, but the way the word passed between the languages is not known.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000068910, kitītu [linen robe]"
+        },
+        {
+          "source": "ebl",
+          "locator": "kitītu I; kitû I"
+        }
+      ]
+    },
+    {
+      "id": "gez-ketan",
+      "lang": "gez",
+      "form": "ክታን",
+      "translit": "kətān",
+      "gloss": "linen, linen cloth, a tunic",
+      "relation": "possible",
+      "note": "One manuscript has it for the tunic of Tamar in 2 Samuel 13:18. It may have come into Ge'ez as the name of the cloth.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 115, ktn"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ክታን, linum, linteum (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kattan",
+      "lang": "ar",
+      "form": "كَتَّانٌ",
+      "translit": "kattān",
+      "gloss": "flax, linen",
+      "relation": "possible",
+      "note": "The cloth, not the garment, so it is named on no word. It is held to be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2998, كَتَنٌ for كَتَّانٌ (n42963)"
+        },
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كتن"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitana, flax, linen, with the Arabic as a loanword"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -27,7 +131,7 @@
   "tags": [
     "clothing"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -59,7 +163,12 @@
         "phrases": []
       },
       "cognate_ids": [
-        "uga-ktn"
+        "uga-ktn",
+        "phn-ktn",
+        "arc-kittuna",
+        "mand-kituna",
+        "akk-kititu",
+        "gez-ketan"
       ]
     }
   ]

@@ -37,7 +37,10 @@
           ],
           "id": "snare",
           "cognate_ids": [
-            "syc-pahha"
+            "syc-pahha",
+            "arc-paha",
+            "ar-fakhkh",
+            "egy-pkha-trap"
           ]
         },
         {
@@ -63,7 +66,8 @@
             }
           ],
           "cognate_ids": [
-            "syc-pahha"
+            "syc-pahha",
+            "arc-paha"
           ]
         },
         {
@@ -79,6 +83,9 @@
               "ref": "Num.17.3",
               "to": "Num.17.4"
             }
+          ],
+          "cognate_ids": [
+            "egy-pkha-plate"
           ]
         }
       ],
@@ -115,7 +122,8 @@
         }
       ],
       "cognate_ids": [
-        "syc-pahha"
+        "syc-pahha",
+        "arc-paha"
       ]
     },
     {
@@ -145,7 +153,8 @@
       "lang": "syc",
       "gender": "m",
       "cognate_ids": [
-        "syc-pahha"
+        "syc-pahha",
+        "arc-paha"
       ]
     }
   ],
@@ -166,6 +175,66 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "arc-paha",
+      "lang": "arc",
+      "form": "פָּחָא",
+      "translit": "pāḥā",
+      "gloss": "snare; an obstacle",
+      "relation": "cognate",
+      "note": "The Talmud has it in a proverb of its own: an old man in the house is a snare in the house.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פָּחָא (Q00441), Arakhin 19a"
+        }
+      ]
+    },
+    {
+      "id": "ar-fakhkh",
+      "lang": "ar",
+      "form": "فَخٌّ",
+      "translit": "faḫḫ",
+      "gloss": "trap for catching game",
+      "relation": "possible",
+      "note": "The meaning is the same, but the word may have come into Arabic from Aramaic, so its ḫ is not taken as proof of the older sound.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root فخخ, الفَخُّ المصيدة"
+        }
+      ]
+    },
+    {
+      "id": "egy-pkha-trap",
+      "lang": "egy",
+      "form": "pḫꜣ",
+      "translit": "pḫꜣ",
+      "gloss": "wooden bird trap",
+      "relation": "loan",
+      "note": "It names the very thing the Hebrew names. The Egyptian word belongs to a native root for splitting wood, so Hebrew may be the borrower; this is not certain.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla61780, pḫꜣ, Wb 1, 543.15"
+        }
+      ]
+    },
+    {
+      "id": "egy-pkha-plate",
+      "lang": "egy",
+      "form": "pḫꜣ",
+      "translit": "pḫꜣ",
+      "gloss": "plate, ship's plank",
+      "relation": "loan",
+      "note": "A flat piece, of wood in the uses recorded. It is a likely source for the beaten plates of Exodus 39:3 and Numbers 16:38, though not a certain one.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla61760, pḫꜣ, Wb 1, 543.10–13"
+        }
+      ]
     }
   ],
   "doctrine": [],

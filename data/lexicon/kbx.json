@@ -13,6 +13,94 @@
           "locator": "Classical Syriac ܟܒܫܐ, noun (kaḇšā)"
         }
       ]
+    },
+    {
+      "id": "arc-kevash",
+      "lang": "arc",
+      "form": "כְּבַשׁ",
+      "translit": "kəḇaš",
+      "gloss": "press, make a path; tread upon; suppress, conquer",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּבַשׁ (K00082), Targum of Micah 7:19 and Joshua 8:21, Zevahim 73b"
+        }
+      ]
+    },
+    {
+      "id": "arc-kevash-stool",
+      "lang": "arc",
+      "form": "כֵּבַשׁ",
+      "translit": "kēḇaš",
+      "gloss": "ascent, stepping stool, footstool",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כֵּבַשׁ II (K00086), Targum of Psalm 132:7 and Isaiah 66:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-kbsh",
+      "lang": "arc",
+      "form": "ࡊࡁࡔ",
+      "translit": "kbš",
+      "gloss": "Mandaic: press down, tread down, subdue",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 202–203, KBŠ"
+        }
+      ]
+    },
+    {
+      "id": "ar-kabasa",
+      "lang": "ar",
+      "form": "كَبَسَ",
+      "translit": "kabasa",
+      "gloss": "fill in a well or hollow with earth; press, squeeze; attack a house suddenly",
+      "relation": "cognate",
+      "note": "The pressing down is shared; subduing is not among its senses, though the sudden attack comes near it.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2588, كَبَسَ (n36595)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kabasu",
+      "lang": "akk",
+      "form": "kabāsu",
+      "translit": "kabāsu, in the Amarna letters also kabāšu",
+      "gloss": "tread, trample; tread down, suppress an enemy; of land, be subdued",
+      "relation": "possible",
+      "note": "The meaning is the same as the Hebrew, even to the subduing of land. The Akkadian s is not the sound expected beside Hebrew ש, so the match is not regular.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000011760, kabāsu [tread]"
+        },
+        {
+          "source": "ebl",
+          "locator": "kabāsu I"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -26,7 +114,7 @@
   "tags": [
     "land"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -61,7 +149,12 @@
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "cognate_ids": [
+        "arc-kevash",
+        "mand-kbsh",
+        "akk-kabasu"
+      ]
     },
     {
       "word_id": 1,
@@ -86,7 +179,8 @@
         }
       ],
       "cognate_ids": [
-        "syc-kabsha"
+        "syc-kabsha",
+        "arc-kevash-stool"
       ]
     },
     {
@@ -107,6 +201,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kevash-stool"
       ]
     },
     {
@@ -133,6 +230,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kevash",
+        "mand-kbsh",
+        "akk-kabasu"
       ]
     }
   ]
