@@ -15,6 +15,45 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lb397a79ff4b342d1a186f55c1e10917c"
         }
       ]
+    },
+    {
+      "id": "syc-shrats",
+      "lang": "syc",
+      "form": "ܫܪܨ",
+      "translit": "šraṣ, šerṣā",
+      "gloss": "creep; the noun ܫܪܨܐ, creeping things, vermin",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š",
+        "צ": "ṣ"
+      },
+      "note": "The noun is a collective, as the Hebrew is, and is set against ܪܚܫܐ, the larger reptiles.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 599, ܫܪܨ and ܫܪܨܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0608.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-shirtsa",
+      "lang": "arc",
+      "form": "שִׁרְצָא",
+      "translit": "širṣā",
+      "gloss": "creeping, short-legged animal",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š",
+        "צ": "ṣ"
+      },
+      "note": "Cited from one Talmud passage, so it may be the Hebrew noun borrowed.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁרְצָא (U02018), Bava Kamma 80a"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -29,7 +68,7 @@
     "life",
     "creation"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -61,7 +100,11 @@
         "opposites": [],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "cognate_ids": [
+        "arc-shirtsa",
+        "syc-shrats"
+      ]
     },
     {
       "word_id": 1,
@@ -112,7 +155,8 @@
         "phrases": []
       },
       "cognate_ids": [
-        "gez-lb397a79ff4b342d1a186f55c1e10917c"
+        "gez-lb397a79ff4b342d1a186f55c1e10917c",
+        "syc-shrats"
       ]
     }
   ]

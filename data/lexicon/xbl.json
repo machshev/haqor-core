@@ -2,7 +2,7 @@
   "id": "xbl",
   "root": "שבל",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "current, ear of grain, path",
   "summary": "The water of a shibbolet can sweep a person away. In the fields the same form names an ear of grain. At the Jordan fords its pronunciation distinguishes an Ephraimite (Jdg 12:6).",
   "words": [
@@ -51,7 +51,14 @@
             }
           ],
           "cognate_ids": [
-            "akk-ear"
+            "akk-ear",
+            "ar-sunbul",
+            "arc-shubal",
+            "gez-sabl",
+            "mand-shumbulta",
+            "msa-sbolt",
+            "syc-shebbelta",
+            "uga-shblt"
           ]
         },
         {
@@ -63,6 +70,9 @@
               "ref": "Zec.4.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shubal"
           ]
         }
       ]
@@ -85,6 +95,9 @@
               "ref": "Isa.47.2",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-asbala"
           ]
         }
       ]
@@ -95,7 +108,9 @@
       "pos": "noun",
       "gloss": "path",
       "cognate_ids": [
-        "arc-path"
+        "ar-sabil",
+        "arc-path",
+        "sab-msbl"
       ],
       "bdb": [
         "v.as.ae"
@@ -125,7 +140,9 @@
       "gloss": "path",
       "lang": "syc",
       "cognate_ids": [
-        "arc-path"
+        "ar-sabil",
+        "arc-path",
+        "sab-msbl"
       ],
       "senses": [
         {
@@ -201,6 +218,176 @@
         {
           "source": "jastrow-1903",
           "locator": "U00123, Targum Jeremiah 18:15"
+        }
+      ]
+    },
+    {
+      "id": "ar-sunbul",
+      "lang": "ar",
+      "form": "سُنْبُلٌ",
+      "translit": "sunbul, sabal",
+      "gloss": "ears of grain; also spikenard",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The n breaks up the doubled b. The form سَبَل, without it, has the same meaning.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1440, سُنْبُلٌ (n20875); p. 1301, سَبَلٌ (n18815)"
+        }
+      ]
+    },
+    {
+      "id": "uga-shblt",
+      "lang": "uga",
+      "form": "𐎌𐎁𐎍𐎚",
+      "translit": "šblt",
+      "gloss": "ear of grain",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 278, quoting KTU 1.19 ii 19–21 under mdrt"
+        }
+      ]
+    },
+    {
+      "id": "gez-sabl",
+      "lang": "gez",
+      "form": "ሰብል",
+      "translit": "sabl",
+      "gloss": "ear of grain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰብል, Mark 4:28 (TraCES Lf8f8aac533cc4c5f8038e2cd008387ed)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf8f8aac533cc4c5f8038e2cd008387ed"
+        }
+      ]
+    },
+    {
+      "id": "syc-shebbelta",
+      "lang": "syc",
+      "form": "ܫܒܠܐ",
+      "translit": "šebblā, šebbaltā",
+      "gloss": "spike, blade, ear of wheat; spikenard; the sign Virgo",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "pp. 556–557, ܫܒܠܐ (read from the page images)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0565.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-shubal",
+      "lang": "arc",
+      "form": "שׁוּבְּלִין",
+      "translit": "šubbəlīn",
+      "gloss": "ears of grain; clusters of olives on a branch",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוֹבַל (U00323), Targum Onkelos of Genesis 41:5; Targum of Zechariah 4:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-shumbulta",
+      "lang": "arc",
+      "form": "ࡔࡅࡌࡁࡅࡋࡕࡀ",
+      "translit": "šumbulta, šumbilta",
+      "gloss": "Mandaic: ear of grain; Virgo",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 455, šumbulta"
+        }
+      ]
+    },
+    {
+      "id": "msa-sbolt",
+      "lang": "sem",
+      "form": "səbəlēt",
+      "translit": "Mehri səbəlēt, Soqotri seboléh",
+      "gloss": "Mehri and Soqotri: ear of grain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 201, §4.2.4, citing Johnstone, Mehri Lexicon, p. 340, and Leslau, Lexique soqotri, p. 280"
+        }
+      ]
+    },
+    {
+      "id": "ar-asbala",
+      "lang": "ar",
+      "form": "أَسْبَلَ",
+      "translit": "ʾasbala, sabal",
+      "gloss": "let down a garment so that it hangs low or drags; pour out water or tears; the noun سَبَل, garments that hang down and drag, and flowing rain",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The one Arabic root has the trailing skirt, the ear of grain and water let fall.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1301, أَسْبَلَتِ (n18812) and سَبَلٌ (n18815)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabil",
+      "lang": "ar",
+      "form": "سَبِيلٌ",
+      "translit": "sabīl",
+      "gloss": "way, road, path",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The word agrees in full, but it may have come into Arabic from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1302, سَبِيلٌ (n18820)"
+        }
+      ]
+    },
+    {
+      "id": "sab-msbl",
+      "lang": "sem",
+      "form": "𐩣𐩪𐩨𐩡",
+      "translit": "msbl",
+      "gloss": "Sabaic: road",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 326, SBL",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

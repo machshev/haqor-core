@@ -3,7 +3,7 @@
   "root": "הונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wealth",
   "summary": "The root is associated with wealth.",
   "words": [
@@ -52,6 +52,9 @@
                   "ref": "Deu.1.41",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-hana"
               ]
             }
           ]
@@ -77,7 +80,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hawna"
+            "arc-hawna",
+            "mand-hauna"
           ]
         }
       ]
@@ -123,8 +127,53 @@
           "locator": "215-17-110-2 (mind)"
         }
       ]
+    },
+    {
+      "id": "ar-hana",
+      "lang": "ar",
+      "form": "هَانَ",
+      "translit": "hāna, ʾahāna",
+      "gloss": "be low, mean, of light account; be easy and light to someone; in the fourth stem, hold in light estimation, make light of",
+      "relation": "cognate",
+      "note": "The fourth stem answers to the Hebrew hiphil of Deuteronomy 1:41, where Israel made light of going up. Nothing in the Arabic means wealth.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3046, هَانَ (n44372) and the fourth stem (n44374)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hwn",
+      "lang": "sem",
+      "form": "𐩠𐩥𐩬",
+      "translit": "hwn",
+      "gloss": "Sabaic: soothe, appease the heart; the noun hwnt, perhaps comfort",
+      "relation": "cognate",
+      "note": "Making a thing light or easy, turned to calming. It does not mean to think a thing easy, nor wealth.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 106, HWN",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-hauna",
+      "lang": "arc",
+      "form": "ࡄࡀࡅࡍࡀ",
+      "translit": "hauna",
+      "gloss": "Mandaic: mind, reason",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 117, hauna"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Drafted for coverage of Psa.44.13; cognate research remains open.\n\nRoot (2026-11-21): Filed under the hollow root הון: the verb occurs once, וַתָּהִינוּ 'you made light of going up' (Deu 1:41), as Arabic هَانَ 'be light, easy' (Lane p. 3046). How 'wealth' comes from it is not clear; Jewish Aramaic הוֹנָא is 'capacity, wealth'."
+  "note": "Drafted for coverage of Psa.44.13; cognate research remains open.\n\nRoot (2026-11-21): Filed under the hollow root הון: the verb occurs once, וַתָּהִינוּ 'you made light of going up' (Deu 1:41), as Arabic هَانَ 'be light, easy' (Lane p. 3046). How 'wealth' comes from it is not clear; Jewish Aramaic הוֹנָא is 'capacity, wealth'.\n\nCognates (2026-12-28): none found that means wealth."
 }

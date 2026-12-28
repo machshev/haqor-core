@@ -3,7 +3,7 @@
   "root": "עקש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "conduct",
     "speech"
@@ -76,7 +76,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-aqasa"
+        "ar-aqasa",
+        "syc-aqis"
       ]
     },
     {
@@ -103,6 +104,9 @@
             {
               "ref": "Pro.11.20"
             }
+          ],
+          "cognate_ids": [
+            "syc-aqis"
           ]
         }
       ]
@@ -156,7 +160,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-aqasa"
+        "ar-aqasa",
+        "syc-aqis"
       ]
     }
   ],
@@ -173,6 +178,22 @@
         {
           "source": "lane",
           "locator": "p. 2111, root عقص, عَقَصَتْ شَعَرَهَا (n29945)"
+        }
+      ]
+    },
+    {
+      "id": "syc-aqis",
+      "lang": "syc",
+      "form": "ܥܩܝܣ",
+      "translit": "ʿqīs",
+      "gloss": "twisted, bent, crooked, as a crooked staff",
+      "relation": "possible",
+      "note": "The meaning agrees, but Syriac has s where Hebrew š should answer to š or t.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 425, ܥܩܣ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0434.jpg"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "נזה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sprinkle",
   "summary": "To scatter drops of oil and blood onto Aaron, his sons and their garments.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l0e6886d227904bb38c629ffac84c1303"
+        "arc-nedi",
+        "gez-l0e6886d227904bb38c629ffac84c1303",
+        "syc-nda"
       ]
     }
   ],
@@ -53,6 +55,42 @@
           "source": "dillmann-1865",
           "locator": "ነዝኀ, stem I.1, examples with wine and blood (TraCES L0e6886d227904bb38c629ffac84c1303)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L0e6886d227904bb38c629ffac84c1303"
+        }
+      ]
+    },
+    {
+      "id": "arc-nedi",
+      "lang": "arc",
+      "form": "נְדֵי",
+      "translit": "nədē",
+      "gloss": "spatter, be sprinkled; in the Afel, sprinkle",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְדֵי II (N00224), Targum of 2 Kings 9:33 and Leviticus 4:17 and 6:20"
+        }
+      ]
+    },
+    {
+      "id": "syc-nda",
+      "lang": "syc",
+      "form": "ܢܕܐ",
+      "translit": "ndā",
+      "gloss": "break away, burst forth, splash; also project, stand out",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Payne Smith quotes it of blood splashed on garments, as in Leviticus 6:20.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 328, ܢܕܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0337.jpg"
         }
       ]
     }

@@ -26,6 +26,9 @@
                   "ref": "Gen.25.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-atara"
               ]
             }
           ]
@@ -74,6 +77,9 @@
                   "ref": "Pro.27.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-atar"
               ]
             }
           ]
@@ -103,6 +109,9 @@
           ],
           "kin": [
             "be-profuse"
+          ],
+          "cognate_ids": [
+            "arc-atar"
           ]
         }
       ]
@@ -125,7 +134,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-itr"
+            "ar-itr",
+            "syc-etra"
           ]
         },
         {
@@ -137,6 +147,9 @@
               "ref": "Zep.3.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-atara"
           ]
         }
       ],
@@ -165,6 +178,55 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew עתר, noun (atár)"
+        }
+      ]
+    },
+    {
+      "id": "ar-atara",
+      "lang": "ar",
+      "form": "عَتَرَ",
+      "translit": "ʿatara",
+      "gloss": "slaughter an عَتِيرَة, a sheep, goat or gazelle, in sacrifice, often to pay a vow",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The consonants answer regularly. Both are ways of seeking a god's favour, but one is sacrifice and the other prayer.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1946, عَتَرَ (n27953) and عَتِيرَةٌ (n27956)"
+        }
+      ]
+    },
+    {
+      "id": "arc-atar",
+      "lang": "arc",
+      "form": "עֲתַר",
+      "translit": "ʿătar",
+      "gloss": "be rich, grow rich",
+      "relation": "possible",
+      "note": "This is the Aramaic form of the root that Hebrew has as עשׁר. It fits here only if the Hebrew words for abundance were taken from Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲתַר (P01546), Targum of Deuteronomy 32:15"
+        }
+      ]
+    },
+    {
+      "id": "syc-etra",
+      "lang": "syc",
+      "form": "ܥܛܪܐ",
+      "translit": "ʿeṭrā",
+      "gloss": "vapour, fume, steam, incense, especially of what is offered in sacrifice",
+      "relation": "possible",
+      "note": "Close to the rising cloud of incense in Ezekiel 8:11, but it has ṭ where the Hebrew has ת.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 410, ܥܛܪܐ and ܥܛܪ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0419.jpg"
         }
       ]
     }

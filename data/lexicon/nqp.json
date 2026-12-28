@@ -3,7 +3,7 @@
   "root": "נקפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "warfare",
@@ -113,6 +113,12 @@
                 {
                   "ref": "Job.19.26"
                 }
+              ],
+              "cognate_ids": [
+                "ar-naqafa",
+                "arc-strike",
+                "gez-naqafa",
+                "mand-nqp"
               ]
             }
           ]
@@ -172,7 +178,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-strike"
+        "ar-naqafa",
+        "arc-strike",
+        "gez-naqafa",
+        "mand-nqp"
       ]
     },
     {
@@ -279,6 +288,50 @@
         {
           "source": "jastrow-1903",
           "locator": "נְקַף I, Targum Onkelos Exodus 34:20 and Eruvin 53b on a ladle striking a jug"
+        }
+      ]
+    },
+    {
+      "id": "ar-naqafa",
+      "lang": "ar",
+      "form": "نَقْفٌ",
+      "translit": "naqf",
+      "gloss": "breaking the skull open to the brain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root نقف, النَّقْفُ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-naqafa",
+      "lang": "gez",
+      "form": "ነቀፈ",
+      "translit": "naqafa",
+      "gloss": "strike off the bark, peel; also blemish, find fault with",
+      "relation": "cognate",
+      "note": "It stands in 2 Kings 6:6, of the stick cut for the lost axe head.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነቀፈ (TraCES L8df02620046f4eb584640ad2acae5178)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8df02620046f4eb584640ad2acae5178"
+        }
+      ]
+    },
+    {
+      "id": "mand-nqp",
+      "lang": "arc",
+      "form": "ࡍࡒࡐ",
+      "translit": "NQP",
+      "gloss": "Mandaic: strike, push down, knock down; also fasten, affix",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 306, NQP"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שקפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "sight",
     "architecture"
@@ -104,7 +104,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-sheqofa"
+        "ar-saqf",
+        "arc-shaqfa",
+        "arc-sheqofa",
+        "sab-sqf"
       ]
     },
     {
@@ -130,6 +133,7 @@
       ],
       "gender": "m",
       "cognate_ids": [
+        "arc-shaqfa",
         "arc-sheqofa"
       ]
     },
@@ -183,8 +187,81 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "arc-shaqfa",
+      "lang": "arc",
+      "form": "שַׁקְפָא",
+      "translit": "šaqpā",
+      "gloss": "lintel, threshold",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁקְפָא (U01883), Targum Onkelos of Exodus 12:7 and 12:22–23, and Targum of 1 Chronicles 9:19 and 9:22"
+        }
+      ]
+    },
+    {
+      "id": "ar-saqf",
+      "lang": "ar",
+      "form": "سَقْفٌ",
+      "translit": "saqf",
+      "gloss": "ceiling, roof or covering of a house or tent; the verb سَقَفَ, to roof a house",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The consonants answer regularly. The Arabic is the roof and the Hebrew the beam over the doorway, and the step between them is not shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 1382–1383, سَقَفَ البَيْتَ (n20105) and سَقْفٌ (n20107)"
+        }
+      ]
+    },
+    {
+      "id": "sab-sqf",
+      "lang": "sem",
+      "form": "𐩪𐩤𐩰",
+      "translit": "sqf, msqf",
+      "gloss": "Sabaic: roof over a building; the noun sqf, roof, perhaps storey, perhaps roofed vestibule; msqf, roofed passage, portico",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The noun msqf has the same prefix as מַשְׁקוֹף, and is a covered way where the Hebrew is the beam over a door.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 345, SQF",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "syc-shqifa",
+      "lang": "syc",
+      "form": "ܫܩܝܦܐ",
+      "translit": "šqīpā",
+      "gloss": "steep rock, crag, precipice",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "A height from which one could look down, but no Aramaic verb of looking stands beside it. Its meaning is no word's here.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 593, ܫܩܝܦܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0602.jpg"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The architectural nouns identify parts of a doorway or window. Their connection with the verb of looking out is plausible from the setting, but the texts do not establish a derivation."
+  "note": "The architectural nouns identify parts of a doorway or window. Their connection with the verb of looking out is plausible from the setting, but the texts do not establish a derivation.\n\nCognates (2026-12-28): none found that means to look down from above."
 }

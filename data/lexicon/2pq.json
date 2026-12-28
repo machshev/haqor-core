@@ -3,7 +3,7 @@
   "root": "אפק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "water",
     "restraint",
@@ -41,7 +41,8 @@
             }
           ],
           "cognate_ids": [
-            "syc-apqa"
+            "syc-apqa",
+            "uga-apq"
           ]
         },
         {
@@ -56,6 +57,9 @@
             {
               "ref": "Job.41.7"
             }
+          ],
+          "cognate_ids": [
+            "ar-afaqa"
           ]
         }
       ],
@@ -89,6 +93,9 @@
                 {
                   "ref": "Isa.42.14"
                 }
+              ],
+              "cognate_ids": [
+                "sab-afq"
               ]
             }
           ]
@@ -108,6 +115,52 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܐܦܩܐ, noun (ʾap̄qā)"
+        }
+      ]
+    },
+    {
+      "id": "uga-apq",
+      "lang": "uga",
+      "form": "𐎀𐎔𐎖",
+      "translit": "ʾapq",
+      "gloss": "headwater, stream",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 180, §93 Glossary, apq",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "sab-afq",
+      "lang": "sem",
+      "form": "𐩱𐩰𐩤",
+      "translit": "ʾfq",
+      "gloss": "Sabaic: exercise control over, restrain",
+      "relation": "cognate",
+      "note": "Said of ruling a land by the king's order, and of the god holding back a flood.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 25, ʾFQ",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-afaqa",
+      "lang": "ar",
+      "form": "أَفَقَ",
+      "translit": "ʾafaqa",
+      "gloss": "overcome, surpass; reach the utmost degree in generosity or knowledge",
+      "relation": "possible",
+      "note": "Lane takes the sense of excelling from أُفُق, the horizon or furthest limit, so the agreement with strength may be chance.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 68, أَفَقَ (n937)"
         }
       ]
     }

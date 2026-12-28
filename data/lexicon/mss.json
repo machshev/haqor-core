@@ -3,7 +3,7 @@
   "root": "מסס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -38,6 +38,10 @@
                 {
                   "ref": "Jos.5.1"
                 }
+              ],
+              "cognate_ids": [
+                "gez-masawa",
+                "syc-msa"
               ]
             }
           ]
@@ -74,7 +78,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-m01979"
+                "arc-m01979",
+                "gez-masawa",
+                "syc-msa"
               ]
             }
           ]
@@ -147,7 +153,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-m01825"
+            "arc-m01825",
+            "gez-masawa",
+            "syc-msa"
           ]
         }
       ]
@@ -179,6 +187,38 @@
         {
           "source": "jastrow-1903",
           "locator": "מְסַס (M01979), Targum Jonathan on II Samuel 17:10"
+        }
+      ]
+    },
+    {
+      "id": "syc-msa",
+      "lang": "syc",
+      "form": "ܡܣܐ",
+      "translit": "msā",
+      "gloss": "putrefy, melt, waste, drip away; also curdle",
+      "relation": "possible",
+      "note": "Said of a melting, cowardly heart, as the Hebrew is. Its last letter is weak where the Hebrew doubles the s, so it is a sister form of the root and not the same one.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 283, ܡܣܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0292.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gez-masawa",
+      "lang": "gez",
+      "form": "መሰወ",
+      "translit": "masawa",
+      "gloss": "melt, make liquid, dissolve, cause to waste away",
+      "relation": "possible",
+      "note": "Used of the sun melting ice and of God melting the heart (Job 23:16). Its last letter is weak where the Hebrew doubles the s.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "at col. 180, መሰወ (TraCES Lc0a619c138c84e6e83dc9c5b0ccd3c45)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc0a619c138c84e6e83dc9c5b0ccd3c45"
         }
       ]
     }

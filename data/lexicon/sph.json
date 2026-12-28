@@ -3,7 +3,7 @@
   "root": "ספה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "sweep away, add",
   "summary": "Abraham asks whether righteous people will be swept away along with the wicked. The psalmist describes enemies who seek to take his life. A second group of uses describes adding one thing to another.",
@@ -76,6 +76,10 @@
                   "ref": "Deu.32.23",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sepe",
+                "syc-spa"
               ]
             }
           ]
@@ -99,6 +103,36 @@
         {
           "source": "klein-1987",
           "locator": "O00927, ספה I."
+        }
+      ]
+    },
+    {
+      "id": "syc-spa",
+      "lang": "syc",
+      "form": "ܣܦܐ",
+      "translit": "spā",
+      "gloss": "pick up, heap together, collect, accumulate; carry corn",
+      "relation": "cognate",
+      "note": "The heaping up of Deuteronomy 32:23. Picking up and carrying off may be where heaping up and sweeping away part.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 385, ܣܦܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0394.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-sepe",
+      "lang": "arc",
+      "form": "סְפֵי",
+      "translit": "səpē",
+      "gloss": "scrape together, collect, grab up; also give to eat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְפֵי (O01349), Targum Onkelos of Exodus 27:3 and Bava Metzia 114b"
         }
       ]
     }

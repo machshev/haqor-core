@@ -3,7 +3,7 @@
   "root": "פחת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "eaten-away patch",
   "summary": "A damaged area in a garment. A patch that retains its appearance after washing can require the garment to be burned even if the patch has stayed the same size.",
   "words": [
@@ -26,6 +26,10 @@
               "ref": "Lev.13.55",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-infakhata",
+            "arc-pehat"
           ]
         }
       ]
@@ -57,7 +61,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-q00489"
+        "arc-q00489",
+        "syc-phat"
       ]
     }
   ],
@@ -73,6 +78,53 @@
         {
           "source": "jastrow-1903",
           "locator": "פַּחַת ² (Q00489), Targum to Jeremiah 18:20 and 18:22"
+        }
+      ]
+    },
+    {
+      "id": "syc-phat",
+      "lang": "syc",
+      "form": "ܦܚܬ",
+      "translit": "pḥat, paḥtā",
+      "gloss": "dig, burrow, dig through a house, cleave; the noun ܦܚܬܐ, chasm, gulf",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 441, ܦܚܬ and ܦܚܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0450.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-pehat",
+      "lang": "arc",
+      "form": "פְּחַת",
+      "translit": "pəḥat",
+      "gloss": "diminish; become defective, be broken or damaged",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּחַת (Q00487), Pesachim 114a and Ketubot 62a"
+        }
+      ]
+    },
+    {
+      "id": "ar-infakhata",
+      "lang": "ar",
+      "form": "اِنْفَخَتَ",
+      "translit": "infaḫata",
+      "gloss": "of a roof, become perforated",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The simple stem is recorded with other meanings, among them to cut off, so the root in Arabic is not one clear sense.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2348, انفخت (n33185); فَخَتَتْ (n33183)"
         }
       ]
     }

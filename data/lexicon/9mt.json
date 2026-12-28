@@ -3,7 +3,7 @@
   "root": "צמת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "destruction",
     "land"
@@ -98,6 +98,7 @@
                 }
               ],
               "cognate_ids": [
+                "gez-asmata",
                 "uga-smt"
               ]
             }
@@ -126,6 +127,9 @@
             {
               "ref": "Lev.25.30"
             }
+          ],
+          "cognate_ids": [
+            "akk-samatu"
           ]
         }
       ],
@@ -149,6 +153,60 @@
       "sounds": {
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "gez-asmata",
+      "lang": "gez",
+      "form": "አጽመተ",
+      "translit": "ʾaṣmata",
+      "gloss": "extinguish, root out, destroy utterly",
+      "relation": "cognate",
+      "note": "A causative stem, as the Hebrew hiphil is. It stands in Deuteronomy 32:25.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አጽመተ (TraCES L948a1413debe4caeaf61a94b2072702f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L948a1413debe4caeaf61a94b2072702f"
+        }
+      ]
+    },
+    {
+      "id": "akk-samatu",
+      "lang": "akk",
+      "form": "ṣamātu",
+      "translit": "ṣamātu",
+      "gloss": "transfer property, sell; in the stative, be transferred, be sold",
+      "relation": "cognate",
+      "note": "Found in the deeds of Ugarit, where it is also written with the Sumerian signs for a completed purchase. It is the sale made final, as in Leviticus 25:23 and 25:30.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣamātu I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3am%C4%81tu%20I"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000006110, the syllabic spellings ṣa-ma-at and ṣa-mi-it, and ŠAM₂.TIL.LA, with the sense “transfer”"
+        }
+      ]
+    },
+    {
+      "id": "ar-samata",
+      "lang": "ar",
+      "form": "صَمَتَ",
+      "translit": "ṣamata",
+      "gloss": "be or become silent",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The consonants answer regularly. Silencing could lead to destroying, but no Arabic use shows it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1725, صَمَتَ (n24867)"
+        }
+      ]
     }
   ],
   "doctrine": [],
