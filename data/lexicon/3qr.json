@@ -13,6 +13,113 @@
           "locator": "עֲקַר I (P01214), Targum Jonathan on II Kings 3:25"
         }
       ]
+    },
+    {
+      "id": "ar-aqir",
+      "lang": "ar",
+      "form": "عَاقِرٌ",
+      "translit": "ʿāqir",
+      "gloss": "barren, not conceiving; of a man, having no child",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2110, عَاقِرٌ (n29924)"
+        }
+      ]
+    },
+    {
+      "id": "ar-aqara",
+      "lang": "ar",
+      "form": "عَقَرَ",
+      "translit": "ʿaqara",
+      "gloss": "wound; hock an animal, strike or cut its legs with a sword",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Also said of a palm-tree whose head is cut off, so that it dries up.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2107, عَقَرَهُ (n29900)"
+        }
+      ]
+    },
+    {
+      "id": "arc-aqar-barren",
+      "lang": "arc",
+      "form": "עֲקַר",
+      "translit": "ʿăqar",
+      "gloss": "barren",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲקַר II (P01217), Targum of Deuteronomy 7:14 and Targum to Psalm 113:9"
+        }
+      ]
+    },
+    {
+      "id": "arc-aqqar",
+      "lang": "arc",
+      "form": "עַקֵּר",
+      "translit": "ʿaqqēr",
+      "gloss": "uproot, destroy; mutilate, hamstring",
+      "relation": "cognate",
+      "note": "The pael of the verb “uproot”: one verb has both meanings.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲקַר I, pael (P01214), Targum to 2 Samuel 8:4 and Joshua 11:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-iqqar",
+      "lang": "arc",
+      "form": "עִיקָּר",
+      "translit": "ʿiqqār",
+      "gloss": "root; origin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִיקָּר ² (P00667), Targum to Job 29:19"
+        }
+      ]
+    },
+    {
+      "id": "mand-aqr",
+      "lang": "arc",
+      "form": "ࡀࡒࡓ",
+      "translit": "AQR, also ʿQR",
+      "gloss": "Mandaic: uproot, tear loose, eradicate, break down",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 34, AQR"
+        }
+      ]
+    },
+    {
+      "id": "mand-aqra",
+      "lang": "arc",
+      "form": "ࡀࡒࡓࡀ",
+      "translit": "aqra",
+      "gloss": "Mandaic: barren, sterile, impotent",
+      "relation": "cognate",
+      "note": "The dictionary puts it under the root “uproot”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 34, aqra 3"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -25,7 +132,7 @@
   "tags": [
     "childbearing"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -43,7 +150,12 @@
             }
           ],
           "gloss": "barren",
-          "id": "barren"
+          "id": "barren",
+          "cognate_ids": [
+            "ar-aqir",
+            "arc-aqar-barren",
+            "mand-aqra"
+          ]
         }
       ]
     },
@@ -66,6 +178,10 @@
                   "ref": "Gen.49.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-aqara",
+                "arc-aqqar"
               ]
             }
           ]
@@ -122,7 +238,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-p01214"
+                "arc-p01214",
+                "arc-aqqar",
+                "mand-aqr"
               ]
             }
           ]
@@ -140,6 +258,10 @@
                   "ref": "Zep.2.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-p01214",
+                "mand-aqr"
               ]
             }
           ]
@@ -174,6 +296,9 @@
               "ref": "Dan.4.23",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-iqqar"
           ]
         }
       ]
@@ -201,6 +326,10 @@
                   "ref": "Dan.7.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-p01214",
+                "mand-aqr"
               ]
             }
           ]
@@ -229,7 +358,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-p01214"
+                "arc-p01214",
+                "arc-aqqar",
+                "mand-aqr"
               ]
             }
           ]
@@ -247,6 +378,10 @@
                   "ref": "Mat.15.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-p01214",
+                "mand-aqr"
               ]
             }
           ]
@@ -277,6 +412,9 @@
               "ref": "Mat.13.21",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-iqqar"
           ]
         }
       ]
@@ -305,6 +443,11 @@
               "ref": "Luk.23.29",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-aqir",
+            "arc-aqar-barren",
+            "mand-aqra"
           ]
         }
       ]

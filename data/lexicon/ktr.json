@@ -3,7 +3,7 @@
   "root": "כתר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "encircle",
     "crown"
@@ -50,6 +50,10 @@
                   "ref": "Job.36.2",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-kattar",
+                "mand-ktr"
               ]
             }
           ]
@@ -122,7 +126,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-k01389"
+            "arc-k01389",
+            "mand-kitra"
           ]
         }
       ],
@@ -148,6 +153,9 @@
                   "ref": "Luk.22.28",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-ktr"
               ]
             }
           ]
@@ -167,6 +175,50 @@
         {
           "source": "jastrow-1903",
           "locator": "כְּתַר ² (K01389), Targum Jonathan on Isaiah 62:3"
+        }
+      ]
+    },
+    {
+      "id": "arc-kattar",
+      "lang": "arc",
+      "form": "כַּתֵּר",
+      "translit": "kattar",
+      "gloss": "wait for, hope for",
+      "relation": "cognate",
+      "note": "It stands in one text of the Targum at Job 36:2, where the Hebrew has this verb, and also in Isaiah and Micah, where the Hebrew has another.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּתַר (K01387), Targums to Job 36:2, Isaiah 42:4 and Micah 5:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-ktr",
+      "lang": "arc",
+      "form": "ࡊࡕࡓ",
+      "translit": "KTR",
+      "gloss": "Mandaic: remain behind, wait for; detain, delay",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 225, KTR I"
+        }
+      ]
+    },
+    {
+      "id": "mand-kitra",
+      "lang": "arc",
+      "form": "ࡊࡉࡕࡓࡀ",
+      "translit": "kitra",
+      "gloss": "Mandaic: garland, wreath (uncertain)",
+      "relation": "possible",
+      "note": "The dictionary marks the meaning as doubtful.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitra"
         }
       ]
     }

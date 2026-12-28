@@ -3,7 +3,7 @@
   "root": "עשת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "eleven, panel, be sleek, wrought",
   "summary": "With the word for ten, forms the number eleven, the count of goats' hair curtains. In Aramaic the verb describes Darius’s intention to promote Daniel. In Jonah the Hebrew verb expresses the captain’s hope that Jonah’s god will give thought to the people aboard.",
   "words": [
@@ -37,6 +37,11 @@
               "ref": "Exo.36.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-isten",
+            "akk-istenseret",
+            "uga-asht"
           ]
         }
       ]
@@ -246,6 +251,54 @@
         {
           "source": "jastrow-1903",
           "locator": "עֲשַׁת (P01517), Targums to Isaiah 32:6 and Jeremiah 5:26"
+        }
+      ]
+    },
+    {
+      "id": "akk-isten",
+      "lang": "akk",
+      "form": "ištēn",
+      "translit": "ištēn",
+      "gloss": "one",
+      "relation": "cognate",
+      "note": "In Hebrew the word is used only with ten, “one and ten”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000005770, ištēn [one]"
+        }
+      ]
+    },
+    {
+      "id": "akk-istenseret",
+      "lang": "akk",
+      "form": "ištēnšeret",
+      "translit": "ištēnšeret, written ištēn-ešret",
+      "gloss": "eleven",
+      "relation": "cognate",
+      "note": "Made of the words for one and ten, as the Hebrew is.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000097050, ištēnšeret [eleven]"
+        }
+      ]
+    },
+    {
+      "id": "uga-asht",
+      "lang": "uga",
+      "form": "𐎓𐎌𐎚",
+      "translit": "ʿšt",
+      "gloss": "one",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004620, ʿšt(y) [one]"
         }
       ]
     }

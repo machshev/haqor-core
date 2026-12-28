@@ -3,7 +3,7 @@
   "root": "שטר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "overseer",
   "summary": "An officer responsible for the work crew. The Israelite overseers answer to Pharaoh's taskmasters for the brick quota.",
   "words": [
@@ -37,6 +37,9 @@
               "ref": "Exo.5.19",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-musaytir"
           ]
         }
       ]
@@ -60,6 +63,10 @@
               "ref": "Job.38.33",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-musaytir",
+            "arc-shitra"
           ]
         }
       ]
@@ -85,7 +92,11 @@
         }
       ],
       "cognate_ids": [
-        "akk-shatarum"
+        "akk-shatarum",
+        "akk-shataru-write",
+        "sab-str",
+        "ar-satara",
+        "arc-shetara"
       ]
     }
   ],
@@ -110,6 +121,104 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܫܛܪܐ, noun"
+        }
+      ]
+    },
+    {
+      "id": "akk-shataru-write",
+      "lang": "akk",
+      "form": "šaṭāru",
+      "translit": "šaṭāru",
+      "gloss": "write, inscribe, copy, record",
+      "relation": "cognate",
+      "note": "The verb of writing. An overseer may first have been the one who kept the written list, but scripture does not say so.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000022360, šaṭāru [write]"
+        }
+      ]
+    },
+    {
+      "id": "sab-str",
+      "lang": "sem",
+      "form": "𐩪𐩷𐩧",
+      "translit": "s¹ṭr",
+      "gloss": "Sabaic: inscribe, write; draw a boundary line",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 331–332, STR",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-satara",
+      "lang": "ar",
+      "form": "سَطَرَ",
+      "translit": "saṭara",
+      "gloss": "write; (saṭr) a line of writing, a row of trees or buildings",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 1357–1358, سَطَرَ (n19713) and سَطْرٌ (n19719)"
+        }
+      ]
+    },
+    {
+      "id": "ar-musaytir",
+      "lang": "ar",
+      "form": "مُسَيْطِرٌ",
+      "translit": "musayṭir",
+      "gloss": "one set in authority over people or a thing, to oversee it and write down its state",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The dictionary derives it from saṭr, a line of writing. Its form is unusual, with an added y, so the link is not certain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1358, مُسَيْطِرٌ (n19732)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shetara",
+      "lang": "arc",
+      "form": "שְׁטָרָא",
+      "translit": "šəṭārā",
+      "gloss": "document, deed, bond",
+      "relation": "loan",
+      "note": "The same Aramaic word as the Syriac, from Akkadian.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁטָרָא (U00771), Targum to Jeremiah 32:10 and Bava Metsia 17b"
+        }
+      ]
+    },
+    {
+      "id": "arc-shitra",
+      "lang": "arc",
+      "form": "שִׁטְרָא",
+      "translit": "šiṭrā",
+      "gloss": "line; the course of the stars",
+      "relation": "possible",
+      "note": "It is the Targum's word at Job 38:33 itself, so it may only echo the Hebrew there. It is also used in Job 38:32 and 9:9, where the Hebrew has other words.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁטְרָא (U00772), Targum to Job 38:33, 38:32 and 9:9"
         }
       ]
     }

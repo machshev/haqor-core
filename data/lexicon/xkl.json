@@ -3,7 +3,7 @@
   "root": "שכל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalm-35"
   ],
@@ -38,7 +38,10 @@
                 }
               ],
               "cognate_ids": [
-                "ar-n4583"
+                "ar-n4583",
+                "ar-thakila",
+                "arc-tekhel",
+                "mand-tkala"
               ]
             }
           ]
@@ -56,6 +59,10 @@
                   "ref": "Gen.42.36",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-athkala",
+                "arc-tekhel"
               ]
             },
             {
@@ -85,6 +92,9 @@
                   "ref": "Hos.9.14",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tekhal"
               ]
             }
           ]
@@ -113,7 +123,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n4583"
+            "ar-n4583",
+            "uga-tkl",
+            "arc-tekhal",
+            "mand-tkala"
           ]
         }
       ]
@@ -136,6 +149,11 @@
               "ref": "Isa.49.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-thakil",
+            "arc-tekhel",
+            "mand-tkala"
           ]
         }
       ]
@@ -165,7 +183,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n4583"
+            "ar-n4583",
+            "uga-tkl",
+            "arc-tekhal",
+            "mand-tkala"
           ]
         }
       ]
@@ -194,7 +215,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n4583"
+            "ar-n4583",
+            "ar-thakil",
+            "arc-tekhel"
           ]
         }
       ]
@@ -220,7 +243,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n4583"
+            "ar-n4583",
+            "uga-tkl",
+            "arc-tekhal",
+            "mand-tkala"
           ]
         }
       ]
@@ -243,6 +269,127 @@
       "sounds": {
         "ש": "ṯ"
       }
+    },
+    {
+      "id": "ar-thakila",
+      "lang": "ar",
+      "form": "ثَكِلَتْهُ",
+      "translit": "thakila",
+      "gloss": "lose a child by death, be bereft of one",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 345, ثَكِلَتْهُ (n4580)"
+        }
+      ]
+    },
+    {
+      "id": "ar-athkala",
+      "lang": "ar",
+      "form": "أَثْكَلَ",
+      "translit": "athkala",
+      "gloss": "make a mother bereft of her child",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 345, أَثْكَلَتْ (n4581)"
+        }
+      ]
+    },
+    {
+      "id": "ar-thakil",
+      "lang": "ar",
+      "form": "ثَاكِلٌ",
+      "translit": "thākil",
+      "gloss": "bereft of a child or of one beloved",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 345, ثَاكِلٌ (n4587)"
+        }
+      ]
+    },
+    {
+      "id": "uga-tkl",
+      "lang": "uga",
+      "form": "𐎘𐎋𐎍",
+      "translit": "ṯkl",
+      "gloss": "bereavement",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 204, §93 Glossary, /ṯ-k-l/, KTU 1.23:8",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "arc-tekhel",
+      "lang": "arc",
+      "form": "תְּכֵל",
+      "translit": "təkhēl",
+      "gloss": "be bereft, childless; bereave",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Aramaic t for Hebrew š shows the older ṯ.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּכֵל (V00539), Targum of Genesis 43:14 and Targum to 1 Samuel 15:33"
+        }
+      ]
+    },
+    {
+      "id": "arc-tekhal",
+      "lang": "arc",
+      "form": "תְּכָל",
+      "translit": "təkhāl",
+      "gloss": "bereavement; abortion",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּכָל (V00541), Targum to Isaiah 47:9 and Ketubot 62a"
+        }
+      ]
+    },
+    {
+      "id": "mand-tkala",
+      "lang": "arc",
+      "form": "ࡕࡊࡀࡋࡀ",
+      "translit": "tkala; verb TKL",
+      "gloss": "Mandaic: bereavement, childlessness; (verb) be bereaved, become childless",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 487, tkala and TKL II"
+        }
+      ]
     }
   ],
   "doctrine": [],

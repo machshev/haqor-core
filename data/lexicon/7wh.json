@@ -3,7 +3,7 @@
   "root": "חוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "knowledge"
@@ -48,7 +48,9 @@
         }
       ],
       "cognate_ids": [
-        "syc-hawi"
+        "syc-hawi",
+        "arc-hawwi",
+        "mand-hwa"
       ]
     },
     {
@@ -69,6 +71,10 @@
               "ref": "Job.13.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-hawwi",
+            "mand-hwa"
           ]
         }
       ],
@@ -123,7 +129,9 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "syc-hawi"
+        "syc-hawi",
+        "arc-hawwi",
+        "mand-hwa"
       ]
     },
     {
@@ -145,6 +153,10 @@
                   "ref": "Act.9.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hawwi",
+                "mand-hwa"
               ]
             }
           ]
@@ -171,6 +183,11 @@
               "ref": "Num.32.41",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-hiwa",
+            "phn-hwt",
+            "uga-hwt"
           ]
         }
       ]
@@ -193,6 +210,9 @@
               "ref": "Luk.1.80",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-hwa"
           ]
         }
       ]
@@ -215,6 +235,85 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "arc-hawwi",
+      "lang": "arc",
+      "form": "חַוֵּי",
+      "translit": "ḥawwē",
+      "gloss": "show; tell",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוי ² (H00309), Targum Jonathan on Judges 4:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-hwa",
+      "lang": "arc",
+      "form": "ࡄࡅࡀ",
+      "translit": "HWA",
+      "gloss": "Mandaic: show, make manifest, reveal, interpret",
+      "relation": "cognate",
+      "note": "Mandaic writes h for the older ḥ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 134, HWA"
+        }
+      ]
+    },
+    {
+      "id": "ar-hiwa",
+      "lang": "ar",
+      "form": "حِوَآءٌ",
+      "translit": "ḥiwāʾ",
+      "gloss": "a cluster of tents pitched near together",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "It is formed from ḥawā, gather together. It has the meaning of the village word, not of the verb tell.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 679, حِوَآءٌ (n9645)"
+        }
+      ]
+    },
+    {
+      "id": "phn-hwt",
+      "lang": "phn",
+      "form": "𐤇𐤅𐤕",
+      "translit": "ḥwt",
+      "gloss": "tent village",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 179–180, ḤWT I, KAI 161.9/10"
+        }
+      ]
+    },
+    {
+      "id": "uga-hwt",
+      "lang": "uga",
+      "form": "𐎈𐎆𐎚",
+      "translit": "ḥwt",
+      "gloss": "country, land",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "A land under a king, much larger than a village.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004790, ḥwt [country]"
+        }
+      ]
     }
   ],
   "doctrine": [],

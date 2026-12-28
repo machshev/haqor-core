@@ -34,7 +34,12 @@
             }
           ],
           "cognate_ids": [
-            "ar-milh"
+            "ar-milh",
+            "uga-mlht",
+            "sab-mlh",
+            "phn-mmlht",
+            "arc-melah",
+            "mand-mihla"
           ]
         },
         {
@@ -49,6 +54,10 @@
             {
               "ref": "Jer.38.11"
             }
+          ],
+          "cognate_ids": [
+            "ar-malakha",
+            "akk-malahu-tear"
           ]
         }
       ],
@@ -116,7 +125,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-milh"
+        "ar-milh",
+        "uga-mlht",
+        "arc-melah-v",
+        "gez-malleha"
       ]
     },
     {
@@ -145,7 +157,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-milh"
+        "ar-milh",
+        "ar-mallaha"
       ]
     },
     {
@@ -174,7 +187,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-mallah"
+        "ar-mallah",
+        "akk-malahu",
+        "arc-mallaha",
+        "mand-malaha"
       ]
     },
     {
@@ -195,6 +211,9 @@
               "ref": "Job.30.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-mullah"
           ]
         }
       ]
@@ -221,6 +240,10 @@
                   "ref": "Isa.51.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-malakha",
+                "akk-malahu-tear"
               ]
             }
           ]
@@ -253,7 +276,12 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "ar-milh"
+        "ar-milh",
+        "uga-mlht",
+        "sab-mlh",
+        "phn-mmlht",
+        "arc-melah",
+        "mand-mihla"
       ]
     },
     {
@@ -298,6 +326,10 @@
                 {
                   "ref": "Mat.5.13"
                 }
+              ],
+              "cognate_ids": [
+                "arc-melah-v",
+                "gez-malleha"
               ]
             }
           ]
@@ -336,7 +368,12 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-milh"
+        "ar-milh",
+        "uga-mlht",
+        "sab-mlh",
+        "phn-mmlht",
+        "arc-melah",
+        "mand-mihla"
       ]
     },
     {
@@ -360,7 +397,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-milh"
+        "ar-milh",
+        "uga-mlht"
       ]
     },
     {
@@ -387,7 +425,10 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "ar-mallah"
+        "ar-mallah",
+        "akk-malahu",
+        "arc-mallaha",
+        "mand-malaha"
       ]
     }
   ],
@@ -425,6 +466,236 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "uga-mlht",
+      "lang": "uga",
+      "form": "𐎎𐎍𐎈𐎚",
+      "translit": "mlḥt; mlḥ",
+      "gloss": "salt; (mlḥ) salted",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 73, no. 37"
+        }
+      ]
+    },
+    {
+      "id": "sab-mlh",
+      "lang": "sem",
+      "form": "𐩣𐩡𐩢",
+      "translit": "mlḥ",
+      "gloss": "Sabaic: salt",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 73, no. 37"
+        }
+      ]
+    },
+    {
+      "id": "phn-mmlht",
+      "lang": "phn",
+      "form": "𐤌𐤌𐤋𐤇𐤕",
+      "translit": "mmlḥt",
+      "gloss": "salt works",
+      "relation": "cognate",
+      "note": "A place noun formed with m-, in an inscription whose Greek text has the word for salt.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 95, B-, sense 16, KAI 66.1"
+        }
+      ]
+    },
+    {
+      "id": "arc-melah",
+      "lang": "arc",
+      "form": "מֶלַח",
+      "translit": "melaḥ",
+      "gloss": "salt",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מֶלַח ² (M01524), Targum of Leviticus 2:13 and Bekhorot 8b"
+        }
+      ]
+    },
+    {
+      "id": "arc-melah-v",
+      "lang": "arc",
+      "form": "מְלַח",
+      "translit": "məlaḥ",
+      "gloss": "salt, preserve in salt",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְלַח I (M01521), Targum of Leviticus 2:13 and Shabbat 75b"
+        }
+      ]
+    },
+    {
+      "id": "mand-mihla",
+      "lang": "arc",
+      "form": "ࡌࡉࡄࡋࡀ",
+      "translit": "mihla",
+      "gloss": "Mandaic: salt",
+      "relation": "cognate",
+      "note": "The last two letters of the root have changed places.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 266, mihla"
+        }
+      ]
+    },
+    {
+      "id": "gez-malleha",
+      "lang": "gez",
+      "form": "መልሐ",
+      "translit": "malləḥa",
+      "gloss": "season with salt",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መልሐ (TraCES Leeb0c731852c48daaee9a9f7cd45c088), Mark 9:49",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Leeb0c731852c48daaee9a9f7cd45c088"
+        }
+      ]
+    },
+    {
+      "id": "ar-mallaha",
+      "lang": "ar",
+      "form": "مَلَّاحَةٌ",
+      "translit": "mallāḥa",
+      "gloss": "a place where salt is formed",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2733, مَلَّاحَةٌ (n38885)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mullah",
+      "lang": "ar",
+      "form": "مُلَّاحٌ",
+      "translit": "mullāḥ",
+      "gloss": "a salt-tasting plant of open ground, eaten by camels, and by people with milk",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "One authority in the dictionary thought it named for its colour, not its taste.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2733, مُلَّاحٌ (n38884)"
+        }
+      ]
+    },
+    {
+      "id": "akk-malahu",
+      "lang": "akk",
+      "form": "malāḫu",
+      "translit": "malāḫu",
+      "gloss": "sailor",
+      "relation": "loan",
+      "note": "The word for a sailor came into Hebrew and Aramaic from Akkadian, so it has nothing to do with salt.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000027580, malāḫu [sailor]"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 243, malaha, which derives the Aramaic word from it"
+        }
+      ]
+    },
+    {
+      "id": "arc-mallaha",
+      "lang": "arc",
+      "form": "מַלָּחָא",
+      "translit": "mallāḥā",
+      "gloss": "sailor, boatman",
+      "relation": "loan",
+      "note": "From the Akkadian word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַלָּחָא (M01526), Ta'anit 24b"
+        }
+      ]
+    },
+    {
+      "id": "mand-malaha",
+      "lang": "arc",
+      "form": "ࡌࡀࡋࡀࡄࡀ",
+      "translit": "malaha",
+      "gloss": "Mandaic: sailor, mariner, steersman",
+      "relation": "loan",
+      "note": "From the Akkadian word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 243, malaha"
+        }
+      ]
+    },
+    {
+      "id": "ar-malakha",
+      "lang": "ar",
+      "form": "مَلَخَ",
+      "translit": "malakha",
+      "gloss": "pull out, draw out; pull off",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Rags could be cloth torn off, and the heavens torn away like smoke. If so, these words are another root than salt, with ḫ and not ḥ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2734, مَلَخَ (n38895)"
+        }
+      ]
+    },
+    {
+      "id": "akk-malahu-tear",
+      "lang": "akk",
+      "form": "malāḫu",
+      "translit": "malāḫu",
+      "gloss": "tear out",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "A different word from malāḫu “sailor”. It agrees with the Arabic malakha in sound and meaning.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000027140, malāḫu [tear out]"
+        }
+      ]
     }
   ],
   "note": "The worn cloth and dispersing heavens have no demonstrated link to seasoning. The four Peshitta lexemes are SEDRA 1775–1778.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְלַח alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: מֶלַח is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 6."

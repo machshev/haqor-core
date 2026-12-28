@@ -3,7 +3,7 @@
   "root": "צהר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "noonday brightness",
   "summary": "Brightness like the light of noon.",
   "words": [
@@ -30,7 +30,8 @@
       ],
       "cognate_ids": [
         "ar-zuhr",
-        "arc-tihara"
+        "arc-tihara",
+        "ar-zahira"
       ]
     },
     {
@@ -51,6 +52,10 @@
               "ref": "Gen.6.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-zahr",
+            "akk-seru"
           ]
         }
       ],
@@ -141,6 +146,71 @@
         {
           "source": "jastrow-1903",
           "locator": "I00318, sense 3, Babylonian Talmud Shabbat 63a"
+        }
+      ]
+    },
+    {
+      "id": "ar-zahira",
+      "lang": "ar",
+      "form": "ظَهِيرَةٌ",
+      "translit": "ẓahīra",
+      "gloss": "midday, or midday in summer when the heat is fierce",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1929, ظَهِيرَةٌ (n27731)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zahr",
+      "lang": "ar",
+      "form": "ظَهْرٌ",
+      "translit": "ẓahr",
+      "gloss": "the back",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "If the word in Genesis 6:16 means a roof, it could be the back or top of the ark. That is only one reading of the verse, and Arabic does not use this word for a roof here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1927, ظَهْرٌ (n27718)"
+        }
+      ]
+    },
+    {
+      "id": "akk-seru",
+      "lang": "akk",
+      "form": "ṣēru",
+      "translit": "ṣēru",
+      "gloss": "back, surface; on, upon",
+      "relation": "possible",
+      "note": "It bears on the ark's צֹהַר only if that word means a roof. Akkadian has lost the h.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000003060, ṣēru [back]"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsehar",
+      "lang": "arc",
+      "form": "צְהַר",
+      "translit": "ṣəhar",
+      "gloss": "be bright, clear; understand clearly",
+      "relation": "possible",
+      "note": "It has ṣ where Aramaic has ṭ in its word for noon, so it is either another root or a borrowing from the Hebrew. It is not named on any word here.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְהַר (R00143), Kiddushin 39a and Betsah 14b"
         }
       ]
     }

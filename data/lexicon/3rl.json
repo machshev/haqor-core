@@ -3,7 +3,7 @@
   "root": "ערל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "uncircumcised, foreskin",
   "summary": "The foreskin is the flesh removed in circumcision. The related adjective describes a male who retains it. The related verb extends the image to fruit that must be left uneaten.",
   "words": [
@@ -25,7 +25,8 @@
           ],
           "cognate_ids": [
             "ar-n31739",
-            "ar-n31743"
+            "ar-n31743",
+            "arc-arel"
           ]
         }
       ],
@@ -69,6 +70,10 @@
               "ref": "Gen.34.14",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-ghurla",
+            "akk-urullu"
           ]
         }
       ],
@@ -115,6 +120,9 @@
                   "ref": "Hab.2.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-n31739"
               ]
             }
           ]
@@ -140,7 +148,8 @@
           ],
           "cognate_ids": [
             "ar-n31739",
-            "ar-n31743"
+            "ar-n31743",
+            "arc-arel"
           ]
         }
       ]
@@ -189,6 +198,9 @@
               "ref": "Rom.4.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-n31739"
           ]
         },
         {
@@ -216,6 +228,10 @@
               "ref": "Rom.4.11",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-n31743",
+            "arc-arel"
           ]
         }
       ]
@@ -255,6 +271,58 @@
       "sounds": {
         "ע": "ġ"
       }
+    },
+    {
+      "id": "ar-ghurla",
+      "lang": "ar",
+      "form": "غُرْلَةٌ",
+      "translit": "ghurla",
+      "gloss": "foreskin",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2252, غُرْلَةٌ (n31741)"
+        }
+      ]
+    },
+    {
+      "id": "akk-urullu",
+      "lang": "akk",
+      "form": "urullu",
+      "translit": "urullu, usually plural urullātu",
+      "gloss": "foreskin",
+      "relation": "cognate",
+      "note": "Akkadian does not write the first letter, so it does not show which older sound stood there.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000018770, urullu [foreskin]"
+        },
+        {
+          "source": "ebl",
+          "locator": "urullu I",
+          "url": "https://www.ebl.lmu.de/api/words/urullu%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-arel",
+      "lang": "arc",
+      "form": "עָרֵל",
+      "translit": "ʿārēl",
+      "gloss": "uncircumcised",
+      "relation": "cognate",
+      "note": "Found in the Targums, where it may have been taken over from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עָרֵל ² (P01385), Targums to Exodus 12:48, Joshua 5:7 and Jeremiah 9:24"
+        }
+      ]
     }
   ],
   "doctrine": []

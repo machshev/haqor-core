@@ -3,7 +3,7 @@
   "root": "קינ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Kain, lament, spear",
   "summary": "Balaam addresses the Kenites as Kain. David sings a lament over the dead. In the account of Ishbi-benob the same consonants designate his spear. The relationship among these uses is uncertain.",
   "words": [
@@ -33,6 +33,9 @@
                   "ref": "2Sa.3.33",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "gez-qene"
               ]
             }
           ]
@@ -58,6 +61,9 @@
               "ref": "2Sa.1.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-qene"
           ]
         }
       ]
@@ -81,6 +87,9 @@
               "ref": "2Sa.21.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-kwinat"
           ]
         }
       ]
@@ -102,6 +111,9 @@
               "ref": "1Co.14.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "gez-qene"
           ]
         }
       ]
@@ -129,7 +141,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-s01040"
+        "arc-s01040",
+        "ar-qayn"
       ]
     }
   ],
@@ -145,6 +158,73 @@
         {
           "source": "jastrow-1903",
           "locator": "קֵינַי (S01040), Targums to Jeremiah 10:9 and Judges 17:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-qayn",
+      "lang": "ar",
+      "form": "قَيْنٌ",
+      "translit": "qayn",
+      "gloss": "smith, blacksmith; also slave",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "p. 560, root قين, القَيْنُ"
+        },
+        {
+          "source": "biella-1982",
+          "locator": "p. 454, QYN, comparing Arabic qayn “slave; smith”",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-qene",
+      "lang": "gez",
+      "form": "ቅኔ",
+      "translit": "qəne",
+      "gloss": "measured song, chant",
+      "relation": "possible",
+      "note": "Used of the chanting of priests in church. Another word spelled the same means service, and the song may be named from that.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቅኔ (TraCES L310248f721734c1cad801ee4e1427090)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L310248f721734c1cad801ee4e1427090"
+        }
+      ]
+    },
+    {
+      "id": "gez-kwinat",
+      "lang": "gez",
+      "form": "ኲናት",
+      "translit": "kʷinat",
+      "gloss": "spear, lance, javelin",
+      "relation": "possible",
+      "note": "It has the meaning of the Hebrew, and stands in 1 Samuel 17:7 for Goliath's spear. It begins with k and not q, which is not the regular match.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኲናት (TraCES L951daeaa6fb74ffd994b5ceacb87479d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L951daeaa6fb74ffd994b5ceacb87479d"
+        }
+      ]
+    },
+    {
+      "id": "sab-qyn",
+      "lang": "sem",
+      "form": "𐩤𐩺𐩬",
+      "translit": "qyn",
+      "gloss": "Sabaic: administrator of a god or king, governor of a town",
+      "relation": "possible",
+      "note": "It may first have meant a slave of the god, as the Arabic word also means slave. It shares its meaning with none of the words here.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 454, QYN",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }
