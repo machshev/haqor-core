@@ -5531,11 +5531,8 @@ impl Bible {
         }
         let mut stmt = self.db.prepare(&format!(
             "SELECT DISTINCT w.ref >> 16, (w.ref >> 8) & 255, w.ref & 255 \
-             FROM data.word w \
-             WHERE w.surface_id IN (SELECT surface_id FROM data.root_surface \
-                                    WHERE lexeme = ?1 AND sources & 1) \
-                OR w.surface_id IN ({LEXICON_ROOT_SURFACES}) \
-             ORDER BY w.ref",
+             FROM data.word w WHERE {} ORDER BY w.ref",
+            self.root_token_filter()?,
         ))?;
         stmt.query_map([root], |row| {
             Ok(WordOccurrence {
@@ -5560,14 +5557,31 @@ impl Bible {
         if root.is_empty() {
             return Ok(Vec::new());
         }
-        self.ot_tokens(
-            &format!(
-                "w.surface_id IN (SELECT surface_id FROM data.root_surface \
-                                  WHERE lexeme = ?1 AND sources & 1) \
-                 OR w.surface_id IN ({LEXICON_ROOT_SURFACES})"
-            ),
-            [root],
-        )
+        self.ot_tokens(&self.root_token_filter()?, [root])
+    }
+
+    /// The condition on `data.word w` that a token is of the root `?1`: its
+    /// surface is one of the root's, or it is a name the review files under
+    /// the root. Neither lexicon may join such a name to its root (Jericho to
+    /// ריח), and only the token says it is the name and not a word spelled
+    /// alike.
+    fn root_token_filter(&self) -> rusqlite::Result<String> {
+        let mut filter = format!(
+            "(w.surface_id IN (SELECT surface_id FROM data.root_surface \
+                               WHERE lexeme = ?1 AND sources & 1) \
+              OR w.surface_id IN ({LEXICON_ROOT_SURFACES})"
+        );
+        if self.has_table("haqor_lexicon_name")? && self.has_column("word_info", "entry_id")? {
+            let named = "FROM data.word_info i \
+                         JOIN data.haqor_lexicon_name n ON n.id = i.entry_id WHERE i.root = ?1";
+            // By surface as well, since that is what `word` is indexed by.
+            filter.push_str(&format!(
+                " OR (w.surface_id IN (SELECT i.surface_id {named}) \
+                      AND w.info_id IN (SELECT i.info_id {named}))"
+            ));
+        }
+        filter.push(')');
+        Ok(filter)
     }
 
     /// The OT tokens `filter` (a condition on `data.word w`) admits, in
@@ -11016,6 +11030,52 @@ mod tests {
                 .haqor_lexicon_name_at(book, chapter, verse, position)
                 .unwrap();
             assert_eq!(named.map(|(id, _)| id).as_deref(), Some(name), "{word}");
+        }
+    }
+
+    /// A one-word name opens the root its article gives, not its own letters,
+    /// and stands in that root's list.
+    #[test]
+    fn a_one_word_name_has_its_articles_root() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        if !bible.has_table("haqor_lexicon_name_pair").unwrap() {
+            eprintln!("skipping: data/haqor.db files names by their letters");
+            return;
+        }
+        for (root, article) in [
+            ("ריח", "yeriy7wo"),
+            ("גלל", "ggile3aad"),
+            ("רומ", "7iyraam"),
+        ] {
+            let tokens = bible.root_occurrences(RootRef::Hebrew(root)).unwrap();
+            let named: Vec<_> = tokens
+                .iter()
+                .filter(|o| o.haqor_word.as_ref().is_some_and(|(id, _)| id == article))
+                .filter(|o| o.book < 40)
+                .collect();
+            let filed: i64 = bible
+                .db
+                .query_row(
+                    "SELECT count(*) FROM data.word_info WHERE entry_id = ?1",
+                    [article],
+                    |r| r.get(0),
+                )
+                .unwrap();
+            assert!(filed > 0, "{article}");
+            assert_eq!(named.len() as i64, filed, "{article}");
+            for o in named {
+                let info = bible
+                    .hebrew_word_info_at(
+                        &o.surface,
+                        o.book,
+                        o.chapter,
+                        o.verse,
+                        o.position as usize,
+                    )
+                    .unwrap();
+                assert_eq!(info.root, root, "{article}");
+            }
         }
     }
 

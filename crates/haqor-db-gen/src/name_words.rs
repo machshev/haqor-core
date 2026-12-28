@@ -11,6 +11,7 @@
 //! - `word_info` files each word of a name of several (קִרְיַת חֻצוֹת) under
 //!   the root of the part of the name it is, where the review filed them all
 //!   under one root, or under the whole name's letters.
+//!   A name of one word filed under its letters goes under its article's root.
 
 use std::collections::{BTreeMap, HashSet};
 
@@ -301,6 +302,22 @@ pub fn split_compound_roots(db: &Connection) -> Result<usize> {
     Ok(filed)
 }
 
+/// File each name of one word under a root of its article: where the review
+/// filed it under another, mostly the name's own letters (גלעד, יריחו), it
+/// takes the article's first (גלל, ריח). A name whose article gives no root
+/// stays as it is. Returns how many words were filed anew.
+pub fn file_single_names(db: &Connection) -> Result<usize> {
+    Ok(db.execute(
+        "UPDATE word_info SET root = r.root \
+         FROM haqor_lexicon_name n JOIN haqor_lexicon_name_root r ON r.id = n.id AND r.ord = 0 \
+         WHERE n.id = word_info.entry_id \
+           AND replace(json_extract(n.json, '$.name'), '־', ' ') NOT LIKE '% %' \
+           AND word_info.root NOT IN \
+               (SELECT root FROM haqor_lexicon_name_root WHERE id = n.id)",
+        [],
+    )?)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -400,6 +417,35 @@ mod tests {
                 .collect::<rusqlite::Result<Vec<_>>>()?;
             let expected: Vec<&str> = words.iter().map(|w| w.3).collect();
             assert_eq!(roots, expected);
+        }
+        Ok(())
+    }
+
+    #[test]
+    fn a_name_of_one_word_takes_its_articles_root() -> Result<()> {
+        let db = db()?;
+        db.execute_batch(
+            "DROP TABLE word_info;
+             CREATE TABLE word_info(info_id INTEGER PRIMARY KEY, entry_id, root);
+             CREATE TABLE haqor_lexicon_name_root(id, ord, root);
+             INSERT INTO haqor_lexicon_name VALUES
+               ('gilead', '{\"name\":\"גִּלְעָד\"}'),
+               ('unknown', '{\"name\":\"בַּרְנֵעַ\"}'),
+               ('huzoth', '{\"name\":\"קִרְיַת חֻצוֹת\"}');
+             INSERT INTO haqor_lexicon_name_root VALUES
+               ('gilead', 0, 'גלל'), ('gilead', 1, 'עוד'),
+               ('huzoth', 0, 'קרה'), ('huzoth', 1, 'חוצ');
+             INSERT INTO word_info VALUES
+               (0, 'gilead', 'גלעד'), (1, 'gilead', 'עוד'), (2, 'unknown', 'ברנע'),
+               (3, 'huzoth', 'קריתחצות'), (4, NULL, 'גלעד');",
+        )?;
+        for filed in [1, 0] {
+            assert_eq!(file_single_names(&db)?, filed);
+            let roots = db
+                .prepare("SELECT root FROM word_info ORDER BY info_id")?
+                .query_map([], |r| r.get::<_, String>(0))?
+                .collect::<rusqlite::Result<Vec<_>>>()?;
+            assert_eq!(roots, ["גלל", "עוד", "ברנע", "קריתחצות", "גלעד"]);
         }
         Ok(())
     }
