@@ -3,7 +3,7 @@
   "root": "שער",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "gate",
     "city",
@@ -55,7 +55,9 @@
       "cognate_ids": [
         "ar-thaghr",
         "uga-tgr",
-        "phn-gate"
+        "phn-gate",
+        "arc-taraa",
+        "mand-tira"
       ],
       "summary": "About 370 times. The opening in a wall, with its doors, posts and bar, and the open place inside it where the city met.",
       "senses": [
@@ -547,7 +549,8 @@
       ],
       "cognate_ids": [
         "uga-tgr",
-        "phn-gatekeeper"
+        "phn-gatekeeper",
+        "arc-taraa-keeper"
       ],
       "summary": "The man of the gate, who keeps it: at a city gate, and among the Levites who kept the gates, thresholds and stores of Yahweh's house. Ugaritic ṯġr and Phoenician šʿr name the gatekeeper with the same word as the gate.",
       "senses": [
@@ -660,7 +663,8 @@
         "v.fb.ab"
       ],
       "cognate_ids": [
-        "ar-sir"
+        "ar-sir",
+        "arc-shaara"
       ],
       "summary": "Once, Gen 26:12, of Isaac's harvest. Arabic siʿr “price, rate” shows š and ʿ behind its letters, against ṯ and ġ for the gate: a second older root in the same spelling. Its sense rests on that one verse, the kindred verb “reckon” (Pro 23:7) and the Arabic.",
       "senses": [
@@ -705,7 +709,8 @@
         "v.fb.aa"
       ],
       "cognate_ids": [
-        "ar-sir"
+        "ar-sir",
+        "arc-shaara"
       ],
       "summary": "Once, Pro 23:7. Like the noun “measure”, it goes with Arabic siʿr “price” (š, ʿ), another older root than the gate's ṯġr. Its sense rests on that one verse and the Arabic.",
       "stems": [
@@ -836,7 +841,9 @@
       "cognate_ids": [
         "ar-thaghr",
         "uga-tgr",
-        "phn-gate"
+        "phn-gate",
+        "arc-taraa",
+        "mand-tira"
       ],
       "summary": "The Aramaic of Daniel. Aramaic writes ת for the older ṯ and keeps ע for ġ, with the last two letters in the other order (t-r-ʿ against ṯ-ġ-r); the same word as Hebrew שַׁעַר.",
       "senses": [
@@ -884,7 +891,8 @@
       ],
       "cognate_ids": [
         "uga-tgr",
-        "phn-gatekeeper"
+        "phn-gatekeeper",
+        "arc-taraa-keeper"
       ],
       "senses": [
         {
@@ -913,7 +921,9 @@
       "cognate_ids": [
         "ar-thaghr",
         "uga-tgr",
-        "phn-gate"
+        "phn-gate",
+        "arc-taraa",
+        "mand-tira"
       ],
       "summary": "The Peshitta's word for both πύλη and θύρα: a city or temple gate, the door of a house or tomb, and in אַפַּי תַּרעָא “the face of the door”, the veil of the temple.",
       "senses": [
@@ -1035,7 +1045,8 @@
       "gloss": "doorkeeper",
       "cognate_ids": [
         "uga-tgr",
-        "phn-gatekeeper"
+        "phn-gatekeeper",
+        "arc-taraa-keeper"
       ],
       "senses": [
         {
@@ -1061,7 +1072,9 @@
       "root": "תרע",
       "gloss": "break forth, flow",
       "cognate_ids": [
-        "ar-thaghr"
+        "ar-thaghr",
+        "arc-tera",
+        "gez-saara"
       ],
       "summary": "Once in the New Testament. Arabic ṯaġara is to break a wall so as to make a gap; here it is blood breaking out of the body. The link to the gate is the breach or opening. Only the Arabic supports it: a weak tie, resting on one verse.",
       "stems": [
@@ -1248,6 +1261,117 @@
         "ע": "ʿ"
       },
       "note": "Arabic s answers to Hebrew š, and ʿ to ʿ: another older root than the gate's ṯġr. A price is a reckoned amount, as שַׁעַר “measure” and the verb “reckon”. Arabic سعر also means kindling fire, which has no Hebrew counterpart here."
+    },
+    {
+      "id": "arc-taraa",
+      "origin": "gate",
+      "lang": "arc",
+      "form": "תַּרְעָא",
+      "translit": "tarʿā",
+      "gloss": "door, gate; market, market price",
+      "relation": "cognate",
+      "note": "The Targums use it for the Hebrew gate. The Talmud also uses it for the market price, a price named from the market at the gate.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרַע, תַּרְעָא (V01031), Targum Exodus 32:27"
+        }
+      ]
+    },
+    {
+      "id": "arc-taraa-keeper",
+      "origin": "gate",
+      "lang": "arc",
+      "form": "תָּרָעָא",
+      "translit": "tārāʿā",
+      "gloss": "gatekeeper, guard",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תָּרָעָא (V01032), Targum 1 Chronicles 9:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-tera",
+      "origin": "gate",
+      "lang": "arc",
+      "form": "תְּרַע",
+      "translit": "təraʿ",
+      "gloss": "break, shatter, make a breach",
+      "relation": "possible",
+      "note": "The breaking of an opening, as Arabic ṯaġara is. It may instead be formed from another root, “shatter”, with t- before it.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרַע I (V01030), Targum Judges 6:30"
+        }
+      ]
+    },
+    {
+      "id": "mand-tira",
+      "origin": "gate",
+      "lang": "arc",
+      "form": "ࡕࡉࡓࡀ",
+      "translit": "tira",
+      "gloss": "Mandaic: door, portal, entrance",
+      "relation": "cognate",
+      "note": "“The gateway of death” is one of its uses, as Hebrew has “the gates of death”.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 486, tira"
+        }
+      ]
+    },
+    {
+      "id": "gez-saara",
+      "origin": "gate",
+      "lang": "gez",
+      "form": "ሰዐረ",
+      "translit": "saʿara",
+      "gloss": "break, tear apart, undo, abolish",
+      "relation": "possible",
+      "note": "The breaking fits Arabic ṯaġara, “breach a wall”, but the Ge’ez is used of breaking a covenant or a sabbath, and its letters would answer to other older sounds as well.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰዐረ (TraCES L23518ea0851645e5a58bee66584a3937)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L23518ea0851645e5a58bee66584a3937"
+        }
+      ]
+    },
+    {
+      "id": "arc-shaara",
+      "origin": "reckon",
+      "lang": "arc",
+      "form": "שַׁעֲרָא",
+      "translit": "šaʿărā",
+      "gloss": "market price; percentage, interest",
+      "relation": "possible",
+      "note": "Aramaic with š, beside its own word for the gate with t. It may be borrowed from Hebrew.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁעֲרָא I and II (U01688, U01689)"
+        }
+      ]
     }
   ],
   "doctrine": [

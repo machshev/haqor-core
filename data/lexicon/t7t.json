@@ -3,7 +3,7 @@
   "root": "תחת",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "grammar",
     "place",
@@ -28,7 +28,9 @@
         "uga-tht",
         "phn-tht",
         "sab-tht",
-        "arc-tehot"
+        "arc-tehot",
+        "gez-taht",
+        "mand-atutia"
       ],
       "pos": "preposition",
       "gloss": "under, beneath; (one's) place; in place of, instead of; in return for; (תַּחַת אֲשֶׁר) because",
@@ -702,7 +704,8 @@
       ],
       "cognate_ids": [
         "ar-tahtani",
-        "sab-tht"
+        "sab-tht",
+        "arc-tahtaa"
       ],
       "pos": "adjective",
       "gloss": "lower, lowest; (pl. תַּחְתִּיּוֹת) the lowest parts, the depths",
@@ -923,7 +926,8 @@
       ],
       "cognate_ids": [
         "ar-tahtani",
-        "sab-tht"
+        "sab-tht",
+        "arc-tahtaa"
       ],
       "pos": "adjective",
       "gloss": "lower, lowest",
@@ -1002,7 +1006,9 @@
         "arc-tehot",
         "ar-tahta",
         "uga-tht",
-        "phn-tht"
+        "phn-tht",
+        "gez-taht",
+        "mand-atutia"
       ],
       "pos": "preposition",
       "gloss": "under, beneath; from under",
@@ -1064,7 +1070,9 @@
         "ar-tahta",
         "uga-tht",
         "phn-tht",
-        "sab-tht"
+        "sab-tht",
+        "gez-taht",
+        "mand-atutia"
       ],
       "pos": "preposition",
       "gloss": "under; (לְתַחְתּ) below, down",
@@ -1182,7 +1190,8 @@
       "root": "תחית",
       "cognate_ids": [
         "ar-tahtani",
-        "sab-tht"
+        "sab-tht",
+        "arc-tahtaa"
       ],
       "pos": "adjective",
       "gloss": "lower, lowest; (fem.) the lower parts",
@@ -1355,6 +1364,54 @@
           "source": "jastrow-1903",
           "locator": "s.v. תְּחוֹת",
           "note": "\"= h. תַּחַת, under, beneath, in place of. Targ. Ps. X, 7. Targ. Y. Ex. XIX, 17. Targ. O. ib. X, 23. Targ. Gen. XXXVI, 33. Targ. O. ib. II, 21\"; Y. Snh. I, 18b תְּחוֹתַי \"in my place\"."
+        }
+      ]
+    },
+    {
+      "id": "gez-taht",
+      "lang": "gez",
+      "form": "ታሕት",
+      "translit": "tāḥt",
+      "gloss": "the lower part, what is below; (tāḥta) under, below",
+      "relation": "cognate",
+      "note": "A noun of place that serves as adverb and preposition, as the Hebrew does.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ታሕት, Genesis 1:7 and 18:4 (TraCES L82e30798667442a2af0c59f259639522)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L82e30798667442a2af0c59f259639522"
+        }
+      ]
+    },
+    {
+      "id": "mand-atutia",
+      "lang": "arc",
+      "form": "ࡀࡕࡅࡕࡉࡀ, ࡕࡅࡕࡉࡀ",
+      "translit": "atutia, tutia",
+      "gloss": "Mandaic: beneath, under, below; under the authority of",
+      "relation": "cognate",
+      "note": "The ḥ has been lost.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 43, atutia"
+        }
+      ]
+    },
+    {
+      "id": "arc-tahtaa",
+      "lang": "arc",
+      "form": "תַּחְתָּאָה",
+      "translit": "taḥtāʾā",
+      "gloss": "lower, nethermost",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּחְתָּאָה (V00392), Targum Joshua 15:19 and Judges 1:15"
         }
       ]
     }

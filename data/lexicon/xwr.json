@@ -135,7 +135,9 @@
           ],
           "cognate_ids": [
             "syc-shura",
-            "arc-shur"
+            "arc-shur",
+            "mand-shura",
+            "ar-sur"
           ]
         }
       ],
@@ -171,7 +173,11 @@
       "cognate_ids": [
         "ar-thawr",
         "uga-thr",
-        "akk-shuru"
+        "akk-shuru",
+        "sab-thwr",
+        "gez-sor",
+        "arc-tora",
+        "mand-taura"
       ],
       "origin": "bull"
     },
@@ -197,7 +203,11 @@
         }
       ],
       "gender": "f",
-      "origin": "wall"
+      "origin": "wall",
+      "cognate_ids": [
+        "ar-sura",
+        "arc-shurta"
+      ]
     },
     {
       "word_id": 6,
@@ -229,7 +239,10 @@
           ]
         }
       ],
-      "origin": "uncertain"
+      "origin": "uncertain",
+      "cognate_ids": [
+        "ar-sara-go"
+      ]
     },
     {
       "word_id": 7,
@@ -283,7 +296,9 @@
       "lang": "arc",
       "cognate_ids": [
         "syc-shura",
-        "arc-shur"
+        "arc-shur",
+        "mand-shura",
+        "ar-sur"
       ],
       "origin": "wall"
     },
@@ -314,7 +329,9 @@
       "lang": "syc",
       "cognate_ids": [
         "syc-shura",
-        "arc-shur"
+        "arc-shur",
+        "mand-shura",
+        "ar-sur"
       ],
       "origin": "wall"
     },
@@ -363,7 +380,13 @@
         }
       ],
       "lang": "syc",
-      "origin": "uncertain"
+      "origin": "uncertain",
+      "cognate_ids": [
+        "arc-shwar",
+        "mand-shwr",
+        "ar-sara-leap",
+        "gez-sarara"
+      ]
     },
     {
       "word_id": 11,
@@ -398,7 +421,12 @@
       ],
       "cognate_ids": [
         "uga-thr",
-        "akk-shuru"
+        "akk-shuru",
+        "ar-thawr",
+        "sab-thwr",
+        "gez-sor",
+        "arc-tora",
+        "mand-taura"
       ],
       "origin": "bull"
     }
@@ -499,6 +527,242 @@
         }
       ],
       "origin": "wall"
+    },
+    {
+      "id": "sab-thwr",
+      "origin": "bull",
+      "lang": "sem",
+      "form": "𐩻𐩥𐩧",
+      "translit": "ṯwr",
+      "gloss": "Sabaic: bull; also a title of gods",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 543, ṮWR",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-sor",
+      "origin": "bull",
+      "lang": "gez",
+      "form": "ሶር",
+      "translit": "sor",
+      "gloss": "bull, ox",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሶር, Numbers 29:8 (TraCES L459443b6d10c404da1297a9ff779f877)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L459443b6d10c404da1297a9ff779f877"
+        }
+      ]
+    },
+    {
+      "id": "arc-tora",
+      "origin": "bull",
+      "lang": "arc",
+      "form": "תּוֹר, תּוֹרָא",
+      "translit": "tōr, tōrā",
+      "gloss": "ox",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תּוֹר (V00275), Targum Exodus 21:28"
+        }
+      ]
+    },
+    {
+      "id": "mand-taura",
+      "origin": "bull",
+      "lang": "arc",
+      "form": "ࡕࡀࡅࡓࡀ",
+      "translit": "taura",
+      "gloss": "Mandaic: bull, ox; the constellation Taurus",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 478, taura"
+        }
+      ]
+    },
+    {
+      "id": "mand-shura",
+      "origin": "wall",
+      "lang": "arc",
+      "form": "ࡔࡅࡓࡀ",
+      "translit": "šura",
+      "gloss": "Mandaic: wall",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 456–457, šura 3"
+        }
+      ]
+    },
+    {
+      "id": "ar-sur",
+      "origin": "wall",
+      "lang": "ar",
+      "form": "سُورٌ",
+      "translit": "sūr",
+      "gloss": "the wall of a city or town",
+      "relation": "possible",
+      "note": "The sounds match, but the Arabic word may be borrowed from Aramaic.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1464, سُورٌ (n21208)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sura",
+      "origin": "wall",
+      "lang": "ar",
+      "form": "سُورَةٌ",
+      "translit": "sūra",
+      "gloss": "a row of stones or bricks in a wall; also rank, eminence",
+      "relation": "possible",
+      "note": "It joins the row to the wall, as this Hebrew root may do. It goes with sūr, the wall, which may be borrowed from Aramaic.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1465, سُورَةٌ (n21210)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shurta",
+      "origin": "wall",
+      "lang": "arc",
+      "form": "שׁוּרְתָא",
+      "translit": "šūrətā",
+      "gloss": "row, line",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּרְתָא (U00556), Targum Job 33:27"
+        }
+      ]
+    },
+    {
+      "id": "arc-shwar",
+      "origin": "uncertain",
+      "lang": "arc",
+      "form": "שַׁוַּר",
+      "translit": "šawwar",
+      "gloss": "(pael) stride, leap, run",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁוַור (U00355), Targum Song of Songs 2:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-shwr",
+      "origin": "uncertain",
+      "lang": "arc",
+      "form": "ࡔࡅࡓ",
+      "translit": "šwr",
+      "gloss": "Mandaic: leap, jump, spring up, mount",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 456, ŠWR"
+        }
+      ]
+    },
+    {
+      "id": "ar-sara-leap",
+      "origin": "uncertain",
+      "lang": "ar",
+      "form": "سَارَ، يَسُورُ",
+      "translit": "sāra, yasūru",
+      "gloss": "leap, spring; assault",
+      "relation": "cognate",
+      "note": "Arabic s answers to the older š.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1464, سَارَ under سور (n21203)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sarara",
+      "origin": "uncertain",
+      "lang": "gez",
+      "form": "ሰረረ",
+      "translit": "sarara",
+      "gloss": "leap, spring upon; fly",
+      "relation": "possible",
+      "note": "The meaning is the same, but the r is doubled where the others have a middle w.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰረረ, Habakkuk 1:8 (TraCES La2e966e8c8244db390a0f817699a589b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La2e966e8c8244db390a0f817699a589b"
+        }
+      ]
+    },
+    {
+      "id": "ar-sara-go",
+      "origin": "uncertain",
+      "lang": "ar",
+      "form": "سَارَ، يَسِيرُ",
+      "translit": "sāra, yasīru",
+      "gloss": "go, journey, travel; depart",
+      "relation": "possible",
+      "note": "The meaning is close and s answers to š, but the middle letter is y, not w.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1483, سَارَ under سير (n21410)"
+        }
+      ]
     }
   ],
   "doctrine": [],

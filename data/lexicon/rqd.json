@@ -3,7 +3,7 @@
   "root": "רקד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms",
     "creation",
@@ -46,7 +46,9 @@
                 "akk-riqdu",
                 "arc-rqad",
                 "mand-rqd",
-                "mand-rquda"
+                "mand-rquda",
+                "ar-raqadan",
+                "phn-mrqd"
               ]
             }
           ]
@@ -76,7 +78,9 @@
                 "akk-riqdu",
                 "arc-rqad",
                 "mand-rqd",
-                "mand-rquda"
+                "mand-rquda",
+                "ar-raqadan",
+                "phn-mrqd"
               ]
             }
           ]
@@ -94,6 +98,9 @@
                   "ref": "Psa.29.6",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-raqadan"
               ]
             }
           ]
@@ -229,6 +236,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. rquda"
+        }
+      ]
+    },
+    {
+      "id": "ar-raqadan",
+      "lang": "ar",
+      "form": "رَقَدَانٌ",
+      "translit": "raqadān",
+      "gloss": "leaping for liveliness, as a lamb or kid does",
+      "relation": "cognate",
+      "note": "Psalm 114:4 has the hills skip like lambs. The common Arabic verb of these letters, raqada, means “sleep”, which nothing here ties to the leaping.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1135, رَقَدَانٌ (n16333)"
+        }
+      ]
+    },
+    {
+      "id": "phn-mrqd",
+      "lang": "phn",
+      "form": "Balmarcodi",
+      "translit": "bʿl mrqd",
+      "gloss": "(name of a god) Baal of Dancing",
+      "relation": "possible",
+      "note": "Known only in Greek and Latin letters. The meaning rests on taking the second word as “dancing”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 116, BʿL MRQD"
         }
       ]
     }

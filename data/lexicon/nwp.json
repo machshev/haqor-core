@@ -184,7 +184,9 @@
               ],
               "cognate_ids": [
                 "arc-nuph",
-                "akk-napu"
+                "akk-napu",
+                "arc-napi",
+                "gez-nafaya"
               ]
             }
           ]
@@ -427,7 +429,9 @@
           ],
           "cognate_ids": [
             "akk-napu",
-            "akk-nappitu"
+            "akk-nappitu",
+            "arc-napya",
+            "gez-manfe"
           ]
         },
         {
@@ -605,6 +609,10 @@
             {
               "ref": "Sng.4.11"
             }
+          ],
+          "cognate_ids": [
+            "phn-npt",
+            "uga-nbt"
           ]
         }
       ],
@@ -669,6 +677,97 @@
         {
           "source": "lane",
           "locator": "p. 3039, root نوف, مُنِيفٌ (n44184)"
+        }
+      ]
+    },
+    {
+      "id": "arc-napya",
+      "lang": "arc",
+      "form": "נַפְיָא",
+      "translit": "nap̄yā",
+      "gloss": "fan, winnow; sieve",
+      "relation": "cognate",
+      "note": "Like the Akkadian, from a verb with a weak third letter (נְפֵי “winnow”).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נַפְיָא (N01038)"
+        }
+      ]
+    },
+    {
+      "id": "arc-napi",
+      "lang": "arc",
+      "form": "נַפֵּי",
+      "translit": "nappē",
+      "gloss": "(pael) fan, winnow",
+      "relation": "cognate",
+      "note": "The verb of the Aramaic sieve, with a weak third letter where the Hebrew has a middle w.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְפֵי (N01037)"
+        }
+      ]
+    },
+    {
+      "id": "gez-nafaya",
+      "lang": "gez",
+      "form": "ነፈየ",
+      "translit": "nafaya",
+      "gloss": "sift through a sieve",
+      "relation": "cognate",
+      "note": "A verb with a weak third letter, as in Akkadian and Aramaic, not a middle w.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነፈየ (TraCES L7dd415886e1249b6a61ab9b68cb6467a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L7dd415886e1249b6a61ab9b68cb6467a"
+        }
+      ]
+    },
+    {
+      "id": "gez-manfe",
+      "lang": "gez",
+      "form": "መንፌ",
+      "translit": "manfe",
+      "gloss": "sieve, strainer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መንፌ (TraCES Ldb062b7e203145fca59e77daf49267e1)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ldb062b7e203145fca59e77daf49267e1"
+        }
+      ]
+    },
+    {
+      "id": "phn-npt",
+      "lang": "phn",
+      "form": "𐤍𐤐𐤕",
+      "translit": "npt",
+      "gloss": "honey",
+      "relation": "cognate",
+      "note": "Punic: “Put honey upon the swelling” (KAI 76 B 8). The same three letters as the Hebrew word.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 333, NPT"
+        }
+      ]
+    },
+    {
+      "id": "uga-nbt",
+      "lang": "uga",
+      "form": "𐎐𐎁𐎚",
+      "translit": "nbt",
+      "gloss": "honey",
+      "relation": "possible",
+      "note": "The same meaning, with b where Hebrew and Punic have p.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "nbt[honey]N x000001810"
         }
       ]
     }

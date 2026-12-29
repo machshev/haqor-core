@@ -3,7 +3,7 @@
   "root": "בער",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "fire",
     "livestock",
@@ -41,7 +41,8 @@
               "cognate_ids": [
                 "arc-bear",
                 "uga-bar",
-                "pun-bar"
+                "pun-bar",
+                "mand-bar"
               ]
             },
             {
@@ -61,7 +62,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-bear"
+                "arc-bear",
+                "mand-bar"
               ]
             }
           ]
@@ -86,7 +88,8 @@
               "cognate_ids": [
                 "arc-bear",
                 "uga-bar",
-                "pun-bar"
+                "pun-bar",
+                "mand-bar"
               ]
             },
             {
@@ -98,6 +101,9 @@
                   "ref": "Exo.22.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-bar"
               ]
             },
             {
@@ -112,6 +118,10 @@
                 {
                   "ref": "2Ki.23.24"
                 }
+              ],
+              "cognate_ids": [
+                "syc-bar",
+                "arc-bear-clear"
               ]
             }
           ]
@@ -136,7 +146,8 @@
               "cognate_ids": [
                 "arc-bear",
                 "uga-bar",
-                "pun-bar"
+                "pun-bar",
+                "mand-bar"
               ]
             },
             {
@@ -148,6 +159,9 @@
                   "ref": "Exo.22.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-bar"
               ]
             }
           ]
@@ -168,7 +182,8 @@
               ],
               "cognate_ids": [
                 "arc-bear",
-                "uga-bar"
+                "uga-bar",
+                "mand-bar"
               ]
             }
           ]
@@ -256,7 +271,11 @@
             }
           ],
           "cognate_ids": [
-            "ar-bair"
+            "ar-bair",
+            "arc-beira",
+            "mand-bira",
+            "sab-bar",
+            "gez-beera"
           ]
         }
       ],
@@ -314,7 +333,8 @@
             }
           ],
           "cognate_ids": [
-            "uga-bar"
+            "uga-bar",
+            "mand-bar"
           ]
         }
       ],
@@ -341,7 +361,11 @@
             }
           ],
           "cognate_ids": [
-            "ar-bair"
+            "ar-bair",
+            "arc-beira",
+            "mand-bira",
+            "sab-bar",
+            "gez-beera"
           ]
         }
       ]
@@ -362,6 +386,10 @@
               "ref": "2Ti.3.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-bar",
+            "mand-bar"
           ]
         }
       ]
@@ -464,6 +492,117 @@
           "source": "lane",
           "locator": "p. 226, root بعر, بَعِيرٌ (n2885)",
           "note": "“A camel, male or female; … as applied to a camel, like إِنْسَانٌ applied to a human being”; the root’s verb بَعَرَ is said of a camel, sheep or goat dropping its dung (n2879)."
+        }
+      ]
+    },
+    {
+      "id": "syc-bar",
+      "lang": "syc",
+      "form": "ܒܥܪ",
+      "translit": "bʿar",
+      "gloss": "pluck one by one, pick out, graze; be fierce or cruel; (pael) root up, gather out, glean",
+      "relation": "cognate",
+      "note": "One verb with three of the Hebrew’s meanings beside each other: grazing, clearing out, and being like a beast.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 51, ܒܥܪ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0060.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-bar",
+      "lang": "arc",
+      "form": "ࡁࡀࡓ",
+      "translit": "bar",
+      "gloss": "Mandaic: burn, consume, be fierce, burn with rage",
+      "relation": "cognate",
+      "note": "The ʿ is no longer written in Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 49, BAR II"
+        }
+      ]
+    },
+    {
+      "id": "mand-bira",
+      "lang": "arc",
+      "form": "ࡁࡉࡓࡀ",
+      "translit": "bira",
+      "gloss": "Mandaic: domestic cattle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 62, bira 2"
+        }
+      ]
+    },
+    {
+      "id": "sab-bar",
+      "lang": "sem",
+      "form": "𐩨𐩲𐩧",
+      "translit": "bʿr",
+      "gloss": "Sabaic: head of cattle; livestock, herds, especially of camels",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 51, BʿR",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-beera",
+      "lang": "gez",
+      "form": "ብዕራ, ብዕራይ",
+      "translit": "bəʿrā, bəʿrāy",
+      "gloss": "ox, especially one for ploughing; cattle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ብዕራዊ, Exodus 20:17 (TraCES Laf29ef62e61c42af8f58824441c712d9)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Laf29ef62e61c42af8f58824441c712d9"
+        }
+      ]
+    },
+    {
+      "id": "arc-bear-clear",
+      "lang": "arc",
+      "form": "בְּעַר",
+      "translit": "bəʿar",
+      "gloss": "remove, dispose of (leaven)",
+      "relation": "possible",
+      "note": "It is used of the leaven cleared out before Passover, and may follow the Hebrew of that law.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּעַר I, 2 (B01063)"
+        }
+      ]
+    },
+    {
+      "id": "ar-bar",
+      "lang": "ar",
+      "form": "بَعْرٌ",
+      "translit": "baʿr",
+      "gloss": "dung of camels, sheep and goats; (verb) void dung",
+      "relation": "cognate",
+      "note": "The same Arabic root as the camel, baʿīr. No Hebrew word of the root has this meaning, so it is named on none.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 226, بَعَرَ (n2879) and بَعْرٌ (n2882)"
         }
       ]
     }

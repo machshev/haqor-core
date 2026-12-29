@@ -3,7 +3,7 @@
   "root": "שפכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "pour",
     "out"
@@ -139,7 +139,8 @@
         "arc-pour",
         "ar-safaka",
         "uga-spk",
-        "akk-sapaku"
+        "akk-sapaku",
+        "mand-shpk"
       ]
     },
     {
@@ -168,7 +169,11 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-sapaku"
+        "akk-sapaku",
+        "arc-pour",
+        "ar-safaka",
+        "uga-spk",
+        "mand-shpk"
       ]
     },
     {
@@ -282,6 +287,40 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000430 špk [pour] V, AKK011691 šapāku [heap up]"
+        }
+      ]
+    },
+    {
+      "id": "mand-shpk",
+      "lang": "arc",
+      "form": "ࡔࡐࡊ",
+      "translit": "špk",
+      "gloss": "Mandaic: pour, instil; (noun špikia) pourings out of blood",
+      "relation": "cognate",
+      "note": "Mostly of pouring wisdom into the heart; the noun is used of bloodshed.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 472, ŠPK and špikia"
+        }
+      ]
+    },
+    {
+      "id": "gez-sabaka",
+      "lang": "gez",
+      "form": "ሰበከ",
+      "translit": "sabaka",
+      "gloss": "pour out metal, cast, melt",
+      "relation": "possible",
+      "note": "A pouring of metal, as Akkadian šipku also is, but with b where the others have p; Arabic has a separate verb with b for casting metal.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰበከ (TraCES Lf72046052bb547f58f102b360552d7b4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf72046052bb547f58f102b360552d7b4"
         }
       ]
     }

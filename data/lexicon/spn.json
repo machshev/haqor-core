@@ -3,7 +3,7 @@
   "root": "ספנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cover, reserve, hide",
   "summary": "What is covered can be set aside for someone or concealed from sight. Both spellings occur in Moses’ blessings.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Deu.33.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sfan"
               ]
             },
             {
@@ -48,6 +51,9 @@
                   "ref": "1Ki.7.7",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "phn-mspn"
               ]
             }
           ]
@@ -98,6 +104,9 @@
               "ref": "1Ki.6.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "phn-mspn"
           ]
         }
       ]
@@ -124,7 +133,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-o01361"
+            "arc-o01361",
+            "mand-spinta",
+            "ar-safina",
+            "akk-x000058110"
           ]
         }
       ]
@@ -151,7 +163,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000058110"
+            "akk-x000058110",
+            "arc-o01361",
+            "mand-spinta",
+            "ar-safina"
           ]
         }
       ]
@@ -174,7 +189,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-o01389"
+            "arc-o01389",
+            "ar-saffan"
           ]
         }
       ]
@@ -224,6 +240,95 @@
         }
       ],
       "note": "The Akkadian and Aramaic forms name a vessel. The direction of transmission is uncertain."
+    },
+    {
+      "id": "phn-mspn",
+      "lang": "phn",
+      "form": "𐤌𐤎𐤐𐤍, 𐤌𐤎𐤐𐤍𐤕",
+      "translit": "mspn, mspnt",
+      "gloss": "ceiling",
+      "relation": "cognate",
+      "note": "The ceiling of a portico at Byblos, and in a Neo-Punic building record beside its bronze doors: the root’s consonants with m- before them, for the same part of a building as the Hebrew covering of timber.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 299, MSPN and MSPNT"
+        }
+      ]
+    },
+    {
+      "id": "arc-sfan",
+      "lang": "arc",
+      "form": "סְפַן",
+      "translit": "səp̄an",
+      "gloss": "brighten, scour; regard; look out for, provide, store",
+      "relation": "possible",
+      "note": "The storing up is near the portion reserved in Deuteronomy 33:21. How it goes with scouring, and with covering over, is not shown.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְפַן (O01387)"
+        }
+      ]
+    },
+    {
+      "id": "mand-spinta",
+      "lang": "arc",
+      "form": "ࡎࡐࡉࡍࡕࡀ",
+      "translit": "spinta",
+      "gloss": "Mandaic: sailing-ship, boat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 334–335, spinta"
+        }
+      ]
+    },
+    {
+      "id": "ar-safina",
+      "lang": "ar",
+      "form": "سَفِينَةٌ",
+      "translit": "safīna",
+      "gloss": "ship, boat",
+      "relation": "loan",
+      "note": "Commonly taken as borrowed from Aramaic. The Arabic writers explain it instead from the paring of the water’s surface.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1375, سَفِينَةٌ (n20017)"
+        }
+      ]
+    },
+    {
+      "id": "ar-saffan",
+      "lang": "ar",
+      "form": "سَفَّانٌ",
+      "translit": "saffān",
+      "gloss": "builder of ships or boats; navigator, master of a ship",
+      "relation": "loan",
+      "note": "It goes with safīna, the ship, commonly taken as borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1375, سَفَّانٌ (n20018)"
+        }
+      ]
+    },
+    {
+      "id": "ar-safana",
+      "lang": "ar",
+      "form": "سَفَنَ",
+      "translit": "safana",
+      "gloss": "pare, peel, strip off the surface; (safan) an adze for hewing",
+      "relation": "possible",
+      "note": "The consonants match, but paring a surface off is not covering one over, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1375, سَفَنَهُ (n20012) and سَفَنٌ (n20013)"
+        }
+      ]
     }
   ],
   "doctrine": []

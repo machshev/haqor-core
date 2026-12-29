@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ענז",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "flock",
@@ -86,7 +86,9 @@
             "akk-enzu",
             "uga-iz",
             "phn-iz",
-            "arc-iz"
+            "arc-iz",
+            "sab-anz",
+            "mand-enza"
           ]
         },
         {
@@ -289,7 +291,9 @@
             "akk-enzu",
             "uga-iz",
             "phn-iz",
-            "arc-iz"
+            "arc-iz",
+            "sab-anz",
+            "mand-enza"
           ]
         },
         {
@@ -353,7 +357,13 @@
             }
           ],
           "cognate_ids": [
-            "arc-iz"
+            "arc-iz",
+            "ar-anz",
+            "akk-enzu",
+            "uga-iz",
+            "phn-iz",
+            "sab-anz",
+            "mand-enza"
           ]
         }
       ],
@@ -582,7 +592,13 @@
       "gender": "f",
       "gloss": "goat",
       "cognate_ids": [
-        "arc-iz"
+        "arc-iz",
+        "ar-anz",
+        "akk-enzu",
+        "uga-iz",
+        "phn-iz",
+        "sab-anz",
+        "mand-enza"
       ],
       "summary": "The Peshitta's word for goat, used once in its New Testament, for the goatskins of Heb 11:37.",
       "senses": [
@@ -687,6 +703,44 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. עִיז (עִיזָּא, עִזָּא)"
+        }
+      ]
+    },
+    {
+      "id": "sab-anz",
+      "lang": "sem",
+      "form": "𐩲𐩬𐩸",
+      "translit": "ʿnz",
+      "gloss": "Sabaic: goats",
+      "relation": "cognate",
+      "note": "Listed among plundered herds, “camels, cattle and goats”. It keeps the n, as Arabic and Akkadian do.",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 373, ʿNZ (Ry 508/6)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-enza",
+      "lang": "arc",
+      "form": "ࡏࡍࡆࡀ",
+      "translit": "ʿnza",
+      "gloss": "Mandaic: goat, nanny-goat",
+      "relation": "cognate",
+      "note": "Mandaic keeps the n that Jewish Aramaic and Syriac have lost.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 353, ʿnza"
         }
       ]
     }

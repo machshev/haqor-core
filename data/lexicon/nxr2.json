@@ -3,7 +3,7 @@
   "root": "נשרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "eagle",
   "summary": "A large bird that gathers where a carcass lies.",
   "words": [
@@ -27,7 +27,10 @@
           "cognate_ids": [
             "akk-nasru",
             "arc-nesra",
-            "ar-n39740"
+            "ar-n39740",
+            "uga-nshr",
+            "gez-nesr",
+            "mand-nishra"
           ]
         }
       ]
@@ -74,6 +77,56 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2789, نَسْرٌ under نسر (n39740)"
+        }
+      ]
+    },
+    {
+      "id": "uga-nshr",
+      "lang": "uga",
+      "form": "𐎐𐎌𐎗",
+      "translit": "nšr",
+      "gloss": "eagle, vulture",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, nšr",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "gez-nesr",
+      "lang": "gez",
+      "form": "ንስር",
+      "translit": "nəsr",
+      "gloss": "eagle, vulture",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ንስር, Leviticus 11:13 and Matthew 24:28 (TraCES Lc08d72807f9c481cb4691bd7f1c59c0d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lc08d72807f9c481cb4691bd7f1c59c0d"
+        }
+      ]
+    },
+    {
+      "id": "mand-nishra",
+      "lang": "arc",
+      "form": "ࡍࡉࡔࡓࡀ",
+      "translit": "nišra",
+      "gloss": "Mandaic: eagle, falcon",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 300, nišra 1"
         }
       ]
     }

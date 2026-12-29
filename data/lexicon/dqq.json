@@ -3,7 +3,7 @@
   "root": "דקק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "thin, lean, grind fine",
   "summary": "Lacking thickness or flesh. Pharaoh sees thin cows and thin ears of grain beside their well-fed or full counterparts. The verb describes reducing incense or metal to fine particles.",
   "words": [
@@ -44,7 +44,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n12795"
+            "ar-n12795",
+            "akk-daqqu",
+            "gez-daqiq",
+            "syc-daq"
           ]
         }
       ],
@@ -74,6 +77,15 @@
                   "ref": "Exo.30.36",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d01015",
+                "ar-n12792",
+                "mand-dqq",
+                "akk-daqaqu",
+                "phn-dq",
+                "gez-daqaqa",
+                "syc-daq"
               ]
             }
           ]
@@ -91,6 +103,15 @@
                   "ref": "Exo.32.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-d01015",
+                "ar-n12792",
+                "mand-dqq",
+                "akk-daqaqu",
+                "phn-dq",
+                "gez-daqaqa",
+                "syc-daq"
               ]
             }
           ]
@@ -116,6 +137,9 @@
               "ref": "Isa.40.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-n12795"
           ]
         }
       ]
@@ -162,7 +186,11 @@
               ],
               "cognate_ids": [
                 "arc-d01015",
-                "mand-dqq"
+                "mand-dqq",
+                "ar-n12792",
+                "akk-daqaqu",
+                "gez-daqaqa",
+                "syc-daq"
               ]
             }
           ]
@@ -182,7 +210,12 @@
                 }
               ],
               "cognate_ids": [
-                "ar-n12792"
+                "ar-n12792",
+                "arc-d01015",
+                "mand-dqq",
+                "akk-daqaqu",
+                "gez-daqaqa",
+                "syc-daq"
               ]
             }
           ]
@@ -212,7 +245,10 @@
               "cognate_ids": [
                 "arc-d01015",
                 "ar-n12792",
-                "mand-dqq"
+                "mand-dqq",
+                "akk-daqaqu",
+                "gez-daqaqa",
+                "syc-daq"
               ]
             }
           ]
@@ -275,6 +311,110 @@
         {
           "source": "lane",
           "locator": "Book I, p. 896, دَقِيقٌ (n12795)"
+        }
+      ]
+    },
+    {
+      "id": "akk-daqqu",
+      "lang": "akk",
+      "form": "daqqu",
+      "translit": "daqqu",
+      "gloss": "minute, fine; junior",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000041390, daqqu [minute] AJ"
+        }
+      ]
+    },
+    {
+      "id": "akk-daqaqu",
+      "lang": "akk",
+      "form": "daqāqu",
+      "translit": "daqāqu",
+      "gloss": "be or become minute; crush, crush minutely",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000117440, daqāqu [be(come) minute] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-dq",
+      "lang": "uga",
+      "form": "𐎄𐎖",
+      "translit": "dq",
+      "gloss": "small; (feminine) a head of small cattle, a ewe",
+      "relation": "cognate",
+      "note": "Smallness, not thinness or crushing, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 183, §93 Glossary, dq /daqq-/",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "phn-dq",
+      "lang": "phn",
+      "form": "𐤃𐤒",
+      "translit": "dq",
+      "gloss": "finely crushed, powdered",
+      "relation": "cognate",
+      "note": "Punic: “finely powdered frankincense” (KAI 76 B 6), as the incense of Exodus 30:36 is beaten fine.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 151, DQ"
+        }
+      ]
+    },
+    {
+      "id": "gez-daqaqa",
+      "lang": "gez",
+      "form": "ደቀቀ",
+      "translit": "daqaqa",
+      "gloss": "crush, pound, break small, as in a mortar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ደቀቀ, Numbers 11:8 (TraCES L0e62f0f141bf407cb5a7d4c0e6c253e4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L0e62f0f141bf407cb5a7d4c0e6c253e4"
+        }
+      ]
+    },
+    {
+      "id": "gez-daqiq",
+      "lang": "gez",
+      "form": "ደቂቅ",
+      "translit": "daqiq",
+      "gloss": "crushed fine; minute, small, thin; also a child, children",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ደቂቅ (TraCES Lb973e4b8ac54481db8890639c28be5cd)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb973e4b8ac54481db8890639c28be5cd"
+        }
+      ]
+    },
+    {
+      "id": "syc-daq",
+      "lang": "syc",
+      "form": "ܕܩ",
+      "translit": "daq",
+      "gloss": "beat, pound or bray in a mortar, reduce to powder; (participle) minute, fine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 96, ܕܩ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0105.jpg"
         }
       ]
     }
