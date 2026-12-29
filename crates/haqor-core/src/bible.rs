@@ -13068,7 +13068,8 @@ mod tests {
         // and both rows carrying the neighbouring article's root סוכ. The
         // noun bridge must take the curated horse entry, not the first row.
         let info = bible.hebrew_word_info("סוּס").expect("noun should parse");
-        assert_eq!(info.gloss, "horse");
+        // The article holds the bird as a second sense of the one word.
+        assert_eq!(info.gloss, "horse; swallow, swift");
         assert_eq!(info.root, "סוס");
     }
 
