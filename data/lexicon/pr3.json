@@ -3,27 +3,27 @@
   "root": "פרע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "let loose, Pirathonite",
-  "summary": "To allow restraint to lapse. Aaron lets the people run loose, and Pharaoh accuses Moses and Aaron of drawing people away from work.",
+  "updated": "2026-12-29",
+  "gloss": "let loose: let run wild, draw away; loose hair; (Syriac) pay back; (perhaps apart) sprout; leaders",
+  "summary": "The idea is letting loose what was held in. Aaron lets the people loose, and they are a mockery to their enemies (Exo 32:25); Pharaoh says that Moses and Aaron loosen them from their work (Exo 5:4). The same verb is used of the hair: the priest lets the woman’s hair loose (Num 5:18), and Aaron’s sons are not to loosen theirs (Lev 10:6). So פֶּרַע is the Nazirite’s hair, left to grow and hang loose (Num 6:5). Jewish Aramaic has the verb for disarranging and uncovering, and Mandaic for letting go free.\n\nIn Aramaic, Mandaic and Syriac the verb is also to pay back. Jewish Aramaic has both meanings in one verb, and paying may be the loosing of a debt; that is an inference.\n\nSprouting does not clearly belong. Akkadian parāʾu is “sprout” and Sabaic frʿ is of crops, with nothing of loosening, so this may be an older word of its own. Arabic has one noun for the branch, a full head of hair and the chief man, from being uppermost, and that may be the source of the “leaders” in Deu 32:42, if they are leaders and not long-haired men.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פָּרַע",
       "pos": "verb",
-      "gloss": "let loose",
+      "gloss": "let loose, let go unrestrained",
       "bdb": [
         "q.dh.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "draw away",
+          "gloss": "draw away, make to leave off",
           "senses": [
             {
               "id": "draw-away-hiphil",
               "gloss": "draw away",
-              "definition": "Pharaoh asks why Moses and Aaron divert the people from their work.",
+              "definition": "To make people let go of their work. Pharaoh accuses Moses and Aaron of it.",
               "evidence": [
                 {
                   "ref": "Exo.5.4",
@@ -40,7 +40,7 @@
             {
               "id": "let-loose-qal",
               "gloss": "let loose",
-              "definition": "To release restraint. Aaron lets the people run loose in the camp.",
+              "definition": "To let go of restraint, so that people do as they like. Aaron has let the people loose, and Moses sees it.",
               "evidence": [
                 {
                   "ref": "Exo.32.25",
@@ -61,7 +61,8 @@
       "word_id": 1,
       "lemma": "פֶּרַע",
       "pos": "noun",
-      "gloss": "untrimmed locks, leaders",
+      "gloss": "loose long hair; (perhaps) leaders",
+      "summary": "Hair left loose and uncut. In Deu 32:42 the plural may be the enemy’s leaders or their long-haired heads.",
       "bdb": [
         "q.dg.ab",
         "q.df.ab"
@@ -71,7 +72,7 @@
         {
           "id": "untrimmed-locks",
           "gloss": "untrimmed locks",
-          "definition": "Hair allowed to grow freely while the Nazirite’s vow keeps a razor from the head.",
+          "definition": "The hair of the head left loose and uncut. A Nazirite lets his grow for as long as his vow lasts.",
           "evidence": [
             {
               "ref": "Num.6.5",
@@ -107,6 +108,7 @@
       "pos": "verb",
       "sedra_root": 1545,
       "gloss": "sprout",
+      "summary": "To put out shoots, as Akkadian parāʾu. How this goes with letting loose is not shown.",
       "stems": [
         {
           "stem": "peal",
@@ -139,6 +141,7 @@
       "pos": "verb",
       "sedra_root": 1546,
       "gloss": "repay, reward",
+      "summary": "To pay back what is owed or deserved. Perhaps first to loose a debt; Jewish Aramaic has loosening and paying in one verb.",
       "stems": [
         {
           "stem": "peal",
@@ -147,7 +150,7 @@
             {
               "id": "syriac-repay-reward",
               "gloss": "repay, reward",
-              "definition": "To give someone a return for what is owed or for what they have done.",
+              "definition": "To give someone what is due to him, whether a debt that he is owed or a reward for what he has done.",
               "evidence": [
                 {
                   "ref": "Mat.6.4",
@@ -202,7 +205,7 @@
         {
           "id": "syriac-repayment",
           "gloss": "repayment",
-          "definition": "A return for what someone has given. Jesus distinguishes a guest's return invitation from repayment at the resurrection.",
+          "definition": "What is given back in return. A host may be repaid by his guests’ own invitation; one who invites the poor is repaid at the resurrection.",
           "evidence": [
             {
               "ref": "Luk.14.12",
@@ -232,7 +235,7 @@
         {
           "id": "syriac-rewarder",
           "gloss": "rewarder",
-          "definition": "One who gives a return for what someone has done. Hebrews describes God as rewarding those who seek him.",
+          "definition": "One who pays back what is due. God is so to those who seek him.",
           "evidence": [
             {
               "ref": "Heb.11.6",
@@ -400,5 +403,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on the Hebrew of people and hair together (Exo 32:25; Num 5:18; Lev 10:6, the last two looked up and not among the cited verses; also Lev 13:45, Pro 29:18) and on Jewish Aramaic and Mandaic. Arabic faraġa “be empty, free” has ġ and is possible only. If “sprout” and “uppermost” (ʿ in Arabic and Sabaic) are one root, hair could belong there instead, as growth; the verb used of hair speaks for loosening. Akkadian pērtu “hair of the head” is possible only. Jdg 5:2 bears on the “leaders” question and is not cited."
 }

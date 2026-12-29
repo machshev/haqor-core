@@ -123,21 +123,22 @@
   ],
   "created": "2026-11-21",
   "doctrine": [],
-  "gloss": "dead body, carcass; be exhausted",
+  "gloss": "the body: dead body, carcass; (Syriac) body, bodily, of the flesh; (verb) be too spent to go on",
   "id": "pgr",
   "root": "פגר",
   "status": "draft",
-  "summary": "The noun פֶּגֶר denotes the dead body of an animal or a person. The verb describes men too exhausted to continue a pursuit. The connection between these uses is uncertain.",
+  "summary": "The oldest meaning is the body. Akkadian pagru is “body”, and so are the Mandaic word and the Peshitta’s, which is used of a body alive or dead (Mat 6:22; 24:28). From it Syriac makes “bodily” and “of the flesh”. Hebrew keeps פֶּגֶר for the body with the life gone out of it, a corpse or a carcass (Gen 15:10; Num 14:32), as Jewish Aramaic mostly does.\n\nThe verb is used only of David’s two hundred men who were too spent to cross the wadi (1Sa 30:10). It may be “become a mere body, a dead weight”, but that is an inference; no verse sets the two words together. The nearest use is Jewish Aramaic, where the verb is to be slack or idle.",
   "tags": [
     "body",
     "death"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
       "gender": "m",
       "gloss": "dead body, carcass",
+      "summary": "The body once the life has left it. The older languages use the word of the body in general.",
       "lemma": "פֶּגֶר",
       "pos": "noun",
       "senses": [
@@ -167,15 +168,16 @@
     },
     {
       "word_id": 1,
-      "gloss": "be exhausted",
+      "gloss": "be too spent to go on",
+      "summary": "Perhaps to be left a mere body, without the strength to move; the tie to the noun is an inference.",
       "lemma": "פָּגַר",
       "pos": "verb",
       "stems": [
         {
-          "gloss": "be too exhausted to continue",
+          "gloss": "be too spent to go on",
           "senses": [
             {
-              "definition": "To lack the strength to go farther.",
+              "definition": "To have no strength left to go farther. Two hundred of David’s men stay behind at the wadi of Besor because they are too exhausted to cross.",
               "evidence": [
                 {
                   "note": "Two hundred of David’s men stay behind at the Besor because they are too exhausted to cross it.",
@@ -183,7 +185,7 @@
                   "role": "defining"
                 }
               ],
-              "gloss": "be too exhausted to continue",
+              "gloss": "be too exhausted to go on",
               "id": "too-exhausted-to-continue"
             }
           ],
@@ -204,7 +206,7 @@
         {
           "id": "syriac-body",
           "gloss": "body",
-          "definition": "The physical frame of a person, alive or dead.",
+          "definition": "The physical frame of a person: the whole of which the eye and the hand are members, and which is fed and clothed.",
           "evidence": [
             {
               "ref": "Mat.5.29",
@@ -264,7 +266,7 @@
         {
           "id": "syriac-carcass",
           "gloss": "carcass",
-          "definition": "A dead body around which birds gather.",
+          "definition": "A body with no life in it, around which the birds gather.",
           "evidence": [
             {
               "ref": "Mat.24.28",
@@ -288,7 +290,7 @@
         {
           "id": "syriac-according-to-the-body",
           "gloss": "according to the body",
-          "definition": "Describes judging someone by bodily or outward standards.",
+          "definition": "By what belongs to the body and can be seen: the way Jesus says his hearers judge.",
           "evidence": [
             {
               "ref": "Jhn.8.15",
@@ -308,7 +310,7 @@
         {
           "id": "of-the-flesh",
           "gloss": "of the flesh",
-          "definition": "Characterized by the flesh. Paul applies the adjective to people whose jealousy, quarrelling and party loyalties show their immaturity.",
+          "definition": "Living by the body and its impulses. Paul applies the adjective to people whose jealousy, quarrelling and party loyalties show their immaturity.",
           "evidence": [
             {
               "ref": "1Co.3.1",
@@ -349,5 +351,6 @@
         }
       ]
     }
-  ]
+  ],
+  "note": "Root idea (2026-12-29): The noun rests on Akkadian pagru “body”, with Mandaic and Jewish Aramaic. The verb is joined to it only by inference, with Jewish Aramaic paggēr “relax, be idle” as the nearest use. The Arabic and Sabaic words of cleaving and flowing, and Aramaic “destroy”, share the letters and not the meaning; they were not used."
 }

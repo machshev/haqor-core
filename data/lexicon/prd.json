@@ -152,32 +152,32 @@
   ],
   "created": "2026-11-19",
   "doctrine": [],
-  "gloss": "divide, separate",
+  "gloss": "part, separate; branch off; single grain; (unexplained) mule; (loanword) park, orchard",
   "id": "prd",
-  "note": " Added the mule and orchard words and the post-exilic proper name from the brief.",
+  "note": " Added the mule and orchard words and the post-exilic proper name from the brief.\n\nRoot idea (2026-12-29): Rests on Gen 13:9–11 and Job 41:9 (looked up; the latter not cited) and on Akkadian (N) ippardu. Data faults: the sense grain-separated-kernel cites 2Sa 17:19, which has הָרִפוֹת and not this word; the noun is in Joel 1:17 (פְרֻדוֹת). The sense be-separated cites Gen 10:25, which has נִפְלְגָה, of the root פלג. The she-mule sense cites Zec 14:15, which has the masculine פֶּרֶד; the feminine is in 1Ki 1:33, now cited under פֶּרֶד. פַּרְדֵּס might be better placed with the entry פרדס (prds).",
   "root": "פרד",
   "status": "draft",
-  "summary": "To separate is to part what was together. Psalm 22 describes the bones as separated in the body.",
+  "summary": "The idea is the parting of what was together. Abram and Lot part, each from his brother (Gen 13:9–11), a river parts into four (Gen 2:10), and the nations branch off from the sons of Noah (Gen 10:5). In Job the opposite is to cling and be joined: the plates of the great beast cannot be parted (Job 41:9). Akkadian has the verb in its N stem, “separate oneself”.\n\nThe seed is the single grain, apart from the rest: פְּרֻדוֹת shrivel under the clods (Joel 1:17), and the Syriac word is one mustard seed (Mat 13:31).\n\nThe mule has the same letters, and the name is old: Ugaritic prd is “mule”, and Akkadian perdu an animal of the kind. How it goes with parting is not shown. פַּרְדֵּס, a park, is a loanword and no part of the root.",
   "tags": [
     "separation",
     "scattering"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
       "bdb": [
         "q.ct.aa"
       ],
-      "gloss": "separate, divide",
+      "gloss": "part, separate, divide",
       "lemma": "פָּרַד",
       "pos": "verb",
       "stems": [
         {
-          "gloss": "be separated",
+          "gloss": "come apart",
           "senses": [
             {
-              "definition": "The bones are separated and visible in the sufferer’s frame.",
+              "definition": "To come apart from one another. The sufferer says that all his bones have done so.",
               "evidence": [
                 {
                   "ref": "Psa.22.15",
@@ -187,7 +187,7 @@
                   "ref": "Gen.10.25"
                 }
               ],
-              "gloss": "be separated",
+              "gloss": "come apart",
               "id": "be-separated",
               "cognate_ids": [
                 "ar-n33431"
@@ -197,10 +197,10 @@
           "stem": "hithpael"
         },
         {
-          "gloss": "separate, spread out",
+          "gloss": "part, branch off",
           "senses": [
             {
-              "definition": "Descendants of a common line spread out to form distinct peoples.",
+              "definition": "To branch off from a common stock. The coastland peoples do so, each with its own land, language and clans.",
               "evidence": [
                 {
                   "note": "The coastland peoples spread out from the descendants just named, each with its own language, grouped by land, clan, and nation.",
@@ -215,7 +215,7 @@
               ]
             },
             {
-              "definition": "Of a river, to divide into separate branches.",
+              "definition": "Of a river, to part into several streams.",
               "evidence": [
                 {
                   "note": "The single river that waters the garden divides from there and becomes four heads.",
@@ -227,7 +227,7 @@
               "id": "divide-into-branches"
             },
             {
-              "definition": "To part company with someone by going one's own way.",
+              "definition": "To leave someone’s side and go one's own way, as Lot does from Abram.",
               "evidence": [
                 {
                   "note": "Abram asks Lot to part from him and offers to go right if Lot goes left, or left if Lot goes right.",
@@ -255,11 +255,12 @@
       ],
       "gender": "m",
       "gloss": "mule",
+      "summary": "An old name of the animal, known in Ugaritic and Akkadian. Its tie to parting is not shown.",
       "lemma": "פֶרֶד",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A mule is a cross-bred riding animal.",
+          "definition": "The offspring of a donkey and a horse, ridden by the king and his sons.",
           "evidence": [
             {
               "ref": "2Sa.13.29",
@@ -289,7 +290,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "The feminine form names a she-mule.",
+          "definition": "A female mule, a riding animal. Solomon rides David’s own to be made king (1Ki 1:33).",
           "evidence": [
             {
               "ref": "Zec.14.15",
@@ -312,11 +313,12 @@
       ],
       "gender": "m",
       "gloss": "park, orchard",
+      "summary": "A loanword, found also in late Akkadian; it does not belong to the root for parting.",
       "lemma": "פַּרְדֵּס",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A pardes is a planted enclosure or orchard.",
+          "definition": "An enclosed plantation of trees: the king’s park from which Nehemiah has timber, and an orchard of pomegranates.",
           "evidence": [
             {
               "ref": "Neh.2.8",
@@ -341,19 +343,20 @@
         "q.ct.ab"
       ],
       "gender": "f",
-      "gloss": "grain, separated kernel",
+      "gloss": "grain, single seed",
+      "summary": "The single seed, parted from the rest.",
       "lemma": "פְּרֻדָה",
       "pos": "noun",
       "senses": [
         {
-          "definition": "Separated grain is used as an image of scattered seed.",
+          "definition": "A single seed of grain, apart from the rest.",
           "evidence": [
             {
               "ref": "2Sa.17.19",
               "role": "defining"
             }
           ],
-          "gloss": "grain, separated kernel",
+          "gloss": "grain, single seed",
           "id": "grain-separated-kernel",
           "cognate_ids": [
             "ar-n33431"
@@ -367,11 +370,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "seed",
+      "summary": "The single grain, as the Hebrew פְּרֻדָה.",
       "senses": [
         {
           "id": "syriac-seed",
           "gloss": "seed",
-          "definition": "An individual seed, such as the mustard seed a man sows.",
+          "definition": "One single seed, such as the mustard seed a man sows.",
           "evidence": [
             {
               "ref": "Mat.13.31",

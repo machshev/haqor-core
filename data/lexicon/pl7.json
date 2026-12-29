@@ -3,21 +3,22 @@
   "root": "פלח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "millstone, piece of millstone",
-  "summary": "In the phrase for the upper millstone, the stone or piece of stone that a woman drops from the tower onto Abimelech’s head.",
+  "updated": "2026-12-29",
+  "gloss": "cut open: slice, piece, millstone; (Aramaic, Syriac) till the ground, work, serve; service",
+  "summary": "The idea is cutting open. In Hebrew an arrow splits the liver (Pro 7:23), gourds are sliced into a pot (2Ki 4:39), and a פֶּלַח is a piece cut or split off: a slice of pomegranate (Sng 4:3), a piece of fig cake (1Sa 30:12), a stone of the mill (Jdg 9:53).\n\nAramaic and Syriac use the root for work and service, and the bridge is the soil. To till is to cut the ground open: Psa 141:7 has the same verb of one who splits and breaks up the ground. Jewish Aramaic keeps the whole chain in one verb, “split”, “till, work” and “serve, worship”, and Arabic likewise has “cleave” and “plough”. So the vineyard’s tenant is a פַּלָחָא (Mat 21:33), then any work or worker is named so, and serving a master or God is working for him (Mat 6:24; 4:10; Ezr 7:24). That order from cutting to tilling to serving is read from these words; no single verse shows it whole.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פֶּלַח",
       "pos": "noun",
       "gloss": "millstone, piece of millstone, slice of fruit",
+      "summary": "A piece split or cut off. Of a mill it is one of the two stones.",
       "gender": "f",
       "senses": [
         {
           "id": "millstone-piece-of-millstone",
           "gloss": "millstone, piece of millstone",
-          "definition": "In the phrase for the upper millstone, the stone or piece of stone that a woman drops from the tower onto Abimelech’s head.",
+          "definition": "One stone of a mill. With רֶכֶב, “rider”, it is the upper stone, or a piece of it, which a woman drops from the tower onto Abimelech’s head.",
           "evidence": [
             {
               "ref": "Jdg.9.53",
@@ -31,7 +32,7 @@
         {
           "id": "slice-of-fruit",
           "gloss": "slice of fruit",
-          "definition": "A cut piece exposing the interior of a fruit. The woman's temple behind her veil is compared to a slice of pomegranate.",
+          "definition": "A piece cut from a fruit, showing the inside. The woman's temple behind her veil is compared to a slice of pomegranate.",
           "evidence": [
             {
               "ref": "Sng.4.3",
@@ -56,19 +57,19 @@
       "word_id": 1,
       "lemma": "פָּלַח",
       "pos": "verb",
-      "gloss": "slice, cut up",
+      "gloss": "cut open, slice, split",
       "bdb": [
         "q.bn.aa"
       ],
       "stems": [
         {
           "stem": "piel",
-          "gloss": "slice, cut up",
+          "gloss": "slice, split",
           "senses": [
             {
               "id": "slice-cut-up",
               "gloss": "slice, cut up",
-              "definition": "To cut into pieces. A man sliced the wild gourds he had gathered into the cooking pot.",
+              "definition": "To cut into pieces. A man slices the wild gourds he has gathered into the pot of stew.",
               "evidence": [
                 {
                   "ref": "2Ki.4.39",
@@ -90,6 +91,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "service",
+      "summary": "The work done for God at his house. The Aramaic verb behind it is first to till and to work.",
       "gender": "m",
       "bdb": [
         "xq.ac.ab"
@@ -98,7 +100,7 @@
         {
           "id": "service",
           "gloss": "service",
-          "definition": "Duties performed at the house of God, for which vessels are entrusted to Ezra.",
+          "definition": "The work of God’s house. Ezra is given vessels for it, to deliver in Jerusalem.",
           "evidence": [
             {
               "ref": "Ezr.7.19",
@@ -119,6 +121,7 @@
       "lang": "arc",
       "pos": "verb",
       "gloss": "serve",
+      "summary": "To work for God or a master: the Aramaic verb that is also to split and to till.",
       "bdb": [
         "xq.ac.aa"
       ],
@@ -130,7 +133,7 @@
             {
               "id": "serve",
               "gloss": "serve",
-              "definition": "To perform duties at the temple. Those who serve there are exempt from the listed taxes.",
+              "definition": "To do the work of God’s house. Those who do it are named after the priests, singers and doorkeepers as free from tax.",
               "evidence": [
                 {
                   "ref": "Ezr.7.24",
@@ -153,6 +156,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "work, serve",
+      "summary": "To work, as in the vineyard (Mat 21:28), and so to work for a master, to serve him.",
       "stems": [
         {
           "stem": "peal",
@@ -161,7 +165,7 @@
             {
               "id": "syriac-work-serve",
               "gloss": "work, serve",
-              "definition": "To perform labor or render service to someone.",
+              "definition": "To do work, and to work for a master as his servant. A son is sent to work in the vineyard; no one can serve two masters; God alone is to be served.",
               "evidence": [
                 {
                   "ref": "Mat.4.10",
@@ -196,7 +200,7 @@
         {
           "id": "syriac-worker",
           "gloss": "worker",
-          "definition": "One who practices or carries out an activity, here wrongdoing.",
+          "definition": "One who works at something. Here it is those who do iniquity as their work.",
           "evidence": [
             {
               "ref": "Mat.7.23",
@@ -215,12 +219,12 @@
       "lemma": "פַּלָחָא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "cultivator",
+      "gloss": "one who tills the ground, vinedresser",
       "senses": [
         {
           "id": "syriac-cultivator",
           "gloss": "cultivator",
-          "definition": "One entrusted with working a vineyard and producing its fruit.",
+          "definition": "One who works the ground: the tenants to whom a vineyard is let, who owe the owner its fruit.",
           "evidence": [
             {
               "ref": "Mat.21.33",
@@ -260,7 +264,7 @@
       "lemma": "פֻּולחָנָא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "trade",
+      "gloss": "work, trade",
       "senses": [
         {
           "id": "syriac-trade",
@@ -285,7 +289,7 @@
         {
           "id": "military-service",
           "gloss": "military service",
-          "definition": "Service as a soldier. Paul asks who goes on military service at their own expense.",
+          "definition": "Service as a soldier. Paul asks who serves so at his own expense.",
           "evidence": [
             {
               "ref": "1Co.9.7",
@@ -407,5 +411,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Hebrew “split” (Pro 7:23, Job 16:13, Psa 141:7, looked up; not among the cited verses, an editor may add them with 1Sa 30:12 and Job 41:16) and on Jewish Aramaic pəlaḥ, one verb with all three meanings. Arabic agrees but is not needed for the idea. Akkadian palāḫu “fear, revere; serve” points another way, from awe to service, but its ḫ does not answer to this root's ḥ, so it was not followed; if the Aramaic “serve” were to go with it, the root would divide."
 }
