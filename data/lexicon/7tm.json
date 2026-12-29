@@ -3,21 +3,22 @@
   "root": "חתמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "signet, seal",
-  "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity. The verb describes an opening sealed by a discharge. The sealed of Israel are חתִֿימֵא (Rev 7:4, 8).",
+  "updated": "2026-12-29",
+  "gloss": "close with a seal: seal up, stop up; a signet, seal; sealed",
+  "summary": "The root is closing a thing with a seal, a mark pressed on it that shows whose it is and that no one has opened it. The king seals the stone over the lions’ den with his own ring, so that nothing may be changed (Dan 6:18); a book is closed up and sealed until the time of the end (Dan 12:4); the bride is a spring locked and a fountain sealed (Sng 4:12). Phoenician has the same word for the ring and for sealing a document, and Ge’ez the verb for both “close” and “seal”. Egyptian has it too, and the word may have been borrowed from there.\n\nFrom the closing comes its use of the body, whose discharge is stopped up (Lev 15:3). From the seal as a man’s own mark come the nouns: חֹתָם and חֹתֶמֶת are the signet he carries, by which Judah is known (Gen 38:18, 25). What bears a seal is confirmed and owned: circumcision was to Abraham the seal of the righteousness he already had by faith (Rom 4:11), and the servants of God are sealed on their foreheads (Rev 7:3–8).",
   "words": [
     {
       "word_id": 0,
       "lemma": "חֹתֶמֶת",
       "pos": "noun",
       "gloss": "signet",
+      "summary": "The feminine of חֹתָם, for the same signet.",
       "gender": "f",
       "senses": [
         {
           "id": "signet",
           "gloss": "signet",
-          "definition": "A personal seal by which its owner can be identified. Tamar produces the signet along with its cord and the staff.",
+          "definition": "A man’s own seal, which marks what is his. Tamar sends back the signet with its cord and the staff, and Judah knows them.",
           "evidence": [
             {
               "ref": "Gen.38.25",
@@ -43,12 +44,13 @@
       "lemma": "חֹתָם",
       "pos": "noun",
       "gloss": "signet",
+      "summary": "The seal a man wears and presses on what is his: a thing kept as close as himself (Sng 8:6; Hag 2:23).",
       "gender": "m",
       "senses": [
         {
           "id": "signet-pledge",
           "gloss": "signet",
-          "definition": "A seal carried by its owner. Tamar asks Judah for his signet, cord and staff as a pledge.",
+          "definition": "A man’s own seal, carried on a cord. Tamar asks for it with the cord and the staff as a pledge.",
           "evidence": [
             {
               "ref": "Gen.38.18",
@@ -74,18 +76,19 @@
       "lemma": "חָתַם",
       "pos": "verb",
       "gloss": "seal up, obstruct",
+      "summary": "To close with a seal, and so to close up. Only the hiphil, of the body, is given its own sense here; the common form is said of letters, deeds, books and a fountain (1Ki 21:8; Jer 32:10; Isa 29:11; Sng 4:12).",
       "bdb": [
         "h.hb.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "seal up, obstruct",
+          "gloss": "be closed up, stopped",
           "senses": [
             {
               "id": "seal-up-obstruct",
               "gloss": "seal up, obstruct",
-              "definition": "To close an opening. In the law of discharges, the discharge can either flow from the body or block its outlet.",
+              "definition": "To be closed, as if sealed. In the law of discharges, the man is unclean whether the body lets the discharge run or is stopped up by it.",
               "evidence": [
                 {
                   "ref": "Lev.15.3",
@@ -119,7 +122,7 @@
             {
               "id": "seal",
               "gloss": "seal",
-              "definition": "To secure something with a distinctive impression. The king seals the stone covering the lions' den.",
+              "definition": "To close with the mark of a ring, so that no one can open unseen. The king seals the stone over the den with his own signet and those of his nobles.",
               "evidence": [
                 {
                   "ref": "Dan.6.18",
@@ -155,7 +158,7 @@
             {
               "id": "syriac-seal",
               "gloss": "seal",
-              "definition": "To secure something with a seal, as the stone at the tomb.",
+              "definition": "To close with a seal, so that it cannot be opened unseen: the stone at the tomb.",
               "evidence": [
                 {
                   "ref": "Mat.27.66",
@@ -187,7 +190,7 @@
         {
           "id": "syriac-seal-of-confirmation",
           "gloss": "seal",
-          "definition": "Something that confirms what is already true. Abraham received circumcision as confirmation of the righteousness of the faith he already had.",
+          "definition": "A seal as the mark that confirms: Abraham received circumcision to confirm the righteousness of the faith he already had.",
           "evidence": [
             {
               "ref": "Rom.4.11",
@@ -434,5 +437,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Syriac added 2026-12-01 for Revelation: חתִֿימָא “sealed” (SEDRA lexeme 3495, root 699 חתמ; Rev 7:4, 7:8)."
+  "note": "Syriac added 2026-12-01 for Revelation: חתִֿימָא “sealed” (SEDRA lexeme 3495, root 699 חתמ; Rev 7:4, 7:8).\n\nRoot idea (2026-12-29): Sealing and closing are together in Hebrew, Ge’ez and Jewish Aramaic. Whether the noun came first, perhaps from Egyptian, and the verb from it, is open; the loan was not used as proof. The common Hebrew qal (1Ki 21:8, Isa 8:16, Dan 12:4 and others) has no sense of its own in this draft and needs one. Lev 15:3 is also described as “stopped by his discharge”, transitive or not; the form is a hiphil."
 }

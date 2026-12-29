@@ -2,15 +2,16 @@
   "id": "7rr",
   "root": "חרר",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "burn, grow parched",
-  "summary": "Wood chars in the fire and a throat grows dry with crying. Other words with these consonants designate a noble or a hole. Each has independent parallels in other Semitic languages.",
+  "updated": "2026-12-29",
+  "gloss": "scorch: burn, be parched, a parched place; (apart) a free-born man, noble; (apart) a hole, den",
+  "summary": "Three groups of words share this spelling, and nothing shown joins them.\n\nThe verb is to be scorched, burned dry by heat. The vine wood is charred in the fire (Ezk 15:4), the empty pot glows on the coals (Ezk 24:11), the throat is parched with crying (Psa 69:4), and חֲרֵרִים are the scorched places of the wilderness where nothing lives but a bush (Jer 17:6). Ugaritic has the verb of roasting, and Ge’ez of being dried up by fire or a hot wind. From fire come the figures: a brother’s anger (Sng 1:6), and the quarrelsome man who kindles strife as wood feeds a fire (Pro 26:21).\n\nחֹר “noble” is the free-born man: Sabaic ḥr is the freeman as against the slave, and Ge’ez and Arabic agree.\n\nחֹר and חֻר “hole” are an opening dug or bored through something, a lid, a wall or the ground (2Ki 12:10; Ezk 8:7; Isa 11:8). Akkadian ḫurru, the hole of a snake or a fox, has ḫ, where the other two groups have ḥ, so the hole is of another older root.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָרַר",
       "pos": "verb",
       "gloss": "burn, grow parched",
+      "summary": "To be scorched and dried by heat, of wood, metal, bones and throat; then to be hot with anger, and in the pilpel to set a quarrel alight.",
       "cognate_ids": [
         "ar-hot",
         "arc-harar",
@@ -24,12 +25,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "burn",
+          "gloss": "burn, glow, be scorched",
           "senses": [
             {
               "id": "burn",
               "gloss": "burn",
-              "definition": "The bronze pot grows hot on the coals. Job compares the heat in his bones to burning.",
+              "definition": "To be scorching hot: the empty bronze pot is set on the coals until it glows, and Job’s bones burn with heat.",
               "evidence": [
                 {
                   "ref": "Ezk.24.11",
@@ -50,7 +51,7 @@
             {
               "id": "be-scorched-become-parched",
               "gloss": "be scorched, become parched",
-              "definition": "Fire chars the wood. The singer’s throat is parched from calling out. Anger burns in the speaker’s brothers.",
+              "definition": "To be scorched or dried out: wood charred by the fire, a throat parched with calling out. In the Song the brothers are hot with anger at their sister.",
               "evidence": [
                 {
                   "ref": "Ezk.15.4",
@@ -70,12 +71,12 @@
         },
         {
           "stem": "pilpel",
-          "gloss": "kindle",
+          "gloss": "kindle, set alight",
           "senses": [
             {
               "id": "kindle",
               "gloss": "kindle",
-              "definition": "A quarrelsome man kindles a dispute as fuel feeds a fire.",
+              "definition": "To set alight: a quarrelsome man is to strife what charcoal is to embers and wood to fire.",
               "evidence": [
                 {
                   "ref": "Pro.26.21",
@@ -92,6 +93,7 @@
       "lemma": "חָרֵר",
       "pos": "noun",
       "gloss": "parched place",
+      "summary": "Ground scorched dry: once, in the plural.",
       "cognate_ids": [
         "ar-hot",
         "gez-harra",
@@ -104,7 +106,7 @@
         {
           "id": "parched-place",
           "gloss": "parched place",
-          "definition": "The shrub grows in the salt wilderness where there is no water or settlement.",
+          "definition": "Ground scorched dry, a salt land where no one lives. The man who trusts in man is like the bush that grows there.",
           "evidence": [
             {
               "ref": "Jer.17.6",
@@ -131,7 +133,7 @@
         {
           "id": "burning-heat",
           "gloss": "burning heat",
-          "definition": "The curse puts this burning alongside fever and inflammation. The verse leaves the precise ailment open.",
+          "definition": "A burning in the body, listed with fever and inflammation among the curses. The precise ailment is left open.",
           "evidence": [
             {
               "ref": "Deu.28.22",
@@ -146,6 +148,7 @@
       "lemma": "חֹר",
       "pos": "noun",
       "gloss": "noble; hole, opening",
+      "summary": "Two words in one spelling. “Noble” is the free-born man (Sabaic ḥr “freeman”), “hole” an opening bored or dug (Akkadian ḫurru); the older sounds are different.",
       "bdb": [
         "h.gh.ab",
         "h.gi.ab"
@@ -154,7 +157,7 @@
         {
           "id": "noble",
           "gloss": "noble",
-          "definition": "Ahab’s letter is sent to the elders and nobles. In Nehemiah nobles correspond with Tobiah.",
+          "definition": "A free-born man of standing in his city, named beside its elders: those to whom letters are sent, and who send them.",
           "evidence": [
             {
               "ref": "1Ki.21.8",
@@ -175,7 +178,7 @@
         {
           "id": "hole-opening",
           "gloss": "hole, opening",
-          "definition": "A hole bored in the lid admits money to the chest. Ezekiel sees a hole in the wall.",
+          "definition": "An opening through something: the hole Jehoiada bores in the lid of the chest for the money, and the hole Ezekiel sees in the wall.",
           "evidence": [
             {
               "ref": "2Ki.12.10",
@@ -200,6 +203,7 @@
       "lemma": "חֻר",
       "pos": "noun",
       "gloss": "den, hole",
+      "summary": "The same word as חֹר “hole”, with another vowel.",
       "cognate_ids": [
         "arc-hole",
         "akk-hurru",
@@ -212,7 +216,7 @@
         {
           "id": "den-hole",
           "gloss": "den, hole",
-          "definition": "The child plays beside the snake’s hole, in parallel with a viper’s den.",
+          "definition": "The hole in the ground where a snake lives; the child plays over it unharmed.",
           "evidence": [
             {
               "ref": "Isa.11.8",
@@ -484,7 +488,7 @@
       ]
     }
   ],
-  "note": "The two Hebrew hole nouns differ in vocalization. Horite and the personal name Hori share one index key. That key is retained with the ethnic adjective. The origin of both names is open.\n\nMerged 2026-12-28: חֹר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.\n\nCognates (2026-12-29): the merge of חֹר needs another look. Noble shows ḥ (Arabic, Ge’ez, Sabaic), hole shows ḫ (Akkadian).",
+  "note": "The two Hebrew hole nouns differ in vocalization. Horite and the personal name Hori share one index key. That key is retained with the ethnic adjective. The origin of both names is open.\n\nMerged 2026-12-28: חֹר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.\n\nCognates (2026-12-29): the merge of חֹר needs another look. Noble shows ḥ (Arabic, Ge’ez, Sabaic), hole shows ḫ (Akkadian).\n\nRoot idea (2026-12-29): Three groups. Burn and noble share ḥ but no verse or cognate joins them, so none is claimed. Hole has ḫ (Akkadian); the 2026-12-28 merge of noble and hole into one word 3 goes against the sounds and should be undone, with `origins` added. The needle’s eye, חרורא (7rwr2), belongs with the hole. Sng 1:6 נחרו may be from חרה. חוֹר (7wr, white, turn pale) is a third neighbour, not compared here.",
   "created": "2026-11-19",
   "doctrine": []
 }

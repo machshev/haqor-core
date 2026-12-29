@@ -2,9 +2,9 @@
   "id": "7rx",
   "root": "חרש",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "be silent; deaf",
-  "summary": "חרש denotes silence and the condition of being deaf or unresponsive.",
+  "updated": "2026-12-29",
+  "gloss": "shut off from speech and hearing: silent, deaf; (apart) cut into: plough, engrave, work as a craftsman, devise",
+  "summary": "One spelling covers at least three older roots, which Ugaritic and Arabic help to tell apart.\n\nThe first is being without speech or hearing. The verb is to say nothing (Psa 32:3; Gen 34:5) or, of ears, to hear nothing (Mic 7:16), and חֵרֵשׁ is the deaf man. The psalmist joins the two sides, “as a deaf man I do not hear, as a dumb man who does not open his mouth” (Psa 38:14). So prayer asks God not to be חָרֵשׁ, neither deaf nor silent (Psa 28:1; 35:22). What is done silently is done in secret (Jos 2:1). Only Arabic, “be dumb”, shows the older sounds; Jewish Aramaic, Mandaic and Syriac have the deaf and the mute.\n\nThe second is ploughing, cutting the ground open in furrows: Ugaritic ḥrṯ, and Akkadian erēšu “cultivate”. The third is the craftsman, who cuts and shapes stone, wood or metal: Ugaritic ḥrš, and Phoenician ḥrš “craftsman, engraver”. In Hebrew the two sound alike and have run together as cutting into something hard: the verb is used of the sin of Judah engraved with an iron point on the tablet of the heart (Jer 17:1), and of the worker in bronze (1Ki 7:14). Devising harm can be heard either way, as working it out like a craftsman or as ploughing for a crop: “you have ploughed wickedness, you have reaped injustice” (Hos 10:13).\n\nThe words for magic are set with the craftsman, as a skill, but tentatively; Isaiah’s expert stands beside the one skilled in whispering (Isa 3:3), which would suit silence as well. How חֹרֶשׁ “woodland” goes with any of these is not shown.",
   "origins": [
     {
       "id": "silent",
@@ -45,18 +45,19 @@
       "lemma": "חָרֵשׁ",
       "pos": "verb",
       "gloss": "be silent",
+      "summary": "To be without speech, or without hearing. With “from” (מִן) it is to turn a silent, deaf ear to someone who cries out (Psa 28:1).",
       "bdb": [
         "h.gl.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "be silent",
+          "gloss": "be silent, say nothing",
           "senses": [
             {
               "id": "be-silent",
               "gloss": "be silent",
-              "definition": "To keep silence rather than confess or answer.",
+              "definition": "To keep back speech. While the psalmist said nothing of his sin his bones wasted away.",
               "evidence": [
                 {
                   "ref": "Psa.32.3",
@@ -73,7 +74,7 @@
             {
               "id": "be-deaf-keep-silent",
               "gloss": "be deaf, keep silent",
-              "definition": "David asks Yahweh to hear him and to answer his tears. Micah describes ears becoming deaf.",
+              "definition": "To give no answer or to hear nothing. God is asked not to be so toward the one who prays; the ears of the nations will be so when they see his might.",
               "evidence": [
                 {
                   "ref": "Psa.35.22",
@@ -98,7 +99,7 @@
             {
               "id": "keep-quiet",
               "gloss": "keep quiet",
-              "definition": "The men lie in wait through the night at Gaza, saying they will act at dawn.",
+              "definition": "To keep still and make no sound, as the men lying in wait for Samson do all night at the gate of Gaza.",
               "evidence": [
                 {
                   "ref": "Jdg.16.2",
@@ -119,6 +120,7 @@
       "lemma": "חֵרֵשׁ",
       "pos": "adjective",
       "gloss": "deaf",
+      "summary": "One whose ears are shut: of the deaf man the law protects (Lev 19:14), and of those who will not hear (Isa 42:18).",
       "bdb": [
         "h.gl.ab"
       ],
@@ -126,7 +128,7 @@
         {
           "id": "deaf",
           "gloss": "deaf",
-          "definition": "Unable or unwilling to hear and answer.",
+          "definition": "Not hearing: the psalmist makes himself like a deaf man toward those who speak against him, and gives no answer.",
           "evidence": [
             {
               "ref": "Psa.38.14",
@@ -147,6 +149,7 @@
       "lemma": "חֶרֶשׁ",
       "pos": "adverb",
       "gloss": "silently, secretly",
+      "summary": "In silence, and so in secret.",
       "bdb": [
         "h.gl.ac"
       ],
@@ -154,7 +157,7 @@
         {
           "id": "secretly",
           "gloss": "secretly",
-          "definition": "Joshua sends two men secretly to spy out the land near Jericho.",
+          "definition": "In silence, without its being known: Joshua sends out the two spies so.",
           "evidence": [
             {
               "ref": "Jos.2.1",
@@ -176,15 +179,16 @@
       ],
       "pos": "verb",
       "gloss": "plough, work a material",
+      "summary": "To cut into, first of the ground. The ploughing has its own older root (Ugaritic ḥrṯ); the working of metal and the engraving of Jer 17:1 may belong by origin with the craftsman (Ugaritic ḥrš). Hebrew uses one verb for both.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "plough, work a material",
+          "gloss": "plough; cut into, work a material; devise",
           "senses": [
             {
               "id": "plough-work-a-material",
               "gloss": "plough, work a material",
-              "definition": "Elisha is ploughing when Elijah finds him. The same verb is used of skilled work in bronze and of devising harm.",
+              "definition": "To cut into the ground with a plough, as Elisha was doing with the oxen; to cut and shape metal, as the bronze-worker of Tyre; and to work out harm against a neighbour.",
               "evidence": [
                 {
                   "ref": "1Ki.19.19",
@@ -215,7 +219,7 @@
             {
               "id": "be-ploughed",
               "gloss": "be ploughed",
-              "definition": "Micah’s warning, recalled in Jeremiah, pictures Zion ploughed like a field.",
+              "definition": "To be cut up by the plough: Zion will be ploughed as a field, its buildings gone.",
               "evidence": [
                 {
                   "ref": "Mic.3.12",
@@ -239,7 +243,7 @@
             {
               "id": "devise",
               "gloss": "devise",
-              "definition": "David becomes aware of Saul’s plan against him at Keilah.",
+              "definition": "To work out in the mind, of harm: Saul was preparing evil against David, and David came to know of it.",
               "evidence": [
                 {
                   "ref": "1Sa.23.9",
@@ -268,11 +272,12 @@
       ],
       "pos": "noun",
       "gloss": "craftsman",
+      "summary": "One who cuts and shapes hard material, wood, stone or metal; Isa 44:12–13 has the worker in iron and the worker in wood side by side.",
       "senses": [
         {
           "id": "craftsman",
           "gloss": "craftsman",
-          "definition": "David receives workers in wood and stone to build a house. Another skilled worker fashions an image.",
+          "definition": "A man skilled in cutting and shaping hard material: the workers in wood and stone who build David’s house, and the one who carves an image.",
           "evidence": [
             {
               "ref": "1Ch.14.1",
@@ -304,7 +309,7 @@
         {
           "id": "carving-craftsmanship",
           "gloss": "carving, craftsmanship",
-          "definition": "Bezalel is equipped to cut stones for settings and carve wood for the sanctuary.",
+          "definition": "The cutting and shaping of hard material: of stones to be set, and of wood, in the work of the sanctuary.",
           "evidence": [
             {
               "ref": "Exo.31.5",
@@ -335,7 +340,7 @@
         {
           "id": "ploughing-season",
           "gloss": "ploughing season",
-          "definition": "Even at ploughing time and harvest the seventh day is a day of rest.",
+          "definition": "The time of ploughing. Even then, and at harvest, Israel is to rest on the seventh day.",
           "evidence": [
             {
               "ref": "Exo.34.21",
@@ -367,7 +372,7 @@
         {
           "id": "ploughing-implement",
           "gloss": "ploughing implement",
-          "definition": "The Israelites go to the Philistines to sharpen their agricultural tools. The precise distinction between the two similar names for implements is uncertain.",
+          "definition": "An iron tool that cuts the ground, taken to the Philistines to be sharpened. The verse has two names almost alike, and what set the two tools apart is uncertain.",
           "evidence": [
             {
               "ref": "1Sa.13.20",
@@ -398,6 +403,7 @@
       ],
       "pos": "noun",
       "gloss": "woodland",
+      "summary": "Wooded country. That it is where wood is cut would be a guess; nothing in scripture says so.",
       "senses": [
         {
           "id": "woodland",
@@ -430,7 +436,7 @@
         {
           "id": "magic-art",
           "gloss": "magic art",
-          "definition": "Isaiah includes the expert in charms among those on whom Jerusalem relies. This use may refer to skilled work or to an incantation spoken quietly.",
+          "definition": "Skill in charms, or skilled work: Isaiah counts the man wise in it among those on whom Jerusalem relies, just before the one skilled in whispering. Which is meant is uncertain.",
           "evidence": [
             {
               "ref": "Isa.3.3",
@@ -460,7 +466,7 @@
         {
           "id": "sultry-still",
           "gloss": "sultry, still",
-          "definition": "The wind comes from the east as the sun beats on Jonah. The adjective occurs only here, and the precise quality of the wind is uncertain.",
+          "definition": "Said once, of the east wind God appointed when the sun beat on Jonah’s head. If it is from “silent”, it is a still and stifling heat; the precise quality is uncertain.",
           "evidence": [
             {
               "ref": "Jon.4.8",
@@ -624,7 +630,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted from Psalms 32–33 audit.\n\nCognates (2026-12-03): the cognates show at least two older roots behind ש. Ploughing (חָרַשׁ, חָרִישׁ, מַחֲרֵשָׁה) has ṯ (Arabic ḥaraṯa, Ugaritic ḥrṯ); the craftsman (חָרָשׁ, חֲרֹשֶׁת) has š in Ugaritic ḥrš “craftsman”, so “plough” and “work a material” may be two roots that Hebrew, Phoenician and Ge'ez merged; Ge'ez ḥarasa (Dillmann: “incidit, insculpsit … aravit”) cannot tell ṯ from š. Silence and deafness (חָרֵשׁ, חֵרֵשׁ, חֶרֶשׁ) go with Arabic ḫarisa “be dumb”, with ḫ, a third root. The magic art goes with Aramaic חָרָשָׁא “sorcerer” and perhaps Ugaritic ḥrš. Not yet found: an Akkadian cognate of “be silent” (CAD ḫ volume not consulted), and a cognate for חֹרֶשׁ “woodland”. Origins could be split out once reviewed.",
+  "note": "Drafted from Psalms 32–33 audit.\n\nCognates (2026-12-03): the cognates show at least two older roots behind ש. Ploughing (חָרַשׁ, חָרִישׁ, מַחֲרֵשָׁה) has ṯ (Arabic ḥaraṯa, Ugaritic ḥrṯ); the craftsman (חָרָשׁ, חֲרֹשֶׁת) has š in Ugaritic ḥrš “craftsman”, so “plough” and “work a material” may be two roots that Hebrew, Phoenician and Ge'ez merged; Ge'ez ḥarasa (Dillmann: “incidit, insculpsit … aravit”) cannot tell ṯ from š. Silence and deafness (חָרֵשׁ, חֵרֵשׁ, חֶרֶשׁ) go with Arabic ḫarisa “be dumb”, with ḫ, a third root. The magic art goes with Aramaic חָרָשָׁא “sorcerer” and perhaps Ugaritic ḥrš. Not yet found: an Akkadian cognate of “be silent” (CAD ḫ volume not consulted), and a cognate for חֹרֶשׁ “woodland”. Origins could be split out once reviewed.\n\nRoot idea (2026-12-29): Follows the origins: ḫrš silent, ḥrṯ plough, ḥrš craft. “Cut into” is offered for the second and third only as the way Hebrew uses them together (Jer 17:1; 1Ki 7:14), not as one older root. The idea of the first rests on Hebrew (Psa 38:14; Mic 7:16) and late cognates; no Akkadian or Ugaritic is recorded for it. Lead: Akkadian erēšu shows no first consonant, as expected for ḥ. Exo 31:5 and 35:33 say both “cutting of stone” and “cutting of wood”.",
   "cognates": [
     {
       "id": "arc-h01785",

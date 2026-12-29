@@ -2,9 +2,9 @@
   "id": "7rm",
   "root": "חרמ",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "devote, ban",
-  "summary": "חרם concerns something set apart under a ban or devoted status.",
+  "updated": "2026-12-29",
+  "gloss": "shut off from common use: devote, put under the ban, curse; (apart) cut: slit, a sickle",
+  "summary": "One spelling covers two older roots, and Ugaritic, Sabaic, Ge’ez and Arabic keep them apart: one is to shut a thing off as forbidden, the other is to cut.\n\nThe first is the חֵרֶם. What a man devotes to Yahweh may be neither sold nor bought back; it is most holy (Lev 27:28). At Jericho the devoted silver and gold go into Yahweh’s treasury, and whoever takes any for himself brings the camp under the same ban (Jos 6:18–19). So the thing is taken out of every common use, whether it is kept for Yahweh or destroyed. Sabaic ḥrm is likewise both “be sacred” and “incur a ban”, and Ge’ez both “consecrate to God” and “curse as devoted”. The Peshitta’s curse is the same act turned on oneself: Peter, and the men sworn to kill Paul, call the ban down on their own heads (Mat 26:74; Act 23:14).\n\nThe second is cutting: a face slit or mutilated bars a priest from the altar (Lev 21:18), and the sickle, חֶרְמֵשׁ, has its own word in Ugaritic, ḫrmṯt, with the same ḫ. That the sickle is named as the cutter is an inference from the letters.\n\nחֵרֶם is also a net, for fish and for men (Mic 7:2; Hab 1:15). To which root it belongs is not shown.",
   "origins": [
     {
       "id": "devote",
@@ -28,19 +28,20 @@
       "word_id": 0,
       "lemma": "חָרַם",
       "pos": "verb",
-      "gloss": "ban, devote; mutilate",
+      "gloss": "devote, put under the ban",
+      "summary": "To shut something off from common use by giving it over to Yahweh, whether it is kept as holy or destroyed.",
       "bdb": [
         "h.fv.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "ban, devote",
+          "gloss": "devote, shut off from common use",
           "senses": [
             {
               "id": "devote",
               "gloss": "devote",
-              "definition": "To devote something to destruction or sacred use.",
+              "definition": "To give something over to Yahweh so that it is out of all common use: it may not be sold or bought back, for it is most holy.",
               "evidence": [
                 {
                   "ref": "Lev.27.28",
@@ -52,12 +53,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "devote, exterminate",
+          "gloss": "devote to destruction, put under the ban",
           "senses": [
             {
               "id": "devote-to-destruction",
               "gloss": "devote to destruction",
-              "definition": "To devote people or things to destruction under the ban.",
+              "definition": "To put people or a city under the ban, so that nothing of them is kept for use: they are destroyed, as Joshua did in the land.",
               "evidence": [
                 {
                   "ref": "Jos.10.40",
@@ -69,12 +70,12 @@
         },
         {
           "stem": "hophal",
-          "gloss": "be devoted",
+          "gloss": "be put under the ban",
           "senses": [
             {
               "id": "be-devoted-to-destruction",
               "gloss": "be devoted to destruction",
-              "definition": "To be placed under the ban and devoted to destruction.",
+              "definition": "To be under the ban. A person so devoted cannot be ransomed and must be put to death.",
               "evidence": [
                 {
                   "ref": "Lev.27.29",
@@ -98,6 +99,7 @@
       "lemma": "חֵרֶם",
       "pos": "noun",
       "gloss": "devoted thing; net, ban of destruction",
+      "summary": "What has been shut off so, and the ban that shuts it off. In a few verses the same spelling is a net (Mic 7:2; Hab 1:15), whose tie to the ban is not shown.",
       "bdb": [
         "h.fv.ab",
         "h.fw.ab"
@@ -106,7 +108,7 @@
         {
           "id": "devoted-thing",
           "gloss": "devoted thing",
-          "definition": "A thing devoted under a ban.",
+          "definition": "What is under the ban and so forbidden to all: at Jericho the city and all in it, which no one may take for himself.",
           "evidence": [
             {
               "ref": "Jos.6.17",
@@ -117,7 +119,7 @@
         {
           "id": "ban-of-destruction",
           "gloss": "ban of destruction",
-          "definition": "A sentence devoting a place to destruction. Its removal allows the inhabitants of Jerusalem to live there in safety.",
+          "definition": "The sentence that gives a place over to destruction. When there is no more ban, Jerusalem is lived in and is safe.",
           "evidence": [
             {
               "ref": "Zec.14.11",
@@ -139,6 +141,7 @@
       "lemma": "חֶרְמֵשׁ",
       "pos": "noun",
       "gloss": "sickle",
+      "summary": "The tool that cuts the standing grain. Ugaritic has the same word with ḫ, the sound of “slit, cut”, not of “devote”.",
       "bdb": [
         "h.fw.ac"
       ],
@@ -176,7 +179,7 @@
             {
               "id": "mutilate",
               "gloss": "mutilate",
-              "definition": "To mutilate or make a disfiguring cut.",
+              "definition": "The passive participle, of a man whose face, perhaps his nose, is slit or disfigured: one of the blemishes that keep a priest from drawing near.",
               "evidence": [
                 {
                   "ref": "Lev.21.18",
@@ -200,6 +203,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "curse",
+      "summary": "To call the ban down, on oneself if one is lying.",
       "stems": [
         {
           "stem": "aphel",
@@ -208,7 +212,7 @@
             {
               "id": "syriac-curse",
               "gloss": "curse",
-              "definition": "To invoke a curse in support of a denial, as Peter does when questioned.",
+              "definition": "To call a curse on oneself in support of an oath, as Peter does when he denies knowing Jesus.",
               "evidence": [
                 {
                   "ref": "Mat.26.74",
@@ -235,7 +239,7 @@
         {
           "id": "syriac-curse-oath",
           "gloss": "curse",
-          "definition": "An oath invoking harm on oneself. The conspirators bind themselves under a curse until they have killed Paul.",
+          "definition": "The curse a man binds himself under by an oath: the conspirators will taste nothing until they have killed Paul.",
           "evidence": [
             {
               "ref": "Act.23.14",
@@ -252,7 +256,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalms 41–43 coverage.\n\nCognates (2026-12-03): two older roots in one spelling. “Devote, ban” shows ḥ: Arabic ḥaruma (now cited from Lane), Sabaean ḥrm “be sacred, taboo; incur interdict” (Biella), Ge’ez ḥarama “consecrate to God, anathematize” (Dillmann) and Aramaic חֶרְמָא (Jastrow). “Slit, mutilate” (Lev 21:18) shows ḫ: Arabic ḫarama “slit the nasal septum” (Lane), Targumic חֲרִים “flat-nosed” at that verse, and possibly Akkadian ḫarāmu “cut off”. The Arabic ḥaruma is no longer named on חֶרְמֵשׁ “sickle”, which shares neither meaning; nothing yet ties the sickle to either root, though “cut” would suit ḫrm. The “net” (Mic 7:2; Hab 1:15) has Aramaic חֶרְמָא “net” beside it but no sense of its own here. Dillmann’s columns are read from the OCR.",
+  "note": "Drafted for Psalms 41–43 coverage.\n\nCognates (2026-12-03): two older roots in one spelling. “Devote, ban” shows ḥ: Arabic ḥaruma (now cited from Lane), Sabaean ḥrm “be sacred, taboo; incur interdict” (Biella), Ge’ez ḥarama “consecrate to God, anathematize” (Dillmann) and Aramaic חֶרְמָא (Jastrow). “Slit, mutilate” (Lev 21:18) shows ḫ: Arabic ḫarama “slit the nasal septum” (Lane), Targumic חֲרִים “flat-nosed” at that verse, and possibly Akkadian ḫarāmu “cut off”. The Arabic ḥaruma is no longer named on חֶרְמֵשׁ “sickle”, which shares neither meaning; nothing yet ties the sickle to either root, though “cut” would suit ḫrm. The “net” (Mic 7:2; Hab 1:15) has Aramaic חֶרְמָא “net” beside it but no sense of its own here. Dillmann’s columns are read from the OCR.\n\nRoot idea (2026-12-29): Two ideas, following the origins. “Shut off, forbidden” rests on Sabaic and Ge’ez, which have both the holy and the banned side, and on Lev 27:28 with Jos 6:18–19. The sickle under “cut” is an inference; Ugaritic ḫ supports the sound only. The net has no sense of its own here and should get one (Ecc 7:26, Ezk 26:5 and others are leads to check). Isa 11:15 (the tongue of the sea) may belong with “cut”, not with the ban.",
   "cognates": [
     {
       "id": "ar-haruma",

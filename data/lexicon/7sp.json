@@ -3,27 +3,28 @@
   "root": "חספ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "form in flakes, earthenware",
-  "summary": "Describes the fine substance left on the ground when the dew lifts, compared with frost. Aramaic חֲסַף names the brittle material mixed with iron in the statue’s feet.",
+  "updated": "2026-12-29",
+  "gloss": "thin and flaky, of the manna; (Aramaic) baked clay, earthenware",
+  "summary": "The manna lay on the ground as something thin and מְחֻסְפָּס, thin like frost (Exo 16:14). Jewish Aramaic has a verb “peel off, be scaly, rough”, so the word most likely says that it lay in flakes. It is used only here.\n\nAramaic חֲסַף is baked clay, the potter’s ware mixed with iron in the feet of the statue, which will not hold together with it (Dan 2:41–43), and the Peshitta’s חֵצפָּא is the clay of a jar (2Co 4:7). Its kin mean rough clay, clay pots and potsherds. That clay ware is named from the thin, rough pieces it breaks or flakes into is an inference; no verse says it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חַסְפַּס",
       "pos": "verb",
       "gloss": "form in flakes",
+      "summary": "Once, in a passive form with the last letters doubled. The sense comes from the verse, thin as frost, and from the Aramaic verb “peel off, be scaly”.",
       "bdb": [
         "h.ei.ae"
       ],
       "stems": [
         {
           "stem": "pual",
-          "gloss": "form in flakes",
+          "gloss": "be flaky, lie in flakes",
           "senses": [
             {
               "id": "form-in-flakes",
               "gloss": "form in flakes",
-              "definition": "Describes the fine substance left on the ground when the dew lifts, compared with frost.",
+              "definition": "Lying in thin flakes or scales: the fine thing on the ground when the dew lifted, compared with frost.",
               "evidence": [
                 {
                   "ref": "Exo.16.14",
@@ -43,6 +44,7 @@
       "lemma": "חֲסַף",
       "pos": "noun",
       "gloss": "clay, earthenware",
+      "summary": "The potter’s baked clay, hard but brittle, set against iron.",
       "lang": "arc",
       "bdb": [
         "xh.al.ac"
@@ -52,7 +54,7 @@
         {
           "id": "clay-earthenware",
           "gloss": "clay, earthenware",
-          "definition": "The brittle material mixed with iron in the feet of the statue. The two materials fail to hold together.",
+          "definition": "Baked clay, potter’s ware, which breaks where iron holds. In the statue’s feet the two are mixed but do not cling together.",
           "evidence": [
             {
               "ref": "Dan.2.33",
@@ -104,7 +106,7 @@
         {
           "id": "syriac-clay-earthenware",
           "gloss": "clay, earthenware",
-          "definition": "The material of a pot. Paul describes the vessel that holds the treasure as a jar made of clay.",
+          "definition": "Baked clay, as the stuff of a jar: a common, breakable vessel in which the treasure is held.",
           "evidence": [
             {
               "ref": "2Co.4.7",
@@ -203,5 +205,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The flaking rests on one Jewish Aramaic verb whose sense is itself compared with Exo 16:14. Akkadian ḫaṣbu (potsherd; shell, rind) would support “thin outer piece” but its sounds do not fit and it is only possible. The clay may be another root."
 }

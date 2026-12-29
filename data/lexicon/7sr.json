@@ -3,13 +3,13 @@
   "root": "חסר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "need",
     "quantity"
   ],
-  "gloss": "lack, diminish",
-  "summary": "A person can lack food, money or understanding. The verb can also describe something dwindling or someone being made less in relation to another.",
+  "gloss": "become less, fall short: lack, be in want; diminish; lacking; need, shortage",
+  "summary": "The root is becoming less than was there or than is needed. The waters of the flood go on growing less (Gen 8:3–5); when the manna is measured, he who gathered little does not fall short (Exo 16:18); Babylon’s king is weighed and found too light (Dan 5:27). Ugaritic has it of what is lacking and of a deficit, Punic of absence and lack, and Ge’ez of being diminished.\n\nWhat falls short leaves someone in want: of bread and water, of sense, of money, of anything (Deu 28:48; Pro 7:7). So it is set against having enough: Israel in the wilderness, and the one whose shepherd is Yahweh, lack nothing (Deu 2:7; Psa 23:1). The piel is to make less, as God makes man a little less than elohim (Psa 8:6). The nouns are the lack itself: need, hunger, poverty. In the Peshitta the shortfall is often a loss or damage suffered (Act 27:10; Php 3:7), a sense Ge’ez and Arabic also have.",
   "words": [
     {
       "word_id": 0,
@@ -19,14 +19,15 @@
       ],
       "pos": "verb",
       "gloss": "lack, diminish",
+      "summary": "To become less, of a thing; to have less than one needs, of a person.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "be in want or decrease",
+          "gloss": "become less; lack, be in want",
           "senses": [
             {
               "gloss": "be in want or decrease",
-              "definition": "Israel lacked nothing during the wilderness journey. The speaker who calls Yahweh his shepherd expects to lack nothing. The floodwaters steadily diminish.",
+              "definition": "Of things, to become less, as the waters of the flood did; of people, to be without what they need. Israel lacked nothing in the wilderness, and he whose shepherd is Yahweh will lack nothing.",
               "evidence": [
                 {
                   "ref": "Deu.2.7",
@@ -51,7 +52,7 @@
             {
               "id": "make-less-deprive",
               "gloss": "make less, deprive",
-              "definition": "In Psalm 8 God places humanity a little below elohim and crowns it with glory. Ecclesiastes pictures a man depriving himself of good while he labours alone.",
+              "definition": "To make less, or to let go short. God has made man a little less than elohim and crowned him with glory; the man who toils alone keeps himself short of good.",
               "evidence": [
                 {
                   "ref": "Psa.8.6",
@@ -66,12 +67,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "have too little or cause to be without",
+          "gloss": "have too little; let another go without",
           "senses": [
             {
               "id": "have-too-little-or",
               "gloss": "have too little or cause to be without",
-              "definition": "When the manna is measured, the person who gathered little has enough. Isaiah describes a fool who deprives a thirsty person of drink.",
+              "definition": "To come out short, as he who gathered little manna did not; or to make another go short, as the fool who keeps drink from the thirsty.",
               "evidence": [
                 {
                   "ref": "Exo.16.18",
@@ -121,7 +122,7 @@
         {
           "id": "lacking-deficient",
           "gloss": "lacking, deficient",
-          "definition": "A youth lacking sense appears among the inexperienced. Achish ironically asks whether he lacks madmen.",
+          "definition": "Falling short of something, named after it: a youth short of sense, or, in Achish’s scorn, a king short of madmen.",
           "evidence": [
             {
               "ref": "Pro.7.7",
@@ -151,11 +152,12 @@
       ],
       "pos": "noun",
       "gloss": "need, shortage",
+      "summary": "What a person falls short of, and so his need: what must be made up to a poor brother.",
       "senses": [
         {
           "id": "need-shortage",
           "gloss": "need, shortage",
-          "definition": "Israel must supply a poor brother’s need. Proverbs says that toil brings profit while mere talk leads to poverty.",
+          "definition": "What a person is short of. Israel must lend the poor brother enough for his need; mere talk leads only to want.",
           "evidence": [
             {
               "ref": "Deu.15.8",
@@ -189,7 +191,7 @@
         {
           "id": "lack-deprivation",
           "gloss": "lack, deprivation",
-          "definition": "The people have bread withheld. Deuteronomy describes hunger, thirst and lack of everything.",
+          "definition": "A being without: want of bread in all their places, and want of everything under the enemy’s yoke.",
           "evidence": [
             {
               "ref": "Amo.4.6",
@@ -223,7 +225,7 @@
         {
           "id": "poverty-want",
           "gloss": "poverty, want",
-          "definition": "A man hurrying after wealth fails to see the want ahead of him. Job describes men gaunt from hunger and poverty.",
+          "definition": "Want, the state of having less than one can live on: it comes on the man who hurries after wealth without his knowing it, and leaves others gaunt.",
           "evidence": [
             {
               "ref": "Pro.28.22",
@@ -253,11 +255,12 @@
       ],
       "pos": "noun",
       "gloss": "what is missing",
+      "summary": "Once: the shortfall, what is not there to be counted.",
       "senses": [
         {
           "id": "what-is-missing",
           "gloss": "what is missing",
-          "definition": "The observer cannot count what is missing, just as he cannot straighten what is crooked.",
+          "definition": "What falls short of the whole: it cannot be counted, just as what is bent cannot be made straight.",
           "evidence": [
             {
               "ref": "Ecc.1.15",
@@ -288,7 +291,7 @@
         {
           "id": "deficient",
           "gloss": "deficient",
-          "definition": "Daniel tells the king that he has been weighed on the scales and found wanting.",
+          "definition": "Under weight. The king has been weighed on the scales and falls short.",
           "evidence": [
             {
               "ref": "Dan.5.27",
@@ -355,6 +358,7 @@
       "lemma": "חוּסְרָנָא",
       "pos": "noun",
       "gloss": "loss, damage",
+      "summary": "A becoming less by loss, the opposite of gain.",
       "senses": [
         {
           "id": "loss-damage",
@@ -560,5 +564,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Psalm 8 does not specify the dimension in which humanity is a little lower. Hebrews 2:7 quotes the Greek rendering with angels, and 2:9 applies the passage to Jesus.\n\nCognates (2026-12-03): Ugaritic ḫsr “be lacking, fail” and its noun “deficit” (Oracc) and Ge'ez ኀስረ “be diminished, reduced to fewness, suffer loss” (Dillmann's second sense; first “be brought low, base”, then “be put to shame”) both show ḫ, with the Arabic خَسِرَ. Punic ḥsr “be lacking” and maḥsor “absence, lack” (Krahmalkov, KAI 69.5) and Mandaic hasir “lacking, needy, deficient” (Drower–Macuch) carry the same meaning in letters that cannot show the sound. So the root is lack and loss across the family, from Ugarit to Ethiopia; the Ge'ez and Arabic lean further into loss, shame and going astray. Akkadian ḫasāru “chip off” (Oracc) does not share the meaning and is not entered."
+  "note": "Psalm 8 does not specify the dimension in which humanity is a little lower. Hebrews 2:7 quotes the Greek rendering with angels, and 2:9 applies the passage to Jesus.\n\nCognates (2026-12-03): Ugaritic ḫsr “be lacking, fail” and its noun “deficit” (Oracc) and Ge'ez ኀስረ “be diminished, reduced to fewness, suffer loss” (Dillmann's second sense; first “be brought low, base”, then “be put to shame”) both show ḫ, with the Arabic خَسِرَ. Punic ḥsr “be lacking” and maḥsor “absence, lack” (Krahmalkov, KAI 69.5) and Mandaic hasir “lacking, needy, deficient” (Drower–Macuch) carry the same meaning in letters that cannot show the sound. So the root is lack and loss across the family, from Ugarit to Ethiopia; the Ge'ez and Arabic lean further into loss, shame and going astray. Akkadian ḫasāru “chip off” (Oracc) does not share the meaning and is not entered.\n\nRoot idea (2026-12-29): The physical sense, a quantity growing less, is plain in Gen 8:3–5 and agrees with Ugaritic “deficit” and Ge’ez “be reduced to fewness”. Arabic “suffer loss” was left in second place."
 }
