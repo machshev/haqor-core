@@ -3,7 +3,7 @@
   "root": "חצא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "waist, pluck out",
   "summary": "A belt encircles the waist. The verb describes pulling out an offending eye. The connection between the two meanings is unclear.",
   "words": [
@@ -26,6 +26,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-halsa",
+        "akk-ilsu"
       ]
     },
     {
@@ -75,6 +79,41 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲצֵי (H01517), Targum to Proverbs 30:17, of a bird pecking out an eye"
+        }
+      ]
+    },
+    {
+      "id": "mand-halsa",
+      "lang": "arc",
+      "form": "ࡄࡀࡋࡑࡀ",
+      "translit": "halṣa, haṣa",
+      "gloss": "Mandaic: hip, back, middle; (plural) loins",
+      "relation": "cognate",
+      "note": "Mandaic has the word both with l and without it, which suggests that the Syriac form has lost an l.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 122, halṣa, haṣa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ilsu",
+      "lang": "akk",
+      "form": "ilṣu",
+      "translit": "ilṣu",
+      "gloss": "loins",
+      "relation": "possible",
+      "note": "It would match a form with l, as in Mandaic halṣa. Akkadian has no first consonant here, as expected if that was ḥ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000068320, ilṣu [loins]"
+        },
+        {
+          "source": "ebl",
+          "locator": "ilṣu I",
+          "url": "https://www.ebl.lmu.de/api/words/il%E1%B9%A3u%20I"
         }
       ]
     }

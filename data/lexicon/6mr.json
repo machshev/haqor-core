@@ -3,7 +3,7 @@
   "root": "טמר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "hide",
   "summary": "To put something out of sight within something else, as leaven within flour.",
   "words": [
@@ -29,7 +29,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-tmar"
+                "arc-tmar",
+                "arc-temar",
+                "mand-timar",
+                "ar-tamara",
+                "akk-temeru"
               ]
             }
           ]
@@ -49,6 +53,68 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-270-2 (hide, conceal)"
+        }
+      ]
+    },
+    {
+      "id": "arc-temar",
+      "lang": "arc",
+      "form": "טְמַר",
+      "translit": "ṭəmar",
+      "gloss": "hide, preserve, guard",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְמַר (I00561), Targum to Genesis 35:4 and 3:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-timar",
+      "lang": "arc",
+      "form": "ࡈࡉࡌࡀࡓ",
+      "translit": "ṭimar",
+      "gloss": "Mandaic: hiding, concealment",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 179, ṭimar, from the root ṬMR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tamara",
+      "lang": "ar",
+      "form": "طَمَرَ",
+      "translit": "ṭamara",
+      "gloss": "bury; hide, conceal (wheat in a pit, or oneself or one’s goods)",
+      "relation": "cognate",
+      "note": "A مَطْمُورَة (maṭmūra) is a pit dug in the ground for hiding grain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1879, طَمَرَ (n27078), and p. 1880, مَطْمُورَةٌ (n27103)"
+        }
+      ]
+    },
+    {
+      "id": "akk-temeru",
+      "lang": "akk",
+      "form": "temēru",
+      "translit": "temēru",
+      "gloss": "bury, conceal",
+      "relation": "possible",
+      "note": "The meaning matches, but the first consonant is given as t, where Aramaic and Arabic have ṭ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000017620, temēru [cover (in earth)]"
+        },
+        {
+          "source": "cad",
+          "locator": "T p. 335, temēru v. (read from the page image)"
         }
       ]
     }

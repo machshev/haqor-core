@@ -3,7 +3,7 @@
   "root": "עפימ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "branches, foliage",
   "summary": "The leafy growth from which birds call. The psalm locates their voices among the branches beside flowing water.",
   "words": [
@@ -31,7 +31,10 @@
       ],
       "cognate_ids": [
         "arc-opyeh",
-        "syc-upya"
+        "syc-upya",
+        "arc-p01062",
+        "mand-aupa",
+        "ar-afa"
       ]
     }
   ],
@@ -63,6 +66,52 @@
         {
           "source": "cal",
           "locator": "ʿpy noun, Peshitta Psalm 90:5 and Hebrews 12:15"
+        }
+      ]
+    },
+    {
+      "id": "arc-p01062",
+      "lang": "arc",
+      "form": "עֳפִי",
+      "translit": "ʿŏp̄ī",
+      "gloss": "sprouting, foliage, branches",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֳפִי (P01062), Targum to Song of Songs 1:16 and 2:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-aupa",
+      "lang": "arc",
+      "form": "ࡀࡅࡐࡀ",
+      "translit": "aupa",
+      "gloss": "Mandaic: branch, stem, foliage; sprouting",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 10, aupa 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-afa",
+      "lang": "ar",
+      "form": "عَفَا",
+      "translit": "ʿafā",
+      "gloss": "become abundant and long (of hair, of herbage); also be effaced",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Said of herbage, the verb means “become much in quantity, and tall”. The same spelling also means “be effaced”, so the link with foliage is not certain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2092, art. عفو, عَفَا (n29771)"
         }
       ]
     }

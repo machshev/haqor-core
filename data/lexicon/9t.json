@@ -3,7 +3,7 @@
   "root": "צת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "listen to",
   "summary": "To pay attention to someone’s voice, as the bridegroom’s friend does when he hears him.",
   "words": [
@@ -29,7 +29,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-sat"
+                "arc-sat",
+                "arc-tsut",
+                "mand-sut"
               ]
             }
           ]
@@ -49,6 +51,52 @@
         {
           "source": "ids-aramaic",
           "locator": "215-15-420-1 (listen)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsut",
+      "lang": "arc",
+      "form": "צוּת",
+      "translit": "ṣūṯ",
+      "gloss": "listen, obey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צוּת ² (R00263), Targum to Jeremiah 6:10 and Psalms 5:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-sut",
+      "lang": "arc",
+      "form": "ࡑࡅࡕ",
+      "translit": "ṣut",
+      "gloss": "Mandaic: hear, listen, give ear, heed, obey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 392, ṢUT (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sata",
+      "lang": "ar",
+      "form": "صَاتَ",
+      "translit": "ṣāta",
+      "gloss": "make a sound, call out",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The consonants agree, and the noun صَوْت (ṣawt) is “sound, voice”. Arabic speaks of making a sound and Syriac of attending to one, and no use joining the two was found.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1742, صَاتَ (n25141) and صَوْتٌ (n25144)"
         }
       ]
     }

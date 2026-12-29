@@ -3,7 +3,7 @@
   "root": "איפה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "where?, ephah measure",
   "summary": "Asks for a location. Joseph asks where his brothers are tending the flock. The similarly spelled ephah is a measure of dry goods.",
   "words": [
@@ -27,6 +27,10 @@
       ],
       "bdb": [
         "a.cu.ai"
+      ],
+      "cognate_ids": [
+        "uga-iy",
+        "phn-where"
       ]
     },
     {
@@ -52,7 +56,8 @@
         }
       ],
       "cognate_ids": [
-        "egy-jpt"
+        "egy-jpt",
+        "ar-wayba"
       ]
     }
   ],
@@ -73,6 +78,74 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew איפה, noun (efá)"
+        }
+      ]
+    },
+    {
+      "id": "uga-iy",
+      "lang": "uga",
+      "form": "𐎛𐎊",
+      "translit": "ʾiy",
+      "gloss": "where?",
+      "relation": "cognate",
+      "note": "This answers to the first part of the Hebrew word, אֵי “where?”, without the second part, פֹּה “here”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 37, §38.41, iy “where?”, KTU 1.6:IV:4 (read from the OCR)"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 49, iy"
+        }
+      ]
+    },
+    {
+      "id": "phn-where",
+      "lang": "phn",
+      "form": "𐤀𐤉",
+      "translit": "ʾy",
+      "gloss": "where?",
+      "relation": "cognate",
+      "note": "It answers to the first part of the Hebrew word only, and is found only in personal names, such as ʾybʿl “Where is Baal?”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 46, ʾY III WHERE? (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-efo",
+      "lang": "gez",
+      "form": "እፎ",
+      "translit": "ʾəfo",
+      "gloss": "how? why? how much?",
+      "relation": "possible",
+      "note": "It can be explained as the same compound as the Hebrew, አይ “which?” with an element answering to פֹּה. It asks about manner, not place.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 49, under Ugaritic iy"
+        }
+      ]
+    },
+    {
+      "id": "ar-wayba",
+      "lang": "ar",
+      "form": "وَيْبَةٌ",
+      "translit": "wayba",
+      "gloss": "a dry measure of Egypt, Syria and North Africa, a sixth of an irdabb in Cairo",
+      "relation": "possible",
+      "note": "A late word in Arabic, and not an inherited one. Coptic ⲟⲉⲓⲡⲉ, likewise a sixth of its larger measure, is the likely source; if so, it is the same Egyptian measure as the ephah, borrowed separately.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2970, وَيْبَةٌ (n42416)"
+        },
+        {
+          "source": "coptic-lexicon",
+          "locator": "C2756, ⲟⲉⲓⲡⲉ, sense CS3153, a measure of grain, one sixth of the artaba"
         }
       ]
     }

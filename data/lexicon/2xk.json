@@ -3,7 +3,7 @@
   "root": "אשכ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "testicle",
   "summary": "The male reproductive organ. The law names an injury to it among conditions affecting a priest's service.",
   "words": [
@@ -28,7 +28,10 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000025740"
+            "akk-x000025740",
+            "uga-ushk",
+            "syc-eshka",
+            "gez-eskit"
           ]
         }
       ]
@@ -47,6 +50,75 @@
           "source": "oracc",
           "locator": "armep, išku, x000025740",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000025740.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-ushk",
+      "lang": "uga",
+      "form": "𐎜𐎌𐎋",
+      "translit": "ʾušk",
+      "gloss": "testicle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 336, ušk, KTU 1.11:2 and 1.103+1.145:14 (read from the text layer)"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 51, usk"
+        }
+      ]
+    },
+    {
+      "id": "syc-eshka",
+      "lang": "syc",
+      "form": "ܐܫܟܐ",
+      "translit": "ʾeškā",
+      "gloss": "testicle",
+      "relation": "cognate",
+      "note": "The feminine ܐܫܟܬܐ is given beside it with the same meaning.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 31, ܐܫܟܐ and ܐܫܟܬܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-eskit",
+      "lang": "gez",
+      "form": "እስኪት",
+      "translit": "ʾəskit",
+      "gloss": "scrotum, testicle; penis",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እስኪት, Leviticus 21:20 and Deuteronomy 25:11 (read from the OCR)"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 51, under Ugaritic usk"
+        }
+      ]
+    },
+    {
+      "id": "ar-iskatan",
+      "lang": "ar",
+      "form": "الإِسْكَتَانِ",
+      "translit": "al-ʾiskatāni",
+      "gloss": "the two sides (labia) of the vulva",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "A dual noun with the same three consonants. It names a paired part of a woman’s body, not the testicles, so it does not support the Hebrew meaning directly.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 59, الإِسْكَتَانِ (n771)"
         }
       ]
     }
