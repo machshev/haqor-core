@@ -3,7 +3,7 @@
   "root": "אז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "time",
     "sequence"
@@ -31,7 +31,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-idh"
+            "ar-idh",
+            "uga-id"
           ]
         },
         {
@@ -51,7 +52,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-idh"
+            "ar-idh",
+            "uga-id"
           ]
         }
       ]
@@ -102,6 +104,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-idhan"
       ]
     },
     {
@@ -157,7 +162,11 @@
         }
       ],
       "lang": "syc",
-      "root": "הידינ"
+      "root": "הידינ",
+      "cognate_ids": [
+        "arc-heden",
+        "mand-haidin"
+      ]
     }
   ],
   "cognates": [
@@ -177,6 +186,90 @@
       "sounds": {
         "ז": "ḏ"
       }
+    },
+    {
+      "id": "ar-idhan",
+      "lang": "ar",
+      "form": "إِذًا",
+      "translit": "ʾiḏan",
+      "gloss": "then, in that case, if the matter is so",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 41, إِذًا (n478)"
+        }
+      ]
+    },
+    {
+      "id": "uga-id",
+      "lang": "uga",
+      "form": "𐎛𐎄",
+      "translit": "id",
+      "gloss": "then; when",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Ugaritic writes d here where Arabic has ḏ. A longer form, idk, also means “then”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 178, §93, id and idk (read from the page image)"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004110, ʾid [when]"
+        }
+      ]
+    },
+    {
+      "id": "arc-heden",
+      "lang": "arc",
+      "form": "הֵידֵין",
+      "translit": "hēḏēn",
+      "gloss": "then",
+      "relation": "cognate",
+      "note": "The Targum of Proverbs 1:28 has it where the Hebrew has אָז.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הֵידֵין, הֵדֵין (E00347), Targum Proverbs 1:28"
+        }
+      ]
+    },
+    {
+      "id": "mand-haidin",
+      "lang": "arc",
+      "form": "ࡄࡀࡉࡃࡉࡍ",
+      "translit": "haidin",
+      "gloss": "Mandaic: then",
+      "relation": "cognate",
+      "note": "An occasional form; the usual Mandaic word is haizak.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 119, haidin 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-yeze",
+      "lang": "gez",
+      "form": "ይእዜ",
+      "translit": "yəʾəze",
+      "gloss": "now, at this time; at times then, of what is to come",
+      "relation": "possible",
+      "note": "It points to a time as the Hebrew does, but mostly to the present, and how the longer form is built is not settled.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ይእዜ, Genesis 22:12 (read in OCR)"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -3,7 +3,7 @@
   "root": "צמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fasting",
   "summary": "The practice of going without food, paired with prayer.",
   "words": [
@@ -27,7 +27,12 @@
         }
       ],
       "cognate_ids": [
-        "ar-sawm"
+        "ar-sawm",
+        "arc-r00196",
+        "mand-sauma",
+        "ar-sama",
+        "gez-soma",
+        "uga-ysm"
       ]
     }
   ],
@@ -50,6 +55,84 @@
         }
       ],
       "note": "The use of the Arabic word for religious fasting may reflect Aramaic influence."
+    },
+    {
+      "id": "arc-r00196",
+      "lang": "arc",
+      "form": "צוּם",
+      "translit": "ṣūm",
+      "gloss": "fast, abstain from food",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צוּם (R00196), Targum 2 Samuel 12:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-sauma",
+      "lang": "arc",
+      "form": "ࡑࡀࡅࡌࡀ",
+      "translit": "ṣauma",
+      "gloss": "Mandaic: fast, fasting, abstention",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 386, ṣauma (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sama",
+      "lang": "ar",
+      "form": "صَامَ",
+      "translit": "ṣāma",
+      "gloss": "abstain, from food, drink or speech; fast; (of a horse) stand without eating",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Abstaining is given as its first meaning, and going without food as one kind of it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1749, صَامَ (n25259)"
+        }
+      ]
+    },
+    {
+      "id": "gez-soma",
+      "lang": "gez",
+      "form": "ጾመ",
+      "translit": "ṣoma",
+      "gloss": "abstain, fast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 168, under *ṣwm (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-ysm",
+      "lang": "uga",
+      "form": "𐎊𐎕𐎎",
+      "translit": "yṣm",
+      "gloss": "a fast (uncertain)",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The source itself marks the root with a question.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 168, *ṣwm(?): yṣm (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": []

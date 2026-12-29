@@ -3,7 +3,7 @@
   "root": "חמרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "leaven",
   "summary": "A fermenting agent mixed into dough. Jesus also uses it as an image of an influence that spreads.",
   "words": [
@@ -40,7 +40,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-khamira"
+        "ar-khamira",
+        "arc-hamira",
+        "mand-hamira"
       ]
     }
   ],
@@ -63,6 +65,34 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܚܡܝܪܐ, noun"
+        }
+      ]
+    },
+    {
+      "id": "arc-hamira",
+      "lang": "arc",
+      "form": "חֲמִירָא",
+      "translit": "ḥămīrā",
+      "gloss": "strong leaven; leavened bread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲמִיר II, חֲמִירָא (H01190), Targum Exodus 12:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-hamira",
+      "lang": "arc",
+      "form": "ࡄࡀࡌࡉࡓࡀ",
+      "translit": "hamira",
+      "gloss": "Mandaic: leaven, leavened bread, sour dough, yeast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 123, hamira (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חובלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "recompense, return",
   "summary": "What is owed in response to something received. Paul asks the Corinthians to repay his affection by opening their hearts to him.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "sureth-31650"
+        "sureth-31650",
+        "akk-hubullu",
+        "mand-hbulia"
       ]
     }
   ],
@@ -45,6 +47,40 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 31650, Eastern Syriac, Yoab Benjamin, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "akk-hubullu",
+      "lang": "akk",
+      "form": "ḫubullu",
+      "translit": "ḫubullu",
+      "gloss": "obligation, debt bearing interest; interest",
+      "relation": "loan",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The Aramaic word was borrowed from the Akkadian of lending and law. Interest is what comes back to the lender, and the Syriac uses the word more widely, of a return or recompense.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ pp. 216–218, ḫubullu A s. (opening read from the page image, the rest from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_h.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mand-hbulia",
+      "lang": "arc",
+      "form": "ࡄࡁࡅࡋࡉࡀ",
+      "translit": "hbulia, hbul",
+      "gloss": "Mandaic: interest, usury",
+      "relation": "loan",
+      "note": "The same Aramaic word, from Akkadian ḫubullu.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 129, hbul, hbulia (read from the page image)"
         }
       ]
     }

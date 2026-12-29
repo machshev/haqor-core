@@ -3,7 +3,7 @@
   "root": "ערטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "naked",
   "summary": "Without the clothing one needs.",
   "words": [
@@ -37,7 +37,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-aartilay"
+            "arc-aartilay",
+            "arc-artil",
+            "mand-artil",
+            "ar-atila"
           ]
         }
       ]
@@ -64,7 +67,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-aartilay"
+            "arc-aartilay",
+            "arc-artil",
+            "mand-artil",
+            "ar-atila"
           ]
         }
       ]
@@ -85,6 +91,11 @@
               "ref": "Rom.8.35",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-artil",
+            "mand-artil",
+            "ar-atila"
           ]
         }
       ]
@@ -102,6 +113,56 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-990-1 (naked, bare)"
+        }
+      ]
+    },
+    {
+      "id": "arc-artil",
+      "lang": "arc",
+      "form": "עַרְטִיל",
+      "translit": "ʿarṭīl",
+      "gloss": "stripped, naked, poorly dressed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עַרְטִיל (P01336), Targum Genesis 3:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-artil",
+      "lang": "arc",
+      "form": "ࡀࡓࡈࡉࡋ",
+      "translit": "arṭil",
+      "gloss": "Mandaic: naked",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 37, arṭil (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-atila",
+      "lang": "ar",
+      "form": "عَطِلَ",
+      "translit": "ʿaṭila",
+      "gloss": "(of a woman) be without ornaments or necklace; the noun عَطَلٌ (ʿaṭal), the unclothed parts of the body",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The Aramaic word has an r that the Arabic lacks. The link holds only if the r was added to a shorter root ʿ-ṭ-l.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2082, عَطِلَتْ (n29601) and عَطَلٌ (n29605)"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "עִרְטֵל (P01338), which compares the Arabic"
         }
       ]
     }

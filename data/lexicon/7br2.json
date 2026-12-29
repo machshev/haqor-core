@@ -3,7 +3,7 @@
   "root": "חברא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "pit",
   "summary": "A hole into which a person or animal can fall.",
   "words": [
@@ -23,11 +23,33 @@
               "ref": "Mat.12.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-khabar"
           ]
         }
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-khabar",
+      "lang": "ar",
+      "form": "خَبَارٌ",
+      "translit": "ḵabār",
+      "gloss": "soft ground with burrows and hollows, in which the feet of animals sink; the burrows of field rats",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The consonants agree and both words concern a hole an animal falls into. The Arabic names the ground more than a single pit, and the Syriac doubles its middle letter.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 696, خَبَارٌ (n9897)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

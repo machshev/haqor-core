@@ -3,7 +3,7 @@
   "root": "טפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "flood, overflow",
   "summary": "The inundation in Noah’s day that overtook those outside the ark. The verb is to overflow or be flooded: through the waters the world of that time was flooded and perished.",
   "words": [
@@ -29,7 +29,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-i00207"
+            "arc-i00207",
+            "mand-tupania",
+            "ar-tufan"
           ]
         }
       ]
@@ -66,6 +68,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tuf",
+        "mand-tup"
       ]
     }
   ],
@@ -81,6 +87,67 @@
         {
           "source": "jastrow-1903",
           "locator": "טוֹפָנָא (I00207), Onkelos Genesis 6:17"
+        }
+      ]
+    },
+    {
+      "id": "arc-tuf",
+      "lang": "arc",
+      "form": "טוּף",
+      "translit": "ṭūp̄",
+      "gloss": "come to the surface, float, bubble up; drip, be inundated",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טוּף (I00195), Targum Pseudo-Jonathan Deuteronomy 21:1 and Targum Onkelos Genesis 49:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-tup",
+      "lang": "arc",
+      "form": "ࡈࡅࡐ",
+      "translit": "ṭup",
+      "gloss": "Mandaic: overflow, overwhelm, inundate, float",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 178, ṬUP I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tupania",
+      "lang": "arc",
+      "form": "ࡈࡅࡐࡀࡍࡉࡀ",
+      "translit": "ṭupania",
+      "gloss": "Mandaic: floods",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 178, ṭupania (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tufan",
+      "lang": "ar",
+      "form": "طُوفَانٌ",
+      "translit": "ṭūfān",
+      "gloss": "overpowering rain or water that covers everything; the flood of Noah",
+      "relation": "loan",
+      "note": "Borrowed into Arabic from Aramaic, so it is no separate witness to the root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1893, طُوفَانٌ (n27315)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 178, ṭupania, which marks the Arabic as a loan (read from the page image)"
         }
       ]
     }
