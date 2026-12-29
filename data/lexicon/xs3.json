@@ -3,15 +3,16 @@
   "root": "שסע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "split, cleft",
-  "summary": "A hoof parts into two, leaving a cleft. The verb also describes opening a bird at the wings for an offering.",
+  "updated": "2026-12-29",
+  "gloss": "split open: cloven hoof, cleft; tear open",
+  "summary": "The idea is splitting a thing open. The hoof of a permitted animal is split by a cleft, noun and verb together (Lev 11:3). The priest tears the bird open by its wings but does not divide it (Lev 1:17), so a thing can be split and still hold together. The verb can also be a tearing apart, as Samson tore the lion as one tears a kid (Jdg 14:6). Jewish Aramaic uses it in the same way.",
   "words": [
     {
       "word_id": 0,
       "lemma": "שֶׁסַע",
       "pos": "noun",
       "gloss": "cleft, split",
+      "summary": "The split itself, always of a hoof, and mostly beside its own verb.",
       "bdb": [
         "v.er.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "cleft-split",
           "gloss": "cleft, split",
-          "definition": "The division in a hoof. The dietary law speaks of a hoof divided by a cleft as one of the marks of a permitted land animal.",
+          "definition": "The split that parts a hoof in two. The dietary law makes it one of the marks of a permitted land animal.",
           "evidence": [
             {
               "ref": "Lev.11.3",
@@ -58,7 +59,7 @@
             {
               "id": "tear-open",
               "gloss": "tear open",
-              "definition": "The priest tears the bird open by its wings, leaving it in one piece.",
+              "definition": "To split open by pulling apart: the priest does this to the bird at its wings, without dividing it.",
               "evidence": [
                 {
                   "ref": "Lev.1.17",
@@ -70,12 +71,12 @@
         },
         {
           "stem": "qal",
-          "gloss": "be split, part",
+          "gloss": "split, be split",
           "senses": [
             {
               "id": "be-split-part",
               "gloss": "be split, part",
-              "definition": "Of a hoof, to divide into two distinct parts.",
+              "definition": "To be split through, of a hoof that is parted into two.",
               "evidence": [
                 {
                   "ref": "Lev.11.3",
@@ -131,5 +132,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on scripture’s use, with Jewish Aramaic šəsaʿ. Arabic šisʿ (the strap between the toes; a gap in the teeth) agrees in meaning but not in sound, and was not used. 1Sa 24:8, David “tore” his men with words, is not in the entry and is worth a sense: the likely picture is that he cut them short."
 }

@@ -3,9 +3,9 @@
   "root": "שוק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "leg, street, abound",
-  "summary": "שוק names a leg or thigh and a street, and its verb describes abundance or vigorous movement. The related longing noun is retained with the root while its semantic connection remains uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "leg, thigh; street; run over, abound; longing (one idea not shown)",
+  "summary": "No single idea is shown for these words. שׁוֹק is the leg, the part on which a man’s speed and strength rest, set beside the strength of the horse (Psa 147:10). שׁוּק is the street, and its Aramaic kin may come from the Akkadian word for a street. The verb is to be full to running over: Joel’s vats run over with new wine and oil (Jol 2:24), and Yahweh soaks the earth (Psa 65:10). תְּשׁוּקָה is the longing that goes out to another (Gen 3:16; Sng 7:11).\n\nRunning might be thought of behind them all: the legs that run, the street one runs along, the vat that runs over, the desire that runs after. The near root שׁקק has both the rush of invaders and the thirsty soul. But this is only a suggestion, for no verse and no older language shows it.",
   "words": [
     {
       "word_id": 0,
@@ -16,11 +16,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "leg, thigh",
+      "summary": "The leg of a man, from the thigh down. Aramaic and Arabic have the same name.",
       "senses": [
         {
           "id": "leg",
           "gloss": "leg",
-          "definition": "The leg or thigh is a bodily part associated with strength and movement.",
+          "definition": "The leg, from the thigh down. A man’s legs, like the strength of a horse, are what he trusts to in battle, and Yahweh takes no pleasure in them.",
           "evidence": [
             {
               "ref": "Psa.147.10",
@@ -45,11 +46,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "street",
+      "summary": "The open way through a town. It may be an old town word of Akkadian origin, and its likeness to “leg” is not explained.",
       "senses": [
         {
           "id": "street",
           "gloss": "street",
-          "definition": "A street is a public way in a city.",
+          "definition": "A way between the houses of a town, along which people pass.",
           "evidence": [
             {
               "ref": "Pro.7.8",
@@ -72,16 +74,17 @@
         "v.by.aa"
       ],
       "pos": "verb",
-      "gloss": "abound",
+      "gloss": "run over, abound; soak",
+      "summary": "To be so full that it runs over. Joel uses it of the vats at harvest, once in blessing and once in judgment (Jol 2:24; 4:13); in Psa 65:10 the earth is given water in plenty.",
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "cause to abound",
+          "gloss": "run over, abound",
           "senses": [
             {
               "id": "abound",
-              "gloss": "abound",
-              "definition": "Yahweh causes the earth's channels to abound with water and grain.",
+              "gloss": "run over, abound",
+              "definition": "To be full to running over, to have in plenty: the earth that Yahweh visits is filled with water and grain.",
               "evidence": [
                 {
                   "ref": "Psa.65.10",
@@ -93,12 +96,12 @@
         },
         {
           "stem": "polel",
-          "gloss": "saturate",
+          "gloss": "soak, water richly",
           "senses": [
             {
               "id": "saturate",
-              "gloss": "saturate",
-              "definition": "The derived form describes the earth being saturated with water.",
+              "gloss": "soak, water richly",
+              "definition": "To give the earth all the water it can hold.",
               "evidence": [
                 {
                   "ref": "Psa.65.10",
@@ -119,11 +122,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "longing",
+      "summary": "Desire that is set on another. Three uses: the wife’s toward her husband, sin’s toward Cain (Gen 4:7), the beloved’s toward the woman of the Song. Its tie to the other words is not shown; שׁקק, of a thirsting soul, is near it.",
       "senses": [
         {
           "id": "longing",
           "gloss": "longing",
-          "definition": "Longing is directed desire, whether toward a husband or toward another person.",
+          "definition": "Desire that goes out to another: the wife’s toward her husband, and the beloved’s toward the woman of the Song.",
           "evidence": [
             {
               "ref": "Gen.3.16",
@@ -207,7 +211,7 @@
       ]
     }
   ],
-  "note": "The brief lists zero-token cross-reference keys w.bq.bk and xv.bd.ad.",
+  "note": "The brief lists zero-token cross-reference keys w.bq.bk and xv.bd.ad.\n\nRoot idea (2026-12-29): “Run, run over” was weighed as one idea and not claimed: it rests on no cognate. The verb is close to שׁקק (xqq), and תְּשׁוּקָה may belong there. The hiphil sense “abound” cites Psa 65:10, which holds only the polel; its own verses are Jol 2:24 and 4:13, and the reference should be corrected. Gen 4:7 is not cited under “longing”. Akkadian sūqu and sāqu have s where š is expected, so they carry nothing.",
   "cognates": [
     {
       "id": "arc-u00523",

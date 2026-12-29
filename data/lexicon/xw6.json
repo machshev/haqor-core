@@ -3,15 +3,15 @@
   "root": "שוט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "go about, scourge, despise, row",
-  "summary": "To move from place to place, as the people do while gathering manna. An instrument for striking. Joshua compares the nations that remain in the land to a whip against Israel’s sides. In the lament over Tyre the sailors row with oak oars. Elsewhere in Ezekiel the same spelling expresses contempt for another people.",
+  "updated": "2026-12-29",
+  "gloss": "go to and fro, range; whip, scourge; (apart) row, oar; (apart) despise, contempt",
+  "summary": "The main idea is going to and fro. The people go about gathering manna (Num 11:8), Joab goes through all the tribes to count them (2Sa 24:2), the adversary comes from going about on the earth (Job 1:7), and the eyes of Yahweh range over it (Zec 4:10). The whip may be named for the same movement, the lash swung to and fro: Mandaic has one verb for moving to and fro and for beating, and Isaiah’s scourge is a flood that passes through (Isa 28:15). That is a reading of the words; no verse says it.\n\nThe oar and rowing look like the same movement again, but Ugaritic has the oar with a different first sound, so it probably comes from another old root that Hebrew no longer keeps apart.\n\nTo despise is a different root, as old as Akkadian. Its Hebrew forms are often written with א (שְׁאָט), and nothing ties it to moving about.",
   "words": [
     {
       "word_id": 0,
       "lemma": "שׁוּט",
       "pos": "verb",
-      "gloss": "go about, range throughout",
+      "gloss": "go about, go to and fro, range",
       "bdb": [
         "v.bs.aa"
       ],
@@ -23,7 +23,7 @@
             {
               "id": "go-about",
               "gloss": "go about",
-              "definition": "To move from place to place, as the people do while gathering manna.",
+              "definition": "To go here and there over an area, as the people do while gathering manna.",
               "evidence": [
                 {
                   "ref": "Num.11.8",
@@ -40,7 +40,7 @@
             {
               "id": "range-throughout",
               "gloss": "range throughout",
-              "definition": "To move to and fro across an area. The seven eyes of Yahweh range over the whole earth.",
+              "definition": "To go to and fro over the whole of an area. The seven eyes of Yahweh range through all the earth.",
               "evidence": [
                 {
                   "ref": "Zec.4.10",
@@ -61,6 +61,7 @@
       "lemma": "שֹׁטֵט",
       "pos": "noun",
       "gloss": "whip, scourge",
+      "summary": "Once, of the nations left in the land. It may be named for the swing of the lash to and fro, but no verse says so.",
       "bdb": [
         "v.bs.ac"
       ],
@@ -69,7 +70,7 @@
         {
           "id": "whip-scourge",
           "gloss": "whip, scourge",
-          "definition": "An instrument for striking. Joshua compares the nations that remain in the land to a whip against Israel’s sides.",
+          "definition": "A lash for striking. Joshua says the nations left in the land will be a whip on Israel’s sides.",
           "evidence": [
             {
               "ref": "Jos.23.13",
@@ -91,6 +92,7 @@
       "lemma": "שׁוֹט",
       "pos": "noun",
       "gloss": "whip",
+      "summary": "The whip in the hand, and a disaster that sweeps over a people (Isa 28:15). Arabic, Syriac and Ge’ez have the same name.",
       "bdb": [
         "v.bs.ab"
       ],
@@ -125,6 +127,7 @@
       "lemma": "שַׁיִט",
       "pos": "noun",
       "gloss": "rowing",
+      "summary": "Going by oar, in the phrase “ship of rowing” (Isa 33:21). It goes with the oar words.",
       "bdb": [
         "v.bs.ad"
       ],
@@ -133,7 +136,7 @@
         {
           "id": "rowing",
           "gloss": "rowing",
-          "definition": "Propulsion by oars. The word distinguishes an oared galley among the vessels that cannot enter the city's waters.",
+          "definition": "Driving a ship by oars. No oared galley will go on the broad rivers of the city where Yahweh is.",
           "evidence": [
             {
               "ref": "Isa.33.21",
@@ -148,7 +151,7 @@
       "lemma": "שׁוּט",
       "pos": "verb",
       "gloss": "despise",
-      "summary": "How this use relates to the other words under the same root spelling is uncertain.",
+      "summary": "A root of its own, found from Akkadian onwards with the one meaning, to scorn or disregard. It has no shown tie to going about.",
       "stems": [
         {
           "stem": "qal",
@@ -157,7 +160,7 @@
             {
               "id": "despise",
               "gloss": "despise",
-              "definition": "To treat someone with scorn. Jerusalem becomes an object of reproach to the neighbors who despise her.",
+              "definition": "To treat someone as beneath notice, with scorn. Jerusalem becomes a reproach to the neighbours who despise her.",
               "evidence": [
                 {
                   "ref": "Ezk.16.57",
@@ -191,12 +194,13 @@
       "lemma": "שְׁאָט",
       "pos": "noun",
       "gloss": "contempt",
+      "summary": "The noun of “despise”. In all three verses it is contempt felt in the נֶפֶשׁ, deep within.",
       "gender": "m",
       "senses": [
         {
           "id": "contempt",
           "gloss": "contempt",
-          "definition": "Scorn expressed toward another people. Ammon shows it in clapping and stamping at Israel’s distress.",
+          "definition": "Scorn felt deep within for another people, as Ammon shows in clapping and stamping at Israel’s distress.",
           "evidence": [
             {
               "ref": "Ezk.25.6",
@@ -228,6 +232,7 @@
       "lemma": "מִשּׁוֹט",
       "pos": "noun",
       "gloss": "oars",
+      "summary": "The tool for rowing. Ugaritic mṯṭ shows an older first sound that is not the whip’s, so it may not be of one root with going about.",
       "gender": "m",
       "senses": [
         {
@@ -255,6 +260,7 @@
       "lemma": "שׁוּט",
       "pos": "verb",
       "gloss": "row",
+      "summary": "To drive a ship with oars. In meaning it is a movement to and fro, but the Ugaritic word for the oar points to a separate old root.",
       "stems": [
         {
           "stem": "qal",
@@ -506,5 +512,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Three groups. (1) Going to and fro, with older š (Aramaic šūṭ, Mandaic šuṭ); the whip (Arabic sawṭ, Ge’ez, Syriac) joins it through Mandaic “strike, beat” only. (2) Oar and rowing: Ugaritic mṯṭ has ṯ. (3) Despise: Akkadian šâṭu, Aramaic, Syriac, Mandaic. No older sound was marked on the words. Consider marking the older sounds on the words."
 }

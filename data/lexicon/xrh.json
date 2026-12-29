@@ -3,15 +3,16 @@
   "root": "שרה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "grape liquid, loose, release",
-  "summary": "Liquid made from grapes, included among the products of the vine from which a Nazirite abstains.",
+  "updated": "2026-12-29",
+  "gloss": "loosen, untie: release; dwell; begin; (apart) steeped grape drink; body armour; javelin",
+  "summary": "Most of these words come from loosening what is tied. In Daniel’s Aramaic the men thrown bound into the furnace walk about loosed (Dan 3:25), the joints of the king’s hips are loosened with fear (5:6), and hard questions are knots that Daniel can untie (5:12, 16). Hebrew has the verb of the thunder let loose under the heavens (Job 37:3). The Peshitta uses it of dismissing a wife, setting aside a commandment, and limbs left slack by paralysis.\n\nThe same Aramaic verb is also to dwell and to begin, and Mandaic has all three meanings in one verb. A traveller who unties his loads has stopped to lodge, and one who begins may be thought of as opening the work. Both links are readings of the words; no verse states them. Akkadian has only “begin”.\n\nThree words stand apart. מִשְׁרָה, the grape drink forbidden to the Nazirite (Num 6:3), comes from another old root, to wet or steep, as Arabic and Mandaic show by their first sound. The armour word is an old borrowed name, shared by several languages. The javelin of Job 41:18 has no known kin, and nothing ties it to loosening.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מִשְׁרָה",
       "pos": "noun",
-      "gloss": "grape liquid",
+      "gloss": "steeped grape drink, grape juice",
+      "summary": "What is got by steeping grapes. Its root is one of wetting and soaking, not the verb “loosen”, which has a different older first sound.",
       "bdb": [
         "v.fz.ab"
       ],
@@ -19,8 +20,8 @@
       "senses": [
         {
           "id": "grape-liquid",
-          "gloss": "grape liquid",
-          "definition": "Liquid made from grapes, included among the products of the vine from which a Nazirite abstains.",
+          "gloss": "steeped grape drink",
+          "definition": "A drink got by steeping grapes, counted among the products of the vine from which a Nazirite abstains.",
           "evidence": [
             {
               "ref": "Num.6.3",
@@ -39,6 +40,7 @@
       "lemma": "שִׁרְיוֹן",
       "pos": "noun",
       "gloss": "coat of armor",
+      "summary": "A borrowed name for armour, found in several languages with a varying first letter. It has no tie to loosening.",
       "gender": "mf",
       "bdb": [
         "v.gb.ab"
@@ -70,19 +72,20 @@
       "lemma": "שְׁרָא",
       "lang": "arc",
       "pos": "verb",
-      "gloss": "begin, dwell, loose, untie",
+      "gloss": "loosen, untie; dwell; begin",
+      "summary": "The first meaning is to untie, as Daniel shows of bonds, joints and knots. Dwelling may be the traveller’s untying of his loads where he stops, and beginning the opening of a work; Mandaic keeps all three in one verb, but no verse says how they join.",
       "bdb": [
         "xv.be.aa"
       ],
       "stems": [
         {
           "stem": "pael",
-          "gloss": "begin, untangle problems",
+          "gloss": "untie (knots); begin",
           "senses": [
             {
               "id": "begin",
               "gloss": "begin",
-              "definition": "To undertake an action. Zerubbabel and Jeshua begin rebuilding the house.",
+              "definition": "To begin a work: Zerubbabel and Jeshua rise and begin to build the house of God.",
               "evidence": [
                 {
                   "ref": "Ezr.5.2",
@@ -92,8 +95,8 @@
             },
             {
               "id": "untangle-problems",
-              "gloss": "untangle problems",
-              "definition": "Daniel can untie knots, an image for solving difficult problems.",
+              "gloss": "untie knots, solve problems",
+              "definition": "To loosen knots, a figure for working out what is hard to understand; one of the gifts for which Daniel is known.",
               "evidence": [
                 {
                   "ref": "Dan.5.12",
@@ -109,12 +112,12 @@
         },
         {
           "stem": "peal",
-          "gloss": "dwell, untie a knot",
+          "gloss": "untie; dwell",
           "senses": [
             {
               "id": "dwell",
               "gloss": "dwell",
-              "definition": "To have one's dwelling with someone. Daniel says that light dwells with the God who knows what is in darkness.",
+              "definition": "To dwell, to have one’s lodging with someone: light dwells with the God who knows what is in the darkness.",
               "evidence": [
                 {
                   "ref": "Dan.2.22",
@@ -128,7 +131,7 @@
             {
               "id": "untie-a-knot",
               "gloss": "untie a knot",
-              "definition": "Belshazzar appeals to Daniel’s ability to untangle a difficult matter.",
+              "definition": "To loosen a knot, a figure for solving a hard matter, as Belshazzar has heard that Daniel can do.",
               "evidence": [
                 {
                   "ref": "Dan.5.16",
@@ -145,12 +148,12 @@
         },
         {
           "stem": "peil",
-          "gloss": "be unbound",
+          "gloss": "be loosed, unbound",
           "senses": [
             {
               "id": "be-unbound",
-              "gloss": "be unbound",
-              "definition": "The king sees the men walking freely in the furnace after being thrown in bound.",
+              "gloss": "be loosed, unbound",
+              "definition": "To be free of one’s bonds: the king sees the men walking about loose in the furnace after they were thrown in bound.",
               "evidence": [
                 {
                   "ref": "Dan.3.25",
@@ -166,12 +169,12 @@
         },
         {
           "stem": "hithpaal",
-          "gloss": "give way",
+          "gloss": "be loosened, give way",
           "senses": [
             {
               "id": "give-way",
-              "gloss": "give way",
-              "definition": "The joints of the terrified king’s hips slacken and his knees knock together.",
+              "gloss": "be loosened, give way",
+              "definition": "To come loose and lose firmness: the joints of the terrified king’s hips slacken and his knees knock together.",
               "evidence": [
                 {
                   "ref": "Dan.5.6",
@@ -188,6 +191,7 @@
       "lemma": "שִׁרְיָה",
       "pos": "noun",
       "gloss": "javelin",
+      "summary": "Once, in a list of weapons (Job 41:18). No cognate is known, and how it goes with the other words is not shown.",
       "bdb": [
         "v.ga.ab"
       ],
@@ -210,11 +214,11 @@
       "word_id": 4,
       "lemma": "שָׁרָה",
       "pos": "verb",
-      "gloss": "loose, release",
+      "gloss": "let loose, release",
       "bdb": [
         "v.fy.aa"
       ],
-      "summary": "How this word relates to the other senses of this root is uncertain.",
+      "summary": "The Hebrew verb, twice at most, with the meaning of the Aramaic “loosen”. Job 37:3 is of thunder let loose; Jer 15:11 is uncertain in both form and meaning.",
       "stems": [
         {
           "stem": "piel",
@@ -240,7 +244,7 @@
             {
               "id": "let-loose",
               "gloss": "let loose",
-              "definition": "To release something. The thunder is unleashed beneath the heavens.",
+              "definition": "To let go, so that a thing runs free: the thunder is let loose under the whole heavens.",
               "evidence": [
                 {
                   "ref": "Job.37.3",
@@ -262,7 +266,8 @@
       "lang": "syc",
       "root": "שרא",
       "pos": "verb",
-      "gloss": "release, begin",
+      "gloss": "loose, release; begin; (passive participle) paralysed",
+      "summary": "To loosen: a marriage bond, a commandment, a man’s limbs. That beginning is an opening or loosening of the work is a reading of the word.",
       "stems": [
         {
           "stem": "peal",
@@ -271,7 +276,7 @@
             {
               "id": "syriac-loose-dismiss",
               "gloss": "loose, dismiss",
-              "definition": "To release someone or set an obligation aside.",
+              "definition": "To loosen a bond: to send away a wife, or to set aside a commandment so that it no longer holds.",
               "evidence": [
                 {
                   "ref": "Mat.1.19",
@@ -380,7 +385,7 @@
         },
         {
           "stem": "pael",
-          "gloss": "begin, be paralyzed",
+          "gloss": "begin; (passive) paralysed",
           "senses": [
             {
               "id": "syriac-begin-pael",
@@ -443,8 +448,8 @@
             },
             {
               "id": "syriac-paralyzed-pael",
-              "gloss": "paralyzed",
-              "definition": "Having limbs deprived of their use, as the servant who lies ill.",
+              "gloss": "paralysed",
+              "definition": "Loosened in the limbs, so that they can no longer be used, as the servant who lies ill at home.",
               "evidence": [
                 {
                   "ref": "Mat.8.6",
@@ -467,6 +472,7 @@
       "root": "שרא",
       "pos": "noun",
       "gloss": "lodging, guest room",
+      "summary": "The place where one lodges, from the verb’s “dwell”. It may first be where a traveller unties his loads.",
       "senses": [
         {
           "id": "syriac-lodging-guest-room",
@@ -517,6 +523,7 @@
       "root": "שרא",
       "pos": "noun",
       "gloss": "barracks",
+      "summary": "The place where soldiers are lodged, from the verb’s “dwell”.",
       "senses": [
         {
           "id": "syriac-barracks",
@@ -562,11 +569,12 @@
       "root": "שרא",
       "pos": "noun",
       "gloss": "release",
+      "summary": "The loosing of a bond; in 1Co 7:27 it is set against being bound (אַסִיר) to a wife.",
       "senses": [
         {
           "id": "release",
           "gloss": "release",
-          "definition": "Freedom from a bond. A man bound to a wife is told not to seek release from the marriage.",
+          "definition": "The loosing of a bond. A man bound to a wife is told not to seek release from the marriage.",
           "evidence": [
             {
               "ref": "1Co.7.27",
@@ -590,6 +598,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "breastplate",
+      "summary": "The Syriac form of the borrowed armour word שִׁרְיוֹן; it has no tie to loosening.",
       "senses": [
         {
           "id": "syriac-breastplate",
@@ -763,5 +772,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Loosen” rests on Daniel and on Jewish Aramaic, Mandaic and Ge’ez (saraya, of sins only). The oldest cognate, Akkadian šurrû, has only “begin” and does not show the loosening. “Dwell” from unloading and “begin” from opening are inferences; Jewish Aramaic šərē “untie, unharness” makes the first likely. מִשְׁרָה has older ṯ (Arabic ṯarrā, Mandaic tra) and the armour word is a loan, so the entry holds at least three words of different origin. The gloss “paralysed” is now read as “loosened limbs”; see also entry xr2 (שרא), which holds “paralytic”."
 }

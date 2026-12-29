@@ -3,7 +3,7 @@
   "root": "שור",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "sight",
     "opposition",
@@ -11,8 +11,8 @@
     "walls",
     "travel"
   ],
-  "gloss": "watch, hostile watcher, ox, wall",
-  "summary": "In Psalm 5 David is conscious of people watching for him to go wrong. Several other words have the same Hebrew consonants. The Arabic word for bull preserves an older initial sound in the cattle noun.",
+  "gloss": "look steadily, watch, lie in wait; (apart) ox; wall, row; travel; leap",
+  "summary": "Several words share these letters, and each group has its own idea.\n\nTo watch: the verb is a steady look, often from a height, as Balaam looks at Israel from the hills (Num 23:9). It is also the look of one who waits to spring: a leopard beside the path (Hos 13:7), fowlers at their trap (Jer 5:26). So the psalmist’s שׁוֹרְרִים are enemies who watch for him to go wrong (Psa 5:9; 27:11). No cognate for it is known.\n\nThe ox: its older first sound is ṯ, as Ugaritic and Arabic show and as the t of Aramaic תּוֹר confirms. It is only the name of the animal.\n\nThe wall: Aramaic and Syriac have the same word with š. The row in Job 24:11 may be a line of wall or terrace.\n\nTo travel (Isa 57:9; Ezk 27:25) and the Peshitta’s leaping stand alone, and nothing ties them to watching. The present brought to the man of God (1Sa 9:7) might be what one brings on a journey or on coming to see someone; both are guesses.",
   "origins": [
     {
       "id": "bull",
@@ -44,7 +44,8 @@
         "v.cb.aa"
       ],
       "pos": "verb",
-      "gloss": "look upon, behold",
+      "gloss": "look steadily at, watch",
+      "summary": "A steady look, twice in Balaam’s oracles beside רָאָה “see”. In Hos 13:7 and Jer 5:26 it is the watching of a leopard and of fowlers, which leads to the hostile watcher.",
       "stems": [
         {
           "stem": "qal",
@@ -53,7 +54,7 @@
             {
               "id": "look-upon",
               "gloss": "look upon",
-              "definition": "From the rocks Balaam sees Israel below. Later he speaks of seeing someone whose coming is still distant.",
+              "definition": "To look steadily at someone, from far off or from above. Balaam sees Israel from the rocks, and later one whose coming is still distant.",
               "evidence": [
                 {
                   "ref": "Num.23.9",
@@ -80,10 +81,11 @@
       ],
       "pos": "noun",
       "gloss": "hostile watcher",
+      "summary": "One who keeps his eye on another in order to harm him, from the verb “watch”.",
       "senses": [
         {
           "gloss": "one who watches for an opportunity against someone",
-          "definition": "In two similar prayers David asks for a clear path because enemies are watching him. Their hostility gives the noun its force.",
+          "definition": "An enemy who keeps watch on a man, waiting for him to slip. In two similar prayers David asks for a level path because of them.",
           "evidence": [
             {
               "ref": "Psa.5.9",
@@ -108,11 +110,12 @@
       ],
       "pos": "noun",
       "gloss": "one lying in wait; wall",
+      "summary": "Two words in one spelling. In Psa 92:12 it is one who watches in ambush, and goes with the verb “watch”; everywhere else it is a wall, which Aramaic and Syriac share.",
       "senses": [
         {
           "id": "one-lying-in-wait",
           "gloss": "one lying in wait",
-          "definition": "The psalmist looks upon his watching enemies and hears what happens to the evildoers who rise against him. The form occurs only with a suffix.",
+          "definition": "An enemy who watches in ambush. The psalmist’s own eye now looks on those who watched for him, and he hears what befalls them.",
           "evidence": [
             {
               "ref": "Psa.92.12",
@@ -189,11 +192,12 @@
       ],
       "pos": "noun",
       "gloss": "row or enclosure",
+      "summary": "Once, in the plural (Job 24:11). A row of stones or a terrace wall would join it to “wall”, as Arabic sūra, a row in a wall, suggests; Jewish Aramaic has the word for a row or line.",
       "senses": [
         {
           "id": "row-or-enclosure",
           "gloss": "row or enclosure",
-          "definition": "Job describes labourers pressing oil within the rows or walls of other people’s holdings. The next clause pictures them treading a winepress while thirsty.",
+          "definition": "A row or line of wall: hungry labourers press out oil within the rows of other people’s land, and tread the winepress while thirsty.",
           "evidence": [
             {
               "ref": "Job.24.11",
@@ -217,6 +221,7 @@
       ],
       "pos": "verb",
       "gloss": "travel, make a journey",
+      "summary": "To make a journey. How it goes with the other words is not shown, and the Arabic verb for travelling has a different middle letter.",
       "stems": [
         {
           "stem": "qal",
@@ -252,11 +257,12 @@
       ],
       "pos": "noun",
       "gloss": "present",
+      "summary": "Once. It may be what one brings when coming to see someone, or on a journey; neither is shown.",
       "senses": [
         {
           "id": "present",
           "gloss": "present",
-          "definition": "Saul asks his servant what present they can bring the man of God now that their provisions are gone.",
+          "definition": "A gift brought to someone on coming to him. Saul asks what they can bring the man of God now that their bread is gone.",
           "evidence": [
             {
               "ref": "1Sa.9.7",
@@ -342,6 +348,7 @@
       "pos": "verb",
       "sedra_root": 1836,
       "gloss": "leap",
+      "summary": "Aramaic, Mandaic and Arabic share this verb for leaping. It has no shown tie to the Hebrew words.",
       "stems": [
         {
           "stem": "peal",
@@ -766,5 +773,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Cattle and walls have separate comparisons. The travel and sight verbs are retained with their respective contexts. The lily, Susa and the name Shuthelah in the dictionary neighbourhood have different consonants.\n\nCognates (2026-12-03): the ox (ṯ in Arabic and Ugaritic) and the wall are two words; no cognate yet found for “look upon, watch” or “travel”. Arabic سار “journey” (root سير) is a lead for “travel”, not checked.\n\nMerged 2026-12-28: שׁוּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4."
+  "note": "Cattle and walls have separate comparisons. The travel and sight verbs are retained with their respective contexts. The lily, Susa and the name Shuthelah in the dictionary neighbourhood have different consonants.\n\nCognates (2026-12-03): the ox (ṯ in Arabic and Ugaritic) and the wall are two words; no cognate yet found for “look upon, watch” or “travel”. Arabic سار “journey” (root سير) is a lead for “travel”, not checked.\n\nMerged 2026-12-28: שׁוּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.\n\nRoot idea (2026-12-29): The sounds already marked are kept: ox ṯ, wall š, the rest uncertain. The idea “look steadily, lie in wait” is from Hebrew use only (Num 23:9; Hos 13:7; Jer 5:26; Job 7:8). The sense “one lying in wait” (Psa 92:12) sits in the wall word, marked š, although it goes with watching; it should move to שׁוֹרֵר or the verb. Sng 4:8 (look, or travel, from Amana) could belong to either verb."
 }

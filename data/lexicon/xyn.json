@@ -3,15 +3,16 @@
   "root": "שינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "urinate",
-  "summary": "To pass urine. The expression for one who urinates against a wall denotes a male in David’s oath against Nabal’s household.",
+  "updated": "2026-12-29",
+  "gloss": "make water: urinate, urine; (Syriac, a borrowed word) peace, make peace",
+  "summary": "The idea is making water. The noun שַׁיִן is urine (2Ki 18:27), and Akkadian, Syriac, Mandaic and Ge’ez have verb or noun of the same root. The Hebrew verb has a ת inside it, מַשְׁתִּין. Ugaritic has the same t, set in after the first letter, so the verb and the noun are one root. Scripture’s set phrase, one who urinates against a wall, means a male (1Sa 25:22).\n\nThe Peshitta’s words for peace are strangers here. They come from an Iranian word, and only share the spelling.",
   "words": [
     {
       "word_id": 0,
       "lemma": "שָׁתַן",
       "pos": "verb",
       "gloss": "urinate",
+      "summary": "The verb of שַׁיִן “urine”, with a ת set in after its first letter, as the Ugaritic verb has. It is found only in the phrase for a male.",
       "bdb": [
         "v.cu.ac"
       ],
@@ -23,7 +24,7 @@
             {
               "id": "urinate",
               "gloss": "urinate",
-              "definition": "To pass urine. The expression for one who urinates against a wall denotes a male in David’s oath against Nabal’s household.",
+              "definition": "To pass urine. “One who urinates against a wall” is a blunt way of saying a male, in David’s oath against Nabal’s household.",
               "evidence": [
                 {
                   "ref": "1Sa.25.22",
@@ -90,6 +91,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "peace",
+      "summary": "A borrowed Iranian word, no kin of the Hebrew words of this entry.",
       "senses": [
         {
           "id": "syriac-peace",
@@ -113,6 +115,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "make peace",
+      "summary": "Made from the borrowed noun “peace”.",
       "stems": [
         {
           "stem": "ethpaal",
@@ -296,5 +299,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Old and well attested: Akkadian (šiānu, šīnātu, šatānu) and Ugaritic yṯtn. The inserted t is stated on the Ugaritic evidence. The Syriac peace words (šaynā, šayyen) are loans and could have an entry of their own."
 }
