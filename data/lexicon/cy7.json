@@ -3,15 +3,15 @@
   "root": "שׂיח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "complaint, speak",
-  "summary": "שיח denotes a complaint as a noun and speaking as a verb.",
+  "updated": "2026-12-29",
+  "gloss": "go over a thing, aloud or inwardly: speak, complain, reflect; also shrub",
+  "summary": "To go over a thing, aloud or in the heart. It is said of trouble poured out: evening, morning and noon the psalmist goes over his trouble and moans (Psa 55:18). It is said of telling Yahweh’s wonders, beside singing (Psa 105:2), and of turning his works over in the mind, beside remembering and musing (Psa 143:5). Hannah shows that it need not be heard: only her lips moved, and she calls it “the abundance of my שִׂיחַ” (1Sa 1:13, 16). Jewish Aramaic sūaḥ is “talk, recount”, used also of speech in distress.\n\nThe shrub, שִׂיחַ (Gen 2:5), has the same spelling, but nothing in scripture ties it to speaking. Arabic and Akkadian have a like-sounding plant name.",
   "words": [
     {
       "word_id": 0,
       "lemma": "שִׂיחַ",
       "pos": "noun",
-      "gloss": "complaint",
+      "gloss": "complaint, trouble spoken out",
       "bdb": [
         "u.bb.ab"
       ],
@@ -19,7 +19,7 @@
         {
           "id": "complaint",
           "gloss": "complaint",
-          "definition": "A complaint or troubled discourse.",
+          "definition": "Trouble gone over aloud before God: the psalmist asks him to hear his voice in it.",
           "evidence": [
             {
               "ref": "Psa.64.2",
@@ -40,19 +40,20 @@
       "word_id": 1,
       "lemma": "שִׂיחַ",
       "pos": "verb",
-      "gloss": "speak",
+      "gloss": "go over, speak of; complain; reflect",
+      "summary": "To go over a matter in words or in thought. The setting tells whether it is complaint, talk or reflection.",
       "bdb": [
         "u.bb.ad"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "speak",
+          "gloss": "speak of, go over aloud",
           "senses": [
             {
               "id": "speak",
               "gloss": "speak",
-              "definition": "Speak or recount.",
+              "definition": "To go over a matter in words: of the men at the gate, who talk about the psalmist, and of the psalmist himself, who pours out his trouble evening, morning and noon.",
               "evidence": [
                 {
                   "ref": "Psa.69.13",
@@ -68,12 +69,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "consider",
+          "gloss": "consider, go over in the mind",
           "senses": [
             {
               "id": "consider",
               "gloss": "consider",
-              "definition": "Consider or attend to a matter.",
+              "definition": "To turn a matter over in the mind or speak of it: who gave thought to his generation?",
               "evidence": [
                 {
                   "ref": "Isa.53.8",
@@ -85,12 +86,12 @@
         },
         {
           "stem": "polel",
-          "gloss": "reflect",
+          "gloss": "reflect, go over in the mind",
           "senses": [
             {
               "id": "reflect",
               "gloss": "reflect",
-              "definition": "Reflect on Yahweh’s works.",
+              "definition": "To go over Yahweh’s works in the mind, beside remembering the days of old and musing on all he has done.",
               "evidence": [
                 {
                   "ref": "Psa.143.5",
@@ -110,6 +111,7 @@
       "lemma": "שִׂיחַ",
       "pos": "noun",
       "gloss": "shrub",
+      "summary": "A plant name in the same spelling; no tie to speaking is shown.",
       "bdb": [
         "u.bc.ab"
       ],
@@ -117,7 +119,7 @@
         {
           "id": "shrub",
           "gloss": "shrub",
-          "definition": "A shrub or brush plant.",
+          "definition": "A low bush growing wild in the field, as distinct from the plants that are eaten or tilled.",
           "evidence": [
             {
               "ref": "Gen.2.5",
@@ -144,7 +146,7 @@
         {
           "id": "complaint-2",
           "gloss": "complaint",
-          "definition": "A woman’s complaint or lament.",
+          "definition": "Trouble gone over before God. Hannah prays out of the greatness of hers, with her lips moving and no voice heard.",
           "evidence": [
             {
               "ref": "1Sa.1.16",
@@ -161,7 +163,7 @@
       "word_id": 4,
       "lemma": "שֵׂחַ",
       "pos": "noun",
-      "gloss": "thought",
+      "gloss": "thought, what one turns over in the mind",
       "bdb": [
         "u.bb.ae"
       ],
@@ -169,7 +171,7 @@
         {
           "id": "thought",
           "gloss": "thought",
-          "definition": "Thought or reflection.",
+          "definition": "What a person goes over in his mind, as the psalmist does with the splendour of Yahweh and his wonders.",
           "evidence": [
             {
               "ref": "Psa.145.5",
@@ -181,7 +183,7 @@
     }
   ],
   "doctrine": [],
-  "note": "The Psalm 64 noun and Psalm 69 verb are kept as separate words.",
+  "note": "The Psalm 64 noun and Psalm 69 verb are kept as separate words.\n\nRoot idea (2026-12-29): Rests on scripture, above all Hannah’s silent שִׂיחַ, and on one Aramaic cognate. The shrub is kept apart; its cognates are possible only. References to correct: 1Sa 1:16 has שִׂיחִי, the masculine noun, not שִׂיחָה (which is at Job 15:4; Psa 119:97); Psa 145:5 has the verb אָשִׂיחָה, not שֵׂחַ (which is at Amo 4:13); יְשׂוֹחֵחַ in Isa 53:8 is the same polel as Psa 143:5, not a piel.",
   "cognates": [
     {
       "id": "arc-suah",

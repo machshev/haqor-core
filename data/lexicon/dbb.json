@@ -3,13 +3,13 @@
   "root": "דבב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "animals",
     "speech"
   ],
-  "gloss": "bear; adverse report; glide",
-  "summary": "David recalls a bear taking a sheep. The same animal figures in comparisons of rage, danger and, in Isaiah, peace. The index also groups words for an adverse report and for the movement of wine across the lips.",
+  "gloss": "talk, bad report; stir the lips; also bear",
+  "summary": "Two groups of words share this spelling, with a third word that belongs to neither.\n\nThe first is talk. דִּבָּה is what people say about someone: Jeremiah hears the talk of many, “terror on every side” (Jer 20:10), and talk once abroad does not come back (Pro 25:10). It is nearly always bad, though Genesis 37:2 still adds the word “bad” to it. Jewish Aramaic dəbāb is “whisper, evil speech”, and Akkadian dabābu “speak” may be the same root. The verb is found once, of wine and the lips of sleepers (Sng 7:10): it either sets them murmuring, which goes with talk, or glides over them, which rests on Arabic “creep”. The older languages favour the murmuring.\n\nThe second is the bear, דֹּב, the same name in Akkadian, Ugaritic, Ge’ez and Aramaic. Nothing in scripture ties it to talk. The word read as “dove’s dung” (2Ki 6:25) stands alone.",
   "words": [
     {
       "word_id": 0,
@@ -20,6 +20,7 @@
         "d.af.ab"
       ],
       "gloss": "bear",
+      "summary": "An old animal name, the same in Akkadian and Ugaritic; no tie to the root’s words for talk is shown.",
       "senses": [
         {
           "id": "bear",
@@ -73,12 +74,13 @@
       "bdb": [
         "d.af.ac"
       ],
-      "gloss": "adverse report, slander",
+      "gloss": "talk about someone, bad report, slander",
+      "summary": "What is said about a person or a place and passed on, nearly always to its harm.",
       "senses": [
         {
           "id": "adverse-report",
           "gloss": "adverse report",
-          "definition": "An account that discredits someone or something.",
+          "definition": "What is told about people or a place, to their discredit: Joseph’s bad report of his brothers, and the spies’ report of the land.",
           "evidence": [
             {
               "ref": "Gen.37.2",
@@ -98,7 +100,7 @@
         {
           "id": "hostile-talk",
           "gloss": "hostile talk",
-          "definition": "Talk that harms someone’s standing or encourages others to act against them.",
+          "definition": "Talk passed round against someone, which harms his name or stirs others to act against him.",
           "evidence": [
             {
               "ref": "Jer.20.10",
@@ -134,16 +136,17 @@
       "bdb": [
         "d.af.aa"
       ],
-      "gloss": "glide, move the lips",
+      "gloss": "stir the lips: make them murmur, or glide over them",
+      "summary": "Once only, and read in two ways. “Make the lips murmur” goes with דִּבָּה “talk” and with Akkadian dabābu “speak”; “glide over the lips” rests on Arabic dabba “creep”. None of these ties is sure.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "glide, move the lips",
+          "gloss": "make murmur, or glide over",
           "senses": [
             {
               "id": "glide-over-the-lips",
-              "gloss": "glide over the lips",
-              "definition": "The wine moves smoothly over the lips in the lover’s comparison. A second reading takes the wine as making the sleepers’ lips speak.",
+              "gloss": "make the lips murmur, or glide over them",
+              "definition": "What good wine does to the lips of sleepers: it sets them murmuring, or it slips smoothly over them. The verse allows either.",
               "evidence": [
                 {
                   "ref": "Sng.7.10",
@@ -460,5 +463,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The origin of the animal name is separate from the question of speech or movement in Sng 7:10. The Akkadian comparisons leave open whether Hebrew borrowed the report noun. The siege term is a marginal reading whose first element and relationship to this root are uncertain. SEDRA lexeme 638 identifies the Syriac bear in Rev 13:2."
+  "note": "The origin of the animal name is separate from the question of speech or movement in Sng 7:10. The Akkadian comparisons leave open whether Hebrew borrowed the report noun. The siege term is a marginal reading whose first element and relationship to this root are uncertain. SEDRA lexeme 638 identifies the Syriac bear in Rev 13:2.\n\nRoot idea (2026-12-29): Talk rests on Hebrew and the Jewish Aramaic cognate; the Akkadian words fit best but stand as possible. Creeping (Arabic) was weighed as a single idea for bear, slander and wine, and rejected: it rests on Arabic alone. dibyonim (2Ki 6:25) is not shown to belong here."
 }

@@ -3,17 +3,17 @@
   "root": "דחה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalm-35"
   ],
-  "gloss": "drive away, entertainment",
-  "summary": "In Psalm 35 the speaker asks for his enemies to be driven away. The Aramaic noun denotes the entertainment Darius forgoes during his vigil.",
+  "gloss": "push, thrust away or down; a stumbling, a fall; (Aramaic) entertainment",
+  "summary": "To push, so that a thing goes away or falls. “You pushed me hard to make me fall, but Yahweh helped me” (Psa 118:13); a fence pushed in is ready to come down (Psa 62:4), and the angel of Yahweh drives the wicked like chaff (Psa 35:5). Punic uses the verb of pushing down an inscription, and Jewish Aramaic of thrusting down. דְּחִי is the push that makes the foot stumble (Psa 56:14; 116:8), and מִדְחֶה the fall a smooth mouth brings about (Pro 26:28). The Peshitta has the verb for pushing away God’s word and for driving a ship ashore.\n\nדַּחֲוָה, what was not brought before Darius on the night Daniel lay in the den (Dan 6:19), is not explained by pushing.",
   "words": [
     {
       "word_id": 0,
       "lemma": "דָּחָה",
-      "gloss": "drive away",
+      "gloss": "push, thrust away or down",
       "bdb": [
         "d.bb.aa"
       ],
@@ -26,7 +26,7 @@
             {
               "id": "push-drive-away",
               "gloss": "push, drive away",
-              "definition": "Chaff before the wind pictures the enemies driven away by Yahweh’s messenger.",
+              "definition": "To push along or away, as the wind does chaff. So Yahweh’s messenger is to do to the psalmist’s enemies.",
               "evidence": [
                 {
                   "ref": "Psa.35.5",
@@ -38,12 +38,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be driven out",
+          "gloss": "be driven away",
           "senses": [
             {
               "id": "be-driven-out",
               "gloss": "be driven out",
-              "definition": "The outcasts of Israel have been scattered and will be gathered again.",
+              "definition": "To be pushed out of one’s place. The driven-out of Israel are its scattered people, whom Yahweh will gather.",
               "evidence": [
                 {
                   "ref": "Isa.11.12",
@@ -59,12 +59,12 @@
         },
         {
           "stem": "pual",
-          "gloss": "be thrust down",
+          "gloss": "be pushed down",
           "senses": [
             {
               "id": "be-thrust-down",
               "gloss": "be thrust down",
-              "definition": "The evildoers fall and cannot get back up.",
+              "definition": "To be pushed to the ground: the evildoers lie fallen and cannot rise.",
               "evidence": [
                 {
                   "ref": "Psa.36.13",
@@ -86,15 +86,16 @@
       "word_id": 1,
       "lemma": "דְּחִי",
       "pos": "noun",
-      "gloss": "rejection",
+      "gloss": "a push, stumbling",
+      "summary": "The push that makes one fall: a foot is delivered from it (Psa 56:14; 116:8).",
       "bdb": [
         "d.bb.ab"
       ],
       "senses": [
         {
           "id": "rejection",
-          "gloss": "rejection",
-          "definition": "Being thrust away or rejected.",
+          "gloss": "stumbling, a push that fells",
+          "definition": "The push that brings a man down. God has kept the psalmist’s feet from it, so that he walks before him in the light of life.",
           "evidence": [
             {
               "ref": "Psa.56.14",
@@ -111,12 +112,12 @@
         "d.bb.ac"
       ],
       "pos": "noun",
-      "gloss": "occasion of a fall",
+      "gloss": "a fall, ruin",
       "senses": [
         {
           "id": "occasion-of-a-fall",
           "gloss": "occasion of a fall",
-          "definition": "A flattering mouth brings about another person’s ruin.",
+          "definition": "What pushes someone to his fall: the ruin a flattering mouth brings about.",
           "evidence": [
             {
               "ref": "Pro.26.28",
@@ -132,6 +133,7 @@
       "lemma": "דַּחֲוָה",
       "pos": "noun",
       "gloss": "entertainment",
+      "summary": "Once only. How it goes with pushing is not shown.",
       "lang": "arc",
       "bdb": [
         "xd.ae.ab"
@@ -141,7 +143,7 @@
         {
           "id": "entertainment",
           "gloss": "entertainment",
-          "definition": "Something normally brought before the king for his pleasure. Darius forgoes it during the night Daniel spends in the den. The verse leaves its precise nature uncertain.",
+          "definition": "Something usually brought in to the king of an evening. Darius goes without it, and without food and sleep, on the night Daniel spends in the den. What it was is not said.",
           "evidence": [
             {
               "ref": "Dan.6.19",
@@ -166,7 +168,7 @@
             {
               "id": "syriac-push-away",
               "gloss": "push away",
-              "definition": "To thrust something aside or refuse it, as when Paul and Barnabas say their hearers reject the word.",
+              "definition": "To push a thing from oneself, to refuse it, as the hearers of Paul and Barnabas do with the word of God.",
               "evidence": [
                 {
                   "ref": "Act.13.46",
@@ -177,7 +179,7 @@
             {
               "id": "syriac-drive-forward",
               "gloss": "drive forward",
-              "definition": "To propel a vessel toward a destination. The sailors consider driving the ship into a bay.",
+              "definition": "To push a vessel on toward a place: the sailors mean to drive the ship into a bay, if they can.",
               "evidence": [
                 {
                   "ref": "Act.27.39",
@@ -260,5 +262,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage."
+  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Strong for the push. “Rejection” for דְּחִי was changed: in Psa 56:14 and 116:8 the feet are delivered from it, so it is a push or stumble. Entry gloss changed to match. נִדְחֵי (Isa 11:12; 56:8) may belong rather to נדח “drive away” (nd7), which has the same plural; to be settled."
 }

@@ -3,15 +3,16 @@
   "root": "שׂרד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "service cloth, survivor, survive, marking tool",
-  "summary": "Describes the textile work made for use in the sanctuary. In the battle with Og a survivor is a person left alive. The connection with the sanctuary textiles is uncertain. To remain alive after others perish. The survivors of the battle escape into fortified towns.",
+  "updated": "2026-12-29",
+  "gloss": "get away alive, be left; survivor; also service cloth, and a woodworker’s marker",
+  "summary": "To get away alive, to be left when the rest are struck down. Joshua 10:20 has the verb and the noun together: the survivors who were left went into the fortified towns. Jeremiah sets שָׂרִיד beside פָּלִיט, one who escapes (Jer 42:17), and in Isaiah it is the few whom Yahweh left over (Isa 1:9, quoted in Rom 9:29). Syriac has the noun, and a verb “remain alone”; Arabic šarada is “take flight”.\n\nTwo other nouns are not explained by it: שְׂרָד, of the cloth made for service in the sanctuary (Exo 39:1), and שֶׂרֶד, what the woodworker marks his design with (Isa 44:13). Nothing in scripture ties them to surviving, or to each other.",
   "words": [
     {
       "word_id": 0,
       "lemma": "שְׂרָד",
       "pos": "noun",
       "gloss": "service cloth",
+      "summary": "Only in the phrase “garments of שְׂרָד”, made of blue, purple and scarlet for service in the holy place (Exo 39:1). What the word itself says of the cloth is not known, and no tie to surviving is shown.",
       "bdb": [
         "u.cd.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "service-cloth",
           "gloss": "service cloth",
-          "definition": "Describes the textile work made for use in the sanctuary.",
+          "definition": "The cloth, or the kind of work, of the garments made for service in the holy place. They are named beside the holy garments of Aaron and those of his sons.",
           "evidence": [
             {
               "ref": "Exo.31.10",
@@ -50,6 +51,7 @@
       "lemma": "שָׂרִיד",
       "pos": "noun",
       "gloss": "survivor",
+      "summary": "One who has got away when the others fell; often of there being none (Num 21:35; Deu 2:34).",
       "bdb": [
         "u.cc.ab"
       ],
@@ -58,7 +60,7 @@
         {
           "id": "survivor",
           "gloss": "survivor",
-          "definition": "Someone left alive after a people or city has been struck down.",
+          "definition": "One who is left alive, having escaped when a people or city was struck down.",
           "evidence": [
             {
               "ref": "Num.21.35",
@@ -89,19 +91,19 @@
       "word_id": 2,
       "lemma": "שָׂרַד",
       "pos": "verb",
-      "gloss": "survive",
+      "gloss": "survive, be left",
       "bdb": [
         "u.cc.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "survive",
+          "gloss": "survive, be left",
           "senses": [
             {
               "id": "survive",
               "gloss": "survive",
-              "definition": "To remain alive after others perish. The survivors of the battle escape into fortified towns.",
+              "definition": "To be left alive out of a slaughter and get away, as those did who reached the fortified towns.",
               "evidence": [
                 {
                   "ref": "Jos.10.20",
@@ -123,6 +125,7 @@
       "lemma": "שֶׂרֶד",
       "pos": "noun",
       "gloss": "marking tool or pigment",
+      "summary": "Once only. How it goes with the root’s other words is not shown.",
       "bdb": [
         "u.cd.ac"
       ],
@@ -131,7 +134,7 @@
         {
           "id": "marking-tool-or-pigment",
           "gloss": "marking tool or pigment",
-          "definition": "What the woodworker uses to trace his design. The sequence of measuring and shaping establishes its purpose more clearly than its material.",
+          "definition": "What the woodworker marks out his figure with, after stretching the line and before cutting. Whether it is a tool or a colour is not said.",
           "evidence": [
             {
               "ref": "Isa.44.13",
@@ -152,7 +155,7 @@
         {
           "id": "syriac-survivor",
           "gloss": "survivor",
-          "definition": "Someone left alive when others perish. The survivor in Isaiah’s saying distinguishes the people’s fate from that of Sodom and Gomorrah.",
+          "definition": "One left alive when others perish: the remnant without which Israel would have been like Sodom and Gomorrah.",
           "evidence": [
             {
               "ref": "Rom.9.29",
@@ -243,5 +246,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Be left” rests on the Hebrew and Syriac; “flee” is chiefly Arabic and is only a support. The two nouns were weighed and not joined: Arabic sarada has the wrong first letter for שׂ."
 }
