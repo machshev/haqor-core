@@ -3,7 +3,7 @@
   "root": "עכבר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "mouse",
   "summary": "A small land animal. The mouse is named among the swarming creatures whose carcasses make those who touch them unclean.",
   "words": [
@@ -28,7 +28,12 @@
             }
           ],
           "cognate_ids": [
-            "arc-aakbra"
+            "arc-aakbra",
+            "arc-akhbera",
+            "syc-uqbra",
+            "mand-aubra",
+            "akk-akbaru",
+            "phn-akbr"
           ]
         }
       ]
@@ -46,6 +51,83 @@
         {
           "source": "ids-aramaic",
           "locator": "215-3-630-1 (mouse, rat)"
+        }
+      ]
+    },
+    {
+      "id": "arc-akhbera",
+      "lang": "arc",
+      "form": "עַכְבְּרָא",
+      "translit": "ʿaḵbərā",
+      "gloss": "mouse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עַכְבָּר, עַכְבְּרָא (P00720), Targum to Leviticus 11:29"
+        }
+      ]
+    },
+    {
+      "id": "syc-uqbra",
+      "lang": "syc",
+      "form": "ܥܘܩܒܪܐ",
+      "translit": "ʿuqbrā",
+      "gloss": "mouse, field mouse, jerboa",
+      "relation": "cognate",
+      "note": "Syriac has q where the Hebrew has k.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 407, ܥܘܩܒܪܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-aubra",
+      "lang": "arc",
+      "form": "ࡀࡅࡁࡓࡀ",
+      "translit": "aubra",
+      "gloss": "Mandaic: mouse; also porcupine",
+      "relation": "cognate",
+      "note": "A worn-down form of the word Syriac has as ʿuqbrā.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 10, aubra, ʿubra"
+        }
+      ]
+    },
+    {
+      "id": "akk-akbaru",
+      "lang": "akk",
+      "form": "akbaru",
+      "translit": "akbaru",
+      "gloss": "jerboa (?)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "A/1 p. 265, akbaru s."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000040040, akbaru [jerboa]"
+        }
+      ]
+    },
+    {
+      "id": "phn-akbr",
+      "lang": "phn",
+      "form": "𐤏𐤊𐤁𐤓",
+      "translit": "ʿkbr",
+      "gloss": "mouse (in personal names)",
+      "relation": "cognate",
+      "note": "Known only as a personal name, like the Hebrew name Achbor (Gen 36:38).",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 367, ʿKBR I and ʿKBR"
         }
       ]
     }

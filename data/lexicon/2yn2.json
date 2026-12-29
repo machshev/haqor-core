@@ -3,7 +3,7 @@
   "root": "אינא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "who, which",
   "summary": "Selects or identifies a person, thing, or time by the clause that follows.",
   "words": [
@@ -260,6 +260,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ayy",
+        "gez-ay",
+        "akk-ayyu"
       ]
     }
   ],
@@ -275,6 +280,52 @@
         {
           "source": "jastrow-1903",
           "locator": "אִינָא (A01366), Aramaic Targum to Proverbs 11:26"
+        }
+      ]
+    },
+    {
+      "id": "ar-ayy",
+      "lang": "ar",
+      "form": "أَىٌّ",
+      "translit": "ʾayy",
+      "gloss": "who? which? what?",
+      "relation": "cognate",
+      "note": "Kin to the first part of the word, ʾay. The Syriac adds a second element, -nā.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 132, أَىٌّ (n1559)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ay",
+      "lang": "gez",
+      "form": "አይ",
+      "translit": "ʾay",
+      "gloss": "which? of what kind?",
+      "relation": "cognate",
+      "note": "Kin to the first part of the word, ʾay.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አይ, interrogative, Job 38:19 (TraCES L94117dfa1e41471e9ddee0f0a3373573)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L94117dfa1e41471e9ddee0f0a3373573"
+        }
+      ]
+    },
+    {
+      "id": "akk-ayyu",
+      "lang": "akk",
+      "form": "ayyu",
+      "translit": "ayyu",
+      "gloss": "which? who? what?",
+      "relation": "cognate",
+      "note": "Kin to the first part of the word, ʾay.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000021830, ayyu [which?]"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "אשכול",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cluster of grapes",
   "summary": "A bunch in which grapes grow together. The cupbearer sees clusters on the branches of his dream vine.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "uga-uthkl"
+            "uga-uthkl",
+            "arc-itkala",
+            "gez-askal"
           ]
         },
         {
@@ -48,6 +50,10 @@
               "ref": "Sng.7.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-ithkal",
+            "gez-askal"
           ]
         }
       ],
@@ -71,6 +77,57 @@
         {
           "source": "wiktionary",
           "locator": "Ugaritic 𐎜𐎘𐎋𐎍, noun (ủṯkl)"
+        }
+      ]
+    },
+    {
+      "id": "arc-itkala",
+      "lang": "arc",
+      "form": "אִיתְכָּלָא",
+      "translit": "ʾitkālā",
+      "gloss": "bunch of grapes",
+      "relation": "cognate",
+      "note": "Aramaic t for Hebrew š goes back to ṯ, as the Ugaritic writes it.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיתְכָּלָא (A01651), Targum to Numbers 13:24 and 1 Samuel 25:18"
+        }
+      ]
+    },
+    {
+      "id": "ar-ithkal",
+      "lang": "ar",
+      "form": "عِثْكَالٌ، إِثْكَالٌ، عُثْكُولٌ",
+      "translit": "ʿiṯkāl, ʾiṯkāl, ʿuṯkūl",
+      "gloss": "raceme of a palm tree or of dates; one of its fruit stalks",
+      "relation": "cognate",
+      "note": "Arabic mostly begins the word with ʿayn. The form with ʾ, as in Hebrew, is reported from one dialect. Its place on the palm is likened to that of the grape cluster on the vine.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1953, root عثكل, عِثْكَالٌ (n28045)"
+        }
+      ]
+    },
+    {
+      "id": "gez-askal",
+      "lang": "gez",
+      "form": "አስካል",
+      "translit": "ʾaskāl",
+      "gloss": "grape, bunch of grapes; also of dates",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አስካል, Genesis 40:10 and Enoch 24:4 (TraCES L3209167dc43f474587921e209d2ba10b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3209167dc43f474587921e209d2ba10b"
         }
       ]
     }

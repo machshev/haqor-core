@@ -3,7 +3,7 @@
   "root": "ערוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wild donkey",
   "summary": "A free-ranging donkey. Yahweh asks who released it from its bonds.",
   "words": [
@@ -30,7 +30,10 @@
         }
       ],
       "cognate_ids": [
-        "syc-arda"
+        "syc-arda",
+        "arc-aroda",
+        "mand-arada",
+        "akk-araddu"
       ]
     },
     {
@@ -55,6 +58,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-arda",
+        "arc-aroda",
+        "mand-arada",
+        "akk-araddu"
       ]
     }
   ],
@@ -70,6 +79,54 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܥܪܕܐ, noun"
+        }
+      ]
+    },
+    {
+      "id": "arc-aroda",
+      "lang": "arc",
+      "form": "עֲרוֹדָא, עֲרָד",
+      "translit": "ʿărōḏā, ʿărāḏ",
+      "gloss": "wild ass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עָרוֹד, עֲרוֹדָא, עֲרָד (P01320), Targum to Hosea 8:9 and Psalm 104:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-arada",
+      "lang": "arc",
+      "form": "ࡀࡓࡀࡃࡀ",
+      "translit": "arada",
+      "gloss": "Mandaic: wild ass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 35, arada 1"
+        }
+      ]
+    },
+    {
+      "id": "akk-araddu",
+      "lang": "akk",
+      "form": "araddu, ḫarādu",
+      "translit": "araddu, ḫarādu",
+      "gloss": "wild ass",
+      "relation": "loan",
+      "note": "Akkadian borrowed the word from a western Semitic language. The spelling with ḫ is an attempt at the ʿayin.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "A/2 p. 212, araddu s.; Ḫ p. 88, ḫarādu A s. (read from the text layer)"
+        },
+        {
+          "source": "ebl",
+          "locator": "araddu I",
+          "url": "https://www.ebl.lmu.de/api/words/araddu%20I"
         }
       ]
     }

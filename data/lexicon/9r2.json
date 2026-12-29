@@ -3,7 +3,7 @@
   "root": "צרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "tear, split",
   "summary": "To break open, burst apart, or make a tear in fabric.",
   "words": [
@@ -84,7 +84,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-tsere"
+        "arc-tsere",
+        "mand-sra"
       ]
     }
   ],
@@ -100,6 +101,39 @@
         {
           "source": "jastrow-1903",
           "locator": "צְרֵי I (R00759), Second Targum to Esther 4:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-sra",
+      "lang": "arc",
+      "form": "ࡑࡓࡀ",
+      "translit": "ṣra",
+      "gloss": "Mandaic: tear, cleave, split, rend",
+      "relation": "cognate",
+      "note": "Used of tearing garments, as in Matthew 26:65.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 396, ṢRA I, Pe. pf., “they tore their tunics”"
+        }
+      ]
+    },
+    {
+      "id": "ar-sara",
+      "lang": "ar",
+      "form": "صَرَى",
+      "translit": "ṣarā",
+      "gloss": "cut off, cut short, stop; confine water or milk",
+      "relation": "possible",
+      "note": "The consonants agree, but the cutting is a cutting short or stopping, not a tearing.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1685, root صرى, under صَرِىَ (n24276), sense 3, صَرَاهُ"
         }
       ]
     }

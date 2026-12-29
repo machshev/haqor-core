@@ -3,7 +3,7 @@
   "root": "חרורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "opening, eye",
   "summary": "A small aperture, specifically the eye through which a needle is threaded.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "sureth-34955"
+        "sureth-34955",
+        "arc-hora",
+        "akk-hurru",
+        "ar-khurr"
       ]
     }
   ],
@@ -44,6 +47,60 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 34955, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "arc-hora",
+      "lang": "arc",
+      "form": "חוֹרָא",
+      "translit": "ḥōrā",
+      "gloss": "hole",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוֹרָא I (H00450), Targum to 2 Kings 12:10 and 1 Samuel 14:11"
+        }
+      ]
+    },
+    {
+      "id": "akk-hurru",
+      "lang": "akk",
+      "form": "ḫurru",
+      "translit": "ḫurru",
+      "gloss": "hole, cave, ravine, mine",
+      "relation": "cognate",
+      "note": "From the verb ḫarāru, to dig, hollow out, groove, which has the doubled r of the Syriac.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 252, ḫurru s.; p. 91, ḫarāru A v. (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep/x000010000, hurru [hole]; armep/x000067560, harāru [dig]"
+        }
+      ]
+    },
+    {
+      "id": "ar-khurr",
+      "lang": "ar",
+      "form": "خُرٌّ",
+      "translit": "ḫurr",
+      "gloss": "the mouth of a mill, into which the wheat is thrown",
+      "relation": "possible",
+      "note": "An opening, with the ḫ the Akkadian shows. Arabic has no verb of boring from this root, and the word may instead be named from the running of the grain.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 715, root خر, خُرٌّ (n10217)"
         }
       ]
     }

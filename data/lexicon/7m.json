@@ -3,7 +3,7 @@
   "root": "חמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "heat, hot; sweep",
   "summary": "Matthew describes the heat borne by workers and the heat that withers a young plant. A verb of the same spelling describes a swept house. Its connection with heat is unclear. The adjective חַמִימָא is hot, as Laodicea is not (Rev 3:15–16).",
   "words": [
@@ -26,7 +26,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-n8995"
+            "ar-n8995",
+            "akk-ummu"
           ]
         }
       ]
@@ -54,7 +55,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-ham"
+                "arc-ham",
+                "arc-hamam",
+                "mand-hmm",
+                "ar-hamma",
+                "akk-ememu"
               ]
             }
           ]
@@ -82,6 +87,9 @@
                   "ref": "Mat.12.44",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-khamma"
               ]
             }
           ]
@@ -115,7 +123,8 @@
             "syriac-grow-hot"
           ],
           "cognate_ids": [
-            "arc-ham"
+            "arc-ham",
+            "akk-emmu"
           ]
         }
       ]
@@ -152,6 +161,137 @@
       "sounds": {
         "ח": "ḥ"
       }
+    },
+    {
+      "id": "arc-hamam",
+      "lang": "arc",
+      "form": "חֲמַם",
+      "translit": "ḥămam",
+      "gloss": "be warm; (pael) warm, heat; (ithpeel) warm oneself",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲמַם (H01202), Targum to Genesis 18:1 and Hosea 7:7"
+        }
+      ]
+    },
+    {
+      "id": "mand-hmm",
+      "lang": "arc",
+      "form": "ࡄࡀࡌ",
+      "translit": "ham (root HMM, HUM)",
+      "gloss": "Mandaic: be hot, grow hot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 149, HMM I, HUM"
+        }
+      ]
+    },
+    {
+      "id": "ar-hamma",
+      "lang": "ar",
+      "form": "حَمَّ",
+      "translit": "ḥamma",
+      "gloss": "of water, become hot",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 635, حَمَّ (n8985)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ememu",
+      "lang": "akk",
+      "form": "emēmu",
+      "translit": "emēmu",
+      "gloss": "be or become hot",
+      "relation": "cognate",
+      "note": "Akkadian has lost the first consonant, and its e shows that it was ḥ.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000025600, emēmu [be(come) hot]"
+        }
+      ]
+    },
+    {
+      "id": "akk-emmu",
+      "lang": "akk",
+      "form": "emmu",
+      "translit": "emmu",
+      "gloss": "hot",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000023700, emmu [hot]"
+        }
+      ]
+    },
+    {
+      "id": "akk-ummu",
+      "lang": "akk",
+      "form": "ummu",
+      "translit": "ummu",
+      "gloss": "heat, summer heat; fever",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000053090, ummu [heat]"
+        }
+      ]
+    },
+    {
+      "id": "gez-hamma",
+      "lang": "gez",
+      "form": "ሐመ፣ ሐመመ",
+      "translit": "ḥamma, ḥamama",
+      "gloss": "be ill, feel pain, suffer",
+      "relation": "cognate",
+      "note": "Illness and pain, not warmth. Fever may be what joins the two.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐመ, Luke 4:38 and Isaiah 53:5 (TraCES Lba141241134046d3ae672982a6140dbb)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lba141241134046d3ae672982a6140dbb"
+        }
+      ]
+    },
+    {
+      "id": "ar-khamma",
+      "lang": "ar",
+      "form": "خَمَّ، خُمَامَةٌ",
+      "translit": "ḫamma, ḫumāma",
+      "gloss": "sweep a tent, house or chamber, clean out a well; (ḫumāma) sweepings",
+      "relation": "cognate",
+      "note": "The verb for sweeping a house has ḫ, where the words for heat have ḥ.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 806, root خم, خَمَّ (n11445); p. 807, خُمَامَةٌ (n11452)"
+        }
+      ]
     }
   ],
   "doctrine": [],
