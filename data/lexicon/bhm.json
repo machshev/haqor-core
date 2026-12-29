@@ -3,7 +3,7 @@
   "root": "בהמ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "livestock",
@@ -26,7 +26,8 @@
       ],
       "cognate_ids": [
         "ar-bahima",
-        "uga-bhmt"
+        "uga-bhmt",
+        "mt-bhima"
       ],
       "summary": "About 190 times, mostly singular as a collective (“the beast” for all the beasts), with the plural בְּהֵמוֹת in poetry. Its fixed partner is אָדָם: “man and beast”, “from man to beast”, the whole of the creatures that breathe on the land.",
       "senses": [
@@ -281,7 +282,8 @@
           "definition": "A man likened to a beast: without knowledge or understanding, and like it in his death.",
           "cognate_ids": [
             "ar-abham",
-            "gez-bhm"
+            "gez-bhm",
+            "mt-ibhem"
           ],
           "evidence": [
             {
@@ -675,6 +677,35 @@
           "source": "dillmann-1865",
           "locator": "col. 485, ብሄሞት (ብሔሞት)",
           "note": "“behemoth i. e. hippopotamus (una e bestiis libri Jobi c. 40 ingentibus …)”, citing Hen. 60, 8 and 4 Ezra"
+        }
+      ]
+    },
+    {
+      "id": "mt-bhima",
+      "lang": "sem",
+      "form": "bhima",
+      "translit": "bhima",
+      "gloss": "Maltese: beast; brute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "bhima (5200a38ae36f2379880004e1)"
+        }
+      ]
+    },
+    {
+      "id": "mt-ibhem",
+      "lang": "sem",
+      "form": "ibhem",
+      "translit": "ibhem",
+      "gloss": "Maltese: deprived of speech, dumb; beastly",
+      "relation": "possible",
+      "note": "It answers to Arabic ʾabham. That being without speech is what gave the beast its name is likely, but not certain.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ibhem (55f92d06764aea634b03eb8a)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שׂומ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "placing",
     "appointing",
@@ -27,7 +27,9 @@
       "cognate_ids": [
         "phn-sm",
         "sab-sym",
-        "arc-sum"
+        "arc-sum",
+        "gez-sema",
+        "mand-sum"
       ],
       "summary": "About 585 times, nearly all in the qal. The dictionary form is written שִׂים or שׂוּם: the imperfect is יָשִׂים (once יָשׂוּם, Exo 4:11), the imperative שִׂים, the infinitive שׂוּם or שִׂים, the infinitive absolute שׂוֹם. Its core is putting a thing where it is to be; the other uses are that act with a person, an office, a result or a rule in view, and the preposition shows which (בְּ “in”, עַל “on, over”, לְ “for, as, into”, לִפְנֵי “before”). The passive participle שׂוּמָה, “settled” (2Sa 13:32), is a form of this verb.",
       "stems": [
@@ -1068,7 +1070,9 @@
       "cognate_ids": [
         "phn-sm",
         "sab-sym",
-        "arc-sum"
+        "arc-sum",
+        "gez-sema",
+        "mand-sum"
       ],
       "summary": "The Aramaic of Daniel and Ezra, about 26 times. Most uses are the chancery phrase שִׂים טְעֵם, “set a decree”, of a king's order; the rest show the Hebrew verb's senses: appoint, give a name, set the mind, lay a stone.",
       "stems": [
@@ -1294,7 +1298,9 @@
       "cognate_ids": [
         "phn-sm",
         "sab-sym",
-        "arc-sum"
+        "arc-sum",
+        "gez-sema",
+        "mand-sum"
       ],
       "summary": "The Peshitta's ܣܡ (sām), about 200 times, with s for the Hebrew ś as Syriac always writes it. It is the usual verb where the Greek has τίθημι and ἐπιτίθημι: laying a body in a tomb, laying hands on someone, setting a thing before people, appointing, and laying down one's life.",
       "stems": [
@@ -1593,6 +1599,10 @@
             "syc-lay-hands"
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-simat",
+        "mand-sum"
       ]
     },
     {
@@ -1761,6 +1771,50 @@
           "source": "jastrow-1903",
           "locator": "s.v. סִימָא, סִימְתָא",
           "note": "“treasure. Targ. Gen. XLIII, 23 … Targ. Prov. XXI, 20 (h. text אוֹצָר).”"
+        }
+      ]
+    },
+    {
+      "id": "gez-sema",
+      "lang": "gez",
+      "form": "ሤመ",
+      "translit": "śema",
+      "gloss": "put, place, set; lay upon; appoint, set over",
+      "relation": "cognate",
+      "note": "The Ethiopic Bible uses it at Genesis 1:17 and 2:8, where the Hebrew has “put” or “set”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሤመ, Genesis 2:8 (TraCES L91fc80e263f5447e9cabde58cdc56310)"
+        }
+      ]
+    },
+    {
+      "id": "gez-simat",
+      "lang": "gez",
+      "form": "ሢመት",
+      "translit": "śimat",
+      "gloss": "position, station; laying on (of the hand); office",
+      "relation": "cognate",
+      "note": "It stands for the laying on of hands in 1 Timothy 4:14 and Hebrews 6:2.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሢመት, 1 Timothy 4:14 (TraCES Lf0c825c52e214a34808657e23e902afc)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sum",
+      "lang": "arc",
+      "form": "ࡎࡅࡌ",
+      "translit": "sum, sim",
+      "gloss": "Mandaic: put, place; lay (hands) upon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 321, SUM I, SIM (read from the page image)"
         }
       ]
     }

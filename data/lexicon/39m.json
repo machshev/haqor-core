@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "עצמ",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "strength",
@@ -32,7 +32,8 @@
         "akk-esemtu",
         "phn-asm",
         "gez-adm",
-        "arc-atam"
+        "arc-atam",
+        "mt-ghadma"
       ],
       "summary": "A bone, a person’s or an animal’s, and the bones as the whole frame. From that it is the thing itself: “the bone of this day” is the very day, and “as the bone of the heavens” the heavens themselves. Its plural is mostly עֲצָמוֹת of a body’s bones, and עֲצָמִים in some poetry and of pieces in a pot.",
       "senses": [
@@ -1217,7 +1218,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-atam"
+            "arc-atam",
+            "mand-atma"
           ]
         }
       ]
@@ -1435,6 +1437,38 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. עֲמַץ (P00916); s.v. עָמַץ, Pi. (Sabb. XXIII, 5)"
+        }
+      ]
+    },
+    {
+      "id": "mt-ghadma",
+      "lang": "sem",
+      "form": "għadma",
+      "translit": "għadma",
+      "gloss": "Maltese: bone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "għadma (522d85ad6f3bad513700024e)"
+        }
+      ]
+    },
+    {
+      "id": "mand-atma",
+      "lang": "arc",
+      "form": "ࡀࡈࡌࡀ",
+      "translit": "aṭma",
+      "gloss": "Mandaic: thigh, side, flank, hip",
+      "relation": "possible",
+      "note": "The same word as the Syriac “thigh”. That it is one with “bone” fits the sounds, but the meaning has moved.",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 13, aṭma (read from the page image)"
         }
       ]
     }

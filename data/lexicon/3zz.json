@@ -3,7 +3,7 @@
   "root": "עזז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "strength",
     "power",
@@ -29,7 +29,8 @@
         "ar-azza",
         "phn-oz",
         "uga-az",
-        "gez-azzaza"
+        "gez-azzaza",
+        "sab-zz"
       ],
       "summary": "About a hundred times, three in four in the Psalms and the prophets and most of those of Yahweh: his strength, the strength he gives, and Yahweh himself as his people's strength. Also spelled עוֹז. The name עֻזִּי (Uzzi) is spelled the same as עֻזִּי “my strength”.",
       "senses": [
@@ -681,7 +682,8 @@
         "ar-azza",
         "phn-oz",
         "uga-az",
-        "arc-azziz"
+        "arc-azziz",
+        "mand-azz"
       ],
       "summary": "About twenty-five times. The place name עַזָּה Gaza shares the spelling but is not of this root. Strong in force, and, of anger, a ruler or a face, fierce and unyielding; its fixed partner in that sense is קָשֶׁה “hard”.",
       "senses": [
@@ -1046,7 +1048,8 @@
       ],
       "cognate_ids": [
         "ar-azza",
-        "gez-azzaza"
+        "gez-azzaza",
+        "sab-zz"
       ],
       "summary": "Three times: twice Yahweh's might told in his works, once the force of battle poured out with his anger.",
       "senses": [
@@ -1096,7 +1099,8 @@
       ],
       "cognate_ids": [
         "ar-azza",
-        "arc-azziz"
+        "arc-azziz",
+        "mand-azz"
       ],
       "summary": "Twice: of Yahweh, the king of glory, and as a noun of a mighty army.",
       "senses": [
@@ -1149,7 +1153,8 @@
         "p.bx.aw"
       ],
       "cognate_ids": [
-        "ar-aziza"
+        "ar-aziza",
+        "arc-ozya"
       ],
       "summary": "Twice, in the two lists of unclean birds, after the נֶשֶׁר and the פֶּרֶס: a large bird of prey, which kind is not known. Its link to the root's sense is not clear; it may be named for its strength, and Arabic has a word of the root for an eagle, but this rests on little.",
       "senses": [
@@ -1190,6 +1195,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-azz",
+        "arc-azziz"
       ]
     },
     {
@@ -1246,6 +1255,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-azz",
+        "ar-azza",
+        "gez-azzaza",
+        "arc-azziz"
       ]
     }
   ],
@@ -1420,6 +1435,59 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000630 ʿzz [strong] V, AKK002688 ezēzu [be(come) angry] V"
+        }
+      ]
+    },
+    {
+      "id": "sab-zz",
+      "lang": "sem",
+      "form": "𐩲𐩸𐩸، 𐩲𐩸𐩩𐩣",
+      "translit": "ʿzz, ʿztm",
+      "gloss": "Sabaic: establish, confirm; (noun) strength",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 360, ʿZZ, J 559/12 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-azz",
+      "lang": "arc",
+      "form": "ࡀࡆࡆ، ࡀࡆࡉࡆࡀ",
+      "translit": "azz, aziza",
+      "gloss": "Mandaic: strengthen, make powerful; (aziza) strong, harsh, powerful",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 12, AZZ and aziza (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ozya",
+      "lang": "arc",
+      "form": "עוּזְיָא",
+      "translit": "ʿūzyā",
+      "gloss": "a bird of prey, probably the black eagle (Jewish Aramaic)",
+      "relation": "possible",
+      "note": "The Targum’s word for the Hebrew bird in both lists. It lacks the Hebrew n, and may be either the same name or one put for it because it sounds alike.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עוּזְיָא, Targ. O. Lev. 11:13 and Deut. 14:12 (P00220)"
         }
       ]
     }

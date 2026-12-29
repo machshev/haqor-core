@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חול",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "strength",
     "war",
@@ -59,7 +59,10 @@
       ],
       "cognate_ids": [
         "ar-hawl",
-        "arc-heil"
+        "arc-heil",
+        "gez-hayl",
+        "sab-hyl",
+        "mand-haila"
       ],
       "senses": [
         {
@@ -556,7 +559,10 @@
       ],
       "cognate_ids": [
         "ar-hawl",
-        "arc-heil"
+        "arc-heil",
+        "gez-hayl",
+        "sab-hyl",
+        "mand-haila"
       ],
       "senses": [
         {
@@ -1687,7 +1693,8 @@
         "h.bf.ab"
       ],
       "cognate_ids": [
-        "arc-hala"
+        "arc-hala",
+        "mand-hala"
       ],
       "senses": [
         {
@@ -1843,7 +1850,10 @@
       "summary": "The Peshitta’s ܚܝܠܐ (ḥaylā), for δύναμις: God’s power, the power of the spirit, mighty works, strength; and in the plural, armies.",
       "cognate_ids": [
         "ar-hawl",
-        "arc-heil"
+        "arc-heil",
+        "gez-hayl",
+        "sab-hyl",
+        "mand-haila"
       ],
       "senses": [
         {
@@ -1956,7 +1966,10 @@
       "summary": "The Peshitta’s verb from ܚܝܠܐ: in the pael to strengthen (ἐνδυναμόω), in the ethpaal to be strengthened, grow strong.",
       "cognate_ids": [
         "ar-hawl",
-        "arc-heil"
+        "arc-heil",
+        "gez-hayl",
+        "sab-hyl",
+        "mand-haila"
       ],
       "stems": [
         {
@@ -2048,7 +2061,10 @@
       "summary": "The Peshitta’s ܚܝܠܬܢܐ (ḥayltānā), formed from ܚܝܠܐ, for ἰσχυρός.",
       "cognate_ids": [
         "ar-hawl",
-        "arc-heil"
+        "arc-heil",
+        "gez-hayl",
+        "sab-hyl",
+        "mand-haila"
       ],
       "senses": [
         {
@@ -2099,7 +2115,8 @@
       "gloss": "sand",
       "summary": "The Peshitta’s ܚܠܐ (ḥālā), for ἄμμος, the same word as Hebrew חוֹל; it stands in the New Testament’s quotations of the promise of seed as the sand.",
       "cognate_ids": [
-        "arc-hala"
+        "arc-hala",
+        "mand-hala"
       ],
       "senses": [
         {
@@ -2302,6 +2319,72 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. חָלָא I (Targ. Gen. XXXII, 13)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hayl",
+      "lang": "gez",
+      "form": "ኀይል",
+      "translit": "ḫayl",
+      "gloss": "strength, power, might; valour",
+      "relation": "cognate",
+      "note": "Ge'ez writes ḫ here, as Sabaic does, where the Arabic words compared above have ḥ.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀይል, Deuteronomy 8:17 and Ruth 3:11 (TraCES L9e37ff708e2e492aa2e8c29a37762dcf)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hyl",
+      "lang": "sem",
+      "form": "𐩭𐩺𐩡",
+      "translit": "ḫyl",
+      "gloss": "Sabaic: power, might, force, strength",
+      "relation": "cognate",
+      "note": "Sabaic keeps ḫ and ḥ apart, and writes ḫ here.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 201, XYL, C 2/8 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-haila",
+      "lang": "arc",
+      "form": "ࡄࡀࡉࡋࡀ",
+      "translit": "haila",
+      "gloss": "Mandaic: strength, force; army",
+      "relation": "cognate",
+      "origin": "strength",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 120, haila (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hala",
+      "lang": "arc",
+      "form": "ࡄࡀࡋࡀ",
+      "translit": "hala, hila",
+      "gloss": "Mandaic: sand, soil, dust",
+      "relation": "cognate",
+      "origin": "sand",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 121, hala 1 and hila 1 (read from the page image)"
         }
       ]
     }
@@ -2534,5 +2617,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. The database keys all of BDB’s חוּל and חַיִל words under חול; Biblical Aramaic חַיִל (xh.ah.ad) and the Peshitta’s words are keyed חיל, and the Peshitta’s “sand” חלא. Two older roots in one spelling: ḥ “strength” (Arabic ḥawl, ḥayl) behind חַיִל and the qal “be firm” (Psa 10:5; Job 20:21); ḫ “be in labour” (Akkadian ḫiālu, ḫīlū; Ugaritic ḫl) behind חוּל “writhe, bring forth, tremble”, חִיל, חִילָה, חַלְחָלָה. Origins recorded 2026-12-01: strength (ḥ), labour (ḫ), and two with no sound shown, dance and sand (as 3wr keeps chaff apart). Judgment calls in it: חֵל “rampart” is put under strength (BDB's II חול, and its summary's “a city's strength”), though Arabic ḥawl “around” is as possible; the dance nouns are kept apart from labour although BDB's I חול joins whirl, dance and writhe in one verb, because no cognate shows ḫ for dance and the only candidate (ḥawla “around”) shows ḥ; the one verb חוּל is under labour but also holds “be firm” (BDB's h.bg.aa, strength), “whirl”, “dance” and “wait”. So ar-hawl (named on the verb's “be firm”), ar-hawl-around and arc-hul-dance (both named on the verb) carry no origin, since a word may not name a cognate of another origin; splitting “be firm” out as its own verb would let ar-hawl take strength. The sense “wait” is not placed. Lead not followed: Ge’ez ḫayl “strength, power” (Anderson–Moser SEM000776 ḫyl “strong”), which would show ḫ against Arabic ḥ for strength; Dillmann and Leslau not checked. Fisher (p. 92) suggests Tigre ḥelā “be strong, overpower” may join the two senses; not followed. Keys: BDB lists the verb’s tokens under both h.bf.aa and h.bg.aa (“be firm”); this entry names h.bf.aa only. חִיל (h.bf.ac) and חִילָה (h.bf.ad) share one token list; h.bf.ac is named on חִיל and חִילָה (Job 6:10) has no key. h.bf.ae (חֵל) is BDB’s list of the construct חֵיל of חַיִל as well as the rampart, so its 63 uses overstate the rampart’s eight or so (2Sa 20:15; 1Ki 21:23; Isa 26:1; Lam 2:8; Nam 3:8; Psa 48:14; 122:7; Oba 1:20 is read as “host”); xh.ah.ad likewise carries Hebrew tokens of the same spelling, and h.bg.ab carries Dan 3:20; 4:11; 4:32; 5:7. Not claimed: h.bf.af חֵילָה (no tokens, cross-reference to חֵל, Psa 48:14), the stake-references h.cd.an, h.cd.ao, h.cg.af, h.ci.ae, h.cp.ag, h.cw.ac, m.bm.ah, m.bn.ak, m.bn.aw. Names: Helon (h.bf.aj) in names/helon.json; places left out: חֵילָם Helam (h.bf.ag, whose key also carries the noun חֵילָם “their wealth”), חֹלוֹן Holon (h.bf.ai), חִילֵן Hilen (h.bf.ah); the Aramaean Hul חוּל (h.bg.ac, Gen 10:23) is a person with no name entry yet. The Psa 10:10 ketiv חֵלְכָּאִים is filed by BDB under חַיִל/חֵל; not entered. Gen 8:10 וַיָּחֶל is entered as piel “wait” but may be יחל. Pro 26:10 is left uncertain. The window חַלּוֹן belongs to another root. חִילָה's one token is counted under חִיל (the two share one list of occurrences). Oracc writes Akkadian ḫ as h."
+  "note": "Drafted 2026-11-13. The database keys all of BDB’s חוּל and חַיִל words under חול; Biblical Aramaic חַיִל (xh.ah.ad) and the Peshitta’s words are keyed חיל, and the Peshitta’s “sand” חלא. Two older roots in one spelling: ḥ “strength” (Arabic ḥawl, ḥayl) behind חַיִל and the qal “be firm” (Psa 10:5; Job 20:21); ḫ “be in labour” (Akkadian ḫiālu, ḫīlū; Ugaritic ḫl) behind חוּל “writhe, bring forth, tremble”, חִיל, חִילָה, חַלְחָלָה. Origins recorded 2026-12-01: strength (ḥ), labour (ḫ), and two with no sound shown, dance and sand (as 3wr keeps chaff apart). Judgment calls in it: חֵל “rampart” is put under strength (BDB's II חול, and its summary's “a city's strength”), though Arabic ḥawl “around” is as possible; the dance nouns are kept apart from labour although BDB's I חול joins whirl, dance and writhe in one verb, because no cognate shows ḫ for dance and the only candidate (ḥawla “around”) shows ḥ; the one verb חוּל is under labour but also holds “be firm” (BDB's h.bg.aa, strength), “whirl”, “dance” and “wait”. So ar-hawl (named on the verb's “be firm”), ar-hawl-around and arc-hul-dance (both named on the verb) carry no origin, since a word may not name a cognate of another origin; splitting “be firm” out as its own verb would let ar-hawl take strength. The sense “wait” is not placed. Lead not followed: Ge’ez ḫayl “strength, power” (Anderson–Moser SEM000776 ḫyl “strong”), which would show ḫ against Arabic ḥ for strength; Dillmann and Leslau not checked. Fisher (p. 92) suggests Tigre ḥelā “be strong, overpower” may join the two senses; not followed. Keys: BDB lists the verb’s tokens under both h.bf.aa and h.bg.aa (“be firm”); this entry names h.bf.aa only. חִיל (h.bf.ac) and חִילָה (h.bf.ad) share one token list; h.bf.ac is named on חִיל and חִילָה (Job 6:10) has no key. h.bf.ae (חֵל) is BDB’s list of the construct חֵיל of חַיִל as well as the rampart, so its 63 uses overstate the rampart’s eight or so (2Sa 20:15; 1Ki 21:23; Isa 26:1; Lam 2:8; Nam 3:8; Psa 48:14; 122:7; Oba 1:20 is read as “host”); xh.ah.ad likewise carries Hebrew tokens of the same spelling, and h.bg.ab carries Dan 3:20; 4:11; 4:32; 5:7. Not claimed: h.bf.af חֵילָה (no tokens, cross-reference to חֵל, Psa 48:14), the stake-references h.cd.an, h.cd.ao, h.cg.af, h.ci.ae, h.cp.ag, h.cw.ac, m.bm.ah, m.bn.ak, m.bn.aw. Names: Helon (h.bf.aj) in names/helon.json; places left out: חֵילָם Helam (h.bf.ag, whose key also carries the noun חֵילָם “their wealth”), חֹלוֹן Holon (h.bf.ai), חִילֵן Hilen (h.bf.ah); the Aramaean Hul חוּל (h.bg.ac, Gen 10:23) is a person with no name entry yet. The Psa 10:10 ketiv חֵלְכָּאִים is filed by BDB under חַיִל/חֵל; not entered. Gen 8:10 וַיָּחֶל is entered as piel “wait” but may be יחל. Pro 26:10 is left uncertain. The window חַלּוֹן belongs to another root. חִילָה's one token is counted under חִיל (the two share one list of occurrences). Oracc writes Akkadian ḫ as h.\n\nCognates (2026-12-28): Ge'ez ḫayl and Sabaic ḫyl “strength” both show ḫ, against the ḥ that the origin “strength” rests on from Arabic ḥawl, ḥayl. The origin needs an editor's decision."
 }

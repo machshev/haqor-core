@@ -85,6 +85,140 @@
           "locator": "Book I, p. 2834, نَقْبٌ under نقب (n40327)"
         }
       ]
+    },
+    {
+      "id": "ar-naqaba",
+      "lang": "ar",
+      "form": "نَقَبَ",
+      "translit": "naqaba",
+      "gloss": "perforate, pierce, bore",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2833, root نقب, نَقَبَ (n40324)"
+        }
+      ]
+    },
+    {
+      "id": "ar-minqab",
+      "lang": "ar",
+      "form": "مِنْقَبٌ",
+      "translit": "minqab",
+      "gloss": "an iron instrument with which a farrier pierces",
+      "relation": "possible",
+      "note": "Both are tools named from the same verb, but this one pierces and the Hebrew one strikes.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2835, root نقب, مِنْقَبٌ (n40341)"
+        }
+      ]
+    },
+    {
+      "id": "arc-neqav",
+      "lang": "arc",
+      "form": "נְקַב",
+      "translit": "nəqab",
+      "gloss": "perforate (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The Targum uses it for the hole bored in the lid of the chest (2Ki 12:10).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. נְקַב, Targ. 2 Kings 12:10 (N01156)"
+        }
+      ]
+    },
+    {
+      "id": "arc-niqba",
+      "lang": "arc",
+      "form": "נִקְבָּא",
+      "translit": "niqbā",
+      "gloss": "hole; the cavity in which a pearl is seated (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The Targum has this word at Ezekiel 28:13, where the Hebrew has נֶקֶב.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. נִקְבָּא, Sabb. 90a and Targ. Ezek. 28:13 (N01158)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nqab",
+      "lang": "arc",
+      "form": "ࡍࡒࡁ",
+      "translit": "nqb",
+      "gloss": "Mandaic: make a hole, bore, pierce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 306, NQB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-niqubta",
+      "lang": "arc",
+      "form": "ࡍࡉࡒࡅࡁࡕࡀ",
+      "translit": "niqubta, nuqubta",
+      "gloss": "Mandaic: female",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 299, niqubta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "pun-nqb",
+      "lang": "phn",
+      "form": "𐤍𐤒𐤁",
+      "translit": "nqb",
+      "gloss": "Punic: excavate into rock",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 335, N-Q-B, CIS i 124 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nqb",
+      "lang": "sem",
+      "form": "𐩬𐩤𐩨",
+      "translit": "nqb",
+      "gloss": "Sabaic: cut channels; (noun) a cutting, channel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 315, NQB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-naqabu",
+      "lang": "akk",
+      "form": "naqābu",
+      "translit": "naqābu",
+      "gloss": "deflower, rape",
+      "relation": "cognate",
+      "note": "The Akkadian verb is used only of a woman. No Hebrew word of this entry has that meaning, so it is named on none.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "N/1 p. 328, naqābu (read from the OCR)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000071280, naqābu [penetrate sexually] V"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -126,7 +260,8 @@
           "gloss": "female",
           "cognate_ids": [
             "arc-neqba",
-            "arc-neqbta"
+            "arc-neqbta",
+            "mand-niqubta"
           ]
         }
       ],
@@ -225,6 +360,9 @@
               "ref": "Jdg.4.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-minqab"
           ]
         },
         {
@@ -236,6 +374,10 @@
               "ref": "Isa.51.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "pun-nqb",
+            "sab-nqb"
           ]
         }
       ],
@@ -271,7 +413,12 @@
                 "arc-nqab",
                 "mt-naqab",
                 "mt-naqqab",
-                "ar-n40327"
+                "ar-n40327",
+                "ar-naqaba",
+                "arc-neqav",
+                "mand-nqab",
+                "pun-nqb",
+                "sab-nqb"
               ]
             }
           ]
@@ -294,6 +441,9 @@
               "ref": "Ezk.28.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-niqba"
           ]
         }
       ],
@@ -320,7 +470,8 @@
           ],
           "cognate_ids": [
             "arc-neqba",
-            "arc-neqbta"
+            "arc-neqbta",
+            "mand-niqubta"
           ]
         }
       ]

@@ -3,7 +3,7 @@
   "root": "צבע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "clothing"
@@ -75,7 +75,10 @@
       "cognate_ids": [
         "ar-isba",
         "uga-usba",
-        "gez-asbat"
+        "gez-asbat",
+        "arc-etsba",
+        "mand-sbata",
+        "mt-saba"
       ],
       "greek": [
         {
@@ -132,7 +135,10 @@
       "cognate_ids": [
         "ar-isba",
         "uga-usba",
-        "gez-asbat"
+        "gez-asbat",
+        "arc-etsba",
+        "mand-sbata",
+        "mt-saba"
       ],
       "origin": "finger"
     },
@@ -162,7 +168,9 @@
         "ar-sabagha",
         "gez-sabha",
         "mand-sba-dip",
-        "akk-sapu"
+        "akk-sapu",
+        "arc-tseva",
+        "mand-siba"
       ],
       "origin": "dip"
     },
@@ -191,7 +199,9 @@
         "ar-sabagha",
         "gez-sabha",
         "mand-sba-dip",
-        "akk-sapu"
+        "akk-sapu",
+        "arc-tseva",
+        "mand-siba"
       ],
       "origin": "dip"
     },
@@ -287,7 +297,8 @@
         "akk-sapu",
         "ar-sabagha",
         "gez-sabha",
-        "mand-sba-dip"
+        "mand-sba-dip",
+        "arc-tseva"
       ],
       "origin": "dip"
     },
@@ -319,7 +330,10 @@
       "cognate_ids": [
         "ar-isba",
         "uga-usba",
-        "gez-asbat"
+        "gez-asbat",
+        "arc-etsba",
+        "mand-sbata",
+        "mt-saba"
       ],
       "origin": "finger"
     }
@@ -482,6 +496,98 @@
         }
       ],
       "origin": "dip"
+    },
+    {
+      "id": "arc-etsba",
+      "lang": "arc",
+      "form": "אֶצְבְּעָא",
+      "translit": "ʾeṣbəʿā",
+      "gloss": "finger (Jewish Aramaic)",
+      "relation": "cognate",
+      "origin": "finger",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. אֶצְבְּעָא, Targ. Exod. 31:18 (A02853)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sbata",
+      "lang": "arc",
+      "form": "ࡑࡁࡀࡕࡀ",
+      "translit": "ṣbata",
+      "gloss": "Mandaic: finger; toe",
+      "relation": "cognate",
+      "origin": "finger",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 389, ṣbata (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-saba",
+      "lang": "sem",
+      "form": "saba'",
+      "translit": "saba'",
+      "gloss": "Maltese: finger",
+      "relation": "cognate",
+      "origin": "finger",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "saba' (57d0dc09f329889d6b34996e)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tseva",
+      "lang": "arc",
+      "form": "צְבַע، צֶבַע",
+      "translit": "ṣəbaʿ, ṣebaʿ",
+      "gloss": "dip; dye; (noun) dye, colour (Jewish Aramaic)",
+      "relation": "cognate",
+      "origin": "dip",
+      "note": "One verb serves for dipping (bread, a finger) and for dyeing cloth.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. צְבַע ², Targ. Y. Exod. 12:22 (R00056)"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. צֶבַע ², Targ. Exod. 25:4 (R00058)"
+        }
+      ]
+    },
+    {
+      "id": "mand-siba",
+      "lang": "arc",
+      "form": "ࡑࡉࡁࡀ",
+      "translit": "ṣiba",
+      "gloss": "Mandaic: dyed or coloured material",
+      "relation": "cognate",
+      "origin": "dip",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 392, ṣiba (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],

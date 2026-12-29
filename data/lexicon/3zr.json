@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "עזר",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "help",
     "salvation",
@@ -28,7 +28,8 @@
         "arc-adar",
         "ar-adhir",
         "ar-azzara",
-        "akk-azaru"
+        "akk-azaru",
+        "sab-dhr"
       ],
       "stems": [
         {
@@ -554,7 +555,8 @@
         "uga-adr",
         "phn-zr",
         "arc-adar",
-        "ar-adhir"
+        "ar-adhir",
+        "sab-dhr"
       ],
       "summary": "Help given or sought; in the Psalms most often God himself as “my help”. Poetic forms עֶזְרָת and עֶזְרָתָה are the same word.",
       "senses": [
@@ -780,7 +782,8 @@
         "uga-adr",
         "phn-zr",
         "arc-adar",
-        "ar-adhir"
+        "ar-adhir",
+        "sab-dhr"
       ],
       "summary": "Help, and most often the one who gives it. Of its uses, all but a few name God as Israel’s help; the first two name the woman made for the man.",
       "senses": [
@@ -1021,6 +1024,9 @@
               "ref": "Ezk.45.19",
               "note": "The priest puts blood of the sin offering on the four corners of the עֲזָרָה of the altar."
             }
+          ],
+          "cognate_ids": [
+            "sab-mdhrn"
           ]
         },
         {
@@ -1039,7 +1045,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-adhira"
+            "ar-adhira",
+            "arc-azarta"
           ]
         }
       ],
@@ -1089,7 +1096,8 @@
         "uga-adr",
         "phn-zr",
         "arc-adar",
-        "ar-adhir"
+        "ar-adhir",
+        "sab-dhr"
       ],
       "summary": "The Peshitta’s word for help, where the Greek has βοηθέω and its kin; with ד for the Hebrew ז, as Aramaic regularly has. It also means to be of profit to someone.",
       "stems": [
@@ -1209,7 +1217,8 @@
         "uga-adr",
         "phn-zr",
         "arc-adar",
-        "ar-adhir"
+        "ar-adhir",
+        "sab-dhr"
       ],
       "senses": [
         {
@@ -1416,6 +1425,59 @@
         {
           "source": "oracc",
           "locator": "armep x000007360, azāru [help] V"
+        }
+      ]
+    },
+    {
+      "id": "sab-dhr",
+      "lang": "sem",
+      "form": "𐩲𐩹𐩧",
+      "translit": "ʿḏr",
+      "gloss": "Sabaic: help; ask for help or forgiveness; (noun) help, protection; dependents",
+      "relation": "cognate",
+      "note": "Sabaic, like Ugaritic, writes the older ḏ that Hebrew writes as ז.",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 355, ʿḎR II, C 308/22 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-mdhrn",
+      "lang": "sem",
+      "form": "𐩣𐩲𐩹𐩧𐩬",
+      "translit": "mʿḏrn",
+      "gloss": "Sabaic: a glacis, the sloping foot of a wall",
+      "relation": "possible",
+      "note": "A word of building with the same letters. The source compares a Yemeni word for a small wall. The step to the ledge of an altar is only possible.",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 356, under ʿḎR, mʿḏrn (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-azarta",
+      "lang": "arc",
+      "form": "עֲזַרְתָּא",
+      "translit": "ʿăzartā",
+      "gloss": "court of the temple (Jewish Aramaic)",
+      "relation": "loan",
+      "note": "Taken from the Hebrew: if this were the Aramaic form of the root of “help”, it would have d and not z.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עֲזַרְתָּא, Targ. Isa. 1:12 and 1 Sam. 3:3 (P00432)"
         }
       ]
     }

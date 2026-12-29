@@ -3,7 +3,7 @@
   "root": "כרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "work",
     "earth",
@@ -54,7 +54,8 @@
       "cognate_ids": [
         "arc-kere",
         "gez-karaya",
-        "pun-kry"
+        "pun-kry",
+        "ar-kara-dig"
       ]
     },
     {
@@ -89,7 +90,9 @@
       ],
       "cognate_ids": [
         "ar-kara-hire",
-        "phn-kry-buy"
+        "phn-kry-buy",
+        "mt-kera",
+        "sab-kry"
       ]
     },
     {
@@ -119,6 +122,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sab-krw"
       ]
     },
     {
@@ -142,7 +148,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "sab-krw"
+      ]
     },
     {
       "word_id": 4,
@@ -169,7 +178,8 @@
       "cognate_ids": [
         "arc-kere",
         "gez-karaya",
-        "pun-kry"
+        "pun-kry",
+        "ar-kara-dig"
       ]
     },
     {
@@ -447,8 +457,68 @@
           "note": "“to shrink, be narrow, (with … רוחא) to be ill-tempered … Targ. Prov. XIV, 17 … | to be ill. Targ. Prov. XXIII, 35”."
         }
       ]
+    },
+    {
+      "id": "ar-kara-dig",
+      "lang": "ar",
+      "form": "كَرَى",
+      "translit": "karā",
+      "gloss": "dig (a river or canal)",
+      "relation": "cognate",
+      "note": "The dictionary explains it by ḥafara, the common Arabic word for digging.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كرى, كَرَى النَّهْرَ حَفَرَهُ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-kera",
+      "lang": "sem",
+      "form": "kera",
+      "translit": "kera",
+      "gloss": "Maltese: rent, lease",
+      "relation": "possible",
+      "note": "It goes with the Arabic verb of hiring. Hiring and buying are near in meaning, but not the same.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "kera (5200a366e36f237975000f52)"
+        }
+      ]
+    },
+    {
+      "id": "sab-kry",
+      "lang": "sem",
+      "form": "𐩱𐩫𐩧𐩺",
+      "translit": "ʾkry",
+      "gloss": "Sabaic: rents (?)",
+      "relation": "possible",
+      "note": "The meaning is marked as doubtful in the source, and paying rent is not quite buying.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 252, KRY, C 291/1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-krw",
+      "lang": "sem",
+      "form": "𐩫𐩧𐩥𐩣",
+      "translit": "krwm",
+      "gloss": "Sabaic: a ritual hunt, or a feast, banquet",
+      "relation": "possible",
+      "note": "The source gives both meanings and does not decide. It compares the Hebrew feast under the second.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 252, KRW, R 4177/4 (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Psalm 22:17 has a disputed reading and is unnecessary to establish the verb for digging. The words for a cherub and a Carite have additional or different consonants, and neither has an established connection to digging. The Syriac verb for being sick also has a separate sense.\n\nCognates (2026-12-03): Punic has both verbs, kry I “buy land” and kry II “dig”, beside each other, as Hebrew has them in one spelling; Ge'ez and Jewish Aramaic keep “dig”. Jewish Aramaic כְּרַהּ “be ill” goes with the Peshitta's sickness words. No cognate found for “put on a feast” or כֵּרָה “feast”."
+  "note": "Psalm 22:17 has a disputed reading and is unnecessary to establish the verb for digging. The words for a cherub and a Carite have additional or different consonants, and neither has an established connection to digging. The Syriac verb for being sick also has a separate sense.\n\nCognates (2026-12-03): Punic has both verbs, kry I “buy land” and kry II “dig”, beside each other, as Hebrew has them in one spelling; Ge'ez and Jewish Aramaic keep “dig”. Jewish Aramaic כְּרַהּ “be ill” goes with the Peshitta's sickness words. No cognate found for “put on a feast” or כֵּרָה “feast”.\n\nCognates (2026-12-28): Akkadian qerītu “banquet” was looked at for the feast words and left out, as it is from qerû “invite” and has q for k."
 }

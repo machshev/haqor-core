@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נשה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "memory",
     "debt",
@@ -249,7 +249,11 @@
         "akk-masu",
         "arc-neshe",
         "gez-nasaya",
-        "uga-nsy"
+        "uga-nsy",
+        "mand-nsha",
+        "syc-nsha",
+        "mt-nesa",
+        "gez-nahsaya"
       ],
       "stems": [
         {
@@ -531,7 +535,9 @@
       "cognate_ids": [
         "ar-nasiya",
         "akk-masu",
-        "arc-neshe"
+        "arc-neshe",
+        "syc-nsha",
+        "mt-nesa"
       ],
       "senses": [
         {
@@ -854,6 +860,78 @@
           "source": "jastrow-1903",
           "locator": "N01303, s.v. נַשְׁיָא",
           "note": "“= h. נָשֶׁה. Targ. Gen. XXXII, 33 גידא דנ׳.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-nsha",
+      "lang": "arc",
+      "form": "ࡍࡔࡀ",
+      "translit": "nša",
+      "gloss": "Mandaic: forget",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 306–307, NŠA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-nsha",
+      "lang": "syc",
+      "form": "ܢܫܐ، ܢܫܝܢܐ",
+      "translit": "nšā, nešyānā",
+      "gloss": "forget; (pael, aphel) make forget; (noun) forgetfulness",
+      "relation": "cognate",
+      "note": "“God has made me forget all my toil” (Gen 41:51) is quoted for the aphel.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 353, ܢܫܐ (read from the page image)"
+        },
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 354, ܢܫܝܢܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-nesa",
+      "lang": "sem",
+      "form": "nesa, nisi",
+      "translit": "nesa, nisi",
+      "gloss": "Maltese: forget; (nisi) forgetfulness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "nesa (5200a366e36f23797500110b)"
+        },
+        {
+          "source": "gabra",
+          "locator": "nisi (520b9b90e36f233900000826)"
+        }
+      ]
+    },
+    {
+      "id": "gez-nahsaya",
+      "lang": "gez",
+      "form": "ናሕሰየ",
+      "translit": "nāḥsaya",
+      "gloss": "forget, neglect",
+      "relation": "possible",
+      "note": "A verb of four letters which the source sets beside the Hebrew. The ḥ in it is not explained.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ናሕሰየ (TraCES Lc405013cd4c5402db65217614412de0e)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שכב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "rest",
     "sleep",
@@ -28,7 +28,8 @@
         "uga-shkb",
         "phn-shkb",
         "gez-sakaba",
-        "arc-shekhev"
+        "arc-shekhev",
+        "mand-shkab"
       ],
       "summary": "About two hundred times, almost all in the qal. Its fixed opposite is קוּם “rise” (Deu 6:7; Gen 19:33; Pro 6:9; Job 14:12), and its companions are יָשֵׁן “sleep” (Psa 3:6; 4:9; 1Ki 19:5) and לוּן “lodge for the night” (Gen 28:11; 2Sa 12:16). The text reads the qere at Deu 28:30; Isa 13:16; Jer 3:2; Zec 14:2, where the written text has שׁגל.",
       "stems": [
@@ -803,7 +804,8 @@
       "cognate_ids": [
         "phn-mshkb",
         "gez-meskab",
-        "arc-shekhev"
+        "arc-shekhev",
+        "arc-mashkba"
       ],
       "senses": [
         {
@@ -1069,6 +1071,9 @@
           ],
           "kin": [
             "lie-with"
+          ],
+          "cognate_ids": [
+            "arc-shikhbta"
           ]
         }
       ]
@@ -1083,7 +1088,8 @@
         "v.cy.ac"
       ],
       "cognate_ids": [
-        "arc-shekhev"
+        "arc-shekhev",
+        "mand-shkab"
       ],
       "senses": [
         {
@@ -1128,7 +1134,9 @@
         "xv.an.ab"
       ],
       "cognate_ids": [
-        "arc-shekhev"
+        "arc-shekhev",
+        "arc-mashkba",
+        "gez-meskab"
       ],
       "senses": [
         {
@@ -1294,6 +1302,58 @@
           "note": "“It poured out or forth … He poured it out or forth; namely, water, and a flow of tears.”"
         }
       ]
+    },
+    {
+      "id": "mand-shkab",
+      "lang": "arc",
+      "form": "ࡔࡊࡁ",
+      "translit": "škb",
+      "gloss": "Mandaic: lie down, sleep; lie with",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 465, ŠKB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mashkba",
+      "lang": "arc",
+      "form": "מַשְׁכְּבָא",
+      "translit": "maškəbā",
+      "gloss": "couch, bed (Jewish Aramaic)",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מַשְׁכְּבָא, Targ. Lev. 15:4 and Gen. 49:4 (M02896)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shikhbta",
+      "lang": "arc",
+      "form": "שִׁכְבְּתָא",
+      "translit": "šikbətā",
+      "gloss": "a lying, only in “lying of seed” (Jewish Aramaic)",
+      "relation": "possible",
+      "note": "It is found only in the phrase that renders the Hebrew one, so the Targum may have formed it after the Hebrew.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. שִׁכְבְּתָא, Targ. Lev. 15:16 (U01121)"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -1434,5 +1494,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key שכב; no existing entry used it, and no personal name in TIPNR is formed from it. BDB keys: v.cy.aa verb, v.cy.ad מִשְׁכָּב, v.cy.ab שְׁכָבָה, v.cy.ac שְׁכֹבֶת, xv.an.ab Aramaic מִשְׁכַּב (Daniel, 6 tokens; the corpus keys its root משכב). Left unassigned: m.du.ae, xm.am.ad and xv.an.aa (zero-token cross-references “see שׁכב”). Qere: the text reads שָׁכַב at Deu 28:30 (qal), Isa 13:16 and Zec 14:2 (niphal) and Jer 3:2 (pual), where the ketiv is שׁגל; BDB files these under v.bd.aa (שָׁגַל). The niphal and pual stems are recorded here with their verses but their tokens are not counted; an entry for שגל should say the same. Cognates: Ugaritic škb is cited only from the Proto-Semitic list and Wiktionary; DULAT and a text (e.g. KTU 1.14 I, Kirta lying down to sleep) not checked. Krahmalkov's page numbers come from the OCR text's page footers (Š-K-B p. 460; MŠKB I pp. 315–316), not yet checked against the PDF. Dillmann's column numbers come from archive.org's OCR of the 1865 edition (ሰከበ cols. 380–381, ምስካብ col. 381); check against the scan. No Syriac word recorded here yet: SEDRA files ܫܟܒ under a root ܐܫܟܒ (root_id 1861, lexeme 3192 “sleep; lie down”), and the Peshitta New Testament uses it at Act 13:36; Jhn 11:11 (of death) and 1Co 6:9; 1Ti 1:10 (ܫܟܒܝ ܥܡ ܕܟܪܐ “those who lie with males”), beside its usual ܕܡܟ for sleep and death. A separate entry 2xkb.json (root אשכב, one syc word, Mat 27:52) holds it; it belongs here as a syc word with sedra_root 1861 (2026-12-01 review). Payne Smith's ܫܟܒ not consulted. Arabic سكب “pour” is recorded as possible, on Job 38:37 only; Oracc šukbutu “made heavy” (a Š-form of kabātu) is a false lead from sound correspondence, and Akkadian sakāpu/šakābu “overthrow” was not followed. Greek: no loans. Open questions: (1) whether Job 38:37 יַשְׁכִּיב is “tip over” (lay the skins down) or belongs with Arabic sakaba “pour”; (2) Psa 68:14 תִּשְׁכְּבוּן בֵּין שְׁפַתָּיִם is obscure (“lie among the sheepfolds”), kept under the plain sense; (3) the doctrine statements are reasoned conclusions to review."
+  "note": "Drafted 2026-11-18. Root key שכב; no existing entry used it, and no personal name in TIPNR is formed from it. BDB keys: v.cy.aa verb, v.cy.ad מִשְׁכָּב, v.cy.ab שְׁכָבָה, v.cy.ac שְׁכֹבֶת, xv.an.ab Aramaic מִשְׁכַּב (Daniel, 6 tokens; the corpus keys its root משכב). Left unassigned: m.du.ae, xm.am.ad and xv.an.aa (zero-token cross-references “see שׁכב”). Qere: the text reads שָׁכַב at Deu 28:30 (qal), Isa 13:16 and Zec 14:2 (niphal) and Jer 3:2 (pual), where the ketiv is שׁגל; BDB files these under v.bd.aa (שָׁגַל). The niphal and pual stems are recorded here with their verses but their tokens are not counted; an entry for שגל should say the same. Cognates: Ugaritic škb is cited only from the Proto-Semitic list and Wiktionary; DULAT and a text (e.g. KTU 1.14 I, Kirta lying down to sleep) not checked. Krahmalkov's page numbers come from the OCR text's page footers (Š-K-B p. 460; MŠKB I pp. 315–316), not yet checked against the PDF. Dillmann's column numbers come from archive.org's OCR of the 1865 edition (ሰከበ cols. 380–381, ምስካብ col. 381); check against the scan. No Syriac word recorded here yet: SEDRA files ܫܟܒ under a root ܐܫܟܒ (root_id 1861, lexeme 3192 “sleep; lie down”), and the Peshitta New Testament uses it at Act 13:36; Jhn 11:11 (of death) and 1Co 6:9; 1Ti 1:10 (ܫܟܒܝ ܥܡ ܕܟܪܐ “those who lie with males”), beside its usual ܕܡܟ for sleep and death. A separate entry 2xkb.json (root אשכב, one syc word, Mat 27:52) holds it; it belongs here as a syc word with sedra_root 1861 (2026-12-01 review). Payne Smith's ܫܟܒ not consulted. Arabic سكب “pour” is recorded as possible, on Job 38:37 only; Oracc šukbutu “made heavy” (a Š-form of kabātu) is a false lead from sound correspondence, and Akkadian sakāpu/šakābu “overthrow” was not followed. Greek: no loans. Open questions: (1) whether Job 38:37 יַשְׁכִּיב is “tip over” (lay the skins down) or belongs with Arabic sakaba “pour”; (2) Psa 68:14 תִּשְׁכְּבוּן בֵּין שְׁפַתָּיִם is obscure (“lie among the sheepfolds”), kept under the plain sense; (3) the doctrine statements are reasoned conclusions to review.\n\nCognates (2026-12-28): Akkadian sakāpu “lie down, rest” was looked at and left out, as neither s for š nor p for b is regular."
 }

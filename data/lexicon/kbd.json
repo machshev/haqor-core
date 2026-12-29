@@ -1467,7 +1467,8 @@
           "cognate_ids": [
             "akk-kabtu",
             "gez-kabda",
-            "ar-kabad"
+            "ar-kabad",
+            "gez-kebud"
           ]
         },
         {
@@ -1528,7 +1529,8 @@
           "cognate_ids": [
             "akk-kabtu",
             "gez-kabda",
-            "ar-kabad"
+            "ar-kabad",
+            "gez-kebud"
           ]
         },
         {
@@ -1580,7 +1582,8 @@
           "cognate_ids": [
             "akk-kabtu",
             "gez-kabda",
-            "ar-kabad"
+            "ar-kabad",
+            "gez-kebud"
           ]
         },
         {
@@ -1607,7 +1610,8 @@
           "cognate_ids": [
             "akk-kabtu",
             "gez-kabda",
-            "ar-kabad"
+            "ar-kabad",
+            "gez-kebud"
           ]
         },
         {
@@ -1644,7 +1648,8 @@
             "ar-kabid",
             "gez-kabd",
             "arc-kabda",
-            "syc-kabda"
+            "syc-kabda",
+            "mand-kabda"
           ]
         },
         {
@@ -1664,7 +1669,8 @@
             "ar-kabid",
             "gez-kabd",
             "arc-kabda",
-            "syc-kabda"
+            "syc-kabda",
+            "mand-kabda"
           ]
         }
       ],
@@ -1895,7 +1901,8 @@
       "cognate_ids": [
         "syc-kabda",
         "akk-kabattu",
-        "arc-kabda"
+        "arc-kabda",
+        "mand-kabda"
       ],
       "senses": [
         {
@@ -2167,6 +2174,35 @@
         {
           "source": "sedra",
           "locator": "root 865 CBD; lexeme 1461 CBDA, liver; gall; bile"
+        }
+      ]
+    },
+    {
+      "id": "mand-kabda",
+      "lang": "arc",
+      "form": "ࡊࡀࡁࡃࡀ",
+      "translit": "kabda",
+      "gloss": "Mandaic: liver",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 195, kabda (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-kebud",
+      "lang": "gez",
+      "form": "ክቡድ",
+      "translit": "kəbud",
+      "gloss": "heavy, weighty; numerous; grievous; slow (of hands, of tongue)",
+      "relation": "cognate",
+      "note": "The Ethiopic Bible has it for Eli’s heaviness (1Sa 4:18), a heavy stone (Pro 27:3), a great people (Num 20:20) and Moses’ heavy hands (Exo 17:12).",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ክቡድ, 1 Samuel 4:18, Proverbs 27:3 and Numbers 20:20 (TraCES L6cf56f0e85f3406a869932f217886045)"
         }
       ]
     }
