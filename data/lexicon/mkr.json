@@ -3,7 +3,7 @@
   "root": "מכר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "sell",
   "summary": "The root is associated with sell.",
   "words": [
@@ -34,7 +34,9 @@
                 "phn-mkr-sell",
                 "uga-mkr",
                 "akk-tamkaru",
-                "phn-mkr"
+                "phn-mkr",
+                "akk-makaru",
+                "sab-mkr"
               ]
             }
           ]
@@ -66,7 +68,9 @@
           ],
           "cognate_ids": [
             "phn-mkr-sell",
-            "uga-mkr"
+            "uga-mkr",
+            "akk-makaru",
+            "sab-mkr"
           ]
         }
       ]
@@ -99,7 +103,9 @@
           ],
           "cognate_ids": [
             "phn-mkr-sell",
-            "uga-mkr"
+            "uga-mkr",
+            "akk-makaru",
+            "sab-mkr"
           ]
         }
       ]
@@ -126,7 +132,9 @@
           ],
           "cognate_ids": [
             "phn-mkr-sell",
-            "uga-mkr"
+            "uga-mkr",
+            "akk-makaru",
+            "sab-mkr"
           ]
         }
       ]
@@ -151,6 +159,9 @@
                   "ref": "Mat.1.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-mkr"
               ]
             }
           ]
@@ -173,6 +184,9 @@
               "ref": "Luk.2.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-mkr"
           ]
         }
       ]
@@ -258,6 +272,52 @@
         }
       ],
       "note": "The ta- noun of makāru “do business”; Oracc’s only makāru is “irrigate”, so the verb itself is not cited."
+    },
+    {
+      "id": "akk-makaru",
+      "lang": "akk",
+      "form": "makāru",
+      "translit": "makāru",
+      "gloss": "do business, use silver in business transactions",
+      "relation": "cognate",
+      "note": "Used in Old Assyrian and at Ugarit. This is the verb of which tamkāru “merchant” is the noun.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 pp. 126–127, makāru B v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_m1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "sab-mkr",
+      "lang": "sem",
+      "form": "𐩣𐩫𐩧",
+      "translit": "mkr",
+      "gloss": "Sabaic: (plural mkrn) merchants, tradesmen",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 274, MKR (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-mkr",
+      "lang": "arc",
+      "form": "ࡌࡊࡓ",
+      "translit": "MKR",
+      "gloss": "Mandaic: buy a spouse, espouse, betroth",
+      "relation": "cognate",
+      "note": "The Peshitta’s sense. The dictionary’s gloss, to buy a spouse, joins it to the trading of the Hebrew root.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 272, MKR (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],

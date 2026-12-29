@@ -3,7 +3,7 @@
   "root": "קצה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "end",
     "edge",
@@ -45,7 +45,8 @@
       ],
       "cognate_ids": [
         "ar-qasa",
-        "arc-qetsat"
+        "arc-qetsat",
+        "phn-qst"
       ],
       "gloss": "end, edge, extremity",
       "summary": "About ninety-five times, nearly always in construct or with מִן: the end or edge of a place, a thing, the earth or a time. The spelling קֵצֶה, in the phrase “there is no end”, is the same word.",
@@ -446,7 +447,8 @@
       ],
       "cognate_ids": [
         "ar-qasa",
-        "arc-qetsat"
+        "arc-qetsat",
+        "phn-qst"
       ],
       "gloss": "end, edge; ends",
       "summary": "Mostly plural, קְצוֹת: the two ends of the covering lid, the breastpiece and the cherub's wings, and the ends of the earth.",
@@ -745,7 +747,8 @@
       ],
       "cognate_ids": [
         "ar-qasa",
-        "arc-qetsat"
+        "arc-qetsat",
+        "phn-qst"
       ],
       "gloss": "end, border",
       "summary": "Three times, in the construct plural קַצְוֵי.",
@@ -787,7 +790,8 @@
         "s.co.aa"
       ],
       "cognate_ids": [
-        "arc-qsy"
+        "arc-qsy",
+        "ar-qasa-cut"
       ],
       "gloss": "cut off, cut short; scrape off",
       "summary": "Five uses, in three stems. To cut off is to make an end: Yahweh “began to cut off in Israel” as Hazael struck its borders (2Ki 10:32). Aramaic qṣy, “break (bread)”, and the Peshitta's ܩܨܐ are the same verb.",
@@ -1254,6 +1258,40 @@
         }
       ],
       "origin": "ruler"
+    },
+    {
+      "id": "ar-qasa-cut",
+      "origin": "end",
+      "lang": "ar",
+      "form": "قَصَا، قَصَّى",
+      "translit": "qaṣā, qaṣṣā",
+      "gloss": "(of a camel or sheep) cut off part of the edge of its ear; (II) pare the nails",
+      "relation": "cognate",
+      "note": "The same verb means “be far off”. Al-Kisāʾī is cited there for the paring of the nails as taking from their far ends, which joins “end” and “cut off” as the Hebrew root does.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root قصا, قَصَا البعير والشاة قطع من طرف أذنه and قَصَّى أظفاره (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-qst",
+      "origin": "end",
+      "lang": "phn",
+      "form": "𐤒𐤑𐤕",
+      "translit": "qṣt",
+      "gloss": "outlying region (of a territory, along its borders)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 431, QṢT, plural QṢYT, KAI 26 A 13–16 and III 18–21 (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [

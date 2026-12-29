@@ -3,7 +3,7 @@
   "root": "חננ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "grace",
     "favour",
@@ -30,7 +30,9 @@
         "uga-hnn",
         "phn-hnn",
         "akk-enenu",
-        "arc-chanan"
+        "arc-chanan",
+        "mand-hnn",
+        "phn-hn"
       ],
       "summary": "About eighty times. The qal is the act of favour, the hithpael the asking for it. Its partners are רָחַם “have compassion” (Exo 33:19; 2Ki 13:23; Isa 27:11; 30:18) and חֶסֶד (Psa 51:3; 109:12); what it gives is undeserved: a gift (Gen 33:5, 11), healing (Psa 6:3; 41:5), a loan to the poor (Psa 37:26). Job 19:17 וְחַנֹּתִי is uncertain (see its sense).",
       "stems": [
@@ -264,6 +266,9 @@
                   "ref": "Job.19.16",
                   "note": "The verse before: “with my mouth I entreat him (אֶתְחַנֶּן־לוֹ)”, the hithpael of the root."
                 }
+              ],
+              "cognate_ids": [
+                "syc-hannina"
               ]
             }
           ]
@@ -615,7 +620,10 @@
           "cognate_ids": [
             "ar-hanna",
             "uga-hnn",
-            "arc-chanan"
+            "arc-chanan",
+            "phn-hn",
+            "akk-ennu",
+            "mand-hnn"
           ],
           "evidence": [
             {
@@ -715,7 +723,9 @@
           "gloss": "grace given by Yahweh",
           "definition": "Favour as Yahweh's gift: he gives it to the lowly and withholds it from the scornful, gives it with glory to those who walk uprightly, and pours out a spirit of grace on Jerusalem.",
           "cognate_ids": [
-            "ar-hanna"
+            "ar-hanna",
+            "phn-hn",
+            "akk-ennu"
           ],
           "evidence": [
             {
@@ -1174,7 +1184,8 @@
             "plead-for-favour"
           ],
           "cognate_ids": [
-            "akk-unninu"
+            "akk-unninu",
+            "arc-tahanuna"
           ],
           "evidence": [
             {
@@ -1273,6 +1284,10 @@
               "role": "defining",
               "note": "“Now for a little moment favour has been shown from Yahweh our God, to leave us a remnant and give us a peg in his holy place.”"
             }
+          ],
+          "cognate_ids": [
+            "phn-hn",
+            "akk-ennu"
           ]
         }
       ],
@@ -1365,7 +1380,8 @@
             "plead-for-favour"
           ],
           "cognate_ids": [
-            "akk-unninu"
+            "akk-unninu",
+            "arc-tahanuna"
           ],
           "evidence": [
             {
@@ -1452,7 +1468,8 @@
       ],
       "summary": "Thirteen times, twelve of Yahweh, nearly always beside רַחוּם “compassionate”: the words of the name Yahweh proclaimed to Moses, repeated by the prophets and psalms. Psa 112:4 says it of the upright man, who is like his God.",
       "cognate_ids": [
-        "ar-hanna"
+        "ar-hanna",
+        "syc-hannana"
       ],
       "senses": [
         {
@@ -1618,6 +1635,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-hn",
+        "akk-ennu"
       ]
     },
     {
@@ -1733,7 +1754,8 @@
       "sedra_root": 650,
       "gloss": "have mercy; (ethpeel) obtain mercy; (ethpaal) implore",
       "cognate_ids": [
-        "ar-hanna"
+        "ar-hanna",
+        "mand-hnn"
       ],
       "summary": "The Peshitta's ܚܢ (ḥan), for ἐλεέω and ἱλάσκομαι, and in Rom 9:15 for the Hebrew חָנַן of Exo 33:19 quoted.",
       "stems": [
@@ -1825,7 +1847,9 @@
       "gender": "m",
       "gloss": "mercy, compassion, favour",
       "cognate_ids": [
-        "ar-hanna"
+        "ar-hanna",
+        "phn-hn",
+        "akk-ennu"
       ],
       "summary": "The Peshitta's ܚܢܢܐ (ḥnānā), most often for ἔλεος, which the Septuagint uses for חֶסֶד: so the Peshitta's word for God's mercy in Luke's songs and in the hope of the resurrection is from this root.",
       "senses": [
@@ -1911,6 +1935,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-unninu",
+        "arc-tahanuna"
       ]
     }
   ],
@@ -2034,6 +2062,95 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. חֵן, “grace, favor; loveliness”, citing Ber. 60ᵇ; and s.v. חִנָּם, “gratuitous act, favor … gratuitously; for no reason”, citing Sabb. 32ᵇ שִׂנְאַת ח׳"
+        }
+      ]
+    },
+    {
+      "id": "phn-hn",
+      "lang": "phn",
+      "form": "𐤇𐤍",
+      "translit": "ḥn",
+      "gloss": "grace, favour (in the eyes of gods and men); generosity",
+      "relation": "cognate",
+      "note": "Yehawmilk of Byblos asks his goddess for “favour in the eyes of the gods and in the eyes of the people of this land”: the phrase of Hebrew חֵן בְּעֵינֵי.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 189, ḤN, KAI 10.9–10 and 48.4 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ennu",
+      "lang": "akk",
+      "form": "ennu",
+      "translit": "ennu",
+      "gloss": "favour, mercy (of a god, in personal names)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ennu I",
+          "url": "https://www.ebl.lmu.de/api/words/ennu%20I"
+        }
+      ]
+    },
+    {
+      "id": "mand-hnn",
+      "lang": "arc",
+      "form": "ࡄࡍࡍ",
+      "translit": "HNN",
+      "gloss": "Mandaic: be fond of, favour, caress, show fondness; embrace",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 150, HNN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-hannana",
+      "lang": "syc",
+      "form": "ܚܢܢܐ",
+      "translit": "ḥannānā",
+      "gloss": "(adjective) merciful, tender, compassionate, clement",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 149, ܚܢܢ, ܚܢܢܐ, ܚܢܢܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0158.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-tahanuna",
+      "lang": "arc",
+      "form": "תַּחֲנוּנָא",
+      "translit": "taḥănūnā",
+      "gloss": "prayer, supplication for grace",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּחֲנוּנָא (V00382), Targum of Proverbs 18:23"
+        }
+      ]
+    },
+    {
+      "id": "syc-hannina",
+      "lang": "syc",
+      "form": "ܚܢܝܢܐ",
+      "translit": "ḥannīnā",
+      "gloss": "stale, musty, rancid (of oil)",
+      "relation": "possible",
+      "note": "Filed under a second root of the same spelling. It would suit Job 19:17, “I am loathsome to the sons of my womb”, set beside “my breath is strange to my wife”. No language that keeps ḥ and ḫ apart has been found to show the older sound.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 149, ܚܢܝܢ, ܚܢܝܢܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0158.jpg"
         }
       ]
     }

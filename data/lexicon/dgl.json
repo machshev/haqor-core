@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "דגל",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "camp",
     "army",
@@ -407,6 +407,11 @@
                   "ref": "Mat.5.33",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-daggala",
+                "mand-dagala",
+                "ar-dajjal"
               ]
             }
           ]
@@ -443,6 +448,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-daggala",
+        "mand-dagala",
+        "ar-dajjal"
       ]
     },
     {
@@ -463,6 +473,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-daggala",
+        "mand-dagala",
+        "ar-dajjal"
       ]
     }
   ],
@@ -535,6 +550,49 @@
           "source": "jastrow-1903",
           "locator": "s.v. דְּגַל (Pa. דַּגֵּיל)",
           "note": "Targ. Prov. XVI, 10 לא נְדַגֵּיל פומיה."
+        }
+      ]
+    },
+    {
+      "id": "arc-daggala",
+      "lang": "arc",
+      "form": "דַּגָּלָא",
+      "translit": "daggālā",
+      "gloss": "cunning, false",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּגָּלָא (D00111), Targum of Proverbs 20:17 and 24:28; the verb דְּגַל (D00107), Targum of Proverbs 16:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-dagala",
+      "lang": "arc",
+      "form": "ࡃࡀࡂࡀࡋࡀ",
+      "translit": "dagala",
+      "gloss": "Mandaic: deceitful, false, cunning; deceiver",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 98, dagala (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-dajjal",
+      "lang": "ar",
+      "form": "دَجَّالٌ",
+      "translit": "dajjāl",
+      "gloss": "liar, great deceiver; one who covers a thing over, gilder",
+      "relation": "possible",
+      "note": "Lane derives the liar from one who covers things over. As the name of the false Messiah it may be borrowed from Syriac, so it is not a sure witness of its own.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 853, دَجَّالٌ (n12145)"
         }
       ]
     }

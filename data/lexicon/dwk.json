@@ -3,7 +3,7 @@
   "root": "דוכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "pound; mortar",
   "summary": "The Israelites prepare manna by grinding it in a mill or pounding it in a mortar before cooking it. Numbers uses the verb and the name of the vessel together.",
@@ -67,7 +67,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-stone"
+            "ar-stone",
+            "arc-medokta",
+            "syc-madakta"
           ],
           "kin": [
             "beat"
@@ -111,6 +113,10 @@
               "ref": "Mat.28.6",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-dukta",
+            "mand-dukta"
           ]
         }
       ]
@@ -131,6 +137,10 @@
               "ref": "Luk.9.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-dukta",
+            "mand-dukta"
           ]
         }
       ]
@@ -190,6 +200,80 @@
         {
           "source": "lane",
           "locator": "p. 934, n13442"
+        }
+      ]
+    },
+    {
+      "id": "arc-medokta",
+      "lang": "arc",
+      "form": "מְדוּכְתָּא",
+      "translit": "məḏōḵtā",
+      "gloss": "mortar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְדוּכְתָּא (M00269), Targum Onkelos of Numbers 11:8"
+        }
+      ]
+    },
+    {
+      "id": "syc-madakta",
+      "lang": "syc",
+      "form": "ܡܕܟܬܐ",
+      "translit": "mdktʾ",
+      "gloss": "mortar",
+      "relation": "possible",
+      "note": "The dictionary refers it, with a query mark, to a root written ܕܟ, with no middle w, so whether it is of just this root is not sure.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 253, ܡܕܟܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0262.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-dukta",
+      "lang": "arc",
+      "form": "דּוּכְתָּא",
+      "translit": "duḵtā",
+      "gloss": "place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דּוּכְתָּא (D00263), Berakhot 42b; דּוּךְ II (D00243), Targum of 1 Kings 14:28"
+        }
+      ]
+    },
+    {
+      "id": "mand-dukta",
+      "lang": "arc",
+      "form": "ࡃࡅࡊࡕࡀ",
+      "translit": "dukta",
+      "gloss": "Mandaic: place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 104, dukta 1, duk (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-daku",
+      "lang": "akk",
+      "form": "dâku",
+      "translit": "dâku",
+      "gloss": "kill; beat, defeat, strike",
+      "relation": "possible",
+      "note": "The letters match, and beating comes near pounding, but the Akkadian verb is one of killing and is not used of a mortar.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "dâku I",
+          "url": "https://www.ebl.lmu.de/api/words/d%C3%A2ku%20I"
         }
       ]
     }

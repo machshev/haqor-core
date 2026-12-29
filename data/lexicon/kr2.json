@@ -3,7 +3,7 @@
   "root": "כרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be distressed",
   "summary": "To be inwardly troubled. Daniel describes his spirit's response to the visions he has seen.",
   "words": [
@@ -92,6 +92,9 @@
                   "ref": "Mat.24.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-karu"
               ]
             }
           ]
@@ -149,7 +152,8 @@
       ],
       "cognate_ids": [
         "mand-grief",
-        "akk-grief"
+        "akk-grief",
+        "arc-karyuta"
       ]
     }
   ],
@@ -196,6 +200,36 @@
         {
           "source": "oracc",
           "locator": "armep x000069060; Drower and Macuch, KRA I"
+        }
+      ]
+    },
+    {
+      "id": "akk-karu",
+      "lang": "akk",
+      "form": "karû",
+      "translit": "karû",
+      "gloss": "become short (of time); be short, shrunken (of parts of the body); be short (of breath, of temper); in the doubled stem, make shorter, cut short, cause hardship",
+      "relation": "cognate",
+      "note": "The meaning of the Syriac “be shortened”. Said of the temper and, in the doubled stem, of hardship, it comes near the Aramaic “be distressed” as well, but the Akkadian verb is not itself used for grief.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K p. 229, karû v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_k.pdf"
+        }
+      ]
+    },
+    {
+      "id": "arc-karyuta",
+      "lang": "arc",
+      "form": "כַּרְיוּתָא",
+      "translit": "karyūtā",
+      "gloss": "pain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּרְיוּתָא (K01159), Targum of Proverbs 25:20"
         }
       ]
     }

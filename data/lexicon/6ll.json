@@ -3,7 +3,7 @@
   "root": "טלל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "dew, roof over",
   "summary": "Moisture that settles from the night air. Isaac speaks of the dew of heaven alongside the richness of the earth. The verb describes roofing a gate. Its relation to the noun for dew is uncertain.",
   "words": [
@@ -30,7 +30,10 @@
           ],
           "cognate_ids": [
             "arc-talla",
-            "ar-n26868"
+            "ar-n26868",
+            "uga-tl",
+            "gez-tal",
+            "syc-talla"
           ]
         }
       ],
@@ -60,6 +63,12 @@
                   "ref": "Neh.3.15",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tallel",
+                "mand-tll",
+                "sab-zll",
+                "akk-sullulu"
               ]
             }
           ]
@@ -91,7 +100,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-tlala"
+                "arc-tlala",
+                "arc-tallel",
+                "ar-zallala",
+                "uga-mzll",
+                "gez-sallala"
               ]
             }
           ]
@@ -136,7 +149,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-talla"
+            "arc-talla",
+            "ar-n26868",
+            "uga-tl",
+            "gez-tal",
+            "syc-talla"
           ]
         }
       ]
@@ -162,6 +179,14 @@
                   "ref": "Mat.17.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tlala",
+                "arc-tallel",
+                "mand-tll",
+                "ar-zallala",
+                "akk-sullulu",
+                "gez-sallala"
               ]
             }
           ]
@@ -248,6 +273,154 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1862, طَلٌّ (n26868)"
+        }
+      ]
+    },
+    {
+      "id": "uga-tl",
+      "lang": "uga",
+      "form": "𐎉𐎍",
+      "translit": "ṭl",
+      "gloss": "dew; (verb ṭll) fall, of dew",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 96, ṭll, ṭl (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-tal",
+      "lang": "gez",
+      "form": "ጠል",
+      "translit": "ṭal",
+      "gloss": "dew, light rain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጠል (TraCES L01e365034d3a42b393588c6b46569069), Genesis 27:28 and Judges 6:37",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L01e365034d3a42b393588c6b46569069"
+        }
+      ]
+    },
+    {
+      "id": "syc-talla",
+      "lang": "syc",
+      "form": "ܛܠܐ",
+      "translit": "ṭallā",
+      "gloss": "dew; fine hoar-frost",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 174, ܛܠܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0183.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-tallel",
+      "lang": "arc",
+      "form": "טַלֵּיל",
+      "translit": "ṭallēl",
+      "gloss": "cover, screen, roof over; (noun טְלָלָא) shade, cover, ceiling",
+      "relation": "cognate",
+      "note": "The Targum of 1 Kings 6:9 uses it where Solomon roofs the house.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְלַל I (I00509), Targum of 1 Kings 6:9; טְלַל III, טְלָלָא (I00511)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tll",
+      "lang": "arc",
+      "form": "ࡈࡋࡋ",
+      "translit": "ṬLL",
+      "gloss": "Mandaic: cover, overshadow; cover with a roof",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 180, ṬLL I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-zll",
+      "lang": "sem",
+      "form": "𐩼𐩡𐩡",
+      "translit": "ẓll",
+      "gloss": "Sabaic: roof over; build a covered passage; (ẓlt) roofed tomb or chamber",
+      "relation": "cognate",
+      "note": "Sabaic ẓ answers to Aramaic ט and to Hebrew צ, so roofing and shading are at root the same as Hebrew צֵל “shade”. The Hebrew verb with ט has the Aramaic form of that root.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 225, ẒLL (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-zallala",
+      "lang": "ar",
+      "form": "ظَلَّلَ، أَظَلَّ",
+      "translit": "ẓallala, ʾaẓalla",
+      "gloss": "shade, give shade over; (IV) be shady, cast its shade over, protect",
+      "relation": "cognate",
+      "note": "Arabic ẓ answers to Aramaic ט and to Hebrew צ. The dew word has ṭ in Arabic, so dew and shade are two older roots.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1914, ظللّٰهُ عَلَيْهِ (n27588) and اظلّ (n27589)"
+        }
+      ]
+    },
+    {
+      "id": "uga-mzll",
+      "lang": "uga",
+      "form": "𐎎𐎑𐎍𐎍",
+      "translit": "mẓll",
+      "gloss": "shelter, house; (ẓl) shade",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 97, ẓll (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sullulu",
+      "lang": "akk",
+      "form": "ṣullulu",
+      "translit": "ṣullulu",
+      "gloss": "roof over, cover; obscure; give protection",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣullulu II",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3ullulu%20II"
+        }
+      ]
+    },
+    {
+      "id": "gez-sallala",
+      "lang": "gez",
+      "form": "ጸለለ",
+      "translit": "ṣallala",
+      "gloss": "cast shade, overshadow; protect with shade",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጸለለ II (TraCES L83fd2d88f78c470797465afa10c950c5), Numbers 9:18 and Matthew 17:5",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L83fd2d88f78c470797465afa10c950c5"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "לשנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "body",
@@ -39,7 +39,11 @@
             "ar-lisan",
             "phn-lshn",
             "sem-lsn",
-            "uga-lshn"
+            "uga-lshn",
+            "arc-lishana",
+            "mand-lishana",
+            "gez-lesan",
+            "egy-ns"
           ]
         },
         {
@@ -61,7 +65,9 @@
           "cognate_ids": [
             "akk-lishanu",
             "ar-lisan",
-            "sem-lsn"
+            "sem-lsn",
+            "arc-lishana",
+            "gez-lesan"
           ]
         },
         {
@@ -79,7 +85,10 @@
           ],
           "cognate_ids": [
             "akk-lishanu",
-            "ar-lisan"
+            "ar-lisan",
+            "arc-lishana",
+            "mand-lishana",
+            "gez-lesan"
           ]
         },
         {
@@ -147,7 +156,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-lsn"
+        "sem-lsn",
+        "ar-lasana",
+        "arc-alshen"
       ]
     },
     {
@@ -178,7 +189,10 @@
       "lang": "arc",
       "cognate_ids": [
         "akk-lishanu",
-        "ar-lisan"
+        "ar-lisan",
+        "arc-lishana",
+        "mand-lishana",
+        "gez-lesan"
       ]
     },
     {
@@ -207,7 +221,11 @@
             "ar-lisan",
             "phn-lshn",
             "sem-lsn",
-            "uga-lshn"
+            "uga-lshn",
+            "arc-lishana",
+            "mand-lishana",
+            "gez-lesan",
+            "egy-ns"
           ]
         },
         {
@@ -223,7 +241,10 @@
           ],
           "cognate_ids": [
             "akk-lishanu",
-            "ar-lisan"
+            "ar-lisan",
+            "arc-lishana",
+            "mand-lishana",
+            "gez-lesan"
           ]
         },
         {
@@ -340,6 +361,104 @@
           "locator": "p. 261, LSN (noun)",
           "url": "https://archive.org/details/DOOSA",
           "note": "“(1) TONGUE [Ar lisān id.]”, J570/13 “protect his hand and tongue”; “(2) CALUMNY”, C86/9–10 “harm, calumny and despite”."
+        }
+      ]
+    },
+    {
+      "id": "arc-lishana",
+      "lang": "arc",
+      "form": "לִישָׁנָא",
+      "translit": "līšānā",
+      "gloss": "tongue; language, expression, meaning",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לִישָׁן, לִישָׁנָא (L00531), Targum Onkelos of Exodus 4:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-lishana",
+      "lang": "arc",
+      "form": "ࡋࡉࡔࡀࡍࡀ",
+      "translit": "lišana",
+      "gloss": "Mandaic: tongue, language",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 237, lišana (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-lesan",
+      "lang": "gez",
+      "form": "ልሳን",
+      "translit": "ləsān",
+      "gloss": "tongue; language",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ልሳን (TraCES L9508999036844f998a438b4f174247df), Isaiah 35:6 and Mark 16:17",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L9508999036844f998a438b4f174247df"
+        }
+      ]
+    },
+    {
+      "id": "ar-lasana",
+      "lang": "ar",
+      "form": "لَسَنَ",
+      "translit": "lasana",
+      "gloss": "take hold of someone with one’s tongue, assail him in speech",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root لسن, لَسَنَه أخذه بلسانه (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-alshen",
+      "lang": "arc",
+      "form": "אַלְשֵׁן",
+      "translit": "ʾalšēn",
+      "gloss": "slander, speak evil of",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְשַׁן (L00712), Targum of Proverbs 30:10"
+        }
+      ]
+    },
+    {
+      "id": "egy-ns",
+      "lang": "egy",
+      "form": "ns",
+      "translit": "ns",
+      "gloss": "tongue",
+      "relation": "possible",
+      "note": "Afroasiatic kin, not a loan: native Egyptian for the tongue. It lacks the first consonant l of the Semitic word, or shows n for it, so the match in form is only partial.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla87800, ns “tongue” (Wb 2, 320.8–17)"
         }
       ]
     }

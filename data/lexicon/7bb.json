@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חבב",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "love",
     "covenant",
@@ -71,6 +71,13 @@
                   "to": "Deu.7.8",
                   "note": "The same thought with אָהַב: Yahweh set his love on Israel and chose them because he loved them."
                 }
+              ],
+              "cognate_ids": [
+                "ar-habba",
+                "arc-habbeb",
+                "syc-ahheb",
+                "sab-hbb",
+                "mand-hbb"
               ]
             }
           ]
@@ -163,7 +170,9 @@
       "cognate_ids": [
         "ar-habba",
         "arc-habbeb",
-        "syc-ahheb"
+        "syc-ahheb",
+        "sab-hbb",
+        "mand-hbb"
       ],
       "stems": [
         {
@@ -262,7 +271,8 @@
       "summary": "The Peshitta's ܚܘܒܐ (ḥubbā), its word for ἀγάπη throughout the New Testament: “God is love.”",
       "cognate_ids": [
         "ar-habba",
-        "syc-ahheb"
+        "syc-ahheb",
+        "sab-hbb"
       ],
       "senses": [
         {
@@ -462,6 +472,39 @@
         {
           "source": "sedra",
           "locator": "lexeme 2260 EOBA (bosom; breast; lap), root 1347"
+        }
+      ]
+    },
+    {
+      "id": "sab-hbb",
+      "lang": "sem",
+      "form": "𐩢𐩨",
+      "translit": "ḥb",
+      "gloss": "Sabaic: love; (mḥbbt) clients, dependents",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 163, ḤBB (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-hbb",
+      "lang": "arc",
+      "form": "ࡄࡁࡁ",
+      "translit": "HBB",
+      "gloss": "Mandaic: glow, be very hot, burn; love, incite, inspire love",
+      "relation": "cognate",
+      "note": "Chiefly of fire. The Syriac verb too is glossed both “love” and “be kindled”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 129, HBB (read from the page image)"
         }
       ]
     }
