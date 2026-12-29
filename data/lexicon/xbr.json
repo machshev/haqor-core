@@ -57,7 +57,9 @@
         "arc-tevar",
         "syc-tevar",
         "gez-sabara",
-        "phn-sbr"
+        "phn-sbr",
+        "sab-tbr",
+        "mand-tbar"
       ],
       "summary": "About 150 times. The qal breaks a thing (a bone, a vessel, a bow, an arm, a yoke, the staff of bread); the piel shatters, above all tablets, idols and pillars, trees and cedars, gates and bones; the niphal is to be broken, of things, of limbs, of kingdoms, and of the heart; the hiphil once brings a womb to the breaking open of birth (Isa 66:9), the hophal once is the prophet broken with his people (Jer 8:21). What is broken is past mending (Jer 19:11; Pro 29:1), unless Yahweh binds it up (Ezk 34:16; Psa 147:3).",
       "stems": [
@@ -971,7 +973,8 @@
           ],
           "cognate_ids": [
             "akk-sheberu",
-            "arc-tevar"
+            "arc-tevar",
+            "mand-tbara"
           ],
           "kin": [
             "break-thing",
@@ -1069,7 +1072,9 @@
           ],
           "cognate_ids": [
             "ar-thabara",
-            "arc-tevar"
+            "arc-tevar",
+            "sab-tbr",
+            "mand-tbara"
           ],
           "kin": [
             "kingdom-broken",
@@ -1415,6 +1420,9 @@
       "bdb": [
         "v.ay.ag"
       ],
+      "cognate_ids": [
+        "arc-mitberin"
+      ],
       "summary": "Five times, always plural: the breakers of the sea, beside גַּלִּים “waves”; in the psalms and in Jonah, the overwhelming of one under God's hand, and “the breakers of death”. The wave that breaks on the shore.",
       "senses": [
         {
@@ -1462,6 +1470,9 @@
       "bdb": [
         "v.ay.af",
         "m.dr.bl"
+      ],
+      "cognate_ids": [
+        "arc-matbera"
       ],
       "summary": "Three times: the opening of the womb, where the child breaks forth at birth. “Children have come to the opening, and there is no strength to bring forth” was Hezekiah's picture of Jerusalem's helplessness before Assyria.",
       "senses": [
@@ -1516,6 +1527,12 @@
       "bdb": [
         "v.ay.ae"
       ],
+      "cognate_ids": [
+        "sab-tbr",
+        "mand-tbara",
+        "ar-thabara",
+        "arc-tevar"
+      ],
       "summary": "Twice: a breaking, of enemies and of the loins in grief.",
       "senses": [
         {
@@ -1557,7 +1574,8 @@
       ],
       "cognate_ids": [
         "arc-tevar",
-        "syc-tevar"
+        "syc-tevar",
+        "mand-tbar"
       ],
       "summary": "Scripture's Aramaic form of the root, with ת for the older ṯ where Hebrew has ש: once, in Daniel's interpretation of the image. The Peshitta's verb for “break”, in the very passages where the New Testament takes up the Hebrew שָׁבַר: the reed not broken (Isa 42:3), the broken of heart (Isa 61:1), the bone not broken (Exo 12:46).",
       "stems": [
@@ -1847,6 +1865,117 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000471 ṯbr [break], PUN001922 šbr [break;]"
+        }
+      ]
+    },
+    {
+      "id": "sab-tbr",
+      "origin": "break",
+      "lang": "sem",
+      "form": "𐩻𐩨𐩧",
+      "translit": "ṯbr",
+      "gloss": "Sabaic: break; crush (an enemy); (noun) destruction, defeat",
+      "relation": "cognate",
+      "note": "Used of a dam that broke and of crushing a foe, the two uses of the Hebrew verb. A noun mṯbr is a breach in a dam.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "pp. 539–540, ṮBR, J671/11–13 and R3945/5 (p. 539 read from the page image, p. 540 in the text layer)",
+          "source": "biella-1982"
+        }
+      ]
+    },
+    {
+      "id": "mand-tbar",
+      "origin": "break",
+      "lang": "arc",
+      "form": "ࡕࡁࡓ",
+      "translit": "TBR",
+      "gloss": "Mandaic: break, break down, fracture, destroy",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "p. 482, TBR (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-tbara",
+      "origin": "break",
+      "lang": "arc",
+      "form": "ࡕࡁࡀࡓࡀ",
+      "translit": "tbara",
+      "gloss": "Mandaic: breaking, fracture, ruin, destruction",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "p. 482, tbara (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "arc-matbera",
+      "origin": "break",
+      "lang": "arc",
+      "form": "מַתְבְּרָא",
+      "translit": "maṯbərā",
+      "gloss": "the opening of the womb; birthstool",
+      "relation": "cognate",
+      "note": "The Targum’s word in the two verses where children “have come to the mashber”. It has the same form, with Aramaic t for Hebrew sh.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. מַתְבְּרָא, M03011, Targum 2 Kings 19:3, Targum Isaiah 37:3, Targum Exodus 1:16",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-mitberin",
+      "origin": "break",
+      "lang": "arc",
+      "form": "מִתְבְּרִין",
+      "translit": "miṯbərīn",
+      "gloss": "(plural) breakers, waves",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. מִתְבְּרָא, M03012, Targum Psalm 42:8",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-shavra",
+      "origin": "child",
+      "lang": "arc",
+      "form": "שַׁבְרָא",
+      "translit": "šaḇrā",
+      "gloss": "simple, foolish",
+      "relation": "cognate",
+      "note": "The same word as the Syriac “infant”, used in the Targums for the simple person who lacks sense. It keeps š, where the Aramaic word for “break” has t.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. שַׁבְרָא, U00178, Targum Psalm 19:8 and Targum Proverbs 14:15",
+          "source": "jastrow-1903"
         }
       ]
     }

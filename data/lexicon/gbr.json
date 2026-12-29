@@ -3,7 +3,7 @@
   "root": "גבר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "strength",
     "man",
@@ -26,7 +26,8 @@
       "cognate_ids": [
         "ar-jabbar",
         "arc-gibbar",
-        "phn-gbr-warrior"
+        "phn-gbr-warrior",
+        "mand-gabara"
       ],
       "summary": "The commonest word of the root, about 160 times: the strong man of war, a champion, a man of valour or of substance, and Yahweh as the mighty one who fights and saves. Its opposite is the weak (חַלָּשׁ, Jol 4:10), and it stands beside the swift and the man of war.",
       "senses": [
@@ -366,7 +367,8 @@
       "cognate_ids": [
         "ar-jabr",
         "arc-gavra",
-        "phn-gbr-man"
+        "phn-gbr-man",
+        "mand-gabra"
       ],
       "summary": "A man, chiefly in poetry: the grown male set apart from women and little ones, and the single man in his weakness and mortality before God. It is the man of the root's strength, but scripture uses it most where that strength fails: the man who dies, who is cursed when he trusts in man, blessed when he trusts in Yahweh.",
       "senses": [
@@ -665,7 +667,8 @@
       ],
       "cognate_ids": [
         "phn-gbrt",
-        "arc-gevurta"
+        "arc-gevurta",
+        "mand-gabaruta"
       ],
       "summary": "Might: the strength of a man, a horse or an army, the deeds of a king, and above all Yahweh's might and his mighty acts, which his people declare from generation to generation.",
       "senses": [
@@ -903,7 +906,8 @@
       ],
       "cognate_ids": [
         "ar-jabara",
-        "arc-gevar"
+        "arc-gevar",
+        "mand-gbr"
       ],
       "summary": "Twenty-five times. In the qal it is to be stronger than something and so get the upper hand: waters over the earth, one army over another, iniquities over a man, Yahweh's steadfast love over those who fear him.",
       "stems": [
@@ -1248,7 +1252,8 @@
       "cognate_ids": [
         "ar-jabr",
         "arc-gavra",
-        "phn-gbr-man"
+        "phn-gbr-man",
+        "mand-gabra"
       ],
       "summary": "Biblical Aramaic's word for a man, in Daniel and Ezra, chiefly in the plural, “these men”.",
       "senses": [
@@ -1305,7 +1310,8 @@
       ],
       "cognate_ids": [
         "arc-gibbar",
-        "ar-jabbar"
+        "ar-jabbar",
+        "mand-gabara"
       ],
       "summary": "Once in Biblical Aramaic, in גִּבָּרֵי־חַיִל, the Aramaic of Hebrew גִּבּוֹרֵי חַיִל.",
       "senses": [
@@ -1336,7 +1342,8 @@
       "cognate_ids": [
         "ar-jabr",
         "arc-gavra",
-        "phn-gbr-man"
+        "phn-gbr-man",
+        "mand-gabra"
       ],
       "summary": "The Peshitta's ordinary word for a man, for Greek ἀνήρ and ἄνθρωπος, and for a husband.",
       "senses": [
@@ -1496,6 +1503,11 @@
         "xc.ab.ac"
       ],
       "gender": "f",
+      "cognate_ids": [
+        "mand-gabaruta",
+        "phn-gbrt",
+        "arc-gevurta"
+      ],
       "summary": "Twice in Biblical Aramaic, both in Daniel's blessing when the king's dream was revealed to him: might is God's, and he gives it, with wisdom.",
       "senses": [
         {
@@ -1714,6 +1726,92 @@
           "source": "krahmalkov-2000",
           "locator": "p. 135, GBRT, citing KAI 145 I 4/6 (Neo-Punic)",
           "note": "“n.f. MIGHT, POWER … He commands fear because of his might.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-gabra",
+      "lang": "arc",
+      "form": "ࡂࡀࡁࡓࡀ",
+      "translit": "gabra",
+      "gloss": "Mandaic: man",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 73, gabra (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-gabara",
+      "lang": "arc",
+      "form": "ࡂࡀࡁࡀࡓࡀ",
+      "translit": "gabara",
+      "gloss": "Mandaic: strong one, mighty one, giant",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 72, gabara (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-gabaruta",
+      "lang": "arc",
+      "form": "ࡂࡀࡁࡀࡓࡅࡕࡀ",
+      "translit": "gabaruta",
+      "gloss": "Mandaic: strength, manhood, virility",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 72, gabaruta (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-gbr",
+      "lang": "arc",
+      "form": "ࡂࡁࡓ",
+      "translit": "GBR",
+      "gloss": "Mandaic: be strong, powerful; prevail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 80, GBR (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "gez-gabra",
+      "lang": "gez",
+      "form": "ገብረ",
+      "translit": "gabra",
+      "gloss": "work, act; do, make",
+      "relation": "cognate",
+      "note": "Its ordinary meaning is do or make, with nothing of strength or of prevailing. It is named on no word.",
+      "evidence": [
+        {
+          "locator": "s.v. ገብረ, Genesis 1:7 and Ruth 2:19 (TraCES L0eb8ac47c3fe4e9db66fdff97a061550)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "gez-gabr",
+      "lang": "gez",
+      "form": "ገብር",
+      "translit": "gabr",
+      "gloss": "slave, servant",
+      "relation": "cognate",
+      "note": "The same noun pattern as גֶּבֶר, but the servant and not the strong man. Arabic jabr is given both meanings. It is named on no word.",
+      "evidence": [
+        {
+          "locator": "s.v. ገብር, Exodus 21 and Leviticus 25:44 (TraCES La1dde44e977e4102ad0073db0a0588c4)",
+          "source": "dillmann-1865"
         }
       ]
     }

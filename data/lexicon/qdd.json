@@ -3,7 +3,7 @@
   "root": "קדד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "bow down, head or crown, cassia",
   "summary": "People bow before Yahweh or a king. The noun קָדְקֹד describes the head, often its crown. The spice קִדָּה appears in the recipe for anointing oil and among Tyre’s imports.",
@@ -139,6 +139,9 @@
       "root": "קד",
       "pos": "verb",
       "gloss": "tear off",
+      "cognate_ids": [
+        "ar-qadda"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -256,6 +259,21 @@
         {
           "source": "cal",
           "locator": "qwdqd, qwdqdˀ, anatomical sense 1, 4Q569 2:9 and Targum Neofiti Deuteronomy 28:35"
+        }
+      ]
+    },
+    {
+      "id": "ar-qadda",
+      "lang": "ar",
+      "form": "قَدَّ",
+      "translit": "qadda",
+      "gloss": "cut lengthwise, slit, split; rend (a garment)",
+      "relation": "cognate",
+      "note": "It shares the meaning of the Syriac verb “tear off”. Nothing in it means bowing or the head.",
+      "evidence": [
+        {
+          "locator": "p. 2489, قَدَّهُ (n35224)",
+          "source": "lane"
         }
       ]
     }

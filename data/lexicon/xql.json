@@ -3,7 +3,7 @@
   "root": "שקל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "weight",
     "money",
@@ -29,7 +29,8 @@
         "akk-shiqlu",
         "uga-tql",
         "phn-shql",
-        "syc-tql"
+        "syc-tql",
+        "arc-tiqla"
       ],
       "summary": "“That which is weighed”: the standard weight of the balance. It weighs bronze and iron (1Sa 17:5, 7), hair (2Sa 14:26), spices (Exo 30:24) and bread (Ezk 4:10), but most often silver, so that a number of shekels of silver is a price. Scripture's shekels are weights, not stamped coins: the silver is weighed out on the scales (Jer 32:9–10).",
       "senses": [
@@ -294,7 +295,9 @@
       "cognate_ids": [
         "ar-thaqula",
         "akk-shuqultu",
-        "syc-tql"
+        "syc-tql",
+        "arc-matqela",
+        "phn-mshql"
       ],
       "senses": [
         {
@@ -475,7 +478,8 @@
         "ar-thaqula",
         "akk-shaqalu",
         "arc-teqal",
-        "phn-shql"
+        "phn-shql",
+        "mand-tql"
       ],
       "summary": "Twenty-one times. In most uses the thing weighed is silver or gold handed over, so that “weigh out” is “pay”: the price of a field, a bride price, a ransom, a bribe, a hire. The scales are named beside it (Jer 32:10; Job 6:2; 31:6; Isa 40:12).",
       "stems": [
@@ -700,7 +704,8 @@
       ],
       "cognate_ids": [
         "syc-tql",
-        "gez-saqala"
+        "gez-saqala",
+        "arc-matqulta"
       ],
       "summary": "Twice, both beside קַו “measuring line”, and both figurative: Yahweh's standard laid against a city. Spelled מִשְׁקֹלֶת at 2Ki 21:13. A weight hung on a line, as Syriac ܡܬܩܘܠܬܐ “weight; plummet”; whether it tested the upright or the level the two verses do not say.",
       "senses": [
@@ -756,7 +761,8 @@
       ],
       "cognate_ids": [
         "arc-teqal",
-        "uga-tql"
+        "uga-tql",
+        "arc-tiqla"
       ],
       "summary": "The third word of the writing on Belshazzar's wall, the Aramaic form of שֶׁקֶל. Daniel reads it by its verb: תְּקֵל, תְּקִילְתָּה “weighed: you have been weighed”, as he reads מְנֵא by מְנָה “numbered” and פְּרֵס by פְּרִיסַת “divided” (Dan 5:26–28).",
       "senses": [
@@ -793,7 +799,9 @@
         "v.fq.ac"
       ],
       "cognate_ids": [
-        "ar-thaqula"
+        "ar-thaqula",
+        "arc-matqela",
+        "phn-mshql"
       ],
       "summary": "Once, a by-form of מִשְׁקָל in the same use as Ezk 4:16 (בְּמִשְׁקָל).",
       "senses": [
@@ -825,7 +833,8 @@
         "xw.ag.aa"
       ],
       "cognate_ids": [
-        "arc-teqal"
+        "arc-teqal",
+        "mand-tql"
       ],
       "stems": [
         {
@@ -861,6 +870,10 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "take up, carry",
+      "cognate_ids": [
+        "arc-sheqal",
+        "mand-shqal"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -1072,6 +1085,9 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "taking, undertaking",
+      "cognate_ids": [
+        "arc-sheqal"
+      ],
       "senses": [
         {
           "id": "syriac-taking-undertaking",
@@ -1336,6 +1352,127 @@
           "source": "dillmann-1865",
           "locator": "col. 350, ሰቀለ",
           "note": "“1) suspendere … 2) suspendio necare … crucifigere … 3) ponderare, Lud. sine auct.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-tiqla",
+      "lang": "arc",
+      "form": "תִּקְלָא",
+      "translit": "tiqlā",
+      "gloss": "weight; shekel, half-shekel",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. תִּקְלָא, V00893, Targum Onkelos Genesis 24:22 and Exodus 38:26; Targum 1 Samuel 17:5",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-matqela",
+      "lang": "arc",
+      "form": "מַתְקְלָא",
+      "translit": "maṯqəlā",
+      "gloss": "weight",
+      "relation": "cognate",
+      "note": "The Targum’s word for מִשְׁקָל in the law of just weights.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. מַתְקַל, M03103, Targum Exodus 30:34 and Targum Leviticus 19:35",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-matqulta",
+      "lang": "arc",
+      "form": "מַתְקוּלְתָּא",
+      "translit": "maṯqultā",
+      "gloss": "plummet",
+      "relation": "cognate",
+      "note": "The Targum’s word in one of the two verses that have מִשְׁקֹלֶת.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. מַתְקוּלְתָּא, M03101, Targum 2 Kings 21:13",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "phn-mshql",
+      "lang": "phn",
+      "form": "𐤌𐤔𐤒𐤋",
+      "translit": "mšql",
+      "gloss": "weight",
+      "relation": "cognate",
+      "note": "Used of the weight of silver cups and of a gold lamp, as Numbers 7 uses the Hebrew word.",
+      "evidence": [
+        {
+          "locator": "p. 320, MŠQL, Lapethos lines 4 and 5 (read from the text layer)",
+          "source": "krahmalkov-2000"
+        }
+      ]
+    },
+    {
+      "id": "mand-tql",
+      "lang": "arc",
+      "form": "ࡕࡒࡋ",
+      "translit": "TQL",
+      "gloss": "Mandaic: weigh, counterpoise",
+      "relation": "cognate",
+      "note": "“Weigh me in thy balances”: the weighing of a person, as in Daniel 5:27.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "locator": "p. 489, TQL I (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "arc-sheqal",
+      "lang": "arc",
+      "form": "שְׁקַל",
+      "translit": "šəqal",
+      "gloss": "take, take away",
+      "relation": "cognate",
+      "note": "It keeps š beside תְּקַל “weigh”, so Aramaic treats taking up and weighing as two roots.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. שְׁקַל, U01871, Targum Proverbs 17:8",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "mand-shqal",
+      "lang": "arc",
+      "form": "ࡔࡒࡋ",
+      "translit": "ŠQL",
+      "gloss": "Mandaic: take away, take up, lift up, carry",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "p. 473, ŠQL I (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

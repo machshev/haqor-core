@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ילד",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "birth",
     "children",
@@ -31,7 +31,9 @@
         "uga-yld-verb",
         "phn-yld-verb",
         "sab-wld",
-        "arc-yeled"
+        "arc-yeled",
+        "gez-walada",
+        "mand-yld"
       ],
       "summary": "Nearly 500 uses, in every stem. The qal is used of the mother bearing (most often) and of the father begetting; the hiphil is the father's begetting, almost all in the genealogies; the passive stems are being born; the piel participle is the midwife. Its infinitive לֵדָה is “birth, bearing” (2Ki 19:3; Hos 9:11).",
       "stems": [
@@ -912,7 +914,8 @@
         "uga-yld-noun",
         "phn-yld-noun",
         "sab-wld",
-        "arc-walad"
+        "arc-walad",
+        "mand-ialda"
       ],
       "summary": "The one born: from a newborn to a young man, and in the plural a man's children or an animal's young.",
       "senses": [
@@ -1160,7 +1163,10 @@
         "j.bn.al"
       ],
       "cognate_ids": [
-        "akk-talittu"
+        "akk-talittu",
+        "gez-tewledd",
+        "gez-ledat",
+        "arc-toldeta"
       ],
       "summary": "Only plural: the births that come from a man, so his line of descendants and the account of them. It heads the sections of Genesis (“these are the generations of …”), and in Numbers and Chronicles it is the family registry by which the tribes were counted.",
       "senses": [
@@ -1310,7 +1316,10 @@
       ],
       "cognate_ids": [
         "ar-mawlid",
-        "sab-wld"
+        "sab-wld",
+        "gez-mulad",
+        "arc-yalladuta",
+        "akk-ilittu"
       ],
       "summary": "One's birth, and so what a person is born into: the kindred he belongs to and the land he was born in; once, the children one begets.",
       "senses": [
@@ -1669,7 +1678,8 @@
         "j.bn.ad"
       ],
       "cognate_ids": [
-        "ar-walad"
+        "ar-walad",
+        "mand-ialda"
       ],
       "summary": "The feminine of יֶלֶד; three uses.",
       "senses": [
@@ -1752,7 +1762,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-wuludiyya"
+        "ar-wuludiyya",
+        "arc-yalduta"
       ]
     },
     {
@@ -1797,7 +1808,9 @@
       "summary": "The Peshitta's ܝܠܕ (yled), about 120 times: peal “bear”, aphel “beget” in Matthew's genealogy, and ethpeel “be born”, used of Jesus' birth and of being born of God.",
       "cognate_ids": [
         "ar-walada",
-        "arc-yeled"
+        "arc-yeled",
+        "gez-walada",
+        "mand-yld"
       ],
       "stems": [
         {
@@ -1974,6 +1987,9 @@
               "ref": "Mrk.6.21"
             }
           ],
+          "cognate_ids": [
+            "gez-ledat"
+          ],
           "kin": [
             "birthday"
           ]
@@ -2008,7 +2024,8 @@
       "gloss": "infant, babe, child",
       "summary": "The Peshitta's ܝܠܘܕܐ (yallūdā), for νήπιος: a young child, and the believer as one newly born.",
       "cognate_ids": [
-        "arc-walad"
+        "arc-walad",
+        "mand-ialda"
       ],
       "senses": [
         {
@@ -2080,6 +2097,11 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "birth, descent, genealogy",
+      "cognate_ids": [
+        "gez-tewledd",
+        "gez-ledat",
+        "arc-toldeta"
+      ],
       "summary": "The Peshitta's ܝܠܝܕܘܬܐ (ilīdūtā), once, opening Matthew's Gospel as תּוֹלְדֹת opens Gen 5:1.",
       "senses": [
         {
@@ -2107,7 +2129,9 @@
       "gloss": "birth",
       "summary": "The Peshitta's ܡܘܠܕܐ (mawlādā), the same formation as Hebrew מוֹלֶדֶת and Arabic mawlid.",
       "cognate_ids": [
-        "ar-mawlid"
+        "ar-mawlid",
+        "gez-ledat",
+        "akk-ilittu"
       ],
       "senses": [
         {
@@ -2138,6 +2162,9 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "parent, begetter",
+      "cognate_ids": [
+        "ar-walid-father"
+      ],
       "summary": "The Peshitta's ܝܠܘܕܐ (yālūdā), the active noun “begetter”, once.",
       "senses": [
         {
@@ -2163,6 +2190,10 @@
       "pos": "noun",
       "gloss": "childbirth",
       "gender": "f",
+      "cognate_ids": [
+        "gez-ledat",
+        "akk-ilittu"
+      ],
       "summary": "The qal infinitive of יָלַד used as a noun, “bearing, childbirth”; its uses are also counted under the verb.",
       "senses": [
         {
@@ -2470,6 +2501,166 @@
           "source": "jastrow-1903",
           "locator": "s.v. וָלָד",
           "note": "“child, infant; young of an animal; offspring; embryo”; וַלְדָּא the same, Targ. Gen. XI, 30 (for Hebrew וָלָד)."
+        }
+      ]
+    },
+    {
+      "id": "gez-walada",
+      "lang": "gez",
+      "form": "ወለደ",
+      "translit": "walada",
+      "gloss": "give birth, bear; beget",
+      "relation": "cognate",
+      "note": "Like the Hebrew it is said of mothers, fathers and animals, and of bringing forth wrong (Psalm 7:15).",
+      "evidence": [
+        {
+          "locator": "s.v. ወለደ, Genesis 4:1; Luke 2:7; Psalm 7:15 (TraCES L4b1fd3ec8adc45bcb9a98a3a9f12c44a)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "gez-tewledd",
+      "lang": "gez",
+      "form": "ትውልድ",
+      "translit": "təwlədd",
+      "gloss": "offspring; family line; generation",
+      "relation": "cognate",
+      "note": "A noun with t- before the root, like תּוֹלֵדוֹת, and the Ge’ez word in Ruth 4:18, “these are the generations of Perez”.",
+      "evidence": [
+        {
+          "locator": "s.v. ትውልድ, Ruth 4:18; Exodus 6:14; Genesis 15:16 (TraCES L4ad9c3b64d2b4963b19a7d9f477e561a)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "gez-mulad",
+      "lang": "gez",
+      "form": "ሙላድ",
+      "translit": "mulād",
+      "gloss": "birthplace, native land; family line, kindred",
+      "relation": "cognate",
+      "note": "The Ge’ez word in the verses about the land of one’s birth. It has m- before the root, as the Hebrew has.",
+      "evidence": [
+        {
+          "locator": "s.v. ሙላድ, Ruth 2:11; Jeremiah 22:10; Numbers 10:30 (TraCES L1cf2addf4bdc47aa87d8da852818a278)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "gez-ledat",
+      "lang": "gez",
+      "form": "ልደት",
+      "translit": "lədat",
+      "gloss": "birth; line of descent",
+      "relation": "cognate",
+      "note": "It drops the first letter of the root, as לֵדָה does.",
+      "evidence": [
+        {
+          "locator": "s.v. ልደት, Matthew 14:6; Hebrews 7:3; Titus 3:5; Genesis 10:1 (TraCES L5ebcd6a9a310433bbec161f665acbad3)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "arc-toldeta",
+      "lang": "arc",
+      "form": "תּוּלְדָתָא",
+      "translit": "tūləḏāṯā",
+      "gloss": "(plural) generations, history",
+      "relation": "cognate",
+      "note": "The Targum’s word for תּוֹלֵדוֹת.",
+      "evidence": [
+        {
+          "locator": "s.v. תּוּלְדְּתָא, V00214, Targum Genesis 2:4; 5:1",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-yalladuta",
+      "lang": "arc",
+      "form": "יַלָּדוּתָא",
+      "translit": "yallāḏūṯā",
+      "gloss": "birth, birthplace, family",
+      "relation": "cognate",
+      "note": "The Targum’s word for מוֹלֶדֶת, the land and kindred that Abram left.",
+      "evidence": [
+        {
+          "locator": "s.v. יַלָּדוּתָא, J00372, Targum Onkelos Genesis 11:28; 12:1",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-yalduta",
+      "lang": "arc",
+      "form": "יַלְדּוּתָא",
+      "translit": "yaldūṯā",
+      "gloss": "childhood, early years",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "s.v. יַלְדּוּתָא, J00371, Bava Metzia 44a",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "akk-ilittu",
+      "lang": "akk",
+      "form": "ilittu",
+      "translit": "ilittu",
+      "gloss": "birth; offspring; native",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "armep x000043980, ilittu [birth] N",
+          "source": "oracc"
+        }
+      ]
+    },
+    {
+      "id": "mand-ialda",
+      "lang": "arc",
+      "form": "ࡉࡀࡋࡃࡀ",
+      "translit": "ialda",
+      "gloss": "Mandaic: boy, child; (plural ialdata) girls",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 186, ialda (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-yld",
+      "lang": "arc",
+      "form": "ࡉࡋࡃ",
+      "translit": "YLD",
+      "gloss": "Mandaic: bear, bring forth; (ethpeel) be born",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 192, YLD (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "ar-walid-father",
+      "lang": "ar",
+      "form": "وَالِدٌ",
+      "translit": "wālid",
+      "gloss": "father; (dual) the two parents",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 2967, وَالِدٌ (n42360)",
+          "source": "lane"
         }
       ]
     }

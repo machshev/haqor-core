@@ -3,7 +3,7 @@
   "root": "כמנ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "tags": [
     "agriculture",
     "wealth"
@@ -20,6 +20,9 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "cumin",
+      "cognate_ids": [
+        "arc-kammona"
+      ],
       "senses": [
         {
           "gloss": "cumin",
@@ -93,6 +96,9 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "cumin",
+      "cognate_ids": [
+        "arc-kammona"
+      ],
       "senses": [
         {
           "id": "cumin",
@@ -125,6 +131,11 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "ambush",
+      "cognate_ids": [
+        "arc-kemana",
+        "syc-kman",
+        "ar-kamana"
+      ],
       "senses": [
         {
           "id": "ambush",
@@ -267,6 +278,64 @@
         {
           "source": "cal",
           "locator": "kmn V, Targum Pseudo-Jonathan Deut 19:11; also Samaritan Targum J Ex 21:13"
+        }
+      ]
+    },
+    {
+      "id": "arc-kammona",
+      "lang": "arc",
+      "form": "כַּמּוֹנָא",
+      "translit": "kammōnā",
+      "gloss": "cumin",
+      "relation": "cognate",
+      "note": "The Targum’s word in the verses where Isaiah speaks of sowing and threshing cumin.",
+      "evidence": [
+        {
+          "locator": "s.v. כַּמּוֹנָא, K00795, Targum Isaiah 28:25, 27",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-kemana",
+      "lang": "arc",
+      "form": "כְּמָנָא",
+      "translit": "kəmānā",
+      "gloss": "ambush, trap",
+      "relation": "cognate",
+      "note": "The verb means lie in wait, and in one stem hide or cover, which bears on the hidden stores of Daniel 11:43.",
+      "evidence": [
+        {
+          "locator": "s.v. כְּמָנָא, K00810, Targum Judges 9:35 and Targum Psalm 10:8; the verb כְּמַן, K00808, (pael) hide, cover, Targum Proverbs 10:18",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "syc-kman",
+      "lang": "syc",
+      "form": "ܟܡܢ",
+      "translit": "kman",
+      "gloss": "lie in wait, lie in ambush; plot secretly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 217, ܟܡܢ (read from the page image)",
+          "source": "payne-smith-1903"
+        }
+      ]
+    },
+    {
+      "id": "ar-kamana",
+      "lang": "ar",
+      "form": "كَمَنَ، الكَمِينُ",
+      "translit": "kamana, al-kamīn",
+      "gloss": "be hidden, conceal oneself; (noun) an ambush in war",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "root كمن, كَمَنَ اختفى … ومنه الكَمِينُ في الحرب (read from the page image)",
+          "source": "mukhtar-al-sihah"
         }
       ]
     }

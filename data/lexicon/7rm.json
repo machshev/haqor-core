@@ -2,7 +2,7 @@
   "id": "7rm",
   "root": "חרמ",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "gloss": "devote, ban",
   "summary": "חרם concerns something set apart under a ban or devoted status.",
   "origins": [
@@ -88,7 +88,8 @@
       "cognate_ids": [
         "ar-haruma",
         "sab-hrm",
-        "gez-harama"
+        "gez-harama",
+        "mand-hrm"
       ],
       "origin": "devote"
     },
@@ -140,6 +141,9 @@
       "gloss": "sickle",
       "bdb": [
         "h.fw.ac"
+      ],
+      "cognate_ids": [
+        "uga-hrmtt"
       ],
       "senses": [
         {
@@ -216,7 +220,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-harama"
+        "gez-harama",
+        "mand-hrm"
       ],
       "origin": "devote"
     },
@@ -240,7 +245,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-harama"
+        "gez-harama",
+        "mand-hrm"
       ],
       "origin": "devote"
     }
@@ -401,6 +407,40 @@
         }
       ],
       "origin": "cut"
+    },
+    {
+      "id": "uga-hrmtt",
+      "origin": "cut",
+      "lang": "uga",
+      "form": "𐎃𐎗𐎎𐎘𐎚",
+      "translit": "ḫrmṯt",
+      "gloss": "sickle",
+      "relation": "cognate",
+      "note": "The same tool, with the same four consonants and a feminine ending. Its ḫ sets the sickle beside the root “slit, cut” and apart from “devote”, which has ḥ.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "locator": "x000005010, ḫrmṯt [sickle] N (4 instances)",
+          "source": "oracc-ugarit"
+        }
+      ]
+    },
+    {
+      "id": "mand-hrm",
+      "origin": "devote",
+      "lang": "arc",
+      "form": "ࡄࡓࡌ",
+      "translit": "HRM",
+      "gloss": "Mandaic: ban, curse, anathematize",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 153, HRM (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
     }
   ],
   "created": "2026-11-19"

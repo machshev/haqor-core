@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חמצ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "food",
     "feasts",
@@ -27,7 +27,8 @@
         "ar-hamuda",
         "akk-emesu",
         "arc-hamaa",
-        "uga-hms"
+        "uga-hms",
+        "arc-hamia"
       ],
       "summary": "Bread or dough that has risen with leaven (שְׂאֹר), set against מַצּוֹת. Used without the article, often adverbially: “it shall not be baked חָמֵץ” (Lev 6:10), “they shall be baked חָמֵץ” (Lev 23:17).",
       "senses": [
@@ -213,7 +214,8 @@
       "cognate_ids": [
         "ar-hamuda",
         "akk-emesu",
-        "arc-hamaa"
+        "arc-hamaa",
+        "meh-sour"
       ],
       "stems": [
         {
@@ -513,6 +515,9 @@
       "bdb": [
         "h.dl.aa"
       ],
+      "cognate_ids": [
+        "arc-himmutsata"
+      ],
       "summary": "Once, the passive participle חֲמוּץ of garments. The next verses fix the colour: the garments are red (אָדֹם) as of one treading the winepress, spattered with the peoples’ blood. How this ties to “sour, leavened” is not shown: no cognate gives the root a sense of colour, so lexicon-support counts the root’s cognates against it.",
       "stems": [
         {
@@ -582,6 +587,10 @@
       "bdb": [
         "h.dm.aa"
       ],
+      "cognate_ids": [
+        "akk-hamasu",
+        "mand-hms"
+      ],
       "summary": "Once, the participle חוֹמֵץ, beside the wicked and the unjust. Its tie to “sour” is not shown; one may compare the heart “soured” of Psa 73:21 and Arabic ḥāmiḍ al-fuʾād, “bad of heart in anger”, but no cognate gives the root the sense “oppress”.",
       "stems": [
         {
@@ -626,6 +635,9 @@
       "gloss": "the ruthless (or the oppressed)",
       "bdb": [
         "h.dm.ab"
+      ],
+      "cognate_ids": [
+        "akk-hamasu"
       ],
       "summary": "Once, in Isaiah’s call to justice. The form is that of עָשׁוֹק, “oppressor” (Jer 22:3), and goes with the participle חוֹמֵץ, “ruthless” (Psa 71:4), so “set right the ruthless”, lead him on the straight way; but the orphan and widow beside it allow “the oppressed”. Its tie to “sour” is not shown.",
       "senses": [
@@ -722,6 +734,9 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "modesty, reverence",
+      "cognate_ids": [
+        "arc-himmutsa"
+      ],
       "summary": "How the Syriac sense of modesty relates to the sense of souring or leavening is unclear.",
       "senses": [
         {
@@ -870,6 +885,133 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000122 ḥmḍ [sour], UGC001860 ḥmṣ [be(come)] V"
+        }
+      ]
+    },
+    {
+      "id": "meh-sour",
+      "lang": "sem",
+      "form": "ḥāməẑ",
+      "translit": "ḥāməẑ",
+      "gloss": "Mehri: be sour",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "locator": "p. 239, under the root ḥmṣ́ “be sour” (read from the page image)",
+          "source": "kogan-2011-lexicon"
+        }
+      ]
+    },
+    {
+      "id": "soq-sour-milk",
+      "lang": "sem",
+      "form": "ḥémaẑ",
+      "translit": "ḥémaẑ",
+      "gloss": "Soqotri sour milk",
+      "relation": "cognate",
+      "note": "The souring is of milk, as often in Arabic. No word of the entry means this.",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "locator": "p. 239, under the root ḥmṣ́ “be sour” (read from the page image)",
+          "source": "kogan-2011-lexicon"
+        }
+      ]
+    },
+    {
+      "id": "arc-hamia",
+      "lang": "arc",
+      "form": "חֲמִיעַ",
+      "translit": "ḥămīaʿ",
+      "gloss": "leavened (bread); sour",
+      "relation": "cognate",
+      "note": "The Targum’s word for חָמֵץ. Aramaic ע for Hebrew צ answers to an older ṣ́.",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. חֲמִיעַ, H01186, Targum Exodus 12:15",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-himmutsa",
+      "lang": "arc",
+      "form": "חִימּוּצָא",
+      "translit": "ḥimmūṣā",
+      "gloss": "shame",
+      "relation": "cognate",
+      "note": "Aramaic keeps צ here, where its word for “sour” has ע. That points to another older root in the same Hebrew spelling.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. חִימּוּצָא, H00804, Targum Proverbs 17:21; the verb חֲמַץ, H01213, (pael) put to shame, Targum Proverbs 10:1",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-himmutsata",
+      "lang": "arc",
+      "form": "חִימּוּצָתָא",
+      "translit": "ḥimmūṣātā",
+      "gloss": "(plural) scarlet garments, dyed garments",
+      "relation": "possible",
+      "note": "The Talmud calls the garments red and new. The manuscripts spell the word in several ways, and the sense of colour rests on this one passage.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. חִימּוּצָתָא, H00806, Moed Qatan 23a",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "akk-hamasu",
+      "lang": "akk",
+      "form": "ḫamāṣu",
+      "translit": "ḫamāṣu",
+      "gloss": "take off (clothing) by force; strip, rob; (causative) have robbed, despoil",
+      "relation": "possible",
+      "note": "Robbing by force is close to the ruthless man of Psalm 71:4. The consonants match, but no text shows the step from the one meaning to the other.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "locator": "Ḫ p. 60, ḫamāṣu v. (text layer of the scan)",
+          "source": "cad"
+        }
+      ]
+    },
+    {
+      "id": "mand-hms",
+      "lang": "arc",
+      "form": "ࡄࡌࡑ",
+      "translit": "HMṢ",
+      "gloss": "Mandaic: suppress, subdue",
+      "relation": "possible",
+      "note": "Said of subduing a light and suppressing an appearance, in two passages only.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "locator": "p. 150, HMṢ (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

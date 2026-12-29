@@ -32,7 +32,8 @@
         "phn-shty",
         "gez-satya",
         "arc-ishti",
-        "syc-eshti"
+        "syc-eshti",
+        "mand-shta"
       ],
       "summary": "About 216 times, almost all qal; the causative “give to drink” is another root, שָׁקָה. In Exo 33:4; 1Sa 4:20; Isa 22:7; Psa 3:7; 84:4; 140:6 the same spelling is שִׁית “set, put”, not this verb.",
       "stems": [
@@ -711,12 +712,19 @@
               "role": "defining",
               "note": "“Yahweh of Armies will make on this mountain for all peoples a feast of fat things, a feast of wine on the lees”, and swallow up death for ever (Isa 25:8)."
             }
+          ],
+          "cognate_ids": [
+            "arc-mishtuta"
           ]
         },
         {
           "id": "drink-noun",
           "gloss": "drink",
           "definition": "What is drunk: the king's wine, or drink given in payment.",
+          "cognate_ids": [
+            "gez-maste",
+            "akk-mashtitu"
+          ],
           "kin": [
             "drink-water",
             "drink-wine"
@@ -852,7 +860,8 @@
       ],
       "cognate_ids": [
         "arc-ishti",
-        "syc-eshti"
+        "syc-eshti",
+        "mand-shta"
       ],
       "summary": "Daniel's Aramaic, five times, all at Belshazzar's feast. The perfect is written with a prothetic א (אִשְׁתִּיו, Dan 5:3–4), as in the Aramaic of the Targums.",
       "stems": [
@@ -902,7 +911,8 @@
       ],
       "cognate_ids": [
         "arc-ishti",
-        "syc-eshti"
+        "syc-eshti",
+        "arc-mishtuta"
       ],
       "senses": [
         {
@@ -1040,7 +1050,9 @@
       "cognate_ids": [
         "ar-ist",
         "syc-eshta",
-        "akk-isdu"
+        "akk-isdu",
+        "meh-buttocks",
+        "soq-buttocks"
       ],
       "summary": "Twice: Isa 20:4 and the plural שְׁתוֹתֵיהֶם (2Sa 10:4). Arabic ist (root s-t-h, plural ʾastāh) and Syriac ʾeštā “bottom, base” answer it; the Arabic root has a third radical h, not the y of “drink”, so the cognates point to another older root behind the same Hebrew letters, and no tie to drinking is shown.",
       "senses": [
@@ -1070,6 +1082,9 @@
       "root": "שתא",
       "pos": "noun",
       "gloss": "wedding feast",
+      "cognate_ids": [
+        "arc-mishtuta"
+      ],
       "senses": [
         {
           "id": "syriac-wedding-feast",
@@ -1119,6 +1134,9 @@
       "root": "שתא",
       "pos": "verb",
       "gloss": "drink",
+      "cognate_ids": [
+        "mand-shta"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -1190,6 +1208,10 @@
       "root": "שתא",
       "pos": "noun",
       "gloss": "drink",
+      "cognate_ids": [
+        "gez-maste",
+        "akk-mashtitu"
+      ],
       "senses": [
         {
           "id": "syriac-something-to-drink",
@@ -1457,6 +1479,103 @@
           "source": "oracc",
           "locator": "armep x000038560, išdu [foundation] N",
           "note": "base; bottom; foundation; legs; root"
+        }
+      ]
+    },
+    {
+      "id": "mand-shta",
+      "lang": "arc",
+      "form": "ࡔࡕࡀ",
+      "translit": "ŠTA",
+      "gloss": "Mandaic: drink",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "p. 476, ŠTA I (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "arc-mishtuta",
+      "lang": "arc",
+      "form": "מִשְׁתּוּתָא",
+      "translit": "mištūṯā",
+      "gloss": "drinking; feast, wedding feast",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "s.v. מִשְׁתּוּתָא, M02992, Lamentations Rabbah 1:7",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "gez-maste",
+      "lang": "gez",
+      "form": "መስቴ",
+      "translit": "maste",
+      "gloss": "a drink; drinking",
+      "relation": "cognate",
+      "note": "The same formation as מִשְׁתֶּה, and in Ezra 3:7 the word used for it. It means the drink and not the feast.",
+      "evidence": [
+        {
+          "locator": "s.v. መስቴ, Ezra 3:7 and Romans 14:17 (TraCES L292f9fb8db6a45e19a0883f7c3f6f70a)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashtitu",
+      "lang": "akk",
+      "form": "maštītu",
+      "translit": "maštītu",
+      "gloss": "drink, an allowance of drink; a drinking vessel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "armep x000027390, maštītu [(allowance of) drink] N",
+          "source": "oracc"
+        }
+      ]
+    },
+    {
+      "id": "meh-buttocks",
+      "lang": "sem",
+      "form": "šīt",
+      "translit": "šīt",
+      "gloss": "Mehri buttocks",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "p. 218, §6.1.18, SED I no. 255 (read from the page image)",
+          "source": "kogan-2011-lexicon"
+        }
+      ]
+    },
+    {
+      "id": "soq-buttocks",
+      "lang": "sem",
+      "form": "šéh, šího",
+      "translit": "šéh, šího",
+      "gloss": "Soqotri buttocks",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "p. 218, §6.1.18, SED I no. 255 (read from the page image)",
+          "source": "kogan-2011-lexicon"
         }
       ]
     }

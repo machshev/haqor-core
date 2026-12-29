@@ -3,7 +3,7 @@
   "root": "עמק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "depth",
     "valley",
@@ -29,7 +29,8 @@
         "uga-mq",
         "phn-mq",
         "arc-imqa",
-        "ar-amq"
+        "ar-amq",
+        "sab-mq"
       ],
       "summary": "Seventy times: the broad low ground between hills, the opposite of the mountains (1Ki 20:28; Jdg 1:19), where wheat is reaped and herds kept, and where armies camp and chariots run. Most uses name a valley. Its tie to “deep” is the low ground: Arabic ʿamq is the bottom of a well “and of a valley”, and the Aramaic of the Targums uses one word for “valley” and “depth”.",
       "senses": [
@@ -386,7 +387,9 @@
       "cognate_ids": [
         "ar-amiq",
         "gez-amaqa",
-        "arc-ammiq"
+        "arc-ammiq",
+        "gez-emuq",
+        "mand-amuq"
       ],
       "senses": [
         {
@@ -678,7 +681,9 @@
       ],
       "cognate_ids": [
         "ar-amq",
-        "arc-imqa"
+        "arc-imqa",
+        "gez-maemq",
+        "mand-umqa"
       ],
       "summary": "Five times, always plural: the depths of the sea or of the waters, and the depths of distress from which the psalmist cries.",
       "senses": [
@@ -781,7 +786,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-ammiq"
+            "arc-ammiq",
+            "gez-emuq"
           ]
         },
         {
@@ -796,7 +802,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-amq"
+            "ar-amq",
+            "gez-maemq"
           ],
           "kin": [
             "deep-unsearchable",
@@ -844,7 +851,9 @@
       ],
       "cognate_ids": [
         "ar-amq",
-        "arc-umqa"
+        "arc-umqa",
+        "gez-maemq",
+        "mand-umqa"
       ],
       "senses": [
         {
@@ -892,7 +901,8 @@
       ],
       "cognate_ids": [
         "arc-ammiq",
-        "ar-amiq"
+        "ar-amiq",
+        "gez-emuq"
       ],
       "senses": [
         {
@@ -921,7 +931,9 @@
       "summary": "The Peshitta's ܥܘܡܩܐ (ʿumqā), for Greek βάθος and for the deep of the sea.",
       "cognate_ids": [
         "ar-amq",
-        "arc-umqa"
+        "arc-umqa",
+        "gez-maemq",
+        "mand-umqa"
       ],
       "senses": [
         {
@@ -986,7 +998,9 @@
       "summary": "The Peshitta's ܥܡܝܩܐ (ʿamīqā), for βαθύς.",
       "cognate_ids": [
         "ar-amiq",
-        "arc-ammiq"
+        "arc-ammiq",
+        "gez-emuq",
+        "mand-amuq"
       ],
       "senses": [
         {
@@ -1253,6 +1267,81 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000603 ʿmq [deep] V, AKK002314 emēqu [be(come) wise] V"
+        }
+      ]
+    },
+    {
+      "id": "sab-mq",
+      "lang": "sem",
+      "form": "𐩲𐩣𐩤",
+      "translit": "ʿmq",
+      "gloss": "Sabaic: (cultivated) valley",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "locator": "p. 372, ʿMQ, N49/1 and Ry340/6 (read from the page image)",
+          "source": "biella-1982"
+        }
+      ]
+    },
+    {
+      "id": "gez-maemq",
+      "lang": "gez",
+      "form": "ማዕምቅ",
+      "translit": "māʿməq",
+      "gloss": "depth, deep place; the abyss; low ground, valley",
+      "relation": "cognate",
+      "note": "The Ge’ez Bible’s word in Psalms 69 and 130 (its 68 and 129) for the depths of the waters and of distress. It has the same m- before the root as the Hebrew.",
+      "evidence": [
+        {
+          "locator": "s.v. ማዕምቅ, Psalm 68:3; 129:1; Isaiah 40:4 (TraCES L9803290d87a94caf86306d636bc0ab47)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "gez-emuq",
+      "lang": "gez",
+      "form": "ዕሙቅ",
+      "translit": "ʿəmuq",
+      "gloss": "deep; hidden, unsearchable",
+      "relation": "cognate",
+      "note": "It is said of a well, of hidden things, and of lips whose speech is not understood, all as in the Hebrew.",
+      "evidence": [
+        {
+          "locator": "s.v. ዕሙቅ, Proverbs 25:3; John 4:11; Daniel 2:22; Ezekiel 3:5 (TraCES L7e0e3a671e6d43c3bc848e70322f0814)",
+          "source": "dillmann-1865"
+        }
+      ]
+    },
+    {
+      "id": "mand-umqa",
+      "lang": "arc",
+      "form": "ࡏࡅࡌࡒࡀ",
+      "translit": "ʿumqa",
+      "gloss": "Mandaic: depth, profundity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 344, ʿumqa (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-amuq",
+      "lang": "arc",
+      "form": "ࡀࡌࡅࡒ",
+      "translit": "amuq, ʿmuq",
+      "gloss": "Mandaic: deep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 22, amuq (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

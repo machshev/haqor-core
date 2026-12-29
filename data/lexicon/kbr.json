@@ -3,7 +3,7 @@
   "root": "כבר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "a stretch of ground, grating, already",
   "summary": "An unspecified distance remaining on a route. Rachel goes into labor while there is still some way to go to Ephrath. The bronze network of the altar is also filed here. The covering that Hazael dipped in water is called מַכְבֵּר. Its relationship to the grating is uncertain. In Ecclesiastes כְּבָר marks what has already happened. Amos pictures grain shaken in a כְּבָרָה, a sieve.",
   "words": [
@@ -165,7 +165,8 @@
         "phn-kbr",
         "sab-kbr",
         "gez-kabra",
-        "akk-kabru"
+        "akk-kabru",
+        "mand-kabir"
       ]
     },
     {
@@ -198,7 +199,8 @@
       "cognate_ids": [
         "ar-kabura",
         "sab-kbr",
-        "akk-kabru"
+        "akk-kabru",
+        "mand-kbr"
       ]
     },
     {
@@ -228,7 +230,8 @@
       "cognate_ids": [
         "ar-kabura",
         "sab-kbr",
-        "akk-kabru"
+        "akk-kabru",
+        "mand-kbr"
       ]
     },
     {
@@ -282,7 +285,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-kebar"
+        "arc-kebar",
+        "mand-kbar"
       ]
     },
     {
@@ -317,6 +321,10 @@
       "lang": "syc",
       "pos": "adverb",
       "gloss": "long ago, perhaps",
+      "cognate_ids": [
+        "mand-kbar",
+        "arc-kebar"
+      ],
       "senses": [
         {
           "id": "syriac-long-ago",
@@ -473,6 +481,49 @@
           "source": "jastrow-1903",
           "locator": "s.v. כְּבַר I",
           "note": "Targ. Koh. 1:10; Targ. Jer. 38:9 כ׳ מית “he would have been dead by this time”; B. Bath. 167a כ׳ קדמוך רבנן “our rabbis have long preceded thee”."
+        }
+      ]
+    },
+    {
+      "id": "mand-kbar",
+      "lang": "arc",
+      "form": "ࡊࡁࡀࡓ",
+      "translit": "kbar",
+      "gloss": "Mandaic: already, formerly, as of old",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 202, kbar 1 (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-kabir",
+      "lang": "arc",
+      "form": "ࡊࡀࡁࡉࡓ",
+      "translit": "kabir, kabira",
+      "gloss": "Mandaic: great, mighty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 195, kabir(a) (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-kbr",
+      "lang": "arc",
+      "form": "ࡊࡁࡓ",
+      "translit": "KBR",
+      "gloss": "Mandaic: be or become great, powerful; overwhelm; abound, increase, be plentiful",
+      "relation": "cognate",
+      "note": "It has the plenty and increase of the Hebrew verb as well as greatness.",
+      "evidence": [
+        {
+          "locator": "p. 202, KBR (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

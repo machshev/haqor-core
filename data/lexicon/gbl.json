@@ -3,7 +3,7 @@
   "root": "גבל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "border",
     "boundary",
@@ -336,6 +336,10 @@
       "bdb": [
         "c.aj.ac"
       ],
+      "cognate_ids": [
+        "phn-gbl",
+        "arc-gbwl"
+      ],
       "summary": "Ten times, nearly always plural, in the same senses as גְּבוּל: a land “according to its borders”, the bounds of peoples and of the earth, and the edge of a field.",
       "senses": [
         {
@@ -557,7 +561,9 @@
       "pos": "verb",
       "gloss": "knead, form, shape",
       "cognate_ids": [
-        "ar-jabala"
+        "ar-jabala",
+        "arc-geval",
+        "mand-gbal"
       ],
       "summary": "The Peshitta's verb, of kneading clay and of God's forming of man. Its link to the Hebrew “border” is not understood; Arabic has both meanings under one root (jabal “mountain”, jabala “create, form”).",
       "stems": [
@@ -618,7 +624,9 @@
       "gender": "f",
       "gloss": "lump, mass (of dough or clay); thing formed",
       "cognate_ids": [
-        "ar-jabala"
+        "ar-jabala",
+        "arc-guvla",
+        "mand-gbilta"
       ],
       "summary": "The Peshitta's word for the potter's lump of clay and the lump of dough that a little leaven leavens; in Rom 9:20 the thing formed.",
       "senses": [
@@ -819,6 +827,62 @@
           "source": "oracc",
           "locator": "armep x000042580, gubla [of Byblos] AJ",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000042580.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-geval",
+      "lang": "arc",
+      "form": "גְּבַל",
+      "translit": "gəḇal",
+      "gloss": "knead, mix",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "s.v. גְּבַל, C00104, Shabbat 7, 10b (Jerusalem) and Gittin 69a",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-guvla",
+      "lang": "arc",
+      "form": "גּוּבְלָא",
+      "translit": "guḇlā",
+      "gloss": "a thick, dough-like mass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "s.v. גּוּבְלָא, C00284, Berakhot 38a",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "mand-gbal",
+      "lang": "arc",
+      "form": "ࡂࡁࡋ",
+      "translit": "GBL",
+      "gloss": "Mandaic: mould, form, fashion, mix",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 79–80, GBL (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-gbilta",
+      "lang": "arc",
+      "form": "ࡂࡁࡉࡋࡕࡀ",
+      "translit": "gbilta",
+      "gloss": "Mandaic: a thing formed or moulded; substance to be moulded",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 79, gbilta (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

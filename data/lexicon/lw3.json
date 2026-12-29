@@ -3,7 +3,7 @@
   "root": "לוע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "body"
   ],
@@ -36,7 +36,8 @@
             "arc-jaw",
             "cpa-jaw",
             "syr-jaw",
-            "syr-cheek"
+            "syr-cheek",
+            "ar-lughnun"
           ]
         }
       ]
@@ -84,6 +85,9 @@
         "l.bu.ac"
       ],
       "gloss": "speak rashly or wildly",
+      "cognate_ids": [
+        "ar-lagha"
+      ],
       "stems": [
         {
           "stem": "qal",
@@ -213,6 +217,46 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "ar-lagha",
+      "lang": "ar",
+      "form": "لَغَا، اللَّغْوُ",
+      "translit": "laġā, al-laġw",
+      "gloss": "speak what is vain or idle; (noun) idle talk; in oaths, words said without the heart’s intent",
+      "relation": "possible",
+      "note": "The noun is used of an oath spoken without thought, much as Proverbs 20:25 warns of a hasty vow. The Arabic root has its weak letter last (l-ġ-w) and the Hebrew is written as if it were in the middle, so the match is not certain.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "locator": "root لغا, لَغَا قال باطلا and اللَّغْوُ في الأَيمان مالا يُعقد عليه القلب (read from the page image)",
+          "source": "mukhtar-al-sihah"
+        }
+      ]
+    },
+    {
+      "id": "ar-lughnun",
+      "lang": "ar",
+      "form": "لُغْنُونٌ",
+      "translit": "luġnūn",
+      "gloss": "the parts beside the uvula, which hang over the throat",
+      "relation": "possible",
+      "note": "If it belongs here, the final n is an addition and the older sound behind ע is ġ. The Aramaic and Akkadian words cannot show which sound it was.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "locator": "p. 3011, لُغْنُونٌ (n43331)",
+          "source": "lane"
+        },
+        {
+          "locator": "p. 112, Arabic luġn- beside Akkadian luʾʾu “throat” and Hebrew lōaʿ (read from the page image)",
+          "source": "kogan-2011-lexicon"
+        }
+      ]
     }
   ],
   "note": "The anatomical comparison is strongest with Akkadian luʾu. The Aramaic forms denote the neighboring jaw or cheek. The catalogue indexes Obadiah 1:16 and Job 6:3 under both verbs. Drinking in Obadiah and Job’s explicit reference to his words guide the assignments here. The derivation of the speech verb remains uncertain."

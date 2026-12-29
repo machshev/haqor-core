@@ -25,7 +25,9 @@
       ],
       "cognate_ids": [
         "ar-ala-deviate",
-        "arc-awla"
+        "arc-awla",
+        "mand-aula",
+        "arc-avleta"
       ],
       "gloss": "injustice, wrongdoing",
       "summary": "The feminine form of עָוֶל, the commoner of the two in poetry. Spelled also עֹלָה, plural עוֹלֹת (Psa 58:3; 64:7), and once by transposed letters עַלְוָה (Hos 10:9).",
@@ -290,7 +292,8 @@
       ],
       "cognate_ids": [
         "ar-ala-deviate",
-        "arc-awla"
+        "arc-awla",
+        "mand-aula"
       ],
       "gloss": "injustice, wrong",
       "senses": [
@@ -589,7 +592,8 @@
       ],
       "cognate_ids": [
         "ar-ala-deviate",
-        "arc-awwala"
+        "arc-awwala",
+        "mand-aulana"
       ],
       "gloss": "wrongdoer, unjust man",
       "senses": [
@@ -659,13 +663,17 @@
             }
           ],
           "cognate_ids": [
-            "arc-ula"
+            "arc-ula",
+            "arc-avila"
           ]
         },
         {
           "id": "wrongdoer-2",
           "gloss": "wrongdoer",
           "definition": "An unjust man, parallel to the wicked.",
+          "cognate_ids": [
+            "arc-avila"
+          ],
           "kin": [
             "wrongdoer"
           ],
@@ -744,6 +752,9 @@
       "sedra_root": 1354,
       "gender": "m",
       "gloss": "unrighteousness, wrong",
+      "cognate_ids": [
+        "mand-aula"
+      ],
       "senses": [
         {
           "id": "unrighteousness",
@@ -790,6 +801,9 @@
       "pos": "adjective",
       "sedra_root": 1354,
       "gloss": "unjust, unrighteous",
+      "cognate_ids": [
+        "mand-aulana"
+      ],
       "senses": [
         {
           "id": "unjust",
@@ -832,6 +846,10 @@
       "sedra_root": 1354,
       "gender": "f",
       "gloss": "unrighteousness",
+      "cognate_ids": [
+        "mand-aula",
+        "arc-avleta"
+      ],
       "senses": [
         {
           "id": "unrighteousness-2",
@@ -899,7 +917,8 @@
       "gender": "m",
       "cognate_ids": [
         "gez-ewal",
-        "arc-ula"
+        "arc-ula",
+        "tig-foal"
       ],
       "gloss": "colt, foal",
       "summary": "The Peshitta's word for the colt of Zec 9:9 in the gospels (Hebrew עַיִר). Its tie to this root rests on Ge'ez ʿəwāl “foal” and Aramaic עוּלִין “foals” beside עוּלָא “suckling”; the Syriac itself is spelled with yod, so the link is likely but not certain.",
@@ -1066,6 +1085,94 @@
           "source": "dillmann-1865",
           "locator": "s.v. ዕዋል (TraCES entry 7220), citing Zec 9:9 and Mat 21:2",
           "note": "“pullus asini, equi, cameli … in specie pullus asini.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-aula",
+      "lang": "arc",
+      "form": "ࡀࡅࡋࡀ",
+      "translit": "aula, ʿula",
+      "gloss": "Mandaic: evil, iniquity, crime, injury",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 10, aula 1 (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-aulana",
+      "lang": "arc",
+      "form": "ࡀࡅࡋࡀࡍࡀ",
+      "translit": "aulana",
+      "gloss": "Mandaic: wrongdoer, criminal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 10, aulana (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-aula-embryo",
+      "lang": "arc",
+      "form": "ࡀࡅࡋࡀ",
+      "translit": "aula, ʿula",
+      "gloss": "Mandaic: embryo, foetus",
+      "relation": "cognate",
+      "note": "The child before birth, where the Hebrew is the child at the breast. It is named on no word for that reason.",
+      "evidence": [
+        {
+          "locator": "p. 10, aula 2 (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "arc-avila",
+      "lang": "arc",
+      "form": "עֲוִילָא",
+      "translit": "ʿăwīlā",
+      "gloss": "boy, child; wrongdoer",
+      "relation": "cognate",
+      "note": "It has both meanings of the Hebrew word. The midrash on Job 21:11 says that a child is called this in Arabia.",
+      "evidence": [
+        {
+          "locator": "s.v. עֲוִילָא, P00231, Genesis Rabbah 36; Targum Job 18:21 as cited s.v. עַוָּלָא, P00246",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-avleta",
+      "lang": "arc",
+      "form": "עַוְלְתָא",
+      "translit": "ʿawləṯā",
+      "gloss": "perversion, wrong",
+      "relation": "cognate",
+      "note": "The Targum’s word in the verse that says there is no עַוְלָה in Yahweh.",
+      "evidence": [
+        {
+          "locator": "s.v. עַוְלְתָא, P00273, Targum Psalm 92:16",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "tig-foal",
+      "lang": "sem",
+      "form": "ʿəlu",
+      "translit": "ʿəlu",
+      "gloss": "Tigre young animal, foal",
+      "relation": "cognate",
+      "note": "The source gives one meaning, “young animal, foal, suckling”, for the whole group of words.",
+      "evidence": [
+        {
+          "locator": "p. 95, §5.2.2.1, no. 3, SED II no. 47 (read from the page image)",
+          "source": "kogan-isoglosses"
         }
       ]
     }
