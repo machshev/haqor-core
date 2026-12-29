@@ -3,7 +3,7 @@
   "root": "לט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "aromatic resin",
   "summary": "The camel caravan heading for Egypt carries this aromatic along with spices and balm. Jacob later includes the same product in a gift of the best produce of the land.",
@@ -33,6 +33,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ladinnu",
+        "sab-ldn"
       ]
     },
     {
@@ -62,6 +66,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-lata",
+        "arc-l00239",
+        "arc-lat",
+        "mand-lut"
       ]
     },
     {
@@ -82,6 +92,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-l00239",
+        "mand-lut"
       ]
     },
     {
@@ -117,6 +131,85 @@
         {
           "source": "ids-aramaic",
           "locator": "215-22-240-1 (curse)"
+        }
+      ]
+    },
+    {
+      "id": "sab-ldn",
+      "lang": "sem",
+      "form": "𐩡𐩵𐩬",
+      "translit": "ldn",
+      "gloss": "Sabaic: a kind of aromatic resin used as incense",
+      "relation": "possible",
+      "note": "Named on incense burners beside nard. It is the resin's name in South Arabia, but it has d where the Hebrew has ט, and an n the Hebrew lacks, so the link is not certain.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 258, LDN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ladinnu",
+      "lang": "akk",
+      "form": "ladinnu, ladunu, ladnu",
+      "translit": "ladinnu, ladunu, ladnu",
+      "gloss": "an aromatic, perhaps ladanum resin",
+      "relation": "possible",
+      "note": "Tiglath-pileser III lists it in tribute from the west, so the Akkadian name may itself be borrowed. Its d and n stand against the Hebrew as the Sabaic ones do.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "L p. 36, ladinnu (ladunu, ladnu) (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "project armep x000135730, ladinnu [(an aromatic)]; armep x000122600, ladinnu [(an aromatic, phps.) ladanum resin]"
+        }
+      ]
+    },
+    {
+      "id": "arc-l00239",
+      "lang": "arc",
+      "form": "לוּט",
+      "translit": "lūṭ",
+      "gloss": "curse; the noun ləwāṭ, a curse",
+      "relation": "cognate",
+      "note": "The Targums use the verb of cursing father and mother in Leviticus 20:9, and its passive participle, accursed, in Genesis 3:14.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לוּט (L00239), Targum Leviticus 20:9 and Genesis 3:14; לְוָט (L00240), Targum Isaiah 13:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-lut",
+      "lang": "arc",
+      "form": "ࡋࡅࡈ",
+      "translit": "LUṬ; liṭa; luṭta",
+      "gloss": "Mandaic: curse; accursed; a curse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 233, LUṬ, LṬṬ and luṭta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-lata",
+      "lang": "ar",
+      "form": "لَاطَ",
+      "translit": "lāṭa (verbal noun layṭ)",
+      "gloss": "of God, curse someone",
+      "relation": "possible",
+      "note": "Shown from a verse of Umayya on the serpent and Iblis. The same article calls a related phrase Syriac, so the Arabic use may be borrowed; the usual sense of the verb is to cling.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "ليط, ولاطه الله ليطا : لعنه الله",
+          "url": "https://www.islamweb.net/ar/library/content/122/7681/"
         }
       ]
     }

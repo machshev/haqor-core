@@ -3,7 +3,7 @@
   "root": "דמשק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "couch covering, possibly damask",
   "summary": "Amos pairs the edge of a bed with something belonging to a couch. The wording may describe a textile covering for the couch.",
   "words": [
@@ -28,9 +28,29 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-dimaqs"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-dimaqs",
+      "lang": "ar",
+      "form": "دِمَقْسٌ",
+      "translit": "dimaqs",
+      "gloss": "silk, raw silk; also explained as brocade, or a stuff of linen",
+      "relation": "possible",
+      "note": "A trade word for a costly stuff, already in a verse of Imruʾ al-Qays, and also said midaqs and daqams. Its last two letters stand in the opposite order to the Hebrew, and it has s for sh, so it may be a borrowing or only a chance likeness.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "دمقس, الدمقس والدمقاس والمدقس : الإبريسم, وقيل : القز, and الدمقس الديباج",
+          "url": "https://www.islamweb.net/ar/library/content/122/2744/"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

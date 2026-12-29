@@ -3,7 +3,7 @@
   "root": "הנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "benefit",
   "summary": "To yield an advantage or provide something of use to someone.",
   "words": [
@@ -95,7 +95,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-e00676"
+        "ar-hanua",
+        "arc-e00676",
+        "mand-hna",
+        "sab-hn"
       ]
     }
   ],
@@ -111,6 +114,49 @@
         {
           "source": "jastrow-1903",
           "locator": "הֲנִי (E00676), Targums to Isaiah 44:10 and Jeremiah 31:25"
+        }
+      ]
+    },
+    {
+      "id": "ar-hanua",
+      "lang": "ar",
+      "form": "هَنُؤَ، هَنِئَ",
+      "translit": "hanuʾa, haniʾa",
+      "gloss": "be pleasant, productive of enjoyment, come without trouble; of food, agree with the eater",
+      "relation": "cognate",
+      "note": "The adjective هَنِىْءٌ (hanīʾ) is what is pleasant and gives unalloyed enjoyment.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 2902–2903, root هنأ, هَنُؤَ (n41344) and هَنِىْءٌ (n41351)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hn",
+      "lang": "sem",
+      "form": "𐩠𐩬𐩱",
+      "translit": "hnʾ",
+      "gloss": "Sabaic: pleasing, satisfying, of children and crops",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 115, HNʾ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hna",
+      "lang": "arc",
+      "form": "ࡄࡍࡀ",
+      "translit": "HNA",
+      "gloss": "Mandaic: please, be pleased, be pleasing",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 150, HNA I (read from the page image)"
         }
       ]
     }

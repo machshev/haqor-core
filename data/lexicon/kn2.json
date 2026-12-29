@@ -3,7 +3,7 @@
   "root": "כנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "surname, fellow",
   "summary": "One form indicates that a person has an additional name. Another identifies someone of the same standing, as in “fellow servant.” Their relationship is unclear.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-kanne"
+        "ar-kunya",
+        "arc-kanne",
+        "mand-kna"
       ]
     },
     {
@@ -86,6 +88,53 @@
         {
           "source": "jastrow-1903",
           "locator": "כני (K00850), Targum Pseudo-Jonathan Genesis 4:26 and Targum Isaiah 1:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-kunya",
+      "lang": "ar",
+      "form": "كُنْيَةٌ",
+      "translit": "kunya",
+      "gloss": "a surname of relationship; the verb kanā: allude to a thing, use one word in place of another",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3004, root كنى, كَنَى (n43145) and كُنْيَةٌ (n43146)"
+        }
+      ]
+    },
+    {
+      "id": "mand-kna",
+      "lang": "arc",
+      "form": "ࡊࡍࡀ",
+      "translit": "KNA",
+      "gloss": "Mandaic: give a name, call; the noun kiniana: name, family name, tribe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 219, KNA I, and p. 214, kiniana 1 (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kinattu",
+      "lang": "akk",
+      "form": "kinattu, kinātu",
+      "translit": "kinattu, kinātu",
+      "gloss": "menial of a household; a person of equal standing, comrade, colleague",
+      "relation": "possible",
+      "note": "It matches the Syriac in form and meaning, but whether the Aramaic is its kin or was borrowed from it is not settled. It has nothing to do with naming.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K pp. 381–382, kinattu (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "project cmawro x000007430, kinattu [colleague]"
         }
       ]
     }

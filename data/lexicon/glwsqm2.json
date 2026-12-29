@@ -3,7 +3,7 @@
   "root": "גלוסקמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "money bag",
   "summary": "A container for money entrusted to Judas. His companions assume he might be sent to buy provisions or give to the poor.",
   "words": [
@@ -31,6 +31,7 @@
         }
       ],
       "cognate_ids": [
+        "arc-c00911",
         "cop-c8680"
       ]
     }
@@ -49,6 +50,36 @@
           "source": "coptic-lexicon",
           "locator": "C8680, ⲅⲗⲱⲥⲥⲟⲕⲟⲙⲟⲛ, sense CS10289 (DDGLC), from Greek γλωσσόκομον",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C8680"
+        }
+      ]
+    },
+    {
+      "id": "arc-c00911",
+      "lang": "arc",
+      "form": "גְּלוֹסְקְמָא",
+      "translit": "gəlōsqəmā, also dəlōsqəmā",
+      "gloss": "case, chest, coffin; a case for documents, books or goods",
+      "relation": "loan",
+      "note": "From the same Greek γλωσσόκομον, a case. The Syriac word for the bag that Judas carried is a narrower use of it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּלוֹסְקְמָא (C00911), Mishnah Gittin 3:3 and Exodus Rabbah 30"
+        }
+      ]
+    },
+    {
+      "id": "mand-glustuma",
+      "lang": "arc",
+      "form": "ࡂࡋࡅࡑࡈࡅࡌࡀ",
+      "translit": "gluṣṭuma, gluṣṭma",
+      "gloss": "Mandaic: chest, case, casing, outer covering; coat of mail, armament",
+      "relation": "loan",
+      "note": "The same Greek word, but the passages use it of armour and protective casing, not of a money bag.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 93, gluṣṭuma, gluṣṭma (read from the page image)"
         }
       ]
     }

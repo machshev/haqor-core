@@ -3,7 +3,7 @@
   "root": "כובע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "helmet",
   "summary": "Protective armor for the head. Goliath wears a bronze helmet along with his coat of scales.",
   "words": [
@@ -34,7 +34,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-k00194"
+        "ar-qubaa",
+        "arc-k00194",
+        "gez-qob",
+        "syc-qubaa"
       ]
     }
   ],
@@ -50,6 +53,54 @@
         {
           "source": "jastrow-1903",
           "locator": "כּוֹבְעָא (K00194), Targum Onkelos to Exodus 28:40 and 39:28, headgear for priests"
+        }
+      ]
+    },
+    {
+      "id": "syc-qubaa",
+      "lang": "syc",
+      "form": "ܩܘܒܥܐ",
+      "translit": "qubāʿā",
+      "gloss": "a felt cap, a hood; the capital of a column; the sheath of a flower",
+      "relation": "possible",
+      "note": "It begins with q where this Hebrew spelling has k, as does the Hebrew קוֹבַע of 1 Samuel 17:38. A name of headgear that passed from people to people would explain the change; it is not a regular one within a common root.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 492, ܩܘܒܥܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0501.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gez-qob",
+      "lang": "gez",
+      "form": "ቆብዕ",
+      "translit": "qobʿ",
+      "gloss": "mitre, turban of a priest; monk's hood",
+      "relation": "possible",
+      "note": "It too begins with q, and may have come into Geʿez from Aramaic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቆብዕ, Exodus 29:6 and 36:36 (TraCES L1b6f5d3e03084598822c3a18f6ac3ba6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1b6f5d3e03084598822c3a18f6ac3ba6"
+        }
+      ]
+    },
+    {
+      "id": "ar-qubaa",
+      "lang": "ar",
+      "form": "قُبَعَةٌ",
+      "translit": "qubaʿa",
+      "gloss": "a piece of cloth sewn like a hooded cap, worn by boys",
+      "relation": "possible",
+      "note": "Arabic also has the verb qabaʿa, draw the head into one's garment, which may be the source of its word.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "قبع, والقبعة : خرقة تخاط كالبرنس يلبسها الصبيان",
+          "url": "https://www.islamweb.net/ar/library/content/122/6455/"
         }
       ]
     }
