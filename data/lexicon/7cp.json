@@ -3,14 +3,14 @@
   "root": "חשׂפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalms",
     "creation",
     "worship"
   ],
-  "gloss": "strip bare, draw out",
-  "summary": "The verb describes uncovering the forests in Psalm 29 and drawing wine from a vat in Haggai 2.",
+  "gloss": "take off the covering, lay bare: bark, skirt, sleeve, forest; draw off liquid",
+  "summary": "To take off what covers a thing and leave it bare. The locust strips the bark of the fig tree and its branches show white (Jol 1:7), as Jacob strips his rods to the white (Gen 30:37). A skirt is stripped off (Isa 47:2), Yahweh bares his holy arm (Isa 52:10), and when he strips Esau he uncovers his hiding places (Jer 49:10).\n\nTwice it is said of liquid drawn from a vat or a cistern (Hag 2:16; Isa 30:14). This is the oldest use known outside Hebrew, for the Ugaritic verb is used of drawing water. It may be the taking off of the top of the liquid, but that is a reading of the words; no verse says it. How the small flock חָשִׂיף is named is not shown either.",
   "words": [
     {
       "word_id": 0,
@@ -19,16 +19,16 @@
         "h.gq.aa"
       ],
       "pos": "verb",
-      "gloss": "strip bare, draw out",
+      "gloss": "strip bare, lay bare; draw off liquid",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "strip bare, draw out",
+          "gloss": "strip bare; draw off",
           "senses": [
             {
               "id": "strip-bare",
               "gloss": "strip bare",
-              "definition": "The voice of Yahweh uncovers the forests.",
+              "definition": "To take away the covering and leave bare. At Yahweh's voice the forests are stripped.",
               "evidence": [
                 {
                   "ref": "Psa.29.9",
@@ -42,7 +42,7 @@
             {
               "id": "draw-from-a-vat",
               "gloss": "draw out liquid",
-              "definition": "To draw off a quantity of liquid from a container.",
+              "definition": "To take liquid off from the store of it, as wine from a vat.",
               "evidence": [
                 {
                   "ref": "Hag.2.16",
@@ -65,12 +65,13 @@
         "h.gq.ab"
       ],
       "pos": "noun",
-      "gloss": "stripped flock",
+      "gloss": "small flock",
+      "summary": "Used once, of Israel's camp against Aram: “like two small flocks of goats” (1Ki 20:27). A flock stripped off from a larger one is a guess from the verb.",
       "senses": [
         {
           "id": "stripped-flock",
-          "gloss": "stripped flock",
-          "definition": "A stripped flock is one left exposed.",
+          "gloss": "small flock",
+          "definition": "A small flock of goats, a figure for a small army facing a great one.",
           "evidence": [
             {
               "ref": "Gen.30.37",
@@ -87,12 +88,12 @@
         "h.gq.ae"
       ],
       "pos": "noun",
-      "gloss": "stripping",
+      "gloss": "a laying bare",
       "senses": [
         {
           "id": "stripping",
-          "gloss": "stripping",
-          "definition": "The act of stripping is named from the verb.",
+          "gloss": "laying bare",
+          "definition": "The taking off of bark so that the white wood shows, as Jacob does with his rods.",
           "evidence": [
             {
               "ref": "Gen.30.37",
@@ -136,5 +137,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalms 21–30. Cognates (2026-12-28): Lane has no حسف, and his حشف (dry up, wither) and خشف (make a faint sound) do not fit."
+  "note": "Drafted for Psalms 21–30. Cognates (2026-12-28): Lane has no حسف, and his حشف (dry up, wither) and خشف (make a faint sound) do not fit.\n\nRoot idea (2026-12-29): “Lay bare” rests on Hebrew alone; Ugaritic ḥsp “draw off water” is older but does not show stripping, so the direction could be the other way. Two references need changing: 2Ki 18:16 (strip-bare) has קִצַּץ, not חשׂף, and חָשִׂיף is found at 1Ki 20:27, not Gen 30:37. Isa 47:2; 52:10; Jol 1:7; Jer 13:26; 49:10 would serve the sense better."
 }

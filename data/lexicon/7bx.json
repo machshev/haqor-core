@@ -3,24 +3,24 @@
   "root": "חבש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "saddle, bind up",
-  "summary": "Abraham saddles his donkey for a journey. In Hosea, binding up an injury parallels healing those who have been torn.",
+  "updated": "2026-12-29",
+  "gloss": "bind round and hold fast: saddle, bandage a wound, wrap the head; (Syriac) shut in",
+  "summary": "To bind something round so that it holds. It is said of the girth of a saddled donkey (Gen 22:3), a bandage on a wound (Isa 1:6), a turban on the head (Ezk 24:17) and the weeds round Jonah's head (Jon 2:6). To bind up the wounded is to heal, and Hosea sets it so: he struck, and he will bind us up (Hos 6:1).\n\nWhat is bound is also held in. In Job streams are bound from flowing (Job 28:11), and the faces of the proud are bound in the hidden place (Job 40:13). From there it is a short step to the Peshitta's use: Herod shuts John in prison, and the nets shut in the fish. Mandaic has both sides, keep fastened and imprison; Arabic has only the shutting in.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָבַשׁ",
       "pos": "verb",
-      "gloss": "saddle, bind up, wrap",
+      "gloss": "bind round: saddle, bandage, wrap",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "saddle, bind up, wrap",
+          "gloss": "bind round, bind up, saddle",
           "senses": [
             {
               "id": "saddle",
               "gloss": "saddle",
-              "definition": "To fit an animal for riding. Abraham rises early and saddles his donkey for the journey with Isaac.",
+              "definition": "To bind the saddle on an animal, ready for riding, as Abraham does early in the morning.",
               "evidence": [
                 {
                   "ref": "Gen.22.3",
@@ -34,7 +34,7 @@
             {
               "id": "bind-up-a-wound",
               "gloss": "bind up a wound",
-              "definition": "To dress an injury. Those whom Yahweh struck expect him to bind up their wounds when they return to him.",
+              "definition": "To bind a wound or a broken limb so that it heals; and so of Yahweh, who binds up those he has struck.",
               "evidence": [
                 {
                   "ref": "Hos.6.1",
@@ -49,7 +49,7 @@
             {
               "id": "wrap-around",
               "gloss": "wrap around",
-              "definition": "To wind something around the head. Jonah describes the reeds wrapped around his head as the deep closes over him.",
+              "definition": "To be wound round and hold. The reeds of the deep are bound about Jonah's head.",
               "evidence": [
                 {
                   "ref": "Jon.2.6",
@@ -74,6 +74,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "enclose, confine",
+      "summary": "The holding side of the root: to keep in, as with a band.",
       "stems": [
         {
           "stem": "peal",
@@ -82,7 +83,7 @@
             {
               "id": "syriac-peal-enclose-confine",
               "gloss": "enclose, confine",
-              "definition": "To shut someone or something in. Herod confines John in prison, and the fishermen enclose fish in their nets.",
+              "definition": "To shut in so that there is no way out: John in prison, or a catch of fish in the net.",
               "evidence": [
                 {
                   "ref": "Luk.3.20",
@@ -112,7 +113,7 @@
         {
           "id": "syriac-confinement",
           "gloss": "confinement",
-          "definition": "The restraint of a prisoner. The passage the Ethiopian reads describes someone taken from confinement and judgment.",
+          "definition": "The state of being shut in, a prisoner's. The passage the Ethiopian reads tells of one taken from confinement and judgment.",
           "evidence": [
             {
               "ref": "Act.8.33",
@@ -215,5 +216,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): All words fit. The Hebrew verses for binding as holding in are Job 28:11 and 40:13, not cited in the senses. The Ugaritic word (belt, sash) is uncertain and is not leaned on. Job 34:17 “govern” and Isa 3:7 “healer” also belong here and have no sense yet."
 }

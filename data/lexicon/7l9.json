@@ -3,14 +3,14 @@
   "root": "חלצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "deliverance",
     "clothing",
     "battle"
   ],
-  "gloss": "pull out, rescue, equip",
-  "summary": "A woman pulls a sandal from a foot, and workers pull stones from a wall. When David asks Yahweh to draw him out, it is his life he wants rescued from danger. Men ready to cross the Jordan for battle are called equipped.",
+  "gloss": "draw off or out: take off a sandal, rescue; drawn out for war; (Syriac) plunder; loins",
+  "summary": "To draw a thing off or out of where it is. A sandal is drawn off the foot (Deu 25:9), sick stones are pulled out of a wall (Lev 14:40), and jackals draw out the breast to their young (Lam 4:3). Yahweh draws a life out of trouble, and that is to rescue: the righteous man is drawn out of distress and the wicked goes in instead (Pro 11:8).\n\nMen “equipped” for war seem to be men drawn out for it. Moses says “draw out men from among you for the army”, and they are then counted off, a thousand from each tribe (Num 31:3–5). Phoenician already has both senses, rescue and equip a soldier. What is drawn off a slain man is his gear (Jdg 14:19), and the Peshitta's verb is to strip and plunder.\n\nThree things are not explained so. The loins, חָלָץ, may be another root: the Akkadian word for loins, if it is the same, points to ḥ, where Arabic has ḫ for rescue. The fine robe may be one that is taken off after the feast, but that is a guess. And how Yahweh “strengthens” the bones (Isa 58:11) is not shown.",
   "words": [
     {
       "word_id": 0,
@@ -19,15 +19,15 @@
         "h.cy.aa"
       ],
       "pos": "verb",
-      "gloss": "pull off or out, rescue, equip",
+      "gloss": "draw off, take off; draw out, rescue; equip for war",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "pull off, withdraw, be equipped",
+          "gloss": "draw off, take off; withdraw; (participle) equipped",
           "senses": [
             {
-              "gloss": "pull off or withdraw",
-              "definition": "The widow pulls a sandal from the man’s foot before the elders. Hosea speaks of Yahweh withdrawing from those who seek him.",
+              "gloss": "take off; withdraw",
+              "definition": "To draw a sandal off the foot; and to draw oneself away, as Yahweh does from those who come seeking him too late.",
               "evidence": [
                 {
                   "ref": "Deu.25.9",
@@ -52,7 +52,7 @@
             {
               "id": "equipped-for-battle",
               "gloss": "equipped for battle",
-              "definition": "The armed advance guard goes before the priests. Judah’s men equipped for war carry shields and spears.",
+              "definition": "Of a man drawn out from the people for war and armed for it. Such men go in front, before the priests at Jericho and before their brothers at the Jordan.",
               "evidence": [
                 {
                   "ref": "Jos.6.9",
@@ -73,12 +73,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "extract, deliver",
+          "gloss": "pull out; rescue",
           "senses": [
             {
               "id": "pull-out",
               "gloss": "pull out",
-              "definition": "Stones affected by the disease in a house are pulled out and carried away.",
+              "definition": "To take something out of the place where it is fixed, as the diseased stones out of a house wall.",
               "evidence": [
                 {
                   "ref": "Lev.14.40",
@@ -89,7 +89,7 @@
             {
               "id": "rescue",
               "gloss": "rescue",
-              "definition": "The speaker asks Yahweh to draw his life out of danger. David describes his deliverance as being brought into an open space.",
+              "definition": "To draw someone out of danger or death. The psalmist asks it for his life, and David is brought so into an open place.",
               "evidence": [
                 {
                   "ref": "Psa.6.5",
@@ -114,12 +114,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be rescued, equip oneself",
+          "gloss": "be rescued; be drawn out, equipped for war",
           "senses": [
             {
               "id": "be-delivered",
               "gloss": "be delivered",
-              "definition": "The righteous person comes out of trouble, and the wicked person takes his place.",
+              "definition": "To be drawn out of trouble. The righteous man comes out of it, and the wicked man goes in instead of him.",
               "evidence": [
                 {
                   "ref": "Pro.11.8",
@@ -137,7 +137,7 @@
             {
               "id": "equip-oneself",
               "gloss": "equip oneself",
-              "definition": "Moses directs the tribes to prepare for battle and cross the Jordan before their brothers.",
+              "definition": "To come forward from the people, armed and ready for war, as the tribes east of the Jordan are to do ahead of their brothers.",
               "evidence": [
                 {
                   "ref": "Num.32.20",
@@ -158,7 +158,7 @@
             {
               "id": "strengthen",
               "gloss": "strengthen",
-              "definition": "Isaiah promises a person guided by Yahweh strength in the bones, like a garden sustained by water. This is the only occurrence of the stem.",
+              "definition": "To make strong or fresh, of the bones of one whom Yahweh guides, like a garden that is watered. The sense is taken from the picture beside it; the verb has it only here.",
               "evidence": [
                 {
                   "ref": "Isa.58.11",
@@ -197,7 +197,7 @@
         {
           "id": "waist-loins",
           "gloss": "waist, loins",
-          "definition": "A belt is fastened around the loins. Those who will be born to Jacob are said to come out of his loins.",
+          "definition": "The waist, where the belt is fastened; and the loins as the place a man's children come from.",
           "evidence": [
             {
               "ref": "Isa.5.27",
@@ -215,7 +215,7 @@
           ]
         }
       ],
-      "summary": "The association with a person girding himself for action is possible, though the noun’s derivation is uncertain.",
+      "summary": "The part of the body where the belt goes. It may be a separate root, and no verse ties it to drawing out.",
       "cognate_ids": [
         "mand-halsa",
         "akk-ilsu"
@@ -229,10 +229,11 @@
       ],
       "pos": "noun",
       "gloss": "gear stripped from someone",
+      "summary": "What is drawn off the slain.",
       "senses": [
         {
-          "gloss": "spoils",
-          "definition": "Samson takes the clothing of slain men and gives changes of clothing to those who answered his riddle.",
+          "gloss": "spoil, stripped gear",
+          "definition": "The clothes and gear drawn off a man who has been killed or overcome.",
           "evidence": [
             {
               "ref": "Jdg.14.19",
@@ -261,11 +262,12 @@
       ],
       "pos": "noun",
       "gloss": "dress robe",
+      "summary": "Named perhaps as a robe put off after use; the verse in Zechariah is about changing clothes, but gives him this one to put on.",
       "senses": [
         {
           "id": "dress-robe",
           "gloss": "dress robe",
-          "definition": "When Joshua’s filthy clothes are removed, he is clothed in robes fit for his restored office. Isaiah includes such garments among articles of finery.",
+          "definition": "A fine robe kept for high days. Joshua is given such robes when his filthy clothes are taken away.",
           "evidence": [
             {
               "ref": "Zec.3.3",
@@ -296,7 +298,7 @@
             {
               "id": "plunder",
               "gloss": "plunder",
-              "definition": "Paul calls his taking support from other assemblies to serve the Corinthians plundering them. The word is also used for robbing temples.",
+              "definition": "To strip others of what they have: of robbing temples, of being carried off by empty teaching, and, in Paul's bold word, of taking support from other ecclesias.",
               "evidence": [
                 {
                   "ref": "2Co.11.8",
@@ -443,5 +445,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The verb indexes share the same tokens, including the armed participles. The Arabic sounds apply to deliverance. The relationship of loins, readiness for battle and strength in Isaiah 58:11 to extraction remains uncertain. SEDRA lexeme 1048, strong, has no NT token in the corpus. Lexeme 1049 supplies the attested plundering verb."
+  "note": "The verb indexes share the same tokens, including the armed participles. The Arabic sounds apply to deliverance. The relationship of loins, readiness for battle and strength in Isaiah 58:11 to extraction remains uncertain. SEDRA lexeme 1048, strong, has no NT token in the corpus. Lexeme 1049 supplies the attested plundering verb.\n\nRoot idea (2026-12-29): “Equipped” as “drawn out (of the ranks) for war” is argued from Num 31:3 (הֵחָלְצוּ מֵאִתְּכֶם) and 31:5; the other view, girded at the loins (חָלָץ), is open and would also touch Isa 58:11. Arabic ḫ supports rescue only. The robes: Zec 3:4 is the verse that names them, not 3:3."
 }

@@ -3,13 +3,13 @@
   "root": "חלד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "time",
     "animals"
   ],
-  "gloss": "lifetime, world; small land animal",
-  "summary": "The psalms use חֶלֶד of a person’s lifetime and the world inhabited by people. Leviticus has a differently vocalized animal name with the same consonants.",
+  "gloss": "span of life, this passing world; (apart) creep in: a burrowing animal, gangrene",
+  "summary": "Two groups of words share this spelling, and nothing shown joins them. חֶלֶד is the span a man has to live, and the world of those who live it. The verses that use it say how short it is: “my חֶלֶד is as nothing before you” (Psa 39:6), “remember what my חֶלֶד is” (Psa 89:48). Arabic has the verb for lasting long, which the Hebrew does not say.\n\nThe other words share the idea of creeping in. The unclean animal חֹלֶד is named beside the mouse (Lev 11:29), and the same name in Syriac and Arabic is the mole, which burrows. The Peshitta's verb is said of men who creep into houses (2Ti 3:6), and its word for gangrene names what eats its way into the flesh (2Ti 2:17). That the animal is named from its burrowing is an inference.",
   "words": [
     {
       "word_id": 0,
@@ -19,11 +19,12 @@
       ],
       "pos": "noun",
       "gloss": "lifetime, inhabited world",
+      "summary": "Always of life as something that passes. No verse links it with the animal.",
       "senses": [
         {
           "id": "span-of-life",
           "gloss": "span of life",
-          "definition": "A speaker measures his lifetime against the handbreadth of his days. Another asks God to remember how brief human life is.",
+          "definition": "The time a man has to live, seen as short: a few handbreadths, nothing before God. In Job it may yet rise brighter than noon.",
           "evidence": [
             {
               "ref": "Psa.39.6",
@@ -39,8 +40,8 @@
         },
         {
           "id": "world-of-human-life",
-          "gloss": "world of human life",
-          "definition": "The call to all inhabitants of the world opens Psalm 49. Psalm 17 describes people whose portion lies in their present life and whose goods pass to their children.",
+          "gloss": "this world of mortal life",
+          "definition": "The world as the place where men live out their span. All its dwellers are called to listen; the men of this world have their portion in this life only.",
           "evidence": [
             {
               "ref": "Psa.49.2",
@@ -66,11 +67,12 @@
       ],
       "pos": "noun",
       "gloss": "small land animal",
+      "summary": "Its kin in Syriac and Arabic mean the mole. Perhaps named as the one that creeps in.",
       "senses": [
         {
           "id": "small-land-animal",
           "gloss": "small land animal",
-          "definition": "The animal heads a list of unclean creatures that move along the ground, immediately before the mouse. Arabic usage supports a burrowing mammal, though the verse gives no identifying description.",
+          "definition": "An unclean animal of those that swarm on the ground, named first, before the mouse. The kindred words mean the mole.",
           "evidence": [
             {
               "ref": "Lev.11.29",
@@ -92,7 +94,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "creep in, penetrate",
-      "summary": "How the Syriac verb relates to the Hebrew lifetime and animal terms is uncertain.",
+      "summary": "To get in unseen. It goes well with the burrowing animal, though no verse sets them together.",
       "stems": [
         {
           "stem": "pael",
@@ -101,7 +103,7 @@
             {
               "id": "syriac-creep-in",
               "gloss": "creep in, penetrate",
-              "definition": "To gain entry by stealth. The people Paul describes creep into households and take captive women who live there.",
+              "definition": "To get in by stealth, as a burrowing thing does: of men who creep into houses and take women captive.",
               "evidence": [
                 {
                   "ref": "2Ti.3.6",
@@ -120,12 +122,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "gangrene",
-      "summary": "The spread of the disease recalls the Syriac verb for penetrating. Its relationship to the Hebrew words of this spelling is uncertain.",
+      "summary": "The disease that creeps through the flesh, with the sense of the verb.",
       "senses": [
         {
           "id": "syriac-gangrene",
           "gloss": "gangrene",
-          "definition": "A disease that spreads through living tissue. Paul compares the teaching of Hymenaeus and Philetus to gangrene as it takes hold of one person after another.",
+          "definition": "A sore that eats its way through living flesh. Paul likens to it the word of false teachers, which takes hold of many.",
           "evidence": [
             {
               "ref": "2Ti.2.17",
@@ -220,5 +222,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Arabic parallels support both meanings independently. Neither the animal species nor a common origin for the duration and animal words can be determined from the biblical passages."
+  "note": "The Arabic parallels support both meanings independently. Neither the animal species nor a common origin for the duration and animal words can be determined from the biblical passages.\n\nRoot idea (2026-12-29): Arabic shows ḫ for both groups, so the sounds do not part them; the meanings do. A bridge from “creep, glide” to the gliding by of life was weighed and rejected: no verse and no cognate has it. Isa 38:11 has חָדֶל where Psa 49:2 has חָלֶד; see 7dl."
 }

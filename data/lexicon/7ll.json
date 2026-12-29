@@ -3,7 +3,7 @@
   "root": "חלל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "holiness",
     "profane",
@@ -15,8 +15,8 @@
     "music",
     "building"
   ],
-  "gloss": "profane, make common; begin; pierce, wound; the slain",
-  "summary": "One spelling holding two older roots. With ḥ (Arabic ḥalla “untie; become free, lawful”, Ugaritic ḥll) it is to loose a thing from holiness and make it common: to profane Yahweh's name, his sabbaths, his sanctuary and holy things, a covenant or one's word, and, of a vineyard, to bring its fruit into common use; its noun חֹל is the common set against the holy, and חָלִילָה “to the profane!” is the oath “far be it!”; the Peshitta's verb חַל profanes the sabbath too, and also means “wash”. The hiphil “begin” (with its noun תְּחִלָּה), about fifty times, is the same spelling, though how it comes from the root is not shown. With ḫ (Arabic ḫalla “pierce, transfix”) it is to pierce: the noun חָלָל is one pierced, the slain of the sword lying on the field or in the grave, and the polal says of Yahweh's servant, “he was pierced for our transgressions” (Isa 53:5); the hole in the ground and the bored pipe, the flute, go with it. The window (Ugaritic ḥln, with ḥ) is not “pierced”, and the offering loaf חַלָּה has no clear tie to either.",
+  "gloss": "let loose from the holy, make common, profane; begin; (another root) pierce; the slain; flute",
+  "summary": "One spelling holds two older roots, each with its own idea.\n\nWith ḥ it is to let a thing loose from what sets it apart or binds it, and so to make it common. Scripture shows this most plainly of an oath: a man who binds a bond on himself shall not loose his word, לֹא יַחֵל דְּבָרוֹ (Num 30:3). So too the sabbath, Yahweh's name, his sanctuary and his holy things are profaned when they are let go into common use, and a vineyard is brought into use when its fruit may at last be eaten (Deu 20:6). חֹל is the common set against the holy (Lev 10:10), and חָלִילָה, “to the profane!”, is the oath “far be it!”. Ugaritic has the noun for making common; Arabic, the later witness, has the verb for untying a knot and for becoming free. The Peshitta's verb profanes the sabbath too, and also means “wash”, which is not explained.\n\nThe hiphil “begin”, with its noun תְּחִלָּה, is about fifty times of the same spelling. It may be to loose or open a thing, but no verse shows it.\n\nWith ḫ (Arabic ḫalla “pierce, transfix”) it is to pierce. חָלָל is one pierced, the slain of the sword lying on the field or in the grave, and it is said of Yahweh's servant, “he was pierced for our transgressions” (Isa 53:5). The hole in the ground and the bored pipe, the flute, go with it.\n\nThe window has ḥ in Ugaritic, so it is not “pierced”. The offering loaf חַלָּה has no clear tie to either root.",
   "origins": [
     {
       "id": "common",
@@ -45,7 +45,7 @@
       "word_id": 0,
       "lemma": "חָלַל",
       "pos": "verb",
-      "gloss": "profane, make common; begin; pierce; play the pipe",
+      "gloss": "let loose, make common, profane; begin; pierce; play the pipe",
       "bdb": [
         "h.ct.aa"
       ],
@@ -243,7 +243,7 @@
             {
               "id": "profane-covenant",
               "gloss": "violate (a covenant, statutes)",
-              "definition": "To break a covenant or statutes, treating as nothing what was bound by oath.",
+              "definition": "To break a covenant or statutes, letting go as nothing what was bound by oath.",
               "cognate_ids": [
                 "ar-halla"
               ],
@@ -351,7 +351,7 @@
             {
               "id": "make-common-vineyard",
               "gloss": "bring into common use (a vineyard)",
-              "definition": "Of a new vineyard: to begin to eat its fruit as ordinary food, once the years in which its fruit was forbidden and then holy to Yahweh were past.",
+              "definition": "To loose a new vineyard for common use: to begin to eat its fruit as ordinary food, once the years in which it was forbidden and then holy to Yahweh were past.",
               "cognate_ids": [
                 "ar-halla"
               ],
@@ -602,7 +602,7 @@
             {
               "id": "hiphil-profane-word",
               "gloss": "break (one's word); let (the name) be profaned",
-              "definition": "To make common what is bound: a vow or oath spoken to Yahweh, treated as not binding; and Yahweh's holy name, which he will no longer let be profaned.",
+              "definition": "To let loose what is bound: a vow or oath spoken to Yahweh, treated as not binding; and Yahweh's holy name, which he will no longer let be profaned.",
               "cognate_ids": [
                 "ar-halla",
                 "mand-hll-profane"
@@ -1698,7 +1698,7 @@
       "lemma": "חֹל",
       "pos": "noun",
       "gender": "m",
-      "gloss": "common (not holy)",
+      "gloss": "common, free for use (not holy)",
       "bdb": [
         "h.ct.ab",
         "h.cg.ag"
@@ -1714,7 +1714,7 @@
         {
           "id": "common",
           "gloss": "common, profane (not holy)",
-          "definition": "What is for ordinary use, set against what is holy to Yahweh: common bread against holy bread, a common journey, the common land outside the holy portion.",
+          "definition": "What is free for ordinary use, set against what is holy to Yahweh: common bread against holy bread, a common journey, the common land outside the holy portion.",
           "evidence": [
             {
               "ref": "Lev.10.10",
@@ -2470,5 +2470,5 @@
       ]
     }
   ],
-  "note": "Two older roots in one spelling, by the Arabic: ḥll (ḥalla “untie; become lawful, free”; Ugaritic ḥll; Aramaic and Syriac “profane”) behind “profane” and חֹל, חָלָל “profaned”, חָלִילָה; ḫll (ḫalla “pierce”, ḫalal “gap”) behind “pierce”, חָלָל “slain”, מְחִלָּה. The window has ḥ (Ugaritic ḥln), so it is not “pierced”. The flute is set with ḫ only by sense (a bored pipe); no cognate of the flute itself has been found (Akkadian ḫalḫallatu, given by other lexicons, is not in the Oracc glossary; check CAD). BDB files the verb's 141 tokens three times (h.ct.aa profane, h.cs.aa pierce, h.cs.af pipe) and the noun's 94 twice (h.cs.ab, h.ct.ac); the verb names h.ct.aa and the noun h.cs.ab, so the uses are counted once. The brief left out tokens of חוּל and יחל filed here by spelling (Gen 8:10; 1Sa 31:3; Psa 130:7; 131:3; 1Ch 10:3). Open questions: (1) how the hiphil “begin” and תְּחִלָּה come from the root; one lead is ḥalla “untie, open (a knot)” (Lane, primary sense) as an opening of an action, not shown, so no cognate is named on them; (2) חַלָּה “cake”: the “pierced cake” reading has no evidence in a verse; Wiktionary's Syriac ܚܠܠܐ “something punctured” and Arabic ḥallūn “bun” are unchecked leads; (3) Psa 87:7 כְּחֹלְלִים may be from חוּל “dance” (the Septuagint has a different text); (4) Ezk 21:30, 34 חָלָל רָשָׁע may be “slain” or “profane”; (5) Akkadian elēlu “be pure” is set beside ḥll only in the Proto-Semitic list; (6) the Syriac “wash” (Rev 7:14; Jewish Aramaic חַלֵּיל “rinse”, Jastrow H01074) may be another root. The Septuagint renders Gen 4:26 הוּחַל by ἤλπισεν, reading יחל. חלה “be sick” and חול “sand, dance, writhe” are other roots. No personal names of this root in TIPNR. (7) No `origins` yet: recording the ḥ/ḫ split needs the verb חָלַל split into two words (profane/begin vs pierce/pipe), since a word names one origin; also to decide: the hiphil “begin” and תְּחִלָּה, חַלָּה, the flute (ḫ by sense only), and the Syriac “wash”.\n\nCognates (2026-12-28): no cognate was found for the hiphil “begin” or תְּחִלָּה."
+  "note": "Two older roots in one spelling, by the Arabic: ḥll (ḥalla “untie; become lawful, free”; Ugaritic ḥll; Aramaic and Syriac “profane”) behind “profane” and חֹל, חָלָל “profaned”, חָלִילָה; ḫll (ḫalla “pierce”, ḫalal “gap”) behind “pierce”, חָלָל “slain”, מְחִלָּה. The window has ḥ (Ugaritic ḥln), so it is not “pierced”. The flute is set with ḫ only by sense (a bored pipe); no cognate of the flute itself has been found (Akkadian ḫalḫallatu, given by other lexicons, is not in the Oracc glossary; check CAD). BDB files the verb's 141 tokens three times (h.ct.aa profane, h.cs.aa pierce, h.cs.af pipe) and the noun's 94 twice (h.cs.ab, h.ct.ac); the verb names h.ct.aa and the noun h.cs.ab, so the uses are counted once. The brief left out tokens of חוּל and יחל filed here by spelling (Gen 8:10; 1Sa 31:3; Psa 130:7; 131:3; 1Ch 10:3). Open questions: (1) how the hiphil “begin” and תְּחִלָּה come from the root; one lead is ḥalla “untie, open (a knot)” (Lane, primary sense) as an opening of an action, not shown, so no cognate is named on them; (2) חַלָּה “cake”: the “pierced cake” reading has no evidence in a verse; Wiktionary's Syriac ܚܠܠܐ “something punctured” and Arabic ḥallūn “bun” are unchecked leads; (3) Psa 87:7 כְּחֹלְלִים may be from חוּל “dance” (the Septuagint has a different text); (4) Ezk 21:30, 34 חָלָל רָשָׁע may be “slain” or “profane”; (5) Akkadian elēlu “be pure” is set beside ḥll only in the Proto-Semitic list; (6) the Syriac “wash” (Rev 7:14; Jewish Aramaic חַלֵּיל “rinse”, Jastrow H01074) may be another root. The Septuagint renders Gen 4:26 הוּחַל by ἤλπισεν, reading יחל. חלה “be sick” and חול “sand, dance, writhe” are other roots. No personal names of this root in TIPNR. (7) No `origins` yet: recording the ḥ/ḫ split needs the verb חָלַל split into two words (profane/begin vs pierce/pipe), since a word names one origin; also to decide: the hiphil “begin” and תְּחִלָּה, חַלָּה, the flute (ḫ by sense only), and the Syriac “wash”.\n\nCognates (2026-12-28): no cognate was found for the hiphil “begin” or תְּחִלָּה.\n\nRoot idea (2026-12-29): “Loose” is now led by Num 30:3, where the verb is the reverse of אסר “bind”, with Ugaritic for “make common”; Arabic “untie” supports it and does not carry it alone. “Begin” as loosing or opening remains an inference with no cognate. Akkadian elēlu “purify, free a slave” would suit “let loose” but is only possible. ORIG is followed: ḥ common, ḫ pierce, loaf open."
 }

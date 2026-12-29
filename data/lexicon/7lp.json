@@ -3,16 +3,17 @@
   "root": "חלפ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "change; exchange",
-  "summary": "חֲלִיפָה denotes a change or exchange, here the hostile changes of an enemy.",
+  "updated": "2026-12-29",
+  "gloss": "pass on, pass by; change, renew, exchange; in place of; plait, knife",
+  "summary": "One thing passes on and another takes its place. The psalm has both halves in one line: like clothing you change them, and they pass away (Psa 102:27). The passing alone is the simple verb: rain that is over (Sng 2:11), a spirit gliding by a man's face (Job 4:15), the peg that goes through Sisera's temple (Jdg 5:26). To make a thing pass is to change it for another: Joseph's clothes (Gen 41:14), Jacob's wages (Gen 31:7), fresh strength for spent (Isa 40:31). A tree that is cut down puts out new growth in place of the old (Job 14:7).\n\nSo חֵלֶף is what is given in place of something, as the tithe for the Levites' service (Num 18:21), and the Peshitta's חלָף is its common word for “instead of, for”. Ge’ez has the verb for passing by, Sabaic for the deputy who stands in another's place, and Aramaic has both sides.\n\nTwo nouns are less sure. The plaits of Samson's hair (Jdg 16:13) may be strands that pass over one another, and the knife (Ezr 1:9) the blade that passes through; no verse says either. An Arabic word for “sharp” has another first sound.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חֲלִיפָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "change; exchange",
+      "gloss": "change, relief; a change of clothes",
+      "summary": "One coming in place of another: changes of clothing (Gen 45:22), men who serve by turns (1Ki 5:28), a change of ways.",
       "bdb": [
         "h.cx.ae"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "change",
           "gloss": "change",
-          "definition": "A change or alteration in conduct.",
+          "definition": "The coming of one thing in place of another. Those with no changes, who do not turn from their ways, do not fear God.",
           "evidence": [
             {
               "ref": "Psa.55.20",
@@ -38,19 +39,19 @@
       "word_id": 1,
       "lemma": "חָלַף",
       "pos": "verb",
-      "gloss": "pass; change; renew",
+      "gloss": "pass on, pass by; change, renew",
       "bdb": [
         "h.cx.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "pass through; pass away",
+          "gloss": "pass on, pass by, pass away; pass through",
           "senses": [
             {
               "id": "pass",
-              "gloss": "pass",
-              "definition": "To pass through, pass away or sweep by.",
+              "gloss": "pass on, pass away",
+              "definition": "To go on and be gone: grass that shoots up in the morning, and heaven and earth like worn-out clothing.",
               "evidence": [
                 {
                   "ref": "Psa.90.6",
@@ -69,12 +70,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "change; renew",
+          "gloss": "change, exchange; renew",
           "senses": [
             {
               "id": "change-renew",
               "gloss": "change; renew",
-              "definition": "To exchange, change or renew what is present.",
+              "definition": "To put one thing in place of another, or new for old. A vowed animal may not be exchanged; those who wait for Yahweh gain fresh strength.",
               "evidence": [
                 {
                   "ref": "Isa.40.31",
@@ -99,15 +100,16 @@
       "word_id": 2,
       "lemma": "חֵלֶף",
       "pos": "noun",
-      "gloss": "exchange; in return",
+      "gloss": "in exchange for, in return for",
+      "summary": "What stands in the place of something given. The tithe is the Levites' in return for their service (Num 18:21, 31).",
       "bdb": [
         "h.cx.ab"
       ],
       "senses": [
         {
           "id": "exchange",
-          "gloss": "exchange",
-          "definition": "An exchange or thing given in return.",
+          "gloss": "exchange, what is given in return",
+          "definition": "What comes to someone in the place of what he gave.",
           "evidence": [
             {
               "ref": "Job.15.31"
@@ -128,6 +130,7 @@
       "lemma": "חֲלוֹף",
       "pos": "noun",
       "gloss": "passing away",
+      "summary": "Those who are passing away have someone speak for them in Pro 31:8.",
       "bdb": [
         "h.cx.ad"
       ],
@@ -135,7 +138,7 @@
         {
           "id": "passing-away",
           "gloss": "passing away",
-          "definition": "A passing away or vanishing.",
+          "definition": "Passing on, being gone.",
           "evidence": [
             {
               "ref": "Job.11.10"
@@ -152,15 +155,16 @@
       "lemma": "מַחֲלָפָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "plait; passage",
+      "gloss": "plait of hair",
+      "summary": "Samson's seven plaits (Jdg 16:13, 19). Perhaps strands passing over one another; no verse explains the name.",
       "bdb": [
         "h.cx.ag"
       ],
       "senses": [
         {
           "id": "plait",
-          "gloss": "plait",
-          "definition": "An intertwining or plait.",
+          "gloss": "plait, lock of hair",
+          "definition": "Hair whose strands are crossed over one another.",
           "evidence": [
             {
               "ref": "Jdg.5.26"
@@ -175,6 +179,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "knife",
+      "summary": "Named among the temple vessels brought back from Babylon (Ezr 1:9). Perhaps the blade that passes through, as the verb is used in Jdg 5:26; this is not shown.",
       "bdb": [
         "h.cx.af"
       ],
@@ -182,7 +187,7 @@
         {
           "id": "knife",
           "gloss": "knife",
-          "definition": "A knife or blade.",
+          "definition": "A blade for cutting, in a list of temple vessels.",
           "evidence": [
             {
               "ref": "Pro.23.2"
@@ -206,12 +211,12 @@
       "stems": [
         {
           "stem": "peal",
-          "gloss": "pass by",
+          "gloss": "pass over",
           "senses": [
             {
               "id": "pass-by",
-              "gloss": "pass by",
-              "definition": "To elapse. Seven periods pass over the king while he lives among the beasts.",
+              "gloss": "pass over",
+              "definition": "Of time: to go by over someone. Seven times pass over the king while he lives among the beasts.",
               "evidence": [
                 {
                   "ref": "Dan.4.13",
@@ -248,15 +253,16 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "be transformed",
+      "summary": "To be changed from one form to another.",
       "stems": [
         {
           "stem": "eshtaphal",
-          "gloss": "be transformed",
+          "gloss": "be changed in form",
           "senses": [
             {
               "id": "syriac-be-transformed",
               "gloss": "be transformed",
-              "definition": "To undergo a visible change in appearance.",
+              "definition": "To be changed in form before others' eyes. Jesus' face shines like the sun.",
               "evidence": [
                 {
                   "ref": "Mat.17.2",
@@ -277,11 +283,12 @@
       "lang": "syc",
       "pos": "preposition",
       "gloss": "in place of, for",
+      "summary": "The noun of exchange become a small word: one thing standing in the place of another.",
       "senses": [
         {
           "id": "syriac-in-place-of-for",
           "gloss": "in place of, for",
-          "definition": "Marks a substitution, exchange, or payment made on someone’s behalf.",
+          "definition": "Says that one thing or person stands in the place of another, is given in exchange for it, or acts on its behalf.",
           "evidence": [
             {
               "ref": "Mat.2.22",
@@ -316,11 +323,12 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "different",
+      "summary": "Changed one from another, and so of various kinds.",
       "senses": [
         {
           "id": "syriac-different",
           "gloss": "different",
-          "definition": "Of several kinds, as the ailments for which people seek healing.",
+          "definition": "Differing one from another, various, as the sicknesses of those brought to be healed.",
           "evidence": [
             {
               "ref": "Mat.4.24",
@@ -340,7 +348,7 @@
         {
           "id": "syriac-exchange",
           "gloss": "exchange",
-          "definition": "What someone can offer in return for something else.",
+          "definition": "What is given to have something else in its place: what could a man give for his life?",
           "evidence": [
             {
               "ref": "Mat.16.26",
@@ -367,7 +375,7 @@
         {
           "id": "syriac-change",
           "gloss": "change",
-          "definition": "The replacement of one arrangement by another. A change in the priesthood entails a change in the law governing it.",
+          "definition": "The putting of one thing in place of another. When the priesthood is changed, the law is changed too.",
           "evidence": [
             {
               "ref": "Heb.7.12",
@@ -393,7 +401,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage.",
+  "note": "Drafted for Psalm 55 coverage.\n\nRoot idea (2026-12-29): The idea is carried by Psa 102:27, where both stems meet. The old summary called the changes of Psa 55:20 the enemy's hostile changes, but the verse says they have none; corrected. Wrong references: חֵלֶף is at Num 18:21, 31, not Job 15:31 (תְּמוּרָתוֹ); חֲלוֹף at Pro 31:8, not Job 11:10 (the verb); the plaits at Jdg 16:13, 19, not Jdg 5:26 (the verb); the knives at Ezr 1:9, not Pro 23:2 (שַׂכִּין).",
   "cognates": [
     {
       "id": "arc-h01099",

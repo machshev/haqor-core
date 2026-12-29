@@ -3,7 +3,7 @@
   "root": "חכמ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "wisdom",
     "skill",
@@ -13,15 +13,15 @@
     "instruction",
     "folly"
   ],
-  "gloss": "be wise; wise, skilled; wisdom, skill",
-  "summary": "Wisdom is the skill to do a thing rightly: the craftsman's skill of hand that made the priests' garments and the tabernacle (Exo 28:3; 31:3–6), the discernment of a judge or ruler (1Ki 3:28), and above all the life lived in the fear of Yahweh, which is its beginning (Pro 9:10; Job 28:28). It is Yahweh's gift, by his spirit and his law (Exo 31:3; Psa 19:8; Pro 2:6), learned by hearing instruction and rebuke, and set against the fool and the mocker. There is also the wisdom of the world, of Egypt's and Babylon's wise men and of those “wise to do evil”, which Yahweh brings to nothing (Isa 29:14, quoted in 1Co 1:19). Daniel's Aramaic names by it both Babylon's wise men and the wisdom that is God's to give (Dan 2:20–21), and the Peshitta the wisdom the child Jesus grew in and Christ “the wisdom of God” (Luk 2:52; 1Co 1:24), its verb also meaning “know”; Arabic ḥikma “wisdom” and ḥakīm “wise, skilled”, and Ugaritic and Phoenician ḥkm(t), agree.",
+  "gloss": "know how to do a thing rightly: be wise; wise, skilled; wisdom, skill",
+  "summary": "Wisdom is knowing how to do a thing, and to do it rightly. It is the craftsman's skill of hand that made the priests' garments and the tabernacle (Exo 28:3; 31:3–6), the discernment of a judge or ruler (1Ki 3:28), and above all the life lived in the fear of Yahweh, which is its beginning (Pro 9:10; Job 28:28). The same know-how can be turned to wrong: a people may be “wise to do evil”, and not know how to do good (Jer 4:22).\n\nWisdom is Yahweh's gift, by his spirit and his law (Exo 31:3; Psa 19:8; Pro 2:6), learned by hearing instruction and rebuke, and set against the fool and the mocker. There is also the wisdom of the world, of Egypt's and Babylon's wise men, which Yahweh brings to nothing (Isa 29:14, quoted in 1Co 1:19). Daniel's Aramaic names by it both Babylon's wise men and the wisdom that is God's to give (Dan 2:20–21), and the Peshitta the wisdom the child Jesus grew in and Christ “the wisdom of God” (Luk 2:52; 1Co 1:24).\n\nUgaritic and Phoenician have the word already as “wise” and “wisdom”. In Aramaic the verb is also simply “know”, and the Peshitta uses it so. Arabic, a later witness, keeps the skilled workman beside the wise man.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָכְמָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "wisdom; skill",
+      "gloss": "wisdom; skill, know-how",
       "bdb": [
         "h.cg.ac"
       ],
@@ -35,7 +35,7 @@
         {
           "id": "skill",
           "gloss": "skill, craftsmanship",
-          "definition": "The skill of hand to make a thing well: to spin, weave, carve, engrave and cast, as Yahweh gave it to the makers of the tabernacle and Solomon's temple; also the seaman's skill.",
+          "definition": "Knowing how to make a thing well with the hands: to spin, weave, carve, engrave and cast, as Yahweh gave it to the makers of the tabernacle and Solomon's temple; also the seaman's skill.",
           "cognate_ids": [
             "ar-hakama"
           ],
@@ -871,7 +871,7 @@
         {
           "id": "wise-shrewd",
           "gloss": "shrewd, wise in one's own eyes",
-          "definition": "Clever without the fear of Yahweh: wise to do evil, wise in one's own eyes, crafty.",
+          "definition": "Knowing how to get one's way, without the fear of Yahweh: wise to do evil, wise in one's own eyes, crafty.",
           "evidence": [
             {
               "ref": "Jer.4.22",
@@ -1127,7 +1127,7 @@
       "word_id": 2,
       "lemma": "חָכַם",
       "pos": "verb",
-      "gloss": "be wise, become wise; make wise",
+      "gloss": "be wise, know how; become wise; make wise",
       "bdb": [
         "h.cg.aa"
       ],
@@ -2072,5 +2072,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Keys: h.cg.aa (verb), h.cg.ab (adjective), h.cg.ac (noun); BDB files the noun and adjective's tokens under the verb's key too by spelling (81 no-stem tokens of h.cg.aa), and xh.ai.ab (Aramaic חָכְמָה) also counts seven Hebrew tokens (2Sa 14:20; Pro 10:23; 31:26; Job 4:21; Ecc 9:10; Dan 1:17; 2Ch 9:22), so lexicon-support's use counts overlap. Proper name: חַכְמוֹנִי Hachmoni (h.cg.ad) has its own entry, names/hachmoni.json. Left out: the gentilic תַּחְכְּמֹנִי Tahchemonite (h.cg.ae, 2Sa 23:8; w.am.ae is a zero-token cross-reference), a group in TIPNR (7akemwoniy@2Sa.23.8), not a person; 1Ch 11:11 בֶּן־חַכְמוֹנִי is the same designation. Arabic: two cognates are entered from the one root حكم so that the skill and judging senses can name ḥakama/aḥkama separately from ḥikma; Lane's derivation of ḥikma from ḥakama “curb” is the Arabic grammarians' and is not taken over. Akkadian ḫakāmu is entered as a loan from Aramaic on the evidence of its periods and its ḫ; CAD Ḫ not consulted to confirm. Ugaritic cited from Anderson–Moser and Wiktionary only: Segert's scan is not downloaded and Fisher has no entry; DULAT not consulted (KTU 1.4 IV 41, El's wisdom, is the usual citation). Ge'ez not checked (Dillmann, Leslau). Syriac: the Peshitta's three lexemes are entered as words; Rom 16:27 (SEDRA's 45.16.26) not cited because of the verse-number difference. Greek: φρόνιμος renders חָכָם only three times; kept for Mat 7:24 and 25. Open questions: (1) whether the Peshitta's peal “know” is the same root's development or a separate word (Jewish Aramaic has both); (2) Ecc 7:16's hithpael “make yourself overly wise” is read as a warning against pretended wisdom; (3) the doctrine wisdom-personified reads Pro 8:22–31 as personification throughout; check the reviewer's wording."
+  "note": "Drafted 2026-11-18. Keys: h.cg.aa (verb), h.cg.ab (adjective), h.cg.ac (noun); BDB files the noun and adjective's tokens under the verb's key too by spelling (81 no-stem tokens of h.cg.aa), and xh.ai.ab (Aramaic חָכְמָה) also counts seven Hebrew tokens (2Sa 14:20; Pro 10:23; 31:26; Job 4:21; Ecc 9:10; Dan 1:17; 2Ch 9:22), so lexicon-support's use counts overlap. Proper name: חַכְמוֹנִי Hachmoni (h.cg.ad) has its own entry, names/hachmoni.json. Left out: the gentilic תַּחְכְּמֹנִי Tahchemonite (h.cg.ae, 2Sa 23:8; w.am.ae is a zero-token cross-reference), a group in TIPNR (7akemwoniy@2Sa.23.8), not a person; 1Ch 11:11 בֶּן־חַכְמוֹנִי is the same designation. Arabic: two cognates are entered from the one root حكم so that the skill and judging senses can name ḥakama/aḥkama separately from ḥikma; Lane's derivation of ḥikma from ḥakama “curb” is the Arabic grammarians' and is not taken over. Akkadian ḫakāmu is entered as a loan from Aramaic on the evidence of its periods and its ḫ; CAD Ḫ not consulted to confirm. Ugaritic cited from Anderson–Moser and Wiktionary only: Segert's scan is not downloaded and Fisher has no entry; DULAT not consulted (KTU 1.4 IV 41, El's wisdom, is the usual citation). Ge'ez not checked (Dillmann, Leslau). Syriac: the Peshitta's three lexemes are entered as words; Rom 16:27 (SEDRA's 45.16.26) not cited because of the verse-number difference. Greek: φρόνιμος renders חָכָם only three times; kept for Mat 7:24 and 25. Open questions: (1) whether the Peshitta's peal “know” is the same root's development or a separate word (Jewish Aramaic has both); (2) Ecc 7:16's hithpael “make yourself overly wise” is read as a warning against pretended wisdom; (3) the doctrine wisdom-personified reads Pro 8:22–31 as personification throughout; check the reviewer's wording.\n\nRoot idea (2026-12-29): “Know how” rests on the makers of the tabernacle, on Jer 4:22 (wise to do evil, but how to do good they do not know) and on the Aramaic “know”. The Arabic grammarians' “curb, restrain” was weighed and set aside: it rests on Arabic alone and no verse has it."
 }

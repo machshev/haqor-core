@@ -2,9 +2,9 @@
   "id": "7br",
   "root": "חבר",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "join, bind, associate, stripe",
-  "summary": "Curtains are fastened with clasps to make one tent. People also join as companions or allies. Psalm 58 uses the verb and noun together for the binding spell a charmer speaks.",
+  "updated": "2026-12-29",
+  "gloss": "join, couple together: curtains, allies, words in a spell; companion; (apart) stripe, spot",
+  "summary": "The idea is joining one thing to another so that they hold as one. Curtains are joined with clasps, “and the dwelling will be one” (Exo 26:6). Kings join for war (Gen 14:3), Ephraim is joined to idols (Hos 4:17), and Jerusalem is a city joined together (Psa 122:3). The companion is the one joined to another, a very old word: Akkadian and Ugaritic both have it.\n\nWords are joined too. Job could join words together against his friends (Job 16:4), and the charmer is a joiner of joinings, חוֹבֵר חֲבָרִים (Psa 58:6). So the spell is most likely words strung or bound together.\n\nThe stripe left by a blow and the spots of the leopard do not come from joining in any verse. They share another idea, a mark on the skin. Ge’ez has a word for colour and markings, used of that same leopard (Jer 13:23), and Arabic a verb for a blow that leaves its mark.",
   "words": [
     {
       "word_id": 0,
@@ -12,6 +12,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "companion",
+      "summary": "The one joined to another in company, work or worship.",
       "bdb": [
         "h.ai.af"
       ],
@@ -19,7 +20,7 @@
         {
           "id": "companion",
           "gloss": "companion",
-          "definition": "A person who shares someone’s company. One companion lifts the other after a fall. The psalm addresses a king set above his companions.",
+          "definition": "One joined to another as his fellow. If one falls, his companion lifts him; the psalmist is companion to all who fear God.",
           "evidence": [
             {
               "ref": "Ecc.4.10",
@@ -46,15 +47,16 @@
       "lemma": "חַבּוּרָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "stripe, wound",
+      "gloss": "stripe, bruise, wound",
+      "summary": "The mark a blow leaves on the skin, named beside the open wound (Isa 1:6). It goes with the leopard's spots, not with joining.",
       "bdb": [
         "h.ai.aj"
       ],
       "senses": [
         {
           "id": "wound",
-          "gloss": "wound",
-          "definition": "The Psalmist's wounds are foul and festering.",
+          "gloss": "stripe, wound",
+          "definition": "The mark or sore left by a blow. The psalmist's are foul and festering.",
           "evidence": [
             {
               "ref": "Psa.38.6",
@@ -72,7 +74,7 @@
       "word_id": 2,
       "lemma": "חָבַר",
       "pos": "verb",
-      "gloss": "join, bind",
+      "gloss": "join, couple; ally; bind a spell",
       "bdb": [
         "h.ai.aa"
       ],
@@ -84,7 +86,7 @@
             {
               "id": "join-together",
               "gloss": "join together",
-              "definition": "Kings meet to form an alliance. Curtains are coupled in sets to form the tent.",
+              "definition": "To come together, or be coupled, as one: kings in an alliance, curtains in sets of five.",
               "evidence": [
                 {
                   "ref": "Gen.14.3",
@@ -97,8 +99,8 @@
             },
             {
               "id": "join",
-              "gloss": "join",
-              "definition": "The charmer joins words or binds them in an incantation.",
+              "gloss": "bind a spell",
+              "definition": "To join words into a spell, as the skilled charmer does over a serpent.",
               "evidence": [
                 {
                   "ref": "Psa.58.6",
@@ -115,7 +117,7 @@
             {
               "id": "join-fasten",
               "gloss": "join, fasten",
-              "definition": "Clasps fit the loops on the two curtains and unite the dwelling into one.",
+              "definition": "To couple things so that they become one. The clasps join the curtains, and the dwelling is one.",
               "evidence": [
                 {
                   "ref": "Exo.26.6",
@@ -132,7 +134,7 @@
             {
               "id": "be-joined",
               "gloss": "be joined",
-              "definition": "The shoulder pieces of the ephod attach at its two ends.",
+              "definition": "To be coupled to something: the ephod is joined to its shoulder pieces at its two ends.",
               "evidence": [
                 {
                   "ref": "Exo.28.7",
@@ -152,7 +154,7 @@
             {
               "id": "ally-oneself",
               "gloss": "ally oneself",
-              "definition": "Two royal houses enter into an alliance.",
+              "definition": "To join oneself to another in a pact, as the kings of north and south do.",
               "evidence": [
                 {
                   "ref": "Dan.11.6",
@@ -172,7 +174,7 @@
             {
               "id": "string-together",
               "gloss": "string together",
-              "definition": "Job could also have assembled words against his visitors if their positions had been reversed.",
+              "definition": "To join words one to another in a speech. Job says he could do it against his friends, were they in his place.",
               "evidence": [
                 {
                   "ref": "Job.16.4",
@@ -194,7 +196,8 @@
       "lemma": "חֶבֶר",
       "pos": "noun",
       "gender": "m",
-      "gloss": "company, band, binding spell",
+      "gloss": "company, band; binding spell",
+      "summary": "What is joined: men in one band, or words in one spell.",
       "bdb": [
         "h.ai.ab"
       ],
@@ -202,7 +205,7 @@
         {
           "id": "band-company",
           "gloss": "band, company",
-          "definition": "Hosea compares a company of priests to a band lying in wait on the road.",
+          "definition": "Men joined in one body. Hosea says it of priests who act like a band of robbers.",
           "evidence": [
             {
               "ref": "Hos.6.9",
@@ -218,7 +221,7 @@
         {
           "id": "binding-spell",
           "gloss": "binding spell",
-          "definition": "The deaf serpent ignores even a skilled charmer. Deuteronomy names the practice of binding a spell among the forbidden arts.",
+          "definition": "Words joined together to work on someone or something by magic. The law forbids it, and Babylon's many spells do not save her.",
           "evidence": [
             {
               "ref": "Psa.58.6",
@@ -251,7 +254,7 @@
         {
           "id": "joined-set-of-curtains",
           "gloss": "joined set of curtains",
-          "definition": "Loops along the edge of each assembled set allow two sections of curtains to be fastened together.",
+          "definition": "A set of curtains sewn or coupled together, or the seam where it is joined to the next. Loops run along its outer edge.",
           "evidence": [
             {
               "ref": "Exo.26.4",
@@ -279,7 +282,7 @@
         {
           "id": "joined-piece",
           "gloss": "joined piece",
-          "definition": "The outermost curtain of the joined piece carries the loops.",
+          "definition": "The coupled set of curtains, or its place of joining, whose outermost curtain carries the loops.",
           "evidence": [
             {
               "ref": "Exo.26.10",
@@ -307,7 +310,7 @@
         {
           "id": "clamp-brace",
           "gloss": "clamp, brace",
-          "definition": "Builders need these pieces alongside the nails for the gates and the timber for the houses.",
+          "definition": "A piece that joins others and holds them: of iron for the gates, or of timber for the houses.",
           "evidence": [
             {
               "ref": "1Ch.22.3",
@@ -332,7 +335,7 @@
         {
           "id": "company",
           "gloss": "company",
-          "definition": "Job is accused of walking in company with evildoers.",
+          "definition": "The state of being joined with others. Job is accused of keeping company with evildoers.",
           "evidence": [
             {
               "ref": "Job.34.8",
@@ -353,11 +356,12 @@
       ],
       "pos": "noun",
       "gloss": "companion, wife",
+      "summary": "The feminine of “companion”: the one joined to a man by covenant.",
       "senses": [
         {
           "id": "companion-wife",
           "gloss": "companion, wife",
-          "definition": "Malachi calls a man’s wife his companion and the wife of his covenant.",
+          "definition": "A woman joined to a man as his companion. Malachi sets the word beside “the wife of your covenant”.",
           "evidence": [
             {
               "ref": "Mal.2.14",
@@ -379,7 +383,7 @@
         {
           "id": "trading-partner",
           "gloss": "trading partner",
-          "definition": "The question is whether partners could bargain over Leviathan and divide it among merchants.",
+          "definition": "A member of a trading company. Could the partners bargain over Leviathan and divide him among the merchants?",
           "evidence": [
             {
               "ref": "Job.40.30",
@@ -401,11 +405,12 @@
       ],
       "pos": "noun",
       "gloss": "spot, marking",
+      "summary": "The marks on a leopard's skin. With the stripe of a blow it makes a second group, a mark on the skin, which no verse ties to joining.",
       "senses": [
         {
           "id": "spot-marking",
           "gloss": "spot, marking",
-          "definition": "Jeremiah asks whether a leopard can change its markings. The relation to a stripe from a blow is possible.",
+          "definition": "The markings of a leopard's skin, which it cannot change. The word is probably kin to the stripe left by a blow.",
           "evidence": [
             {
               "ref": "Jer.13.23",
@@ -509,7 +514,7 @@
       ]
     }
   ],
-  "note": "The place Hebron and the personal name share a form. The histories identify the bearers without explicitly deriving their names. The river Habor in 2 Kings 17:6 has no demonstrated connection to joining.",
+  "note": "The place Hebron and the personal name share a form. The histories identify the bearers without explicitly deriving their names. The river Habor in 2 Kings 17:6 has no demonstrated connection to joining.\n\nRoot idea (2026-12-29): Joining covers everything but חַבּוּרָה and חֲבַרְבֻּרָה. Those two rest on Ge’ez ḥəbr, Syriac ḥbrtʾ and Arabic ʾaḥbara, “a mark on the skin”; both groups show ḥ, so the sounds do not part them, and no bridge is offered. The Ge’ez words for joining, seam and spell usually have ḫ against Akkadian and Ugaritic ḥ, and are not leaned on. The spell as words joined rests on Job 16:4 beside Psa 58:6; knots tied are another possibility.",
   "cognates": [
     {
       "id": "arc-h00108",

@@ -3,9 +3,9 @@
   "root": "חלמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
-  "gloss": "dream, recover strength",
-  "summary": "Joseph dreams of sheaves and stars, and describes what he saw to his family. Asaph compares the apparent substance of the wicked to a dream after waking. The verb also describes animals growing strong.",
+  "updated": "2026-12-29",
+  "gloss": "dream; (another verb) be sound and strong, be made well",
+  "summary": "Two ideas stand side by side. One is to dream, to see in sleep: Joseph's sheaves and stars (Gen 37:5–9), Pharaoh's cattle, and the dream that is gone when a man wakes (Psa 73:20). It is as old as any word in these languages, for Ugaritic, Sabaic and Ge’ez all have it.\n\nThe other is to be sound and strong. The young of the wild goats grow strong and go off (Job 39:4), and Hezekiah asks to be made well and to live (Isa 38:16). In the Peshitta it is the usual word for health: the healthy need no physician (Mat 9:12).\n\nNo verse joins the two. Arabic uses the verb of dreaming for a boy's coming to manhood also, which might be a bridge, but it rests on Arabic alone, and Mandaic has them as two verbs. The food in Job 6:6 is not explained by either.",
   "words": [
     {
       "word_id": 0,
@@ -14,16 +14,17 @@
         "h.cv.aa"
       ],
       "pos": "verb",
-      "gloss": "dream, grow strong",
+      "gloss": "dream; (another verb) grow strong, be made well",
+      "summary": "The two senses are probably two verbs of one spelling.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "dream",
+          "gloss": "dream; grow strong",
           "senses": [
             {
               "id": "dream",
               "gloss": "dream",
-              "definition": "Joseph tells the dream he saw in sleep and his brothers understand its claim.",
+              "definition": "To see something in sleep. Joseph dreams and tells it, and Pharaoh dreams by the river.",
               "evidence": [
                 {
                   "ref": "Gen.37.5",
@@ -51,7 +52,7 @@
             {
               "id": "grow-strong",
               "gloss": "grow strong",
-              "definition": "The young of the wild animals grow strong before they leave.",
+              "definition": "To become sound and full-grown. The young of the wild goats grow strong in the open and leave their mothers.",
               "evidence": [
                 {
                   "ref": "Job.39.4",
@@ -69,12 +70,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "restore to health, cause to dream",
+          "gloss": "make well; cause to dream",
           "senses": [
             {
               "id": "restore-to-health-cause",
-              "gloss": "restore to health, cause to dream",
-              "definition": "Hezekiah asks for recovery and life. Jeremiah warns of dreams the hearers cause to be dreamed.",
+              "gloss": "make well; cause to dream",
+              "definition": "Two uses. Hezekiah asks God to make him sound again and let him live. Jeremiah warns the exiles of dreams that they themselves cause to be dreamed.",
               "evidence": [
                 {
                   "ref": "Isa.38.16",
@@ -111,7 +112,7 @@
         {
           "id": "dream-2",
           "gloss": "dream",
-          "definition": "Pharaoh awakes and discovers that the scene with the cattle was a dream. Asaph compares the fate of the wicked to an image that vanishes on waking.",
+          "definition": "What is seen in sleep. It may carry a message, as Pharaoh's does, or be a figure of what is gone on waking.",
           "evidence": [
             {
               "ref": "Gen.41.7",
@@ -184,6 +185,7 @@
       ],
       "pos": "noun",
       "gloss": "an insipid food or substance",
+      "summary": "The food has no taste, and more than that is not known. It is grouped here by its letters only.",
       "senses": [
         {
           "id": "an-insipid-food-or",
@@ -273,7 +275,7 @@
         {
           "id": "healthy-well",
           "gloss": "healthy, well",
-          "definition": "Jesus contrasts healthy people with those who need a physician.",
+          "definition": "Sound in body, not needing a physician.",
           "evidence": [
             {
               "ref": "Mat.9.12",
@@ -298,7 +300,7 @@
         {
           "id": "soundness-health",
           "gloss": "soundness, health",
-          "definition": "Peter points to the complete health of the man who had been lame.",
+          "definition": "The state of being whole and strong, given to the man who had been lame.",
           "evidence": [
             {
               "ref": "Act.3.16",
@@ -318,7 +320,7 @@
       "lemma": "חֲלַם",
       "pos": "verb",
       "sedra_root": 631,
-      "gloss": "be healed, make well",
+      "gloss": "be healed; make well",
       "stems": [
         {
           "stem": "ethpeel",
@@ -327,7 +329,7 @@
             {
               "id": "be-healed",
               "gloss": "be healed",
-              "definition": "The crowd sees the injured restored to health.",
+              "definition": "To become sound again, as the maimed are before the crowd's eyes.",
               "evidence": [
                 {
                   "ref": "Mat.15.31",
@@ -344,7 +346,7 @@
             {
               "id": "make-well",
               "gloss": "make well",
-              "definition": "Jesus recalls making a whole man well on the sabbath.",
+              "definition": "To make sound again, of a whole man healed on the sabbath.",
               "evidence": [
                 {
                   "ref": "Jhn.7.23",
@@ -554,5 +556,5 @@
       ]
     }
   ],
-  "note": "The database gives both verb headings the same surfaces. The Hebrew uses of dreaming and health are distinguishable. The food in Job is grouped by spelling and may have another origin."
+  "note": "The database gives both verb headings the same surfaces. The Hebrew uses of dreaming and health are distinguishable. The food in Job is grouped by spelling and may have another origin.\n\nRoot idea (2026-12-29): Both verbs seem to have ḥ (dream surely; Arabic ḥalama, ḥalīm for growth only possible), so the split rests on meaning and on Mandaic, which has two verbs. A single idea (ripening to manhood, when dreams come) was weighed and rejected as resting on Arabic alone. The hiphil could be divided into two senses."
 }

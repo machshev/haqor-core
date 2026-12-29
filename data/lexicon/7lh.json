@@ -3,17 +3,17 @@
   "root": "חלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalm-35"
   ],
-  "gloss": "be sick",
-  "summary": "A person can be sick, as in the psalmist’s account of fasting for the sick. Nahum uses the Niphal of a grievous wound.",
+  "gloss": "be weak: be sick, sickness; soften the face, entreat; (apart) ornament",
+  "summary": "To be weak, to have one's strength gone. Samson says that if he is bound or shaved he will “become weak (וְחָלִיתִי) and be like any man” (Jdg 16:7, 17), and the same verb is the everyday one for being sick. Mandaic has both, be weak and be sick. The nouns are the sickness itself, a wound may be “made sick”, past healing (Nam 3:19), and even love can leave one sick (Sng 2:5).\n\nTo entreat is always to do something to a face: Moses entreats the face of Yahweh (Exo 32:11), and the rich will entreat the face of the king's bride with a gift (Psa 45:13). It may be to make the face soft, no longer set against one, as Mandaic uses a verb of this spelling for sweetening and soothing. That is a reading of the words; no verse says it.\n\nThe ornaments are another matter. Arabic has their word with ḥ, and nothing ties them to weakness. מַחֲלַת in the heading of Psalm 53 is not understood.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָלָה",
-      "gloss": "be sick, be grievously hurt",
+      "gloss": "be weak, be sick; be grievously hurt",
       "bdb": [
         "h.cn.aa"
       ],
@@ -21,12 +21,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "be sick",
+          "gloss": "be weak, be sick",
           "senses": [
             {
               "id": "be-sick",
               "gloss": "be sick",
-              "definition": "be sick in Psalm 35",
+              "definition": "To be weak with illness. When others were sick, the psalmist put on sackcloth and fasted for them.",
               "evidence": [
                 {
                   "ref": "Psa.35.13",
@@ -38,12 +38,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be grievous, of a wound",
+          "gloss": "be made sick, be past healing (of a wound)",
           "senses": [
             {
               "id": "grievously-wounded",
-              "gloss": "be grievous, of a wound",
-              "definition": "To be so severe that relief is beyond reach. Nahum applies the participle to the king’s wound immediately after declaring that his injury admits of no relief.",
+              "gloss": "be grievous, past healing (of a wound)",
+              "definition": "To be so bad that there is no relief: the wound of Assyria's king.",
               "evidence": [
                 {
                   "ref": "Nam.3.19",
@@ -72,7 +72,7 @@
         {
           "id": "sickness",
           "gloss": "sickness",
-          "definition": "A bodily sickness or affliction.",
+          "definition": "The state of being weak and ill. Yahweh upholds the man on his sickbed.",
           "evidence": [
             {
               "ref": "Psa.41.4",
@@ -91,19 +91,20 @@
       "word_id": 2,
       "lemma": "חָלָה",
       "pos": "verb",
-      "gloss": "entreat",
+      "gloss": "entreat, seek the favour of",
+      "summary": "Always with “the face” of the one entreated. Perhaps “make the face soft”; whether it is the same verb as “be weak” is not shown.",
       "bdb": [
         "h.co.aa"
       ],
       "stems": [
         {
           "stem": "piel",
-          "gloss": "entreat",
+          "gloss": "entreat, soften the face of",
           "senses": [
             {
               "id": "entreat",
-              "gloss": "entreat",
-              "definition": "To seek favor by earnest entreaty.",
+              "gloss": "entreat, seek favour",
+              "definition": "To seek someone's good will by gifts or by earnest asking, so that his face is kind. The rich so seek the favour of the king's bride.",
               "evidence": [
                 {
                   "ref": "Psa.45.13",
@@ -130,7 +131,7 @@
         {
           "id": "illness",
           "gloss": "illness",
-          "definition": "The human spirit can sustain a person through illness, while Jehoram is told of the illness that will affect his bowels.",
+          "definition": "Bodily sickness. A man's spirit can bear him up through it; Jehoram is told of one that will waste his bowels.",
           "evidence": [
             {
               "ref": "Pro.18.14",
@@ -161,7 +162,7 @@
         {
           "id": "disease",
           "gloss": "disease",
-          "definition": "In Solomon’s prayer, disease appears alongside famine and pestilence among the afflictions that bring a person to prayer.",
+          "definition": "Sickness as a plague on a people, named with famine and pestilence among the things that bring men to prayer.",
           "evidence": [
             {
               "ref": "1Ki.8.37",
@@ -184,7 +185,8 @@
       "word_id": 5,
       "lemma": "מַחֲלַת",
       "pos": "noun",
-      "gloss": "song title",
+      "gloss": "a word in a psalm heading",
+      "summary": "Its meaning is not known. The letters are those of the word for sickness, but it may name a tune or a way of singing.",
       "bdb": [
         "h.co.ab"
       ],
@@ -192,7 +194,7 @@
         {
           "id": "mahalath",
           "gloss": "Mahalath",
-          "definition": "A musical title in a psalm superscription.",
+          "definition": "A word in the heading of the psalm, perhaps a tune or a manner of singing. Its meaning is not known.",
           "evidence": [
             {
               "ref": "Psa.53.1",
@@ -210,6 +212,7 @@
       "lemma": "חֲלִי",
       "pos": "noun",
       "gloss": "ornament",
+      "summary": "With חֶלְיָה it stands apart from the words for sickness.",
       "bdb": [
         "h.cp.ab"
       ],
@@ -217,7 +220,7 @@
         {
           "id": "ornament",
           "gloss": "ornament",
-          "definition": "The comparison is to gold jewelry worn on the ear. The Song compares the curves of the thighs to ornaments made by a craftsman.",
+          "definition": "A jewel or piece of goldsmith's work, worn on the ear or body. A wise rebuke is as fine as one.",
           "evidence": [
             {
               "ref": "Pro.25.12",
@@ -246,7 +249,7 @@
         {
           "id": "jewelry",
           "gloss": "jewelry",
-          "definition": "A piece of jewelry.",
+          "definition": "The jewels a woman decks herself with, here to go after her lovers.",
           "evidence": [
             {
               "ref": "Hos.2.15",
@@ -270,8 +273,8 @@
       "senses": [
         {
           "id": "illness-injuries",
-          "gloss": "illness, injuries",
-          "definition": "Joash’s attackers leave him suffering severely before his servants conspire against him in his bed.",
+          "gloss": "wounds, sufferings",
+          "definition": "The state of one left badly hurt. Joash is left so by the Arameans, and his own servants then kill him in his bed.",
           "evidence": [
             {
               "ref": "2Ch.24.25",
@@ -392,5 +395,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage. Cognates (2026-12-28): Arabic shows ḥ for the ornament words. Nothing found shows whether ḥ or ḫ stands behind the sickness words."
+  "note": "Drafted for Psalm 35 coverage. Cognates (2026-12-28): Arabic shows ḥ for the ornament words. Nothing found shows whether ḥ or ḫ stands behind the sickness words.\n\nRoot idea (2026-12-29): “Be weak” is clear from Judges 16 and Isa 57:10 (לֹא חָלִית). Entreat stays an inference: Mandaic HLA I “be sweet, assuage” is only possible. The ornaments (Arabic ḥ) have no idea in common with sickness. The Mari word ḫalû is West Semitic. Sng 2:5 and Isa 53:3, 10 have no sense citing them."
 }

@@ -3,21 +3,22 @@
   "root": "חדר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "inner room, encircle",
-  "summary": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers. The Syriac adverb חֻודֿרָנָאיִתֿ is “all around” (Rev 4:8).\n\nUgaritic ḥdr and Arabic ḫidr both name a room. Their different first sounds leave open which stands behind חֶדֶר. Neither comparison tells us which sound the words for going round had.",
+  "updated": "2026-12-29",
+  "gloss": "go round, close round, surround; round about; and the inner room",
+  "summary": "The verb's idea is going round something so as to close it in. The sword closes round the slain (Ezk 21:19), crowds stand round Jesus (Mat 8:18), and the owner puts a hedge round his vineyard (Mat 21:33). From it the Peshitta has “round about” (Rev 4:8) and the country round about (Mat 3:5). Aramaic has the verb of swarming round, and Mandaic of going about. The beggar may be named as the man who goes about, though no verse says so.\n\nחֶדֶר is the room furthest in, closed off from the rest. Joseph weeps there unseen (Gen 43:30), and Moses sets it against outside: outside the sword, and from the rooms terror (Deu 32:25). It is an old word: Ugaritic and Phoenician have it for a room, and Ge’ez a verb for dwelling. That a room is what is closed round is a reading of the words; no verse says it. Ugaritic has ḥ in the word and Arabic and Ge’ez have ḫ, so the sounds do not tell us whether room and going round are one root.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חֶדֶר",
       "pos": "noun",
       "gloss": "inner room",
+      "summary": "The room furthest from the door, for sleeping, storing or hiding. How it goes with the verb “close round” is not shown.",
       "gender": "m",
       "senses": [
         {
           "id": "inner-room",
           "gloss": "inner room",
-          "definition": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers.",
+          "definition": "A room deep inside a house, away from the street and from other people. Joseph goes into one to weep unseen.",
           "evidence": [
             {
               "ref": "Gen.43.30",
@@ -42,16 +43,17 @@
       "word_id": 1,
       "lemma": "חָדַר",
       "pos": "verb",
-      "gloss": "encircle",
+      "gloss": "close round",
+      "summary": "Used once in Hebrew, of a sword. It could also be “press into their inner rooms”, from חֶדֶר.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "encircle",
+          "gloss": "close round",
           "senses": [
             {
               "id": "encircle",
-              "gloss": "encircle",
-              "definition": "To close in around someone. The sword is pictured surrounding those it strikes.",
+              "gloss": "close round",
+              "definition": "To come round on every side, leaving no way out: of the sword of the slain.",
               "evidence": [
                 {
                   "ref": "Ezk.21.19",
@@ -79,12 +81,12 @@
       "stems": [
         {
           "stem": "peal",
-          "gloss": "surround",
+          "gloss": "stand round, surround",
           "senses": [
             {
               "id": "syriac-surround",
               "gloss": "surround",
-              "definition": "To stand around someone, as the crowd gathers around Jesus.",
+              "definition": "To stand round someone on all sides, as the crowds do round Jesus.",
               "evidence": [
                 {
                   "ref": "Mat.8.18",
@@ -99,12 +101,12 @@
         },
         {
           "stem": "aphel",
-          "gloss": "enclose",
+          "gloss": "put round, enclose with",
           "senses": [
             {
               "id": "syriac-enclose",
-              "gloss": "enclose",
-              "definition": "To put a barrier around a place, as the owner does around his vineyard.",
+              "gloss": "put round",
+              "definition": "To set something round a place to close it in, as the owner sets a hedge round his vineyard.",
               "evidence": [
                 {
                   "ref": "Mat.21.33",
@@ -129,7 +131,7 @@
         {
           "id": "syriac-surrounding-area",
           "gloss": "surrounding area",
-          "definition": "The country or people around a specified place or person.",
+          "definition": "What lies round a place: the country round the Jordan, or the region round about.",
           "evidence": [
             {
               "ref": "Mat.3.5",
@@ -149,6 +151,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "beggar",
+      "summary": "Perhaps the man who goes about; the link with the verb is only a guess.",
       "senses": [
         {
           "id": "syriac-beggar",
@@ -334,5 +337,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Syriac added 2026-12-01 for Revelation: חֻודֿרָנָאיִתֿ “round about” (SEDRA lexeme 963, root 598 חדר; Rev 4:8)."
+  "note": "Syriac added 2026-12-01 for Revelation: חֻודֿרָנָאיִתֿ “round about” (SEDRA lexeme 963, root 598 חדר; Rev 4:8).\n\nRoot idea (2026-12-29): “Go round” is safe for the verb and its Aramaic kin. The bridge to חֶדֶר is not shown, and is written so. The other direction, a verb made from the room (“press into the chambers”), is possible at Ezk 21:19 beside Deu 32:25, but would not explain the Aramaic. Mandaic h may be Aramaic הדר, so its weight is small."
 }
