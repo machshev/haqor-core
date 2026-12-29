@@ -3,7 +3,7 @@
   "root": "צלפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wound",
   "summary": "To inflict a bodily injury. A man cuts himself with stones, and the vineyard tenants wound a servant sent to them.",
   "words": [
@@ -37,7 +37,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-strike"
+        "arc-strike",
+        "sem-r00538",
+        "akk-salapu"
       ]
     }
   ],
@@ -54,6 +56,35 @@
         {
           "source": "jastrow-1903",
           "locator": "צְלַף (R00539), Palestinian Targum Deuteronomy 25.3"
+        }
+      ]
+    },
+    {
+      "id": "sem-r00538",
+      "lang": "sem",
+      "form": "הִצְלִיף",
+      "translit": "hiṣlīp̄",
+      "gloss": "Mishnaic Hebrew swing a whip; strike",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צָלַף, Hifil (R00538), Mishnah Yoma 5.3"
+        }
+      ]
+    },
+    {
+      "id": "akk-salapu",
+      "lang": "akk",
+      "form": "ṣalāpu",
+      "translit": "ṣalāpu",
+      "gloss": "cut at an angle, cross out",
+      "relation": "possible",
+      "note": "The consonants correspond. The Akkadian verb is used of cutting or crossing at a slant, and is not recorded there of wounding a person.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000075870, ṣalāpu [cut (at an angle)]"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "טלמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "reject, defraud",
   "summary": "To deny something its due. Jesus speaks of setting aside God’s commandment and of cheating another person.",
   "words": [
@@ -45,6 +45,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-i00512",
+        "mand-tlm",
+        "ar-zalama",
+        "gez-talama"
       ]
     }
   ],
@@ -60,6 +66,50 @@
         {
           "source": "jastrow-1903",
           "locator": "טְלַם (I00512), Targum to Psalm 119:122 and Leviticus Rabbah 12, overcharging someone"
+        }
+      ]
+    },
+    {
+      "id": "mand-tlm",
+      "lang": "arc",
+      "form": "ࡈࡋࡌ",
+      "translit": "ṬLM",
+      "gloss": "Mandaic: oppress, treat with injustice",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 180, ṬLM; p. 177, ṭulma, oppression, fraudulent dealing (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zalama",
+      "lang": "ar",
+      "form": "ظَلَمَ",
+      "translit": "ẓalama",
+      "gloss": "do wrong; wrong a person, treat unjustly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1920, root ظلم, ظَلَمَ (n27637)"
+        }
+      ]
+    },
+    {
+      "id": "gez-talama",
+      "lang": "gez",
+      "form": "ጠለመ",
+      "translit": "ṭalama",
+      "gloss": "wrong, act unjustly or treacherously",
+      "relation": "cognate",
+      "note": "Ge'ez ordinarily answers Arabic ẓ with ṣ, so the ṭ here may point to a word taken from Aramaic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጠለመ, injuria affecit, inique, perfide egit (TraCES Lefdc0941da5b416e901200654d6bb9c0)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lefdc0941da5b416e901200654d6bb9c0"
         }
       ]
     }

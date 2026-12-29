@@ -3,7 +3,7 @@
   "root": "חלי",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "sweet",
   "summary": "Sweet to the taste. James sets sweet water against bitter and salt water, and John finds the little scroll sweet as honey in his mouth though it makes his belly bitter.",
   "words": [
@@ -34,7 +34,10 @@
           ],
           "cognate_ids": [
             "arc-h01029",
-            "arc-h01030"
+            "arc-h01030",
+            "ar-hulw",
+            "mand-hla",
+            "mt-helu"
           ]
         }
       ]
@@ -68,8 +71,52 @@
           "locator": "חָלֵי (H01030), Targum Jerusalem, Genesis 49:21"
         }
       ]
+    },
+    {
+      "id": "ar-hulw",
+      "lang": "ar",
+      "form": "حُلْوٌ",
+      "translit": "ḥulw",
+      "gloss": "sweet, the contrary of bitter; pleasing",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 634, root حلو, حُلْوٌ (n8953); p. 633, the verb حَلَا (n8945)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hla",
+      "lang": "arc",
+      "form": "ࡄࡋࡀ",
+      "translit": "HLA I",
+      "gloss": "Mandaic: be or become sweet; (pael) sweeten, assuage",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 148, HLA I (read from the page image); p. 120, halia 1, sweet, agreeable (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mt-helu",
+      "lang": "sem",
+      "form": "ħelu",
+      "translit": "ħelu",
+      "gloss": "Maltese: sweet, pleasant, gentle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħelu, lexeme 522d85fa6f3bad51370009b5"
+        }
+      ]
     }
   ],
-  "doctrine": [],
-  "note": "Cognates not yet gathered."
+  "doctrine": []
 }

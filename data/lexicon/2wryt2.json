@@ -3,7 +3,7 @@
   "root": "אוריתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "law",
   "summary": "The law of Moses, cited alongside the prophets or consulted for a commandment.",
   "words": [
@@ -33,7 +33,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-aawrayta"
+            "arc-aawrayta",
+            "arc-orayta",
+            "mand-uraita",
+            "gez-orit"
           ]
         }
       ]
@@ -51,6 +54,50 @@
         {
           "source": "ids-aramaic",
           "locator": "215-21-110-3 (law)"
+        }
+      ]
+    },
+    {
+      "id": "arc-orayta",
+      "lang": "arc",
+      "form": "אוֹרַיְתָא",
+      "translit": "ʾorayṯā",
+      "gloss": "the Law",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹרָיָיא, אוֹרַיְיתָא (A00888), Targum Leviticus 6:7; the spelling אוֹרַיְתָא (A00896) refers there"
+        }
+      ]
+    },
+    {
+      "id": "mand-uraita",
+      "lang": "arc",
+      "form": "ࡏࡅࡓࡀࡉࡕࡀ",
+      "translit": "ʿuraita",
+      "gloss": "Mandaic: the Torah",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 346, ʿuraita; p. 11, auraita, a variant (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-orit",
+      "lang": "gez",
+      "form": "ኦሪት",
+      "translit": "ʾorit",
+      "gloss": "the whole law of Moses; also the first eight books of the Bible",
+      "relation": "loan",
+      "note": "Ge'ez borrowed the Aramaic word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኦሪት, Isaiah 8:16, Romans 3:19 and Luke 5:17 (TraCES Ld54cb0e8b2fd4bf9bedbe27b94ed4be1)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld54cb0e8b2fd4bf9bedbe27b94ed4be1"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חבצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "press, crowd together",
   "summary": "A throng presses close to Jesus. The related noun names the crush of people through which the woman approaches him.",
   "words": [
@@ -42,6 +42,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-hbas",
+        "mand-hbs"
       ]
     },
     {
@@ -62,7 +66,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hbas"
+            "arc-hbas",
+            "mand-hbs"
           ]
         }
       ]
@@ -80,6 +85,35 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-342-3 (press)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hbs",
+      "lang": "arc",
+      "form": "ࡄࡁࡑ",
+      "translit": "HBṢ",
+      "gloss": "Mandaic: compress, contract, pinch; press out sour milk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 130, HBṢ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sem-h00102",
+      "lang": "sem",
+      "form": "חִיבֵּץ",
+      "translit": "ḥibbēṣ",
+      "gloss": "Mishnaic Hebrew beat milk into a pulp, make thick milk",
+      "relation": "cognate",
+      "note": "The Mishnaic verb belongs to the dairy and is not used of a crowd. Mandaic has both the pressing and the milk under one verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חָבַץ, Piel (H00102), Shabbat 95a"
         }
       ]
     }

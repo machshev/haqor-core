@@ -3,7 +3,7 @@
   "root": "עק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be distressed",
   "summary": "To experience deep unease or grief in anticipation of suffering.",
   "words": [
@@ -33,7 +33,10 @@
         }
       ],
       "cognate_ids": [
-        "mnd-auq"
+        "mnd-auq",
+        "arc-uq",
+        "ar-daqa",
+        "uga-msqt"
       ]
     }
   ],
@@ -50,6 +53,50 @@
         {
           "source": "drower-macuch-1963",
           "locator": "AUQ, HUQ I, Peal participle, Ginza Right 369:4, compare the derived noun aqa I"
+        }
+      ]
+    },
+    {
+      "id": "arc-uq",
+      "lang": "arc",
+      "form": "עוּק",
+      "translit": "ʿūq",
+      "gloss": "be narrow, pressed; be in distress, fear or anxiety",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּק ² (P00327), Targum Isaiah 49:20; of distress, Targum Psalm 31:10"
+        }
+      ]
+    },
+    {
+      "id": "ar-daqa",
+      "lang": "ar",
+      "form": "ضَاقَ",
+      "translit": "ḍāqa",
+      "gloss": "be narrow, strait; of the mind, be straitened",
+      "relation": "cognate",
+      "note": "Aramaic ʿayin here answers to Arabic ḍād, so the root is the one that Hebrew writes צוק.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1815, root ضيق, ضَاقَ (n26230)"
+        }
+      ]
+    },
+    {
+      "id": "uga-msqt",
+      "lang": "uga",
+      "form": "𐎎𐎑𐎖𐎚",
+      "translit": "mṣqt",
+      "gloss": "difficult situation",
+      "relation": "cognate",
+      "note": "A noun of the same root. Ugaritic writes ṣ for the sound that became ʿayin in Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001770, mṣqt [difficult situation]"
         }
       ]
     }

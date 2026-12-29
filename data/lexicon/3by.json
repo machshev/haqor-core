@@ -3,7 +3,7 @@
   "root": "עבי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "grow dull",
   "summary": "To lose responsiveness, as a heart becomes insensitive to the message.",
   "words": [
@@ -33,7 +33,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-p00040"
+        "arc-p00040",
+        "mand-aba",
+        "akk-ebu",
+        "ar-ghabiya"
       ]
     }
   ],
@@ -50,6 +53,68 @@
         {
           "source": "jastrow-1903",
           "locator": "עֲבֵי (P00040), Babylonian Talmud, Ḥullin 38a"
+        }
+      ]
+    },
+    {
+      "id": "mand-aba",
+      "lang": "arc",
+      "form": "ࡀࡁࡀ",
+      "translit": "ABA",
+      "gloss": "Mandaic: be thick, become thick, dense, dark",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 1, ABA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ebu",
+      "lang": "akk",
+      "form": "ebû",
+      "translit": "ebû",
+      "gloss": "be thick",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000089570, ebû [be thick]"
+        }
+      ]
+    },
+    {
+      "id": "gez-abya",
+      "lang": "gez",
+      "form": "ዐብየ",
+      "translit": "ʿabya",
+      "gloss": "grow, become large, be great",
+      "relation": "cognate",
+      "note": "The Ge'ez verb is used of growth, size and rank, not of a heart growing dull.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐብየ, stem I.1, Sirach 24:14 and Ezekiel 16:7 (TraCES L766063b107944130a82a2c9438c7ad73)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L766063b107944130a82a2c9438c7ad73"
+        }
+      ]
+    },
+    {
+      "id": "ar-ghabiya",
+      "lang": "ar",
+      "form": "غَبِىَ",
+      "translit": "ġabiya",
+      "gloss": "have little intelligence; not understand a thing",
+      "relation": "possible",
+      "note": "The meaning is close to a heart grown dull in Matthew 13:15. The Aramaic sense comes from being thick, which Lane does not record for this Arabic verb, so the two may be separate roots.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2227, root غبو, غَبِىَ (n31408)"
         }
       ]
     }

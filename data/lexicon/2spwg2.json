@@ -3,7 +3,7 @@
   "root": "אספוגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sponge",
   "summary": "An absorbent material filled with sour wine and offered to Jesus.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-o01323"
+        "sem-o01323",
+        "grc-spongos",
+        "gez-spheng"
       ]
     }
   ],
@@ -44,6 +46,37 @@
         {
           "source": "jastrow-1903",
           "locator": "סְפוֹג (O01323), Mishnah Shabbat 21.3"
+        }
+      ]
+    },
+    {
+      "id": "grc-spongos",
+      "lang": "grc",
+      "form": "σπόγγος",
+      "translit": "spongos",
+      "gloss": "sponge",
+      "relation": "loan",
+      "note": "The Greek word that Syriac borrowed.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 24, s.v. ܐܣܦܘܓܐ, Greek σπόγγος, a sponge (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-spheng",
+      "lang": "gez",
+      "form": "ስፍንግ",
+      "translit": "səfəng",
+      "gloss": "sponge",
+      "relation": "loan",
+      "note": "Ge'ez took the same Greek word, and uses it in the same Gospel passages.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ስፍንግ, σπόγγος, Matthew 27:48, Mark 15:36 and John 19:29 (TraCES L7b714fa918a74e37af757ff5d099a653)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L7b714fa918a74e37af757ff5d099a653"
         }
       ]
     }
