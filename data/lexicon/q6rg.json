@@ -3,7 +3,7 @@
   "root": "קטרג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "accuse",
   "summary": "To bring a charge against someone. Onlookers watch to see whether Jesus will heal on the Sabbath so they can accuse him.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-s00830"
+        "sem-s00830",
+        "arc-qatreg",
+        "grc-kategoreo"
       ]
     },
     {
@@ -68,7 +70,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-s00738"
+        "sem-s00738",
+        "arc-qategora",
+        "grc-kategoros"
       ]
     },
     {
@@ -89,6 +93,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-kategoria"
       ]
     }
   ],
@@ -120,6 +127,78 @@
         {
           "source": "jastrow-1903",
           "locator": "קָטֵיגוֹר (S00738), Mishnah Avot 4.11"
+        }
+      ]
+    },
+    {
+      "id": "arc-qatreg",
+      "lang": "arc",
+      "form": "קַטְרֵג",
+      "translit": "qaṭrēḡ",
+      "gloss": "bring charges, accuse",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַטְרֵג (S00831), Targums to Job 37:20 and Numbers 29:1"
+        }
+      ]
+    },
+    {
+      "id": "arc-qategora",
+      "lang": "arc",
+      "form": "קַטֵיגוֹרָא",
+      "translit": "qaṭēḡōrā",
+      "gloss": "accuser",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַטֵיגוֹרָא (S00739), Targum to Job 33:23"
+        }
+      ]
+    },
+    {
+      "id": "grc-kategoreo",
+      "lang": "grc",
+      "form": "κατηγορέω",
+      "translit": "katēgoreō",
+      "gloss": "accuse, make accusation",
+      "relation": "loan",
+      "note": "The Greek verb behind the Syriac, which changed the order of its consonants.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. κατηγορέω, Mark 3:2"
+        }
+      ]
+    },
+    {
+      "id": "grc-kategoros",
+      "lang": "grc",
+      "form": "κατήγορος",
+      "translit": "katēgoros",
+      "gloss": "accuser",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. κατήγορος, Acts 23:30"
+        }
+      ]
+    },
+    {
+      "id": "grc-kategoria",
+      "lang": "grc",
+      "form": "κατηγορία",
+      "translit": "katēgoria",
+      "gloss": "accusation, charge",
+      "relation": "loan",
+      "note": "The Syriac word for an accusation is built on its own word for the accuser, with a Syriac ending. The Greek noun belongs to the same family.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. κατηγορία, John 18:29"
         }
       ]
     }

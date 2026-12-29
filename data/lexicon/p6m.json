@@ -3,7 +3,7 @@
   "root": "פטמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fattened",
   "summary": "Fed in preparation for slaughter and a feast.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-q00536"
+        "arc-q00536",
+        "mand-pitma",
+        "sem-patam"
       ]
     },
     {
@@ -58,7 +60,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-q00536"
+        "arc-q00536",
+        "mand-pitma",
+        "sem-patam"
       ]
     }
   ],
@@ -74,6 +78,50 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּטַם (Q00536), pael פַּטֵּם, sense 2, Targums to Isaiah 30:24 and Proverbs 15:17"
+        }
+      ]
+    },
+    {
+      "id": "mand-pitma",
+      "lang": "arc",
+      "form": "ࡐࡉࡈࡌࡀ",
+      "translit": "piṭma",
+      "gloss": "Mandaic: fat",
+      "relation": "cognate",
+      "note": "Used of fat rams.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 371, piṭma (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sem-patam",
+      "lang": "sem",
+      "form": "פָּטַם",
+      "translit": "pāṭam",
+      "gloss": "Rabbinic Hebrew fatten; in the piel, pound spices, compound incense",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פָּטַם (Q00535), Babylonian Talmud Ketubot 67b, תרנגולת פטומה"
+        }
+      ]
+    },
+    {
+      "id": "ar-fatama",
+      "lang": "ar",
+      "form": "فَطَمَهُ",
+      "translit": "faṭama",
+      "gloss": "cut, sever; wean",
+      "relation": "possible",
+      "note": "The consonants agree exactly, but the meaning does not. Weaning and fattening are both stages in rearing an animal, yet nothing in the Arabic speaks of fattening.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2418, فَطَمَهُ (n34162)"
         }
       ]
     }

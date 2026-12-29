@@ -26,6 +26,9 @@
               "ref": "1Ch.21.27",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nedana"
           ]
         },
         {
@@ -39,7 +42,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-nidnu"
+            "akk-nidnu",
+            "akk-nudunnu"
           ]
         }
       ]
@@ -64,6 +68,9 @@
               "ref": "Dan.7.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nedana"
           ]
         }
       ]
@@ -82,6 +89,44 @@
           "source": "oracc",
           "locator": "armep, nidnu [gift], x000014210",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000014210.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-nudunnu",
+      "lang": "akk",
+      "form": "nudunnû",
+      "translit": "nudunnû",
+      "gloss": "gift made by a husband to his wife; dowry",
+      "relation": "cognate",
+      "note": "From the verb nadānu, give. A marriage gift lies close to the gifts of Ezekiel 16:33, where the giving is turned the wrong way round.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "N/2 p. 310, nudunnû (read from the page image)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000028980, nudunnû [marriage gift] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-nedana",
+      "lang": "arc",
+      "form": "נְדָנָא",
+      "translit": "nəḏānā",
+      "gloss": "sheath",
+      "relation": "loan",
+      "note": "The Targum uses it for the sheath of the sword. The Hebrew and Aramaic words are both held to come from a Persian word for a container.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְדָנָא (N00233), Targum to Ezekiel 21:35, with the variant לְדָנָא"
+        },
+        {
+          "source": "klein-1987",
+          "locator": "N00247 נָדָן I"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מחטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "needle",
   "summary": "A sewing implement with a small eye through which thread passes.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-m00851"
+            "arc-m00851",
+            "ar-mikhyat",
+            "mand-mhata"
           ]
         }
       ]
@@ -43,6 +45,38 @@
         {
           "source": "jastrow-1903",
           "locator": "מַחֲטָא (M00851), Targum Jonathan on Exodus 21:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-mikhyat",
+      "lang": "ar",
+      "form": "مِخْيَطٌ",
+      "translit": "miḫyaṭ",
+      "gloss": "needle; also thread for sewing",
+      "relation": "cognate",
+      "note": "The noun of the tool from the verb خَاطَ (ḫāṭa), sew. The Aramaic needle is built the same way on the same verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 832, مِخْيَطٌ (n11848), explained under خِيَاطٌ (n11843) and خَيْطٌ (n11836); the verb خَاطَ, p. 831 (n11834)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      }
+    },
+    {
+      "id": "mand-mhata",
+      "lang": "arc",
+      "form": "ࡌࡄࡀࡈࡀ",
+      "translit": "mhaṭa",
+      "gloss": "Mandaic: needle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 259, mhaṭa (read from the page image)"
         }
       ]
     }

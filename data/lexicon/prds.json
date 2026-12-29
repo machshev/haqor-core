@@ -3,7 +3,7 @@
   "root": "פרדס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "paradise",
   "summary": "The place where Jesus promises the dying criminal that he will be with him that day.",
   "words": [
@@ -28,7 +28,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-q01591"
+        "arc-q01591",
+        "mand-pardisa",
+        "akk-pardesu",
+        "ar-firdaws",
+        "grc-paradeisos"
       ]
     }
   ],
@@ -45,6 +49,66 @@
         {
           "source": "jastrow-1903",
           "locator": "פַּרְדֵּס (Q01591), Babylonian Talmud Bava Metzia 103a"
+        }
+      ]
+    },
+    {
+      "id": "mand-pardisa",
+      "lang": "arc",
+      "form": "ࡐࡀࡓࡃࡉࡎࡀ",
+      "translit": "pardisa",
+      "gloss": "Mandaic: pleasure-garden, paradise",
+      "relation": "loan",
+      "note": "Mandaic uses it, as Syriac does, of the garden above, from which the angels are brought down.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 363, pardisa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-pardesu",
+      "lang": "akk",
+      "form": "pardēsu",
+      "translit": "pardēsu",
+      "gloss": "enclosed garden",
+      "relation": "loan",
+      "note": "A late Babylonian word taken from Old Persian.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "pardēsu I",
+          "url": "https://www.ebl.lmu.de/api/words/pard%C4%93su%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-firdaws",
+      "lang": "ar",
+      "form": "الفِرْدَوْسُ",
+      "translit": "firdaws",
+      "gloss": "garden; a garden in Paradise",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root فردس, الفِرْدَوْسُ البستان, and حديقة في الجنة (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "grc-paradeisos",
+      "lang": "grc",
+      "form": "παράδεισος",
+      "translit": "paradeisos",
+      "gloss": "park, pleasure-ground, garden; Paradise",
+      "relation": "loan",
+      "note": "An eastern word in Greek, first used of the parks of Persian kings and nobles.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. παράδεισος, Luke 23:43"
         }
       ]
     }

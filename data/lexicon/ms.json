@@ -3,7 +3,7 @@
   "root": "מס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "forced labor",
   "summary": "Labor owed as a burden of service. Jacob pictures Issachar bending his shoulder to carry and becoming subject to forced labor.",
   "words": [
@@ -31,7 +31,8 @@
       ],
       "cognate_ids": [
         "can-massa",
-        "arc-missa"
+        "arc-missa",
+        "akk-massu"
       ]
     }
   ],
@@ -67,6 +68,26 @@
         {
           "source": "klein-1987",
           "locator": "M02670 מַס"
+        }
+      ]
+    },
+    {
+      "id": "akk-massu",
+      "lang": "akk",
+      "form": "massu",
+      "translit": "massu",
+      "gloss": "corvée worker",
+      "relation": "cognate",
+      "note": "Known only from the west, at Alalakh and in the letters from Canaan. The Alalakh tablets record wages paid to these workers.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 327, massu (headword and definition read from the page image, the Alalakh passages in OCR)"
+        },
+        {
+          "source": "ebl",
+          "locator": "massu I",
+          "url": "https://www.ebl.lmu.de/api/words/massu%20I"
         }
       ]
     }
