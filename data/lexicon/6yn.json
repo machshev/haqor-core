@@ -3,7 +3,7 @@
   "root": "טינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "clay",
   "summary": "Earth used to make pottery. The iron mixed with clay in the statue's feet illustrates a divided kingdom.",
   "words": [
@@ -33,7 +33,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-i00389"
+            "arc-i00389",
+            "mand-tina",
+            "ar-tin"
           ]
         }
       ]
@@ -68,7 +70,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-i00389"
+            "arc-i00389",
+            "mand-tina",
+            "ar-tin"
           ]
         }
       ]
@@ -86,6 +90,39 @@
         {
           "source": "jastrow-1903",
           "locator": "טִין ² (I00389), Targum Jonathan on Ezekiel 13:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-tina",
+      "lang": "arc",
+      "form": "ࡈࡉࡍࡀ",
+      "translit": "ṭina",
+      "gloss": "Mandaic: clay, mud",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 179, ṭina 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tin",
+      "lang": "ar",
+      "form": "طِينٌ",
+      "translit": "ṭīn",
+      "gloss": "clay, earth, mould, soil, mud",
+      "relation": "loan",
+      "note": "The Arabic word is held to be borrowed from Aramaic, so it shows what the Aramaic word meant but is not a separate witness to the root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1906, طِينٌ (n27486)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 179, ṭina 1, which records the Arabic word as a loan (read from the page image)"
         }
       ]
     }

@@ -56,7 +56,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-h01021"
+                "arc-h01021",
+                "ar-khalata",
+                "mt-halat"
               ]
             }
           ]
@@ -81,6 +83,9 @@
               "ref": "2Co.6.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-khalit"
           ]
         }
       ]
@@ -112,7 +117,8 @@
             "syriac-mix"
           ],
           "cognate_ids": [
-            "ar-n11297"
+            "ar-n11297",
+            "ar-khalata"
           ]
         }
       ]
@@ -149,9 +155,73 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "ar-khalata",
+      "lang": "ar",
+      "form": "خَلَطَهُ",
+      "translit": "ḫalaṭa",
+      "gloss": "mix, mingle, blend one thing with another",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 787, خَلَطَهُ (n11290)"
+        }
+      ]
+    },
+    {
+      "id": "ar-khalit",
+      "lang": "ar",
+      "form": "خَلِيطٌ",
+      "translit": "ḫalīṭ",
+      "gloss": "mixed; one who mixes in familiar company with others; partner, sharer, neighbour",
+      "relation": "cognate",
+      "note": "Arabic too moves from mixing things to keeping company with people.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 788, خَلِيطٌ (n11303)"
+        }
+      ]
+    },
+    {
+      "id": "mt-halat",
+      "lang": "sem",
+      "form": "ħalat",
+      "translit": "ħalat",
+      "gloss": "Maltese: mix",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħalat (5200a366e36f237975000dcb)"
+        }
+      ]
+    },
+    {
+      "id": "arc-halat-final",
+      "lang": "arc",
+      "form": "חֲלִיט",
+      "translit": "ḥălīṭ",
+      "gloss": "sold beyond redemption; in the intensive stem, sell irredeemably, forfeit",
+      "relation": "possible",
+      "note": "Making a thing final would suit the envoys who took Ahab’s word as settled, but the Aramaic verb is one of sale and forfeit, and the step to seizing on a remark is not shown.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲלַט ² (H01023), Targum Pseudo-Jonathan of Genesis 47:20"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "note": "Syriac added 2026-12-01 for Revelation: חֵלטָא “mixture” (SEDRA lexeme 1042, root 629 חלט; Rev 14:10)."
 }

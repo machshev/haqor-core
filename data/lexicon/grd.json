@@ -3,7 +3,7 @@
   "root": "גרד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "scrape oneself",
   "summary": "Job uses a broken piece of pottery to scrape his own sores as he sits among the ashes.",
   "words": [
@@ -31,7 +31,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-grad"
+                "arc-grad",
+                "arc-gerad",
+                "syc-grad",
+                "phn-mgrd"
               ]
             }
           ]
@@ -51,6 +54,98 @@
         {
           "source": "ids-aramaic",
           "locator": "215-5-480-1 (scrape)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gerad",
+      "lang": "arc",
+      "form": "גְּרַד",
+      "translit": "gəraḏ",
+      "gloss": "scrape, comb, strip; rub",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּרַד (C01269), Shabbat 109b"
+        }
+      ]
+    },
+    {
+      "id": "syc-grad",
+      "lang": "syc",
+      "form": "ܓܪܕ",
+      "translit": "grad",
+      "gloss": "scrape, scrape off, lay bare leather or a bone; strip, as locusts do",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 77, ܓܪܕ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-mgrd",
+      "lang": "phn",
+      "form": "𐤌𐤂𐤓𐤃",
+      "translit": "mgrd",
+      "gloss": "Punic: scraper, strigil",
+      "relation": "cognate",
+      "note": "A noun for the tool used to scrape the body.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 271, MGRD, CIS i 338.3/4 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jarrada",
+      "lang": "ar",
+      "form": "جَرَّدَ",
+      "translit": "jarrada, also jarada",
+      "gloss": "strip, bare; peel or pare a thing, strip skin of its hair",
+      "relation": "cognate",
+      "note": "Arabic strips off a covering; it does not speak of scraping a sore.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 405, جرّد (n5465)"
+        }
+      ]
+    },
+    {
+      "id": "akk-garadu",
+      "lang": "akk",
+      "form": "garādu",
+      "translit": "garādu",
+      "gloss": "pluck, tear out hair",
+      "relation": "cognate",
+      "note": "It plucks hair and does not scrape.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000072090, garādu [pluck]"
+        },
+        {
+          "source": "ebl",
+          "locator": "garādu I"
+        }
+      ]
+    },
+    {
+      "id": "mand-grida",
+      "lang": "arc",
+      "form": "ࡂࡓࡉࡃࡀ",
+      "translit": "grida",
+      "gloss": "Mandaic: scraped, bare, scanty, poor",
+      "relation": "cognate",
+      "note": "Used of a bare crust and a scant allowance.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 96, grida (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "בזר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "scatter, disperse",
   "summary": "בזר means to scatter or disperse people or goods. Its qal and piel uses show spreading things apart, while the unrelated Persian royal name בִּזְּתָא is excluded.",
   "words": [
@@ -31,7 +31,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-b00467"
+                "arc-b00467",
+                "arc-bedar",
+                "mand-bdr",
+                "ar-badhara"
               ]
             }
           ]
@@ -51,7 +54,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-b00467"
+                "arc-b00467",
+                "arc-bedar",
+                "mand-bdr",
+                "ar-badhara"
               ]
             }
           ]
@@ -72,6 +78,59 @@
         {
           "source": "jastrow-1903",
           "locator": "בְּזַר (B00467)"
+        }
+      ]
+    },
+    {
+      "id": "arc-bedar",
+      "lang": "arc",
+      "form": "בְּדַר",
+      "translit": "bəḏar",
+      "gloss": "scatter, strew",
+      "relation": "cognate",
+      "note": "Aramaic d beside Hebrew z is regular where the older sound was ḏ.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּדַר (B00160), Targum of Psalm 68:31"
+        }
+      ]
+    },
+    {
+      "id": "mand-bdr",
+      "lang": "arc",
+      "form": "ࡁࡃࡓ",
+      "translit": "BDR",
+      "gloss": "Mandaic: strew, scatter, sprinkle, disperse",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 52, BDR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-badhara",
+      "lang": "ar",
+      "form": "بَذَرَ",
+      "translit": "baḏara",
+      "gloss": "sow seed, cast grain on the ground; scatter, disperse",
+      "relation": "cognate",
+      "note": "Lane gives scattering seed as the first meaning. The verb is also used of God dispersing mankind in the earth.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 173, بَذَرَ (n2086)"
         }
       ]
     }

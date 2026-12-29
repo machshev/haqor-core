@@ -3,7 +3,7 @@
   "root": "עזק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "dig over, signet ring",
   "summary": "To work the ground in preparation for planting. The owner digs his vineyard and clears away its stones before setting the vines. Aramaic עִזְקָה names the signet ring used to seal the stone over Daniel’s den.",
   "words": [
@@ -32,7 +32,8 @@
               ],
               "cognate_ids": [
                 "mt-ghazaq",
-                "gez-aazaqa"
+                "gez-aazaqa",
+                "ar-azaqa"
               ]
             }
           ]
@@ -59,6 +60,10 @@
               "ref": "Dan.6.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-izqeta",
+            "mand-isqta"
           ]
         }
       ]
@@ -92,6 +97,70 @@
           "source": "dillmann-1865",
           "locator": "s.v. ዐዘቀ (TraCES L6a92ad709f364a07be0c9eda80c0c78c)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L6a92ad709f364a07be0c9eda80c0c78c"
+        }
+      ]
+    },
+    {
+      "id": "ar-azaqa",
+      "lang": "ar",
+      "form": "عَزَقَ",
+      "translit": "ʿazaqa",
+      "gloss": "cleave or furrow the ground with a hoe; dig the earth until water comes",
+      "relation": "cognate",
+      "note": "Said only of the ground. The hoe itself is مِعْزَقَةٌ (miʿzaqa).",
+      "sounds": {
+        "ע": "ʿ",
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2035, عَزَقَ الأَرْضَ (n28972)"
+        }
+      ]
+    },
+    {
+      "id": "gez-azaqt",
+      "lang": "gez",
+      "form": "ዐዘቅት",
+      "translit": "ʿazaqt",
+      "gloss": "well, cistern, pit",
+      "relation": "cognate",
+      "note": "What is dug in the ground, beside the verb ʿazaqa. It does not share the meaning of working a field.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐዘቅት (TraCES L324aa3f9e0f942e8a0d4f2fb76317125)"
+        }
+      ]
+    },
+    {
+      "id": "arc-izqeta",
+      "lang": "arc",
+      "form": "עִזְקָא",
+      "translit": "ʿizqā, also ʿizqəṯā",
+      "gloss": "clasp, ring, signet-ring",
+      "relation": "cognate",
+      "note": "The same word as Daniel’s, in later Aramaic. Nothing found ties it to the verb of digging.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִזְקָא ² (P00421), Targum Onkelos of Genesis 38:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-isqta",
+      "lang": "arc",
+      "form": "ࡏࡎࡒࡕࡀ",
+      "translit": "ʿsqta, also ʿzqta",
+      "gloss": "Mandaic: ring, seal-ring, impression of a seal",
+      "relation": "cognate",
+      "note": "The z has become s before q; the spelling with z is also found.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 354, ʿsqta (read from the page image)"
         }
       ]
     }
