@@ -43,7 +43,7 @@ Where the languages that keep the older sounds apart point to two sounds, that i
 - עצב (`39b`): Ge'ez ʿ-ṣ / Arabic ġ-ṣ́ and ʿ-ṣ́
 - עצה (`39h`): Ge'ez ʿaṣawa "shut" has ṣ, not the ṣ́ of origin "close"
 - עצל (`39l`): Aramaic ṯ̣ vs Arabic ṣ
-- עבר (`3br`): עֶבְרָה "wrath": Arabic ġibr "rancour" would give ġ against ʿ elsewhere; weak
+- עבר (`3br`): resolved 2026-12-29, one root: עֶבְרָה "wrath" goes with Arabic ʿabra "overflowing of tears" (ʿ) over ġibr "rancour" (ġ)
 - עדר (`3dr`): ʿ / ġ
 - עלל (`3ll`): Syriac "produce" is under origin "glean" (ʿ), but Arabic and Sabaic "yield" have ġ, as may "yoke" (Amarna ḫullu)
 - עמר (`3mr`): "dwell" ʿ, omer perhaps ġ, "wool" a third root (= צמר)
