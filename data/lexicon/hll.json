@@ -3,7 +3,7 @@
   "root": "הלל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "praise",
     "worship",
@@ -12,14 +12,14 @@
     "madness",
     "psalms"
   ],
-  "gloss": "praise; boast, glory; shine; act madly",
-  "summary": "To praise: to speak well of and acclaim a man, a woman, and above all Yahweh, whose people are called to it in the cry הַלְלוּ־יָהּ “praise Yah!”, which the Peshitta and the Greek keep in Rev 19 (the Peshitta has the verb too, Luk 2:20); the pual is to be praised, the hithpael to glory or boast, rightly in Yahweh (Jer 9:22–23, quoted in 1Co 1:31) or vainly in wealth, idols and tomorrow, and the noun תְּהִלָּה is the praise given and the renown that earns it. The hiphil is to shine, of the stars, a lamp and the light, and הֵילֵל “shining one, son of dawn” (Isa 14:12) is the king of Babylon brought down to the grave. The poel, poal and hithpolel, with the nouns הוֹלֵלוֹת and הוֹלֵלוּת, are to rave and act madly; their tie to praise and boasting rests on scripture's use alone. Arabic hilāl “new moon” and hallala “acclaim”, and Akkadian alālu “sing a joyful song, boast”, show the root's shining and its acclaim.",
+  "gloss": "cry aloud in joy: praise, acclaim; boast; rave, act madly; (beside it) shine",
+  "summary": "הלל is to raise a loud cry of joy over someone. Akkadian alālu is to sing a joyful song, to hail and to boast; Mandaic hll is to utter cries of joy; and in Jewish Aramaic hillūlā is the song over the bride, and so the wedding, as Israel's virgins without a wedding song “were not praised” (Psa 78:63).\n\nTo cry out so over another is to praise him: a man, a woman, and above all Yahweh, whose people are called to it in the cry הַלְלוּ־יָהּ “praise Yah!”, which the Peshitta and the Greek keep in Rev 19 (the Peshitta has the verb too, Luk 2:20). The pual is to be praised. The noun תְּהִלָּה is the praise given and the renown that earns it, and הִלּוּלִים is the glad noise of harvest. To cry out so over oneself is to boast: the hithpael is to glory, rightly in Yahweh (Jer 9:22–23, quoted in 1Co 1:31) or vainly in wealth, idols and tomorrow.\n\nThe poel, poal and hithpolel, with the nouns הוֹלֵלוֹת and הוֹלֵלוּת, are to rave and act madly. Scripture uses them of laughter (Ecc 2:2), of enemies' taunts (Psa 102:9) and of drunken nations (Jer 51:7), so they may be the loud cry gone wild. That is a reading of the words; no verse says it, and no cognate has the sense.\n\nThe hiphil is to shine, of the stars, a lamp and the light, and הֵילֵל “shining one, son of dawn” (Isa 14:12) is the king of Babylon brought down to the grave. Its oldest relative is Ugaritic hll, the crescent moon. Arabic has the new moon (hilāl) and the acclaiming cry (hallala) in one root, with a verb form for both coming to light and raising the voice; but which came from which, or whether they were always one, is not shown. Psalm 148 calls on sun, moon and “all stars of light” to praise (Psa 148:3), without joining the two verbs.",
   "words": [
     {
       "word_id": 0,
       "lemma": "הָלַל",
       "pos": "verb",
-      "gloss": "praise; be praised; boast, glory; shine; act madly",
+      "gloss": "praise, acclaim; be praised; boast, glory; rave, act madly; shine",
       "bdb": [
         "e.bp.aa",
         "e.bp.af"
@@ -28,7 +28,7 @@
       "stems": [
         {
           "stem": "piel",
-          "gloss": "praise (a person; Yahweh); boast",
+          "gloss": "praise, acclaim (a person; Yahweh); boast",
           "cognate_ids": [
             "ar-hallala",
             "akk-alalu",
@@ -396,7 +396,7 @@
             {
               "id": "be-praised-hith",
               "gloss": "be praised",
-              "definition": "Once: to win praise.",
+              "definition": "Once: to win praise. It is the woman who fears Yahweh who does.",
               "evidence": [
                 {
                   "ref": "Pro.31.30",
@@ -417,7 +417,7 @@
             {
               "id": "boasters",
               "gloss": "the boastful, arrogant",
-              "definition": "The participle הוֹלְלִים: those who boast and lift themselves up, set beside the wicked and the workers of iniquity.",
+              "definition": "The participle הוֹלְלִים: those who cry themselves up. They lift their horn and speak with a stiff neck, and are set beside the wicked and the workers of iniquity.",
               "evidence": [
                 {
                   "ref": "Psa.75.5",
@@ -1243,12 +1243,12 @@
       "bdb": [
         "e.bp.ad"
       ],
-      "summary": "Four times, all in Ecclesiastes, always in the plural הוֹלֵלוֹת and beside folly (סִכְלוּת). The noun of the poel and hithpolel; no cognate yet checked shares its sense, so its tie to the root rests on scripture's use.",
+      "summary": "Four times, all in Ecclesiastes, always in the plural הוֹלֵלוֹת and beside folly (סִכְלוּת). The noun of the poel and hithpolel; no cognate yet checked shares its sense. That it is the loud cry gone wild is an inference from the verb.",
       "senses": [
         {
           "id": "madness",
           "gloss": "madness, folly",
-          "definition": "The senseless behaviour that the Preacher sets against wisdom: folly turned to frenzy, which fills men's hearts while they live.",
+          "definition": "Senseless, unruly behaviour, which the Preacher sets against wisdom beside folly, and which fills men's hearts while they live.",
           "evidence": [
             {
               "ref": "Ecc.1.17",
@@ -1696,5 +1696,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key הלל; no existing entry used it. BDB files the verb twice with the same 165 tokens (e.bo.aa “shine”, e.bp.aa “praise”); e.bp.aa is named, e.bo.aa left unassigned as the duplicate. Keys assigned: e.bp.aa and e.bp.af (הַלֲלוּיָהּ, 0 tokens) verb; e.bp.aj and w.ag.ad תְּהִלָּה; e.bp.ac הִלּוּל; e.bp.ah and m.ap.ac מַהֲלָל; e.bo.ab and e.bh.ab הֵילֵל; e.bp.ad הוֹלֵלָה; e.bp.ae הוֹלֵלוּת; names in names/: e.bp.ai mahalalel, e.bp.ab hillel, e.bp.ag and j.av.aq jehallelel. Stems: the corpus tags Isa 44:25 and Job 12:17 (יְהוֹלֵל) piel and Jer 50:38; 51:7 (יִתְהֹלְלוּ) hithpael; by form they are poel and hithpolel and are placed there. Job 29:3 בְּהִלּוֹ is tagged hiphil but is an infinitive of qal form. Isa 14:12 הֵילֵל: the corpus also files the token under ילל (j.bo.aa); Zec 11:2 הֵילֵל is ילל “howl” and is left out. The reading “howl, son of dawn” is noted in the word's summary, not adopted. The Septuagint renders Isa 14:12 ὁ ἑωσφόρος ὁ πρωὶ ἀνατέλλων (not aligned in MACULA); ἑωσφόρος is not in the New Testament (2Pe 1:19 has φωσφόρος, unrelated) and is not recorded. Syriac: SEDRA root 505 HL, lexemes 794 HLL “praise” (Luk 2:20, word ref 540202006) and 795 HLLO;A “Hallelujah” (Rev 19:1, 3, 4, 6); recorded as the Peshitta's words. Madness (poel, poal, hithpolel, הוֹלֵלָה, הוֹלֵלוּת): no cognate checked; leads are a Syriac aphel ܐܗܠ “deride” and Tigre halawlaw “unwise” (both from a lexicon, not followed to Payne Smith or Littmann–Höfner), so these words score against the root's other cognates. Open questions: (1) whether the madness group is the same root as praise and boasting (boasting run to frenzy, Psa 75:5 beside Ecc 2:2) or a separate older root in the same spelling; no cognate decides it; (2) whether הֵילֵל is a noun “shining one” or the imperative “howl”; (3) Ugaritic hll cited from Wiktionary only (DULAT not vendored), and Lane's هل article (in the posthumous part) is brief; (4) doctrine statements are reasoned conclusions to review. The brief's two stemless verb tokens are the name Hillel (Jdg 12:13, 15)."
+  "note": "Drafted 2026-11-18. Root key הלל; no existing entry used it. BDB files the verb twice with the same 165 tokens (e.bo.aa “shine”, e.bp.aa “praise”); e.bp.aa is named, e.bo.aa left unassigned as the duplicate. Keys assigned: e.bp.aa and e.bp.af (הַלֲלוּיָהּ, 0 tokens) verb; e.bp.aj and w.ag.ad תְּהִלָּה; e.bp.ac הִלּוּל; e.bp.ah and m.ap.ac מַהֲלָל; e.bo.ab and e.bh.ab הֵילֵל; e.bp.ad הוֹלֵלָה; e.bp.ae הוֹלֵלוּת; names in names/: e.bp.ai mahalalel, e.bp.ab hillel, e.bp.ag and j.av.aq jehallelel. Stems: the corpus tags Isa 44:25 and Job 12:17 (יְהוֹלֵל) piel and Jer 50:38; 51:7 (יִתְהֹלְלוּ) hithpael; by form they are poel and hithpolel and are placed there. Job 29:3 בְּהִלּוֹ is tagged hiphil but is an infinitive of qal form. Isa 14:12 הֵילֵל: the corpus also files the token under ילל (j.bo.aa); Zec 11:2 הֵילֵל is ילל “howl” and is left out. The reading “howl, son of dawn” is noted in the word's summary, not adopted. The Septuagint renders Isa 14:12 ὁ ἑωσφόρος ὁ πρωὶ ἀνατέλλων (not aligned in MACULA); ἑωσφόρος is not in the New Testament (2Pe 1:19 has φωσφόρος, unrelated) and is not recorded. Syriac: SEDRA root 505 HL, lexemes 794 HLL “praise” (Luk 2:20, word ref 540202006) and 795 HLLO;A “Hallelujah” (Rev 19:1, 3, 4, 6); recorded as the Peshitta's words. Madness (poel, poal, hithpolel, הוֹלֵלָה, הוֹלֵלוּת): no cognate checked; leads are a Syriac aphel ܐܗܠ “deride” and Tigre halawlaw “unwise” (both from a lexicon, not followed to Payne Smith or Littmann–Höfner), so these words score against the root's other cognates. Open questions: (1) whether the madness group is the same root as praise and boasting (boasting run to frenzy, Psa 75:5 beside Ecc 2:2) or a separate older root in the same spelling; no cognate decides it; (2) whether הֵילֵל is a noun “shining one” or the imperative “howl”; (3) Ugaritic hll cited from Wiktionary only (DULAT not vendored), and Lane's هل article (in the posthumous part) is brief; (4) doctrine statements are reasoned conclusions to review. The brief's two stemless verb tokens are the name Hillel (Jdg 12:13, 15).\n\nRoot idea (2026-12-29): Loud cry of joy: Akkadian alālu, Mandaic hll, Jewish Aramaic hillūlā, with Psa 78:63. ‘Shine’ was weighed as the one idea (praise = make to shine; boast = show off): Ugaritic hll supports the shining only, and the join with praise is Arabic's alone (ahalla/istahalla at the new moon), so it is not claimed. Madness: Ecc 2:2, Psa 102:9 and the boasters of Psa 75:5 are the only bridge. If the shining is judged a second root, the outcome would be ‘two-roots’."
 }

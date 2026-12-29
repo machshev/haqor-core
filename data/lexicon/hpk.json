@@ -3,12 +3,12 @@
   "root": "הפכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalms"
   ],
-  "gloss": "turn, overturn, perversity",
-  "summary": "To turn can transform, overturn or reverse a condition. The same family names overthrow, contrariness, crookedness and the stocks that turn a prisoner’s posture.",
+  "gloss": "turn over: overthrow a city; change into; opposite; crooked, perverse; stocks; (Syriac) turn back",
+  "summary": "To turn a thing over. A dish is wiped and turned on its face (2Ki 21:13), a flat loaf is burnt if it is not turned (Hos 7:8), and a barley loaf tumbles into the camp and turns a tent upside down (Jdg 7:13). Ugaritic and Phoenician have the verb with this meaning, “overturn”.\n\nA city turned over is overthrown, and the nouns מַהְפֵּכָה and הֲפֵכָה are used of Sodom and of what is likened to it (Gen 19:25, 29; Deu 29:22). A thing turned over may show another side, and so the verb is to change into something else: a staff into a snake (Exo 7:15), mourning into dancing (Psa 30:12), Saul into another man (1Sa 10:6). הֵפֶךְ is the opposite, the thing the wrong way round (Ezk 16:34; Isa 29:16). Speech and conduct turned from the straight way are תַּהְפֻּכוֹת and הֲפַכְפַּךְ, the reverse of upright (Pro 21:8).\n\nThe Peshitta's verb is mostly the milder turning: to turn round, turn back, bring back, and to go about. The stocks, מַהְפֶּכֶת, are named from the same turning, perhaps because they twisted the body; the text does not describe them.",
   "words": [
     {
       "word_id": 0,
@@ -17,16 +17,16 @@
         "e.cb.aa"
       ],
       "pos": "verb",
-      "gloss": "turn, overturn",
+      "gloss": "turn over, overthrow; turn into, change",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "turn, transform",
+          "gloss": "turn over, overthrow; turn into",
           "senses": [
             {
               "id": "turn-transform",
-              "gloss": "turn, transform",
-              "definition": "Yahweh turns mourning into dancing and overturns cities.",
+              "gloss": "turn over, overthrow; turn into",
+              "definition": "To turn a thing over, or turn it into its opposite. Yahweh overthrows the cities of the plain, and he turns the psalmist's mourning into dancing.",
               "evidence": [
                 {
                   "ref": "Psa.30.12",
@@ -41,12 +41,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be turned",
+          "gloss": "be turned into; be turned over",
           "senses": [
             {
               "id": "be-turned",
-              "gloss": "be turned",
-              "definition": "The waters and circumstances are turned by Yahweh.",
+              "gloss": "be turned into",
+              "definition": "To become something else, as Moses' staff turned into a snake.",
               "evidence": [
                 {
                   "ref": "Exo.7.15",
@@ -58,12 +58,12 @@
         },
         {
           "stem": "hithpael",
-          "gloss": "turn oneself",
+          "gloss": "turn over and over, turn every way",
           "senses": [
             {
               "id": "turn-oneself",
-              "gloss": "turn oneself",
-              "definition": "A person turns himself or changes course.",
+              "gloss": "turn over and over; be changed",
+              "definition": "To turn about: a loaf tumbles through a camp (Jdg 7:13) and a flaming sword turns every way (Gen 3:24). In 1Sa 10:6, where the form is the passive, Saul is to be turned into another man.",
               "evidence": [
                 {
                   "ref": "1Sa.10.6",
@@ -90,12 +90,13 @@
         "e.cb.ag"
       ],
       "pos": "noun",
-      "gloss": "perversity",
+      "gloss": "perversity, things turned the wrong way",
+      "summary": "What has been turned from the straight: always in the plural, mostly of speech.",
       "senses": [
         {
           "id": "perversity",
           "gloss": "perversity",
-          "definition": "A perverse generation turns away from faithfulness.",
+          "definition": "Speech or conduct turned away from what is right and true. Israel is called a generation of it, children in whom there is no faithfulness, and wisdom saves from the man who speaks so.",
           "evidence": [
             {
               "ref": "Deu.32.20",
@@ -121,11 +122,12 @@
       ],
       "pos": "noun",
       "gloss": "overthrow",
+      "summary": "A city or land turned over, nearly always likened to Sodom and Gomorrah.",
       "senses": [
         {
           "id": "overthrow",
           "gloss": "overthrow",
-          "definition": "The destruction of Sodom is the model for a land overthrown by judgment.",
+          "definition": "The turning over of a city in judgement, so that nothing is left. Sodom and Gomorrah are the pattern.",
           "evidence": [
             {
               "ref": "Deu.29.22",
@@ -155,11 +157,12 @@
       ],
       "pos": "noun",
       "gloss": "stocks",
+      "summary": "Named from turning, perhaps because the prisoner's body was twisted in them; no verse says so.",
       "senses": [
         {
           "id": "stocks",
           "gloss": "stocks",
-          "definition": "Jeremiah is put in stocks that restrain the body.",
+          "definition": "A frame in which a prisoner was held fast. Jeremiah was put in one at the upper gate of Benjamin, after a beating.",
           "evidence": [
             {
               "ref": "Jer.20.2",
@@ -177,12 +180,12 @@
         "e.cb.ab"
       ],
       "pos": "noun",
-      "gloss": "contrary, overturning",
+      "gloss": "the opposite, a turning upside down",
       "senses": [
         {
           "id": "contrary-overturning",
-          "gloss": "contrary, overturning",
-          "definition": "The contrary or overturning opposes the expected order.",
+          "gloss": "turning upside down, the opposite",
+          "definition": "A thing turned the wrong way up. So it is, Isaiah says, when the potter is reckoned as clay and what is made denies its maker.",
           "evidence": [
             {
               "ref": "Isa.29.16",
@@ -210,7 +213,7 @@
         {
           "id": "overthrow-2",
           "gloss": "overthrow",
-          "definition": "God remembers Abraham when he overthrows the cities where Lot lived.",
+          "definition": "The turning over of the cities of the plain, out of which God sent Lot because he remembered Abraham.",
           "evidence": [
             {
               "ref": "Gen.19.29",
@@ -236,12 +239,13 @@
         "e.cb.ad"
       ],
       "pos": "adjective",
-      "gloss": "crooked, perverse",
+      "gloss": "crooked",
+      "summary": "Turning this way and that, the reverse of יָשָׁר, straight.",
       "senses": [
         {
           "id": "crooked-perverse",
-          "gloss": "crooked, perverse",
-          "definition": "The guilty person’s way is crooked, while the pure person’s way is upright.",
+          "gloss": "crooked",
+          "definition": "Turning this way and that, never straight. Such is the way of a guilty man, while what the pure man does is upright.",
           "evidence": [
             {
               "ref": "Pro.21.8",
@@ -260,7 +264,7 @@
       "lemma": "הפַֿכֿ",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "turn, return",
+      "gloss": "turn, turn back; go about; bring back",
       "stems": [
         {
           "stem": "peal",
@@ -269,7 +273,7 @@
             {
               "id": "syriac-turn-back",
               "gloss": "turn back",
-              "definition": "To change direction or return to a place one has left.",
+              "definition": "To turn round, and so to go back to a place one has left or, of swine, to turn on someone.",
               "evidence": [
                 {
                   "ref": "Mat.2.12",
@@ -298,7 +302,7 @@
             {
               "id": "syriac-go-about",
               "gloss": "go about",
-              "definition": "To move through an area.",
+              "definition": "To go about in a region, turning here and there. Jesus and the disciples do so in Galilee.",
               "evidence": [
                 {
                   "ref": "Mat.17.22",
@@ -310,12 +314,12 @@
         },
         {
           "stem": "ethpeel",
-          "gloss": "turn",
+          "gloss": "turn round, change",
           "senses": [
             {
               "id": "syriac-turn",
               "gloss": "turn",
-              "definition": "To turn oneself around or change one's course.",
+              "definition": "To turn round, or to turn from one's way and be changed. No one enters the kingdom of heaven unless he turns and becomes like a child.",
               "evidence": [
                 {
                   "ref": "Mat.18.3",
@@ -331,7 +335,7 @@
         },
         {
           "stem": "aphel",
-          "gloss": "return something",
+          "gloss": "bring back, put back",
           "senses": [
             {
               "id": "syriac-return-something",
@@ -363,11 +367,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "practices, conduct",
+      "summary": "How a person goes about, as the verb is used in Mat 17:22. The step is an inference.",
       "senses": [
         {
           "id": "syriac-practices-conduct",
           "gloss": "practices, conduct",
-          "definition": "The habitual things one does. Paul speaks of putting the body’s practices to death by the Spirit.",
+          "definition": "How one goes about, one's habits. Those of the body are to be put to death by the Spirit.",
           "evidence": [
             {
               "ref": "Rom.8.13",
@@ -384,11 +389,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "counterargument, objection",
+      "summary": "What is turned back against another's words.",
       "senses": [
         {
           "id": "syriac-counterargument",
           "gloss": "counterargument, objection",
-          "definition": "An argument put forward against a teaching. Timothy is to guard what was entrusted to him and avoid the objections raised in the name of knowledge.",
+          "definition": "An argument turned against a teaching. Timothy is to flee those of the false knowledge.",
           "evidence": [
             {
               "ref": "1Ti.6.20",
@@ -570,5 +576,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The proper place names Hor and Hara are not derivatives of the turning root and are omitted. The remaining lexical forms and verbal stems are retained."
+  "note": "The proper place names Hor and Hara are not derivatives of the turning root and are omitted. The remaining lexical forms and verbal stems are retained.\n\nRoot idea (2026-12-29): Turn over: bodily uses in 2Ki 21:13, Hos 7:8, Jdg 7:13 (not yet cited in senses) with Ugaritic and Phoenician. Verse faults: Gen 19:26 under turn-transform is Lot's wife; the overthrow is 19:25. 1Sa 10:6 is niphal (וְנֶהְפַּכְתָּ) but cited under the hithpael; Gen 3:24, Jdg 7:13 are true hithpaels. The entry's old line that waters are turned (Exo 7:15) is from Exo 7:17."
 }

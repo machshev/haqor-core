@@ -3,9 +3,9 @@
   "root": "גזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "cut, section, form",
-  "summary": "A section of an animal that has been divided. The smoking firepot and flaming torch pass between the pieces Abram has laid out. In the rite of יוֹם הַכִּפֻּרִים, the day of the coverings, גְּזֵרָה describes the isolated land into which the goat is sent. גִּזְרָה can describe a person’s figure or a separate area of the temple precinct.",
+  "updated": "2026-12-29",
+  "gloss": "cut apart: divide; piece; land cut off; axe; decree; diviner; circumcise; island",
+  "summary": "To cut through, so that what was one is two. Solomon orders the living child cut in two (1Ki 3:25); Yahweh cut the Sea of Reeds into parts (Psa 136:13), the noun there being the one used of the halves Abram laid out (Gen 15:17). Ugaritic has the same noun, “piece”, and Aramaic the same verb.\n\nWhat is cut off stands apart from the rest. אֶרֶץ גְּזֵרָה is the land cut off from people, where the goat carries Israel's iniquities (Lev 16:22); גִּזְרָה is the yard set apart beside the temple (Ezk 41:12); and the Peshitta's island is land cut off by water. The מַגְזֵרָה is the axe, the tool that cuts. To circumcise is to cut, in Aramaic and Ge'ez too.\n\nA matter may also be cut, that is, decided: what “was cut” against Vashti is what was decreed (Est 2:1), and so גְּזֵרָה in Daniel is a decree. The Aramaic diviners, גָּזְרִין, may be those who decide or determine what is to come; the text does not explain their name.\n\nTwo words are joined to cutting only by inference: גִּזְרָה as a person's figure, his cut or shape (Lam 4:7), and the Peshitta's word for a flock.",
   "words": [
     {
       "word_id": 0,
@@ -16,8 +16,8 @@
       "senses": [
         {
           "id": "piece-cut-in-two",
-          "gloss": "piece cut in two",
-          "definition": "A section of an animal that has been divided. The smoking firepot and flaming torch pass between the pieces Abram has laid out.",
+          "gloss": "piece, half",
+          "definition": "One of the halves of an animal cut through. Abram lays them opposite each other, and the smoking firepot and flaming torch pass between them.",
           "evidence": [
             {
               "ref": "Gen.15.17",
@@ -41,6 +41,7 @@
       "lemma": "גְּזֵרָה",
       "pos": "adjective",
       "gloss": "cut off, isolated",
+      "summary": "Land cut off from where people live.",
       "bdb": [
         "c.bp.ae"
       ],
@@ -48,7 +49,7 @@
         {
           "id": "cut-off-isolated",
           "gloss": "cut off, isolated",
-          "definition": "Describes the land to which the live goat carries Israel's iniquities. The man leading it releases it in the wilderness.",
+          "definition": "Cut off from where people live, of the land to which the goat bears Israel's iniquities, never to come back.",
           "evidence": [
             {
               "ref": "Lev.16.22",
@@ -94,19 +95,19 @@
       "word_id": 3,
       "lemma": "גָּזַר",
       "pos": "verb",
-      "gloss": "cut in two",
+      "gloss": "cut through, cut in two",
       "bdb": [
         "c.bp.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "cut in two",
+          "gloss": "cut in two, cut through",
           "senses": [
             {
               "id": "cut-in-two",
               "gloss": "cut in two",
-              "definition": "To cut something into separate pieces. Solomon calls for a sword and orders that half of the child be given to each woman.",
+              "definition": "To cut a thing through, so that it is parted. Solomon orders the living child cut in two, with half for each woman.",
               "evidence": [
                 {
                   "ref": "1Ki.3.25",
@@ -131,7 +132,8 @@
       "word_id": 4,
       "lemma": "גִּזְרָה",
       "pos": "noun",
-      "gloss": "form, separate area",
+      "gloss": "figure; area set apart",
+      "summary": "What is cut: the cut or shape of a body, and a space cut off from what is around it. The first is an inference, as the word is so used once.",
       "bdb": [
         "c.bp.af"
       ],
@@ -140,7 +142,7 @@
         {
           "id": "bodily-form",
           "gloss": "form, figure",
-          "definition": "The visible form of a person. The poet compares the Nazirites’ appearance to sapphire.",
+          "definition": "The shape of a person, perhaps as cut out by a craftsman. The poet likens that of the Nazirites to sapphire.",
           "evidence": [
             {
               "ref": "Lam.4.7",
@@ -151,7 +153,7 @@
         {
           "id": "separate-area",
           "gloss": "separate area",
-          "definition": "A distinct area in the temple plan. Ezekiel measures the building facing it on the west and gives its dimensions in relation to the temple.",
+          "definition": "A space kept clear and apart, between the temple and the building west of it.",
           "evidence": [
             {
               "ref": "Ezk.41.12",
@@ -172,7 +174,8 @@
       "word_id": 5,
       "lemma": "גְּזַר",
       "pos": "verb",
-      "gloss": "cut out, practice divination",
+      "gloss": "cut out; decide, divine",
+      "summary": "The passive is said of a stone cut from a mountain. The participle names a class of diviners, perhaps as those who decide what is to come, as the noun “decree” is from the same verb; Daniel does not explain it.",
       "lang": "arc",
       "bdb": [
         "xc.ad.aa"
@@ -185,7 +188,7 @@
             {
               "id": "diviner",
               "gloss": "diviner",
-              "definition": "The active participle names court specialists called to disclose the meaning of dreams or writing.",
+              "definition": "One of a class of court experts asked to tell the meaning of dreams and writing. Their name is from the verb “cut”, perhaps in its sense “decide”.",
               "evidence": [
                 {
                   "ref": "Dan.2.27",
@@ -258,6 +261,7 @@
       "lemma": "גְּזֵרָה",
       "pos": "noun",
       "gloss": "decree",
+      "summary": "A thing cut, that is, decided. Hebrew has the verb so in Est 2:1.",
       "lang": "arc",
       "bdb": [
         "xc.ad.ab"
@@ -267,7 +271,7 @@
         {
           "id": "decree",
           "gloss": "decree",
-          "definition": "A decision pronounced with authority. The watcher's decree sets the terms of the king's humiliation.",
+          "definition": "A matter decided and declared, which will stand. The sentence on the king is by the decree of the watchers.",
           "evidence": [
             {
               "ref": "Dan.4.14",
@@ -291,6 +295,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "circumcise",
+      "summary": "The root's cutting, used of this one act, as in Ge'ez and Mandaic.",
       "stems": [
         {
           "stem": "peal",
@@ -344,11 +349,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "flock",
+      "summary": "How a flock goes with cutting is not shown. It may be a part cut off from a larger number; no verse says so.",
       "senses": [
         {
           "id": "syriac-flock",
           "gloss": "flock",
-          "definition": "A group of sheep, used as an address to the disciples. Jesus reassures the little flock of the Father's generosity.",
+          "definition": "A flock of sheep. Jesus calls the disciples a little flock and tells them not to fear.",
           "evidence": [
             {
               "ref": "Luk.12.32",
@@ -394,11 +400,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "island",
+      "summary": "Land cut off from the mainland by water, as Arabic explains its same word.",
       "senses": [
         {
           "id": "syriac-island",
           "gloss": "island",
-          "definition": "Land surrounded by water. The travelers cross Cyprus and later encounter islands on the voyage to Rome.",
+          "definition": "Land cut off by water on every side, such as Cyprus.",
           "evidence": [
             {
               "ref": "Act.13.6",
@@ -715,5 +722,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Cut through: Ugaritic, Aramaic and scripture agree. Decide = cut in Est 2:1 and Job 22:28, neither yet cited in a sense; the entry also lacks the niphal ‘be cut off’ (Isa 53:8; Ezk 37:11; Lam 3:54). Flock: Arabic jazar ‘sheep for slaughter’ is only possible and was not leaned on."
 }
