@@ -130,6 +130,35 @@
       "note": "Staying long in one place and holding back answer to the hiphil “continue long, tarry” (the cloud that stayed long on the tabernacle, Num 9:19); but Lane gives no sense of length in space, and the senses he gives may all come from camels staying among arāk trees, so the tie is uncertain.",
       "relation": "possible",
       "translit": "ʾaraka"
+    },
+    {
+      "id": "mand-ark",
+      "lang": "arc",
+      "form": "ࡀࡓࡊ",
+      "translit": "ark, ʿrk; arika",
+      "gloss": "Mandaic: be long, be prolonged, last a long time; grow; (arika) long",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 37, ARK and arika (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-rkm",
+      "lang": "sem",
+      "form": "𐩱𐩧𐩫𐩣",
+      "translit": "ʾrkm",
+      "gloss": "Sabaic: an indefinite length of time, eternity; (l-ʾrkn) for ever",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 27, ʾRK (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -252,7 +281,7 @@
     "measurement"
   ],
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -263,7 +292,8 @@
         "akk-araku",
         "uga-ark",
         "phn-ark",
-        "arc-arikh"
+        "arc-arikh",
+        "mand-ark"
       ],
       "gender": "m",
       "gloss": "length; length (of days); patience",
@@ -401,6 +431,9 @@
           "kin": [
             "prolong-days",
             "arc-arkah-prolonging"
+          ],
+          "cognate_ids": [
+            "sab-rkm"
           ]
         },
         {
@@ -503,7 +536,8 @@
         "akk-araku",
         "uga-ark",
         "phn-ark",
-        "arc-arikh"
+        "arc-arikh",
+        "mand-ark"
       ],
       "gloss": "be long; prolong (days), lengthen; continue long; make (anger) long",
       "lemma": "אָרַךְ",
@@ -829,7 +863,8 @@
       "cognate_ids": [
         "akk-araku",
         "phn-ark",
-        "arc-arikh"
+        "arc-arikh",
+        "mand-ark"
       ],
       "gloss": "long (in the construct): long of nostrils, slow to anger",
       "greek": [
@@ -1134,7 +1169,8 @@
       "cognate_ids": [
         "akk-araku",
         "phn-ark",
-        "arc-arikh"
+        "arc-arikh",
+        "mand-ark"
       ],
       "gloss": "long",
       "lemma": "אָרֹךְ",
@@ -1175,7 +1211,9 @@
       ],
       "cognate_ids": [
         "arc-arikh",
-        "akk-araku"
+        "akk-araku",
+        "mand-ark",
+        "sab-rkm"
       ],
       "gender": "f",
       "gloss": "prolonging, lengthening (of time)",
@@ -1240,7 +1278,8 @@
       "word_id": 7,
       "cognate_ids": [
         "arc-arikh",
-        "akk-araku"
+        "akk-araku",
+        "mand-ark"
       ],
       "gender": "m",
       "gloss": "length",
@@ -1274,7 +1313,8 @@
       "word_id": 8,
       "cognate_ids": [
         "arc-arikh",
-        "akk-araku"
+        "akk-araku",
+        "mand-ark"
       ],
       "gloss": "(aphel) lengthen, make long",
       "lang": "syc",
@@ -1343,6 +1383,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-ark"
       ]
     }
   ]

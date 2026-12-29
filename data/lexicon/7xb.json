@@ -3,7 +3,7 @@
   "root": "חשב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "thought",
     "planning",
@@ -31,7 +31,9 @@
         "syc-hshb",
         "phn-hsb",
         "akk-hashabu",
-        "egy-hsb"
+        "egy-hsb",
+        "gez-hasaba",
+        "mand-hshb"
       ],
       "summary": "About a hundred and twenty times, in four stems. Its core is reckoning in the mind: working out a plan, counting up a sum, setting a thing down as something or to someone's account. The qal plans and reckons; the niphal is to be reckoned or regarded; the piel calculates and considers; the participle חֹשֵׁב is the designer of the tabernacle's woven work.",
       "stems": [
@@ -730,7 +732,9 @@
       "cognate_ids": [
         "ar-hasaba",
         "arc-chashav",
-        "syc-hshb"
+        "syc-hshb",
+        "mand-hshb",
+        "mand-hushbana"
       ],
       "summary": "Fifty-six times, most often plural, with the construct מַחֲשֶׁבֶת. What the heart works out: thoughts, plans and purposes, of men and of Yahweh; and in Exodus and Chronicles the designs of skilled craftsmen, as the verb's participle is the designer.",
       "senses": [
@@ -1010,7 +1014,10 @@
         "ar-hasaba",
         "syc-hshb",
         "arc-chashav",
-        "egy-hsb"
+        "egy-hsb",
+        "gez-hasaba",
+        "mand-hushbana",
+        "uga-htbn"
       ],
       "summary": "Three times, all in Ecclesiastes. The place name Heshbon is spelled the same but is another word.",
       "senses": [
@@ -1148,7 +1155,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "mand-hushbana"
+      ]
     },
     {
       "word_id": 5,
@@ -1162,7 +1172,9 @@
       "cognate_ids": [
         "arc-chashav",
         "syc-hshb",
-        "ar-hasaba"
+        "ar-hasaba",
+        "gez-hasaba",
+        "mand-hshb"
       ],
       "summary": "Once in Daniel's Aramaic, the passive participle.",
       "stems": [
@@ -1198,7 +1210,9 @@
       "gloss": "reckon, count, impute; (ethpeel) be reckoned; (ethpaal) think, reason",
       "cognate_ids": [
         "syc-hshb",
-        "ar-hasaba"
+        "ar-hasaba",
+        "gez-hasaba",
+        "mand-hshb"
       ],
       "summary": "The Peshitta's verb of the root, for λογίζομαι and διαλογίζομαι. In Romans 4 it carries Gen 15:6 and Psa 32:2 in the same root as the Hebrew, so that Paul's argument reads in the words of the verses he expounds.",
       "stems": [
@@ -1360,7 +1374,9 @@
       "gloss": "thought, reasoning",
       "cognate_ids": [
         "syc-hshb",
-        "ar-hasaba"
+        "ar-hasaba",
+        "mand-hshb",
+        "mand-hushbana"
       ],
       "summary": "The Peshitta's word for the thoughts of the heart, for διαλογισμός, ἐνθύμησις and λογισμός.",
       "senses": [
@@ -1419,7 +1435,10 @@
       "gloss": "reckoning, account",
       "cognate_ids": [
         "syc-hshb",
-        "ar-hasaba"
+        "ar-hasaba",
+        "gez-hasaba",
+        "mand-hushbana",
+        "uga-htbn"
       ],
       "summary": "The Peshitta's word for a settling of accounts, where the Greek has λόγος.",
       "senses": [
@@ -1463,7 +1482,8 @@
       "gloss": "thought, reckoning",
       "cognate_ids": [
         "syc-hshb",
-        "ar-hasaba"
+        "ar-hasaba",
+        "mand-hushbana"
       ],
       "summary": "Once in the Peshitta's New Testament, in the plural; the verb's noun of what the mind reckons.",
       "senses": [
@@ -1614,6 +1634,81 @@
         {
           "source": "tla",
           "locator": "tla109870, ḥsb “to count; to reckon; to distribute” (Wb 3, 166.11–167.15)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hasaba",
+      "lang": "gez",
+      "form": "ሐሰበ",
+      "translit": "ḥasaba",
+      "gloss": "compute, reckon; impute to someone; think, esteem, take account of; (ḥasāb) computation, reckoning",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "It imputes sins to a man (Psa 32:1 in Ge'ez) as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐሰበ, 1 Chronicles 27:23 and Psalm 31:1 in the Greek numbering (TraCES Lb82ec2767a384d5b9d0b600ea104388f)"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐሳብ, Ecclesiastes 7:25 (TraCES Lcbd918ad4775471493c80c831969a58f)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hshb",
+      "lang": "arc",
+      "form": "ࡄࡔࡁ",
+      "translit": "hšb",
+      "gloss": "Mandaic: think out, plan, reckon, count, plot, scheme; (ethpeel) be counted, be reckoned",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 154, HŠB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hushbana",
+      "lang": "arc",
+      "form": "ࡄࡅࡔࡁࡀࡍࡀ",
+      "translit": "hušbana",
+      "gloss": "Mandaic: reflection, reckoning, calculation, accounting, scheming, plan",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 138, hušbana (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-htbn",
+      "lang": "uga",
+      "form": "𐎈𐎘𐎁𐎐",
+      "translit": "ḥṯbn, ḥṯb",
+      "gloss": "balance of an account; (ḥṯb) bill",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "ṯ"
+      },
+      "note": "The meaning fits חֶשְׁבּוֹן, but Ugaritic ṯ does not agree with Arabic s and Aramaic š in the other cognates, which point to š. The Ugaritic word may be another root or an irregular form.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004860, ḥṯbn [balance]; x000004850, ḥṯb [bill]"
         }
       ]
     }

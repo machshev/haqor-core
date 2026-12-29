@@ -3,7 +3,7 @@
   "root": "בטנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "birth"
@@ -36,6 +36,11 @@
             {
               "ref": "Pro.13.25"
             }
+          ],
+          "cognate_ids": [
+            "phn-btn",
+            "arc-bitna",
+            "mand-btn"
           ]
         },
         {
@@ -54,6 +59,10 @@
             {
               "ref": "Jer.1.5"
             }
+          ],
+          "cognate_ids": [
+            "arc-bitna",
+            "mand-btn"
           ]
         },
         {
@@ -108,7 +117,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-betan",
+        "mand-btn"
+      ]
     },
     {
       "word_id": 2,
@@ -134,7 +147,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "arc-betan",
+        "mand-btn"
+      ]
     },
     {
       "word_id": 3,
@@ -191,6 +208,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-betan",
+        "mand-btn"
       ]
     }
   ],
@@ -276,6 +297,63 @@
         {
           "source": "lane",
           "locator": "Book I p. 219, n2798"
+        }
+      ]
+    },
+    {
+      "id": "phn-btn",
+      "lang": "phn",
+      "form": "𐤁𐤈𐤍",
+      "translit": "bṭn",
+      "gloss": "belly",
+      "relation": "cognate",
+      "note": "Used of a man's belly in a letter from Akko, “on belly and on back”, and of the front of a statue in a Neo-Punic inscription.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 100, BṬN, EA 232.9/11 and KAI 119.1/2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-bitna",
+      "lang": "arc",
+      "form": "בִּטְנָא",
+      "translit": "biṭnā",
+      "gloss": "belly (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בִּטְנָא (B00525), Targum of Judges 13:5"
+        }
+      ]
+    },
+    {
+      "id": "arc-betan",
+      "lang": "arc",
+      "form": "בְּטַן",
+      "translit": "bəṭan",
+      "gloss": "be pregnant (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּטַן (B00523), Targum of Proverbs 25:23"
+        }
+      ]
+    },
+    {
+      "id": "mand-btn",
+      "lang": "arc",
+      "form": "ࡁࡈࡍ",
+      "translit": "bṭn",
+      "gloss": "Mandaic: grow a belly, swell, be pregnant, conceive; (baṭna) large belly, pregnant belly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 58, BṬN; p. 47, baṭna (read from the page images)"
         }
       ]
     }

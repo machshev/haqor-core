@@ -3,7 +3,7 @@
   "root": "צדק",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "righteousness",
     "justice",
@@ -124,6 +124,9 @@
           "kin": [
             "be-in-the-right",
             "declare-righteous"
+          ],
+          "cognate_ids": [
+            "akk-saduq"
           ]
         },
         {
@@ -358,7 +361,10 @@
       "cognate_ids": [
         "phn-tsdq",
         "gez-tsedq",
-        "sab-tsdq"
+        "sab-tsdq",
+        "uga-tsdq-justice",
+        "mand-zidqa",
+        "arc-tsidqeta"
       ],
       "summary": "About 155 times. More than צֶדֶק it is righteousness done: a man's deeds, the king's rule, Yahweh's acts of deliverance (plural צִדְקוֹת), and the righteousness reckoned to Abraham.",
       "senses": [
@@ -810,7 +816,8 @@
       "cognate_ids": [
         "phn-tsdq",
         "gez-tsedq",
-        "sab-tsdq"
+        "sab-tsdq",
+        "uga-tsdq-justice"
       ],
       "summary": "About 120 times. It names the quality of being right by the standard: of a weight and measure, of a judgment, of words, of a man's way and of God's rule; and the right that is vindicated when God judges.",
       "senses": [
@@ -1349,7 +1356,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-sadaqa"
+                "ar-sadaqa",
+                "akk-saduq"
               ],
               "kin": [
                 "in-the-right"
@@ -1640,7 +1648,9 @@
         "xr.ac.ae"
       ],
       "cognate_ids": [
-        "phn-tsdq"
+        "phn-tsdq",
+        "mand-zidqa",
+        "arc-tsidqeta"
       ],
       "summary": "Once, in Daniel's counsel to Nebuchadnezzar. Its parallel, “showing mercy to the poor”, shows righteousness as right dealing with the needy, as the Hebrew צְדָקָה of Psa 112:9 and the Peshitta's זֵדְקְתָא “alms”.",
       "senses": [
@@ -1857,7 +1867,9 @@
       "gloss": "righteousness",
       "cognate_ids": [
         "phn-tsdq",
-        "gez-tsedq"
+        "gez-tsedq",
+        "uga-tsdq-justice",
+        "mand-zidqa"
       ],
       "senses": [
         {
@@ -1913,7 +1925,9 @@
       "gender": "f",
       "gloss": "alms, charity",
       "cognate_ids": [
-        "ar-sadaqa-alms"
+        "ar-sadaqa-alms",
+        "mand-zidqa",
+        "arc-tsidqeta"
       ],
       "summary": "The Peshitta's word for alms, where the Greek has ἐλεημοσύνη: righteousness shown in gifts to the poor, as Daniel's צִדְקָה beside “mercy to the poor” (Dan 4:24).",
       "senses": [
@@ -1963,7 +1977,8 @@
       "gender": "m",
       "gloss": "propriety, what is proper",
       "cognate_ids": [
-        "sab-tsdq"
+        "sab-tsdq",
+        "mand-zidqa"
       ],
       "summary": "Once in the Peshitta New Testament (1Co 7:31): those who use this world are not to go outside the זֵדְקָא of its use, what is proper and right for it. With one use its range cannot be fixed further.",
       "senses": [
@@ -2204,6 +2219,66 @@
           "source": "jastrow-1903",
           "locator": "s.v. צַדִּיק ² (R00114)",
           "note": "Targ. Ps. XXXVII 21; V 13; XI 7; plural צַדִּיקִין Ib. I 5; XIV 5."
+        }
+      ]
+    },
+    {
+      "id": "uga-tsdq-justice",
+      "lang": "uga",
+      "form": "𐎕𐎄𐎖",
+      "translit": "ṣdq",
+      "gloss": "justice",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005080, ṣdq [justice]"
+        }
+      ]
+    },
+    {
+      "id": "mand-zidqa",
+      "lang": "arc",
+      "form": "ࡆࡉࡃࡒࡀ",
+      "translit": "zidqa",
+      "gloss": "Mandaic: righteousness, a due, pious offering, alms, charity",
+      "relation": "cognate",
+      "note": "It has z for ṣ before d, as Syriac does. One word covers what is right, what is due and what is given to the poor.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 165, zidqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsidqeta",
+      "lang": "arc",
+      "form": "צִדְקְתָא",
+      "translit": "ṣidqəṯā",
+      "gloss": "righteousness; almsgiving, charity (Jewish Aramaic)",
+      "relation": "possible",
+      "note": "The Targums use it for Hebrew צְדָקָה and keep its צ, where Syriac and Mandaic have z, so it may be taken from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צִדְקְתָא (R00128), Targum of Psalm 11:7 and Berakhot 6b"
+        }
+      ]
+    },
+    {
+      "id": "akk-saduq",
+      "lang": "akk",
+      "form": "ṣaduq",
+      "translit": "ṣaduq",
+      "gloss": "right, true",
+      "relation": "loan",
+      "note": "Found only in the Amarna letters and taken there from a West Semitic language, so it is an early Canaanite use and not a separate Akkadian witness.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣaduq I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3aduq%20I"
         }
       ]
     }

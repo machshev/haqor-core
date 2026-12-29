@@ -3,7 +3,7 @@
   "root": "עפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "earth",
     "animals",
@@ -84,7 +84,8 @@
       "gender": "m",
       "cognate_ids": [
         "arc-afra",
-        "akk-eperu"
+        "akk-eperu",
+        "mand-apra"
       ]
     },
     {
@@ -145,6 +146,9 @@
             {
               "ref": "Sng.4.5"
             }
+          ],
+          "cognate_ids": [
+            "ar-ghufr"
           ]
         }
       ],
@@ -211,7 +215,8 @@
         "ar-afar",
         "arc-afra",
         "phn-pr",
-        "uga-pr"
+        "uga-pr",
+        "mand-apra"
       ]
     },
     {
@@ -235,7 +240,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-afra"
+        "arc-afra",
+        "mand-apra"
       ]
     }
   ],
@@ -392,6 +398,38 @@
         {
           "source": "oracc",
           "locator": "armep x000006240, abāru [lead] N"
+        }
+      ]
+    },
+    {
+      "id": "mand-apra",
+      "lang": "arc",
+      "form": "ࡀࡐࡓࡀ",
+      "translit": "apra",
+      "gloss": "Mandaic: dust, ashes",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 32, apra (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ghufr",
+      "lang": "ar",
+      "form": "غُفْرٌ",
+      "translit": "ġufr",
+      "gloss": "the young of the mountain-goat",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "It matches עֹפֶר in vowel pattern and in naming the young of a wild grazing animal. Its first sound is ġ, not the ʿ of “dust”. If this is the true cognate, the fawn is not named from dust, as the Arabic yaʿfūr would suggest. The two cannot both be right.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2273, root غفر, غُفْرٌ (n32102)"
         }
       ]
     }

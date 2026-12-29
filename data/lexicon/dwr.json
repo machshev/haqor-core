@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "דור",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "time",
     "generation",
@@ -28,7 +28,8 @@
         "d.az.ac"
       ],
       "cognate_ids": [
-        "uga-dr"
+        "uga-dr",
+        "mand-dara"
       ],
       "senses": [
         {
@@ -387,7 +388,9 @@
             "medor-dwelling"
           ],
           "cognate_ids": [
-            "ar-dar"
+            "ar-dar",
+            "mand-dur",
+            "mand-daura"
           ],
           "evidence": [
             {
@@ -720,6 +723,9 @@
               "role": "defining",
               "note": "“I will camp against you כַדּוּר”, beside besieging with a post and raising siege works."
             }
+          ],
+          "cognate_ids": [
+            "mand-daura"
           ]
         }
       ]
@@ -781,7 +787,9 @@
               "definition": "To live in a place: the psalmist would rather stand at the threshold of God’s house than dwell in the tents of wickedness.",
               "cognate_ids": [
                 "ar-dar",
-                "arc-dur"
+                "arc-dur",
+                "mand-dur",
+                "mand-daura"
               ],
               "kin": [
                 "dor-dwelling",
@@ -849,6 +857,10 @@
                   "ref": "Dan.4.32",
                   "note": "“All the dwellers of the earth are counted as nothing.”"
                 }
+              ],
+              "cognate_ids": [
+                "mand-dur",
+                "mand-daura"
               ]
             }
           ],
@@ -878,7 +890,8 @@
       "cognate_ids": [
         "uga-dr",
         "phn-dr-time",
-        "akk-daru"
+        "akk-daru",
+        "mand-dara"
       ],
       "senses": [
         {
@@ -917,7 +930,9 @@
       ],
       "cognate_ids": [
         "ar-dar",
-        "arc-dur"
+        "arc-dur",
+        "mand-dur",
+        "mand-daura"
       ],
       "senses": [
         {
@@ -993,7 +1008,8 @@
       "summary": "The Peshitta’s ܕܪܐ (dārā), for γενεά where it means generations or ages; elsewhere it uses ܫܪܒܬܐ.",
       "cognate_ids": [
         "uga-dr",
-        "phn-dr-time"
+        "phn-dr-time",
+        "mand-dara"
       ],
       "senses": [
         {
@@ -1057,7 +1073,9 @@
       "summary": "The Peshitta’s ܕܝܪܐ (dayrā), a dwelling or fold; once, in Act 1:20, where Psa 69:26 is quoted.",
       "cognate_ids": [
         "ar-dar",
-        "arc-dur"
+        "arc-dur",
+        "mand-dur",
+        "mand-daura"
       ],
       "senses": [
         {
@@ -1331,6 +1349,49 @@
           "source": "jastrow-1903",
           "locator": "s.v. מְדוּרְתָּא (M00277), with מְדוּרָה (M00276)",
           "note": "מְדוּרָה “row, pile of wood, fire”; מְדוּרְתָּא “ch. same. Bets. 32ᵇ; Erub. 101ᵃ”"
+        }
+      ]
+    },
+    {
+      "id": "mand-dara",
+      "lang": "arc",
+      "form": "ࡃࡀࡓࡀ",
+      "translit": "dara",
+      "gloss": "Mandaic: age, time, epoch, generation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 100, dar 1, dara 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-dur",
+      "lang": "arc",
+      "form": "ࡃࡅࡓ",
+      "translit": "dur",
+      "gloss": "Mandaic: dwell, stay, live in, inhabit; turn (around)",
+      "relation": "cognate",
+      "note": "The one verb has both dwelling and turning round.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 105, DUR 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-daura",
+      "lang": "arc",
+      "form": "ࡃࡀࡅࡓࡀ",
+      "translit": "daura",
+      "gloss": "Mandaic: home, abode, dwelling, circuit, the country round",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 99, daura (read from the page image)"
         }
       ]
     }

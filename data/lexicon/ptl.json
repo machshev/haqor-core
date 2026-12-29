@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "פתל",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "twisting",
     "deceit",
@@ -26,7 +26,10 @@
       "cognate_ids": [
         "akk-pitiltu",
         "ar-fatala",
-        "akk-patalu"
+        "akk-patalu",
+        "arc-petilta",
+        "mand-ptl",
+        "mand-ptiliata"
       ],
       "summary": "The root’s commonest word after the name: a twisted cord or thread, of flax, linen, blue wool or beaten gold, used to tie, bind and measure. Akkadian pitiltu “cord, string” and Arabic fatīl “twisted; slender cord” are the same word.",
       "senses": [
@@ -148,7 +151,8 @@
         "akk-patalu",
         "arc-petal",
         "syc-patal",
-        "gez-fatala"
+        "gez-fatala",
+        "mand-ptl"
       ],
       "summary": "Five uses, none in the qal. The niphal is to be twisted: of Rachel, twisting herself with her sister in a wrestling contest, and as a participle of what is crooked, set beside עִקֵּשׁ. The hithpael is Yahweh showing himself twisted to the crooked. Arabic and Aramaic use the same verb of twisting a man from his course by deceit, and of perverting.",
       "stems": [
@@ -343,7 +347,8 @@
       "cognate_ids": [
         "ar-fatala",
         "akk-patalu",
-        "arc-petal"
+        "arc-petal",
+        "mand-ptl"
       ],
       "summary": "Used once, of Israel in the Song of Moses. The form repeats the last two letters of the root (פְּתַל-תֹּל), which marks twisting upon twisting.",
       "senses": [
@@ -585,6 +590,48 @@
         {
           "source": "wiktionary",
           "locator": "Proto-Semitic *patal-, verb, descendants: Ge'ez ፈተለ (fätälä)"
+        }
+      ]
+    },
+    {
+      "id": "arc-petilta",
+      "lang": "arc",
+      "form": "פְּתִילְתָּא",
+      "translit": "pətīltā",
+      "gloss": "wick; twisted string (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּתִילְתָּא, פְּתִילָא (Q02168), Gittin 69a, “let him twist two strings”"
+        }
+      ]
+    },
+    {
+      "id": "mand-ptl",
+      "lang": "arc",
+      "form": "ࡐࡕࡋ",
+      "translit": "ptl",
+      "gloss": "Mandaic: twist",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 385, PTL (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ptiliata",
+      "lang": "arc",
+      "form": "ࡐࡕࡉࡋࡉࡀࡕࡀ",
+      "translit": "ptiliata",
+      "gloss": "Mandaic: wicks (plural)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 384, ptiliata (read from the page image)"
         }
       ]
     }

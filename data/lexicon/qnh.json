@@ -3,7 +3,7 @@
   "root": "קנה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "acquiring",
     "buying",
@@ -34,7 +34,8 @@
         "arc-qena",
         "ar-iqtana",
         "gez-qanaya",
-        "sab-qny"
+        "sab-qny",
+        "mand-qna"
       ],
       "summary": "About eighty-five times, nearly all qal. Its core is getting something so that it becomes one's own; most often by paying for it (with silver, at a price, from someone), and its opposite is מָכַר “sell”. Ezk 8:3 הַמַּקְנֶה, “which provokes jealousy”, is the hiphil of קנא, not this verb.",
       "stems": [
@@ -541,7 +542,9 @@
       ],
       "cognate_ids": [
         "arc-qena",
-        "sab-mqny"
+        "sab-mqny",
+        "phn-mqn",
+        "mand-qiniana"
       ],
       "summary": "What one has gotten, and so a herdsman's wealth: flocks and herds, donkeys and camels together. “Possessions of flocks and possessions of herds” (Gen 26:14) shows the sense acquired, and Sabaean qny and the Targums' Aramaic qinyānā also go from possessions to livestock.",
       "senses": [
@@ -680,7 +683,8 @@
         "uga-qn",
         "phn-qn",
         "arc-qanya",
-        "ar-qanah"
+        "ar-qanah",
+        "mand-qaina"
       ],
       "summary": "The reed of the Nile and the marsh, and things made of it or shaped like it: a hollow, jointed stem. Its cognates (Akkadian qanû, Ugaritic qn, Punic qn, Aramaic and Syriac qanyā) are all “reed” and never “acquire”, and the West Semitic forms may go back to Akkadian qanû; the link to the verb is not known.",
       "senses": [
@@ -949,7 +953,8 @@
       ],
       "cognate_ids": [
         "akk-qanu-v",
-        "arc-qena"
+        "arc-qena",
+        "mand-qna"
       ],
       "senses": [
         {
@@ -1039,7 +1044,9 @@
       "cognate_ids": [
         "akk-qanu-v",
         "arc-qena",
-        "sab-mqny"
+        "sab-mqny",
+        "phn-mqn",
+        "mand-qiniana"
       ],
       "senses": [
         {
@@ -1225,7 +1232,8 @@
         "akk-qanu-v",
         "ar-iqtana",
         "arc-qena",
-        "sab-qny"
+        "sab-qny",
+        "mand-qna"
       ],
       "sedra_root": 1679,
       "summary": "The Peshitta's ܩܢܐ (qnā), for κτάομαι and its kin: the same verb as Hebrew קָנָה, with the Aramaic final א."
@@ -1242,7 +1250,9 @@
       "summary": "The Peshitta's ܩܢܝܢܐ (qenyānā): the same word as Hebrew קִנְיָן.",
       "cognate_ids": [
         "arc-qena",
-        "sab-mqny"
+        "sab-mqny",
+        "phn-mqn",
+        "mand-qiniana"
       ],
       "senses": [
         {
@@ -1300,7 +1310,8 @@
       "summary": "The Peshitta's ܩܢܝܐ (qanyā): the same word as Hebrew קָנֶה, where the Greek has κάλαμος.",
       "cognate_ids": [
         "akk-qanu-n",
-        "arc-qanya"
+        "arc-qanya",
+        "mand-qaina"
       ],
       "senses": [
         {
@@ -1622,6 +1633,63 @@
           "source": "wiktionary",
           "locator": "Arabic قناة (qanāh), noun",
           "note": "“channel, canal”; “spear, lance”; “From Aramaic קַנְיָא / ܩܢܝܐ (qanyā, ‘reed, cane, tube’), from Akkadian qanûm”."
+        }
+      ]
+    },
+    {
+      "id": "phn-mqn",
+      "lang": "phn",
+      "form": "𐤌𐤒𐤍𐤀، 𐤌𐤒𐤍𐤕",
+      "translit": "mqnʾ, mqnt",
+      "gloss": "livestock, cattle; property",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 309–310, MQN I, KAI 69.15; p. 310, MQNT, KAI 138.3/6 (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qna",
+      "lang": "arc",
+      "form": "ࡒࡍࡀ",
+      "translit": "qna",
+      "gloss": "Mandaic: acquire, obtain, possess, gain possession of",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 413, QNA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qiniana",
+      "lang": "arc",
+      "form": "ࡒࡉࡍࡉࡀࡍࡀ",
+      "translit": "qiniana",
+      "gloss": "Mandaic: property, possessions (cattle, herds, estate)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 411, qiniana (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qaina",
+      "lang": "arc",
+      "form": "ࡒࡀࡉࡍࡀ",
+      "translit": "qaina",
+      "gloss": "Mandaic: reed, cane, stalk, rod, shaft, reed-pen; the Balance (the sign of the zodiac)",
+      "relation": "cognate",
+      "note": "The y and n have changed places. The Balance is named from the reed, as the beam of a scale is in Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 400, qaina (read from the page image)"
         }
       ]
     }

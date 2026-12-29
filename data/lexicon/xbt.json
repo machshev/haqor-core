@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "שבת",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "rest",
     "time",
@@ -104,7 +104,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-shabbeta"
+            "arc-shabbeta",
+            "gez-sanbat",
+            "mand-shapta"
           ]
         },
         {
@@ -822,7 +824,9 @@
             "seventh-day"
           ],
           "cognate_ids": [
-            "arc-shabbeta"
+            "arc-shabbeta",
+            "gez-sanbat",
+            "mand-shapta"
           ]
         },
         {
@@ -998,6 +1002,36 @@
         {
           "source": "oracc",
           "locator": "cmawro x000020640; armep x000124200; armep x000147490, šapattu [15th day of month]"
+        }
+      ]
+    },
+    {
+      "id": "gez-sanbat",
+      "lang": "gez",
+      "form": "ሰንበት",
+      "translit": "sanbat",
+      "gloss": "the Sabbath, the seventh day of the week; also used of the first day",
+      "relation": "loan",
+      "note": "The day's name, taken from the Hebrew or through Aramaic, and so no separate witness to the root.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰንበት, sense 1, Exodus 16:23 and 20:8 (TraCES Lc336ca6f5f1c444d8ebccfdcd233da6f)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shapta",
+      "lang": "arc",
+      "form": "ࡔࡀࡐࡕࡀ",
+      "translit": "šapta",
+      "gloss": "Mandaic: Sabbath, Saturday",
+      "relation": "loan",
+      "note": "The dictionary marks it a loanword from the Hebrew name of the day, so it is no separate witness to the root.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 444, šapta 1 (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "קיצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "sleep",
     "resurrection",
@@ -95,7 +95,8 @@
       ],
       "cognate_ids": [
         "ar-yaqiza",
-        "uga-yqg"
+        "uga-yqg",
+        "phn-yqs"
       ]
     },
     {
@@ -151,7 +152,9 @@
       "cognate_ids": [
         "uga-qz",
         "osa-qyz",
-        "arc-qayta"
+        "arc-qayta",
+        "phn-qs",
+        "mand-gaita"
       ]
     },
     {
@@ -183,7 +186,9 @@
       ],
       "cognate_ids": [
         "ar-qayz",
-        "uga-qz"
+        "uga-qz",
+        "phn-qs",
+        "mand-gaita"
       ]
     },
     {
@@ -213,7 +218,9 @@
         "uga-qz",
         "osa-qyz",
         "arc-qayta",
-        "ar-qayz"
+        "ar-qayz",
+        "phn-qs",
+        "mand-gaita"
       ]
     }
   ],
@@ -324,6 +331,57 @@
           "locator": "§93 Glossary, /y-q-ġ/ (p. 200); §36.1",
           "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984",
           "note": "“‘to awake, be alert’ (cf. H. /y-q-ṣ/: yiqaṣ, cf. q-y-ṣ Hi.; cf. Arab. yaqiẓa)”; §36.1: “/y-q-ġ/ ‘to awake’ (Arab. yaqiẓa, H. y-q-ṣ)”."
+        }
+      ]
+    },
+    {
+      "id": "phn-qs",
+      "lang": "phn",
+      "form": "𐤒𐤑",
+      "translit": "qṣ",
+      "gloss": "summer",
+      "relation": "cognate",
+      "note": "Known from a letter written at Beirut in Akkadian cuneiform, where the local word is spelled qe-e-ṣi in “the grain of summer”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 430, QṢ, EA 131.15 (read from the page image)"
+        },
+        {
+          "source": "cad",
+          "locator": "Q, qēṣu s., “summer; EA; WSem. word”, EA 131:15 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gaita",
+      "lang": "arc",
+      "form": "ࡂࡀࡉࡈࡀ",
+      "translit": "gaiṭa, giṭa",
+      "gloss": "Mandaic: summer",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 76, gaiṭa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-yqs",
+      "lang": "phn",
+      "form": "𐤉𐤒𐤑",
+      "translit": "yqṣ",
+      "gloss": "(yiphil) awaken someone",
+      "relation": "cognate",
+      "note": "The by-form with first y, as in Hebrew יקץ. It is known from a temple title, “awakener of the god”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 215, Y-Q-Ṣ; p. 310, MQṢ ʾLM BMSB, KAI 77.1/2 (read from the page images)"
         }
       ]
     }
