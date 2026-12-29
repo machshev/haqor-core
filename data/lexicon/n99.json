@@ -84,11 +84,12 @@
       "word_id": 3,
       "lemma": "נָצַץ",
       "pos": "verb",
-      "gloss": "blossom",
+      "gloss": "blossom; gleam",
       "bdb": [
-        "n.ew.af"
+        "n.ew.af",
+        "n.ew.aa"
       ],
-      "summary": "The almond tree is the subject of וְיָנֵאץ. Its unusual spelling leaves the derivation uncertain.",
+      "summary": "To blossom, and to gleam, the light that flashes out from polished metal. In the first sense the almond tree is the subject of וְיָנֵאץ, whose unusual spelling leaves the derivation uncertain.",
       "stems": [
         {
           "stem": "hiphil",
@@ -109,6 +110,26 @@
               ],
               "cognate_ids": [
                 "arc-nets",
+                "arc-netsats"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "gleam",
+          "senses": [
+            {
+              "id": "gleam",
+              "gloss": "gleam",
+              "definition": "To flash with light. The living beings’ feet gleam like burnished bronze.",
+              "evidence": [
+                {
+                  "ref": "Ezk.1.7",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
                 "arc-netsats"
               ]
             }
@@ -168,38 +189,6 @@
             "arc-nitsotsa"
           ]
         }
-      ]
-    },
-    {
-      "word_id": 6,
-      "lemma": "נָצַץ",
-      "pos": "verb",
-      "gloss": "gleam",
-      "summary": "The light that flashes out from polished metal.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "gleam",
-          "senses": [
-            {
-              "id": "gleam",
-              "gloss": "gleam",
-              "definition": "To flash with light. The living beings’ feet gleam like burnished bronze.",
-              "evidence": [
-                {
-                  "ref": "Ezk.1.7",
-                  "role": "defining"
-                }
-              ],
-              "cognate_ids": [
-                "arc-netsats"
-              ]
-            }
-          ]
-        }
-      ],
-      "bdb": [
-        "n.ew.aa"
       ]
     }
   ],
@@ -273,5 +262,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: נֵץ is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: n.ex.ab.\n\nRoot idea (2026-12-29): Rests on the Aramaic verb with both meanings; no older cognate is recorded. The sister ציץ (“blossom”, Num 17:23) looks like the same act and should be compared. Sng 6:11 הֵנֵצוּ “bloomed” is not cited. The hawk could be tied to נצה “fly, plumage” as easily as to this root; nothing decides it."
+  "note": "Merged 2026-12-28: נֵץ is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: n.ex.ab.\n\nRoot idea (2026-12-29): Rests on the Aramaic verb with both meanings; no older cognate is recorded. The sister ציץ (“blossom”, Num 17:23) looks like the same act and should be compared. Sng 6:11 הֵנֵצוּ “bloomed” is not cited. The hawk could be tied to נצה “fly, plumage” as easily as to this root; nothing decides it.\n\nMerged 2026-12-29: the verb נָצַץ is one word (3), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 6."
 }

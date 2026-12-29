@@ -70,8 +70,8 @@
       "word_id": 2,
       "lemma": "פָּרַשׁ",
       "pos": "verb",
-      "gloss": "make clear",
-      "summary": "To set a matter out so that it can be told apart from doubt. Num 15:34 says the same of a man held in custody: “it had not been made clear what should be done to him”.",
+      "gloss": "make clear; sting, pierce",
+      "summary": "To set a matter out so that it can be told apart from doubt. Num 15:34 says the same of a man held in custody: “it had not been made clear what should be done to him”.\n\nIt is also to sting or pierce; how this goes with “make clear” is uncertain.",
       "bdb": [
         "q.dp.aa"
       ],
@@ -93,6 +93,26 @@
               "cognate_ids": [
                 "mand-prsh",
                 "phn-prsh"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "sting, pierce",
+          "senses": [
+            {
+              "id": "sting-pierce",
+              "gloss": "sting, pierce",
+              "definition": "To strike and pierce, as a viper does. So wine strikes in the end.",
+              "evidence": [
+                {
+                  "ref": "Pro.23.32",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-perasha-goad"
               ]
             }
           ]
@@ -159,38 +179,6 @@
         }
       ],
       "gender": "f"
-    },
-    {
-      "word_id": 5,
-      "lemma": "פָּרַשׁ",
-      "pos": "verb",
-      "gloss": "sting, pierce",
-      "bdb": [
-        "q.dq.aa"
-      ],
-      "stems": [
-        {
-          "stem": "hiphil",
-          "gloss": "sting, pierce",
-          "senses": [
-            {
-              "id": "sting-pierce",
-              "gloss": "sting, pierce",
-              "definition": "To strike and pierce, as a viper does. So wine strikes in the end.",
-              "evidence": [
-                {
-                  "ref": "Pro.23.32",
-                  "role": "defining"
-                }
-              ],
-              "cognate_ids": [
-                "arc-perasha-goad"
-              ]
-            }
-          ]
-        }
-      ],
-      "summary": "Its relationship to the other verbs of this spelling is uncertain."
     },
     {
       "word_id": 6,
@@ -735,5 +723,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Grouped by sound and use: פֶּרֶשׁ dung has ṯ (Syriac, Arabic); the horse word is its own noun in Sabaic, Ge'ez and Arabic; “sting” has only a possible kin, perhaps a Sumerian loan. Set apart → make clear rests on Mandaic (all three senses in one verb), Jewish Aramaic and Punic; Num 15:34 and Neh 8:8 (מְפֹרָשׁ) show the Hebrew verb only as “make clear”. Lead: Ezk 34:12 נִפְרָשׁוֹת, of a flock parted, is filed under פרשׂ (prc) but is written with שׁ, and could be the Hebrew “separate” itself."
+  "note": "Root idea (2026-12-29): Grouped by sound and use: פֶּרֶשׁ dung has ṯ (Syriac, Arabic); the horse word is its own noun in Sabaic, Ge'ez and Arabic; “sting” has only a possible kin, perhaps a Sumerian loan. Set apart → make clear rests on Mandaic (all three senses in one verb), Jewish Aramaic and Punic; Num 15:34 and Neh 8:8 (מְפֹרָשׁ) show the Hebrew verb only as “make clear”. Lead: Ezk 34:12 נִפְרָשׁוֹת, of a flock parted, is filed under פרשׂ (prc) but is written with שׁ, and could be the Hebrew “separate” itself.\n\nMerged 2026-12-29: the verb פָּרַשׁ is one word (2), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 5. BDB keys not named, their tokens being those of the key kept: q.dq.aa."
 }

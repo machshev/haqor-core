@@ -76,7 +76,7 @@
   "doctrine": [],
   "gloss": "cord drawn tight: line; wait for, hope; gather, a gathering of waters",
   "id": "qwh",
-  "note": "The shared spelling does not establish that hoping derives from twisting a cord. The reading of Psalm 19:5 is especially important: Hebrew has their line, while Romans cites the Greek expression for their sound.\n\nMerged 2026-12-28: מִקְוֶה is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7. BDB keys not named, their tokens being those of the key kept: s.ar.ab.\n\nMerged 2026-12-28: תִּקְוָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: s.aq.af.\n\nRoot idea (2026-12-29): The older caution stands: spelling does not show that hoping comes from a cord. What is added is Akkadian qû beside quʾʾû, and two verses read in the text, Job 7:6 (shuttle and תִּקְוָה) and Jer 17:13 (מִקְוֵה with the fountain). Gathering has no cognate here and is the weakest link. Arabic quwwa “strand; strength” was not used to carry anything. Sister entry: קוא.",
+  "note": "The shared spelling does not establish that hoping derives from twisting a cord. The reading of Psalm 19:5 is especially important: Hebrew has their line, while Romans cites the Greek expression for their sound.\n\nMerged 2026-12-28: מִקְוֶה is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7. BDB keys not named, their tokens being those of the key kept: s.ar.ab.\n\nMerged 2026-12-28: תִּקְוָה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: s.aq.af.\n\nRoot idea (2026-12-29): The older caution stands: spelling does not show that hoping comes from a cord. What is added is Akkadian qû beside quʾʾû, and two verses read in the text, Job 7:6 (shuttle and תִּקְוָה) and Jer 17:13 (מִקְוֵה with the fountain). Gathering has no cognate here and is the weakest link. Arabic quwwa “strand; strength” was not used to carry anything. Sister entry: קוא.\n\nMerged 2026-12-29: the verb קָוָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: s.ar.aa.",
   "root": "קוה",
   "status": "draft",
   "summary": "The one thing that may stand behind these words is a cord: strands drawn together and stretched tight. It is seen plainly in תִּקְוָה, Rahab's scarlet cord (Jos 2:18), and in קַו, the line a craftsman stretches (Isa 44:13). Akkadian has both sides, qû “cord, thread” and quʾʾû “wait for”.\n\nTo hope is then to be stretched toward what has not yet come. Job seems to hear both meanings in one word: his days are swifter than a weaver's shuttle and come to an end for want of תִּקְוָה, thread or hope (Job 7:6). To gather is to draw together, as the waters are drawn into one place (Gen 1:9) and make a מִקְוֶה, a gathering of waters (Gen 1:10). Jeremiah calls Yahweh the מִקְוֶה, the hope, of Israel, and in the same verse the fountain of living waters (Jer 17:13). These links are a reading of the words. No verse says that hoping or gathering comes from the cord, and the shared spelling does not prove it.",
@@ -92,16 +92,13 @@
       "bdb": [
         "s.aq.aa"
       ],
-      "cognate_ids": [
-        "akk-quu-wait",
-        "amh-wait"
-      ],
-      "gloss": "wait for, hope in",
-      "summary": "To look toward something with the mind held on it until it comes. The picture may be of a cord drawn tight, but no verse says so.",
+      "gloss": "wait for, hope in; gather together",
+      "summary": "To look toward something with the mind held on it until it comes. The picture may be of a cord drawn tight, but no verse says so.\n\nIt is also to be gathered together: perhaps to be drawn together, as strands are into a cord; this is an inference.",
       "lemma": "קָוָה",
       "pos": "verb",
       "stems": [
         {
+          "stem": "qal",
           "gloss": "wait expectantly",
           "senses": [
             {
@@ -116,12 +113,16 @@
                 }
               ],
               "gloss": "wait expectantly",
-              "id": "hope"
+              "id": "hope",
+              "cognate_ids": [
+                "akk-quu-wait",
+                "amh-wait"
+              ]
             }
-          ],
-          "stem": "qal"
+          ]
         },
         {
+          "stem": "piel",
           "gloss": "look for an outcome",
           "senses": [
             {
@@ -139,24 +140,16 @@
                   "ref": "Isa.5.7"
                 }
               ],
-              "gloss": "look for an outcome"
+              "gloss": "look for an outcome",
+              "cognate_ids": [
+                "akk-quu-wait",
+                "amh-wait"
+              ]
             }
-          ],
-          "stem": "piel"
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "bdb": [
-        "s.ar.aa"
-      ],
-      "gloss": "gather together",
-      "summary": "Perhaps to be drawn together, as strands are into a cord; this is an inference.",
-      "lemma": "קָוָה",
-      "pos": "verb",
-      "stems": [
+          ]
+        },
         {
+          "stem": "niphal",
           "gloss": "be gathered",
           "senses": [
             {
@@ -173,8 +166,7 @@
               "gloss": "be gathered",
               "id": "gather"
             }
-          ],
-          "stem": "niphal"
+          ]
         }
       ]
     },

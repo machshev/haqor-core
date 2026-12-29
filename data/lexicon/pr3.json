@@ -106,13 +106,16 @@
       "lemma": "פּרַע",
       "lang": "syc",
       "pos": "verb",
-      "sedra_root": 1545,
-      "gloss": "sprout",
-      "summary": "To put out shoots, as Akkadian parāʾu. How this goes with letting loose is not shown.",
+      "sedra_root": [
+        1545,
+        1546
+      ],
+      "gloss": "sprout; repay, reward",
+      "summary": "To put out shoots, as Akkadian parāʾu. How this goes with letting loose is not shown.\n\nIt is also to pay back what is owed or deserved. Perhaps first to loose a debt; Jewish Aramaic has loosening and paying in one verb.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "sprout",
+          "gloss": "sprout; repay, reward",
           "senses": [
             {
               "id": "syriac-sprout",
@@ -123,30 +126,13 @@
                   "ref": "Mat.24.32",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-parau",
+                "ar-far",
+                "sab-fr"
               ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "akk-parau",
-        "ar-far",
-        "sab-fr"
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "פּרַע",
-      "lang": "syc",
-      "pos": "verb",
-      "sedra_root": 1546,
-      "gloss": "repay, reward",
-      "summary": "To pay back what is owed or deserved. Perhaps first to loose a debt; Jewish Aramaic has loosening and paying in one verb.",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "repay, reward",
-          "senses": [
+            },
             {
               "id": "syriac-repay-reward",
               "gloss": "repay, reward",
@@ -184,14 +170,14 @@
                   "ref": "Mat.18.34",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-pra",
+                "mand-pra-pay"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-pra",
-        "mand-pra-pay"
       ]
     },
     {
@@ -404,5 +390,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Rests on the Hebrew of people and hair together (Exo 32:25; Num 5:18; Lev 10:6, the last two looked up and not among the cited verses; also Lev 13:45, Pro 29:18) and on Jewish Aramaic and Mandaic. Arabic faraġa “be empty, free” has ġ and is possible only. If “sprout” and “uppermost” (ʿ in Arabic and Sabaic) are one root, hair could belong there instead, as growth; the verb used of hair speaks for loosening. Akkadian pērtu “hair of the head” is possible only. Jdg 5:2 bears on the “leaders” question and is not cited."
+  "note": "Root idea (2026-12-29): Rests on the Hebrew of people and hair together (Exo 32:25; Num 5:18; Lev 10:6, the last two looked up and not among the cited verses; also Lev 13:45, Pro 29:18) and on Jewish Aramaic and Mandaic. Arabic faraġa “be empty, free” has ġ and is possible only. If “sprout” and “uppermost” (ʿ in Arabic and Sabaic) are one root, hair could belong there instead, as growth; the verb used of hair speaks for loosening. Akkadian pērtu “hair of the head” is possible only. Jdg 5:2 bears on the “leaders” question and is not cited.\n\nMerged 2026-12-29: the verb פּרַע is one word (2), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3."
 }

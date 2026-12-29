@@ -11,14 +11,15 @@
       "word_id": 0,
       "lemma": "שׁוּט",
       "pos": "verb",
-      "gloss": "go about, go to and fro, range",
+      "gloss": "go about, go to and fro, range; despise",
       "bdb": [
-        "v.bs.aa"
+        "v.bs.aa",
+        "v.bt.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "go about",
+          "gloss": "go about; despise",
           "senses": [
             {
               "id": "go-about",
@@ -29,6 +30,35 @@
                   "ref": "Num.11.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shut-roam",
+                "mand-shut-move"
+              ]
+            },
+            {
+              "id": "despise",
+              "gloss": "despise",
+              "definition": "To treat someone as beneath notice, with scorn. Jerusalem becomes a reproach to the neighbours who despise her.",
+              "evidence": [
+                {
+                  "ref": "Ezk.16.57",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ezk.28.24",
+                  "role": "example"
+                },
+                {
+                  "ref": "Ezk.28.26",
+                  "role": "example"
+                }
+              ],
+              "cognate_ids": [
+                "akk-shatu-despise",
+                "arc-shut-despise",
+                "syc-shat",
+                "mand-shut-despise"
               ]
             }
           ]
@@ -46,15 +76,16 @@
                   "ref": "Zec.4.10",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shut-roam",
+                "mand-shut-move"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "arc-shut-roam",
-        "mand-shut-move"
-      ]
+      "summary": "To go about, to go to and fro.\n\nIt is also to despise, to scorn or disregard, a sense found from Akkadian onwards. No tie to going about is shown."
     },
     {
       "word_id": 1,
@@ -144,49 +175,6 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "שׁוּט",
-      "pos": "verb",
-      "gloss": "despise",
-      "summary": "A root of its own, found from Akkadian onwards with the one meaning, to scorn or disregard. It has no shown tie to going about.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "despise",
-          "senses": [
-            {
-              "id": "despise",
-              "gloss": "despise",
-              "definition": "To treat someone as beneath notice, with scorn. Jerusalem becomes a reproach to the neighbours who despise her.",
-              "evidence": [
-                {
-                  "ref": "Ezk.16.57",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Ezk.28.24",
-                  "role": "example"
-                },
-                {
-                  "ref": "Ezk.28.26",
-                  "role": "example"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "bdb": [
-        "v.bt.aa"
-      ],
-      "cognate_ids": [
-        "akk-shatu-despise",
-        "arc-shut-despise",
-        "syc-shat",
-        "mand-shut-despise"
       ]
     },
     {
@@ -513,5 +501,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Three groups. (1) Going to and fro, with older š (Aramaic šūṭ, Mandaic šuṭ); the whip (Arabic sawṭ, Ge’ez, Syriac) joins it through Mandaic “strike, beat” only. (2) Oar and rowing: Ugaritic mṯṭ has ṯ. (3) Despise: Akkadian šâṭu, Aramaic, Syriac, Mandaic. No older sound was marked on the words. Consider marking the older sounds on the words."
+  "note": "Root idea (2026-12-29): Three groups. (1) Going to and fro, with older š (Aramaic šūṭ, Mandaic šuṭ); the whip (Arabic sawṭ, Ge’ez, Syriac) joins it through Mandaic “strike, beat” only. (2) Oar and rowing: Ugaritic mṯṭ has ṯ. (3) Despise: Akkadian šâṭu, Aramaic, Syriac, Mandaic. No older sound was marked on the words. Consider marking the older sounds on the words.\n\nMerged 2026-12-29: the verb שׁוּט is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 4."
 }

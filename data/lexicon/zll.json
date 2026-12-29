@@ -18,7 +18,7 @@
         "g.bl.aa"
       ],
       "pos": "verb",
-      "gloss": "be of little worth, despised; be a glutton",
+      "gloss": "be of little worth, despised; be a glutton; quake",
       "stems": [
         {
           "stem": "qal",
@@ -36,7 +36,13 @@
                   "ref": "Lam.1.11"
                 }
               ],
-              "id": "base"
+              "id": "base",
+              "cognate_ids": [
+                "ar-dhalil",
+                "arc-zlal",
+                "mand-zll",
+                "ar-zall"
+              ]
             },
             {
               "id": "be-profligate-in-eating",
@@ -54,17 +60,41 @@
                 {
                   "ref": "Pro.28.7"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dhalil",
+                "arc-zlal",
+                "mand-zll",
+                "ar-zall"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "quake or shake",
+          "senses": [
+            {
+              "id": "quake-or-shake",
+              "gloss": "quake or shake",
+              "definition": "To shake, of mountains. Isaiah asks that they quake before Yahweh, and recalls that they did when he came down.",
+              "evidence": [
+                {
+                  "ref": "Isa.63.19",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.64.2"
+                }
+              ],
+              "cognate_ids": [
+                "ar-zalzala"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "ar-dhalil",
-        "arc-zlal",
-        "mand-zll",
-        "ar-zall"
-      ]
+      "summary": "To be of little worth, and to be a glutton.\n\nOnce it is to quake. How this goes with being of little worth is not shown."
     },
     {
       "word_id": 1,
@@ -97,41 +127,6 @@
         "arc-zlal",
         "mand-zll",
         "ar-zall"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "זָלַל",
-      "bdb": [
-        "g.bk.aa"
-      ],
-      "pos": "verb",
-      "gloss": "quake",
-      "summary": "How this goes with being of little worth is not shown.",
-      "stems": [
-        {
-          "stem": "niphal",
-          "gloss": "quake or shake",
-          "senses": [
-            {
-              "id": "quake-or-shake",
-              "gloss": "quake or shake",
-              "definition": "To shake, of mountains. Isaiah asks that they quake before Yahweh, and recalls that they did when he came down.",
-              "evidence": [
-                {
-                  "ref": "Isa.63.19",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Isa.64.2"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-zalzala"
       ]
     },
     {
@@ -251,5 +246,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Arabic comparison bears on low esteem. Isaiah’s quaking mountains and the shoots cut by the pruner have different senses, and their historical relationship to the word for worthlessness is uncertain.\n\nRoot idea (2026-12-29): Follows Mandaic and Jewish Aramaic, whose z points to an older z, over Arabic ḏalīl “low”, which has another sound and is marked cognate on the same words; both cannot be right. Lam 1:8 הִזִּילוּהָ is set against מְכַבְּדֶיהָ; whether it is filed here or under זול (zwl) should be checked. Open: נָזֹלּוּ in Isa 63:19; 64:2 may instead be from נזל “flow”, as Jdg 5:5 הָרִים נָזְלוּ."
+  "note": "The Arabic comparison bears on low esteem. Isaiah’s quaking mountains and the shoots cut by the pruner have different senses, and their historical relationship to the word for worthlessness is uncertain.\n\nRoot idea (2026-12-29): Follows Mandaic and Jewish Aramaic, whose z points to an older z, over Arabic ḏalīl “low”, which has another sound and is marked cognate on the same words; both cannot be right. Lam 1:8 הִזִּילוּהָ is set against מְכַבְּדֶיהָ; whether it is filed here or under זול (zwl) should be checked. Open: נָזֹלּוּ in Isa 63:19; 64:2 may instead be from נזל “flow”, as Jdg 5:5 הָרִים נָזְלוּ.\n\nMerged 2026-12-29: the verb זָלַל is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: g.bk.aa."
 }

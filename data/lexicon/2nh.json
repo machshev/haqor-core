@@ -74,9 +74,10 @@
       "word_id": 2,
       "lemma": "אָנָה",
       "pos": "verb",
-      "gloss": "bring upon, bring to one’s hand",
+      "gloss": "bring upon, bring to one’s hand; mourn, lament",
       "bdb": [
-        "a.ee.aa"
+        "a.ee.aa",
+        "a.ec.aa"
       ],
       "stems": [
         {
@@ -95,6 +96,27 @@
               ],
               "cognate_ids": [
                 "ar-ana"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "mourn",
+          "senses": [
+            {
+              "id": "mourn",
+              "gloss": "mourn",
+              "definition": "To lament a loss aloud or in bearing, always beside אבל, “mourn”: the gates of bereaved Zion, and the fishermen when the Nile fails.",
+              "evidence": [
+                {
+                  "ref": "Isa.3.26",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.19.8",
+                  "role": "example"
+                }
               ]
             }
           ]
@@ -125,38 +147,6 @@
       ],
       "bdb": [
         "a.ee.ac"
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "אָנָה",
-      "pos": "verb",
-      "gloss": "mourn, lament",
-      "bdb": [
-        "a.ec.aa"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "mourn",
-          "senses": [
-            {
-              "id": "mourn",
-              "gloss": "mourn",
-              "definition": "To lament a loss aloud or in bearing, always beside אבל, “mourn”: the gates of bereaved Zion, and the fishermen when the Nile fails.",
-              "evidence": [
-                {
-                  "ref": "Isa.3.26",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Isa.19.8",
-                  "role": "example"
-                }
-              ]
-            }
-          ]
-        }
       ]
     },
     {
@@ -230,7 +220,7 @@
       ]
     }
   ],
-  "note": "Drafted from Psalm 48.8.\n\nRoot idea (2026-12-29): “Come upon” rests on scripture’s use (Exo 21:13; Psa 91:10; also Pro 12:21 and 2Ki 5:7, looked up and not yet cited by the entry) and on Arabic ʾanā alone among cognates, so weak. A ship as a vessel (Arabic ʾināʾ, Akkadian unūtu) was weighed: those are only possible and none means a ship, while the oldest witnesses, Ugaritic ʾanyt and Amarna a-na-ya, mean only that. A split into separate entries is open to the editor; no merged sound decides it. Lead: the mourning verb may imitate the sound, as ʾnn, ʾnḥ, ʾnq do.",
+  "note": "Drafted from Psalm 48.8.\n\nRoot idea (2026-12-29): “Come upon” rests on scripture’s use (Exo 21:13; Psa 91:10; also Pro 12:21 and 2Ki 5:7, looked up and not yet cited by the entry) and on Arabic ʾanā alone among cognates, so weak. A ship as a vessel (Arabic ʾināʾ, Akkadian unūtu) was weighed: those are only possible and none means a ship, while the oldest witnesses, Ugaritic ʾanyt and Amarna a-na-ya, mean only that. A split into separate entries is open to the editor; no merged sound decides it. Lead: the mourning verb may imitate the sound, as ʾnn, ʾnḥ, ʾnq do.\n\nMerged 2026-12-29: the verb אָנָה is one word (2), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 4.",
   "cognates": [
     {
       "id": "uga-anyt",

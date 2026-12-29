@@ -16,14 +16,15 @@
       "word_id": 0,
       "lemma": "הָגָה",
       "bdb": [
-        "e.aj.aa"
+        "e.aj.aa",
+        "e.ak.aa"
       ],
       "pos": "verb",
-      "gloss": "make a low sound; murmur over, ponder; utter",
+      "gloss": "make a low sound; murmur over, ponder; utter; remove",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "make a low sound; murmur over, ponder; utter",
+          "gloss": "make a low sound; murmur over, ponder; utter; take away",
           "senses": [
             {
               "gloss": "growl, moan or coo",
@@ -43,6 +44,10 @@
               "id": "low-sound",
               "kin": [
                 "murmur"
+              ],
+              "cognate_ids": [
+                "arc-hage",
+                "mand-hga"
               ]
             },
             {
@@ -65,7 +70,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-hage"
+                "arc-hage",
+                "mand-hga"
               ]
             },
             {
@@ -95,7 +101,23 @@
                 "meditation"
               ],
               "cognate_ids": [
-                "arc-hage"
+                "arc-hage",
+                "mand-hga"
+              ]
+            },
+            {
+              "id": "remove-what-is-present",
+              "gloss": "remove what is present",
+              "definition": "The refiner takes dross from silver. The next line applies the same action to removing a wicked person from the king’s presence.",
+              "evidence": [
+                {
+                  "ref": "Pro.25.4",
+                  "to": "Pro.25.5",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.27.8"
+                }
               ]
             }
           ]
@@ -116,6 +138,10 @@
               ],
               "kin": [
                 "murmur"
+              ],
+              "cognate_ids": [
+                "arc-hage",
+                "mand-hga"
               ]
             }
           ]
@@ -135,16 +161,14 @@
                 }
               ],
               "cognate_ids": [
-                "arc-hage"
+                "arc-hage",
+                "mand-hga"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "arc-hage",
-        "mand-hga"
-      ]
+      "summary": "To make a low sound, to utter, to ponder. The sense of removal is clear in Proverbs; its connection to that of sound or thought is unknown."
     },
     {
       "word_id": 1,
@@ -224,39 +248,6 @@
         }
       ],
       "gender": "m"
-    },
-    {
-      "word_id": 3,
-      "lemma": "הָגָה",
-      "bdb": [
-        "e.ak.aa"
-      ],
-      "pos": "verb",
-      "gloss": "remove",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "take away",
-          "senses": [
-            {
-              "id": "remove-what-is-present",
-              "gloss": "remove what is present",
-              "definition": "The refiner takes dross from silver. The next line applies the same action to removing a wicked person from the king’s presence.",
-              "evidence": [
-                {
-                  "ref": "Pro.25.4",
-                  "to": "Pro.25.5",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Isa.27.8"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "summary": "The act of removal is clear in Proverbs. Its connection to the verb of sound or thought is unknown."
     },
     {
       "word_id": 4,
@@ -366,5 +357,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The direction in Psalm 9 follows a declaration of judgment. Psalm 92 supplies a musical setting but does not settle whether a pause or instrumental sound is intended in Psalm 9. The Aramaic comparison supports speech and study. The verb of removal stands apart.\n\nCognates (2026-12-28): none found for the verb of removing.\n\nRoot idea (2026-12-29): Low sound: Isa 31:4, 38:14, 59:11 and Jos 1:8 (mouth beside the verb). The cognates are Aramaic only and show the later end, speech and study; Arabic hajā ‘revile’ not used. Remove (Pro 25:4–5; Isa 27:8) stays apart; that in Isa 27:8 it is done ‘with his fierce wind’ hints at blowing away, but Pro 25:5 does not support it."
+  "note": "The direction in Psalm 9 follows a declaration of judgment. Psalm 92 supplies a musical setting but does not settle whether a pause or instrumental sound is intended in Psalm 9. The Aramaic comparison supports speech and study. The verb of removal stands apart.\n\nCognates (2026-12-28): none found for the verb of removing.\n\nRoot idea (2026-12-29): Low sound: Isa 31:4, 38:14, 59:11 and Jos 1:8 (mouth beside the verb). The cognates are Aramaic only and show the later end, speech and study; Arabic hajā ‘revile’ not used. Remove (Pro 25:4–5; Isa 27:8) stays apart; that in Isa 27:8 it is done ‘with his fierce wind’ hints at blowing away, but Pro 25:5 does not support it.\n\nMerged 2026-12-29: the verb הָגָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3."
 }

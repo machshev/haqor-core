@@ -43,9 +43,10 @@
       "word_id": 1,
       "lemma": "שָׁאָה",
       "pos": "verb",
-      "gloss": "crash, roar; lie waste, lay in ruins",
+      "gloss": "crash, roar; lie waste, lay in ruins; gaze in wonder",
       "bdb": [
-        "v.ae.aa"
+        "v.ae.aa",
+        "v.af.aa"
       ],
       "stems": [
         {
@@ -61,6 +62,9 @@
                   "ref": "Isa.6.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-shhi"
               ]
             }
           ]
@@ -82,6 +86,9 @@
                   "ref": "Isa.6.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-shhi"
               ]
             }
           ]
@@ -103,14 +110,35 @@
                   "ref": "Isa.37.26",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-shhi"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpael",
+          "gloss": "watch intently",
+          "senses": [
+            {
+              "id": "watch-intently",
+              "gloss": "watch intently",
+              "definition": "To look steadily and in wonder. Abraham's servant watches Rebekah in silence to learn whether Yahweh has made his journey succeed.",
+              "evidence": [
+                {
+                  "ref": "Gen.24.21",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-shehe"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "syc-shhi"
-      ]
+      "summary": "To crash or roar, and to lie waste.\n\nOnce it is to gaze in wonder. This is not explained by the roar or the ruin: the servant is silent. The Aramaic verb for gazing has another middle letter, so its link is not sure either."
     },
     {
       "word_id": 2,
@@ -162,38 +190,6 @@
       ],
       "cognate_ids": [
         "syc-shhi"
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "שָׁאָה",
-      "pos": "verb",
-      "gloss": "gaze in wonder",
-      "summary": "Not explained by the roar or the ruin: the servant is silent. The Aramaic verb for gazing has another middle letter, so its link is not sure either.",
-      "bdb": [
-        "v.af.aa"
-      ],
-      "stems": [
-        {
-          "stem": "hithpael",
-          "gloss": "watch intently",
-          "senses": [
-            {
-              "id": "watch-intently",
-              "gloss": "watch intently",
-              "definition": "To look steadily and in wonder. Abraham's servant watches Rebekah in silence to learn whether Yahweh has made his journey succeed.",
-              "evidence": [
-                {
-                  "ref": "Gen.24.21",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-shehe"
       ]
     },
     {
@@ -253,5 +249,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The gaze of the servant has no clear connection to roaring. Proverbs 1:27 reads שׁוֹאָה aloud. The brief assigns Seth and several other homographs to the devastation noun by surface.\n\nCognates (2026-12-28): nothing found for the roar or the devastation in Lane, Oracc or Segert.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): crash with a roar → ruin. Rests on Hebrew alone; Syriac šhī “be deserted” is only possible. If the ruin is a separate root, the older sense there would be “lie empty”; compare שׁוא (xw2). The gaze is left out (Aramaic שהה). Isa 6:11 holds both the qal and the niphal."
+  "note": "The gaze of the servant has no clear connection to roaring. Proverbs 1:27 reads שׁוֹאָה aloud. The brief assigns Seth and several other homographs to the devastation noun by surface.\n\nCognates (2026-12-28): nothing found for the roar or the devastation in Lane, Oracc or Segert.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): crash with a roar → ruin. Rests on Hebrew alone; Syriac šhī “be deserted” is only possible. If the ruin is a separate root, the older sense there would be “lie empty”; compare שׁוא (xw2). The gaze is left out (Aramaic שהה). Isa 6:11 holds both the qal and the niphal.\n\nMerged 2026-12-29: the verb שָׁאָה is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 4."
 }

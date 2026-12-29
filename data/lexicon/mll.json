@@ -50,10 +50,11 @@
       "word_id": 1,
       "lemma": "מָלַל",
       "bdb": [
-        "m.cf.aa"
+        "m.cf.aa",
+        "m.ci.aa"
       ],
       "pos": "verb",
-      "gloss": "utter",
+      "gloss": "utter; wither; be cut off or blunted; signal with the feet",
       "stems": [
         {
           "stem": "piel",
@@ -71,16 +72,62 @@
                 {
                   "ref": "Psa.106.2"
                 }
+              ],
+              "cognate_ids": [
+                "arc-malel",
+                "mand-mll",
+                "ar-amalla"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpael",
+          "gloss": "be blunted or cut off",
+          "senses": [
+            {
+              "id": "be-blunted-or-cut",
+              "gloss": "be blunted or cut off",
+              "definition": "The psalm speaks of drawing a bow and asks that its arrows lose their effect. The precise image may be broken shafts or blunted points.",
+              "evidence": [
+                {
+                  "ref": "Psa.58.8",
+                  "role": "defining"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "wither, fade; signal with the feet",
+          "senses": [
+            {
+              "id": "wither",
+              "gloss": "wither",
+              "definition": "To wither, as grass and green plants do when their short season is over. It is said of the wicked, who will soon be gone.",
+              "evidence": [
+                {
+                  "ref": "Psa.37.2",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "signal-with-the-feet",
+              "gloss": "signal with the feet",
+              "definition": "To make a sign by moving or rubbing the feet, where words are not used. The gesture goes with winking and pointing with the fingers.",
+              "evidence": [
+                {
+                  "ref": "Pro.6.13",
+                  "role": "defining"
+                }
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "arc-malel",
-        "mand-mll",
-        "ar-amalla"
-      ]
+      "summary": "To speak, to utter.\n\nIt is also to wither, of grass and flowers that fade and are gone (Psa 37:2; Job 14:2), and once of arrows (Psa 58:8). Job 24:24 has it of the heads of grain, where it may be “cut off” or “wither”. No cognate has been found for this sense, and it has nothing to do with speaking.\n\nOnce, beside a wink of the eye and a pointing finger (Pro 6:13), it is to signal with the feet, perhaps by rubbing or shuffling them: some sign other than words."
     },
     {
       "word_id": 2,
@@ -154,53 +201,6 @@
       ]
     },
     {
-      "word_id": 4,
-      "lemma": "מָלַל",
-      "pos": "verb",
-      "gloss": "wither; be cut off or blunted",
-      "summary": "Of grass and flowers that fade and are gone (Psa 37:2; Job 14:2), and once of arrows (Psa 58:8). Job 24:24 has it of the heads of grain, where it may be “cut off” or “wither”. No cognate has been found for it, and it has nothing to do with speaking.",
-      "bdb": [
-        "m.ci.aa",
-        "m.ch.aa"
-      ],
-      "stems": [
-        {
-          "stem": "hithpael",
-          "gloss": "be blunted or cut off",
-          "senses": [
-            {
-              "id": "be-blunted-or-cut",
-              "gloss": "be blunted or cut off",
-              "definition": "The psalm speaks of drawing a bow and asks that its arrows lose their effect. The precise image may be broken shafts or blunted points.",
-              "evidence": [
-                {
-                  "ref": "Psa.58.8",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "qal",
-          "gloss": "wither, fade",
-          "senses": [
-            {
-              "id": "wither",
-              "gloss": "wither",
-              "definition": "To wither, as grass and green plants do when their short season is over. It is said of the wicked, who will soon be gone.",
-              "evidence": [
-                {
-                  "ref": "Psa.37.2",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 5,
       "lemma": "מְלִילָה",
       "pos": "noun",
@@ -225,35 +225,6 @@
       ],
       "cognate_ids": [
         "arc-melila"
-      ]
-    },
-    {
-      "word_id": 6,
-      "lemma": "מָלַל",
-      "pos": "verb",
-      "gloss": "signal with the feet",
-      "summary": "Once, beside a wink of the eye and a pointing finger (Pro 6:13). The movement may be a rubbing or shuffling of the feet. It is some sign other than words, so it is kept apart from “speak”.",
-      "bdb": [
-        "m.cg.aa"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "signal with the feet",
-          "senses": [
-            {
-              "id": "signal-with-the-feet",
-              "gloss": "signal with the feet",
-              "definition": "To make a sign by moving or rubbing the feet, where words are not used. The gesture goes with winking and pointing with the fingers.",
-              "evidence": [
-                {
-                  "ref": "Pro.6.13",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
       ]
     },
     {
@@ -665,5 +636,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The similarly spelled verbs for rubbing, withering and circumcising have distinct uses. The brief lists the same withering forms under m.ci.aa and m.ch.aa. The hithpael form at Psalm 58:8 has arrows as its immediate context.\n\nCognates (2026-12-03): Jewish Aramaic מְלַל “speak” (Jastrow; Targum throughout) is named on the speaking words, and Targumic מְלִילָא renders מְלִילֹת “ears of grain” in Deut 23:26. Akkadian millû “word” is only Neo-Assyrian and may be borrowed from Aramaic, so it is possible. No cognate outside Hebrew yet for “wither, be cut off” or “signal with the feet”: Jastrow’s מָלַל “rub ears, crush” is Mishnaic Hebrew, and Lane’s root مل (bake in hot ashes; be weary of) shares neither.\n\nRoot idea (2026-12-29): “Speak” rests on Aramaic; Akkadian millû is late and possible only, so no older witness is claimed. In the second group the one inner link is Job 24:24 (וּכְרֹאשׁ שִׁבֹּלֶת יִמָּלוּ). “Rub, crush” has only Mishnaic Hebrew behind it (see the note above) and is called a reading. The sister root is מול “circumcise” (mwl); whether the withering forms belong there is open."
+  "note": "The similarly spelled verbs for rubbing, withering and circumcising have distinct uses. The brief lists the same withering forms under m.ci.aa and m.ch.aa. The hithpael form at Psalm 58:8 has arrows as its immediate context.\n\nCognates (2026-12-03): Jewish Aramaic מְלַל “speak” (Jastrow; Targum throughout) is named on the speaking words, and Targumic מְלִילָא renders מְלִילֹת “ears of grain” in Deut 23:26. Akkadian millû “word” is only Neo-Assyrian and may be borrowed from Aramaic, so it is possible. No cognate outside Hebrew yet for “wither, be cut off” or “signal with the feet”: Jastrow’s מָלַל “rub ears, crush” is Mishnaic Hebrew, and Lane’s root مل (bake in hot ashes; be weary of) shares neither.\n\nRoot idea (2026-12-29): “Speak” rests on Aramaic; Akkadian millû is late and possible only, so no older witness is claimed. In the second group the one inner link is Job 24:24 (וּכְרֹאשׁ שִׁבֹּלֶת יִמָּלוּ). “Rub, crush” has only Mishnaic Hebrew behind it (see the note above) and is called a reading. The sister root is מול “circumcise” (mwl); whether the withering forms belong there is open.\n\nMerged 2026-12-29: the verb מָלַל is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 4, 6. BDB keys not named, their tokens being those of the key kept: m.ch.aa, m.cg.aa."
 }

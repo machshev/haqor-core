@@ -44,8 +44,11 @@
       "lemma": "סבַֿר",
       "lang": "syc",
       "pos": "verb",
-      "sedra_root": 1230,
-      "gloss": "suppose, expect, hope",
+      "sedra_root": [
+        1230,
+        1231
+      ],
+      "gloss": "suppose, expect, hope; endure; receive good news",
       "stems": [
         {
           "stem": "aphel",
@@ -64,6 +67,10 @@
                   "ref": "Mat.5.17",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sebar",
+                "mand-sbr"
               ]
             }
           ]
@@ -101,6 +108,10 @@
                   "ref": "Mat.26.53",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-sebar",
+                "mand-sbr"
               ]
             }
           ]
@@ -120,27 +131,14 @@
                 }
               ],
               "cognate_ids": [
+                "arc-sebar",
+                "mand-sbr",
                 "arc-sbar",
                 "mand-sibra"
               ]
             }
           ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-sebar",
-        "mand-sbr"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "סבַֿר",
-      "lang": "syc",
-      "pos": "verb",
-      "sedra_root": 1231,
-      "gloss": "endure; receive good news",
-      "summary": "Two uses that do not plainly belong together: to bear up under a thing, and to be told good news. How either goes with looking out for something is not shown.",
-      "stems": [
+        },
         {
           "stem": "paiel",
           "gloss": "endure",
@@ -183,7 +181,8 @@
             }
           ]
         }
-      ]
+      ],
+      "summary": "To suppose, expect or hope.\n\nIt is also to endure, to bear up under a thing, and to be told good news. How either goes with looking out for something is not shown."
     },
     {
       "word_id": 3,
@@ -430,5 +429,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): “Look out for” rests on Jewish Aramaic səḇar and on the Hebrew sister cbr (שׂבר), whose entry stands on “keep the eyes on”. Mandaic “learn, believe” fits the later steps. Arabic sabara “probe” has s where sh is expected and is only possible. The paiel ܣܝܒܪ “bear, sustain, feed”, with its nouns, may be a separate formation or root; to check in a Syriac dictionary."
+  "note": "Root idea (2026-12-29): “Look out for” rests on Jewish Aramaic səḇar and on the Hebrew sister cbr (שׂבר), whose entry stands on “keep the eyes on”. Mandaic “learn, believe” fits the later steps. Arabic sabara “probe” has s where sh is expected and is only possible. The paiel ܣܝܒܪ “bear, sustain, feed”, with its nouns, may be a separate formation or root; to check in a Syriac dictionary.\n\nMerged 2026-12-29: the verb סבַֿר is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2."
 }

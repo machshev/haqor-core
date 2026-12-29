@@ -41,15 +41,16 @@
       "word_id": 0,
       "lemma": "שׁוּר",
       "bdb": [
-        "v.cb.aa"
+        "v.cb.aa",
+        "v.ca.aa"
       ],
       "pos": "verb",
-      "gloss": "look steadily at, watch",
-      "summary": "A steady look, twice in Balaam’s oracles beside רָאָה “see”. In Hos 13:7 and Jer 5:26 it is the watching of a leopard and of fowlers, which leads to the hostile watcher.",
+      "gloss": "look steadily at, watch; travel, make a journey",
+      "summary": "A steady look, twice in Balaam’s oracles beside רָאָה “see”. In Hos 13:7 and Jer 5:26 it is the watching of a leopard and of fowlers, which leads to the hostile watcher.\n\nIt is also to make a journey. How this goes with looking is not shown, and the Arabic verb for travelling has a different middle letter.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "look upon",
+          "gloss": "look upon; travel to",
           "senses": [
             {
               "id": "look-upon",
@@ -66,6 +67,23 @@
               ],
               "kin": [
                 "watcher"
+              ]
+            },
+            {
+              "id": "travel-to",
+              "gloss": "travel to",
+              "definition": "Isaiah describes a journey with oil and perfumes. Ezekiel associates ships of Tarshish with the movement of Tyre’s merchandise.",
+              "evidence": [
+                {
+                  "ref": "Isa.57.9",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ezk.27.25"
+                }
+              ],
+              "cognate_ids": [
+                "ar-sara-go"
               ]
             }
           ]
@@ -211,42 +229,6 @@
       "cognate_ids": [
         "ar-sura",
         "arc-shurta"
-      ]
-    },
-    {
-      "word_id": 6,
-      "lemma": "שׁוּר",
-      "bdb": [
-        "v.ca.aa"
-      ],
-      "pos": "verb",
-      "gloss": "travel, make a journey",
-      "summary": "To make a journey. How it goes with the other words is not shown, and the Arabic verb for travelling has a different middle letter.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "travel to",
-          "senses": [
-            {
-              "id": "travel-to",
-              "gloss": "travel to",
-              "definition": "Isaiah describes a journey with oil and perfumes. Ezekiel associates ships of Tarshish with the movement of Tyre’s merchandise.",
-              "evidence": [
-                {
-                  "ref": "Isa.57.9",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Ezk.27.25"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "origin": "uncertain",
-      "cognate_ids": [
-        "ar-sara-go"
       ]
     },
     {
@@ -773,5 +755,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Cattle and walls have separate comparisons. The travel and sight verbs are retained with their respective contexts. The lily, Susa and the name Shuthelah in the dictionary neighbourhood have different consonants.\n\nCognates (2026-12-03): the ox (ṯ in Arabic and Ugaritic) and the wall are two words; no cognate yet found for “look upon, watch” or “travel”. Arabic سار “journey” (root سير) is a lead for “travel”, not checked.\n\nMerged 2026-12-28: שׁוּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.\n\nRoot idea (2026-12-29): The sounds already marked are kept: ox ṯ, wall š, the rest uncertain. The idea “look steadily, lie in wait” is from Hebrew use only (Num 23:9; Hos 13:7; Jer 5:26; Job 7:8). The sense “one lying in wait” (Psa 92:12) sits in the wall word, marked š, although it goes with watching; it should move to שׁוֹרֵר or the verb. Sng 4:8 (look, or travel, from Amana) could belong to either verb."
+  "note": "Cattle and walls have separate comparisons. The travel and sight verbs are retained with their respective contexts. The lily, Susa and the name Shuthelah in the dictionary neighbourhood have different consonants.\n\nCognates (2026-12-03): the ox (ṯ in Arabic and Ugaritic) and the wall are two words; no cognate yet found for “look upon, watch” or “travel”. Arabic سار “journey” (root سير) is a lead for “travel”, not checked.\n\nMerged 2026-12-28: שׁוּר is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4.\n\nRoot idea (2026-12-29): The sounds already marked are kept: ox ṯ, wall š, the rest uncertain. The idea “look steadily, lie in wait” is from Hebrew use only (Num 23:9; Hos 13:7; Jer 5:26; Job 7:8). The sense “one lying in wait” (Psa 92:12) sits in the wall word, marked š, although it goes with watching; it should move to שׁוֹרֵר or the verb. Sng 4:8 (look, or travel, from Amana) could belong to either verb.\n\nMerged 2026-12-29: the verb שׁוּר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 6."
 }

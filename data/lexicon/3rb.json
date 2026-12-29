@@ -3,8 +3,8 @@
   "created": "2026-11-13",
   "root": "ערב",
   "status": "reviewed",
-  "reviewed": "2026-12-28",
-  "updated": "2026-12-28",
+  "reviewed": "2026-12-29",
+  "updated": "2026-12-29",
   "tags": [
     "time",
     "evening",
@@ -931,20 +931,17 @@
       "word_id": 2,
       "lemma": "עָרַב",
       "bdb": [
-        "p.fc.aa"
+        "p.fc.aa",
+        "p.fd.aa",
+        "p.ff.ac"
       ],
       "pos": "verb",
-      "gloss": "stand surety, pledge; exchange; (hithpael) make a wager; mingle, have dealings with",
-      "summary": "To mingle one’s own lot with another’s: to pledge oneself or one’s goods for him and become answerable for him or his debt. Judah, surety for Benjamin, offers to stay “in place of the lad” (Gen 44:32–33), and the one who is surety for his neighbour has “come into the hand” of his neighbour (Pro 6:1–3). From putting one thing in for another comes giving in exchange. In the hithpael it is to exchange pledges with someone (a wager), and to mingle with others, the opposite of separating from them (Ezr 9:1–2; Psa 106:35). Sabaean and Phoenician share the pledge, Aramaic the mixing; Sabaean shows ʿ behind the pledge, and nothing shows another sound behind the mixing.",
+      "gloss": "stand surety, pledge; exchange; (hithpael) make a wager; mingle, have dealings with; be pleasing, be sweet; become evening, grow dark",
+      "summary": "To mingle one’s own lot with another’s: to pledge oneself or one’s goods for him and become answerable for him or his debt. Judah, surety for Benjamin, offers to stay “in place of the lad” (Gen 44:32–33), and the one who is surety for his neighbour has “come into the hand” of his neighbour (Pro 6:1–3). From putting one thing in for another comes giving in exchange. In the hithpael it is to exchange pledges with someone (a wager), and to mingle with others, the opposite of separating from them (Ezr 9:1–2; Psa 106:35). Sabaean and Phoenician share the pledge, Aramaic the mixing; Sabaean shows ʿ behind the pledge, and nothing shows another sound behind the mixing.\n\nIt is also to be pleasant to someone, always “to” or “upon” a person: an offering to Yahweh, sleep, a meditation, a desire fulfilled. It is the mingling of the root as agreement: what is pleasing mingles well with the one it comes to. Jerusalem’s lovers are those “upon whom you were pleasing” (Ezk 16:37), where pleasing and mingling are one act, and the mingling verb itself is used of sharing a heart’s joy (Pro 14:10). Three of its eight uses are of offerings that Yahweh does or does not receive (Jer 6:20; Mal 3:4; Hos 9:4). Jewish Aramaic uses the passive “well-mixed” of the seasoned incense (Targum of Exo 30:35), and Arabic ʿarūb, with ʿ, is a wife who shows love to her husband. No verse states the tie outright.\n\nAnd it is the verb of עֶרֶב: of the day, to pass into evening; of joy, to grow dark; and in the hiphil, to do something at evening.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "stand surety for; pledge, mortgage; give in exchange",
-          "cognate_ids": [
-            "sab-arb",
-            "phn-arb",
-            "arc-arab-surety"
-          ],
+          "gloss": "stand surety for; pledge, mortgage; give in exchange; be pleasing, be sweet; become evening; grow dark",
           "senses": [
             {
               "id": "arav-surety",
@@ -1021,6 +1018,11 @@
                   "role": "defining",
                   "note": "Of the ruler who comes from Israel’s midst: “I will bring him near and he shall approach me; for who is he who has pledged his heart to approach me?”"
                 }
+              ],
+              "cognate_ids": [
+                "sab-arb",
+                "phn-arb",
+                "arc-arab-surety"
               ]
             },
             {
@@ -1037,6 +1039,83 @@
                   "ref": "Ezk.27.27",
                   "note": "“Those who exchange your merchandise” fall with her."
                 }
+              ],
+              "cognate_ids": [
+                "sab-arb",
+                "phn-arb",
+                "arc-arab-surety"
+              ]
+            },
+            {
+              "id": "arav-pleasing",
+              "gloss": "be pleasing (to)",
+              "definition": "To be welcome and pleasant to someone; of offerings, to be accepted by Yahweh.",
+              "evidence": [
+                {
+                  "ref": "Jer.6.20",
+                  "role": "defining",
+                  "note": "“Your burnt offerings are not for acceptance (לְרָצוֹן), nor are your sacrifices pleasing to me.”"
+                },
+                {
+                  "ref": "Mal.3.4",
+                  "role": "defining",
+                  "note": "“Then the offering of Judah and Jerusalem will be pleasing to Yahweh, as in the days of old.”"
+                },
+                {
+                  "ref": "Hos.9.4",
+                  "note": "“Their sacrifices will not be pleasing to him.”"
+                },
+                {
+                  "ref": "Psa.104.34",
+                  "role": "defining",
+                  "note": "“May my meditation be pleasing to him; I will rejoice in Yahweh.”"
+                },
+                {
+                  "ref": "Pro.3.24",
+                  "note": "“You will lie down, and your sleep will be sweet.”"
+                },
+                {
+                  "ref": "Jer.31.26",
+                  "note": "“I awoke and looked, and my sleep was sweet to me.”"
+                },
+                {
+                  "ref": "Pro.13.19",
+                  "note": "“A desire fulfilled is sweet to the self.”"
+                },
+                {
+                  "ref": "Ezk.16.37",
+                  "note": "“All your lovers with whom you took pleasure.”"
+                }
+              ],
+              "cognate_ids": [
+                "ar-arub",
+                "arc-arab-mix"
+              ]
+            },
+            {
+              "id": "become-evening-grow-dark",
+              "gloss": "become evening; grow dark",
+              "definition": "Of the day, to sink toward evening; figuratively, of joy, to be darkened as the day is.",
+              "kin": [
+                "erev-evening"
+              ],
+              "evidence": [
+                {
+                  "ref": "Jdg.19.9",
+                  "role": "defining",
+                  "note": "“See, the day has sunk to become evening (לַעֲרֹב); stay the night.”"
+                },
+                {
+                  "ref": "Isa.24.11",
+                  "role": "defining",
+                  "note": "“All joy has grown dark (עָרְבָה); the gladness of the earth is gone.”"
+                }
+              ],
+              "cognate_ids": [
+                "ar-gharaba",
+                "akk-erebu",
+                "uga-arb",
+                "arc-arab-set"
               ]
             }
           ]
@@ -1101,6 +1180,33 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "do at evening",
+          "senses": [
+            {
+              "id": "do-at-evening",
+              "gloss": "do at evening",
+              "definition": "The infinitive absolute as an adverb, “at evening”, paired with “early”.",
+              "kin": [
+                "erev-evening"
+              ],
+              "evidence": [
+                {
+                  "ref": "1Sa.17.16",
+                  "role": "defining",
+                  "note": "The Philistine drew near “early and at evening (הַשְׁכֵּם וְהַעֲרֵב)” for forty days."
+                }
+              ],
+              "cognate_ids": [
+                "ar-gharaba",
+                "akk-erebu",
+                "uga-arb",
+                "arc-arab-set"
+              ]
+            }
+          ]
         }
       ],
       "usage": {
@@ -1120,6 +1226,15 @@
               },
               {
                 "ref": "Job.17.3"
+              }
+            ]
+          },
+          {
+            "lemma": "רָצוֹן",
+            "note": "Acceptance, of offerings.",
+            "evidence": [
+              {
+                "ref": "Jer.6.20"
               }
             ]
           }
@@ -1616,84 +1731,6 @@
       "origin": "mingle"
     },
     {
-      "word_id": 9,
-      "lemma": "עָרַב",
-      "bdb": [
-        "p.fd.aa"
-      ],
-      "pos": "verb",
-      "gloss": "be pleasing, be sweet",
-      "summary": "To be pleasant to someone, always “to” or “upon” a person: an offering to Yahweh, sleep, a meditation, a desire fulfilled. It is the mingling of the root as agreement: what is pleasing mingles well with the one it comes to. Jerusalem’s lovers are those “upon whom you were pleasing” (Ezk 16:37), where pleasing and mingling are one act, and the mingling verb itself is used of sharing a heart’s joy (Pro 14:10). Three of its eight uses are of offerings that Yahweh does or does not receive (Jer 6:20; Mal 3:4; Hos 9:4). Jewish Aramaic uses the passive “well-mixed” of the seasoned incense (Targum of Exo 30:35), and Arabic ʿarūb, with ʿ, is a wife who shows love to her husband. No verse states the tie outright.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "be pleasing, be sweet",
-          "senses": [
-            {
-              "id": "arav-pleasing",
-              "gloss": "be pleasing (to)",
-              "definition": "To be welcome and pleasant to someone; of offerings, to be accepted by Yahweh.",
-              "evidence": [
-                {
-                  "ref": "Jer.6.20",
-                  "role": "defining",
-                  "note": "“Your burnt offerings are not for acceptance (לְרָצוֹן), nor are your sacrifices pleasing to me.”"
-                },
-                {
-                  "ref": "Mal.3.4",
-                  "role": "defining",
-                  "note": "“Then the offering of Judah and Jerusalem will be pleasing to Yahweh, as in the days of old.”"
-                },
-                {
-                  "ref": "Hos.9.4",
-                  "note": "“Their sacrifices will not be pleasing to him.”"
-                },
-                {
-                  "ref": "Psa.104.34",
-                  "role": "defining",
-                  "note": "“May my meditation be pleasing to him; I will rejoice in Yahweh.”"
-                },
-                {
-                  "ref": "Pro.3.24",
-                  "note": "“You will lie down, and your sleep will be sweet.”"
-                },
-                {
-                  "ref": "Jer.31.26",
-                  "note": "“I awoke and looked, and my sleep was sweet to me.”"
-                },
-                {
-                  "ref": "Pro.13.19",
-                  "note": "“A desire fulfilled is sweet to the self.”"
-                },
-                {
-                  "ref": "Ezk.16.37",
-                  "note": "“All your lovers with whom you took pleasure.”"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "רָצוֹן",
-            "note": "Acceptance, of offerings.",
-            "evidence": [
-              {
-                "ref": "Jer.6.20"
-              }
-            ]
-          }
-        ]
-      },
-      "origin": "mingle",
-      "cognate_ids": [
-        "ar-arub",
-        "arc-arab-mix"
-      ]
-    },
-    {
       "word_id": 10,
       "lemma": "עֲרָבָה",
       "bdb": [
@@ -1757,72 +1794,6 @@
         ]
       },
       "origin": "raven-willow"
-    },
-    {
-      "word_id": 11,
-      "lemma": "עָרַב",
-      "bdb": [
-        "p.ff.ac"
-      ],
-      "pos": "verb",
-      "gloss": "become evening, grow dark",
-      "summary": "The verb of עֶרֶב: of the day, to pass into evening; of joy, to grow dark; and in the hiphil, to do something at evening.",
-      "cognate_ids": [
-        "ar-gharaba",
-        "akk-erebu",
-        "uga-arb",
-        "arc-arab-set"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "become evening; grow dark",
-          "senses": [
-            {
-              "id": "become-evening-grow-dark",
-              "gloss": "become evening; grow dark",
-              "definition": "Of the day, to sink toward evening; figuratively, of joy, to be darkened as the day is.",
-              "kin": [
-                "erev-evening"
-              ],
-              "evidence": [
-                {
-                  "ref": "Jdg.19.9",
-                  "role": "defining",
-                  "note": "“See, the day has sunk to become evening (לַעֲרֹב); stay the night.”"
-                },
-                {
-                  "ref": "Isa.24.11",
-                  "role": "defining",
-                  "note": "“All joy has grown dark (עָרְבָה); the gladness of the earth is gone.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "do at evening",
-          "senses": [
-            {
-              "id": "do-at-evening",
-              "gloss": "do at evening",
-              "definition": "The infinitive absolute as an adverb, “at evening”, paired with “early”.",
-              "kin": [
-                "erev-evening"
-              ],
-              "evidence": [
-                {
-                  "ref": "1Sa.17.16",
-                  "role": "defining",
-                  "note": "The Philistine drew near “early and at evening (הַשְׁכֵּם וְהַעֲרֵב)” for forty days."
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "origin": "mingle"
     },
     {
       "word_id": 12,
@@ -2988,5 +2959,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. Left out, for name entries or as places: the gentilics עֲרָב (p.fe.ad), עֲרָבִי (p.fe.ac) and עַרְבִי (p.fe.ae), Arab, Arabia; עֲרַב (p.fe.ab), which BDB glosses “steppe” but whose every use is Arabia (Isa 21:13; Jer 25:24; Ezk 27:21; 2Ch 9:14); the man Oreb, the Midianite prince, and the rock of Oreb (p.fg.ac; 3oreeb@Jdg.7.25), in names/3oreeb.json; the place בֵּית הָעֲרָבָה (b.bp.bo). m.da.aj, m.da.ak and w.bi.af are cross-references with no tokens. The brief files tokens by spelling, so several keys share tokens: Jer 31:26 and Isa 24:11 appear under both p.fd.aa and p.ff.ac (entered under “be pleasing” and “grow dark” respectively), Jdg 19:9 and Ezk 27:9 under both p.fc.aa and p.ff.ac (entered under “become evening” and “exchange”), Hos 9:4 under p.fc.aa (entered under “be pleasing”), Pro 17:18 עֹרֵב under the raven keys (entered under the verb), and every הָעֶרֶב under both עֵרֶב keys and עֲרַב/עֲרָב; p.fb.ab and p.fb.ac list the same tokens, and each is given to its own word (mixed company; woof) by reading. Open questions: (1) The sounds do not divide cleanly. Arabic has ġ for sunset/west, raven and willow; Sabaean has ʿ for pledge/hostage, and Ugaritic and Sabaean also write ʿ for “enter, (of the sun) set”, with Akkadian erēbu “enter”; Sabaean ġrbn “west (?)” is queried. So the evening words name cognates with both sounds. Whether evening goes with Arabic ġrb “go away, set” or with ʿrb “enter” (the sun’s going in, as Hebrew בּוֹא הַשֶּׁמֶשׁ), and whether pledge is “enter (as a pledge)”, is left open. (2) The Arabah, the swarm and “be pleasing” have no cognate of their own, so lexicon-support counts the root’s cognates against them. Leads not followed: Arabic ʿaraba “a river with a strong current” (Lane p. 1994) for the Arabah does not fit its sense of dry land; Akkadian urbatu “rush” for the willow; Jewish Aramaic מְעָרַב “well-mixed, seasoned” as a bridge from “mix” to “be pleasing”. (3) Psa 68:5 עֲרָבוֹת is entered as “deserts” from Psa 68:8; Ugaritic rkb ʿrpt “rider of the clouds” (Segert p. 197, under ʿrpt) is another root and is not cited. (4) Ge’ez is from Wiktionary only (Dillmann and Leslau not checked); Syriac raven and willow are from Wiktionary (Payne Smith not checked). (5) Heb 7:22 ἔγγυος is not the Septuagint’s rendering of עָרַב (ἐγγυάω, ἐκδέχομαι), so it is cited under the Peshitta’s ʿarrābā and in doctrine, not as a Greek rendering. (6) The Syriac “sift” (SEDRA root 1425) is kept with an unclear link; Arabic ġarbala is recorded as possible. The brief's count for עֵרֶב “mixed company” includes the tokens of עֶרֶב “evening”, which shares the spelling. Origins added 2026-12-16: `mingle` (ʿ; the root idea is taken from Hebrew’s own use against בדל, since בּוֹא is its word for “go in”) and `raven-willow` (ġ). The evening words are placed with ʿ on Ugaritic, Sabaean and Deu 16:6 against Arabic’s ġ; moving them is a change of `origin` on words 0, 5, 11, 17, 18 and 20. No word is a duplicate: עָרַב (three), עֲרָבָה (two), מַעֲרָב (two) and Syriac עְרַב (two) are different words written alike, each with its own BDB key or verses. “Be pleasing” is tied to mingling by Ezk 16:37 and Pro 14:10, with Aramaic “well-mixed” and Arabic ʿarūb (possible); Sabaean ʿrb “offer a sacrifice” (Biella p. 381) is a further lead, not named in its cognate_ids. Leads from Arabic ġrb (Lane pp. 2240–2244), not yet followed: ġarīb “stranger, one not of one’s own people”, iġtaraba “marry one not of one’s kindred” and muġarrib “one in whom a foreign strain has entered” stand close to עֵרֶב “mixed company” and to the mingling of Ezr 9:2, and would put the mixing words with ġ, not ʿ; ġirbīb “black” ties the raven to evening. If the evening and mixing words follow Arabic, the ʿ group is the pledge alone, where Ugaritic, Sabaean and Akkadian ʿrb “enter” answers to Hebrew בּוֹא. Arabah and willow (2026-12-16, the user’s reading of Zec 14:10): the Arabah as the river valley and the willow as its tree, on Amo 6:14 beside Isa 15:7, Ezk 47:8 and Isa 35:6; recorded in both summaries with the sound evidence against one word (LXX Αραβα ten times in Deu and Jos against γαι 24 times; three times it renders עֲרָבָה by δυσμή “west”). A suggestion that the mingling is the ground churned by a winding river has no verse or cognate yet and is not in the entry. Decided 2026-12-16 (the user): the evening words stay with ʿ, the older languages (Ugaritic, Sabaean) weighing more than Arabic.\n\nMerged 2026-12-28: מַעֲרָב is one word (5), its meanings its senses; no cognate shows them different older sounds. Retired: word 8."
+  "note": "Drafted 2026-11-13. Left out, for name entries or as places: the gentilics עֲרָב (p.fe.ad), עֲרָבִי (p.fe.ac) and עַרְבִי (p.fe.ae), Arab, Arabia; עֲרַב (p.fe.ab), which BDB glosses “steppe” but whose every use is Arabia (Isa 21:13; Jer 25:24; Ezk 27:21; 2Ch 9:14); the man Oreb, the Midianite prince, and the rock of Oreb (p.fg.ac; 3oreeb@Jdg.7.25), in names/3oreeb.json; the place בֵּית הָעֲרָבָה (b.bp.bo). m.da.aj, m.da.ak and w.bi.af are cross-references with no tokens. The brief files tokens by spelling, so several keys share tokens: Jer 31:26 and Isa 24:11 appear under both p.fd.aa and p.ff.ac (entered under “be pleasing” and “grow dark” respectively), Jdg 19:9 and Ezk 27:9 under both p.fc.aa and p.ff.ac (entered under “become evening” and “exchange”), Hos 9:4 under p.fc.aa (entered under “be pleasing”), Pro 17:18 עֹרֵב under the raven keys (entered under the verb), and every הָעֶרֶב under both עֵרֶב keys and עֲרַב/עֲרָב; p.fb.ab and p.fb.ac list the same tokens, and each is given to its own word (mixed company; woof) by reading. Open questions: (1) The sounds do not divide cleanly. Arabic has ġ for sunset/west, raven and willow; Sabaean has ʿ for pledge/hostage, and Ugaritic and Sabaean also write ʿ for “enter, (of the sun) set”, with Akkadian erēbu “enter”; Sabaean ġrbn “west (?)” is queried. So the evening words name cognates with both sounds. Whether evening goes with Arabic ġrb “go away, set” or with ʿrb “enter” (the sun’s going in, as Hebrew בּוֹא הַשֶּׁמֶשׁ), and whether pledge is “enter (as a pledge)”, is left open. (2) The Arabah, the swarm and “be pleasing” have no cognate of their own, so lexicon-support counts the root’s cognates against them. Leads not followed: Arabic ʿaraba “a river with a strong current” (Lane p. 1994) for the Arabah does not fit its sense of dry land; Akkadian urbatu “rush” for the willow; Jewish Aramaic מְעָרַב “well-mixed, seasoned” as a bridge from “mix” to “be pleasing”. (3) Psa 68:5 עֲרָבוֹת is entered as “deserts” from Psa 68:8; Ugaritic rkb ʿrpt “rider of the clouds” (Segert p. 197, under ʿrpt) is another root and is not cited. (4) Ge’ez is from Wiktionary only (Dillmann and Leslau not checked); Syriac raven and willow are from Wiktionary (Payne Smith not checked). (5) Heb 7:22 ἔγγυος is not the Septuagint’s rendering of עָרַב (ἐγγυάω, ἐκδέχομαι), so it is cited under the Peshitta’s ʿarrābā and in doctrine, not as a Greek rendering. (6) The Syriac “sift” (SEDRA root 1425) is kept with an unclear link; Arabic ġarbala is recorded as possible. The brief's count for עֵרֶב “mixed company” includes the tokens of עֶרֶב “evening”, which shares the spelling. Origins added 2026-12-16: `mingle` (ʿ; the root idea is taken from Hebrew’s own use against בדל, since בּוֹא is its word for “go in”) and `raven-willow` (ġ). The evening words are placed with ʿ on Ugaritic, Sabaean and Deu 16:6 against Arabic’s ġ; moving them is a change of `origin` on words 0, 5, 11, 17, 18 and 20. No word is a duplicate: עָרַב (three), עֲרָבָה (two), מַעֲרָב (two) and Syriac עְרַב (two) are different words written alike, each with its own BDB key or verses. “Be pleasing” is tied to mingling by Ezk 16:37 and Pro 14:10, with Aramaic “well-mixed” and Arabic ʿarūb (possible); Sabaean ʿrb “offer a sacrifice” (Biella p. 381) is a further lead, not named in its cognate_ids. Leads from Arabic ġrb (Lane pp. 2240–2244), not yet followed: ġarīb “stranger, one not of one’s own people”, iġtaraba “marry one not of one’s kindred” and muġarrib “one in whom a foreign strain has entered” stand close to עֵרֶב “mixed company” and to the mingling of Ezr 9:2, and would put the mixing words with ġ, not ʿ; ġirbīb “black” ties the raven to evening. If the evening and mixing words follow Arabic, the ʿ group is the pledge alone, where Ugaritic, Sabaean and Akkadian ʿrb “enter” answers to Hebrew בּוֹא. Arabah and willow (2026-12-16, the user’s reading of Zec 14:10): the Arabah as the river valley and the willow as its tree, on Amo 6:14 beside Isa 15:7, Ezk 47:8 and Isa 35:6; recorded in both summaries with the sound evidence against one word (LXX Αραβα ten times in Deu and Jos against γαι 24 times; three times it renders עֲרָבָה by δυσμή “west”). A suggestion that the mingling is the ground churned by a winding river has no verse or cognate yet and is not in the entry. Decided 2026-12-16 (the user): the evening words stay with ʿ, the older languages (Ugaritic, Sabaean) weighing more than Arabic.\n\nMerged 2026-12-28: מַעֲרָב is one word (5), its meanings its senses; no cognate shows them different older sounds. Retired: word 8.\n\nMerged 2026-12-29: the verb עָרַב is one word (2), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 9, 11."
 }

@@ -19,7 +19,7 @@
         "p.ei.aa"
       ],
       "pos": "verb",
-      "gloss": "hurt, grieve",
+      "gloss": "hurt, grieve; shape, fashion",
       "stems": [
         {
           "stem": "qal",
@@ -37,7 +37,11 @@
                   "ref": "1Ch.4.10"
                 }
               ],
-              "id": "hurt"
+              "id": "hurt",
+              "cognate_ids": [
+                "arc-atsab",
+                "ar-ghadiba"
+              ]
             }
           ]
         },
@@ -60,13 +64,17 @@
                 {
                   "ref": "Ecc.10.9"
                 }
+              ],
+              "cognate_ids": [
+                "arc-atsab",
+                "ar-ghadiba"
               ]
             }
           ]
         },
         {
           "stem": "piel",
-          "gloss": "grieve or vex",
+          "gloss": "grieve or vex; fashion",
           "senses": [
             {
               "id": "grieve-or-vex",
@@ -80,13 +88,31 @@
                 {
                   "ref": "Psa.56.6"
                 }
+              ],
+              "cognate_ids": [
+                "arc-atsab",
+                "ar-ghadiba"
+              ]
+            },
+            {
+              "gloss": "fashion",
+              "definition": "To shape with the labour of the hands. Job appeals to God, whose hands shaped and made him.",
+              "evidence": [
+                {
+                  "ref": "Job.10.8",
+                  "role": "defining"
+                }
+              ],
+              "id": "fashion",
+              "cognate_ids": [
+                "ar-adaba"
               ]
             }
           ]
         },
         {
           "stem": "hiphil",
-          "gloss": "cause grief",
+          "gloss": "cause grief; make a likeness",
           "senses": [
             {
               "id": "cause-grief",
@@ -97,6 +123,24 @@
                   "ref": "Psa.78.40",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-atsab",
+                "ar-ghadiba"
+              ]
+            },
+            {
+              "id": "make-a-likeness",
+              "gloss": "make a likeness",
+              "definition": "To shape something into a likeness, here cakes made in the image of the queen of heaven.",
+              "evidence": [
+                {
+                  "ref": "Jer.44.19",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "ar-adaba"
               ]
             }
           ]
@@ -117,15 +161,16 @@
                 {
                   "ref": "Gen.34.7"
                 }
+              ],
+              "cognate_ids": [
+                "arc-atsab",
+                "ar-ghadiba"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "arc-atsab",
-        "ar-ghadiba"
-      ]
+      "summary": "To hurt or grieve; and to shape or fashion, shaping as labour of the hands. Job 10:8 sets this second sense beside “your hands” and “made me”, as Gen 5:29 sets the noun for toil beside “our work” and “our hands”."
     },
     {
       "word_id": 1,
@@ -352,55 +397,6 @@
       ]
     },
     {
-      "word_id": 7,
-      "lemma": "עָצַב",
-      "bdb": [
-        "p.ej.aa"
-      ],
-      "pos": "verb",
-      "gloss": "shape, fashion",
-      "summary": "Shaping as labour of the hands. Job 10:8 sets the verb beside “your hands” and “made me”, as Gen 5:29 sets the noun for toil beside “our work” and “our hands”.",
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "fashion",
-          "senses": [
-            {
-              "gloss": "fashion",
-              "definition": "To shape with the labour of the hands. Job appeals to God, whose hands shaped and made him.",
-              "evidence": [
-                {
-                  "ref": "Job.10.8",
-                  "role": "defining"
-                }
-              ],
-              "id": "fashion"
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "make a likeness",
-          "senses": [
-            {
-              "id": "make-a-likeness",
-              "gloss": "make a likeness",
-              "definition": "To shape something into a likeness, here cakes made in the image of the queen of heaven.",
-              "evidence": [
-                {
-                  "ref": "Jer.44.19",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-adaba"
-      ]
-    },
-    {
       "word_id": 8,
       "lemma": "עָצָב",
       "bdb": [
@@ -598,5 +594,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The relation between suffering and shaping is uncertain. The Syriac action of binding a wound gives a third attested use of the consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write עֲצַב alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: עֶצֶב is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 10. BDB keys not named, their tokens being those of the key kept: p.ei.ab.\n\nMerged 2026-12-28: עֹצֶב is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 9. BDB keys not named, their tokens being those of the key kept: p.ej.ac.\n\nRoot idea (2026-12-29): Toil that hurts rests on Gen 3:16–17; Pro 14:23; Isa 58:3 and Ge'ez ʿaṣaba. The bridge to shaping is the wording shared by Gen 5:29 (מִמַּעֲשֵׂנוּ וּמֵעִצְּבוֹן יָדֵינוּ) and Job 10:8 (יָדֶיךָ עִצְּבוּנִי וַיַּעֲשׂוּנִי). Weighed and rejected: “cut” (Arabic ʿaḍaba, possible, Arabic alone), which explains the idol but not the pain; and “bind tight” (Arabic ʿaṣaba, Syriac), which explains the bandage and perhaps cramping pain, but no Hebrew verse shows binding. Arabic ʿaḍaba would mean a second older root for the shaping words; that stays open."
+  "note": "The relation between suffering and shaping is uncertain. The Syriac action of binding a wound gives a third attested use of the consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write עֲצַב alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: עֶצֶב is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 10. BDB keys not named, their tokens being those of the key kept: p.ei.ab.\n\nMerged 2026-12-28: עֹצֶב is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 9. BDB keys not named, their tokens being those of the key kept: p.ej.ac.\n\nRoot idea (2026-12-29): Toil that hurts rests on Gen 3:16–17; Pro 14:23; Isa 58:3 and Ge'ez ʿaṣaba. The bridge to shaping is the wording shared by Gen 5:29 (מִמַּעֲשֵׂנוּ וּמֵעִצְּבוֹן יָדֵינוּ) and Job 10:8 (יָדֶיךָ עִצְּבוּנִי וַיַּעֲשׂוּנִי). Weighed and rejected: “cut” (Arabic ʿaḍaba, possible, Arabic alone), which explains the idol but not the pain; and “bind tight” (Arabic ʿaṣaba, Syriac), which explains the bandage and perhaps cramping pain, but no Hebrew verse shows binding. Arabic ʿaḍaba would mean a second older root for the shaping words; that stays open.\n\nMerged 2026-12-29: the verb עָצַב is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 7. BDB keys not named, their tokens being those of the key kept: p.ej.aa."
 }

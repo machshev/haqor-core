@@ -14,14 +14,15 @@
       "word_id": 0,
       "lemma": "שָׁלָה",
       "bdb": [
-        "v.dj.aa"
+        "v.dj.aa",
+        "v.dk.aa"
       ],
       "pos": "verb",
-      "gloss": "be at rest, at ease",
+      "gloss": "be at rest, at ease; draw out",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "be at rest, untroubled, at ease",
+          "gloss": "be at rest, untroubled, at ease; draw out",
           "senses": [
             {
               "id": "be-quiet-at-ease",
@@ -52,10 +53,25 @@
                 "mand-shla",
                 "ar-salwa"
               ]
+            },
+            {
+              "id": "draw-out",
+              "gloss": "draw out",
+              "definition": "To draw out or take away: God takes away the life of the godless.",
+              "evidence": [
+                {
+                  "ref": "Job.27.8",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-shalei-draw"
+              ]
             }
           ]
         }
-      ]
+      ],
+      "summary": "To be at rest, at ease.\n\nOnce, at Job 27:8, it is read as “draw out”, of God taking away a man’s life. Nothing ties this to being at rest."
     },
     {
       "word_id": 1,
@@ -177,38 +193,6 @@
             "uga-slw",
             "arc-shelei",
             "mand-shla"
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 5,
-      "lemma": "שָׁלָה",
-      "bdb": [
-        "v.dk.aa"
-      ],
-      "pos": "verb",
-      "gloss": "draw out",
-      "summary": "A word apart. It is read at Job 27:8, of God taking away a man’s life. Nothing ties it to being at rest.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "draw out",
-          "senses": [
-            {
-              "id": "draw-out",
-              "gloss": "draw out",
-              "definition": "To draw out or take away: God takes away the life of the godless.",
-              "evidence": [
-                {
-                  "ref": "Job.27.8",
-                  "role": "defining"
-                }
-              ],
-              "cognate_ids": [
-                "arc-shalei-draw"
-              ]
-            }
           ]
         }
       ]
@@ -566,5 +550,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The brief combines quietness and extraction under two roots with shared spelling. Shiloh and Shelah are proper names. This is Judah’s son. The ancestor of Eber in Genesis 10:24 has a final ḥeth.\n\nRoot idea (2026-12-29): The idea rests on Job 3:26 (three verbs of resting against רֹגֶז), Jer 49:31, Ugaritic šlw and Jewish Aramaic šəlē, where ease runs into neglect as in Ezr 4:22. The niphal of 2Ch 29:11 (“do not be negligent”) and the hiphil of 2Ki 4:28 (“do not lull/deceive me”) show the same turn in Hebrew and have no sense here. A wider idea “be slack, let loose”, covering drawing out and the afterbirth, was weighed and not claimed.\nWrong verses to fix: שְׁלִי “quietness” cites Job 21:23, but its verse is 2Sa 3:27; שָׁלָה “draw out” cites Job 21:23, but its verse is Job 27:8; שִׁלְיָה cites Job 3:16, but its verse is Deu 28:57. The verb’s Psa 30:7 and Job 21:23 are the noun and the adjective (verb: Job 3:26; 12:6; Psa 122:6; Jer 12:1; Lam 1:5); the adjective’s Job 12:6 is the verb (adjective: Job 21:23; Jer 49:31; Psa 73:12; Zec 7:7); שַׁלְוָה’s Psa 30:7 is the noun of W3 (add Psa 122:7; Pro 17:1; Dan 8:25). “Draw out” is labelled a noun but is a verb.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: the verses for ease and rest are now each under the word they hold; 2Sa 3:27 for quietness, Job 27:8 for the verb “draw out”, Deu 28:57 for the afterbirth."
+  "note": "The brief combines quietness and extraction under two roots with shared spelling. Shiloh and Shelah are proper names. This is Judah’s son. The ancestor of Eber in Genesis 10:24 has a final ḥeth.\n\nRoot idea (2026-12-29): The idea rests on Job 3:26 (three verbs of resting against רֹגֶז), Jer 49:31, Ugaritic šlw and Jewish Aramaic šəlē, where ease runs into neglect as in Ezr 4:22. The niphal of 2Ch 29:11 (“do not be negligent”) and the hiphil of 2Ki 4:28 (“do not lull/deceive me”) show the same turn in Hebrew and have no sense here. A wider idea “be slack, let loose”, covering drawing out and the afterbirth, was weighed and not claimed.\nWrong verses to fix: שְׁלִי “quietness” cites Job 21:23, but its verse is 2Sa 3:27; שָׁלָה “draw out” cites Job 21:23, but its verse is Job 27:8; שִׁלְיָה cites Job 3:16, but its verse is Deu 28:57. The verb’s Psa 30:7 and Job 21:23 are the noun and the adjective (verb: Job 3:26; 12:6; Psa 122:6; Jer 12:1; Lam 1:5); the adjective’s Job 12:6 is the verb (adjective: Job 21:23; Jer 49:31; Psa 73:12; Zec 7:7); שַׁלְוָה’s Psa 30:7 is the noun of W3 (add Psa 122:7; Pro 17:1; Dan 8:25). “Draw out” is labelled a noun but is a verb.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: the verses for ease and rest are now each under the word they hold; 2Sa 3:27 for quietness, Job 27:8 for the verb “draw out”, Deu 28:57 for the afterbirth.\n\nMerged 2026-12-29: the verb שָׁלָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 5."
 }

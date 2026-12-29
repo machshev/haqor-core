@@ -11,8 +11,8 @@
       "word_id": 0,
       "lemma": "צָדָה",
       "pos": "verb",
-      "gloss": "lie in wait",
-      "summary": "To stalk a man as prey: to wait for him, meaning to kill him.",
+      "gloss": "lie in wait; lie in ruins",
+      "summary": "To stalk a man as prey: to wait for him, meaning to kill him.\n\nIt is also to be laid waste and empty of people; this is not shown to belong with “lie in wait”.",
       "bdb": [
         "r.ap.aa"
       ],
@@ -30,13 +30,34 @@
                   "ref": "Exo.21.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tsede"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "lie in ruins",
+          "senses": [
+            {
+              "id": "lie-in-ruins",
+              "gloss": "be laid waste",
+              "definition": "Of cities: to be made desolate, their streets with no one passing and no one left to live there.",
+              "evidence": [
+                {
+                  "ref": "Zep.3.6",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-tsede-desolate",
+                "mand-sadia"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-tsede"
       ]
     },
     {
@@ -68,39 +89,6 @@
       ],
       "cognate_ids": [
         "arc-tsede"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "צָדָה",
-      "pos": "verb",
-      "gloss": "lie in ruins",
-      "summary": "To be laid waste and empty of people; not shown to be the same verb as “lie in wait”.",
-      "bdb": [
-        "r.aq.aa"
-      ],
-      "stems": [
-        {
-          "stem": "niphal",
-          "gloss": "lie in ruins",
-          "senses": [
-            {
-              "id": "lie-in-ruins",
-              "gloss": "be laid waste",
-              "definition": "Of cities: to be made desolate, their streets with no one passing and no one left to live there.",
-              "evidence": [
-                {
-                  "ref": "Zep.3.6",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-tsede-desolate",
-        "mand-sadia"
       ]
     },
     {
@@ -200,5 +188,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Two ideas, not joined. “Hunted out, hence emptied” was weighed as a bridge and rejected: no verse or cognate says it. 1Sa 24:12 (צֹדֶה אֶת־נַפְשִׁי) is the clearest witness to the first but is not cited in the sense; it should be added. צוּד (9wd) is the sister root. ORIG is not given because the cognates show the same ṣ for both."
+  "note": "Root idea (2026-12-29): Two ideas, not joined. “Hunted out, hence emptied” was weighed as a bridge and rejected: no verse or cognate says it. 1Sa 24:12 (צֹדֶה אֶת־נַפְשִׁי) is the clearest witness to the first but is not cited in the sense; it should be added. צוּד (9wd) is the sister root. ORIG is not given because the cognates show the same ṣ for both.\n\nMerged 2026-12-29: the verb צָדָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: r.aq.aa."
 }

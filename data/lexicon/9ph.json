@@ -16,14 +16,15 @@
       "word_id": 0,
       "lemma": "צָפָה",
       "bdb": [
-        "r.df.aa"
+        "r.df.aa",
+        "r.dg.aa"
       ],
       "pos": "verb",
-      "gloss": "look out, keep watch, watch for",
+      "gloss": "look out, keep watch, watch for; lay a covering over, overlay",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "look out, keep watch",
+          "gloss": "look out, keep watch; spread out",
           "senses": [
             {
               "id": "keep-watch",
@@ -42,12 +43,26 @@
                 "arc-tsefe",
                 "phn-spy"
               ]
+            },
+            {
+              "id": "spread-out",
+              "gloss": "spread out",
+              "definition": "To spread a covering, as a meal is made ready. The line is also read of setting a watch.",
+              "evidence": [
+                {
+                  "ref": "Isa.21.5",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "uga-spy"
+              ]
             }
           ]
         },
         {
           "stem": "piel",
-          "gloss": "watch for, wait expectantly",
+          "gloss": "watch for, wait expectantly; overlay",
           "senses": [
             {
               "id": "watch-expectantly",
@@ -68,24 +83,7 @@
               "cognate_ids": [
                 "arc-tsefe"
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "צָפָה",
-      "bdb": [
-        "r.dg.aa"
-      ],
-      "pos": "verb",
-      "gloss": "lay a covering over, overlay",
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "overlay",
-          "senses": [
+            },
             {
               "id": "cover-with-a-layer",
               "gloss": "overlay",
@@ -103,6 +101,7 @@
                 "overlay"
               ],
               "cognate_ids": [
+                "uga-spy",
                 "akk-suppu"
               ]
             }
@@ -127,30 +126,13 @@
               ],
               "kin": [
                 "overlay"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "qal",
-          "gloss": "spread out",
-          "senses": [
-            {
-              "id": "spread-out",
-              "gloss": "spread out",
-              "definition": "To spread a covering, as a meal is made ready. The line is also read of setting a watch.",
-              "evidence": [
-                {
-                  "ref": "Isa.21.5",
-                  "role": "defining"
-                }
+              ],
+              "cognate_ids": [
+                "uga-spy"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "uga-spy"
       ]
     },
     {
@@ -421,5 +403,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Genesis supplies a wordplay for Mizpah. The two readings of Isaiah 21:5 involve either laying a covering or setting a watch. That verse alone does not decide the relationship of watching to overlaying.\n\nCognates (2026-12-03): Phoenician ṣ-p-y “watch over” and ṣp “watch-priest” (Krahmalkov) go with watching; Ugaritic ṣpy “plate, plated” (Oracc) with overlaying. Each sense has a cognate of its own, so the two meanings may be two roots in one spelling; the cognates do not show which older sound stands behind צ. Nothing found for the table covering (צָפִית) or the capital (צֶפֶת).\n\nRoot idea (2026-12-29): no ORIG is recorded because no cognate shows the sound behind צ; the split rests on Phoenician and Ugaritic having one meaning each. One idea, “be over, look over”, was weighed and rejected as unsupported."
+  "note": "Genesis supplies a wordplay for Mizpah. The two readings of Isaiah 21:5 involve either laying a covering or setting a watch. That verse alone does not decide the relationship of watching to overlaying.\n\nCognates (2026-12-03): Phoenician ṣ-p-y “watch over” and ṣp “watch-priest” (Krahmalkov) go with watching; Ugaritic ṣpy “plate, plated” (Oracc) with overlaying. Each sense has a cognate of its own, so the two meanings may be two roots in one spelling; the cognates do not show which older sound stands behind צ. Nothing found for the table covering (צָפִית) or the capital (צֶפֶת).\n\nRoot idea (2026-12-29): no ORIG is recorded because no cognate shows the sound behind צ; the split rests on Phoenician and Ugaritic having one meaning each. One idea, “be over, look over”, was weighed and rejected as unsupported.\n\nMerged 2026-12-29: the verb צָפָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1."
 }

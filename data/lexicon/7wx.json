@@ -17,11 +17,11 @@
         "h.bn.aa"
       ],
       "pos": "verb",
-      "gloss": "hasten",
+      "gloss": "hasten; feel",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "make haste",
+          "gloss": "make haste; experience enjoyment",
           "senses": [
             {
               "id": "make-haste",
@@ -35,6 +35,29 @@
                 {
                   "ref": "1Sa.20.38"
                 }
+              ],
+              "cognate_ids": [
+                "uga-hsh",
+                "akk-hiashu"
+              ]
+            },
+            {
+              "id": "experience-enjoyment",
+              "gloss": "feel, enjoy",
+              "definition": "To feel, and here to feel pleasure: who can eat and who can enjoy, apart from him? The verse before says that enjoyment in one’s work comes from the hand of God.",
+              "evidence": [
+                {
+                  "ref": "Ecc.2.25",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Ecc.2.24"
+                }
+              ],
+              "cognate_ids": [
+                "arc-hush",
+                "mand-hush",
+                "ar-hassa"
               ]
             }
           ]
@@ -55,52 +78,16 @@
                 {
                   "ref": "Isa.5.19"
                 }
+              ],
+              "cognate_ids": [
+                "uga-hsh",
+                "akk-hiashu"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "uga-hsh",
-        "akk-hiashu"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "חוּשׁ",
-      "bdb": [
-        "h.bo.aa"
-      ],
-      "pos": "verb",
-      "gloss": "feel",
-      "summary": "Once, and its meaning is judged from the eating beside it. The cognates give “feel”, which may be of pleasure or, as mostly in Aramaic, of pain. It could be the verb “hurry” instead, but that suits the verse less well.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "experience enjoyment",
-          "senses": [
-            {
-              "id": "experience-enjoyment",
-              "gloss": "feel, enjoy",
-              "definition": "To feel, and here to feel pleasure: who can eat and who can enjoy, apart from him? The verse before says that enjoyment in one’s work comes from the hand of God.",
-              "evidence": [
-                {
-                  "ref": "Ecc.2.25",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Ecc.2.24"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-hush",
-        "mand-hush",
-        "ar-hassa"
-      ]
+      "summary": "To hasten.\n\nOnce it is to feel, a meaning judged from the eating beside it. The cognates give “feel”, which may be of pleasure or, as mostly in Aramaic, of pain. It could be “hurry” there too, but that suits the verse less well."
     },
     {
       "word_id": 2,
@@ -241,5 +228,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The verb associated with eating in Ecclesiastes 2:25 has been understood as “enjoy”. The language of haste in Psalm 22:20 is clear.\n\nRoot idea (2026-12-29): Kept as two words. The older evidence for “hurry” is Ugaritic ḥš; Akkadian ḫiāšu has ḫ and is only possible. “Feel” rests on Jewish Aramaic, Mandaic and Arabic. Both have ḥ, so sound does not part them. One idea, “be stirred, agitated”, was weighed: Ge’ez ḥosa “move, shake” and Job 20:2 חוּשִׁי בִי would suit it, but the first is only possible and the second is open to either meaning. The same root “feel” is the Syriac entry חש (7x)."
+  "note": "The verb associated with eating in Ecclesiastes 2:25 has been understood as “enjoy”. The language of haste in Psalm 22:20 is clear.\n\nRoot idea (2026-12-29): Kept as two words. The older evidence for “hurry” is Ugaritic ḥš; Akkadian ḫiāšu has ḫ and is only possible. “Feel” rests on Jewish Aramaic, Mandaic and Arabic. Both have ḥ, so sound does not part them. One idea, “be stirred, agitated”, was weighed: Ge’ez ḥosa “move, shake” and Job 20:2 חוּשִׁי בִי would suit it, but the first is only possible and the second is open to either meaning. The same root “feel” is the Syriac entry חש (7x).\n\nMerged 2026-12-29: the verb חוּשׁ is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: h.bo.aa."
 }

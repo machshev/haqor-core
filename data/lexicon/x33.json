@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "שָׁעַע",
       "pos": "verb",
-      "gloss": "play; delight, take pleasure in",
+      "gloss": "play; delight, take pleasure in; shut the eyes; be blind",
       "bdb": [
         "v.ez.aa"
       ],
@@ -33,6 +33,10 @@
                   "ref": "Psa.119.70",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sha",
+                "arc-mandaic-shaa"
               ]
             },
             {
@@ -44,6 +48,10 @@
                   "ref": "Isa.11.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sha",
+                "arc-mandaic-shaa"
               ]
             }
           ]
@@ -61,13 +69,17 @@
                   "ref": "Isa.66.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sha",
+                "arc-mandaic-shaa"
               ]
             }
           ]
         },
         {
           "stem": "hithpalpel",
-          "gloss": "delight oneself",
+          "gloss": "delight oneself; blind oneself",
           "senses": [
             {
               "id": "delight-oneself",
@@ -82,15 +94,70 @@
                   "ref": "Psa.119.47",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sha",
+                "arc-mandaic-shaa"
+              ]
+            },
+            {
+              "id": "blind-oneself",
+              "gloss": "blind oneself",
+              "definition": "To shut one's own eyes, make oneself blind: said to people who will not see.",
+              "evidence": [
+                {
+                  "ref": "Isa.29.9",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-shea"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "shut the eyes",
+          "senses": [
+            {
+              "id": "shut-the-eyes",
+              "gloss": "shut the eyes",
+              "definition": "To shut someone's eyes so that he does not see. It is said of a people whose heart is made fat and ears heavy, lest they see, hear and understand.",
+              "evidence": [
+                {
+                  "ref": "Isa.6.10",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-shea"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "be blind",
+          "senses": [
+            {
+              "id": "be-blind",
+              "gloss": "be blind",
+              "definition": "To be blind, with eyes shut: the outcome of blinding oneself, named in the same breath.",
+              "evidence": [
+                {
+                  "ref": "Isa.29.9",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-shea"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "syc-sha",
-        "arc-mandaic-shaa"
-      ]
+      "summary": "To play, to delight in.\n\nIt is also to shut the eyes, or be blind, only of eyes that will not or cannot see. How this goes with playing is not shown. Isa 29:9 puts the two forms side by side, and the first of them has the same shape as “delight oneself”, so the words may be a play on it."
     },
     {
       "word_id": 1,
@@ -138,72 +205,6 @@
       "cognate_ids": [
         "syc-sha",
         "arc-mandaic-shaa"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "שָׁעַע",
-      "pos": "verb",
-      "gloss": "shut the eyes; be blind",
-      "summary": "Only of eyes that will not or cannot see. How this goes with playing is not shown. Isa 29:9 puts the two forms side by side, and the first of them has the same shape as “delight oneself”, so the words may be a play on it.",
-      "bdb": [
-        "v.ey.aa"
-      ],
-      "stems": [
-        {
-          "stem": "hiphil",
-          "gloss": "shut the eyes",
-          "senses": [
-            {
-              "id": "shut-the-eyes",
-              "gloss": "shut the eyes",
-              "definition": "To shut someone's eyes so that he does not see. It is said of a people whose heart is made fat and ears heavy, lest they see, hear and understand.",
-              "evidence": [
-                {
-                  "ref": "Isa.6.10",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hithpalpel",
-          "gloss": "blind oneself",
-          "senses": [
-            {
-              "id": "blind-oneself",
-              "gloss": "blind oneself",
-              "definition": "To shut one's own eyes, make oneself blind: said to people who will not see.",
-              "evidence": [
-                {
-                  "ref": "Isa.29.9",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "qal",
-          "gloss": "be blind",
-          "senses": [
-            {
-              "id": "be-blind",
-              "gloss": "be blind",
-              "definition": "To be blind, with eyes shut: the outcome of blinding oneself, named in the same breath.",
-              "evidence": [
-                {
-                  "ref": "Isa.29.9",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-shea"
       ]
     }
   ],
@@ -255,5 +256,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Root idea (2026-12-29): “play as a child” rests on Isa 11:8, 66:12, Jer 31:20 and Pro 8:30 with Syriac šʿā. “Smooth, smear over” (Mandaic šaa, Jewish Aramaic šəʿaʿ) would cover both words but both cognates are only possible, so it is offered in the summary as unproved. Isa 29:9 and 6:10 may be a second root. Isa 32:3 תִשְׁעֶינָה (eyes that will not be shut, or not look away) lies between this entry and x3h."
+  "note": "Root idea (2026-12-29): Root idea (2026-12-29): “play as a child” rests on Isa 11:8, 66:12, Jer 31:20 and Pro 8:30 with Syriac šʿā. “Smooth, smear over” (Mandaic šaa, Jewish Aramaic šəʿaʿ) would cover both words but both cognates are only possible, so it is offered in the summary as unproved. Isa 29:9 and 6:10 may be a second root. Isa 32:3 תִשְׁעֶינָה (eyes that will not be shut, or not look away) lies between this entry and x3h.\n\nMerged 2026-12-29: the verb שָׁעַע is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: v.ey.aa."
 }

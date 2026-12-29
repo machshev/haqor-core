@@ -11,7 +11,7 @@
       "word_id": 0,
       "lemma": "כָּהָה",
       "pos": "verb",
-      "gloss": "grow dim",
+      "gloss": "grow dim; rebuke, restrain",
       "stems": [
         {
           "stem": "qal",
@@ -26,6 +26,30 @@
                   "ref": "Gen.27.1",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-kehi"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "rebuke, restrain",
+          "senses": [
+            {
+              "id": "rebuke-restrain",
+              "gloss": "rebuke, restrain",
+              "definition": "To check a person in his wrongdoing. Eli knew what his sons were doing and did not check them.",
+              "evidence": [
+                {
+                  "ref": "1Sa.3.13",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "syc-kaa",
+                "mand-kha"
               ]
             }
           ]
@@ -34,9 +58,7 @@
       "bdb": [
         "k.aq.aa"
       ],
-      "cognate_ids": [
-        "arc-kehi"
-      ]
+      "summary": "To grow dim.\n\nOnce, of what Eli failed to do, it is to rebuke or restrain: perhaps to make someone’s doings lose their force. Mandaic kha, “rebuke”, has the same letters and sense."
     },
     {
       "word_id": 1,
@@ -73,39 +95,6 @@
       ],
       "cognate_ids": [
         "arc-kehi"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "כָּהָה",
-      "pos": "verb",
-      "gloss": "rebuke, restrain",
-      "summary": "Once, of what Eli failed to do. If it is of this root, it is to make someone’s doings lose their force. Mandaic kha, “rebuke”, has the same letters and sense.",
-      "bdb": [
-        "k.ar.aa"
-      ],
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "rebuke, restrain",
-          "senses": [
-            {
-              "id": "rebuke-restrain",
-              "gloss": "rebuke, restrain",
-              "definition": "To check a person in his wrongdoing. Eli knew what his sons were doing and did not check them.",
-              "evidence": [
-                {
-                  "ref": "1Sa.3.13",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "syc-kaa",
-        "mand-kha"
       ]
     },
     {
@@ -180,5 +169,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Dimness is the physical sense and the only one in the regular Aramaic cognate. For the piel, the entry for Syriac כאא records Jewish Aramaic kəhī in the intensive as “dim, also be angry, rebuke”, which would support one root, though the Targum’s use is of Eli and may follow the Hebrew. Isa 42:3–4 and Ezk 21:12 could be added to the senses. כבה (go out) stands beside it in Isa 42:3."
+  "note": "Root idea (2026-12-29): Dimness is the physical sense and the only one in the regular Aramaic cognate. For the piel, the entry for Syriac כאא records Jewish Aramaic kəhī in the intensive as “dim, also be angry, rebuke”, which would support one root, though the Targum’s use is of Eli and may follow the Hebrew. Isa 42:3–4 and Ezk 21:12 could be added to the senses. כבה (go out) stands beside it in Isa 42:3.\n\nMerged 2026-12-29: the verb כָּהָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: k.ar.aa."
 }

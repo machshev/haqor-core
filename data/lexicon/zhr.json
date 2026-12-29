@@ -18,8 +18,8 @@
         "g.ao.aa"
       ],
       "pos": "verb",
-      "gloss": "warn, be warned",
-      "summary": "Read as the making clear of a thing to someone, and in the niphal as letting it be made clear to oneself. Exo 18:20, of teaching the statutes, has no danger in view.",
+      "gloss": "warn, be warned; shine",
+      "summary": "To warn: the making clear of a thing to someone, and in the niphal as letting it be made clear to oneself. Exo 18:20, of teaching the statutes, has no danger in view.\n\nIt is also to shine.",
       "stems": [
         {
           "stem": "niphal",
@@ -37,13 +37,18 @@
                 {
                   "ref": "Ezk.3.21"
                 }
+              ],
+              "cognate_ids": [
+                "arc-comparison",
+                "ar-izdahara",
+                "mand-zhr-warn"
               ]
             }
           ]
         },
         {
           "stem": "hiphil",
-          "gloss": "warn, instruct",
+          "gloss": "warn, instruct; shine",
           "senses": [
             {
               "id": "warn-instruct",
@@ -60,30 +65,13 @@
                 {
                   "ref": "Exo.18.20"
                 }
+              ],
+              "cognate_ids": [
+                "arc-comparison",
+                "ar-izdahara",
+                "mand-zhr-warn"
               ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-comparison",
-        "ar-izdahara",
-        "mand-zhr-warn"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "זָהַר",
-      "bdb": [
-        "g.an.aa"
-      ],
-      "pos": "verb",
-      "gloss": "shine",
-      "stems": [
-        {
-          "stem": "hiphil",
-          "gloss": "shine",
-          "senses": [
+            },
             {
               "id": "shine",
               "gloss": "shine",
@@ -93,15 +81,15 @@
                   "ref": "Dan.12.3",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-zahara",
+                "arc-zehar-shine",
+                "mand-zhr-shine"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "ar-zahara",
-        "arc-zehar-shine",
-        "mand-zhr-shine"
       ]
     },
     {
@@ -424,5 +412,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The verb of warning and the verb of shining have separate lexical keys. Their historical connection is uncertain.\n\nRoot idea (2026-12-29): This goes beyond the note above, which calls the link uncertain: it is still uncertain, and the text says so. What was weighed: the Arab dictionaries’ derivation of care from brightness (late), z in every witness of both senses, Exo 18:20 (teach, no danger) and Psa 19:9, 12. The alternative is two roots of one spelling."
+  "note": "The verb of warning and the verb of shining have separate lexical keys. Their historical connection is uncertain.\n\nRoot idea (2026-12-29): This goes beyond the note above, which calls the link uncertain: it is still uncertain, and the text says so. What was weighed: the Arab dictionaries’ derivation of care from brightness (late), z in every witness of both senses, Exo 18:20 (teach, no danger) and Psa 19:9, 12. The alternative is two roots of one spelling.\n\nMerged 2026-12-29: the verb זָהַר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: g.an.aa."
 }

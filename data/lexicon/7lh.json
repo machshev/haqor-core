@@ -13,7 +13,7 @@
     {
       "word_id": 0,
       "lemma": "חָלָה",
-      "gloss": "be weak, be sick; be grievously hurt",
+      "gloss": "be weak, be sick; be grievously hurt; entreat, seek the favour of",
       "bdb": [
         "h.cn.aa"
       ],
@@ -32,6 +32,11 @@
                   "ref": "Psa.35.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01029",
+                "akk-halu",
+                "mand-hla-sick"
               ]
             }
           ]
@@ -49,16 +54,37 @@
                   "ref": "Nam.3.19",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01029",
+                "akk-halu",
+                "mand-hla-sick"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "entreat, soften the face of",
+          "senses": [
+            {
+              "id": "entreat",
+              "gloss": "entreat, seek favour",
+              "definition": "To seek someone's good will by gifts or by earnest asking, so that his face is kind. The rich so seek the favour of the king's bride.",
+              "evidence": [
+                {
+                  "ref": "Psa.45.13",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "mand-hla-sweet"
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "arc-h01029",
-        "akk-halu",
-        "mand-hla-sick"
-      ]
+      "summary": "To be weak or sick.\n\nWith “the face” of the one entreated it is always to seek his favour: perhaps “make the face soft”. Whether this comes from “be weak” is not shown."
     },
     {
       "word_id": 1,
@@ -85,38 +111,6 @@
             "mand-hla-sick"
           ]
         }
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "חָלָה",
-      "pos": "verb",
-      "gloss": "entreat, seek the favour of",
-      "summary": "Always with “the face” of the one entreated. Perhaps “make the face soft”; whether it is the same verb as “be weak” is not shown.",
-      "bdb": [
-        "h.co.aa"
-      ],
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "entreat, soften the face of",
-          "senses": [
-            {
-              "id": "entreat",
-              "gloss": "entreat, seek favour",
-              "definition": "To seek someone's good will by gifts or by earnest asking, so that his face is kind. The rich so seek the favour of the king's bride.",
-              "evidence": [
-                {
-                  "ref": "Psa.45.13",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "mand-hla-sweet"
       ]
     },
     {
@@ -395,5 +389,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage. Cognates (2026-12-28): Arabic shows ḥ for the ornament words. Nothing found shows whether ḥ or ḫ stands behind the sickness words.\n\nRoot idea (2026-12-29): “Be weak” is clear from Judges 16 and Isa 57:10 (לֹא חָלִית). Entreat stays an inference: Mandaic HLA I “be sweet, assuage” is only possible. The ornaments (Arabic ḥ) have no idea in common with sickness. The Mari word ḫalû is West Semitic. Sng 2:5 and Isa 53:3, 10 have no sense citing them."
+  "note": "Drafted for Psalm 35 coverage. Cognates (2026-12-28): Arabic shows ḥ for the ornament words. Nothing found shows whether ḥ or ḫ stands behind the sickness words.\n\nRoot idea (2026-12-29): “Be weak” is clear from Judges 16 and Isa 57:10 (לֹא חָלִית). Entreat stays an inference: Mandaic HLA I “be sweet, assuage” is only possible. The ornaments (Arabic ḥ) have no idea in common with sickness. The Mari word ḫalû is West Semitic. Sng 2:5 and Isa 53:3, 10 have no sense citing them.\n\nMerged 2026-12-29: the verb חָלָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: h.co.aa."
 }

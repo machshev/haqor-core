@@ -11,9 +11,10 @@
       "word_id": 0,
       "lemma": "נָשָׁא",
       "pos": "verb",
-      "gloss": "lead astray, deceive",
+      "gloss": "lead astray, deceive; act as creditor",
       "bdb": [
-        "n.fq.aa"
+        "n.fq.aa",
+        "n.fp.aa"
       ],
       "stems": [
         {
@@ -63,8 +64,43 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "act as creditor",
+          "senses": [
+            {
+              "id": "act-as-creditor",
+              "gloss": "act as creditor",
+              "definition": "To hold a claim for a debt. Among the men who gather to David are those with a creditor pressing them.",
+              "evidence": [
+                {
+                  "ref": "1Sa.22.2",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasaa"
+              ]
+            },
+            {
+              "id": "impose-an-oath",
+              "gloss": "impose an oath",
+              "definition": "To lay an oath on another person, as a claim he must answer. Solomon describes a man brought to swear before the altar.",
+              "evidence": [
+                {
+                  "ref": "1Ki.8.31",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasaa"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "summary": "To lead astray, to deceive.\n\nIt is also to have given on credit and so to hold a claim. The claim is said to be “on” or “against” the debtor, with בְּ (Isa 24:2). The oath laid on a man in 1Ki 8:31 has the same construction, and seems to be a claim pressed on him; but the verb there can also be read as נָשָׂא “lift up”."
     },
     {
       "word_id": 1,
@@ -124,52 +160,6 @@
         }
       ],
       "summary": "What is given on credit, from the verb of lending. No link with deceiving is shown."
-    },
-    {
-      "word_id": 3,
-      "lemma": "נָשָׁא",
-      "pos": "verb",
-      "gloss": "act as creditor",
-      "summary": "To have given on credit and so to hold a claim. The claim is said to be “on” or “against” the debtor, with בְּ (Isa 24:2). The oath laid on a man in 1Ki 8:31 has the same construction, and seems to be a claim pressed on him; but the verb there can also be read as נָשָׂא “lift up”.",
-      "bdb": [
-        "n.fp.aa"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "act as creditor",
-          "senses": [
-            {
-              "id": "act-as-creditor",
-              "gloss": "act as creditor",
-              "definition": "To hold a claim for a debt. Among the men who gather to David are those with a creditor pressing them.",
-              "evidence": [
-                {
-                  "ref": "1Sa.22.2",
-                  "role": "defining"
-                }
-              ],
-              "cognate_ids": [
-                "ar-nasaa"
-              ]
-            },
-            {
-              "id": "impose-an-oath",
-              "gloss": "impose an oath",
-              "definition": "To lay an oath on another person, as a claim he must answer. Solomon describes a man brought to swear before the altar.",
-              "evidence": [
-                {
-                  "ref": "1Ki.8.31",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-nasaa"
-      ]
     },
     {
       "word_id": 4,
@@ -232,7 +222,7 @@
       ]
     }
   ],
-  "note": "Psalm 55:16 reads two words, יַשִּׁי מָוֶת, with death as the subject. The single written form ישימות is indexed under יְשִׁימָה in yashimon. The relationship of the devastation noun to the deception verb remains uncertain.\n\nCognates (2026-12-28): none found for “deceive”, “guile” or “ruin”.\n\nRoot idea (2026-12-29): Two ideas by use, not by a known difference of older sound. Weighed and rejected: joining them through “put off” (a debtor put off, a dupe put off with promises), which no verse shows. Leads: Psa 89:23 לֹא־יַשִּׁיא אוֹיֵב בּוֹ has the בְּ of the lending verb and could be “exact from”; Oba 1:7 and Jer 49:16 are further uses of “deceive”. 1Ki 8:31 is often read as נָשָׂא “lift up (an oath)”. The lending words share their idea with the entry nxh.",
+  "note": "Psalm 55:16 reads two words, יַשִּׁי מָוֶת, with death as the subject. The single written form ישימות is indexed under יְשִׁימָה in yashimon. The relationship of the devastation noun to the deception verb remains uncertain.\n\nCognates (2026-12-28): none found for “deceive”, “guile” or “ruin”.\n\nRoot idea (2026-12-29): Two ideas by use, not by a known difference of older sound. Weighed and rejected: joining them through “put off” (a debtor put off, a dupe put off with promises), which no verse shows. Leads: Psa 89:23 לֹא־יַשִּׁיא אוֹיֵב בּוֹ has the בְּ of the lending verb and could be “exact from”; Oba 1:7 and Jer 49:16 are further uses of “deceive”. 1Ki 8:31 is often read as נָשָׂא “lift up (an oath)”. The lending words share their idea with the entry nxh.\n\nMerged 2026-12-29: the verb נָשָׁא is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3.",
   "cognates": [
     {
       "id": "ar-nasaa",

@@ -27,11 +27,6 @@
         "ח": "ḫ"
       },
       "note": "Arabic ḫarīf names the harvest season. The Hebrew verb is formed from the season’s name."
-    },
-    {
-      "id": "designate",
-      "gloss": "be designated",
-      "note": "The designation of a woman for a man has no clear parallel among these cognates."
     }
   ],
   "words": [
@@ -42,8 +37,8 @@
         "h.fz.aa"
       ],
       "pos": "verb",
-      "gloss": "reproach, taunt",
-      "summary": "To say sharp things of someone, to his face or behind him: to taunt an enemy, to defy God, or, of one’s own heart, to accuse.",
+      "gloss": "reproach, taunt; be designated for a man",
+      "summary": "To say sharp things of someone, to his face or behind him: to taunt an enemy, to defy God, or, of one’s own heart, to accuse.\n\nOnce, in a law, it is to be designated for a man. This sense comes from the verse; how it goes with taunting is not shown.",
       "stems": [
         {
           "stem": "qal",
@@ -61,7 +56,10 @@
                   "ref": "Psa.119.42"
                 }
               ],
-              "id": "taunt"
+              "id": "taunt",
+              "cognate_ids": [
+                "arc-haraf"
+              ]
             }
           ]
         },
@@ -84,13 +82,30 @@
                 {
                   "ref": "2Ki.19.22"
                 }
+              ],
+              "cognate_ids": [
+                "arc-haraf"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "be pledged or assigned",
+          "senses": [
+            {
+              "id": "be-pledged-or-assigned",
+              "gloss": "be pledged or assigned",
+              "definition": "The law concerns an enslaved woman designated for a man whose redemption has not been completed.",
+              "evidence": [
+                {
+                  "ref": "Lev.19.20",
+                  "role": "defining"
+                }
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-haraf"
       ],
       "origin": "reproach"
     },
@@ -216,36 +231,6 @@
         "meh-autumn"
       ],
       "origin": "winter"
-    },
-    {
-      "word_id": 4,
-      "lemma": "חָרַף",
-      "bdb": [
-        "h.gb.aa"
-      ],
-      "pos": "verb",
-      "gloss": "be designated for a man",
-      "summary": "Once, in a law. The sense comes from the verse; how it goes with taunting or with the season is not shown.",
-      "stems": [
-        {
-          "stem": "niphal",
-          "gloss": "be pledged or assigned",
-          "senses": [
-            {
-              "id": "be-pledged-or-assigned",
-              "gloss": "be pledged or assigned",
-              "definition": "The law concerns an enslaved woman designated for a man whose redemption has not been completed.",
-              "evidence": [
-                {
-                  "ref": "Lev.19.20",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "origin": "designate"
     },
     {
       "word_id": 5,
@@ -450,5 +435,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Arabic comparison with ḫ concerns the season. The sense of the woman’s designation in Leviticus 19:20 and its relationship to the other verbs are uncertain. The returning family also called Jorah already has a name record.\n\nRoot idea (2026-12-29): Sharpness rests on Aramaic ḥărap (both senses), Peshitta ḥarrīpā and Mandaic; the Arabic ḥarf (edge) is only possible and was not leaned on. No older language gives it, so fair. Season: Akkadian and Sabaic. Jdg 5:18 (חֵרֵף נַפְשׁוֹ לָמוּת, Zebulun) has no sense here and should be added; it may be “treated his life with contempt”."
+  "note": "The Arabic comparison with ḫ concerns the season. The sense of the woman’s designation in Leviticus 19:20 and its relationship to the other verbs are uncertain. The returning family also called Jorah already has a name record.\n\nRoot idea (2026-12-29): Sharpness rests on Aramaic ḥărap (both senses), Peshitta ḥarrīpā and Mandaic; the Arabic ḥarf (edge) is only possible and was not leaned on. No older language gives it, so fair. Season: Akkadian and Sabaic. Jdg 5:18 (חֵרֵף נַפְשׁוֹ לָמוּת, Zebulun) has no sense here and should be added; it may be “treated his life with contempt”.\n\nMerged 2026-12-29: the verb חָרַף is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: h.gb.aa."
 }

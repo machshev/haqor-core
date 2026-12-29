@@ -70,10 +70,11 @@
       "origin": "awake",
       "pos": "verb",
       "bdb": [
-        "p.bp.aa"
+        "p.bp.aa",
+        "p.bq.aa"
       ],
-      "gloss": "awake, rouse",
-      "summary": "To bring, or to come, out of sleep or stillness into action. Zec 4:1 has the plain sense: the angel roused the prophet “like a man who is roused from his sleep”. What is roused may be a sleeper, a spirit, a nation, love, strife or a spear.",
+      "gloss": "awake, rouse; be laid bare",
+      "summary": "To bring, or to come, out of sleep or stillness into action. Zec 4:1 has the plain sense: the angel roused the prophet “like a man who is roused from his sleep”. What is roused may be a sleeper, a spirit, a nation, love, strife or a spear.\n\nOnly at Hab 3:9 it is to be laid bare, of the bow. The form could also be read as the bow being “roused”; the reading “bare” rests on עֶרְיָה “bare” beside it.",
       "stems": [
         {
           "stem": "qal",
@@ -174,7 +175,7 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be roused",
+          "gloss": "be roused; be uncovered",
           "senses": [
             {
               "id": "be-roused",
@@ -196,6 +197,21 @@
                 "pun-awake",
                 "mand-aur",
                 "arc-ur"
+              ]
+            },
+            {
+              "id": "be-uncovered",
+              "gloss": "be uncovered",
+              "definition": "Be laid bare: the bow is drawn out bare for use. It occurs only here.",
+              "evidence": [
+                {
+                  "ref": "Hab.3.9",
+                  "role": "defining",
+                  "note": "עֶרְיָה תֵעוֹר קַשְׁתֶּךָ: “your bow is laid utterly bare”."
+                }
+              ],
+              "cognate_ids": [
+                "akk-naked"
               ]
             }
           ]
@@ -522,40 +538,6 @@
         }
       ],
       "gender": "f"
-    },
-    {
-      "word_id": 8,
-      "lemma": "עוּר",
-      "origin": "bare",
-      "pos": "verb",
-      "bdb": [
-        "p.bq.aa"
-      ],
-      "gloss": "be laid bare",
-      "stems": [
-        {
-          "stem": "niphal",
-          "gloss": "be uncovered",
-          "senses": [
-            {
-              "id": "be-uncovered",
-              "gloss": "be uncovered",
-              "definition": "Be laid bare: the bow is drawn out bare for use. It occurs only here.",
-              "evidence": [
-                {
-                  "ref": "Hab.3.9",
-                  "role": "defining",
-                  "note": "עֶרְיָה תֵעוֹר קַשְׁתֶּךָ: “your bow is laid utterly bare”."
-                }
-              ],
-              "cognate_ids": [
-                "akk-naked"
-              ]
-            }
-          ]
-        }
-      ],
-      "summary": "Only at Hab 3:9, where the bow is laid bare. The form could also be read as the bow being “roused”, from waking; the reading “bare” rests on עֶרְיָה “bare” beside it."
     },
     {
       "word_id": 9,
@@ -1077,7 +1059,6 @@
     },
     {
       "id": "akk-naked",
-      "origin": "bare",
       "lang": "akk",
       "form": "erû",
       "translit": "erû",
@@ -1292,5 +1273,5 @@
       ]
     }
   ],
-  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates. 2026-12-17: unconfirmed link to עיר “city” (3yr.json) recorded in the summary. The city is at root a stronghold on a height (Sabaean ʿr “rock, hill, hill fortress”; Arabic ʿayr “ridge, anything prominent in an even thing, mountain”), and waking stands beside קוּם and הִנָּשֵׂא, so “rising, standing up” would join the two; the awake origin and the city's cognates all show ʿ. Against it: the root shapes differ (ע־ו־ר here, ער/ערר and ʿ-y-r there), no source states the tie, and no verse joins the city to waking. The two entries are not to be merged on this.\n\nRoot idea (2026-12-29): No single idea is claimed; the entry's origins stand. Rousing is well shown (Akkadian, Punic, Ugaritic; Zec 4:1). Weighed and rejected: skin from bare (skin has ġ in Ugaritic, bare has ʿ in Arabic). Blind and bare as one older root rests on Arabic alone (ʿawira, ʿawra), so it is only mentioned. Cave from “go down deep” is also Arabic alone. Open: chaff; 1Sa 28:16."
+  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates. 2026-12-17: unconfirmed link to עיר “city” (3yr.json) recorded in the summary. The city is at root a stronghold on a height (Sabaean ʿr “rock, hill, hill fortress”; Arabic ʿayr “ridge, anything prominent in an even thing, mountain”), and waking stands beside קוּם and הִנָּשֵׂא, so “rising, standing up” would join the two; the awake origin and the city's cognates all show ʿ. Against it: the root shapes differ (ע־ו־ר here, ער/ערר and ʿ-y-r there), no source states the tie, and no verse joins the city to waking. The two entries are not to be merged on this.\n\nRoot idea (2026-12-29): No single idea is claimed; the entry's origins stand. Rousing is well shown (Akkadian, Punic, Ugaritic; Zec 4:1). Weighed and rejected: skin from bare (skin has ġ in Ugaritic, bare has ʿ in Arabic). Blind and bare as one older root rests on Arabic alone (ʿawira, ʿawra), so it is only mentioned. Cave from “go down deep” is also Arabic alone. Open: chaff; 1Sa 28:16.\n\nMerged 2026-12-29: the verb עוּר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 8."
 }

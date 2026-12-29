@@ -11,15 +11,16 @@
       "word_id": 0,
       "lemma": "נָצָה",
       "bdb": [
-        "n.er.aa"
+        "n.er.aa",
+        "n.eq.aa"
       ],
       "pos": "verb",
-      "gloss": "strive, fight one another",
-      "summary": "To struggle with another, commonly to the point of blows (Exo 2:13; 21:22).",
+      "gloss": "strive, fight one another; fall into ruin, lie in ruins; take flight, flee",
+      "summary": "To struggle with another, commonly to the point of blows (Exo 2:13; 21:22).\n\nIt is also to fall into ruin, of cities only; how this goes with the root's other words is not shown.\n\nOnce it is to take flight, perhaps to take wing, beside נוֹצָה “plumage” and the like verb in Jer 48:9.",
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "fight one another",
+          "gloss": "fight one another; lie in ruins",
           "senses": [
             {
               "id": "fight-one-another",
@@ -32,6 +33,23 @@
                 },
                 {
                   "ref": "Exo.21.22"
+                }
+              ],
+              "cognate_ids": [
+                "arc-netse"
+              ]
+            },
+            {
+              "id": "lie-in-ruins",
+              "gloss": "lie in ruins",
+              "definition": "Fortified towns have been reduced to heaps.",
+              "evidence": [
+                {
+                  "ref": "2Ki.19.25",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Isa.37.26"
                 }
               ]
             }
@@ -53,13 +71,41 @@
                 {
                   "ref": "Psa.60.2"
                 }
+              ],
+              "cognate_ids": [
+                "arc-netse"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "fall into ruin; take flight",
+          "senses": [
+            {
+              "id": "fall-into-ruin",
+              "gloss": "fall into ruin",
+              "definition": "The cities of a land laid waste are left without inhabitants.",
+              "evidence": [
+                {
+                  "ref": "Jer.4.7",
+                  "role": "defining"
+                }
+              ]
+            },
+            {
+              "id": "take-flight",
+              "gloss": "take flight",
+              "definition": "To flee away. Those driven off as unclean take flight and wander among the nations.",
+              "evidence": [
+                {
+                  "ref": "Lam.4.15",
+                  "role": "defining"
+                }
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-netse"
       ]
     },
     {
@@ -115,84 +161,6 @@
       "gender": "f",
       "cognate_ids": [
         "arc-netse"
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "נָצָה",
-      "bdb": [
-        "n.es.aa"
-      ],
-      "pos": "verb",
-      "gloss": "fall into ruin, lie in ruins",
-      "summary": "Of cities only. How it goes with the root's other words is not shown.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "fall into ruin",
-          "senses": [
-            {
-              "id": "fall-into-ruin",
-              "gloss": "fall into ruin",
-              "definition": "The cities of a land laid waste are left without inhabitants.",
-              "evidence": [
-                {
-                  "ref": "Jer.4.7",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "lie in ruins",
-          "senses": [
-            {
-              "id": "lie-in-ruins",
-              "gloss": "lie in ruins",
-              "definition": "Fortified towns have been reduced to heaps.",
-              "evidence": [
-                {
-                  "ref": "2Ki.19.25",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Isa.37.26"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "נָצָה",
-      "bdb": [
-        "n.eq.aa"
-      ],
-      "pos": "verb",
-      "gloss": "take flight, flee",
-      "summary": "Once. It may be taking wing, beside נוֹצָה “plumage” and the like verb in Jer 48:9.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "take flight",
-          "senses": [
-            {
-              "id": "take-flight",
-              "gloss": "take flight",
-              "definition": "To flee away. Those driven off as unclean take flight and wander among the nations.",
-              "evidence": [
-                {
-                  "ref": "Lam.4.15",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
       ]
     },
     {
@@ -381,5 +349,5 @@
       ]
     }
   ],
-  "note": "The connection between plumage and flight is possible. The quarrel and ruin senses have separate contexts. The unleavened bread belongs to matsah. The flowering pomegranates in the Song have the competing analysis נצצ.\n\nRoot idea (2026-12-29): Outcome “two-roots” is by sense, not by sounds: no cognate shows different older letters. Strife rests on the Hebrew and Aramaic; plumage on Akkadian. Flight with plumage is inference from Jer 48:9 (entry n92, נצא). The ruins may be of יצת “burn”: compare Jer 2:15 נצתו beside 4:7 תצינה; a lead to check. Arabic “forelock” and Ge'ez “pluck hair” weighed for the feathers and not needed."
+  "note": "The connection between plumage and flight is possible. The quarrel and ruin senses have separate contexts. The unleavened bread belongs to matsah. The flowering pomegranates in the Song have the competing analysis נצצ.\n\nRoot idea (2026-12-29): Outcome “two-roots” is by sense, not by sounds: no cognate shows different older letters. Strife rests on the Hebrew and Aramaic; plumage on Akkadian. Flight with plumage is inference from Jer 48:9 (entry n92, נצא). The ruins may be of יצת “burn”: compare Jer 2:15 נצתו beside 4:7 תצינה; a lead to check. Arabic “forelock” and Ge'ez “pluck hair” weighed for the feathers and not needed.\n\nMerged 2026-12-29: the verb נָצָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3, 4. BDB keys not named, their tokens being those of the key kept: n.es.aa."
 }

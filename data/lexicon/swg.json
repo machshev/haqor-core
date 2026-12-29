@@ -13,9 +13,10 @@
     {
       "word_id": 0,
       "lemma": "סוּג",
-      "gloss": "draw back, turn back; move back",
+      "gloss": "draw back, turn back; move back; fence in",
       "bdb": [
-        "o.am.aa"
+        "o.am.aa",
+        "o.an.aa"
       ],
       "pos": "verb",
       "stems": [
@@ -102,8 +103,30 @@
               ]
             }
           ]
+        },
+        {
+          "stem": "pilpel",
+          "gloss": "fence in",
+          "senses": [
+            {
+              "id": "fence-in",
+              "gloss": "fence in",
+              "definition": "Isaiah describes tending a planting and fencing it in on the day it is planted.",
+              "evidence": [
+                {
+                  "ref": "Isa.17.11",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-o00243",
+                "ar-siyaj"
+              ]
+            }
+          ]
         }
-      ]
+      ],
+      "summary": "To draw back.\n\nIt is also to fence in, as Aramaic sūg is; not from drawing back."
     },
     {
       "word_id": 1,
@@ -132,39 +155,6 @@
         }
       ],
       "gender": "m"
-    },
-    {
-      "word_id": 2,
-      "lemma": "סוּג",
-      "bdb": [
-        "o.an.aa"
-      ],
-      "pos": "verb",
-      "gloss": "fence in",
-      "summary": "A separate verb, as Aramaic sūg “fence in” is; not from drawing back.",
-      "stems": [
-        {
-          "stem": "pilpel",
-          "gloss": "fence in",
-          "senses": [
-            {
-              "id": "fence-in",
-              "gloss": "fence in",
-              "definition": "Isaiah describes tending a planting and fencing it in on the day it is planted.",
-              "evidence": [
-                {
-                  "ref": "Isa.17.11",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-o00243",
-        "ar-siyaj"
-      ]
     },
     {
       "word_id": 3,
@@ -220,5 +210,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Rests on Hebrew use alone. The old sense draw-back gave 2Sa 1:22 to Saul's sword, but the verb there is of Jonathan's bow; corrected. Isa 17:11 תְּשַׂגְשֵׂגִי is taken here as fencing in; it can also be “make grow” (שׂגא, שׂגה). Sng 7:3 סוּגָה “fenced about” is the clearer verse for the fence and is not cited."
+  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Rests on Hebrew use alone. The old sense draw-back gave 2Sa 1:22 to Saul's sword, but the verb there is of Jonathan's bow; corrected. Isa 17:11 תְּשַׂגְשֵׂגִי is taken here as fencing in; it can also be “make grow” (שׂגא, שׂגה). Sng 7:3 סוּגָה “fenced about” is the clearer verse for the fence and is not cited.\n\nMerged 2026-12-29: the verb סוּג is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2."
 }

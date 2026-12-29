@@ -85,12 +85,12 @@
       "word_id": 1,
       "lemma": "קָלַע",
       "pos": "verb",
-      "gloss": "sling",
-      "summary": "To swing a sling and let the stone fly (Jdg 20:16; 1Sa 25:29). It is also a figure for Yahweh hurling people away (1Sa 25:29; Jer 10:18).",
+      "gloss": "sling; carve",
+      "summary": "To swing a sling and let the stone fly (Jdg 20:16; 1Sa 25:29). It is also a figure for Yahweh hurling people away (1Sa 25:29; Jer 10:18).\n\nIt is also to carve figures in wood, only in the account of the temple. How this goes with slinging is not shown.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "sling",
+          "gloss": "sling; carve",
           "senses": [
             {
               "id": "sling",
@@ -106,6 +106,25 @@
                 "arc-qelaa",
                 "ar-n42801",
                 "gez-maqle"
+              ]
+            },
+            {
+              "id": "carve",
+              "gloss": "carve",
+              "definition": "To cut figures into wood. The walls and doors of the temple bear carved cherubim, palms, and flowers.",
+              "evidence": [
+                {
+                  "ref": "1Ki.6.29",
+                  "role": "defining"
+                },
+                {
+                  "ref": "1Ki.6.32",
+                  "role": "example"
+                },
+                {
+                  "ref": "1Ki.6.35",
+                  "role": "example"
+                }
               ]
             }
           ]
@@ -149,43 +168,6 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "word_id": 4,
-      "lemma": "קָלַע",
-      "pos": "verb",
-      "gloss": "carve",
-      "summary": "To carve figures in wood, only in the account of the temple. How it goes with slinging is not shown, and it may be another root in the same spelling.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "carve",
-          "senses": [
-            {
-              "id": "carve",
-              "gloss": "carve",
-              "definition": "To cut figures into wood. The walls and doors of the temple bear carved cherubim, palms, and flowers.",
-              "evidence": [
-                {
-                  "ref": "1Ki.6.29",
-                  "role": "defining"
-                },
-                {
-                  "ref": "1Ki.6.32",
-                  "role": "example"
-                },
-                {
-                  "ref": "1Ki.6.35",
-                  "role": "example"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "bdb": [
-        "s.bu.aa"
       ]
     },
     {
@@ -333,5 +315,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: קֶלַע is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: s.bt.ab.\n\nCognates (2026-12-28): none was found for carving. Jewish Aramaic קְלַע also means plait.\n\nRoot idea (2026-12-29): “Swing” is an inference and is called so. Weighed against it: Jewish Aramaic קְלַע also means plait (see the note above), which might join a plaited sling and a woven curtain and even an interlaced carving; it is not in a cognate line and scripture never uses it so, so it is a lead to check. Arabic qalaʿa “wrench out” is only possible. 1Ki 6:34 קְלָעִים may be a slip for צְלָעִים, the word used of the first door in the same verse. Jer 10:18 is not among the cited verses and could be added to the qal."
+  "note": "Merged 2026-12-28: קֶלַע is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: s.bt.ab.\n\nCognates (2026-12-28): none was found for carving. Jewish Aramaic קְלַע also means plait.\n\nRoot idea (2026-12-29): “Swing” is an inference and is called so. Weighed against it: Jewish Aramaic קְלַע also means plait (see the note above), which might join a plaited sling and a woven curtain and even an interlaced carving; it is not in a cognate line and scripture never uses it so, so it is a lead to check. Arabic qalaʿa “wrench out” is only possible. 1Ki 6:34 קְלָעִים may be a slip for צְלָעִים, the word used of the first door in the same verse. Jer 10:18 is not among the cited verses and could be added to the qal.\n\nMerged 2026-12-29: the verb קָלַע is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: s.bu.aa."
 }

@@ -40,8 +40,8 @@
       "word_id": 1,
       "lemma": "גָּרַם",
       "pos": "verb",
-      "gloss": "crush, gnaw bones",
-      "summary": "A verb made from “bone”: to break or gnaw bones, as a beast does with its prey.",
+      "gloss": "crush, gnaw bones; leave for later",
+      "summary": "A verb made from “bone”: to break or gnaw bones, as a beast does with its prey.\n\nOnce, in a hard line about evening wolves, “leave for later” gives the sense, but no cognate has that meaning. The line can be read with “gnaw”: they gnaw nothing in the morning, since nothing is left to gnaw.",
       "bdb": [
         "c.db.ac"
       ],
@@ -59,14 +59,31 @@
                   "ref": "Num.24.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-garem",
+                "mt-gerrem"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "leave for later",
+          "senses": [
+            {
+              "id": "leave-for-later",
+              "gloss": "leave for later",
+              "definition": "To leave some of the prey over. Jerusalem’s judges are like evening wolves that leave nothing for the morning, not a bone to gnaw.",
+              "evidence": [
+                {
+                  "ref": "Zep.3.3",
+                  "role": "defining"
+                }
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-garem",
-        "mt-gerrem"
       ]
     },
     {
@@ -93,35 +110,6 @@
           "cognate_ids": [
             "arc-garma",
             "mand-girma"
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "גָּרַם",
-      "pos": "verb",
-      "gloss": "leave for later",
-      "summary": "Once, in a hard line about evening wolves. It can be read as the bone verb: they gnaw nothing in the morning, since nothing is left to gnaw. “Leave for later” gives the sense of the line, but no cognate has that meaning.",
-      "bdb": [
-        "c.db.aa"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "leave for later",
-          "senses": [
-            {
-              "id": "leave-for-later",
-              "gloss": "leave for later",
-              "definition": "To leave some of the prey over. Jerusalem’s judges are like evening wolves that leave nothing for the morning, not a bone to gnaw.",
-              "evidence": [
-                {
-                  "ref": "Zep.3.3",
-                  "role": "defining"
-                }
-              ]
-            }
           ]
         }
       ]
@@ -271,5 +259,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Bone is the thing from which the verb is made (compare the note on arc-garem). Zep 3:3 as “gnaw no bone” is a reading; Arabic jarama “cut off” was weighed for it and for the Syriac “decide” (beside פסק, Rom 9:28) and is only possible. Ezk 23:34 תְּגָרֵמִי, of gnawing the shards of a cup, is not cited and should be added to the piel; it supports “gnaw” rather than “crush”."
+  "note": "Root idea (2026-12-29): Bone is the thing from which the verb is made (compare the note on arc-garem). Zep 3:3 as “gnaw no bone” is a reading; Arabic jarama “cut off” was weighed for it and for the Syriac “decide” (beside פסק, Rom 9:28) and is only possible. Ezk 23:34 תְּגָרֵמִי, of gnawing the shards of a cup, is not cited and should be added to the piel; it supports “gnaw” rather than “crush”.\n\nMerged 2026-12-29: the verb גָּרַם is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: c.db.aa."
 }

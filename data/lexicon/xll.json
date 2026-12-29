@@ -39,14 +39,14 @@
       "word_id": 1,
       "lemma": "שָׁלַל",
       "pos": "verb",
-      "gloss": "plunder, carry off as spoil",
+      "gloss": "plunder, carry off as spoil; draw out, pull out",
       "bdb": [
         "v.dr.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "plunder",
+          "gloss": "plunder; draw out",
           "senses": [
             {
               "id": "plunder",
@@ -62,6 +62,20 @@
                 "uga-sll",
                 "akk-shalalu",
                 "sab-tll"
+              ]
+            },
+            {
+              "id": "draw-out",
+              "gloss": "draw out",
+              "definition": "To pull out from what holds it: stalks pulled from the bundles and left for Ruth to glean.",
+              "evidence": [
+                {
+                  "ref": "Rut.2.16",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "ar-salla"
               ]
             }
           ]
@@ -83,39 +97,8 @@
             }
           ]
         }
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "שָׁלַל",
-      "pos": "verb",
-      "gloss": "draw out, pull out",
-      "summary": "Only in Rut 2:16, where the verb is doubled for force. It is the plain act behind plundering: to pull a thing out from the rest.",
-      "bdb": [
-        "v.dq.aa"
       ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "draw out",
-          "senses": [
-            {
-              "id": "draw-out",
-              "gloss": "draw out",
-              "definition": "To pull out from what holds it: stalks pulled from the bundles and left for Ruth to glean.",
-              "evidence": [
-                {
-                  "ref": "Rut.2.16",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-salla"
-      ]
+      "summary": "To plunder, to carry off as spoil.\n\nOnly in Rut 2:16, where the verb is doubled for force, it is the plain act behind plundering: to pull a thing out from the rest."
     },
     {
       "word_id": 3,
@@ -145,7 +128,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Rests on Rut 2:16 beside the plunder words, with Akkadian “carry off” (oldest) nearest to a common meaning. Only Arabic has “draw out” outside Hebrew, so the bridge is rated fair. Sabaic ṯll “plunder” would point to another sound and is left as possible. Isa 59:15 מִשְׁתּוֹלֵל (“makes himself plunder”) could be added to the hithpolel; Jer 21:9 (life as spoil) to the noun; Mic 1:8 to שׁוֹלָל. Compare שלפ “draw out” and נשל “take off”, whether by chance or not is open.",
+  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Rests on Rut 2:16 beside the plunder words, with Akkadian “carry off” (oldest) nearest to a common meaning. Only Arabic has “draw out” outside Hebrew, so the bridge is rated fair. Sabaic ṯll “plunder” would point to another sound and is left as possible. Isa 59:15 מִשְׁתּוֹלֵל (“makes himself plunder”) could be added to the hithpolel; Jer 21:9 (life as spoil) to the noun; Mic 1:8 to שׁוֹלָל. Compare שלפ “draw out” and נשל “take off”, whether by chance or not is open.\n\nMerged 2026-12-29: the verb שָׁלַל is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: v.dq.aa.",
   "cognates": [
     {
       "id": "uga-sll",

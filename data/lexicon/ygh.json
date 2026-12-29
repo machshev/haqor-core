@@ -48,11 +48,12 @@
       "word_id": 1,
       "lemma": "יָגָה",
       "bdb": [
-        "j.al.aa"
+        "j.al.aa",
+        "j.am.aa"
       ],
       "pos": "verb",
-      "gloss": "grieve, afflict",
-      "summary": "To hurt a person inwardly, or to be so hurt. It is said of Yahweh in his judgment on Zion, who yet does not do it from his heart and will have compassion (Lam 3:32–33).",
+      "gloss": "grieve, afflict; move aside",
+      "summary": "To hurt a person inwardly, or to be so hurt. It is said of Yahweh in his judgment on Zion, who yet does not do it from his heart and will have compassion (Lam 3:32–33).\n\nOnce it is to move aside; no tie to grieving is shown.",
       "stems": [
         {
           "stem": "niphal",
@@ -76,7 +77,7 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "grieve, afflict",
+          "gloss": "grieve, afflict; remove from the way",
           "senses": [
             {
               "gloss": "cause grief, afflict",
@@ -94,6 +95,21 @@
                 }
               ],
               "id": "grief"
+            },
+            {
+              "id": "remove-from-the-way",
+              "gloss": "remove from the way",
+              "definition": "To move a thing off the road. When Amasa's body had been moved, everyone went on after Joab (2Sa 20:13).",
+              "evidence": [
+                {
+                  "ref": "2Sa.20.12",
+                  "to": "2Sa.20.13",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "syc-awgi"
+              ]
             }
           ]
         },
@@ -143,39 +159,6 @@
         }
       ],
       "gender": "f"
-    },
-    {
-      "word_id": 3,
-      "lemma": "יָגָה",
-      "bdb": [
-        "j.am.aa"
-      ],
-      "pos": "verb",
-      "gloss": "move aside",
-      "summary": "Once. A separate word, as far as can be shown.",
-      "stems": [
-        {
-          "stem": "hiphil",
-          "gloss": "remove from the way",
-          "senses": [
-            {
-              "id": "remove-from-the-way",
-              "gloss": "remove from the way",
-              "definition": "To move a thing off the road. When Amasa's body had been moved, everyone went on after Joab (2Sa 20:13).",
-              "evidence": [
-                {
-                  "ref": "2Sa.20.12",
-                  "to": "2Sa.20.13",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "syc-awgi"
-      ]
     }
   ],
   "cognates": [
@@ -196,5 +179,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The removal of Amasa’s body is a separate use. Lane’s Arabic وَجِيَ (p. 3050, n44476) concerns pain from a chafed foot or hoof. It gives too little evidence for a historical link with the Hebrew grief vocabulary.\n\nCognates (2026-12-28): none found for the grief words in the Akkadian, Phoenician, Sabaic or Arabic sources held here.\n\nRoot idea (2026-12-29): The form הֹגָה stands in 2Sa 20:13, not in 20:12 as cited (which has וַיַּסֵּב); the reference should be corrected. A lead: if “push away” were the root's first sense, grief could be a thrusting or pressing (compare Isa 51:23 מוֹגַיִךְ, those who tread Zion down), but the Syriac cognate is only possible, so this was not claimed."
+  "note": "The removal of Amasa’s body is a separate use. Lane’s Arabic وَجِيَ (p. 3050, n44476) concerns pain from a chafed foot or hoof. It gives too little evidence for a historical link with the Hebrew grief vocabulary.\n\nCognates (2026-12-28): none found for the grief words in the Akkadian, Phoenician, Sabaic or Arabic sources held here.\n\nRoot idea (2026-12-29): The form הֹגָה stands in 2Sa 20:13, not in 20:12 as cited (which has וַיַּסֵּב); the reference should be corrected. A lead: if “push away” were the root's first sense, grief could be a thrusting or pressing (compare Isa 51:23 מוֹגַיִךְ, those who tread Zion down), but the Syriac cognate is only possible, so this was not claimed.\n\nMerged 2026-12-29: the verb יָגָה is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3."
 }

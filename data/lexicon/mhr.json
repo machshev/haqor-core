@@ -18,8 +18,8 @@
         "m.ar.ac"
       ],
       "pos": "verb",
-      "gloss": "pay the marriage price",
-      "summary": "Made from מֹהַר, the bride-price. Its tie to “be quick” is not shown.",
+      "gloss": "pay the marriage price; be quick, hurry",
+      "summary": "To be quick, to hurry.\n\nIt is also to pay the marriage price, made from מֹהַר, the bride-price. The tie of this sense to “be quick” is not shown.",
       "stems": [
         {
           "stem": "qal",
@@ -34,6 +34,11 @@
                   "ref": "Psa.16.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-mahr",
+                "uga-mhr",
+                "arc-mohara"
               ]
             },
             {
@@ -45,64 +50,15 @@
                   "role": "defining"
                 }
               ],
-              "id": "marry"
+              "id": "marry",
+              "cognate_ids": [
+                "ar-mahr",
+                "uga-mhr",
+                "arc-mohara"
+              ]
             }
           ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-mahr",
-        "uga-mhr",
-        "arc-mohara"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "מֹהַר",
-      "bdb": [
-        "m.ar.ab"
-      ],
-      "pos": "noun",
-      "gloss": "bride-price, marriage payment",
-      "summary": "What the man gives to the bride’s family. The word is old, but how it goes with quickness is not shown.",
-      "senses": [
-        {
-          "id": "payment-for-a-bride",
-          "gloss": "bride-price",
-          "definition": "What a man pays to the bride’s family for her. Shechem offers to give however much is asked, and Saul asks for a deed of arms in its place.",
-          "evidence": [
-            {
-              "ref": "Gen.34.12",
-              "role": "defining"
-            },
-            {
-              "ref": "Exo.22.16"
-            },
-            {
-              "ref": "1Sa.18.25"
-            }
-          ],
-          "kin": [
-            "marry"
-          ]
-        }
-      ],
-      "gender": "m",
-      "cognate_ids": [
-        "ar-mahr",
-        "uga-mhr",
-        "arc-mohara"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "מָהַר",
-      "bdb": [
-        "m.aq.aa"
-      ],
-      "pos": "verb",
-      "gloss": "be quick, hurry",
-      "stems": [
+        },
         {
           "stem": "piel",
           "gloss": "hurry, be quick",
@@ -152,6 +108,44 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "word_id": 1,
+      "lemma": "מֹהַר",
+      "bdb": [
+        "m.ar.ab"
+      ],
+      "pos": "noun",
+      "gloss": "bride-price, marriage payment",
+      "summary": "What the man gives to the bride’s family. The word is old, but how it goes with quickness is not shown.",
+      "senses": [
+        {
+          "id": "payment-for-a-bride",
+          "gloss": "bride-price",
+          "definition": "What a man pays to the bride’s family for her. Shechem offers to give however much is asked, and Saul asks for a deed of arms in its place.",
+          "evidence": [
+            {
+              "ref": "Gen.34.12",
+              "role": "defining"
+            },
+            {
+              "ref": "Exo.22.16"
+            },
+            {
+              "ref": "1Sa.18.25"
+            }
+          ],
+          "kin": [
+            "marry"
+          ]
+        }
+      ],
+      "gender": "m",
+      "cognate_ids": [
+        "ar-mahr",
+        "uga-mhr",
+        "arc-mohara"
       ]
     },
     {
@@ -407,5 +401,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Psalm 16 verb is morphologically compatible with a payment or with hastening. The following words clearly reject participation in the worship of another, but they do not settle the disputed derivation.\n\nMerged 2026-12-28: מַהֵר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: m.aq.ac.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): be quick and ready; Phoenician mhr joins quick and able. The bride-price (Ugaritic mhr) is left out of the idea; “ready payment” is only a guess. Isa 16:5 מְהִר צֶדֶק and Psa 45:2 are not cited in the senses of מָהִיר and could be.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 70:2 removed (`hurry`)."
+  "note": "The Psalm 16 verb is morphologically compatible with a payment or with hastening. The following words clearly reject participation in the worship of another, but they do not settle the disputed derivation.\n\nMerged 2026-12-28: מַהֵר is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: m.aq.ac.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): be quick and ready; Phoenician mhr joins quick and able. The bride-price (Ugaritic mhr) is left out of the idea; “ready payment” is only a guess. Isa 16:5 מְהִר צֶדֶק and Psa 45:2 are not cited in the senses of מָהִיר and could be.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 70:2 removed (`hurry`).\n\nMerged 2026-12-29: the verb מָהַר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: m.aq.aa."
 }

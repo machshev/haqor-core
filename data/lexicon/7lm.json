@@ -205,8 +205,11 @@
       "word_id": 4,
       "lemma": "חֲלַם",
       "pos": "verb",
-      "sedra_root": 633,
-      "gloss": "dream",
+      "sedra_root": [
+        633,
+        631
+      ],
+      "gloss": "dream; be healed; make well",
       "stems": [
         {
           "stem": "peal",
@@ -221,20 +224,62 @@
                   "ref": "Act.2.17",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dream",
+                "uga-hlm",
+                "gez-halama",
+                "sab-hlm",
+                "mand-hilma",
+                "mt-holma"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpeel",
+          "gloss": "be healed",
+          "senses": [
+            {
+              "id": "be-healed",
+              "gloss": "be healed",
+              "definition": "To become sound again, as the maimed are before the crowd's eyes.",
+              "evidence": [
+                {
+                  "ref": "Mat.15.31",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-hallim",
+                "mand-hlm"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "aphel",
+          "gloss": "make well",
+          "senses": [
+            {
+              "id": "make-well",
+              "gloss": "make well",
+              "definition": "To make sound again, of a whole man healed on the sabbath.",
+              "evidence": [
+                {
+                  "ref": "Jhn.7.23",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-hallim",
+                "mand-hlm"
               ]
             }
           ]
         }
       ],
-      "lang": "syc",
-      "cognate_ids": [
-        "arc-dream",
-        "uga-hlm",
-        "gez-halama",
-        "sab-hlm",
-        "mand-hilma",
-        "mt-holma"
-      ]
+      "lang": "syc"
     },
     {
       "word_id": 5,
@@ -305,54 +350,6 @@
             {
               "ref": "Act.3.16",
               "role": "defining"
-            }
-          ]
-        }
-      ],
-      "lang": "syc",
-      "cognate_ids": [
-        "arc-hallim",
-        "mand-hlm"
-      ]
-    },
-    {
-      "word_id": 8,
-      "lemma": "חֲלַם",
-      "pos": "verb",
-      "sedra_root": 631,
-      "gloss": "be healed; make well",
-      "stems": [
-        {
-          "stem": "ethpeel",
-          "gloss": "be healed",
-          "senses": [
-            {
-              "id": "be-healed",
-              "gloss": "be healed",
-              "definition": "To become sound again, as the maimed are before the crowd's eyes.",
-              "evidence": [
-                {
-                  "ref": "Mat.15.31",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "aphel",
-          "gloss": "make well",
-          "senses": [
-            {
-              "id": "make-well",
-              "gloss": "make well",
-              "definition": "To make sound again, of a whole man healed on the sabbath.",
-              "evidence": [
-                {
-                  "ref": "Jhn.7.23",
-                  "role": "defining"
-                }
-              ]
             }
           ]
         }
@@ -556,5 +553,5 @@
       ]
     }
   ],
-  "note": "The database gives both verb headings the same surfaces. The Hebrew uses of dreaming and health are distinguishable. The food in Job is grouped by spelling and may have another origin.\n\nRoot idea (2026-12-29): Both verbs seem to have ḥ (dream surely; Arabic ḥalama, ḥalīm for growth only possible), so the split rests on meaning and on Mandaic, which has two verbs. A single idea (ripening to manhood, when dreams come) was weighed and rejected as resting on Arabic alone. The hiphil could be divided into two senses."
+  "note": "The database gives both verb headings the same surfaces. The Hebrew uses of dreaming and health are distinguishable. The food in Job is grouped by spelling and may have another origin.\n\nRoot idea (2026-12-29): Both verbs seem to have ḥ (dream surely; Arabic ḥalama, ḥalīm for growth only possible), so the split rests on meaning and on Mandaic, which has two verbs. A single idea (ripening to manhood, when dreams come) was weighed and rejected as resting on Arabic alone. The hiphil could be divided into two senses.\n\nMerged 2026-12-29: the verb חֲלַם is one word (4), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 8."
 }

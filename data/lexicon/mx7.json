@@ -1104,18 +1104,16 @@
       "lemma": "מְשַׁח",
       "lang": "syc",
       "pos": "verb",
-      "sedra_root": 1117,
-      "gloss": "anoint",
-      "summary": "The Peshitta's ܡܫܚ (mšaḥ), where the Greek has χρίω and ἀλείφω: the anointing of the head and of the sick with oil, of Jesus' feet and body, and God's anointing of Jesus and of believers.",
-      "cognate_ids": [
-        "arc-meshach",
-        "ar-masaha",
-        "mand-msha"
+      "sedra_root": [
+        1117,
+        1118
       ],
+      "gloss": "anoint; measure",
+      "summary": "The Peshitta's ܡܫܚ (mšaḥ), where the Greek has χρίω and ἀλείφω: the anointing of the head and of the sick with oil, of Jesus' feet and body, and God's anointing of Jesus and of believers.\n\nIn Revelation it is to measure, for μετρέω: to measure the temple and the city. Jewish Aramaic and Arabic have both senses too. Whether the two have one origin is not shown.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "anoint",
+          "gloss": "anoint; measure",
           "senses": [
             {
               "id": "syc-anoint",
@@ -1155,6 +1153,11 @@
               ],
               "kin": [
                 "smear"
+              ],
+              "cognate_ids": [
+                "arc-meshach",
+                "ar-masaha",
+                "mand-msha"
               ]
             },
             {
@@ -1183,6 +1186,46 @@
               ],
               "kin": [
                 "anoint-prophet-spirit"
+              ],
+              "cognate_ids": [
+                "arc-meshach",
+                "ar-masaha",
+                "mand-msha"
+              ]
+            },
+            {
+              "id": "syc-measure",
+              "gloss": "measure (with a reed)",
+              "definition": "To measure a building or a city with a measuring reed.",
+              "evidence": [
+                {
+                  "ref": "Rev.11.1",
+                  "role": "defining",
+                  "note": "“Rise and measure the temple of God and the altar, and those who worship in it.”"
+                },
+                {
+                  "ref": "Rev.11.2",
+                  "note": "“The court outside the temple leave out, and do not measure it.”"
+                },
+                {
+                  "ref": "Rev.21.15"
+                },
+                {
+                  "ref": "Rev.21.16",
+                  "role": "defining",
+                  "note": "“He measured the city with the reed, twelve thousand stadia.”"
+                },
+                {
+                  "ref": "Rev.21.17"
+                }
+              ],
+              "kin": [
+                "syc-measure-n"
+              ],
+              "cognate_ids": [
+                "arc-meshach-measure",
+                "ar-masaha-measure",
+                "akk-mashahu"
               ]
             }
           ]
@@ -1316,58 +1359,6 @@
           ],
           "kin": [
             "arc-oil"
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 10,
-      "lemma": "מְשַׁח",
-      "lang": "syc",
-      "pos": "verb",
-      "sedra_root": 1118,
-      "gloss": "measure",
-      "summary": "The Peshitta's second ܡܫܚ (mšaḥ), for μετρέω in Revelation: to measure the temple and the city. Same spelling as “anoint”; Jewish Aramaic and Arabic have both verbs too. Whether the two are one root is not shown (see the entry's note).",
-      "cognate_ids": [
-        "arc-meshach-measure",
-        "ar-masaha-measure",
-        "akk-mashahu"
-      ],
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "measure",
-          "senses": [
-            {
-              "id": "syc-measure",
-              "gloss": "measure (with a reed)",
-              "definition": "To measure a building or a city with a measuring reed.",
-              "evidence": [
-                {
-                  "ref": "Rev.11.1",
-                  "role": "defining",
-                  "note": "“Rise and measure the temple of God and the altar, and those who worship in it.”"
-                },
-                {
-                  "ref": "Rev.11.2",
-                  "note": "“The court outside the temple leave out, and do not measure it.”"
-                },
-                {
-                  "ref": "Rev.21.15"
-                },
-                {
-                  "ref": "Rev.21.16",
-                  "role": "defining",
-                  "note": "“He measured the city with the reed, twelve thousand stadia.”"
-                },
-                {
-                  "ref": "Rev.21.17"
-                }
-              ],
-              "kin": [
-                "syc-measure-n"
-              ]
-            }
           ]
         }
       ]
@@ -1841,5 +1832,5 @@
       ]
     }
   ],
-  "note": "Left out: מְשֵׁיזַבְאֵל (m.dt.al), filed here by BDB but formed from Aramaic שׁיזב “deliver” and אֵל, not this root; it belongs to a שׁיזב entry, and no name file is made here. מֶשִׁי “silk” (m.dt.aj, Ezk 16:10, 13) has no ח and is not formed from this root (its origin is unknown; Jastrow's Aramaic מְשֵׁי “rub, wash” is a lead for a משׁי root); left for its own entry. Isa 52:14 מִשְׁחַת, which the brief counts under מִשְׁחָה by spelling, is “marring” from שׁחת and is already in shachat (מִשְׁחַת, v.cq.ad). The zero-token key m.ck.aq (מִמְשַׁח, “see משׁח”) is a cross-reference and is not given. The keys m.dt.ab and m.dt.ac share their 28 tokens because the brief groups by spelling: מָשְׁחָה itself is Num 18:8 (perhaps Lev 7:35 too). Open questions: (1) whether the “portion” of Lev 7:35 and Num 18:8 is the portion due from the anointing (Lev 7:36 ties it so, and that is how it is written) or a second root “measure”, attested in Jewish Aramaic מְשַׁח II, Arabic masaḥa “measure land”, the Peshitta's ܡܫܚ “measure” (Rev 11:1; 21:15–17) and ܡܫܘܚܬܐ “measure” (Rom 12:3; Eph 4:7, 13, 16; 2Co 10:13), and Akkadian mašāḫu “measure” (not checked in CAD; its ḫ would make it a different root from the Arabic ḥ). The Peshitta measure words are entered as their own syc words, with the Aramaic and Arabic “measure” cognates. (2) Ugaritic mšḥ: check DULAT's article and KTU 1.10 II for the reading before naming it on the verb. (3) Punic mšḥ “anoint” (Anderson–Moser) not yet checked in Krahmalkov. (4) Ezk 28:14 מִמְשַׁח: “anointing” rests on the root's common sense; an alternative ties it to “measure, extend”. Dillmann column 176 for መስሐ / መሲሕ read from an OCR page number; confirm against the scan.\n\nRoot idea (2026-12-29): rubbing on is the concrete act: scripture's wafers, paint and shield, and Akkadian muššuʾu, the oldest cognate. Ugaritic mšḥ is only possible. “Measure” is left unexplained: Arabic puts it in one article with “wipe”, but Akkadian mašāḫu has ḫ."
+  "note": "Left out: מְשֵׁיזַבְאֵל (m.dt.al), filed here by BDB but formed from Aramaic שׁיזב “deliver” and אֵל, not this root; it belongs to a שׁיזב entry, and no name file is made here. מֶשִׁי “silk” (m.dt.aj, Ezk 16:10, 13) has no ח and is not formed from this root (its origin is unknown; Jastrow's Aramaic מְשֵׁי “rub, wash” is a lead for a משׁי root); left for its own entry. Isa 52:14 מִשְׁחַת, which the brief counts under מִשְׁחָה by spelling, is “marring” from שׁחת and is already in shachat (מִשְׁחַת, v.cq.ad). The zero-token key m.ck.aq (מִמְשַׁח, “see משׁח”) is a cross-reference and is not given. The keys m.dt.ab and m.dt.ac share their 28 tokens because the brief groups by spelling: מָשְׁחָה itself is Num 18:8 (perhaps Lev 7:35 too). Open questions: (1) whether the “portion” of Lev 7:35 and Num 18:8 is the portion due from the anointing (Lev 7:36 ties it so, and that is how it is written) or a second root “measure”, attested in Jewish Aramaic מְשַׁח II, Arabic masaḥa “measure land”, the Peshitta's ܡܫܚ “measure” (Rev 11:1; 21:15–17) and ܡܫܘܚܬܐ “measure” (Rom 12:3; Eph 4:7, 13, 16; 2Co 10:13), and Akkadian mašāḫu “measure” (not checked in CAD; its ḫ would make it a different root from the Arabic ḥ). The Peshitta measure words are entered as their own syc words, with the Aramaic and Arabic “measure” cognates. (2) Ugaritic mšḥ: check DULAT's article and KTU 1.10 II for the reading before naming it on the verb. (3) Punic mšḥ “anoint” (Anderson–Moser) not yet checked in Krahmalkov. (4) Ezk 28:14 מִמְשַׁח: “anointing” rests on the root's common sense; an alternative ties it to “measure, extend”. Dillmann column 176 for መስሐ / መሲሕ read from an OCR page number; confirm against the scan.\n\nRoot idea (2026-12-29): rubbing on is the concrete act: scripture's wafers, paint and shield, and Akkadian muššuʾu, the oldest cognate. Ugaritic mšḥ is only possible. “Measure” is left unexplained: Arabic puts it in one article with “wipe”, but Akkadian mašāḫu has ḫ.\n\nMerged 2026-12-29: the verb מְשַׁח is one word (6), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 10."
 }

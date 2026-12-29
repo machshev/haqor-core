@@ -19,11 +19,11 @@
       "word_id": 0,
       "lemma": "רָעָה",
       "pos": "verb",
-      "gloss": "feed a flock, shepherd; graze, feed on; keep company with",
+      "gloss": "feed a flock, shepherd; graze, feed on; keep company with; act as a companion",
       "bdb": [
         "t.dk.aa"
       ],
-      "summary": "About 174 uses, nearly all qal, and more than half of them the participle רֹעֶה, “shepherd”. One verb covers the flock that feeds and the keeper who feeds it: he leads it to grass and water and guards it; the beasts graze; and a king or prophet “shepherds” the people. A few uses, with the same letters, mean to keep company with someone: the verb of רֵעַ, “friend”. Whether that is keeping with a man as one keeps with a flock is not said, but Pro 13:20 sets it beside “walking with”.",
+      "summary": "About 174 uses, nearly all qal, and more than half of them the participle רֹעֶה, “shepherd”. One verb covers the flock that feeds and the keeper who feeds it: he leads it to grass and water and guards it; the beasts graze; and a king or prophet “shepherds” the people. A few uses, with the same letters, mean to keep company with someone: the verb of רֵעַ, “friend”. Whether that is keeping with a man as one keeps with a flock is not said, but Pro 13:20 sets it beside “walking with”. So too Jdg 14:20, in the piel.",
       "stems": [
         {
           "stem": "qal",
@@ -376,7 +376,7 @@
         },
         {
           "stem": "piel",
-          "gloss": "make a companion, attend as friend",
+          "gloss": "make a companion, attend as friend; act as a companion",
           "senses": [
             {
               "id": "attend-as-companion",
@@ -394,6 +394,18 @@
                   "ref": "Jdg.14.20",
                   "role": "defining",
                   "note": "“Samson’s wife was given to his companion (לְמֵרֵעֵהוּ), whom he had made his companion (אֲשֶׁר רֵעָה לוֹ)”, one of the thirty companions of Jdg 14:11."
+                }
+              ]
+            },
+            {
+              "id": "act-as-a-companion",
+              "gloss": "act as a companion",
+              "definition": "To be someone’s companion or attendant. The man given Samson’s wife is named by the part he had played: the one who had been Samson’s companion.",
+              "evidence": [
+                {
+                  "ref": "Jdg.14.20",
+                  "role": "defining",
+                  "note": "“Samson’s wife was given to his companion (לְמֵרֵעֵהוּ), who had been his companion (אֲשֶׁר רֵעָה לוֹ).”"
                 }
               ]
             }
@@ -1897,15 +1909,8 @@
       "lemma": "רְעָא",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "feed, tend, shepherd",
-      "cognate_ids": [
-        "ar-raa",
-        "akk-reu",
-        "arc-rei",
-        "gez-raya",
-        "mand-raia"
-      ],
-      "summary": "The Peshitta’s verb ܪܥܐ (rʿā), for ποιμαίνω and βόσκω.",
+      "gloss": "feed, tend, shepherd; think, consider",
+      "summary": "The Peshitta’s verb ܪܥܐ (rʿā): in the peal to feed or shepherd, for ποιμαίνω and βόσκω; and in the ethpaal, ܐܬܪܥܝ, to think or consider, for φρονέω, ἐνθυμέομαι and διαλογίζομαι.",
       "stems": [
         {
           "stem": "peal",
@@ -1944,6 +1949,55 @@
                   "ref": "Luk.15.15",
                   "note": "Sent into the fields to feed swine."
                 }
+              ],
+              "cognate_ids": [
+                "ar-raa",
+                "akk-reu",
+                "arc-rei",
+                "gez-raya",
+                "mand-raia"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "ethpaal",
+          "gloss": "think, ponder, set the mind on",
+          "senses": [
+            {
+              "id": "think-ponder-set-one",
+              "gloss": "think, ponder; set one’s mind on",
+              "definition": "To turn a thing over in the mind, and to set one’s mind on it.",
+              "kin": [
+                "thoughts-of-heart",
+                "thought"
+              ],
+              "evidence": [
+                {
+                  "ref": "Mat.1.20",
+                  "role": "defining",
+                  "note": "“While he thought on these things.”"
+                },
+                {
+                  "ref": "Php.2.5",
+                  "role": "defining",
+                  "note": "“Let this mind be in you which was also in Christ Jesus.”"
+                },
+                {
+                  "ref": "Col.3.2",
+                  "note": "“Set your mind on things above.”"
+                },
+                {
+                  "ref": "Rom.8.5"
+                },
+                {
+                  "ref": "Mat.16.7",
+                  "note": "“They reasoned among themselves.”"
+                }
+              ],
+              "cognate_ids": [
+                "arc-rayona",
+                "mand-raa-think"
               ]
             }
           ]
@@ -2078,61 +2132,6 @@
       ]
     },
     {
-      "word_id": 19,
-      "lemma": "רְעָא",
-      "lang": "syc",
-      "pos": "verb",
-      "gloss": "think, consider",
-      "cognate_ids": [
-        "arc-rayona"
-      ],
-      "summary": "The Peshitta’s ܐܬܪܥܝ (ethpaal of ܪܥܐ), for φρονέω, ἐνθυμέομαι and διαλογίζομαι.",
-      "stems": [
-        {
-          "stem": "ethpaal",
-          "gloss": "think, ponder, set the mind on",
-          "senses": [
-            {
-              "id": "think-ponder-set-one",
-              "gloss": "think, ponder; set one’s mind on",
-              "definition": "To turn a thing over in the mind, and to set one’s mind on it.",
-              "kin": [
-                "thoughts-of-heart",
-                "thought"
-              ],
-              "evidence": [
-                {
-                  "ref": "Mat.1.20",
-                  "role": "defining",
-                  "note": "“While he thought on these things.”"
-                },
-                {
-                  "ref": "Php.2.5",
-                  "role": "defining",
-                  "note": "“Let this mind be in you which was also in Christ Jesus.”"
-                },
-                {
-                  "ref": "Col.3.2",
-                  "note": "“Set your mind on things above.”"
-                },
-                {
-                  "ref": "Rom.8.5"
-                },
-                {
-                  "ref": "Mat.16.7",
-                  "note": "“They reasoned among themselves.”"
-                }
-              ],
-              "cognate_ids": [
-                "arc-rayona",
-                "mand-raa-think"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 20,
       "lemma": "תַּרְעִיתָא",
       "lang": "syc",
@@ -2169,33 +2168,6 @@
             },
             {
               "ref": "Rom.8.27"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 21,
-      "lemma": "רָעָה",
-      "pos": "verb",
-      "gloss": "act as a companion",
-      "summary": "Once, in Jdg 14:20: the same use as the piel of רָעָה “tend; keep company with” above, the verb of רֵעַ “friend”.",
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "act as a companion",
-          "senses": [
-            {
-              "id": "act-as-a-companion",
-              "gloss": "act as a companion",
-              "definition": "To be someone’s companion or attendant. The man given Samson’s wife is named by the part he had played: the one who had been Samson’s companion.",
-              "evidence": [
-                {
-                  "ref": "Jdg.14.20",
-                  "role": "defining",
-                  "note": "“Samson’s wife was given to his companion (לְמֵרֵעֵהוּ), who had been his companion (אֲשֶׁר רֵעָה לוֹ).”"
-                }
-              ]
             }
           ]
         }
@@ -2663,5 +2635,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Numbers 10 (רְעוּאֵל, Num 10:29). The corpus keys the root רעה. BDB splits it into three roots (t.dk.* “pasture”, t.dl.* “associate, friend”, t.dm.* “desire, thought”); this entry keeps them as one spelling, and the cognates for the shepherd and friend words (Arabic raʿā, Ugaritic rʿ, Sabaic rʿy) show ʿ throughout, with no split behind ע. The verb’s three BDB keys t.dk.aa, t.dl.aa and t.dl.ad count the same 189 tokens (the verb’s 174 plus Reu and four רָעָה “evil” tokens filed by spelling), so the verb names t.dk.aa only and t.dl.aa is left unclaimed. A second verb word (piel “act as a companion”, Jdg 14:20 only) was later added under t.dl.ad; it duplicates the first verb’s piel stem (sense attend-as-companion), and its definition had been pasted into the root summary (removed 2026-12-01). Whether to merge it into the first verb is for review: ids are kept, so neither was removed. DATABASE FAULT: the word_info rows for about 163 of the verb’s tokens carry root בית (from the place name בֵּית עֵקֶד הָרֹעִים, b.bp.bn, 2Ki 10:12), so lexicon-brief lists them as another root’s verb and lexicon-support counts the verb at 21 uses; the senses here were written from the full list of tokens. Overlaps: t.dl.ab (רֵעַ friend) and t.dm.ab (רֵעַ thought) share four surfaces (Psa 139:17; Pro 6:3; Job 35:4; 42:7); only Psa 139:2, 17 are “thought”. t.dl.al (מֵרֵעַ) shares eight surfaces with רֵעַ plus מִן (Gen 31:49; Jer 9:3; Pro 12:26; Job 6:14; Ecc 4:4 etc.), which are not this noun. Ezra’s Aramaic רְעוּת “will” (xt.al.ab, Ezr 5:17; 7:18) and the Peshitta’s ܪܥܐ “reconcile” and ܬܪܥܘܬܐ “reconciliation” (SEDRA root 1775) are in ratson.json under רצה, where Aramaic ע answers to the older ṣ́ (Arabic raḍiya); the Phoenician rʿt “resolution” (Krahmalkov p. 445, KAI 60) is a lead for that entry, not cited here. Whether the Hebrew “thought, striving” words (רֵעַ, רְעוּת, רַעְיוֹן) and Daniel’s רַעְיוֹן also go back to ṣ́ “be pleased, desire”, or with ʿ to Arabic raʿā “be mindful of”, the evidence gathered does not settle; they stay here by spelling, with Arabic raʿā “be mindful of” as a possible cognate only. Brief tokens of רֵעַ include Mic 4:9 (“why do you cry aloud”, רֵעַ “shout”), which rua.json takes; Exo 32:17 likewise. Pro 18:24 לְהִתְרֹעֵעַ is רעע (“be broken”), playing on רֵעִים. Psa 2:9 תְּרֹעֵם is רעע “break”; the Greek’s ποιμανεῖς (Rev 2:27; 12:5; 19:15) reads it as רעה. רָעָה “evil” and רַע (root רעע) are not this root. Zero-token cross-reference keys m.dm.at, m.dm.au, t.br.ac, t.cm.ao, t.dh.ae, t.dk.ab, t.dk.ad, t.dm.aa, xt.al.aa are left out. Names of the root: רְעוּאֵל (names/reuel.json); רוּת Ruth (t.dl.ah), רְעוּ Reu (t.dl.ai) and רֵעִי Rei (t.dl.ak) have no name entries yet. The Greek-loans section of the brief offers διαλογισμός from רַעְיוֹן; that is Thayer saying the Septuagint uses it for the Aramaic word, not a loan, and it is entered only as a rendering. Peshitta words (SEDRA root 1774 ܪܥܐ: lexemes 3044 ܡܪܥܝܬܐ, 3045 ܪܥܐ, 3046 ܪܥܝܐ, 3047 ܪܥܝܐ; root 1777 ܪܥܐ: 3051 ܪܥܐ, 3052 ܪܥܝܢܐ, 3053 ܬܪܥܝܬܐ) were found by the database’s Peshitta tagging; their verses were not read in Syriac beyond the tagging. Not consulted: Payne Smith (Syriac senses), DULAT for Ugaritic rʿy “shepherd” (Segert’s glossary has only “friend”), Ge’ez rəʿya “pasture” (Dillmann, Leslau), CAD. Segert p. 201 and Biella p. 491 read from the scans’ text layers only. Open questions for review: (1) whether רְעוּת רוּחַ is “striving after wind” or “feeding on wind” (Hos 12:2), and whether the thought words belong under רצה; (2) Psa 37:3 “feed on faithfulness” or “befriend faithfulness”; (3) the reading of Ezk 34:23 and 37:24 in the first doctrine item as the kingdom at Christ’s return. Several tokens counted under the friend key are רֵעַ with מִן, so its own uses are about half the count. The verb names only t.dk.aa and the later piel word none: t.dl.aa and t.dl.ad list the same 189 tokens, so naming them counted the verb two and three times.\n\nMerged 2026-12-28: רְעוּת is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7.\n\nMerged 2026-12-28: רֵעַ is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 8.\n\nRoot idea (2026-12-29): feeding at pasture rests on Akkadian, Phoenician, Ugaritic, Sabaic and the Hebrew use. Friend tied only by inference (Pro 13:20; Zec 11:9; also Jer 22:22, where shepherds are paired with lovers, and Zec 13:7, “my shepherd … my fellow”); against it, Akkadian keeps rēʾû and rūʾu apart. The thought and striving words are left unexplained; the lead to the older ṣ́ root (entry רצה) stands open."
+  "note": "Drafted 2026-11-13 for Numbers 10 (רְעוּאֵל, Num 10:29). The corpus keys the root רעה. BDB splits it into three roots (t.dk.* “pasture”, t.dl.* “associate, friend”, t.dm.* “desire, thought”); this entry keeps them as one spelling, and the cognates for the shepherd and friend words (Arabic raʿā, Ugaritic rʿ, Sabaic rʿy) show ʿ throughout, with no split behind ע. The verb’s three BDB keys t.dk.aa, t.dl.aa and t.dl.ad count the same 189 tokens (the verb’s 174 plus Reu and four רָעָה “evil” tokens filed by spelling), so the verb names t.dk.aa only and t.dl.aa is left unclaimed. A second verb word (piel “act as a companion”, Jdg 14:20 only) was later added under t.dl.ad; it duplicates the first verb’s piel stem (sense attend-as-companion), and its definition had been pasted into the root summary (removed 2026-12-01). Whether to merge it into the first verb is for review: ids are kept, so neither was removed. DATABASE FAULT: the word_info rows for about 163 of the verb’s tokens carry root בית (from the place name בֵּית עֵקֶד הָרֹעִים, b.bp.bn, 2Ki 10:12), so lexicon-brief lists them as another root’s verb and lexicon-support counts the verb at 21 uses; the senses here were written from the full list of tokens. Overlaps: t.dl.ab (רֵעַ friend) and t.dm.ab (רֵעַ thought) share four surfaces (Psa 139:17; Pro 6:3; Job 35:4; 42:7); only Psa 139:2, 17 are “thought”. t.dl.al (מֵרֵעַ) shares eight surfaces with רֵעַ plus מִן (Gen 31:49; Jer 9:3; Pro 12:26; Job 6:14; Ecc 4:4 etc.), which are not this noun. Ezra’s Aramaic רְעוּת “will” (xt.al.ab, Ezr 5:17; 7:18) and the Peshitta’s ܪܥܐ “reconcile” and ܬܪܥܘܬܐ “reconciliation” (SEDRA root 1775) are in ratson.json under רצה, where Aramaic ע answers to the older ṣ́ (Arabic raḍiya); the Phoenician rʿt “resolution” (Krahmalkov p. 445, KAI 60) is a lead for that entry, not cited here. Whether the Hebrew “thought, striving” words (רֵעַ, רְעוּת, רַעְיוֹן) and Daniel’s רַעְיוֹן also go back to ṣ́ “be pleased, desire”, or with ʿ to Arabic raʿā “be mindful of”, the evidence gathered does not settle; they stay here by spelling, with Arabic raʿā “be mindful of” as a possible cognate only. Brief tokens of רֵעַ include Mic 4:9 (“why do you cry aloud”, רֵעַ “shout”), which rua.json takes; Exo 32:17 likewise. Pro 18:24 לְהִתְרֹעֵעַ is רעע (“be broken”), playing on רֵעִים. Psa 2:9 תְּרֹעֵם is רעע “break”; the Greek’s ποιμανεῖς (Rev 2:27; 12:5; 19:15) reads it as רעה. רָעָה “evil” and רַע (root רעע) are not this root. Zero-token cross-reference keys m.dm.at, m.dm.au, t.br.ac, t.cm.ao, t.dh.ae, t.dk.ab, t.dk.ad, t.dm.aa, xt.al.aa are left out. Names of the root: רְעוּאֵל (names/reuel.json); רוּת Ruth (t.dl.ah), רְעוּ Reu (t.dl.ai) and רֵעִי Rei (t.dl.ak) have no name entries yet. The Greek-loans section of the brief offers διαλογισμός from רַעְיוֹן; that is Thayer saying the Septuagint uses it for the Aramaic word, not a loan, and it is entered only as a rendering. Peshitta words (SEDRA root 1774 ܪܥܐ: lexemes 3044 ܡܪܥܝܬܐ, 3045 ܪܥܐ, 3046 ܪܥܝܐ, 3047 ܪܥܝܐ; root 1777 ܪܥܐ: 3051 ܪܥܐ, 3052 ܪܥܝܢܐ, 3053 ܬܪܥܝܬܐ) were found by the database’s Peshitta tagging; their verses were not read in Syriac beyond the tagging. Not consulted: Payne Smith (Syriac senses), DULAT for Ugaritic rʿy “shepherd” (Segert’s glossary has only “friend”), Ge’ez rəʿya “pasture” (Dillmann, Leslau), CAD. Segert p. 201 and Biella p. 491 read from the scans’ text layers only. Open questions for review: (1) whether רְעוּת רוּחַ is “striving after wind” or “feeding on wind” (Hos 12:2), and whether the thought words belong under רצה; (2) Psa 37:3 “feed on faithfulness” or “befriend faithfulness”; (3) the reading of Ezk 34:23 and 37:24 in the first doctrine item as the kingdom at Christ’s return. Several tokens counted under the friend key are רֵעַ with מִן, so its own uses are about half the count. The verb names only t.dk.aa and the later piel word none: t.dl.aa and t.dl.ad list the same 189 tokens, so naming them counted the verb two and three times.\n\nMerged 2026-12-28: רְעוּת is one word (6), its meanings its senses; no cognate shows them different older sounds. Retired: word 7.\n\nMerged 2026-12-28: רֵעַ is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 8.\n\nRoot idea (2026-12-29): feeding at pasture rests on Akkadian, Phoenician, Ugaritic, Sabaic and the Hebrew use. Friend tied only by inference (Pro 13:20; Zec 11:9; also Jer 22:22, where shepherds are paired with lovers, and Zec 13:7, “my shepherd … my fellow”); against it, Akkadian keeps rēʾû and rūʾu apart. The thought and striving words are left unexplained; the lead to the older ṣ́ root (entry רצה) stands open.\n\nMerged 2026-12-29: the verb רְעָא is one word (15), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 19.\n\nMerged 2026-12-29: the verb רָעָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 21."
 }

@@ -16,11 +16,12 @@
       "word_id": 0,
       "lemma": "קִיץ",
       "bdb": [
-        "s.bl.aa"
+        "s.bl.aa",
+        "s.bm.aa"
       ],
       "pos": "verb",
-      "gloss": "awake",
-      "summary": "To come out of sleep, and what is like it. Its tie to the summer words is not shown.",
+      "gloss": "awake; spend the summer",
+      "summary": "To come out of sleep, and what is like it.\n\nIt is also to spend the summer. The tie between the two is not shown.",
       "stems": [
         {
           "stem": "hiphil",
@@ -44,6 +45,11 @@
                 {
                   "ref": "Psa.17.15"
                 }
+              ],
+              "cognate_ids": [
+                "ar-yaqiza",
+                "uga-yqg",
+                "phn-yqs"
               ]
             },
             {
@@ -58,6 +64,11 @@
                 {
                   "ref": "Isa.26.19"
                 }
+              ],
+              "cognate_ids": [
+                "ar-yaqiza",
+                "uga-yqg",
+                "phn-yqs"
               ]
             },
             {
@@ -72,13 +83,18 @@
                 {
                   "ref": "Psa.44.24"
                 }
+              ],
+              "cognate_ids": [
+                "ar-yaqiza",
+                "uga-yqg",
+                "phn-yqs"
               ]
             }
           ]
         },
         {
           "stem": "qal",
-          "gloss": "rouse oneself",
+          "gloss": "rouse oneself; spend the summer",
           "senses": [
             {
               "id": "rouse-oneself",
@@ -89,15 +105,32 @@
                   "ref": "Hab.2.7",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-yaqiza",
+                "uga-yqg",
+                "phn-yqs"
+              ]
+            },
+            {
+              "id": "spend-the-summer",
+              "gloss": "spend the summer",
+              "definition": "To stay in a place through the summer, as the birds do on what is left lying, while the beasts winter there.",
+              "evidence": [
+                {
+                  "ref": "Isa.18.6",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "ar-qayz",
+                "uga-qz",
+                "phn-qs",
+                "mand-gaita"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "ar-yaqiza",
-        "uga-yqg",
-        "phn-yqs"
       ]
     },
     {
@@ -155,40 +188,6 @@
         "uga-qz",
         "osa-qyz",
         "arc-qayta",
-        "phn-qs",
-        "mand-gaita"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "קִיץ",
-      "pos": "verb",
-      "gloss": "spend the summer",
-      "bdb": [
-        "s.bm.aa"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "spend the summer",
-          "senses": [
-            {
-              "id": "spend-the-summer",
-              "gloss": "spend the summer",
-              "definition": "To stay in a place through the summer, as the birds do on what is left lying, while the beasts winter there.",
-              "evidence": [
-                {
-                  "ref": "Isa.18.6",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-qayz",
-        "uga-qz",
         "phn-qs",
         "mand-gaita"
       ]
@@ -389,5 +388,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Arabic seasonal noun gives a sound correspondence for summer. A historical connection with awakening is uncertain. The brief groups wall, Kir, Kish, Kishon and the plant in Jonah by dictionary position. Their consonants differ.\n\nCognates 2026-12-03: summer has Ugaritic qẓ, Old South Arabian qyẓ and Aramaic qayṭā beside Arabic qayẓ, all ṯ̣. “Awake” takes the cognates of the by-form יקץ (Arabic yaqiẓa, also ṯ̣; Ugaritic yqġ). Both senses showing ṯ̣ fits one older root, but it does not show how waking and summer are linked.\n\nRoot idea (2026-12-29): A link by the early rising of harvest time, or by the heat, was weighed and rejected as a guess. “One root is possible” follows the entry's own sounds (ṯ̣ in both). The pun on קֵץ in Amo 8:2 is wordplay and shows no kinship. Hab 2:7 is spelled וְיִקְצוּ, which may be יקץ."
+  "note": "The Arabic seasonal noun gives a sound correspondence for summer. A historical connection with awakening is uncertain. The brief groups wall, Kir, Kish, Kishon and the plant in Jonah by dictionary position. Their consonants differ.\n\nCognates 2026-12-03: summer has Ugaritic qẓ, Old South Arabian qyẓ and Aramaic qayṭā beside Arabic qayẓ, all ṯ̣. “Awake” takes the cognates of the by-form יקץ (Arabic yaqiẓa, also ṯ̣; Ugaritic yqġ). Both senses showing ṯ̣ fits one older root, but it does not show how waking and summer are linked.\n\nRoot idea (2026-12-29): A link by the early rising of harvest time, or by the heat, was weighed and rejected as a guess. “One root is possible” follows the entry's own sounds (ṯ̣ in both). The pun on קֵץ in Amo 8:2 is wordplay and shows no kinship. Hab 2:7 is spelled וְיִקְצוּ, which may be יקץ.\n\nMerged 2026-12-29: the verb קִיץ is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2."
 }

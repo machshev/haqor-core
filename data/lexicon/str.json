@@ -2,9 +2,9 @@
   "id": "str",
   "root": "סתר",
   "status": "reviewed",
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-29",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-29",
   "tags": [
     "shelter",
     "secrecy"
@@ -285,11 +285,11 @@
         "xo.ah.aa"
       ],
       "pos": "verb",
-      "gloss": "conceal",
+      "gloss": "conceal; demolish",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "be hidden",
+          "gloss": "be hidden; pull down a building",
           "senses": [
             {
               "id": "be-hidden",
@@ -300,29 +300,11 @@
                   "ref": "Dan.2.22",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-satara"
               ]
-            }
-          ]
-        }
-      ],
-      "lang": "arc",
-      "cognate_ids": [
-        "ar-satara"
-      ]
-    },
-    {
-      "word_id": 7,
-      "lemma": "סְתַר",
-      "bdb": [
-        "xo.ai.aa"
-      ],
-      "pos": "verb",
-      "gloss": "demolish",
-      "stems": [
-        {
-          "stem": "peal",
-          "gloss": "pull down a building",
-          "senses": [
+            },
             {
               "gloss": "pull down a building",
               "definition": "The elders tell Tattenai that Nebuchadnezzar destroyed the temple and carried the people to Babylon.",
@@ -332,15 +314,15 @@
                   "role": "defining"
                 }
               ],
-              "id": "destroy"
+              "id": "destroy",
+              "cognate_ids": [
+                "arc-setar"
+              ]
             }
           ]
         }
       ],
-      "lang": "arc",
-      "cognate_ids": [
-        "arc-setar"
-      ]
+      "lang": "arc"
     },
     {
       "word_id": 8,
@@ -429,5 +411,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Daniel’s hidden things belong with concealment. Ezra and the Syriac passages about pulling down a building use a distinct sense of the same consonants."
+  "note": "Daniel’s hidden things belong with concealment. Ezra and the Syriac passages about pulling down a building use a distinct sense of the same consonants.\n\nMerged 2026-12-29: the verb סְתַר is one word (6), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 7. BDB keys not named, their tokens being those of the key kept: xo.ai.aa."
 }

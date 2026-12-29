@@ -16,14 +16,15 @@
       "word_id": 0,
       "lemma": "כָּרָה",
       "bdb": [
-        "k.cy.aa"
+        "k.cy.aa",
+        "k.cz.aa"
       ],
       "pos": "verb",
-      "gloss": "dig, dig out",
+      "gloss": "dig, dig out; buy, get by paying; prepare a feast",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "dig a well, pit or grave",
+          "gloss": "dig a well, pit or grave; purchase; put on a feast",
           "senses": [
             {
               "gloss": "dig a well, pit or grave",
@@ -46,32 +47,14 @@
                   "ref": "Num.21.18"
                 }
               ],
-              "id": "dig"
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-kere",
-        "gez-karaya",
-        "pun-kry",
-        "ar-kara-dig"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "כָּרָה",
-      "bdb": [
-        "k.cz.aa"
-      ],
-      "pos": "verb",
-      "gloss": "buy, get by paying",
-      "summary": "A verb apart from digging. Deu 2:6 sets it beside שָׁבַר “buy (food)”, and Punic kry is to buy land.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "purchase",
-          "senses": [
+              "id": "dig",
+              "cognate_ids": [
+                "arc-kere",
+                "gez-karaya",
+                "pun-kry",
+                "ar-kara-dig"
+              ]
+            },
             {
               "id": "purchase",
               "gloss": "purchase",
@@ -84,31 +67,14 @@
                 {
                   "ref": "Hos.3.2"
                 }
+              ],
+              "cognate_ids": [
+                "ar-kara-hire",
+                "phn-kry-buy",
+                "mt-kera",
+                "sab-kry"
               ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-kara-hire",
-        "phn-kry-buy",
-        "mt-kera",
-        "sab-kry"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "כָּרָה",
-      "bdb": [
-        "k.da.aa"
-      ],
-      "pos": "verb",
-      "gloss": "prepare a feast",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "put on a feast",
-          "senses": [
+            },
             {
               "gloss": "put on a feast",
               "definition": "To set out a feast for guests: the king of Israel for the captured Arameans, whom he feeds and sends home.",
@@ -119,14 +85,15 @@
                   "role": "defining"
                 }
               ],
-              "id": "feast"
+              "id": "feast",
+              "cognate_ids": [
+                "sab-krw"
+              ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "sab-krw"
-      ]
+      "summary": "To dig.\n\nIt is also to buy, a sense apart from digging. Deu 2:6 sets it beside שָׁבַר “buy (food)”, and Punic kry is to buy land.\n\nOnce it is to prepare a feast."
     },
     {
       "word_id": 3,
@@ -522,5 +489,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Psalm 22:17 has a disputed reading and is unnecessary to establish the verb for digging. The words for a cherub and a Carite have additional or different consonants, and neither has an established connection to digging. The Syriac verb for being sick also has a separate sense.\n\nCognates (2026-12-03): Punic has both verbs, kry I “buy land” and kry II “dig”, beside each other, as Hebrew has them in one spelling; Ge'ez and Jewish Aramaic keep “dig”. Jewish Aramaic כְּרַהּ “be ill” goes with the Peshitta's sickness words. No cognate found for “put on a feast” or כֵּרָה “feast”.\n\nCognates (2026-12-28): Akkadian qerītu “banquet” was looked at for the feast words and left out, as it is from qerû “invite” and has q for k.\n\nRoot idea (2026-12-29): Dig rests on Punic, Ge'ez and Aramaic and is strong. Buying from digging (paying for a dug well) was weighed and rejected on Hos 3:2 and the two Punic verbs. The Syriac sickness words end in a consonantal h (כרהּ), so they are a different root from the verbs in -h/-y; they may deserve an entry of their own."
+  "note": "Psalm 22:17 has a disputed reading and is unnecessary to establish the verb for digging. The words for a cherub and a Carite have additional or different consonants, and neither has an established connection to digging. The Syriac verb for being sick also has a separate sense.\n\nCognates (2026-12-03): Punic has both verbs, kry I “buy land” and kry II “dig”, beside each other, as Hebrew has them in one spelling; Ge'ez and Jewish Aramaic keep “dig”. Jewish Aramaic כְּרַהּ “be ill” goes with the Peshitta's sickness words. No cognate found for “put on a feast” or כֵּרָה “feast”.\n\nCognates (2026-12-28): Akkadian qerītu “banquet” was looked at for the feast words and left out, as it is from qerû “invite” and has q for k.\n\nRoot idea (2026-12-29): Dig rests on Punic, Ge'ez and Aramaic and is strong. Buying from digging (paying for a dug well) was weighed and rejected on Hos 3:2 and the two Punic verbs. The Syriac sickness words end in a consonantal h (כרהּ), so they are a different root from the verbs in -h/-y; they may deserve an entry of their own.\n\nMerged 2026-12-29: the verb כָּרָה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1, 2. BDB keys not named, their tokens being those of the key kept: k.da.aa."
 }

@@ -46,7 +46,7 @@
       "sounds": {
         "צ": "ṣ"
       },
-      "note": "Arabic ṣawwara “form” and Aramaic צוּר “draw, shape”, with ṣ: the verb, צוּרָה, צִיר and the Peshitta’s ṣār and ṣūrtā. “Bind” shows the same ṣ, so the sound does not part the two; they are set apart by meaning only."
+      "note": "Arabic ṣawwara “form” and Aramaic צוּר “draw, shape”, with ṣ: צוּרָה, צִיר and the Peshitta’s ṣār and ṣūrtā. “Bind” shows the same ṣ, so the sound does not part the two; they are set apart by meaning only."
     },
     {
       "id": "neck",
@@ -573,18 +573,15 @@
       "lemma": "צוּר",
       "origin": "bind",
       "pos": "verb",
-      "gloss": "bind up, shut in; besiege",
-      "summary": "To bind round, so that nothing gets out: silver tied up in a bag, a person closed in before and behind (Psa 139:5), and most often a city shut in by an army (צוּר עַל), the siege the nouns מָצוֹר and מְצוּרָה name. Its Aramaic cognate צוּר means “tie around”. It is a hollow verb that shares forms and part of its meaning with the doubled צָרַר “bind, be narrow, be hostile”.",
+      "gloss": "bind up, shut in; besiege; fashion, form",
+      "summary": "To bind round, so that nothing gets out: silver tied up in a bag, a person closed in before and behind (Psa 139:5), and most often a city shut in by an army (צוּר עַל), the siege the nouns מָצוֹר and מְצוּרָה name. Its Aramaic cognate צוּר means “tie around”. It is a hollow verb that shares forms and part of its meaning with the doubled צָרַר “bind, be narrow, be hostile”.\n\nIt is also to fashion, give shape to, a sense common in Aramaic (“draw, shape”) and Arabic (ṣawwara “form, picture”), from which come צוּרָה “form” and צִיר “image”. In Hebrew it rests on little: its two uses (1Ki 7:15; Exo 32:4) could equally be read as יָצַר “form”.",
       "bdb": [
         "r.bk.aa"
-      ],
-      "cognate_ids": [
-        "arc-tsur"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "bind up; shut in, enclose; besiege",
+          "gloss": "bind up; shut in, enclose; besiege; fashion, form",
           "senses": [
             {
               "id": "tsur-bind",
@@ -611,6 +608,7 @@
                 }
               ],
               "cognate_ids": [
+                "arc-tsur",
                 "mand-sur"
               ]
             },
@@ -631,6 +629,7 @@
                 }
               ],
               "cognate_ids": [
+                "arc-tsur",
                 "mand-sur"
               ]
             },
@@ -747,7 +746,33 @@
                 "metsurah-works"
               ],
               "cognate_ids": [
+                "arc-tsur",
                 "sab-zwr"
+              ]
+            },
+            {
+              "id": "tsur-fashion",
+              "gloss": "fashion, cast",
+              "definition": "To give a thing its shape, as a craftsman casts bronze.",
+              "evidence": [
+                {
+                  "ref": "1Ki.7.15",
+                  "role": "defining",
+                  "note": "Hiram “fashioned (וַיָּצַר) the two pillars of bronze, eighteen cubits high”."
+                },
+                {
+                  "ref": "Exo.32.4",
+                  "note": "Aaron “fashioned it (וַיָּצַר אֹתוֹ) with a graving tool and made it a molten calf”; the form may as well be יָצַר “form”."
+                }
+              ],
+              "kin": [
+                "tsurah-form",
+                "tsar-portray"
+              ],
+              "cognate_ids": [
+                "ar-sawwara",
+                "arc-tsurta",
+                "mand-surta"
               ]
             }
           ]
@@ -1337,47 +1362,6 @@
       ]
     },
     {
-      "word_id": 6,
-      "lemma": "צוּר",
-      "origin": "form",
-      "pos": "verb",
-      "gloss": "fashion, form",
-      "summary": "A verb “fashion, give shape to”, common in Aramaic (“draw, shape”) and Arabic (ṣawwara “form, picture”), from which come צוּרָה “form” and צִיר “image”. In Hebrew it rests on little: its two uses (1Ki 7:15; Exo 32:4) could equally be read as יָצַר “form”.",
-      "cognate_ids": [
-        "ar-sawwara",
-        "arc-tsurta",
-        "mand-surta"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "fashion, form",
-          "senses": [
-            {
-              "id": "tsur-fashion",
-              "gloss": "fashion, cast",
-              "definition": "To give a thing its shape, as a craftsman casts bronze.",
-              "evidence": [
-                {
-                  "ref": "1Ki.7.15",
-                  "role": "defining",
-                  "note": "Hiram “fashioned (וַיָּצַר) the two pillars of bronze, eighteen cubits high”."
-                },
-                {
-                  "ref": "Exo.32.4",
-                  "note": "Aaron “fashioned it (וַיָּצַר אֹתוֹ) with a graving tool and made it a molten calf”; the form may as well be יָצַר “form”."
-                }
-              ],
-              "kin": [
-                "tsurah-form",
-                "tsar-portray"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 7,
       "lemma": "צוּרָה",
       "origin": "form",
@@ -1916,7 +1900,6 @@
     },
     {
       "id": "arc-tsurta",
-      "origin": "form",
       "lang": "arc",
       "form": "צוּר، צוּרְתָא",
       "translit": "ṣūr, ṣūrtā",
@@ -1940,7 +1923,6 @@
     },
     {
       "id": "ar-sawwara",
-      "origin": "form",
       "lang": "ar",
       "form": "صَوَّرَ، صُورَةٌ",
       "translit": "ṣawwara, ṣūra",
@@ -2148,7 +2130,6 @@
       "sounds": {
         "צ": "ṣ"
       },
-      "origin": "form",
       "evidence": [
         {
           "source": "drower-macuch-1963",
@@ -2330,5 +2311,5 @@
       ]
     }
   ],
-  "note": "Root key צור, as the corpus keys it. BDB files four verbs and the nouns under צור: r.bk.aa (bind, besiege) with r.bk.ab מָצוֹר and r.bk.ac מְצוּרָה; r.bl.aa (treat as foe); r.bm.aa (fashion) with r.bm.ab צוּרָה and r.bm.ac צִיר; r.bn.ab צוּר rock; r.bj.ab צַוָּאר and r.bj.ac צַוָּרוֹן. Cross-reference keys with no tokens are put on their words: m.dc.ak (מָצוֹר) on מָצוֹר, m.df.ae (מְצֻרָה) on מְצוּרָה, r.aw.ae and r.bn.ag (צַוָּר, Neh 3:5) on צַוָּאר. Left out: the proper names צוּר Zur (r.bn.ac: a Midianite prince, Num 25:15; 31:8; Jos 13:21; and a Benjamite, 1Ch 8:30; 9:36) and צוּרִיאֵל Zuriel (r.bn.ad, Num 3:35) have no name entries yet; צוּרִישַׁדָּי and אֱלִיצוּר have theirs, and פְּדָהצוּר is under פדה. Tyre צֹר (r.dr.an) and Beth-zur are places; מָצוֹר “Egypt” (m.df.ac, Mic 7:12 etc.) belongs to מצר though the corpus tags Mic 7:12 here. Flint צֹר (Exo 4:25; Ezk 3:9; r.eb.ac) BDB files under צרר; it is surely the same word as צוּר “flint” (Jos 5:2) and might be moved here when צרר is written. The corpus analyses many doubled צָרַר forms as this root (צֹרֵר “adversary”, צְרוּרָה, צַר־לִי “I am in distress”, the hiphil הֵצַר, מְצֵרָה “woman in labour”, Jos 9:4 מְצֹרָרִים, Isa 8:16 צוֹר “bind up the testimony”) and its surfaces carry r.bk.aa beside the צרר keys, so lexicon-support’s count of uses for r.bk.aa includes them. They are left to a צרר entry; Num 10:9 is cited under צוּר II only for its shared meaning. 1Ki 8:37 = 2Ch 6:28 יָצַר and 2Ch 28:20 וַיָּצַר are tagged hiphil by the corpus; the first is read here as qal “besiege”, the second (“distressed him and did not strengthen him”) is left to צרר. Exo 32:4 is read by the corpus as יָצַר. Psa 49:15 Kethiv וצירם / Qere וְצוּרָם carries no key. The Peshitta’s ܛܘܪܐ “mountain” (very common in the Gospels) is a word here (טֻורָא, origin rock), though it answers to Hebrew הַר as much as to צוּר. ܨܘܪܝܐ “Tyrian” (Act 12:20) is a gentilic of Tyre's name; it may belong in names/ instead. Origins: rock (ṯ̣), bind (ṣ), foe (ṣ́, possible only), form (ṣ, parted from bind by meaning only), neck (sound not shown). Greek: Luk 19:43 χάραξ, the rampart of the siege, is near the Septuagint’s χαράκωσις for מָצוֹר (Deu 20:20) but not the same word. The ar-dara cognate is a lead only; צוּר II may be no more than a by-form of צרר. Lane p. 1744 also has صَارَةٌ “the top of a mountain” under صور (n25177), with ṣ: not followed, since the rock’s cognates show ṯ̣. The \"foe\" and \"fashion\" verbs and צַוָּרוֹן name no key: r.bl.aa and r.bm.aa each list the same 54 tokens, and r.bj.ac lists the 41 of צַוָּאר (r.bj.ab), far beyond these words' few uses.\n\nRoot idea (2026-12-29): no idea is claimed across the recorded origins. Within “bind”, tying round explains both the bundle and the siege. “Form” has the same ṣ, but no use joins it to binding, so it stays apart."
+  "note": "Root key צור, as the corpus keys it. BDB files four verbs and the nouns under צור: r.bk.aa (bind, besiege) with r.bk.ab מָצוֹר and r.bk.ac מְצוּרָה; r.bl.aa (treat as foe); r.bm.aa (fashion) with r.bm.ab צוּרָה and r.bm.ac צִיר; r.bn.ab צוּר rock; r.bj.ab צַוָּאר and r.bj.ac צַוָּרוֹן. Cross-reference keys with no tokens are put on their words: m.dc.ak (מָצוֹר) on מָצוֹר, m.df.ae (מְצֻרָה) on מְצוּרָה, r.aw.ae and r.bn.ag (צַוָּר, Neh 3:5) on צַוָּאר. Left out: the proper names צוּר Zur (r.bn.ac: a Midianite prince, Num 25:15; 31:8; Jos 13:21; and a Benjamite, 1Ch 8:30; 9:36) and צוּרִיאֵל Zuriel (r.bn.ad, Num 3:35) have no name entries yet; צוּרִישַׁדָּי and אֱלִיצוּר have theirs, and פְּדָהצוּר is under פדה. Tyre צֹר (r.dr.an) and Beth-zur are places; מָצוֹר “Egypt” (m.df.ac, Mic 7:12 etc.) belongs to מצר though the corpus tags Mic 7:12 here. Flint צֹר (Exo 4:25; Ezk 3:9; r.eb.ac) BDB files under צרר; it is surely the same word as צוּר “flint” (Jos 5:2) and might be moved here when צרר is written. The corpus analyses many doubled צָרַר forms as this root (צֹרֵר “adversary”, צְרוּרָה, צַר־לִי “I am in distress”, the hiphil הֵצַר, מְצֵרָה “woman in labour”, Jos 9:4 מְצֹרָרִים, Isa 8:16 צוֹר “bind up the testimony”) and its surfaces carry r.bk.aa beside the צרר keys, so lexicon-support’s count of uses for r.bk.aa includes them. They are left to a צרר entry; Num 10:9 is cited under צוּר II only for its shared meaning. 1Ki 8:37 = 2Ch 6:28 יָצַר and 2Ch 28:20 וַיָּצַר are tagged hiphil by the corpus; the first is read here as qal “besiege”, the second (“distressed him and did not strengthen him”) is left to צרר. Exo 32:4 is read by the corpus as יָצַר. Psa 49:15 Kethiv וצירם / Qere וְצוּרָם carries no key. The Peshitta’s ܛܘܪܐ “mountain” (very common in the Gospels) is a word here (טֻורָא, origin rock), though it answers to Hebrew הַר as much as to צוּר. ܨܘܪܝܐ “Tyrian” (Act 12:20) is a gentilic of Tyre's name; it may belong in names/ instead. Origins: rock (ṯ̣), bind (ṣ), foe (ṣ́, possible only), form (ṣ, parted from bind by meaning only), neck (sound not shown). Greek: Luk 19:43 χάραξ, the rampart of the siege, is near the Septuagint’s χαράκωσις for מָצוֹר (Deu 20:20) but not the same word. The ar-dara cognate is a lead only; צוּר II may be no more than a by-form of צרר. Lane p. 1744 also has صَارَةٌ “the top of a mountain” under صور (n25177), with ṣ: not followed, since the rock’s cognates show ṯ̣. The \"foe\" and \"fashion\" verbs and צַוָּרוֹן name no key: r.bl.aa and r.bm.aa each list the same 54 tokens, and r.bj.ac lists the 41 of צַוָּאר (r.bj.ab), far beyond these words' few uses.\n\nRoot idea (2026-12-29): no idea is claimed across the recorded origins. Within “bind”, tying round explains both the bundle and the siege. “Form” has the same ṣ, but no use joins it to binding, so it stays apart.\n\nMerged 2026-12-29: the verb צוּר is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 6."
 }

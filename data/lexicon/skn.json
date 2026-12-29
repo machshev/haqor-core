@@ -38,10 +38,11 @@
       "word_id": 1,
       "lemma": "סָכַן",
       "pos": "verb",
-      "gloss": "be used to, be in the habit of",
-      "summary": "To be used to a thing or a person. The noun for a steward, one who sees to a house (Isa 22:15), is probably of the same root.",
+      "gloss": "be used to, be in the habit of; be endangered; be too poor (?)",
+      "summary": "To be used to a thing or a person. The noun for a steward, one who sees to a house (Isa 22:15), is probably of the same root.\n\nOnce in Hebrew it is to be endangered. Jewish Aramaic has the same verb for being in danger; how this goes with habit is not shown.\n\nOnce, in a hard line about the making of an idol, it is to be too poor. This is probably formed from מִסְכֵּן, “poor”, which is thought to be an Akkadian word.",
       "bdb": [
-        "o.bd.aa"
+        "o.bd.aa",
+        "o.be.aa"
       ],
       "stems": [
         {
@@ -57,25 +58,13 @@
                   "ref": "Num.22.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-asken"
               ]
             }
           ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-asken"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "סָכַן",
-      "pos": "verb",
-      "gloss": "be endangered",
-      "bdb": [
-        "o.be.aa"
-      ],
-      "summary": "Once in Hebrew. Jewish Aramaic has the same verb for being in danger; how it goes with the verb of habit is not shown.",
-      "stems": [
+        },
         {
           "stem": "niphal",
           "gloss": "be endangered",
@@ -89,26 +78,14 @@
                   "ref": "Ecc.10.9",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-seken",
+                "uga-skn-danger"
               ]
             }
           ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-seken",
-        "uga-skn-danger"
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "סָכַן",
-      "pos": "verb",
-      "gloss": "be too poor (?)",
-      "bdb": [
-        "o.bf.aa"
-      ],
-      "summary": "Once, in a hard line about the making of an idol. It is probably formed from מִסְכֵּן, “poor”, which is thought to be an Akkadian word, and not from the other verbs here.",
-      "stems": [
+        },
         {
           "stem": "pual",
           "gloss": "be too poor (?)",
@@ -401,5 +378,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Weighed and not claimed: “see to” (Akkadian sakānu in the Amarna letters, Ugaritic and Phoenician skn “governor”) covers the hiphil, the steward (Isa 22:15) and the nurse (1Ki 1:2, 4), but not danger or poverty. Missing words to add: סֹכֵן Isa 22:15; סֹכֶנֶת 1Ki 1:2, 4; the qal “be of use” Job 15:3; 22:2; 34:9; 35:3; and the hiphil at Job 22:21 and Psa 139:3. The poor words overlap with entry mskn (מסכנ) and might move there. מִסְכְּנוֹת also at 1Ki 9:19 and 2Ch 32:28 (stores for grain, wine and oil)."
+  "note": "Root idea (2026-12-29): Weighed and not claimed: “see to” (Akkadian sakānu in the Amarna letters, Ugaritic and Phoenician skn “governor”) covers the hiphil, the steward (Isa 22:15) and the nurse (1Ki 1:2, 4), but not danger or poverty. Missing words to add: סֹכֵן Isa 22:15; סֹכֶנֶת 1Ki 1:2, 4; the qal “be of use” Job 15:3; 22:2; 34:9; 35:3; and the hiphil at Job 22:21 and Psa 139:3. The poor words overlap with entry mskn (מסכנ) and might move there. מִסְכְּנוֹת also at 1Ki 9:19 and 2Ch 32:28 (stores for grain, wine and oil).\n\nMerged 2026-12-29: the verb סָכַן is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2, 3. BDB keys not named, their tokens being those of the key kept: o.bf.aa."
 }

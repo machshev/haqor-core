@@ -11,8 +11,8 @@
       "word_id": 0,
       "lemma": "עָפַל",
       "pos": "verb",
-      "gloss": "act with presumption",
-      "summary": "Either swelling with pride, of one root with Hab 2:4 and the hill, or heedlessness, from an older root with ġ. Deu 1:43, “you acted proudly and went up”, favours the first.",
+      "gloss": "act with presumption; be swollen, puffed up",
+      "summary": "To be puffed up, and to act with presumption. The second (Num 14:44) is either swelling with pride, as in Hab 2:4 and the hill, or heedlessness, from an older root with ġ. Deu 1:43, “you acted proudly and went up”, favours the first.",
       "bdb": [
         "p.ef.aa"
       ],
@@ -30,13 +30,33 @@
                   "ref": "Num.14.44",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-ghafala"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pual",
+          "gloss": "be puffed up",
+          "senses": [
+            {
+              "id": "be-puffed-up",
+              "gloss": "be puffed up",
+              "definition": "To be swollen with pride, of a soul that is not upright, set against the righteous who lives by his faithfulness.",
+              "evidence": [
+                {
+                  "ref": "Hab.2.4",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "ar-afal"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "ar-ghafala"
       ]
     },
     {
@@ -64,37 +84,6 @@
       ],
       "cognate_ids": [
         "moab-ophel"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "עָפַל",
-      "bdb": [
-        "p.ee.aa"
-      ],
-      "pos": "verb",
-      "gloss": "be swollen, puffed up",
-      "stems": [
-        {
-          "stem": "pual",
-          "gloss": "be puffed up",
-          "senses": [
-            {
-              "id": "be-puffed-up",
-              "gloss": "be puffed up",
-              "definition": "To be swollen with pride, of a soul that is not upright, set against the righteous who lives by his faithfulness.",
-              "evidence": [
-                {
-                  "ref": "Hab.2.4",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "ar-afal"
       ]
     }
   ],
@@ -152,5 +141,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): Rests on Hab 2:4 with the hill, the hill having Moabite; the plain sense “swelling” itself is only in Arabic, so fair. Num 14:44 is supported by וַתָּזִדוּ in Deu 1:43. Missing from the entry: the written text’s עפלים “tumours” (Deu 28:27; 1Sa 5:6 and following, read טחרים), which would be strong support; to be checked."
+  "note": "Root idea (2026-12-29): Rests on Hab 2:4 with the hill, the hill having Moabite; the plain sense “swelling” itself is only in Arabic, so fair. Num 14:44 is supported by וַתָּזִדוּ in Deu 1:43. Missing from the entry: the written text’s עפלים “tumours” (Deu 28:27; 1Sa 5:6 and following, read טחרים), which would be strong support; to be checked.\n\nMerged 2026-12-29: the verb עָפַל is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: p.ee.aa."
 }

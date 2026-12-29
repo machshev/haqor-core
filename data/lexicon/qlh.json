@@ -3,8 +3,8 @@
   "created": "2026-11-13",
   "root": "קלה",
   "status": "reviewed",
-  "reviewed": "2026-12-16",
-  "updated": "2026-12-16",
+  "reviewed": "2026-12-29",
+  "updated": "2026-12-29",
   "tags": [
     "lightness",
     "food",
@@ -210,20 +210,16 @@
       "word_id": 1,
       "lemma": "קָלָה",
       "pos": "verb",
-      "gloss": "be held light, despised; dishonour",
-      "summary": "The root's lightness said of a man's standing: to be lightly esteemed, the reverse of being honoured (כבד, heavy). It overlaps in sense with קָלַל “be light”, and a Targum manuscript renders Deu 25:3 from either root.",
+      "gloss": "be held light, despised; dishonour; roast, parch in fire",
+      "summary": "The root's lightness said of a man's standing: to be lightly esteemed, the reverse of being honoured (כבד, heavy). It overlaps in sense with קָלַל “be light”, and a Targum manuscript renders Deu 25:3 from either root.\n\nIt is also to roast or parch in fire.",
       "bdb": [
-        "s.bo.aa"
-      ],
-      "cognate_ids": [
-        "arc-qeli-disgrace",
-        "syc-qelita-scorn",
-        "ar-qala-hate"
+        "s.bo.aa",
+        "s.bn.aa"
       ],
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "be held light, made contemptible",
+          "gloss": "be held light, made contemptible; be burning, inflamed (uncertain)",
           "senses": [
             {
               "id": "niqlah-held-light",
@@ -261,6 +257,30 @@
                   "ref": "Isa.16.14",
                   "note": "Within three years “the glory of Moab וְנִקְלָה”, with all its great multitude."
                 }
+              ],
+              "cognate_ids": [
+                "arc-qeli-disgrace",
+                "syc-qelita-scorn",
+                "ar-qala-hate"
+              ]
+            },
+            {
+              "id": "burning-inflammation",
+              "gloss": "burning, inflammation",
+              "definition": "The participle as a noun: something burning in the body. The one use may instead be the niphal of the verb “be held light” (“my loins are full of what is despised”); the parallel “no soundness in my flesh” favours a bodily burning.",
+              "evidence": [
+                {
+                  "ref": "Psa.38.8",
+                  "role": "defining",
+                  "note": "“My loins are full of נִקְלֶה, and there is no soundness in my flesh.”"
+                }
+              ],
+              "cognate_ids": [
+                "ar-qala-fry",
+                "akk-qalu",
+                "arc-qela-roast",
+                "syc-qelita-roast",
+                "am-qola"
               ]
             }
           ]
@@ -283,6 +303,63 @@
                   "ref": "Exo.20.12",
                   "note": "The command it answers: כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ."
                 }
+              ],
+              "cognate_ids": [
+                "arc-qeli-disgrace",
+                "syc-qelita-scorn",
+                "ar-qala-hate"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "roast, parch",
+          "senses": [
+            {
+              "id": "qalah-roast",
+              "gloss": "roast, parch grain",
+              "definition": "To expose to fire so as to dry and cook: of ears of new grain, whose passive participle קָלוּי is roasted grain.",
+              "kin": [
+                "qali-parched-grain"
+              ],
+              "evidence": [
+                {
+                  "ref": "Lev.2.14",
+                  "role": "defining",
+                  "note": "The grain offering of firstfruits: אָבִיב קָלוּי בָּאֵשׁ, green ears roasted in the fire, crushed fresh grain."
+                },
+                {
+                  "ref": "Jos.5.11",
+                  "role": "defining",
+                  "note": "On the morrow of the Passover Israel ate unleavened cakes and קָלוּי of the produce of the land."
+                }
+              ],
+              "cognate_ids": [
+                "ar-qala-fry",
+                "akk-qalu",
+                "arc-qela-roast",
+                "syc-qelita-roast",
+                "am-qola"
+              ]
+            },
+            {
+              "id": "roast-a-man-in",
+              "gloss": "roast a man in fire",
+              "definition": "To burn a person to death in fire, as a punishment.",
+              "evidence": [
+                {
+                  "ref": "Jer.29.22",
+                  "role": "defining",
+                  "note": "“From them a curse (קְלָלָה) will be taken up by all the exiles of Judah: Yahweh make you like Zedekiah and Ahab, whom the king of Babylon קָלָם בָּאֵשׁ”, the two false prophets in Babylon. קְלָלָה and קָלָם stand in one sentence."
+                }
+              ],
+              "cognate_ids": [
+                "ar-qala-fry",
+                "akk-qalu",
+                "arc-qela-roast",
+                "syc-qelita-roast",
+                "am-qola"
               ]
             }
           ]
@@ -328,6 +405,17 @@
         }
       ],
       "usage": {
+        "parallels": [
+          {
+            "lemma": "רָשׁ",
+            "note": "Poor.",
+            "evidence": [
+              {
+                "ref": "1Sa.18.23"
+              }
+            ]
+          }
+        ],
         "opposites": [
           {
             "lemma": "נִכְבָּד",
@@ -357,13 +445,13 @@
             ]
           }
         ],
-        "parallels": [
+        "phrases": [
           {
-            "lemma": "רָשׁ",
-            "note": "Poor.",
+            "phrase": "קָלוּי בָּאֵשׁ",
+            "gloss": "roasted in the fire",
             "evidence": [
               {
-                "ref": "1Sa.18.23"
+                "ref": "Lev.2.14"
               }
             ]
           }
@@ -451,93 +539,6 @@
               {
                 "ref": "Lev.23.14"
               },
-              {
-                "ref": "Lev.2.14"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 3,
-      "lemma": "קָלָה",
-      "pos": "verb",
-      "gloss": "roast, parch in fire",
-      "bdb": [
-        "s.bn.aa"
-      ],
-      "cognate_ids": [
-        "ar-qala-fry",
-        "akk-qalu",
-        "arc-qela-roast",
-        "syc-qelita-roast",
-        "am-qola"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "roast, parch",
-          "senses": [
-            {
-              "id": "qalah-roast",
-              "gloss": "roast, parch grain",
-              "definition": "To expose to fire so as to dry and cook: of ears of new grain, whose passive participle קָלוּי is roasted grain.",
-              "kin": [
-                "qali-parched-grain"
-              ],
-              "evidence": [
-                {
-                  "ref": "Lev.2.14",
-                  "role": "defining",
-                  "note": "The grain offering of firstfruits: אָבִיב קָלוּי בָּאֵשׁ, green ears roasted in the fire, crushed fresh grain."
-                },
-                {
-                  "ref": "Jos.5.11",
-                  "role": "defining",
-                  "note": "On the morrow of the Passover Israel ate unleavened cakes and קָלוּי of the produce of the land."
-                }
-              ]
-            },
-            {
-              "id": "roast-a-man-in",
-              "gloss": "roast a man in fire",
-              "definition": "To burn a person to death in fire, as a punishment.",
-              "evidence": [
-                {
-                  "ref": "Jer.29.22",
-                  "role": "defining",
-                  "note": "“From them a curse (קְלָלָה) will be taken up by all the exiles of Judah: Yahweh make you like Zedekiah and Ahab, whom the king of Babylon קָלָם בָּאֵשׁ”, the two false prophets in Babylon. קְלָלָה and קָלָם stand in one sentence."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "be burning, inflamed (uncertain)",
-          "senses": [
-            {
-              "id": "burning-inflammation",
-              "gloss": "burning, inflammation",
-              "definition": "The participle as a noun: something burning in the body. The one use may instead be the niphal of the verb “be held light” (“my loins are full of what is despised”); the parallel “no soundness in my flesh” favours a bodily burning.",
-              "evidence": [
-                {
-                  "ref": "Psa.38.8",
-                  "role": "defining",
-                  "note": "“My loins are full of נִקְלֶה, and there is no soundness in my flesh.”"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "phrases": [
-          {
-            "phrase": "קָלוּי בָּאֵשׁ",
-            "gloss": "roasted in the fire",
-            "evidence": [
               {
                 "ref": "Lev.2.14"
               }
@@ -738,5 +739,5 @@
       ]
     }
   ],
-  "note": "Root sense (2026-12-16): one sense, making light, by the owner's decision that the entry state one. Grounds: the “held light” words are opposed to כבד “heavy” throughout and overlap קלל; Jer 29:22 puts קְלָלָה beside קָלָם “roasted”; Psa 38:8 נִקְלֶה reads either way; three languages keep both senses in the same consonants and no merged letter separates them. Not shown: that “roast” is itself a lightening (drying the fresh ear); it is an inference, and is said to be one in the summary. The other bridge, shame as a burning (fire beside קָלוֹן in Pro 6:27–33 and Psa 83:15–17), was weighed and not taken, since it does not account for the standing opposition to כבד. The corpus keys two BDB roots under קלה: s.bn (roast) and s.bo (be held light, with קָלוֹן). Kept as one entry by spelling. No merged letter in קלה, so the cognates cannot show whether “roast” and “held light” were once two roots; Aramaic, Syriac and Arabic (“hate”) all carry both senses in the same consonants. The “held light” words overlap קלל (Akkadian qalālu “be light, despise, belittle”, Oracc armep x000015300); a קלל entry should cross-refer. Psa 38:8 נִקְלֶה is counted under both BDB keys; put under roast here. s.bq.ac (קָלִי(א), a cross-reference with no tokens) is named on קָלִי. קַלַּחַת (s.bo.ac), which BDB files here, has its own entry (ql7.json, root קלח): word_id 4 is retired. Ge'ez qalawa “roast, fry” is a lead (Dillmann, Leslau) not yet checked by page. No Greek renderings for קָלִי or roast קָלָה reach the New Testament (πεφρυγμένα, ἄλφιτον, νέα). Jer 46:12: the Septuagint read קוֹלֵךְ “your voice” for קְלוֹנֵךְ."
+  "note": "Root sense (2026-12-16): one sense, making light, by the owner's decision that the entry state one. Grounds: the “held light” words are opposed to כבד “heavy” throughout and overlap קלל; Jer 29:22 puts קְלָלָה beside קָלָם “roasted”; Psa 38:8 נִקְלֶה reads either way; three languages keep both senses in the same consonants and no merged letter separates them. Not shown: that “roast” is itself a lightening (drying the fresh ear); it is an inference, and is said to be one in the summary. The other bridge, shame as a burning (fire beside קָלוֹן in Pro 6:27–33 and Psa 83:15–17), was weighed and not taken, since it does not account for the standing opposition to כבד. The corpus keys two BDB roots under קלה: s.bn (roast) and s.bo (be held light, with קָלוֹן). Kept as one entry by spelling. No merged letter in קלה, so the cognates cannot show whether “roast” and “held light” were once two roots; Aramaic, Syriac and Arabic (“hate”) all carry both senses in the same consonants. The “held light” words overlap קלל (Akkadian qalālu “be light, despise, belittle”, Oracc armep x000015300); a קלל entry should cross-refer. Psa 38:8 נִקְלֶה is counted under both BDB keys; put under roast here. s.bq.ac (קָלִי(א), a cross-reference with no tokens) is named on קָלִי. קַלַּחַת (s.bo.ac), which BDB files here, has its own entry (ql7.json, root קלח): word_id 4 is retired. Ge'ez qalawa “roast, fry” is a lead (Dillmann, Leslau) not yet checked by page. No Greek renderings for קָלִי or roast קָלָה reach the New Testament (πεφρυγμένα, ἄλφιτον, νέα). Jer 46:12: the Septuagint read קוֹלֵךְ “your voice” for קְלוֹנֵךְ.\n\nMerged 2026-12-29: the verb קָלָה is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3."
 }

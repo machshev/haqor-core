@@ -21,18 +21,16 @@
       "word_id": 0,
       "lemma": "מָשַׁל",
       "pos": "verb",
-      "gloss": "rule, have dominion, reign; (hiphil) make rule",
+      "gloss": "rule, have dominion, reign; (hiphil) make rule; be like, compare; speak a proverb or parable",
       "bdb": [
-        "m.dw.aa"
+        "m.dw.aa",
+        "m.dv.aa"
       ],
-      "cognate_ids": [
-        "phn-mshl-rule"
-      ],
-      "summary": "About eighty times, almost all qal, with בְּ of what is ruled (“rule over”). The participle מֹשֵׁל is “ruler”. It is set beside מָלַךְ “reign” (Gen 37:8) and against being a servant or a borrower (Deu 15:6; Pro 22:7).",
+      "summary": "About eighty times, almost all qal, with בְּ of what is ruled (“rule over”). The participle מֹשֵׁל is “ruler”. It is set beside מָלַךְ “reign” (Gen 37:8) and against being a servant or a borrower (Deu 15:6; Pro 22:7).\n\nAbout twenty times it is to be like. The niphal, hiphil and hithpael are to be like, to liken; the qal and piel speak a mashal, a saying built on a likeness. The parallels דָּמָה “be like” and שָׁוָה “be equal” fix this sense.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "rule, have dominion over; (participle) ruler",
+          "gloss": "rule, have dominion over; (participle) ruler; speak a proverb, use a saying",
           "senses": [
             {
               "id": "rule-over",
@@ -165,6 +163,9 @@
                 "memshalah-dominion",
                 "mimshal-dominion",
                 "moshel-dominion"
+              ],
+              "cognate_ids": [
+                "phn-mshl-rule"
               ]
             },
             {
@@ -287,6 +288,9 @@
                 {
                   "ref": "2Ch.23.20"
                 }
+              ],
+              "cognate_ids": [
+                "phn-mshl-rule"
               ]
             },
             {
@@ -334,6 +338,9 @@
                   "role": "defining",
                   "note": "“Yahweh shall rule over you”, said in refusing a human dynasty."
                 }
+              ],
+              "cognate_ids": [
+                "phn-mshl-rule"
               ]
             },
             {
@@ -349,6 +356,9 @@
               ],
               "kin": [
                 "memshalah-lights"
+              ],
+              "cognate_ids": [
+                "phn-mshl-rule"
               ]
             },
             {
@@ -375,13 +385,65 @@
                   "ref": "Rom.6.14",
                   "note": "“Sin shall not have dominion (κυριεύσει) over you.”"
                 }
+              ],
+              "cognate_ids": [
+                "phn-mshl-rule"
+              ]
+            },
+            {
+              "id": "speak-mashal",
+              "gloss": "speak or use a proverb or parable",
+              "definition": "To say a mashal: to quote a proverb about something, or to put a parable before hearers.",
+              "evidence": [
+                {
+                  "ref": "Ezk.18.2",
+                  "role": "defining",
+                  "note": "“What do you mean, מֹשְׁלִים אֶת־הַמָּשָׁל הַזֶּה concerning the land of Israel?”"
+                },
+                {
+                  "ref": "Ezk.18.3"
+                },
+                {
+                  "ref": "Ezk.16.44",
+                  "role": "defining",
+                  "note": "“Everyone who uses proverbs shall use this proverb against you: As the mother, so her daughter.”"
+                },
+                {
+                  "ref": "Ezk.12.23",
+                  "note": "“I will make this proverb cease, and they shall no more use it as a proverb in Israel.”"
+                },
+                {
+                  "ref": "Ezk.17.2",
+                  "role": "defining",
+                  "note": "“וּמְשֹׁל מָשָׁל to the house of Israel.”"
+                },
+                {
+                  "ref": "Ezk.24.3"
+                },
+                {
+                  "ref": "Num.21.27",
+                  "note": "“Therefore הַמֹּשְׁלִים say, Come to Heshbon”: the makers of sayings, whose song follows."
+                }
+              ],
+              "kin": [
+                "mashal-proverb",
+                "mashal-parable"
+              ],
+              "cognate_ids": [
+                "ar-mathal",
+                "arc-mtl",
+                "akk-mashalu",
+                "gez-masala",
+                "phn-mshl-like",
+                "sab-mthl",
+                "mand-mtl"
               ]
             }
           ]
         },
         {
           "stem": "hiphil",
-          "gloss": "make rule, give dominion; (infinitive) dominion",
+          "gloss": "make rule, give dominion; (infinitive) dominion; compare, liken",
           "senses": [
             {
               "id": "make-rule",
@@ -407,6 +469,141 @@
                   "role": "defining",
                   "note": "“הַמְשֵׁל וָפַחַד are with him; he makes peace in his high places.”"
                 }
+              ],
+              "cognate_ids": [
+                "phn-mshl-rule"
+              ]
+            },
+            {
+              "id": "compare",
+              "gloss": "liken, compare",
+              "definition": "To set one beside another as its equal.",
+              "evidence": [
+                {
+                  "ref": "Isa.46.5",
+                  "role": "defining",
+                  "note": "“To whom will you liken me (תְדַמְיוּנִי), and make me equal (וְתַשְׁווּ), וְתַמְשִׁלוּנִי, that we may be alike?”"
+                }
+              ],
+              "kin": [
+                "syc-liken"
+              ],
+              "cognate_ids": [
+                "ar-mathal",
+                "arc-mtl",
+                "akk-mashalu",
+                "gez-masala",
+                "phn-mshl-like",
+                "sab-mthl",
+                "mand-mtl"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "be like, be made like",
+          "senses": [
+            {
+              "id": "be-likened",
+              "gloss": "be like, become like",
+              "definition": "To be made like, to be counted with: man like the beasts that perish, the sufferer like those who go down to the pit, the king of Babylon like the dead.",
+              "evidence": [
+                {
+                  "ref": "Psa.49.13",
+                  "role": "defining",
+                  "note": "“Man in honour does not abide; נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ”: like the beasts that perish. Parallel with דָּמָה."
+                },
+                {
+                  "ref": "Psa.49.21",
+                  "role": "defining",
+                  "note": "“Man in honour who does not understand is like the beasts that perish.”"
+                },
+                {
+                  "ref": "Psa.28.1",
+                  "note": "“Lest, if you are silent to me, וְנִמְשַׁלְתִּי עִם־יוֹרְדֵי בוֹר.”"
+                },
+                {
+                  "ref": "Psa.143.7",
+                  "note": "“Do not hide your face from me, lest I be like those who go down to the pit.”"
+                },
+                {
+                  "ref": "Isa.14.10",
+                  "role": "defining",
+                  "note": "The dead to the king of Babylon: “You also have become weak as we; אֵלֵינוּ נִמְשָׁלְתָּ.”"
+                }
+              ],
+              "kin": [
+                "moshel-like"
+              ],
+              "cognate_ids": [
+                "ar-mathal",
+                "arc-mtl",
+                "akk-mashalu",
+                "gez-masala",
+                "phn-mshl-like",
+                "sab-mthl",
+                "mand-mtl"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpael",
+          "gloss": "become like",
+          "senses": [
+            {
+              "id": "become-like",
+              "gloss": "become like",
+              "definition": "To become like something, reduced to its likeness.",
+              "evidence": [
+                {
+                  "ref": "Job.30.19",
+                  "role": "defining",
+                  "note": "“He has cast me into the mire, וָאֶתְמַשֵּׁל כֶּעָפָר וָאֵפֶר.”"
+                }
+              ],
+              "kin": [
+                "moshel-like"
+              ],
+              "cognate_ids": [
+                "ar-mathal",
+                "arc-mtl",
+                "akk-mashalu",
+                "gez-masala",
+                "phn-mshl-like",
+                "sab-mthl",
+                "mand-mtl"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "make parables",
+          "senses": [
+            {
+              "id": "maker-of-mashals",
+              "gloss": "maker of parables",
+              "definition": "The participle: one who is always speaking in figures, said in dismissal of the prophet.",
+              "evidence": [
+                {
+                  "ref": "Ezk.21.5",
+                  "role": "defining",
+                  "note": "“Ah, Lord Yahweh! They say of me, הֲלֹא מְמַשֵּׁל מְשָׁלִים הוּא?”"
+                }
+              ],
+              "kin": [
+                "mashal-parable"
+              ],
+              "cognate_ids": [
+                "ar-mathal",
+                "arc-mtl",
+                "akk-mashalu",
+                "gez-masala",
+                "phn-mshl-like",
+                "sab-mthl",
+                "mand-mtl"
               ]
             }
           ]
@@ -497,6 +694,32 @@
               },
               {
                 "ref": "Psa.105.21"
+              }
+            ]
+          },
+          {
+            "lemma": "דָּמָה",
+            "note": "“Be like”: beside the niphal and the hiphil.",
+            "evidence": [
+              {
+                "ref": "Psa.49.13",
+                "role": "defining"
+              },
+              {
+                "ref": "Psa.49.21"
+              },
+              {
+                "ref": "Isa.46.5"
+              }
+            ]
+          },
+          {
+            "lemma": "שָׁוָה",
+            "note": "“Be equal, make equal.”",
+            "evidence": [
+              {
+                "ref": "Isa.46.5",
+                "role": "defining"
               }
             ]
           }
@@ -939,205 +1162,6 @@
               },
               {
                 "ref": "Pro.25.1"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 2,
-      "lemma": "מָשַׁל",
-      "pos": "verb",
-      "gloss": "be like, compare; speak a proverb or parable",
-      "bdb": [
-        "m.dv.aa"
-      ],
-      "cognate_ids": [
-        "ar-mathal",
-        "arc-mtl",
-        "akk-mashalu",
-        "gez-masala",
-        "phn-mshl-like",
-        "sab-mthl",
-        "mand-mtl"
-      ],
-      "summary": "About twenty times. The niphal, hiphil and hithpael are to be like, to liken; the qal and piel speak a mashal, a saying built on a likeness. The parallels דָּמָה “be like” and שָׁוָה “be equal” fix the sense.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "speak a proverb, use a saying",
-          "senses": [
-            {
-              "id": "speak-mashal",
-              "gloss": "speak or use a proverb or parable",
-              "definition": "To say a mashal: to quote a proverb about something, or to put a parable before hearers.",
-              "evidence": [
-                {
-                  "ref": "Ezk.18.2",
-                  "role": "defining",
-                  "note": "“What do you mean, מֹשְׁלִים אֶת־הַמָּשָׁל הַזֶּה concerning the land of Israel?”"
-                },
-                {
-                  "ref": "Ezk.18.3"
-                },
-                {
-                  "ref": "Ezk.16.44",
-                  "role": "defining",
-                  "note": "“Everyone who uses proverbs shall use this proverb against you: As the mother, so her daughter.”"
-                },
-                {
-                  "ref": "Ezk.12.23",
-                  "note": "“I will make this proverb cease, and they shall no more use it as a proverb in Israel.”"
-                },
-                {
-                  "ref": "Ezk.17.2",
-                  "role": "defining",
-                  "note": "“וּמְשֹׁל מָשָׁל to the house of Israel.”"
-                },
-                {
-                  "ref": "Ezk.24.3"
-                },
-                {
-                  "ref": "Num.21.27",
-                  "note": "“Therefore הַמֹּשְׁלִים say, Come to Heshbon”: the makers of sayings, whose song follows."
-                }
-              ],
-              "kin": [
-                "mashal-proverb",
-                "mashal-parable"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "be like, be made like",
-          "senses": [
-            {
-              "id": "be-likened",
-              "gloss": "be like, become like",
-              "definition": "To be made like, to be counted with: man like the beasts that perish, the sufferer like those who go down to the pit, the king of Babylon like the dead.",
-              "evidence": [
-                {
-                  "ref": "Psa.49.13",
-                  "role": "defining",
-                  "note": "“Man in honour does not abide; נִמְשַׁל כַּבְּהֵמוֹת נִדְמוּ”: like the beasts that perish. Parallel with דָּמָה."
-                },
-                {
-                  "ref": "Psa.49.21",
-                  "role": "defining",
-                  "note": "“Man in honour who does not understand is like the beasts that perish.”"
-                },
-                {
-                  "ref": "Psa.28.1",
-                  "note": "“Lest, if you are silent to me, וְנִמְשַׁלְתִּי עִם־יוֹרְדֵי בוֹר.”"
-                },
-                {
-                  "ref": "Psa.143.7",
-                  "note": "“Do not hide your face from me, lest I be like those who go down to the pit.”"
-                },
-                {
-                  "ref": "Isa.14.10",
-                  "role": "defining",
-                  "note": "The dead to the king of Babylon: “You also have become weak as we; אֵלֵינוּ נִמְשָׁלְתָּ.”"
-                }
-              ],
-              "kin": [
-                "moshel-like"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "compare, liken",
-          "senses": [
-            {
-              "id": "compare",
-              "gloss": "liken, compare",
-              "definition": "To set one beside another as its equal.",
-              "evidence": [
-                {
-                  "ref": "Isa.46.5",
-                  "role": "defining",
-                  "note": "“To whom will you liken me (תְדַמְיוּנִי), and make me equal (וְתַשְׁווּ), וְתַמְשִׁלוּנִי, that we may be alike?”"
-                }
-              ],
-              "kin": [
-                "syc-liken"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hithpael",
-          "gloss": "become like",
-          "senses": [
-            {
-              "id": "become-like",
-              "gloss": "become like",
-              "definition": "To become like something, reduced to its likeness.",
-              "evidence": [
-                {
-                  "ref": "Job.30.19",
-                  "role": "defining",
-                  "note": "“He has cast me into the mire, וָאֶתְמַשֵּׁל כֶּעָפָר וָאֵפֶר.”"
-                }
-              ],
-              "kin": [
-                "moshel-like"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "piel",
-          "gloss": "make parables",
-          "senses": [
-            {
-              "id": "maker-of-mashals",
-              "gloss": "maker of parables",
-              "definition": "The participle: one who is always speaking in figures, said in dismissal of the prophet.",
-              "evidence": [
-                {
-                  "ref": "Ezk.21.5",
-                  "role": "defining",
-                  "note": "“Ah, Lord Yahweh! They say of me, הֲלֹא מְמַשֵּׁל מְשָׁלִים הוּא?”"
-                }
-              ],
-              "kin": [
-                "mashal-parable"
-              ]
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "דָּמָה",
-            "note": "“Be like”: beside the niphal and the hiphil.",
-            "evidence": [
-              {
-                "ref": "Psa.49.13",
-                "role": "defining"
-              },
-              {
-                "ref": "Psa.49.21"
-              },
-              {
-                "ref": "Isa.46.5"
-              }
-            ]
-          },
-          {
-            "lemma": "שָׁוָה",
-            "note": "“Be equal, make equal.”",
-            "evidence": [
-              {
-                "ref": "Isa.46.5",
-                "role": "defining"
               }
             ]
           }
@@ -1889,5 +1913,5 @@
       ]
     }
   ],
-  "note": "Two older roots may stand behind ש: the likeness words show ṯ (Arabic مثل, Aramaic and Syriac מתל), but the rule words have only Phoenician mšl, whose š merges both, so their sound is unknown; no Arabic, Ugaritic or South Arabian “rule” cognate was found (Lane art. مسل has nothing; Ugaritic glossary has no mšl or mṯl). Open question: is “rule” a separate root, or does it grow from “be like” (a governor who stands for his lord)? Nothing yet shows the step. BDB m.dv.ac (the denominative “use a proverb”) lists the same tokens as m.dv.aa and is left unnamed; m.ck.ar (a zero-token cross-reference) is named on מֶמְשָׁלָה. m.dw.ah מִשֶּׁלָּנוּ is שֶׁ + לְ + suffix, not this root, and is left out. The brief's 1Ch 6:59 מָשָׁל is the town Mashal (= Mishal, TIPNR mixe2aal@Jos.19.26, root משאל); no personal name is formed from this root, so no name file. Jol 2:17 לִמְשָׁל־בָּם גּוֹיִם can be “that nations rule over them” or “make them a byword among the nations”; filed under rule. Job 17:6 מְשֹׁל may be the qal infinitive. Dillmann columns read from the OCR's column numbers (cols. 171, 173); check against the scan. The Septuagint of Psa 8:7 (κατέστησας) is not in the MACULA alignment; Heb 2:7 quotes it. The brief's ten stemless tokens of the verb “rule” are the noun מָשָׁל; it also lists under מֶמְשָׁל the forms מֶמְשַׁלְתּוֹ, which are מֶמְשָׁלָה.\n\nMerged 2026-12-28: מֹשֶׁל is one word (5), its meanings its senses; no cognate shows them different older sounds. Retired: word 6. BDB keys not named, their tokens being those of the key kept: m.dv.ad.\n\nRoot idea (2026-12-29): two ideas kept, as the older note leaves open whether they are one root. A governor as his lord's likeness, or a standard set beside, was weighed as a bridge and not adopted: no verse or cognate shows it. Akkadian mašālu, Phoenician and Sabaic are placed before Arabic."
+  "note": "Two older roots may stand behind ש: the likeness words show ṯ (Arabic مثل, Aramaic and Syriac מתל), but the rule words have only Phoenician mšl, whose š merges both, so their sound is unknown; no Arabic, Ugaritic or South Arabian “rule” cognate was found (Lane art. مسل has nothing; Ugaritic glossary has no mšl or mṯl). Open question: is “rule” a separate root, or does it grow from “be like” (a governor who stands for his lord)? Nothing yet shows the step. BDB m.dv.ac (the denominative “use a proverb”) lists the same tokens as m.dv.aa and is left unnamed; m.ck.ar (a zero-token cross-reference) is named on מֶמְשָׁלָה. m.dw.ah מִשֶּׁלָּנוּ is שֶׁ + לְ + suffix, not this root, and is left out. The brief's 1Ch 6:59 מָשָׁל is the town Mashal (= Mishal, TIPNR mixe2aal@Jos.19.26, root משאל); no personal name is formed from this root, so no name file. Jol 2:17 לִמְשָׁל־בָּם גּוֹיִם can be “that nations rule over them” or “make them a byword among the nations”; filed under rule. Job 17:6 מְשֹׁל may be the qal infinitive. Dillmann columns read from the OCR's column numbers (cols. 171, 173); check against the scan. The Septuagint of Psa 8:7 (κατέστησας) is not in the MACULA alignment; Heb 2:7 quotes it. The brief's ten stemless tokens of the verb “rule” are the noun מָשָׁל; it also lists under מֶמְשָׁל the forms מֶמְשַׁלְתּוֹ, which are מֶמְשָׁלָה.\n\nMerged 2026-12-28: מֹשֶׁל is one word (5), its meanings its senses; no cognate shows them different older sounds. Retired: word 6. BDB keys not named, their tokens being those of the key kept: m.dv.ad.\n\nRoot idea (2026-12-29): two ideas kept, as the older note leaves open whether they are one root. A governor as his lord's likeness, or a standard set beside, was weighed as a bridge and not adopted: no verse or cognate shows it. Akkadian mašālu, Phoenician and Sabaic are placed before Arabic.\n\nMerged 2026-12-29: the verb מָשַׁל is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2."
 }

@@ -20,19 +20,16 @@
       "word_id": 0,
       "lemma": "גָּאַל",
       "pos": "verb",
-      "gloss": "redeem, buy back; act as kinsman; avenge blood; (niphal) be redeemed",
+      "gloss": "redeem, buy back; act as kinsman; avenge blood; (niphal) be redeemed; defile, stain, pollute; (pual) be defiled, be put out as unclean",
       "bdb": [
-        "c.ac.aa"
+        "c.ac.aa",
+        "c.ad.aa"
       ],
-      "cognate_ids": [
-        "arc-gaal",
-        "ar-jul"
-      ],
-      "summary": "About a hundred times, almost all qal, with eight niphal. The qal participle גֹּאֵל is the kinsman, “near to him” (Lev 25:25), “of the remnant of his flesh, of his family” (Lev 25:49), whose part is to restore what a brother has lost; when there is none, the right passes to the next (Rut 3:12) or the man redeems himself (Lev 25:26, 49). Its partner is פָּדָה “ransom” (Jer 31:11; Hos 13:14), and with God as subject it is joined to “save” (Isa 49:26; 60:16). No cognate outside Hebrew is certain: the Jewish Aramaic verb is taken from the Hebrew, and the Peshitta writes ܦܪܩ (Rom 11:26).",
+      "summary": "About a hundred times, almost all qal, with eight niphal. The qal participle גֹּאֵל is the kinsman, “near to him” (Lev 25:25), “of the remnant of his flesh, of his family” (Lev 25:49), whose part is to restore what a brother has lost; when there is none, the right passes to the next (Rut 3:12) or the man redeems himself (Lev 25:26, 49). Its partner is פָּדָה “ransom” (Jer 31:11; Hos 13:14), and with God as subject it is joined to “save” (Isa 49:26; 60:16). No cognate outside Hebrew is certain: the Jewish Aramaic verb is taken from the Hebrew, and the Peshitta writes ܦܪܩ (Rom 11:26).\n\nIt is also to defile or stain. Eleven times (twelve with Job 3:5), almost all in late books: hands and garments stained with blood, bread polluted on the altar, Daniel refusing to defile himself with the king's food, priests without a genealogy put out of the priesthood as defiled. No cognate has been found for this sense, and its link to “redeem” is not understood; it may be a by-form of גָּעַל “loathe”. Blood is common to both senses (the avenger of blood; hands stained with blood), but the verses do not join them.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "redeem, buy back; act as next of kin; avenge; (participle) kinsman, redeemer, avenger",
+          "gloss": "redeem, buy back; act as next of kin; avenge; (participle) kinsman, redeemer, avenger; stain, defile (or claim)",
           "senses": [
             {
               "id": "buy-back",
@@ -71,6 +68,10 @@
               "kin": [
                 "right-of-redemption",
                 "redemption-price"
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
               ]
             },
             {
@@ -96,6 +97,10 @@
                   "role": "defining",
                   "note": "“If a man will indeed redeem any of his tithe, he shall add a fifth to it.”"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
               ]
             },
             {
@@ -143,6 +148,10 @@
                   "ref": "1Ki.16.11",
                   "note": "Zimri killed all the house of Baasha, “his kinsmen (וְגֹאֲלָיו) and his friends”."
                 }
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
               ]
             },
             {
@@ -195,6 +204,10 @@
                   "ref": "Psa.72.14",
                   "note": "The king “shall redeem their lives from oppression and violence, and precious shall their blood be in his sight”: redeem and blood together."
                 }
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
               ]
             },
             {
@@ -280,6 +293,10 @@
               ],
               "kin": [
                 "year-of-redeemed"
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
               ]
             },
             {
@@ -356,6 +373,10 @@
                   "ref": "Jer.50.34",
                   "note": "“Their redeemer is strong; Yahweh of hosts is his name; he will surely plead their cause.”"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
               ]
             },
             {
@@ -396,13 +417,35 @@
                   "ref": "Psa.119.154",
                   "note": "“Plead my cause and redeem me; give me life according to your word.”"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
+              ]
+            },
+            {
+              "id": "stain-day",
+              "gloss": "stain, darken",
+              "definition": "Of darkness covering a day as a stain: Job curses the day of his birth.",
+              "evidence": [
+                {
+                  "ref": "Job.3.5",
+                  "role": "defining",
+                  "note": "“יִגְאָלֻהוּ חֹשֶׁךְ וְצַלְמָוֶת; let a cloud dwell upon it; let the blackness of the day terrify it.” The parallels are covering and terror. Read with the first verb, it is “let darkness claim it”."
+                }
+              ],
+              "kin": [
+                "defilement"
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
               ]
             }
           ]
         },
         {
           "stem": "niphal",
-          "gloss": "be redeemed; redeem oneself",
+          "gloss": "be redeemed; redeem oneself; be defiled, stained",
           "senses": [
             {
               "id": "be-redeemed",
@@ -447,6 +490,159 @@
                   "to": "1Pe.1.19",
                   "note": "“You were not redeemed with corruptible things, silver or gold … but with the precious blood of Christ”: the redemption without silver."
                 }
+              ],
+              "cognate_ids": [
+                "arc-gaal",
+                "ar-jul"
+              ]
+            },
+            {
+              "id": "stained-with-blood",
+              "gloss": "be defiled, stained (with blood)",
+              "definition": "Of hands, of men and of a city: to be stained with blood or polluted by sin.",
+              "evidence": [
+                {
+                  "ref": "Isa.59.3",
+                  "role": "defining",
+                  "note": "“Your hands נְגֹאֲלוּ בַדָּם, and your fingers with iniquity.”"
+                },
+                {
+                  "ref": "Lam.4.14",
+                  "role": "defining",
+                  "note": "The prophets and priests who shed the blood of the righteous “wandered blind in the streets; they were defiled with blood, so that none could touch their garments.”"
+                },
+                {
+                  "ref": "Zep.3.1",
+                  "note": "“Woe to her that is rebellious וְנִגְאָלָה, the oppressing city.”"
+                }
+              ],
+              "kin": [
+                "defilement"
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "defile",
+          "senses": [
+            {
+              "id": "defile-god",
+              "gloss": "defile",
+              "definition": "To treat as unclean what belongs to Yahweh, by offering what is despised at his table.",
+              "evidence": [
+                {
+                  "ref": "Mal.1.7",
+                  "role": "defining",
+                  "note": "“You offer לֶחֶם מְגֹאָל on my altar, and you say, בַּמֶּה גֵאַלְנוּךָ? In that you say, The table of Yahweh is despised.”"
+                }
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pual",
+          "gloss": "be defiled; be put out as defiled",
+          "senses": [
+            {
+              "id": "polluted-offering",
+              "gloss": "defiled, polluted (bread, the table)",
+              "definition": "The participle: the bread and the table of Yahweh made unclean by blemished offerings.",
+              "evidence": [
+                {
+                  "ref": "Mal.1.7",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Mal.1.12",
+                  "role": "defining",
+                  "note": "“You profane (מְחַלְּלִים) it, in that you say, The table of the Lord is מְגֹאָל, and its fruit, its food, is despised.”"
+                },
+                {
+                  "ref": "Mal.1.8",
+                  "note": "What made it so: “When you offer the blind … the lame and sick, is it not evil?”"
+                }
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
+              ]
+            },
+            {
+              "id": "excluded-from-priesthood",
+              "gloss": "be put out of the priesthood as unclean",
+              "definition": "Of men claiming to be priests who could not show their genealogy: they were treated as unclean and removed.",
+              "evidence": [
+                {
+                  "ref": "Ezr.2.62",
+                  "role": "defining",
+                  "note": "“These sought their register … but they were not found; וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה.” They were not to eat of the most holy things until a priest stood up with Urim and Thummim (Ezr 2:63)."
+                },
+                {
+                  "ref": "Neh.7.64"
+                }
+              ],
+              "kin": [
+                "defilement"
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "stain",
+          "senses": [
+            {
+              "id": "stain-garments",
+              "gloss": "stain (garments with blood)",
+              "definition": "Of the one who treads the winepress of the nations: their blood spattered on his garments and stained them.",
+              "evidence": [
+                {
+                  "ref": "Isa.63.3",
+                  "role": "defining",
+                  "note": "“Their juice is sprinkled on my garments, וְכָל־מַלְבּוּשַׁי אֶגְאָלְתִּי”, in the day of vengeance and the year of redemption (Isa 63:4)."
+                },
+                {
+                  "ref": "Isa.63.1",
+                  "note": "“Who is this who comes from Edom, with garments dyed red from Bozrah?”"
+                },
+                {
+                  "ref": "Rev.19.13",
+                  "to": "Rev.19.15",
+                  "note": "“Clothed with a garment dipped in blood … and he treads the winepress of the fierceness of the wrath of God Almighty.”"
+                }
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpael",
+          "gloss": "defile oneself",
+          "senses": [
+            {
+              "id": "defile-oneself",
+              "gloss": "defile oneself (with food)",
+              "definition": "To make oneself unclean by eating what the law forbids or what was offered to idols.",
+              "evidence": [
+                {
+                  "ref": "Dan.1.8",
+                  "role": "defining",
+                  "note": "“Daniel set upon his heart אֲשֶׁר לֹא־יִתְגָּאַל with the king's portion of food or with the wine he drank.”"
+                }
+              ],
+              "cognate_ids": [
+                "arc-gal-defile"
               ]
             }
           ]
@@ -501,6 +697,38 @@
             {
               "ref": "Act.7.35",
               "note": "Moses, whom Israel refused, “God sent as ruler and redeemer (λυτρωτήν)”."
+            }
+          ]
+        },
+        {
+          "lemma": "ἀλισγέω",
+          "gloss": "pollute, defile",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Mal.1.7, מְגֹאָל → ἠλισγημένους; Mal.1.12 → ἠλισγημένη"
+            },
+            {
+              "ref": "Act.15.20",
+              "note": "“That they abstain from the pollutions (ἀλισγημάτων) of idols”: the noun of the Septuagint's verb for Mal 1:7."
+            }
+          ]
+        },
+        {
+          "lemma": "μολύνω",
+          "gloss": "stain, defile",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Isa.59.3, נְגֹאֲלוּ → μεμολυμμέναι; Lam.4.14 → ἐμολύνθησαν"
+            },
+            {
+              "ref": "Rev.3.4",
+              "note": "“A few names in Sardis who have not defiled (ἐμόλυναν) their garments”, against the priests of Lam 4:14 whose garments none could touch."
+            },
+            {
+              "ref": "1Co.8.7",
+              "note": "Food offered to an idol: “their conscience, being weak, is defiled (μολύνεται)”, as Daniel would not defile himself."
             }
           ]
         }
@@ -577,9 +805,31 @@
                 "ref": "Rut.3.12"
               }
             ]
+          },
+          {
+            "lemma": "חָלַל",
+            "note": "“Profane”: the table defiled is the table profaned.",
+            "evidence": [
+              {
+                "ref": "Mal.1.12",
+                "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "בָּזָה",
+            "note": "“Despise”: the defiled bread is what is despised.",
+            "evidence": [
+              {
+                "ref": "Mal.1.7",
+                "role": "defining"
+              },
+              {
+                "ref": "Mal.1.12"
+              }
+            ]
           }
         ],
-        "opposites": [],
         "phrases": [
           {
             "phrase": "גֹּאֵל הַדָּם",
@@ -635,6 +885,19 @@
               },
               {
                 "ref": "Isa.62.12"
+              }
+            ]
+          },
+          {
+            "phrase": "נְגֹאֲלוּ בַדָּם",
+            "gloss": "stained, defiled with blood",
+            "evidence": [
+              {
+                "ref": "Isa.59.3",
+                "role": "defining"
+              },
+              {
+                "ref": "Lam.4.14"
               }
             ]
           }
@@ -797,256 +1060,6 @@
       ],
       "cognate_ids": [
         "arc-gaal"
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "גָּאַל",
-      "pos": "verb",
-      "gloss": "defile, stain, pollute; (pual) be defiled, be put out as unclean",
-      "bdb": [
-        "c.ad.aa"
-      ],
-      "summary": "Eleven times (twelve with Job 3:5), almost all in late books: hands and garments stained with blood, bread polluted on the altar, Daniel refusing to defile himself with the king's food, priests without a genealogy put out of the priesthood as defiled. No cognate has been found for it, and its link to גָּאַל “redeem” is not understood; it may be another older root in the same spelling, or a by-form of גָּעַל “loathe”. Blood is common to both verbs (the avenger of blood; hands stained with blood), but the verses do not join them.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "stain, defile (or claim)",
-          "senses": [
-            {
-              "id": "stain-day",
-              "gloss": "stain, darken",
-              "definition": "Of darkness covering a day as a stain: Job curses the day of his birth.",
-              "evidence": [
-                {
-                  "ref": "Job.3.5",
-                  "role": "defining",
-                  "note": "“יִגְאָלֻהוּ חֹשֶׁךְ וְצַלְמָוֶת; let a cloud dwell upon it; let the blackness of the day terrify it.” The parallels are covering and terror. Read with the first verb, it is “let darkness claim it”."
-                }
-              ],
-              "kin": [
-                "defilement"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "be defiled, stained",
-          "senses": [
-            {
-              "id": "stained-with-blood",
-              "gloss": "be defiled, stained (with blood)",
-              "definition": "Of hands, of men and of a city: to be stained with blood or polluted by sin.",
-              "evidence": [
-                {
-                  "ref": "Isa.59.3",
-                  "role": "defining",
-                  "note": "“Your hands נְגֹאֲלוּ בַדָּם, and your fingers with iniquity.”"
-                },
-                {
-                  "ref": "Lam.4.14",
-                  "role": "defining",
-                  "note": "The prophets and priests who shed the blood of the righteous “wandered blind in the streets; they were defiled with blood, so that none could touch their garments.”"
-                },
-                {
-                  "ref": "Zep.3.1",
-                  "note": "“Woe to her that is rebellious וְנִגְאָלָה, the oppressing city.”"
-                }
-              ],
-              "kin": [
-                "defilement"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "piel",
-          "gloss": "defile",
-          "senses": [
-            {
-              "id": "defile-god",
-              "gloss": "defile",
-              "definition": "To treat as unclean what belongs to Yahweh, by offering what is despised at his table.",
-              "evidence": [
-                {
-                  "ref": "Mal.1.7",
-                  "role": "defining",
-                  "note": "“You offer לֶחֶם מְגֹאָל on my altar, and you say, בַּמֶּה גֵאַלְנוּךָ? In that you say, The table of Yahweh is despised.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "pual",
-          "gloss": "be defiled; be put out as defiled",
-          "senses": [
-            {
-              "id": "polluted-offering",
-              "gloss": "defiled, polluted (bread, the table)",
-              "definition": "The participle: the bread and the table of Yahweh made unclean by blemished offerings.",
-              "evidence": [
-                {
-                  "ref": "Mal.1.7",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Mal.1.12",
-                  "role": "defining",
-                  "note": "“You profane (מְחַלְּלִים) it, in that you say, The table of the Lord is מְגֹאָל, and its fruit, its food, is despised.”"
-                },
-                {
-                  "ref": "Mal.1.8",
-                  "note": "What made it so: “When you offer the blind … the lame and sick, is it not evil?”"
-                }
-              ]
-            },
-            {
-              "id": "excluded-from-priesthood",
-              "gloss": "be put out of the priesthood as unclean",
-              "definition": "Of men claiming to be priests who could not show their genealogy: they were treated as unclean and removed.",
-              "evidence": [
-                {
-                  "ref": "Ezr.2.62",
-                  "role": "defining",
-                  "note": "“These sought their register … but they were not found; וַיְגֹאֲלוּ מִן־הַכְּהֻנָּה.” They were not to eat of the most holy things until a priest stood up with Urim and Thummim (Ezr 2:63)."
-                },
-                {
-                  "ref": "Neh.7.64"
-                }
-              ],
-              "kin": [
-                "defilement"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "stain",
-          "senses": [
-            {
-              "id": "stain-garments",
-              "gloss": "stain (garments with blood)",
-              "definition": "Of the one who treads the winepress of the nations: their blood spattered on his garments and stained them.",
-              "evidence": [
-                {
-                  "ref": "Isa.63.3",
-                  "role": "defining",
-                  "note": "“Their juice is sprinkled on my garments, וְכָל־מַלְבּוּשַׁי אֶגְאָלְתִּי”, in the day of vengeance and the year of redemption (Isa 63:4)."
-                },
-                {
-                  "ref": "Isa.63.1",
-                  "note": "“Who is this who comes from Edom, with garments dyed red from Bozrah?”"
-                },
-                {
-                  "ref": "Rev.19.13",
-                  "to": "Rev.19.15",
-                  "note": "“Clothed with a garment dipped in blood … and he treads the winepress of the fierceness of the wrath of God Almighty.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hithpael",
-          "gloss": "defile oneself",
-          "senses": [
-            {
-              "id": "defile-oneself",
-              "gloss": "defile oneself (with food)",
-              "definition": "To make oneself unclean by eating what the law forbids or what was offered to idols.",
-              "evidence": [
-                {
-                  "ref": "Dan.1.8",
-                  "role": "defining",
-                  "note": "“Daniel set upon his heart אֲשֶׁר לֹא־יִתְגָּאַל with the king's portion of food or with the wine he drank.”"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἀλισγέω",
-          "gloss": "pollute, defile",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Mal.1.7, מְגֹאָל → ἠλισγημένους; Mal.1.12 → ἠλισγημένη"
-            },
-            {
-              "ref": "Act.15.20",
-              "note": "“That they abstain from the pollutions (ἀλισγημάτων) of idols”: the noun of the Septuagint's verb for Mal 1:7."
-            }
-          ]
-        },
-        {
-          "lemma": "μολύνω",
-          "gloss": "stain, defile",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Isa.59.3, נְגֹאֲלוּ → μεμολυμμέναι; Lam.4.14 → ἐμολύνθησαν"
-            },
-            {
-              "ref": "Rev.3.4",
-              "note": "“A few names in Sardis who have not defiled (ἐμόλυναν) their garments”, against the priests of Lam 4:14 whose garments none could touch."
-            },
-            {
-              "ref": "1Co.8.7",
-              "note": "Food offered to an idol: “their conscience, being weak, is defiled (μολύνεται)”, as Daniel would not defile himself."
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "חָלַל",
-            "note": "“Profane”: the table defiled is the table profaned.",
-            "evidence": [
-              {
-                "ref": "Mal.1.12",
-                "role": "defining"
-              }
-            ]
-          },
-          {
-            "lemma": "בָּזָה",
-            "note": "“Despise”: the defiled bread is what is despised.",
-            "evidence": [
-              {
-                "ref": "Mal.1.7",
-                "role": "defining"
-              },
-              {
-                "ref": "Mal.1.12"
-              }
-            ]
-          }
-        ],
-        "opposites": [],
-        "phrases": [
-          {
-            "phrase": "נְגֹאֲלוּ בַדָּם",
-            "gloss": "stained, defiled with blood",
-            "evidence": [
-              {
-                "ref": "Isa.59.3",
-                "role": "defining"
-              },
-              {
-                "ref": "Lam.4.14"
-              }
-            ]
-          }
-        ]
-      },
-      "cognate_ids": [
-        "arc-gal-defile"
       ]
     },
     {
@@ -1274,5 +1287,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-19. Root key גאל; no existing entry used it. BDB keys: c.ac.aa the verb redeem; c.ac.ac גְּאֻלָּה; c.ac.ab גְּאוּלִים (Isa 63:4; the database files all the verb's tokens under this key too, so its count is the verb's); c.ad.aa the verb defile; c.ad.ab גֹּאֶל; c.ac.ad the name Igal (names/igal.json). j.aj.af (יִגְאָל, a zero-token verb cross-reference “see גאל”) is left unassigned. One entry for both verbs, as one spelling one entry; they share no cognate and the verses do not link them. Job 3:5 (יִגְאָלֻהוּ) is tagged with the redeem verb in the data but placed here under the defile verb's qal, since its parallels are cloud and blackness covering the day; the Targum of Job renders it with a verb “moisten” (variant “defile”, Jastrow s.v. טְנַן). The other reading, “let darkness claim it” as a kinsman claims, is possible; open question. The defile verb may be a by-form of גָּעַל “loathe” (Lev 26:11; Ezk 16:5), not a cognate; not followed. Cognates: none secure. Jewish Aramaic גְּאַל is a Hebraism (the Targums use פְּרַק), named on the verb and גְּאֻלָּה because it shares their meaning, though lexicon-support then counts it as support it is not; Arabic جُعْل is a weak lead (ʿ for א). Leads not followed: Ugaritic (DULAT not vendored), Amorite personal names, Old South Arabian. The Peshitta has no cognate root (redeem is ܦܪܩ). Greek ἀγχιστεύς/ἀγχιστεύω (Ruth; Ezr 2:62 for the defile verb, the translator reading it as the redeem verb) has no New Testament use and is not recorded. Open questions: (1) Job 3:5, which verb; (2) whether גְּאוּלַי is a noun or the passive participle. The doctrine statements are reasoned conclusions to review. Cognates (2026-12-03): Jewish Aramaic גְּעַל “be polluted, soiled” (Jastrow, Targ. Is. 1:6; 6:5; 28:8) added as possible on the defile verb and גֹּאֶל, since it is spelled with ע; the Targumic גְּאַל (already listed) is now also named on גְּאוּלִים, whose meaning it shares. Checked without result: Ugaritic (Oracc Ugarit glossary), Phoenician (Krahmalkov; KAI 140 gʿl is the city Gales), Mandaic (Drower–Macuch), Syriac ܓܥܠ (SEDRA: “entrust”, not related).\n\nSought (2026-12-28): Sabaic gwlm “as private property” (Biella, p. 68, read from the OCR) has been compared with the redeem verb, but it has w and not ʾ, and Biella prefers Arabic and Ge’ez words for an enclosed estate. Not recorded.\n\nRoot idea (2026-12-29): The idea is drawn from the kinsman law only; it is stated as “take back as one’s own” because Lev 27 (the owner redeeming his own vow) and Lev 25:26, 49 (a man redeeming himself) have no second kinsman. “Protect, be kin” was weighed: it suits the avenger of blood but not Lev 27. Job 3:5 “let darkness claim it” would fit the idea if it is this verb; left as it stands. The defile verb stays apart: no cognate decides whether it is a second older root or a by-form of געל."
+  "note": "Drafted 2026-11-19. Root key גאל; no existing entry used it. BDB keys: c.ac.aa the verb redeem; c.ac.ac גְּאֻלָּה; c.ac.ab גְּאוּלִים (Isa 63:4; the database files all the verb's tokens under this key too, so its count is the verb's); c.ad.aa the verb defile; c.ad.ab גֹּאֶל; c.ac.ad the name Igal (names/igal.json). j.aj.af (יִגְאָל, a zero-token verb cross-reference “see גאל”) is left unassigned. One entry for both verbs, as one spelling one entry; they share no cognate and the verses do not link them. Job 3:5 (יִגְאָלֻהוּ) is tagged with the redeem verb in the data but placed here under the defile verb's qal, since its parallels are cloud and blackness covering the day; the Targum of Job renders it with a verb “moisten” (variant “defile”, Jastrow s.v. טְנַן). The other reading, “let darkness claim it” as a kinsman claims, is possible; open question. The defile verb may be a by-form of גָּעַל “loathe” (Lev 26:11; Ezk 16:5), not a cognate; not followed. Cognates: none secure. Jewish Aramaic גְּאַל is a Hebraism (the Targums use פְּרַק), named on the verb and גְּאֻלָּה because it shares their meaning, though lexicon-support then counts it as support it is not; Arabic جُعْل is a weak lead (ʿ for א). Leads not followed: Ugaritic (DULAT not vendored), Amorite personal names, Old South Arabian. The Peshitta has no cognate root (redeem is ܦܪܩ). Greek ἀγχιστεύς/ἀγχιστεύω (Ruth; Ezr 2:62 for the defile verb, the translator reading it as the redeem verb) has no New Testament use and is not recorded. Open questions: (1) Job 3:5, which verb; (2) whether גְּאוּלַי is a noun or the passive participle. The doctrine statements are reasoned conclusions to review. Cognates (2026-12-03): Jewish Aramaic גְּעַל “be polluted, soiled” (Jastrow, Targ. Is. 1:6; 6:5; 28:8) added as possible on the defile verb and גֹּאֶל, since it is spelled with ע; the Targumic גְּאַל (already listed) is now also named on גְּאוּלִים, whose meaning it shares. Checked without result: Ugaritic (Oracc Ugarit glossary), Phoenician (Krahmalkov; KAI 140 gʿl is the city Gales), Mandaic (Drower–Macuch), Syriac ܓܥܠ (SEDRA: “entrust”, not related).\n\nSought (2026-12-28): Sabaic gwlm “as private property” (Biella, p. 68, read from the OCR) has been compared with the redeem verb, but it has w and not ʾ, and Biella prefers Arabic and Ge’ez words for an enclosed estate. Not recorded.\n\nRoot idea (2026-12-29): The idea is drawn from the kinsman law only; it is stated as “take back as one’s own” because Lev 27 (the owner redeeming his own vow) and Lev 25:26, 49 (a man redeeming himself) have no second kinsman. “Protect, be kin” was weighed: it suits the avenger of blood but not Lev 27. Job 3:5 “let darkness claim it” would fit the idea if it is this verb; left as it stands. The defile verb stays apart: no cognate decides whether it is a second older root or a by-form of געל.\n\nMerged 2026-12-29: the verb גָּאַל is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3."
 }

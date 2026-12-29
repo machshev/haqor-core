@@ -14,7 +14,7 @@
         "m.bc.al"
       ],
       "pos": "verb",
-      "gloss": "withdraw, depart; remove",
+      "gloss": "withdraw, depart; remove; feel with the hand",
       "stems": [
         {
           "stem": "qal",
@@ -44,7 +44,7 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "remove, withdraw",
+          "gloss": "remove, withdraw; let feel with the hand",
           "senses": [
             {
               "id": "remove-withdraw",
@@ -62,21 +62,7 @@
                   "ref": "Job.23.12"
                 }
               ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "מוּשׁ",
-      "pos": "verb",
-      "gloss": "feel with the hand",
-      "stems": [
-        {
-          "stem": "hiphil",
-          "gloss": "let feel with the hand",
-          "senses": [
+            },
             {
               "id": "feel-by-touch",
               "gloss": "let feel",
@@ -86,14 +72,14 @@
                   "ref": "Jdg.16.26",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-mandaic-mus",
+                "arc-mush"
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-mandaic-mus",
-        "arc-mush"
       ]
     },
     {
@@ -162,5 +148,5 @@
       ]
     }
   ],
-  "note": "Micah 2:4 uses both מוּר, exchange, and מוּשׁ, remove. Their proximity illustrates the difference. The former is in mur-exchange.\n\nCognates (2026-12-28): none found for the verb “depart, remove”.\n\nRoot idea (2026-12-29): kept as two verbs, as the entry's Mandaic cognate note already holds; no cognate shows the older sound of the first. The second is sister to משׁשׁ (mxx). A bridge such as “pass the hand along, pass away” was rejected as unsupported."
+  "note": "Micah 2:4 uses both מוּר, exchange, and מוּשׁ, remove. Their proximity illustrates the difference. The former is in mur-exchange.\n\nCognates (2026-12-28): none found for the verb “depart, remove”.\n\nRoot idea (2026-12-29): kept as two verbs, as the entry's Mandaic cognate note already holds; no cognate shows the older sound of the first. The second is sister to משׁשׁ (mxx). A bridge such as “pass the hand along, pass away” was rejected as unsupported.\n\nMerged 2026-12-29: the verb מוּשׁ is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1."
 }

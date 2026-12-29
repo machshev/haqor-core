@@ -11,15 +11,15 @@
       "word_id": 0,
       "lemma": "נָהַג",
       "pos": "verb",
-      "gloss": "drive along, lead, guide",
-      "summary": "To keep a flock, a cart or a people moving along its way.",
+      "gloss": "drive along, lead, guide; moan in grief",
+      "summary": "To keep a flock, a cart or a people moving along its way.\n\nOnce it is to moan, of the maids’ mourning. Syriac “groan” is its nearest cognate in this sense.",
       "bdb": [
         "n.bk.aa"
       ],
       "stems": [
         {
           "stem": "piel",
-          "gloss": "guide, lead on",
+          "gloss": "guide, lead on; moan in grief",
           "senses": [
             {
               "id": "guide",
@@ -30,6 +30,24 @@
                   "ref": "Psa.48.15",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "gez-nahaga"
+              ]
+            },
+            {
+              "id": "moan",
+              "gloss": "moan in grief",
+              "definition": "To utter a low cry of grief, like the voice of doves, as the maids do while they beat their breasts.",
+              "evidence": [
+                {
+                  "ref": "Nam.2.8",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "syc-nhag",
+                "ar-nahija"
               ]
             }
           ]
@@ -51,14 +69,13 @@
                   "ref": "Psa.80.2",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "gez-nahaga"
               ]
             }
           ]
         }
-      ],
-      "origin": "lead",
-      "cognate_ids": [
-        "gez-nahaga"
       ]
     },
     {
@@ -83,41 +100,6 @@
             }
           ]
         }
-      ],
-      "origin": "lead"
-    },
-    {
-      "word_id": 2,
-      "lemma": "נָהַג",
-      "pos": "verb",
-      "bdb": [
-        "n.bl.aa"
-      ],
-      "gloss": "moan in grief",
-      "summary": "Once, of the maids’ mourning. Syriac “groan” is its nearest cognate.",
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "moan in grief",
-          "senses": [
-            {
-              "id": "moan",
-              "gloss": "moan in grief",
-              "definition": "To utter a low cry of grief, like the voice of doves, as the maids do while they beat their breasts.",
-              "evidence": [
-                {
-                  "ref": "Nam.2.8",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "origin": "moan",
-      "cognate_ids": [
-        "syc-nhag",
-        "ar-nahija"
       ]
     }
   ],
@@ -134,8 +116,7 @@
           "source": "jastrow-1903",
           "locator": "N00251, נְהַג, Targum Ruth 4:7"
         }
-      ],
-      "origin": "lead"
+      ]
     },
     {
       "id": "gez-nahaga",
@@ -145,7 +126,6 @@
       "gloss": "drive a flock",
       "relation": "cognate",
       "note": "The causative አንሀገ (ʾanhaga) is likewise to drive or lead a flock.",
-      "origin": "lead",
       "evidence": [
         {
           "source": "dillmann-1865",
@@ -162,7 +142,6 @@
       "gloss": "go along a road; make a road plain",
       "relation": "cognate",
       "note": "The Arabic word is of the road itself, not of driving or leading, so it is named on no word.",
-      "origin": "lead",
       "evidence": [
         {
           "source": "lane",
@@ -178,7 +157,6 @@
       "gloss": "custom, usage",
       "relation": "loan",
       "note": "Formed as the Hebrew noun is, and probably taken from it. It means custom, not the driving of a chariot, so it is named on no word.",
-      "origin": "lead",
       "evidence": [
         {
           "source": "jastrow-1903",
@@ -194,7 +172,6 @@
       "gloss": "groan, roar",
       "relation": "cognate",
       "note": "Its noun is used of the groaning of camels.",
-      "origin": "moan",
       "evidence": [
         {
           "source": "payne-smith-1903",
@@ -211,7 +188,6 @@
       "gloss": "be out of breath, pant",
       "relation": "possible",
       "note": "Heavy breathing is near moaning, but the Arabic word is of a man or beast spent with running.",
-      "origin": "moan",
       "evidence": [
         {
           "source": "lane",
@@ -220,17 +196,5 @@
       ]
     }
   ],
-  "note": "Targumic נְהַג denotes customary practice (Jastrow N00251), alongside the Hebrew senses of leading and conduct.\n\nRoot idea (2026-12-29): Follows ORIG (lead / moan). Lead: Ge'ez nahaga and the Hebrew flocks; Arabic nahaǧa is of the road, not the driving, and was not used. The sense driving-conduct also cites Psa 48:15, which has the verb, not the noun: remove it.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 48:15 removed (`driving-conduct`).",
-  "origins": [
-    {
-      "id": "lead",
-      "gloss": "drive or lead",
-      "note": "נָהַג means to guide or lead. Yahweh guides his people continually, even beyond death."
-    },
-    {
-      "id": "moan",
-      "gloss": "moan in grief",
-      "note": "To utter a low cry of grief. The maids beat their breasts, and their voices sound like doves."
-    }
-  ]
+  "note": "Targumic נְהַג denotes customary practice (Jastrow N00251), alongside the Hebrew senses of leading and conduct.\n\nRoot idea (2026-12-29): Follows ORIG (lead / moan). Lead: Ge'ez nahaga and the Hebrew flocks; Arabic nahaǧa is of the road, not the driving, and was not used. The sense driving-conduct also cites Psa 48:15, which has the verb, not the noun: remove it.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 48:15 removed (`driving-conduct`).\n\nMerged 2026-12-29: the verb נָהַג is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: n.bl.aa."
 }

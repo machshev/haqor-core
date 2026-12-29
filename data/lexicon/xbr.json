@@ -26,11 +26,6 @@
       "note": "Arabic ṯabara “destroy”, Ugaritic ṯbr “break”, and Aramaic and Syriac təḇar (ת for ṯ): the verb, the breaking or ruin, the breakers of the sea, the opening of the womb."
     },
     {
-      "id": "grain",
-      "gloss": "grain, buy grain",
-      "note": "Grain, and the verb “buy grain” formed from it. No cognate found, so the older sound behind ש is not shown; set apart by its meaning, which nothing in the text ties to breaking."
-    },
-    {
       "id": "child",
       "gloss": "infant",
       "sounds": {
@@ -45,27 +40,17 @@
       "lemma": "שָׁבַר",
       "origin": "break",
       "pos": "verb",
-      "gloss": "break, break in pieces, shatter; be broken",
+      "gloss": "break, break in pieces, shatter; be broken; buy grain; (hiphil) sell grain",
       "bdb": [
         "v.ay.aa",
-        "v.ay.ad"
+        "v.ay.ad",
+        "v.ay.ai"
       ],
-      "cognate_ids": [
-        "ar-thabara",
-        "akk-sheberu",
-        "uga-tbr",
-        "arc-tevar",
-        "syc-tevar",
-        "gez-sabara",
-        "phn-sbr",
-        "sab-tbr",
-        "mand-tbar"
-      ],
-      "summary": "About 150 times. The qal breaks a thing (a bone, a vessel, a bow, an arm, a yoke, the staff of bread); the piel shatters, above all tablets, idols and pillars, trees and cedars, gates and bones; the niphal is to be broken, of things, of limbs, of kingdoms, and of the heart; the hiphil once brings a womb to the breaking open of birth (Isa 66:9), the hophal once is the prophet broken with his people (Jer 8:21). What is broken is past mending (Jer 19:11; Pro 29:1), unless Yahweh binds it up (Ezk 34:16; Psa 147:3).",
+      "summary": "About 150 times. The qal breaks a thing (a bone, a vessel, a bow, an arm, a yoke, the staff of bread); the piel shatters, above all tablets, idols and pillars, trees and cedars, gates and bones; the niphal is to be broken, of things, of limbs, of kingdoms, and of the heart; the hiphil once brings a womb to the breaking open of birth (Isa 66:9), the hophal once is the prophet broken with his people (Jer 8:21). What is broken is past mending (Jer 19:11; Pro 29:1), unless Yahweh binds it up (Ezk 34:16; Psa 147:3).\n\nAbout two dozen times it is to buy or sell grain, a use formed from the noun שֶׁבֶר “grain”: the qal buys food, mostly grain in Joseph's famine, the hiphil sells it. It shares the noun's unclear tie to “break”. Gen 41:57; 42:3, 5 are “buy”, and Gen 19:9; Isa 14:25; Lam 1:15 are “break”.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "break, break in pieces; (participle passive) broken",
+          "gloss": "break, break in pieces; (participle passive) broken; buy grain, buy food; (once) sell grain",
           "senses": [
             {
               "id": "break-thing",
@@ -179,6 +164,17 @@
               ],
               "kin": [
                 "fracture"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             },
             {
@@ -249,6 +245,17 @@
                   "ref": "Jer.17.18",
                   "note": "“Break them with a double breaking (שִׁבָּרוֹן).”"
                 }
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             },
             {
@@ -277,6 +284,83 @@
                   "ref": "Psa.105.16",
                   "note": "“He called a famine on the land; he broke every staff of bread”: the famine of Joseph's day."
                 }
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
+              ]
+            },
+            {
+              "id": "buy-grain",
+              "gloss": "buy grain or food",
+              "definition": "To buy grain or food with silver; in Isaiah, the call to “buy” what is given without price.",
+              "evidence": [
+                {
+                  "ref": "Gen.42.2",
+                  "role": "defining",
+                  "note": "“Go down there and buy for us from there, that we may live and not die.”"
+                },
+                {
+                  "ref": "Gen.42.3",
+                  "note": "Ten brothers went down “to buy grain from Egypt”."
+                },
+                {
+                  "ref": "Gen.41.57",
+                  "note": "“All the earth came to Egypt to Joseph to buy.”"
+                },
+                {
+                  "ref": "Gen.42.5"
+                },
+                {
+                  "ref": "Gen.42.7",
+                  "note": "“From the land of Canaan, to buy food (לִשְׁבָּר־אֹכֶל).”"
+                },
+                {
+                  "ref": "Gen.42.10"
+                },
+                {
+                  "ref": "Gen.43.2",
+                  "note": "“Go again, buy us a little food”; Gen 44:25."
+                },
+                {
+                  "ref": "Gen.43.4"
+                },
+                {
+                  "ref": "Gen.43.20"
+                },
+                {
+                  "ref": "Gen.43.22"
+                },
+                {
+                  "ref": "Gen.44.25"
+                },
+                {
+                  "ref": "Gen.47.14"
+                },
+                {
+                  "ref": "Deu.2.6",
+                  "role": "defining",
+                  "note": "“You shall buy food from them for silver, that you may eat; and you shall also buy (תִּכְרוּ) water from them for silver.”"
+                },
+                {
+                  "ref": "Isa.55.1",
+                  "role": "defining",
+                  "note": "“Come, buy and eat! Come, buy wine and milk without silver and without price.”"
+                },
+                {
+                  "ref": "Gen.41.56",
+                  "note": "Joseph opened the storehouses “and sold (וַיִּשְׁבֹּר) to Egypt”: the qal once of the seller."
+                }
+              ],
+              "kin": [
+                "grain"
               ]
             }
           ]
@@ -399,6 +483,17 @@
               "kin": [
                 "fracture",
                 "shever-wound"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             },
             {
@@ -432,6 +527,17 @@
               ],
               "kin": [
                 "shever-wound"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             },
             {
@@ -532,6 +638,17 @@
               ],
               "kin": [
                 "shever-ruin"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             }
           ]
@@ -633,6 +750,17 @@
               ],
               "kin": [
                 "fracture"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             },
             {
@@ -688,13 +816,24 @@
                   "ref": "Jer.43.13",
                   "note": "He will shatter the pillars of Beth-shemesh in Egypt."
                 }
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             }
           ]
         },
         {
           "stem": "hiphil",
-          "gloss": "bring to the breaking open (of the womb)",
+          "gloss": "bring to the breaking open (of the womb); sell grain",
           "senses": [
             {
               "id": "bring-to-birth",
@@ -709,6 +848,49 @@
               ],
               "kin": [
                 "mashber-womb"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
+              ]
+            },
+            {
+              "id": "sell-grain",
+              "gloss": "sell grain or food",
+              "definition": "To sell grain or food, to let others buy it.",
+              "evidence": [
+                {
+                  "ref": "Gen.42.6",
+                  "role": "defining",
+                  "note": "Joseph “was the one who sold (הַמַּשְׁבִּיר) to all the people of the land”."
+                },
+                {
+                  "ref": "Pro.11.26",
+                  "role": "defining",
+                  "note": "“He who holds back grain, the people curse him; but blessing is on the head of him who sells.”"
+                },
+                {
+                  "ref": "Deu.2.28",
+                  "note": "“You shall sell me food for silver.”"
+                },
+                {
+                  "ref": "Amo.8.5",
+                  "note": "“That we may sell grain … making the ephah small.”"
+                },
+                {
+                  "ref": "Amo.8.6",
+                  "note": "“And sell the refuse of the wheat.”"
+                }
+              ],
+              "kin": [
+                "grain"
               ]
             }
           ]
@@ -730,6 +912,17 @@
               ],
               "kin": [
                 "shever-wound"
+              ],
+              "cognate_ids": [
+                "ar-thabara",
+                "akk-sheberu",
+                "uga-tbr",
+                "arc-tevar",
+                "syc-tevar",
+                "gez-sabara",
+                "phn-sbr",
+                "sab-tbr",
+                "mand-tbar"
               ]
             }
           ]
@@ -776,6 +969,20 @@
               "ref": "Jhn.19.32",
               "to": "Jhn.19.33",
               "note": "The soldiers broke (κατέαξαν) the legs of the other two, but not his, for he was dead already."
+            }
+          ]
+        },
+        {
+          "lemma": "ἀγοράζω",
+          "gloss": "buy",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Gen.41.57; Gen.42.5, 7; Gen.43.4, 22; Gen.44.25; Gen.47.14; Deu.2.6; Isa.55.1, שָׁבַר → ἀγοράζω"
+            },
+            {
+              "ref": "Rev.3.18",
+              "note": "“I counsel you to buy (ἀγοράσαι) from me gold refined by fire”: the call of Isa 55:1 to buy what money cannot."
             }
           ]
         }
@@ -1266,145 +1473,6 @@
               "ref": "Act.7.12",
               "role": "defining",
               "note": "“Jacob heard that there was grain (σῖτα) in Egypt”: Gen 42:1–2."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "word_id": 3,
-      "lemma": "שָׁבַר",
-      "origin": "grain",
-      "pos": "verb",
-      "gloss": "buy grain; (hiphil) sell grain",
-      "bdb": [
-        "v.ay.ai"
-      ],
-      "summary": "About two dozen times, formed from the noun שֶׁבֶר “grain”: the qal buys food, mostly grain in Joseph's famine, the hiphil sells it. It shares the noun's unclear tie to “break”. Where its spelling is the same as the verb “break”, Gen 41:57; 42:3, 5 are “buy”, and Gen 19:9; Isa 14:25; Lam 1:15 are “break”.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "buy grain, buy food; (once) sell grain",
-          "senses": [
-            {
-              "id": "buy-grain",
-              "gloss": "buy grain or food",
-              "definition": "To buy grain or food with silver; in Isaiah, the call to “buy” what is given without price.",
-              "evidence": [
-                {
-                  "ref": "Gen.42.2",
-                  "role": "defining",
-                  "note": "“Go down there and buy for us from there, that we may live and not die.”"
-                },
-                {
-                  "ref": "Gen.42.3",
-                  "note": "Ten brothers went down “to buy grain from Egypt”."
-                },
-                {
-                  "ref": "Gen.41.57",
-                  "note": "“All the earth came to Egypt to Joseph to buy.”"
-                },
-                {
-                  "ref": "Gen.42.5"
-                },
-                {
-                  "ref": "Gen.42.7",
-                  "note": "“From the land of Canaan, to buy food (לִשְׁבָּר־אֹכֶל).”"
-                },
-                {
-                  "ref": "Gen.42.10"
-                },
-                {
-                  "ref": "Gen.43.2",
-                  "note": "“Go again, buy us a little food”; Gen 44:25."
-                },
-                {
-                  "ref": "Gen.43.4"
-                },
-                {
-                  "ref": "Gen.43.20"
-                },
-                {
-                  "ref": "Gen.43.22"
-                },
-                {
-                  "ref": "Gen.44.25"
-                },
-                {
-                  "ref": "Gen.47.14"
-                },
-                {
-                  "ref": "Deu.2.6",
-                  "role": "defining",
-                  "note": "“You shall buy food from them for silver, that you may eat; and you shall also buy (תִּכְרוּ) water from them for silver.”"
-                },
-                {
-                  "ref": "Isa.55.1",
-                  "role": "defining",
-                  "note": "“Come, buy and eat! Come, buy wine and milk without silver and without price.”"
-                },
-                {
-                  "ref": "Gen.41.56",
-                  "note": "Joseph opened the storehouses “and sold (וַיִּשְׁבֹּר) to Egypt”: the qal once of the seller."
-                }
-              ],
-              "kin": [
-                "grain"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "sell grain",
-          "senses": [
-            {
-              "id": "sell-grain",
-              "gloss": "sell grain or food",
-              "definition": "To sell grain or food, to let others buy it.",
-              "evidence": [
-                {
-                  "ref": "Gen.42.6",
-                  "role": "defining",
-                  "note": "Joseph “was the one who sold (הַמַּשְׁבִּיר) to all the people of the land”."
-                },
-                {
-                  "ref": "Pro.11.26",
-                  "role": "defining",
-                  "note": "“He who holds back grain, the people curse him; but blessing is on the head of him who sells.”"
-                },
-                {
-                  "ref": "Deu.2.28",
-                  "note": "“You shall sell me food for silver.”"
-                },
-                {
-                  "ref": "Amo.8.5",
-                  "note": "“That we may sell grain … making the ephah small.”"
-                },
-                {
-                  "ref": "Amo.8.6",
-                  "note": "“And sell the refuse of the wheat.”"
-                }
-              ],
-              "kin": [
-                "grain"
-              ]
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἀγοράζω",
-          "gloss": "buy",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Gen.41.57; Gen.42.5, 7; Gen.43.4, 22; Gen.44.25; Gen.47.14; Deu.2.6; Isa.55.1, שָׁבַר → ἀγοράζω"
-            },
-            {
-              "ref": "Rev.3.18",
-              "note": "“I counsel you to buy (ἀγοράσαι) from me gold refined by fire”: the call of Isa 55:1 to buy what money cannot."
             }
           ]
         }
@@ -2074,5 +2142,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write תְּבַר alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: שֶׁבֶר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2.\n\nRoot idea (2026-12-29): The entry already leads with its idea, break what was whole, and keeps grain and infant apart; no wording changed. Grain has no cognate and no verse that ties it to breaking. Gen 42:1–2 names it only as food to be bought. Jdg 7:15 “interpretation” (a dream broken open) remains an inference."
+  "note": "Drafted 2026-11-18. Root key שבר; no existing entry used it. BDB keys: v.ay.aa and v.ay.ad (שָׁבוּר, a zero-token cross-reference to the verb) the verb “break”; v.ay.ab שֶׁבֶר “breaking”; v.ay.ah שֶׁבֶר “grain”; v.ay.ai the denominative verb “buy grain”; v.ay.ag מִשְׁבָּר; v.ay.af and m.dr.bl (a zero-token cross-reference) מַשְׁבֵּר; v.ay.ae שִׁבָּרוֹן; v.ay.ac the name Sheber in names/sheber.json. Biblical Aramaic תְּבַר is xw.aa.aa (Dan 2:42). Shared tokens: BDB's three שֶׁבֶר keys list overlapping tokens by spelling (the name key lists Gen 42, Lev 21, Jer 4…; only 1Ch 2:48 is the name; the grain is Gen 42:1, 2, 19, 26; 43:2; 44:2; 47:14; Amo 8:5; Neh 10:32); the “break” and “buy” verbs share Gen 19:9; 41:57; 42:3, 5; Isa 14:25; Lam 1:15 (the first, fifth and sixth break, the others buy); Lev 22:22 שָׁבוּר has no stem in the corpus and is the qal passive participle. Open questions: (1) grain and “buy grain”: no cognate found ties grain to this root; the root's ṯbr cognates all mean break or destroy and so count against both words; “broken, threshed grain” or “rations broken off” are guesses. Leads not followed: Ugaritic or South Arabian for grain; Old Aramaic. (2) Jdg 7:15 שִׁבְרוֹ “its interpretation”: the link to break is not clear; Akkadian šabrû “interpreter of dreams” (Oracc armep x000077740) is usually taken from barû “see”, not this root, and is not recorded. (3) Gen 41:56 וַיִּשְׁבֹּר is a qal with the sense “sell”; the corpus has no hiphil there. (4) Leads not checked in their own dictionaries: Ugaritic ṯbr in DULAT, Ge'ez sabara in Leslau or Dillmann, Punic šbr in Krahmalkov (each cited here only through the Proto-Semitic list and Wiktionary). (5) The Peshitta's תְּבִירֵא at Luk 4:18 renders Isa 58:6 רְצוּצִים; the stem of Mat 12:20 נֶתְבַּר is read as peal. (6) The doctrine statements are reasoned conclusions to review. (7) 2026-12-01: `origins` added: break (ṯ), grain (no sound shown; meaning only, and BDB's separate root) and child (the Peshitta's שַבֿרָא, whose š cannot be the ṯ of ܬܒܪ). If grain should stay with break, merge the two origins.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write תְּבַר alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nMerged 2026-12-28: שֶׁבֶר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2.\n\nRoot idea (2026-12-29): The entry already leads with its idea, break what was whole, and keeps grain and infant apart; no wording changed. Grain has no cognate and no verse that ties it to breaking. Gen 42:1–2 names it only as food to be bought. Jdg 7:15 “interpretation” (a dream broken open) remains an inference.\n\nMerged 2026-12-29: the verb שָׁבַר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 3."
 }

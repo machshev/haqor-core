@@ -18,8 +18,8 @@
         "m.af.aa"
       ],
       "pos": "verb",
-      "gloss": "reject, spurn",
-      "summary": "To count a thing worth nothing and have no more to do with it. The object may be a word, a law, a person, a people or one’s own life.",
+      "gloss": "reject, spurn; dissolve or run",
+      "summary": "To count a thing worth nothing and have no more to do with it. The object may be a word, a law, a person, a people or one’s own life.\n\nIt is also to dissolve or run, close in sense to מסס, melt. Nothing shows that this shares the idea of “reject”.",
       "stems": [
         {
           "stem": "qal",
@@ -40,7 +40,11 @@
                   "ref": "Job.31.13"
                 }
               ],
-              "id": "reject"
+              "id": "reject",
+              "cognate_ids": [
+                "arc-meas",
+                "akk-mesu"
+              ]
             },
             {
               "id": "loathe-or-find-intolerable",
@@ -54,13 +58,17 @@
                 {
                   "ref": "Isa.31.7"
                 }
+              ],
+              "cognate_ids": [
+                "arc-meas",
+                "akk-mesu"
               ]
             }
           ]
         },
         {
           "stem": "niphal",
-          "gloss": "be rejected, be thrown aside",
+          "gloss": "be rejected, be thrown aside; dissolve, run",
           "senses": [
             {
               "id": "be-rejected",
@@ -77,14 +85,28 @@
                 {
                   "ref": "Isa.54.6"
                 }
+              ],
+              "cognate_ids": [
+                "arc-meas",
+                "akk-mesu"
+              ]
+            },
+            {
+              "id": "dissolve-run",
+              "gloss": "dissolve, run",
+              "definition": "To lose firmness and run: of water draining away, a picture of the end of the wicked, and of Job’s skin, which hardens and breaks open again.",
+              "evidence": [
+                {
+                  "ref": "Psa.58.8",
+                  "role": "defining"
+                },
+                {
+                  "ref": "Job.7.5"
+                }
               ]
             }
           ]
         }
-      ],
-      "cognate_ids": [
-        "arc-meas",
-        "akk-mesu"
       ]
     },
     {
@@ -115,38 +137,6 @@
       "gender": "m",
       "cognate_ids": [
         "arc-meas"
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "מָאַס",
-      "bdb": [
-        "m.ag.aa"
-      ],
-      "pos": "verb",
-      "gloss": "dissolve or run",
-      "summary": "Close in sense to מסס, melt. It shares the letters of “reject”, but nothing shows that it shares the idea.",
-      "stems": [
-        {
-          "stem": "niphal",
-          "gloss": "dissolve, run",
-          "senses": [
-            {
-              "id": "dissolve-run",
-              "gloss": "dissolve, run",
-              "definition": "To lose firmness and run: of water draining away, a picture of the end of the wicked, and of Job’s skin, which hardens and breaks open again.",
-              "evidence": [
-                {
-                  "ref": "Psa.58.8",
-                  "role": "defining"
-                },
-                {
-                  "ref": "Job.7.5"
-                }
-              ]
-            }
-          ]
-        }
       ]
     }
   ],
@@ -184,5 +174,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The forms in Psalm 58:8 and Job 7:5 describe a physical change usually understood as dissolving or running. Their relation to rejection is uncertain.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): throw aside as worthless, from Hebrew use (Lam 3:45; Isa 31:7; Psa 15:4). Aramaic is the only sure cognate; Akkadian mêšu is possible only. Psa 58:8 and Job 7:5 may be a by-form of מסס (entry mss) and might be moved there."
+  "note": "The forms in Psalm 58:8 and Job 7:5 describe a physical change usually understood as dissolving or running. Their relation to rejection is uncertain.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): throw aside as worthless, from Hebrew use (Lam 3:45; Isa 31:7; Psa 15:4). Aramaic is the only sure cognate; Akkadian mêšu is possible only. Psa 58:8 and Job 7:5 may be a by-form of מסס (entry mss) and might be moved there.\n\nMerged 2026-12-29: the verb מָאַס is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: m.ag.aa."
 }

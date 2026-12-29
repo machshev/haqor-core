@@ -129,11 +129,11 @@
       "word_id": 4,
       "lemma": "עָשַׁת",
       "pos": "verb",
-      "gloss": "be sleek",
+      "gloss": "be sleek; take thought for",
       "bdb": [
         "p.gg.aa"
       ],
-      "summary": "Once, beside growing fat: the smooth look of the well fed. It may go with the ivory panel and the wrought iron; its relation to thinking is not shown.",
+      "summary": "To take thought for. Once, beside growing fat, it is to be sleek: the smooth look of the well fed. This may go with the ivory panel and the wrought iron; its relation to thinking is not shown.",
       "stems": [
         {
           "stem": "qal",
@@ -148,6 +148,26 @@
                   "ref": "Jer.5.28",
                   "role": "defining"
                 }
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hithpael",
+          "gloss": "take thought for",
+          "senses": [
+            {
+              "id": "take-thought",
+              "gloss": "take thought for",
+              "definition": "To have someone in mind, so as to act for him. The captain urges Jonah to call on his god, in the hope that the god will give them a thought and they will not perish.",
+              "evidence": [
+                {
+                  "ref": "Jon.1.6",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-p01517"
               ]
             }
           ]
@@ -198,37 +218,6 @@
               "evidence": [
                 {
                   "ref": "Dan.6.4",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "arc-p01517"
-      ]
-    },
-    {
-      "word_id": 7,
-      "lemma": "עָשַׁת",
-      "pos": "verb",
-      "gloss": "take thought for",
-      "bdb": [
-        "p.gh.aa"
-      ],
-      "stems": [
-        {
-          "stem": "hithpael",
-          "gloss": "take thought for",
-          "senses": [
-            {
-              "id": "take-thought",
-              "gloss": "take thought for",
-              "definition": "To have someone in mind, so as to act for him. The captain urges Jonah to call on his god, in the hope that the god will give them a thought and they will not perish.",
-              "evidence": [
-                {
-                  "ref": "Jon.1.6",
                   "role": "defining"
                 }
               ]
@@ -306,5 +295,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Root idea (2026-12-29): The smooth group is an inference from three single uses (Jer 5:28; Sng 5:14; Ezk 27:19), weak. Weighed and not claimed: working a thing smooth as the source of devising it in the mind, as other Hebrew words for craft also serve for planning; no verse with this root shows it. The numeral is apart by Akkadian and Ugaritic."
+  "note": "Root idea (2026-12-29): The smooth group is an inference from three single uses (Jer 5:28; Sng 5:14; Ezk 27:19), weak. Weighed and not claimed: working a thing smooth as the source of devising it in the mind, as other Hebrew words for craft also serve for planning; no verse with this root shows it. The numeral is apart by Akkadian and Ugaritic.\n\nMerged 2026-12-29: the verb עָשַׁת is one word (4), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 7. BDB keys not named, their tokens being those of the key kept: p.gh.aa."
 }

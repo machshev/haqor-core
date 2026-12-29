@@ -49,15 +49,16 @@
       "word_id": 1,
       "lemma": "שָׁחַר",
       "bdb": [
-        "v.cp.ac"
+        "v.cp.ac",
+        "v.co.aa"
       ],
       "pos": "verb",
-      "gloss": "seek early, seek earnestly",
-      "summary": "To be up at dawn for something. The hour is still felt in Isa 26:9, beside the night; elsewhere it is the earnestness that counts, even “in their distress” (Hos 5:15).",
+      "gloss": "seek early, seek earnestly; be black; dawn, onset",
+      "summary": "To be up at dawn for something. The hour is still felt in Isa 26:9, beside the night; elsewhere it is the earnestness that counts, even “in their distress” (Hos 5:15).\n\nIt is also to be black; how black goes with the dawn is not shown.\n\nAt Isa 47:11 the form שַׁחְרָהּ is difficult. The reading “its dawning” takes the coming of disaster as a daybreak whose time Babylon cannot tell. A verbal reading takes it with the following infinitive about averting ruin.",
       "stems": [
         {
           "stem": "piel",
-          "gloss": "seek early, seek earnestly",
+          "gloss": "seek early, seek earnestly; dawn, onset",
           "senses": [
             {
               "id": "seek-diligently",
@@ -78,21 +79,26 @@
                 "arc-u00705",
                 "mand-shhr-search"
               ]
+            },
+            {
+              "id": "dawn-onset",
+              "gloss": "dawn, onset",
+              "definition": "The dawning of a thing, its first coming: Babylon will not know the dawn of the disaster that comes upon her. The phrase is difficult.",
+              "evidence": [
+                {
+                  "ref": "Isa.47.11",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "uga-shr",
+                "ar-n19078",
+                "akk-sheru",
+                "arc-u00712"
+              ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "word_id": 2,
-      "lemma": "שָׁחַר",
-      "bdb": [
-        "v.co.aa"
-      ],
-      "pos": "verb",
-      "gloss": "be black",
-      "summary": "How black goes with the dawn is not shown.",
-      "stems": [
+        },
         {
           "stem": "qal",
           "gloss": "be black",
@@ -266,38 +272,6 @@
         }
       ],
       "gender": "m"
-    },
-    {
-      "word_id": 8,
-      "lemma": "שָׁחַר",
-      "pos": "verb",
-      "gloss": "dawn, onset",
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "dawn, onset",
-          "senses": [
-            {
-              "id": "dawn-onset",
-              "gloss": "dawn, onset",
-              "definition": "The dawning of a thing, its first coming: Babylon will not know the dawn of the disaster that comes upon her. The phrase is difficult.",
-              "evidence": [
-                {
-                  "ref": "Isa.47.11",
-                  "role": "defining"
-                }
-              ],
-              "cognate_ids": [
-                "uga-shr",
-                "ar-n19078",
-                "akk-sheru",
-                "arc-u00712"
-              ]
-            }
-          ]
-        }
-      ],
-      "summary": "The form שַׁחְרָהּ is difficult. The reading “its dawning” takes the coming of disaster as a daybreak whose time Babylon cannot tell. A verbal reading takes it with the following infinitive about averting ruin."
     },
     {
       "word_id": 9,
@@ -591,5 +565,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The personal names filed under this spelling receive separate name entries where needed. The black and dawn senses are retained together by the corpus spelling. Added all nonzero brief keys; the three proper names receive separate files below.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): dawn, from Ugaritic and Akkadian, with seeking as rising early for a thing (Akkadian šêru, Isa 26:9). Black from “the dark before dawn” was weighed and left as unproved; no cognate shows which h stands in “black”. Compel: Arabic ḫ against ḥ, so an ORIG split could be recorded. Verses to correct: שַׁחֲרוּת cites Job 3:9, but the word stands only in Ecc 11:10; שְׁחַרְחֹר cites Lev 13:31, but the word stands only in Sng 1:6.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Lev 13:31 to Sng 1:6 (`blackish`); Job 3:9 to Ecc 11:10 (`blackness-dawn`)."
+  "note": "The personal names filed under this spelling receive separate name entries where needed. The black and dawn senses are retained together by the corpus spelling. Added all nonzero brief keys; the three proper names receive separate files below.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): dawn, from Ugaritic and Akkadian, with seeking as rising early for a thing (Akkadian šêru, Isa 26:9). Black from “the dark before dawn” was weighed and left as unproved; no cognate shows which h stands in “black”. Compel: Arabic ḫ against ḥ, so an ORIG split could be recorded. Verses to correct: שַׁחֲרוּת cites Job 3:9, but the word stands only in Ecc 11:10; שְׁחַרְחֹר cites Lev 13:31, but the word stands only in Sng 1:6.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Lev 13:31 to Sng 1:6 (`blackish`); Job 3:9 to Ecc 11:10 (`blackness-dawn`).\n\nMerged 2026-12-29: the verb שָׁחַר is one word (1), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 2, 8."
 }

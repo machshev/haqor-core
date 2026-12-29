@@ -1142,19 +1142,16 @@
       "word_id": 4,
       "lemma": "נָעַר",
       "pos": "verb",
-      "gloss": "shake, shake out, shake off; (niphal, hithpael) shake oneself (free)",
+      "gloss": "shake, shake out, shake off; (niphal, hithpael) shake oneself (free); growl",
       "bdb": [
-        "n.eh.aa"
+        "n.eh.aa",
+        "n.eg.aa"
       ],
-      "cognate_ids": [
-        "uga-nar-v",
-        "arc-nar"
-      ],
-      "summary": "Eleven times. To shake something so that what is in it or on it falls out or off: a fold of a garment emptied, a bribe shaken off the hands, the leaves of a forest, the wicked out of the earth, Egypt into the sea; reflexive, to shake oneself free. The link with נַעַר “boy” is not yet understood: Ugaritic has both, with the same ʿ.",
+      "summary": "Eleven times. To shake something so that what is in it or on it falls out or off: a fold of a garment emptied, a bribe shaken off the hands, the leaves of a forest, the wicked out of the earth, Egypt into the sea; reflexive, to shake oneself free. The link with נַעַר “boy” is not yet understood: Ugaritic has both, with the same ʿ.\n\nOnce it is to growl, of lions' cubs, beside שָׁאַג “roar”. Arabic naʿara “make a sound in the nose, cry out” and Akkadian naʾāru “roar” share this meaning. Its link to “boy” and “shake” is not known.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "shake out, shake off",
+          "gloss": "shake out, shake off; growl",
           "senses": [
             {
               "id": "shake-out",
@@ -1175,6 +1172,27 @@
                   "ref": "Isa.33.9",
                   "note": "“Lebanon is ashamed and withers; Sharon is like the Arabah, and Bashan and Carmel shake off (their leaves).”"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nar-v",
+                "arc-nar"
+              ]
+            },
+            {
+              "id": "growl",
+              "gloss": "growl",
+              "definition": "Of young lions: to growl, a sound beside a roar.",
+              "evidence": [
+                {
+                  "ref": "Jer.51.38",
+                  "role": "defining",
+                  "note": "Of the Babylonians: “together they shall roar (יִשְׁאֲגוּ) like young lions, they shall growl (נָעֲרוּ) like lions' whelps.”"
+                }
+              ],
+              "cognate_ids": [
+                "ar-naara",
+                "akk-naaru",
+                "syc-near"
               ]
             }
           ]
@@ -1202,6 +1220,10 @@
                   "ref": "Job.38.13",
                   "note": "The dawn takes hold of the edges of the earth “and the wicked are shaken out of it”, like dust from a cloth."
                 }
+              ],
+              "cognate_ids": [
+                "uga-nar-v",
+                "arc-nar"
               ]
             }
           ]
@@ -1229,6 +1251,10 @@
                   "ref": "Neh.5.13",
                   "note": "“So may God shake out every man from his house.”"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nar-v",
+                "arc-nar"
               ]
             }
           ]
@@ -1247,6 +1273,10 @@
                   "role": "defining",
                   "note": "“הִתְנַעֲרִי מֵעָפָר, arise, sit, Jerusalem; loose the bonds from your neck, captive daughter of Zion.”"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nar-v",
+                "arc-nar"
               ]
             }
           ]
@@ -1301,6 +1331,16 @@
                 "role": "defining"
               }
             ]
+          },
+          {
+            "lemma": "שָׁאַג",
+            "note": "“Roar”: of the lion.",
+            "evidence": [
+              {
+                "ref": "Jer.51.38",
+                "role": "defining"
+              }
+            ]
           }
         ]
       }
@@ -1349,55 +1389,6 @@
           ]
         }
       ]
-    },
-    {
-      "word_id": 7,
-      "lemma": "נָעַר",
-      "pos": "verb",
-      "gloss": "growl",
-      "bdb": [
-        "n.eg.aa"
-      ],
-      "cognate_ids": [
-        "ar-naara",
-        "akk-naaru",
-        "syc-near"
-      ],
-      "summary": "Once, of lions' cubs, beside שָׁאַג “roar”. Arabic naʿara “make a sound in the nose, cry out” and Akkadian naʾāru “roar” share the meaning; it may be a root of its own in the same spelling. Its link to “boy” and “shake” is not known.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "growl",
-          "senses": [
-            {
-              "id": "growl",
-              "gloss": "growl",
-              "definition": "Of young lions: to growl, a sound beside a roar.",
-              "evidence": [
-                {
-                  "ref": "Jer.51.38",
-                  "role": "defining",
-                  "note": "Of the Babylonians: “together they shall roar (יִשְׁאֲגוּ) like young lions, they shall growl (נָעֲרוּ) like lions' whelps.”"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "שָׁאַג",
-            "note": "“Roar”: of the lion.",
-            "evidence": [
-              {
-                "ref": "Jer.51.38",
-                "role": "defining"
-              }
-            ]
-          }
-        ]
-      }
     },
     {
       "word_id": 8,
@@ -1676,5 +1667,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key נער, the brief's key. BDB keys: n.ei.ab (נַעַר) is named; n.eh.ab (נַעַר “shaking, scattered ones”) counts 63 tokens that are נַעַר “boy” by spelling, while BDB itself gives it only Zec 11:16, so the word is kept without its key. n.ei.af (נְעוּרוֹת) lists the same 47 tokens as n.ei.ae; n.ei.ae is named, and Jer 32:30 is cited under נְעוּרִים. The Pentateuch's written נַעַר for the girl (read נַעֲרָה, Deu 22) is counted by the database under n.ei.ad. Names: names/naarah.json (n.ei.ah, left off it because it counts the 14 tokens spelled נַעֲרָה, the girl, as well), names/neariah.json (n.ei.aj), names/naarai.json (n.ei.ai). Places left out: נַעֲרָה Naarah (n.ei.ag, Jos 16:7; its key also counts the girl) and נַעֲרָן Naaran (n.ei.ak, 1Ch 7:28), probably the same town (TIPNR na3earaan@Jos.16.7). Left out: נֶפֶג Nepheg (n.ei.am), filed here only by alphabetical position; its root is נפג. Open questions: (1) whether נַעַר “boy” and נָעַר “shake” are one root. Ugaritic has both with ʿ (Segert p. 194), so the cognates do not split them; a link (the boy as one “stirred up”, or the shaken-off?) has no evidence. (2) Whether נָעַר “growl” (Jer 51:38) is a separate root; Arabic naʿara and Akkadian naʾāru support the sound sense, but the Arabic ʿ is the same as the others. (3) Zec 11:16: “the scattered” or “the young”. Leads not followed: Ugaritic nʿrt “maidservant” (Wiktionary's link from Hebrew נַעֲרָה, not in Segert's glossary; DULAT not consulted); Egyptian n-ꜥ-r-n (Semitic loan for “young soldiers” in New Kingdom texts) not looked up in TLA; Lane's نَاعُور “water-wheel”, which Wiktionary derives from Syriac, not followed; Syriac has no nʿr in SEDRA. Jewish Aramaic נְעַר and the post-biblical Hebrew נָעַר “bray” (Jastrow) are leads for the growl verb but the latter is Hebrew, not a cognate. נְעוּרוֹת names no key: n.ei.af lists the same 47 tokens as נְעוּרִים' n.ei.ae, though it occurs once.\n\nMerged 2026-12-28: נַעַר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 6.\n\nRoot idea (2026-12-29): “shake out till empty” (Neh 5:13) is the verb's idea and explains נְעֹרֶת. Bridges to “boy” weighed and not adopted for want of evidence: the restless one, the one shaken off (weaned or born), the one who cries out (from “growl”)."
+  "note": "Drafted 2026-11-18. Root key נער, the brief's key. BDB keys: n.ei.ab (נַעַר) is named; n.eh.ab (נַעַר “shaking, scattered ones”) counts 63 tokens that are נַעַר “boy” by spelling, while BDB itself gives it only Zec 11:16, so the word is kept without its key. n.ei.af (נְעוּרוֹת) lists the same 47 tokens as n.ei.ae; n.ei.ae is named, and Jer 32:30 is cited under נְעוּרִים. The Pentateuch's written נַעַר for the girl (read נַעֲרָה, Deu 22) is counted by the database under n.ei.ad. Names: names/naarah.json (n.ei.ah, left off it because it counts the 14 tokens spelled נַעֲרָה, the girl, as well), names/neariah.json (n.ei.aj), names/naarai.json (n.ei.ai). Places left out: נַעֲרָה Naarah (n.ei.ag, Jos 16:7; its key also counts the girl) and נַעֲרָן Naaran (n.ei.ak, 1Ch 7:28), probably the same town (TIPNR na3earaan@Jos.16.7). Left out: נֶפֶג Nepheg (n.ei.am), filed here only by alphabetical position; its root is נפג. Open questions: (1) whether נַעַר “boy” and נָעַר “shake” are one root. Ugaritic has both with ʿ (Segert p. 194), so the cognates do not split them; a link (the boy as one “stirred up”, or the shaken-off?) has no evidence. (2) Whether נָעַר “growl” (Jer 51:38) is a separate root; Arabic naʿara and Akkadian naʾāru support the sound sense, but the Arabic ʿ is the same as the others. (3) Zec 11:16: “the scattered” or “the young”. Leads not followed: Ugaritic nʿrt “maidservant” (Wiktionary's link from Hebrew נַעֲרָה, not in Segert's glossary; DULAT not consulted); Egyptian n-ꜥ-r-n (Semitic loan for “young soldiers” in New Kingdom texts) not looked up in TLA; Lane's نَاعُور “water-wheel”, which Wiktionary derives from Syriac, not followed; Syriac has no nʿr in SEDRA. Jewish Aramaic נְעַר and the post-biblical Hebrew נָעַר “bray” (Jastrow) are leads for the growl verb but the latter is Hebrew, not a cognate. נְעוּרוֹת names no key: n.ei.af lists the same 47 tokens as נְעוּרִים' n.ei.ae, though it occurs once.\n\nMerged 2026-12-28: נַעַר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 6.\n\nRoot idea (2026-12-29): “shake out till empty” (Neh 5:13) is the verb's idea and explains נְעֹרֶת. Bridges to “boy” weighed and not adopted for want of evidence: the restless one, the one shaken off (weaned or born), the one who cries out (from “growl”).\n\nMerged 2026-12-29: the verb נָעַר is one word (4), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 7."
 }

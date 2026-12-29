@@ -18,12 +18,12 @@
         "n.fv.aa"
       ],
       "pos": "verb",
-      "gloss": "bite",
-      "summary": "What a snake does. The bite is sudden and its harm goes on afterwards, as when wine at the last “bites like a snake” (Pro 23:32).",
+      "gloss": "bite; take interest, take a bite from a borrower",
+      "summary": "What a snake does. The bite is sudden and its harm goes on afterwards, as when wine at the last “bites like a snake” (Pro 23:32).\n\nIt is also to take interest, from the noun נֶשֶׁךְ; the thing lent is said to “bite”.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "bite",
+          "gloss": "bite; bear interest",
           "senses": [
             {
               "gloss": "bite",
@@ -40,7 +40,25 @@
                   "ref": "Num.21.9"
                 }
               ],
-              "id": "bite"
+              "id": "bite",
+              "cognate_ids": [
+                "akk-nashaku",
+                "uga-nthk",
+                "gez-nasaka",
+                "arc-nekat",
+                "mand-nkt"
+              ]
+            },
+            {
+              "id": "bear-interest",
+              "gloss": "bear interest",
+              "definition": "Of what is lent: to “bite”, to carry interest that the borrower must pay. The law names money, food and anything else that can be lent so.",
+              "evidence": [
+                {
+                  "ref": "Deu.23.20",
+                  "role": "defining"
+                }
+              ]
             }
           ]
         },
@@ -60,42 +78,13 @@
                 {
                   "ref": "Jer.8.17"
                 }
-              ]
-            }
-          ]
-        }
-      ],
-      "cognate_ids": [
-        "akk-nashaku",
-        "uga-nthk",
-        "gez-nasaka",
-        "arc-nekat",
-        "mand-nkt"
-      ]
-    },
-    {
-      "word_id": 1,
-      "lemma": "נָשַׁךְ",
-      "bdb": [
-        "n.fv.ac"
-      ],
-      "pos": "verb",
-      "gloss": "take interest, take a bite from a borrower",
-      "summary": "From the noun נֶשֶׁךְ, interest; the thing lent is said to “bite”.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "bear interest",
-          "senses": [
-            {
-              "id": "bear-interest",
-              "gloss": "bear interest",
-              "definition": "Of what is lent: to “bite”, to carry interest that the borrower must pay. The law names money, food and anything else that can be lent so.",
-              "evidence": [
-                {
-                  "ref": "Deu.23.20",
-                  "role": "defining"
-                }
+              ],
+              "cognate_ids": [
+                "akk-nashaku",
+                "uga-nthk",
+                "gez-nasaka",
+                "arc-nekat",
+                "mand-nkt"
               ]
             }
           ]
@@ -272,5 +261,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The interpretation of interest as a bite taken from the borrower is a natural comparison. The texts define interest through lending practice. The chamber word is a variant of לִשְׁכָּה, with no clear derivation from biting.\n\nRoot idea (2026-12-29): Hab 2:6–7 (נֹשְׁכֶיךָ after עַבְטִיט “pledges”) is the verse that shows bite and interest together; the entry does not yet cite it under a sense. That interest is named as a bite is still a reading, though a well-supported one."
+  "note": "The interpretation of interest as a bite taken from the borrower is a natural comparison. The texts define interest through lending practice. The chamber word is a variant of לִשְׁכָּה, with no clear derivation from biting.\n\nRoot idea (2026-12-29): Hab 2:6–7 (נֹשְׁכֶיךָ after עַבְטִיט “pledges”) is the verse that shows bite and interest together; the entry does not yet cite it under a sense. That interest is named as a bite is still a reading, though a well-supported one.\n\nMerged 2026-12-29: the verb נָשַׁךְ is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: n.fv.ac."
 }

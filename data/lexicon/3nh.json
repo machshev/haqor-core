@@ -3,8 +3,8 @@
   "created": "2026-11-11",
   "root": "ענה",
   "status": "reviewed",
-  "reviewed": "2026-12-12",
-  "updated": "2026-12-12",
+  "reviewed": "2026-12-29",
+  "updated": "2026-12-29",
   "tags": [
     "speech",
     "prayer",
@@ -443,20 +443,16 @@
       "word_id": 4,
       "lemma": "עָנָה",
       "pos": "verb",
-      "gloss": "attend to: answer, respond; meet a need; testify; answer in song",
+      "gloss": "attend to: answer, respond; meet a need; testify; answer in song; be bowed down (under a load), be taken up (with toil); humble, afflict",
       "bdb": [
-        "p.dt.aa"
+        "p.dt.aa",
+        "p.dv.aa"
       ],
-      "summary": "To attend to: to take up what is said, or the occasion itself (“answered and said” where no one has spoken), and to meet a need. Of Yahweh it is to attend to the one who calls and act for him; the heavens “answer” the earth with rain (Hos 2:23–24), and the king who would “answer” the people is the one who pleases them (1Ki 12:7; 2Ch 10:7). Before a court it is to testify (“answer against”), and in worship to answer in song (Exo 15:21; Ezr 3:11). Ugaritic ʿny “answer” and mʿn “answer, reply” show ʿ, the same sound as the humbling verb.",
-      "cognate_ids": [
-        "uga-ny-answer",
-        "arc-ane-answer",
-        "ar-uniya-attend"
-      ],
+      "summary": "To attend to: to take up what is said, or the occasion itself (“answered and said” where no one has spoken), and to meet a need. Of Yahweh it is to attend to the one who calls and act for him; the heavens “answer” the earth with rain (Hos 2:23–24), and the king who would “answer” the people is the one who pleases them (1Ki 12:7; 2Ch 10:7). Before a court it is to testify (“answer against”), and in worship to answer in song (Exo 15:21; Ezr 3:11). Ugaritic ʿny “answer” and mʿn “answer, reply” show ʿ, the same sound as the humbling verb.\n\nIt is also to be bowed down under a load, or to bow another down: hard labour and oppression (Exo 1:11; Deu 26:6), force against a woman, binding a strong man (Jdg 16:5), Yahweh's humbling of Israel to teach them (Deu 8:2–3), and the humbling of one's own self by fasting, above all on יוֹם הַכִּפֻּרִים. In Ecclesiastes it is the toil God has given men to be occupied with (Ecc 1:13; 3:10), and the Peshitta's same verb is devoting oneself to fasting and prayer (1Co 7:5). The servant of Isa 53 is “afflicted” (Isa 53:4, 7). Ugaritic ʿnw “be downcast”, Arabic ʿanā “be lowly; concern, trouble” and Phoenician ʿny “subdue” all show ʿ.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "answer, respond; testify",
+          "gloss": "answer, respond; testify; be low, be afflicted; be cowed; be occupied (with toil)",
           "senses": [
             {
               "id": "answer-reply",
@@ -480,6 +476,11 @@
                   "ref": "Pro.18.23",
                   "note": "The rich man answers roughly."
                 }
+              ],
+              "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend"
               ]
             },
             {
@@ -537,6 +538,11 @@
                   "ref": "Psa.60.7",
                   "note": "After asking for deliverance, the written form asks “answer us” and the read form “answer me”. Both are Hebrew imperatives."
                 }
+              ],
+              "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend"
               ]
             },
             {
@@ -559,6 +565,11 @@
                   "role": "defining",
                   "note": "“The afflicted and the needy seek water and there is none… I Yahweh will answer them”: the answer is rivers on the bare heights (41:18)."
                 }
+              ],
+              "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend"
               ]
             },
             {
@@ -584,6 +595,11 @@
                   "ref": "Deu.19.16",
                   "note": "A false witness rising “to testify against him”."
                 }
+              ],
+              "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend"
               ]
             },
             {
@@ -600,6 +616,11 @@
                   "ref": "2Ch.10.7",
                   "note": "The same counsel has “please them” (וּרְצִיתָם) in its place."
                 }
+              ],
+              "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend"
               ]
             },
             {
@@ -652,14 +673,76 @@
               ],
               "id": "answer-in-song",
               "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend",
                 "ar-ghanna-sing"
+              ]
+            },
+            {
+              "id": "be-afflicted",
+              "gloss": "be bowed down, afflicted",
+              "definition": "Be brought low, in suffering or humiliation.",
+              "evidence": [
+                {
+                  "ref": "Psa.119.67",
+                  "role": "defining",
+                  "note": "“Before I was afflicted I went astray, but now I keep your word.”"
+                },
+                {
+                  "ref": "Psa.116.10",
+                  "role": "defining",
+                  "note": "“I believed, therefore I spoke: ‘I am greatly afflicted’”; Paul quotes the first words at 2Co 4:13."
+                },
+                {
+                  "ref": "Isa.31.4",
+                  "note": "A lion is not frightened at the shepherds' voice, nor cowed by their noise (parallel לֹא יֵחָת)."
+                },
+                {
+                  "ref": "Zec.10.2",
+                  "note": "The people wander like sheep; “they are afflicted, for there is no shepherd”."
+                },
+                {
+                  "ref": "2Co.4.13"
+                }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
+              ]
+            },
+            {
+              "id": "be-occupied",
+              "gloss": "be occupied (with toil)",
+              "definition": "Be taken up with a hard task: the labour laid on men under the sun, which bows them down.",
+              "evidence": [
+                {
+                  "ref": "Ecc.1.13",
+                  "role": "defining",
+                  "note": "“An evil business (עִנְיַן) God has given to the sons of man to be occupied with it (לַעֲנוֹת בּוֹ).”"
+                },
+                {
+                  "ref": "Ecc.3.10",
+                  "role": "defining",
+                  "note": "The same words."
+                }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             }
           ]
         },
         {
           "stem": "niphal",
-          "gloss": "be answered; give an answer",
+          "gloss": "be answered; give an answer; humble oneself; be afflicted",
           "senses": [
             {
               "id": "let-oneself-be-answered",
@@ -674,13 +757,63 @@
                 {
                   "ref": "Ezk.14.7"
                 }
+              ],
+              "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend"
+              ]
+            },
+            {
+              "id": "humble-oneself-before",
+              "gloss": "humble oneself (before)",
+              "definition": "Bow oneself low before God.",
+              "evidence": [
+                {
+                  "ref": "Exo.10.3",
+                  "role": "defining",
+                  "note": "“How long will you refuse to humble yourself before me?”"
+                }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
+              ]
+            },
+            {
+              "id": "be-afflicted-2",
+              "gloss": "be afflicted",
+              "definition": "Be brought low by suffering.",
+              "evidence": [
+                {
+                  "ref": "Isa.53.7",
+                  "role": "defining",
+                  "note": "“He was oppressed, and he was afflicted (נַעֲנֶה), yet he did not open his mouth; like a lamb led to the slaughter”; quoted at Act 8:32."
+                },
+                {
+                  "ref": "Psa.119.107",
+                  "note": "“I am afflicted very much; Yahweh, give me life.”"
+                },
+                {
+                  "ref": "Act.8.32"
+                }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             }
           ]
         },
         {
           "stem": "piel",
-          "gloss": "sing",
+          "gloss": "sing; humble, afflict, oppress; violate",
           "senses": [
             {
               "id": "sing",
@@ -698,115 +831,12 @@
                 }
               ],
               "cognate_ids": [
+                "uga-ny-answer",
+                "arc-ane-answer",
+                "ar-uniya-attend",
                 "ar-ghanna-sing"
               ]
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἐπακούω",
-          "gloss": "hear and answer",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Isa.49.8, עֲנִיתִיךָ → ἐπήκουσά"
             },
-            {
-              "ref": "2Co.6.2"
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
-          {
-            "lemma": "שָׁמַע",
-            "note": "Answering beside hearing the cry.",
-            "evidence": [
-              {
-                "ref": "Isa.65.24",
-                "role": "defining"
-              },
-              {
-                "ref": "Jon.2.3"
-              }
-            ]
-          },
-          {
-            "lemma": "זִמֵּר",
-            "note": "Singing beside making music.",
-            "evidence": [
-              {
-                "ref": "Psa.147.7",
-                "role": "defining"
-              }
-            ]
-          },
-          {
-            "lemma": "שִׁיר",
-            "note": "The song sung in answer.",
-            "evidence": [
-              {
-                "ref": "Exo.15.21",
-                "role": "defining"
-              },
-              {
-                "ref": "Num.21.17"
-              }
-            ]
-          }
-        ],
-        "phrases": [
-          {
-            "phrase": "וַיַּעַן וַיֹּאמֶר",
-            "gloss": "and he answered and said",
-            "evidence": [
-              {
-                "ref": "Gen.18.27"
-              },
-              {
-                "ref": "Gen.27.37"
-              }
-            ]
-          },
-          {
-            "phrase": "עָנָה בְ… עֵד שָׁקֶר",
-            "gloss": "testify falsely against",
-            "evidence": [
-              {
-                "ref": "Exo.20.16"
-              },
-              {
-                "ref": "Deu.5.20"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 5,
-      "lemma": "עָנָה",
-      "pos": "verb",
-      "gloss": "be bowed down (under a load), be taken up (with toil); humble, afflict",
-      "bdb": [
-        "p.dv.aa"
-      ],
-      "summary": "To be bowed down under a load, or to bow another down: hard labour and oppression (Exo 1:11; Deu 26:6), force against a woman, binding a strong man (Jdg 16:5), Yahweh's humbling of Israel to teach them (Deu 8:2–3), and the humbling of one's own self by fasting, above all on יוֹם הַכִּפֻּרִים. In Ecclesiastes it is the toil God has given men to be occupied with (Ecc 1:13; 3:10), and the Peshitta's same verb is devoting oneself to fasting and prayer (1Co 7:5). The servant of Isa 53 is “afflicted” (Isa 53:4, 7). Ugaritic ʿnw “be downcast”, Arabic ʿanā “be lowly; concern, trouble” and Phoenician ʿny “subdue” all show ʿ.",
-      "cognate_ids": [
-        "uga-nw-downcast",
-        "ar-ana-humble",
-        "ar-anna-trouble",
-        "phn-ny-subdue",
-        "ar-ana-concern"
-      ],
-      "stems": [
-        {
-          "stem": "piel",
-          "gloss": "humble, afflict, oppress; violate",
-          "senses": [
             {
               "id": "afflict-soul",
               "gloss": "humble (oneself), fast",
@@ -850,6 +880,13 @@
                   "ref": "Isa.58.5",
                   "note": "“A day for a man to humble himself”: Yahweh asks what that fast is worth without justice (Isa 58:6–7)."
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             },
             {
@@ -886,6 +923,13 @@
                 {
                   "ref": "Mat.4.4"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             },
             {
@@ -922,6 +966,13 @@
                   "ref": "Psa.105.18",
                   "note": "Joseph: “they afflicted his feet with fetters.”"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             },
             {
@@ -947,6 +998,13 @@
                   "ref": "Deu.21.14",
                   "note": "The captive woman: “because you have humbled her.”"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             },
             {
@@ -967,97 +1025,13 @@
                   "ref": "Psa.102.24",
                   "note": "“He has weakened my strength in the way.”"
                 }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "qal",
-          "gloss": "be low, be afflicted; be cowed; be occupied (with toil)",
-          "senses": [
-            {
-              "id": "be-afflicted",
-              "gloss": "be bowed down, afflicted",
-              "definition": "Be brought low, in suffering or humiliation.",
-              "evidence": [
-                {
-                  "ref": "Psa.119.67",
-                  "role": "defining",
-                  "note": "“Before I was afflicted I went astray, but now I keep your word.”"
-                },
-                {
-                  "ref": "Psa.116.10",
-                  "role": "defining",
-                  "note": "“I believed, therefore I spoke: ‘I am greatly afflicted’”; Paul quotes the first words at 2Co 4:13."
-                },
-                {
-                  "ref": "Isa.31.4",
-                  "note": "A lion is not frightened at the shepherds' voice, nor cowed by their noise (parallel לֹא יֵחָת)."
-                },
-                {
-                  "ref": "Zec.10.2",
-                  "note": "The people wander like sheep; “they are afflicted, for there is no shepherd”."
-                },
-                {
-                  "ref": "2Co.4.13"
-                }
-              ]
-            },
-            {
-              "id": "be-occupied",
-              "gloss": "be occupied (with toil)",
-              "definition": "Be taken up with a hard task: the labour laid on men under the sun, which bows them down.",
-              "evidence": [
-                {
-                  "ref": "Ecc.1.13",
-                  "role": "defining",
-                  "note": "“An evil business (עִנְיַן) God has given to the sons of man to be occupied with it (לַעֲנוֹת בּוֹ).”"
-                },
-                {
-                  "ref": "Ecc.3.10",
-                  "role": "defining",
-                  "note": "The same words."
-                }
               ],
               "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
                 "ar-ana-concern"
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "humble oneself; be afflicted",
-          "senses": [
-            {
-              "id": "humble-oneself-before",
-              "gloss": "humble oneself (before)",
-              "definition": "Bow oneself low before God.",
-              "evidence": [
-                {
-                  "ref": "Exo.10.3",
-                  "role": "defining",
-                  "note": "“How long will you refuse to humble yourself before me?”"
-                }
-              ]
-            },
-            {
-              "id": "be-afflicted-2",
-              "gloss": "be afflicted",
-              "definition": "Be brought low by suffering.",
-              "evidence": [
-                {
-                  "ref": "Isa.53.7",
-                  "role": "defining",
-                  "note": "“He was oppressed, and he was afflicted (נַעֲנֶה), yet he did not open his mouth; like a lamb led to the slaughter”; quoted at Act 8:32."
-                },
-                {
-                  "ref": "Psa.119.107",
-                  "note": "“I am afflicted very much; Yahweh, give me life.”"
-                },
-                {
-                  "ref": "Act.8.32"
-                }
               ]
             }
           ]
@@ -1092,6 +1066,13 @@
                 {
                   "ref": "Mat.8.17"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             }
           ]
@@ -1127,6 +1108,13 @@
                   "ref": "Psa.107.17",
                   "note": "Fools are afflicted because of their sins."
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             }
           ]
@@ -1148,6 +1136,13 @@
                 {
                   "ref": "2Ch.6.26"
                 }
+              ],
+              "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
+                "ar-ana-concern"
               ]
             },
             {
@@ -1162,6 +1157,10 @@
                 }
               ],
               "cognate_ids": [
+                "uga-nw-downcast",
+                "ar-ana-humble",
+                "ar-anna-trouble",
+                "phn-ny-subdue",
                 "ar-ana-concern"
               ]
             }
@@ -1169,6 +1168,19 @@
         }
       ],
       "greek": [
+        {
+          "lemma": "ἐπακούω",
+          "gloss": "hear and answer",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Isa.49.8, עֲנִיתִיךָ → ἐπήκουσά"
+            },
+            {
+              "ref": "2Co.6.2"
+            }
+          ]
+        },
         {
           "lemma": "ταπεινόω",
           "gloss": "humble, bring low",
@@ -1188,6 +1200,42 @@
       ],
       "usage": {
         "parallels": [
+          {
+            "lemma": "שָׁמַע",
+            "note": "Answering beside hearing the cry.",
+            "evidence": [
+              {
+                "ref": "Isa.65.24",
+                "role": "defining"
+              },
+              {
+                "ref": "Jon.2.3"
+              }
+            ]
+          },
+          {
+            "lemma": "זִמֵּר",
+            "note": "Singing beside making music.",
+            "evidence": [
+              {
+                "ref": "Psa.147.7",
+                "role": "defining"
+              }
+            ]
+          },
+          {
+            "lemma": "שִׁיר",
+            "note": "The song sung in answer.",
+            "evidence": [
+              {
+                "ref": "Exo.15.21",
+                "role": "defining"
+              },
+              {
+                "ref": "Num.21.17"
+              }
+            ]
+          },
           {
             "lemma": "נִסָּה",
             "note": "Humbling beside testing.",
@@ -1226,6 +1274,30 @@
           }
         ],
         "phrases": [
+          {
+            "phrase": "וַיַּעַן וַיֹּאמֶר",
+            "gloss": "and he answered and said",
+            "evidence": [
+              {
+                "ref": "Gen.18.27"
+              },
+              {
+                "ref": "Gen.27.37"
+              }
+            ]
+          },
+          {
+            "phrase": "עָנָה בְ… עֵד שָׁקֶר",
+            "gloss": "testify falsely against",
+            "evidence": [
+              {
+                "ref": "Exo.20.16"
+              },
+              {
+                "ref": "Deu.5.20"
+              }
+            ]
+          },
           {
             "phrase": "עִנָּה נֶפֶשׁ",
             "gloss": "humble the self, fast",
@@ -2794,5 +2866,5 @@
       ]
     }
   ],
-  "note": "RE-EVALUATED 2026-11-12 (user asked for one unifying sense). Folded: Ecclesiastes' “be occupied” (p.du.aa) is now a sense of the afflict verb (toil: עֳנִי and עִנְיָן both stand beside עָמָל, Gen 31:42; Deu 26:7; Psa 25:18; Ecc 2:22–23; 4:8; Exo 1:11; Peshitta ʿnā at 1Co 7:5); “sing” (p.dw.aa) is now answering in song under the answer verb, Arabic ġannā demoted to possible. Their BDB keys list the same tokens as p.dv.aa and p.dt.aa, so dropping them loses no uses. Bridge between answer and afflict: Arabic عنى “attend to a need / be troubled, toil” (ar-uniya-attend, possible); scripture pairs them (Psa 86:1; Isa 58:3, 9, 10; Deu 26:5–7; Psa 22:22, 25) and some verses read either way (Rut 1:21; Psa 55:20; 1Ki 8:35; 2Sa 22:36 beside Psa 18:36). Against: Ugaritic lists ʿny and ʿnw apart (but tʿn hides the third letter), Arabic has no speech sense; the w/y third letter does not separate the senses (עָנָו, עֲנָוָה w; עָנִי, עֳנִי, תַּעֲנִית y). Rated likely, not shown. Akkadian enû “change, revoke” not recorded. Drafted 2026-11-11 for Lev 23 (23:27, 29, 32). SOUNDS behind ע: answer (Ugaritic ʿny, mʿn; Aramaic ʿny), humble/afflict (Ugaritic ʿnw (Segert's query), Arabic ʿnw/ʿny, Phoenician ʿny piel “subdue”), be occupied (Arabic ʿanā “concern, occupy”), now/time (Ugaritic ʿnt, Phoenician ʿt) all show ʿ. Only “sing” has a ġ cognate (Arabic ġannā). So answer and afflict are NOT a ʿ/ġ split: whether they are one older root or two is not decided by sounds; Segert lists ʿny and ʿnw as separate Ugaritic roots. Arabic ġaniya “be free from want, rich” (Lane p. 2301, n32540) is a ġ root of the opposite meaning to עָנִי; not recorded as a cognate. Whether “sing” is its own root (ġny) or “answer in song” is open: Exo 15:21 and 1Sa 18:7 read well either way. Syriac ʿānā “flock” (SEDRA 2364, Arabic ġanam) is another root; not recorded. TIME/NOW and PURPOSE words: עֵת, עַתָּה, עִתִּי, כְּעַן, כְּעֶנֶת are kept as the brief files them under the root (the n of Ugaritic ʿnt and Aramaic כְּעַן, כְּעֶנֶת supports *ʿnt); whether they share the verbs' root is not shown. Akkadian enna/inanna “now” (Oracc) might belong with them; not recorded. מַעַן/יַעַן: no cognate shares them; Arabic maʿnā recorded as possible only. עֹנָה (Exo 21:10) and מַעֲנָה “furrow” links unclear. BDB KEYS: Most “answer” tokens (Gen 18:27, 1Ki 18:37 etc.) are analysed in the database under root עונ, not ענה, so they are not counted at all: a root-analysis fault in the generated data to report, not fixable here. xp.ai.aa (Aramaic answer) also counts 5 tokens of the name Anath (Jos 19:38, Jdg 1:33, 3:31, 5:6). מַעֲנִית (p.du.ad, 0 tokens) is folded into מַעֲנָה; Psa 129:3 cited there. Cross-reference keys with no tokens (j.cg.ag, l.bq.ak, m.cz.ak, m.cz.al, p.dx.ae, p.dx.ag, p.gh.aj, p.gi.ad, w.bh.aj, xk.af.ae, xp.ak.af) are left off. LEFT OUT (names): עֲנָה Anah (p.dw.ab), עַתַּי Attai (p.dt.af), עֵת קָצִין (p.dt.ad), עֲנָת Anath, בַּעֲנָה, עֻנִּי, בֵּית עֲנוֹת. KETIV/QERE: עָנָו and עָנִי interchange in written and read forms (Num 12:3; Psa 9:13; Pro 3:34; and others), so the two adjectives' token lists may be split by which form is counted. PESHITTA: the brief found no Peshitta root because SEDRA keys it ענא; lexemes 2362 (answer, 158) and 2363 (be occupied, 5; its 1Co 9:7 token is ‘flock’ mislabelled and is not cited) are used here. The Peshitta renders “humble/meek” with other roots. UNVERIFIED: Krahmalkov page numbers are from the local text extraction only (no PDF renderer), page unverified. Segert pp. 192 and 196 were checked against the page images (leaves n219, n223). Not consulted: Old South Arabian (Biella's OCR is too damaged to search; Segert cites ESA ʿnw “be humble”), Ge'ez (Dillmann, Leslau), Akkadian for answer/humble. Aramaic עֲנֵי “tarry, be detained” (Jastrow P00973, Pa.) resembles Arabic ʿnw II “confine”; not recorded. Num 12:3 and Psa 37:11 עָנָו tokens may sit under the read form's key; check counts in lexicon-support. Isa 53:8 עֹצֶר, quoted at Act 8:33, is in the atsar entry. RE-EVALUATED 2026-11-12 (2): word glosses now lead with the literal sense. TIME: עֵת read as possibly “what befalls” (Lane n30836 عَنَانِي كَذَا “occurred to me and occupied me”; BDB p.dt.ac has “experience, fortunes; occurrence, occasion”); new sense et-befall (Ecc 9:11–12; 1Ch 29:30; Psa 31:16 moved from et-season). PURPOSE: מַעַן and יַעַן glossed “concern, intent” (BDB: “purpose, intention”); Arabic عَنَاهُ “concerned him, related to him” bridges occupy → concern → intend; יַעַן stands with the answer verb in Isa 65:12; 66:4; Jer 7:13; 35:17 (cf. Pro 1:24, 28)."
+  "note": "RE-EVALUATED 2026-11-12 (user asked for one unifying sense). Folded: Ecclesiastes' “be occupied” (p.du.aa) is now a sense of the afflict verb (toil: עֳנִי and עִנְיָן both stand beside עָמָל, Gen 31:42; Deu 26:7; Psa 25:18; Ecc 2:22–23; 4:8; Exo 1:11; Peshitta ʿnā at 1Co 7:5); “sing” (p.dw.aa) is now answering in song under the answer verb, Arabic ġannā demoted to possible. Their BDB keys list the same tokens as p.dv.aa and p.dt.aa, so dropping them loses no uses. Bridge between answer and afflict: Arabic عنى “attend to a need / be troubled, toil” (ar-uniya-attend, possible); scripture pairs them (Psa 86:1; Isa 58:3, 9, 10; Deu 26:5–7; Psa 22:22, 25) and some verses read either way (Rut 1:21; Psa 55:20; 1Ki 8:35; 2Sa 22:36 beside Psa 18:36). Against: Ugaritic lists ʿny and ʿnw apart (but tʿn hides the third letter), Arabic has no speech sense; the w/y third letter does not separate the senses (עָנָו, עֲנָוָה w; עָנִי, עֳנִי, תַּעֲנִית y). Rated likely, not shown. Akkadian enû “change, revoke” not recorded. Drafted 2026-11-11 for Lev 23 (23:27, 29, 32). SOUNDS behind ע: answer (Ugaritic ʿny, mʿn; Aramaic ʿny), humble/afflict (Ugaritic ʿnw (Segert's query), Arabic ʿnw/ʿny, Phoenician ʿny piel “subdue”), be occupied (Arabic ʿanā “concern, occupy”), now/time (Ugaritic ʿnt, Phoenician ʿt) all show ʿ. Only “sing” has a ġ cognate (Arabic ġannā). So answer and afflict are NOT a ʿ/ġ split: whether they are one older root or two is not decided by sounds; Segert lists ʿny and ʿnw as separate Ugaritic roots. Arabic ġaniya “be free from want, rich” (Lane p. 2301, n32540) is a ġ root of the opposite meaning to עָנִי; not recorded as a cognate. Whether “sing” is its own root (ġny) or “answer in song” is open: Exo 15:21 and 1Sa 18:7 read well either way. Syriac ʿānā “flock” (SEDRA 2364, Arabic ġanam) is another root; not recorded. TIME/NOW and PURPOSE words: עֵת, עַתָּה, עִתִּי, כְּעַן, כְּעֶנֶת are kept as the brief files them under the root (the n of Ugaritic ʿnt and Aramaic כְּעַן, כְּעֶנֶת supports *ʿnt); whether they share the verbs' root is not shown. Akkadian enna/inanna “now” (Oracc) might belong with them; not recorded. מַעַן/יַעַן: no cognate shares them; Arabic maʿnā recorded as possible only. עֹנָה (Exo 21:10) and מַעֲנָה “furrow” links unclear. BDB KEYS: Most “answer” tokens (Gen 18:27, 1Ki 18:37 etc.) are analysed in the database under root עונ, not ענה, so they are not counted at all: a root-analysis fault in the generated data to report, not fixable here. xp.ai.aa (Aramaic answer) also counts 5 tokens of the name Anath (Jos 19:38, Jdg 1:33, 3:31, 5:6). מַעֲנִית (p.du.ad, 0 tokens) is folded into מַעֲנָה; Psa 129:3 cited there. Cross-reference keys with no tokens (j.cg.ag, l.bq.ak, m.cz.ak, m.cz.al, p.dx.ae, p.dx.ag, p.gh.aj, p.gi.ad, w.bh.aj, xk.af.ae, xp.ak.af) are left off. LEFT OUT (names): עֲנָה Anah (p.dw.ab), עַתַּי Attai (p.dt.af), עֵת קָצִין (p.dt.ad), עֲנָת Anath, בַּעֲנָה, עֻנִּי, בֵּית עֲנוֹת. KETIV/QERE: עָנָו and עָנִי interchange in written and read forms (Num 12:3; Psa 9:13; Pro 3:34; and others), so the two adjectives' token lists may be split by which form is counted. PESHITTA: the brief found no Peshitta root because SEDRA keys it ענא; lexemes 2362 (answer, 158) and 2363 (be occupied, 5; its 1Co 9:7 token is ‘flock’ mislabelled and is not cited) are used here. The Peshitta renders “humble/meek” with other roots. UNVERIFIED: Krahmalkov page numbers are from the local text extraction only (no PDF renderer), page unverified. Segert pp. 192 and 196 were checked against the page images (leaves n219, n223). Not consulted: Old South Arabian (Biella's OCR is too damaged to search; Segert cites ESA ʿnw “be humble”), Ge'ez (Dillmann, Leslau), Akkadian for answer/humble. Aramaic עֲנֵי “tarry, be detained” (Jastrow P00973, Pa.) resembles Arabic ʿnw II “confine”; not recorded. Num 12:3 and Psa 37:11 עָנָו tokens may sit under the read form's key; check counts in lexicon-support. Isa 53:8 עֹצֶר, quoted at Act 8:33, is in the atsar entry. RE-EVALUATED 2026-11-12 (2): word glosses now lead with the literal sense. TIME: עֵת read as possibly “what befalls” (Lane n30836 عَنَانِي كَذَا “occurred to me and occupied me”; BDB p.dt.ac has “experience, fortunes; occurrence, occasion”); new sense et-befall (Ecc 9:11–12; 1Ch 29:30; Psa 31:16 moved from et-season). PURPOSE: מַעַן and יַעַן glossed “concern, intent” (BDB: “purpose, intention”); Arabic عَنَاهُ “concerned him, related to him” bridges occupy → concern → intend; יַעַן stands with the answer verb in Isa 65:12; 66:4; Jer 7:13; 35:17 (cf. Pro 1:24, 28).\n\nMerged 2026-12-29: the verb עָנָה is one word (4), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 5."
 }

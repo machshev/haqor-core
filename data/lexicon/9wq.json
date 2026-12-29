@@ -15,10 +15,11 @@
       "word_id": 0,
       "lemma": "צוּק",
       "bdb": [
-        "r.bh.aa"
+        "r.bh.aa",
+        "r.bi.aa"
       ],
       "pos": "verb",
-      "gloss": "press, hem in, constrain",
+      "gloss": "press, hem in, constrain; pour out",
       "stems": [
         {
           "stem": "hiphil",
@@ -36,6 +37,10 @@
                 {
                   "ref": "Isa.51.13"
                 }
+              ],
+              "cognate_ids": [
+                "ar-daqa",
+                "uga-sq"
               ]
             },
             {
@@ -50,15 +55,33 @@
                 {
                   "ref": "Job.32.18"
                 }
+              ],
+              "cognate_ids": [
+                "ar-daqa",
+                "uga-sq"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "qal",
+          "gloss": "pour out",
+          "senses": [
+            {
+              "id": "pour-out",
+              "gloss": "pour out",
+              "definition": "To pour out, or press out, a whispered prayer under Yahweh’s discipline.",
+              "evidence": [
+                {
+                  "ref": "Isa.26.16",
+                  "role": "defining"
+                }
               ]
             }
           ]
         }
       ],
-      "cognate_ids": [
-        "ar-daqa",
-        "uga-sq"
-      ]
+      "summary": "To press, to hem in.\n\nOnce it is to pour out. This may be “press out”, or belong with יָצַק “pour”; the verse does not settle it."
     },
     {
       "word_id": 1,
@@ -214,35 +237,6 @@
       ]
     },
     {
-      "word_id": 6,
-      "lemma": "צוּק",
-      "bdb": [
-        "r.bi.aa"
-      ],
-      "pos": "verb",
-      "gloss": "pour out",
-      "summary": "Once. It may be “press out”, from the verb “press”, or belong with יָצַק “pour”; the verse does not settle it.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "pour out",
-          "senses": [
-            {
-              "id": "pour-out",
-              "gloss": "pour out",
-              "definition": "To pour out, or press out, a whispered prayer under Yahweh’s discipline.",
-              "evidence": [
-                {
-                  "ref": "Isa.26.16",
-                  "role": "defining"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "word_id": 7,
       "lemma": "מָצוּק",
       "bdb": [
@@ -386,5 +380,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal.\n\nCognates (2026-12-28): none was found for “pour out” or “pillar”.\n\nRoot idea (2026-12-29): narrowness is the picture in the cognates, and Job 36:16 shows it in scripture. Isa 26:16 is offered as “press out” only as a possibility; pillar is left open (lead: יצק “cast”)."
+  "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal.\n\nCognates (2026-12-28): none was found for “pour out” or “pillar”.\n\nRoot idea (2026-12-29): narrowness is the picture in the cognates, and Job 36:16 shows it in scripture. Isa 26:16 is offered as “press out” only as a possibility; pillar is left open (lead: יצק “cast”).\n\nMerged 2026-12-29: the verb צוּק is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 6."
 }

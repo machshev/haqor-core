@@ -18,19 +18,16 @@
       "word_id": 0,
       "lemma": "נָשָׁה",
       "pos": "verb",
-      "gloss": "lend; hold a claim against; (participle) creditor",
-      "summary": "To lend and so to have a claim on the borrower, mostly in the participle נֹשֶׁה, “creditor”, and often with בְּ, “hold a claim against” someone (Deu 15:2; 24:11; Neh 5:10–11). The law sets it beside לָוָה “lend” and נֶשֶׁךְ “interest” (Exo 22:24). Arabic nasaʾa “defer, grant credit” shares the meaning. The same act is also spelled with א, נָשָׁא (Neh 5:7; Isa 24:2; 1Sa 22:2), which is not part of this entry.",
+      "gloss": "lend; hold a claim against; (participle) creditor; forget; (piel, hiphil) make forget",
+      "summary": "To lend and so to have a claim on the borrower, mostly in the participle נֹשֶׁה, “creditor”, and often with בְּ, “hold a claim against” someone (Deu 15:2; 24:11; Neh 5:10–11). The law sets it beside לָוָה “lend” and נֶשֶׁךְ “interest” (Exo 22:24). Arabic nasaʾa “defer, grant credit” shares the meaning. The same act is also spelled with א, נָשָׁא (Neh 5:7; Isa 24:2; 1Sa 22:2), which is not part of this entry.\n\nIt is also to forget: to lose from mind, as a person long in trouble loses all memory of good (Lam 3:17), or as Yahweh casts off those who pervert his word (Jer 23:39); and, in the causative stems, to make forget, as God made Joseph forget his toil (Gen 41:51) and made the ostrich forget wisdom (Job 39:17). Its opposite is זָכַר “remember” (Isa 44:21). Arabic nasiya, Akkadian mašû and Aramaic נְשֵׁי all mean “forget”. The commoner Hebrew word for forgetting is שָׁכַח.",
       "bdb": [
-        "n.ft.aa"
-      ],
-      "cognate_ids": [
-        "ar-nasaa",
-        "akk-rasu"
+        "n.ft.aa",
+        "n.fu.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "lend; hold a claim against; (participle) creditor",
+          "gloss": "lend; hold a claim against; (participle) creditor; forget",
           "senses": [
             {
               "id": "creditor",
@@ -66,6 +63,10 @@
                   "ref": "Jer.15.10",
                   "note": "Jeremiah: “I have not lent (נָשִׁיתִי), nor have they lent to me (נָשׁוּ־בִי), yet every one of them curses me”: lending and owing as the proverbial ground of hatred."
                 }
+              ],
+              "cognate_ids": [
+                "ar-nasaa",
+                "akk-rasu"
               ]
             },
             {
@@ -91,13 +92,49 @@
                   "ref": "Neh.5.7",
                   "note": "“You are נֹשִׁים, each against his brother.”"
                 }
+              ],
+              "cognate_ids": [
+                "ar-nasaa",
+                "akk-rasu"
+              ]
+            },
+            {
+              "id": "forget-qal",
+              "gloss": "forget, lose from mind",
+              "definition": "To let something go from memory: of a man, to lose all sense of a good long gone; of Yahweh, to put a people out of mind and away from his presence.",
+              "evidence": [
+                {
+                  "ref": "Lam.3.17",
+                  "role": "defining",
+                  "note": "“My inner being is cast off from peace; נָשִׁיתִי טוֹבָה”: I have forgotten what good is. Lam 3:19–21 answers with remembering (זְכָר, זָכוֹר) and hope."
+                },
+                {
+                  "ref": "Jer.23.39",
+                  "role": "defining",
+                  "note": "To those who say “the burden (מַשָּׂא) of Yahweh”: “וְנָשִׁיתִי אֶתְכֶם נָשֹׁא, and I will cast you off (וְנָטַשְׁתִּי) from my presence”, a play on מַשָּׂא and נָשָׂא “lift”."
+                },
+                {
+                  "ref": "Jer.23.40",
+                  "note": "“And I will put on you an everlasting reproach … which shall not be forgotten (תִשָּׁכֵחַ).”"
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasiya",
+                "akk-masu",
+                "arc-neshe",
+                "gez-nasaya",
+                "uga-nsy",
+                "mand-nsha",
+                "syc-nsha",
+                "mt-nesa",
+                "gez-nahsaya"
               ]
             }
           ]
         },
         {
           "stem": "hiphil",
-          "gloss": "lend (on pledge) to",
+          "gloss": "lend (on pledge) to; make forget; let be forgotten",
           "senses": [
             {
               "id": "lend-hiphil",
@@ -117,6 +154,113 @@
               ],
               "kin": [
                 "loan"
+              ],
+              "cognate_ids": [
+                "ar-nasaa",
+                "akk-rasu"
+              ]
+            },
+            {
+              "id": "make-forget-withhold-from",
+              "gloss": "make forget, withhold from mind",
+              "definition": "To make a creature forget, so that it lacks what it would otherwise know.",
+              "evidence": [
+                {
+                  "ref": "Job.39.17",
+                  "role": "defining",
+                  "note": "The ostrich: “for God הִשָּׁהּ wisdom, and has not given her a share in understanding”; the parallel “not given” fixes the sense."
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasiya",
+                "akk-masu",
+                "arc-neshe",
+                "gez-nasaya",
+                "uga-nsy",
+                "mand-nsha",
+                "syc-nsha",
+                "mt-nesa",
+                "gez-nahsaya"
+              ]
+            },
+            {
+              "id": "let-be-forgotten-of",
+              "gloss": "let be forgotten (of iniquity)",
+              "definition": "In Zophar's words, God's letting part of a man's iniquity be forgotten, so that he is not punished for all of it.",
+              "evidence": [
+                {
+                  "ref": "Job.11.6",
+                  "note": "“Know that God יַשֶּׁה לְךָ מֵעֲוֺנֶךָ”: lets some of your iniquity be forgotten for you. The same letters could be the lending verb (“exacts of you less than your iniquity”). Zophar's speech, of which God says the friends did not speak rightly of him (Job 42:7)."
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasiya",
+                "akk-masu",
+                "arc-neshe",
+                "gez-nasaya",
+                "uga-nsy",
+                "mand-nsha",
+                "syc-nsha",
+                "mt-nesa",
+                "gez-nahsaya"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "niphal",
+          "gloss": "be forgotten",
+          "senses": [
+            {
+              "id": "be-forgotten-by",
+              "gloss": "be forgotten (by)",
+              "definition": "To be let go from someone's memory; said of Israel, whom Yahweh will not forget.",
+              "evidence": [
+                {
+                  "ref": "Isa.44.21",
+                  "role": "defining",
+                  "note": "“Remember (זְכָר) these things, Jacob … I formed you, you are my servant; Israel, לֹא תִנָּשֵׁנִי, you will not be forgotten by me.”"
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasiya",
+                "akk-masu",
+                "arc-neshe",
+                "gez-nasaya",
+                "uga-nsy",
+                "mand-nsha",
+                "syc-nsha",
+                "mt-nesa",
+                "gez-nahsaya"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "piel",
+          "gloss": "make forget",
+          "senses": [
+            {
+              "id": "make-someone-forget",
+              "gloss": "make (someone) forget",
+              "definition": "To cause someone to forget a past trouble, so that it no longer weighs on him.",
+              "evidence": [
+                {
+                  "ref": "Gen.41.51",
+                  "role": "defining",
+                  "note": "“Joseph called the name of the firstborn מְנַשֶּׁה, for ‘God נַשַּׁנִי all my toil and all my father's house’.” Beside it Ephraim, “God has made me fruitful” (Gen 41:52)."
+                }
+              ],
+              "cognate_ids": [
+                "ar-nasiya",
+                "akk-masu",
+                "arc-neshe",
+                "gez-nasaya",
+                "uga-nsy",
+                "mand-nsha",
+                "syc-nsha",
+                "mt-nesa",
+                "gez-nahsaya"
               ]
             }
           ]
@@ -160,6 +304,30 @@
               "note": "“Owe (ὀφείλετε) no one anything, except to love one another.”"
             }
           ]
+        },
+        {
+          "lemma": "ἐπιλανθάνομαι",
+          "gloss": "forget",
+          "evidence": [
+            {
+              "source": "macula-lxx",
+              "locator": "Lam.3.17, נָשִׁיתִי → ἐπελαθόμην; Isa.44.21, תִנָּשֵׁנִי → ἐπιλανθάνου"
+            },
+            {
+              "ref": "Luk.12.6",
+              "role": "defining",
+              "note": "“Not one of them (the sparrows) ἐστιν ἐπιλελησμένον before God”: what Isa 44:21 promises Israel, said of the least of creatures."
+            },
+            {
+              "ref": "Heb.6.10",
+              "role": "defining",
+              "note": "“God is not unrighteous ἐπιλαθέσθαι your work and the love you showed toward his name.”"
+            },
+            {
+              "ref": "Php.3.13",
+              "note": "“Forgetting (ἐπιλανθανόμενος) the things behind”: compare Joseph, Gen 41:51."
+            }
+          ]
         }
       ],
       "usage": {
@@ -198,185 +366,7 @@
                 "to": "Deu.24.11"
               }
             ]
-          }
-        ],
-        "opposites": [
-          {
-            "lemma": "נֹשֵׁא בוֹ",
-            "note": "The debtor, the one a claim is held against, set opposite the creditor.",
-            "evidence": [
-              {
-                "ref": "Isa.24.2",
-                "role": "defining"
-              }
-            ]
-          }
-        ],
-        "phrases": [
-          {
-            "phrase": "נָשָׁה בְּ",
-            "gloss": "lend to, hold a claim against",
-            "evidence": [
-              {
-                "ref": "Deu.24.11",
-                "role": "defining"
-              },
-              {
-                "ref": "Deu.15.2"
-              },
-              {
-                "ref": "Neh.5.10"
-              },
-              {
-                "ref": "Jer.15.10"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 1,
-      "lemma": "נָשָׁה",
-      "pos": "verb",
-      "gloss": "forget; (piel, hiphil) make forget",
-      "summary": "To forget: to lose from mind, as a person long in trouble loses all memory of good (Lam 3:17), or as Yahweh casts off those who pervert his word (Jer 23:39); and, in the causative stems, to make forget, as God made Joseph forget his toil (Gen 41:51) and made the ostrich forget wisdom (Job 39:17). Its opposite is זָכַר “remember” (Isa 44:21). Arabic nasiya, Akkadian mašû and Aramaic נְשֵׁי all mean “forget”. The commoner Hebrew word for forgetting is שָׁכַח.",
-      "bdb": [
-        "n.fu.aa"
-      ],
-      "cognate_ids": [
-        "ar-nasiya",
-        "akk-masu",
-        "arc-neshe",
-        "gez-nasaya",
-        "uga-nsy",
-        "mand-nsha",
-        "syc-nsha",
-        "mt-nesa",
-        "gez-nahsaya"
-      ],
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "forget",
-          "senses": [
-            {
-              "id": "forget-qal",
-              "gloss": "forget, lose from mind",
-              "definition": "To let something go from memory: of a man, to lose all sense of a good long gone; of Yahweh, to put a people out of mind and away from his presence.",
-              "evidence": [
-                {
-                  "ref": "Lam.3.17",
-                  "role": "defining",
-                  "note": "“My inner being is cast off from peace; נָשִׁיתִי טוֹבָה”: I have forgotten what good is. Lam 3:19–21 answers with remembering (זְכָר, זָכוֹר) and hope."
-                },
-                {
-                  "ref": "Jer.23.39",
-                  "role": "defining",
-                  "note": "To those who say “the burden (מַשָּׂא) of Yahweh”: “וְנָשִׁיתִי אֶתְכֶם נָשֹׁא, and I will cast you off (וְנָטַשְׁתִּי) from my presence”, a play on מַשָּׂא and נָשָׂא “lift”."
-                },
-                {
-                  "ref": "Jer.23.40",
-                  "note": "“And I will put on you an everlasting reproach … which shall not be forgotten (תִשָּׁכֵחַ).”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "niphal",
-          "gloss": "be forgotten",
-          "senses": [
-            {
-              "id": "be-forgotten-by",
-              "gloss": "be forgotten (by)",
-              "definition": "To be let go from someone's memory; said of Israel, whom Yahweh will not forget.",
-              "evidence": [
-                {
-                  "ref": "Isa.44.21",
-                  "role": "defining",
-                  "note": "“Remember (זְכָר) these things, Jacob … I formed you, you are my servant; Israel, לֹא תִנָּשֵׁנִי, you will not be forgotten by me.”"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "piel",
-          "gloss": "make forget",
-          "senses": [
-            {
-              "id": "make-someone-forget",
-              "gloss": "make (someone) forget",
-              "definition": "To cause someone to forget a past trouble, so that it no longer weighs on him.",
-              "evidence": [
-                {
-                  "ref": "Gen.41.51",
-                  "role": "defining",
-                  "note": "“Joseph called the name of the firstborn מְנַשֶּׁה, for ‘God נַשַּׁנִי all my toil and all my father's house’.” Beside it Ephraim, “God has made me fruitful” (Gen 41:52)."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "make forget; let be forgotten",
-          "senses": [
-            {
-              "id": "make-forget-withhold-from",
-              "gloss": "make forget, withhold from mind",
-              "definition": "To make a creature forget, so that it lacks what it would otherwise know.",
-              "evidence": [
-                {
-                  "ref": "Job.39.17",
-                  "role": "defining",
-                  "note": "The ostrich: “for God הִשָּׁהּ wisdom, and has not given her a share in understanding”; the parallel “not given” fixes the sense."
-                }
-              ]
-            },
-            {
-              "id": "let-be-forgotten-of",
-              "gloss": "let be forgotten (of iniquity)",
-              "definition": "In Zophar's words, God's letting part of a man's iniquity be forgotten, so that he is not punished for all of it.",
-              "evidence": [
-                {
-                  "ref": "Job.11.6",
-                  "note": "“Know that God יַשֶּׁה לְךָ מֵעֲוֺנֶךָ”: lets some of your iniquity be forgotten for you. The same letters could be the lending verb (“exacts of you less than your iniquity”). Zophar's speech, of which God says the friends did not speak rightly of him (Job 42:7)."
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "greek": [
-        {
-          "lemma": "ἐπιλανθάνομαι",
-          "gloss": "forget",
-          "evidence": [
-            {
-              "source": "macula-lxx",
-              "locator": "Lam.3.17, נָשִׁיתִי → ἐπελαθόμην; Isa.44.21, תִנָּשֵׁנִי → ἐπιλανθάνου"
-            },
-            {
-              "ref": "Luk.12.6",
-              "role": "defining",
-              "note": "“Not one of them (the sparrows) ἐστιν ἐπιλελησμένον before God”: what Isa 44:21 promises Israel, said of the least of creatures."
-            },
-            {
-              "ref": "Heb.6.10",
-              "role": "defining",
-              "note": "“God is not unrighteous ἐπιλαθέσθαι your work and the love you showed toward his name.”"
-            },
-            {
-              "ref": "Php.3.13",
-              "note": "“Forgetting (ἐπιλανθανόμενος) the things behind”: compare Joseph, Gen 41:51."
-            }
-          ]
-        }
-      ],
-      "usage": {
-        "parallels": [
+          },
           {
             "lemma": "נָטַשׁ",
             "note": "“Cast off, abandon”, paired with Yahweh's forgetting.",
@@ -400,6 +390,16 @@
         ],
         "opposites": [
           {
+            "lemma": "נֹשֵׁא בוֹ",
+            "note": "The debtor, the one a claim is held against, set opposite the creditor.",
+            "evidence": [
+              {
+                "ref": "Isa.24.2",
+                "role": "defining"
+              }
+            ]
+          },
+          {
             "lemma": "זָכַר",
             "note": "“Remember”: Israel is to remember, and will not be forgotten.",
             "evidence": [
@@ -411,6 +411,27 @@
                 "ref": "Lam.3.19",
                 "to": "Lam.3.20",
                 "note": "After “I have forgotten good” (3:17), “remember my affliction … my inner being remembers”."
+              }
+            ]
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "נָשָׁה בְּ",
+            "gloss": "lend to, hold a claim against",
+            "evidence": [
+              {
+                "ref": "Deu.24.11",
+                "role": "defining"
+              },
+              {
+                "ref": "Deu.15.2"
+              },
+              {
+                "ref": "Neh.5.10"
+              },
+              {
+                "ref": "Jer.15.10"
               }
             ]
           }
@@ -1024,5 +1045,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Num 10:23 (Manasseh). TWO VERBS in one spelling: forget (n.fu.aa) and lend (n.ft.aa). Their cognates do not meet (Arabic nasiya vs nasaʾa), but both show š behind ש, so this is not a merged-letter split; whether they were ever one root is open. BDB files four tokens under both keys (Jer 15:10, Lam 3:17, Deu 15:2, Job 11:6): here Jer 15:10 and Deu 15:2 are cited under lend, Lam 3:17 and Job 11:6 under forget; lexicon-support will count those tokens for both words. Job 11:6 could be either. Neh 5:7 נֹשִׁים is analysed in the database under root נוש but is this verb (cited under hold-claim). Jer 23:39: some read נָשָׂא “lift up” for נָשִׁיתִי; MACULA aligns it under נשא. נְשִׁי (n.ft.ab) has 0 counted tokens: 2Ki 4:7 qere נִשְׁיֵךְ is analysed under root שיה with no BDB key. LEFT OUT: the same lending verb and nouns spelled with א (נָשָׁא n.fp.aa, מַשָּׁא n.fp.ab, מַשָּׁאָה n.fp.ac) and BDB's נָשָׁא “forget” (n.fr.aa, 0 tokens) belong to the נשא spelling's entry (none yet); they may be one root with this one (third-weak interchange, Arabic nasaʾa has ʾ). Cross-reference keys j.dv.ad and m.ds.ac (0 tokens) left off. NAMES: מְנַשֶּׁה Manasseh has its own entry (names/manasseh.json). יִשִּׁיָּה(וּ) Isshiah (n.fu.ac), which BDB files under this root, is not written here; its root is unclear (perhaps “Yah lends”, or another root). GREEK: Septuagint ἐνάρκησεν (“grew numb”) for נָשֶׁה at Gen 32:33 is not a word for the sinew and has no NT use; not recorded. Gen 41:51 LXX ἐπιλαθέσθαι με ἐποίησεν is not aligned in MACULA. NOT CONSULTED: Dillmann/Leslau for Ge'ez; a Ugaritic text for nšy; Payne Smith for Syriac (Syriac's usual “forget” is ṭʿā; SEDRA has no nšʾ root); CAD for Akkadian. Fisher p. 139 is from the OCR text and its page-number lines.\n\nRoot idea (2026-12-29): The entry already told the two verbs apart; the summary now states each as an idea. Weighed: one idea “let go, leave lie” (a debt left standing, a thing left out of mind). Jer 23:39 and Deu 15:2 come near it, but no verse joins them, so it is not claimed. The lending sense has no cognate older than Arabic; Akkadian rāšû is only possible."
+  "note": "Drafted 2026-11-13 for Num 10:23 (Manasseh). TWO VERBS in one spelling: forget (n.fu.aa) and lend (n.ft.aa). Their cognates do not meet (Arabic nasiya vs nasaʾa), but both show š behind ש, so this is not a merged-letter split; whether they were ever one root is open. BDB files four tokens under both keys (Jer 15:10, Lam 3:17, Deu 15:2, Job 11:6): here Jer 15:10 and Deu 15:2 are cited under lend, Lam 3:17 and Job 11:6 under forget; lexicon-support will count those tokens for both words. Job 11:6 could be either. Neh 5:7 נֹשִׁים is analysed in the database under root נוש but is this verb (cited under hold-claim). Jer 23:39: some read נָשָׂא “lift up” for נָשִׁיתִי; MACULA aligns it under נשא. נְשִׁי (n.ft.ab) has 0 counted tokens: 2Ki 4:7 qere נִשְׁיֵךְ is analysed under root שיה with no BDB key. LEFT OUT: the same lending verb and nouns spelled with א (נָשָׁא n.fp.aa, מַשָּׁא n.fp.ab, מַשָּׁאָה n.fp.ac) and BDB's נָשָׁא “forget” (n.fr.aa, 0 tokens) belong to the נשא spelling's entry (none yet); they may be one root with this one (third-weak interchange, Arabic nasaʾa has ʾ). Cross-reference keys j.dv.ad and m.ds.ac (0 tokens) left off. NAMES: מְנַשֶּׁה Manasseh has its own entry (names/manasseh.json). יִשִּׁיָּה(וּ) Isshiah (n.fu.ac), which BDB files under this root, is not written here; its root is unclear (perhaps “Yah lends”, or another root). GREEK: Septuagint ἐνάρκησεν (“grew numb”) for נָשֶׁה at Gen 32:33 is not a word for the sinew and has no NT use; not recorded. Gen 41:51 LXX ἐπιλαθέσθαι με ἐποίησεν is not aligned in MACULA. NOT CONSULTED: Dillmann/Leslau for Ge'ez; a Ugaritic text for nšy; Payne Smith for Syriac (Syriac's usual “forget” is ṭʿā; SEDRA has no nšʾ root); CAD for Akkadian. Fisher p. 139 is from the OCR text and its page-number lines.\n\nRoot idea (2026-12-29): The entry already told the two verbs apart; the summary now states each as an idea. Weighed: one idea “let go, leave lie” (a debt left standing, a thing left out of mind). Jer 23:39 and Deu 15:2 come near it, but no verse joins them, so it is not claimed. The lending sense has no cognate older than Arabic; Akkadian rāšû is only possible.\n\nMerged 2026-12-29: the verb נָשָׁה is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 1."
 }

@@ -3,8 +3,8 @@
   "created": "2026-11-13",
   "root": "רבע",
   "status": "reviewed",
-  "reviewed": "2026-12-14",
-  "updated": "2026-12-14",
+  "reviewed": "2026-12-29",
+  "updated": "2026-12-29",
   "tags": [
     "number",
     "time",
@@ -1293,19 +1293,16 @@
       "word_id": 6,
       "lemma": "רָבַע",
       "pos": "verb",
-      "gloss": "be square, four-sided",
+      "gloss": "be square, four-sided; lie down; (of beasts) couple, mate",
       "bdb": [
-        "t.al.ae"
+        "t.al.ae",
+        "t.am.aa"
       ],
-      "cognate_ids": [
-        "ar-murabba",
-        "akk-rebitu"
-      ],
-      "summary": "Only in passive forms: the qal passive participle רָבוּעַ and the pual participle מְרֻבָּע, “squared, square”, of things whose length equals their breadth: the altars, the breastpiece, the temple courts and Ezekiel’s holy portion.",
+      "summary": "In passive forms only, the qal passive participle רָבוּעַ and the pual participle מְרֻבָּע, it is “squared, square”, of things whose length equals their breadth: the altars, the breastpiece, the temple courts and Ezekiel’s holy portion.\n\nIt is also to lie down, of a man at rest (Psa 139:3), and to lie with, of beasts mating: the law forbids a woman to come to a beast to lie with it (Lev 18:23; 20:16), and the hiphil is to let cattle breed with another kind (Lev 19:19). Aramaic and Syriac רְבַע “lie, couch” are the same word. How this sense is tied to the number four is not clear.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "(passive participle רָבוּעַ) square",
+          "gloss": "(passive participle רָבוּעַ) square; lie down; lie with (a beast)",
           "senses": [
             {
               "id": "square",
@@ -1348,6 +1345,49 @@
                   "ref": "Ezk.41.21",
                   "note": "“The doorposts of the temple were squared.”"
                 }
+              ],
+              "cognate_ids": [
+                "ar-murabba",
+                "akk-rebitu"
+              ]
+            },
+            {
+              "id": "lie-down",
+              "gloss": "lie down (to rest)",
+              "definition": "Lying down, set against going on one’s way: the whole of a man’s life, at rest and in motion.",
+              "evidence": [
+                {
+                  "ref": "Psa.139.3",
+                  "role": "defining",
+                  "note": "“My path (אָרְחִי) and my lying down (וְרִבְעִי) you sift, and are acquainted with all my ways”, as “my sitting down and my rising up” in 139:2."
+                }
+              ],
+              "cognate_ids": [
+                "arc-reba-lie",
+                "syc-reba-lie",
+                "ar-rabaa-abide"
+              ]
+            },
+            {
+              "id": "lie-with-beast",
+              "gloss": "lie with, mate with (a beast)",
+              "definition": "Of a woman giving herself to a beast to couple with it, forbidden on pain of death.",
+              "evidence": [
+                {
+                  "ref": "Lev.20.16",
+                  "role": "defining",
+                  "note": "“A woman who approaches any beast to lie with it (לְרִבְעָה אֹתָהּ), you shall kill the woman and the beast.”"
+                },
+                {
+                  "ref": "Lev.18.23",
+                  "role": "defining",
+                  "note": "“With any beast you shall not give your lying (שְׁכָבְתְּךָ) … nor shall a woman stand before a beast to lie with it (לְרִבְעָהּ): it is confusion”: רָבַע beside שְׁכָבָה."
+                }
+              ],
+              "cognate_ids": [
+                "arc-reba-lie",
+                "syc-reba-lie",
+                "ar-rabaa-abide"
               ]
             }
           ]
@@ -1380,6 +1420,33 @@
               "kin": [
                 "foursquare-ordinal",
                 "sides"
+              ],
+              "cognate_ids": [
+                "ar-murabba",
+                "akk-rebitu"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "hiphil",
+          "gloss": "let (cattle) breed",
+          "senses": [
+            {
+              "id": "let-breed",
+              "gloss": "cause to couple, let breed",
+              "definition": "Make cattle couple: forbidden with two kinds.",
+              "evidence": [
+                {
+                  "ref": "Lev.19.19",
+                  "role": "defining",
+                  "note": "“You shall not let your cattle breed (לֹא־תַרְבִּיעַ) two kinds; you shall not sow your field with two kinds”: mixing kinds in beasts, seed and cloth."
+                }
+              ],
+              "cognate_ids": [
+                "arc-reba-lie",
+                "syc-reba-lie",
+                "ar-rabaa-abide"
               ]
             }
           ]
@@ -1403,90 +1470,6 @@
         }
       ],
       "usage": {
-        "opposites": [
-          {
-            "lemma": "עָגֹל",
-            "note": "Round: the panels were square, not round.",
-            "evidence": [
-              {
-                "ref": "1Ki.7.31",
-                "role": "defining"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "word_id": 7,
-      "lemma": "רָבַע",
-      "pos": "verb",
-      "gloss": "lie down; (of beasts) couple, mate",
-      "bdb": [
-        "t.am.aa"
-      ],
-      "cognate_ids": [
-        "arc-reba-lie",
-        "syc-reba-lie",
-        "ar-rabaa-abide"
-      ],
-      "summary": "Lying down, of a man at rest (Psa 139:3), and lying with, of beasts mating: the law forbids a woman to come to a beast to lie with it (Lev 18:23; 20:16), and the hiphil is to let cattle breed with another kind (Lev 19:19). Aramaic and Syriac רְבַע “lie, couch” are the same word. How this sense is tied to the number four is not clear; it is kept here as the same spelling.",
-      "stems": [
-        {
-          "stem": "qal",
-          "gloss": "lie down; lie with (a beast)",
-          "senses": [
-            {
-              "id": "lie-down",
-              "gloss": "lie down (to rest)",
-              "definition": "Lying down, set against going on one’s way: the whole of a man’s life, at rest and in motion.",
-              "evidence": [
-                {
-                  "ref": "Psa.139.3",
-                  "role": "defining",
-                  "note": "“My path (אָרְחִי) and my lying down (וְרִבְעִי) you sift, and are acquainted with all my ways”, as “my sitting down and my rising up” in 139:2."
-                }
-              ]
-            },
-            {
-              "id": "lie-with-beast",
-              "gloss": "lie with, mate with (a beast)",
-              "definition": "Of a woman giving herself to a beast to couple with it, forbidden on pain of death.",
-              "evidence": [
-                {
-                  "ref": "Lev.20.16",
-                  "role": "defining",
-                  "note": "“A woman who approaches any beast to lie with it (לְרִבְעָה אֹתָהּ), you shall kill the woman and the beast.”"
-                },
-                {
-                  "ref": "Lev.18.23",
-                  "role": "defining",
-                  "note": "“With any beast you shall not give your lying (שְׁכָבְתְּךָ) … nor shall a woman stand before a beast to lie with it (לְרִבְעָהּ): it is confusion”: רָבַע beside שְׁכָבָה."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "stem": "hiphil",
-          "gloss": "let (cattle) breed",
-          "senses": [
-            {
-              "id": "let-breed",
-              "gloss": "cause to couple, let breed",
-              "definition": "Make cattle couple: forbidden with two kinds.",
-              "evidence": [
-                {
-                  "ref": "Lev.19.19",
-                  "role": "defining",
-                  "note": "“You shall not let your cattle breed (לֹא־תַרְבִּיעַ) two kinds; you shall not sow your field with two kinds”: mixing kinds in beasts, seed and cloth."
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "usage": {
         "parallels": [
           {
             "lemma": "שָׁכַב",
@@ -1500,6 +1483,16 @@
           }
         ],
         "opposites": [
+          {
+            "lemma": "עָגֹל",
+            "note": "Round: the panels were square, not round.",
+            "evidence": [
+              {
+                "ref": "1Ki.7.31",
+                "role": "defining"
+              }
+            ]
+          },
           {
             "lemma": "אֹרַח",
             "note": "The path, going on one’s way, against lying down at rest.",
@@ -2490,5 +2483,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Leviticus 23 (בְּאַרְבָּעָה עָשָׂר, Lev 23:5; רְבִיעִת הַהִין, Lev 23:13); no word of the root occurs in Numbers 10. Root key רבע as the database keys it (BDB t.al, t.am; Aramaic xt.ad). Keys claimed: t.al.ab (four; its tokens include the place name קִרְיַת אַרְבַּע by spelling), a.fm.al and xa.be.ag (zero-token “see רבע” cross-references), t.al.ad, t.al.ah, t.al.ai, t.al.af, t.al.ag, t.al.ae (square), t.am.aa (lie down), xt.ad.ab (Aramaic four; also counts many Hebrew tokens of the same spelling, so its use count is far too high), xt.ad.ac (Aramaic fourth; only Dan 7:19, 23; Dan 2:40, 3:25 and 7:7 are spelled differently and not keyed to it). Word summaries no longer mention these key counts (moved here 2026-12-01). The syc אַרְבְּעָא sense “fourteen; four hundred; fourfold” cites Mat 1:17 and Gal 2:1, whose אַרְבַּעֵסרֵא is SEDRA lexeme 270, since entered as its own word אַרבּתַֿעסַר; and Act 7:6 אַרבַּעמָאא is lexeme 269. Left unclaimed: t.am.ab רֶבַע, Reba king of Midian (Num 31:8; Jos 13:21), a person, for names/ (not written in this task; its key also takes the tokens of רֶבַע “quarter” in Exo 29:40 and 1Sa 9:8 by spelling); t.al.ac and s.dc.ak, the place קִרְיַת אַרְבַּע (Kiriath-arba, Hebron) and BDB’s אַרְבַּע “see קִרְיַת א׳”; Arba the man (Jos 14:15; 15:13; 21:11) is not written either. Two older roots or one: BDB files רָבַע “lie down” (t.am) apart from the root of four (t.al); the Arabic, Ugaritic, Sabaic and Ge’ez cognates of four all show ʿ, and Arabic rabaʿa “abide” (possible for “lie down”) also shows ʿ, so no split by sound is shown; SEDRA likewise files Syriac ܪܒܥ “lie down” (root 1724) apart from four (root 202). Num 23:10 רֹבַע: read “quarter” (Israel’s four camps, Num 2; Sabaic rbʿn “clan division”); Akkadian tarbuʾtu “dust” recorded as possible. 1Ki 6:33 מֵאֵת רְבִעִית left unexplained. Ezk 48:20 רְבִיעִית “foursquare” kept under the ordinal as BDB files it. Peshitta words checked against SEDRA’s word tables (BFBS.TXT): lexemes 267 (four), 268 (forty), 269 (four hundred: Act 5:36; 7:6), 270 (fourteen: Mat 1:17; Act 27:27, 33; 2Co 12:2; Gal 2:1), 271 (foursquare, Rev 21:16), 272 (fourth: Mat 14:25; Mrk 6:48; Luk 3:1), 274 (a liquid measure, Jhn 2:6; since entered as רֵבֿעָא), 275 (fourth part, Rev 6:8). The Peshitta’s reading at Luk 19:8 (fourfold) and Mrk 2:3 is from the lexeme index, not checked word by word. MACULA-LXX’s lemma column gives ἑκατόν for τεσσαράκοντα; counts are from the surface Greek. Segert pp. 180, 200, Krahmalkov pp. 69–70, 440 and Biella pp. 477–478 read from the OCR or text layer only; check the page images. Ge’ez from Wiktionary only; Dillmann and Leslau not consulted, nor DULAT or CAD. Open questions: (1) the day-for-a-year doctrine states the principle generally from Num 14:34 and Ezk 4:6; (2) gathered-from-four-corners reads Isa 11:12 and Ezk 37 of Christ’s gathering of Israel; (3) whether רָבַע “lie down” belongs to this root at all."
+  "note": "Drafted 2026-11-13 for Leviticus 23 (בְּאַרְבָּעָה עָשָׂר, Lev 23:5; רְבִיעִת הַהִין, Lev 23:13); no word of the root occurs in Numbers 10. Root key רבע as the database keys it (BDB t.al, t.am; Aramaic xt.ad). Keys claimed: t.al.ab (four; its tokens include the place name קִרְיַת אַרְבַּע by spelling), a.fm.al and xa.be.ag (zero-token “see רבע” cross-references), t.al.ad, t.al.ah, t.al.ai, t.al.af, t.al.ag, t.al.ae (square), t.am.aa (lie down), xt.ad.ab (Aramaic four; also counts many Hebrew tokens of the same spelling, so its use count is far too high), xt.ad.ac (Aramaic fourth; only Dan 7:19, 23; Dan 2:40, 3:25 and 7:7 are spelled differently and not keyed to it). Word summaries no longer mention these key counts (moved here 2026-12-01). The syc אַרְבְּעָא sense “fourteen; four hundred; fourfold” cites Mat 1:17 and Gal 2:1, whose אַרְבַּעֵסרֵא is SEDRA lexeme 270, since entered as its own word אַרבּתַֿעסַר; and Act 7:6 אַרבַּעמָאא is lexeme 269. Left unclaimed: t.am.ab רֶבַע, Reba king of Midian (Num 31:8; Jos 13:21), a person, for names/ (not written in this task; its key also takes the tokens of רֶבַע “quarter” in Exo 29:40 and 1Sa 9:8 by spelling); t.al.ac and s.dc.ak, the place קִרְיַת אַרְבַּע (Kiriath-arba, Hebron) and BDB’s אַרְבַּע “see קִרְיַת א׳”; Arba the man (Jos 14:15; 15:13; 21:11) is not written either. Two older roots or one: BDB files רָבַע “lie down” (t.am) apart from the root of four (t.al); the Arabic, Ugaritic, Sabaic and Ge’ez cognates of four all show ʿ, and Arabic rabaʿa “abide” (possible for “lie down”) also shows ʿ, so no split by sound is shown; SEDRA likewise files Syriac ܪܒܥ “lie down” (root 1724) apart from four (root 202). Num 23:10 רֹבַע: read “quarter” (Israel’s four camps, Num 2; Sabaic rbʿn “clan division”); Akkadian tarbuʾtu “dust” recorded as possible. 1Ki 6:33 מֵאֵת רְבִעִית left unexplained. Ezk 48:20 רְבִיעִית “foursquare” kept under the ordinal as BDB files it. Peshitta words checked against SEDRA’s word tables (BFBS.TXT): lexemes 267 (four), 268 (forty), 269 (four hundred: Act 5:36; 7:6), 270 (fourteen: Mat 1:17; Act 27:27, 33; 2Co 12:2; Gal 2:1), 271 (foursquare, Rev 21:16), 272 (fourth: Mat 14:25; Mrk 6:48; Luk 3:1), 274 (a liquid measure, Jhn 2:6; since entered as רֵבֿעָא), 275 (fourth part, Rev 6:8). The Peshitta’s reading at Luk 19:8 (fourfold) and Mrk 2:3 is from the lexeme index, not checked word by word. MACULA-LXX’s lemma column gives ἑκατόν for τεσσαράκοντα; counts are from the surface Greek. Segert pp. 180, 200, Krahmalkov pp. 69–70, 440 and Biella pp. 477–478 read from the OCR or text layer only; check the page images. Ge’ez from Wiktionary only; Dillmann and Leslau not consulted, nor DULAT or CAD. Open questions: (1) the day-for-a-year doctrine states the principle generally from Num 14:34 and Ezk 4:6; (2) gathered-from-four-corners reads Isa 11:12 and Ezk 37 of Christ’s gathering of Israel; (3) whether רָבַע “lie down” belongs to this root at all.\n\nMerged 2026-12-29: the verb רָבַע is one word (6), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 7."
 }
