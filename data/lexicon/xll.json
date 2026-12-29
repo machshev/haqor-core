@@ -3,9 +3,9 @@
   "root": "שלל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "spoil",
-  "summary": "שָׁלָל is spoil taken in victory.",
+  "updated": "2026-12-29",
+  "gloss": "pull away: draw out (stalks from a sheaf); carry off as spoil, plunder; spoil; stripped",
+  "summary": "To pull a thing away from where it is held. In Boaz’s field it is said of stalks pulled out of the bundles for Ruth to glean (Rut 2:16). In war it is what a conqueror does to the conquered, pulling their goods away from them, and שָׁלָל, spoil, is what he carries off: women, children, cattle and all that is in the city (Deu 20:14). The oldest cognates know the warlike side, Akkadian šalālu “carry off, plunder” and Ugaritic šll “plunder”. Arabic salla, “draw a thing out gently, as a sword from its sheath”, has the plain act.\n\nThe one plundered is left stripped: שׁוֹלָל stands beside “naked” (Mic 1:8), and counsellors and priests are led away so (Job 12:17, 19). That “spoil” and “draw out” are one root is a reading that joins the verse in Ruth to the rest; no verse uses both together.",
   "words": [
     {
       "word_id": 0,
@@ -16,11 +16,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "spoil",
+      "summary": "What is pulled away from the beaten and carried off by the victor.",
       "senses": [
         {
           "id": "spoil",
           "gloss": "spoil",
-          "definition": "The women at home divide the spoil after Yahweh gives the word.",
+          "definition": "The goods carried off from a beaten enemy, brought home and shared out. In the psalm the women at home divide it.",
           "evidence": [
             {
               "ref": "Psa.68.13",
@@ -38,7 +39,7 @@
       "word_id": 1,
       "lemma": "שָׁלַל",
       "pos": "verb",
-      "gloss": "plunder",
+      "gloss": "plunder, carry off as spoil",
       "bdb": [
         "v.dr.aa"
       ],
@@ -50,7 +51,7 @@
             {
               "id": "plunder",
               "gloss": "plunder",
-              "definition": "To take property by force as spoil.",
+              "definition": "To pull away by force what belongs to others and carry it off as spoil.",
               "evidence": [
                 {
                   "ref": "Ezk.38.12",
@@ -67,12 +68,12 @@
         },
         {
           "stem": "hithpolel",
-          "gloss": "be stripped of spoil",
+          "gloss": "be stripped, be plundered",
           "senses": [
             {
               "id": "be-stripped-of-spoil",
-              "gloss": "be stripped of spoil",
-              "definition": "The stouthearted lie stripped of their strength or plunder as the warriors sink into sleep and their hands fail them.",
+              "gloss": "be stripped, be plundered",
+              "definition": "To be stripped as the plundered are: the strong of heart lose all they had and sleep, and cannot find their hands to fight.",
               "evidence": [
                 {
                   "ref": "Psa.76.6",
@@ -88,7 +89,8 @@
       "word_id": 2,
       "lemma": "שָׁלַל",
       "pos": "verb",
-      "gloss": "draw out",
+      "gloss": "draw out, pull out",
+      "summary": "Only in Rut 2:16, where the verb is doubled for force. It is the plain act behind plundering: to pull a thing out from the rest.",
       "bdb": [
         "v.dq.aa"
       ],
@@ -100,7 +102,7 @@
             {
               "id": "draw-out",
               "gloss": "draw out",
-              "definition": "To draw out or take away.",
+              "definition": "To pull out from what holds it: stalks pulled from the bundles and left for Ruth to glean.",
               "evidence": [
                 {
                   "ref": "Rut.2.16",
@@ -120,6 +122,7 @@
       "lemma": "שׁוֹלָל",
       "pos": "adjective",
       "gloss": "stripped",
+      "summary": "The state of one from whom everything has been pulled away. Micah says it beside “naked” (Mic 1:8).",
       "bdb": [
         "v.dq.ab"
       ],
@@ -127,7 +130,7 @@
         {
           "id": "stripped",
           "gloss": "stripped",
-          "definition": "Counselors and priests lose the trappings of their position and are led away stripped.",
+          "definition": "Stripped of what one had, as the plundered are. Counsellors and priests are led away so, without their robes or their standing.",
           "evidence": [
             {
               "ref": "Job.12.17",
@@ -142,7 +145,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.",
+  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Rests on Rut 2:16 beside the plunder words, with Akkadian “carry off” (oldest) nearest to a common meaning. Only Arabic has “draw out” outside Hebrew, so the bridge is rated fair. Sabaic ṯll “plunder” would point to another sound and is left as possible. Isa 59:15 מִשְׁתּוֹלֵל (“makes himself plunder”) could be added to the hithpolel; Jer 21:9 (life as spoil) to the noun; Mic 1:8 to שׁוֹלָל. Compare שלפ “draw out” and נשל “take off”, whether by chance or not is open.",
   "cognates": [
     {
       "id": "uga-sll",

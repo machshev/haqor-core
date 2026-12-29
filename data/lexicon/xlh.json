@@ -3,12 +3,12 @@
   "root": "שלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalms"
   ],
-  "gloss": "ease, quiet",
-  "summary": "Ease may describe secure prosperity or quietness. The verb also means to be at ease and, in a homograph, to draw out.",
+  "gloss": "be at rest, untroubled: ease, quiet, prosperity; too much at ease, neglect; draw out; afterbirth",
+  "summary": "To be at rest, with nothing to trouble one. Job sets the verb beside being quiet and resting, and against the trouble that comes (Job 3:26), and a nation at ease lives secure without doors or bars (Jer 49:31). Ugaritic šlw is “rest, repose”.\n\nFrom rest comes prosperity, the state of those whom nothing disturbs (Psa 122:6–7; Dan 4:1, 24). It can be good, or it can be the false security that ruins fools (Pro 1:32). From rest too comes neglect: one who is too much at ease lets his duty go. Jewish Aramaic uses the one verb for being at ease and for neglecting, and the Aramaic of Ezra has the noun for a duty left undone (Ezr 4:22; 6:9).\n\nTwo words do not fit. “Draw out” (Job 27:8) is a separate word in the same spelling. The afterbirth is what comes out from the mother (Deu 28:57). It might go with drawing out, but no verse says so, and neither is shown to belong with ease.",
   "words": [
     {
       "word_id": 0,
@@ -17,16 +17,16 @@
         "v.dj.aa"
       ],
       "pos": "verb",
-      "gloss": "be at ease",
+      "gloss": "be at rest, at ease",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "be quiet, at ease",
+          "gloss": "be at rest, untroubled, at ease",
           "senses": [
             {
               "id": "be-quiet-at-ease",
-              "gloss": "be quiet, at ease",
-              "definition": "In his ease the psalmist thought he would never be shaken.",
+              "gloss": "be at rest, at ease, prosper",
+              "definition": "To live untroubled, with nothing to disturb or threaten. It may be the peace asked for those who love Jerusalem, or the ease of the wicked that puzzles the righteous.",
               "evidence": [
                 {
                   "ref": "Psa.30.7",
@@ -60,7 +60,7 @@
         {
           "id": "quiet-at-ease",
           "gloss": "quiet, at ease",
-          "definition": "A person at ease enjoys apparent security.",
+          "definition": "Untroubled and secure, or thinking oneself so: of a man who dies in full ease, of a city or nation that feels safe, of the wicked who are always at ease.",
           "evidence": [
             {
               "ref": "Job.12.6",
@@ -89,7 +89,7 @@
         {
           "id": "quietness-ease",
           "gloss": "quietness, ease",
-          "definition": "Quietness can become presumption when Yahweh hides his face.",
+          "definition": "The state of being untroubled: peace in a home or a city, and also the false security of those who think nothing can touch them.",
           "evidence": [
             {
               "ref": "Psa.30.7",
@@ -121,7 +121,7 @@
         {
           "id": "ease-prosperity",
           "gloss": "ease, prosperity",
-          "definition": "Prosperity is a settled condition.",
+          "definition": "The untroubled state of one who prospers. In it the psalmist thought he would never be shaken.",
           "evidence": [
             {
               "ref": "Psa.30.7",
@@ -147,7 +147,7 @@
         {
           "id": "quietness",
           "gloss": "quietness",
-          "definition": "The noun names quietness.",
+          "definition": "Quiet, away from others: Joab takes Abner aside to speak with him “in quiet” (2Sa 3:27).",
           "evidence": [
             {
               "ref": "Job.21.23",
@@ -171,11 +171,12 @@
       ],
       "pos": "noun",
       "gloss": "draw out",
+      "summary": "A word apart. It is read at Job 27:8, of God taking away a man’s life. Nothing ties it to being at rest.",
       "senses": [
         {
           "id": "draw-out",
           "gloss": "draw out",
-          "definition": "A separate homograph describes drawing out or extracting.",
+          "definition": "To draw out or take away: God takes away the life of the godless (Job 27:8).",
           "evidence": [
             {
               "ref": "Job.21.23",
@@ -196,11 +197,12 @@
       ],
       "pos": "noun",
       "gloss": "afterbirth",
+      "summary": "What comes out from the mother after the child (Deu 28:57). Older and later languages share the word, but none shows a tie to ease.",
       "senses": [
         {
           "id": "afterbirth",
           "gloss": "afterbirth",
-          "definition": "The afterbirth is expelled after birth.",
+          "definition": "What comes out from the mother after the child is born (Deu 28:57).",
           "evidence": [
             {
               "ref": "Job.3.16",
@@ -223,6 +225,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "neglect",
+      "summary": "The other side of ease: being so untroubled about a duty that it is left undone. Jewish Aramaic has both meanings in one verb.",
       "gender": "f",
       "bdb": [
         "xv.aq.ac"
@@ -231,7 +234,7 @@
         {
           "id": "neglect",
           "gloss": "neglect",
-          "definition": "Failure to attend to a duty. The officials must take care that the order is carried out.",
+          "definition": "Failure to attend to a duty, from being too much at ease about it. The officials must take care that the order is carried out.",
           "evidence": [
             {
               "ref": "Ezr.4.22",
@@ -263,7 +266,7 @@
         {
           "id": "at-ease",
           "gloss": "at ease",
-          "definition": "Living securely and undisturbed. The king describes himself at ease in his house before the dream.",
+          "definition": "At rest and undisturbed, as the king was in his house before the dream alarmed him.",
           "evidence": [
             {
               "ref": "Dan.4.1",
@@ -539,5 +542,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The brief combines quietness and extraction under two roots with shared spelling. Shiloh and Shelah are proper names. This is Judah’s son. The ancestor of Eber in Genesis 10:24 has a final ḥeth."
+  "note": "The brief combines quietness and extraction under two roots with shared spelling. Shiloh and Shelah are proper names. This is Judah’s son. The ancestor of Eber in Genesis 10:24 has a final ḥeth.\n\nRoot idea (2026-12-29): The idea rests on Job 3:26 (three verbs of resting against רֹגֶז), Jer 49:31, Ugaritic šlw and Jewish Aramaic šəlē, where ease runs into neglect as in Ezr 4:22. The niphal of 2Ch 29:11 (“do not be negligent”) and the hiphil of 2Ki 4:28 (“do not lull/deceive me”) show the same turn in Hebrew and have no sense here. A wider idea “be slack, let loose”, covering drawing out and the afterbirth, was weighed and not claimed.\nWrong verses to fix: שְׁלִי “quietness” cites Job 21:23, but its verse is 2Sa 3:27; שָׁלָה “draw out” cites Job 21:23, but its verse is Job 27:8; שִׁלְיָה cites Job 3:16, but its verse is Deu 28:57. The verb’s Psa 30:7 and Job 21:23 are the noun and the adjective (verb: Job 3:26; 12:6; Psa 122:6; Jer 12:1; Lam 1:5); the adjective’s Job 12:6 is the verb (adjective: Job 21:23; Jer 49:31; Psa 73:12; Zec 7:7); שַׁלְוָה’s Psa 30:7 is the noun of W3 (add Psa 122:7; Pro 17:1; Dan 8:25). “Draw out” is labelled a noun but is a verb."
 }

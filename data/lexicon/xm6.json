@@ -3,27 +3,27 @@
   "root": "שמט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "let lie fallow",
-  "summary": "To relinquish the use of the land in the seventh year, leaving its produce for the poor and the animals.",
+  "updated": "2026-12-29",
+  "gloss": "let go, let drop: leave the land in the seventh year; release of debts; (Syriac) draw a sword",
+  "summary": "To let go of a thing so that it drops, or to pull it loose. The men at the window let Jezebel drop (2Ki 9:33). The law says it of the hand: the creditor is to let his hand go of what he has lent (Deu 15:2–3). Akkadian šamāṭu, “tear away, pluck off”, and Aramaic šəmaṭ, “loosen, pull away”, show the same act from the side of pulling.\n\nIn the seventh year Israel lets go twice over: of the land, which is left alone and its produce left to the poor and the animals (Exo 23:11), and of debts. The second is שְׁמִטָּה, the release, literally a letting drop. In the Peshitta the verb is to pull a sword loose from its sheath (Mat 26:51).",
   "words": [
     {
       "word_id": 0,
       "lemma": "שָׁמַט",
       "pos": "verb",
-      "gloss": "let lie fallow",
+      "gloss": "let go, let drop, leave alone",
       "bdb": [
         "v.dz.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "let lie fallow",
+          "gloss": "let go, let drop; leave (land) alone",
           "senses": [
             {
               "id": "let-lie-fallow",
-              "gloss": "let lie fallow",
-              "definition": "To relinquish the use of the land in the seventh year, leaving its produce for the poor and the animals.",
+              "gloss": "let go, let lie fallow",
+              "definition": "To let the land go in the seventh year: not to work it or claim its produce, but to leave that for the poor and the animals.",
               "evidence": [
                 {
                   "ref": "Exo.23.11",
@@ -42,7 +42,7 @@
       "word_id": 1,
       "lemma": "שְׁמִטָּה",
       "pos": "noun",
-      "gloss": "release of debts",
+      "gloss": "release (of debts), a letting go",
       "bdb": [
         "v.dz.ab"
       ],
@@ -51,7 +51,7 @@
         {
           "id": "release-of-debts",
           "gloss": "release of debts",
-          "definition": "The remission proclaimed at the end of seven years, when a creditor releases a claim against a fellow Israelite.",
+          "definition": "The letting go of debts, proclaimed at the end of seven years. The creditor lets his hand go of what a fellow Israelite owes him and does not press for it.",
           "evidence": [
             {
               "ref": "Deu.15.1",
@@ -81,7 +81,8 @@
       "lemma": "שמַט",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "draw",
+      "gloss": "draw (a sword)",
+      "summary": "The pulling side of the same act: a sword is pulled loose from its sheath.",
       "stems": [
         {
           "stem": "peal",
@@ -90,7 +91,7 @@
             {
               "id": "syriac-draw",
               "gloss": "draw",
-              "definition": "To pull a sword out for use.",
+              "definition": "To pull a sword loose from its sheath for use.",
               "evidence": [
                 {
                   "ref": "Mat.26.51",
@@ -181,5 +182,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Deu 15:2–3 (שָׁמוֹט … יָדוֹ; תַּשְׁמֵט יָדֶךָ) and 2Ki 9:33, with Akkadian oldest. Other uses without a sense here: 2Ki 9:33 throw down; 2Sa 6:6 = 1Ch 13:9 of the oxen (stumble, or break loose); Psa 141:6 judges thrown down; Jer 17:4 lose hold of an inheritance; Deu 15:3 hiphil. The Targum’s “rest, lie fallow” may follow the Hebrew and carries nothing."
 }

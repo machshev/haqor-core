@@ -3,27 +3,27 @@
   "root": "שקע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
-  "gloss": "subside, clear water",
-  "summary": "To sink or die down. The fire abates when Moses intercedes for the people.",
+  "updated": "2026-12-29",
+  "gloss": "sink down: die down (of fire), subside; settle; clear water, whose mud has settled",
+  "summary": "To sink down and settle. The land rises and sinks like the Nile (Amo 9:5), Babylon sinks like the stone thrown in the river and does not rise (Jer 51:64), and Yahweh makes troubled waters settle (Ezk 32:14). Aramaic šəqaʿ is the same, “sink, subside”. A fire sinks when it dies down, as when Moses prays for the people (Num 11:2). מִשְׁקָע is settled water, clear because its mud has sunk to the bottom (Ezk 34:18).",
   "words": [
     {
       "word_id": 0,
       "lemma": "שָׁקַע",
       "pos": "verb",
-      "gloss": "subside",
+      "gloss": "sink, subside",
       "bdb": [
         "v.fr.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "subside",
+          "gloss": "sink, subside, die down",
           "senses": [
             {
               "id": "subside",
-              "gloss": "subside",
-              "definition": "To sink or die down. The fire abates when Moses intercedes for the people.",
+              "gloss": "sink down, die down",
+              "definition": "To sink down until it is still. The fire that burned among the people dies down when Moses prays.",
               "evidence": [
                 {
                   "ref": "Num.11.2",
@@ -42,13 +42,13 @@
       "word_id": 1,
       "lemma": "מִשְׁקָע",
       "pos": "noun",
-      "gloss": "clear water",
+      "gloss": "settled, clear water",
       "gender": "m",
       "senses": [
         {
           "id": "clear-water",
-          "gloss": "clear water",
-          "definition": "Water whose sediment has settled. The strong sheep drink it clear, then muddy what remains with their feet.",
+          "gloss": "settled, clear water",
+          "definition": "Water left still until its mud has sunk and it is clear. The strong sheep drink it, then muddy what remains with their feet.",
           "evidence": [
             {
               "ref": "Ezk.34.18",
@@ -79,5 +79,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Shown by Hebrew itself. Uses without a sense here: Amo 8:8; 9:5; Jer 51:64 (qal, niphal, sink); Ezk 32:14 (hiphil, make settle); Job 40:25 (press down the tongue with a cord)."
 }

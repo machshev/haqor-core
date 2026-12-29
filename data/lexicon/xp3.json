@@ -3,15 +3,15 @@
   "root": "שפע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "abundance",
-  "summary": "A plentiful supply. The blessing speaks of drawing on the wealth of the seas alongside treasures hidden in sand.",
+  "updated": "2026-12-29",
+  "gloss": "overflow: abundance, a flood (of water, camels, men); (Syriac) pour out, overflowing",
+  "summary": "To overflow, as water does. Job has the noun for a flood that covers a man (Job 22:11; 38:34), and Aramaic šəp̄aʿ is “flow, overflow”. What comes in such plenty is named from it: the abundance of the seas (Deu 33:19), and a mass of camels, horses or men that comes on like a flood (Isa 60:6; Ezk 26:10; 2Ki 9:17). The Peshitta has the act itself, pouring out oil or blood, and the measure so full that it runs over (Mat 26:7; Heb 9:22; Luk 6:38).",
   "words": [
     {
       "word_id": 0,
       "lemma": "שֶׁפַע",
       "pos": "noun",
-      "gloss": "abundance",
+      "gloss": "abundance, overflow",
       "bdb": [
         "v.fk.ab"
       ],
@@ -20,7 +20,7 @@
         {
           "id": "abundance",
           "gloss": "abundance",
-          "definition": "A plentiful supply. The blessing speaks of drawing on the wealth of the seas alongside treasures hidden in sand.",
+          "definition": "Plenty that overflows. The blessing speaks of drawing on the wealth of the seas alongside treasures hidden in the sand.",
           "evidence": [
             {
               "ref": "Deu.33.19",
@@ -38,7 +38,8 @@
       "word_id": 1,
       "lemma": "שִׁפְעָה",
       "pos": "noun",
-      "gloss": "crowd, company",
+      "gloss": "mass, flood (of men, animals, water)",
+      "summary": "Used of water that covers a man (Job 22:11) and of men, camels or horses that come on in a mass.",
       "bdb": [
         "v.fk.ac"
       ],
@@ -46,8 +47,8 @@
       "senses": [
         {
           "id": "crowd-company",
-          "gloss": "crowd, company",
-          "definition": "A mass of people seen approaching together. The watchman at Jezreel used the word for Jehu's company before he could identify it.",
+          "gloss": "mass, crowd, company",
+          "definition": "A mass of people coming on together like a flood. The watchman at Jezreel uses the word for Jehu's company before he can tell who it is.",
           "evidence": [
             {
               "ref": "2Ki.9.17",
@@ -62,16 +63,16 @@
       "lemma": "שפַֿע",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "pour",
+      "gloss": "pour out",
       "stems": [
         {
           "stem": "aphel",
-          "gloss": "pour",
+          "gloss": "pour out",
           "senses": [
             {
               "id": "syriac-pour",
               "gloss": "pour",
-              "definition": "To empty liquid from a vessel onto someone or something.",
+              "definition": "To let a liquid flow out of its vessel onto someone or something, as the perfumed oil on the head of Jesus.",
               "evidence": [
                 {
                   "ref": "Mat.26.7",
@@ -97,7 +98,7 @@
         {
           "id": "syriac-overflowing",
           "gloss": "overflowing",
-          "definition": "Full beyond the rim. Jesus describes the abundant measure poured into the laps of those who give.",
+          "definition": "So full that it runs over the rim: the measure given back to those who give.",
           "evidence": [
             {
               "ref": "Luk.6.38",
@@ -122,7 +123,7 @@
         {
           "id": "syriac-shedding-pouring-out",
           "gloss": "shedding, pouring out",
-          "definition": "The outflow of a liquid. Hebrews speaks of blood being shed in connection with forgiveness.",
+          "definition": "The flowing out of a liquid: of blood, without which there is no forgiveness.",
           "evidence": [
             {
               "ref": "Heb.9.22",
@@ -173,5 +174,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Job 22:11 and 38:34 (שִׁפְעַת מַיִם) show the water behind the crowd. No older cognate than Aramaic is recorded. שִׁפְעָה could take a second sense, “flood of water”, with those two verses, and Isa 60:6, Ezk 26:10 for the crowd."
 }

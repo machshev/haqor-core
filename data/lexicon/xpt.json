@@ -3,12 +3,12 @@
   "root": "שפת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalms-21-30"
   ],
-  "gloss": "set, place",
-  "summary": "To set or place, especially beside fire. Psalm 22 pictures the sufferer being set in the dust of death, while Ezekiel and Isaiah use the root for what Yahweh establishes.",
+  "gloss": "set down in place: put a pot on the fire; establish; a pair of sheepfolds or hearths; refuse heap",
+  "summary": "To set a thing down in its place. The homely use is putting a pot on the fire (2Ki 4:38; Ezk 24:3), and Mandaic špt has just these two meanings, “set in place, put over a fire”. From it the sufferer of Psalm 22 says he is laid in the dust of death, and Isaiah that Yahweh will set peace in place for his people (Isa 26:12).\n\nThe nouns are less sure. שְׁפַתַּיִם and מִשְׁפְּתַיִם are a pair of things between which one lies or sits. They may be hearths where pots are set or folds set up for the flock. אַשְׁפֹּת, the refuse heap, would be where rubbish is put down, but no verse shows that it belongs to the verb.",
   "words": [
     {
       "word_id": 0,
@@ -17,16 +17,16 @@
         "v.fe.ab"
       ],
       "pos": "verb",
-      "gloss": "set",
+      "gloss": "set down, set in place",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "set, place",
+          "gloss": "set down, set in place",
           "senses": [
             {
               "id": "set-in-place",
-              "gloss": "set in place",
-              "definition": "The speaker says that he is set in the dust of death.",
+              "gloss": "lay, set down",
+              "definition": "To set someone down in a place and leave him there. The sufferer says he is laid in the dust of death.",
               "evidence": [
                 {
                   "ref": "Psa.22.16",
@@ -36,8 +36,8 @@
             },
             {
               "id": "set-a-pot",
-              "gloss": "set a pot",
-              "definition": "Ezekiel commands the pot to be set on the fire, and Isaiah attributes established works to Yahweh.",
+              "gloss": "set (a pot) on; establish",
+              "definition": "To put a pot in its place over the fire, as Ezekiel is told to do. In Isaiah, to establish: Yahweh will set peace in place for his people.",
               "evidence": [
                 {
                   "ref": "Ezk.24.3"
@@ -123,6 +123,7 @@
       "lemma": "אַשְׁפֹּת",
       "pos": "noun",
       "gloss": "refuse heap",
+      "summary": "The heap where the poor sit (1Sa 2:8). How it goes with the verb is not shown.",
       "bdb": [
         "v.fe.ac"
       ],
@@ -130,7 +131,7 @@
         {
           "id": "refuse-heap",
           "gloss": "refuse heap",
-          "definition": "The needy are lifted from the refuse heap to sit among princes.",
+          "definition": "The heap where refuse is thrown, and where the destitute sit. The needy are lifted from it to sit among princes.",
           "evidence": [
             {
               "ref": "1Sa.2.8",
@@ -223,5 +224,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Psalm 22 form תִּשְׁפְּתֵנִי is a Qal imperfect with object suffix, “you set/place me”. Ezekiel 24:3 uses the same root for setting a cooking pot, and Isaiah 26:12 uses the related passive placement idea. The earlier morphology warning is resolved."
+  "note": "The Psalm 22 form תִּשְׁפְּתֵנִי is a Qal imperfect with object suffix, “you set/place me”. Ezekiel 24:3 uses the same root for setting a cooking pot, and Isaiah 26:12 uses the related passive placement idea. The earlier morphology warning is resolved.\n\nRoot idea (2026-12-29): The verb’s idea rests on its Hebrew objects and on Mandaic špt; the older ṯ words for setting a pot on hearth-stones lack the final t and are only possible. The old definition said Isaiah “attributes established works to Yahweh”; the verb’s object there is peace (תִּשְׁפֹּת שָׁלוֹם), so it was corrected. 2Ki 4:38 could be cited for the pot. אַשְׁפֹּת may have a root of its own."
 }

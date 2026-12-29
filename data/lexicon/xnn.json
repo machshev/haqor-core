@@ -3,14 +3,14 @@
   "root": "שננ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "body",
     "teaching",
     "trade"
   ],
-  "gloss": "tooth, sharpen, ivory",
-  "summary": "The same noun denotes a tooth, a toothlike crag and ivory. A sharp edge gives the Psalms an image for hurtful speech, while Deuteronomy calls for instruction that stays with a child.",
+  "gloss": "tooth: crag, ivory; sharpen, whet; teach by repeated strokes; biting taunt",
+  "summary": "A tooth, and what is sharp like one. The noun is the tooth of a man or beast, a crag that juts up like a tooth (1Sa 14:4), and ivory, which is tusk. Akkadian šinnu is likewise “tooth” and “ivory”, and also the point or blade of a tool. The verb is to put an edge on a sword or arrow, to make it bite (Deu 32:41; Isa 5:28). Ugaritic has a verb from the tooth too, “gnash the teeth”.\n\nThe psalms join teeth and sharpness in the mouth: men “whose teeth are spear and arrows, and their tongue a sharp sword” (Psa 57:5), or who sharpen their tongue like a sword (Psa 64:4). שְׁנִינָה, the taunt of the nations, is then a biting word, and in Psa 73:21 the hurt pierces the psalmist within. To “sharpen” Yahweh’s words to one’s children (Deu 6:7) is to go over them again and again, as a blade is whetted by many strokes. These last three are readings from the picture; the verses give the meaning, not the reason for the word.",
   "words": [
     {
       "word_id": 0,
@@ -20,11 +20,12 @@
       ],
       "pos": "noun",
       "gloss": "tooth, crag, ivory",
+      "summary": "The tooth itself, and two things named from it: a rock that stands up like a tooth, and ivory, the tusk.",
       "senses": [
         {
           "id": "tooth",
           "gloss": "tooth",
-          "definition": "The law addresses the loss of a tooth. David pictures the power of the wicked being broken like the teeth of a predator.",
+          "definition": "The tooth of a person or animal. The law gives a slave freedom for a tooth knocked out. The teeth of the wicked are their power to seize and hurt, which God breaks.",
           "evidence": [
             {
               "ref": "Exo.21.27",
@@ -49,7 +50,7 @@
         {
           "id": "jutting-rock",
           "gloss": "jutting rock",
-          "definition": "Jonathan passes between two rock projections, each called a tooth of rock.",
+          "definition": "A sharp crag that stands up like a tooth. Jonathan passes between two of them, each called “a tooth of the rock”.",
           "evidence": [
             {
               "ref": "1Sa.14.4",
@@ -64,7 +65,7 @@
         },
         {
           "gloss": "ivory",
-          "definition": "Ivory forms part of a house’s furnishings and is traded in the form of tusks. Amos describes beds made with it.",
+          "definition": "The tusk of the elephant as a costly material: traded as tusks, and used in a palace and on beds.",
           "evidence": [
             {
               "ref": "1Ki.22.39",
@@ -93,7 +94,8 @@
         "v.en.aa"
       ],
       "pos": "verb",
-      "gloss": "sharpen, impress by teaching",
+      "gloss": "sharpen, whet; impress by teaching",
+      "summary": "To give a thing a tooth, that is, an edge or point that bites.",
       "stems": [
         {
           "stem": "qal",
@@ -102,7 +104,7 @@
             {
               "id": "sharpen",
               "gloss": "sharpen",
-              "definition": "A sword or arrow can have a sharpened edge. The psalmist compares a tongue ready to wound with bitter speech to a sharpened sword.",
+              "definition": "To put a biting edge or point on a sword or an arrow. The tongue is sharpened too, when it is made ready to wound with bitter speech.",
               "evidence": [
                 {
                   "ref": "Deu.32.41",
@@ -124,12 +126,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "impress by repeated teaching",
+          "gloss": "impress by repeated teaching, as one whets a blade",
           "senses": [
             {
               "id": "impress-by-repeated-teaching",
               "gloss": "impress by repeated teaching",
-              "definition": "Parents are to speak of Yahweh’s words with their children throughout the day, at home and on the road.",
+              "definition": "To go over Yahweh’s words with one’s children again and again, at home and on the road, until they go in, as a blade is whetted by many strokes.",
               "evidence": [
                 {
                   "ref": "Deu.6.6",
@@ -142,12 +144,12 @@
         },
         {
           "stem": "hithpoel",
-          "gloss": "feel pierced",
+          "gloss": "be pierced, feel a sharp pain",
           "senses": [
             {
               "id": "feel-pierced",
               "gloss": "feel pierced",
-              "definition": "The speaker describes how bitter his heart was and how keenly he felt the hurt within him.",
+              "definition": "To feel a hurt as sharp as a point within oneself, as the psalmist does when his heart is bitter.",
               "evidence": [
                 {
                   "ref": "Psa.73.21",
@@ -166,12 +168,13 @@
         "v.en.ad"
       ],
       "pos": "noun",
-      "gloss": "taunt, byword",
+      "gloss": "biting taunt, byword",
+      "summary": "A sharp, cutting word, if it follows the verb as it seems to. It stands beside “proverb” (Deu 28:37; 1Ki 9:7).",
       "senses": [
         {
           "id": "taunt-byword",
           "gloss": "taunt, byword",
-          "definition": "Israel is warned that its calamity will become a subject of mockery among the nations.",
+          "definition": "A cutting word that others use of one brought low. Israel is warned that its calamity will make it such a word among the nations.",
           "evidence": [
             {
               "ref": "Deu.28.37",
@@ -468,5 +471,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The place Shen occurs in 1 Samuel 7:12. Identically spelled words for ivory and a crag also appear under the place key. The second element of the longer ivory term is uncertain."
+  "note": "The place Shen occurs in 1 Samuel 7:12. Identically spelled words for ivory and a crag also appear under the place key. The second element of the longer ivory term is uncertain.\n\nRoot idea (2026-12-29): Akkadian šinnu (oldest) has tooth, ivory and blade in one noun, and Ugaritic šnn shows the verb from the tooth with š. The piel of Deu 6:7 may instead be “repeat” (compare שנה “do again”); the whetting picture is an inference. Wrong verse: the piel sense cites Deu 6:6, but the verb is in Deu 6:7. Psa 140:4 (tongue sharpened like a serpent’s) and Pro 25:18 (sharp arrow) could be added to “sharpen”."
 }
