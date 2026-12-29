@@ -27,6 +27,11 @@
               "ref": "Gen.30.41",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "syc-rahta-stream",
+            "arc-rahata",
+            "akk-ratu"
           ]
         },
         {
@@ -96,7 +101,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-rhat"
+                "arc-rhat",
+                "mand-rht"
               ]
             }
           ]
@@ -123,6 +129,9 @@
               "ref": "Act.20.24",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-rht"
           ]
         }
       ]
@@ -140,6 +149,70 @@
         {
           "source": "ids-aramaic",
           "locator": "215-10-460-1 (run)"
+        }
+      ]
+    },
+    {
+      "id": "syc-rahta-stream",
+      "lang": "syc",
+      "form": "ܪܗܛܐ",
+      "translit": "rāhṭā",
+      "gloss": "running water, watercourse, stream",
+      "relation": "cognate",
+      "note": "From the Syriac verb for running. It is a different word from the noun “course, running”.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 532, ܪܗܛܐ, “running waters” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-rahata",
+      "lang": "arc",
+      "form": "רָהֲטָא",
+      "translit": "rāhăṭā",
+      "gloss": "gutter of a watering trough",
+      "relation": "cognate",
+      "note": "The Targum uses it at the same verses to render the Hebrew word, and may be echoing it. The same noun also means a runner.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "T00280, רָהֲטָא, second sense, Targum Onkelos Genesis 30:38 and 41"
+        }
+      ]
+    },
+    {
+      "id": "akk-ratu",
+      "lang": "akk",
+      "form": "rāṭu",
+      "translit": "rāṭu",
+      "gloss": "water channel, irrigation channel, pipe, drain",
+      "relation": "possible",
+      "note": "Akkadian loses h. The meaning suits the trough, but the Akkadian has no verb “run” beside it, so it may be a separate word or the source of a loan.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000015380, rāṭu [water-channel] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "rāṭu I"
+        }
+      ]
+    },
+    {
+      "id": "mand-rht",
+      "lang": "arc",
+      "form": "ࡓࡄࡈ",
+      "translit": "RHṬ",
+      "gloss": "run, hasten, move quickly, flow swiftly",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 426, RHṬ"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "עקל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "winding, crooked",
   "summary": "Following a roundabout course. When the highways fell out of use, travellers took winding paths.",
   "words": [
@@ -29,7 +29,10 @@
         "p.ey.ab"
       ],
       "cognate_ids": [
-        "ar-aqul"
+        "ar-aqul",
+        "syc-aqalqala",
+        "arc-aqal",
+        "mand-qila"
       ]
     },
     {
@@ -50,6 +53,10 @@
               "ref": "Isa.27.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "uga-aqltn",
+            "syc-aqalqala"
           ]
         }
       ]
@@ -78,6 +85,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-aqal",
+            "mand-qila"
           ]
         }
       ]
@@ -98,6 +109,10 @@
               "ref": "Mat.17.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-aqalqala",
+            "mand-qila"
           ]
         }
       ]
@@ -118,6 +133,68 @@
         {
           "source": "lane",
           "locator": "p. 2115, root عقل, عَاقُولٌ (n29993)"
+        }
+      ]
+    },
+    {
+      "id": "uga-aqltn",
+      "lang": "uga",
+      "form": "𐎓𐎖𐎍𐎚𐎐",
+      "translit": "ʿqltn",
+      "gloss": "crooked, twisting",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The epithet of the serpent in the Baal poem, as the Hebrew word is of Leviathan.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 196, §93 Glossary, ʿqltn, KTU 1.5 I 2"
+        }
+      ]
+    },
+    {
+      "id": "syc-aqalqala",
+      "lang": "syc",
+      "form": "ܥܩܠܩܠܐ",
+      "translit": "ʿqalqlā",
+      "gloss": "winding, crooked, as a serpent, a line or lightning; perverse",
+      "relation": "cognate",
+      "note": "The same doubled formation as the Hebrew עֲקַלְקַל.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 425, ܥܩܠܩܠܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-aqal",
+      "lang": "arc",
+      "form": "עֲקַל",
+      "translit": "ʿăqal",
+      "gloss": "curve, bend (pael)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "P01191, עֲקַל, pael עַקֵּל"
+        }
+      ]
+    },
+    {
+      "id": "mand-qila",
+      "lang": "arc",
+      "form": "ࡏࡒࡉࡋࡀ",
+      "translit": "ʿqila",
+      "gloss": "crooked, twisted, perverted, distorted",
+      "relation": "cognate",
+      "note": "Mandaic, the passive participle of ʿQL “twist, pervert”; used of a crooked road and of a perverted rite.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 356, ʿqila and ʿQL"
         }
       ]
     }

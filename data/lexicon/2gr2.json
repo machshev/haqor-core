@@ -3,7 +3,7 @@
   "root": "אגרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "roof, housetop",
   "summary": "The top of a house, a place from which to proclaim a message. In the expression for a “son of the roof,” the whole phrase designates someone suffering seizures.",
   "words": [
@@ -27,6 +27,9 @@
               "ref": "Mat.17.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-angara"
           ]
         },
         {
@@ -44,7 +47,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-ijjar"
+            "ar-ijjar",
+            "arc-iggara",
+            "mand-angara"
           ]
         }
       ]
@@ -67,6 +72,54 @@
         {
           "source": "wiktionary",
           "locator": "Arabic إجار (ʾijjār), noun, etymology 2"
+        }
+      ]
+    },
+    {
+      "id": "arc-iggara",
+      "lang": "arc",
+      "form": "אִיגָרָא",
+      "translit": "ʾiggārā",
+      "gloss": "roof",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "A01146, אִיגָרָא, Targum Proverbs 21:9 and Targum 2 Kings 19:26"
+        }
+      ]
+    },
+    {
+      "id": "mand-angara",
+      "lang": "arc",
+      "form": "ࡀࡍࡂࡀࡓࡀ",
+      "translit": "angara",
+      "gloss": "roof",
+      "relation": "cognate",
+      "note": "Mandaic. It occurs only in the plural angaria and in br angaria, “son of the roofs”, a roof demon held to cause lunacy, which is the Syriac phrase.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 25, angara 1"
+        }
+      ]
+    },
+    {
+      "id": "akk-igaru",
+      "lang": "akk",
+      "form": "igāru",
+      "translit": "igāru",
+      "gloss": "wall of a house; side of a boat",
+      "relation": "loan",
+      "note": "Aramaic borrowed the word from Akkadian, where it is a wall and not a roof.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "I/J p. 39, igāru, closing note on the Aramaic, Syriac and Arabic words for roof (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000010060, igāru [wall] N"
         }
       ]
     }

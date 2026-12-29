@@ -22,6 +22,10 @@
               "ref": "1Ki.6.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "syc-gubba-beam",
+            "arc-gob-log"
           ]
         },
         {
@@ -35,7 +39,12 @@
             }
           ],
           "cognate_ids": [
-            "ar-jubb"
+            "ar-jubb",
+            "syc-gubba",
+            "arc-gob",
+            "mand-guba",
+            "gez-gebb",
+            "akk-gubbu"
           ]
         }
       ],
@@ -56,6 +65,112 @@
         {
           "source": "wiktionary",
           "locator": "Arabic جب, noun (jubb)"
+        }
+      ]
+    },
+    {
+      "id": "syc-gubba",
+      "lang": "syc",
+      "form": "ܓܘܒܐ",
+      "translit": "gubbā",
+      "gloss": "well, cistern, pit, den",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 62, ܓܘܒܐ, sense a, masculine (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-gubba-beam",
+      "lang": "syc",
+      "form": "ܓܘܒܐ",
+      "translit": "gubbā",
+      "gloss": "beam, joist, plank",
+      "relation": "cognate",
+      "note": "Feminine in this sense, and masculine as “well, pit”. Syriac has the same pair of meanings in one spelling as the Hebrew.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 62, ܓܘܒܐ, sense b, feminine (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gob",
+      "lang": "arc",
+      "form": "גּוֹב",
+      "translit": "gōḇ",
+      "gloss": "pit, den, wine pit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "C00271, גּוֹב, Targum Exodus 21:33"
+        }
+      ]
+    },
+    {
+      "id": "arc-gob-log",
+      "lang": "arc",
+      "form": "גּוּבֵּי",
+      "translit": "gubbê",
+      "gloss": "untrimmed logs, trunks",
+      "relation": "possible",
+      "note": "Plural. It is said of the logs of a date palm. The dictionary connects it with the words for back and body, so the link with the Hebrew beam is not certain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "C00271, גּוֹב, second sense, plural גּוּבֵּי, Bava Kamma 96a"
+        }
+      ]
+    },
+    {
+      "id": "mand-guba",
+      "lang": "arc",
+      "form": "ࡂࡅࡁࡀ",
+      "translit": "guba",
+      "gloss": "ditch, pit, water channel, cistern, pool",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 82, guba 1"
+        }
+      ]
+    },
+    {
+      "id": "gez-gebb",
+      "lang": "gez",
+      "form": "ግብ",
+      "translit": "gəbb",
+      "gloss": "pit, ditch; cistern, well; cave, den",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1168, ግብ, fovea, Matthew 12:11 (read from the OCR; TraCES Lf9752ae786124d3b96b0566ffce42a9b)"
+        }
+      ]
+    },
+    {
+      "id": "akk-gubbu",
+      "lang": "akk",
+      "form": "gubbu",
+      "translit": "gubbu",
+      "gloss": "cistern, well",
+      "relation": "possible",
+      "note": "Neo-Assyrian and Neo-Babylonian only, and perhaps borrowed there from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000016130, gubbu [cistern] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "gubbu I, which queries an Aramaic origin"
         }
       ]
     }

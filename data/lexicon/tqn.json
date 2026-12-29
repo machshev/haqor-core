@@ -3,7 +3,7 @@
   "root": "תקנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "straighten, set in order",
   "summary": "Something crooked may be beyond a person’s power to straighten. Qoheleth also uses the verb of arranging the proverbs he taught.",
   "words": [
@@ -63,7 +63,10 @@
         }
       ],
       "cognate_ids": [
-        "akkadian-put-in-order"
+        "akkadian-put-in-order",
+        "arc-teqen",
+        "mand-tqn",
+        "ar-atqana"
       ]
     },
     {
@@ -95,7 +98,10 @@
         }
       ],
       "cognate_ids": [
-        "akkadian-put-in-order"
+        "akkadian-put-in-order",
+        "arc-teqen",
+        "mand-tqn",
+        "ar-atqana"
       ]
     },
     {
@@ -187,7 +193,10 @@
         }
       ],
       "cognate_ids": [
-        "akkadian-put-in-order"
+        "akkadian-put-in-order",
+        "arc-teqen",
+        "mand-tqn",
+        "ar-atqana"
       ]
     },
     {
@@ -210,6 +219,9 @@
               "ref": "Act.24.2",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-taqnu"
           ]
         }
       ]
@@ -247,6 +259,69 @@
         {
           "source": "oracc",
           "locator": "atae x000019950, taqānu [be(come) secure] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-teqen",
+      "lang": "arc",
+      "form": "תְּקֵן",
+      "translit": "təqēn",
+      "gloss": "be firm, stand; (pael) establish, prepare, set in order",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "V00900, תְּקֵן, Targum Isaiah 40:13 and 62:7"
+        }
+      ]
+    },
+    {
+      "id": "mand-tqn",
+      "lang": "arc",
+      "form": "ࡕࡒࡍ",
+      "translit": "TQN",
+      "gloss": "be steady, firm, orderly; (pael) set in order, establish, make firm",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 489, TQN"
+        }
+      ]
+    },
+    {
+      "id": "ar-atqana",
+      "lang": "ar",
+      "form": "أَتْقَنَ",
+      "translit": "ʾatqana",
+      "gloss": "make firm, sound and free from defect; do a thing with skill",
+      "relation": "possible",
+      "note": "The dictionary gives no simple verb, and this stem matches the Aramaic causative, so it may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 309, root تقن, form IV اتقنهُ (n3987)"
+        }
+      ]
+    },
+    {
+      "id": "akk-taqnu",
+      "lang": "akk",
+      "form": "taqnu",
+      "translit": "taqnu",
+      "gloss": "in order, good, safe",
+      "relation": "cognate",
+      "note": "The adjective of taqānu.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000052550, taqnu [in order] AJ"
+        },
+        {
+          "source": "ebl",
+          "locator": "taqnu I"
         }
       ]
     }

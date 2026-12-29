@@ -3,7 +3,7 @@
   "root": "הא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "here, take this",
   "summary": "An exclamation drawing attention to what is being offered. Joseph presents seed to the Egyptians for sowing.",
   "words": [
@@ -25,7 +25,8 @@
           ],
           "cognate_ids": [
             "ar-ha",
-            "arc-ha-2"
+            "arc-ha-2",
+            "ar-haa"
           ]
         }
       ],
@@ -75,6 +76,9 @@
               "ref": "Dan.3.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-ha"
           ]
         }
       ]
@@ -311,6 +315,9 @@
               "ref": "Mat.28.20",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-ha"
           ]
         }
       ]
@@ -350,6 +357,36 @@
           "source": "jastrow-1903",
           "locator": "s.v. הָא I",
           "note": "\"(demonstr. pronoun) this\": Yoma 26a הא שכיחא והא וכ׳ \"the one is a frequent performance, but the other is rare\"."
+        }
+      ]
+    },
+    {
+      "id": "ar-haa",
+      "lang": "ar",
+      "form": "هَآءَ",
+      "translit": "hāʾa",
+      "gloss": "take! (feminine hāʾi, plural hāʾumu)",
+      "relation": "cognate",
+      "note": "A word said in handing something over, as Joseph says it to the Egyptians. Arabic inflects it like an imperative.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2904, root هوأ, هَآءِ and هَآءَ (n41378)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ha",
+      "lang": "arc",
+      "form": "ࡄࡀ",
+      "translit": "ha",
+      "gloss": "oh! behold! verily; this",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 115, ha"
         }
       ]
     }

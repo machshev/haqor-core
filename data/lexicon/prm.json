@@ -3,7 +3,7 @@
   "root": "פרמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "tear clothing",
   "summary": "To rip a garment. Aaron and his surviving sons are forbidden to tear their clothes in mourning, while a person pronounced unclean must wear torn clothes.",
   "words": [
@@ -39,7 +39,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-q01869"
+                "arc-q01869",
+                "syc-pram",
+                "akk-paramu"
               ]
             }
           ]
@@ -59,6 +61,55 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּרַם (Q01869)"
+        }
+      ]
+    },
+    {
+      "id": "syc-pram",
+      "lang": "syc",
+      "form": "ܦܪܡ",
+      "translit": "pram",
+      "gloss": "hack, cut in little pieces; (pael) slice up, rend",
+      "relation": "cognate",
+      "note": "The passive participle of the pael is used of clothes rent in sign of grief, as the Hebrew verb is.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 461, ܦܪܡ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-paramu",
+      "lang": "akk",
+      "form": "parāmu",
+      "translit": "parāmu",
+      "gloss": "shred; be torn",
+      "relation": "possible",
+      "note": "Neo-Assyrian only, of shoes. It may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000101270, parāmu [shred] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "parāmu I, which queries an Aramaic origin"
+        }
+      ]
+    },
+    {
+      "id": "mand-prm",
+      "lang": "arc",
+      "form": "ࡐࡓࡌ",
+      "translit": "PRM",
+      "gloss": "lay bare, expose",
+      "relation": "cognate",
+      "note": "Mandaic, of baring the thighs. The meaning has moved away from tearing.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 380, PRM"
         }
       ]
     }

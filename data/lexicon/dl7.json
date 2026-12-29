@@ -3,7 +3,7 @@
   "root": "דלח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "stir up water",
   "summary": "To churn water and make it muddy. Pharaoh is likened to a creature that disturbs the rivers with its feet.",
   "words": [
@@ -32,7 +32,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-d00825"
+                "arc-d00825",
+                "akk-dalahu"
               ]
             }
           ]
@@ -78,6 +79,9 @@
                   "ref": "Act.17.13",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-dalahu"
               ]
             }
           ]
@@ -95,6 +99,9 @@
                   "ref": "Act.17.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-dalahu"
               ]
             }
           ]
@@ -121,6 +128,9 @@
           ],
           "kin": [
             "syriac-trouble"
+          ],
+          "cognate_ids": [
+            "akk-dalahu"
           ]
         }
       ]
@@ -138,6 +148,28 @@
         {
           "source": "jastrow-1903",
           "locator": "דְּלַח (D00825), Targum Jonathan on Isaiah 30:14"
+        }
+      ]
+    },
+    {
+      "id": "akk-dalahu",
+      "lang": "akk",
+      "form": "dalāḫu",
+      "translit": "dalāḫu",
+      "gloss": "stir up, roil water; blur the eyes; disturb, trouble, confuse",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "It is used of muddying water, as the Hebrew is, and of troubling people and countries, as the Syriac is.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D p. 43, dalāḫu v. (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000023880, dalāḫu [disturb] V"
         }
       ]
     }
