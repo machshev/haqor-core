@@ -3,7 +3,7 @@
   "root": "נוסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "shrine",
   "summary": "A representation of a sanctuary. Demetrius makes silver shrines of Artemis as a source of income.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "cop-c9847"
+        "cop-c9847",
+        "grc-naos",
+        "mand-nausa"
       ]
     }
   ],
@@ -45,6 +47,51 @@
           "source": "coptic-lexicon",
           "locator": "C9847, ⲛⲁⲟⲥ, sense CS12799 (DDGLC), from Greek ναός",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C9847"
+        }
+      ]
+    },
+    {
+      "id": "grc-naos",
+      "lang": "grc",
+      "form": "ναός",
+      "translit": "naos",
+      "gloss": "temple; the shrine, its inmost part",
+      "relation": "loan",
+      "note": "The Greek word that Syriac borrowed. Acts 19:24 uses it of the silver models.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ναός, Acts 19:24"
+        }
+      ]
+    },
+    {
+      "id": "mand-nausa",
+      "lang": "arc",
+      "form": "ࡍࡀࡅࡎࡀ",
+      "translit": "nausa",
+      "gloss": "Mandaic: temple, shrine",
+      "relation": "loan",
+      "note": "The same Greek word in another Aramaic language.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 282, nausa 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nawus",
+      "lang": "ar",
+      "form": "نَاوُوسٌ",
+      "translit": "nāwūs",
+      "gloss": "burial place of Christians; stone coffin",
+      "relation": "loan",
+      "note": "Also from Greek ναός. The Arabic word has moved from a shrine to a tomb, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2867, نَاوُوسٌ (n40750)"
         }
       ]
     }

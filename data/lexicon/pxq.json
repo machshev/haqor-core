@@ -3,7 +3,7 @@
   "root": "פשק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "explain, be easy",
   "summary": "To make the meaning of a saying clear, or, in the simple stem, to be easy to do.",
   "words": [
@@ -29,7 +29,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-psiq"
+                "arc-psiq",
+                "mand-pshq"
               ]
             }
           ]
@@ -51,6 +52,10 @@
                   "ref": "Mat.15.15",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "mand-pshq",
+                "mand-pushqa"
               ]
             }
           ]
@@ -137,6 +142,9 @@
               "ref": "1Co.14.26",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-pushqa"
           ]
         }
       ]
@@ -154,6 +162,50 @@
         {
           "source": "ids-aramaic",
           "locator": "215-17-460-2 (easy)"
+        }
+      ]
+    },
+    {
+      "id": "mand-pshq",
+      "lang": "arc",
+      "form": "ࡐࡔࡒ",
+      "translit": "PŠQ",
+      "gloss": "Mandaic: express, make clear; ease, find relief",
+      "relation": "cognate",
+      "note": "Both Syriac meanings, making clear and being easy, stand together in the Mandaic verb.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 383, PŠQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-pushqa",
+      "lang": "arc",
+      "form": "ࡐࡅࡔࡒࡀ",
+      "translit": "pušqa",
+      "gloss": "Mandaic: explanation, exposition, interpretation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 369, pušqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-pashaqu",
+      "lang": "akk",
+      "form": "pašāqu",
+      "translit": "pašāqu",
+      "gloss": "be or become narrow, difficult; suffer difficulties",
+      "relation": "possible",
+      "note": "The consonants agree, but the Akkadian sense is the opposite of being easy. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000053180, pašāqu [be(come) narrow]"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "קצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "agree on terms",
   "summary": "To settle a price or wage by agreement with another person.",
   "words": [
@@ -41,7 +41,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-s01119"
+        "arc-s01119",
+        "arc-s01837",
+        "sem-s01836"
       ]
     }
   ],
@@ -58,6 +60,57 @@
         {
           "source": "jastrow-1903",
           "locator": "קִיץ (S01119), Babylonian Talmud Bava Batra 88a"
+        }
+      ]
+    },
+    {
+      "id": "arc-s01837",
+      "lang": "arc",
+      "form": "קְצַץ",
+      "translit": "qəṣaṣ",
+      "gloss": "Jewish Aramaic: cut; stipulate",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The Talmud uses the verb of fixing an amount of interest.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְצַץ (S01837), Targum Deuteronomy 19:5, Babylonian Talmud Bava Metzia 67a"
+        }
+      ]
+    },
+    {
+      "id": "sem-s01836",
+      "lang": "sem",
+      "form": "קָצַץ",
+      "translit": "qāṣaṣ",
+      "gloss": "Mishnaic Hebrew cut, fell; stipulate, agree upon",
+      "relation": "cognate",
+      "note": "In Shevuot 45b a workman and his employer dispute the wage they stipulated.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קָצַץ (S01836), Babylonian Talmud Shevuot 45b"
+        }
+      ]
+    },
+    {
+      "id": "ar-qassa",
+      "lang": "ar",
+      "form": "قَصَّ",
+      "translit": "qaṣṣa",
+      "gloss": "cut, clip, shear",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Arabic keeps the plain sense of cutting. Settling a price is cutting it to a fixed amount, a sense the Arabic verb does not show, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2526, قَصَّهُ (n35689)"
         }
       ]
     }

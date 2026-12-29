@@ -3,7 +3,7 @@
   "root": "קמצא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "locust",
   "summary": "A winged insect named among the foods John ate in the wilderness.",
   "words": [
@@ -25,7 +25,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-s01487"
+            "arc-s01487",
+            "mand-gamsa"
           ]
         }
       ]
@@ -43,6 +44,42 @@
         {
           "source": "jastrow-1903",
           "locator": "קַמְצָא I (S01487), Targum Jonathan on Nahum 3:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-gamsa",
+      "lang": "arc",
+      "form": "ࡂࡀࡌࡑࡀ",
+      "translit": "gamṣa, kamṣa (pl. gamṣia)",
+      "gloss": "Mandaic: locust",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Mandaic writes g or k for the q of the other Aramaic languages.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 76, *gamṣa, kamṣa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qamasa",
+      "lang": "ar",
+      "form": "قَمَصَ",
+      "translit": "qamaṣa",
+      "gloss": "raise the fore legs together and put them down together; leap, spring, bound",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The consonants agree, and a locust may have been named as the leaper, but nothing in the Arabic ties the verb to locusts. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2563, قَمَصَ (n36227)"
         }
       ]
     }

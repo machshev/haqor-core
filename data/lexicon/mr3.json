@@ -3,7 +3,7 @@
   "root": "מרע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "be weak or sick",
   "summary": "The verb describes a person vulnerable to harm. The adjective describes weakness of conscience as well as bodily infirmity.",
   "words": [
@@ -29,7 +29,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-mraa"
+                "arc-mraa",
+                "arc-m02729",
+                "ar-marida",
+                "akk-marasu",
+                "sab-mrd"
               ]
             }
           ]
@@ -63,6 +67,13 @@
               "ref": "1Co.11.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-mraa",
+            "arc-m02730",
+            "ar-marida",
+            "akk-marasu",
+            "sab-mrd"
           ]
         }
       ]
@@ -80,6 +91,79 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-840-1 (sick, sickness)"
+        }
+      ]
+    },
+    {
+      "id": "arc-m02729",
+      "lang": "arc",
+      "form": "מְרַע",
+      "translit": "məraʿ",
+      "gloss": "Jewish Aramaic: become or be weak, fall sick; make sick, afflict",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַע I (M02729), Targum Isaiah 14:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-m02730",
+      "lang": "arc",
+      "form": "מְרַע",
+      "translit": "məraʿ",
+      "gloss": "Jewish Aramaic: sick, suffering",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַע II (M02730), Targum Onkelos Genesis 48:1"
+        }
+      ]
+    },
+    {
+      "id": "ar-marida",
+      "lang": "ar",
+      "form": "مَرِضَ",
+      "translit": "mariḍa",
+      "gloss": "be or become sick, ill",
+      "relation": "cognate",
+      "note": "Arabic ḍ regularly answers to ʿ in Aramaic, so the last letter of this root is not an older ʿ. The adjective is مَرِيضٌ (marīḍ), sick.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2708, مَرِضَ (n38477); p. 2709, مَرِيضٌ (n38488)"
+        }
+      ]
+    },
+    {
+      "id": "akk-marasu",
+      "lang": "akk",
+      "form": "marāṣu",
+      "translit": "marāṣu",
+      "gloss": "be or become ill; be difficult, troublesome",
+      "relation": "cognate",
+      "note": "Akkadian ṣ regularly answers to this Aramaic ʿ. The adjective is marṣu, sick.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000037220, marāṣu [be(come) ill]; asbp x000003380, marṣu [sick]"
+        }
+      ]
+    },
+    {
+      "id": "sab-mrd",
+      "lang": "sem",
+      "form": "𐩣𐩧𐩳",
+      "translit": "mrḍ",
+      "gloss": "Sabaic: suffer a sickness; (noun) sickness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 284, MRḌ (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

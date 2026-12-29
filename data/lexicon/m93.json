@@ -3,7 +3,7 @@
   "root": "מצע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "middle, midst",
   "summary": "The central space or position among others. A boat lies in the middle of the lake, and Jesus sets a child in the midst of the disciples.",
   "words": [
@@ -37,7 +37,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-mesaa"
+            "arc-mesaa",
+            "arc-m01275",
+            "mand-misai"
           ]
         }
       ]
@@ -67,6 +69,9 @@
               "ref": "1Ti.2.5",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-misai"
           ]
         }
       ]
@@ -84,6 +89,41 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-370-1 (middle, center)"
+        }
+      ]
+    },
+    {
+      "id": "arc-m01275",
+      "lang": "arc",
+      "form": "מִיצּוּעַ",
+      "translit": "miṣṣūaʿ",
+      "gloss": "Jewish Aramaic: middle, midst",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִיצּוּעַ (M01275), Targum Job 7:12, Targum Yerushalmi Deuteronomy 23:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-misai",
+      "lang": "arc",
+      "form": "ࡌࡉࡑࡀࡉ",
+      "translit": "miṣai, miṣaia",
+      "gloss": "Mandaic: middle, intermediary, central; as a noun, middle, centre",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Mandaic no longer writes the ʿ. The form is that of the Syriac word for a mediator.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 269, miṣai, miṣai(i)a (read from the page image)"
         }
       ]
     }
