@@ -3,14 +3,14 @@
   "root": "שׂבר",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "wait in hope, inspect",
-  "summary": "In the Piel the verb describes looking ahead in hope. In the Qal Nehemiah uses it of examining the wall before rebuilding it. The noun names the hope someone rests in Yahweh.",
+  "gloss": "keep the eyes on: look closely at; look to in hope; hope",
+  "summary": "To keep one’s eyes on something. Nehemiah goes out by night “looking closely” at the broken walls (Neh 2:13, 15). When what is looked for has not yet come, the same looking is hope: all living things look to Yahweh for their food (Psa 104:27; 145:15), Naomi asks whether her daughters-in-law would wait, looking for sons not yet born to grow up (Rut 1:13), and those who go down to the pit do not look for his faithfulness (Isa 38:18). Jewish Aramaic səḇar joins the two, “look out for” and “hope”. שֵׂבֶר is the hope itself, resting on Yahweh (Psa 146:5).",
   "words": [
     {
       "word_id": 0,
       "lemma": "שָׂבַר",
       "pos": "verb",
-      "gloss": "wait in hope, inspect",
+      "gloss": "look closely at; look to in hope, wait for",
       "bdb": [
         "u.af.aa",
         "u.ae.aa"
@@ -18,12 +18,12 @@
       "stems": [
         {
           "stem": "piel",
-          "gloss": "wait in hope",
+          "gloss": "look to in hope, wait for",
           "senses": [
             {
               "id": "wait",
-              "gloss": "wait expectantly",
-              "definition": "Naomi asks whether the widows would wait for her sons to grow up. The psalmist uses the verb of living things looking to Yahweh for food.",
+              "gloss": "look to, wait in hope",
+              "definition": "To look towards someone or something for what is still to come. Naomi asks whether the widows would wait for sons to grow up. Living things look to Yahweh for their food in its time.",
               "evidence": [
                 {
                   "ref": "Rut.1.13",
@@ -50,12 +50,12 @@
         },
         {
           "stem": "qal",
-          "gloss": "inspect",
+          "gloss": "look closely at, inspect",
           "senses": [
             {
               "id": "inspect",
-              "gloss": "inspect",
-              "definition": "Nehemiah goes out at night to examine the damaged walls of Jerusalem.",
+              "gloss": "look closely at, inspect",
+              "definition": "To go over a thing with one’s eyes to learn its state. Nehemiah does this by night with the broken walls of Jerusalem.",
               "evidence": [
                 {
                   "ref": "Neh.2.13",
@@ -79,6 +79,7 @@
       "lemma": "שֵׂבֶר",
       "pos": "noun",
       "gloss": "hope",
+      "summary": "The looking forward, and what one looks for.",
       "gender": "m",
       "bdb": [
         "u.af.ab"
@@ -87,7 +88,7 @@
         {
           "id": "hope",
           "gloss": "hope",
-          "definition": "The psalmist calls the person whose hope rests in Yahweh happy.",
+          "definition": "A looking forward with trust. The psalmist calls happy the one whose hope rests on Yahweh, and prays not to be put to shame in his own.",
           "evidence": [
             {
               "ref": "Psa.146.5",
@@ -107,7 +108,7 @@
       ]
     }
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "cognates": [
     {
       "id": "arc-hope",
@@ -167,5 +168,6 @@
         }
       ]
     }
-  ]
+  ],
+  "note": "Root idea (2026-12-29): The two stems are joined by the Aramaic “look out for, hope”. Arabic “probe a wound” suits Nehemiah but is only possible and not needed. Isa 38:18, Est 9:1 and Psa 119:166 are not yet cited in the senses."
 }

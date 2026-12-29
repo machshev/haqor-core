@@ -3,15 +3,15 @@
   "root": "בשל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "ripen, cook, boiled, cooking places",
-  "summary": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes. The Passover instructions use the adjective of meat cooked in water. The Piel describes cooking food.",
+  "updated": "2026-12-29",
+  "gloss": "be made ready to eat: ripen; cook, boil; boiled; cooking places",
+  "summary": "One idea covers cooking and ripening: food being brought by heat to the point where it can be eaten. Akkadian bašālu is to be cooked and, of dates, to ripen, and Ge’ez has both senses in one verb as well.\n\nIn Hebrew the fruit ripens on the plant, the clusters in the cupbearer’s dream (Gen 40:10) and the harvest that is ready for the sickle (Jol 4:13). The strengthened form is to make food ready, usually by boiling. It need not be in water, since Tamar cooks cakes with the same verb (2Sa 13:8), but the Passover law sets “boiled in water” against “roasted with fire” (Exo 12:9). Ezekiel’s cooking places are the hearths where the people’s sacrifices are boiled (Ezk 46:23–24). That the sun does for fruit what the fire does for food is how the two senses seem to meet; no verse says it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "בָּשַׁל",
       "pos": "verb",
-      "gloss": "ripen, cook",
+      "gloss": "ripen; cook, boil",
       "stems": [
         {
           "stem": "hiphil",
@@ -20,7 +20,7 @@
             {
               "id": "ripen",
               "gloss": "ripen",
-              "definition": "To reach maturity, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes.",
+              "definition": "To become ready to eat, of fruit. In the cupbearer’s dream the vine blossoms and its clusters ripen into grapes.",
               "evidence": [
                 {
                   "ref": "Gen.40.10",
@@ -40,7 +40,7 @@
             {
               "id": "cook-food",
               "gloss": "cook, boil",
-              "definition": "To prepare food by heating it. In the famine, women who once showed compassion cook their own children for food.",
+              "definition": "To make food ready to eat by heating it, above all by boiling. The law forbids cooking a kid in its mother’s milk. In the famine compassionate women cook their own children.",
               "evidence": [
                 {
                   "ref": "Lam.4.10",
@@ -74,6 +74,7 @@
       "lemma": "בָּשֵׁל",
       "pos": "adjective",
       "gloss": "boiled",
+      "summary": "Cooked, and in its one law cooked in water.",
       "bdb": [
         "b.dk.ab"
       ],
@@ -101,12 +102,13 @@
       "lemma": "מְבַשְּׁלוֹת",
       "pos": "noun",
       "gloss": "cooking places",
+      "summary": "Places for making food ready by fire.",
       "gender": "f",
       "senses": [
         {
           "id": "cooking-places",
           "gloss": "cooking places",
-          "definition": "Hearths built beneath the rows of masonry in the four temple courts for preparing food.",
+          "definition": "Hearths where food is cooked. They are built under the rows of masonry in the four corner courts of the temple, for boiling the people’s sacrifices.",
           "evidence": [
             {
               "ref": "Ezk.46.23",
@@ -224,5 +226,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Akkadian is the oldest witness and has both senses. The qal “be ripe” (Jol 4:13) is not listed as a stem, though the harvest there is said to be ripe with it; add. Heat of the sun is an inference."
 }

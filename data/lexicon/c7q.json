@@ -3,13 +3,13 @@
   "root": "שׂחק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "joy",
     "speech"
   ],
-  "gloss": "laugh, play, deride",
-  "summary": "Laughter accompanies the joy of restoration and the delight of play. The laughter of Psalm 2 expresses the contempt in which God holds the rulers’ defiance.",
+  "gloss": "laugh: for joy, in play, in scorn; laughter, a laughing-stock",
+  "summary": "To laugh aloud; the scene tells which kind of laughter. Ge’ez has the same verb for laughing and laughing at, and so has the Aramaic of Hatra for laughing. Hebrew’s other verb for it, צחק, stands beside this one when Samson is brought out to make the Philistines laugh (Jdg 16:25).\n\nThere is the laughter of joy, set against weeping (Ecc 3:4; Psa 126:2). There is laughter at someone, as the one enthroned in heaven laughs at the kings (Psa 2:4), and the one laughed at is a laughing-stock (Jer 20:7). The strengthened form is play and merrymaking, the laughing done as an activity: children in the streets (Zec 8:5), the women singing for David (1Sa 18:7), wisdom before Yahweh (Pro 8:30). Mandaic joins laughing, jesting and leaping for joy in the same way.",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "u.av.aa"
       ],
       "pos": "verb",
-      "gloss": "laugh, play, make sport",
+      "gloss": "laugh; play, make merry; laugh at",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "laugh",
+          "gloss": "laugh; laugh at",
           "senses": [
             {
               "id": "laugh-for-joy",
               "gloss": "laugh for joy",
-              "definition": "Weeping has its time, and so does laughter. Those who return to Zion recall how their mouths filled with laughter.",
+              "definition": "To laugh because one is glad. Qoheleth gives it its time over against weeping, and those who return to Zion remember a mouth filled with laughter.",
               "evidence": [
                 {
                   "ref": "Ecc.3.4",
@@ -51,7 +51,7 @@
             {
               "id": "laugh-in-derision",
               "gloss": "laugh in derision",
-              "definition": "The one enthroned in heaven laughs at the rulers who challenge him. The next line calls the laughter mockery.",
+              "definition": "To laugh at someone or something as no threat. The one enthroned in heaven laughs so at the rulers who challenge him, and the next line calls it mockery.",
               "evidence": [
                 {
                   "ref": "Psa.2.4",
@@ -76,12 +76,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "play, perform, celebrate",
+          "gloss": "play, make merry, perform",
           "senses": [
             {
               "id": "play-perform-celebrate",
               "gloss": "play, perform, celebrate",
-              "definition": "Children play in the streets. Women sing at a celebration, while the Philistines summon Samson to entertain their assembled company.",
+              "definition": "To make merry, alone or for others to watch: children playing in the streets, women singing and dancing in celebration, Samson made to entertain the Philistines, David before Yahweh.",
               "evidence": [
                 {
                   "ref": "Zec.8.5",
@@ -105,12 +105,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "ridicule",
+          "gloss": "laugh to scorn",
           "senses": [
             {
               "id": "ridicule",
               "gloss": "ridicule",
-              "definition": "The messengers calling Israel to celebrate Passover are met with laughter and mockery.",
+              "definition": "To laugh at people so as to shame them. This is how the messengers who call Israel to the Passover are met.",
               "evidence": [
                 {
                   "ref": "2Ch.30.10",
@@ -136,10 +136,11 @@
       ],
       "pos": "noun",
       "gloss": "laughter, derision",
+      "summary": "Laughter, and also the one people laugh at.",
       "senses": [
         {
           "gloss": "laughter",
-          "definition": "An audible expression of joy that can also betray foolishness or cover grief.",
+          "definition": "The sound and act of laughing. It fills the mouth in joy, but it can also hide an aching heart, or be the empty noise of a fool.",
           "evidence": [
             {
               "ref": "Psa.126.2",
@@ -160,7 +161,7 @@
         },
         {
           "gloss": "derision",
-          "definition": "Jeremiah becomes a laughingstock when his hearers mock him throughout the day.",
+          "definition": "Being laughed at, and the person laughed at. Jeremiah is mocked all day long, and Moab is to be made a laughing-stock in its turn.",
           "evidence": [
             {
               "ref": "Jer.20.7",
@@ -188,11 +189,12 @@
       ],
       "pos": "noun",
       "gloss": "object of derision",
+      "summary": "What is laughed at.",
       "senses": [
         {
           "id": "object-of-derision",
           "gloss": "object of derision",
-          "definition": "The invading people treat rulers as a laughingstock, just as they laugh at fortifications they can capture.",
+          "definition": "Something to laugh at. To the invading people rulers are no more than that, and they laugh at every fortress.",
           "evidence": [
             {
               "ref": "Hab.1.10",
@@ -310,5 +312,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The name Isaac is explained by laughter using צחק in Genesis 21:6. Its occasional spelling יִשְׂחָק overlaps the verb here, but the name belongs with צחק. Akkadian ṣiāhu, Oracc armep/x000025400, likewise means laugh, though the sound correspondence with this spelling is uncertain. The Syriac root with shin means harass or wear down."
+  "note": "The name Isaac is explained by laughter using צחק in Genesis 21:6. Its occasional spelling יִשְׂחָק overlaps the verb here, but the name belongs with צחק. Akkadian ṣiāhu, Oracc armep/x000025400, likewise means laugh, though the sound correspondence with this spelling is uncertain. The Syriac root with shin means harass or wear down.\n\nRoot idea (2026-12-29): Same idea as צחק (97q), whose entry already names this verb; whether the two are one older root is left open, as in the Arabic line."
 }
