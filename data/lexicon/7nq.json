@@ -28,6 +28,10 @@
                   "ref": "2Sa.17.23",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hanaq",
+                "mand-hnq"
               ]
             }
           ]
@@ -49,7 +53,11 @@
               "cognate_ids": [
                 "mt-hanaq",
                 "mt-hannaq",
-                "gez-hanaqa"
+                "gez-hanaqa",
+                "ar-khanaqa",
+                "akk-hanaqu",
+                "arc-hanaq",
+                "mand-hnq"
               ]
             }
           ]
@@ -78,7 +86,11 @@
           ],
           "cognate_ids": [
             "mt-hniq",
-            "gez-hanaqa"
+            "gez-hanaqa",
+            "ar-khanaqa",
+            "akk-hanaqu",
+            "arc-hanaq",
+            "mand-hnq"
           ]
         }
       ]
@@ -117,7 +129,12 @@
                 }
               ],
               "cognate_ids": [
-                "gez-hanaqa"
+                "gez-hanaqa",
+                "ar-khanaqa",
+                "akk-hanaqu",
+                "arc-hanaq",
+                "mand-hnq",
+                "mt-hanaq"
               ]
             }
           ]
@@ -144,6 +161,14 @@
               "ref": "Act.21.25",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-khanaqa",
+            "akk-hanaqu",
+            "arc-hanaq",
+            "mand-hnq",
+            "gez-hanaqa",
+            "mt-hanaq"
           ]
         }
       ]
@@ -164,6 +189,9 @@
               "ref": "1Co.7.35",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-khinaq"
           ]
         }
       ]
@@ -229,8 +257,92 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/La10c8b03244046b6bafd2632f5d6d507"
         }
       ]
+    },
+    {
+      "id": "ar-khanaqa",
+      "lang": "ar",
+      "form": "خَنَقَ",
+      "translit": "ḫanaqa",
+      "gloss": "throttle, strangle, choke",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 818, خَنَقَهُ (n11631)"
+        }
+      ]
+    },
+    {
+      "id": "ar-khinaq",
+      "lang": "ar",
+      "form": "خِنَاقٌ",
+      "translit": "ḫināq",
+      "gloss": "cord or bow-string with which one is strangled",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 818, خِنَاقٌ (n11637)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hanaqu",
+      "lang": "akk",
+      "form": "ḫanāqu",
+      "translit": "ḫanāqu",
+      "gloss": "strangle; constrict, compress",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 77, ḫanāqu v. (read from the page image)"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000027120, ḫanāqu [press, throttle]"
+        }
+      ]
+    },
+    {
+      "id": "arc-hanaq",
+      "lang": "arc",
+      "form": "חֲנַק",
+      "translit": "ḥănaq; ithpaal ʾitḥannaq",
+      "gloss": "strangle, choke; (ithpaal) hang oneself",
+      "relation": "cognate",
+      "note": "The Targum has the ithpaal for Ahithophel’s hanging himself (2Sa 17:23), where the Hebrew has the niphal.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲנַק (H01325), Targum 2 Samuel 17:23 and Ketubot 60b"
+        }
+      ]
+    },
+    {
+      "id": "mand-hnq",
+      "lang": "arc",
+      "form": "ࡄࡍࡒ",
+      "translit": "HNQ",
+      "gloss": "Mandaic: choke, strangle, suffocate; hang",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 151, HNQ (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

@@ -3,7 +3,7 @@
   "root": "אסר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "binding",
     "imprisonment",
@@ -128,7 +128,9 @@
       "cognate_ids": [
         "ar-asara",
         "gez-asara",
-        "uga-asr"
+        "uga-asr",
+        "mand-asr",
+        "sab-asr"
       ]
     },
     {
@@ -162,7 +164,9 @@
       "cognate_ids": [
         "arc-asar",
         "ar-asara",
-        "akk-eseru"
+        "akk-eseru",
+        "mand-asr",
+        "sab-asr"
       ]
     },
     {
@@ -226,7 +230,8 @@
       "gender": "m",
       "cognate_ids": [
         "ar-asara",
-        "gez-asara"
+        "gez-asara",
+        "mand-asr"
       ]
     },
     {
@@ -256,7 +261,8 @@
       "gender": "m",
       "cognate_ids": [
         "ar-asara",
-        "akk-eseru"
+        "akk-eseru",
+        "mand-asr"
       ]
     },
     {
@@ -290,7 +296,9 @@
       "cognate_ids": [
         "arc-asar",
         "ar-asara",
-        "akk-eseru"
+        "akk-eseru",
+        "mand-asr",
+        "sab-asr"
       ]
     },
     {
@@ -380,7 +388,8 @@
       "root": "אסור",
       "cognate_ids": [
         "ar-asara",
-        "akk-eseru"
+        "akk-eseru",
+        "mand-asr"
       ]
     },
     {
@@ -448,7 +457,9 @@
       "cognate_ids": [
         "ar-asara",
         "gez-asara",
-        "uga-asr"
+        "uga-asr",
+        "mand-asr",
+        "sab-asr"
       ]
     },
     {
@@ -478,7 +489,8 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-asara",
-        "gez-asara"
+        "gez-asara",
+        "mand-asr"
       ]
     },
     {
@@ -505,7 +517,8 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-asara",
-        "akk-eseru"
+        "akk-eseru",
+        "mand-asr"
       ]
     },
     {
@@ -533,7 +546,9 @@
           "cognate_ids": [
             "arc-asar",
             "ar-asara",
-            "akk-eseru"
+            "akk-eseru",
+            "mand-asr",
+            "sab-asr"
           ]
         },
         {
@@ -736,6 +751,40 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000580 ʾsr [bind] V, UGC000635 ʾsr"
+        }
+      ]
+    },
+    {
+      "id": "mand-asr",
+      "lang": "arc",
+      "form": "ࡀࡎࡓ",
+      "translit": "ASR; asara",
+      "gloss": "Mandaic: bind, tie up, gird on, fasten, fetter, take captive; (asara) bond, tie, fetter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 29, ASR, ʿSR (read from the page image)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 28, asara 1 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-asr",
+      "lang": "sem",
+      "form": "𐩱𐩯𐩧",
+      "translit": "ʾs³r",
+      "gloss": "Sabaic: bind; take prisoner",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 28, ʾŚR (read from the page image)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“he slew or took prisoner all of them” (J665/22); “binding him and releasing him” (C372/3)."
         }
       ]
     }

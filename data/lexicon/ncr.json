@@ -3,7 +3,7 @@
   "root": "נשׂר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "saw",
   "summary": "A cutting tool moved by a workman. The saw boasting against the one who moves it illustrates Assyria's presumption.",
   "words": [
@@ -33,6 +33,13 @@
             "ar-n39820"
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-mosart",
+        "gez-wasara",
+        "ar-washara",
+        "arc-nesar",
+        "mand-nsr"
       ]
     },
     {
@@ -63,6 +70,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nasaru",
+        "gez-wasara",
+        "ar-washara",
+        "arc-nesar",
+        "mand-nsr"
       ]
     }
   ],
@@ -108,6 +122,88 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2795, مِنْشَارٌ under نشر (n39820)"
+        }
+      ]
+    },
+    {
+      "id": "gez-mosart",
+      "lang": "gez",
+      "form": "ሞሠርት",
+      "translit": "mośart",
+      "gloss": "saw",
+      "relation": "cognate",
+      "note": "The noun of the saw, formed with m- as מַשּׂוֹר is; Ge'ez ś (ሠ) answers Hebrew שׂ. Its verb is ወሠረ, with w where the Aramaic verb has n.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሞሠርት, Isaiah 10:15, Amos 1:3 (TraCES L2faa34b7099548a1862989af9a391d07)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L2faa34b7099548a1862989af9a391d07",
+          "note": "“serra”."
+        }
+      ]
+    },
+    {
+      "id": "gez-wasara",
+      "lang": "gez",
+      "form": "ወሠረ",
+      "translit": "waśara",
+      "gloss": "cut with a saw",
+      "relation": "cognate",
+      "note": "The first letter is w, as in Arabic وَشَرَ, beside the n of Aramaic and of Arabic نَشَرَ. The doubled שּׂ of מַשּׂוֹר suits a first n.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወሠረ, Isaiah 10:15, Hebrews 11:37 (TraCES Ld89e3392db5943799413f170a86d20c4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld89e3392db5943799413f170a86d20c4",
+          "note": "“serrare, serra secare vel dissecare”."
+        }
+      ]
+    },
+    {
+      "id": "ar-washara",
+      "lang": "ar",
+      "form": "وَشَرَ",
+      "translit": "wašara; mīšār",
+      "gloss": "saw (wood); (mīšār) a saw",
+      "relation": "cognate",
+      "note": "A by-form of نَشَرَ and أَشَرَ, all three “to saw”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2944, وَشَرَ (n41969); مِيشَار (n41974)"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 62, مِئْشَارٌ (n838)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nesar",
+      "lang": "arc",
+      "form": "נְסַר",
+      "translit": "nəsar, pael nassar",
+      "gloss": "saw, saw through, split",
+      "relation": "cognate",
+      "note": "Aramaic s answers Hebrew שׂ regularly.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְסַר (N00961), Targum Psalm 29:7 and Yevamot 49b"
+        }
+      ]
+    },
+    {
+      "id": "mand-nsr",
+      "lang": "arc",
+      "form": "ࡍࡎࡓ",
+      "translit": "NSR",
+      "gloss": "Mandaic: saw, tear asunder, lacerate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 302–303, NSR (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "created": "2026-11-28",
   "root": "תנה",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "speech",
     "song"
@@ -22,7 +22,9 @@
       "cognate_ids": [
         "arc-tene",
         "akk-shanu-repeat",
-        "ar-thana"
+        "ar-thana",
+        "uga-tny",
+        "mand-tna"
       ],
       "summary": "Twice, in Judges, in the piel: to tell over again, rehearse. Spelled with ת, as Aramaic writes the older ṯ that Hebrew writes ש, it is the Aramaic form of שָׁנָה “repeat”; Aramaic tənē and Akkadian šanû both mean “repeat” and “recount”. Its tie to שׁנה “repeat” rests on those cognates; the Septuagint reads Jdg 11:40 as “lament”.",
       "stems": [
@@ -84,6 +86,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-itnn"
       ]
     },
     {
@@ -197,6 +202,56 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000489 ṯny [repeat] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-tny",
+      "lang": "uga",
+      "form": "𐎘𐎐𐎊",
+      "translit": "ṯny",
+      "gloss": "repeat",
+      "relation": "cognate",
+      "note": "The word for saying or doing a second time. Ugaritic ṯ is regularly š in Hebrew, as in שָׁנָה “do again”, and t in Aramaic: תָּנָה has the letter of the Aramaic form.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 204, §93 Glossary, /ṯ-n-y/ (page inferred from the text layer)",
+          "note": "“ṯnt, aṯnyk, ṯny ‘to repeat’ (H. šānā, Syr. tnā, Akkad. šanû)”."
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005290, ṯny [repeat]"
+        }
+      ]
+    },
+    {
+      "id": "mand-tna",
+      "lang": "arc",
+      "form": "ࡕࡍࡀ",
+      "translit": "TNA",
+      "gloss": "Mandaic: do a second time, repeat, reiterate",
+      "relation": "cognate",
+      "note": "Used of speech too: (a)tna uamarlh, “he repeated (it), saying to him”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 488, TNA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-itnn",
+      "lang": "uga",
+      "form": "𐎛𐎚𐎐𐎐",
+      "translit": "ʾitnn",
+      "gloss": "gift",
+      "relation": "possible",
+      "note": "Shares the ʾ, t and n of אֶתְנָה, a lover’s payment. It may come instead from the verb of giving (Ugaritic y-t-n), which would leave the Hebrew word nearer to “give” than to “hire” or “recount”.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 180, §93 Glossary, ʾitnn “gift”"
         }
       ]
     }

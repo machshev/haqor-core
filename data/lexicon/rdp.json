@@ -3,7 +3,7 @@
   "root": "רדפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "pursuit",
     "war",
@@ -26,7 +26,9 @@
         "ar-radafa",
         "akk-radapu",
         "arc-redaph",
-        "syc-rdp"
+        "syc-rdp",
+        "mand-rdp",
+        "sab-rdf"
       ],
       "summary": "About 140 times, nearly all qal. Its core is going after: it is often followed by אַחֲרֵי “after”, set beside הִשִּׂיג “overtake” (Exo 15:9; Psa 18:38) and against נוּס “flee” (Lev 26:17, 36). Whether the pursuit is to kill, to persecute, or to gain a good depends on what is pursued.",
       "stems": [
@@ -658,7 +660,8 @@
         "t.bc.ab"
       ],
       "cognate_ids": [
-        "akk-radapu"
+        "akk-radapu",
+        "mand-rdp"
       ],
       "summary": "Once, in the taunt over the king of Babylon, in the form of a hophal participle, “pursued”, used as a noun. It stands beside רֹדֶה “ruling” (of רדה), and the line could be read as from that root instead; the form itself is of רדף, and the sense, a pursuit that is not held back, fits the parallel “a striking without turning aside”. One use, so the word rests on little.",
       "senses": [
@@ -688,7 +691,8 @@
       "cognate_ids": [
         "syc-rdp",
         "akk-radapu",
-        "arc-redaph"
+        "arc-redaph",
+        "mand-rdp"
       ],
       "summary": "The Peshitta's verb of the root, for διώκω where it means persecute; where διώκω means pursue an aim (Rom 9:30–31; Heb 12:14; 1Pe 3:11 quoting Psa 34:15) the Peshitta uses רהַט “run after” instead.",
       "stems": [
@@ -810,7 +814,8 @@
       "gender": "m",
       "gloss": "persecutor",
       "cognate_ids": [
-        "syc-rdp"
+        "syc-rdp",
+        "mand-rdp"
       ],
       "senses": [
         {
@@ -847,7 +852,8 @@
       "gender": "m",
       "gloss": "persecution",
       "cognate_ids": [
-        "syc-rdp"
+        "syc-rdp",
+        "mand-rdp"
       ],
       "senses": [
         {
@@ -889,7 +895,8 @@
       "gender": "f",
       "gloss": "persecution",
       "cognate_ids": [
-        "syc-rdp"
+        "syc-rdp",
+        "mand-rdp"
       ],
       "senses": [
         {
@@ -1001,6 +1008,36 @@
         {
           "source": "sedra",
           "locator": "root 1732 RDI; lexemes 2949 RDI (follow; persecute), 2946 RDOIA (persecutor), 2947 RDOI;A and 2948 RD;IOTA (persecution)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rdp",
+      "lang": "arc",
+      "form": "ࡓࡃࡐ",
+      "translit": "RDP",
+      "gloss": "Mandaic: persecute, harass, mistreat, pursue keenly, press after, drive away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 425, RDP (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-rdf",
+      "lang": "sem",
+      "form": "𐩧𐩵𐩰",
+      "translit": "rdf",
+      "gloss": "Sabaic: pursue (?)",
+      "relation": "possible",
+      "note": "One rock graffito only, beside the drawing of a camel whose rider carries a rope. The letters answer regularly, but the meaning is inferred from the drawing and from the Arabic.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 481, RDF, R5044 (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "יספ",
   "status": "draft",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "addition",
     "increase",
@@ -27,7 +27,8 @@
         "moab-ysp",
         "phn-ysp",
         "arc-ysp",
-        "akk-wasabu"
+        "akk-wasabu",
+        "sab-wsf"
       ],
       "summary": "Qal and hiphil share both its uses, adding something to something and doing something again; the hiphil is far the commoner. The niphal is to be added or to join oneself to others.",
       "stems": [
@@ -789,7 +790,8 @@
         "xj.ah.aa"
       ],
       "cognate_ids": [
-        "arc-ysp"
+        "arc-ysp",
+        "sab-wsf"
       ],
       "summary": "Scripture’s Aramaic has the verb once, the passive of its causative stem (הוּסְפַת), in Nebuchadnezzar’s account of his restoring. The Peshitta’s ܐܘܣܦ (ʾawsep), the causative stem, where the Greek has προστίθημι and some like words; it keeps the Hebrew idiom of adding to do a thing, doing it again (Luk 20:11). Its passive ܐܬܬܘܣܦ (ʾettawsap) is to be added, of believers to the ecclesia and of things given besides.",
       "stems": [
@@ -1031,6 +1033,23 @@
         {
           "source": "oracc",
           "locator": "armep x000023520, waṣābu [add] V; armep x000078700, aṣābu [add] V"
+        }
+      ]
+    },
+    {
+      "id": "sab-wsf",
+      "lang": "sem",
+      "form": "𐩥𐩯𐩰",
+      "translit": "ws³f",
+      "gloss": "Sabaic: enlarge (a wall); increase, grant abundance of (children, property)",
+      "relation": "cognate",
+      "note": "The first letter is w, as South Arabian and Arabic have it where Hebrew has י. A god “increases” a man in children, as in the name Joseph, “may he add” (Gen 30:24).",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 151, WŚF (read from the page image)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“they enlarged and raised all its wall” (C448/2); “because (the god) I. granted them abundance of children and property” (J558/4)."
         }
       ]
     }

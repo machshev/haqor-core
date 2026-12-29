@@ -3,7 +3,7 @@
   "root": "שוק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "leg, street, abound",
   "summary": "שוק names a leg or thigh and a street, and its verb describes abundance or vigorous movement. The related longing noun is retained with the root while its semantic connection remains uncertain.",
   "words": [
@@ -29,7 +29,9 @@
           ],
           "cognate_ids": [
             "arc-u00523",
-            "ar-n21288"
+            "ar-n21288",
+            "mand-shaqa",
+            "akk-saqu-thigh"
           ]
         }
       ]
@@ -56,7 +58,9 @@
           ],
           "cognate_ids": [
             "arc-u00525",
-            "akk-x000003740"
+            "akk-x000003740",
+            "mand-shuqa",
+            "ar-suq"
           ]
         }
       ]
@@ -128,6 +132,10 @@
             {
               "ref": "Sng.7.11"
             }
+          ],
+          "cognate_ids": [
+            "ar-shawq",
+            "mand-shuq"
           ]
         }
       ]
@@ -155,7 +163,9 @@
           ],
           "cognate_ids": [
             "arc-u00523",
-            "ar-n21288"
+            "ar-n21288",
+            "mand-shaqa",
+            "akk-saqu-thigh"
           ]
         }
       ]
@@ -189,7 +199,9 @@
           ],
           "cognate_ids": [
             "arc-u00523",
-            "ar-n21288"
+            "ar-n21288",
+            "mand-shaqa",
+            "akk-saqu-thigh"
           ]
         }
       ]
@@ -254,6 +266,129 @@
         }
       ],
       "note": "The Aramaic street name may have been borrowed from Akkadian."
+    },
+    {
+      "id": "mand-shaqa",
+      "lang": "arc",
+      "form": "ࡔࡀࡒࡀ",
+      "translit": "šaqa",
+      "gloss": "Mandaic: limb, leg, shin, shank",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 445, šaqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-saqu-thigh",
+      "lang": "akk",
+      "form": "sāqu",
+      "translit": "sāqu",
+      "gloss": "a part of the leg, thigh",
+      "relation": "possible",
+      "note": "The meaning is near, but Akkadian should show š, not s, for the ש of שׁוֹק.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "S p. 169, sāqu s. (read from the page image)",
+          "note": "“(a part of the body)”, named among the parts of an animal."
+        },
+        {
+          "source": "ebl",
+          "locator": "sāqu I",
+          "url": "https://www.ebl.lmu.de/api/words/s%C4%81qu%20I",
+          "note": "“thigh”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000072710, sāqu [thigh]"
+        }
+      ]
+    },
+    {
+      "id": "gez-soqa",
+      "lang": "gez",
+      "form": "ሶቀ",
+      "translit": "soqa",
+      "gloss": "prop up, support, sustain",
+      "relation": "possible",
+      "note": "Perhaps a verb made from “leg”, as what holds one up. Only the sound supports this, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሶቀ, Sirach 13:21 (TraCES L09201dd6bc72483f982d74396f7e2b12)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L09201dd6bc72483f982d74396f7e2b12",
+          "note": "“fulcire, suffulcire, adminiculari, sustentare”."
+        }
+      ]
+    },
+    {
+      "id": "mand-shuqa",
+      "lang": "arc",
+      "form": "ࡔࡅࡒࡀ",
+      "translit": "šuqa",
+      "gloss": "Mandaic: market, market-place",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 456, šuqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-suq",
+      "lang": "ar",
+      "form": "سُوقٌ",
+      "translit": "sūq",
+      "gloss": "market, place of trade",
+      "relation": "loan",
+      "note": "Borrowed into Arabic from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1472, سُوقٌ (n21290)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 456, šuqa, which marks the Arabic word as a loan (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-shawq",
+      "lang": "ar",
+      "form": "شَوْقٌ",
+      "translit": "šawq; šāqa",
+      "gloss": "desire, yearning, longing of the soul; (šāqa) excite one’s longing",
+      "relation": "possible",
+      "note": "The meaning is that of תְּשׁוּקָה, but Arabic š regularly answers Hebrew שׂ, not שׁ, so the two are not certainly one root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1620, شَوْقٌ (n23344); شَاقَنِى (n23340)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shuq",
+      "lang": "arc",
+      "form": "ࡔࡅࡒ",
+      "translit": "ŠUQ",
+      "gloss": "Mandaic: languish",
+      "relation": "possible",
+      "note": "One text only (AM 171); its tie to the Hebrew longing is doubtful.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 456, ŠUQ (read from the page image)"
+        }
+      ]
     }
   ]
 }

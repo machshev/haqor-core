@@ -3,7 +3,7 @@
   "root": "קבר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "death",
     "burial",
@@ -28,7 +28,9 @@
         "uga-qbr",
         "phn-qbr",
         "gez-qabara",
-        "arc-qbr"
+        "arc-qbr",
+        "sab-qbr",
+        "mand-qbr"
       ],
       "summary": "About 130 times. The qal is the act of burying the dead, done by family, friends or the people (Gen 23:4; 50:13; 2Sa 2:4–5); the niphal closes the record of a life, “he died and was buried” and, of the kings, “he lay down with his fathers and was buried”; the piel, a handful of times, is burying in numbers (Num 33:4; Ezk 39:14–15); the pual once (Gen 25:10).",
       "stems": [
@@ -319,7 +321,8 @@
         "akk-qeberu",
         "uga-qbr",
         "phn-qbr",
-        "arc-qbr"
+        "arc-qbr",
+        "sab-qbr"
       ],
       "summary": "Nearly seventy times, plural קְבָרִים and קְבָרוֹת. A grave or tomb, owned and handed down in a family (“the grave of his father”), cut in rock or a cave, and so the place of the dead; it can be opened, and Yahweh promises to open Israel's graves and bring them up.",
       "senses": [
@@ -648,7 +651,9 @@
       "cognate_ids": [
         "ar-qabara",
         "akk-qeberu",
-        "arc-qbr"
+        "arc-qbr",
+        "sab-qbr",
+        "mand-qbr"
       ],
       "summary": "Fourteen times, also spelled קְבוּרָה: a grave, like קֶבֶר, and the burial itself, the act or the honour of being buried.",
       "senses": [
@@ -739,7 +744,14 @@
       "gloss": "bury; (ethpeel) be buried",
       "summary": "The Peshitta's ܩܒܪ (qbar), for θάπτω and συνθάπτω, in the burial of the dead and of Jesus, and of baptism as burial with him. Its pael “heap up” (Rom 12:20) has no clear link to the root's sense.",
       "cognate_ids": [
-        "arc-qbr"
+        "arc-qbr",
+        "ar-qabara",
+        "akk-qeberu",
+        "uga-qbr",
+        "phn-qbr",
+        "gez-qabara",
+        "sab-qbr",
+        "mand-qbr"
       ],
       "stems": [
         {
@@ -854,7 +866,12 @@
       "gloss": "grave, tomb",
       "summary": "The Peshitta's ܩܒܪܐ (qabrā), the Hebrew קֶבֶר, for τάφος and μνημεῖον.",
       "cognate_ids": [
-        "arc-qbr"
+        "arc-qbr",
+        "ar-qabara",
+        "akk-qeberu",
+        "uga-qbr",
+        "phn-qbr",
+        "sab-qbr"
       ],
       "senses": [
         {
@@ -914,7 +931,13 @@
       "gloss": "tomb, sepulchre; burial",
       "summary": "The Peshitta's ܩܒܘܪܐ (qbūrā), “burial”, mostly in בֵּית קְבוּרָא, “house of burial”, its commonest word for a tomb and for Jesus' tomb, for μνημεῖον; alone it is the burial itself (Jhn 12:7).",
       "cognate_ids": [
-        "arc-qbr"
+        "arc-qbr",
+        "ar-qabara",
+        "akk-qeberu",
+        "uga-qbr",
+        "phn-qbr",
+        "sab-qbr",
+        "mand-qbr"
       ],
       "senses": [
         {
@@ -976,7 +999,11 @@
       "gloss": "burial",
       "summary": "The Peshitta's ܩܒܘܪܬܐ (qbūrtā), once.",
       "cognate_ids": [
-        "arc-qbr"
+        "arc-qbr",
+        "ar-qabara",
+        "akk-qeberu",
+        "sab-qbr",
+        "mand-qbr"
       ],
       "senses": [
         {
@@ -1005,7 +1032,8 @@
       "gloss": "burier, grave-digger",
       "summary": "The Peshitta's ܩܒܘܪܐ (qābōrā), once, for “those who buried”.",
       "cognate_ids": [
-        "arc-qbr"
+        "arc-qbr",
+        "mand-qbr"
       ],
       "senses": [
         {
@@ -1157,6 +1185,36 @@
         {
           "source": "sedra",
           "locator": "lexeme 2736, XBR (root 1617 XBR), bury; heap up; with 2737 XBRA tomb, sepulchre, grave; 2733 XBORA tomb; 2735 XBORTA burial; 2734 XBORA grave digger"
+        }
+      ]
+    },
+    {
+      "id": "sab-qbr",
+      "lang": "sem",
+      "form": "𐩤𐩨𐩧",
+      "translit": "qbr; mqbr",
+      "gloss": "Sabaic: (reflexive) be buried; (noun) tomb, grave; (mqbr) burial ground",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 444, QBR (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA",
+          "note": "“none among the servants and maidservants … is to be buried in their tomb” (C619/3); “grave stela and grave” (R2706/1)."
+        }
+      ]
+    },
+    {
+      "id": "mand-qbr",
+      "lang": "arc",
+      "form": "ࡒࡁࡓ",
+      "translit": "QBR",
+      "gloss": "Mandaic: bury, inter, cover up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 404, QBR (read from the page image)"
         }
       ]
     }

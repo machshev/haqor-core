@@ -3,7 +3,7 @@
   "root": "ארה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "animals"
   ],
@@ -55,7 +55,8 @@
       "gender": "m",
       "cognate_ids": [
         "arc-ari",
-        "phn-rw"
+        "phn-rw",
+        "mand-aria"
       ],
       "greek": [
         {
@@ -101,7 +102,8 @@
       "lang": "arc",
       "cognate_ids": [
         "arc-ari",
-        "phn-rw"
+        "phn-rw",
+        "mand-aria"
       ]
     },
     {
@@ -132,7 +134,8 @@
       "lang": "syc",
       "cognate_ids": [
         "arc-ari",
-        "phn-rw"
+        "phn-rw",
+        "mand-aria"
       ]
     },
     {
@@ -166,7 +169,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-arara"
+        "gez-arara",
+        "gez-araya"
       ]
     },
     {
@@ -199,7 +203,8 @@
       "gender": "f",
       "cognate_ids": [
         "ar-ariyy",
-        "akk-uru"
+        "akk-uru",
+        "arc-urya"
       ]
     },
     {
@@ -227,6 +232,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "moab-rl"
       ]
     },
     {
@@ -325,7 +333,7 @@
       "translit": "ʾarara",
       "gloss": "pluck, reap, gather (fruit, harvest)",
       "relation": "possible",
-      "note": "Dillmann cites the Ge’ez of Song 5:1, the verse where Hebrew has אָרִיתִי מוֹרִי “I gathered my myrrh”. The OCR has lost the headword, which Anderson–Moser give as ʾaraya; if it is ʾarara the root is a by-form.",
+      "note": "Dillmann cites it from Song 5:1, the verse where Hebrew has אָרִיתִי מוֹרִי “I gathered my myrrh”. It stands beside አረየ, gather, and may be a by-form of it.",
       "evidence": [
         {
           "source": "dillmann-1865",
@@ -336,6 +344,122 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000642 ʾry [gather] V, GEZ000504 ʾaraya [gather] V"
+        }
+      ]
+    },
+    {
+      "id": "mand-aria",
+      "lang": "arc",
+      "form": "ࡀࡓࡉࡀ",
+      "translit": "aria, pl. ariauata",
+      "gloss": "Mandaic: lion; the sign Leo",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 37, aria 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-arwe",
+      "lang": "gez",
+      "form": "አርዌ",
+      "translit": "ʾarwe, pl. ʾarāwit",
+      "gloss": "wild beast, animal; also a snake (“beast of the earth”)",
+      "relation": "cognate",
+      "note": "The same consonants as אַרְיֵה with the w that Phoenician ʾrw also keeps. Ge'ez has it of any wild beast, not of the lion, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አርዌ, Genesis 1:24 and Mark 1:13 (TraCES L43fd9e3c7d934e33869db14ae1ffc20c)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L43fd9e3c7d934e33869db14ae1ffc20c",
+          "note": "“bestia, fera, animal”."
+        }
+      ]
+    },
+    {
+      "id": "ar-arwa",
+      "lang": "ar",
+      "form": "أَرْوَى",
+      "translit": "ʾarwā; sing. ʾurwiyya",
+      "gloss": "mountain goats",
+      "relation": "possible",
+      "note": "The consonants answer to “lion”, and both are strong beasts of the wild, but the animal is another; named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1196, أُرْوِيَّةٌ and أَرْوَى, under روى (n17181)"
+        }
+      ]
+    },
+    {
+      "id": "sab-rwy",
+      "lang": "sem",
+      "form": "𐩱𐩧𐩥𐩺𐩬",
+      "translit": "ʾrwyn (pl.)",
+      "gloss": "Sabaic: the mountain goats sacred to certain gods",
+      "relation": "possible",
+      "note": "As the Arabic: the same consonants, another animal.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 26, ʾrwyn, R4176/5–6 (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "arc-urya",
+      "lang": "arc",
+      "form": "אוּרְיָא",
+      "translit": "ʾūryā",
+      "gloss": "crib; stable",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוּרְיָא ³ (A00879), Targum to Isaiah 1:3 and Moed Katan 10b"
+        }
+      ]
+    },
+    {
+      "id": "gez-araya",
+      "lang": "gez",
+      "form": "አረየ",
+      "translit": "ʾaraya",
+      "gloss": "gather, pick up (ears of corn, herbs)",
+      "relation": "cognate",
+      "note": "The Ge'ez Ruth uses it for gleaning (Rut 2). It stands beside አረረ, “pluck, reap”, as a separate verb.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አረየ, Ruth 2:2 and Leviticus 19:9 (TraCES L8fa7cd43e9874531a7ff2259e92abaf6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8fa7cd43e9874531a7ff2259e92abaf6",
+          "note": "“legere, colligere, conquirere”."
+        }
+      ]
+    },
+    {
+      "id": "moab-rl",
+      "lang": "sem",
+      "form": "אראל",
+      "translit": "ʾrʾl",
+      "gloss": "Moabite: an object, or person, taken from a captured city and dragged before Kemosh; perhaps an altar hearth",
+      "relation": "possible",
+      "note": "Mesha says he brought back from Ataroth “the ʾrʾl of Dwdh” and dragged it before Kemosh. The letters are those of אֲרִאֵיל (Eze 43:15), but whether it was an altar hearth is uncertain.",
+      "evidence": [
+        {
+          "source": "compston-1919",
+          "locator": "KAI 181, line 12",
+          "url": "https://en.wikisource.org/wiki/The_Inscription_on_the_Stele_of_M%C3%A9%C5%A1a%CA%BF/The_Text_in_Hebrew_Square_Script",
+          "note": "ואשב משמ את אראל דודה."
+        },
+        {
+          "source": "compston-1919",
+          "locator": "Translation, line 12",
+          "url": "https://en.wikisource.org/wiki/The_Inscription_on_the_Stele_of_M%C3%A9%C5%A1a%CA%BF/Translation",
+          "note": "“the altar-hearth (?) of Dāwḏôh (or its tutelary spirit?)”."
         }
       ]
     }
