@@ -3,7 +3,7 @@
   "root": "טות",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fasting",
   "summary": "Going without food. Darius spends the night fasting after the den has been sealed.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-i00138"
+        "arc-i00138",
+        "syc-twat",
+        "ar-tawa"
       ]
     }
   ],
@@ -46,6 +48,36 @@
         {
           "source": "jastrow-1903",
           "locator": "טְוָות (I00138), Pesahim 107a and the Munich manuscript reading of Berakhot 55a"
+        }
+      ]
+    },
+    {
+      "id": "syc-twat",
+      "lang": "syc",
+      "form": "ܛܘܬ",
+      "translit": "ṭwāṯ",
+      "gloss": "fasting, used as an adverb",
+      "relation": "cognate",
+      "note": "Said of one who passed the night fasting, as the king does in Daniel 6:19.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 171, ܛܘܬ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tawa",
+      "lang": "ar",
+      "form": "الطَّوَى",
+      "translit": "aṭ-ṭawā",
+      "gloss": "hunger",
+      "relation": "possible",
+      "note": "If the Aramaic word is built on ṭ-w-y with an ending in -t, this is the same root. Arabic also uses the root for folding.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root طوى, الطَّوَى الجوع (read from the page image)"
         }
       ]
     }

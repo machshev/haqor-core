@@ -3,7 +3,7 @@
   "root": "צענ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "move on, break camp",
   "summary": "To move a dwelling on from its site. Jerusalem is pictured as a tent that will stay in place with its stakes undisturbed.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-zaana"
+        "ar-zaana",
+        "sab-zan"
       ]
     }
   ],
@@ -55,6 +56,84 @@
         {
           "source": "wiktionary",
           "locator": "Arabic ظعن, verb (ẓaʕana)"
+        }
+      ]
+    },
+    {
+      "id": "sab-zan",
+      "lang": "sem",
+      "form": "𐩼𐩲𐩬",
+      "translit": "ẓʿn",
+      "gloss": "Sabaic: journey",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣",
+        "ע": "ʿ"
+      },
+      "note": "Used of men journeying to the sea in pursuit of others.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 227, ẒʿN (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-saana",
+      "lang": "gez",
+      "form": "ጸዐነ፡",
+      "translit": "ṣaʿana",
+      "gloss": "load a beast, wagon or ship",
+      "relation": "cognate",
+      "note": "The meaning differs from the Hebrew: the load is put on, and no departure is stated. Arabic holds the two together, with the verb for setting out and ظِعَانٌ (ẓiʿān), a rope that binds a load.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸዐነ, Genesis 42:26 and Isaiah 30:6 (TraCES L3a9cb68a72cb454187f871fdfcb08cd3)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3a9cb68a72cb454187f871fdfcb08cd3"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1911, root ظعن, ظِعَانٌ (n27557)"
+        }
+      ]
+    },
+    {
+      "id": "akk-senu",
+      "lang": "akk",
+      "form": "ṣênu",
+      "translit": "ṣênu, ṣeʾānu",
+      "gloss": "load a ship or wagon, heap up",
+      "relation": "cognate",
+      "note": "The meaning is loading, not setting out, and Akkadian does not show which gutteral stood in the middle.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣênu I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3%C3%AAnu%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000044570, ṣênu [load (up)]"
+        }
+      ]
+    },
+    {
+      "id": "arc-tean",
+      "lang": "arc",
+      "form": "טְעַן",
+      "translit": "ṭəʿan",
+      "gloss": "be laden, carry, bear",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "Aramaic ṭ answers Hebrew ṣ where Arabic has ẓ. The meaning is loading and carrying, not setting out.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְעַן ² (I00617), Targum Onkelos on Genesis 44:1 and 45:17"
         }
       ]
     }

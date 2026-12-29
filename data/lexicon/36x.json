@@ -3,7 +3,7 @@
   "root": "עטש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "snorting, sneezing",
   "summary": "A sharp expulsion of breath. Flashes of light accompany Leviathan’s snorts.",
   "words": [
@@ -28,7 +28,11 @@
             }
           ],
           "cognate_ids": [
-            "ar-n29549"
+            "ar-n29549",
+            "arc-atash",
+            "syc-atasha",
+            "gez-atasa",
+            "mt-ghatas"
           ]
         }
       ]
@@ -52,6 +56,76 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "arc-atash",
+      "lang": "arc",
+      "form": "עֲטַשׁ",
+      "translit": "ʿăṭaš",
+      "gloss": "sneeze",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Said of one who sneezes at a meal. The Hebrew of the rabbis has the same verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲטַשׁ (P00486), Jerusalem Talmud Berakhot 6, 10d"
+        }
+      ]
+    },
+    {
+      "id": "syc-atasha",
+      "lang": "syc",
+      "form": "ܥܛܫܐ",
+      "translit": "ʿṭāšā",
+      "gloss": "sneezing",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 411, ܥܛܫܐ, under the root ܥܛܫ on p. 410 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-atasa",
+      "lang": "gez",
+      "form": "ዐጠሰ፡, ዕጠስ፡",
+      "translit": "ʿaṭasa, ʿəṭas",
+      "gloss": "sneeze; sneezing",
+      "relation": "cognate",
+      "note": "The Geʿez Bible uses the noun in this very verse, Job 41:10 (its 41:9).",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ዐጠሰ (TraCES Le82d7f6d1bae4b39bd397e17a04fd372)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le82d7f6d1bae4b39bd397e17a04fd372"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "ዕጠስ, Job 41:9 (TraCES Ld63b7bc1070b4135ac4287095f339f31)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ld63b7bc1070b4135ac4287095f339f31"
+        }
+      ]
+    },
+    {
+      "id": "mt-ghatas",
+      "lang": "sem",
+      "form": "għatas",
+      "translit": "għatas",
+      "gloss": "Maltese: sneeze",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "għatas, lexeme 5200a366e36f2379750016f9"
+        }
+      ]
     }
   ],
   "doctrine": []

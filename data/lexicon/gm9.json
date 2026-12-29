@@ -3,7 +3,7 @@
   "root": "גמצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "pit, ditch",
   "summary": "A hole dug in the ground, deep enough to fall into. Qoheleth observes that the digger himself may fall into it.",
   "words": [
@@ -28,7 +28,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-c00422"
+            "arc-c00422",
+            "arc-gemas"
           ]
         }
       ]
@@ -56,6 +57,10 @@
           ],
           "kin": [
             "dug-pit"
+          ],
+          "cognate_ids": [
+            "arc-c00422",
+            "arc-gemas"
           ]
         }
       ]
@@ -73,6 +78,37 @@
         {
           "source": "jastrow-1903",
           "locator": "גּוּמָּצָא (C00422), Aramaic Targum to Proverbs 22:14"
+        }
+      ]
+    },
+    {
+      "id": "arc-gemas",
+      "lang": "arc",
+      "form": "גְּמַץ",
+      "translit": "gəmaṣ",
+      "gloss": "finish a pit",
+      "relation": "cognate",
+      "note": "The verb beside the noun. It may be formed from the noun.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּמַץ (C01060), Targum of Psalm 7:16"
+        }
+      ]
+    },
+    {
+      "id": "gez-gamasa",
+      "lang": "gez",
+      "form": "ገመጸ፡",
+      "translit": "gammaṣa",
+      "gloss": "bend, bow down the neck",
+      "relation": "possible",
+      "note": "The consonants agree but the meaning does not, and nothing in Geʿez joins bending to digging.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ገመጸ, Sirach 7:23 (TraCES L19105d7543c348cab09d6a91c5c18705)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L19105d7543c348cab09d6a91c5c18705"
         }
       ]
     }
