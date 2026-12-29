@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l54bef279ef114b498b24487fb7fa2f13"
+        "gez-l54bef279ef114b498b24487fb7fa2f13",
+        "arc-beta",
+        "grc-batos"
       ]
     },
     {
@@ -60,7 +62,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l54bef279ef114b498b24487fb7fa2f13"
+        "gez-l54bef279ef114b498b24487fb7fa2f13",
+        "arc-beta",
+        "grc-batos"
       ]
     }
   ],
@@ -80,8 +84,38 @@
           "url": "https://betamasaheft.eu/Dillmann/lemma/L54bef279ef114b498b24487fb7fa2f13"
         }
       ]
+    },
+    {
+      "id": "arc-beta",
+      "lang": "arc",
+      "form": "בֵּיתָא",
+      "translit": "bētā, plural battīn",
+      "gloss": "bath, a measure",
+      "relation": "possible",
+      "note": "The passages cited are Targum verses where the Hebrew itself has the bath, so the word may be taken over from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בֵּיתָא II (B00755), Targum to Isaiah 5:10, Ezekiel 45:11, 14 and 1 Kings 7:26"
+        }
+      ]
+    },
+    {
+      "id": "grc-batos",
+      "lang": "grc",
+      "form": "βάτος",
+      "translit": "batos",
+      "gloss": "bath, a Jewish liquid measure",
+      "relation": "loan",
+      "note": "Borrowed from the Hebrew or Aramaic. The debtor of Luke 16:6 owes a hundred of them in oil.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. βάτος (the measure), Luke 16:6"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

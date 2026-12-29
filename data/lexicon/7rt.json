@@ -3,7 +3,7 @@
   "root": "חרת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "engrave",
   "summary": "To cut writing into a surface. The writing on the tablets is incised into the stone.",
   "words": [
@@ -36,6 +36,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-h01793",
+        "syc-hrat",
+        "mand-hrt"
       ]
     }
   ],
@@ -51,6 +56,52 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲרַת (H01793), Onkelos Leviticus 19:28"
+        }
+      ]
+    },
+    {
+      "id": "syc-hrat",
+      "lang": "syc",
+      "form": "ܚܪܬ",
+      "translit": "ḥrat",
+      "gloss": "dig out, hollow out, furrow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 160, ܚܪܬ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hrt",
+      "lang": "arc",
+      "form": "ࡄࡓࡕ",
+      "translit": "HRT",
+      "gloss": "Mandaic: scratch, dig out, gouge out (eyes)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 153, HRT"
+        }
+      ]
+    },
+    {
+      "id": "ar-kharata",
+      "lang": "ar",
+      "form": "خَرَتَ",
+      "translit": "ḫarata",
+      "gloss": "perforate, bore, pierce",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Used of piercing an ear, a camel's nose and a needle's eye: a hole made through a thing, not marks cut in its face. It is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 717, root خرت, خَرَتَ (n10262)"
         }
       ]
     }

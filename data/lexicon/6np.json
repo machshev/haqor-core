@@ -3,7 +3,7 @@
   "root": "טנפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "soil",
   "summary": "To make dirty. Having washed her feet, the woman hesitates to soil them again by getting up.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-tenaf"
+        "arc-tenaf",
+        "akk-tanapu",
+        "mand-tnp"
       ]
     },
     {
@@ -66,7 +68,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-tenaf"
+        "arc-tenaf",
+        "akk-tanapu",
+        "mand-tnp"
       ]
     },
     {
@@ -89,7 +93,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-tenaf"
+        "arc-tenaf",
+        "akk-tanapu",
+        "mand-tnp"
       ]
     },
     {
@@ -141,7 +147,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-tenaf"
+        "arc-tenaf",
+        "akk-tanapu",
+        "mand-tnp"
       ]
     }
   ],
@@ -157,6 +165,55 @@
         {
           "source": "jastrow-1903",
           "locator": "טְנַף (I00582), Shabbat 57a and Targum to Song 5:3"
+        }
+      ]
+    },
+    {
+      "id": "akk-tanapu",
+      "lang": "akk",
+      "form": "ṭanāpu",
+      "translit": "ṭanāpu",
+      "gloss": "become soiled, spoiled; (doubled stem ṭunnupu) soil, spoil",
+      "relation": "cognate",
+      "note": "The doubled stem has the sense of the Hebrew piel: a proverb says the pig soils the houses.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ṭ p. 46, ṭanāpu v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_tet.pdf"
+        },
+        {
+          "source": "ebl",
+          "locator": "ṭanāpu I"
+        }
+      ]
+    },
+    {
+      "id": "mand-tnp",
+      "lang": "arc",
+      "form": "ࡈࡍࡐ",
+      "translit": "ṬNP",
+      "gloss": "Mandaic: be unclean, polluted; (pael) defile, pollute",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 181, ṬNP"
+        }
+      ]
+    },
+    {
+      "id": "ar-tanifa",
+      "lang": "ar",
+      "form": "طَنِفَ",
+      "translit": "ṭanifa",
+      "gloss": "be intrinsically corrupt; the noun ṭanaf is suspicion",
+      "relation": "possible",
+      "note": "The consonants agree. The corruption is inward and the commoner use is of suspicion, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1885, root طنف, طَنِفَ (n27189)"
         }
       ]
     }

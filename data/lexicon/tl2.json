@@ -3,7 +3,7 @@
   "root": "תלא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "hang in suspense",
   "summary": "To hang or be suspended. A life hanging before one’s eyes pictures the insecurity and fear of exile.",
   "words": [
@@ -33,6 +33,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tla",
+        "arc-v00587",
+        "phn-tly",
+        "mand-tla",
+        "akk-tullu"
       ]
     },
     {
@@ -67,6 +74,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tla",
+        "arc-v00587",
+        "phn-tly",
+        "mand-tla",
+        "akk-tullu"
       ]
     }
   ],
@@ -96,6 +110,50 @@
         {
           "source": "jastrow-1903",
           "locator": "תְּלֵי (V00587), Targum Jonathan on Exodus 2:16"
+        }
+      ]
+    },
+    {
+      "id": "phn-tly",
+      "lang": "phn",
+      "form": "𐤕𐤋𐤉",
+      "translit": "tly",
+      "gloss": "Punic: hang (a person)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 492, T-L-Y, Mactar B I 2 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tla",
+      "lang": "arc",
+      "form": "ࡕࡋࡀ",
+      "translit": "TLA",
+      "gloss": "Mandaic: lift, hang, suspend; draw, pull",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 487, TLA; “hung up lamps”, DC 34.780"
+        }
+      ]
+    },
+    {
+      "id": "akk-tullu",
+      "lang": "akk",
+      "form": "tullû",
+      "translit": "tullû",
+      "gloss": "bedeck, hang on",
+      "relation": "cognate",
+      "note": "One text has the goddess Ishtar hung with quivers at her right and left.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T pp. 464–465, tullû v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
         }
       ]
     }

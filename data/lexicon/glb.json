@@ -3,7 +3,7 @@
   "root": "גלב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "barber",
   "summary": "One who cuts or shaves hair. Ezekiel uses a sharp sword as a barber would use a razor on head and beard.",
   "words": [
@@ -26,7 +26,9 @@
           ],
           "cognate_ids": [
             "akk-x000009240",
-            "phn-glb"
+            "phn-glb",
+            "akk-gullubu",
+            "arc-gelab"
           ]
         }
       ],
@@ -63,6 +65,55 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 139, s.v. glb ʾlm, CIS I 257.3–4"
+        }
+      ]
+    },
+    {
+      "id": "akk-gullubu",
+      "lang": "akk",
+      "form": "gullubu",
+      "translit": "gullubu",
+      "gloss": "shave, cut and shave the hair of head or body",
+      "relation": "cognate",
+      "note": "The verb behind gallābu. Ezekiel 5:1 takes the barber's razor over the head and the beard.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G pp. 129–130, gullubu v. (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000031630, gullubu [shear] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-gelab",
+      "lang": "arc",
+      "form": "גְּלַב, גְּלָב, גַּלָּב",
+      "translit": "gəlaḇ, gəlāḇ, gallāḇ",
+      "gloss": "shave, scrape; razor, knife; barber",
+      "relation": "cognate",
+      "note": "The Targum has “barber” only where it renders this verse, but the verb and the razor stand elsewhere.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּלַב (C00855), Targum Yerushalmi to Leviticus 19:27; גְּלָב (C00856), Targum Yerushalmi to Numbers 6:5; גַּלָּב (C00857), Targum to Ezekiel 5:1"
+        }
+      ]
+    },
+    {
+      "id": "syc-glaba",
+      "lang": "syc",
+      "form": "ܓܠܒܐ",
+      "translit": "glbʾ",
+      "gloss": "dagger, or its sheath",
+      "relation": "possible",
+      "note": "A blade, but not shown to be one for shaving, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 70, ܓܠܒܐ (read from the page image)"
         }
       ]
     }

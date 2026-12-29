@@ -3,7 +3,7 @@
   "root": "גשש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "grope",
   "summary": "To feel one's way without sight. Those seeking their way run their hands along the wall and stumble even at noon.",
   "words": [
@@ -33,6 +33,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gas",
+        "ar-jassa",
+        "gez-gasasa",
+        "arc-gashash",
+        "mand-gss"
       ]
     },
     {
@@ -63,6 +70,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gas",
+        "ar-jassa",
+        "gez-gasasa",
+        "arc-gashash",
+        "mand-gss"
       ]
     },
     {
@@ -84,6 +98,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jasus"
       ]
     }
   ],
@@ -99,6 +116,86 @@
         {
           "source": "ids-aramaic",
           "locator": "215-15-710-1 (touch)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jassa",
+      "lang": "ar",
+      "form": "جَسَّ",
+      "translit": "jassa",
+      "gloss": "feel with the hand, to test and form a judgment",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Used of the physician feeling a patient and of feeling a sheep to know if it is fat. Isaiah 59:10 has the blind feeling along a wall.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 422, root جس, جَسَّهُ (n5768)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jasus",
+      "lang": "ar",
+      "form": "جَاسُوسٌ",
+      "translit": "jāsūs",
+      "gloss": "spy, who searches for information and brings it",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "From the same verb, which is also used of looking closely with the eye.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 423, جَاسُوسٌ (n5772)"
+        }
+      ]
+    },
+    {
+      "id": "gez-gasasa",
+      "lang": "gez",
+      "form": "ገሰሰ",
+      "translit": "gasasa",
+      "gloss": "feel, handle, touch with the hand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "cols. 1158–1159, ገሰሰ, Genesis 27:21 and Psalm 113:16 in the Ge’ez numbering (TraCES Lf7959209d07e4f6fa0e3f6fe00ff8428; read from the OCR)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf7959209d07e4f6fa0e3f6fe00ff8428"
+        }
+      ]
+    },
+    {
+      "id": "arc-gashash",
+      "lang": "arc",
+      "form": "גְּשַׁשׁ, גַּשֵּׁשׁ",
+      "translit": "gəšaš, gaššēš",
+      "gloss": "feel, touch",
+      "relation": "cognate",
+      "note": "The Targum uses it of Isaac feeling Jacob, and the Talmud of a blind man touching a bone.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּשַׁשׁ (C01426), Targum Yerushalmi to Genesis 27:12, 22 and Gittin 67b"
+        }
+      ]
+    },
+    {
+      "id": "mand-gss",
+      "lang": "arc",
+      "form": "ࡂࡔࡔ",
+      "translit": "GŠŠ",
+      "gloss": "Mandaic: touch bottom, fathom, explore, feel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 97, GŠŠ"
         }
       ]
     }

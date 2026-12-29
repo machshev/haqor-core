@@ -3,7 +3,7 @@
   "root": "עוצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "take counsel",
   "summary": "To consider together what should be done. Israel is urged to deliberate and then speak.",
   "words": [
@@ -35,7 +35,9 @@
         "p.bm.aa"
       ],
       "cognate_ids": [
-        "arc-uts"
+        "arc-uts",
+        "ar-waaza",
+        "arc-yeat"
       ]
     }
   ],
@@ -51,6 +53,43 @@
         {
           "source": "jastrow-1903",
           "locator": "עוּץ (P00322), Targum Yerushalmi II to Numbers 24:14 and Kiddushin 80b"
+        }
+      ]
+    },
+    {
+      "id": "ar-waaza",
+      "lang": "ar",
+      "form": "وَعَظَ",
+      "translit": "waʿaẓa",
+      "gloss": "exhort, admonish, warn; give good advice or counsel",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṯ̣"
+      },
+      "note": "The kin of יָעַץ, “counsel”, whose first letter was w. It bears on עוּץ only if עוּץ is another form of that root, with the w in the middle; this is not proved.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2953, art. وعظ, وَعَظَهُ (n42134)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yeat",
+      "lang": "arc",
+      "form": "יְעַט",
+      "translit": "yəʿaṭ",
+      "gloss": "counsel; take counsel, plan",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "The kin of יָעַץ. Its ṭ is the regular Aramaic answer to this צ. If עוּץ is the same root, the Aramaic עוּץ, written with צ, would have been borrowed from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְעַט (J00482), Targum Yerushalmi to Genesis 42:24"
         }
       ]
     }

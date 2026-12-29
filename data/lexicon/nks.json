@@ -3,7 +3,7 @@
   "root": "נכס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "riches, possessions",
   "summary": "Property of value. Joshua speaks of the returning tribes’ riches alongside their livestock, metals and clothing. The Lamb is the one slaughtered, נכִֿיסָא (Rev 5:6, 12).",
   "words": [
@@ -28,6 +28,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nikkassu",
+        "arc-niksin"
       ]
     },
     {
@@ -56,6 +60,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nikkassu",
+        "arc-niksin"
       ]
     },
     {
@@ -84,6 +92,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nikkassu",
+        "arc-niksin"
       ]
     },
     {
@@ -131,6 +143,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n00838",
+        "mand-nks",
+        "akk-nakasu",
+        "phn-nks"
       ]
     },
     {
@@ -156,7 +174,9 @@
           ],
           "cognate_ids": [
             "arc-n00838",
-            "mand-nks"
+            "mand-nks",
+            "akk-nakasu",
+            "phn-nks"
           ]
         }
       ]
@@ -192,6 +212,12 @@
             "syriac-peal-slaughter"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-n00838",
+        "mand-nks",
+        "akk-nakasu",
+        "phn-nks"
       ]
     }
   ],
@@ -222,6 +248,68 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. NKS"
+        }
+      ]
+    },
+    {
+      "id": "akk-nikkassu",
+      "lang": "akk",
+      "form": "nikkassu",
+      "translit": "nikkassu",
+      "gloss": "account, calculation; property, assets",
+      "relation": "loan",
+      "note": "The Akkadian word for accounts and property, taken into Aramaic and Hebrew. It goes with the words for possessions, not with the verb “slaughter”.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000014230, nikkassu [account(s)] N, including the senses asset(s), possession(s) and property"
+        },
+        {
+          "source": "ebl",
+          "locator": "nikkassu I"
+        }
+      ]
+    },
+    {
+      "id": "arc-niksin",
+      "lang": "arc",
+      "form": "נִכְסִין",
+      "translit": "niḵsīn",
+      "gloss": "property, wealth, estate; herds",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נִכְסִין (N00842), Targum to Joshua 22:8 and Deuteronomy 8:17; Bava Batra 58a"
+        }
+      ]
+    },
+    {
+      "id": "akk-nakasu",
+      "lang": "akk",
+      "form": "nakāsu",
+      "translit": "nakāsu",
+      "gloss": "cut, cut off, cut down, fell; slaughter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000013860, nakāsu [cut] V, including the senses kill and slaughter"
+        }
+      ]
+    },
+    {
+      "id": "phn-nks",
+      "lang": "phn",
+      "form": "𐤍𐤊𐤎",
+      "translit": "nks",
+      "gloss": "Punic: cut off, kill",
+      "relation": "cognate",
+      "note": "In a curse: whoever steals the gift, the goddess Tinnit will cut off.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 328, N-K-S, CIS I 3783.5–7 (read from the text layer)"
         }
       ]
     }

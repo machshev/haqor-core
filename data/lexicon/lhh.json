@@ -3,7 +3,7 @@
   "root": "להה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "languish",
   "summary": "To lose strength under hardship. Egypt and Canaan languish as the famine grows severe.",
   "words": [
@@ -35,7 +35,9 @@
         "l.ao.aa"
       ],
       "cognate_ids": [
-        "arc-tire"
+        "arc-tire",
+        "syc-lha",
+        "tir-lahlahe"
       ]
     }
   ],
@@ -52,6 +54,36 @@
         {
           "source": "jastrow-1903",
           "locator": "L00165, Targum Isaiah 42:4 and 65:23; cf. BDB s.v. לָהָה"
+        }
+      ]
+    },
+    {
+      "id": "syc-lha",
+      "lang": "syc",
+      "form": "ܠܗܐ",
+      "translit": "lhā",
+      "gloss": "(causative participle) perhaps wearying",
+      "relation": "possible",
+      "note": "The dictionary itself gives the meaning with a “perhaps”, and thinks the verb may be another form of ܠܐܝ, “be weary”.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 236, ܠܗܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "tir-lahlahe",
+      "lang": "sem",
+      "form": "lählähe",
+      "translit": "lählähe",
+      "gloss": "Tigrinya: pant, become tired, be harassed",
+      "relation": "possible",
+      "note": "The syllable is doubled, as in מִתְלַהְלֵהַּ, Proverbs 26:18, with which the source compares it. The meaning “become tired” is nearer to Genesis 47:13.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 28, under להה"
         }
       ]
     }

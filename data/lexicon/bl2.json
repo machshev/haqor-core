@@ -3,7 +3,7 @@
   "root": "בלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "old, worn",
   "summary": "Worn through use, as an old garment or wineskin.",
   "words": [
@@ -30,7 +30,10 @@
           ],
           "cognate_ids": [
             "ar-balin",
-            "gez-balya"
+            "gez-balya",
+            "arc-blei",
+            "mand-bla",
+            "uga-bly"
           ]
         }
       ]
@@ -67,6 +70,67 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000672 bly [worn] V, GEZ001083 balya [old] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-blei",
+      "lang": "arc",
+      "form": "בְּלֵי",
+      "translit": "bəlē",
+      "gloss": "be worn out, decay, grow old and frail; go to ruin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּלֵי I (B00855), Targum to Deuteronomy 8:4 and Avot 5:22"
+        }
+      ]
+    },
+    {
+      "id": "mand-bla",
+      "lang": "arc",
+      "form": "ࡁࡋࡀ",
+      "translit": "BLA",
+      "gloss": "Mandaic: be worn out, fail, decay, grow old, waste away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 65, BLA II; “his garment weareth not out”, Ginza Yamina 5:19"
+        }
+      ]
+    },
+    {
+      "id": "uga-bly",
+      "lang": "uga",
+      "form": "𐎁𐎍𐎊",
+      "translit": "bly",
+      "gloss": "worn out (of oxen)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 54, bly"
+        }
+      ]
+    },
+    {
+      "id": "akk-belu",
+      "lang": "akk",
+      "form": "belû",
+      "translit": "belû",
+      "gloss": "be extinguished, come to an end",
+      "relation": "possible",
+      "note": "Used of fire and of life going out, not of clothes wearing out, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000052840, belû [be(come) extinguished] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "belû II"
         }
       ]
     }
