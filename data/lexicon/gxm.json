@@ -3,7 +3,7 @@
   "root": "גשמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "rain",
   "summary": "גֶּשֶׁם is rain given from heaven.",
   "words": [
@@ -28,7 +28,8 @@
             }
           ],
           "cognate_ids": [
-            "uga-gsm"
+            "uga-gsm",
+            "ar-sajama"
           ]
         }
       ]
@@ -58,7 +59,8 @@
           ],
           "cognate_ids": [
             "arc-gusma",
-            "ar-n5804"
+            "ar-n5804",
+            "mand-gishuma"
           ]
         }
       ],
@@ -86,6 +88,10 @@
                   "ref": "Ezk.22.24",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "uga-gsm",
+                "ar-sajama"
               ]
             }
           ]
@@ -111,7 +117,8 @@
           ],
           "cognate_ids": [
             "arc-gusma",
-            "ar-n5804"
+            "ar-n5804",
+            "mand-gishuma"
           ]
         }
       ]
@@ -132,6 +139,11 @@
               "ref": "Col.2.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gusma",
+            "ar-n5804",
+            "mand-gishuma"
           ]
         }
       ]
@@ -181,6 +193,38 @@
         {
           "source": "lane",
           "locator": "Book I, p. 425, جِسْمٌ under جسم (n5804)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gishuma",
+      "lang": "arc",
+      "form": "ࡂࡉࡔࡅࡌࡀ, ࡂࡉࡔࡌࡀ",
+      "translit": "gišuma, gišma",
+      "gloss": "Mandaic: body, embodiment, person",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 92, gišuma, gišma (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sajama",
+      "lang": "ar",
+      "form": "سَجَمَ",
+      "translit": "sajama",
+      "gloss": "(of tears, of water) flow, pour forth; (of a cloud, the sky) pour forth rain",
+      "relation": "possible",
+      "note": "It has the three sounds of the root in another order, so the kinship is uncertain. The noun سَجَمٌ is the water of the sky.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1312, سَجَمَ (n18990) and سَجَمٌ (n18992)"
         }
       ]
     }

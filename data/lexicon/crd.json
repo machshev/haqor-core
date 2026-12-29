@@ -3,7 +3,7 @@
   "root": "שׂרד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "service cloth, survivor, survive, marking tool",
   "summary": "Describes the textile work made for use in the sanctuary. In the battle with Og a survivor is a person left alive. The connection with the sanctuary textiles is uncertain. To remain alive after others perish. The survivors of the battle escape into fortified towns.",
   "words": [
@@ -38,6 +38,9 @@
               "ref": "Exo.39.41",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-sarada"
           ]
         }
       ]
@@ -111,7 +114,8 @@
       ],
       "cognate_ids": [
         "syc-srida",
-        "ar-sharada"
+        "ar-sharada",
+        "syc-srad"
       ]
     },
     {
@@ -205,6 +209,36 @@
         {
           "source": "lane",
           "locator": "p. 1531, root شرد, شَرَدَ (n22088)"
+        }
+      ]
+    },
+    {
+      "id": "syc-srad",
+      "lang": "syc",
+      "form": "ܣܪܕ",
+      "translit": "srad",
+      "gloss": "remain alone; quake, be terrified",
+      "relation": "cognate",
+      "note": "“Remain alone” is near to the Hebrew “survive”, and the terror to the Arabic verb's taking fright and running away. The verb does not occur in the New Testament.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 389, ܣܪܕ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sarada",
+      "lang": "ar",
+      "form": "سَرَدَ",
+      "translit": "sarada",
+      "gloss": "make a coat of mail by linking its rings; sew leather; perforate; carry on without a break",
+      "relation": "possible",
+      "note": "It would make שְׂרָד cloth that is worked or stitched. But Arabic s does not answer to שׂ, which is sh in Arabic, so it could only be a borrowing or another root.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 1346–1347, art. سرد, سَرْدٌ (n19531) and سَرَّادٌ (n19537)"
         }
       ]
     }

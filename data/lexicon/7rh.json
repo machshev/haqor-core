@@ -3,7 +3,7 @@
   "root": "חרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "anger",
     "competition"
@@ -134,7 +134,8 @@
                 }
               ],
               "cognate_ids": [
-                "syc-hra"
+                "syc-hra",
+                "arc-taharuta"
               ]
             }
           ]
@@ -260,6 +261,37 @@
         {
           "source": "sedra",
           "locator": "root 679 ḤRʾ; lexeme 1136 ḤRʾ (hold on to, affirm, strive, argue, contend); lexeme 1137 ḤRYNʾ (contention, strife, dispute, altercation, contradiction)"
+        }
+      ]
+    },
+    {
+      "id": "arc-taharuta",
+      "lang": "arc",
+      "form": "תַּחֲרוּתָא",
+      "translit": "taḥărūṯā",
+      "gloss": "heat, rivalry, contention",
+      "relation": "cognate",
+      "note": "The noun is built with t- as the Hebrew's contending stem is. The Targum has it for strife in Habakkuk 1:3 and Isaiah 58:4. It may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּחֲרוּתָא (V00387), glossed “same” as the preceding תַּחֲרוּת “heat, rivalry, contention”",
+          "url": "https://www.sefaria.org/Jastrow%2C_%D7%AA%D6%B7%D6%BC%D7%97%D6%B2%D7%A8%D7%95%D6%BC%D7%AA.1"
+        }
+      ]
+    },
+    {
+      "id": "arc-harei",
+      "lang": "arc",
+      "form": "חֲרֵי",
+      "translit": "ḥărē",
+      "gloss": "be hot, glow; (pael) stir, rake a fire",
+      "relation": "cognate",
+      "note": "Literal fire: the Talmud uses it of raking the coals in an oven. The Hebrew keeps the heat only as anger, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרֵי (H01669), glossed “same” as the preceding חרי “to be hot, to glow” (H01668); Babylonian Talmud Avodah Zarah 38b and Hagigah 5a"
         }
       ]
     }

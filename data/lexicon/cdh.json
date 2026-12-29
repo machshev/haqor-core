@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שׂדה",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "land",
     "agriculture",
@@ -26,7 +26,9 @@
       ],
       "cognate_ids": [
         "uga-shd",
-        "phn-sd"
+        "phn-sd",
+        "mand-sadia",
+        "can-shate"
       ],
       "summary": "The root's main word, about 330 times counting the older poetic form שָׂדַי (Deu 32:13; Psa 8:8; 50:11; 96:12; Jer 4:17; Jol 2:22), which is listed as its own word; the plural is שָׂדוֹת (Jer 32:15; Neh 5:3).",
       "senses": [
@@ -35,7 +37,9 @@
           "gloss": "open country, the land outside town and house",
           "definition": "The unenclosed land outside a town or camp and away from the house: where one goes out alone, hides, meets an enemy or is beyond anyone's hearing, and where wild beasts and wild plants live. Of beasts and plants, “of the field” is what grows or roams free, not kept or tilled.",
           "cognate_ids": [
-            "akk-shadu"
+            "akk-shadu",
+            "mand-sadia",
+            "can-shate"
           ],
           "evidence": [
             {
@@ -666,7 +670,13 @@
           ]
         }
       ],
-      "summary": "The poetic form has the same open ground in view as שָׂדֶה. Its produce feeds Israel in Deu 32:13."
+      "summary": "The poetic form has the same open ground in view as שָׂדֶה. Its produce feeds Israel in Deu 32:13.",
+      "cognate_ids": [
+        "uga-shd",
+        "phn-sd",
+        "mand-sadia",
+        "can-shate"
+      ]
     }
   ],
   "cognates": [
@@ -732,6 +742,55 @@
         {
           "source": "wiktionary",
           "locator": "Akkadian šadûm, noun: mountain, mountain region; open country, steppeland, desert"
+        }
+      ]
+    },
+    {
+      "id": "mand-sadia",
+      "lang": "arc",
+      "form": "ࡎࡀࡃࡉࡀ",
+      "translit": "sadia",
+      "gloss": "Mandaic: field, open space, plain, desert",
+      "relation": "possible",
+      "note": "The sound is regular, and the meaning is the Hebrew's. But the word is alone in Aramaic, whose own word for a field is חַקְלָא, so it may be borrowed from a Canaanite language.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 310, sadia 2 (read from the page image)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 255, item 59, note 882, on a possible Canaanite borrowing"
+        }
+      ]
+    },
+    {
+      "id": "can-shate",
+      "lang": "sem",
+      "form": "ŠA-TE-e",
+      "translit": "ša-te-e",
+      "gloss": "Canaanite of the Amarna letters: field, countryside",
+      "relation": "cognate",
+      "note": "A Canaanite word from Jerusalem, written in cuneiform beside Akkadian ugāru to explain it. In its place it means the countryside, not a tilled plot.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 255, item 59, with note 878; EA 287:56"
+        }
+      ]
+    },
+    {
+      "id": "sab-sdw",
+      "lang": "sem",
+      "form": "𐩦𐩵𐩥",
+      "translit": "s²dw",
+      "gloss": "Sabaic: hillside, terraced hillside",
+      "relation": "possible",
+      "note": "The meaning is uncertain. It is not the Hebrew's, but stands between the Akkadian “mountain” and the Hebrew “field”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 511, ŠDW, citing R4169/2 “from the valleys and the hillside” and C660/4 (read from the page image)"
         }
       ]
     }
@@ -833,5 +892,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13 for Lev 23:22 (פְּאַת שָׂדְךָ). Root key שׂדה as the database keys it. BDB keys: u.ak.ac (שָׂדֶה) claimed; u.ak.ab (שָׂדַי) carries the same 333 tokens in the database; the poetic form was nevertheless added as its own word with that key (22d27b71d), so the two keys may double-count the uses: check whether u.ak.ab should be dropped from the second word. Left out, for entries of their own: שֶׂה “one of the flock” (u.ak.af, with the zero-token cross-reference שֵׂיוֹ u.ba.ad) and שָׂהֵד “witness” (u.ak.ag, Job 16:19), which the database files under this root key only by BDB's page order. Their cognates put them elsewhere: שֶׂה is a two-consonant noun with no ד (Arabic شاة šāh, Phoenician š “sheep”), and שָׂהֵד is the Aramaic-type participle of שׂהד “bear witness” (Gen 31:47 יְגַר שָׂהֲדוּתָא; Arabic شَهِدَ). Also not this root: שִׂדִּים Siddim (u.ak.ad, a place, root שׂדד) and the name שְׁדֵיאוּר Shedeur (Num 10:18), spelled with shin. No Arabic cognate found: Lane's شدو/شدي (drive camels; sing) and شده (be confounded) have nothing of field. Old South Arabian śdw is mentioned by Segert but not found in Biella's Sabaic dictionary; not cited. The Peshitta has no word of this root (field there is ḥaqlā). CAD Š/1 šadû A (“mountain, open country”) not consulted by page; the Akkadian rests on Oracc and Wiktionary. The Septuagint's παντοκράτωρ for שָׂדַי in the brief comes from aligning the divine name שַׁדַּי, pointed differently, and is not this word.\n\nRoot (2026-11-21): Kept under the third-weak root שׂדה, as the database keys it; the poetic form שָׂדַי shows the final weak consonant. No verb of it is attested. The שָׂדַי word names no key: u.ak.ab lists the same 333 tokens as u.ak.ac, so naming it counted every use twice."
+  "note": "Drafted 2026-11-13 for Lev 23:22 (פְּאַת שָׂדְךָ). Root key שׂדה as the database keys it. BDB keys: u.ak.ac (שָׂדֶה) claimed; u.ak.ab (שָׂדַי) carries the same 333 tokens in the database; the poetic form was nevertheless added as its own word with that key (22d27b71d), so the two keys may double-count the uses: check whether u.ak.ab should be dropped from the second word. Left out, for entries of their own: שֶׂה “one of the flock” (u.ak.af, with the zero-token cross-reference שֵׂיוֹ u.ba.ad) and שָׂהֵד “witness” (u.ak.ag, Job 16:19), which the database files under this root key only by BDB's page order. Their cognates put them elsewhere: שֶׂה is a two-consonant noun with no ד (Arabic شاة šāh, Phoenician š “sheep”), and שָׂהֵד is the Aramaic-type participle of שׂהד “bear witness” (Gen 31:47 יְגַר שָׂהֲדוּתָא; Arabic شَهِدَ). Also not this root: שִׂדִּים Siddim (u.ak.ad, a place, root שׂדד) and the name שְׁדֵיאוּר Shedeur (Num 10:18), spelled with shin. No Arabic cognate found: Lane's شدو/شدي (drive camels; sing) and شده (be confounded) have nothing of field. Old South Arabian śdw is mentioned by Segert but not found in Biella's Sabaic dictionary; not cited. The Peshitta has no word of this root (field there is ḥaqlā). CAD Š/1 šadû A (“mountain, open country”) not consulted by page; the Akkadian rests on Oracc and Wiktionary. The Septuagint's παντοκράτωρ for שָׂדַי in the brief comes from aligning the divine name שַׁדַּי, pointed differently, and is not this word.\n\nRoot (2026-11-21): Kept under the third-weak root שׂדה, as the database keys it; the poetic form שָׂדַי shows the final weak consonant. No verb of it is attested. The שָׂדַי word names no key: u.ak.ab lists the same 333 tokens as u.ak.ac, so naming it counted every use twice.\n\nCognates (2026-12-28): Sabaic s²dw is in Biella (p. 511), though the note above says it was not found there."
 }

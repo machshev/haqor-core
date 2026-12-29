@@ -2,7 +2,7 @@
   "id": "xkr",
   "root": "שכר",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "become drunk, intoxicating drink",
   "summary": "A drink is called shekar because it can intoxicate. The same verb describes both becoming drunk and making another person drunk. In the prophets this familiar effect supplies an image for nations losing their bearings.",
   "words": [
@@ -13,7 +13,8 @@
       "gloss": "intoxicating drink",
       "cognate_ids": [
         "akk-beer",
-        "ar-drink"
+        "ar-drink",
+        "arc-shikhra"
       ],
       "bdb": [
         "v.df.ab"
@@ -67,7 +68,10 @@
       "pos": "verb",
       "gloss": "become drunk, intoxicate",
       "cognate_ids": [
-        "ar-drunk"
+        "ar-drunk",
+        "akk-shakaru",
+        "gez-sakra",
+        "arc-shekhar"
       ],
       "bdb": [
         "v.df.aa"
@@ -165,7 +169,9 @@
       "pos": "adjective",
       "gloss": "drunk",
       "cognate_ids": [
-        "ar-drunk"
+        "ar-drunk",
+        "akk-shakru",
+        "gez-sakra"
       ],
       "bdb": [
         "v.df.ac"
@@ -194,7 +200,9 @@
       "pos": "noun",
       "gloss": "drunkenness",
       "cognate_ids": [
-        "ar-drunk"
+        "ar-drunk",
+        "uga-shkr",
+        "gez-sakra"
       ],
       "bdb": [
         "v.df.ad"
@@ -239,6 +247,9 @@
               "ref": "Ezk.27.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-ishkaru"
           ]
         }
       ]
@@ -260,6 +271,11 @@
               "ref": "Luk.1.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-beer",
+            "ar-drink",
+            "arc-shikhra"
           ]
         }
       ]
@@ -344,6 +360,136 @@
       "sounds": {
         "ש": "š"
       }
+    },
+    {
+      "id": "akk-shakaru",
+      "lang": "akk",
+      "form": "šakāru",
+      "translit": "šakāru",
+      "gloss": "be or become drunk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044510, šakāru [be(come) drunk] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "šakāru I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1ak%C4%81ru%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-shakru",
+      "lang": "akk",
+      "form": "šakru",
+      "translit": "šakru",
+      "gloss": "drunk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000056030, šakru [drunk]"
+        }
+      ]
+    },
+    {
+      "id": "uga-shkr",
+      "lang": "uga",
+      "form": "𐎌𐎋𐎗, 𐎌𐎋𐎗𐎐",
+      "translit": "škr, škrn",
+      "gloss": "drunkenness",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The second form has the same ending as שִׁכָּרוֹן.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, škr (1.114:4) and škrn (1.17:I:30) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sakra",
+      "lang": "gez",
+      "form": "ሰክረ",
+      "translit": "sakra",
+      "gloss": "be drunk; (ስኩር) drunk; (ስካር) drunkenness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰክረ, Isaiah 19:14 and John 2:10 (TraCES Lf9b02f26edb347b98ed7b0c4dcb40468)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf9b02f26edb347b98ed7b0c4dcb40468"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ስኩር (TraCES L5bb4b934c0514eeeb769c192b2f3a0f3)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L5bb4b934c0514eeeb769c192b2f3a0f3"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ስካር, Isaiah 28:7 (TraCES L1f2ee873a1904a7c8ca76a2aa0451bee)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1f2ee873a1904a7c8ca76a2aa0451bee"
+        }
+      ]
+    },
+    {
+      "id": "arc-shekhar",
+      "lang": "arc",
+      "form": "שְׁכַר",
+      "translit": "šəḵar",
+      "gloss": "make drunk; drink freely",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁכַר (U01186), Leviticus Rabbah 12 and Babylonian Talmud Berakhot 9a"
+        }
+      ]
+    },
+    {
+      "id": "arc-shikhra",
+      "lang": "arc",
+      "form": "שִׁכְרָא",
+      "translit": "šiḵrā",
+      "gloss": "intoxicating drink, beer",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Targum of Proverbs has it beside wine.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁכְרָא (U01188), Targum Proverbs 20:1 and 31:4, 6, and Babylonian Talmud Pesachim 107a"
+        }
+      ]
+    },
+    {
+      "id": "akk-ishkaru",
+      "lang": "akk",
+      "form": "iškaru",
+      "translit": "iškaru",
+      "gloss": "assigned work; material supplied for it; goods to be delivered; a kind of tax",
+      "relation": "loan",
+      "note": "The likely source of אֶשְׁכָּר, a payment brought to a king. It has nothing to do with strong drink, and shows that the gift is another word in the same letters.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "I/J p. 244, iškaru A s. (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000005990, iškaru [work assignment]"
+        }
+      ]
     }
   ],
   "note": "Distinct from שׂכר “hire” in sakar. The gift may have a different origin. SEDRA’s lexemes under the same consonants denote disgrace or the town Sychar. Neither the relative particle שֶׁל nor שַׁל in the account of Uzzah contains the consonants of שכר.",

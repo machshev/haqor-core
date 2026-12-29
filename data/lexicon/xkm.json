@@ -3,7 +3,7 @@
   "root": "שכמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "travel"
@@ -39,7 +39,8 @@
           "cognate_ids": [
             "gez-sakama",
             "uga-thkm",
-            "uga-thkm-carry"
+            "uga-thkm-carry",
+            "arc-tkm"
           ]
         },
         {
@@ -138,6 +139,42 @@
           "locator": "col. 319, ሰከመ (read from the OCR)",
           "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
           "note": "“bajulare, gestare humeris … Ex. 25, 14”; አስከመ “onus imponere cervici alcjs … Matth. 23, 4; Act. 15, 10”; ተሰከመ “in humeros suscipere”; መስከም “pertica, qua quid portatur, Ex. 25, 14”. Dillmann compares Gesenius's Thesaurus p. 1406 (שׁכם)."
+        }
+      ]
+    },
+    {
+      "id": "arc-tkm",
+      "lang": "arc",
+      "form": "tkm",
+      "translit": "tkm",
+      "gloss": "back",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Known from an Aramaic text written in Egyptian Demotic script, so it is given in Latin letters. Aramaic t answers to the ṯ of the Ugaritic.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 216, §6.1.9, “Demotic Arm. tkm ‘back’ (DNWSI 1266)”"
+        }
+      ]
+    },
+    {
+      "id": "sab-thkmt",
+      "lang": "sem",
+      "form": "𐩻𐩫𐩣𐩩",
+      "translit": "ṯkmt; ṯkm",
+      "gloss": "Sabaic: first year of an eponymous office; (ṯkm) subjects",
+      "relation": "possible",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Perhaps from shouldering the burden of office, and of those under the yoke. The link is not certain, and the meaning is not the Hebrew's, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 544, ṮKM n¹ and n², citing C562/3 and Ir9/2 (read from the page image)"
         }
       ]
     }

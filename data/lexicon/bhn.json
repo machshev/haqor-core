@@ -3,7 +3,7 @@
   "root": "בהנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "thumb, big toe",
   "summary": "Hebrew uses one word for the thumb of the hand and the big toe of the foot. The priestly rites name each in turn. Judges uses a single plural to cover both.",
@@ -72,7 +72,9 @@
           "cognate_ids": [
             "ar-digit",
             "akk-digit",
-            "mehri-thumb"
+            "mehri-thumb",
+            "ebla-baanum",
+            "harsusi-thumb"
           ]
         }
       ]
@@ -122,8 +124,38 @@
           "note": "“בהן ‘thumb’ (111); Mh. habîn (correct the Ar. bahīwuⁿ, ʾibhāwuⁿ into bahīmuⁿ, ʾibhāmuⁿ).”"
         }
       ]
+    },
+    {
+      "id": "ebla-baanum",
+      "lang": "sem",
+      "form": "ba-ʾà-núm",
+      "translit": "ba-ʾà-núm",
+      "gloss": "Eblaite: thumb",
+      "relation": "cognate",
+      "note": "From the Sumerian and Eblaite word list of Ebla, where it stands for Sumerian “big finger”. It has the sounds of the Hebrew in the same order.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 224, §6.3.1.2, citing VE 499 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "harsusi-thumb",
+      "lang": "sem",
+      "form": "ḥābēn",
+      "translit": "ḥābēn",
+      "gloss": "Harsusi: thumb",
+      "relation": "possible",
+      "note": "Near to the Mehri word. In both the b and the n are in place, but the h has moved.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 224, §6.3.1.2 (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Kogan, Proto-Semitic Lexicon §6.3.1.2, cites the Ebla spelling ba-ʾà-núm (VE 499) and compares Mehri hābēn and Harsusi ḥābēn ‘thumb’. The Arabic word has final m where Hebrew has n. The Akkadian form denotes a finger more generally. The name Bohan occurs in Joshua’s boundary descriptions.\n\nRoot (2026-11-21): Kept under בהנ: Ebla ba-ʾà-núm, Mehri hābēn and Akkadian ubānu point to the same stem; Arabic إِبْهَامٌ has final m. Cognates (2026-12-03): Mehri habîn “thumb” (Leslau 1958 p. 12) added as possible, since its h and b are metathesised. Ebla ba-ʾà-núm and Harsusi ḥābēn were not seen in a source at hand and were not added; no Aramaic or Mandaic form was found."
+  "note": "Kogan, Proto-Semitic Lexicon §6.3.1.2, cites the Ebla spelling ba-ʾà-núm (VE 499) and compares Mehri hābēn and Harsusi ḥābēn ‘thumb’. The Arabic word has final m where Hebrew has n. The Akkadian form denotes a finger more generally. The name Bohan occurs in Joshua’s boundary descriptions.\n\nRoot (2026-11-21): Kept under בהנ: Ebla ba-ʾà-núm, Mehri hābēn and Akkadian ubānu point to the same stem; Arabic إِبْهَامٌ has final m. Cognates (2026-12-03): Mehri habîn “thumb” (Leslau 1958 p. 12) added as possible, since its h and b are metathesised. Ebla ba-ʾà-núm and Harsusi ḥābēn were not seen in a source at hand and were not added; no Aramaic or Mandaic form was found.\n\nCognates (2026-12-28): Ebla ba-ʾà-núm and Harsusi ḥābēn have now been read in Kogan, p. 224, and added."
 }
