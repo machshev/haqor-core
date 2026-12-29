@@ -3,7 +3,7 @@
   "root": "פעל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "work",
     "conduct",
@@ -39,7 +39,9 @@
                 }
               ],
               "cognate_ids": [
-                "ar-faala"
+                "ar-faala",
+                "sab-fl",
+                "uga-bl"
               ]
             },
             {
@@ -117,7 +119,10 @@
           "id": "wage"
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-poala"
+      ]
     },
     {
       "word_id": 2,
@@ -161,7 +166,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-poala"
+      ]
     },
     {
       "word_id": 3,
@@ -250,7 +258,9 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-faala",
-        "phn-workman"
+        "phn-workman",
+        "sab-fl",
+        "uga-bl"
       ]
     }
   ],
@@ -303,6 +313,57 @@
           "source": "krahmalkov-2000",
           "locator": "p. 402, PʿL II",
           "note": "“[Heb. poʿel] n.m. WORKMAN, LABORER”; CIS i 87.1/4 (Ph) “145 workmen … 22 workmen”."
+        }
+      ]
+    },
+    {
+      "id": "sab-fl",
+      "lang": "sem",
+      "form": "𐩰𐩲𐩡",
+      "translit": "fʿl; pl. fʿln",
+      "gloss": "Sabaic: make, prepare; (plural noun) labourers, craftsmen",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 407, FʿL: R4176/8, C540/84 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-bl",
+      "lang": "uga",
+      "form": "𐎁𐎓𐎍",
+      "translit": "bʿl",
+      "gloss": "make; (noun) labourer",
+      "relation": "possible",
+      "note": "The meanings agree, but Ugaritic has b where Hebrew has p.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003210, bʿl [make] V"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000150, bʿl [laborer] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-poala",
+      "lang": "arc",
+      "form": "פּוֹעֲלָא",
+      "translit": "pōʿălā",
+      "gloss": "work; earning",
+      "relation": "possible",
+      "note": "“Take your father’s earnings” (Genesis Rabbah 68). The word may be borrowed from Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוֹעֲלָא II (Q00304), Genesis Rabbah 68 and 70"
         }
       ]
     }

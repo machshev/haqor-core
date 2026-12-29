@@ -3,7 +3,7 @@
   "root": "בחר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "choice",
     "election",
@@ -28,7 +28,8 @@
       "cognate_ids": [
         "akk-beru",
         "arc-bechar",
-        "sab-bhr"
+        "sab-bhr",
+        "mand-bhr"
       ],
       "summary": "About 170 times, almost all in the qal; the niphal is the passive and in Proverbs “to be preferred, choice”. It takes its object with אֶת or, especially when Yahweh chooses, with בְּ. Its opposite is מָאַס “refuse, reject” (Isa 7:15–16; 41:9; Psa 78:67–68). The phrase בָּחֳרִי־אָף “in burning of anger” (Exo 11:8; 1Sa 20:34; Isa 7:4; Lam 2:3; 2Ch 25:10) is not this verb: it is חֳרִי of the root חרה with בְּ.",
       "stems": [
@@ -1064,7 +1065,8 @@
       "cognate_ids": [
         "akk-beru",
         "arc-bechar",
-        "sab-bhr"
+        "sab-bhr",
+        "mand-bhr"
       ],
       "summary": "Fourteen times, always in the construct before what it picks out: the choicest of tombs, cedars, valleys, a flock, men. Twice spelled מִבְחוֹר (2Ki 3:19; 19:23).",
       "senses": [
@@ -1149,7 +1151,8 @@
       "cognate_ids": [
         "akk-beru",
         "arc-bechar",
-        "sab-bhr"
+        "sab-bhr",
+        "mand-bhr"
       ],
       "summary": "Thirteen times, always of Yahweh's chosen, nearly always with “my”, “his” or “your”: Israel and Jacob, Moses, David, the servant of Isa 42. The New Testament's “the elect” (ἐκλεκτός) is its Greek.",
       "senses": [
@@ -1313,7 +1316,8 @@
       "lang": "syc",
       "cognate_ids": [
         "arc-bechar",
-        "akk-beru"
+        "akk-beru",
+        "mand-bhr"
       ],
       "pos": "verb",
       "gloss": "examine, perceive; (ethpeel) be tested, proved",
@@ -1400,7 +1404,8 @@
       "lemma": "בּוּחְרָנָא",
       "lang": "syc",
       "cognate_ids": [
-        "arc-bechar"
+        "arc-bechar",
+        "mand-bhr"
       ],
       "pos": "noun",
       "gender": "m",
@@ -1438,7 +1443,8 @@
       "lemma": "בְּחִירָא",
       "lang": "syc",
       "cognate_ids": [
-        "arc-bechar"
+        "arc-bechar",
+        "mand-bhr"
       ],
       "pos": "adjective",
       "gloss": "tried, approved; choice",
@@ -1496,6 +1502,12 @@
             "mivchar-choicest"
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-bhr",
+        "akk-beru",
+        "arc-bechar",
+        "sab-bhr"
       ]
     }
   ],
@@ -1570,6 +1582,21 @@
           "locator": "pp. 39–40, BḤR II (h ipf yhbḥr)",
           "url": "https://archive.org/details/DOOSA",
           "note": "“CHOOSE [Cf Heb bāḥar id.]”; C563/3 bśr ṯwrm dyhbḥr “flesh of a bull which was chosen”."
+        }
+      ]
+    },
+    {
+      "id": "mand-bhr",
+      "lang": "arc",
+      "form": "ࡁࡄࡓ",
+      "translit": "bhr; bhira",
+      "gloss": "Mandaic: try out, test, choose, select, examine; (bhira) elect, chosen, proven",
+      "relation": "cognate",
+      "note": "Mandaic has both testing and choosing in one verb. It writes ḥ and h alike.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 53, BHR I and bhira (read from the page image)"
         }
       ]
     }

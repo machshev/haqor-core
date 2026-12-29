@@ -31,6 +31,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shillatu",
+        "arc-shaluta"
       ]
     },
     {
@@ -74,8 +78,43 @@
           "locator": "U01012, שֶׁל, comparing the formation of Aramaic and Syriac דיל."
         }
       ]
+    },
+    {
+      "id": "akk-shillatu",
+      "lang": "akk",
+      "form": "šillatu",
+      "translit": "šillatu",
+      "gloss": "impudence, blasphemy, iniquity",
+      "relation": "possible",
+      "note": "The Akkadian word is of wrongful speech and belongs to a root with doubled l. The Hebrew noun occurs once, of an act, so the link is uncertain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000016070, šillatu [impudence]"
+        },
+        {
+          "source": "ebl",
+          "locator": "šillatu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1illatu%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-shaluta",
+      "lang": "arc",
+      "form": "שָׁלוּתָא",
+      "translit": "šālūṯā",
+      "gloss": "neglect, error, forgetfulness",
+      "relation": "possible",
+      "note": "It suits an act of carelessness, but it comes from a root with a third weak consonant (שׁלי), which the Hebrew noun does not show.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שָׁלוּתָא (U01263), Targ. Lev. 4:2; Targ. Num. 15:24"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

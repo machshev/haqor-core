@@ -3,7 +3,7 @@
   "root": "קטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "kill, slaughter",
   "summary": "To take a life. Job speaks of his own possible death at God’s hand and of the murderer killing the poor. In Obadiah the noun names the slaughter of the people of Mount Esau. The Lamb is slain, קטִילָא, before the foundations of the world (Rev 13:8).",
   "words": [
@@ -41,6 +41,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qatala",
+        "sab-qtl",
+        "mand-gtl"
       ]
     },
     {
@@ -66,6 +71,10 @@
                   "ref": "Dan.2.13",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal",
+                "gez-qatala"
               ]
             }
           ]
@@ -133,10 +142,19 @@
                   "ref": "Dan.7.11",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal",
+                "gez-qatala"
               ]
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qatala",
+        "sab-qtl",
+        "mand-gtl"
       ]
     },
     {
@@ -164,6 +182,12 @@
             "kill"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qatala",
+        "mand-gitla",
+        "gez-qatl",
+        "arc-qetala"
       ]
     },
     {
@@ -184,6 +208,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-gatla",
+        "gez-qatali",
+        "arc-qatol"
       ]
     },
     {
@@ -214,6 +243,10 @@
                   "ref": "Mat.23.31",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal",
+                "gez-qatala"
               ]
             }
           ]
@@ -304,10 +337,19 @@
                   "ref": "Mat.16.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-qtal",
+                "gez-qatala"
               ]
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qatala",
+        "sab-qtl",
+        "mand-gtl"
       ]
     },
     {
@@ -331,6 +373,12 @@
             "arc-qetla"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qatala",
+        "mand-gitla",
+        "gez-qatl",
+        "arc-qetala"
       ]
     },
     {
@@ -360,6 +408,10 @@
             "syriac-kill"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-qatala",
+        "gez-qetul"
       ]
     }
   ],
@@ -404,6 +456,158 @@
           "source": "dillmann-1865",
           "locator": "s.v. ቀተለ (TraCES L3b669c8bceca491f975aad37e547473c)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L3b669c8bceca491f975aad37e547473c"
+        }
+      ]
+    },
+    {
+      "id": "ar-qatala",
+      "lang": "ar",
+      "form": "قَتَلَ، قَتْلٌ، قَتِيلٌ",
+      "translit": "qatala; qatl; qatīl",
+      "gloss": "kill; killing; slain",
+      "relation": "cognate",
+      "note": "It has t where Hebrew and Aramaic have ṭ; the q beside it may have changed the sound.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root قتل: القَتْلُ معروف … ورجل قَتِيلٌ أي مَقْتُولٌ (read from the page image)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 2984, art. قتل, قَتَّالٌ “murderous, very deadly” (n42547)"
+        }
+      ]
+    },
+    {
+      "id": "sab-qtl",
+      "lang": "sem",
+      "form": "𐩤𐩩𐩡",
+      "translit": "qtl",
+      "gloss": "Sabaic: kill",
+      "relation": "cognate",
+      "note": "It has t where Hebrew and Aramaic have ṭ; the q beside it may have changed the sound.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 470, QTL: R3945/3, J2107/8–9 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gtl",
+      "lang": "arc",
+      "form": "ࡂࡈࡋ",
+      "translit": "gṭl",
+      "gloss": "Mandaic: kill, slay, murder",
+      "relation": "cognate",
+      "note": "Mandaic has g for the first consonant.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 87, GṬL (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gitla",
+      "lang": "arc",
+      "form": "ࡂࡉࡈࡋࡀ",
+      "translit": "giṭla",
+      "gloss": "Mandaic: murder, killing, slaughter",
+      "relation": "cognate",
+      "note": "Mandaic has g for the first consonant.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 89, giṭla (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gatla",
+      "lang": "arc",
+      "form": "ࡂࡀࡈࡋࡀ",
+      "translit": "gaṭla",
+      "gloss": "Mandaic: murderer",
+      "relation": "cognate",
+      "note": "Mandaic has g for the first consonant.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 75, gaṭla (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-qatl",
+      "lang": "gez",
+      "form": "ቀትል",
+      "translit": "qatl",
+      "gloss": "slaughter, killing, murder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀትል (TraCES Lb3c324d1081f46eab0e4db77cb7e2b78)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb3c324d1081f46eab0e4db77cb7e2b78"
+        }
+      ]
+    },
+    {
+      "id": "gez-qatali",
+      "lang": "gez",
+      "form": "ቀታሊ",
+      "translit": "qatāli",
+      "gloss": "killer, murderer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀታሊ (TraCES L1c09eafc45cb45e8a3bf51aa13b19ab6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1c09eafc45cb45e8a3bf51aa13b19ab6"
+        }
+      ]
+    },
+    {
+      "id": "gez-qetul",
+      "lang": "gez",
+      "form": "ቅቱል",
+      "translit": "qətul",
+      "gloss": "slain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቅቱል (TraCES L2dc100d3c87549ea82aba988a0c9cfd4)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L2dc100d3c87549ea82aba988a0c9cfd4"
+        }
+      ]
+    },
+    {
+      "id": "arc-qatol",
+      "lang": "arc",
+      "form": "קָטוֹל",
+      "translit": "qāṭōl",
+      "gloss": "manslayer, murderer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קָטוֹל (S00710), Targ. Numbers 35:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-qetala",
+      "lang": "arc",
+      "form": "קְטָלָא",
+      "translit": "qəṭālā",
+      "gloss": "killing; death-penalty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְטָלָא (S00775), Targ. Leviticus 20:9; Targ. Proverbs 24:11"
         }
       ]
     }

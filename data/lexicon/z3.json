@@ -3,7 +3,7 @@
   "root": "זע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "shake, disturb",
   "summary": "A person can be troubled inwardly, and the earth or sea can be violently shaken. The noun names the resulting disturbance.",
   "words": [
@@ -57,7 +57,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-g00388"
+        "arc-g00388",
+        "arc-g00218",
+        "mand-zha",
+        "ar-zaza"
       ]
     },
     {
@@ -99,7 +102,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-g00388"
+        "arc-g00388",
+        "arc-zoaa"
       ]
     }
   ],
@@ -115,6 +119,72 @@
         {
           "source": "jastrow-1903",
           "locator": "זִיעַ (G00388), Targums to Amos 1:1 and Isaiah 21:3"
+        }
+      ]
+    },
+    {
+      "id": "arc-g00218",
+      "lang": "arc",
+      "form": "זוּעַ",
+      "translit": "zwʿ",
+      "gloss": "move, tremble; hesitate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוּעַ ² (G00218), Targ. O. Exodus 20:15; Targ. Jeremiah 4:24"
+        }
+      ]
+    },
+    {
+      "id": "arc-zoaa",
+      "lang": "arc",
+      "form": "זוֹעָא",
+      "translit": "zōʿā",
+      "gloss": "trembling, fear; tempest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוֹעָא (G00219), Targ. Y. Deuteronomy 2:25; Targ. Job 37:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-zha",
+      "lang": "arc",
+      "form": "ࡆࡄࡀ",
+      "translit": "zha, zua, zuh",
+      "gloss": "Mandaic: tremble, shake with fright, quake; flee from fright",
+      "relation": "cognate",
+      "note": "The ettaphal is said of the earth: “the earth quaked”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 162, ZHA I, ZUA, ZUH (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zaza",
+      "lang": "ar",
+      "form": "زَعْزَعَ",
+      "translit": "zaʿzaʿa",
+      "gloss": "shake, agitate, move violently",
+      "relation": "cognate",
+      "note": "It is formed by doubling, and has no w.",
+      "sounds": {
+        "ז": "z",
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1229, زَعْزَعَةٌ (n17733)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1230, تَزَعْزَعَ (n17734)"
         }
       ]
     }

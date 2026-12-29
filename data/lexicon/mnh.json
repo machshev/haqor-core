@@ -41,6 +41,172 @@
       "lang": "syc",
       "relation": "cognate",
       "translit": "mənā"
+    },
+    {
+      "id": "arc-mene",
+      "lang": "arc",
+      "form": "מְנֵי",
+      "translit": "mənē",
+      "gloss": "count",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְנֵי (M01773), Targ. Numbers 1:44"
+        }
+      ]
+    },
+    {
+      "id": "arc-minyan",
+      "lang": "arc",
+      "form": "מִנְיַן",
+      "translit": "minyan",
+      "gloss": "number",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מִנְיַן (M01787), Targ. Genesis 34:30; Targ. Numbers 1:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-menat",
+      "lang": "arc",
+      "form": "מְנַת",
+      "translit": "mənaṯ",
+      "gloss": "portion, share",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְנַת (M01821), Targ. 2 Samuel 6:19"
+        }
+      ]
+    },
+    {
+      "id": "mand-mna",
+      "lang": "arc",
+      "form": "ࡌࡍࡀ",
+      "translit": "mna",
+      "gloss": "Mandaic: count, number, reckon; allot, apportion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 274, MNA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-mnata",
+      "lang": "arc",
+      "form": "ࡌࡍࡀࡕࡀ",
+      "translit": "mnata",
+      "gloss": "Mandaic: portion, part, lot, share",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 275, mnata (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-miniana",
+      "lang": "arc",
+      "form": "ࡌࡉࡍࡉࡀࡍࡀ",
+      "translit": "miniana",
+      "gloss": "Mandaic: number, count",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 268, miniana (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-minutu",
+      "lang": "akk",
+      "form": "minûtu",
+      "translit": "minûtu",
+      "gloss": "counting, number",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000013180, minûtu [count(ing)]"
+        },
+        {
+          "source": "ebl",
+          "locator": "minûtu I",
+          "url": "https://www.ebl.lmu.de/api/words/min%C3%BBtu%20I"
+        }
+      ]
+    },
+    {
+      "id": "phn-mny",
+      "lang": "phn",
+      "form": "𐤌𐤍𐤉",
+      "translit": "mny",
+      "gloss": "offer (money), literally count out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 295, M-N-Y II (read in the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "uga-mn",
+      "lang": "uga",
+      "form": "𐎎𐎐",
+      "translit": "mn",
+      "gloss": "mina",
+      "relation": "cognate",
+      "note": "A trade word, which may have passed from one language to another.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001260, mn [mina] N"
+        }
+      ]
+    },
+    {
+      "id": "ar-maniyya",
+      "lang": "ar",
+      "form": "مَنِيَّةٌ، مَنَى",
+      "translit": "maniyya; manā",
+      "gloss": "a decreed event, fate, the decree of death; (verb) meditate, determine",
+      "relation": "cognate",
+      "note": "It shares the meaning “appoint”, not “count”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3025, art. منى, مَنِيَّةٌ (n43745)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3025, art. منى, مَنَاهُ, sense b2 (n43740)"
+        }
+      ]
+    },
+    {
+      "id": "sab-mnyt",
+      "lang": "sem",
+      "form": "𐩣𐩬𐩺𐩩",
+      "translit": "mnyt",
+      "gloss": "Sabaic: fate",
+      "relation": "cognate",
+      "note": "What is allotted to a man. The source marks the meaning as open to doubt, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 279, MNY: C581/19 (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -55,7 +221,7 @@
     "counting",
     "allotment"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -64,7 +230,8 @@
       ],
       "cognate_ids": [
         "akk-manu",
-        "syc-mna"
+        "syc-mna",
+        "mand-mna"
       ],
       "gloss": "count, assign",
       "lemma": "מָנָה",
@@ -88,7 +255,11 @@
                 }
               ],
               "gloss": "count or number",
-              "id": "count"
+              "id": "count",
+              "cognate_ids": [
+                "arc-mene",
+                "phn-mny"
+              ]
             }
           ],
           "stem": "qal"
@@ -107,7 +278,10 @@
                 }
               ],
               "gloss": "be counted among",
-              "id": "be-counted-among"
+              "id": "be-counted-among",
+              "cognate_ids": [
+                "arc-mene"
+              ]
             },
             {
               "definition": "To be counted to determine how many there are. Abram’s offspring could be counted only if someone could count the dust of the earth.",
@@ -122,7 +296,10 @@
                 }
               ],
               "gloss": "be counted",
-              "id": "be-enumerated"
+              "id": "be-enumerated",
+              "cognate_ids": [
+                "arc-mene"
+              ]
             }
           ],
           "stem": "niphal"
@@ -146,7 +323,10 @@
                 }
               ],
               "gloss": "appoint or assign",
-              "id": "assign"
+              "id": "assign",
+              "cognate_ids": [
+                "ar-maniyya"
+              ]
             }
           ],
           "stem": "piel"
@@ -163,7 +343,10 @@
                 }
               ],
               "gloss": "be appointed",
-              "id": "be-appointed"
+              "id": "be-appointed",
+              "cognate_ids": [
+                "ar-maniyya"
+              ]
             }
           ],
           "stem": "pual"
@@ -199,6 +382,10 @@
             "assign"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-menat",
+        "mand-mnata"
       ]
     },
     {
@@ -248,6 +435,10 @@
             "assign"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-menat",
+        "mand-mnata"
       ]
     },
     {
@@ -256,7 +447,8 @@
         "m.cm.ac"
       ],
       "cognate_ids": [
-        "akk-mina"
+        "akk-mina",
+        "uga-mn"
       ],
       "gender": "m",
       "gloss": "mina, a unit of weight",
@@ -315,7 +507,8 @@
       ],
       "cognate_ids": [
         "akk-manu",
-        "syc-mna"
+        "syc-mna",
+        "mand-mna"
       ],
       "gloss": "number, appoint",
       "lang": "arc",
@@ -337,6 +530,9 @@
               "id": "number",
               "kin": [
                 "count"
+              ],
+              "cognate_ids": [
+                "arc-mene"
               ]
             }
           ],
@@ -392,6 +588,11 @@
             "count"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-minyan",
+        "mand-miniana",
+        "akk-minutu"
       ]
     },
     {
@@ -400,7 +601,8 @@
         "xm.al.ab"
       ],
       "cognate_ids": [
-        "akk-mina"
+        "akk-mina",
+        "uga-mn"
       ],
       "gloss": "Mene, a weight name",
       "lang": "arc",
@@ -424,7 +626,9 @@
     {
       "word_id": 8,
       "cognate_ids": [
-        "syc-mna"
+        "syc-mna",
+        "arc-mene",
+        "mand-mna"
       ],
       "gloss": "number, reckon",
       "lang": "syc",
@@ -476,7 +680,8 @@
     {
       "word_id": 9,
       "cognate_ids": [
-        "akk-mina"
+        "akk-mina",
+        "uga-mn"
       ],
       "gloss": "mina",
       "lang": "syc",
@@ -520,6 +725,11 @@
             "count"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-minyan",
+        "mand-miniana",
+        "akk-minutu"
       ]
     },
     {
@@ -543,6 +753,10 @@
             "portion"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-menat",
+        "mand-mnata"
       ]
     },
     {

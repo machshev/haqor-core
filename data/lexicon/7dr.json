@@ -3,7 +3,7 @@
   "root": "חדר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "gloss": "inner room, encircle",
   "summary": "A private chamber inside a house. Joseph withdraws into the room to weep away from his brothers. The Syriac adverb חֻודֿרָנָאיִתֿ is “all around” (Rev 4:8).\n\nUgaritic ḥdr and Arabic ḫidr both name a room. Their different first sounds leave open which stands behind חֶדֶר. Neither comparison tells us which sound the words for going round had.",
   "words": [
@@ -32,6 +32,10 @@
       ],
       "bdb": [
         "h.av.ab"
+      ],
+      "cognate_ids": [
+        "phn-hdr",
+        "gez-hadara"
       ]
     },
     {
@@ -60,6 +64,10 @@
       ],
       "bdb": [
         "h.av.aa"
+      ],
+      "cognate_ids": [
+        "arc-hadar",
+        "mand-hdr"
       ]
     },
     {
@@ -82,6 +90,9 @@
                   "ref": "Mat.8.18",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-hadar"
               ]
             }
           ]
@@ -103,6 +114,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hdr"
       ]
     },
     {
@@ -179,6 +193,9 @@
             "syriac-surrounding-area"
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hdr"
       ]
     }
   ],
@@ -230,6 +247,90 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "phn-hdr",
+      "lang": "phn",
+      "form": "𐤇𐤃𐤓",
+      "translit": "ḥdr",
+      "gloss": "chamber; tomb chamber",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 176, ḤDR, KAI 161.3 (read in the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hdr",
+      "lang": "sem",
+      "form": "𐩭𐩵𐩧",
+      "translit": "ḫdr",
+      "gloss": "Sabaic: tomb, grave",
+      "relation": "cognate",
+      "note": "The chamber is a burial chamber, so it is named on no word.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 197, XDR: R4231/4–5, C318/4 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hadara",
+      "lang": "gez",
+      "form": "ኀደረ፣ ማኅደር",
+      "translit": "ḫadara; māḫdar",
+      "gloss": "dwell, lodge; (noun) dwelling, lodging, bed-chamber",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኀደረ (TraCES L489c335dc9224268b966aaef6e81ad2f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L489c335dc9224268b966aaef6e81ad2f"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ማኅደር (TraCES L75c8b48a3e2b45e9baa1d1ef9b7f142e)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L75c8b48a3e2b45e9baa1d1ef9b7f142e"
+        }
+      ]
+    },
+    {
+      "id": "arc-hadar",
+      "lang": "arc",
+      "form": "חֲדַר",
+      "translit": "ḥăḏar",
+      "gloss": "swarm around",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲדַר (H00213), Targ. Y. I Deuteronomy 1:44"
+        }
+      ]
+    },
+    {
+      "id": "mand-hdr",
+      "lang": "arc",
+      "form": "ࡄࡃࡓ",
+      "translit": "hdr",
+      "gloss": "Mandaic: turn, surround, encircle, go about",
+      "relation": "cognate",
+      "note": "Mandaic writes ḥ and h alike, so this verb may also hold the Aramaic הדר “go around, return”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 131, HDR I (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],

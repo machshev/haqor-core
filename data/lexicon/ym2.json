@@ -3,7 +3,7 @@
   "root": "ימא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "swear, oath",
   "summary": "An oath binds a person’s words. The verb can also place someone else under oath to answer.",
   "words": [
@@ -62,7 +62,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-yma"
+                "arc-yma",
+                "arc-yeme",
+                "mand-yma",
+                "akk-wamau"
               ]
             }
           ]
@@ -80,6 +83,10 @@
                   "ref": "Mat.26.63",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-omaa",
+                "mand-yma"
               ]
             }
           ]
@@ -120,6 +127,11 @@
             "arc-mawmita"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-momata",
+        "mand-mumata",
+        "akk-mamitu"
       ]
     }
   ],
@@ -149,6 +161,112 @@
         {
           "source": "ids-aramaic",
           "locator": "215-21-240-1 (swear)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yeme",
+      "lang": "arc",
+      "form": "יְמֵי",
+      "translit": "yəmē",
+      "gloss": "swear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְמֵי (J00409), Targ. O. Exodus 20:7; Targ. Jeremiah 5:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-omaa",
+      "lang": "arc",
+      "form": "אוֹמָאָה",
+      "translit": "ʾōmāʾā",
+      "gloss": "administering an oath; swearing, imprecation",
+      "relation": "cognate",
+      "note": "The noun of the Afel stem, which answers to the Syriac aphel.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹמָאָה (A00688), from the Afel אוֹמִי; Targ. Y. Leviticus 5:1"
+        }
+      ]
+    },
+    {
+      "id": "arc-momata",
+      "lang": "arc",
+      "form": "מוֹמָתָא",
+      "translit": "mōmāṯā",
+      "gloss": "oath, imprecation, curse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוֹמָתָא (M00527), Targ. O. Numbers 5:21; Targ. Exodus 22:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-yma",
+      "lang": "arc",
+      "form": "ࡉࡌࡀ",
+      "translit": "yma",
+      "gloss": "Mandaic: swear, take an oath; (afel) adjure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 192, YMA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-mumata",
+      "lang": "arc",
+      "form": "ࡌࡅࡌࡀࡕࡀ",
+      "translit": "mumata",
+      "gloss": "Mandaic: oaths, vows",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 262, mumata (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-wamau",
+      "lang": "akk",
+      "form": "wamāʾu",
+      "translit": "wamāʾu",
+      "gloss": "swear",
+      "relation": "cognate",
+      "note": "Akkadian keeps the first w that Aramaic turned into y.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "wamā'u I",
+          "url": "https://www.ebl.lmu.de/api/words/wam%C4%81%27u%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-mamitu",
+      "lang": "akk",
+      "form": "māmītu",
+      "translit": "māmītu",
+      "gloss": "oath; curse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000006070, māmītu [oath]"
+        },
+        {
+          "source": "ebl",
+          "locator": "māmītu I",
+          "url": "https://www.ebl.lmu.de/api/words/m%C4%81m%C4%ABtu%20I"
         }
       ]
     }

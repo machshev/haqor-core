@@ -3,7 +3,7 @@
   "root": "צפה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "watching",
     "waiting",
@@ -101,6 +101,9 @@
               ],
               "kin": [
                 "overlay"
+              ],
+              "cognate_ids": [
+                "akk-suppu"
               ]
             }
           ]
@@ -206,7 +209,9 @@
       "gender": "m",
       "cognate_ids": [
         "arc-tsefe",
-        "phn-spy"
+        "phn-spy",
+        "uga-mspt",
+        "akk-saapitu"
       ]
     },
     {
@@ -257,7 +262,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-tsifta"
+      ]
     },
     {
       "word_id": 6,
@@ -340,6 +348,71 @@
         {
           "source": "oracc-ugarit",
           "locator": "x000005120, ṣpy, plated (AJ), forms ṣpym, ṣpyt"
+        }
+      ]
+    },
+    {
+      "id": "uga-mspt",
+      "lang": "uga",
+      "form": "𐎎𐎕𐎔𐎚",
+      "translit": "mṣpt",
+      "gloss": "crow’s nest (?)",
+      "relation": "possible",
+      "note": "A look-out place on a ship, if the meaning is right; the source marks it as doubtful.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001760, mṣpt [crow's nest?] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-saapitu",
+      "lang": "akk",
+      "form": "ṣāpītu",
+      "translit": "ṣāpītu",
+      "gloss": "watch-tower, for a siege",
+      "relation": "possible",
+      "note": "The consonants and the meaning agree. The Akkadian word is late and no verb is recorded beside it, so it may be borrowed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000146020, ṣāpītu [watch-tower]"
+        },
+        {
+          "source": "ebl",
+          "locator": "ṣāpītu I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3%C4%81p%C4%ABtu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-suppu",
+      "lang": "akk",
+      "form": "ṣuppu",
+      "translit": "ṣuppu",
+      "gloss": "decorate, rub down, overlay",
+      "relation": "possible",
+      "note": "Overlaying is only one of its meanings.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000031820, ṣuppu [decorate] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsifta",
+      "lang": "arc",
+      "form": "צִיפְתָּא",
+      "translit": "ṣīp̄tā",
+      "gloss": "matting, mat",
+      "relation": "possible",
+      "note": "A thing spread out, like the Hebrew, but it is a woven mat and may belong to another root.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צִיפְתָּא (R00429), Shabbat 140b; Gittin 68a"
         }
       ]
     }

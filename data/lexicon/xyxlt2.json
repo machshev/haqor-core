@@ -3,7 +3,7 @@
   "root": "שישלתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "chain",
   "summary": "A restraint made of linked pieces. Even the chains used on the man among the tombs cannot hold him.",
   "words": [
@@ -31,7 +31,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-silsila"
+        "ar-silsila",
+        "arc-shalshelta",
+        "mand-shushalta",
+        "gez-sansal",
+        "akk-shersherratu"
       ]
     }
   ],
@@ -48,6 +52,70 @@
         {
           "source": "wiktionary",
           "locator": "Arabic سلسلة, noun (silsila)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shalshelta",
+      "lang": "arc",
+      "form": "שַׁלְשֶׁלְתָּא, שִׁישֶׁלְתָּא",
+      "translit": "šalšeltā, šīšeltā",
+      "gloss": "chain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁלְשֶׁלְתָּא (U01402), Targ. Job 12:18; Targ. II Esther 1:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-shushalta",
+      "lang": "arc",
+      "form": "ࡔࡅࡔࡀࡋࡕࡀ",
+      "translit": "šušalta; pl. šušlata",
+      "gloss": "Mandaic: chain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 457, šušalta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sansal",
+      "lang": "gez",
+      "form": "ሰንሰል",
+      "translit": "sansal",
+      "gloss": "chain",
+      "relation": "possible",
+      "note": "It has n where the Aramaic has l, and it may be a borrowed word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰንሰል (TraCES L490add9bec604a648b70599c8b8b26ed)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L490add9bec604a648b70599c8b8b26ed"
+        }
+      ]
+    },
+    {
+      "id": "akk-shersherratu",
+      "lang": "akk",
+      "form": "šeršerratu",
+      "translit": "šeršerratu",
+      "gloss": "chain, set of rings; fetters",
+      "relation": "possible",
+      "note": "It has r where the Syriac has l.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000018580, šeršerratu [chain]"
+        },
+        {
+          "source": "ebl",
+          "locator": "šeršerratu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1er%C5%A1erratu%20I"
         }
       ]
     }

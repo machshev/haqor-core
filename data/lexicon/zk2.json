@@ -3,7 +3,7 @@
   "root": "זכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "victory, innocence",
   "summary": "Justice is brought to victory in the prophetic quotation. Judas calls the blood he has betrayed innocent, speaking of freedom from guilt.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-zakuta"
       ]
     },
     {
@@ -47,7 +50,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-g00441"
+        "arc-g00441",
+        "arc-zekhe",
+        "mand-zka",
+        "akk-zaku",
+        "ar-zakiyy"
       ]
     },
     {
@@ -74,6 +81,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-zka"
       ]
     }
   ],
@@ -89,6 +99,110 @@
         {
           "source": "jastrow-1903",
           "locator": "זַכַּאי (G00441), Targums to Genesis 6:9 and Jeremiah 19:4"
+        }
+      ]
+    },
+    {
+      "id": "arc-zekhe",
+      "lang": "arc",
+      "form": "זְכֵי",
+      "translit": "zəḵē",
+      "gloss": "be clear, pure; go unpunished; deserve well",
+      "relation": "cognate",
+      "note": "It shares the meaning of the adjective, not “overcome”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְכֵי (G00456), Targ. Job 9:15; Targ. Jeremiah 25:29"
+        }
+      ]
+    },
+    {
+      "id": "arc-zekhuta",
+      "lang": "arc",
+      "form": "זְכוּתָא",
+      "translit": "zəḵūṯā",
+      "gloss": "merit, righteousness; (plural) verdict in one’s favour, title",
+      "relation": "cognate",
+      "note": "The same noun as the Syriac “victory”, but its meaning is merit, or winning one’s case; so it is named on no word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְכוּתָא (G00453), Targ. Genesis 15:6; Ketubot 85a"
+        }
+      ]
+    },
+    {
+      "id": "mand-zka",
+      "lang": "arc",
+      "form": "ࡆࡊࡀ",
+      "translit": "zka",
+      "gloss": "Mandaic: be pure, innocent, victorious; overcome, defeat",
+      "relation": "cognate",
+      "note": "It has both meanings of the Syriac words, innocence and victory.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 168, ZKA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-zakuta",
+      "lang": "arc",
+      "form": "ࡆࡀࡊࡅࡕࡀ",
+      "translit": "zakuta",
+      "gloss": "Mandaic: innocence, purity, justification, victory, merit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 158, zakuta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zaku",
+      "lang": "akk",
+      "form": "zakû",
+      "translit": "zakû",
+      "gloss": "become clear, clean, free; (adjective) clean, clear",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017400, zakû [be(come) clear]"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000005260, zakû [pure]"
+        },
+        {
+          "source": "ebl",
+          "locator": "zakû II",
+          "url": "https://www.ebl.lmu.de/api/words/zak%C3%BB%20II"
+        }
+      ]
+    },
+    {
+      "id": "ar-zakiyy",
+      "lang": "ar",
+      "form": "زَكِىٌّ، زَكَا",
+      "translit": "zakiyy; zakā",
+      "gloss": "(adjective) growing, thriving; pure from sins; (verb) increase, thrive",
+      "relation": "cognate",
+      "note": "The verb means chiefly increase; the adjective, in the Qurʾān, also “pure from sins”.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1241, زَكِىٌّ (n17938)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1240, زَكَا (n17931)"
         }
       ]
     }

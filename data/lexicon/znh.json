@@ -3,7 +3,7 @@
   "root": "זנה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "sexual-sin",
     "unfaithfulness",
@@ -27,7 +27,8 @@
       "cognate_ids": [
         "ar-zana",
         "arc-zena",
-        "gez-zammawa"
+        "gez-zammawa",
+        "mand-zna"
       ],
       "summary": "Ninety-three times: qal, a single pual and hiphil. The participle זוֹנָה is the common word for a harlot (as at Lev 21:7, 14 and Jol 4:3). Its literal and its covenant senses run side by side in the same chapters (Hos 4:13–14), and the law joins them: whoring after the gods of the land began with taking its daughters (Exo 34:15–16; Num 25:1–2). Its parallel is נָאַף “commit adultery” (Hos 4:13; Jer 3:8; 5:7); its opposite is the city that was נֶאֱמָנָה “faithful” (Isa 1:21).",
       "stems": [
@@ -688,7 +689,8 @@
       ],
       "cognate_ids": [
         "ar-zana",
-        "arc-zena"
+        "arc-zena",
+        "mand-zaniuta"
       ],
       "summary": "Only in Ezekiel 16 and 23, eighteen times: Jerusalem's and Samaria's harlotries with Egypt, Assyria and Babylon and their idols.",
       "senses": [
@@ -798,7 +800,8 @@
       ],
       "cognate_ids": [
         "ar-zana",
-        "arc-zena"
+        "arc-zena",
+        "mand-zaniuta"
       ],
       "summary": "Twelve times, always plural: once of Tamar's fornication, otherwise of unfaithfulness to Yahweh, above all in Hosea's “wife of whoredoms” and “spirit of whoredoms”, and twice set beside sorceries.",
       "senses": [
@@ -959,7 +962,8 @@
       ],
       "cognate_ids": [
         "ar-zana",
-        "arc-zena"
+        "arc-zena",
+        "mand-zaniuta"
       ],
       "summary": "Nine times, always of unfaithfulness to Yahweh: in the wilderness, in Jeremiah and Hosea, and in Ezekiel's promise that Israel will defile his name with it no more.",
       "senses": [
@@ -1040,7 +1044,9 @@
       "gloss": "commit fornication",
       "summary": "The Peshitta's ܙܢܐ (znā), where the Greek has πορνεύω or ἐκπορνεύω: of believers, of Israel at Baal-peor, of Sodom, and of the kings of the earth with the great harlot.",
       "cognate_ids": [
-        "arc-zena"
+        "arc-zena",
+        "mand-zna",
+        "ar-zana"
       ],
       "stems": [
         {
@@ -1103,7 +1109,9 @@
       "gloss": "fornication",
       "summary": "The Peshitta's ܙܢܝܘܬܐ (zānyūṯā) for πορνεία: sexual sin outside marriage, and the great harlot's fornication with the kings of the earth.",
       "cognate_ids": [
-        "arc-zena"
+        "arc-zena",
+        "mand-zaniuta",
+        "ar-zana"
       ],
       "senses": [
         {
@@ -1226,7 +1234,9 @@
       "gloss": "fornicator",
       "summary": "The Peshitta's ܙܢܝܐ (zānyā) for πόρνος.",
       "cognate_ids": [
-        "arc-zena"
+        "arc-zena",
+        "mand-zanaia",
+        "ar-zana"
       ],
       "senses": [
         {
@@ -1285,7 +1295,8 @@
       "gloss": "harlot",
       "summary": "The Peshitta's ܙܢܝܬܐ (zānīṯā) for πόρνη: Rahab, the harlots who believed John, and the great harlot.",
       "cognate_ids": [
-        "arc-zena"
+        "arc-zena",
+        "ar-zana"
       ],
       "senses": [
         {
@@ -1429,6 +1440,68 @@
           "source": "dillmann-1865",
           "locator": "col. 1042, ዘመወ",
           "note": "“scortari, fornicari, stuprum facere, moechari, adulterare, πορνεύειν, ἐκπορνεύειν … transfertur ad idololatriam”; ዝሙት “scortatio, fornicatio”; ዘማ “scortum, meretrix”."
+        }
+      ]
+    },
+    {
+      "id": "mand-zna",
+      "lang": "arc",
+      "form": "ࡆࡍࡀ",
+      "translit": "zna",
+      "gloss": "Mandaic: fornicate, be unchaste, adulterous",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 169, ZNA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-zaniuta",
+      "lang": "arc",
+      "form": "ࡆࡀࡍࡉࡅࡕࡀ",
+      "translit": "zaniuta",
+      "gloss": "Mandaic: fornication, harlotry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 160, zaniuta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-zanaia",
+      "lang": "arc",
+      "form": "ࡆࡀࡍࡀࡉࡀ",
+      "translit": "zanaia",
+      "gloss": "Mandaic: fornicator, adulterer, paramour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 159, zanai(a) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zenu",
+      "lang": "akk",
+      "form": "zenû",
+      "translit": "zenû",
+      "gloss": "be angry",
+      "relation": "possible",
+      "note": "The consonants agree but the meaning is another. It bears only on Judges 19:2, where the concubine leaves her husband, and is named on no word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000019340, zenû [be(come) angry]"
+        },
+        {
+          "source": "ebl",
+          "locator": "zenû II",
+          "url": "https://www.ebl.lmu.de/api/words/zen%C3%BB%20II"
         }
       ]
     }

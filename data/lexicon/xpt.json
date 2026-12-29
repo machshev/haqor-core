@@ -3,7 +3,7 @@
   "root": "שפת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -45,6 +45,11 @@
                 {
                   "ref": "Isa.26.12"
                 }
+              ],
+              "cognate_ids": [
+                "arc-tefe",
+                "syc-tpa",
+                "ar-thaffa"
               ]
             }
           ]
@@ -79,6 +84,9 @@
       ],
       "bdb": [
         "v.fe.ad"
+      ],
+      "cognate_ids": [
+        "ar-uthfiyya"
       ]
     },
     {
@@ -105,6 +113,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-uthfiyya"
       ]
     },
     {
@@ -146,6 +157,67 @@
         {
           "source": "drower-macuch-1963",
           "locator": "ŠPT, JRAS 1938, 3:21, in the context of an iron cooking pot"
+        }
+      ]
+    },
+    {
+      "id": "arc-tefe",
+      "lang": "arc",
+      "form": "תְּפֵי",
+      "translit": "təp̄ē",
+      "gloss": "set on for cooking",
+      "relation": "possible",
+      "note": "The Targum uses it where the Hebrew of 2 Kings 4:38 has שָׁפַת. The sound behind ש would be ṯ, and the Hebrew has a third consonant t which this word lacks, so the link is possible only.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּפֵי ² (V00816), Targ. 2 Kings 4:38"
+        }
+      ]
+    },
+    {
+      "id": "syc-tpa",
+      "lang": "syc",
+      "form": "ܬܦܐ",
+      "translit": "tpā",
+      "gloss": "set on, put on (a pot)",
+      "relation": "possible",
+      "note": "The sound behind ש would be ṯ, and the Hebrew has a third consonant t which this word lacks, so the link is possible only.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 617, ܬܦܐ, verb formed from ܬܦܝܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0626.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-thaffa",
+      "lang": "ar",
+      "form": "ثَفَّى القِدْرَ",
+      "translit": "ṯaffā l-qidr",
+      "gloss": "put the cooking-pot upon the three hearth-stones",
+      "relation": "possible",
+      "note": "The sound behind ש would be ṯ, and the Hebrew has a third consonant t which this word lacks, so the link is possible only.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 341, art. ثفى, ثفّى القِدْرَ (n4515)"
+        }
+      ]
+    },
+    {
+      "id": "ar-uthfiyya",
+      "lang": "ar",
+      "form": "أُثْفِيَّةٌ",
+      "translit": "ʾuṯfiyya",
+      "gloss": "one of the three stones on which the cooking-pot is placed",
+      "relation": "possible",
+      "note": "It bears on the reading “hearths” only, not on “sheepfolds”. The sound behind ש would be ṯ, and the Hebrew has a third consonant t which this word lacks, so the link is possible only.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 341, art. ثفى, أُثْفِيَّةٌ (n4519)"
         }
       ]
     }

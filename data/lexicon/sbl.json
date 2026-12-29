@@ -3,7 +3,7 @@
   "root": "סבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bear a load, Sibboleth",
   "summary": "To carry something heavy. Jacob pictures Issachar lowering his shoulder to bear a burden. The pronunciation of Shibboleth that betrays an Ephraimite at the Jordan crossing. The opening sound distinguishes the two forms.",
   "words": [
@@ -36,6 +36,12 @@
       ],
       "bdb": [
         "o.af.aa"
+      ],
+      "cognate_ids": [
+        "arc-sebal",
+        "mand-sbl",
+        "akk-zabalu",
+        "ar-zabala"
       ]
     },
     {
@@ -146,6 +152,9 @@
             "mand-sabla"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-zabbilu"
       ]
     },
     {
@@ -235,6 +244,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sebal",
+        "mand-sbl"
       ]
     }
   ],
@@ -280,6 +293,89 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. sibla"
+        }
+      ]
+    },
+    {
+      "id": "arc-sebal",
+      "lang": "arc",
+      "form": "סְבַל",
+      "translit": "səḇal",
+      "gloss": "carry, endure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְבַל (O00072), Targ. Y. Deuteronomy 32:11; Targ. Job 21:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-sbl",
+      "lang": "arc",
+      "form": "ࡎࡁࡋ",
+      "translit": "sbl",
+      "gloss": "Mandaic: bear, carry, endure, sustain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 316, SBL (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zabalu",
+      "lang": "akk",
+      "form": "zabālu",
+      "translit": "zabālu",
+      "gloss": "carry, deliver",
+      "relation": "possible",
+      "note": "It has z where Hebrew has s, so it is possible only.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025270, zabālu [carry]"
+        },
+        {
+          "source": "ebl",
+          "locator": "zabālu I",
+          "url": "https://www.ebl.lmu.de/api/words/zab%C4%81lu%20I"
+        }
+      ]
+    },
+    {
+      "id": "akk-zabbilu",
+      "lang": "akk",
+      "form": "zabbilu",
+      "translit": "zabbilu",
+      "gloss": "bearer",
+      "relation": "possible",
+      "note": "It has z where Hebrew has s, so it is possible only.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000016020, zabbilu [bearer]"
+        },
+        {
+          "source": "ebl",
+          "locator": "zabbilu I",
+          "url": "https://www.ebl.lmu.de/api/words/zabbilu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-zabala",
+      "lang": "ar",
+      "form": "زَبَلَ",
+      "translit": "zabala",
+      "gloss": "bear, carry, take up and carry",
+      "relation": "possible",
+      "note": "It has z where Hebrew has s, so it is possible only.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1212, art. زبل, زَبَلَ, sense A2 (n17418)"
         }
       ]
     }
