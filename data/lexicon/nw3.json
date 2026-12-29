@@ -3,13 +3,13 @@
   "root": "נוע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "shaking",
     "movement"
   ],
-  "gloss": "shake, sway, wander",
-  "summary": "Hannah’s lips move in silent prayer, trees sway in the wind, and wanderers keep moving from place to place. A shake of the head can also express contempt.",
+  "gloss": "move to and fro: sway, tremble, shake, wander; a rattle",
+  "summary": "נוּעַ is to move to and fro without coming to rest. The trees of the forest sway before the wind, and the king’s heart shakes with them (Isa 7:2). The earth reels like a drunkard (Isa 24:20), and Hannah’s lips move without a sound (1Sa 1:13). Of a person on the ground it is to wander, to have no place to stay, as Cain does (Gen 4:12) and as Israel was made to do in the wilderness (Num 32:13). To make a thing move so is to shake it: a head in scorn (Psa 22:8), grain in a sieve (Amo 9:9), a fig tree until the figs drop (Nam 3:12). The rattle, מְנַעֲנֵעַ, is the thing that is shaken (2Sa 6:5). Aramaic has the verb for tottering, and Arabic for a branch in the wind.",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "n.cd.aa"
       ],
       "pos": "verb",
-      "gloss": "shake, move",
+      "gloss": "move to and fro, sway, shake, wander",
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "shake",
+          "gloss": "shake; make wander",
           "senses": [
             {
               "id": "shake",
               "gloss": "shake",
-              "definition": "The watchers shake their heads and move in contempt.",
+              "definition": "To move the head to and fro in scorn. Those who see the sufferer do it, and Jerusalem does it behind the fleeing Assyrian.",
               "evidence": [
                 {
                   "ref": "Psa.22.8",
@@ -41,7 +41,7 @@
             {
               "id": "make-someone-wander",
               "gloss": "make someone wander",
-              "definition": "Instead of asking that his enemies die, David asks that God scatter them so that his people will remember. Israel too was made to wander in the wilderness.",
+              "definition": "To keep someone moving from place to place with no rest. Yahweh made Israel wander forty years, and David asks the same for his enemies, rather than their death, so that his people will not forget.",
               "evidence": [
                 {
                   "ref": "Psa.59.12",
@@ -55,7 +55,7 @@
             {
               "id": "range-about",
               "gloss": "range about",
-              "definition": "The dogs roam about looking for food. The read form is hiphil, with the same searching motion as the written qal.",
+              "definition": "To go this way and that in search of something. The enemies range about for food like dogs. This is the form as read; the written form is the qal, with the same sense.",
               "evidence": [
                 {
                   "ref": "Psa.59.16",
@@ -70,12 +70,12 @@
         },
         {
           "stem": "qal",
-          "gloss": "move, sway, wander",
+          "gloss": "sway, move, wander",
           "senses": [
             {
               "id": "move-sway-wander",
               "gloss": "move, sway, wander",
-              "definition": "Hannah’s lips move although her voice is inaudible. Cain must wander, and the psalm pictures dogs ranging about in search of food.",
+              "definition": "To move to and fro. It is said of lips that move without a voice, of the earth reeling like a drunkard, and of people who wander with no settled place, as Cain must.",
               "evidence": [
                 {
                   "ref": "1Sa.1.13",
@@ -105,7 +105,7 @@
             {
               "id": "be-shaken",
               "gloss": "be shaken",
-              "definition": "The fruit drops when the tree is shaken, and grain is shaken in a sieve.",
+              "definition": "To be moved sharply to and fro. Ripe figs drop when the tree is shaken, and grain is shaken in a sieve.",
               "evidence": [
                 {
                   "ref": "Nam.3.12",
@@ -131,11 +131,12 @@
       ],
       "pos": "noun",
       "gloss": "rattle",
+      "summary": "Named from the shaking that makes it sound.",
       "senses": [
         {
           "id": "rattle",
           "gloss": "rattle",
-          "definition": "A rattle is a shaken instrument.",
+          "definition": "An instrument that sounds when it is shaken, played before Yahweh with the other instruments as the ark is brought up.",
           "evidence": [
             {
               "ref": "2Sa.6.5",
@@ -219,5 +220,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The ketiv and qere of Psalm 59:16 differ in stem. Both describe the restless search for food. Noah daughter of Zelophehad has a separate name entry."
+  "note": "The ketiv and qere of Psalm 59:16 differ in stem. Both describe the restless search for food. Noah daughter of Zelophehad has a separate name entry.\n\nRoot idea (2026-12-29): Scripture's use is enough. נוד (entry nwd) stands beside it twice (Gen 4:12; Isa 24:20) with nearly the same idea; both entries now say so in their own terms."
 }

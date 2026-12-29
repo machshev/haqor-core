@@ -3,16 +3,16 @@
   "root": "נפק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "go out, bring out, outlay",
-  "summary": "Vessels are brought out of a treasury, and a financial outlay is paid from royal revenues. In Daniel the simple stem describes what comes out, from a decree issued to men emerging from a furnace.",
+  "updated": "2026-12-29",
+  "gloss": "go out, come out; bring out; an outlay (money going out); a way out, a departure; a defence",
+  "summary": "נְפַק is Aramaic’s common verb for going out, as יָצָא is in Hebrew. In Daniel a decree goes out, the fingers of a hand come out, and a river of fire flows out from before the throne (Dan 2:13; 5:5; 7:10). The causative makes a thing go out: Nebuchadnezzar brought the vessels out of the temple (Ezr 6:5), and in the Peshitta demons are cast out (Mat 8:16).\n\nThe nouns name what goes out or where. נִפְקָא is an outlay, money going out of the king’s house (Ezr 6:4), and the Peshitta’s נפקתא is a cost in the same way (Luk 14:28). מפקנא is the place where the roads go out of a town (Mat 22:9), and מפקתא is Israel’s going out from Egypt (Heb 11:22). מפקא is a defence, joined in its verse with the word for spirit or breath (Luk 21:14). That it means the speech one brings out is an inference from the root.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נְפַק",
       "lang": "arc",
       "pos": "verb",
-      "gloss": "bring out, go out, come forth",
+      "gloss": "go out, come out; bring out",
       "bdb": [
         "xn.am.aa"
       ],
@@ -45,7 +45,7 @@
             {
               "id": "go-out-come-forth",
               "gloss": "go out, come forth",
-              "definition": "To emerge or issue from somewhere. A decree goes out, men come out of the furnace, and a river of fire flows out before the throne.",
+              "definition": "To go or come out from a place or a person. A decree goes out, men come out of the furnace, and a river of fire flows out from before the throne.",
               "evidence": [
                 {
                   "ref": "Dan.2.13",
@@ -88,6 +88,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "outlay, expense",
+      "summary": "Money that goes out, as the root is used of spending in Jewish Aramaic too.",
       "gender": "f",
       "bdb": [
         "xn.am.ab"
@@ -96,7 +97,7 @@
         {
           "id": "outlay-expense",
           "gloss": "outlay, expense",
-          "definition": "The money spent on the building work, payable from royal funds.",
+          "definition": "Money paid out: the cost of the building work, to be met from the king’s funds.",
           "evidence": [
             {
               "ref": "Ezr.6.4",
@@ -120,11 +121,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "outlet, way out",
+      "summary": "The place where one goes out.",
       "senses": [
         {
           "id": "syriac-outlet-way-out",
           "gloss": "outlet, way out",
-          "definition": "A point where roads lead out and travelers can be found.",
+          "definition": "The place where the roads lead out, where passers-by can be found and invited.",
           "evidence": [
             {
               "ref": "Mat.22.9",
@@ -476,6 +478,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "defence",
+      "summary": "The word is a form of the verb’s “bringing out”, and in its verse it is joined with רוּחָא, spirit or breath. It seems to be the giving out of one’s answer; that is an inference.",
       "senses": [
         {
           "id": "syriac-defence",
@@ -496,11 +499,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "cost",
+      "summary": "What goes out of the purse, as in Ezra’s נִפְקָא.",
       "senses": [
         {
           "id": "syriac-cost",
           "gloss": "cost",
-          "definition": "The expense of carrying a project through. A prospective builder sits down to calculate the cost of his tower.",
+          "definition": "What must be paid out to carry a thing through. A man who means to build a tower sits down first to reckon it.",
           "evidence": [
             {
               "ref": "Luk.14.28",
@@ -521,11 +525,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "departure, exodus",
+      "summary": "The act of going out.",
       "senses": [
         {
           "id": "syriac-departure-exodus",
           "gloss": "departure, exodus",
-          "definition": "A going out. The departure Joseph foresaw was Israel’s leaving Egypt, when his descendants would take his bones with them.",
+          "definition": "A going out: here the going out of Israel’s sons from Egypt, which Joseph spoke of as he was dying.",
           "evidence": [
             {
               "ref": "Heb.11.22",
@@ -702,5 +707,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): One plain idea; every word follows but the defence, which is inferred. Peshitta Luk 21:14 has למפק רוחא, which should be checked in a Syriac lexicon as a set phrase. Ge'ez nafaqa “divide” and Sabaic nfq “be indebted” are only possible and carry nothing."
 }

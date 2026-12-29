@@ -3,18 +3,19 @@
   "root": "נקש",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "actions"
   ],
-  "gloss": "ensnare; knock, strike, play an instrument",
-  "summary": "Hebrew speakers use the language of trapping for danger, plotting and the seizure of property. In Daniel the king’s knees knock together. The Syriac verb also describes knocking at a door and playing an instrument.",
+  "gloss": "knock, strike together, play an instrument; (tie not shown) ensnare, lay a snare",
+  "summary": "In Aramaic the root is to knock, to strike one thing on another. Belshazzar’s knees knock “this to this” (Dan 5:6), and in the Peshitta a man knocks at a door (Mat 7:7) and a player strikes his instrument (Rev 14:2). Jewish Aramaic, Syriac and Mandaic agree.\n\nIn Hebrew every use is of a snare: to be caught in one (Deu 12:30; Psa 9:17) or to lay one (1Sa 28:9; Psa 38:13). Psa 9:16–17 shows the picture, with a net, a pit and a caught foot. A snare that springs shut does strike, and that may join the two. But no verse says so and no cognate has the sense, so it is only a guess. Hebrew also has יָקֹשׁ, a verb of snaring that shares two of its letters.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נָקַשׁ",
       "pos": "verb",
       "gloss": "ensnare, be caught",
+      "summary": "Always of a snare, or of harm pictured as one. How it goes with the Aramaic knocking is not shown.",
       "stems": [
         {
           "stem": "qal",
@@ -23,7 +24,7 @@
             {
               "id": "be-caught",
               "gloss": "be caught",
-              "definition": "To come to grief through a trap of one’s own making.",
+              "definition": "To be caught in one’s own snare. The wicked man is trapped by the work of his own hands.",
               "evidence": [
                 {
                   "ref": "Psa.9.17",
@@ -41,7 +42,7 @@
             {
               "id": "be-ensnared",
               "gloss": "be ensnared",
-              "definition": "To be drawn into a dangerous course of conduct.",
+              "definition": "To be caught as in a snare. Israel is warned not to be caught into following the nations it has displaced, by asking after their gods.",
               "evidence": [
                 {
                   "ref": "Deu.12.30",
@@ -59,7 +60,7 @@
             {
               "id": "lay-a-snare-seize",
               "gloss": "lay a snare, seize",
-              "definition": "To lay a trap for someone or take possession of what lies within reach.",
+              "definition": "To set a snare for someone’s life, or to catch hold of all he has. The psalmist’s enemies do the one, and a creditor the other.",
               "evidence": [
                 {
                   "ref": "Psa.38.13",
@@ -77,12 +78,12 @@
         },
         {
           "stem": "hithpael",
-          "gloss": "set a trap",
+          "gloss": "set a snare",
           "senses": [
             {
               "id": "set-a-trap",
-              "gloss": "set a trap",
-              "definition": "To act against someone in a way that exposes them to danger.",
+              "gloss": "set a snare",
+              "definition": "To set a snare against someone’s life. The woman of En-dor thinks her visitor means to have her put to death.",
               "evidence": [
                 {
                   "ref": "1Sa.28.9",
@@ -102,7 +103,7 @@
       "word_id": 1,
       "lemma": "נְקַשׁ",
       "pos": "verb",
-      "gloss": "knock together; knock, play an instrument",
+      "gloss": "knock, strike together; play an instrument",
       "stems": [
         {
           "stem": "peal",
@@ -110,7 +111,7 @@
           "senses": [
             {
               "gloss": "knock together",
-              "definition": "To strike against one another repeatedly.",
+              "definition": "To strike one against the other. The king’s knees knock together in fear.",
               "evidence": [
                 {
                   "ref": "Dan.5.6",
@@ -129,7 +130,7 @@
             {
               "id": "knock",
               "gloss": "knock",
-              "definition": "To strike a door or gateway to gain entry.",
+              "definition": "To strike a door so as to be let in.",
               "evidence": [
                 {
                   "ref": "Act.12.13",
@@ -167,7 +168,7 @@
             {
               "id": "play-an-instrument",
               "gloss": "play an instrument",
-              "definition": "To strike or pluck an instrument to make music.",
+              "definition": "To strike the strings of an instrument. John hears a sound like harpists playing.",
               "evidence": [
                 {
                   "ref": "Rev.14.2",
@@ -277,5 +278,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The contrast between trapping in the Hebrew passages and knocking in Aramaic leaves the historical relationship uncertain. Psalm 9:17 has an active-looking participle where the surrounding image suggests the wicked person is caught. The corpus also places nard here, already covered under נרד. Nergal and Nergal-sharezer have different consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write נְקַשׁ alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nNo cognate found 2026-12-28 for “ensnare” in Jastrow, Dillmann, Krahmalkov or the Oracc glossary; Arabic نَقَشَ “engrave, variegate” (Lane n40398) does not answer to Hebrew š."
+  "note": "The contrast between trapping in the Hebrew passages and knocking in Aramaic leaves the historical relationship uncertain. Psalm 9:17 has an active-looking participle where the surrounding image suggests the wicked person is caught. The corpus also places nard here, already covered under נרד. Nergal and Nergal-sharezer have different consonants.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write נְקַשׁ alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nNo cognate found 2026-12-28 for “ensnare” in Jastrow, Dillmann, Krahmalkov or the Oracc glossary; Arabic نَقَشَ “engrave, variegate” (Lane n40398) does not answer to Hebrew š.\n\nRoot idea (2026-12-29): The knocking is secure for Aramaic. The snare has no cognate; the likeliest explanation is a by-form of יקש (entry yqx), which is a lead to check. The trap that strikes shut is named in the text as a guess only."
 }

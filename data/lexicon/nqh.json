@@ -3,13 +3,13 @@
   "root": "נקה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "justice",
     "purity"
   ],
-  "gloss": "be clear of guilt, innocent",
-  "summary": "A person may be clear of wrongdoing or released from a specific duty. Psalm 10 describes the innocent person killed in ambush, and Psalm 19 asks God to clear the speaker of hidden faults.",
+  "gloss": "be emptied, and so clear: of guilt, of an oath, of duty; innocent, clean; a vessel for pouring out",
+  "summary": "The root seems to begin with pouring out, and what has been emptied out is clear. Akkadian naqû, the oldest witness, is to pour a libation, and the sanctuary keeps that sense in מְנַקִּיָּה, the vessel “with which it is poured out” (Exo 25:29). Scripture shows the emptying in two places. Zion, her men fallen, is “emptied” and sits on the ground (Isa 3:26). And “cleanness of teeth” is teeth with nothing to eat, set beside lack of bread (Amo 4:6).\n\nMost uses are of a person who is clear, with nothing left standing against him. He may be clear of an oath, as Abraham’s servant (Gen 24:8), of public duty, as the newly married man (Deu 24:5), or of guilt, as the innocent whose blood must not be shed (Exo 23:7). To clear someone is to let him go unpunished, which Yahweh will not do for one who takes his name in vain (Exo 20:7). Clean hands are hands with no guilt on them (Psa 24:4), and in Daniel pure wool is the likeness of the white hair of the Ancient of Days (Dan 7:9).\n\nUgaritic nqy “be pure”, Sabaic “purify oneself” and Aramaic “cleanse; be free of an obligation” share this second side. That being clear grew out of being poured empty is a reading of these uses; no verse says it outright.",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "n.fe.aa"
       ],
       "pos": "verb",
-      "gloss": "be clear, acquit",
+      "gloss": "be clear, be emptied; clear, leave unpunished",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "go clear",
+          "gloss": "go clear (with the niphal)",
           "senses": [
             {
               "id": "go-clear",
               "gloss": "go clear",
-              "definition": "Jeremiah places the infinitive before the passive form in a question about escaping judgment.",
+              "definition": "To come off clear, with no penalty. Jeremiah doubles the verb to press the question: will you indeed go clear? You will not, but you will surely drink the cup.",
               "evidence": [
                 {
                   "ref": "Jer.49.12",
@@ -39,11 +39,11 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be free or cleared",
+          "gloss": "be clear, be released; be emptied",
           "senses": [
             {
-              "gloss": "be released from liability",
-              "definition": "Abraham releases the servant from his oath if the woman refuses to come. An accused woman is cleared when she is innocent.",
+              "gloss": "be clear, be released",
+              "definition": "To be free from what would have bound or condemned. Abraham’s servant is clear of his oath if the woman will not come, and the accused wife who is innocent is cleared.",
               "evidence": [
                 {
                   "ref": "Gen.24.8",
@@ -65,7 +65,7 @@
             {
               "id": "be-emptied",
               "gloss": "be emptied",
-              "definition": "Zion is pictured sitting desolate on the ground after losing her people in battle.",
+              "definition": "To be left with nothing. Zion, her men fallen in battle, sits empty on the ground.",
               "evidence": [
                 {
                   "ref": "Isa.3.25",
@@ -83,7 +83,7 @@
             {
               "id": "clear-of-guilt-or",
               "gloss": "clear of guilt or leave unpunished",
-              "definition": "The psalmist asks to be cleared of hidden faults. The commandment about Yahweh’s name warns that he will hold the offender accountable.",
+              "definition": "To hold someone clear, so that no charge stands against him. The psalmist asks it for his hidden faults. With “not”, it is to leave no one unpunished who takes Yahweh’s name in vain.",
               "evidence": [
                 {
                   "ref": "Psa.19.13",
@@ -115,12 +115,13 @@
         "n.fe.ac"
       ],
       "pos": "adjective",
-      "gloss": "innocent, clean, exempt",
+      "gloss": "clear: innocent, exempt, clean",
+      "summary": "One who has nothing against him or upon him: no guilt, no oath, no duty.",
       "senses": [
         {
           "id": "innocent-of-wrongdoing",
-          "gloss": "innocent of wrongdoing",
-          "definition": "Psalm 10 describes a victim murdered in secret. The law forbids killing the innocent, and Joel uses the spelling נָקִיא for innocent blood.",
+          "gloss": "innocent",
+          "definition": "Clear of guilt, and so not to be harmed. The wicked man murders the innocent in secret; the law forbids killing him; and Joel speaks of innocent blood shed.",
           "evidence": [
             {
               "ref": "Psa.10.8",
@@ -140,7 +141,7 @@
         {
           "id": "free-of-obligation",
           "gloss": "free of obligation",
-          "definition": "A newly married man is exempt from public duty for a year. Abraham’s servant may likewise be free from his oath.",
+          "definition": "Clear of a duty or an oath. A newly married man is left free for his house for one year. Abraham’s servant is free of his oath if the woman’s family will not give her.",
           "evidence": [
             {
               "ref": "Deu.24.5",
@@ -160,7 +161,7 @@
         },
         {
           "gloss": "clean",
-          "definition": "The worshipper has clean hands and a pure heart.",
+          "definition": "Of hands, clear of guilt. It stands beside a pure heart in the one who may go up to Yahweh’s hill.",
           "evidence": [
             {
               "ref": "Psa.24.4",
@@ -186,11 +187,12 @@
       ],
       "pos": "noun",
       "gloss": "cleanness, innocence",
+      "summary": "The state of being clear: of hands, no guilt; of teeth, no food.",
       "senses": [
         {
           "id": "innocence",
           "gloss": "innocence",
-          "definition": "Abimelech appeals to the innocence of his hands. The psalmist washes his hands in innocence before approaching the altar.",
+          "definition": "Hands clear of guilt. Abimelech pleads the innocence of his hands, and the psalmist washes his hands in innocence.",
           "evidence": [
             {
               "ref": "Gen.20.5",
@@ -210,7 +212,7 @@
         {
           "id": "cleanness-of-teeth",
           "gloss": "cleanness of teeth",
-          "definition": "Amos pairs clean teeth with lack of bread, describing the effects of famine.",
+          "definition": "Teeth with nothing on them, because there is nothing to eat. Amos sets it beside lack of bread.",
           "evidence": [
             {
               "ref": "Amo.4.6",
@@ -235,12 +237,13 @@
         "n.fe.ae"
       ],
       "pos": "noun",
-      "gloss": "libation vessel",
+      "gloss": "vessel for pouring out, libation bowl",
+      "summary": "Named from pouring, the sense Akkadian naqû has; Akkadian also has a libation vessel formed much as this word is.",
       "senses": [
         {
           "id": "libation-vessel",
           "gloss": "libation vessel",
-          "definition": "A gold vessel belonging to the sanctuary table and listed with its dishes and other utensils for pouring.",
+          "definition": "A gold vessel of the sanctuary table, used for pouring out the drink offerings.",
           "evidence": [
             {
               "ref": "Exo.25.29",
@@ -267,6 +270,7 @@
       "lemma": "נְקֵא",
       "pos": "adjective",
       "gloss": "pure, clean",
+      "summary": "Of wool, with nothing in it to darken it.",
       "lang": "arc",
       "bdb": [
         "xn.ao.ab"
@@ -282,7 +286,7 @@
         {
           "id": "pure-clean",
           "gloss": "pure, clean",
-          "definition": "Free from discoloration. Pure wool supplies the comparison for the white hair of the Ancient of Days.",
+          "definition": "Clean, with nothing mixed in. The hair of the Ancient of Days is like pure wool.",
           "evidence": [
             {
               "ref": "Dan.7.9",
@@ -443,5 +447,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The sanctuary vessel is identified by its use. Its relationship to the verb for clearing remains uncertain. The final aleph of the adjective in Joel does not change its sense.\n\nCognates (2026-12-03): Ugaritic nqy (Oracc) and Sabaean nqy “purify oneself” (Biella) join the Arabic for “clean, pure”. Akkadian naqû “pour a libation” goes with מְנַקִּיָּה alone: it ties the libation vessel to this root by the pouring, not by “clear”, and suggests the vessel’s name is from pouring out. Punic nqt “quittance” is possible for “released from liability”. Still open: how “pour out” and “be clean, empty” relate (the niphal “be emptied”, Isa 3:26, may bridge them)."
+  "note": "The sanctuary vessel is identified by its use. Its relationship to the verb for clearing remains uncertain. The final aleph of the adjective in Joel does not change its sense.\n\nCognates (2026-12-03): Ugaritic nqy (Oracc) and Sabaean nqy “purify oneself” (Biella) join the Arabic for “clean, pure”. Akkadian naqû “pour a libation” goes with מְנַקִּיָּה alone: it ties the libation vessel to this root by the pouring, not by “clear”, and suggests the vessel’s name is from pouring out. Punic nqt “quittance” is possible for “released from liability”. Still open: how “pour out” and “be clean, empty” relate (the niphal “be emptied”, Isa 3:26, may bridge them).\n\nRoot idea (2026-12-29): This answers the open question above as a proposal: pour out, so be emptied, so be clear. It rests on Akkadian naqû (older) with Isa 3:26 and Amo 4:6 as the Hebrew bridge. The rival is two roots, naqû “pour” and nqy “be pure”; Ugaritic nqy shows the second sense early, so the order is argued and not proved. The niphal וְנִקָּתָה “emptied” stands in Isa 3:26; the citation Isa 3:25 of sense be-emptied is the verse before and should be moved."
 }

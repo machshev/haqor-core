@@ -223,28 +223,29 @@
   ],
   "created": "2026-11-20",
   "doctrine": [],
-  "gloss": "female, specify, blaspheme, hammer, mallet, quarry hollow, socket, setting",
+  "gloss": "bore, pierce; mark out by name, specify; blaspheme the Name; female; hammer; quarry hollow; socket",
   "id": "nqb",
-  "note": "Root (2026-11-21): Filed under נקב 'pierce, bore': the verb is scripture's own (2Ki 12:10 וַיִּקֹּב חֹר, Hag 1:6), Arabic نَقَبَ 'perforated, bored' (Lane p. 2833), and נְקֵבָה is its feminine qᵉṭēlā form; how 'female' comes from piercing is not shown by the verses. Other words of the root (נֶקֶב, מַקֶּבֶת if so filed) would join this entry.\n\nMerged 2026-12-28: מַקֶּבֶת is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 5. BDB keys not named, their tokens being those of the key kept: n.fa.af.",
+  "note": "Root (2026-11-21): Filed under נקב 'pierce, bore': the verb is scripture's own (2Ki 12:10 וַיִּקֹּב חֹר, Hag 1:6), Arabic نَقَبَ 'perforated, bored' (Lane p. 2833), and נְקֵבָה is its feminine qᵉṭēlā form; how 'female' comes from piercing is not shown by the verses. Other words of the root (נֶקֶב, מַקֶּבֶת if so filed) would join this entry.\n\nMerged 2026-12-28: מַקֶּבֶת is one word (3), its meanings its senses; no cognate shows them different older sounds. Retired: word 5. BDB keys not named, their tokens being those of the key kept: n.fa.af.\n\nRoot idea (2026-12-29): Boring is certain in Hebrew and in the old cognates. Inferences, marked as such: female, hammer, name. For Lev 24 the rival is קבב “curse” (entry qbb), which shares the forms in Num 23:8, 25. Akkadian naqābu, used only of a woman, was weighed for “female” but means an act of violence, so it is not used in the text. Uncited uses that fit: Hab 3:14, Job 40:24, 26 (pierce); Isa 62:2, Amo 6:1 (name).",
   "root": "נקב",
   "status": "draft",
-  "summary": "נְקֵבָה designates a female. Genesis pairs it with זָכָר, ‘male,’ both for humankind at creation and for the animals entering the ark. The verb also means to specify something, as when Laban asks Jacob to name his wages. With the divine Name as its object, the verb describes the offense for which a man is brought before Moses. The verb also describes the physical act of boring a hole through the lid of Jehoiada’s chest.",
+  "summary": "נָקַב is to bore a hole. Jehoiada bores one in the lid of a chest (2Ki 12:10), a broken reed goes into the palm and pierces it (2Ki 18:21), and wages are put in a bag with holes (Hag 1:6). Punic uses the same verb of digging into rock, Sabaic of cutting channels, and Aramaic of boring. The things named from it are נֶקֶב, a hollow in which something is set (Ezk 28:13), and מַקֶּבֶת, both the hollow of a quarry (Isa 51:1) and the hammer in Jael’s hand (Jdg 4:21). The hammer seems to be named for driving things in.\n\nTo pierce is also to mark a point, and so to mark out: Laban says “name your wages” (Gen 30:28), and men are “marked out by name” (Num 1:17). No verse shows the step from the hole to the name; it is a reading of the words. In Lev 24:11 the man “named” the Name and cursed. Whether the verb there is this one, used of uttering the Name to abuse it, or a verb “curse” that looks the same in several forms (Num 23:8), the verses leave open.\n\nנְקֵבָה, the female, set beside זָכָר, the male (Gen 1:27), is most simply “the pierced one”, named from the body. Aramaic and Mandaic have the same word. Scripture never explains it.",
   "tags": [
     "body"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
       "gender": "f",
       "gloss": "female",
+      "summary": "By its form, “the pierced one”, named from the body as male and female differ. That is an inference from the root; no verse explains the word.",
       "greek": [],
       "lemma": "נְקֵבָה",
       "pos": "noun",
       "senses": [
         {
           "id": "female",
-          "definition": "A female human or animal.",
+          "definition": "Female, of a human being or an animal, as the partner of the male.",
           "evidence": [
             {
               "note": "The closing clause describes the humans God created as זָכָר וּנְקֵבָה, “male and female.”",
@@ -288,16 +289,17 @@
       "word_id": 1,
       "lemma": "נָקַב",
       "pos": "verb",
-      "gloss": "specify",
+      "gloss": "mark out, name, specify",
+      "summary": "To pick out one thing and fix it by saying it, as a point is marked. The tie to boring is an inference.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "specify",
+          "gloss": "mark out, name, specify",
           "senses": [
             {
               "id": "specify",
-              "gloss": "specify",
-              "definition": "To state something explicitly. Laban asks Jacob to name the wages he should pay him.",
+              "gloss": "name, specify",
+              "definition": "To fix a thing exactly by naming it. Laban asks Jacob to name the wages he should pay him.",
               "evidence": [
                 {
                   "ref": "Gen.30.28",
@@ -317,6 +319,7 @@
       "lemma": "נָקַב",
       "pos": "verb",
       "gloss": "blaspheme the Name",
+      "summary": "The verb stands here beside קִלֵּל, “curse” (Lev 24:11). It may be “name” used of uttering the Name in abuse, or a verb “curse” with the same letters in this form (Num 23:8).",
       "bdb": [
         "n.fb.aa"
       ],
@@ -328,7 +331,7 @@
             {
               "id": "blaspheme-the-name",
               "gloss": "blaspheme the Name",
-              "definition": "To utter the divine name abusively. The account pairs the act with cursing and gives the resulting judgment.",
+              "definition": "To utter Yahweh’s Name in abuse. It stands beside cursing, and the penalty is death.",
               "evidence": [
                 {
                   "ref": "Lev.24.11",
@@ -349,12 +352,13 @@
       "lemma": "מַקֶּבֶת",
       "pos": "noun",
       "gloss": "hammer, mallet; quarry hollow",
+      "summary": "Two things named from the boring: the tool that drives a peg in, and the hollow left in rock.",
       "gender": "f",
       "senses": [
         {
           "id": "hammer-mallet",
           "gloss": "hammer, mallet",
-          "definition": "A tool for driving a peg. Jael takes the tent peg and holds the hammer in her hand.",
+          "definition": "A tool for driving a thing in. Jael takes a tent peg, and with the hammer in her hand drives it through.",
           "evidence": [
             {
               "ref": "Jdg.4.21",
@@ -368,7 +372,7 @@
         {
           "id": "quarry-hollow",
           "gloss": "quarry hollow",
-          "definition": "An opening left by cutting or digging. Israel is told to look back to the rock and quarry from which it was taken.",
+          "definition": "The hollow left where rock has been dug out. Israel is told to look to the pit from which it was dug, meaning Abraham and Sarah.",
           "evidence": [
             {
               "ref": "Isa.51.1",
@@ -393,12 +397,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "pierce, bore",
+          "gloss": "bore, pierce",
           "senses": [
             {
               "id": "pierce-bore",
               "gloss": "pierce, bore",
-              "definition": "To make an opening through something. Jehoiada bored the lid of a chest so that offerings could be put inside.",
+              "definition": "To make a hole through something. Jehoiada bores the lid of a chest so that silver can be put in, and a broken reed pierces the palm of the man who leans on it.",
               "evidence": [
                 {
                   "ref": "2Ki.12.10",
@@ -430,12 +434,13 @@
       "lemma": "נֶקֶב",
       "pos": "noun",
       "gloss": "socket, setting",
+      "summary": "A bored hollow. Aramaic uses its form of the word for the cavity in which a pearl is seated.",
       "gender": "m",
       "senses": [
         {
           "id": "socket-setting",
           "gloss": "socket, setting",
-          "definition": "A hollow or mounting in ornamental workmanship. Gold and precious stones surround the reference, but the precise object is uncertain.",
+          "definition": "A hollow made to hold something, in jeweller’s work. Gold and precious stones surround the word, but the exact object is uncertain.",
           "evidence": [
             {
               "ref": "Ezk.28.13",
@@ -457,6 +462,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "female",
+      "summary": "The Peshitta’s form of Hebrew נְקֵבָה.",
       "senses": [
         {
           "id": "syriac-female",

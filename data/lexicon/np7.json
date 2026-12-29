@@ -205,17 +205,17 @@
   ],
   "created": "2026-11-20",
   "doctrine": [],
-  "gloss": "breathe, blow, apple, fruit, bellows",
+  "gloss": "blow, drive breath out: breathe into, blow away, breathe one's last; bellows; (apart) apple, apple tree",
   "id": "np7",
-  "note": "",
+  "note": "\n\nRoot idea (2026-12-29): Blowing carries every word but the apple, which ORIG already sets apart by its ḥ. Sng 7:9 (scent of apples) was weighed as support for the old derivation from breath; the sounds outweigh it. Uncited uses that fit: Job 20:26, Isa 54:16, Jer 1:13, Ezk 22:20–21 (fire blown on), Ezk 37:9, Job 31:39.",
   "root": "נפח",
   "status": "draft",
-  "summary": "נָפַח describes directing breath outward. In Genesis 2:7 Yahweh God breathes into the man's nostrils, and the man becomes a living being. תַּפּוּחַ names the fruit in an image of gold apples set in silver.",
+  "summary": "נָפַח is to blow, to drive breath out of the mouth. Akkadian napāḫu, Ugaritic npḫ and Ge’ez nafəḫa are the same verb. What the breath does depends on where it goes. Yahweh God blew the breath of life into the man’s nostrils, and he became a living soul (Gen 2:7). He blew on the little that was brought home, and it was gone (Hag 1:9). The priests puffed at the offering in contempt (Mal 1:13). מַפֻּחַ is the tool that blows, the bellows (Jer 6:29), and מַפָּח is the breathing out of life, the last breath (Job 11:20). In the Peshitta Jesus breathes on the disciples with the same verb (Jhn 20:22).\n\nתַּפּוּחַ, the apple, stands apart. Ugaritic and Arabic write its last letter with another sound than the one in the verb of blowing. It is often thought of as the fragrant, “breathing” fruit, and Sng 7:9 does speak of its scent, but the sounds are against it.",
   "tags": [
     "breath",
     "life"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "origins": [
     {
       "id": "blow",
@@ -237,17 +237,17 @@
   "words": [
     {
       "word_id": 0,
-      "gloss": "breathe, blow",
+      "gloss": "blow, breathe out",
       "greek": [],
       "lemma": "נָפַח",
       "pos": "verb",
       "stems": [
         {
-          "gloss": "breathe, blow",
+          "gloss": "blow, breathe out",
           "senses": [
             {
               "id": "breathe-into",
-              "definition": "To breathe out into someone or something.",
+              "definition": "To blow breath into someone. Yahweh God blows the breath of life into the man’s nostrils, and he becomes a living soul.",
               "evidence": [
                 {
                   "note": "נִשְׁמַת חַיִּים names the breath Yahweh God breathes, and בְּאַפָּיו identifies the man's nostrils as the place it enters.",
@@ -267,7 +267,7 @@
             {
               "id": "blow-away",
               "gloss": "blow away",
-              "definition": "To blow on something and scatter it.",
+              "definition": "To blow on something so that it is scattered and gone. Yahweh blows on the harvest that was brought home.",
               "evidence": [
                 {
                   "ref": "Hag.1.9",
@@ -289,12 +289,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "snort at",
+          "gloss": "puff at in contempt",
           "senses": [
             {
               "id": "snort-at",
               "gloss": "snort at",
-              "definition": "To express contempt for something by blowing or snorting at it.",
+              "definition": "To puff at something in contempt. The priests do so at the offering, calling it a weariness.",
               "evidence": [
                 {
                   "ref": "Mal.1.13",
@@ -318,6 +318,7 @@
       "lemma": "מַפָּח",
       "pos": "noun",
       "gloss": "last breath",
+      "summary": "The verb’s noun, the breathing out of the נֶפֶשׁ, the life. Jeremiah says the same with the verb, “she has breathed out her life” (Jer 15:9).",
       "bdb": [
         "n.ej.ac"
       ],
@@ -382,7 +383,7 @@
           ]
         }
       ],
-      "summary": "The connection between the fruit name and the verb for blowing is uncertain.",
+      "summary": "The fruit and its tree. Its last letter stands for another sound than that of the verb “blow”, so it is not shown to be named from breath.",
       "origin": "apple"
     },
     {
@@ -390,6 +391,7 @@
       "lemma": "מַפֻּחַ",
       "pos": "noun",
       "gloss": "bellows",
+      "summary": "The tool that blows, named from the verb.",
       "bdb": [
         "n.ej.ad"
       ],
@@ -398,7 +400,7 @@
         {
           "id": "bellows",
           "gloss": "bellows",
-          "definition": "A device for blowing air into a fire. The refiner works the bellows fiercely, yet the impurities remain.",
+          "definition": "The tool that blows air into a fire. The refiner’s bellows blow fiercely, yet the impurities remain.",
           "evidence": [
             {
               "ref": "Jer.6.29",

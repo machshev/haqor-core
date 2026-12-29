@@ -3,15 +3,16 @@
   "root": "נקר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "gouge out, cleft",
-  "summary": "An opening in the rock in which Moses can stand sheltered. Dathan and Abiram use the verb for gouging out eyes.",
+  "updated": "2026-12-29",
+  "gloss": "pick or dig out with a point: gouge out eyes, hew out rock; a cleft in the rock",
+  "summary": "נָקַר is to pick or dig out with something pointed. Ravens pick out an eye with the beak (Pro 30:17), men gouge out eyes (Num 16:14), and rock is dug out of a quarry (Isa 51:1). Aramaic uses its verb of picking out an eye, of a bird’s pecking and of chiselling stone, and Akkadian naqāru is to scratch and to tear down. נְקָרָה is the hollow so made, or one like it, the cleft in the rock where Yahweh puts Moses (Exo 33:22). The Peshitta’s verb hews out the tomb in the rock (Mat 27:60).",
   "words": [
     {
       "word_id": 0,
       "lemma": "נְקָרָה",
       "pos": "noun",
       "gloss": "cleft",
+      "summary": "A hollow in rock, as if dug out.",
       "bdb": [
         "n.fk.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "cleft",
           "gloss": "cleft",
-          "definition": "An opening in the rock in which Moses can stand sheltered.",
+          "definition": "A hollow in the rock, large enough for a man to stand in. Yahweh puts Moses there while his glory passes by.",
           "evidence": [
             {
               "ref": "Exo.33.22",
@@ -38,7 +39,7 @@
       "word_id": 1,
       "lemma": "נָקַר",
       "pos": "verb",
-      "gloss": "gouge out",
+      "gloss": "pick out, gouge out",
       "bdb": [
         "n.fk.aa"
       ],
@@ -50,7 +51,7 @@
             {
               "id": "gouge-out",
               "gloss": "gouge out",
-              "definition": "To put out someone’s eyes. Dathan and Abiram use the threat of blinding in their answer to Moses.",
+              "definition": "To dig out an eye. Dathan and Abiram ask whether Moses would put out the eyes of the men.",
               "evidence": [
                 {
                   "ref": "Num.16.14",
@@ -80,7 +81,7 @@
             {
               "id": "syriac-hew-out",
               "gloss": "hew out",
-              "definition": "To cut a space out of rock, as for a tomb.",
+              "definition": "To cut a space out of rock with a tool, as Joseph did for his tomb.",
               "evidence": [
                 {
                   "ref": "Mat.27.60",
@@ -102,11 +103,12 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "hewn out",
+      "summary": "The state of what has been cut out by the verb.",
       "senses": [
         {
           "id": "syriac-hewn-out",
           "gloss": "hewn out",
-          "definition": "Cut into stone. Joseph lays Jesus' body in a tomb hewn out of rock.",
+          "definition": "Cut out of rock. Joseph lays Jesus’ body in such a tomb.",
           "evidence": [
             {
               "ref": "Luk.23.53",
@@ -224,5 +226,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Pro 30:17 and Isa 51:1 (pual נֻקַּרְתֶּם) are cited in the summary from the text and could be added as evidence; also Jdg 16:21, 1Sa 11:2, Job 30:17. Akkadian naqāru leans to tearing down; its “scratch” is what is used."
 }

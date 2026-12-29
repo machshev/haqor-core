@@ -3,13 +3,13 @@
   "root": "נוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-29",
   "tags": [
     "movement",
     "mourning"
   ],
-  "gloss": "sway, wander, show sympathy",
-  "summary": "Movement can be the swaying of a reed, wandering from home or a gesture toward someone in distress. Psalm 11 uses the imperative in the advice to flee.",
+  "gloss": "move to and fro: sway, flutter, wander, flee; shake the head; grieve with someone",
+  "summary": "נוּד is to move to and fro and not stay still. A reed sways in the water (1Ki 14:15), a bird flutters (Pro 26:2), and the earth sways like a hut (Isa 24:20). Of a person it is to be without a fixed place: Cain is נָע וָנָד, “a fugitive and a wanderer” (Gen 4:12), where נוּעַ, a verb of the same kind, stands beside it. To make a thing do so is to drive a foot from its ground (2Ki 21:8) or to shake the head (Jer 18:16). Aramaic has the verb for being unsteady, and Syriac and Mandaic for shaking and trembling.\n\nIt is also to grieve with someone, beside נִחַם, “comfort” (Job 2:11; Isa 51:19). This seems to come from the head or body moved to and fro in sorrow, as Ephraim is heard “rocking himself” in grief (Jer 31:18). No verse explains it, and the shaken head is elsewhere a sign of scorn (Jer 48:27; Psa 44:15).",
   "words": [
     {
       "word_id": 0,
@@ -18,15 +18,15 @@
         "n.bu.aa"
       ],
       "pos": "verb",
-      "gloss": "move to and fro, wander, mourn",
+      "gloss": "move to and fro, sway, wander; grieve with",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "move or show grief",
+          "gloss": "sway, flutter, wander; grieve with",
           "senses": [
             {
               "gloss": "sway or flutter",
-              "definition": "A reed sways in water and a bird flutters. In Psalm 11 the advice to flee compares the threatened speaker to a bird.",
+              "definition": "To move lightly to and fro. A reed does so in the water and a bird on the wing. In Psalm 11 the advice to flee tells the speaker to flit away like a bird to the mountain.",
               "evidence": [
                 {
                   "ref": "1Ki.14.15",
@@ -48,7 +48,7 @@
             },
             {
               "gloss": "wander or flee",
-              "definition": "Cain fears a life spent wandering. Jeremiah calls on people to flee from Babylon.",
+              "definition": "To go about with no settled place, or to leave one’s place and flee. Cain must wander on the earth, and the people are told to flee from Babylon.",
               "evidence": [
                 {
                   "ref": "Gen.4.12",
@@ -65,8 +65,8 @@
             },
             {
               "id": "show-sympathy-mourn",
-              "gloss": "show sympathy, mourn",
-              "definition": "Job’s friends come to sympathize with him. Jeremiah asks who will grieve for Jerusalem.",
+              "gloss": "grieve with, show sympathy",
+              "definition": "To show grief for someone, or with him, beside comforting. Job’s friends come to do so, and Jeremiah asks who will grieve for Jerusalem.",
               "evidence": [
                 {
                   "ref": "Job.2.11",
@@ -84,12 +84,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "cause to move or shake",
+          "gloss": "drive away; shake the head",
           "senses": [
             {
               "id": "cause-to-move-or",
-              "gloss": "cause to move or shake",
-              "definition": "Yahweh speaks of displacing Israel, and passers-by shake their heads at the devastated land.",
+              "gloss": "drive away, shake",
+              "definition": "To make a thing move from its place, or to and fro. Yahweh speaks of not driving Israel’s foot from the land again, the psalmist asks not to be driven off by the wicked, and passers-by shake the head at the ruined land.",
               "evidence": [
                 {
                   "ref": "2Ki.21.8",
@@ -112,12 +112,12 @@
         },
         {
           "stem": "hithpolel",
-          "gloss": "sway, shake oneself, lament",
+          "gloss": "sway, rock oneself; shake the head",
           "senses": [
             {
               "id": "sway-shake-oneself-lament",
-              "gloss": "sway, shake oneself, lament",
-              "definition": "The earth sways like a hut. Ephraim gives voice to grief, and Moab shakes its head at Israel.",
+              "gloss": "sway, rock oneself, shake the head",
+              "definition": "To move oneself to and fro. The earth sways like a hut, Ephraim rocks himself in grief, and Moab shakes the head in scorn whenever he speaks of Israel.",
               "evidence": [
                 {
                   "ref": "Isa.24.20",
@@ -159,7 +159,7 @@
             {
               "id": "flee",
               "gloss": "flee",
-              "definition": "In the dream of the felled tree the animals are told to flee from its shade.",
+              "definition": "To leave one’s place and go. The animals are told to flee from under the tree that is to be cut down.",
               "evidence": [
                 {
                   "ref": "Dan.4.11",
@@ -186,11 +186,12 @@
       ],
       "pos": "noun",
       "gloss": "wandering",
+      "summary": "The state of one who has no fixed place. It is set in a play of sound with נֹאד, the skin bottle for his tears.",
       "senses": [
         {
           "id": "wandering",
           "gloss": "wandering",
-          "definition": "The speaker asks God to keep account of his wandering and preserve his tears.",
+          "definition": "Going about without a settled place. The psalmist says that God has counted his wanderings, and asks him to keep his tears.",
           "evidence": [
             {
               "ref": "Psa.56.9",
@@ -219,7 +220,7 @@
         {
           "id": "movement",
           "gloss": "movement",
-          "definition": "Job imagines the movement of lips offering comfort.",
+          "definition": "The moving of the lips in speech. Job says that his would bring relief, if his friends were in his place.",
           "evidence": [
             {
               "ref": "Job.16.5",
@@ -247,11 +248,12 @@
       ],
       "pos": "noun",
       "gloss": "shaking",
+      "summary": "The shaking of the head at someone.",
       "senses": [
         {
           "id": "shaking",
           "gloss": "shaking",
-          "definition": "The nations shake their heads over Israel as a gesture of derision.",
+          "definition": "A shaking of the head at someone, in scorn. The peoples do so at Israel.",
           "evidence": [
             {
               "ref": "Psa.44.15",
@@ -341,5 +343,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Psalm 11:1 preserves a written plural command and a read feminine singular command. Both are forms of this verb. The similar-sounding skin bottle paired with wandering in Psalm 56:9 is a separate noun."
+  "note": "Psalm 11:1 preserves a written plural command and a read feminine singular command. Both are forms of this verb. The similar-sounding skin bottle paired with wandering in Psalm 56:9 is a separate noun.\n\nRoot idea (2026-12-29): The cognates (Aramaic first, Syriac and Mandaic) all give unsteady or shaking motion; wandering is shown by Hebrew and Biblical Aramaic. The step to grieving is an inference from Jer 31:18 with 18:16. נוע (entry nw3) is the near neighbour; נדד (entry ndd) should be weighed as a sister root."
 }

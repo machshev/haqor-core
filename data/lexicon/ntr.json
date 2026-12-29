@@ -3,15 +3,16 @@
   "root": "נתר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "leap, natron, soda",
-  "summary": "To spring off the ground. The permitted winged insects have legs suited to leaping. נֶתֶר names the soda on which vinegar is poured. In Daniel the watcher orders the tree stripped of its foliage.",
+  "updated": "2026-12-29",
+  "gloss": "come loose from its place: leap, make leap, set free, strip off leaves; (a loan) natron",
+  "summary": "The verbs seem to share one act: a thing comes loose from its place and springs or drops away. In Aramaic it is leaves, fruit and tears that fall, and in Daniel the tree’s leaves are to be stripped off (Dan 4:11). In Hebrew it is a leap. The permitted insects spring from the ground (Lev 11:21), Job’s heart “leaps from its place” (Job 37:1), and Yahweh’s look makes nations start up (Hab 3:6). The hiphil can also be to set free, as Yahweh sets prisoners free (Psa 146:7), and in 2Sa 22:33 it is said of David’s way. Job’s “from its place” comes nearest to showing the link; otherwise it is a reading of the words.\n\nנֶתֶר, natron, is no part of this. It is the name of a mineral that came from Egypt, and Akkadian has it too.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נָתַר",
       "pos": "verb",
       "gloss": "leap, make leap",
+      "summary": "To come up off the ground at a spring.",
       "bdb": [
         "n.gl.aa"
       ],
@@ -23,7 +24,7 @@
             {
               "id": "leap",
               "gloss": "leap",
-              "definition": "To spring off the ground. The permitted winged insects have legs suited to leaping.",
+              "definition": "To spring up off the ground. The winged insects Israel may eat have jointed legs for leaping.",
               "evidence": [
                 {
                   "ref": "Lev.11.21",
@@ -40,7 +41,7 @@
             {
               "id": "make-leap",
               "gloss": "make leap",
-              "definition": "To cause someone to spring up. A look from Yahweh makes whole nations leap as the earth shakes and the hills sink.",
+              "definition": "To make someone start up in alarm. Yahweh looks, and the nations leap, while the mountains break apart and the hills sink.",
               "evidence": [
                 {
                   "ref": "Hab.3.6",
@@ -56,16 +57,17 @@
       "word_id": 1,
       "lemma": "נָתַר",
       "pos": "verb",
-      "gloss": "clear a way",
+      "gloss": "set free, clear (a way)",
+      "summary": "The hiphil as “let loose”. The verb is hard here; the way seems to be freed of what blocks it.",
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "clear a way",
+          "gloss": "set free, clear",
           "senses": [
             {
               "id": "clear-a-way",
               "gloss": "clear a way",
-              "definition": "To free a path of obstructions. David credits God with opening the way before him.",
+              "definition": "To free a path of what blocks it. David says that God makes his way clear and sound.",
               "evidence": [
                 {
                   "ref": "2Sa.22.33",
@@ -106,7 +108,7 @@
           ]
         }
       ],
-      "summary": "The connection between the mineral name and the verb for leaping is uncertain.",
+      "summary": "A mineral name from Egyptian. It has nothing to do with leaping.",
       "cognate_ids": [
         "gez-l6f2914a8ee6a4f649bd07009b97951d9",
         "egy-netjery"
@@ -117,6 +119,7 @@
       "lemma": "נְתַר",
       "pos": "verb",
       "gloss": "strip off",
+      "summary": "To make what is on the tree come off and fall.",
       "lang": "arc",
       "bdb": [
         "xn.ar.ac"
@@ -129,7 +132,7 @@
             {
               "id": "strip-off",
               "gloss": "strip off",
-              "definition": "To remove what a tree bears. The command to strip its foliage accompanies the cutting of its branches.",
+              "definition": "To make a tree’s leaves come off and fall. The command goes with cutting its branches and scattering its fruit.",
               "cognate_ids": [
                 "arc-netar",
                 "mand-ntr"
@@ -267,5 +270,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Aramaic “fall off”, attested for Daniel itself, with Job 37:1 וְיִתַּר מִמְּקוֹמוֹ as the bridge. The hiphil “set free” (Psa 105:20; 146:7; Isa 58:6; Job 6:9) has no sense yet and should be added; some file it as a second root. Akkadian natāru “split open, hack out” is older but means none of these things, so it is not used. In 2Sa 22:33 the verb may instead be read from תור or יתר."
 }
