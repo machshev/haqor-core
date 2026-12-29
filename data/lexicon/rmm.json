@@ -3,9 +3,9 @@
   "root": "רממ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "breed worms, rise away",
-  "summary": "Manna kept against Moses’ instructions becomes infested overnight. The noun names the worms themselves. A command of the same spelling tells Moses and Aaron to rise away from the people. Its relation to worms is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "maggot, breed maggots; (another root) rise away",
+  "summary": "Two roots meet in this spelling. The first is the maggot, רִמָּה, and the verb made from it. Manna kept overnight against Moses' instructions “bred worms” and stank (Exo 16:20), and what was kept for the sabbath had no maggot in it (Exo 16:24). Mandaic and Syriac have the same noun for worms. Arabic has old, decayed bones instead, and may show the decay that the maggot belongs to, but it is a weak witness.\n\nThe second is a command, “rise away from the midst of this congregation” (Num 17:10). It belongs with רום “be high” and has nothing to do with worms.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
         {
           "id": "maggot",
           "gloss": "maggot",
-          "definition": "A worm found in spoiling food. None appears in the manna kept overnight for the Sabbath.",
+          "definition": "The worm that breeds in what is rotting. None was found in the manna kept overnight for the sabbath.",
           "evidence": [
             {
               "ref": "Exo.16.24",
@@ -41,6 +41,7 @@
       "lemma": "רָמַם",
       "pos": "verb",
       "gloss": "breed worms",
+      "summary": "To swarm with maggots: a verb made, it seems, from רִמָּה. It is used once.",
       "stems": [
         {
           "stem": "qal",
@@ -49,7 +50,7 @@
             {
               "id": "breed-worms",
               "gloss": "breed worms",
-              "definition": "To become infested, as manna kept overnight against Moses' instructions did.",
+              "definition": "To swarm with worms through going bad, as the manna did when it was kept overnight against Moses' instructions.",
               "evidence": [
                 {
                   "ref": "Exo.16.20",
@@ -72,6 +73,7 @@
       "lemma": "רָמֹם",
       "pos": "verb",
       "gloss": "rise away",
+      "summary": "A form of רום “be high, rise”, kept here for its spelling. It is not related to the maggot.",
       "cognate_ids": [
         "arc-ramma"
       ],
@@ -86,7 +88,7 @@
             {
               "id": "rise-away",
               "gloss": "rise away",
-              "definition": "To move clear of a gathering. Yahweh orders Moses and Aaron to withdraw from the congregation.",
+              "definition": "To get up and away from a gathering. Yahweh orders Moses and Aaron to do so, so that he may consume the congregation in a moment.",
               "evidence": [
                 {
                   "ref": "Num.17.10",
@@ -191,5 +193,5 @@
     }
   ],
   "doctrine": [],
-  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic or Phoenician word for the maggot found in Oracc, Segert or Krahmalkov. Jastrow's רִמָּה (T00793) is Mishnaic Hebrew, but he also quotes it in Aramaic speech, so it is now recorded as possible. The niphal “rise away” belongs with רום, not here.\n\nCognates (2026-12-03, second pass): added Mandaic rima “vermin, worms, maggots” (Drower–Macuch p. 433) and Syriac ܪܡܬܐ “worm, worms; dust” (Payne Smith p. 544), both on the maggot noun and the verb “breed worms”. The niphal “rise away” now names only Aramaic רָמְמָא “high” (Jastrow T00827), as possible, a form of רום."
+  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic or Phoenician word for the maggot found in Oracc, Segert or Krahmalkov. Jastrow's רִמָּה (T00793) is Mishnaic Hebrew, but he also quotes it in Aramaic speech, so it is now recorded as possible. The niphal “rise away” belongs with רום, not here.\n\nCognates (2026-12-03, second pass): added Mandaic rima “vermin, worms, maggots” (Drower–Macuch p. 433) and Syriac ܪܡܬܐ “worm, worms; dust” (Payne Smith p. 544), both on the maggot noun and the verb “breed worms”. The niphal “rise away” now names only Aramaic רָמְמָא “high” (Jastrow T00827), as possible, a form of רום.\n\nRoot idea (2026-12-29): The maggot is the thing and the verb is made from it; Mandaic and Syriac are the witnesses, Arabic only possible. Exo 16:20 וַיָּרֻם is spelled as from רום, so ‘it rose with worms’ is another way to take it; not put in the text. Num 17:10 should move to רום (rwm)."
 }

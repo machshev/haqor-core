@@ -3,15 +3,15 @@
   "root": "רככ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "soft; gentle",
-  "summary": "רכך means to be soft or gentle. Psalm 55 contrasts soft words with a sword-like heart.",
+  "updated": "2026-12-29",
+  "gloss": "be soft, give way: soft, tender, gentle; (of the heart) faint, weak",
+  "summary": "To be soft, to give way under pressure, the reverse of hard. David says it of himself: “I am soft (רַךְ) today … and these men are harder than I” (2Sa 3:39). Wounds are softened with oil (Isa 1:6), and smooth words can be softer than oil while war is in the heart (Psa 55:22). What is young or delicate is tender: a calf, small children (Gen 18:7; 33:13). A soft answer or tongue is a gentle one, and it has its own strength: it turns back wrath and can break a bone (Pro 15:1; 25:15).\n\nA soft heart is one that gives way. In battle that is to lose courage (Deu 20:3, 8; Isa 7:4), and מֹרֶךְ is the faintness of those who flee at the sound of a leaf (Lev 26:36). Before Yahweh's word it is good: Josiah's heart was soft, and he humbled himself (2Ki 22:19). Jewish Aramaic and Mandaic have the same meaning; Arabic has “be weak”.",
   "words": [
     {
       "word_id": 0,
       "lemma": "רָכַךְ",
       "pos": "verb",
-      "gloss": "be soft; gentle",
+      "gloss": "be soft, gentle; (of the heart) lose courage",
       "bdb": [
         "t.cr.aa"
       ],
@@ -23,7 +23,7 @@
             {
               "id": "be-soft",
               "gloss": "be soft",
-              "definition": "To be soft or gentle in speech while concealing violence.",
+              "definition": "To be soft, of words: they give no hard edge to warn the hearer. In the psalm they are softer than oil, and yet they are drawn swords.",
               "evidence": [
                 {
                   "ref": "Psa.55.22",
@@ -43,7 +43,8 @@
       "word_id": 1,
       "lemma": "רַךְ",
       "pos": "adjective",
-      "gloss": "tender; soft",
+      "gloss": "soft, tender, gentle; weak",
+      "summary": "What gives way to the touch or cannot bear hard use: young, delicate, gentle, or faint of heart.",
       "bdb": [
         "t.cr.ab"
       ],
@@ -51,7 +52,7 @@
         {
           "id": "tender",
           "gloss": "tender",
-          "definition": "Tender, delicate or soft in body, age or disposition.",
+          "definition": "Soft and easily hurt, or pleasant because it is soft: a young calf fit for a feast, Leah's eyes, a small child, someone delicately brought up.",
           "evidence": [
             {
               "ref": "Gen.18.7",
@@ -74,15 +75,15 @@
       "lemma": "רֹךְ",
       "pos": "noun",
       "gender": "m",
-      "gloss": "softness",
+      "gloss": "softness, tenderness",
       "bdb": [
         "t.cr.ac"
       ],
       "senses": [
         {
           "id": "softness",
-          "gloss": "softness",
-          "definition": "Tenderness or softness.",
+          "gloss": "softness, gentleness",
+          "definition": "Gentleness that does not meet force with force, as the soft answer that turns back wrath.",
           "evidence": [
             {
               "ref": "Pro.15.1",
@@ -102,15 +103,16 @@
       "lemma": "מֹרֶךְ",
       "pos": "noun",
       "gender": "m",
-      "gloss": "weakness",
+      "gloss": "faintness, softness of heart",
+      "summary": "The softness that gives way to fear.",
       "bdb": [
         "t.cr.ad"
       ],
       "senses": [
         {
           "id": "weakness",
-          "gloss": "weakness",
-          "definition": "Weakness or faintness.",
+          "gloss": "faintness of heart",
+          "definition": "A heart gone soft with fear. Yahweh brings it on those left in their enemies' lands, so that the sound of a driven leaf puts them to flight.",
           "evidence": [
             {
               "ref": "Lev.26.36",
@@ -155,7 +157,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage.",
+  "note": "Drafted for Psalm 55 coverage.\n\nRoot idea (2026-12-29): Rests on the opposition to קָשֶׁה in 2Sa 3:39 and the uses of the heart. Faults to fix: Pro 15:1 has the adjective רַּךְ, not the noun רֹךְ, whose verse is Deu 28:56; Ezk 21:15 has מֹרָטָּה ‘polished’ and no form of this root, so the word ‘מֹרָךְ, be softened’ has no verse (the heart that melts in Ezk 21:20 is מוג) and was left untouched. The qal of the heart (Deu 20:3; Isa 7:4; Jer 51:46), pual (Isa 1:6) and hiphil (Job 23:16) are missing from the verb.",
   "cognates": [
     {
       "id": "arc-t00767",

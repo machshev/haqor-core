@@ -3,14 +3,14 @@
   "root": "רמה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "movement",
     "deception",
     "conduct"
   ],
-  "gloss": "throw, deceive, treachery",
-  "summary": "Exodus uses the verb of casting into the sea, while Genesis uses it of Laban’s deception. The noun in Psalm 5 describes conduct that others cannot trust.",
+  "gloss": "throw, shoot; set down; (piel) betray, deceive; deceit, treachery; slackness",
+  "summary": "To throw: Yahweh threw horse and rider into the sea (Exo 15:1), and the archer shoots with the bow (Jer 4:29). Akkadian ramû, the oldest witness, is both “throw” and “set in place”, and the other senses in Aramaic follow from it. Men are thrown into the furnace (Dan 3:6), thrones are set down in place (Dan 7:9), a sick woman lies where fever has thrown her (Mat 8:14), and the world's foundation is its laying down (Mat 25:34).\n\nThe deceiving words, the piel and its nouns, seem to be the same root: to throw someone over, to betray him. Mandaic has “throw” and “betray, deceive” in one verb. In Hebrew the nearest thing to a bridge is the bow of רְמִיָּה (Psa 78:57; Hos 7:16), which fails the man who shoots with it. No verse states the link.\n\nSlackness, the other sense of רְמִיָּה, is the hand that hangs idle (Pro 10:4). It may be a hand let drop. Akkadian has a like verb, “slacken, let loose”, which may be a separate root.",
   "words": [
     {
       "word_id": 0,
@@ -19,7 +19,7 @@
         "t.cv.aa"
       ],
       "pos": "verb",
-      "gloss": "throw, deceive",
+      "gloss": "throw, shoot; (piel) betray, deceive",
       "stems": [
         {
           "stem": "qal",
@@ -28,7 +28,7 @@
             {
               "id": "throw-shoot",
               "gloss": "throw, shoot",
-              "definition": "The song at the sea says Yahweh threw horse and rider into the sea. Jeremiah uses a participle for an archer.",
+              "definition": "To hurl or send flying from the hand. Yahweh threw horse and rider into the sea; the participle, with “bow”, is an archer.",
               "evidence": [
                 {
                   "ref": "Exo.15.1",
@@ -58,7 +58,7 @@
             {
               "id": "deceive-betray",
               "gloss": "deceive, betray",
-              "definition": "Jacob asks why Laban deceived him by substituting Leah for Rachel. Joshua uses the same verb of the Gibeonites’ false account of their journey.",
+              "definition": "To betray someone who trusted one, by a false act or false words. Laban does so to Jacob in giving him Leah for Rachel, Michal to Saul, and the Gibeonites to Joshua.",
               "evidence": [
                 {
                   "ref": "Gen.29.25",
@@ -91,10 +91,11 @@
       ],
       "pos": "noun",
       "gloss": "deceit, treachery",
+      "summary": "The act of betraying by false words or a false show. How it follows from throwing is told by Mandaic, not by a verse.",
       "senses": [
         {
           "gloss": "deceit",
-          "definition": "Isaac tells Esau that his brother obtained the blessing by deceit. Psalm 5 describes someone characterized by bloodshed and deceit.",
+          "definition": "Betrayal by falsehood. Jacob took his brother's blessing by it; Psalm 5 couples it with bloodshed; it was not found in the mouth of Yahweh's servant.",
           "evidence": [
             {
               "ref": "Gen.27.35",
@@ -123,12 +124,13 @@
         "t.cw.ab"
       ],
       "pos": "noun",
-      "gloss": "deceit, unreliability, slackness",
+      "gloss": "deceit, unreliability; slackness",
+      "summary": "What lets a man down: the tongue or the bow that betrays him, and the hand that hangs slack at its work. The two senses may come from one root or from two.",
       "senses": [
         {
           "id": "deceit-unreliability",
           "gloss": "deceit, unreliability",
-          "definition": "The psalmist calls the person with no deceit in his spirit happy. Elsewhere a bow that fails the archer illustrates an untrustworthy people.",
+          "definition": "Falseness that lets down whoever relies on it. Happy is the man in whose spirit there is none; a people that turns back is like a bow that fails the archer.",
           "evidence": [
             {
               "ref": "Psa.32.2",
@@ -152,7 +154,7 @@
         {
           "id": "slackness",
           "gloss": "slackness",
-          "definition": "Jeremiah condemns doing Yahweh’s work carelessly. Proverbs describes a slack hand bringing poverty.",
+          "definition": "Slack, careless work, as of a hand that hangs loose. Jeremiah condemns doing Yahweh’s work so, and Proverbs says that it brings poverty.",
           "evidence": [
             {
               "ref": "Jer.48.10",
@@ -213,7 +215,7 @@
         {
           "id": "stealth-treachery",
           "gloss": "stealth, treachery",
-          "definition": "Zebul sends a warning to Abimelech about Gaal. The phrase describes the manner of sending in a common reading of the verse.",
+          "definition": "Secrecy meant to mislead. Zebul so sends messengers to Abimelech, behind the back of Gaal. The word may instead be the name of a place.",
           "evidence": [
             {
               "ref": "Jdg.9.31",
@@ -293,7 +295,7 @@
             {
               "id": "be-set-in-place",
               "gloss": "be set in place",
-              "definition": "Daniel sees thrones set in place before the Ancient of Days sits.",
+              "definition": "To be put down in its place. Daniel sees thrones set down before the Ancient of Days takes his seat.",
               "evidence": [
                 {
                   "ref": "Dan.7.9",
@@ -316,16 +318,16 @@
       "lemma": "רמָא",
       "bdb": [],
       "pos": "verb",
-      "gloss": "throw, lay down",
+      "gloss": "throw, cast; lie; (ethpeel) be thrown, yield",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "cast or lie",
+          "gloss": "throw, cast; (passive participle) be lying",
           "senses": [
             {
               "id": "cast-or-lie",
               "gloss": "cast or lie",
-              "definition": "The fishermen cast their net into the sea. Peter’s mother-in-law lies ill with a fever.",
+              "definition": "To throw, and in the passive form to be lying, as one thrown down. The fishermen cast their nets into the sea; Peter’s mother-in-law lies ill with a fever.",
               "evidence": [
                 {
                   "ref": "Mat.4.18",
@@ -351,7 +353,7 @@
             {
               "id": "be-thrown-yield",
               "gloss": "be thrown, yield",
-              "definition": "The false accuser is thrown into the lake of fire. Paul uses the verb of yielding to pressure.",
+              "definition": "To be thrown, and so to give oneself up to another. The false accuser is thrown into the lake of fire; Paul did not yield to pressure even for an hour.",
               "evidence": [
                 {
                   "ref": "Rev.20.10",
@@ -403,11 +405,12 @@
       "bdb": [],
       "pos": "noun",
       "gloss": "foundation, founding",
+      "summary": "The act of laying down, as the Akkadian verb is also to set in place.",
       "senses": [
         {
           "id": "foundation-founding",
           "gloss": "foundation, founding",
-          "definition": "The Peshitta uses this noun of the founding of the world in the sayings about the kingdom prepared from that time and the Father’s earlier love for the Son.",
+          "definition": "The laying down of the world, as a foundation is laid. The kingdom was prepared from that time, and the Father loved the Son before it.",
           "evidence": [
             {
               "ref": "Mat.25.34",
@@ -560,5 +563,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The two verb keys return the same Hebrew occurrences, as do the paired keys for deceit and slackness. Judges 9:31 has also been taken as a place name. Pomegranates, Rimmon and the word for a spear have other consonants. The name Jeremiah may instead be related to רום.\n\nCognates (2026-12-03): Akkadian ramû “throw” and “set in place, settle” (which fits Daniel 7:9's thrones and the Peshitta's תַּרְמִיתָא “foundation”), Jewish Aramaic רְמֵי and Ge'ez ramaya. Akkadian ramû “slacken” is a possible match for רְמִיָּה “slackness”. No cognate yet found for “deceive”; the Targum of Psalm 78:57, which renders the deceitful bow with רְמֵי “throw”, is the only lead to the bridge from “throw, shoot” to “betray”."
+  "note": "The two verb keys return the same Hebrew occurrences, as do the paired keys for deceit and slackness. Judges 9:31 has also been taken as a place name. Pomegranates, Rimmon and the word for a spear have other consonants. The name Jeremiah may instead be related to רום.\n\nCognates (2026-12-03): Akkadian ramû “throw” and “set in place, settle” (which fits Daniel 7:9's thrones and the Peshitta's תַּרְמִיתָא “foundation”), Jewish Aramaic רְמֵי and Ge'ez ramaya. Akkadian ramû “slacken” is a possible match for רְמִיָּה “slackness”. No cognate yet found for “deceive”; the Targum of Psalm 78:57, which renders the deceitful bow with רְמֵי “throw”, is the only lead to the bridge from “throw, shoot” to “betray”.\n\nRoot idea (2026-12-29): Throw, set down: Akkadian ramû, Ge'ez, Aramaic. Deceive: carried by Mandaic rma alone, with the bow of רמיה; so the outcome is partial. Slackness: Akkadian ramû ‘slacken’ is only possible and may be another root. ‘Throw someone over’ and ‘a hand let drop’ are inferences. Jdg 9:31 may be a place name (as before)."
 }

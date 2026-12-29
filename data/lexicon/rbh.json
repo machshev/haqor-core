@@ -3,7 +3,7 @@
   "root": "רבה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "number",
     "increase",
@@ -15,8 +15,8 @@
     "promise",
     "creation"
   ],
-  "gloss": "be many, multiply, increase; grow up; make many; much",
-  "summary": "To become more: to be or grow many, as the living creatures were blessed to “be fruitful and multiply” (Gen 1:22, 28), or great, as the waters of the flood “increased” (Gen 7:17–18); and of the young, to grow up (Job 39:4; Ezk 16:7). The hiphil is to make many, above all in Yahweh's oath to Abraham, “I will greatly multiply your seed as the stars of the heavens” (Gen 22:17; Heb 6:14), or to do or have much, set against מָעַט “few, little” (Exo 16:18; Num 26:54; Jer 30:19), and its infinitive הַרְבֵּה is the adverb “much, very” (Gen 15:1). Its nouns are increase and abundance, offspring (תַּרְבּוּת), and the increase taken on a loan, interest (תַּרְבִּית, מַרְבִּית); Daniel's Aramaic has the verb of the king and the tree that grew great and the noun “greatness”, and the Peshitta the verb of the child Jesus who “grew” (Luk 2:40) and of rearing, with nouns for growth and for interest on money (Mat 25:27). Whether the locust אַרְבֶּה, whose cognates all mean “locust”, and a verb “shoot” (Gen 21:20) belong to the root is not clear.",
+  "gloss": "become more: be many, multiply, increase; grow up; make many; much; increase, interest",
+  "summary": "To become more, in number or in size. In number it is to be or grow many, as the living creatures were blessed to “be fruitful and multiply” (Gen 1:22, 28); in size it is to rise or grow great, as the waters of the flood “increased” (Gen 7:17–18), and, of the young, to grow up (Job 39:4; Ezk 16:7). Its opposite is to become less, מָעַט (Exo 16:18; Num 26:54; Jer 30:19). Akkadian rabû, the oldest witness, has the same range: be great, grow up, and, of a child, rear.\n\nThe hiphil is to make many, above all in Yahweh's oath to Abraham, “I will greatly multiply your seed as the stars of the heavens” (Gen 22:17; Heb 6:14), or to do or have much, and its infinitive הַרְבֵּה is the adverb “much, very” (Gen 15:1). The nouns are what has become more: increase and abundance; the brood that has been reared (תַּרְבּוּת); and the more that a lender takes back than he lent, interest (תַּרְבִּית, מַרְבִּית). Phoenician and Akkadian have the same nouns for interest and for the child reared.\n\nDaniel's Aramaic has the verb of the king and the tree that grew great, and the noun “greatness”; the Peshitta has the verb of the child Jesus who “grew” (Luk 2:40) and of rearing, with nouns for growth and for interest on money (Mat 25:27).\n\nTwo words are not shown to belong. The locust אַרְבֶּה is a picture of numbers in scripture, but in every older language its name is simply “locust”, with the same first letter. The verb “shoot” (Gen 21:20) may be another word, or may be “growing up” after all.",
   "words": [
     {
       "word_id": 0,
@@ -822,6 +822,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "increase, interest (on a loan)",
+      "summary": "The “more” of a loan: what comes back over and above what was lent. It stands beside נֶשֶׁךְ, the “bite”; the one word looks at what the lender gains, the other at what the borrower loses, though no verse draws that out.",
       "bdb": [
         "t.ai.ag"
       ],
@@ -837,7 +838,7 @@
         {
           "id": "interest",
           "gloss": "interest, increase taken on a loan",
-          "definition": "What a lender takes back over what he lent, always with נֶשֶׁךְ “interest” (literally “bite”); forbidden from a poor brother in Israel, and a mark of the man who will not live.",
+          "definition": "The increase a lender takes: what he gets back over what he lent, always with נֶשֶׁךְ “interest” (literally “bite”). It is forbidden to take it from a poor brother in Israel, and it marks the man who will not live.",
           "evidence": [
             {
               "ref": "Lev.25.36",
@@ -999,6 +1000,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "brood, offspring",
+      "summary": "Those who have been made to grow up, as the piel “rear” (Lam 2:22). Akkadian tarbītu, “rearing; one brought up”, is the same noun.",
       "bdb": [
         "t.ai.af",
         "w.bq.af"
@@ -1835,5 +1837,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Words of the root already in rbb.json (once ravav.json) stay there: רַב, רֹב, רָבַב, רְבָבָה, רִבּוֹ, רְבִיבִים, the רבב verb “shoot” and noun “archer”, Aramaic רַב, רַבְרְבָן and רִבּוֹ; rbb.json's note already sends רָבָה and its nouns here. BDB keys and token counts: t.ai.aa and t.aj.aa share all 248 tokens by spelling (the same token set, checked 2026-12-01), so the “shoot” word's count (one real use, Gen 21:20) is far too high; t.ai.ab counts seven hiphil אַרְבֶּה “I will multiply” as the locust; t.ai.ac counts Pro 28:8's hiphil participle. Isa 9:6 לְמַרְבֵּה (written with final mem) is not among the brief's tokens; cited under מַרְבֶּה by hand. Zero-token cross-references claimed: a.fm.ak on אַרְבֶּה, m.di.am on מִרְבָּה, w.bq.af on תַּרְבּוּת. Psa 51:4 and Jdg 20:38 הֶרֶב are taken as the hiphil infinitive “much”. No personal names are clearly formed from רבה: Jeroboam יָרָבְעָם (t.ae.aj, filed under רבב) may be “the people increase” or “the people contend” (ריב); left for names/ once its root is settled. The places Rabbah and Rabbith are under רבב. Syriac words: stems from SEDRA's morphology (lexemes 2920 RBA, 2921 RB;TA, 2922 TRB;TA, root 1723); the Peshitta's wording quoted in notes from SEDRA forms, not checked against a printed edition. Not consulted: DULAT, Ge'ez (Dillmann, Leslau), CAD. Fisher 1969 p. 184 appears to list Ugaritic trbyt “interest, usury” and rby, but the OCR is too damaged to cite; check the PDF. Open questions: (1) whether אַרְבֶּה belongs to רבה at all: every cognate (Akkadian erbû, Ugaritic ỉrby, Sabaean ʾrby) means “locust” with an initial ʾ, which looks like an old noun of its own; (2) whether רֹבֶה קַשָּׁת (Gen 21:20) is “shooter of the bow” or “growing up, an archer”, i.e. whether the “shoot” verb exists apart from רבב's Gen 49:23. Some forms counted under t.ai.aa are רַבּוּ of רָבַב (entered under rbb.json) and רָבוּ of רִיב. The \"shoot\" verb names no key: t.aj.aa lists the same 248 tokens as \"multiply\" (t.ai.aa)."
+  "note": "Drafted 2026-11-18. Words of the root already in rbb.json (once ravav.json) stay there: רַב, רֹב, רָבַב, רְבָבָה, רִבּוֹ, רְבִיבִים, the רבב verb “shoot” and noun “archer”, Aramaic רַב, רַבְרְבָן and רִבּוֹ; rbb.json's note already sends רָבָה and its nouns here. BDB keys and token counts: t.ai.aa and t.aj.aa share all 248 tokens by spelling (the same token set, checked 2026-12-01), so the “shoot” word's count (one real use, Gen 21:20) is far too high; t.ai.ab counts seven hiphil אַרְבֶּה “I will multiply” as the locust; t.ai.ac counts Pro 28:8's hiphil participle. Isa 9:6 לְמַרְבֵּה (written with final mem) is not among the brief's tokens; cited under מַרְבֶּה by hand. Zero-token cross-references claimed: a.fm.ak on אַרְבֶּה, m.di.am on מִרְבָּה, w.bq.af on תַּרְבּוּת. Psa 51:4 and Jdg 20:38 הֶרֶב are taken as the hiphil infinitive “much”. No personal names are clearly formed from רבה: Jeroboam יָרָבְעָם (t.ae.aj, filed under רבב) may be “the people increase” or “the people contend” (ריב); left for names/ once its root is settled. The places Rabbah and Rabbith are under רבב. Syriac words: stems from SEDRA's morphology (lexemes 2920 RBA, 2921 RB;TA, 2922 TRB;TA, root 1723); the Peshitta's wording quoted in notes from SEDRA forms, not checked against a printed edition. Not consulted: DULAT, Ge'ez (Dillmann, Leslau), CAD. Fisher 1969 p. 184 appears to list Ugaritic trbyt “interest, usury” and rby, but the OCR is too damaged to cite; check the PDF. Open questions: (1) whether אַרְבֶּה belongs to רבה at all: every cognate (Akkadian erbû, Ugaritic ỉrby, Sabaean ʾrby) means “locust” with an initial ʾ, which looks like an old noun of its own; (2) whether רֹבֶה קַשָּׁת (Gen 21:20) is “shooter of the bow” or “growing up, an archer”, i.e. whether the “shoot” verb exists apart from רבב's Gen 49:23. Some forms counted under t.ai.aa are רַבּוּ of רָבַב (entered under rbb.json) and רָבוּ of רִיב. The \"shoot\" verb names no key: t.aj.aa lists the same 248 tokens as \"multiply\" (t.ai.aa).\n\nRoot idea (2026-12-29): Idea ‘become more’ rests on Akkadian rabû/rubbû/tarbītu, Phoenician trbt and the constant opposition to מעט. Locust kept apart: Akkadian erbû, Ugaritic ỉrby, Sabaic ʾrby show an old noun with initial ʾ. ‘Shoot’ left open. That תרבית and נשך look at the loan from two sides is an inference."
 }

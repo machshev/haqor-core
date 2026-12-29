@@ -3,25 +3,25 @@
   "root": "רדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "flow, travel",
-  "summary": "To move in a course, of a flow of blood or a passage by boat.",
+  "updated": "2026-12-29",
+  "gloss": "go along a course: flow, travel; journey; keep on the course: instruct, correct",
+  "summary": "To go along a course, or to drive another along it. Blood that keeps running (Mat 9:20) and a boat that crosses the lake (Mat 14:34) are both said to go so, and the nouns are the flow (Mrk 5:25) and the day's journey (Luk 2:44). Akkadian, the oldest witness, has the verb redû “accompany, follow; lead, drive” and the noun mardītu “road, course”, used of a river too.\n\nThe words for teaching follow from the driving: one who instructs keeps others on their course, and correction brings them back to it. Mandaic has both sides in one verb, “travel, flow” and “impel, chastise”. No verse of the Peshitta sets the two side by side, so that step rests on the cognates.",
   "words": [
     {
       "word_id": 0,
       "lemma": "רדָֿא",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "flow, travel",
+      "gloss": "go along: flow, travel",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "flow, travel",
+          "gloss": "go along: flow; travel",
           "senses": [
             {
               "id": "syriac-flow-peal",
               "gloss": "flow",
-              "definition": "To run continuously, as blood in the account of the sick woman.",
+              "definition": "To run on without stopping, of blood: the sick woman's blood had been flowing for twelve years.",
               "evidence": [
                 {
                   "ref": "Mat.9.20",
@@ -37,7 +37,7 @@
             {
               "id": "syriac-travel-by-boat-peal",
               "gloss": "travel by boat",
-              "definition": "To move from place to place by water.",
+              "definition": "To go on one's way over water: the disciples cross the lake and come to land at Gennesaret.",
               "evidence": [
                 {
                   "ref": "Mat.14.34",
@@ -64,7 +64,7 @@
         {
           "id": "syriac-flow-discharge",
           "gloss": "flow, discharge",
-          "definition": "A continuing discharge of fluid. The woman has suffered a flow of blood for twelve years.",
+          "definition": "A running of blood that does not stop. The woman has suffered it for twelve years.",
           "evidence": [
             {
               "ref": "Mrk.5.25",
@@ -89,7 +89,7 @@
         {
           "id": "syriac-journey",
           "gloss": "journey",
-          "definition": "Travel over a distance. Jesus' parents go a day's journey before searching for him among their companions.",
+          "definition": "The stretch of road covered in a given time. Jesus' parents go a day's journey before they look for him among their companions.",
           "evidence": [
             {
               "ref": "Luk.2.44",
@@ -110,11 +110,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "instructor",
+      "summary": "The one who leads or drives others along: it goes with the Aramaic sense of the verb, “drive, chastise, instruct”.",
       "senses": [
         {
           "id": "syriac-instructor",
           "gloss": "instructor",
-          "definition": "One who guides someone else in learning, here a person who teaches those lacking knowledge.",
+          "definition": "One who leads others by teaching and correcting them, here a man who claims to teach those who lack knowledge.",
           "evidence": [
             {
               "ref": "Rom.2.20",
@@ -133,11 +134,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "instruction, correction",
+      "summary": "The keeping of someone on the right course, by teaching or by correction.",
       "senses": [
         {
           "id": "instruction-correction",
           "gloss": "instruction, correction",
-          "definition": "Teaching that directs or corrects conduct. The account of Israel’s experiences was written to instruct later hearers through its examples.",
+          "definition": "Teaching that sets people right. What happened to Israel was written down to instruct later hearers by its example.",
           "evidence": [
             {
               "ref": "1Co.10.11",
@@ -262,5 +264,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Akkadian redû/mardītu and Mandaic rda, which joins flow, travel and chastise. Hebrew רדה “rule” (entry rdh) is probably the same root on its driving side (Aramaic rədē ‘chastise; drive, rule’); the two entries could be linked. Aramaic rādayyā ‘running water’ is only possible and was not used."
 }
