@@ -3,7 +3,7 @@
   "root": "שעא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "report",
   "summary": "To tell others what one has heard and seen.",
   "words": [
@@ -27,6 +27,10 @@
                   "ref": "Mat.11.4",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-ishtaei",
+                "mand-saa"
               ]
             }
           ]
@@ -49,6 +53,11 @@
               "ref": "Luk.1.1",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-ishtaei",
+            "mand-saa",
+            "arc-u00483"
           ]
         }
       ]
@@ -73,7 +82,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00483"
+        "arc-u00483",
+        "arc-ishtaei",
+        "mand-saa"
       ]
     },
     {
@@ -110,6 +121,41 @@
         {
           "source": "jastrow-1903",
           "locator": "שׁוֹעִי (U00483), Targums to Judges 7:15 and 1 Kings 18:27"
+        }
+      ]
+    },
+    {
+      "id": "arc-ishtaei",
+      "lang": "arc",
+      "form": "אִשְׁתְּעֵי",
+      "translit": "ʾištəʿē",
+      "gloss": "converse, talk; tell a story",
+      "relation": "cognate",
+      "note": "In Genesis 24:66 it is the servant telling Isaac all that he had done.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "שְׁעֵי (U01653), Ithpeel, Targum Onkelos Genesis 24:66 and Targum to Judges 6:13",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "mand-saa",
+      "lang": "arc",
+      "form": "ࡔࡀࡀ",
+      "translit": "ŠAA",
+      "gloss": "Mandaic: talk, discuss, recite, relate",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "locator": "p. 438, ŠAA I (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

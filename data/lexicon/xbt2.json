@@ -3,7 +3,7 @@
   "root": "שבתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "dill",
   "summary": "An herb mentioned alongside mint and cumin in the payment of tithes.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-shibithth"
+        "ar-shibithth",
+        "akk-shibittu",
+        "sureth-shbetta"
       ]
     }
   ],
@@ -52,6 +54,37 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܫܒܬܐ, noun (šəḇettā)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shibittu",
+      "lang": "akk",
+      "form": "šibittu",
+      "translit": "šibittu",
+      "gloss": "dill",
+      "relation": "possible",
+      "note": "Known only from Neo-Babylonian, when Aramaic was widely spoken beside Akkadian, so either language may have borrowed it.",
+      "evidence": [
+        {
+          "locator": "šibittu I",
+          "source": "ebl",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1ibittu%20I"
+        }
+      ]
+    },
+    {
+      "id": "sureth-shbetta",
+      "lang": "sem",
+      "form": "ܫܒܸܬܵܐ",
+      "translit": "šbettā",
+      "gloss": "Sureth: dill, fennel, anise",
+      "relation": "cognate",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "locator": "entry 22128, Classical Syriac",
+          "source": "sureth-dictionary"
         }
       ]
     }

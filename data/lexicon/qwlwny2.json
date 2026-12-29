@@ -3,7 +3,7 @@
   "root": "קולוניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "colony",
   "summary": "A city with the status of a colony. The travelers identify Philippi in Macedonia by this designation.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-s01373"
+        "arc-s01373",
+        "grc-kolonia"
       ]
     }
   ],
@@ -44,6 +45,21 @@
         {
           "source": "jastrow-1903",
           "locator": "קָלָנְיָא (S01373), Babylonian Talmud Avodah Zarah 10a"
+        }
+      ]
+    },
+    {
+      "id": "grc-kolonia",
+      "lang": "grc",
+      "form": "κολωνία",
+      "translit": "kolōnia",
+      "gloss": "colony",
+      "relation": "loan",
+      "note": "Itself taken from Latin colonia. Both the Greek and the Syriac use it of Philippi.",
+      "evidence": [
+        {
+          "locator": "s.v. κολωνία, from Latin colonia, Acts 16:12",
+          "source": "abbott-smith"
         }
       ]
     }

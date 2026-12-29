@@ -3,7 +3,7 @@
   "root": "רדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "flow, travel",
   "summary": "To move in a course, of a flow of blood or a passage by boat.",
   "words": [
@@ -27,6 +27,11 @@
                   "ref": "Mat.9.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-rda",
+                "mand-mardita",
+                "arc-radayya"
               ]
             },
             {
@@ -38,6 +43,11 @@
                   "ref": "Mat.14.34",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-rda",
+                "mand-mardita",
+                "akk-marditu"
               ]
             }
           ]
@@ -60,6 +70,11 @@
               "ref": "Mrk.5.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-rda",
+            "mand-mardita",
+            "arc-radayya"
           ]
         }
       ]
@@ -80,6 +95,11 @@
               "ref": "Luk.2.44",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-rda",
+            "mand-mardita",
+            "akk-marditu"
           ]
         }
       ]
@@ -100,6 +120,9 @@
               "ref": "Rom.2.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-rede"
           ]
         }
       ]
@@ -122,7 +145,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-m02546"
+            "arc-m02546",
+            "mand-rda",
+            "arc-rede"
           ]
         }
       ]
@@ -140,6 +165,99 @@
         {
           "source": "jastrow-1903",
           "locator": "מַרְדּוּתָא (M02546), Aramaic Targum to Psalms 2:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-rda",
+      "lang": "arc",
+      "form": "ࡓࡃࡀ",
+      "translit": "rda",
+      "gloss": "Mandaic: travel on, move, flow, follow a course; impel, master, chastise",
+      "relation": "cognate",
+      "note": "One verb covers waters that flow, travellers and planets that go on their course, and chastising, so the Syriac words for flow, journey and correction belong together.",
+      "evidence": [
+        {
+          "locator": "p. 425, RDA I (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "mand-mardita",
+      "lang": "arc",
+      "form": "ࡌࡀࡓࡃࡉࡕࡀ",
+      "translit": "mardita",
+      "gloss": "Mandaic: running, course, flow, journey",
+      "relation": "cognate",
+      "note": "Used of waters flowing on their course and of a day’s journey.",
+      "evidence": [
+        {
+          "locator": "p. 253, mardita 1 (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "akk-marditu",
+      "lang": "akk",
+      "form": "mardītu",
+      "translit": "mardītu",
+      "gloss": "road, course, way (also of a river); stage of a journey",
+      "relation": "cognate",
+      "note": "A noun of redû, formed as the Syriac nouns are.",
+      "evidence": [
+        {
+          "locator": "armep x000036870, mardītu [stage]",
+          "source": "oracc"
+        },
+        {
+          "locator": "M/1 p. 278, marditu (read from the text layer)",
+          "source": "cad"
+        }
+      ]
+    },
+    {
+      "id": "akk-redu",
+      "lang": "akk",
+      "form": "redû",
+      "translit": "redû",
+      "gloss": "accompany, follow; lead, drive",
+      "relation": "cognate",
+      "note": "The sense is of going with others or driving them on. It is not used of flowing or of teaching.",
+      "evidence": [
+        {
+          "locator": "armep x000021610, redû [accompany]",
+          "source": "oracc"
+        }
+      ]
+    },
+    {
+      "id": "arc-rede",
+      "lang": "arc",
+      "form": "רְדֵי",
+      "translit": "rədē",
+      "gloss": "chastise; drive, rule; in the passive, be chastened, be instructed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "רְדֵי (T00242), Targum to 1 Kings 12:11, Jeremiah 6:8 and Psalm 110:2",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "arc-radayya",
+      "lang": "arc",
+      "form": "רָדַיָּא",
+      "translit": "rādayyā",
+      "gloss": "running water",
+      "relation": "possible",
+      "note": "The meaning answers to the Syriac verb of flowing, but the word may instead come from the root of going down, ירד.",
+      "evidence": [
+        {
+          "locator": "רָדַיָּא (T00248), Targum to Proverbs 5:15",
+          "source": "jastrow-1903"
         }
       ]
     }

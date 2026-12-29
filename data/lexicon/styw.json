@@ -3,7 +3,7 @@
   "root": "סתיו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "winter",
   "summary": "The cool rainy season. Its passing is marked by the end of the rain and the appearance of flowers.",
   "words": [
@@ -28,7 +28,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n21694"
+            "ar-n21694",
+            "arc-sitwa",
+            "mand-situa"
           ]
         }
       ]
@@ -46,6 +48,34 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1504, شِتَآءٌ (n21694)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sitwa",
+      "lang": "arc",
+      "form": "סִתְוָא",
+      "translit": "siṯwā",
+      "gloss": "winter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "סִתְוָא (O01684), Targum to Genesis 8:22 and Isaiah 18:6",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "mand-situa",
+      "lang": "arc",
+      "form": "ࡎࡉࡕࡅࡀ",
+      "translit": "situa",
+      "gloss": "Mandaic: winter; in a word list, storm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 330, situa (read from the page image)",
+          "source": "drower-macuch-1963"
         }
       ]
     }

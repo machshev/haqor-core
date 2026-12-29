@@ -3,7 +3,7 @@
   "root": "תכל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "trust, be confident",
   "summary": "To place confidence in someone for deliverance.",
   "words": [
@@ -30,7 +30,10 @@
               ],
               "cognate_ids": [
                 "akk-takalu",
-                "mand-tkl"
+                "mand-tkl",
+                "arc-tekhal",
+                "ar-ittakala",
+                "gez-tawakkala"
               ]
             }
           ]
@@ -73,7 +76,12 @@
           ],
           "cognate_ids": [
             "akk-takalu",
-            "mand-tkl"
+            "mand-tkl",
+            "arc-tekhal",
+            "akk-tukultu",
+            "mand-tuklana",
+            "ar-ittakala",
+            "gez-tawakkala"
           ]
         }
       ]
@@ -94,6 +102,11 @@
               "ref": "Php.1.25",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-tekhal",
+            "akk-takalu",
+            "mand-tkl"
           ]
         }
       ]
@@ -127,6 +140,83 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. TKL I"
+        }
+      ]
+    },
+    {
+      "id": "arc-tekhal",
+      "lang": "arc",
+      "form": "תְּכַל",
+      "translit": "təḵal",
+      "gloss": "trust, be confident",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "תְּכַל (V00538), Targum to Psalm 9:11 and Proverbs 14:32",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "akk-tukultu",
+      "lang": "akk",
+      "form": "tukultu",
+      "translit": "tukultu",
+      "gloss": "trust; one who is trusted; help, support",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "armep x000008400, tukultu [trust]",
+          "source": "oracc"
+        },
+        {
+          "locator": "T p. 461, tukultu (read from the text layer)",
+          "source": "cad"
+        }
+      ]
+    },
+    {
+      "id": "mand-tuklana",
+      "lang": "arc",
+      "form": "ࡕࡅࡊࡋࡀࡍࡀ",
+      "translit": "tuklana",
+      "gloss": "Mandaic: trust, confidence, faith",
+      "relation": "cognate",
+      "note": "The same noun as the Syriac.",
+      "evidence": [
+        {
+          "locator": "p. 483, tuklana (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "ar-ittakala",
+      "lang": "ar",
+      "form": "اِتَّكَلَ",
+      "translit": "ittakala",
+      "gloss": "rely upon, confide in",
+      "relation": "possible",
+      "note": "The Arabic root is w-k-l, and the t belongs to the verb’s stem. Whether the Aramaic and Akkadian t-k-l grew from such a form is uncertain.",
+      "evidence": [
+        {
+          "locator": "p. 3059, root وكل, تَوَكَّلَ عَلَيْهِ and اِتَّكَلَ (n44719)",
+          "source": "lane"
+        }
+      ]
+    },
+    {
+      "id": "gez-tawakkala",
+      "lang": "gez",
+      "form": "ተወከለ",
+      "translit": "tawakkala",
+      "gloss": "put trust or hope in",
+      "relation": "possible",
+      "note": "From a root w-k-l like the Arabic, so its tie to t-k-l is uncertain.",
+      "evidence": [
+        {
+          "locator": "s.v. ተወከለ, with Proverbs 16:20 and 28:25 (read from the OCR; TraCES L47d15da5439043f7b8b2e693da88288f)",
+          "source": "dillmann-1865"
         }
       ]
     }

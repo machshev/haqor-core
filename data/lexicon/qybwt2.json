@@ -3,7 +3,7 @@
   "root": "קיבותא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "ark",
   "summary": "A chest or vessel that encloses and preserves what is placed in it. Hebrews uses the word for the covenant chest and for the vessel Noah prepared.",
   "words": [
@@ -28,6 +28,12 @@
               "ref": "Rev.11.19",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "cop-c9428",
+            "grc-kibotos",
+            "sureth-qewuta",
+            "mand-qabuta"
           ]
         },
         {
@@ -47,7 +53,9 @@
         }
       ],
       "cognate_ids": [
-        "cop-c9428"
+        "cop-c9428",
+        "grc-kibotos",
+        "sureth-qewuta"
       ]
     }
   ],
@@ -65,6 +73,51 @@
           "source": "coptic-lexicon",
           "locator": "C9428, ⲕⲓⲃⲱⲧⲟⲥ, sense CS11929 (DDGLC), from Greek κιβωτός",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C9428"
+        }
+      ]
+    },
+    {
+      "id": "grc-kibotos",
+      "lang": "grc",
+      "form": "κιβωτός",
+      "translit": "kibōtos",
+      "gloss": "wooden box, chest; Noah’s ark; the ark of the covenant",
+      "relation": "loan",
+      "note": "The Greek word serves for both arks, as the Syriac does.",
+      "evidence": [
+        {
+          "locator": "s.v. κιβωτός, Matthew 24:38, Hebrews 9:4 and 11:7",
+          "source": "abbott-smith"
+        }
+      ]
+    },
+    {
+      "id": "mand-qabuta",
+      "lang": "arc",
+      "form": "ࡒࡀࡁࡅࡕࡀ",
+      "translit": "qabuta",
+      "gloss": "Mandaic: coffin, chest, box",
+      "relation": "loan",
+      "note": "The dictionary sets it beside the Syriac word and Greek κιβωτός. The sense is the plain chest, and no use for Noah’s vessel is given.",
+      "evidence": [
+        {
+          "locator": "p. 398, qabuta (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "sureth-qewuta",
+      "lang": "sem",
+      "form": "ܩܹܒ݂ܘܼܬ݂ܵܐ",
+      "translit": "qēwūṯā",
+      "gloss": "Sureth: the ark",
+      "relation": "loan",
+      "note": "The later Aramaic form is recorded in the Sureth dictionary.",
+      "evidence": [
+        {
+          "locator": "entry 28551, Classical Syriac, marked there as of Greek origin",
+          "source": "sureth-dictionary"
         }
       ]
     }

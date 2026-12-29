@@ -3,7 +3,7 @@
   "root": "קר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cold water",
   "summary": "A cool drink, even a single cup given to a disciple.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-qarur"
+        "ar-qarur",
+        "arc-qarir",
+        "mand-qarir",
+        "gez-qwarir"
       ]
     }
   ],
@@ -43,6 +46,49 @@
         {
           "source": "lane",
           "locator": "p. 2501, root قر, قَرُورٌ (n35351)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qarir",
+      "lang": "arc",
+      "form": "קָרִיר",
+      "translit": "qārīr",
+      "gloss": "cool, cold; in the plural, cold water",
+      "relation": "cognate",
+      "note": "The adjective alone, with “water” left unsaid, means cold water, as the Syriac does in Matthew 10:42.",
+      "evidence": [
+        {
+          "locator": "קָרִיר II (S02080), Targum to Proverbs 25:25 and Babylonian Talmud Avodah Zarah 28b",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "mand-qarir",
+      "lang": "arc",
+      "form": "ࡒࡀࡓࡉࡓࡀ",
+      "translit": "qarir, qarira",
+      "gloss": "Mandaic: cold, cool; of water, cold water",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "p. 403, qarir(a) (read from the page image)",
+          "source": "drower-macuch-1963"
+        }
+      ]
+    },
+    {
+      "id": "gez-qwarir",
+      "lang": "gez",
+      "form": "ቈሪር",
+      "translit": "qʷarir",
+      "gloss": "cold, chilly; numb with cold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "s.v. ቈሪር, with Proverbs 25:25 and Matthew 10:42 (read from the OCR; TraCES L620fa7378e0e4a3b9ce15c091b5dc8f4)",
+          "source": "dillmann-1865"
         }
       ]
     }

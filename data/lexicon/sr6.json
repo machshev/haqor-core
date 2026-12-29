@@ -3,7 +3,7 @@
   "root": "סרט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "stroke",
   "summary": "A small written mark, paired with the smallest letter in speaking of the law’s endurance.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-9943"
+        "sureth-9943",
+        "arc-serat"
       ]
     }
   ],
@@ -44,6 +45,50 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 9943, Urmiah"
+        }
+      ]
+    },
+    {
+      "id": "arc-serat",
+      "lang": "arc",
+      "form": "סְרַט",
+      "translit": "səraṭ",
+      "gloss": "make marks, scribble",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "locator": "סְרַט (O01582), Targum to 1 Samuel 21:14",
+          "source": "jastrow-1903"
+        }
+      ]
+    },
+    {
+      "id": "ar-sharata",
+      "lang": "ar",
+      "form": "شَرَطَ",
+      "translit": "šaraṭa",
+      "gloss": "scarify, as a cupper does",
+      "relation": "cognate",
+      "note": "The scratch here is cut in skin and is not a written stroke.",
+      "evidence": [
+        {
+          "locator": "p. 1532, root شرط, شَرَطَ (n22113); p. 1533, شَرْطَةٌ (n22120)",
+          "source": "lane"
+        }
+      ]
+    },
+    {
+      "id": "akk-saratu",
+      "lang": "akk",
+      "form": "šarāṭu",
+      "translit": "šarāṭu",
+      "gloss": "tear",
+      "relation": "cognate",
+      "note": "The sense is tearing and not marking.",
+      "evidence": [
+        {
+          "locator": "armep x000071070, šarāṭu [tear]",
+          "source": "oracc"
         }
       ]
     }
