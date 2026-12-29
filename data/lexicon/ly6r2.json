@@ -3,7 +3,7 @@
   "root": "ליטרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Roman pound",
   "summary": "A unit of weight. John gives the weight of the burial spices Nicodemus brings as about a hundred pounds.",
   "words": [
@@ -27,7 +27,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-l00447"
+        "arc-l00447",
+        "phn-ltr",
+        "gez-letr",
+        "cop-litra",
+        "ar-ratl"
       ]
     }
   ],
@@ -43,6 +47,68 @@
         {
           "source": "jastrow-1903",
           "locator": "לִיטְרָא (L00447), Jerusalem Talmud, Terumot 4, 43a, a pound of figs"
+        }
+      ]
+    },
+    {
+      "id": "phn-ltr",
+      "lang": "phn",
+      "form": "𐤋𐤈𐤓",
+      "translit": "lṭr",
+      "gloss": "pound",
+      "relation": "loan",
+      "note": "From Greek λίτρα. A Punic inscription gives the weight of a bronze altar as a hundred of them.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 255, LṬR, pl. LṬRM, KAI 66.1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-letr",
+      "lang": "gez",
+      "form": "ልጥር",
+      "translit": "ləṭr",
+      "gloss": "pound of twelve ounces",
+      "relation": "loan",
+      "note": "The Ethiopic version uses it for the hundred pounds of spices in John 19:39.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ልጥር, John 12:3 and 19:39 (TraCES Lfdb104b8e64448b7848daf882f20ac19)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lfdb104b8e64448b7848daf882f20ac19"
+        }
+      ]
+    },
+    {
+      "id": "cop-litra",
+      "lang": "egy",
+      "form": "ⲗⲓⲧⲣⲁ",
+      "translit": "litra",
+      "gloss": "Roman pound; also a measure of capacity",
+      "relation": "loan",
+      "note": "Coptic borrowed the same Greek word.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9640, ⲗⲓⲧⲣⲁ, sense CS12343 (DDGLC), from Greek λίτρα",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9640"
+        }
+      ]
+    },
+    {
+      "id": "ar-ratl",
+      "lang": "ar",
+      "form": "رِطْلٌ",
+      "translit": "riṭl, raṭl",
+      "gloss": "pound-weight; a measure of capacity",
+      "relation": "possible",
+      "note": "Perhaps the same Greek word with its consonants transposed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1102, root رطل, رِطْلٌ (n15809)"
         }
       ]
     }

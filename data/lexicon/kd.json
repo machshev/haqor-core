@@ -3,7 +3,7 @@
   "root": "כד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "when, while",
   "summary": "Locates the action of one clause in relation to the time or circumstances of another.",
   "words": [
@@ -585,7 +585,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-k00098"
+            "arc-k00098",
+            "mand-kd"
           ]
         }
       ]
@@ -603,6 +604,35 @@
         {
           "source": "jastrow-1903",
           "locator": "כַּד I (K00098), Onkelos Exodus 17:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-kd",
+      "lang": "arc",
+      "form": "ࡗ",
+      "translit": "kḏ",
+      "gloss": "Mandaic: when, as, like",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 225, kḏ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-kd",
+      "lang": "sem",
+      "form": "𐩫𐩹",
+      "translit": "kḏ",
+      "gloss": "Sabaic: that, so that",
+      "relation": "possible",
+      "note": "Built from the same two parts, k “as” and ḏ “that”, but it introduces a purpose or content and not a time.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 238, K, compounds, k + ḏ, R3945/2 (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "גל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wave, speck of straw",
   "summary": "One noun describes the waves covering a boat. The other names the small speck someone sees in a brother’s eye. Their relationship is unclear.",
   "words": [
@@ -32,7 +32,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-galla"
+        "arc-galla",
+        "mand-gilia",
+        "akk-gillu-tide"
       ]
     },
     {
@@ -62,6 +64,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gila",
+        "mand-gila",
+        "ar-jill",
+        "akk-gillu-reed"
       ]
     }
   ],
@@ -77,6 +85,95 @@
         {
           "source": "jastrow-1903",
           "locator": "גַּלָּא (C00849), Targums to Zechariah 10:11 and Psalm 42:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-gilia",
+      "lang": "arc",
+      "form": "ࡂࡉࡋࡉࡀ",
+      "translit": "gilia",
+      "gloss": "Mandaic: waves",
+      "relation": "cognate",
+      "note": "A plural, often of the waves of water or of the sea.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 90, gilia 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-gillu-tide",
+      "lang": "akk",
+      "form": "gillu",
+      "translit": "gillu",
+      "gloss": "meaning unknown; perhaps tide",
+      "relation": "possible",
+      "note": "Known from one line of Gilgamesh about launching a boat. The meaning “tide” is itself inferred from the Hebrew word for wave.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G p. 73, gillu C, Gilgamesh X iii 48 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gila",
+      "lang": "arc",
+      "form": "גִּילָא",
+      "translit": "gīlā",
+      "gloss": "stubble, straw",
+      "relation": "cognate",
+      "note": "Used of a single piece of straw as well as of chaff.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּילָא II (C00719), Targum Job 13:25 and Babylonian Talmud Hullin 46b"
+        }
+      ]
+    },
+    {
+      "id": "mand-gila",
+      "lang": "arc",
+      "form": "ࡂࡉࡋࡀ",
+      "translit": "gila",
+      "gloss": "Mandaic: straw, stubble",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 90, gila 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jill",
+      "lang": "ar",
+      "form": "جِلٌّ",
+      "translit": "jill",
+      "gloss": "stalks of corn when it has been reaped",
+      "relation": "cognate",
+      "note": "By extension, the stalks left on the field after reaping.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 437, root جل, جِلٌّ (n6020)"
+        }
+      ]
+    },
+    {
+      "id": "akk-gillu-reed",
+      "lang": "akk",
+      "form": "gillu",
+      "translit": "gillu",
+      "gloss": "cut reed",
+      "relation": "possible",
+      "note": "Known only from a list of synonyms.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G p. 73, gillu A (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "הרסיס",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "heresy, division",
   "summary": "Peter uses the noun for the teachings that false teachers introduce. In Titus the adjective describes a man who causes division.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "cop-hairetikos"
       ]
     },
     {
@@ -48,7 +51,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-l18a3896716624ff5a69e6b3ef59804f2"
+        "gez-l18a3896716624ff5a69e6b3ef59804f2",
+        "cop-hairesis"
       ]
     }
   ],
@@ -66,6 +70,38 @@
           "source": "dillmann-1865",
           "locator": "አርስስ, II Abtel. 43 and II Can. Nic. 34 (TraCES L18a3896716624ff5a69e6b3ef59804f2)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L18a3896716624ff5a69e6b3ef59804f2"
+        }
+      ]
+    },
+    {
+      "id": "cop-hairesis",
+      "lang": "egy",
+      "form": "ϩⲁⲓⲣⲉⲥⲓⲥ",
+      "translit": "hairesis",
+      "gloss": "party, faction; heresy",
+      "relation": "loan",
+      "note": "Coptic borrowed the same Greek noun.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C11054, ϩⲁⲓⲣⲉⲥⲓⲥ, sense CS15434 (DDGLC), from Greek αἵρεσις",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C11054"
+        }
+      ]
+    },
+    {
+      "id": "cop-hairetikos",
+      "lang": "egy",
+      "form": "ϩⲁⲓⲣⲉⲧⲓⲕⲟⲥ",
+      "translit": "hairetikos",
+      "gloss": "heretic; heretical",
+      "relation": "loan",
+      "note": "Coptic borrowed the Greek adjective. The Syriac word has a different ending on the same Greek stem.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C11056, ϩⲁⲓⲣⲉⲧⲓⲕⲟⲥ, sense CS15437 (DDGLC), from Greek αἱρετικός",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C11056"
         }
       ]
     }

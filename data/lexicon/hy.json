@@ -3,7 +3,7 @@
   "root": "הי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "woe",
   "summary": "An expression of grief or impending calamity, written with mourning and lamentations on the scroll shown to Ezekiel.",
   "words": [
@@ -28,10 +28,29 @@
       ],
       "bdb": [
         "e.be.ab"
+      ],
+      "cognate_ids": [
+        "arc-hi"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-hi",
+      "lang": "arc",
+      "form": "הִי",
+      "translit": "hī",
+      "gloss": "woe! oh! alas!",
+      "relation": "possible",
+      "note": "A cry over a loss, as over a lost basket of books. It may be a natural exclamation, or an echo of Ezekiel’s word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הִי II (E00330), Babylonian Talmud Megillah 28b"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The spelling הי serves as a filing key. The derivation is uncertain."
 }

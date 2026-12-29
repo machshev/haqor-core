@@ -3,7 +3,7 @@
   "root": "שׂבב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "flame",
   "summary": "The visible blaze of a fire. It kills the men who approach the furnace and figures in the vision of the fiery throne.",
   "words": [
@@ -36,7 +36,11 @@
       ],
       "cognate_ids": [
         "ar-shabba",
-        "akk-shababu"
+        "akk-shababu",
+        "akk-shibubu",
+        "arc-shebiba",
+        "syc-shbiba",
+        "mand-shambibia"
       ]
     }
   ],
@@ -68,6 +72,66 @@
         {
           "source": "oracc",
           "locator": "armep x000123020, šabābu [glow]"
+        }
+      ]
+    },
+    {
+      "id": "akk-shibubu",
+      "lang": "akk",
+      "form": "šibūbu",
+      "translit": "šibūbu",
+      "gloss": "spark",
+      "relation": "cognate",
+      "note": "The noun beside the verb šabābu, glow.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000124760, šibūbu [spark]"
+        }
+      ]
+    },
+    {
+      "id": "arc-shebiba",
+      "lang": "arc",
+      "form": "שְׁבִיבָא",
+      "translit": "šəḇīḇā",
+      "gloss": "chip; with “of fire”, spark",
+      "relation": "cognate",
+      "note": "Later Jewish Aramaic writes the word with šin.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁבִיבָא (U00115), Targum Pseudo-Jonathan Genesis 15:17"
+        }
+      ]
+    },
+    {
+      "id": "syc-shbiba",
+      "lang": "syc",
+      "form": "ܫܒܝܒܐ",
+      "translit": "šḇīḇā",
+      "gloss": "ray, spark",
+      "relation": "cognate",
+      "note": "Used of the rays of dawn.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 556, ܫܒܝܒܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shambibia",
+      "lang": "arc",
+      "form": "ࡔࡀࡌࡁࡉࡁࡉࡀ",
+      "translit": "šambibia",
+      "gloss": "Mandaic: sparks, rays",
+      "relation": "cognate",
+      "note": "A plural. It may have come through Akkadian šibūbu.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 443, šambibia (read from the page image)"
         }
       ]
     }

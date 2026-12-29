@@ -35,7 +35,13 @@
           ],
           "id": "cup",
           "cognate_ids": [
-            "syc-kasa"
+            "syc-kasa",
+            "akk-kasu",
+            "uga-ks",
+            "arc-kasa",
+            "mand-kasa",
+            "ar-kas",
+            "egy-kt"
           ]
         },
         {
@@ -58,7 +64,8 @@
           ],
           "id": "lot",
           "cognate_ids": [
-            "syc-kasa"
+            "syc-kasa",
+            "ar-kas"
           ]
         },
         {
@@ -96,6 +103,14 @@
           ],
           "kin": [
             "cup"
+          ],
+          "cognate_ids": [
+            "akk-kasu",
+            "uga-ks",
+            "arc-kasa",
+            "mand-kasa",
+            "ar-kas",
+            "egy-kt"
           ]
         },
         {
@@ -113,6 +128,9 @@
           ],
           "kin": [
             "lot"
+          ],
+          "cognate_ids": [
+            "ar-kas"
           ]
         }
       ],
@@ -135,6 +153,92 @@
         {
           "source": "sedra",
           "locator": "lexeme 1555, root 916, Matthew 26:27 and John 18:11"
+        }
+      ]
+    },
+    {
+      "id": "akk-kasu",
+      "lang": "akk",
+      "form": "kāsu",
+      "translit": "kāsu",
+      "gloss": "goblet, cup; a measure of capacity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K pp. 253–254, kāsu (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-ks",
+      "lang": "uga",
+      "form": "𐎋𐎒",
+      "translit": "ks",
+      "gloss": "cup",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 189, §93 Glossary, ks (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kasa",
+      "lang": "arc",
+      "form": "כַּסָּא",
+      "translit": "kassā, var. kāsā",
+      "gloss": "cup; calyx",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּסָּא I (K00891), Targum Genesis 40:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-kasa",
+      "lang": "arc",
+      "form": "ࡊࡀࡎࡀ",
+      "translit": "kasa",
+      "gloss": "Mandaic: drinking-bowl, cup",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 199, kasa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kas",
+      "lang": "ar",
+      "form": "كَأْسٌ",
+      "translit": "kaʾs",
+      "gloss": "drinking-cup, especially one with wine in it; the wine itself",
+      "relation": "possible",
+      "note": "Arabic also speaks of giving someone a cup of abasement to drink. Whether the word is native or borrowed from Aramaic is disputed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2581, root كأس, كَأْسٌ (n36507)"
+        }
+      ]
+    },
+    {
+      "id": "egy-kt",
+      "lang": "egy",
+      "form": "kṯ",
+      "translit": "kṯ",
+      "gloss": "metal drinking vessel",
+      "relation": "loan",
+      "note": "A Semitic word borrowed into Egyptian.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla165930, kṯ, Wb 5, 148.9–10"
         }
       ]
     }

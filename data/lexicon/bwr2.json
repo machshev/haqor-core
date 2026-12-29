@@ -3,7 +3,7 @@
   "root": "בורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "untrained, unskilled",
   "summary": "Lacking training in a particular activity. Paul allows that his speech may be unskilled while affirming his knowledge.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-b00335"
+        "arc-b00335",
+        "mand-bura"
       ]
     }
   ],
@@ -44,6 +45,36 @@
         {
           "source": "jastrow-1903",
           "locator": "בּוּרָא (B00335), Leviticus Rabbah 18, opening, and Targum Proverbs 30:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-bura",
+      "lang": "arc",
+      "form": "ࡁࡅࡓࡀ",
+      "translit": "bura",
+      "gloss": "Mandaic: uncultivated land or person, waste ground; rough, boorish; ruffian, monster",
+      "relation": "cognate",
+      "note": "One word covers untilled land and an unpolished person.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 56, bura (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-bur",
+      "lang": "ar",
+      "form": "بُورٌ",
+      "translit": "būr",
+      "gloss": "bad, corrupt man in whom is no good; of land, uncultivated",
+      "relation": "cognate",
+      "note": "Said of a person it means worthless or lost, not unskilled. The use for unsown land is nearer the Aramaic word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 274, root بور, بُورٌ (n3523) and أَرْضٌ بَوْرٌ (n3522)"
         }
       ]
     }

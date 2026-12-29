@@ -3,7 +3,7 @@
   "root": "ברבריא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "foreigner",
   "summary": "Someone of a different people or language. The travelers use this term of the islanders who welcome them after the shipwreck.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-b01170"
+        "sem-b01170",
+        "cop-barbaros",
+        "gez-barbar"
       ]
     }
   ],
@@ -52,6 +54,38 @@
         {
           "source": "jastrow-1903",
           "locator": "בַּרְבָּרִי (B01170), Esther Rabbah on 2:21, of Mordecai"
+        }
+      ]
+    },
+    {
+      "id": "cop-barbaros",
+      "lang": "egy",
+      "form": "ⲃⲁⲣⲃⲁⲣⲟⲥ",
+      "translit": "barbaros",
+      "gloss": "barbarian",
+      "relation": "loan",
+      "note": "Coptic borrowed the same Greek word.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8586, ⲃⲁⲣⲃⲁⲣⲟⲥ, sense CS10114 (DDGLC), from Greek βάρβαρος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8586"
+        }
+      ]
+    },
+    {
+      "id": "gez-barbar",
+      "lang": "gez",
+      "form": "በርበር",
+      "translit": "barbar",
+      "gloss": "plunder, spoil; plunderers; barbarians",
+      "relation": "possible",
+      "note": "The usual meaning is plunder. The sense “barbarians” is cited once, of a land to which Bartholomew is sent, and may rest on the foreign name rather than on the Ethiopic word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "በርበር, Deuteronomy 20:14 and Synaxarium, Maskaram 1 (TraCES Lf41a11bffbbf4e7b9eb4d15b7d8724c8)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf41a11bffbbf4e7b9eb4d15b7d8724c8"
         }
       ]
     }
