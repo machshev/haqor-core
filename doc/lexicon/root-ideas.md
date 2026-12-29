@@ -37,8 +37,8 @@ Here the step between the meanings is mostly inference, so look at these first.
 
 ## References corrected
 
-About 60 verses did not hold the word they were cited for, or held another form
-of it. Each was looked up and changed, and the entry's `note` says what changed.
+About 80 references did not hold the word they were cited for, or held another form
+of it. Each was looked up and changed or removed, and the entry's `note` says what changed.
 Three stems changed with them: כפשׁ (`kpx`) and שׂגא (`cgh`) are hiphil, and שׁלה
 (`xlh`) “draw out” is a verb.
 
