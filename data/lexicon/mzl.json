@@ -3,7 +3,7 @@
   "root": "מזל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "heavens",
     "idolatry"
@@ -19,7 +19,9 @@
       ],
       "cognate_ids": [
         "akk-mazzaztu",
-        "syc-mazala"
+        "syc-mazala",
+        "arc-mazzala",
+        "mand-manzala"
       ],
       "pos": "noun",
       "gender": "m",
@@ -92,6 +94,51 @@
           "source": "lane",
           "locator": "Book I, p. 3031, art. نزل, مَنْزِلٌ (n43932)",
           "note": "“A place of alighting or descending and stopping or sojourning … a place where travellers alight in the desert.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-mazzala",
+      "lang": "arc",
+      "form": "מַזָּלָא",
+      "translit": "mazzālā",
+      "gloss": "planet, constellation; luck, fortune",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The star of a man's birth came to stand for his luck.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַזָּל ², מַזָּלָא (M00762), Targum of Isaiah 47:13 and Ecclesiastes 9:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-manzala",
+      "lang": "arc",
+      "form": "ࡌࡀࡍࡆࡀࡋࡀ",
+      "translit": "manzala",
+      "gloss": "Mandaic: the setting of a star; constellation; star of destiny, horoscope",
+      "relation": "cognate",
+      "note": "It keeps the n before z of the Akkadian written form manzaltu, with which the dictionary compares it.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 248, manzala (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-mzl",
+      "lang": "phn",
+      "form": "𐤌𐤆𐤋",
+      "translit": "mzl",
+      "gloss": "good fortune",
+      "relation": "cognate",
+      "note": "In a dedication, l-mzl nʿm, “to good fortune”. The same turn from star to luck as in Aramaic; the Hebrew has only the stars, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 273, MZL, KAI 42.5 (read from the page image)"
         }
       ]
     }

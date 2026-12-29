@@ -3,7 +3,7 @@
   "root": "שפל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "height",
     "humility",
@@ -93,7 +93,8 @@
       "cognate_ids": [
         "akk-shapalu",
         "ar-safala",
-        "arc-shefal"
+        "arc-shefal",
+        "mand-shapla"
       ]
     },
     {
@@ -124,7 +125,9 @@
       "cognate_ids": [
         "akk-shapalu",
         "ar-safala",
-        "sab-sfl"
+        "sab-sfl",
+        "arc-shefelta",
+        "mand-shapala"
       ]
     },
     {
@@ -207,7 +210,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "akk-shapalu"
+        "akk-shapalu",
+        "arc-shifluta"
       ]
     },
     {
@@ -288,7 +292,8 @@
       "lang": "arc",
       "cognate_ids": [
         "ar-safala",
-        "arc-shefal"
+        "arc-shefal",
+        "mand-shapla"
       ]
     },
     {
@@ -409,6 +414,64 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000431 špl [low] V, ARM030486 ŠPL [low] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-shefelta",
+      "lang": "arc",
+      "form": "שְׁפֶלְתָּא",
+      "translit": "šəp̄eltā",
+      "gloss": "lowland",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in verses where the Hebrew has שְׁפֵלָה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁפֶלְתָּא (U01780), Targum of Deuteronomy 1:7 and Jeremiah 32:44"
+        }
+      ]
+    },
+    {
+      "id": "arc-shifluta",
+      "lang": "arc",
+      "form": "שִׁפְלוּתָא",
+      "translit": "šip̄lūṯā",
+      "gloss": "lassitude",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Hebrew there has another word, so the Aramaic is not an echo of it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁפְלוּתָא (U01779), Targum of Jeremiah 49:24"
+        }
+      ]
+    },
+    {
+      "id": "mand-shapala",
+      "lang": "arc",
+      "form": "ࡔࡀࡐࡀࡋࡀ",
+      "translit": "šapala",
+      "gloss": "Mandaic: lowland, lower region, valley",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 444, šapala 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shapla",
+      "lang": "arc",
+      "form": "ࡔࡀࡐࡋࡀ",
+      "translit": "šapla",
+      "gloss": "Mandaic: low, mean, bad, ignoble; humble, wretched",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 444, šapla (read from the page image)"
         }
       ]
     }

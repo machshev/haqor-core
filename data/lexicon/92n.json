@@ -3,7 +3,7 @@
   "root": "צאנ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "livestock",
     "flock",
@@ -32,7 +32,9 @@
         "akk-senu",
         "uga-sin",
         "phn-sn",
-        "arc-ana"
+        "arc-ana",
+        "sab-dan",
+        "mand-aqna"
       ],
       "summary": "About 274 times, always as a collective (with plural verbs and adjectives, Gen 30:38–39; 33:13) and feminine. The one animal of the flock is שֶׂה (1Sa 17:34; Ezk 34:17), and the flock holds both כְּשָׂבִים sheep and עִזִּים goats (Lev 1:10; Gen 27:9; 30:32).",
       "senses": [
@@ -731,7 +733,9 @@
         "akk-senu",
         "uga-sin",
         "phn-sn",
-        "arc-ana"
+        "arc-ana",
+        "sab-dan",
+        "mand-aqna"
       ],
       "senses": [
         {
@@ -804,7 +808,13 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-dan"
+        "ar-dan",
+        "akk-senu",
+        "uga-sin",
+        "phn-sn",
+        "arc-ana",
+        "sab-dan",
+        "mand-aqna"
       ],
       "greek": [
         {
@@ -926,6 +936,43 @@
           "source": "sedra",
           "locator": "lexeme 2364, ENA (root 1402 ENA), flock",
           "note": "The Syriac of the Peshitta, the same word."
+        }
+      ]
+    },
+    {
+      "id": "sab-dan",
+      "lang": "sem",
+      "form": "𐩳𐩱𐩬",
+      "translit": "ḍʾn",
+      "gloss": "Sabaic: sheep",
+      "relation": "cognate",
+      "note": "Listed after camels and cattle in a count of herds.",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 433, ḌʾN (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-aqna",
+      "lang": "arc",
+      "form": "ࡀࡒࡍࡀ",
+      "translit": "aqna",
+      "gloss": "Mandaic: sheep, flock",
+      "relation": "cognate",
+      "note": "Mandaic writes q here for the older ṣ́; a second form, ana, has lost it.",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 34, aqna (read from the page image)"
         }
       ]
     }

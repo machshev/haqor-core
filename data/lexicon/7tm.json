@@ -3,7 +3,7 @@
   "root": "חתמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "signet, seal",
   "summary": "Both nouns designate Judah’s personal seal. Tamar requests it as a pledge and later presents it to establish its owner’s identity. The verb describes an opening sealed by a discharge. The sealed of Israel are חתִֿימֵא (Rev 7:4, 8).",
   "words": [
@@ -25,7 +25,12 @@
             }
           ],
           "cognate_ids": [
-            "mt-hatem"
+            "mt-hatem",
+            "ar-khatama",
+            "mand-hatma",
+            "phn-htm",
+            "gez-mahtam",
+            "egy-khetem"
           ]
         }
       ],
@@ -51,7 +56,12 @@
             }
           ],
           "cognate_ids": [
-            "mt-hatem"
+            "mt-hatem",
+            "ar-khatama",
+            "mand-hatma",
+            "phn-htm",
+            "gez-mahtam",
+            "egy-khetem"
           ]
         }
       ],
@@ -83,7 +93,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-hatama"
+                "gez-hatama",
+                "arc-chatam",
+                "mand-htm"
               ]
             }
           ]
@@ -117,7 +129,12 @@
               "cognate_ids": [
                 "mt-hatam",
                 "mt-hattam",
-                "gez-hatama"
+                "gez-hatama",
+                "ar-khatama",
+                "arc-chatam",
+                "mand-htm",
+                "phn-htm",
+                "egy-khetem"
               ]
             }
           ]
@@ -148,7 +165,12 @@
               "cognate_ids": [
                 "mt-hatam",
                 "mt-hattam",
-                "gez-hatama"
+                "gez-hatama",
+                "ar-khatama",
+                "arc-chatam",
+                "mand-htm",
+                "phn-htm",
+                "egy-khetem"
               ]
             }
           ]
@@ -171,6 +193,14 @@
               "ref": "Rom.4.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-khatama",
+            "mand-hatma",
+            "phn-htm",
+            "gez-mahtam",
+            "egy-khetem",
+            "mt-hatem"
           ]
         }
       ]
@@ -201,7 +231,10 @@
             "syriac-seal"
           ],
           "cognate_ids": [
-            "mt-thattam"
+            "mt-thattam",
+            "ar-khatama",
+            "arc-chatam",
+            "mand-htm"
           ]
         }
       ]
@@ -280,6 +313,122 @@
           "source": "dillmann-1865",
           "locator": "s.v. ኀተመ (TraCES L03dbd16e949941b3ad75ef99c3778bfa)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L03dbd16e949941b3ad75ef99c3778bfa"
+        }
+      ]
+    },
+    {
+      "id": "ar-khatama",
+      "lang": "ar",
+      "form": "خَتَمَ، خَاتَمٌ",
+      "translit": "ḫatama, ḫātam",
+      "gloss": "seal, stamp; signet, signet-ring",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 702, خَتَمَهُ (n9999)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 702, تختّم (n10001), of putting on the signet-ring"
+        }
+      ]
+    },
+    {
+      "id": "arc-chatam",
+      "lang": "arc",
+      "form": "חֲתַם",
+      "translit": "ḥăṯam",
+      "gloss": "close up; seal, sign; stamp",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, with both the sealing and the closing up.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲתַם (H01900), Targum of Jeremiah 32:44 and Targum Onkelos of Leviticus 15:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-htm",
+      "lang": "arc",
+      "form": "ࡄࡕࡌ",
+      "translit": "HTM",
+      "gloss": "Mandaic: seal up, close in, sign, confirm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 154, HTM (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hatma",
+      "lang": "arc",
+      "form": "ࡄࡀࡕࡌࡀ",
+      "translit": "hatma",
+      "gloss": "Mandaic: seal, sign, signet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 128, hatma (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-htm",
+      "lang": "phn",
+      "form": "𐤇𐤕𐤌",
+      "translit": "ḥtm",
+      "gloss": "signet-ring, seal; as a verb, seal a document",
+      "relation": "cognate",
+      "note": "Phoenician and Punic.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 200, Ḥ-T-M I and ḤTM II, CIS i 5522.5 and KAI 51 verso 9–10 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-mahtam",
+      "lang": "gez",
+      "form": "ማኅተም",
+      "translit": "māḫtam",
+      "gloss": "seal, signet-ring; bar, lock",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ማኅተም (TraCES L332dda2e686c47639e388135cb156358)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L332dda2e686c47639e388135cb156358"
+        }
+      ]
+    },
+    {
+      "id": "egy-khetem",
+      "lang": "egy",
+      "form": "ḫtm",
+      "translit": "ḫtm",
+      "gloss": "seal, sealing; as a verb, to seal",
+      "relation": "loan",
+      "note": "The same consonants and meaning in Egyptian. The word is probably borrowed from there, though nothing in the text shows it.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla121690, ḫtm, Wb 3, 350.3–12"
+        },
+        {
+          "source": "tla",
+          "locator": "tla121710, ḫtm, the verb, Wb 3, 350–352.3"
         }
       ]
     }

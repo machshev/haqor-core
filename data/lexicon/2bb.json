@@ -3,7 +3,7 @@
   "root": "אבב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ear of grain, fruit",
   "summary": "Grain at the stage when the ear has formed. The barley was in ear when the hail struck. Abib also names the month of Israel's departure. In Aramaic, אֵב denotes the fruit borne by the tree in the king’s dream. The Syriac אֵבָּא is fruit: trees whose fruit has failed, and the fruit Babylon’s inner being desired.",
   "words": [
@@ -40,7 +40,8 @@
             }
           ],
           "cognate_ids": [
-            "phn-2bb"
+            "phn-2bb",
+            "arc-aviva"
           ]
         }
       ]
@@ -64,6 +65,10 @@
               "ref": "Job.8.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-abb",
+            "arc-ibba"
           ]
         }
       ]
@@ -99,7 +104,8 @@
           ],
           "cognate_ids": [
             "arc-aebba",
-            "akk-x000025620"
+            "akk-x000025620",
+            "arc-ibba"
           ]
         }
       ]
@@ -138,7 +144,8 @@
           ],
           "cognate_ids": [
             "arc-aebba",
-            "akk-x000025620"
+            "akk-x000025620",
+            "arc-ibba"
           ]
         }
       ]
@@ -185,6 +192,51 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 28, s.v. ʾbb, Dioscorides, Punic plant name, Vattioni no. 1"
+        }
+      ]
+    },
+    {
+      "id": "ar-abb",
+      "lang": "ar",
+      "form": "أَبٌّ",
+      "translit": "ʾabb",
+      "gloss": "herbage, fresh or dry; pasture, what beasts feed upon",
+      "relation": "cognate",
+      "note": "Growth of the ground in general, where the Hebrew has fresh growth.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3, أَبٌّ (n5)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ibba",
+      "lang": "arc",
+      "form": "אִיבָּא",
+      "translit": "ʾībbā",
+      "gloss": "growth, fruit",
+      "relation": "cognate",
+      "note": "Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיבָּא I (A01117), Targum of Genesis 4:3"
+        }
+      ]
+    },
+    {
+      "id": "arc-aviva",
+      "lang": "arc",
+      "form": "אָבִיבָא",
+      "translit": "ʾăḇīḇā",
+      "gloss": "early ripening of the grain",
+      "relation": "possible",
+      "note": "It stands where the Hebrew itself has אָבִיב, so it may be the Hebrew word carried over.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אָבִיב ², אָבִיבָא (A00110), Targum Onkelos of Leviticus 2:14 and Exodus 13:4"
         }
       ]
     }

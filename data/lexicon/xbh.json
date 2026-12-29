@@ -3,7 +3,7 @@
   "root": "שבה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "captivity",
     "war",
@@ -27,7 +27,9 @@
         "arc-sheva",
         "uga-shby",
         "phn-shb",
-        "gez-dewewa"
+        "gez-dewewa",
+        "sab-sby",
+        "mand-shba"
       ],
       "summary": "About forty-five times in the qal and eight in the niphal. Its object is people taken in war or raid and led away alive, or cattle and goods driven off; it goes with בָּזַז “plunder” and is undone when the captor lets the captives go. The active participle שֹׁבֶה is the captor. Five forms that could be read as שׁוּב (Gen 34:29; 1Ki 8:48; Jer 41:14; 2Ch 6:38; 25:12) are this verb.",
       "stems": [
@@ -357,7 +359,8 @@
         "ar-saba",
         "arc-sheva",
         "uga-shby",
-        "phn-shb"
+        "phn-shb",
+        "sab-sby"
       ],
       "summary": "Fifty times: the state of captivity that people go into, and the captives themselves taken as a body or one by one. With the article in Ezra and Nehemiah, “the captivity” is the company of exiles who returned. The feminine שְׁבִיָּה “captive woman” (Isa 52:2) is counted with it.",
       "senses": [
@@ -622,7 +625,8 @@
         "v.ao.ae"
       ],
       "cognate_ids": [
-        "arc-sheva"
+        "arc-sheva",
+        "sab-sby"
       ],
       "summary": "Written שְׁבִית and שְׁבוּת, the two often as written and read text of the same word. Once plainly “captivity” (Num 21:29); otherwise always the object of שׁוּב in the phrase “turn back the captivity”, where Yahweh gathers his scattered people from the nations into their land (Deu 30:3; Jer 29:14; Ezk 39:25–28). The phrase is used too of Sodom, Moab, Ammon, Elam and Egypt, and of Job, who had not been exiled: Yahweh restores what was lost. The Peshitta’s ܫܒܝܬܐ, the same form, is “captivity” in Eph 4:8, which supports reading the word from this root rather than as a “turning” from שׁוּב.",
       "senses": [
@@ -809,7 +813,8 @@
       ],
       "cognate_ids": [
         "ar-saba",
-        "arc-sheva"
+        "arc-sheva",
+        "sab-sby"
       ],
       "summary": "Fourteen times: the captives taken together, as in the story of Oded in 2 Chronicles 28, and the captivity they are in.",
       "senses": [
@@ -902,7 +907,9 @@
       "gloss": "take captive; (ethpeel) be led captive",
       "cognate_ids": [
         "arc-sheva",
-        "ar-saba"
+        "ar-saba",
+        "sab-sby",
+        "mand-shba"
       ],
       "summary": "The Peshitta’s ܫܒܐ (šḇā), for αἰχμαλωτίζω and αἰχμαλωτεύω: captives of war, and in Paul the captivity of a man to the law of sin and of thoughts to Christ.",
       "stems": [
@@ -977,7 +984,8 @@
       "gloss": "captive; fellow captive",
       "cognate_ids": [
         "arc-sheva",
-        "ar-saba"
+        "ar-saba",
+        "sab-sby"
       ],
       "summary": "The Peshitta’s ܫܒܝܐ (šḇāyā), “captive”, for αἰχμάλωτος in Luk 4:18 and for Paul’s fellow prisoners (συναιχμάλωτος).",
       "senses": [
@@ -1020,7 +1028,8 @@
       "gloss": "captivity",
       "cognate_ids": [
         "arc-sheva",
-        "ar-saba"
+        "ar-saba",
+        "sab-sby"
       ],
       "summary": "The Peshitta’s ܫܒܝܐ (šeḇyā), “captivity”, the Hebrew שְׁבִי.",
       "senses": [
@@ -1050,7 +1059,8 @@
       "gender": "f",
       "gloss": "captivity, body of captives",
       "cognate_ids": [
-        "arc-sheva"
+        "arc-sheva",
+        "sab-sby"
       ],
       "summary": "The Peshitta’s ܫܒܝܬܐ (šḇītā), the same form as Hebrew שְׁבִית.",
       "senses": [
@@ -1096,6 +1106,9 @@
               "ref": "Exo.39.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-shubu"
           ]
         }
       ]
@@ -1208,6 +1221,56 @@
         {
           "source": "wiktionary",
           "locator": "Ge'ez ፄወወ (ṣ́ewäwä), verb: to capture, take captive; to lead off, plunder, loot (as cattle, goods); to lead people into exile; to conquer, subdue"
+        }
+      ]
+    },
+    {
+      "id": "sab-sby",
+      "lang": "sem",
+      "form": "𐩪𐩨𐩺",
+      "translit": "s¹by",
+      "gloss": "Sabaic: capture, take captive; captivity; captives",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 325–326, SBY (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-shba",
+      "lang": "arc",
+      "form": "ࡔࡁࡀ",
+      "translit": "ŠBA",
+      "gloss": "Mandaic: take captive, capture, captivate",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 446, ŠBA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shubu",
+      "lang": "akk",
+      "form": "šubû",
+      "translit": "šubû",
+      "gloss": "a semiprecious stone",
+      "relation": "loan",
+      "note": "The likely source of the stone's name. It has nothing to do with taking captive.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000021550, šubû [(a semiprecious stone)]"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "כסא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "authority",
     "government"
@@ -81,7 +81,8 @@
         "akk-kussu",
         "uga-ksu",
         "phn-ks",
-        "mand-kursia"
+        "mand-kursia",
+        "arc-kursya"
       ],
       "greek": [
         {
@@ -129,7 +130,8 @@
         "akk-kussu",
         "uga-ksu",
         "phn-ks",
-        "mand-kursia"
+        "mand-kursia",
+        "arc-kursya"
       ]
     },
     {
@@ -162,7 +164,8 @@
         "akk-kussu",
         "uga-ksu",
         "phn-ks",
-        "mand-kursia"
+        "mand-kursia",
+        "arc-kursya"
       ]
     },
     {
@@ -192,7 +195,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "phn-ks-moon"
+        "phn-ks-moon",
+        "syc-kesa"
       ]
     }
   ],
@@ -270,6 +274,36 @@
           "source": "drower-macuch-1963",
           "locator": "p. 209, kursia 1 (read from the OCR)",
           "note": "“kursia 1 … chair, seat, throne MG 128:12. Var. kursa. Pl. karsauata … With suff. kursiak thy throne MG 177:4 … kursia g-malka g-arqa Gy 360:24”"
+        }
+      ]
+    },
+    {
+      "id": "arc-kursya",
+      "lang": "arc",
+      "form": "כּוּרְסְיָא",
+      "translit": "kūrsəyā",
+      "gloss": "chair, throne",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, with the r of the other Aramaic forms.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כּוּרְסַיָּא, כּוּרְסְיָא (K00393), Targum of 1 Kings 10:19 and Exodus 17:16"
+        }
+      ]
+    },
+    {
+      "id": "syc-kesa",
+      "lang": "syc",
+      "form": "ܟܣܐܐ",
+      "translit": "kesʾā",
+      "gloss": "time of full moon, the fifteenth day of the month",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 220, ܟܣܐܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0229.jpg"
         }
       ]
     }

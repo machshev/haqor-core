@@ -3,7 +3,7 @@
   "root": "רמה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "deception",
@@ -45,7 +45,8 @@
                 "akk-ramu-throw",
                 "ar-rama",
                 "arc-reme",
-                "gez-ramaya"
+                "gez-ramaya",
+                "mand-rma"
               ]
             }
           ]
@@ -72,6 +73,10 @@
               ],
               "kin": [
                 "deceit"
+              ],
+              "cognate_ids": [
+                "mand-rma",
+                "arc-rammaa"
               ]
             }
           ]
@@ -102,7 +107,11 @@
               "ref": "Isa.53.9"
             }
           ],
-          "id": "deceit"
+          "id": "deceit",
+          "cognate_ids": [
+            "mand-rma",
+            "arc-rammaa"
+          ]
         }
       ],
       "gender": "f"
@@ -134,6 +143,10 @@
           ],
           "kin": [
             "deceit"
+          ],
+          "cognate_ids": [
+            "mand-rma",
+            "arc-rammaa"
           ]
         },
         {
@@ -150,7 +163,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-ramu-slacken"
+            "akk-ramu-slacken",
+            "arc-rammaa"
           ]
         }
       ],
@@ -180,6 +194,10 @@
             {
               "ref": "Zep.3.13"
             }
+          ],
+          "cognate_ids": [
+            "mand-rma",
+            "arc-rammaa"
           ]
         }
       ],
@@ -201,6 +219,10 @@
               "ref": "Jdg.9.31",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-rma",
+            "arc-rammaa"
           ]
         }
       ],
@@ -232,7 +254,8 @@
               "cognate_ids": [
                 "akk-ramu-throw",
                 "ar-rama",
-                "arc-reme"
+                "arc-reme",
+                "mand-rma"
               ]
             }
           ]
@@ -257,7 +280,8 @@
               "cognate_ids": [
                 "akk-ramu-throw",
                 "ar-rama",
-                "arc-reme"
+                "arc-reme",
+                "mand-rma"
               ]
             }
           ]
@@ -278,7 +302,8 @@
               ],
               "cognate_ids": [
                 "akk-ramu-throw",
-                "ar-rama"
+                "ar-rama",
+                "mand-rma"
               ]
             }
           ]
@@ -313,7 +338,8 @@
               "cognate_ids": [
                 "akk-ramu-throw",
                 "ar-rama",
-                "arc-reme"
+                "arc-reme",
+                "mand-rma"
               ]
             }
           ]
@@ -336,7 +362,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-rama"
+                "ar-rama",
+                "mand-rma"
               ]
             }
           ]
@@ -361,7 +388,8 @@
               "cognate_ids": [
                 "akk-ramu-throw",
                 "ar-rama",
-                "arc-reme"
+                "arc-reme",
+                "mand-rma"
               ]
             }
           ]
@@ -493,6 +521,40 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000364 rmy [throw] V, GEZ004713 ramaya [throw] V"
+        }
+      ]
+    },
+    {
+      "id": "mand-rma",
+      "lang": "arc",
+      "form": "ࡓࡌࡀ",
+      "translit": "RMA",
+      "gloss": "Mandaic: throw, cast, place, set; also be false, betray, deceive",
+      "relation": "cognate",
+      "note": "One Mandaic verb is given both the throwing and the deceiving, as in the Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 435, RMA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-rammaa",
+      "lang": "arc",
+      "form": "רַמָּאָה, רַמְיוּתָא",
+      "translit": "rammāʾā, ramyūṯā",
+      "gloss": "deceiver; (of a man) lazy, lax; deceit, trickery",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The sense lazy, lax is from the Targum of Proverbs 12:24, where the Hebrew has רְמִיָּה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רַמַּאי ², רַמָּאָה (T00789), Targum of Proverbs 12:17"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "רַמְיוּתָא (T00814), Bava Batra 123a"
         }
       ]
     }

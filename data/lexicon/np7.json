@@ -70,6 +70,137 @@
         "ח": "ḥ"
       },
       "origin": "apple"
+    },
+    {
+      "id": "uga-nph",
+      "lang": "uga",
+      "form": "𐎐𐎔𐎃",
+      "translit": "npḫ",
+      "gloss": "blow",
+      "relation": "cognate",
+      "note": "Fisher marks the verb as reconstructed; the noun mpḫm “bellows” is found.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 141, *npḫ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-mphm",
+      "lang": "uga",
+      "form": "𐎎𐎔𐎃𐎎",
+      "translit": "mpḫm",
+      "gloss": "bellows",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 141, mpḫm (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-tph",
+      "lang": "uga",
+      "form": "𐎚𐎔𐎈",
+      "translit": "tpḥ",
+      "gloss": "apple",
+      "relation": "cognate",
+      "note": "With ḥ, as in Arabic, where the verb of blowing has ḫ.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 205, tpḥ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nafakha",
+      "lang": "ar",
+      "form": "نَفَخَ",
+      "translit": "nafaḫa",
+      "gloss": "blow with the mouth; blow into, inflate; blow a trumpet or a fire",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2821, نَفَخَ بِفَمِهِ (n40184)"
+        }
+      ]
+    },
+    {
+      "id": "mand-npa",
+      "lang": "arc",
+      "form": "ࡍࡐࡀ",
+      "translit": "NPA, NPH",
+      "gloss": "Mandaic: breathe out, fan with breath, blow up, inflate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 303, NPA, NPH (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mappuha",
+      "lang": "arc",
+      "form": "מַפּוּחָא",
+      "translit": "mappūḥā",
+      "gloss": "bellows",
+      "relation": "cognate",
+      "note": "Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַפּוּחָא (M02197), Taanit 12a"
+        }
+      ]
+    },
+    {
+      "id": "arc-tappuha",
+      "lang": "arc",
+      "form": "תַּפּוּחָא",
+      "translit": "tappūḥā",
+      "gloss": "apple",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in verses where the Hebrew has the same word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּפּוּחָא (V00804), Targum of Song of Songs 2:5 and 7:9"
+        }
+      ]
+    },
+    {
+      "id": "akk-nappahu",
+      "lang": "akk",
+      "form": "nappaḫu",
+      "translit": "nappaḫu",
+      "gloss": "bellows",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro/x000026720, nappaḫu [bellows]"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -84,7 +215,7 @@
     "breath",
     "life"
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "origins": [
     {
       "id": "blow",
@@ -126,7 +257,11 @@
               ],
               "gloss": "breathe into",
               "cognate_ids": [
-                "gez-nafeha"
+                "gez-nafeha",
+                "uga-nph",
+                "ar-nafakha",
+                "mand-npa",
+                "arc-npah"
               ]
             },
             {
@@ -143,7 +278,10 @@
               "cognate_ids": [
                 "akk-napahu",
                 "arc-npah",
-                "gez-nafeha"
+                "gez-nafeha",
+                "uga-nph",
+                "ar-nafakha",
+                "mand-npa"
               ]
             }
           ],
@@ -194,6 +332,9 @@
               "ref": "Job.11.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-npa"
           ]
         }
       ],
@@ -220,7 +361,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n3965"
+            "ar-n3965",
+            "uga-tph",
+            "arc-tappuha"
           ]
         },
         {
@@ -264,6 +407,11 @@
           ],
           "kin": [
             "breathe-into"
+          ],
+          "cognate_ids": [
+            "uga-mphm",
+            "arc-mappuha",
+            "akk-nappahu"
           ]
         }
       ],
@@ -291,7 +439,10 @@
                 }
               ],
               "cognate_ids": [
-                "gez-nafeha"
+                "gez-nafeha",
+                "uga-nph",
+                "ar-nafakha",
+                "mand-npa"
               ]
             }
           ]

@@ -3,7 +3,7 @@
   "root": "רחצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "water",
     "cleansing"
@@ -58,7 +58,8 @@
               "cognate_ids": [
                 "ar-rahada",
                 "gez-rehda",
-                "akk-rahasu-wash"
+                "akk-rahasu-wash",
+                "uga-rhts"
               ]
             },
             {
@@ -77,7 +78,8 @@
               "cognate_ids": [
                 "ar-rahada",
                 "gez-rehda",
-                "akk-rahasu-wash"
+                "akk-rahasu-wash",
+                "uga-rhts"
               ]
             }
           ]
@@ -99,7 +101,8 @@
               "cognate_ids": [
                 "ar-rahada",
                 "gez-rehda",
-                "akk-rahasu-wash"
+                "akk-rahasu-wash",
+                "uga-rhts"
               ]
             }
           ]
@@ -121,7 +124,8 @@
               "cognate_ids": [
                 "ar-rahada",
                 "gez-rehda",
-                "akk-rahasu-wash"
+                "akk-rahasu-wash",
+                "uga-rhts"
               ]
             }
           ]
@@ -154,7 +158,8 @@
           "cognate_ids": [
             "ar-rahada",
             "gez-rehda",
-            "akk-rahasu-wash"
+            "akk-rahasu-wash",
+            "uga-rhts"
           ]
         }
       ],
@@ -186,7 +191,8 @@
           "cognate_ids": [
             "ar-rahada",
             "gez-rehda",
-            "akk-rahasu-wash"
+            "akk-rahasu-wash",
+            "uga-rhts"
           ]
         }
       ],
@@ -217,7 +223,8 @@
                 }
               ],
               "cognate_ids": [
-                "akk-rahasu-trust"
+                "akk-rahasu-trust",
+                "mand-rhts"
               ]
             }
           ]
@@ -354,6 +361,41 @@
         }
       ],
       "origin": "trust"
+    },
+    {
+      "id": "uga-rhts",
+      "lang": "uga",
+      "form": "𐎗𐎈𐎕",
+      "translit": "rḥṣ",
+      "gloss": "wash",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 187, rḥṣ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rhts",
+      "lang": "arc",
+      "form": "ࡓࡄࡑ",
+      "translit": "RHṢ",
+      "gloss": "Mandaic: trust, rely on, have confidence in",
+      "relation": "cognate",
+      "note": "The Aramaic verb of trust; the noun ruhṣana is trust, confidence.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 427, RHṢ (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],

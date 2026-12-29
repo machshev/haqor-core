@@ -3,7 +3,7 @@
   "root": "סכר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "shut",
   "summary": "סכר describes shutting or closing.",
   "words": [
@@ -34,7 +34,9 @@
                 "akk-sekeru",
                 "arc-skar",
                 "mt-sakkar",
-                "mand-skr"
+                "mand-skr",
+                "ar-sakara",
+                "arc-sekhar"
               ]
             }
           ]
@@ -65,7 +67,11 @@
               "cognate_ids": [
                 "akk-sekeru",
                 "arc-skar",
-                "mt-sakkar"
+                "mt-sakkar",
+                "ar-sakara",
+                "arc-sekhar",
+                "mand-skr",
+                "sab-skr"
               ]
             }
           ]
@@ -153,6 +159,55 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. SKR"
+        }
+      ]
+    },
+    {
+      "id": "ar-sakara",
+      "lang": "ar",
+      "form": "سَكَرَ",
+      "translit": "sakara, sikr",
+      "gloss": "stop up, dam (a river); shut (a door); the noun, a dam",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1390, سَكِرَ (n20213), where the sense “stopped it up, or dammed it” is given"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1391, سِكْرٌ (n20220)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sekhar",
+      "lang": "arc",
+      "form": "סְכַר",
+      "translit": "səḵar",
+      "gloss": "dam, stop up; (passive) be dammed in, closed",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, used of the fountains of the deep being closed.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְכַר I (O00941), Targum Onkelos of Genesis 8:2 and Gittin 60b"
+        }
+      ]
+    },
+    {
+      "id": "sab-skr",
+      "lang": "sem",
+      "form": "𐩪𐩫𐩧",
+      "translit": "skr",
+      "gloss": "Sabaic: be quiet, be appeased",
+      "relation": "possible",
+      "note": "Biella compares Arabic sakara, of wind falling still. Whether stillness comes from being shut is not shown.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 334, SKR (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

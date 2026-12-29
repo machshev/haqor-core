@@ -3,7 +3,7 @@
   "root": "זרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "gloss": "scatter",
   "summary": "The root is associated with scatter. The folded breastpiece measures a span on each side. Isaiah asks whose hand could measure the heavens in the same way.",
   "origins": [
@@ -47,6 +47,14 @@
                   "ref": "Psa.44.12",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-dhara",
+                "arc-drey",
+                "mand-dra",
+                "uga-dry",
+                "gez-zarawa",
+                "akk-zaru"
               ]
             }
           ]
@@ -76,6 +84,12 @@
             {
               "ref": "Jer.15.7"
             }
+          ],
+          "cognate_ids": [
+            "ar-midhran",
+            "arc-drey",
+            "uga-dry",
+            "akk-zaru"
           ]
         }
       ],
@@ -147,6 +161,14 @@
               "ref": "Job.37.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-dhara",
+            "arc-drey",
+            "mand-dra",
+            "uga-dry",
+            "gez-zarawa",
+            "akk-zaru"
           ]
         }
       ],
@@ -225,6 +247,105 @@
         }
       ],
       "origin": "span"
+    },
+    {
+      "id": "ar-midhran",
+      "lang": "ar",
+      "form": "مِذْرًى",
+      "translit": "miḏran",
+      "gloss": "wooden implement with prongs, for winnowing wheat",
+      "relation": "cognate",
+      "note": "The noun of instrument from the verb of scattering, made as מִזְרֶה is.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 965, مِذْرًى (n13851)"
+        }
+      ]
+    },
+    {
+      "id": "arc-drey",
+      "lang": "arc",
+      "form": "דְּרֵי",
+      "translit": "dərē",
+      "gloss": "scatter, strew; winnow",
+      "relation": "cognate",
+      "note": "Jewish Aramaic.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּרֵי I (D01078), Targum Onkelos of Exodus 32:20 and Targum of Isaiah 41:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-dra",
+      "lang": "arc",
+      "form": "ࡃࡓࡀ",
+      "translit": "DRA",
+      "gloss": "Mandaic: scatter, sprinkle, distribute, disperse",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 113, DRA II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-dry",
+      "lang": "uga",
+      "form": "𐎄𐎗𐎊",
+      "translit": "dry",
+      "gloss": "winnow, scatter; hack to pieces",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 69, dry (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-zarawa",
+      "lang": "gez",
+      "form": "ዘረወ",
+      "translit": "zarawa",
+      "gloss": "scatter, disperse, squander",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዘረወ (TraCES L0de1cd7a42594882b923eb207ab0c449)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L0de1cd7a42594882b923eb207ab0c449"
+        }
+      ]
+    },
+    {
+      "id": "akk-zaru",
+      "lang": "akk",
+      "form": "zarû",
+      "translit": "zarû",
+      "gloss": "winnow, scatter, strew, sow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000022220, zarû [winnow]"
+        }
+      ]
     }
   ],
   "doctrine": [],

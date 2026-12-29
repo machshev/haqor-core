@@ -3,7 +3,7 @@
   "created": "2026-11-15",
   "root": "צוה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "command",
     "law",
@@ -1186,7 +1186,9 @@
       ],
       "cognate_ids": [
         "ar-suwwa",
-        "arc-tsiyyuna"
+        "arc-tsiyyuna",
+        "arc-tswawa",
+        "syc-tswaya"
       ],
       "summary": "Three times: a thing set up to be seen, by a road to show the way or over the dead to show where they lie. Arabic ṣuwwa is the same thing, stones set up as a sign for travellers, and its plural is used of graves. How it belongs with “command” is not clear: perhaps as what directs the traveller, but no verse shows that, and it rests on three uses and one sure cognate.",
       "senses": [
@@ -1316,6 +1318,43 @@
           "source": "jastrow-1903",
           "locator": "s.v. צִיּוּנָא (ch.); s.v. צִיּוּן",
           "note": "“Targ. Ez. XXXIX, 15”; the Hebrew: “heap of stones, mark, esp. the mark put up to indicate the neighborhood of an unclean place.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-tswawa",
+      "lang": "arc",
+      "form": "צְוָואָה",
+      "translit": "ṣəwāwā",
+      "gloss": "pile, mark",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, a variant reading in the Targum for the Hebrew צִיּוּן.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְוָואָה (R00168), Targum of Ezekiel 39:15"
+        }
+      ]
+    },
+    {
+      "id": "syc-tswaya",
+      "lang": "syc",
+      "form": "ܨܘܝܐ",
+      "translit": "ṣwāyā",
+      "gloss": "heap of stones, cairn; dry tree; desolation of a forsaken house",
+      "relation": "cognate",
+      "note": "A cairn, as the marker of the way or the grave is stones set up.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 475, ܨܘܝܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0484.jpg"
         }
       ]
     }
@@ -1462,5 +1501,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-15. Root key צוה as the brief keys it; no other entry has it. BDB's zero-token cross-references m.dc.ag, r.av.ah and r.bt.af are left out. The verb's lemma is given as the piel צִוָּה, since it has no qal. Shared tokens: the eight צַו of Isa 28:10, 13 without the preposition are counted under both r.az.aa and r.az.ad (four each way in the brief), and nine imperatives צַו of the verb (Lev 6:2; 24:2; Num 5:2; 28:2; 34:2; 35:2; Deu 2:4; 2Ki 20:1; Isa 38:1) are counted under r.az.ad by spelling; the noun's own uses are nine (Isa 28:10, 13 eight times, Hos 5:11). Jdg 13:14 צִוִּיתִיהָ has no stem in the corpus; it is piel. No personal name is formed from the root in names.jsonl. צִיּוֹן (Zion) is left out: its derivation is not known, and it is a place. Cognates: Arabic waṣṣā is recorded as cognate although its first two consonants stand in the other order; the reviewer should decide whether that should be `possible` (the support balance of the verb, מִצְוָה and צַו rests on it). Leads not followed, no locator verified: Syriac ṣwāyā “heap of stones” (Payne Smith); Jewish Aramaic צַוָּאָה “will, testament” (not found as a headword in the vendored Jastrow); the Aramaic metathesis parallel חוה / Arabic waḥā; Sabaic wṣy (Biella, not found in the OCR); Ugaritic and Phoenician not properly searched: only a headword grep of Krahmalkov’s OCR, which found nothing; Segert and Fisher still to check. The Greek forms quoted from Mat 15:4, Mat 27:10, Jhn 14:31 were checked against the app's Greek text (2026-12-01; Mat 15:4 ἐνετείλατο is that text's reading, where other editions have εἶπεν), and the Septuagint of Exo 39:1 against MACULA (καθὰ συνέταξεν, corrected from καθάπερ). The Peshitta has no word of this root (it uses pqd, ܦܘܩܕܢܐ). Open questions: (1) Hos 5:11 צָו: read here as a command of men, by context only; the Septuagint read another word (“vanities”); (2) whether Isa 28:10 is the scoffers' mockery or the prophet's own words does not change the sense given, which rests on verse 13; (3) the tie of צִיּוּן to “command” is unexplained; (4) the σημεῖον rendering cites Mat 24:30 only as an instance of the Greek word; (5) doctrine items son-of-god and commandments-of-men are reasoned conclusions to review."
+  "note": "Drafted 2026-11-15. Root key צוה as the brief keys it; no other entry has it. BDB's zero-token cross-references m.dc.ag, r.av.ah and r.bt.af are left out. The verb's lemma is given as the piel צִוָּה, since it has no qal. Shared tokens: the eight צַו of Isa 28:10, 13 without the preposition are counted under both r.az.aa and r.az.ad (four each way in the brief), and nine imperatives צַו of the verb (Lev 6:2; 24:2; Num 5:2; 28:2; 34:2; 35:2; Deu 2:4; 2Ki 20:1; Isa 38:1) are counted under r.az.ad by spelling; the noun's own uses are nine (Isa 28:10, 13 eight times, Hos 5:11). Jdg 13:14 צִוִּיתִיהָ has no stem in the corpus; it is piel. No personal name is formed from the root in names.jsonl. צִיּוֹן (Zion) is left out: its derivation is not known, and it is a place. Cognates: Arabic waṣṣā is recorded as cognate although its first two consonants stand in the other order; the reviewer should decide whether that should be `possible` (the support balance of the verb, מִצְוָה and צַו rests on it). Leads not followed, no locator verified: Syriac ṣwāyā “heap of stones” (Payne Smith); Jewish Aramaic צַוָּאָה “will, testament” (not found as a headword in the vendored Jastrow); the Aramaic metathesis parallel חוה / Arabic waḥā; Sabaic wṣy (Biella, not found in the OCR); Ugaritic and Phoenician not properly searched: only a headword grep of Krahmalkov’s OCR, which found nothing; Segert and Fisher still to check. The Greek forms quoted from Mat 15:4, Mat 27:10, Jhn 14:31 were checked against the app's Greek text (2026-12-01; Mat 15:4 ἐνετείλατο is that text's reading, where other editions have εἶπεν), and the Septuagint of Exo 39:1 against MACULA (καθὰ συνέταξεν, corrected from καθάπερ). The Peshitta has no word of this root (it uses pqd, ܦܘܩܕܢܐ). Open questions: (1) Hos 5:11 צָו: read here as a command of men, by context only; the Septuagint read another word (“vanities”); (2) whether Isa 28:10 is the scoffers' mockery or the prophet's own words does not change the sense given, which rests on verse 13; (3) the tie of צִיּוּן to “command” is unexplained; (4) the σημεῖον rendering cites Mat 24:30 only as an instance of the Greek word; (5) doctrine items son-of-god and commandments-of-men are reasoned conclusions to review.\n\nCognates 2026-12-28: Biella's WSY “assign a task” (p. 132) is w-s-y, set beside Arabic wassā, not waṣṣā, so it is not recorded. Nothing in Krahmalkov or the Ugaritic glossaries."
 }
