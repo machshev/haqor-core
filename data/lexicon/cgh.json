@@ -3,7 +3,7 @@
   "root": "שׂגה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "gloss": "grow, increase",
   "summary": "Reeds grow where there is water, and a righteous person flourishes like a cedar. Asaph observes that the wicked increase their wealth.",
   "words": [
@@ -60,7 +60,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-grow"
+        "arc-grow",
+        "mand-sga"
       ]
     },
     {
@@ -92,7 +93,8 @@
       ],
       "root": "שׂגא",
       "cognate_ids": [
-        "arc-grow"
+        "arc-grow",
+        "mand-sga"
       ]
     },
     {
@@ -120,7 +122,10 @@
           ]
         }
       ],
-      "root": "שׂגא"
+      "root": "שׂגא",
+      "cognate_ids": [
+        "mand-sagia"
+      ]
     },
     {
       "word_id": 3,
@@ -156,7 +161,8 @@
       "root": "שׂגא",
       "lang": "arc",
       "cognate_ids": [
-        "arc-grow"
+        "arc-grow",
+        "mand-sga"
       ]
     },
     {
@@ -185,7 +191,10 @@
         }
       ],
       "root": "שׂגיא",
-      "lang": "arc"
+      "lang": "arc",
+      "cognate_ids": [
+        "mand-sagia"
+      ]
     },
     {
       "word_id": 5,
@@ -231,7 +240,8 @@
       "lang": "syc",
       "root": "סגא",
       "cognate_ids": [
-        "arc-grow"
+        "arc-grow",
+        "mand-sga"
       ]
     },
     {
@@ -253,7 +263,10 @@
         }
       ],
       "lang": "syc",
-      "root": "סגא"
+      "root": "סגא",
+      "cognate_ids": [
+        "mand-sagia"
+      ]
     },
     {
       "word_id": 7,
@@ -274,7 +287,11 @@
         }
       ],
       "lang": "syc",
-      "root": "סגא"
+      "root": "סגא",
+      "cognate_ids": [
+        "mand-sagia",
+        "arc-sagiuta"
+      ]
     },
     {
       "word_id": 8,
@@ -295,7 +312,11 @@
         }
       ],
       "lang": "syc",
-      "root": "סגא"
+      "root": "סגא",
+      "cognate_ids": [
+        "mand-sagia",
+        "arc-sagiuta"
+      ]
     }
   ],
   "cognates": [
@@ -310,6 +331,67 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. סְגֵי, Targum Exodus 1:20 and Psalms 92:13"
+        }
+      ]
+    },
+    {
+      "id": "mand-sga",
+      "lang": "arc",
+      "form": "ࡎࡂࡀ",
+      "translit": "sga",
+      "gloss": "Mandaic: be many, large, abundant, great; increase, augment",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 317, SGA II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sagia",
+      "lang": "arc",
+      "form": "ࡎࡀࡂࡉࡀ",
+      "translit": "sagia",
+      "gloss": "Mandaic: large, much, many, great; greatness, abundance",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 309, sagia 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sagiuta",
+      "lang": "arc",
+      "form": "סְגִיאוּתָא",
+      "translit": "səḡīʾūṯā",
+      "gloss": "multitude, greatness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְגִיאוּתָא (O00128), Targum Onkelos to Genesis 27:28"
+        }
+      ]
+    },
+    {
+      "id": "ar-shajawja",
+      "lang": "ar",
+      "form": "شَجَوْجًى",
+      "translit": "šaǧawǧan",
+      "gloss": "long in the legs; very tall; of a horse, bulky",
+      "relation": "possible",
+      "note": "The sounds agree with sin and g. The word stands alone in Arabic beside a root of choking and grief, so a link by way of great size is not sure.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1510, شَجَوْجًى (n21796)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 317, under SGA II, comparing the Arabic word"
         }
       ]
     }

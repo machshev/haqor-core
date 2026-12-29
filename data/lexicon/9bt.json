@@ -29,7 +29,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-sabatu"
+        "akk-sabatu",
+        "arc-tsevat",
+        "mand-sbt"
       ]
     },
     {
@@ -60,6 +62,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsivta"
       ]
     },
     {
@@ -81,6 +86,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsivta"
       ]
     },
     {
@@ -110,6 +118,9 @@
             "syriac-adornment"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsivta"
       ]
     },
     {
@@ -139,10 +150,13 @@
             "syriac-adorn"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tsivta"
       ]
     }
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "note": "Syriac added 2026-12-01 for Revelation: מצַבֿתָּא “adorned” (SEDRA lexeme 3522, root 1575 צבת; Rev 21:2).",
   "cognates": [
     {
@@ -157,6 +171,58 @@
         {
           "source": "oracc",
           "locator": "armep x000004510, ṣabātu [seize]. Klein R00072, s.v. צבת"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsevat",
+      "lang": "arc",
+      "form": "צְבַת",
+      "translit": "ṣəḇaṯ",
+      "gloss": "join, associate, keep company with; present, outfit",
+      "relation": "cognate",
+      "note": "Stalks in a bundle are stalks joined together.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְבַת (R00072), Jerusalem Talmud Ketubbot 5, 30a"
+        }
+      ]
+    },
+    {
+      "id": "mand-sbt",
+      "lang": "arc",
+      "form": "ࡑࡁࡕ",
+      "translit": "ṣbt",
+      "gloss": "Mandaic: be a pair, join, associate with",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 389, ṢBT (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsivta",
+      "lang": "arc",
+      "form": "צִבְתָא",
+      "translit": "ṣiḇtā",
+      "gloss": "outfit, especially cosmetic preparations",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צִבְתָא (R00076), Targum Sheni to Esther 2:12"
         }
       ]
     }

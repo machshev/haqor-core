@@ -3,7 +3,7 @@
   "root": "קוש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "set a trap",
   "summary": "To contrive another person's downfall. The targets are those who speak for justice at the city gate.",
   "words": [
@@ -33,9 +33,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-yqsh"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "uga-yqsh",
+      "lang": "uga",
+      "form": "𐎊𐎖𐎌",
+      "translit": "yqš",
+      "gloss": "fowler, bird catcher",
+      "relation": "possible",
+      "note": "This is the root of Hebrew יקשׁ, lay a snare. The Hebrew form in Isaiah has a middle w and no first y, so it may be a by-form of that verb or a separate root.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005980, yqš [fowler]"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "צנע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "modest, humble",
   "summary": "Unassuming in one's conduct. Wisdom is found among the modest, while pride brings disgrace.",
   "words": [
@@ -87,6 +87,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-snia"
       ]
     },
     {
@@ -108,6 +111,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-snia"
       ]
     }
   ],
@@ -123,6 +129,58 @@
         {
           "source": "jastrow-1903",
           "locator": "צְנַע (R00639), passive participle, Bava Batra 58a"
+        }
+      ]
+    },
+    {
+      "id": "syc-snia",
+      "lang": "syc",
+      "form": "ܨܢܝܥܐ",
+      "translit": "ṣnīʿā",
+      "gloss": "skilful, shrewd, astute, crafty, cunning",
+      "relation": "cognate",
+      "note": "It goes with the Syriac plotting and device, not with the modesty of the Hebrew.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 481, ܨܢܝܥ, ܨܢܝܥܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sanaa",
+      "lang": "ar",
+      "form": "صَنَعَ",
+      "translit": "ṣanaʿa",
+      "gloss": "make, fabricate, construct, especially with skill",
+      "relation": "possible",
+      "note": "The consonants agree. Skill in making may stand near the skill and craft of the Syriac, but the Hebrew modesty is far from it.",
+      "sounds": {
+        "צ": "ṣ",
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1732, صَنَعَ الشَّىْءَ (n25001)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sanea",
+      "lang": "gez",
+      "form": "ጸንዐ",
+      "translit": "ṣanʿa",
+      "gloss": "be firm, be hard, be strong; be severe or difficult",
+      "relation": "possible",
+      "note": "The consonants agree, but firmness is neither the modesty of the Hebrew nor the craft of the Syriac.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1289, ጸንዐ I,1, firmum esse, durum esse"
         }
       ]
     }

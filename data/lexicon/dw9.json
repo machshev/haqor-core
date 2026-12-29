@@ -3,7 +3,7 @@
   "root": "דוצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "leap",
   "summary": "Dismay is pictured springing up before Leviathan.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-d00322"
+        "arc-d00322",
+        "mand-dus"
       ]
     },
     {
@@ -73,7 +74,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-d00322"
+        "arc-d00322",
+        "mand-dus"
       ]
     }
   ],
@@ -90,6 +92,41 @@
         {
           "source": "jastrow-1903",
           "locator": "דּוּץ (D00322), Targum 2 Samuel 1.20 and Habakkuk 1.15"
+        }
+      ]
+    },
+    {
+      "id": "mand-dus",
+      "lang": "arc",
+      "form": "ࡃࡅࡑ",
+      "translit": "duṣ",
+      "gloss": "Mandaic: dance, exult",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 105, DUṢ I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-dasa",
+      "lang": "ar",
+      "form": "دَاصَ",
+      "translit": "dāṣa",
+      "gloss": "turn aside, flee; move to and fro, as a fish in water; be brisk or lively",
+      "relation": "possible",
+      "note": "The Arabic has a middle y where the Hebrew has w. Being lively comes near to leaping, but the main sense is slipping away.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 941, دَاصَ (n13554)"
         }
       ]
     }

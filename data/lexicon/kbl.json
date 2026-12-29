@@ -3,7 +3,7 @@
   "root": "כבל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "shackle, fetter",
   "summary": "A restraint fastened to a prisoner. Joseph's foot is put in a fetter, and captive nobles are bound with iron shackles.",
   "words": [
@@ -32,7 +32,9 @@
             }
           ],
           "cognate_ids": [
-            "mand-kbl"
+            "mand-kbl",
+            "arc-kavla",
+            "ar-kabl"
           ]
         }
       ]
@@ -55,7 +57,9 @@
             }
           ],
           "cognate_ids": [
-            "mand-kbl"
+            "mand-kbl",
+            "arc-kavla",
+            "ar-kabl"
           ]
         }
       ]
@@ -74,6 +78,57 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. KBL"
+        }
+      ]
+    },
+    {
+      "id": "arc-kavla",
+      "lang": "arc",
+      "form": "כַּבְלָא",
+      "translit": "kaḇlā",
+      "gloss": "chain, foot-chain, a slave’s neck-chain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּבְלָא (K00063), Targum to Lamentations 3:7 and Psalm 149:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-kabl",
+      "lang": "ar",
+      "form": "كَبْل",
+      "translit": "kabl",
+      "gloss": "fetter",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew כבל, noun (kével), etymology, citing Arabic كَبْل (kabl, fetter)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 202, under KBL, comparing Arabic كبل (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kabalu",
+      "lang": "akk",
+      "form": "kabālu",
+      "translit": "kabālu",
+      "gloss": "be paralysed; be bound",
+      "relation": "cognate",
+      "note": "Limbs that cannot move are spoken of as bound.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000100030, kabālu [be(come) paralysed]; adsd x000006780, kabālu [be paralysed], be bound"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 202, under KBL, comparing the Akkadian verb (read from the page image)"
         }
       ]
     }

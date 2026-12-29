@@ -3,7 +3,7 @@
   "root": "אכפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pressure, urge on",
   "summary": "A burden one person lays on another. Elihu assures Job that his demands will not weigh heavily on him.",
   "words": [
@@ -60,6 +60,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-ekaf"
       ]
     },
     {
@@ -80,6 +83,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-ekaf"
       ]
     }
   ],
@@ -111,6 +117,41 @@
         {
           "source": "jastrow-1903",
           "locator": "אִכְפַּת (A01748), Targum to 1 Chronicles 21:13 and Jerusalem Talmud Sotah 5, 20b"
+        }
+      ]
+    },
+    {
+      "id": "syc-ekaf",
+      "lang": "syc",
+      "form": "ܐܟܦ",
+      "translit": "ʾekap̄",
+      "gloss": "have regard to, be solicitous, take care; urge, be urgent on; in the doubled stem urge, incite",
+      "relation": "cognate",
+      "note": "The doubled stem, urge, is the meaning of the Hebrew verb. The care and concern of the simple stem is what presses on a person.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 16, ܐܟܦ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ekepu",
+      "lang": "akk",
+      "form": "ekēpu",
+      "translit": "ekēpu",
+      "gloss": "come close, draw near",
+      "relation": "possible",
+      "note": "The consonants can agree, but the meaning is drawing near and not pressing, so the link is not sure.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000094920, ekēpu [come close]"
+        },
+        {
+          "source": "ebl",
+          "locator": "ekēpu I",
+          "url": "https://www.ebl.lmu.de/api/words/ek%C4%93pu%20I"
         }
       ]
     }

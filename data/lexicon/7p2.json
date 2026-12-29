@@ -32,6 +32,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-khafiya",
+        "mand-hpa"
       ]
     },
     {
@@ -56,7 +60,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-hpa"
+                "arc-hpa",
+                "mand-hpa",
+                "arc-hape"
               ]
             }
           ]
@@ -94,6 +100,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-khifa",
+        "arc-hape"
       ]
     }
   ],
@@ -111,8 +121,71 @@
           "locator": "215-12-260-1 (cover)"
         }
       ]
+    },
+    {
+      "id": "ar-khafiya",
+      "lang": "ar",
+      "form": "خَفِىَ",
+      "translit": "ḫafiya",
+      "gloss": "be hidden, concealed, covered, unperceived",
+      "relation": "cognate",
+      "note": "The last consonant is weak in Arabic, where the Hebrew writes aleph.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 776, خَفِىَ (n11144)"
+        }
+      ]
+    },
+    {
+      "id": "ar-khifa",
+      "lang": "ar",
+      "form": "خِفَآءٌ",
+      "translit": "ḫifāʾ",
+      "gloss": "any covering of a thing; a woman’s outer wrap",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 777, خِفَآءٌ (n11149)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hpa",
+      "lang": "arc",
+      "form": "ࡄࡐࡀ",
+      "translit": "hpa",
+      "gloss": "Mandaic: cover, hide",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 151, HPA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hape",
+      "lang": "arc",
+      "form": "חֲפֵי",
+      "translit": "ḥăp̄ē",
+      "gloss": "cover, overlay",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲפֵי (H01441), Targum of Exodus 36:34 and Ezekiel 26:19"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

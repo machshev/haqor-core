@@ -3,7 +3,7 @@
   "root": "חצפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be pressing, severe",
   "summary": "Describes a royal order whose severity or urgency allows little delay. Daniel asks why the order against the wise men is so harsh.",
   "words": [
@@ -49,7 +49,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-h01532"
+                "arc-h01532",
+                "syc-hsap"
               ]
             }
           ]
@@ -76,7 +77,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-h01532"
+        "arc-h01532",
+        "syc-hsap"
       ]
     }
   ],
@@ -92,6 +94,61 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲצַף (H01532), Targums to Ezekiel 13:6 and Proverbs 7:13"
+        }
+      ]
+    },
+    {
+      "id": "syc-hsap",
+      "lang": "syc",
+      "form": "ܚܨܦ",
+      "translit": "ḥṣap̄",
+      "gloss": "be bold, impudent; insist, be persistent; be urgent, as an urgent decree",
+      "relation": "cognate",
+      "note": "The causative is used of an urgent decree, as Daniel uses the word of the king’s decree.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 154, ܚܨܦ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hasip",
+      "lang": "arc",
+      "form": "ࡄࡀࡑࡉࡐ",
+      "translit": "haṣip",
+      "gloss": "Mandaic: impudent, shameless, impertinent",
+      "relation": "cognate",
+      "note": "Only the sense of boldness is recorded here, not that of pressing or persisting.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 125, haṣip (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hasufa",
+      "lang": "ar",
+      "form": "حَصُفَ",
+      "translit": "ḥaṣufa",
+      "gloss": "be compact, firm and close, as a rope or a web; be firm or sound in judgment",
+      "relation": "possible",
+      "note": "The consonants agree. How firmness would come to be pressing or boldness is not shown.",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 584, حَصُفَ (n8233)"
         }
       ]
     }

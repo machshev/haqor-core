@@ -3,7 +3,7 @@
   "root": "שפפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "viper",
   "summary": "A snake lying in wait along a path. Jacob compares Dan to a viper that bites a horse’s heels and brings down its rider.",
   "words": [
@@ -30,7 +30,9 @@
         "v.fl.ab"
       ],
       "cognate_ids": [
-        "arc-u01754"
+        "arc-u01754",
+        "ar-siff",
+        "syc-shapopa"
       ]
     }
   ],
@@ -47,6 +49,59 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁפִיפוֹנָא (U01754), Jerusalem Talmud, Terumot 8, 45d"
+        }
+      ]
+    },
+    {
+      "id": "ar-siff",
+      "lang": "ar",
+      "form": "سِفٌّ",
+      "translit": "siff",
+      "gloss": "a serpent, the kind called arqam; also a flying serpent, or the male serpent",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1368, سِفٌّ (n19894)"
+        }
+      ]
+    },
+    {
+      "id": "syc-shapopa",
+      "lang": "syc",
+      "form": "ܫܦܘܦܐ",
+      "translit": "špwpʾ",
+      "gloss": "crawling; a reptile",
+      "relation": "cognate",
+      "note": "From the verb ܫܦ, move softly, crawl, used of whatever goes on its belly.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 590, ܫܦܘܦܐ; p. 589, the verb ܫܦ (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shpp",
+      "lang": "arc",
+      "form": "ࡔࡐࡐ",
+      "translit": "špp",
+      "gloss": "Mandaic: crawl, creep",
+      "relation": "cognate",
+      "note": "The act from which the snake may be named, not a name for the snake.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 472, ŠPP I (read from the page image)"
         }
       ]
     }
