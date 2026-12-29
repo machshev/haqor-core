@@ -3,9 +3,9 @@
   "root": "ירק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "green plant",
-  "summary": "Green vegetation quickly withers under heat.",
+  "updated": "2026-12-29",
+  "gloss": "yellow-green: green plants, vegetables; blight, pallor; (apart) spit",
+  "summary": "To be yellow-green, one colour that runs from fresh leaves to pale gold. Akkadian warāqu is “be green-yellow” and also “become pale”, and Ugaritic yrq is said of gold.\n\nThe Hebrew words spread along the same range. What is green is what grows: grass that soon withers (Psa 37:2), the green things a wild donkey looks for (Job 39:8), garden vegetables (1Ki 21:2), and in the Peshitta a garden plant (Mat 13:32). יְרַקְרַק is the colour itself, the sheen of gold on a dove's wings (Psa 68:14) or a greenish mark in cloth or leather (Lev 13:49). יֵרָקוֹן is the yellow of what is sick: blight on the crops, and faces turned pale with terror (1Ki 8:37; Jer 30:6).\n\n“Spit” is spelled the same, in Aramaic and Ge'ez as well as Hebrew. How it goes with the colour is not shown, and it may be a separate word.",
   "words": [
     {
       "word_id": 0,
@@ -19,7 +19,7 @@
         {
           "id": "green-plant",
           "gloss": "green plant",
-          "definition": "The wicked wither like green vegetation.",
+          "definition": "Fresh green growth, which soon withers in the heat: a picture of how briefly the wicked last.",
           "evidence": [
             {
               "ref": "Psa.37.2",
@@ -41,12 +41,13 @@
       "word_id": 1,
       "lemma": "יְרַקְרַק",
       "pos": "adjective",
-      "gloss": "green",
+      "gloss": "yellow-green, greenish",
+      "summary": "The colour itself, with the last two letters said twice: a greenish gold, or a greenish mark in cloth or leather (Lev 13:49).",
       "senses": [
         {
           "id": "green",
-          "gloss": "green",
-          "definition": "The dove’s wings are overlaid with greenish gold.",
+          "gloss": "yellow-green, greenish",
+          "definition": "Of the colour between yellow and green: the shimmer of gold on a dove's wings.",
           "evidence": [
             {
               "ref": "Psa.68.14",
@@ -77,7 +78,7 @@
         {
           "id": "green-vegetables",
           "gloss": "green vegetables",
-          "definition": "Ahab wants Naboth’s vineyard for a vegetable garden. Proverbs compares a meal of greens shared in love to a richer meal eaten in hatred.",
+          "definition": "Green plants grown to be eaten: what a vegetable garden holds, and the plain meal of someone who has no meat.",
           "evidence": [
             {
               "ref": "1Ki.21.2",
@@ -109,7 +110,7 @@
         {
           "id": "green-growth",
           "gloss": "green growth",
-          "definition": "The wild donkey searches the mountains for anything green to eat.",
+          "definition": "Anything green that grows and can be grazed.",
           "evidence": [
             {
               "ref": "Job.39.8",
@@ -133,11 +134,12 @@
       ],
       "pos": "noun",
       "gloss": "blight, pallor",
+      "summary": "The yellow of sickness: crops that turn yellow with blight, and the face that turns pale.",
       "senses": [
         {
           "id": "blight-pallor",
           "gloss": "blight, pallor",
-          "definition": "Blight threatens the crops alongside mildew and drought. Jeremiah uses the word for the pallor of faces in terror.",
+          "definition": "A sick yellowing: of crops, the blight named with drought and mildew; of faces, the pallor of terror.",
           "evidence": [
             {
               "ref": "1Ki.8.37",
@@ -166,6 +168,7 @@
       ],
       "pos": "verb",
       "gloss": "spit",
+      "summary": "Spelled like the colour words, but nothing in scripture or the cognates ties spitting to them.",
       "stems": [
         {
           "stem": "qal",
@@ -174,7 +177,7 @@
             {
               "id": "spit",
               "gloss": "spit",
-              "definition": "The widow spits before a man who declines his duty to his brother. The same action appears in the rebuke concerning Miriam.",
+              "definition": "To spit in someone's face, an open act of shaming: the widow's, to the man who will not build up his brother's house, or a father's, to his daughter.",
               "evidence": [
                 {
                   "ref": "Deu.25.9",
@@ -220,7 +223,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 37 coverage.",
+  "note": "Drafted for Psalm 37 coverage.\n\nRoot idea (2026-12-29): The colour rests on Akkadian and Ugaritic, both older than the Arabic “leaf”. “Spit” has its own cognates (Jewish Aramaic, Ge'ez) with the same consonants, so no different older sound can be shown; it is left apart rather than called a second root. References to check: the sense “green plant” cites Psa 68:14, but that verse has יְרַקְרַק, not יֶרֶק; Lev 13:49 is not cited under יְרַקְרַק and should be.",
   "cognates": [
     {
       "id": "arc-j00658",
