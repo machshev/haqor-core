@@ -3,7 +3,7 @@
   "root": "בעל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "ownership",
     "marriage",
@@ -82,6 +82,9 @@
               "ref": "Job.31.39",
               "note": "“If I have made its owners (בְּעָלֶיהָ) breathe out their life”: the owners of land."
             }
+          ],
+          "cognate_ids": [
+            "mand-bil"
           ]
         },
         {
@@ -137,6 +140,9 @@
           "kin": [
             "baal-marry",
             "baal-married"
+          ],
+          "cognate_ids": [
+            "mand-bil"
           ]
         },
         {
@@ -732,7 +738,8 @@
       ],
       "cognate_ids": [
         "arc-beel",
-        "syc-bel"
+        "syc-bel",
+        "mand-bil"
       ],
       "senses": [
         {
@@ -781,6 +788,11 @@
               "ref": "Rom.7.2",
               "note": "“Bound to her husband (בּבַֿעלָה) by the law as long as he lives.”"
             }
+          ],
+          "cognate_ids": [
+            "mand-bil",
+            "ar-baal",
+            "arc-beel"
           ]
         },
         {
@@ -793,6 +805,10 @@
               "role": "defining",
               "note": "“Lest your adversary (בּעֵל דִּינָכֿ) hand you over to the judge”: the phrase of Isa 50:8, בַּעַל מִשְׁפָּטִי."
             }
+          ],
+          "cognate_ids": [
+            "akk-bel-dini",
+            "mand-bildina"
           ]
         }
       ]
@@ -840,6 +856,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-bel-dababi",
+        "arc-beel-devav",
+        "mand-bildbaba"
       ]
     },
     {
@@ -861,6 +882,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-bel-dababi",
+        "arc-beel-devav",
+        "mand-bildbaba"
       ]
     },
     {
@@ -882,6 +908,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-bel-dini",
+        "mand-bildina"
       ]
     },
     {
@@ -904,6 +934,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-beel"
       ]
     }
   ],
@@ -1088,6 +1121,92 @@
         {
           "source": "sedra",
           "locator": "root 298 BEL; lexemes 434 BE;LTA (married woman), 435 BEL (marry), 436 BELA (lord; husband; master), 437 BELDBBA (enemy), 439 BELD;NA (adversary), 440 BELA (Baal)"
+        }
+      ]
+    },
+    {
+      "id": "akk-bel-dababi",
+      "lang": "akk",
+      "form": "bēl dabābi",
+      "translit": "bēl dabābi",
+      "gloss": "adversary in court; enemy",
+      "relation": "loan",
+      "note": "Literally “lord of the speaking, of the lawsuit”. Aramaic took over the whole phrase as its word for “enemy”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D pp. 3–4, dabābu in bēl dabābi (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "akk-bel-dini",
+      "lang": "akk",
+      "form": "bēl dīni",
+      "translit": "bēl dīni",
+      "gloss": "adversary in court",
+      "relation": "cognate",
+      "note": "The same two words, “lord” and “lawsuit”, joined for the same meaning.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D p. 155, bēl dīni (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-beel-devav",
+      "lang": "arc",
+      "form": "בְּעֵיל דְּבָבָא",
+      "translit": "bəʿēl dəḇāḇā",
+      "gloss": "enemy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "D00042, דְּבַב II, with בְּעֵל, בְּעֵיל: Targ. Ps 8:3; Targ. Lam 1:2; Gitt. 55b"
+        }
+      ]
+    },
+    {
+      "id": "mand-bil",
+      "lang": "arc",
+      "form": "ࡁࡉࡋ, ࡁࡉࡋࡀ",
+      "translit": "bil, bila",
+      "gloss": "Mandaic: lord, master, husband",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 60, bil 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bildbaba",
+      "lang": "arc",
+      "form": "ࡁࡉࡋࡃࡁࡀࡁࡀ",
+      "translit": "bildbaba",
+      "gloss": "Mandaic: enemy, adversary",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 60, bildbaba (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bildina",
+      "lang": "arc",
+      "form": "ࡁࡉࡋࡃࡉࡍࡀ",
+      "translit": "bildina",
+      "gloss": "Mandaic: opponent at law, prosecutor, adversary",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 60, bildina (read from the page image)"
         }
       ]
     }

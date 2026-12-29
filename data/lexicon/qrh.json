@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "קרה",
   "status": "draft",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "gloss": "city, happen, roof beam, opposition",
   "summary": "קִרְיָה names a settled city. The verb קָרָה describes what happens to someone and, in the piel, laying beams, while קוֹרָה names a roof timber. Their relationship is uncertain. קְרִי names the hostility expressed in refusing to heed Yahweh. The noun מִקְרֶה names what happens to someone, including a chance encounter or a fate shared by all.",
   "words": [
@@ -31,7 +31,10 @@
             "uga-qrt",
             "phn-qrt",
             "ar-qarya",
-            "arc-qarya"
+            "arc-qarya",
+            "arc-qarta",
+            "mand-qiriata",
+            "sab-qryt"
           ]
         }
       ]
@@ -61,7 +64,11 @@
                 }
               ],
               "cognate_ids": [
-                "uga-qry"
+                "uga-qry",
+                "arc-qre",
+                "mand-qra",
+                "mand-qiria",
+                "arc-qarya-mishap"
               ]
             }
           ]
@@ -97,7 +104,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-qora"
+                "arc-qora",
+                "ar-qariyya"
               ]
             }
           ]
@@ -121,7 +129,9 @@
                 }
               ],
               "cognate_ids": [
-                "uga-qry"
+                "uga-qry",
+                "arc-qre",
+                "mand-qra"
               ]
             }
           ]
@@ -150,7 +160,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-qora"
+            "arc-qora",
+            "ar-qariyya"
           ]
         }
       ],
@@ -201,6 +212,9 @@
               "ref": "Lev.26.41",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-qiria"
           ]
         }
       ]
@@ -224,6 +238,10 @@
               "ref": "Deu.23.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-qiria",
+            "arc-qarya-mishap"
           ]
         }
       ]
@@ -253,7 +271,10 @@
             }
           ],
           "cognate_ids": [
-            "uga-qry"
+            "uga-qry",
+            "mand-qiria",
+            "arc-qarya-mishap",
+            "arc-qre"
           ]
         },
         {
@@ -314,7 +335,10 @@
             "uga-qrt",
             "phn-qrt",
             "ar-qarya",
-            "arc-qarya"
+            "arc-qarya",
+            "arc-qarta",
+            "mand-qiriata",
+            "sab-qryt"
           ]
         }
       ]
@@ -343,7 +367,10 @@
             "uga-qrt",
             "phn-qrt",
             "ar-qarya",
-            "arc-qarya"
+            "arc-qarya",
+            "arc-qarta",
+            "mand-qiriata",
+            "sab-qryt"
           ]
         }
       ]
@@ -372,7 +399,8 @@
             "roof-beam"
           ],
           "cognate_ids": [
-            "arc-qora"
+            "arc-qora",
+            "ar-qariyya"
           ]
         }
       ]
@@ -420,7 +448,10 @@
             "uga-qrt",
             "phn-qrt",
             "ar-qarya",
-            "arc-qarya"
+            "arc-qarya",
+            "arc-qarta",
+            "mand-qiriata",
+            "sab-qryt"
           ]
         },
         {
@@ -501,7 +532,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-qora"
+            "arc-qora",
+            "ar-qariyya"
           ]
         }
       ]
@@ -616,6 +648,124 @@
           "source": "jastrow-1903",
           "locator": "s.v. קוֹרָא IV, S00564",
           "note": "“= h. קוֹרָה, beam. Tam. 30ᵃ ק׳ עבדא וכ׳ it will produce a (trunk fit for a) beam, but no fruits” (Babylonian Talmud, Aramaic)."
+        }
+      ]
+    },
+    {
+      "id": "arc-qre",
+      "lang": "arc",
+      "form": "אִיקְּרֵי",
+      "translit": "ʾiqqərē",
+      "gloss": "(ithpeel) happen; do something by accident",
+      "relation": "cognate",
+      "note": "“If he happened to act”: the chance happening of קָרָה, in Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S02021, קְרֵי II, Ithpe. אִיקְּרֵי, Snh. 33a; Keth. 26a"
+        }
+      ]
+    },
+    {
+      "id": "arc-qarya-mishap",
+      "lang": "arc",
+      "form": "קַרְיָא",
+      "translit": "qaryā",
+      "gloss": "accident, mishap; (construct qərē) pollution",
+      "relation": "cognate",
+      "note": "Targum Onkelos uses קְרֵי for the Hebrew קָרֶה of Deu 23:11 in one edition; others have another word, and it may only echo the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S02026, קַרְיָא I: Targ. Prov 17:14 (as quoted; editions differ); Targ. O. Deut 23:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-qra",
+      "lang": "arc",
+      "form": "ࡒࡓࡀ",
+      "translit": "qra",
+      "gloss": "Mandaic: meet, join, contest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 415, QRA II (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qiria",
+      "lang": "arc",
+      "form": "ࡒࡉࡓࡉࡀ",
+      "translit": "qiria",
+      "gloss": "Mandaic: mishap, strife, accident; accidental pollution, emission by night; obstinacy, quarrel, dispute",
+      "relation": "cognate",
+      "note": "One word spans the mishap of מִקְרֶה, the night emission of קָרֶה and the opposition of קְרִי.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 412, qiria 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qiriata",
+      "lang": "arc",
+      "form": "ࡒࡉࡓࡉࡀࡕࡀ",
+      "translit": "qiriata",
+      "gloss": "Mandaic: (plural) cities, places",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 412, qiriata 3 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qarta",
+      "lang": "arc",
+      "form": "קַרְתָּא",
+      "translit": "qartā",
+      "gloss": "city",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "S02203, קַרְתָּא: Targ. Gen 4:17; Targ. Isa 19:18"
+        }
+      ]
+    },
+    {
+      "id": "sab-qryt",
+      "lang": "sem",
+      "form": "𐩤𐩧𐩺𐩩𐩬𐩠𐩬",
+      "translit": "qrytnhn",
+      "gloss": "Sabaic: (dual) settled area, rural district, or a proper name",
+      "relation": "possible",
+      "note": "The dictionary leaves open that the word is a name.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 467, QRY II (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-qariyya",
+      "lang": "ar",
+      "form": "قَرِيَّةٌ",
+      "translit": "qariyyah",
+      "gloss": "the yard of a ship: a squared piece of wood on the head of the mast",
+      "relation": "possible",
+      "note": "A squared timber set across, like the beam קוֹרָה; but the word is used of ships only, so the tie is not certain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2988, قَرِيَّةٌ (n42655)"
         }
       ]
     }

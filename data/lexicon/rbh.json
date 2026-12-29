@@ -3,7 +3,7 @@
   "root": "רבה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "number",
     "increase",
@@ -29,7 +29,8 @@
       "cognate_ids": [
         "ar-raba",
         "akk-rabu",
-        "arc-rebe"
+        "arc-rebe",
+        "mand-rba"
       ],
       "summary": "About 230 times, almost all qal and hiphil. Its opposite is מָעַט “be few, little” (Exo 16:18; Num 26:54; Jer 29:6; 30:19; 2Ki 10:18; Hag 1:9), and its fixed partner in blessing is פָּרָה “be fruitful”. Some forms spelled like it are רַבּוּ of רָבַב and רָבוּ of רִיב.",
       "stems": [
@@ -189,7 +190,8 @@
               "gloss": "grow up",
               "definition": "Of the young: to grow from small to full size, beside גָּדַל “grow great” and חָלַם “grow strong”.",
               "cognate_ids": [
-                "ar-rabba"
+                "ar-rabba",
+                "malt-rabba"
               ],
               "evidence": [
                 {
@@ -235,7 +237,8 @@
               "gloss": "rear, bring up",
               "definition": "To bring up young until they are grown: a lioness her cubs, Zion her children.",
               "cognate_ids": [
-                "ar-rabba"
+                "ar-rabba",
+                "malt-rabba"
               ],
               "evidence": [
                 {
@@ -826,7 +829,9 @@
         "akk-rubbu",
         "ar-riba",
         "arc-ribbit",
-        "phn-trbt"
+        "phn-trbt",
+        "mand-rbuta",
+        "uga-trbyt"
       ],
       "senses": [
         {
@@ -911,7 +916,9 @@
           "definition": "The increase taken on food lent, beside נֶשֶׁךְ on money.",
           "cognate_ids": [
             "akk-rubbu",
-            "ar-riba"
+            "ar-riba",
+            "mand-rbuta",
+            "uga-trbyt"
           ],
           "evidence": [
             {
@@ -998,7 +1005,8 @@
       ],
       "cognate_ids": [
         "akk-tarbitu",
-        "phn-trbt"
+        "phn-trbt",
+        "malt-tarbija"
       ],
       "senses": [
         {
@@ -1030,7 +1038,8 @@
       ],
       "cognate_ids": [
         "akk-rabu",
-        "arc-rebe"
+        "arc-rebe",
+        "mand-rba"
       ],
       "stems": [
         {
@@ -1137,7 +1146,8 @@
         "ar-raba",
         "ar-rabba",
         "akk-rabu",
-        "arc-rebe"
+        "arc-rebe",
+        "mand-rba"
       ],
       "summary": "The Peshitta's ܪܒܐ (rḇā), the same verb as Hebrew רָבָה: for αὐξάνω “grow” and τρέφω, ἀνατρέφω “rear”.",
       "stems": [
@@ -1232,6 +1242,9 @@
               ],
               "kin": [
                 "rear"
+              ],
+              "cognate_ids": [
+                "malt-rabba"
               ]
             }
           ]
@@ -1288,7 +1301,9 @@
       "cognate_ids": [
         "akk-rubbu",
         "ar-riba",
-        "arc-ribbit"
+        "arc-ribbit",
+        "mand-rbuta",
+        "uga-trbyt"
       ],
       "summary": "The Peshitta's ܪܒܝܬܐ, for τόκος “interest”.",
       "senses": [
@@ -1372,6 +1387,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-marbeyana",
+        "akk-murabbianu"
       ]
     }
   ],
@@ -1617,6 +1636,106 @@
           "source": "lane",
           "locator": "p. 1024, root ربى, إِرْبِيَانٌ (n14652)",
           "note": "“A species of fish, white, resembling worms, found at El-Basrah.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-rba",
+      "lang": "arc",
+      "form": "ࡓࡁࡀ",
+      "translit": "rba",
+      "gloss": "Mandaic: become big, grow; (pael) bring up, rear, nurture",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 422, RBA I (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rbuta",
+      "lang": "arc",
+      "form": "ࡓࡁࡅࡕࡀ",
+      "translit": "rbuta",
+      "gloss": "Mandaic: profit, increase, usury",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 423, rbuta 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-trbyt",
+      "lang": "uga",
+      "form": "𐎚𐎗𐎁𐎊𐎚",
+      "translit": "trbyt",
+      "gloss": "interest, usury",
+      "relation": "cognate",
+      "note": "The same t-noun as תַּרְבִּית.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 184, rby: trbyt (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-marbeyana",
+      "lang": "arc",
+      "form": "מַרְבְּיָינָא",
+      "translit": "marbəyānā",
+      "gloss": "educator, teacher; one brought up (in a house)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "M02495, מַרְבְּיָינָא: Targ. Prov 2:17; Targ. Y. I Gen 14:14"
+        }
+      ]
+    },
+    {
+      "id": "akk-murabbianu",
+      "lang": "akk",
+      "form": "murabbiānu",
+      "translit": "murabbiānu",
+      "gloss": "foster-father",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000028100, murabbiānu [foster-father] N"
+        }
+      ]
+    },
+    {
+      "id": "malt-rabba",
+      "lang": "sem",
+      "form": "rabba",
+      "translit": "rabba",
+      "gloss": "Maltese: bring up, breed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "rabba, lexeme 5200a366e36f23797500128e"
+        }
+      ]
+    },
+    {
+      "id": "malt-tarbija",
+      "lang": "sem",
+      "form": "tarbija",
+      "translit": "tarbija",
+      "gloss": "Maltese: baby, infant",
+      "relation": "cognate",
+      "note": "The same t-noun as תַּרְבּוּת, of one child and not of a whole brood.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "tarbija, lexeme 5200a377e36f237988000236"
         }
       ]
     }

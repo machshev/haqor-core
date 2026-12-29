@@ -3,7 +3,7 @@
   "root": "זקנ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "age",
     "old-age",
@@ -779,7 +779,9 @@
         "uga-dqn",
         "phn-zqn",
         "arc-diqna",
-        "syc-daqna"
+        "syc-daqna",
+        "mand-ziqna",
+        "malt-daqna"
       ],
       "summary": "About 19 times. The meaning every cognate language shares. At Gen 24:2 זְקַן בֵּיתוֹ is the adjective, “the elder of his house”.",
       "senses": [
@@ -1225,6 +1227,57 @@
           "source": "wiktionary",
           "locator": "Classical Syriac ܕܩܢܐ (daqnā), noun",
           "note": "“beard; chin”; compares Arabic ذَقَن and Hebrew זָקָן."
+        }
+      ]
+    },
+    {
+      "id": "mand-ziqna",
+      "lang": "arc",
+      "form": "ࡆࡉࡒࡍࡀ, ࡃࡉࡒࡍࡀ",
+      "translit": "ziqna, diqna",
+      "gloss": "Mandaic: beard, whiskers",
+      "relation": "cognate",
+      "note": "The two spellings, with z and with d, are what Mandaic makes of an older ḏ.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 167, ziqna; p. 109, diqna (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "malt-daqna",
+      "lang": "sem",
+      "form": "daqna",
+      "translit": "daqna",
+      "gloss": "Maltese: beard, goatee",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "daqna, lexeme 522d86096f3bad5137000b23"
+        }
+      ]
+    },
+    {
+      "id": "sab-dhqn",
+      "lang": "sem",
+      "form": "𐩹𐩤𐩬",
+      "translit": "ḏqn",
+      "gloss": "Sabaic: fore part, vestibule; (b-ḏqn) in front of",
+      "relation": "cognate",
+      "note": "The word for the chin, used of the front of a building. The meaning has moved, so it is named on no word here.",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 98, ḎQN (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

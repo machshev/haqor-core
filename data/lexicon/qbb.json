@@ -3,7 +3,7 @@
   "root": "קבב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "body"
   ],
@@ -78,6 +78,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-qbb"
       ]
     },
     {
@@ -134,7 +137,9 @@
           ],
           "cognate_ids": [
             "arc-kab",
-            "syc-kab"
+            "syc-kab",
+            "mand-qaba",
+            "ar-qabb"
           ]
         }
       ]
@@ -210,6 +215,12 @@
           ],
           "kin": [
             "thing-qab"
+          ],
+          "cognate_ids": [
+            "mand-qaba",
+            "ar-qabb",
+            "arc-kab",
+            "syc-kab"
           ]
         }
       ]
@@ -367,6 +378,50 @@
         {
           "source": "oracc",
           "locator": "armep x000099440, dcclt x0057940"
+        }
+      ]
+    },
+    {
+      "id": "phn-qbb",
+      "lang": "phn",
+      "form": "𐤒𐤁𐤁",
+      "translit": "qbb",
+      "gloss": "curse",
+      "relation": "cognate",
+      "note": "In a Phoenician inscription from Cebel Ireş Dağı, “cursed … with a great curse”, and in a Punic one where the goddess Tinnit is to curse whoever disturbs a stele (CIS i 4945).",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 423, Q-B-B (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qaba",
+      "lang": "arc",
+      "form": "ࡒࡀࡁࡀ",
+      "translit": "qaba",
+      "gloss": "Mandaic: measure, quantity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 398, qaba 2 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qabb",
+      "lang": "ar",
+      "form": "قَبٌّ",
+      "translit": "qabb",
+      "gloss": "a certain measure for corn or grain",
+      "relation": "cognate",
+      "note": "The size is not given.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2478, قَبٌّ (n35028)"
         }
       ]
     }

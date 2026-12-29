@@ -3,7 +3,7 @@
   "root": "צפנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "north",
     "direction",
@@ -491,7 +491,8 @@
       "cognate_ids": [
         "uga-zpn",
         "gez-sfn",
-        "akk-sapanu"
+        "akk-sapanu",
+        "akk-sapanu-hide"
       ],
       "summary": "Thirty times, mostly in Psalms, Proverbs and Job. What is hidden is kept: a child from Pharaoh, spies from the king of Jericho, the faithful in Yahweh's shelter, his words in the heart, goodness laid up for those who fear him. The wicked hide themselves to ambush. No checked cognate in another language means “hide”: those that share the root's letters mean “north”, so how “hide” and “north” belong together is not shown, and the verb's tie to the root rests on its own uses (the cognates listed with it are possible only).",
       "stems": [
@@ -995,6 +996,22 @@
         }
       ],
       "origin": "hide"
+    },
+    {
+      "id": "akk-sapanu-hide",
+      "lang": "akk",
+      "form": "ṣapānu",
+      "translit": "ṣapānu",
+      "gloss": "hide (a West Semitic word in a letter)",
+      "relation": "loan",
+      "note": "A West Semitic word written in one of the Akkadian letters found at El-Amarna in Egypt: ina ṣapānišu “when he is in hiding”. It is the verb of צָפַן, not a separate Akkadian root.",
+      "origin": "hide",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ṣ p. 96, ṣapānu, El-Amarna 147:10 (read from the text layer)"
+        }
+      ]
     }
   ],
   "doctrine": [

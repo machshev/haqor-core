@@ -194,7 +194,9 @@
           ],
           "cognate_ids": [
             "ar-jadda",
-            "arc-gedad"
+            "arc-gedad",
+            "mand-gdd",
+            "syc-gad"
           ]
         },
         {
@@ -210,7 +212,9 @@
           ],
           "cognate_ids": [
             "ar-jadda",
-            "arc-gedad"
+            "arc-gedad",
+            "mand-gdd",
+            "syc-gad"
           ]
         }
       ],
@@ -331,7 +335,9 @@
               "cognate_ids": [
                 "ar-jadda",
                 "arc-gedad",
-                "akk-gadadu"
+                "akk-gadadu",
+                "mand-gdd",
+                "syc-gad"
               ],
               "kin": [
                 "gedudah-gash"
@@ -379,7 +385,9 @@
               ],
               "cognate_ids": [
                 "ar-jadda",
-                "arc-gedad"
+                "arc-gedad",
+                "mand-gdd",
+                "syc-gad"
               ]
             }
           ]
@@ -477,7 +485,9 @@
       ],
       "cognate_ids": [
         "ar-jadda",
-        "arc-gedad"
+        "arc-gedad",
+        "mand-gdd",
+        "syc-gad"
       ],
       "stems": [
         {
@@ -565,7 +575,9 @@
           "cognate_ids": [
             "ar-jadd",
             "arc-gadda",
-            "phn-gd-fortune"
+            "phn-gd-fortune",
+            "mand-gada",
+            "syc-gadda"
           ]
         },
         {
@@ -586,7 +598,8 @@
           "cognate_ids": [
             "ar-jadd",
             "arc-gadda",
-            "phn-gd-fortune"
+            "phn-gd-fortune",
+            "syc-gadda"
           ]
         },
         {
@@ -810,6 +823,82 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000720 gdd [cut], AKK002715 gadādu [separate]"
+        }
+      ]
+    },
+    {
+      "id": "mand-gdd",
+      "lang": "arc",
+      "form": "ࡂࡃࡃ",
+      "translit": "gdd",
+      "gloss": "Mandaic: cut off, put an end to",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 80, GDD (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gada",
+      "lang": "arc",
+      "form": "ࡂࡀࡃࡀ",
+      "translit": "gada",
+      "gloss": "Mandaic: fortune, success, luck, fate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 73, gada 1 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "syc-gad",
+      "lang": "syc",
+      "form": "ܓܕ",
+      "translit": "gad",
+      "gloss": "weave; cut off, put an end to",
+      "relation": "cognate",
+      "note": "Said above all of a web cut from the loom; also of cutting out honeycomb.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 60, ܓܕ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0069.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-gadda",
+      "lang": "syc",
+      "form": "ܓܕܐ",
+      "translit": "gaddā",
+      "gloss": "fortune, luck, success; a genius or god of fortune",
+      "relation": "cognate",
+      "note": "“He offered incense to Fortune”: the same luck and the same god as Isa 65:11.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 60, ܓܕܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0069.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sab-gdd",
+      "lang": "sem",
+      "form": "𐩴𐩵𐩵",
+      "translit": "gdd",
+      "gloss": "Sabaic: (causative) decide, determine; (plural noun) the great ones",
+      "relation": "cognate",
+      "note": "The dictionary compares Arabic jadd “fate, fortune” for the verb and jidd “majesty” for the noun. Neither meaning is found in the Hebrew, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 65, GDD (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

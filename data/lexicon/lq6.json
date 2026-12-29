@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "לקט",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "harvest",
     "gathering",
@@ -26,7 +26,8 @@
       "cognate_ids": [
         "ar-laqata",
         "akk-laqatu",
-        "arc-leqat"
+        "arc-leqat",
+        "mand-lgt"
       ],
       "stems": [
         {
@@ -103,7 +104,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-laqat"
+                "ar-laqat",
+                "malt-laqqat"
               ]
             }
           ]
@@ -118,7 +120,8 @@
               "definition": "To go through a field after the reapers and pick up the ears they have left, or through a vineyard for the fallen grapes. The law forbade the owner to glean his own harvest: the gleaning was to be left for the poor and the sojourner.",
               "cognate_ids": [
                 "ar-laqat",
-                "akk-liqtu"
+                "akk-liqtu",
+                "malt-laqqat"
               ],
               "evidence": [
                 {
@@ -366,7 +369,8 @@
       "cognate_ids": [
         "ar-laqat",
         "akk-liqtu",
-        "arc-leqat"
+        "arc-leqat",
+        "malt-laqqat"
       ],
       "summary": "Only in the gleaning law, twice, as the object of its own verb: what falls or is left behind the reapers, which the owner may not take.",
       "senses": [
@@ -448,7 +452,8 @@
       "cognate_ids": [
         "ar-laqata",
         "akk-laqatu",
-        "arc-leqat"
+        "arc-leqat",
+        "mand-lgt"
       ],
       "summary": "The Peshitta’s verb for gathering fruit and withered branches, and in the pael, “gatherer of words”, for the Greek σπερμολόγος, “seed-picker”.",
       "stems": [
@@ -609,6 +614,35 @@
           "source": "jastrow-1903",
           "locator": "s.v. לֶקֶט ², לְקָטָא (L00680)",
           "note": "gleanings, poor man’s share; Targ. Lev. 19:9."
+        }
+      ]
+    },
+    {
+      "id": "mand-lgt",
+      "lang": "arc",
+      "form": "ࡋࡂࡈ",
+      "translit": "lgṭ",
+      "gloss": "Mandaic: hold, grasp, seize, take; gather up, pick up",
+      "relation": "cognate",
+      "note": "Mandaic has g here for the older q.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 230, LGṬ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "malt-laqqat",
+      "lang": "sem",
+      "form": "laqqat",
+      "translit": "laqqat",
+      "gloss": "Maltese: take what is left; eat every last scrap; glean",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "laqqat, lexeme 5200a366e36f237975000faa"
         }
       ]
     }

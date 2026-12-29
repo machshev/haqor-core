@@ -3,7 +3,7 @@
   "root": "שמר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "keeping",
     "guarding",
@@ -48,7 +48,8 @@
         "phn-smr",
         "arc-istammar",
         "ar-samara",
-        "ar-thimal"
+        "ar-thimal",
+        "mand-smr"
       ],
       "summary": "About 470 times, nearly all in the qal, and commonest in Deuteronomy, the Psalms and Proverbs. Its core is watching over a thing so that it stays as it should: nothing is lost, nothing gets in or out, nothing is left undone. Whether that is guarding, preserving, confining, storing, observing or obeying depends on what is kept. The participle שֹׁמֵר is the ordinary word for a keeper or watchman.",
       "stems": [
@@ -1194,7 +1195,8 @@
       ],
       "cognate_ids": [
         "phn-smr",
-        "arc-istammar"
+        "arc-istammar",
+        "mand-smr"
       ],
       "summary": "The noun of the verb in all its chief senses, and most often its own object: שָׁמַר מִשְׁמֶרֶת, “keep the keeping”. In Numbers it is the Levites' charge of the tabernacle and its vessels; elsewhere what Yahweh requires to be kept, a watchman's post, and a thing laid up to be kept.",
       "senses": [
@@ -1429,7 +1431,8 @@
       ],
       "cognate_ids": [
         "phn-smr",
-        "arc-istammar"
+        "arc-istammar",
+        "mand-smr"
       ],
       "summary": "The masculine noun, twenty-two times: in the law, the place where a man is held; in Nehemiah and Chronicles, a guard and a division of those on duty.",
       "senses": [
@@ -1582,7 +1585,8 @@
       "cognate_ids": [
         "phn-smr",
         "arc-istammar",
-        "ar-samara"
+        "ar-samara",
+        "mand-smr"
       ],
       "summary": "Seven times, also spelled אַשְׁמֹרֶת: a division of the night, as long as one guard stands before the next relieves him. Judges 7:19 names “the middle watch”, which makes three; Exodus 14:24 and 1 Samuel 11:11 name the last, “the watch of the morning”. The New Testament counts four (Mat 14:25).",
       "senses": [
@@ -1811,7 +1815,8 @@
       ],
       "cognate_ids": [
         "phn-smr",
-        "arc-istammar"
+        "arc-istammar",
+        "mand-smr"
       ],
       "summary": "Once, as a noun (Psa 141:3). Elsewhere the same letters are the verb: the imperative שָׁמְרָה “keep!” (Psa 25:20; 86:2) and the perfect “she has kept” (Psa 119:167; Job 10:12; 24:15).",
       "senses": [
@@ -1861,7 +1866,8 @@
       "cognate_ids": [
         "phn-smr",
         "arc-istammar",
-        "ar-samara"
+        "ar-samara",
+        "mand-smr"
       ],
       "summary": "Twice, in one verse, in the plural: the night of the Pesach. Yahweh kept watch that night to bring Israel out, and Israel keeps the night for him in every generation, so the one word is both the watching and the observing.",
       "senses": [
@@ -1900,7 +1906,10 @@
       ],
       "cognate_ids": [
         "phn-smr",
-        "arc-istammar"
+        "arc-istammar",
+        "arc-timora",
+        "syc-tmra",
+        "mand-timria"
       ],
       "summary": "Once, in the plural with “my eyes”. The form is the passive participle “kept, guarded” used as a noun; “eyelids” (the guards of the eye, or what keeps it shut) fits the verse, in which the psalmist cannot sleep, but one verse fixes little, and “you hold my eyes' watches” (keep my eyes on watch) is possible.",
       "senses": [
@@ -2054,6 +2063,80 @@
         }
       ],
       "origin": "guard"
+    },
+    {
+      "id": "mand-smr",
+      "lang": "arc",
+      "form": "ࡎࡌࡓ",
+      "translit": "smr",
+      "gloss": "Mandaic: heed, be careful of, observe, watch over, keep watch, preserve; prepare a body for burial",
+      "relation": "cognate",
+      "note": "Used in the simple stem (smir “watched, safeguarded”) and the reflexive (“take care”). Mandaic turns the older ṯ into t, so s here speaks for š.",
+      "sounds": {
+        "ש": "š"
+      },
+      "origin": "guard",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 333, SMR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-timora",
+      "lang": "arc",
+      "form": "תִּימוֹרָא",
+      "translit": "timorā",
+      "gloss": "eyelid, eyelash",
+      "relation": "possible",
+      "note": "The Targum renders שְׁמֻרוֹת in Psa 77:5 with this word. Aramaic t answers to an older ṯ, not to the š of “keep”. If the word is the same as שְׁמֻרָה, the Hebrew noun is an old name of the eyelid and not “the guarded one”; but the Hebrew stands in one verse only.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "V00460, תִּימוֹרָא: Sabb. 77b; Targ. Ps 11:4; V00461, תִּימוֹרְתָּא: Targ. Ps 77:5"
+        }
+      ]
+    },
+    {
+      "id": "syc-tmra",
+      "lang": "syc",
+      "form": "ܬܡܪܐ",
+      "translit": "tmrʾ",
+      "gloss": "eyelid, eyelash; (a twinkling of the ܬܡܪܐ) a moment",
+      "relation": "possible",
+      "note": "Aramaic t answers to an older ṯ, not to the š of “keep”. If the word is the same as שְׁמֻרָה, the Hebrew noun is an old name of the eyelid and not “the guarded one”; but the Hebrew stands in one verse only.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 615, ܬܡܪܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0624.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-timria",
+      "lang": "arc",
+      "form": "ࡕࡉࡌࡓࡉࡀ",
+      "translit": "timria",
+      "gloss": "Mandaic: (plural) eyelids, eyelashes; twinkling of an eye",
+      "relation": "possible",
+      "note": "Aramaic t answers to an older ṯ, not to the š of “keep”. If the word is the same as שְׁמֻרָה, the Hebrew noun is an old name of the eyelid and not “the guarded one”; but the Hebrew stands in one verse only.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 486, timria (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [

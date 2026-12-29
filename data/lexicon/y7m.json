@@ -3,7 +3,7 @@
   "root": "יחמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "heat",
     "anger"
@@ -43,7 +43,9 @@
             "heated"
           ],
           "cognate_ids": [
-            "syc-hemta"
+            "syc-hemta",
+            "arc-hemta",
+            "mand-himta"
           ]
         },
         {
@@ -66,7 +68,9 @@
             "syc-hemta",
             "akk-imtu",
             "uga-hmt",
-            "ar-huma"
+            "ar-huma",
+            "mand-himta",
+            "gez-hamot"
           ]
         }
       ],
@@ -176,7 +180,9 @@
                 }
               ],
               "cognate_ids": [
-                "uga-hmhmt"
+                "uga-hmhmt",
+                "ar-wahima",
+                "arc-yecham"
               ]
             }
           ]
@@ -209,7 +215,9 @@
             "wrath"
           ],
           "cognate_ids": [
-            "syc-hemta"
+            "syc-hemta",
+            "arc-hemta",
+            "mand-himta"
           ]
         }
       ],
@@ -253,7 +261,9 @@
       "lang": "syc",
       "root": "חמת",
       "cognate_ids": [
-        "syc-hemta"
+        "syc-hemta",
+        "arc-hemta",
+        "mand-himta"
       ]
     },
     {
@@ -278,6 +288,9 @@
           ],
           "kin": [
             "wrath"
+          ],
+          "cognate_ids": [
+            "arc-hemta"
           ]
         },
         {
@@ -296,7 +309,8 @@
           "cognate_ids": [
             "akk-imtu",
             "uga-hmt",
-            "ar-huma"
+            "ar-huma",
+            "gez-hamot"
           ]
         }
       ],
@@ -304,7 +318,8 @@
       "root": "חמת",
       "gender": "f",
       "cognate_ids": [
-        "syc-hemta"
+        "syc-hemta",
+        "mand-himta"
       ]
     },
     {
@@ -328,7 +343,9 @@
       "lang": "syc",
       "root": "חמת",
       "cognate_ids": [
-        "syc-hemta"
+        "syc-hemta",
+        "arc-hemta",
+        "mand-himta"
       ]
     }
   ],
@@ -450,6 +467,70 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000123 ḥmm [hot] V, AKK002313 emēmu [be(come)-hot] V"
+        }
+      ]
+    },
+    {
+      "id": "ar-wahima",
+      "lang": "ar",
+      "form": "وَحِمَتْ، الوِحَامُ، وَحْمَى",
+      "translit": "waḥimat, wiḥām, waḥmā",
+      "gloss": "she craved in pregnancy; the craving of a pregnant woman; a craving woman",
+      "relation": "cognate",
+      "note": "Arabic keeps the first w that Hebrew turns into y. The meaning is of pregnancy, near the conceiving of יָחַם.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root وحم, الوِحَامُ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hemta",
+      "lang": "arc",
+      "form": "חֵימְתָא",
+      "translit": "ḥēmtā",
+      "gloss": "anger, passion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "H00811, חֵימְתָא: Targ. Prov 27:4; 29:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-himta",
+      "lang": "arc",
+      "form": "ࡄࡉࡌࡕࡀ",
+      "translit": "himta",
+      "gloss": "Mandaic: wrath, anger; venom, poison",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 146, himta 1 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hamot",
+      "lang": "gez",
+      "form": "ሐሞት",
+      "translit": "ḥamot",
+      "gloss": "gall, bile",
+      "relation": "possible",
+      "note": "Set by the dictionary beside the Hebrew, Syriac and Arabic words for heat and venom. Gall is a bitter fluid of the body, near venom but not the same.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 78, ሐሞት"
         }
       ]
     }

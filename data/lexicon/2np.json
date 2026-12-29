@@ -3,7 +3,7 @@
   "root": "אנפ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "breath",
@@ -200,6 +200,9 @@
               "ref": "Rev.11.16",
               "note": "The elders “fell on their faces (Peshitta עַל אַפַּיהוֹן) and worshipped God”."
             }
+          ],
+          "cognate_ids": [
+            "mand-anpia"
           ]
         },
         {
@@ -835,7 +838,8 @@
         "xa.ay.ab"
       ],
       "cognate_ids": [
-        "arc-appa"
+        "arc-appa",
+        "mand-anpia"
       ],
       "gloss": "face (only in the plural)",
       "summary": "Daniel's Aramaic, twice, in the plural with “his”: אַנְפּוֹהִי. It keeps the נ that Hebrew assimilates into the doubled פ of אַפּוֹ.",
@@ -866,7 +870,8 @@
       "pos": "noun",
       "gender": "m",
       "cognate_ids": [
-        "arc-appa"
+        "arc-appa",
+        "mand-anpia"
       ],
       "gloss": "face, presence (Peshitta)",
       "summary": "The Peshitta's word for the face, πρόσωπον, a plural in form like the Hebrew dual, with the doubled פ of Hebrew אַפּוֹ. Its idiom נְסַב בַּאפֵּא “take face” is to show partiality, and its participle “takers of face” renders ὑποκριταί.",
@@ -1113,6 +1118,36 @@
           "source": "oracc",
           "locator": "armep x000086050, anpatu [(a bird)] N",
           "note": "21 instances, Middle Assyrian to Neo-Babylonian; also in lexical lists (dcclt x0020053)."
+        }
+      ]
+    },
+    {
+      "id": "mand-anpia",
+      "lang": "arc",
+      "form": "ࡀࡍࡐࡉࡀ",
+      "translit": "anpia",
+      "gloss": "Mandaic: face, presence; front",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 27, anpia (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-anf",
+      "lang": "sem",
+      "form": "𐩱𐩱𐩬𐩰",
+      "translit": "ʾʾnf",
+      "gloss": "Sabaic: (plural) fronts, near sides (?)",
+      "relation": "possible",
+      "note": "The nose or face used of the front of a thing. The dictionary marks the meaning as doubtful, and it is named on no word here.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 23, ʾNF (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

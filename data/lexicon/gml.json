@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "גמל",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "recompense",
     "judgment",
@@ -29,7 +29,9 @@
         "ar-jamal",
         "arc-gamla",
         "sab-gml",
-        "gez-gamal"
+        "gez-gamal",
+        "mand-gumla",
+        "malt-gemel"
       ],
       "summary": "The camel, a beast of wealth, burden and riding for the patriarchs and the peoples of the east and the desert, and unclean for food. The word is the same across the Semitic languages; how it is tied to the verb’s “deal out, wean, ripen” is not known, and no verse links them.",
       "senses": [
@@ -226,7 +228,9 @@
       "gloss": "camel",
       "summary": "The Peshitta’s ܓܡܠܐ (gamlā), wherever the Greek has κάμηλος.",
       "cognate_ids": [
-        "arc-gamla"
+        "arc-gamla",
+        "mand-gumla",
+        "malt-gemel"
       ],
       "senses": [
         {
@@ -1047,6 +1051,34 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000082 gml [camel] N, GEZ001984 gamal [camel] N"
+        }
+      ]
+    },
+    {
+      "id": "mand-gumla",
+      "lang": "arc",
+      "form": "ࡂࡅࡌࡋࡀ",
+      "translit": "gumla",
+      "gloss": "Mandaic: camel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 83, gumla (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "malt-gemel",
+      "lang": "sem",
+      "form": "ġemel",
+      "translit": "ġemel",
+      "gloss": "Maltese: camel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ġemel, lexeme 5200a378e36f237988000251"
         }
       ]
     }

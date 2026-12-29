@@ -222,6 +222,96 @@
       "note": "Ge’ez writes old ʿ and ġ alike (ዐ) and old š and ṯ alike (ስ), so it shows neither sound. Not yet checked in Dillmann or Leslau.",
       "relation": "cognate",
       "translit": "təsʿu, täsʿätu"
+    },
+    {
+      "id": "arc-teshiaah",
+      "lang": "arc",
+      "form": "תְּשִׁיעָאָה",
+      "translit": "təšīʿāʾā",
+      "gloss": "ninth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "V01086, תְּשִׁיעָאָה: Targ. Num 7:60; Targ. 2Kgs 17:6; 25:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-tsha",
+      "lang": "arc",
+      "form": "ࡕࡔࡀ, ࡕࡔࡉࡍ",
+      "translit": "tša, tšin",
+      "gloss": "Mandaic: nine; (tšin) ninety; (tšaia) ninth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 491, tša, tšaia, tšin (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "malt-disgha",
+      "lang": "sem",
+      "form": "disgħa",
+      "translit": "disgħa",
+      "gloss": "Maltese: nine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "disgħa, lexeme 522d86336f3bad5137000f38"
+        }
+      ]
+    },
+    {
+      "id": "malt-disghin",
+      "lang": "sem",
+      "form": "disgħin",
+      "translit": "disgħin",
+      "gloss": "Maltese: ninety",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "disgħin, lexeme 522d86336f3bad5137000f3a"
+        }
+      ]
+    },
+    {
+      "id": "gez-tasawa",
+      "lang": "gez",
+      "form": "ተስዓ",
+      "translit": "tasʿā",
+      "gloss": "ninety",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 560, ተስዓ"
+        }
+      ]
+    },
+    {
+      "id": "gez-tase",
+      "lang": "gez",
+      "form": "ታስዕ",
+      "translit": "tāsəʿ",
+      "gloss": "ninth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 559, ታስዕ"
+        }
+      ]
     }
   ],
   "created": "2026-11-13",
@@ -345,7 +435,7 @@
     "feasts",
     "calendar"
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -359,7 +449,9 @@
         "sab-ts",
         "phn-ts",
         "arc-tesha",
-        "gez-tesu"
+        "gez-tesu",
+        "mand-tsha",
+        "malt-disgha"
       ],
       "gender": "mf",
       "gloss": "nine; (in compounds) nineteen, twenty-nine, nine hundred; (of a date) the ninth",
@@ -602,7 +694,10 @@
         "ar-tisun",
         "uga-tsm",
         "sab-ts",
-        "phn-tsm"
+        "phn-tsm",
+        "mand-tsha",
+        "malt-disghin",
+        "gez-tasawa"
       ],
       "gloss": "ninety",
       "greek": [
@@ -715,7 +810,10 @@
       "cognate_ids": [
         "ar-tasi",
         "akk-tisu",
-        "sab-ts"
+        "sab-ts",
+        "mand-tsha",
+        "arc-teshiaah",
+        "gez-tase"
       ],
       "gloss": "ninth",
       "greek": [
@@ -830,7 +928,8 @@
       "cognate_ids": [
         "ar-tis",
         "uga-ts",
-        "arc-tesha"
+        "arc-tesha",
+        "mand-tsha"
       ],
       "gloss": "nine; (with דְּ, or of the hour) ninth",
       "lang": "syc",
@@ -861,6 +960,9 @@
           "kin": [
             "nine",
             "nine-compounds"
+          ],
+          "cognate_ids": [
+            "malt-disgha"
           ]
         },
         {
@@ -906,6 +1008,10 @@
           "gloss": "ninth; the ninth hour",
           "kin": [
             "ninth"
+          ],
+          "cognate_ids": [
+            "arc-teshiaah",
+            "gez-tase"
           ]
         }
       ],
@@ -915,7 +1021,10 @@
       "word_id": 4,
       "cognate_ids": [
         "ar-tisun",
-        "uga-tsm"
+        "uga-tsm",
+        "mand-tsha",
+        "malt-disghin",
+        "gez-tasawa"
       ],
       "gloss": "ninety",
       "lang": "syc",

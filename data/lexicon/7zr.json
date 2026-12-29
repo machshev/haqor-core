@@ -3,7 +3,7 @@
   "root": "חזר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "food"
@@ -50,7 +50,8 @@
             "ug-pig",
             "arc-pig",
             "mandaic-pig",
-            "maltese-pig"
+            "maltese-pig",
+            "gez-hanzar"
           ]
         },
         {
@@ -65,7 +66,8 @@
             }
           ],
           "cognate_ids": [
-            "mandaic-pig"
+            "mandaic-pig",
+            "gez-hanzar"
           ]
         }
       ],
@@ -113,7 +115,8 @@
             "ug-pig",
             "arc-pig",
             "mandaic-pig",
-            "maltese-pig"
+            "maltese-pig",
+            "gez-hanzar"
           ]
         }
       ],
@@ -140,6 +143,9 @@
           ],
           "kin": [
             "pig"
+          ],
+          "cognate_ids": [
+            "malt-hanzira"
           ]
         }
       ],
@@ -239,6 +245,35 @@
         }
       ],
       "note": "Maltese. Ġabra records the consonants ħ-n-ż-r."
+    },
+    {
+      "id": "gez-hanzar",
+      "lang": "gez",
+      "form": "ሐንዘር፣ ሕንዚር",
+      "translit": "ḥanzar, ḥənzir",
+      "gloss": "pig; wild boar",
+      "relation": "cognate",
+      "note": "It has the n of Arabic ḫinzīr, which Hebrew, Aramaic and Akkadian lack, and may be borrowed. Geʽez spelling often mixes ḥ and ḫ, so the letter does not settle the older sound.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 109, ሐንዘር: Enoch 89:10; plural ሐናዚር, Enoch 89:19"
+        }
+      ]
+    },
+    {
+      "id": "malt-hanzira",
+      "lang": "sem",
+      "form": "ħanżira",
+      "translit": "ħanżira",
+      "gloss": "Maltese: sow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħanżira, lexeme 59bfbdb4186c8c1bc4193327"
+        }
+      ]
     }
   ],
   "doctrine": [],
