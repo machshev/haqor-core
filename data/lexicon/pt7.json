@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "פתח",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "opening",
     "speech",
@@ -48,7 +48,9 @@
         "phn-pth-open",
         "arc-petah",
         "gez-fataha",
-        "sem-fth"
+        "sem-fth",
+        "gez-fethat",
+        "mand-pta"
       ],
       "stems": [
         {
@@ -1490,7 +1492,8 @@
         "q.eb.ab"
       ],
       "cognate_ids": [
-        "phn-pittuah"
+        "phn-pittuah",
+        "arc-pittucha"
       ],
       "senses": [
         {
@@ -1624,7 +1627,8 @@
         "q.ea.ai"
       ],
       "cognate_ids": [
-        "arc-pitha"
+        "arc-pitha",
+        "arc-miphtach"
       ],
       "senses": [
         {
@@ -1657,7 +1661,9 @@
         "q.ea.ad"
       ],
       "cognate_ids": [
-        "arc-pitha"
+        "arc-pitha",
+        "gez-fethat",
+        "arc-miphtach"
       ],
       "senses": [
         {
@@ -1711,7 +1717,11 @@
         }
       ],
       "summary": "Used once, a form beside פֶּתַח. Whether it is “the doorway” of the words, the way in to them, or their “unfolding” as the verb opens a riddle (Psa 49:5), the verse does not settle: both are opening.",
-      "origin": "open"
+      "origin": "open",
+      "cognate_ids": [
+        "gez-fethat",
+        "mand-ptaha"
+      ]
     },
     {
       "word_id": 7,
@@ -1781,7 +1791,8 @@
         "xq.ai.aa"
       ],
       "cognate_ids": [
-        "arc-petah"
+        "arc-petah",
+        "mand-pta"
       ],
       "stems": [
         {
@@ -2010,7 +2021,8 @@
       "gloss": "opening (of the mouth)",
       "summary": "The Peshitta’s ܡܦܬܚܐ, the same phrase as Ezekiel’s פִּתְחוֹן פֶּה: the opening of the mouth, boldness to speak.",
       "cognate_ids": [
-        "arc-pitha"
+        "arc-pitha",
+        "arc-miphtach"
       ],
       "senses": [
         {
@@ -2388,6 +2400,92 @@
         }
       ],
       "origin": "open"
+    },
+    {
+      "id": "gez-fethat",
+      "lang": "gez",
+      "form": "ፍትሐት",
+      "translit": "fǝtḥat",
+      "gloss": "opening, beginning (of speech); loosing; absolution",
+      "relation": "cognate",
+      "note": "One noun holds both the opening of speech and the loosing of what is bound, as the Hebrew verb both opens and, in the piel, looses.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፍትሐት (TraCES L4ab1f0dcbd5344b997098f40ce9fcbf6)",
+          "note": "“apertio i.e. exordium”, Exo 15:1; “solutio”; “absolutio”."
+        }
+      ],
+      "origin": "open"
+    },
+    {
+      "id": "mand-pta",
+      "lang": "arc",
+      "form": "ࡐࡕࡀ",
+      "translit": "PTA",
+      "gloss": "Mandaic: open",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 383, PTA = PTH (read from the page image)",
+          "note": "“he opened, broke (bread)”; “he opened me the door”."
+        }
+      ],
+      "origin": "open"
+    },
+    {
+      "id": "mand-ptaha",
+      "lang": "arc",
+      "form": "ࡐࡕࡀࡄࡀ",
+      "translit": "ptaha",
+      "gloss": "Mandaic: opening, beginning; the breaking of bread at a ritual meal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 383, ptaha (read from the page image)",
+          "note": "“opening, beginning”; of opening prayers, and of the opening of the eyes."
+        }
+      ],
+      "origin": "open"
+    },
+    {
+      "id": "arc-miphtach",
+      "lang": "arc",
+      "form": "מִפְתַּח",
+      "translit": "miptaḥ",
+      "gloss": "opening (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The Targum's word at Ezk 29:21, where the Hebrew has פִּתְחוֹן פֶּה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מִפְתַּח (M02256)",
+          "note": "“opening. Targ. Ez. XXIX, 21.”"
+        }
+      ],
+      "origin": "open"
+    },
+    {
+      "id": "arc-pittucha",
+      "lang": "arc",
+      "form": "פִּיתּוּחָא",
+      "translit": "pittuḥā",
+      "gloss": "engraving, moulding (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The same formation as פִּתּוּחַ; it may be taken over from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. פִּיתּוּחָא (Q00891)",
+          "note": "“engraving, moulding. Targ. Zeph. II, 14”."
+        }
+      ],
+      "origin": "engrave"
     }
   ],
   "doctrine": [

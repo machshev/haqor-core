@@ -3,7 +3,7 @@
   "root": "דוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "kinship",
     "love",
@@ -60,7 +60,9 @@
           "id": "kinsman",
           "cognate_ids": [
             "arc-doda",
-            "myz-dada"
+            "myz-dada",
+            "sab-dd",
+            "gez-dud"
           ]
         }
       ],
@@ -109,6 +111,9 @@
             {
               "ref": "Psa.81.7"
             }
+          ],
+          "cognate_ids": [
+            "tig-ded"
           ]
         }
       ],
@@ -205,7 +210,8 @@
       "root": "דדא",
       "sedra_root": 418,
       "cognate_ids": [
-        "arc-doda"
+        "arc-doda",
+        "sab-dd"
       ]
     },
     {
@@ -448,6 +454,54 @@
           "source": "lane",
           "locator": "p. 862, دَدٌ (arts. دد, ددو)",
           "note": "“Diversion, sport, play, or such as is vain, or frivolous”."
+        }
+      ]
+    },
+    {
+      "id": "sab-dd",
+      "lang": "sem",
+      "form": "𐩵𐩵",
+      "translit": "dd",
+      "gloss": "(Old South Arabian) uncle",
+      "relation": "cognate",
+      "note": "Reported by Fisher; the inscription is not named there.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 65, dd II (read from the page image)",
+          "note": "“ESA has 𐩵𐩵 ‘uncle’.”"
+        }
+      ]
+    },
+    {
+      "id": "gez-dud",
+      "lang": "gez",
+      "form": "ዱድ",
+      "translit": "dud",
+      "gloss": "father's brother",
+      "relation": "loan",
+      "note": "Found in the Ethiopic Bible where the Hebrew has דּוֹד, and judged a foreign word there.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዱድ (TraCES L79b9b9bc1fca4918b38250e3ebc1c277)",
+          "note": "“n. peregr. (ut videtur), sc. דּוֹד … patruus, patris frater”, 1Sa 10:14–16; 14:50; 2Sa 23:9, 24."
+        }
+      ]
+    },
+    {
+      "id": "tig-ded",
+      "lang": "sem",
+      "form": "ድድ",
+      "translit": "dǝd",
+      "gloss": "(Tigre) basket, bowl, cup, milk pail; also bed, nest; foundation; sling, net",
+      "relation": "possible",
+      "note": "It covers both the vessel and the basket, but its range is wide, and the bed and foundation may show another word.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 65, dd I (read from the page image)",
+          "note": "“has the following range of meaning: ‘bed, nest; foundation; sling, net’, including also ‘basket, bowl, cup, milk pail’.”"
         }
       ]
     }

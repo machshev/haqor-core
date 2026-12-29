@@ -3,7 +3,7 @@
   "root": "עבר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "crossing",
     "travel",
@@ -1102,7 +1102,8 @@
         "akk-ebertu",
         "phn-abr",
         "sab-abr-n",
-        "arc-eibar"
+        "arc-eibar",
+        "mand-bra"
       ],
       "summary": "The land or place on the other side of a river, sea or valley, where one would arrive by crossing (עָבַר): commonly with בְּ or מִן, “beyond, across” the Jordan or the River (Euphrates). Then any side of a thing, and with פָּנִים the direction straight before one. About ninety uses.",
       "senses": [
@@ -1666,7 +1667,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "ar-ghibr"
+      ]
     },
     {
       "word_id": 5,
@@ -1680,7 +1684,8 @@
       "cognate_ids": [
         "ar-mabar",
         "akk-neberu",
-        "arc-mabarta"
+        "arc-mabarta",
+        "mand-mabarta"
       ],
       "summary": "A place of crossing: the fords of the Jordan or the Arnon, and a pass through the hills.",
       "senses": [
@@ -1736,7 +1741,8 @@
         "ar-mabar",
         "akk-neberu",
         "arc-mabarta",
-        "phn-mabr"
+        "phn-mabr",
+        "mand-mabarta"
       ],
       "summary": "The masculine of the same pattern: the ford of the Jabbok, the pass of Michmash, and once the passing (stroke) of a rod.",
       "senses": [
@@ -1784,7 +1790,8 @@
       ],
       "cognate_ids": [
         "ar-mabar",
-        "akk-neberu"
+        "akk-neberu",
+        "mand-mabarta"
       ],
       "summary": "One use, of the crossing of the Jordan by which David's household was brought back.",
       "senses": [
@@ -1816,7 +1823,8 @@
       ],
       "cognate_ids": [
         "arc-ibbura",
-        "akk-eburu"
+        "akk-eburu",
+        "mand-buria"
       ],
       "summary": "Two uses, of the grain of Canaan which Israel ate when the manna ceased. Aramaic עִיבּוּרָא and the Peshitta's ʿbūrā mean grain and crop. How it comes from “pass over” is not clear.",
       "senses": [
@@ -2014,7 +2022,8 @@
       "gloss": "the other side, the far shore; crossing",
       "summary": "The Peshitta's ܥܒܪܐ (ʿebrā), for the Greek πέραν, and in Mat 4:15 for Isaiah's עֵבֶר הַיַּרְדֵּן.",
       "cognate_ids": [
-        "arc-eibar"
+        "arc-eibar",
+        "mand-bra"
       ],
       "senses": [
         {
@@ -2060,7 +2069,8 @@
       "gloss": "transgression",
       "summary": "The Peshitta's ܥܒܪܐ (ʿbārā), for παράβασις.",
       "cognate_ids": [
-        "arc-avar"
+        "arc-avar",
+        "arc-avereta"
       ],
       "senses": [
         {
@@ -2096,7 +2106,8 @@
       "summary": "The Peshitta's ܥܒܘܪܐ (ʿbūrā), the word of the Hebrew עָבוּר “produce of the land”.",
       "cognate_ids": [
         "arc-ibbura",
-        "akk-eburu"
+        "akk-eburu",
+        "mand-buria"
       ],
       "senses": [
         {
@@ -2219,6 +2230,9 @@
             "transgress-a-command-the"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-avereta"
       ]
     }
   ],
@@ -2528,6 +2542,86 @@
           "source": "jastrow-1903",
           "locator": "s.v. עִבְרַי (ch.)",
           "note": "“Targ. Gen. XIV, 13 … Ib. XXXIX, 14; 17 … Pl. עִבְרָאֵי.”"
+        }
+      ]
+    },
+    {
+      "id": "ar-ghibr",
+      "lang": "ar",
+      "form": "غِبْرٌ",
+      "translit": "ġibr",
+      "gloss": "rancour, malice, concealed hatred",
+      "relation": "possible",
+      "note": "The meaning is near to עֶבְרָה “fury”, but Hebrew has the word for open anger, and it can as well be explained as anger that passes all bounds, from “pass over”. Lane's source sets the Arabic beside ġimr of the same meaning, so its b may not be old.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2223, root غبر, غِبْرٌ (n31340)",
+          "note": "“Rancour, malevolence, malice, or spite; or concealed enmity and violent hatred … like غِمْرٌ”."
+        }
+      ]
+    },
+    {
+      "id": "arc-avereta",
+      "lang": "arc",
+      "form": "עֲבֵירְתָּא",
+      "translit": "ʿăbērtā",
+      "gloss": "transgression (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. עֲבֵירְתָּא (P00054)",
+          "note": "“Targ. Prov. X, 23 … XXI, 27”."
+        }
+      ]
+    },
+    {
+      "id": "mand-mabarta",
+      "lang": "arc",
+      "form": "ࡌࡀࡁࡀࡓࡕࡀ",
+      "translit": "mabarta",
+      "gloss": "Mandaic: ferry, ferry-boat",
+      "relation": "cognate",
+      "note": "The same formation as מַעְבָּרָה, for the boat in place of the ford.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 238, mabarta (read from the page image)",
+          "note": "“ferry, ferry-boat”; “a ferry-boat of souls”."
+        }
+      ]
+    },
+    {
+      "id": "mand-bra",
+      "lang": "arc",
+      "form": "ࡏࡁࡓࡀ",
+      "translit": "ʿbra",
+      "gloss": "Mandaic: coast-land, foreshore",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 340, ʿbra 1 (read from the page image)",
+          "note": "“coast-land, foreshore”, set beside Hebrew עֵבֶר."
+        }
+      ]
+    },
+    {
+      "id": "mand-buria",
+      "lang": "arc",
+      "form": "ࡏࡁࡅࡓࡉࡀ",
+      "translit": "ʿburia",
+      "gloss": "Mandaic: crops, produce, grain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 340, ʿburia (read from the page image)",
+          "note": "“crops, produce, grain, harvests, products”, set beside Hebrew עָבוּר."
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "רכב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "riding",
     "chariot",
@@ -165,7 +165,9 @@
           "definition": "Those who ride, as a body: a troop seen coming on donkeys, camels or horses.",
           "cognate_ids": [
             "ar-rakib",
-            "akk-rakibu"
+            "akk-rakibu",
+            "sab-rkb-rider",
+            "arc-rakhba"
           ],
           "evidence": [
             {
@@ -235,7 +237,8 @@
           "gloss": "upper millstone",
           "definition": "The upper stone of a hand mill, which rides on the lower (רֵחַיִם); a slab of it is heavy enough to kill.",
           "cognate_ids": [
-            "akk-narkabu"
+            "akk-narkabu",
+            "arc-rikhba"
           ],
           "evidence": [
             {
@@ -421,7 +424,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "mand-rukba"
+      ]
     },
     {
       "word_id": 1,
@@ -438,7 +444,8 @@
         "sab-rkb",
         "arc-rkb",
         "syc-rkb",
-        "gez-rakaba"
+        "gez-rakaba",
+        "mand-rkb"
       ],
       "summary": "About eighty times. The core is being upon what carries one: mounting a beast and riding it, or riding in a chariot; the hiphil puts someone or something upon it. Arabic rakiba is defined the same way, “be upon, get upon”, and is used of riding a beast and boarding a ship.",
       "stems": [
@@ -1009,7 +1016,9 @@
         "uga-mrkbt",
         "ar-markab",
         "syc-markabta",
-        "egy-mrkbt"
+        "egy-mrkbt",
+        "arc-markavta",
+        "mand-markabta"
       ],
       "senses": [
         {
@@ -1235,7 +1244,9 @@
           "definition": "The one who drives the chariot while the king fights from it; and a rider sent with a message.",
           "cognate_ids": [
             "akk-rakibu",
-            "ar-rakib"
+            "ar-rakib",
+            "sab-rkb-rider",
+            "arc-rakhba"
           ],
           "evidence": [
             {
@@ -1287,6 +1298,10 @@
               "role": "defining",
               "note": "Of Solomon's litter: “its posts of silver, its back of gold, its seat (מֶרְכָּבוֹ) of purple”."
             }
+          ],
+          "cognate_ids": [
+            "sab-rkb-saddle",
+            "arc-markeva"
           ]
         },
         {
@@ -1317,7 +1332,8 @@
       ],
       "summary": "Once, the act of riding, in Tyre's trade.",
       "cognate_ids": [
-        "ar-rakiba"
+        "ar-rakiba",
+        "mand-rukba"
       ],
       "senses": [
         {
@@ -1348,7 +1364,8 @@
       ],
       "summary": "Once, of the clouds as Yahweh's vehicle. Akkadian rukūbu “vehicle, mount, boat” is the same formation.",
       "cognate_ids": [
-        "akk-rukubu"
+        "akk-rukubu",
+        "arc-rekhuva"
       ],
       "senses": [
         {
@@ -1375,7 +1392,8 @@
       "pos": "verb",
       "gloss": "ride; (aphel) set on a mount; (ethpaal) be fitted together",
       "cognate_ids": [
-        "syc-rkb"
+        "syc-rkb",
+        "mand-rkb"
       ],
       "summary": "The Peshitta's verb of the root: to ride, of the colt no one had ridden and of the king of Zec 9:9; its causative, to set Jesus and Paul on a mount; and, in Paul's letters, the passive of the doubled stem for the body and the building “fitted together”. That last sense is Arabic rakkaba “set one part upon another, compose”: what is set upon another is joined to it.",
       "stems": [
@@ -1479,7 +1497,9 @@
       "gender": "f",
       "gloss": "chariot",
       "cognate_ids": [
-        "syc-markabta"
+        "syc-markabta",
+        "arc-markavta",
+        "mand-markabta"
       ],
       "summary": "The Peshitta's chariot, the Hebrew מֶרְכָּבָה, for ἅρμα and ῥέδη.",
       "senses": [
@@ -1854,6 +1874,161 @@
         {
           "source": "coptic-lexicon",
           "locator": "C537, ⲃⲣϭⲟⲟⲩⲧ, ⲃⲉⲣⲉϭⲱⲟⲩⲧ, ⲃⲉⲣⲉϭⲱⲟⲩⲧⲥ, “chariot”"
+        }
+      ]
+    },
+    {
+      "id": "sab-rkb-rider",
+      "lang": "sem",
+      "form": "𐩧𐩫𐩨",
+      "translit": "rkb",
+      "gloss": "(Sabaean) rider, especially of a camel; (plural) camel riders, camelry",
+      "relation": "cognate",
+      "note": "“His infantry, his cavalry and his camelry (rkb)”: the word for a body of riders, as רֶכֶב can be.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 488, RKB, noun 1 (J 665/23; J 577/15)",
+          "note": "“RIDER, specifically CAMELEER; p CAMELRY”."
+        }
+      ]
+    },
+    {
+      "id": "sab-rkb-saddle",
+      "lang": "sem",
+      "form": "𐩧𐩫𐩨",
+      "translit": "rkb",
+      "gloss": "(Sabaean) riding animals; saddle or other trappings of a horse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 488–489, RKB, nouns 2 and 3 (J 576/3; J 745/4)",
+          "note": "“SADDLE or other TRAPPINGS of a horse”, “this gold horse and its saddle/trappings”."
+        }
+      ]
+    },
+    {
+      "id": "arc-rikhba",
+      "lang": "arc",
+      "form": "רִכְבָּא",
+      "translit": "riḵbā",
+      "gloss": "upper millstone; young grafted tree (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The Targum's word in the verses where רֶכֶב is the upper millstone.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. רִכְבָּא (T00749)",
+          "note": "“upper millstone. Targ. Deut. XXIV, 6.”."
+        }
+      ]
+    },
+    {
+      "id": "arc-rakhba",
+      "lang": "arc",
+      "form": "רָכְבָא",
+      "translit": "rāḵəḇā",
+      "gloss": "rider (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. רָכְבָא (T00750)",
+          "note": "“= h. רַכָּב, rider. Targ. O. Ex. XV, 1. Targ. II Kings IX, 17”."
+        }
+      ]
+    },
+    {
+      "id": "arc-rekhuva",
+      "lang": "arc",
+      "form": "רְכוּבָא",
+      "translit": "rəḵūḇā",
+      "gloss": "chariot, vehicle (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "A manuscript of the Targum has it at Psa 104:3, the verse of רְכוּב.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. רְכוּבָא I (T00753)",
+          "note": "“Targ. Ps. CIV, 3 Ms.”; the article gives the verses without a gloss."
+        }
+      ]
+    },
+    {
+      "id": "arc-markavta",
+      "lang": "arc",
+      "form": "מַרְכַּבְתָּא",
+      "translit": "markaḇtā",
+      "gloss": "chariot (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מַרְכַּבְתָּא (M02702)",
+          "note": "“the divine Chariot. Targ. I Kings VII, 33”."
+        }
+      ]
+    },
+    {
+      "id": "arc-markeva",
+      "lang": "arc",
+      "form": "מַרְכְּבָא",
+      "translit": "markəḇā",
+      "gloss": "saddle, riding seat (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The Targum's word at Lev 15:9, the verse of מֶרְכָּב “saddle”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. מַרְכְּבָא (M02699)",
+          "note": "“Targ. Lev. XV, 9”. The article gives the verse without a gloss."
+        }
+      ]
+    },
+    {
+      "id": "mand-rkb",
+      "lang": "arc",
+      "form": "ࡓࡊࡁ",
+      "translit": "RKB",
+      "gloss": "Mandaic: mount, ride, get up on",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 435, RKB (read from the page image)",
+          "note": "“to mount, ride, get up on”."
+        }
+      ]
+    },
+    {
+      "id": "mand-markabta",
+      "lang": "arc",
+      "form": "ࡌࡀࡓࡊࡀࡁࡕࡀ",
+      "translit": "markabta",
+      "gloss": "Mandaic: vehicle, ship, chariot",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 254, markabta (read from the page image)",
+          "note": "“vehicle, ship, chariot”."
+        }
+      ]
+    },
+    {
+      "id": "mand-rukba",
+      "lang": "arc",
+      "form": "ࡓࡅࡊࡁࡀ",
+      "translit": "rukba",
+      "gloss": "Mandaic: riding; rider, horseman; vehicle, chariot, ship",
+      "relation": "cognate",
+      "note": "One noun for the riding, the rider and the chariot, as רֶכֶב spreads over riders and chariots.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 429, rukba (read from the page image)",
+          "note": "“(a) riding, (b) rider, horseman, (c) vehicle, chariot, ship”."
         }
       ]
     }

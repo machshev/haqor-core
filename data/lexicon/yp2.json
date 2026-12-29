@@ -3,7 +3,7 @@
   "root": "יפא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "gloss": "cease, fail, vanish",
   "summary": "To come to an end and be gone. Life is a vapour that appears for a little and vanishes; the sins of the false teachers do not cease, and their trees’ fruit has failed.",
   "words": [
@@ -39,10 +39,46 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-wafa"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-wafa",
+      "lang": "ar",
+      "form": "وَفَى، اِسْتَوْفَى",
+      "translit": "wafā, istawfā",
+      "gloss": "fulfil (a promise); (forms II and IV) pay in full; (X) take in full, complete",
+      "relation": "possible",
+      "note": "Syriac y- answers to Arabic w- at the head of a root. The Syriac verb also means “be enough” and “bring to an end, complete”, and “come to an end, fail” can follow from that. No source read for this entry makes the comparison.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3057, root وفى, وَفَى (n44672), وَفَّاهُ (n44673), اِسْتَوْفَى (n44677)",
+          "note": "“He fulfilled, performed, kept”; “He paid, or rendered, to him fully”; “[He completed] so many years of his age”."
+        }
+      ]
+    },
+    {
+      "id": "gez-awfaya",
+      "lang": "gez",
+      "form": "አወፈየ",
+      "translit": "ʾawfaya",
+      "gloss": "hand over, deliver, entrust",
+      "relation": "possible",
+      "note": "Goes with the Arabic verb “be complete”. Its own meaning, to hand over, is not that of the Syriac, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወፈየ (TraCES Lcb170db0e75b4279bb73962a34dc86f6) and አወፈየ (TraCES L350df0e9bbb04e4d8ecb71822d82f907)",
+          "note": "“rad. inus., وَفَى integer, completus fuit, IV totam dedit”; “tradere, dedere, committere”."
+        }
+      ]
+    }
+  ],
   "doctrine": [],
-  "note": "See the documented cognate search in doc/lexicon/cognate-search.tsv."
+  "note": "See the documented cognate search in doc/lexicon/cognate-search.tsv.\n\nCognates (2026-12-28): Arabic wafā and Ge'ez wfy are proposed here from form and meaning; no source read makes the comparison."
 }

@@ -3,7 +3,7 @@
   "root": "עמד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "standing",
     "service",
@@ -1927,7 +1927,10 @@
           ]
         }
       ],
-      "origin": "stand"
+      "origin": "stand",
+      "cognate_ids": [
+        "gez-memad"
+      ]
     },
     {
       "word_id": 5,
@@ -2013,7 +2016,8 @@
       "gloss": "be immersed, be baptized; wash; (aphel) immerse, baptize",
       "cognate_ids": [
         "ar-ghamada",
-        "ar-ammada"
+        "ar-ammada",
+        "mand-amd"
       ],
       "summary": "The Peshitta’s ܥܡܕ (ʿmad), about 80 uses, its word for βαπτίζω. It does not mean “stand”, for which the Peshitta uses ܩܡ. How it belongs to this root is not clear. Syriac ʿ covers both older ʿ and ġ, and Arabic ġamada, “sheathe (a sword), cover”, has been compared, which would make it another older root in the same spelling; the Arabic ʿammada “baptize” is itself borrowed from the Syriac. The meaning rests on the Peshitta’s own use: the one baptized goes down into water and comes up out of it.",
       "stems": [
@@ -2475,6 +2479,40 @@
         }
       ],
       "origin": "stand"
+    },
+    {
+      "id": "gez-memad",
+      "lang": "gez",
+      "form": "ምዕማድ",
+      "translit": "mǝʿmād",
+      "gloss": "base, foot of a pillar; foundation, support",
+      "relation": "cognate",
+      "note": "Built with m- as מַעֲמָד and מָעֳמָד are, for the thing a pillar stands on. That is near to מָעֳמָד, a footing to stand on, and not to מַעֲמָד, a man's post.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምዕማድ (TraCES Ld2df036201ce4d05a6e6ed1ee1d2becb)",
+          "note": "“basis, stylobates, Ex. 26,25 …; fundamentum vel firmamentum orationis”."
+        }
+      ],
+      "origin": "stand"
+    },
+    {
+      "id": "mand-amd",
+      "lang": "arc",
+      "form": "ࡀࡌࡃ",
+      "translit": "AMD",
+      "gloss": "Mandaic: baptize, of Christian baptism",
+      "relation": "possible",
+      "note": "The Mandaeans use it only for the baptism of the Christians, so it may be taken from Syriac and is no sure witness of its own.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 22, AMD (read from the page image)",
+          "note": "“to perform a Christian baptism, baptize in cut-off water”."
+        }
+      ],
+      "origin": "immerse"
     }
   ],
   "doctrine": [

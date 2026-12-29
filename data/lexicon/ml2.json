@@ -3,7 +3,7 @@
   "root": "מלא",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "fullness",
     "fulfilment",
@@ -31,7 +31,10 @@
         "phn-mla",
         "sab-mla-v",
         "ar-malaa",
-        "arc-mele"
+        "arc-mele",
+        "gez-malaa",
+        "akk-mullu-qati",
+        "mand-mla"
       ],
       "summary": "About 250 times in the Old Testament, in the qal, niphal and piel, with one pual and one hithpael. What fills is usually put without a preposition (וַתִּמָּלֵא הָאָרֶץ חָמָס, “the earth was filled with violence”, Gen 6:11, has no word for “with”), and the same verb serves for filling a place, completing a time, and fulfilling a word.",
       "stems": [
@@ -1035,7 +1038,8 @@
       "cognate_ids": [
         "akk-malu-adj",
         "ar-malan",
-        "uga-mlu"
+        "uga-mlu",
+        "gez-melu"
       ],
       "summary": "The adjective, “full”, about sixty times; its feminine מְלֵאָה (Num 7) is spelled like the noun מְלֵאָה.",
       "senses": [
@@ -1216,7 +1220,8 @@
         "akk-malu-n",
         "uga-mlat",
         "sab-mla-n",
-        "arc-melo"
+        "arc-melo",
+        "gez-mel"
       ],
       "senses": [
         {
@@ -1483,6 +1488,9 @@
           ],
           "kin": [
             "fill-hand"
+          ],
+          "cognate_ids": [
+            "akk-mullu-qati"
           ]
         },
         {
@@ -1613,7 +1621,9 @@
         "xm.ae.aa"
       ],
       "cognate_ids": [
-        "arc-mele"
+        "arc-mele",
+        "gez-malaa",
+        "mand-mla"
       ],
       "stems": [
         {
@@ -1947,7 +1957,8 @@
       "gender": "m",
       "gloss": "fullness",
       "cognate_ids": [
-        "arc-melo"
+        "arc-melo",
+        "gez-mel"
       ],
       "senses": [
         {
@@ -2052,6 +2063,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-melu"
       ]
     },
     {
@@ -2072,6 +2086,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-milu"
       ]
     },
     {
@@ -2389,6 +2406,100 @@
           "source": "jastrow-1903",
           "locator": "s.v. מְלוֹא ² (ch.), “same” as מְלוֹא, fulness",
           "note": "“Targ. Y. Num. XXXV, 17. Targ. O. Deut. XXXIII, 16.”"
+        }
+      ]
+    },
+    {
+      "id": "gez-malaa",
+      "lang": "gez",
+      "form": "መልአ",
+      "translit": "malʾa",
+      "gloss": "fill, make full; complete",
+      "relation": "cognate",
+      "note": "Used as the Hebrew is, of filling the earth (Gen 1:28) and of filling sacks (Gen 44:1).",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መልአ (TraCES L340972bdc1394754bdc683cd53df69ea)",
+          "note": "“implere, replere, complere”, set beside Hebrew מָלֵא, the Syriac and the Arabic."
+        }
+      ]
+    },
+    {
+      "id": "gez-melu",
+      "lang": "gez",
+      "form": "ምሉእ",
+      "translit": "mǝluʾ",
+      "gloss": "full, filled, completed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምሉእ (TraCES L6256c85377f04170a67ee265a6522965)",
+          "note": "“plenus, repletus, completus”, Ruth 1:21; Mat 14:20."
+        }
+      ]
+    },
+    {
+      "id": "gez-mel",
+      "lang": "gez",
+      "form": "ምልእ",
+      "translit": "mǝlʾ",
+      "gloss": "fullness: what fills, or the space filled",
+      "relation": "cognate",
+      "note": "Used as מְלֹא is, for a handful (Lev 2:2) and for a house full of gold (Num 22:18).",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምልእ (TraCES Lfab8b780f5754be1ad61eba23afac1d3)",
+          "note": "“plenitudo i.e. id, quod implet vel quo impletur spatium”, Exo 9:8; Lev 2:2; Num 22:18."
+        }
+      ]
+    },
+    {
+      "id": "akk-milu",
+      "lang": "akk",
+      "form": "mīlu",
+      "translit": "mīlu (milʾu)",
+      "gloss": "seasonal flooding of the rivers",
+      "relation": "cognate",
+      "note": "A noun of malû “be full”: the river filled to overflowing, as the Syriac noun is a flood.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/2 pp. 69–70, mīlu A (read from the text layer)",
+          "note": "“seasonal flooding of the rivers”, referred to malû."
+        }
+      ]
+    },
+    {
+      "id": "akk-mullu-qati",
+      "lang": "akk",
+      "form": "ana qāti mullû",
+      "translit": "ana qāti mullû",
+      "gloss": "hand over, entrust (persons, enemies, rule); literally “fill into the hand”",
+      "relation": "cognate",
+      "note": "The D stem of malû with “hand”, for putting a charge or a power in someone's keeping. It is near to the Hebrew “fill the hand” of a priest, but the Akkadian fills a thing into the hand, where the Hebrew fills the hand itself.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 186, malû 9c (read from the text layer)",
+          "note": "“ana (rarely ina) qāti PN mullû to hand over (persons, enemies, rule)”."
+        }
+      ]
+    },
+    {
+      "id": "mand-mla",
+      "lang": "arc",
+      "form": "ࡌࡋࡀ",
+      "translit": "MLA",
+      "gloss": "Mandaic: fill, be full",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 272, MLA I (read from the page image)",
+          "note": "“to fill, be full. Both trans. & intrans.”"
         }
       ]
     }

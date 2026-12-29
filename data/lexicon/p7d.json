@@ -3,7 +3,7 @@
   "root": "פחד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "fear",
     "reverence"
@@ -165,7 +165,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "arc-pehad"
+        "arc-pehad",
+        "arc-pahda"
       ],
       "origin": "fear"
     },
@@ -195,7 +196,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-pehad"
+        "arc-pehad",
+        "arc-pahda"
       ],
       "origin": "fear"
     },
@@ -223,7 +225,8 @@
       ],
       "cognate_ids": [
         "ar-fakhidh",
-        "arc-pahdin"
+        "arc-pahdin",
+        "sab-fkhdh"
       ],
       "origin": "thigh"
     }
@@ -284,6 +287,42 @@
           "source": "lane",
           "locator": "p. 2348, root فخذ, فَخَذَهُ (n33188)",
           "note": "“He hit, or hurt, his (another's) thigh”."
+        }
+      ],
+      "origin": "thigh"
+    },
+    {
+      "id": "arc-pahda",
+      "lang": "arc",
+      "form": "פַּחְדָּא",
+      "translit": "paḥdā",
+      "gloss": "fear (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. פַּחַד ², פַּחְדָּא (Q00447)",
+          "note": "“Targ. Esth. VIII, 17 … this man, too, lives in that fear”."
+        }
+      ],
+      "origin": "fear"
+    },
+    {
+      "id": "sab-fkhdh",
+      "lang": "sem",
+      "form": "𐩰𐩭𐩹",
+      "translit": "fḫḏ",
+      "gloss": "(Sabaean) thigh, of a man or of a beast for sacrifice",
+      "relation": "possible",
+      "note": "The same word as the Arabic. Its ḏ answers to Hebrew ז and Aramaic ד, so a link would make פַּחַד “thigh” an Aramaic form in Job.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 402, FḪḎ (R 4782/2; J 649/20)",
+          "note": "“THIGH [Ar faḫiḏ id.]”, “five wounds which penetrated his thighs and legs”."
         }
       ],
       "origin": "thigh"

@@ -3,7 +3,7 @@
   "root": "ברכ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "blessing",
     "praise",
@@ -992,7 +992,10 @@
             ]
           }
         ]
-      }
+      },
+      "cognate_ids": [
+        "mand-brk"
+      ]
     },
     {
       "word_id": 1,
@@ -1006,7 +1009,9 @@
       "summary": "The noun of the piel: the good God gives, the words of blessing spoken over another, the blessing set before Israel against the curse, a man or people who is a blessing, and, as something given with good will, a gift.",
       "cognate_ids": [
         "ar-baraka-n",
-        "phn-brkt"
+        "phn-brkt",
+        "arc-birkheta",
+        "gez-barakat"
       ],
       "senses": [
         {
@@ -1482,7 +1487,8 @@
         "akk-birku",
         "uga-brk-n",
         "arc-birka",
-        "gez-berk"
+        "gez-berk",
+        "mand-burka"
       ],
       "senses": [
         {
@@ -1753,7 +1759,8 @@
       "summary": "A pool or reservoir for water, natural or made, by a city or for watering gardens. How it is tied to the root's other words is not clear: Arabic birka is both a manner of a camel's kneeling and a tank or pool, said in Arabic to be named from the water's staying in it; Sabaean brkt is a cistern. Scripture itself gives no link.",
       "cognate_ids": [
         "ar-birka",
-        "sab-brkt"
+        "sab-brkt",
+        "arc-berekhta"
       ],
       "senses": [
         {
@@ -1854,7 +1861,8 @@
       ],
       "summary": "Daniel's Aramaic has the verb as the Hebrew does: kneeling in prayer (peal), blessing God (pael), and בְּרִיךְ “blessed (be)” in a king's praise of Israel's God. The Peshitta's ܒܪܟ: kneel (peal), bless (pael), and be blessed (ethpaal), where the Greek has γονυπετέω or κάμπτω γόνυ, εὐλογέω and ἐνευλογέω.",
       "cognate_ids": [
-        "arc-berak"
+        "arc-berak",
+        "mand-brk"
       ],
       "stems": [
         {
@@ -2076,7 +2084,8 @@
       "cognate_ids": [
         "arc-birka",
         "akk-birku",
-        "uga-brk-n"
+        "uga-brk-n",
+        "mand-burka"
       ],
       "senses": [
         {
@@ -2143,7 +2152,9 @@
       "gloss": "blessing; bounty",
       "summary": "The Peshitta's ܒܘܪܟܬܐ, where the Greek has εὐλογία: the blessing of Abraham, the blessing Esau lost, and a gift.",
       "cognate_ids": [
-        "ar-baraka-n"
+        "ar-baraka-n",
+        "arc-birkheta",
+        "gez-barakat"
       ],
       "senses": [
         {
@@ -2205,7 +2216,8 @@
       "gloss": "knee",
       "summary": "The Peshitta's ܒܘܪܟܐ, where the Greek has γόνυ; in Rom 14:11 and Php 2:10 the text spells it בּרֻוך.",
       "cognate_ids": [
-        "arc-birka"
+        "arc-birka",
+        "mand-burka"
       ],
       "senses": [
         {
@@ -2255,7 +2267,8 @@
       "summary": "The Peshitta's ܒܪܝܟܐ, the passive participle as in Biblical Aramaic בְּרִיךְ: “blessed is he who comes in the name of the Lord”, and the blessed of the Father.",
       "cognate_ids": [
         "arc-berak",
-        "ar-mubarak"
+        "ar-mubarak",
+        "gez-buruk"
       ],
       "senses": [
         {
@@ -2300,7 +2313,8 @@
       "gloss": "blessed",
       "summary": "The Peshitta's ܡܒܪܟܐ, the pael passive participle: “blessed be God”, for εὐλογητός, and “blessed” of Mary and her child, for εὐλογημένος.",
       "cognate_ids": [
-        "ar-mubarak"
+        "ar-mubarak",
+        "gez-buruk"
       ],
       "senses": [
         {
@@ -2689,6 +2703,99 @@
           "locator": "s.v. אַרְכּוּבְתָּא",
           "url": "https://www.sefaria.org/Jastrow,_%D7%90%D6%B7%D7%A8%D6%B0%D7%9B%D6%BC%D7%95%D6%BC%D7%91%D6%B0%D7%AA%D6%B8%D6%BC%D7%90.1",
           "note": "“Targ. Esth. V, 9 … Pl. אַרְכּוּבָתָא. Targ. Koh. XII, 3 … אַרְכּוּבַיָּא Targ. Job. IV, 4.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-berekhta",
+      "lang": "arc",
+      "form": "בְּרֵיכְתָא",
+      "translit": "bərēḵtā",
+      "gloss": "pool (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The Targum's word for the pool of Isa 22:9.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. בְּרֵיכְתָא (B01270)",
+          "note": "“f. ch. = h. בְּרֵיכָה. Targ. Is. XXII, 9”."
+        }
+      ]
+    },
+    {
+      "id": "arc-birkheta",
+      "lang": "arc",
+      "form": "בִּרְכְתָא",
+      "translit": "birkətā",
+      "gloss": "blessing; grace after a meal (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "s.v. בִּרְכְתָא (B01297)",
+          "note": "“Targ. Gen. XXVII, 36 … the cup for the grace after meal”."
+        }
+      ]
+    },
+    {
+      "id": "gez-barakat",
+      "lang": "gez",
+      "form": "በረከት",
+      "translit": "barakat",
+      "gloss": "blessing; praise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በረከት (TraCES L4b9b4dfc2fbf4553b23412c6d8f455e9)",
+          "note": "“benedictio”, of praise to God (Rev 5:12) and of a spoken blessing (Gen 27:12, 35–38; Deu 11:26)."
+        }
+      ]
+    },
+    {
+      "id": "gez-buruk",
+      "lang": "gez",
+      "form": "ቡሩክ",
+      "translit": "buruk",
+      "gloss": "blessed, praised",
+      "relation": "cognate",
+      "note": "A passive participle, said both of God and of a man, as בָּרוּךְ is.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቡሩክ (TraCES L7e0f5cfd44ff469baac025b957a237d7)",
+          "note": "“benedictus”, Exo 18:10; Mat 21:9; Rom 1:25; Jer 17:7."
+        }
+      ]
+    },
+    {
+      "id": "mand-brk",
+      "lang": "arc",
+      "form": "ࡁࡓࡊ",
+      "translit": "BRK",
+      "gloss": "Mandaic: bless; (causative) bend the knee, kneel",
+      "relation": "cognate",
+      "note": "One verb for blessing and kneeling, as in the Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 70, BRK (read from the page image)",
+          "note": "“to bless, af. to bend the knee, kneel”."
+        }
+      ]
+    },
+    {
+      "id": "mand-burka",
+      "lang": "arc",
+      "form": "ࡁࡅࡓࡊࡀ",
+      "translit": "burka",
+      "gloss": "Mandaic: knee",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 57, burka 1 (read from the page image)",
+          "note": "“knee”; “our knee knelt down before the bad”."
         }
       ]
     }
