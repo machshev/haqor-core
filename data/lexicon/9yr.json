@@ -3,15 +3,16 @@
   "root": "ציר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "act as envoys, envoy, hinge",
-  "summary": "To present oneself as an emissary. The Gibeonites equip themselves to pass as a delegation from a distant land. צִיר also names an envoy entrusted with a message. In the comparison with a swinging door it names the hinge.",
+  "updated": "2026-12-29",
+  "gloss": "what turns: a door’s hinge; labour pang; (apart) envoy, act as envoys",
+  "summary": "The hinge is the pivot a door turns on (Pro 26:14), and Aramaic and Arabic have the same word for it. The pangs may be named from turning too: twice they are said to “turn” on the one they seize, the wife of Phinehas in labour and Daniel at his vision (1Sa 4:19; Dan 10:16). The verb there is the common one for turning, הָפַךְ, so this is a reading of the words and not something a verse says.\n\nThe envoy is not explained by turning. He is a man sent with a message, whose faithfulness refreshes those who sent him (Pro 25:13), and Akkadian has a like word, which one language may have borrowed from the other. The verb, used once, is made from him: the Gibeonites passed themselves off as envoys (Jos 9:4).",
   "words": [
     {
       "word_id": 0,
       "lemma": "צָיַר",
       "pos": "verb",
       "gloss": "act as envoys",
+      "summary": "From צִיר “envoy”: to take on the part of one.",
       "stems": [
         {
           "stem": "hithpael",
@@ -20,7 +21,7 @@
             {
               "id": "act-as-envoys",
               "gloss": "act as envoys",
-              "definition": "To present oneself as an emissary. The Gibeonites equip themselves to pass as a delegation from a distant land.",
+              "definition": "To pass oneself off as an envoy: the Gibeonites come as if sent from a distant land.",
               "evidence": [
                 {
                   "ref": "Jos.9.4",
@@ -39,7 +40,7 @@
       "word_id": 1,
       "lemma": "צִיר",
       "pos": "noun",
-      "gloss": "labor pang; envoy; hinge",
+      "gloss": "hinge; labour pang; envoy",
       "gender": "m",
       "bdb": [
         "r.bv.ac"
@@ -47,8 +48,8 @@
       "senses": [
         {
           "id": "labor-pang",
-          "gloss": "labor pang",
-          "definition": "A pain of childbirth. When Phinehas’s wife hears of the ark and the deaths in her family, her pains come upon her and she gives birth.",
+          "gloss": "labour pang",
+          "definition": "A pain that seizes a woman giving birth, and turns on her suddenly, as on the wife of Phinehas when she hears that the ark is taken.",
           "evidence": [
             {
               "ref": "1Sa.4.19",
@@ -59,7 +60,7 @@
         {
           "id": "envoy",
           "gloss": "envoy",
-          "definition": "Someone entrusted with a message. A faithful envoy brings healing and refreshes the people who sent him.",
+          "definition": "One sent with a message. If he is faithful he brings healing, and refreshes those who sent him.",
           "evidence": [
             {
               "ref": "Pro.13.17",
@@ -77,7 +78,7 @@
         {
           "id": "hinge",
           "gloss": "hinge",
-          "definition": "The pivot on which a door swings. The sluggard turning on his bed moves like a door on its hinge.",
+          "definition": "The pivot on which a door turns without going anywhere, as the sluggard does on his bed.",
           "evidence": [
             {
               "ref": "Pro.26.14",
@@ -91,7 +92,7 @@
           ]
         }
       ],
-      "summary": "A labor pang, an envoy, and the hinge of a door. How the three senses are connected is uncertain."
+      "summary": "The hinge is what a door turns on, and the pangs may be named as what turns on a person. How the envoy belongs with these is not shown."
     }
   ],
   "cognates": [
@@ -158,5 +159,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: צִיר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2, 3. BDB keys not named, their tokens being those of the key kept: r.bu.ab, r.bv.ab."
+  "note": "Merged 2026-12-28: צִיר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2, 3. BDB keys not named, their tokens being those of the key kept: r.bu.ab, r.bv.ab.\n\nRoot idea (2026-12-29): the hinge has the only sure cognates, and they name a thing; “turn” is inferred from its use. The pangs’ turning (הפך) in 1Sa 4:19 and Dan 10:16 is suggestive only. A messenger as one who goes round was rejected as unsupported."
 }

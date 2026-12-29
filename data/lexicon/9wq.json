@@ -3,13 +3,13 @@
   "root": "צוק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "distress",
     "oppression"
   ],
-  "gloss": "press, constrain, distress, pour out",
-  "summary": "Trouble is pictured as pressure or lack of room. The psalmist asks to be brought out of distress, and Job contrasts confinement with a broad place.",
+  "gloss": "press into a narrow place: hem in, urge; straits, distress; (apart) pour out; pillar",
+  "summary": "To press into a narrow place, where there is no room. Ugaritic has the verb “put pressure on” and a noun for a hard situation; Aramaic and Arabic have “be narrow, be in distress”. Job shows the picture: Elihu sets the constraint against “a broad place” (Job 36:16). An army presses a city in siege (Deu 28:53; Isa 29:2), Delilah presses Samson with words, and Elihu’s own words press him from within (Jdg 16:16; Job 32:18). The nouns are the narrow place itself: straits, out of which Yahweh brings those who cry to him (Psa 107:28).\n\n“Pour out” stands once, of a whispered prayer in distress (Isa 26:16). It may be a prayer pressed out of them, but the form is also near יָצַק “pour”. The pillar (1Sa 2:8; 14:5) is not explained by pressing.",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "r.bh.aa"
       ],
       "pos": "verb",
-      "gloss": "press, bring into straits",
+      "gloss": "press, hem in, constrain",
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "press, constrain",
+          "gloss": "press, hem in, urge",
           "senses": [
             {
               "id": "hem-in-oppress",
               "gloss": "hem in, oppress",
-              "definition": "A siege cuts off a city’s provisions. Isaiah also describes fear of an oppressor.",
+              "definition": "To press someone so hard that he has no way out, as a besieging enemy or an oppressor does.",
               "evidence": [
                 {
                   "ref": "Deu.28.53",
@@ -41,7 +41,7 @@
             {
               "id": "urge-insistently",
               "gloss": "urge insistently",
-              "definition": "Delilah presses Samson daily with words. Elihu feels compelled by the words within him.",
+              "definition": "To press someone to act or speak: Delilah with her words day after day, and Elihu’s own spirit, full of words.",
               "evidence": [
                 {
                   "ref": "Jdg.16.16",
@@ -68,11 +68,12 @@
       ],
       "pos": "noun",
       "gloss": "distress, straits",
+      "summary": "The narrow place a person is pressed into; always of trouble.",
       "senses": [
         {
           "id": "distress-straits",
           "gloss": "distress, straits",
-          "definition": "The psalmist asks for release from his troubles. Psalm 107 repeats the pattern of calling to Yahweh and being brought out of straits.",
+          "definition": "The tight place of trouble, out of which a person cries to Yahweh and is brought.",
           "evidence": [
             {
               "ref": "Psa.25.17",
@@ -102,12 +103,12 @@
         "r.bh.ae"
       ],
       "pos": "noun",
-      "gloss": "straits, pressure",
+      "gloss": "straits, distress",
       "senses": [
         {
           "id": "straits-pressure",
           "gloss": "straits, pressure",
-          "definition": "An enemy’s siege reduces a city to desperate straits. Distressed people gather around David.",
+          "definition": "The state of being hard pressed: a city in siege, and the men in distress who gathered to David.",
           "evidence": [
             {
               "ref": "Deu.28.53",
@@ -134,12 +135,12 @@
         "r.bh.ad"
       ],
       "pos": "noun",
-      "gloss": "constraint",
+      "gloss": "constraint, narrowness",
       "senses": [
         {
           "id": "constraint",
           "gloss": "constraint",
-          "definition": "Elihu contrasts the tight place with a broad space free of constraint.",
+          "definition": "Lack of room, the opposite of a broad place; so the gloom of a land that is hard pressed.",
           "evidence": [
             {
               "ref": "Job.36.16",
@@ -163,12 +164,12 @@
         "r.bh.ab"
       ],
       "pos": "noun",
-      "gloss": "pressure",
+      "gloss": "pressure, distress",
       "senses": [
         {
           "id": "pressure",
           "gloss": "pressure",
-          "definition": "Daniel describes rebuilding in times of pressure.",
+          "definition": "Distress, said of the times in which Jerusalem is rebuilt.",
           "evidence": [
             {
               "ref": "Dan.9.25",
@@ -194,7 +195,7 @@
         {
           "id": "anguish",
           "gloss": "anguish",
-          "definition": "Dread and calamity come upon those who have rejected wisdom, bringing distress and anguish.",
+          "definition": "Distress that closes in, always beside צָרָה “trouble”: what comes on those who refused wisdom, and the hard land of the Negev.",
           "evidence": [
             {
               "ref": "Pro.1.27",
@@ -220,6 +221,7 @@
       ],
       "pos": "verb",
       "gloss": "pour out",
+      "summary": "Once. It may be “press out”, from the verb “press”, or belong with יָצַק “pour”; the verse does not settle it.",
       "stems": [
         {
           "stem": "qal",
@@ -228,7 +230,7 @@
             {
               "id": "pour-out",
               "gloss": "pour out",
-              "definition": "Isaiah pictures people pouring out a whispered prayer under discipline.",
+              "definition": "To pour out, or press out, a whispered prayer under Yahweh’s discipline.",
               "evidence": [
                 {
                   "ref": "Isa.26.16",
@@ -248,11 +250,12 @@
       ],
       "pos": "noun",
       "gloss": "pillar, support",
+      "summary": "How it goes with pressing is not shown.",
       "senses": [
         {
           "id": "pillar-support",
           "gloss": "pillar, support",
-          "definition": "Hannah speaks of the pillars of the earth. A rocky prominence stands like a pillar north of the pass.",
+          "definition": "A pillar: those of the earth, on which Yahweh has set the world, and a crag standing up like one beside the pass.",
           "evidence": [
             {
               "ref": "1Sa.2.8",
@@ -383,5 +386,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal.\n\nCognates (2026-12-28): none was found for “pour out” or “pillar”."
+  "note": "The relation of “pour” and “pillar” to “press” is uncertain. Spellings in metal casting also belong to יצק; 1 Kings 7:23 describes an object cast in metal.\n\nCognates (2026-12-28): none was found for “pour out” or “pillar”.\n\nRoot idea (2026-12-29): narrowness is the picture in the cognates, and Job 36:16 shows it in scripture. Isa 26:16 is offered as “press out” only as a possibility; pillar is left open (lead: יצק “cast”)."
 }

@@ -3,15 +3,16 @@
   "root": "צנפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "turban, wrap",
-  "summary": "The high priest's head covering on which the gold plate is fastened. The verb describes winding the turban around the head.",
+  "updated": "2026-12-29",
+  "gloss": "wind round: wrap a turban; turban; a tight winding",
+  "summary": "To wind something round and round. Aaron winds the linen turban on his head (Lev 16:4), and Shebna is to be wound up like a ball and thrown into a broad land (Isa 22:18). The two words for a turban name it as the thing wound: מִצְנֶפֶת is the high priest’s, with the gold plate fastened to it, and צָנִיף is a turban of honour (Job 29:14; Isa 62:3; Zec 3:5). Mandaic has the same verb for turning about and rolling round.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מִצְנֶפֶת",
       "pos": "noun",
       "gloss": "turban",
+      "summary": "The thing wound on: a length of linen wrapped round the head (Lev 16:4).",
       "bdb": [
         "r.cu.ad"
       ],
@@ -49,19 +50,19 @@
       "word_id": 1,
       "lemma": "צָנַף",
       "pos": "verb",
-      "gloss": "wind around",
+      "gloss": "wind round, wrap",
       "bdb": [
         "r.cu.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "wind around",
+          "gloss": "wind round, wrap",
           "senses": [
             {
               "id": "wind-around",
-              "gloss": "wind around",
-              "definition": "To wrap a length of cloth around oneself. Aaron winds the linen turban around his head as he dresses for service.",
+              "gloss": "wind round, wrap",
+              "definition": "To wind a length of cloth round, as Aaron does the linen turban on his head. Isaiah says it of a man wound up like a ball to be thrown (Isa 22:18).",
               "evidence": [
                 {
                   "ref": "Lev.16.4",
@@ -81,6 +82,7 @@
       "lemma": "צָנִיף",
       "pos": "noun",
       "gloss": "turban",
+      "summary": "The thing wound on, as מִצְנֶפֶת, but not only the high priest’s.",
       "bdb": [
         "r.cu.ab"
       ],
@@ -89,7 +91,7 @@
         {
           "id": "turban-in-job",
           "gloss": "turban",
-          "definition": "A headdress wound around the head. Job pictures himself wearing justice as a robe and turban.",
+          "definition": "A headdress wound round the head and worn as a mark of honour. Job says that justice was his robe and turban.",
           "evidence": [
             {
               "ref": "Job.29.14",
@@ -115,7 +117,7 @@
         {
           "id": "tight-winding",
           "gloss": "tight winding",
-          "definition": "The action of winding something up for a throw. Shebna is pictured as a ball hurled into a broad land.",
+          "definition": "A winding up into a tight roll, like a ball ready to be thrown: so Shebna is to be hurled into a broad land.",
           "evidence": [
             {
               "ref": "Isa.22.18",
@@ -196,5 +198,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): the act is plain in both verses with the verb. The Arabic and Geʿez words for a garment’s border show no winding and were not used."
 }

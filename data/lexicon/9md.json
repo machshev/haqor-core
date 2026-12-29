@@ -3,16 +3,16 @@
   "root": "צמד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [],
-  "gloss": "bind together, pair, fitting",
-  "summary": "A pair of oxen pull together and a bracelet fastens around an arm. Israel binds itself to Baal Peor. Psalm 50 accuses a speaker whose tongue couples words of deceit.",
+  "gloss": "yoke, bind fast to: a yoked pair; join oneself to; bracelet; fastened cover",
+  "summary": "To yoke, to bind one thing fast to another. The oldest cognates are words of the yoke: Akkadian ṣamādu “harness”, Ugaritic ṣmd “pair”, Sabaic ḍmd “yokes of oxen”. So צֶמֶד is a pair of oxen under one yoke, and then the land such a pair can plough (1Ki 19:19; Isa 5:10).\n\nIsrael “was yoked” to Baal Peor (Num 25:3; Psa 106:28), Joab’s sword was strapped to his waist (2Sa 20:8), and the tongue in Psalm 50 harnesses deceit, putting it together for use (Psa 50:19). צָמִיד is what is bound on: the bracelet round the arm, and the cover tied down on a vessel with a cord (Num 19:15). The cover fits the idea well, but an Arabic word for a flask’s stopper has another first sound, so it may have come from another root.",
   "words": [
     {
       "word_id": 0,
       "lemma": "צֶמֶד",
       "pos": "noun",
-      "gloss": "yoked pair, land ploughed by a team",
+      "gloss": "yoked pair; the land a pair can plough",
       "bdb": [
         "r.ci.ab"
       ],
@@ -21,7 +21,7 @@
         {
           "id": "yoked-pair-land-ploughed",
           "gloss": "yoked pair, land ploughed by a team",
-          "definition": "Elisha is ploughing behind twelve pairs of oxen. The same measure of working capacity describes an area of cultivated land.",
+          "definition": "Two animals working under one yoke, as the oxen Elisha ploughed with; and, as a measure, the area of land such a pair can plough.",
           "evidence": [
             {
               "ref": "1Ki.19.19",
@@ -53,6 +53,7 @@
       "lemma": "צָמִיד",
       "pos": "noun",
       "gloss": "bracelet; fastened cover",
+      "summary": "What is bound on: a band round the arm, or a cover tied down over the mouth of a vessel.",
       "bdb": [
         "r.ci.ac"
       ],
@@ -61,7 +62,7 @@
         {
           "id": "bracelet",
           "gloss": "bracelet",
-          "definition": "The servant places two gold bands on Rebekah’s arms. The ornaments are distinguished from the ring put on her nose.",
+          "definition": "A band worn round the arm, as the two of gold put on Rebekah’s arms.",
           "evidence": [
             {
               "ref": "Gen.24.22",
@@ -80,7 +81,7 @@
         {
           "id": "fastened-cover",
           "gloss": "fastened cover",
-          "definition": "A vessel without a cover bound down upon it stands open to defilement.",
+          "definition": "A cover tied down over the mouth of a vessel. A vessel without one stands open, and is unclean in the tent where a man has died.",
           "evidence": [
             {
               "ref": "Num.19.15",
@@ -100,19 +101,19 @@
       "word_id": 2,
       "lemma": "צָמַד",
       "pos": "verb",
-      "gloss": "attach, fasten",
+      "gloss": "bind to, join oneself to, fasten",
       "bdb": [
         "r.ci.aa"
       ],
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "attach oneself",
+          "gloss": "be yoked to, join oneself to",
           "senses": [
             {
               "id": "attach-oneself",
               "gloss": "attach oneself",
-              "definition": "Israel attaches itself to Baal Peor, eating the sacrifices and bowing down.",
+              "definition": "To bind oneself to another as if under one yoke: Israel to Baal Peor, by eating the sacrifices and bowing down.",
               "evidence": [
                 {
                   "ref": "Num.25.2",
@@ -132,12 +133,12 @@
         },
         {
           "stem": "pual",
-          "gloss": "be fastened",
+          "gloss": "be strapped on",
           "senses": [
             {
               "id": "be-fastened",
               "gloss": "be fastened",
-              "definition": "Joab’s sword is fastened at his waist.",
+              "definition": "To be strapped in place, of a sword on a man’s waist.",
               "evidence": [
                 {
                   "ref": "2Sa.20.8",
@@ -149,12 +150,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "frame, join together",
+          "gloss": "harness, put together",
           "senses": [
             {
               "id": "frame-join-together",
               "gloss": "frame, join together",
-              "definition": "In the accusation of Psalm 50 the mouth gives itself to evil and the tongue puts deceit together.",
+              "definition": "To put together, as one harnesses a team: the tongue that sets deceit to work.",
               "evidence": [
                 {
                   "ref": "Psa.50.19",
@@ -329,5 +330,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The fastened cover and the bracelet share an apparent idea of binding. Psalm 50 supplies the only hiphil use and its exact image is less certain.\n\nMerged 2026-12-28: צָמִיד is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: r.ci.ad."
+  "note": "The fastened cover and the bracelet share an apparent idea of binding. Psalm 50 supplies the only hiphil use and its exact image is less certain.\n\nMerged 2026-12-28: צָמִיד is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: r.ci.ad.\n\nRoot idea (2026-12-29): the yoke is the oldest attested meaning in Akkadian, Ugaritic, Sabaic and Geʿez, and Num 25:3 reads naturally from it. The cover (Arabic ṣimād, with ṣ not ṣ́) is left open as a possible second root."
 }

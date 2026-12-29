@@ -3,15 +3,16 @@
   "root": "צנע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "modest, humble",
-  "summary": "Unassuming in one's conduct. Wisdom is found among the modest, while pride brings disgrace.",
+  "updated": "2026-12-29",
+  "gloss": "hold oneself back: be modest, walk humbly; (Syriac) plot, device",
+  "summary": "To hold oneself back, not putting oneself forward. Proverbs sets the צְנוּעִים against presumption: with it comes disgrace, but with the modest is wisdom (Pro 11:2). Micah uses the verb of the way a man is to walk with his God (Mic 6:8). Jewish Aramaic has the same adjective, “reserved, modest in conduct”.\n\nThe Peshitta’s words are of craft: Pharaoh plotted against the fathers, and the false accuser has his devices (Act 7:19; Eph 6:11). A plotter keeps back what he intends, but that link is only an inference, and the Syriac words may stand apart.",
   "words": [
     {
       "word_id": 0,
       "lemma": "צָנוּעַ",
       "pos": "adjective",
       "gloss": "modest, humble",
+      "summary": "The one who does not put himself forward, the opposite of the presumptuous.",
       "bdb": [
         "r.ct.ab"
       ],
@@ -19,7 +20,7 @@
         {
           "id": "modest-humble",
           "gloss": "modest, humble",
-          "definition": "Unassuming in one's conduct. Wisdom is found among the modest, while pride brings disgrace.",
+          "definition": "Reserved in one’s conduct, not putting oneself forward; the opposite of the presumptuous, and the company in which wisdom is found.",
           "evidence": [
             {
               "ref": "Pro.11.2",
@@ -36,19 +37,19 @@
       "word_id": 1,
       "lemma": "צָנַע",
       "pos": "verb",
-      "gloss": "act humbly",
+      "gloss": "act modestly, humbly",
       "bdb": [
         "r.ct.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "act humbly",
+          "gloss": "act modestly, humbly",
           "senses": [
             {
               "id": "act-humbly",
               "gloss": "act humbly",
-              "definition": "Conduct oneself with humility. The infinitive הַצְנֵעַ describes how one is to walk with God alongside doing justice and loving kindness.",
+              "definition": "To conduct oneself with humility, not putting oneself forward. The infinitive הַצְנֵעַ describes how one is to walk with God, beside doing justice and loving kindness.",
               "evidence": [
                 {
                   "ref": "Mic.6.8",
@@ -69,6 +70,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "plot",
+      "summary": "How the Syriac craft goes with the Hebrew modesty is not shown.",
       "stems": [
         {
           "stem": "ethpaal",
@@ -77,7 +79,7 @@
             {
               "id": "syriac-plot",
               "gloss": "plot",
-              "definition": "To devise a scheme against someone. Stephen describes the Egyptian ruler’s dealings with the Israelites.",
+              "definition": "To devise a scheme against someone, as Pharaoh did against Israel in Egypt.",
               "evidence": [
                 {
                   "ref": "Act.7.19",
@@ -99,6 +101,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "device, trick",
+      "summary": "It goes with the Syriac verb “plot”, not directly with the Hebrew modesty.",
       "senses": [
         {
           "id": "syriac-device",
@@ -185,5 +188,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): rests on Pro 11:2 and Jewish Aramaic. Lead to check: the later Hebrew hiphil “put away, hide”, which would join reserve and craft in “keep back, hide”; it is not among the entry’s cognates. Geʿez firmness and Arabic making were rejected."
 }

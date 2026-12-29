@@ -3,13 +3,13 @@
   "root": "צמת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "destruction",
     "land"
   ],
-  "gloss": "destroy, cut off, finality",
-  "summary": "The streams in Job cease to flow, defeated enemies cease to threaten the king, and a property sale can become final. Each passage specifies what comes to an end.",
+  "gloss": "make a final end of: destroy, cut off; vanish; finality, for ever",
+  "summary": "To bring something to a final end, so that it does not come back. Ugaritic ṣmt is “destroy” and Geʿez has “extinguish, root out”; the Akkadian deeds of Ugarit use the same consonants for property sold and made over. Hebrew has both sides. The verb makes an end of enemies, or of a life (Psa 18:41; Lam 3:53), and streams vanish from their place in the heat (Job 6:17). The noun is the finality of a sale: land may not be sold לִצְמִתֻת, beyond recovery, because it is Yahweh’s, but a house in a walled town may pass so if it is not redeemed within the year (Lev 25:23, 30).",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "r.cn.aa"
       ],
       "pos": "verb",
-      "gloss": "cut off, bring to an end",
+      "gloss": "make an end of, destroy; vanish",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "cut off",
+          "gloss": "make an end of",
           "senses": [
             {
               "id": "cut-off",
-              "gloss": "cut off",
-              "definition": "The speaker describes attackers cutting off his life in a pit and casting a stone upon him.",
+              "gloss": "make an end of",
+              "definition": "To put an end to a life: the speaker’s enemies would finish him in a pit, casting a stone upon him.",
               "evidence": [
                 {
                   "ref": "Lam.3.53",
@@ -39,12 +39,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be cut off, disappear",
+          "gloss": "be brought to an end, vanish",
           "senses": [
             {
               "id": "be-cut-off-disappear",
               "gloss": "be cut off, disappear",
-              "definition": "Seasonal streams disappear when the weather grows hot. Job also uses the verb in his difficult statement about darkness.",
+              "definition": "To come to an end and be gone, as seasonal streams vanish in the heat. Job also uses it of himself before the darkness, in a hard verse.",
               "evidence": [
                 {
                   "ref": "Job.6.17",
@@ -59,12 +59,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "consume",
+          "gloss": "consume, wear out",
           "senses": [
             {
               "id": "consume",
               "gloss": "consume",
-              "definition": "The psalmist says that zeal consumes him because his adversaries forget God’s words.",
+              "definition": "To use a person up: the psalmist’s zeal makes an end of him, because his adversaries forget God’s words.",
               "evidence": [
                 {
                   "ref": "Psa.119.139",
@@ -76,12 +76,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "destroy",
+          "gloss": "make an end of, destroy",
           "senses": [
             {
               "id": "destroy",
               "gloss": "destroy",
-              "definition": "The king says that he has destroyed those who hated him. Elsewhere the psalmist asks God to bring enemies to an end.",
+              "definition": "To make an end of enemies, so that they threaten no more. The king says that he has done it; elsewhere it is asked of God, or God does it.",
               "evidence": [
                 {
                   "ref": "Psa.18.41",
@@ -114,11 +114,12 @@
       ],
       "pos": "noun",
       "gloss": "permanence, finality",
+      "summary": "Always with לְ, of a sale that is final: what is sold so is not redeemed and does not return in the Jubilee.",
       "senses": [
         {
           "id": "permanence-finality",
           "gloss": "permanence, finality",
-          "definition": "Land may not be sold in perpetuity because it belongs to Yahweh. The law treats a house in a walled town differently after its redemption period expires.",
+          "definition": "The finality of a sale that cannot be undone. Land may not be sold so, because it is Yahweh’s; a house in a walled town may be, once its year of redemption has passed.",
           "evidence": [
             {
               "ref": "Lev.25.23",
@@ -210,5 +211,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Arabic verb ṣamata concerns silence. It supplies insufficient evidence for a historical link to the Hebrew verb of destruction. The place name Zin and the word for flocks have different consonants."
+  "note": "The Arabic verb ṣamata concerns silence. It supplies insufficient evidence for a historical link to the Hebrew verb of destruction. The place name Zin and the word for flocks have different consonants.\n\nRoot idea (2026-12-29): the Akkadian of Ugarit joins the legal noun to the verb. Silencing (Arabic ṣamata, possible only) was weighed and rejected: no use shows it."
 }

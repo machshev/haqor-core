@@ -3,15 +3,16 @@
   "root": "צפח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "wafer",
-  "summary": "A food made with honey used to describe the taste of manna.",
+  "updated": "2026-12-29",
+  "gloss": "broad and flat: a wafer; (tie not shown) jug; (Syriac) fall upon, snare",
+  "summary": "To be broad and flat. Geʿez has the noun “breadth”, and Arabic names a flat stone or a metal plate from these consonants. The wafer of Exo 16:31 would be the flat cake. That is an inference from the cognates, as the verse speaks only of its taste.\n\nThe jug, צַפַּחַת, held water on a journey, or a little oil (1Sa 26:11; 1Ki 17:12). It may have been a flat flask, but nothing in scripture gives its shape. The Peshitta’s verb and noun in Luk 21:35 are of the day that falls like a snare on all who live on the face of the earth; how they go with breadth is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "צְפִיחִת",
       "pos": "noun",
       "gloss": "wafer",
+      "summary": "A thin, flat cake, if the cognates are a guide; the verse itself tells only of the taste.",
       "bdb": [
         "r.dh.ac"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "wafer",
           "gloss": "wafer",
-          "definition": "A food made with honey used to describe the taste of manna.",
+          "definition": "A thin cake eaten with honey, to which the taste of manna is likened.",
           "evidence": [
             {
               "ref": "Exo.16.31",
@@ -38,6 +39,7 @@
       "lemma": "צַפַּחַת",
       "pos": "noun",
       "gloss": "jug",
+      "summary": "A flat shape is possible but not shown.",
       "gender": "f",
       "bdb": [
         "r.dh.ab"
@@ -46,7 +48,7 @@
         {
           "id": "jug",
           "gloss": "jug",
-          "definition": "A portable vessel for water. David takes Saul’s jug and spear from beside his head and later shows that both are missing.",
+          "definition": "A small vessel that can be carried: Saul’s for water, kept by his head as he slept, and the widow’s for oil.",
           "evidence": [
             {
               "ref": "1Sa.26.11",
@@ -78,6 +80,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "fall upon",
+      "summary": "Its tie to the Hebrew words is not shown.",
       "stems": [
         {
           "stem": "peal",
@@ -86,7 +89,7 @@
             {
               "id": "syriac-peal-fall-upon",
               "gloss": "fall upon",
-              "definition": "To overtake suddenly. The day comes upon the inhabitants of the earth like a snare.",
+              "definition": "To come down on someone suddenly, as a snare does; so the day comes on all who live on the earth.",
               "evidence": [
                 {
                   "ref": "Luk.21.35",
@@ -104,6 +107,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "snare",
+      "summary": "It belongs to the Syriac verb beside it in Luk 21:35; its tie to the Hebrew words is not shown.",
       "senses": [
         {
           "id": "syriac-snare",
@@ -192,5 +196,6 @@
       "note": "It names a measurement and no object, so it is named on no word. With the Arabic it shows the root meaning broad."
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): broadness rests on Geʿez and Arabic, with no older witness. The jug’s cognates are possible only, so the tie is left open."
 }

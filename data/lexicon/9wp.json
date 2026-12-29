@@ -3,13 +3,13 @@
   "root": "צופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "food",
     "water"
   ],
-  "gloss": "honeycomb, float, overflow",
-  "summary": "A honeycomb supplies an image of pleasant speech. The verb describes water surging over people or an object brought to the surface.",
+  "gloss": "flow over the top, float; outflow; honeycomb",
+  "summary": "To rise and flow over the top. Water closes over a man’s head (Lam 3:54), and Yahweh makes the sea flow over Egypt’s army (Deu 11:4). What comes up to the top of the water floats, as the lost iron did (2Ki 6:6). Mandaic has both meanings in the one verb, “overflow” and “float”, and Aramaic has “rise to the surface”. צָפָה is what flows out, Pharaoh’s blood soaking the land (Ezk 32:6).\n\nThe honeycomb, צוּף, may be named from its honey flowing over, for Psa 19:11 speaks of what drips from the combs. This is a reading of the words; no cognate has the honeycomb.",
   "words": [
     {
       "word_id": 0,
@@ -19,11 +19,12 @@
       ],
       "pos": "noun",
       "gloss": "honeycomb",
+      "summary": "It may be the comb overflowing with honey, but the tie to the verb is an inference.",
       "senses": [
         {
           "id": "honeycomb",
           "gloss": "honeycomb",
-          "definition": "Pleasant words are likened to a comb of honey. Psalm 19 speaks of the honey that comes from combs.",
+          "definition": "The comb filled with honey. Pleasant words are like it, and Yahweh’s judgments are sweeter than what drips from it.",
           "evidence": [
             {
               "ref": "Psa.19.11",
@@ -44,7 +45,7 @@
         "r.be.aa"
       ],
       "pos": "verb",
-      "gloss": "overflow, float",
+      "gloss": "flow over; float",
       "stems": [
         {
           "stem": "qal",
@@ -53,7 +54,7 @@
             {
               "id": "flow-over",
               "gloss": "flow over",
-              "definition": "The sufferer remembers water flowing over his head.",
+              "definition": "Of water, to rise and close over someone’s head.",
               "evidence": [
                 {
                   "ref": "Lam.3.54",
@@ -65,12 +66,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "cause to overflow or float",
+          "gloss": "make flow over; make float",
           "senses": [
             {
               "id": "cause-to-overflow-or",
-              "gloss": "cause to overflow or float",
-              "definition": "Yahweh brings water over Egypt’s army. Elisha causes the lost iron to float.",
+              "gloss": "make flow over; make float",
+              "definition": "To bring water over the top of something, as Yahweh did the sea over Egypt’s army; or to bring a thing up to the top of the water, as Elisha did the iron.",
               "evidence": [
                 {
                   "ref": "Deu.11.4",
@@ -97,11 +98,12 @@
       ],
       "pos": "noun",
       "gloss": "outflow",
+      "summary": "What flows out, from the verb.",
       "senses": [
         {
           "id": "outflow",
           "gloss": "outflow",
-          "definition": "Ezekiel describes the land drinking the outflow of Pharaoh’s blood.",
+          "definition": "What flows out and soaks the land: Pharaoh’s blood, as far as the mountains.",
           "evidence": [
             {
               "ref": "Ezk.32.6",
@@ -148,5 +150,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The honeycomb and flotation passages establish distinct uses. Their historical relationship is uncertain."
+  "note": "The honeycomb and flotation passages establish distinct uses. Their historical relationship is uncertain.\n\nRoot idea (2026-12-29): flowing over and floating are joined by Mandaic. The honeycomb has no cognate and rests on Psa 19:11 only."
 }
