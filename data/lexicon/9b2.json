@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "צבא",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "war",
     "army",
@@ -48,7 +48,8 @@
       "cognate_ids": [
         "sab-dba",
         "phn-sba",
-        "akk-sabu"
+        "akk-sabu",
+        "gez-saba"
       ],
       "summary": "Nearly five hundred uses: half of them in the title יַהְוֶה צְבָאוֹת, most of the rest of an army or of the host of the heavens. The noun names the body that is mustered, the campaign it goes on, and any service done under orders.",
       "senses": [
@@ -691,7 +692,8 @@
         "r.ac.aa"
       ],
       "cognate_ids": [
-        "sab-dba"
+        "sab-dba",
+        "gez-saba"
       ],
       "summary": "Fourteen uses, the verb of the noun: to do what a host does, go out against an enemy or serve one’s appointed duty.",
       "stems": [
@@ -808,7 +810,8 @@
       "cognate_ids": [
         "akk-sabu-wish",
         "ar-saba",
-        "arc-tsevei"
+        "arc-tsevei",
+        "mand-sba"
       ],
       "summary": "Daniel’s Aramaic verb “wish, will”. It shares the spelling צבא but not the meaning: its cognates (Akkadian ṣabû, Arabic ṣabā, with ṣ) belong to a root ending in a weak letter, ṣbw/ṣby, and the Aramaic spelling with א is the usual merging of such verbs in Aramaic. Its tie to the root “host” is therefore not shown; it stays in this entry by its spelling. The Peshitta’s ܨܒܐ (ṣbā), its usual word for θέλω “will, wish”: the same word as Daniel’s צְבָא.",
       "stems": [
@@ -957,7 +960,8 @@
       "gloss": "will, desire",
       "cognate_ids": [
         "akk-sabu-wish",
-        "arc-tsevei"
+        "arc-tsevei",
+        "mand-sba"
       ],
       "summary": "The Peshitta’s ܨܒܝܢܐ (ṣebyānā), the noun of ܨܒܐ: will, for θέλημα.",
       "senses": [
@@ -1212,6 +1216,41 @@
         }
       ],
       "origin": "will"
+    },
+    {
+      "id": "gez-saba",
+      "lang": "gez",
+      "form": "ጸብአ፣ ጸብእ",
+      "translit": "ṣabʾa, ṣabʾ",
+      "gloss": "wage war, attack; (noun) war, battle",
+      "relation": "cognate",
+      "note": "Also written ፀብአ, with the letter that answers to the ḍ of Sabaic ḍbʾ.",
+      "origin": "host",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸብአ I, 1 Samuel 8:20 (TraCES L471757337dee4bcabd56855c940e58a8); ጸብእ (TraCES L8afa14032fc8432ebf27e11b639df660)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L471757337dee4bcabd56855c940e58a8"
+        }
+      ]
+    },
+    {
+      "id": "mand-sba",
+      "lang": "arc",
+      "form": "ࡑࡁࡀ",
+      "translit": "ṢBA",
+      "gloss": "Mandaic: will, wish, desire; please",
+      "relation": "cognate",
+      "origin": "will",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 388, ṢBA I (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [

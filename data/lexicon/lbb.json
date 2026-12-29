@@ -3,7 +3,7 @@
   "created": "2026-11-15",
   "root": "לבב",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "heart",
@@ -35,7 +35,8 @@
         "gez-lebb",
         "ar-lubb",
         "arc-libba",
-        "syc-lebba"
+        "syc-lebba",
+        "mand-liba"
       ],
       "summary": "The shorter and commoner form, about 600 times, with suffixes לִבִּי, לִבּוֹ. Both forms are used with no difference of meaning, sometimes in one verse (Isa 6:10; Ecc 9:3; 1Ch 12:39); Deuteronomy, Joshua, Chronicles and Daniel mostly write לֵבָב, while Exodus, Proverbs, Ecclesiastes, Jeremiah and Ezekiel mostly write לֵב. It is seldom plural: a people has “a heart” (Jos 14:8; 2Sa 15:13).",
       "senses": [
@@ -324,7 +325,9 @@
             "ar-lubb",
             "ar-labba",
             "arc-libba",
-            "syc-lebba"
+            "syc-lebba",
+            "mand-liba",
+            "gez-labbawa"
           ],
           "evidence": [
             {
@@ -1104,7 +1107,8 @@
             "akk-libbu",
             "ar-lubb",
             "gez-lebb",
-            "arc-libba"
+            "arc-libba",
+            "mand-liba"
           ],
           "evidence": [
             {
@@ -1792,7 +1796,8 @@
         "gez-lebb",
         "ar-lubb",
         "arc-libba",
-        "syc-lebba"
+        "syc-lebba",
+        "mand-liba"
       ],
       "summary": "The longer form, about 250 times, with the same range as לֵב and often beside it. It is the form of “with all your heart and with all your being” in Deuteronomy and of the “whole heart” (לֵבָב שָׁלֵם) of Kings and Chronicles. Its plural לְבָבוֹת is found once (1Ch 28:9).",
       "senses": [
@@ -1970,7 +1975,9 @@
             "ar-lubb",
             "ar-labba",
             "arc-libba",
-            "syc-lebba"
+            "syc-lebba",
+            "mand-liba",
+            "gez-labbawa"
           ],
           "evidence": [
             {
@@ -2478,7 +2485,8 @@
             "akk-libbu",
             "ar-lubb",
             "gez-lebb",
-            "arc-libba"
+            "arc-libba",
+            "mand-liba"
           ],
           "evidence": [
             {
@@ -2920,7 +2928,8 @@
         "sem-lb",
         "gez-lebb",
         "arc-libba",
-        "syc-lebba"
+        "syc-lebba",
+        "mand-liba"
       ],
       "summary": "Daniel’s Aramaic, seven times (Dan 2:30; 4:13 twice; 5:20, 21, 22; 7:4), all of kings and of the beasts that stand for kingdoms.",
       "senses": [
@@ -2955,7 +2964,8 @@
             "phn-lb",
             "gez-lebb",
             "arc-libba",
-            "syc-lebba"
+            "syc-lebba",
+            "mand-liba"
           ],
           "evidence": [
             {
@@ -3015,7 +3025,8 @@
         "sem-lb",
         "gez-lebb",
         "arc-libba",
-        "syc-lebba"
+        "syc-lebba",
+        "mand-liba"
       ],
       "summary": "The shorter Aramaic form, once, with a suffix (בְּלִבִּי, Dan 7:28). One use, fixed by its context and by the Hebrew and Syriac idiom of keeping a matter in the heart.",
       "senses": [
@@ -3055,7 +3066,8 @@
         "akk-libbu",
         "arc-libba",
         "syc-lebba",
-        "gez-lebb"
+        "gez-lebb",
+        "mand-liba"
       ],
       "summary": "A feminine form found once in the singular (לִבָּתֵךְ, Ezk 16:30). The plural לִבּוֹת, six times (Psa 7:10; 125:4; Pro 15:11; 17:3; 21:2; 24:12), is counted under this key but may as well be the plural of לֵב, which has no other; almost all are of Yahweh trying hearts.",
       "senses": [
@@ -3116,7 +3128,8 @@
           "stem": "niphal",
           "gloss": "get a heart, get understanding",
           "cognate_ids": [
-            "ar-labba"
+            "ar-labba",
+            "gez-labbawa"
           ],
           "senses": [
             {
@@ -3248,7 +3261,8 @@
         "akk-libbu",
         "uga-lb",
         "phn-lb",
-        "gez-lebb"
+        "gez-lebb",
+        "mand-liba"
       ],
       "summary": "The Peshitta’s ܠܒܐ (lebbā), 168 times in the New Testament, its word for καρδία, with the Hebrew word’s whole range: thought, will, feeling, conscience, and the midst of the earth.",
       "senses": [
@@ -3949,6 +3963,36 @@
         {
           "source": "sedra",
           "locator": "lexemes 1619 LBA (heart), 1618 LBB (encourage), 1620 LOBBA (encouragement; heartiness), root 948 LB"
+        }
+      ]
+    },
+    {
+      "id": "mand-liba",
+      "lang": "arc",
+      "form": "ࡋࡉࡁࡀ",
+      "translit": "liba",
+      "gloss": "Mandaic: heart, mind, thought; centre, middle part, pith",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 234, liba (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-labbawa",
+      "lang": "gez",
+      "form": "ለበወ",
+      "translit": "labbawa",
+      "gloss": "take in with the mind, understand, perceive",
+      "relation": "cognate",
+      "note": "A verb made from ləbb “heart”, as the Hebrew verb is made from לֵב.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ለበወ, Psalm 5:1 and Daniel 9:23 (TraCES Ldaef50a7325a448bad3fa139184ad2b6)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Ldaef50a7325a448bad3fa139184ad2b6"
         }
       ]
     }

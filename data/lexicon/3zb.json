@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "עזב",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "leaving",
     "forsaking",
@@ -911,7 +911,8 @@
       "cognate_ids": [
         "sab-adhab",
         "uga-adb",
-        "gez-azzaba"
+        "gez-azzaba",
+        "phn-zbt"
       ],
       "summary": "A second verb spelled עזב, of rebuilding Jerusalem’s wall. Only Neh 3:8 and 3:34 are clear, and Exo 23:5 may be a third. Sabaic ʿḏb “repair” and Ugaritic ʿdb “prepare, set” share the sense. Whether it is at root the same verb as “leave” is not known: Sabaic’s ḏ matches the ḏ Arabic shows for “leave, quit” (see the cognates), but nothing in the text links the two senses.",
       "stems": [
@@ -1040,7 +1041,9 @@
       "gloss": "deliver, rescue",
       "summary": "Biblical Aramaic, nine times in Daniel. It is the Akkadian causative of ezēbu, šūzubu “cause to leave (danger), save”, borrowed into Aramaic: “leave” made to happen, so “bring out safe”.",
       "cognate_ids": [
-        "akk-shuzubu"
+        "akk-shuzubu",
+        "mand-shauzib",
+        "arc-shezev"
       ],
       "stems": [
         {
@@ -1097,7 +1100,9 @@
       "gloss": "deliver; (eshtaphal) escape, be saved",
       "summary": "The Peshitta’s form of the same borrowed verb, in the New Testament.",
       "cognate_ids": [
-        "akk-shuzubu"
+        "akk-shuzubu",
+        "mand-shauzib",
+        "arc-shezev"
       ],
       "stems": [
         {
@@ -1162,7 +1167,9 @@
       "gender": "m",
       "gloss": "deliverance",
       "cognate_ids": [
-        "akk-shuzubu"
+        "akk-shuzubu",
+        "mand-shauzib",
+        "arc-shezev"
       ],
       "senses": [
         {
@@ -1330,6 +1337,51 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000665 ʿzb [help] V: Ge’ez ʿazzaba [assist]"
+        }
+      ]
+    },
+    {
+      "id": "mand-shauzib",
+      "lang": "arc",
+      "form": "ࡔࡅࡆࡁ",
+      "translit": "ŠWZB",
+      "gloss": "Mandaic: save, free, rescue",
+      "relation": "loan",
+      "note": "Borrowed, as the other Aramaic forms are, from Akkadian ušēzib.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 454, ŠWZB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shezev",
+      "lang": "arc",
+      "form": "שֵׁיזֵב",
+      "translit": "šēzēḇ",
+      "gloss": "release, save",
+      "relation": "loan",
+      "note": "The same loan from Akkadian in Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שֵׁיזֵב (U00843), Targum of Exodus 2:19"
+        }
+      ]
+    },
+    {
+      "id": "phn-zbt",
+      "lang": "phn",
+      "form": "𐤏𐤆𐤁𐤕",
+      "translit": "ʿzbt",
+      "gloss": "Punic: perhaps arranged in order",
+      "relation": "possible",
+      "note": "The meaning is uncertain. It is said of names set down in order, and goes with Ugaritic ʿdb “set, arrange”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 362, ʿ-Z-B, KAI 145 III (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שׂער",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "animals",
@@ -353,7 +353,9 @@
       "cognate_ids": [
         "ar-shair",
         "sab-shr-barley",
-        "uga-shr"
+        "uga-shr",
+        "mand-saria",
+        "arc-searta"
       ],
       "pos": "noun",
       "gender": "f",
@@ -1569,7 +1571,9 @@
       "sedra_root": 1299,
       "cognate_ids": [
         "ar-shair",
-        "sab-shr-barley"
+        "sab-shr-barley",
+        "mand-saria",
+        "arc-searta"
       ],
       "pos": "noun",
       "gender": "m",
@@ -1870,6 +1874,34 @@
           "source": "jastrow-1903",
           "locator": "O01296, סְעַר ² (ch.), Ithpa. אִסְתַּעַר, Targ. II Kings VI, 11",
           "note": "“To be excited, troubled.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-saria",
+      "lang": "arc",
+      "form": "ࡎࡀࡓࡉࡀ",
+      "translit": "saria, plural of sara",
+      "gloss": "Mandaic: barley",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 315, sara 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-searta",
+      "lang": "arc",
+      "form": "סְעַרְתָּא",
+      "translit": "səʿartā",
+      "gloss": "barley",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְעַרְתָּא (O01307), Targum of Exodus 9:31"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חתנ",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "marriage",
     "family",
@@ -24,7 +24,8 @@
       ],
       "cognate_ids": [
         "ar-khatan",
-        "akk-hatanu"
+        "akk-hatanu",
+        "mand-hatna"
       ],
       "stems": [
         {
@@ -114,7 +115,8 @@
             "ar-khatana-iii",
             "akk-hatanu-v",
             "uga-htn",
-            "arc-hatan-v"
+            "arc-hatan-v",
+            "mand-htn"
           ],
           "senses": [
             {
@@ -286,7 +288,8 @@
       "cognate_ids": [
         "ar-khatan",
         "akk-hatanu",
-        "arc-hatna"
+        "arc-hatna",
+        "mand-hatna"
       ],
       "senses": [
         {
@@ -565,7 +568,8 @@
       "gloss": "bridegroom",
       "summary": "The Peshitta’s ܚܬܢܐ (ḥatnā), where the Greek has νυμφίος; the Peshitta New Testament uses it only of the bridegroom, and Jesus applies it to himself.",
       "cognate_ids": [
-        "arc-hatna"
+        "arc-hatna",
+        "mand-hatna"
       ],
       "senses": [
         {
@@ -776,6 +780,53 @@
           "source": "jastrow-1903",
           "locator": "s.v. חֲתַן",
           "note": "Y. Sot. IX, end; Ithpa. Targ. I Sam. 18:22 sq."
+        }
+      ]
+    },
+    {
+      "id": "mand-hatna",
+      "lang": "arc",
+      "form": "ࡄࡀࡕࡍࡀ",
+      "translit": "hatna",
+      "gloss": "Mandaic: one connected by marriage: son-in-law, father-in-law, brother-in-law; bridegroom, young husband",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 128, hatna (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-htn",
+      "lang": "arc",
+      "form": "ࡄࡕࡍ",
+      "translit": "HTN",
+      "gloss": "Mandaic: connect by marriage",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 155, HTN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-htn",
+      "lang": "sem",
+      "form": "𐩭𐩩𐩬",
+      "translit": "ḫtn",
+      "gloss": "Sabaic: perhaps hold a ritual celebration; (mḫtn) part of a temple",
+      "relation": "possible",
+      "note": "The meaning is guessed from the setting and from the Arabic feast for a wedding or a circumcision. Nothing in the Sabaic speaks of marriage, so it is named on no word.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 212–213, XTN, J651/14 and C462/8 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

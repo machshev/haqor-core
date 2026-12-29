@@ -3,7 +3,7 @@
   "root": "עור",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-17",
+  "updated": "2026-12-28",
   "tags": [
     "sleep",
     "sight",
@@ -103,7 +103,9 @@
               "cognate_ids": [
                 "akk-awake",
                 "pun-awake",
-                "ug-arouse"
+                "ug-arouse",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -131,7 +133,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -160,7 +164,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "ug-arouse"
+                "ug-arouse",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -186,7 +192,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -211,7 +219,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -297,7 +307,9 @@
           "cognate_ids": [
             "ar-blind",
             "ug-blind",
-            "gez-blind"
+            "gez-blind",
+            "mand-auira",
+            "arc-avir"
           ]
         },
         {
@@ -363,7 +375,8 @@
               ],
               "cognate_ids": [
                 "ar-blind",
-                "ug-blind"
+                "ug-blind",
+                "mand-auira"
               ]
             },
             {
@@ -714,7 +727,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -739,7 +754,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -767,7 +784,9 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake"
+                "pun-awake",
+                "mand-aur",
+                "arc-ur"
               ]
             }
           ]
@@ -803,7 +822,9 @@
           "cognate_ids": [
             "ar-blind",
             "ug-blind",
-            "gez-blind"
+            "gez-blind",
+            "mand-auira",
+            "arc-avir"
           ]
         }
       ],
@@ -859,6 +880,9 @@
                 {
                   "ref": "Jhn.12.40"
                 }
+              ],
+              "cognate_ids": [
+                "mand-auira"
               ]
             }
           ]
@@ -880,6 +904,9 @@
                 {
                   "ref": "Rom.11.7"
                 }
+              ],
+              "cognate_ids": [
+                "mand-auira"
               ]
             }
           ]
@@ -914,7 +941,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-cave"
+            "ar-cave",
+            "arc-mearta"
           ]
         }
       ],
@@ -1166,6 +1194,82 @@
           "source": "lane",
           "locator": "Book I, p. 2306, n32605, غَارَ",
           "note": "go down deep, sink"
+        }
+      ]
+    },
+    {
+      "id": "mand-aur",
+      "lang": "arc",
+      "form": "ࡀࡅࡓ",
+      "translit": "AUR, ʿUR",
+      "gloss": "Mandaic: stir up, arouse, awaken; wake",
+      "relation": "cognate",
+      "note": "In Mandaic it has become confused with a verb “shine”.",
+      "origin": "awake",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 10, AUR I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ur",
+      "lang": "arc",
+      "form": "עוּר",
+      "translit": "ʿūr",
+      "gloss": "stir up, awaken, awake",
+      "relation": "cognate",
+      "origin": "awake",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּר (P00343), Targum of Job 41:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-auira",
+      "lang": "arc",
+      "form": "ࡀࡅࡉࡓࡀ",
+      "translit": "auira, verb AWR",
+      "gloss": "Mandaic: blind; (verb) be blind, make blind",
+      "relation": "cognate",
+      "origin": "blind",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 10, auira; p. 11, AWR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-avir",
+      "lang": "arc",
+      "form": "עֲוִיר",
+      "translit": "ʿăwīr",
+      "gloss": "blind",
+      "relation": "cognate",
+      "origin": "blind",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲוִיר (P00233), Targum of Leviticus 21:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-mearta",
+      "lang": "arc",
+      "form": "מְעַרְתָּא",
+      "translit": "məʿartā",
+      "gloss": "cave; a burial cave",
+      "relation": "cognate",
+      "origin": "cave",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְעַרְתָּא (M02185), Targum of Genesis 19:30"
         }
       ]
     }

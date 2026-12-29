@@ -2,7 +2,7 @@
   "id": "7rx",
   "root": "חרש",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "gloss": "be silent; deaf",
   "summary": "חרש denotes silence and the condition of being deaf or unresponsive.",
   "origins": [
@@ -137,7 +137,8 @@
       ],
       "cognate_ids": [
         "arc-h01785",
-        "ar-kharisa"
+        "ar-kharisa",
+        "mand-harsha-deaf"
       ],
       "origin": "silent"
     },
@@ -253,7 +254,9 @@
         "ar-haratha",
         "uga-hrth",
         "akk-eresu",
-        "gez-harasa"
+        "gez-harasa",
+        "sab-mhrtht",
+        "syc-hrat"
       ],
       "origin": "plough"
     },
@@ -347,7 +350,8 @@
         "uga-hrth",
         "akk-eresu",
         "gez-harasa",
-        "phn-harish"
+        "phn-harish",
+        "sab-mhrtht"
       ],
       "origin": "plough"
     },
@@ -380,7 +384,9 @@
       "cognate_ids": [
         "ar-haratha",
         "uga-hrth",
-        "gez-harasa"
+        "gez-harasa",
+        "ar-mihrath",
+        "gez-mahras"
       ],
       "origin": "plough"
     },
@@ -436,7 +442,9 @@
       "gender": "m",
       "cognate_ids": [
         "uga-hrsh-magic",
-        "arc-h01786"
+        "arc-h01786",
+        "gez-harasi",
+        "mand-harshia"
       ],
       "origin": "craft"
     },
@@ -510,7 +518,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-kharisa"
+        "ar-kharisa",
+        "mand-harsha-deaf"
       ],
       "origin": "silent"
     },
@@ -544,7 +553,9 @@
       ],
       "cognate_ids": [
         "uga-hrsh-magic",
-        "arc-h01786"
+        "arc-h01786",
+        "gez-harasi",
+        "mand-harshia"
       ],
       "origin": "craft"
     },
@@ -574,7 +585,9 @@
       ],
       "cognate_ids": [
         "uga-hrsh-magic",
-        "arc-h01786"
+        "arc-h01786",
+        "gez-harasi",
+        "mand-harshia"
       ],
       "origin": "craft"
     },
@@ -603,7 +616,9 @@
       ],
       "cognate_ids": [
         "uga-hrsh-magic",
-        "arc-h01786"
+        "arc-h01786",
+        "gez-harasi",
+        "mand-harshia"
       ],
       "origin": "craft"
     }
@@ -851,6 +866,132 @@
         }
       ],
       "origin": "silent"
+    },
+    {
+      "id": "sab-mhrtht",
+      "lang": "sem",
+      "form": "𐩣𐩢𐩧𐩻𐩩",
+      "translit": "mḥrṯt",
+      "gloss": "Sabaic: ploughed lands",
+      "relation": "cognate",
+      "note": "Named beside grazing lands.",
+      "origin": "plough",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 192, ḤRṮ, R3945/11 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-mihrath",
+      "lang": "ar",
+      "form": "مِحْرَاثٌ",
+      "translit": "miḥrāṯ",
+      "gloss": "a plough, a ploughshare; also the wood with which a fire is stirred",
+      "relation": "cognate",
+      "note": "Lane gives the plough as the use of his own day, and the fire-stirrer from the older dictionaries.",
+      "origin": "plough",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 542, مِحْرَاثٌ (n7560)"
+        }
+      ]
+    },
+    {
+      "id": "gez-mahras",
+      "lang": "gez",
+      "form": "ማሕረስ",
+      "translit": "māḥras",
+      "gloss": "plough",
+      "relation": "cognate",
+      "origin": "plough",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ማሕረስ, Isaiah 2:4 and Joel 4:10 (TraCES L1c8dfe45a50842c2923b98a0e70050da)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1c8dfe45a50842c2923b98a0e70050da"
+        }
+      ]
+    },
+    {
+      "id": "syc-hrat",
+      "lang": "syc",
+      "form": "ܚܪܬ",
+      "translit": "ḥrat",
+      "gloss": "dig out, hollow out, furrow",
+      "relation": "possible",
+      "note": "Syriac t answers to the ṯ of Arabic ḥaraṯa. It may instead go with Hebrew חָרַת “engrave”, whose t is original.",
+      "origin": "plough",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 160, ܚܪܬ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0169.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gez-harasi",
+      "lang": "gez",
+      "form": "ሐራሲ",
+      "translit": "ḥarāsi",
+      "gloss": "enchanter, magician, one who speaks with a spirit",
+      "relation": "cognate",
+      "origin": "craft",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሐራሲ, Exodus 7:11 and Leviticus 20:27 (TraCES Lef4fd9672b0d4260b501dcdc94fa25ee)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lef4fd9672b0d4260b501dcdc94fa25ee"
+        }
+      ]
+    },
+    {
+      "id": "mand-harshia",
+      "lang": "arc",
+      "form": "ࡄࡀࡓࡔࡉࡀ",
+      "translit": "haršia",
+      "gloss": "Mandaic: enchantments, spells, witchcraft; also wizards",
+      "relation": "cognate",
+      "origin": "craft",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 127, harša 1 and harša 3 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-harsha-deaf",
+      "lang": "arc",
+      "form": "ࡄࡀࡓࡔࡀ",
+      "translit": "harša",
+      "gloss": "Mandaic: deaf",
+      "relation": "cognate",
+      "origin": "silent",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 127, harša 2 (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-19"

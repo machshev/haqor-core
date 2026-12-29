@@ -3,7 +3,7 @@
   "root": "חצה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "division",
     "half",
@@ -44,7 +44,8 @@
         "h.ex.ac"
       ],
       "cognate_ids": [
-        "pun-hsy"
+        "pun-hsy",
+        "phn-mhst"
       ],
       "summary": "About 125 times: the half of a measure, a people, a land, a kingdom or a lifetime, and the middle of the night, the sky or a span. The arrow חֵצִי shares its consonants (1Sa 20:36–37; 2Ki 9:24).",
       "senses": [
@@ -472,7 +473,8 @@
         "h.ex.ai"
       ],
       "cognate_ids": [
-        "pun-hsy"
+        "pun-hsy",
+        "phn-mhst"
       ],
       "senses": [
         {
@@ -628,7 +630,8 @@
         "h.ex.ah"
       ],
       "cognate_ids": [
-        "pun-hsy"
+        "pun-hsy",
+        "phn-mhst"
       ],
       "summary": "Twice, both of the Midianite spoil that Moses divided (חָצָה) between the army and the congregation.",
       "senses": [
@@ -885,6 +888,42 @@
         }
       ],
       "origin": "divide"
+    },
+    {
+      "id": "phn-mhst",
+      "lang": "phn",
+      "form": "𐤌𐤇𐤑𐤕, 𐤌𐤇𐤑",
+      "translit": "mḥṣt, mḥṣ",
+      "gloss": "half (the name of a Tyrian coin)",
+      "relation": "cognate",
+      "note": "The same formations as Hebrew מַחֲצִית and מֶחֱצָה. The coin is a half, as the half shekel is in Exodus 30:13.",
+      "origin": "divide",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 277, MḤṢ and MḤṢT (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-mahse",
+      "lang": "gez",
+      "form": "ማሕጼ",
+      "translit": "māḥṣe",
+      "gloss": "axe, hatchet",
+      "relation": "possible",
+      "note": "From a verb of cutting that is not itself in use. Cutting is near to dividing, but no form means a half, so it is named on no word.",
+      "origin": "divide",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ማሕጼ, Matthew 3:10 (TraCES Le4d7006592114ab590f97a51d0265291); root ሐጸየ (TraCES L57936979df5940e5b8910d764de6da0f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le4d7006592114ab590f97a51d0265291"
+        }
+      ]
     }
   ],
   "doctrine": [

@@ -139,6 +139,39 @@
         "צ": "ṣ"
       },
       "translit": "ṣəʿar, ṣaʿărā"
+    },
+    {
+      "id": "mand-sar",
+      "lang": "arc",
+      "form": "ࡑࡀࡓ",
+      "translit": "ṢAR, ṢUR",
+      "gloss": "Mandaic: ill-use, maltreat, dishonour, disgrace",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 388, ṢAR, ṢUR III (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sera",
+      "lang": "gez",
+      "form": "ጽዕረ፣ ጻዕር",
+      "translit": "ṣəʿra, ṣāʿr",
+      "gloss": "be tormented, feel pain; (noun) torment, sharp pain",
+      "relation": "possible",
+      "note": "It matches the pain and grief of later Aramaic צַעֲרָא. Whether pain and smallness are one root is not shown, and no word of scripture under this root means pain, so it is named on none.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጽዕረ, Psalm 12:2, a variant reading (TraCES L4eb9ae4a8b954ed28fdd3f8b352cbd17); ጻዕር (TraCES Ld9bc2fc102234071b6fec600c5dfee43)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4eb9ae4a8b954ed28fdd3f8b352cbd17"
+        }
+      ]
     }
   ],
   "created": "2026-11-13",
@@ -193,7 +226,7 @@
     "honour",
     "shame"
   ],
-  "updated": "2026-11-21",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -734,7 +767,8 @@
       "word_id": 4,
       "cognate_ids": [
         "ar-saghura",
-        "arc-tsear"
+        "arc-tsear",
+        "mand-sar"
       ],
       "gloss": "despise, dishonour; (passive) be despised",
       "lang": "syc",
@@ -858,7 +892,8 @@
       "word_id": 5,
       "cognate_ids": [
         "ar-saghura",
-        "arc-tsear"
+        "arc-tsear",
+        "mand-sar"
       ],
       "gender": "m",
       "gloss": "dishonour, shame",
@@ -917,7 +952,8 @@
       "word_id": 6,
       "cognate_ids": [
         "ar-saghura",
-        "arc-tsear"
+        "arc-tsear",
+        "mand-sar"
       ],
       "gender": "m",
       "gloss": "insolent man, reviler",

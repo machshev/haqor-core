@@ -3,7 +3,7 @@
   "root": "פוח",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "tags": [
     "food",
     "speech"
@@ -41,7 +41,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-blow"
+                "arc-blow",
+                "arc-puha"
               ]
             }
           ]
@@ -69,7 +70,8 @@
               "cognate_ids": [
                 "arc-blow",
                 "ar-exhale",
-                "mt-smell"
+                "mt-smell",
+                "arc-puha"
               ]
             },
             {
@@ -89,7 +91,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-blow"
+                "arc-blow",
+                "arc-puha"
               ]
             },
             {
@@ -392,6 +395,21 @@
         }
       ],
       "note": "The Egyptian dictionary identifies a borrowing from Semitic. The particular donor language is uncertain."
+    },
+    {
+      "id": "arc-puha",
+      "lang": "arc",
+      "form": "פּוּחָא",
+      "translit": "pūḥā",
+      "gloss": "breath, wind",
+      "relation": "cognate",
+      "note": "Rare, and some copies of the Targum read רוּחָא “wind” in that verse.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוּחָא (Q00176), Targum of Job 30:22"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -3,7 +3,7 @@
   "root": "נהר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "water",
     "river",
@@ -29,7 +29,9 @@
         "akk-naru",
         "uga-nhr",
         "arc-nahara",
-        "gez-nahar"
+        "gez-nahar",
+        "mand-nahra",
+        "sab-nhr"
       ],
       "summary": "About 120 times. A river of running water, in the plural also the streams or arms of a great river (Egypt's canals, Exo 7:19). With the article and no name, הַנָּהָר is the Euphrates, as Gen 15:18 and Jos 1:4 spell out. The plural is both נְהָרוֹת and נְהָרִים; the dual stands in the place name אֲרַם נַהֲרַיִם, “Aram of the two rivers”.",
       "senses": [
@@ -326,7 +328,8 @@
       "cognate_ids": [
         "arc-nahara",
         "ar-nahr",
-        "akk-naru"
+        "akk-naru",
+        "mand-nahra"
       ],
       "summary": "The Aramaic of Daniel and Ezra: once the river of fire before the Ancient of Days, and otherwise only in עֲבַר נַהֲרָה, the Persian province Beyond the River. The word עֲבַר of that phrase is in the avar entry.",
       "senses": [
@@ -434,7 +437,8 @@
       ],
       "cognate_ids": [
         "arc-nehar",
-        "ar-nahar-day"
+        "ar-nahar-day",
+        "mand-nhr"
       ],
       "summary": "Twice in the Hebrew, of a face that brightens with joy at what it sees. It shares its spelling with “stream” (above).",
       "stems": [
@@ -495,7 +499,8 @@
       ],
       "cognate_ids": [
         "ar-nahar-day",
-        "arc-nehar"
+        "arc-nehar",
+        "mand-nhr"
       ],
       "summary": "Once, in Job's curse on his day. One use only, but its verb, the Aramaic נְהוֹר and the Arabic nahār “daylight” agree.",
       "senses": [
@@ -577,7 +582,8 @@
       ],
       "cognate_ids": [
         "arc-nehar",
-        "ar-nahar-day"
+        "ar-nahar-day",
+        "mand-nhr"
       ],
       "summary": "Daniel's word for the light that is with God, read נְהוֹרָא (the written text נהירא).",
       "senses": [
@@ -611,7 +617,8 @@
         "xn.ad.ae"
       ],
       "cognate_ids": [
-        "arc-nehar"
+        "arc-nehar",
+        "mand-nhr"
       ],
       "summary": "Twice, in the queen's and Belshazzar's praise of Daniel: light of the mind, listed with understanding and wisdom.",
       "senses": [
@@ -647,7 +654,8 @@
       "gloss": "river",
       "cognate_ids": [
         "arc-nahara",
-        "ar-nahr"
+        "ar-nahr",
+        "mand-nahra"
       ],
       "summary": "The Peshitta's river, for ποταμός: the Jordan, the Euphrates, the rivers of living water and the river of water of life.",
       "senses": [
@@ -702,7 +710,8 @@
       "gloss": "light",
       "cognate_ids": [
         "arc-nehar",
-        "ar-nahar-day"
+        "ar-nahar-day",
+        "mand-nhr"
       ],
       "summary": "The Peshitta's common word for light (φῶς), some seventy times: daylight, a lamp's light, and the light that Jesus and his disciples are.",
       "senses": [
@@ -750,7 +759,8 @@
       "sedra_root": 1144,
       "gloss": "bright, full of light; clear",
       "cognate_ids": [
-        "arc-nehar"
+        "arc-nehar",
+        "mand-nhr"
       ],
       "senses": [
         {
@@ -790,7 +800,8 @@
       "sedra_root": 1144,
       "gloss": "clearly",
       "cognate_ids": [
-        "arc-nehar"
+        "arc-nehar",
+        "mand-nhr"
       ],
       "senses": [
         {
@@ -819,7 +830,8 @@
       "gloss": "shine; give light, enlighten",
       "cognate_ids": [
         "arc-nehar",
-        "ar-nahar-day"
+        "ar-nahar-day",
+        "mand-nhr"
       ],
       "summary": "The Peshitta's verb for shining and giving light (λάμπω, φωτίζω, φαίνω): the peal is to shine, the aphel to give light or to shine, the pael to enlighten, the ethpaal to shine forth.",
       "stems": [
@@ -1080,6 +1092,50 @@
         {
           "source": "anderson-moser-2024",
           "locator": "*nahr (nahr [river] N): geez nahār [river] N"
+        }
+      ]
+    },
+    {
+      "id": "mand-nahra",
+      "lang": "arc",
+      "form": "ࡍࡀࡄࡓࡀ",
+      "translit": "nahra",
+      "gloss": "Mandaic: river",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 281–282, nahra 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhr",
+      "lang": "arc",
+      "form": "ࡍࡄࡓ",
+      "translit": "NHR",
+      "gloss": "Mandaic: give light, shine, illumine, brighten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 291, NHR I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nhr",
+      "lang": "sem",
+      "form": "𐩱𐩬𐩠𐩧",
+      "translit": "ʾnhr",
+      "gloss": "Sabaic: conduits, water channels (plural)",
+      "relation": "cognate",
+      "note": "Named with canals and cuttings, so man-made channels.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 296, NHR, R3967/2 and C308/6 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

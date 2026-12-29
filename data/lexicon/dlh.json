@@ -3,7 +3,7 @@
   "root": "דלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms"
   ],
@@ -41,7 +41,9 @@
               ],
               "cognate_ids": [
                 "ar-dala",
-                "arc-dela"
+                "arc-dela",
+                "akk-dalu-v",
+                "mand-dla"
               ]
             }
           ]
@@ -65,7 +67,8 @@
               ],
               "cognate_ids": [
                 "ar-dala",
-                "arc-dela"
+                "arc-dela",
+                "mand-dla"
               ]
             }
           ]
@@ -171,6 +174,9 @@
               "ref": "Ezk.17.6",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-daliya"
           ]
         }
       ]
@@ -196,7 +202,8 @@
           ],
           "cognate_ids": [
             "ar-dalw",
-            "akk-dalu"
+            "akk-dalu",
+            "mand-daula"
           ]
         }
       ]
@@ -225,7 +232,9 @@
               ],
               "cognate_ids": [
                 "ar-dala",
-                "arc-dela"
+                "arc-dela",
+                "akk-dalu-v",
+                "mand-dla"
               ]
             }
           ]
@@ -252,7 +261,8 @@
           ],
           "cognate_ids": [
             "ar-dalw",
-            "akk-dalu"
+            "akk-dalu",
+            "mand-daula"
           ]
         }
       ]
@@ -378,6 +388,79 @@
           "source": "krahmalkov-2000",
           "locator": "p. 148, DLT, pl. DLHT",
           "note": "“[Heb. delet] n.f. 1. DOOR, PANEL of a gate”, KAI 18.3/4 (Ph) ʾyt hšʿr z whdlht, “this gate and its panels”; KAI 122.2 (NPu) hdlht nḥšt, “the door panels of bronze”; “2. PLAQUE”, KAI 43.12."
+        }
+      ]
+    },
+    {
+      "id": "akk-dalu-v",
+      "lang": "akk",
+      "form": "dalû",
+      "translit": "dalû",
+      "gloss": "draw water from a well",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. D, p. 56, dalû v. (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-dla",
+      "lang": "arc",
+      "form": "ࡃࡋࡀ",
+      "translit": "DLA, DLL",
+      "gloss": "Mandaic: lift up, raise, draw up; draw (water)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 110, DLA, DLL I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-daula",
+      "lang": "arc",
+      "form": "ࡃࡀࡅࡋࡀ",
+      "translit": "daula",
+      "gloss": "Mandaic: bucket, pail, pitcher for drawing water; the Water-carrier of the zodiac",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 98, daula 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-daliya",
+      "lang": "ar",
+      "form": "دَالِيَةٌ",
+      "translit": "dāliya",
+      "gloss": "a grape-vine, and a shoot of a grape-vine; also a machine for drawing water, worked with a bucket",
+      "relation": "cognate",
+      "note": "One Arabic word holds both the vine-shoot and the drawing of water, and the same article has its plural for hanging fruit. This joins the branches of Ezekiel 17:6, which are a vine's, to the root of letting down a bucket.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 909, دَالِيَةٌ (n13021)"
+        }
+      ]
+    },
+    {
+      "id": "gez-dalawa",
+      "lang": "gez",
+      "form": "ደለወ",
+      "translit": "dalawa",
+      "gloss": "weigh; be equal, be fitting",
+      "relation": "possible",
+      "note": "Weighing would come from hanging a thing on the balance, as drawing comes from letting a bucket hang. The meaning is not found in the Hebrew, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ደለወ, Isaiah 46:6 and Daniel 5:27 (TraCES L5b251504c85d447eb2502bcd272fd0d5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L5b251504c85d447eb2502bcd272fd0d5"
         }
       ]
     }

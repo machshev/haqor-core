@@ -3,7 +3,7 @@
   "root": "לבנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "music",
     "colour",
@@ -67,7 +67,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-laban"
+        "arc-laban",
+        "mand-lbina",
+        "phn-laban"
       ]
     },
     {
@@ -121,7 +123,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-laban"
+        "arc-laban",
+        "mand-lbina",
+        "phn-laban"
       ]
     },
     {
@@ -196,6 +200,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-luban",
+        "arc-lbunta",
+        "phn-lbnt",
+        "akk-labanatu"
       ]
     },
     {
@@ -224,7 +234,11 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "akk-libittu"
+        "akk-libittu",
+        "ar-labina",
+        "mand-libta",
+        "arc-lbenta",
+        "syc-lbenta"
       ]
     },
     {
@@ -259,7 +273,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-libittu"
+        "akk-libittu",
+        "ar-labbana",
+        "akk-labanu"
       ]
     },
     {
@@ -289,7 +305,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-libittu"
+        "akk-libittu",
+        "ar-milban",
+        "akk-nalbanu",
+        "syc-malbna"
       ]
     },
     {
@@ -441,6 +460,238 @@
         {
           "source": "watson-2004",
           "locator": "s.v. lbnt, KTU 1.13:13, discussion of competing readings"
+        }
+      ]
+    },
+    {
+      "id": "mand-lbina",
+      "lang": "arc",
+      "form": "ࡋࡁࡉࡍࡀ",
+      "translit": "lbina",
+      "gloss": "Mandaic: white, gleaming",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 229, lbina (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-laban",
+      "lang": "phn",
+      "form": "λαβον",
+      "translit": "laban",
+      "gloss": "Punic: white",
+      "relation": "cognate",
+      "note": "Known only in Greek letters, in a Punic plant name explained as “white ear of grain”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 253, LBN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-laban",
+      "lang": "ar",
+      "form": "لَبَنٌ",
+      "translit": "laban",
+      "gloss": "milk",
+      "relation": "cognate",
+      "note": "Milk, the white liquid. The meaning differs from the Hebrew words, so it is named on no Hebrew word.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root لبن: اللَّبَن اسم جنس والجمع ألبان (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-labina",
+      "lang": "ar",
+      "form": "لَبِنَةٌ",
+      "translit": "labina",
+      "gloss": "brick used in building",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root لبن: اللَّبِنة التي يبنى بها والجمع لَبِن (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-labbana",
+      "lang": "ar",
+      "form": "لَبَّنَ",
+      "translit": "labbana",
+      "gloss": "make bricks",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root لبن: لَبَّنَ الرجل تلبينا اتخذ اللبن (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-milban",
+      "lang": "ar",
+      "form": "مِلْبَنٌ",
+      "translit": "milban",
+      "gloss": "brick mould",
+      "relation": "cognate",
+      "note": "The same formation as the Hebrew word, from the brick with the m- of a tool.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root لبن: المِلْبَن قالب اللَّبِن (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-labanu",
+      "lang": "akk",
+      "form": "labānu",
+      "translit": "labānu",
+      "gloss": "make bricks",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. L, p. 8, labānu A (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-nalbanu",
+      "lang": "akk",
+      "form": "nalbanu, nalbattu",
+      "translit": "nalbanu, nalbattu",
+      "gloss": "brick mould",
+      "relation": "cognate",
+      "note": "Made from labānu “make bricks”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. N/1, p. 199, nalbanu (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-libta",
+      "lang": "arc",
+      "form": "ࡋࡉࡁࡕࡀ",
+      "translit": "libta, libna",
+      "gloss": "Mandaic: clay brick, left to dry in the sun",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 235, libta, libna (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-lbenta",
+      "lang": "arc",
+      "form": "לְבֵינְתָא",
+      "translit": "ləḇēntā",
+      "gloss": "brick",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְבֵינְתָא (L00075), Targum of Genesis 11:3"
+        }
+      ]
+    },
+    {
+      "id": "syc-lbenta",
+      "lang": "syc",
+      "form": "ܠܒܢܬܐ",
+      "translit": "lbentā",
+      "gloss": "sun-dried tile or brick; a plate or ingot of metal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 235, ܠܒܢܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0244.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-malbna",
+      "lang": "syc",
+      "form": "ܡܠܒܢܐ",
+      "translit": "malbnā",
+      "gloss": "mould for brick-making; brick-kiln",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 275, ܡܠܒܢܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0284.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-luban",
+      "lang": "ar",
+      "form": "لُبَانٌ",
+      "translit": "lubān",
+      "gloss": "frankincense, and the tree that yields it",
+      "relation": "cognate",
+      "note": "The tree grows in southern Arabia, and the name may have travelled with the trade.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3007, لُبَانٌ (n43215)"
+        }
+      ]
+    },
+    {
+      "id": "arc-lbunta",
+      "lang": "arc",
+      "form": "לְבוּנְתָּא",
+      "translit": "ləḇūntā",
+      "gloss": "frankincense",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לְבוּנְתָּא (L00056), Targum of Isaiah 60:6"
+        }
+      ]
+    },
+    {
+      "id": "phn-lbnt",
+      "lang": "phn",
+      "form": "𐤋𐤁𐤍𐤕",
+      "translit": "lbnt",
+      "gloss": "Punic: frankincense; also an incense altar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 253, LBNT, KAI 76 B 6 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-labanatu",
+      "lang": "akk",
+      "form": "labānatu",
+      "translit": "labānatu",
+      "gloss": "frankincense",
+      "relation": "loan",
+      "note": "Borrowed into Akkadian from a West Semitic language.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. L, p. 8, labānatu (read from the page image)"
         }
       ]
     }

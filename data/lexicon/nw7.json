@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נוח",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "rest",
     "land",
@@ -29,7 +29,8 @@
         "uga-nh",
         "ar-anakha",
         "phn-nh",
-        "arc-nuach"
+        "arc-nuach",
+        "mand-nuh"
       ],
       "stems": [
         {
@@ -759,7 +760,9 @@
       "cognate_ids": [
         "akk-nahu",
         "ar-anakha",
-        "arc-neyach"
+        "arc-neyach",
+        "phn-nht",
+        "akk-nehtu"
       ],
       "senses": [
         {
@@ -1238,7 +1241,9 @@
       ],
       "cognate_ids": [
         "akk-nahu",
-        "arc-neyach"
+        "arc-neyach",
+        "phn-nht",
+        "akk-nehtu"
       ],
       "summary": "Quietness, the calm of the one who is at rest. Three uses (Isa 30:30; Job 17:16; 36:16) are of a coming or setting down, which may belong to this root’s hiphil “set down” or to the separate root נחת “go down”; their link to נוח is not clear.",
       "senses": [
@@ -1415,7 +1420,8 @@
       "pos": "verb",
       "gloss": "rest; (aphel) give rest, refresh, lay aside; (ethpeel) rest, be refreshed",
       "cognate_ids": [
-        "arc-nuach"
+        "arc-nuach",
+        "mand-nuh"
       ],
       "summary": "The Peshitta’s verb for resting. Like the Hebrew hiphil it both gives rest and lays a thing down: Christ’s “I will give you rest” and “put off the old man” are the same aphel.",
       "stems": [
@@ -1953,6 +1959,50 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000284 nwḫ [rest] V: GEZ004071 nwḫ [high] V"
+        }
+      ]
+    },
+    {
+      "id": "mand-nuh",
+      "lang": "arc",
+      "form": "ࡍࡅࡄ",
+      "translit": "NUH",
+      "gloss": "Mandaic: rest, repose, be quiet; (causative) calm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 293, NUH (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-nht",
+      "lang": "phn",
+      "form": "𐤍𐤇𐤕",
+      "translit": "nḥt",
+      "gloss": "peace; (nḥt lb) peace of mind",
+      "relation": "cognate",
+      "note": "The Ahiram inscription from Byblos has “peace shall depart from Byblos”. It is the same formation as Hebrew נַחַת.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 328, NḤT and NḤT LB, KAI 1.2 and KAI 26 A I 17–18 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-nehtu",
+      "lang": "akk",
+      "form": "nēḫtu",
+      "translit": "nēḫtu",
+      "gloss": "peace, security; (šubat nēḫti) a quiet dwelling",
+      "relation": "cognate",
+      "note": "Made from nâḫu “rest”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. N/2, p. 150, nēḫtu (read from the page image)"
         }
       ]
     }
