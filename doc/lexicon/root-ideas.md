@@ -37,21 +37,22 @@ Here the step between the meanings is mostly inference, so look at these first.
 
 ## References corrected
 
-About 80 references did not hold the word they were cited for, or held another form
+About 100 references did not hold the word they were cited for, or held another form
 of it. Each was looked up and changed or removed, and the entry's `note` says what changed.
-Three stems changed with them: כפשׁ (`kpx`) and שׂגא (`cgh`) are hiphil, and שׁלה
-(`xlh`) “draw out” is a verb.
+Some stems moved with them: כפשׁ (`kpx`), שׂגא (`cgh`) and יצע (`y93`) are hiphil, כתר
+(`ktr`) “wait” is piel, קרץ (`qr9`) has a pual, קלס (`qls`) is mostly hithpael,
+and שׁלה (`xlh`) “draw out” is a verb. A phantom word was dropped from `rkk`, and
+in `nwb` “מַגְדִּיל” became נוֹב (Isa 57:19).
+
+Every citation was then scanned for the letters of its word. Neighbouring
+verses cited for context were left, as in the signed-off entries. The scan
+cannot catch a different word with the same letters.
 
 Still to settle:
 
+- `nb3`: נְבִיעוּתָא cites Jas 3:11, which has מַבֻּועָא, and the word is not in the Peshitta text here. It may be a duplicate to drop.
+- `hwm`: הִים may only repeat הוּם; both cite the one form in Psa 55:3.
 - `7p6`, `n6l`, `nbb`, `nw2`, `xkk`, `xd`: more verses could be cited; see the note.
-- `rkk`: מֹרָךְ cites Ezk 21:15, which has מֹרָטָּה, “polished”. The word may not exist; Lev 26:36 has מֹרֶךְ.
-- `yr3`: 1Sa 1:8 is probably from רעע; Isa 15:4 looks like the real use.
-- `gzh`: Psa 22:10 is from גיח.
-- `nx2`: the oath in 1Ki 8:31 may be from נשׂא.
-- `y93`: Psa 139:8 is hiphil, filed as qal.
-- `ktr`: Job 36:2 is piel, filed as qal.
-- `qr9`, `qls`: the pual and hithpael uses are filed under other stems.
 
 ## Uses with no sense
 
@@ -77,7 +78,6 @@ Still to settle:
 - May need splitting: `2rh`, `2nh`, `2pr`, `7l`, `7r`, `7rr`, `l6`, `yxn`, `x7r`, `s7p`, `zyd` (one sense holds both “act by design” and “cook”)
 - `kss`: מֶכֶס, “tax”, is an Akkadian loan and needs its own entry
 - `nb6`: נֵבֶךְ (Job 38:16) is not from נבט
-- `nwb`: מַגְדִּיל belongs to גדל, and its verse, Isa 17:6, does not hold it
 - `nss`: the Syriac “sickly” is attached to “be lifted high”
 - `sp2`: the Syriac “porch” belongs with `spp`; `xql`: the Syriac “take up” is another root
 - `tll`: “cheat” and “illusions” look like `htl`; `tnn`: אֶתְנַן belongs beside אֶתְנָה in `tnh`

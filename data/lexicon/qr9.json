@@ -22,12 +22,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "pinch: wink; be pinched off",
+          "gloss": "pinch: wink",
           "senses": [
             {
               "id": "signal-by-a-pinch",
-              "gloss": "wink, signal slyly; be pinched off",
-              "definition": "To pinch: with the eye, to wink as a sly signal between enemies or by a man planning harm; and in the passive, to be nipped off as a lump of clay, said by Elihu of how he was formed.",
+              "gloss": "wink, signal slyly",
+              "definition": "To pinch the eye: to wink as a sly signal, between enemies or by a man planning harm.",
               "evidence": [
                 {
                   "ref": "Psa.35.19",
@@ -36,15 +36,31 @@
                 {
                   "ref": "Pro.6.13",
                   "role": "defining"
-                },
+                }
+              ],
+              "cognate_ids": [
+                "arc-s02142",
+                "ar-qarasa",
+                "akk-karasu"
+              ]
+            }
+          ]
+        },
+        {
+          "stem": "pual",
+          "gloss": "be pinched off",
+          "senses": [
+            {
+              "id": "be-pinched-off",
+              "gloss": "be pinched off",
+              "definition": "To be nipped off as a lump is from clay: Elihu says it of how he was formed.",
+              "evidence": [
                 {
                   "ref": "Job.33.6",
                   "role": "defining"
                 }
               ],
               "cognate_ids": [
-                "arc-s02142",
-                "ar-qarasa",
                 "akk-karasu"
               ]
             }
@@ -279,5 +295,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Akkadian karāṣu (pinch off; slander) and Ugaritic qrṣ (bite) are the oldest witnesses and cover every use. That the “pieces” of the phrase are bites is read from the two words together; the phrase may have passed from Akkadian into Aramaic, or the other way. Job 33:6 is pual, and is filed under the qal; it wants a stem and sense of its own. Pro 10:10 and 16:30 are not cited in the sense and could be added."
+  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Akkadian karāṣu (pinch off; slander) and Ugaritic qrṣ (bite) are the oldest witnesses and cover every use. That the “pieces” of the phrase are bites is read from the two words together; the phrase may have passed from Akkadian into Aramaic, or the other way. Job 33:6 is pual, and is filed under the qal; it wants a stem and sense of its own. Pro 10:10 and 16:30 are not cited in the sense and could be added.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Job 33:6 is pual, not qal."
 }
