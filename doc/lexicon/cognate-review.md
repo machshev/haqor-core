@@ -1,0 +1,817 @@
+# Points raised by the cognate search
+
+The search went through all 2,367 draft entries, finishing on 29 December 2026.
+It added cognates, linked them to words and wrote short notes; origins, senses
+and glosses were left alone. These are the points it met that
+need a decision. They come from the search notes and have not each been checked
+again, so look at the entry before acting on one.
+
+## General questions
+
+- About 21 drafts list Mishnaic or Rabbinic Hebrew words as cognates (language `sem`). These are later Hebrew, not a sister language, and no reviewed entry does this. Keep them, or move them to notes?
+- Several Syriac cognates are the entry's own Peshitta words. Keep them as cognates, or drop them?
+
+## One word whose senses had different older sounds
+
+Each is one Hebrew word in the entry, but the cognates of its senses show different older sounds, so it may be two words.
+
+- עֶצֶב (`39b`): pain, toil: ṣ; vessel: ṣ́
+- עֹצֶב (`39b`): pain, distress: ṣ; idol: ṣ́
+- חָצִיר (`79r`): green grass, herbage: ḫ; grass as the figure of man’s s: ḫ; leeks: ḫ; abode, haunt: ḥ
+- חֶבֶל (`7bl`): cord or measuring line: ḥ; allotted portion: ḥ; company: ḥ; destruction: ḫ
+- חָלָל (`7ll`): pierced, slain, mortally wound: ḫ; profaned (woman): ḥ
+- חֹר (`7rr`): noble: ḥ; hole, opening: ḫ
+- צְבִי (`9bh`): gazelle: ṯ̣; splendor: ṣ
+- גָּדִישׁ (`gdx`): stack of grain: š; burial mound: ṯ
+- מֶלַח (`ml7`): salt: ḥ; rag: ḫ
+
+## Roots that may need splitting
+
+Where the languages that keep the older sounds apart point to two sounds, that is given. Where they do not, it is said.
+
+- אצל (`29l`): "joint" may be w/y-ṣ-l, not ʾ-ṣ-l
+- אבר (`2br`): strong/wing (by meaning only, no sound evidence)
+- אלמ (`2lm`): mute/sheaf/strong (by meaning only, no sound evidence)
+- אמנ (`2mn`): "craftsman" may be a loan from Akkadian ummānu
+- אנח (`2n7`): akk-anahu ḫ against ar-anaha ḥ
+- אנה (`2nh`): several roots in one entry
+- אפל (`2pl`): late / dark
+- אסא (`2s2`): healing / foundation / wall look like separate roots
+- עטה (`36h`): cover ġ / grasp maybe ʿ
+- עצב (`39b`): Ge'ez ʿ-ṣ / Arabic ġ-ṣ́ and ʿ-ṣ́
+- עצה (`39h`): Ge'ez ʿaṣawa "shut" has ṣ, not the ṣ́ of origin "close"
+- עצל (`39l`): Aramaic ṯ̣ vs Arabic ṣ
+- עבר (`3br`): עֶבְרָה "wrath": Arabic ġibr "rancour" would give ġ against ʿ elsewhere; weak
+- עדר (`3dr`): ʿ / ġ
+- עלל (`3ll`): Syriac "produce" is under origin "glean" (ʿ), but Arabic and Sabaic "yield" have ġ, as may "yoke" (Amarna ḫullu)
+- עמר (`3mr`): "dwell" ʿ, omer perhaps ġ, "wool" a third root (= צמר)
+- ענד (`3nd`): bind on / depart (meaning only)
+- עפל (`3pl`): swell ʿ / presume ġ, uncertain
+- עפר (`3pr`): עֹפֶר "fawn": Arabic ġufr shows ġ, but the existing yaʿfūr ʿ; both cannot be right. 7xb Ugaritic ṯ against š in Arabic and Aramaic (irregular)
+- ערר (`3rr`): Aramaic "adversary" is older ṣ́ and belongs with צרר, not "strip bare" (the sounds field cannot record this)
+- עתמ (`3tm`): rival Arabic matches ġ (heat) and ʿ (dark)
+- עוב (`3wb`): thicket maybe ġ
+- עוק (`3wq`): Aramaic ʿ answers Arabic ḍ and Hebrew צוק (9wq), or else Arabic ʿwq "hinder"
+- עור (`3wr`): "skin": Oracc has Ugaritic ʿr (x000006070) beside Segert's ġr
+- עשנ (`3xn`): smoke ṯ / strength š
+- עזק (`3zq`): dig ʿ z / ring, no evidence, may be separate
+- טענ (`63n`): load ẓ / pierce ṭ (clear; Hebrew "load" has the Aramaic form, regular form is צענ, 93n)
+- טבח (`6b7`): Ge'ez ḥ vs ḫ elsewhere
+- טלל (`6ll`): joins "dew" (Arabic ṭ) and "shade, roof" (Arabic and Sabaic ẓ, Hebrew צ)
+- טירא (`6yr2`): "sheepfold" ṭ-w-r (Sabaic) / "birds" ṭ-y-r (Arabic)
+- חטב (`76b`): chop ḥ / fabric perhaps ḫ
+- חצצ (`799`): "arrow" has ṯ̣ (Ugaritic, Arabic), "divide" ṣ with ḥ (Sabaic, Arabic); "gravel" ṣ, first letter ḥ in Arabic but ḫ in Akkadian
+- חבל (`7bl`): rope, company, pregnancy ḥ; ruin ḫ (Arabic, Akkadian); pledge ḥ in Ugaritic, but Akkadian "owe" ḫ
+- חבר (`7br`): no clear split
+- חדה (`7dh`): rejoice ḫ / sharpen maybe חדד
+- חל (`7l`): vinegar and sheath ḫ / dust perhaps ḥ, maybe with 7wl "sand"
+- חלצ (`7l9`): rescue ḫ / loins maybe ḥ
+- חלב (`7lb`): "fat" ḫ (Arabic ḫilb, "diaphragm"), "milk" ḥ; weak
+- חלה (`7lh`): ornament ḥ
+- חלל (`7ll`): ḥ "profane" / ḫ "pierce, flute"
+- חלפ (`7lp`): "pass, exchange" ḫ; Arabic "sharpness", set against מחלף "knife", ḥ
+- חמ (`7m`): "heat" ḥ / "sweep" ḫ look like two roots
+- חמא (`7m2`): butter ḫ / in-laws ḥ
+- חמצ (`7m9`): "sour" ṣ́ against "shame, scarlet" ṣ
+- חמר (`7mr`): חָמַר has origin "wine" (ḫ), but Akkadian emēru (bowels, Lam 1:20; 2:11) and Arabic iḥmarra (redness, Job 16:16) show ḥ; homer, bitumen and the wild animal show ḥ too
+- חננ (`7nn`): "loathsome" (Job 19:17) may be separate
+- חפצ (`7p9`): delight ḥ / bend ḫ
+- חר (`7r`): joins ḥrr "free" and ḥwr "look"
+- חרצ (`7r9`): gold ḫ / cut ḥ
+- חרכ (`7rk`): lattice ḫ / burn, no evidence
+- חרמ (`7rm`): Ugaritic ḫ puts the sickle under "cut"
+- חרר (`7rr`): "hole, den" ḫ (Akkadian ḫurru); "burn" and "noble" ḥ (Arabic, Ge'ez, Ugaritic, Sabaic); the entry's note and its merged word חֹר assume no difference
+- חסמ (`7sm`): envy / muzzle (no shared meaning; Arabic ḥ-š-m for envy)
+- חתת (`7tt`): Tigre ḥ vs Akkadian ḫ
+- חול (`7wl`): Ge'ez and Sabaic write ḫ for "strength", but the entry's "strength" origin gives ḥ (Arabic ḥawl/ḥayl): the page now shows both
+- חוש (`7wx`): hurry Ugaritic ḥ vs Akkadian ḫ
+- חשר (`7xr`): ḫ ṯ vs Arabic ḥ
+- חזה (`7zh`): z / ḏ
+- צעד (`93d`): Ugaritic ġ vs Arabic ʿ
+- צחח (`977`): ḍiḥḥ ṣ́ vs ṣ, unsettled
+- צבב (`9bb`): lizard ṣ́ / litter unknown
+- צבה (`9bh`): gazelle ṯ̣ / splendour maybe ṣ
+- צלע (`9l3`): ṣ́ "rib" / ṯ̣ "limp"
+- צלל (`9ll`): shade ṯ̣ / ring ṣ
+- צמד (`9md`): yoke ṣ́ / cover maybe ṣ
+- צממ (`9mm`): "thirsty ones" probably צמא
+- צפע (`9p3`): dung ṣ́ / viper and offspring no evidence
+- צרע (`9r3`): hornet maybe ṣ́ vs skin ṣ
+- צרח (`9r7`): confirmed, building ḥ / cry ḫ
+- צרה (`9rh`): Arabic and Sabaic ḍ vs Ugaritic ẓ
+- בחנ (`b7n`): test ḥ / towers maybe ḫ
+- בצצ (`b99`): Arabic ḍ vs Aramaic ṣ (unless borrowed from Hebrew)
+- ברד (`brd`): "spotted" vs "cold" unexplained
+- בוצ (`bw9`): egg ṣ́ / linen no evidence
+- שׂרד (`crd`): Arabic šarada "flee" + Syriac "remain alone" fit "survive"; service-cloth and marking tool have no regular cognate. xkr אֶשְׁכָּר "tribute" probably Akkadian iškaru; Syriac "be disgraceful" unmatched
+- שׂרק (`crq`): comb / red (meaning only)
+- דחל (`d7l`): already holds Old Aramaic zḥl "be afraid")
+- דכא (`dk2`): "crush" and the Syriac "clean" words (= זכה) are two roots
+- דל (`dl`): "easy" ḏ / "thin, few" d
+- דק (`dq`): "small" d-q-q / "peer in" d-w-q (an entry dwq exists)
+- דרא (`dr2`): דֵּרָאוֹן "repel" d / Syriac "scatter" ḏ (kin of זרה)
+- דוש (`dwx`): Aramaic š vs Arabic ṯ
+- געל (`g3l`): "loathe" / "entrust" look unrelated
+- גדש (`gdx`): grain heap š / grave perhaps ṯ
+- גמר (`gmr`): coal / finish (CAD separates them, sounds do not)
+- גננ (`gnn`): מָגַן "hand over" may be a separate, borrowed word
+- גזע (`gz3`): trunk ḏ / cut z
+- גזל (`gzl`): "young bird" and "rob" look separate but share z
+- הלמ (`hlm`): strike / here (meaning only)
+- כלא (`kl2`): restrain/two kinds (by meaning only, no sound evidence)
+- כנא (`kn2`): "name" / "fellow"
+- כרב (`krb`): "cherub" / "plough" look unrelated (no letter shows it)
+- כשר (`kxr`): Ugaritic and Arabic ṯ vs Aramaic š (two roots or a loan)
+- לט (`l6`): resin / "curse" unrelated (no older sound separates them)
+- לוז (`lwz`): "almond" z, "turn aside" ḏ (no origins). 9pr "diadem": Aramaic garland ṣ against Arabic ḍafīra ṣ́
+- מאנ (`m2n`): "vessel" may be from ʾ-n-h
+- מעל (`m3l`): breach of faith ġ, robe unknown
+- מעס (`m3s`): ʿ (rub) / ġ (griping), or one root
+- מטל (`m6l`): "metal bar" / Syriac "because" (Mandaic aminṭul has n) unrelated
+- מחה (`m7h`): wipe ḥ / strike (cf. מחץ)
+- מחר (`m7r`): מְחִיר "price" shows ḫ (Akkadian, Ugaritic), nothing shows the sound of "tomorrow"; likely separate, unproved
+- מצא (`m92`): "reach, find" ṯ̣ (Sabaic, Mandaic ṭ); "be able" ṣ in Aramaic, Syriac, Mandaic: another root or a loan
+- מהר (`mhr`): bride-price vs haste (no sound evidence)
+- מלח (`ml7`): salt ḥ / rag, disperse maybe ḫ
+- מרא (`mr2`): "crop", "fattened", "lord" have separate cognates
+- מרח (`mr7`): smear ḫ / bold ḥ (not clean: Lane n38425 has ḥ for oiling a skin)
+- מסתא (`mst2`): "balance" (from נסא, Jastrow) / "enough"
+- משח (`mx7`): "measure" ḫ in Akkadian against ḥ in Arabic
+- נצה (`n9h`): strife / ruin / plumage ṣ
+- נצר (`n9r`): guard ṯ̣ / shoot maybe ṣ́
+- נדנ (`ndn`): "sheath" (Persian) / "gift" (from "give")
+- נכס (`nks`): possessions / slaughter (Akkadian nikkassu / nakāsu)
+- נפח (`np7`): "blow" ḫ, "apple" ḥ (Ugaritic, Arabic)
+- נפצ (`np9`): Syriac "lot" maybe פצץ/פוץ (by meaning only, no sound evidence)
+- נופ (`nwp`): honey, sieve and wave look like three origins
+- נשק (`nxq`): kiss š / weapons ṯ (Ugaritic)
+- פע (`p3`): Aramaic פעע beside פצע (p93) could show ṣ́, unsettled
+- פצח (`p97`): break ṣ́ ḫ / be clear ṣ ḥ, against Ge'ez "break up" ṣ ḥ
+- פלח (`pl7`): Arabic ḥ vs Akkadian ḫ
+- פרע (`pr3`): hair/sprout ʿ, let loose maybe ġ
+- פרח (`pr7`): sprout and young bird both ḫ (together)
+- פרצ (`pr9`): verb ṣ / מִפְרָץ ṣ́
+- פרד (`prd`): separate/mule (by meaning only, no sound evidence)
+- פרכ (`prk`): curtain/rub (by meaning only, no sound evidence)
+- פרש (`prx`): dung ṯ / horseman, separate š
+- קטר (`q6r`): "tie" (perhaps older ṯ̣) and "smoke" (ṭ) may be two roots
+- קצב (`q9b`): Arabic has both qaḍaba ṣ́ and qaṣaba ṣ, each "cut"
+- קרח (`qr7`): ice ḫ / bald maybe ḥ
+- קרש (`qrx`): board/cold (by meaning only, no sound evidence)
+- רעמ (`r3m`): complaint maybe ġ
+- רחצ (`r79`): "wash" ṣ́ (Arabic), "trust" ṣ
+- רצצ (`r99`): and r33 share Arabic raḍḍa and Aramaic rəʿaʿ (regular match is רצץ)
+- רצפ (`r9p`): hot stone ṣ́ / pavement ṣ (clear, ready for origins)
+- רקק (`rqq`): thin vs spit (meaning only)
+- רזה (`rzh`): ḏ vs z
+- סחפ (`s7p`): Arabic ḥ "sweep away" / Akkadian ḫ "cover, overturn"
+- סחר (`s7r`): Akkadian ḫ vs Arabic ḥ
+- סבר (`sbr`): Aramaic sbr = Hebrew שׂבר per Drower-Macuch
+- סכל (`skl`): Syriac "understanding" belongs with שׂכל, not סכל "be foolish"
+- ספפ (`spp`): bowl/threshold (by meaning only, no sound evidence)
+- סוח (`sw7`): "refuse" / "delight" look separate
+- סופ (`swp`): end/reeds (by meaning only, no sound evidence)
+- תננ (`tnn`): אֶתְנַן "gift" maybe from "give", apart from the animals
+- שער (`x3r`): gate ṯ-ġ, price š, but Aramaic tarʿā "gate" also means "market price"
+- שחר (`x7r`): dawn ḥ, Syriac "compel" ḫ (Arabic)
+- שבח (`xb7`): praise ḥ / still perhaps ḫ
+- שדר (`xdr`): "send" / "twist, rebel" are separate roots in Jastrow and Drower-Macuch (both show š)
+- שלל (`xll`): Sabaic ṯ vs Ugaritic š
+- שמר (`xmr`): "eyelid": Aramaic t points to ṯ, not the š of "keep"; the summary and `guard` origin assume "the guarded one". 9wr "besiege": Sabaic ẓ against Aramaic ṣ
+- שקל (`xql`): "weigh" ṯ against "take up" š (no origins in either)
+- שרה (`xrh`): loose/begin/dwell š vs grape liquid ṯ (armour a loan)
+- שתת (`xtt`): Phoenician št belongs with שׁית
+- שוט (`xw6`): oar ṯ / whip š
+- שוג (`xwg`): "error" / "wash" (both š)
+- שור (`xwr`): bull ṯ; wall, row, leap š
+- שינ (`xyn`): Syriac "peace" is an Iranian loan, not kin to "urinate" ṯ
+- ירק (`yrq`): green/spit (by meaning only, no sound evidence)
+- ישנ (`yxn`): sleep š / old ṯ (Ugaritic)
+- זחל (`z7l`): crawl z / shrink back ḏ (Job 32:6
+- זכה (`zkh`): Aramaic and Mandaic have both z and d forms (two roots, or a borrowed doublet)
+- זקק (`zqq`): firebrand z-y-q / fetters perhaps an Akkadian loan
+- זרע (`zr3`): "sow" ḏ in Ugaritic and Sabaic against Arabic z
+- זרה (`zrh`): "scatter" ḏ, "handspan" z
+- זוג (`zwg`): "grape skin" / Greek loan "pair" unrelated
+- זוז (`zwz`): creatures / breast / doorpost (Akkadian n-z-z)
+
+## Older cognates that look doubtful
+
+These were already in the entries. None was changed. “Its own Peshitta word” means the Syriac given as a cognate is already a word of the entry.
+
+- אצר (`29r`): note gives Arabic أصر "bind", Lane n858 has "confine, shut up, restrain"
+- אבב (`2bb`): akk-x000025620 inbu (Kogan rejects the comparison)
+- אבנ (`2bn`): Ugaritic, Phoenician, Ge'ez on Wiktionary and Anderson-Moser (better: Oracc-Ugarit x000003730, Krahmalkov ʾBN, Dillmann)
+- אדר (`2dr`): akk-adru (CAD: Aramaic influence on idru)
+- אגנ (`2gn`): ar-ijjana Wiktionary, not found in Lane
+- אגרא (`2gr2`): ar-ijjar (CAD I/J p. 39 derives it from Akkadian, the note says Aramaic)
+- אגרטל (`2gr6l`): arc-qartalla, ar-qirtala "basket" named on "basin"
+- אהב (`2hb`): arc-ahb (Kogan p
+- אלצ (`2l9`): note proposes Akk. šūluṣu, which CAD E p. 88 ties to עלץ
+- אמש (`2mx`): mushitu and mushu "night" marked cognate but lack the aleph
+- אנפ (`2np`): gez-anf, uga-ap, tx3 gez-tesu Wiktionary only (Dillmann has both Ge'ez words)
+- אנק (`2nq`): arc-anaq means "press, choke" (cf. חנק)
+- אנס (`2ns`): arc-anas and arc-a02260 are the same Jastrow entry
+- אפטרפ (`2p6rp`): arc-epitropa and arc-a02674 are the same Jastrow article
+- אפד (`2pd`): uga-ipd cites only Wiktionary (use oracc-ugarit x000004220, Segert p. 180)
+- אפק (`2pq`): syc-apqa rests on Wiktionary, not found in Payne Smith p. 26
+- אפסוניתא (`2pswnyt2`): arc-a02763 and 2s6w2 arc-a01411 are not in the local Jastrow file
+- אפו (`2pw`): gez-efo means "how?"
+- ארשׂ (`2rc`): akk-erishu both "bridegroom" and "one who requests"
+- ארגמנ (`2rgmn`): akk-x000009180 possible -> loan?
+- ארה (`2rh`): gez-arara note says the headword was lost (Dillmann has አረረ and አረየ)
+- ארמ (`2rm`): akk-armayu named on no word, fits אַרְמָיָא
+- אסמ (`2sm`): uga-asm Wiktionary (Segert p. 81, 1.19:II:18)
+- אסנ (`2sn`): arc-isna cites H01404; Jastrow's own article is A02468
+- אתנא (`2tn2`): ar-atan and 3sb ar-ushb Wiktionary (Lane n147 p. 14; n29177 p. 2050)
+- אתונ (`2twn`): akk-utunu cites Wiktionary for a Syriac word
+- אתונא (`2twn2`): ar-attun Wiktionary (Lane p. 14, n149)
+- אשפ (`2xp`): uga-uthpt Wiktionary only (Oracc Ugaritic x000004360 could replace it)
+- איכ (`2yk`): syc-ayk repeats a word of the entry
+- אימ (`2ym`): arc-emtan repeats the entry's own word
+- אימכא (`2ymk2`): arc-mikka CAL (Jastrow K00003)
+- אזנ (`2zn`): syc-edna, r7q syc-rhq (and perhaps cb3 syc-sba) are the entries' own Peshitta words
+- אזנ (`2zn`): uga-mznm Wiktionary (Segert p. 191)
+- אזוב (`2zwb`): arc-herb (Jastrow A00965) and its sounds
+- עאדא (`32d2`): ar-id (Lane p. 2190, n30939) and 6yr2 ar-tayr (p. 1904, n27460) cite Wiktionary
+- עטש (`36x`): ar-n29549 possible but its four new fellows cognate
+- עצב (`39b`): arc-atsab, syc-esab, 3wb arc-eba record ʿ, which Aramaic cannot show
+- עצד (`39d`): uga-masd tagged ṣ, but Ugaritic writes ṣ́ the same way (gives a false split; Arabic and Ge'ez show ṣ́)
+- עדר (`3dr`): arc-help, syc-help belong to עזר
+- עגל (`3gl`): Aramaic/Syriac cognates carry sounds for ע
+- עלס (`3ls`): akk-elesu has ṣ, belongs with עלץ
+- עלז (`3lz`): akk-elesu has ṣ, fits עלץ better
+- ענבתא (`3nbt2`): ar-inab and uga-ghnb Wiktionary (3nb has Lane n30678 and Watson 2004 p. 118)
+- ענש (`3nx`): arc-p01017 "punish" may come from Hebrew
+- עפימ (`3pym`): arc-opyeh is Daniel's own word, and syc-upya (SEDRA 2383) is already a word of 3p2: neither is a cognate
+- ערטל (`3r6l`): arc-aartilay form has ʁ for ʿ copied from its source
+- ערג (`3rg`): ar-arraja should record ʿ
+- ערג (`3rg`): Arabic and Ge'ez "ascend" marked cognate, counts against עֲרוּגָה
+- ערס (`3rs`): syc-barley begins with aleph, not ʿayin
+- עתד (`3td`): arc-ready. b67 pun-bth a root list only (Krahmalkov p. 100, KAI 50)
+- עוצ (`3w9`): arc-uts probably borrowed from Hebrew
+- עוב (`3wb`): ar ġāba fits "forest" (3b2) better than "cloud"
+- עוד (`3wd`): gez-wd headed ዐወደ, Dillmann ዖደ; gez-adi Wiktionary (Dillmann has ዓዲ)
+- עשש (`3xx`): syc-moth, akk-moth
+- עיט (`3y6`): ar-ayyata Klein only, Lane has only "long neck"
+- עזב (`3zb`): gez-azzaba (Dillmann calls the meaning uncertain)
+- טחה (`67h`): ar-taha means "spread out", not distance
+- טגר (`6gr`): sem-sureth-tugara may be tigra "quarrel"
+- טלא (`6l2`): sem-tigre-tala HALOT only
+- טלל (`6ll`): gez-tala hangs on תלילותא, spelled with ת
+- טמר (`6mr`): arc-tmar and 9t arc-sat (IDS-Aramaic) may be the entries' own Syriac words
+- חצד (`79d`): arc-hsad, arc-hsada typed χṣad
+- חצד (`79d`): Arabic verb may be a loan from Aramaic (Drower-Macuch)
+- חצה (`79h`): pun-hsy in Hebrew letters from a secondary list (Krahmalkov p. 194)
+- חבצ (`7b9`): arc-hbas and 2wryt2 arc-aawrayta (ids-aramaic) may be the entries' own Syriac words
+- חבצל (`7b9l`): syc-flower tagged ḥ and akk-shoot tagged ṣ, which those languages cannot show
+- חבק (`7bq`): uga-hbq Wiktionary (Segert has it, KTU 1.23:51)
+- חשׂכ (`7ck`): arc-hasakh records ḥ
+- חשׂפ (`7cp`): uga-hsp s against שׂ, perhaps only possible
+- חדל (`7dl`): ar-khadhala (ḏ against Sabaic d: possible at most)
+- חדר (`7dr`): uga-hdr shows ḥ against ḫ in Arabic, Sabaic, Ge'ez
+- חלט (`7l6`): arc-h01021 "bind up" belongs to H01020
+- חלמש (`7lmx`): ar-khalnabus ḫ vs akk-elmeshu needs ḥ, not both
+- חלפ (`7lp`): gez-halafa lacks sounds (ḫ)
+- חלק (`7lq`): syc-helqa Wiktionary
+- חלולא (`7lwl2`): mand-hilula possible?
+- חלש (`7lx`): arc-halas form in phonetic letters
+- חמרא (`7mr2`): ar-khamira (Lane p. 809, n11487-8) and 7rdl2 ar-khardal (p. 721, n10311) cite Wiktionary
+- חמת (`7mt`): akk-himtu ḫ against Ugaritic and Arabic ḥ
+- חנט (`7n6`): gez-hanata maybe an Arabic loan
+- חפשׂ (`7pc`): arc-hps HALOT only
+- חפפ (`7pp`): arc-comparison and m97 arc-brow record ḥ
+- חרל (`7rl`): arc-thorn, the same Syriac word is a fodder vetch
+- חרש (`7rx`): phn-harish, phn-haresh sounds for ח
+- חסד (`7sd`): syc-chesda-mercy marked "Heb." by Payne Smith
+- חוצ (`7w9`): syc-has and ryb syc-rab are the entries' own Peshitta words
+- חוה (`7wh`): syc-hawi duplicates a word of the entry
+- חויא (`7wy2`): ar-hayya (Lane p. 681, n9672), 3rwd syc-arda, 2xkwl uga-uthkl cite Wiktionary
+- חשח (`7x7`): akk-need records no ḫ
+- חשב (`7xb`): akk-hashabu Anderson-Moser only (eBL has it)
+- חשכ (`7xk`): syc-heshoka and pl6 syc-pallet duplicate words of the entry (syc-heshoka also records ḥ, which Syriac cannot show)
+- חשש (`7xx`): mt-haxix (Semitic š there answers ś; "possible" safer)
+- חזה (`7zh`): and 9l3 and xrr cognates carry sounds their languages cannot show
+- חזה (`7zh`): phn-hzy, uga-hdy and nkr uga-nkr, gez-nakir weakly sourced (Krahmalkov p. 180, Segert p. 194)
+- צענ (`93n`): ar-zaana Wiktionary (Lane p. 1911, n27551)
+- צחק (`97q`): arc-r00288 rests on one passage (the usual word is גחך)
+- צבט (`9b6`): Ge'ez could be raised to cognate
+- צד (`9d`): ar-misyada and ar-sayyad Wiktionary (Lane p. 1753, n25327 and n25320)
+- צהב (`9hb`): ar-ashab Wiktionary (Lane p. 1737, n25063)
+- צמ (`9m`): ar-sawm possible -> cognate (Lane p. 1750, n25260)
+- צמד (`9md`): akk-yoke records ṣ (Akkadian cannot show it; the root is ṣ́)
+- צמד (`9md`): arc-join maybe borrowed (expect ע)
+- צממ (`9mm`): ar-samma ṣ against Ge'ez and Arabic ṣ́, Klein only
+- צמת (`9mt`): uga-smt "destroy" (the Oracc record means "transfer"; use Segert's glossary /ṣ-m-t/ "silence, kill")
+- צנמ (`9nm`): arc-tsunama and 7kl akk-eklu, lhh arc-tire name HALOT, Klein or BDB
+- צפנ (`9pn`): gez-sfn looks wrong (Dillmann: a conjectured "dash to the ground")
+- צפנ (`9pn`): akk-sapanu unchecked, overlaps the new El-Amarna "hide"
+- צוא (`9w2`): arc-r00014 may be borrowed from Hebrew
+- צוח (`9w7`): arc-swah form in phonetic letters (Jastrow R00170)
+- צוצ (`9w9`): arc-plate maybe borrowed from Hebrew
+- ציצת (`9y9t`): akk-sissiktu weaker now
+- ב (`b`): for p irregular → possible)
+- בעל (`b3l`): syc-bel repeats the entry's own words
+- בעת (`b3t`): arc-beet records ʿ and 7dh arc-chedwetha records ḥ (Aramaic cannot show either; now conflict with Arabic ġ, Akkadian ḫ)
+- בטה (`b6h`): ar-batbata HALOT, Lane has "duck's cry" or "split", not "chatter"
+- בחל (`b7l`): ar-balaha HALOT, transposed
+- בצק (`b9q`): ar-basqa HALOT (Lane n2669 has it)
+- בהה (`bhh`): ar-bahw possible but the new verb of the same root cognate
+- בקע (`bq3`): arc-split, syc-split have p for b, unexplained
+- ברק (`brq`): syc-barqa duplicates a word of the entry
+- בתר (`btr`): ar-batara Wiktionary (Lane p. 149, n1703)
+- בוע (`bw3`): both older cognates HALOT (Oracc bubuʾtu armep x000066260)
+- בוז (`bwz`): arc-buzta cites only HALOT at a Hebrew verse
+- בשס (`bxs`): akk-shabashu two irregular steps
+- בזא (`bz2`): arc-b00436 = בזע in Jastrow (possible?)
+- בזר (`bzr`): arc-b00467 z where Aramaic should have d (borrowed from Hebrew?)
+- שׂעפ (`c3p`): Arabic ġ (ar-shaghifa) vs ʿ (mašʿūf)
+- שׂער (`c3r`): gez-sert, 3wr gez-blind sounds for ע
+- שׂבכ (`cbk`): ar-shabaka Wiktionary (Lane now added)
+- שׂדד (`cdd`): syc-sadda Klein only
+- שׂכר (`ckr`): uga-skr cites Fisher p. 194, "hire" is on p. 195
+- שׂכינ (`ckyn`): relations uneven
+- שׂלו (`clw`): syc-salway Wiktionary (Payne Smith about p. 378)
+- שׂמיכה (`cmykh`): akk-samaku s against שׂ irregular
+- שׂקק (`cqq`): syc-saqqa and 2lmn arc-armalta cite SEDRA for Peshitta words
+- שׂרד (`crd`): syc-srida is the entry's own Peshitta word
+- שׂרג (`crg`): arc-serigta's reader note names BDB and Klein
+- שׂתר (`ctr`): Aramaic סְתַר is already a cognate in str (סתר), belongs to one only
+- שׂוכ (`cwk`): syc-sawkta Wiktionary (Payne Smith p. 365 has it)
+- דחח (`d77`): arc-dhy names HALOT
+- דבא (`db2`): uga-dbat Klein (Segert p. 183 has it, comparing Deut 33:25)
+- דבש (`dbx`): jba-honey better from Jastrow D00180
+- דגל (`dgl`): syc-daggel, 7bb syc-ahheb, syc-ubba and bdd syc-bdy cite the entries' own Peshitta words
+- דהר (`dhr`): ar-indahara HALOT/Klein only, not in Lane
+- דלג (`dlg`): arc-delag Jastrow "reduce", not "skip"
+- דרב (`drb`): ar-darraba Klein (Lane p. 866, n12365)
+- דומ (`dwm`): arc-dwm "be silent" Klein only (Jastrow's word is דְּמֵי, D00892)
+- דומסא (`dwms2`): arc-d00619 not in the local Jastrow file
+- דינרא (`dynr2`): ar-dinar (Lane p. 919, n13194) and gdy2 ar-jady (p. 393, n5277) cite Wiktionary
+- גחכ (`g7k`): arc-ghak and glp arc-glap in phonetic letters only
+- גבע (`gb3`): uga-gba cites only Wiktionary (Segert p. 182 is better)
+- גדד (`gdd`): akk-gadadu "separate" (CAD G p. 8 "to chop", lexical lists only)
+- גדה (`gdh`): akk-x000091130 gadû is a West Semitic loan per CAD G p. 9
+- גג (`gg`): uga-gg Wiktionary (Segert p. 182)
+- גהה (`ghh`): syc-aghi Klein (Payne Smith p. 61)
+- גלל (`gll`): akk-galalu-stone a West Semitic loan (CAD G p. 11)
+- גמא (`gm2`): Egyptian qmꜣ has q against g (loan, uncertain)
+- גנא (`gn2`): mand-blame has no page (Drower-Macuch p. 84)
+- גננ (`gnn`): phn-gnn p. 141, not 140
+- גרה (`grh`): arc-provoke cites Jastrow's Hebrew article (C01320; Aramaic is C01321)
+- גרל (`grl`): ar-jaral (no such word in Lane)
+- גרש (`grx`): Ugaritic ygrš could be cited from Kogan p. 207
+- גוב (`gwb`): ar-jubb Wiktionary (Lane p. 371, n4905)
+- גוד (`gwd`): akk-gududu possible here but cognate in gdd
+- גשמ (`gxm`): ar-n5804 lacks sounds ש=š
+- גיא (`gy2`): sem-osa-gw HALOT, and its note names HALOT to the reader
+- גיר (`gyr`): gez-gayara "probably an Arabic loanword" (Leslau 1958 p. 15)
+- גזע (`gz3`): ar-jidh Wiktionary (Lane p. 396, n5329) and syc-guza (Payne Smith p. 63)
+- הבר (`hbr`): ar-habara Klein
+- הדה (`hdh`): ar-hada HALOT (Lane p. 3042, n44261)
+- הדמא (`hdm2`): arc-e00131 may be from Persian (loan; also in hdm)
+- הממ (`hmm`): arc-hmm (HALOT only; "confound" is Jastrow's Hebrew entry)
+- הו (`hw`): syc-lament Klein (Payne Smith p. 101 has it)
+- הומ (`hwm`): ar-hama HALOT/Klein (Lane p. 3047 has it)
+- הות (`hwt`): ar-hawwata Klein (Lane p. 2905 has "call out to", not "threaten")
+- כחש (`k7x`): arc-kehash records ḥ
+- כבשׂ (`kbc`): syc-kebsha an Arabic loan (Kogan p. 205), akk-kabsu note says only Neo-Assyrian (Kogan 2011 p. 188 has Old Babylonian)
+- כבש (`kbx`): syc-kabsha Wiktionary only, and "footstool" is already a word of the entry
+- כשׂה (`kch`): ar-kashia could cite Lane p. 2613 (n36987)
+- כדב (`kdb`): arc-kdab (IDS-Aramaic) may be the entry's own Syriac word
+- כהה (`khh`): syc-kaa cites only Klein, already a word in k22
+- כהה (`khh`): arc-kehi also means "rebuke"
+- כהה (`khh`): syc-kaa Klein
+- ככה (`kkh`): akk-kiki means "how?", not "as"
+- כנא (`kn2`): cites Jastrow K00850, not in the local file
+- כנע (`kn3`): phn-knan Wiktionary (Krahmalkov s.v. KNʿN)
+- כנס (`kns`): arc-k00861 may be secondary to כנש
+- כר (`kr`): ar-kurr (Lane p. 2601, n36802) and kr6ys2 ar-qirtas (p. 2517, n35533) cite Wiktionary
+- כרב (`krb`): syc-keruba is the entry's own Peshitta word (SEDRA 1584)
+- כרכ (`krk`): arc-krak, arc-karka and sbr arc-sbar cite only a word list
+- כרמ (`krm`): gez-kerm, 3md gez-amd, gez-ammada could cite Dillmann
+- כסה (`ksh`): akk-kasu "bind" is not "cover"
+- כסל (`ksl`): arc-k00925 could also be named on Orion
+- כסס (`kss`): akk-miksu partly Wiktionary
+- כתפא (`ktp2`): arc-katpa better from Jastrow K01382; "not yet checked" notes now settled: 7m9 uga-hms (Oracc-Ugarit x000004740), 3wl uga-l (x000005930), 3mq phn-mq (Krahmalkov p. 381), 3mq gez-amaqa (Dillmann)
+- כתש (`ktx`): syc-strike, syc-contend, syc-struggle are the entry's own Peshitta words
+- כונ (`kwn`): (reviewed) phn-kn-thus is on p. 235, not 234
+- כוס (`kws`): syc-kasa is the entry's own Peshitta word (SEDRA 1555)
+- כזר (`kzr`): arc-a01680 (maybe borrowed from Hebrew)
+- לאב (`l2b`): ar-thirst w against א; Arabic wisād is cognate in 2sd2 but possible in ysd
+- לעג (`l3g`): arc-laeg may also support "mock"
+- לענה (`l3nh`): arc-lanta HALOT (Jastrow L00622, Palestinian Targum Deut 29:17)
+- לט (`l6`): arc-lat may be the entry's own Syriac word
+- לטא (`l62`): arc-haltata CAL (Jastrow E00548)
+- לבש (`lbx`): , pdh, 39m Ge'ez on Wiktionary or word lists (Dillmann has all three)
+- להלה (`lhlh`): syc-confused Klein, not a Syriac dictionary
+- להקה (`lhqh`): gez-liq weak, HALOT
+- לפד (`lpd`): akk-diparu very weak
+- לקק (`lqq`): ar-laqqa Klein only (Mukhtār has "strike the eye")
+- לוע (`lw3`): Akkadian, Aramaic, Syriac cognates carry sounds for ע, four cite CAL
+- ליצ (`ly9`): phn-mls named on "scoff" though its note says it does not support it
+- מאר (`m2r`): ar-maira Klein only
+- מאומה (`m2wmh`): akk-mimma HALOT only
+- מעל (`m3l`): arc-m02110 (robe) probably borrowed from Hebrew
+- מצצ (`m99`): gez-mss (no such verb in Dillmann)
+- משׂרת (`mcrt`): arc-msrta is a loan from the Hebrew by its own note
+- מכסא (`mks2`): arc-maksa has no Aramaic script
+- מלח (`ml7`): ar-mallah "sailor" is marked cognate but belongs with the Akkadian loan
+- מנחי (`mn7y`): nena-manhay Wiktionary
+- מנה (`mnh`): syc-mna is the entry's own Peshitta word (SEDRA 1802)
+- מנתא (`mnt2`): akk-mananu HALOT; CAD M/1 p. 208 has only "sinews", not "hair"
+- מרח (`mr7`): arc-m02632 from רוח in Jastrow
+- מסה (`msh`): syc-msa cognate here but possible in mss
+- מסת (`mst`): syc-messta HALOT (Payne Smith p. 287)
+- מול (`mwl`): arc-mehal middle h, not w
+- מורג (`mwrg`): ar-nawraj Wiktionary, a borrowing by its own note (Lane p. 2783, n39637)
+- מזג (`mzg`): ar-n38519 a loan from Aramaic (Drower-Macuch p. 264, citing Fränkel)
+- מזה (`mzh`): ar-mazza Klein (Lane p. 2710, n38512)
+- נאמ (`n2m`): ar-naama (one mention in Lane, under another root)
+- נחצ (`n79`): Arabic ḍ and Aramaic ṣ cannot both be true cognates
+- נצח (`n97`): syc-natsiha sounds for ח; syc-fig, syc-natsiha, nwd syc-nad are the entries' own Peshitta words
+- נצל (`n9l`): ar-nasala (Wiktionary; merge into ar-ansala)
+- נצר (`n9r`): syc-ntar duplicates a word of the entry
+- נצר (`n9r`): akk-nasaru records ṯ̣, which Akkadian cannot show
+- נבע (`nb3`): syc-nba records ʿ and duplicates the entry's Peshitta verb
+- נברשתא (`nbrxt2`): ar-nibras Wiktionary only, not in Lane
+- נבזבה (`nbzbh`): arc-nbazban CAL (Jastrow N00061)
+- נשׂג (`ncg`): ar-nashaja consonants do not fit
+- נדח (`nd7`): arc-nedah sounds for ח
+- נגשׂ (`ngc`): Ge'ez possible → cognate, now that Sabaic and Arabic agree
+- נגל (`ngl`): ar-minjal Wiktionary (Lane p. 3028, n43840; Drower-Macuch calls it a loanword)
+- נמ (`nm`): gez-noma Wiktionary
+- נפצ (`np9`): arc-nephats also means "shatter"
+- נקע (`nq3`): gez-naqaa HALOT (Dillmann TraCES L491dc8732a574a8d95542f17309e4e48 has it)
+- נקע (`nq3`): gez-naqaa HALOT (Dillmann ነቅዐ)
+- נסס (`nss`): syc-nesis also named on נָסַס "be lifted high", fits only "waste away"
+- נתע (`nt3`): syc-nta "tear away" HALOT: Payne Smith p. 355 gives ܢܬܥ only as "outweigh", and "tear" under ܢܬܦ (looks wrong)
+- נתצ (`nt9`): ar-natasha matches נתש, not נתץ
+- נתב (`ntb`): uga-ntb cites only Wiktionary (Segert p. 194)
+- נתפ (`ntp`): ar-natafa Wiktionary (Mukhtar, root نتف)
+- נוא (`nw2`): akk-neu HALOT (Oracc cmawro x000013240 has it)
+- נולו (`nwlw`): arc-newalita HALOT, not in Jastrow
+- נונא (`nwn2`): akk-nunum Wiktionary and possible -> cognate
+- נשכ (`nxk`): akk-nashaku ṯ and nxq akk-nashaqu š (Akkadian cannot show either)
+- נשר (`nxr`): akk-nasru late, borrowed from West Semitic (Kogan p. 77)
+- פאר (`p2r`): akk-apru duplicate citation and repeated note
+- פחח (`p77`): both Egyptian pḫꜣ words are uncertain though marked loan
+- פחד (`p7d`): arc-pehad sounds for ח
+- פחר (`p7r`): akk-pakharu possible -> loan?
+- פדר (`pdr`): arc-q00135 is "dung, manure" in Jastrow, not "fat" (looks wrong)
+- פגג (`pgg`): syc-pagga Wiktionary (Payne Smith p. 433)
+- פגש (`pgx`): arc-q00098 means "strike, kick", not "meet" (leaves the root with none)
+- פככ (`pkk`): syc-pkpk and cwr akk-sharru HALOT (Oracc šarru armep x000003510)
+- פלח (`pl7`): arc-plah form in Latin letters
+- פלגש (`plgx`): grc-pallakis HALOT only
+- פלכ (`plk`): uga-plk Wiktionary only (Fisher p. 162 has it)
+- פלנ (`pln`): ar-fulan Wiktionary (Lane p. 2444, n34582)
+- פלס (`pls`): phn-pls HALOT, in Hebrew letters (Krahmalkov p. 397, PLS II)
+- פקע (`pq3`): arc-gourd, syc-gourd, syc-fig sounds for ע
+- פרוגא (`prwg2`): ar-farruj (Lane p. 2360, n33384) and q2rs2 grc-kairos (Abbott-Smith) cite Wiktionary
+- פסנטרינ (`psn6ryn`): grc-psalterion (Greek form cited from Wiktionary only)
+- פסקיתא (`psqyt2`): cognates disagree: arc-q01318 from Latin fascia, Sureth from פסק "cut"
+- פתה (`pth`): arc-q02155 (a word "in Arabia": Arabic, not Aramaic)
+- פתל (`ptl`): syc-patal and gez-fatala Wiktionary (Payne Smith p. 471 "crooked and perverse", closer to פְּתַלְתֹּל; Dillmann ፈተለ)
+- פתורא (`ptwr2`): akk-pashshurum Wiktionary (Drower-Macuch p. 366)
+- פונ (`pwn`): ar-afina Klein only
+- פורסא (`pwrs2`): sureth-10784 and nwg sureth-33150 continue Greek loans (cognate -> loan)
+- פשט (`px6`): ar-basata cites only Wiktionary (Lane p. 203 n2528
+- פשתה (`pxth`): uga-ptht Wiktionary (Oracc x000002270)
+- פימ (`pym`): akk-piyamu HALOT
+- פיס (`pys`): arc-pys cognate -> loan (Greek)
+- קט (`q6`): ar-qatt Klein, now redundant beside ar-qat (Lane)
+- קטב (`q6b`): arc-plague-demon is a loan out of Hebrew but counts as support
+- קצ (`q9`): arc-s01119 possible -> cognate
+- קבצ (`qb9`): ar-qabad cites only Wiktionary (use Lane pp. 2481–2483)
+- קבר (`qbr`): gez-qabara could cite Dillmann
+- קשׂשׂ (`qcc`): ar-aqashsha Klein only
+- קשׂה (`qch`): egy-gstj Wiktionary only (TLA tla168670, Wb 5, 207.11–17)
+- קדח (`qd7`): ar-qadaha Wiktionary only (Lane p. 2492, n35243 has it)
+- קנצ (`qn9`): arc-qtsa HALOT
+- קנמ (`qnm`): ar-uqnum may be Greek (Mukhtar, root قنم)
+- קפס (`qps`): ar-qafasa ṣ against s, possible at most
+- קרקורא (`qrqwr2`): ar-qurqur could cite Lane p. 2501 (n35359)
+- קסס (`qss`): ar-qashsha Arabic š against ס, HALOT only
+- קשה (`qxh`): syc-qsha cites the entry's own Peshitta words
+- קשר (`qxr`): arc-s00826 (Aram. ṭ not regular for š → possible)
+- קיצ (`qy9`): osa-qyz ends in 𐩸 (z), should be 𐩼 (ẓ)
+- קיר (`qyr`): obm-qr Wiktionary (Mesha text, compston-1919, may serve)
+- ראמ (`r2m`): akk-rimu (Oracc armep x000015720 is better)
+- רעצ (`r39`): arc-t00918 weak (Judges 9:53 reading from Levita only)
+- רעמ (`r3m`): syc-rama duplicates a word and records ʿ/ġ
+- רעת (`r3t`): ar-raghwa Wiktionary (Lane p. 1115, n16051)
+- רטט (`r66`): mand-rtitia is RTT with t (= רתת), possible at most
+- רחפ (`r7p`): uga-rhp form shows ḫ but records no sound
+- רצצ (`r99`): arc-crush Jastrow calls a Hebraism
+- רבד (`rbd`): uga-mrbd Wiktionary only (Watson 2018 textiles may have it)
+- רהב (`rhb`): ar-frighten is form IV, form I "fear" is Lane n16819
+- רכב (`rkb`): gez-rakaba "ride" (Dillmann: "obtain, find")
+- רפת (`rpt`): ar-raff possible at most
+- רק (`rq`): arc-raq may be modern Aramaic (see rqq)
+- רקע (`rq3`): arc-reqa records ʿ
+- רקק (`rqq`): arc-raq is modern Western Neo-Aramaic and does not say so
+- רסס (`rss`): ar-rashash and ar-rashsha (Arabic š answers to שׂ, not ס; perhaps only possible)
+- רשש (`rxx`): syc-rash Klein, hgg syc-hgaga CAL and Klein
+- ריר (`ryr`): syc-rira Wiktionary (Payne Smith p. 539)
+- רזה (`rzh`): ar-waste-away Klein only, not in Lane
+- סאנ (`s2n`): syc-sauna Wiktionary (Payne Smith p. 357)
+- סאנ (`s2n`): sibilants point to שׂ, so the Hebrew may be from Aramaic, and סָאַן "tramp" has no cognate of that meaning
+- סטנא (`s6n2`): arc-o00499 cognate against Mandaic loan (from Hebrew)
+- סחיש (`s7yx`): akk-suhusshu a Sumerian loan for a young date palm (CAD S p. 352)
+- סבכ (`sbk`): arc-weave one Targum reading with a variant
+- סג (`sg`): ar-siyaj Wiktionary loan, but swg.json cites Lane (p. 1460, n21147) as possible
+- סהר (`shr`): uga-shr HALOT only
+- סהרא (`shr2`): arc-sahra and td2 arc-tda a modern word list
+- סככ (`skk`): uga-sk "den" a root list
+- סכנ (`skn`): muškēnu is a loan here but a cognate in mskn
+- סלד (`sld`): ar-salada ṣ against ס
+- סמידא (`smyd2`): ar-samidh Wiktionary (Lane p. 1424, n20670, n20663)
+- סנפיר (`snpyr`): arc-sampora Klein and BDB only
+- ספח (`sp7`): ar-safaha cites HALOT (use Lane p. 1369 n19906)
+- ספה (`sph`): ar-safa Klein only
+- סקא (`sq2`): gez-saqq Wiktionary and loan, but cognate from Dillmann in the שׂקק entry; akk-saqqu cognate there, possible in sq2; arc-qayta, arc-turna, arc-sbaba cite a modern word list
+- סקל (`sql`): arc-o01486 probably borrowed from Hebrew
+- סרב (`srb`): syc-saroba HALOT (Payne Smith p. 389)
+- סרנ (`srn`): syc-sarna Wiktionary (Payne Smith p. 392 has it)
+- סרר (`srr`): akk-sararu cites HALOT (Oracc armep/x000017480 has it)
+- סתמ (`stm`): ar-satama Wiktionary only (not in Lane)
+- סוה (`swh`): phn-swt locator "s.v. b" (Krahmalkov p. 340, SWT)
+- סור (`swr`): akk-sartu "falsehood" belongs to סרר
+- סור (`swr`): ar-sara also under xwr: choose one
+- סוס (`sws`): syc-susya is the entry's own Peshitta word (SEDRA 2095)
+- תאנ (`t2n`): Akkadian tittu "fig" (armep x000016730) could be added
+- תאר (`t2r`): phn-tar and rmc arc-rmsa cite only HALOT
+- תחומא (`t7wm2`): ar-tukhm (Lane p. 299, n3805) and qwlt2 ar-qulla cite Wiktionary
+- תגר (`tgr`): Arabic tājir may be a loan from Aramaic (Drower-Macuch)
+- תלגא (`tlg2`): arc-talga, swk2 arc-sawka, rpx2 arc-rapsa word list only
+- תפל (`tpl`): arc-tpl HALOT (Jastrow V00826 is better)
+- תרמלא (`trml2`): sem-v01015 possible -> cognate
+- תרנגלא (`trngl2`): akk-tarlugallum Wiktionary (CAD T p. 237, variant tarnugallu)
+- שאה (`x2h`): syc-shhi rests on Klein only
+- שאנ (`x2n`): syc-shayyen middle letter y, not aleph (the entry's only cognate)
+- שעט (`x36`): ar-thaata Klein; Lisān has mainly "stink" ("pound" only in a gloss on one verse)
+- שחנ (`x7n`): arc-shen "šχen" and 2xd arc-asad "ʔšad" have phonetic forms, not Aramaic script
+- שחר (`x7r`): ar-n19078 lacks sounds (ḥ, š)
+- שבצ (`xb9`): ar-tashabbasa Klein only, no such root in Lane
+- שבב (`xbb`): ar-shabba Arabic š answers שׂ, not שׁ (possible?)
+- שבה (`xbh`): gez-dewewa Wiktionary (Dillmann has it, and compares שָׁבָה)
+- שבתא (`xbt2`): ar-shibithth Wiktionary (Lane p. 1495, n21550, "a foreign word")
+- שכנ (`xkn`): phn-shkn, x7t phn-shht, 6hr phn-thr better cited from Krahmalkov (pp. 460, 459, 201)
+- שלאננ (`xl2nn`): syc-shayyen no shown link
+- שלכ (`xlk`): phn-shlk (Krahmalkov p. 462 "save, liberate", not "throw")
+- שמד (`xmd`): arc-u01420 maybe borrowed from Hebrew
+- שממ (`xmm`): gez-samama not in Dillmann
+- שנב (`xnb`): ar-manfas (sounds do not correspond)
+- שנס (`xns`): uga-shns HALOT only
+- שפת (`xpt`): mand-shpt š against the ṯ of the words added
+- שקצ (`xq9`): arc-u01888 maybe borrowed from Hebrew
+- שרג (`xrg`): arc-u01926 itself a loan (Persian čirāgh, Drower-Macuch)
+- שועא (`xw32`): arc-u00480 glossed "rock", Jastrow has "[rock,] protector, magnate"
+- שוק (`xwq`): arc-u00523 only a cross-reference to שָׁקָא (U01824)
+- ששא (`xx2`): gez-ansosawa HALOT (Dillmann TraCES Leebed402dd8b45dab6974b2860d3501a has it)
+- שישלתא (`xyxlt2`): ar-silsila Wiktionary
+- יאל (`y2l`): ar-ala weak
+- יחד (`y7d`): arc-yachad sounds for ח
+- יחל (`y7l`): sem-whl written with h; Biella p. 125 has ḥ, partly restored
+- יצע (`y93`): arc-m02343 מצע probably borrowed from Hebrew
+- ידד (`ydd`): 's two older cognates Wiktionary only
+- ידה (`ydh`): gez-wadaya could cite Dillmann ወደየ
+- יגב (`ygb`): ar-jabba HALOT, irregular
+- יגה (`ygh`): syc-awgi HALOT only
+- יגנ (`ygn`): the root itself (Kogan derives Ugaritic gt from *gin-t-, *ygn unattested)
+- יהב (`yhb`): Syriac word ܡܬܠܐ "giving" doubtful as this root
+- יקע (`yq3`): ar-waqaa HALOT (Lane p. 3057, n44679)
+- יקה (`yqh`): sem-wqh gives only "command" (Biella p. 144 also "obey")
+- יתר (`ytr`): syc-yatra Wiktionary (Payne Smith p. 200)
+- יתר (`ytr`): sab-wtr "cord" Wiktionary, not in Biella
+- ישמ (`yxm`): ar-wathim and gl3 ar-jalia HALOT only (not in Lane so)
+- ישר (`yxr`): phn-yshr and grr mand-throat are in Latin letters
+- ישש (`yxx`): ar-wathwath HALOT only, not in Lane
+- זחל (`z7l`): ar-n17543 if Job's verb goes back to ḏ
+- זכה (`zkh`): ar-zaka mainly "increase"
+- זלל (`zll`): ar-dhalil ḏ against Aramaic/Mandaic z (lower to possible?)
+- זממ (`zmm`): arc-zemam maybe a legal term made from Deu 19:19
+- זקא (`zq2`): ar-ziqq Wiktionary (Lane p. 1238, n17895)
+- זרה (`zrh`): ar-dhara Lane page should be 964 (n13837)
+- זרה (`zrh`): ar-dhara cites Lane pp. 968-969, the article is pp. 964-965 (n13837)
+- זרפ (`zrp`): ar-flow ḏ against Syriac z
+- זוג (`zwg`): ar-zawj Wiktionary (Lane p. 1266, n18362)
+- זונ (`zwn`): arc-g00558 "kind" may be an Iranian loan
+- זינ (`zyn`): mand-zyn marked cognate, but Drower-Macuch derive the noun from Avestan zaēna (loan)
+- Sureth-only cognates (modern language, perhaps revived words): mryt2 n7t2 psqyt2 qrkdn2; 232: root not found in Aramaic)
+- sounds a language cannot show: 7lb phn-halab, phn-heleb, syc-halba
+
+## Entries to merge, move or re-key
+
+- אבנא (`2bn2`): /2bn "stone"
+- אלא (`2l2`): "wail" (2lly)
+- ארה (`2rh`): /2ry "manger", cqq/sq2 "sackcloth", xwq/xwq2 "street"
+- ארמלתא (`2rmlt2`): and 2lmn are the two "widow" entries, cross-listed as possible
+- ארי (`2ry`): "stall" (2rh)
+- אסנ (`2sn`): (Syriac ܐܣܢ) and 2sm may be one root
+- אתנא (`2tn2`): /2tn, 3sb/3cb, 7s/7ws, 79/7w9, perhaps 9y9t/9w9
+- אתונא (`2twn2`): /2twn
+- אוצרא (`2w9r2`): /29r "storehouse"
+- עטל (`36l`): /39l, 6ly2/6lh
+- עגנ (`3gn`): Payne Smith p. 400 "cast into prison" may join its Syriac to the Hebrew
+- ענבתא (`3nbt2`): /3nb, 632/63h, 7w6r2/76r
+- עפ (`3p`): shares Arabic ḍiʿf with 23p
+- עק (`3q`): (Syriac ܥܩ "be distressed") is kin to 3wq
+- עק (`3q`): is the Aramaic form of צוק (9wq, 3wq)
+- טפ (`6p`): may be Hebrew צוּף
+- חצא (`792`): "waist" belongs with 7l9
+- חבה (`7bh`): and 7b2 (חבא) look like one root; the Sabaic "fence in" in cwk may belong with סוכ (swk)
+- חפא (`7p2`): and 7ph share their "cover" cognates
+- צדא (`9d2`): may be kin to 9dh ("premeditation")
+- צמ (`9m`): /9wm
+- שׂבב (`cbb`): is keyed שׂבב after BDB, but Daniel 3:22 and 7:9 in the app's own text have shin (שְׁבִיבָא, שְׁבִיבִין): belongs with xbb. ar-shabba then possible at most in both
+- שׂהד (`chd`): /shd "witness"
+- דוכ (`dwk`): /dk
+- גדה (`gdh`): /gdy2 "kid"
+- גוב (`gwb`): overlaps gbb ("pit" in both)
+- גז (`gz`): is g-w-z, Hebrew גּוּז in gwz.json
+- כאא (`k22`): and khh describe the same verb
+- כנא (`kn2`): "fellow" = knt
+- כנס (`kns`): and knx probably belong together (every sister language has š)
+- כרס (`krs`): /krc
+- כתנ (`ktn`): and ktn2 cover the same garment
+- כובע (`kwb3`): /qwb3
+- לבונתא (`lbwnt2`): (לבונתא) / lbn (לבונה) "frankincense"
+- מכ (`mk`): holds Syriac "humble" (mkk)
+- מכ (`mk`): /mkk; Hebrew פַּרְדֵּס is not a word of prds
+- מל (`ml`): /mll look like one root
+- מרע (`mr3`): holds Syriac "be sick", which belongs with mr9
+- מרע (`mr3`): /mr9 (ḍ), Aramaic and Hebrew forms
+- מרוח (`mrw7`): מרוח perhaps with mr7
+- מסת (`mst`): /mst2, pg/pwg
+- נד (`nd`): holds "shake" (nwd) and "be abhorrent" (ndd)
+- נקה (`nqh`): /nq2 "libation"
+- נוב (`nwb`): holds מַגְדִּיל "increase", which does not look like this root
+- נוד (`nwd`): / nd
+- קנא (`qn2`): /qnn "nest" (syc-qenna in qnn is the Peshitta word of qn2)
+- קרר (`qrr`): / qr "cold"
+- קריתא (`qryt2`): / קָרִיתָּא in qrh
+- קובע (`qwb3`): /kwb3
+- קושתא (`qwxt2`): /qx6 "truth"
+- רטה (`r6h`): Job 16:11 יִרְטֵנִי may belong to ירט (yr6), which cites the same Arabic root
+- סאתא (`s2t2`): /s2h "seah"
+- סהד (`shd`): /chd "witness"
+- סהרא (`shr2`): (Syriac "moon") is kin to chr
+- סהרא (`shr2`): / chr / perhaps shr
+- סכנ (`skn`): 's Syriac "poor" words probably belong in mskn
+- סכנ (`skn`): lacks סֹכֵן "steward" (Isaiah 22:15)
+- ספא (`sp2`): "porch" shares its cognates with סף (spp) and probably belongs there
+- סרט (`sr6`): "stroke" is kin to שׂרט (cr6)
+- סתיו (`styw`): /st2, twr2/xwr, rd2/rdh, rx2/rxh
+- תא (`t2`): / twn2 "room"
+- תכלת (`tklt`): /tklt2
+- תלא (`tl2`): (תלא) and tlh (תלה) share their cognates and look like one root
+- תלגא (`tlg2`): /xlg, swk2/cwk, sk2/ckh, sd2/sd
+- שאדא (`x2d2`): /xd "demon"
+- שחיפ (`x7yp`): is keyed with shin, but Ezekiel 41:16 in the app's own text reads שְׂחִיף, with sin
+- שבלא (`xbl2`): /xbl
+- שגני (`xgny`): Payne Smith derives the verb from ܫܢܝ, so the root is really שנא/שנה
+- יאא (`y22`): "seemly" (y2h)
+- יעא (`y32`): /y92 (= יצא)
+- יכל (`ykl`): perhaps by-form of khl (Kogan, unproved)
+- זבנא (`zbn2`): /zmn
+- זכא (`zk2`): and dk2's Syriac "innocent", "cleanse" are kin to זכה (zkh)
+- זוה (`zwh`): /zwyt2 "corner"
+- Aramaic and Syriac "wool" are words under 3mr but kin to צמר (9mr)
+- Syriac kept apart from its Hebrew: krs "belly" (krc)
+- ḥuṭrā "rod" (981) is in 7w6r2, Hebrew in 76r; ṭʿā "err" (1260, 1261) in 632, Hebrew in 63h
+- merge 3pym/3p2
+
+## Meaning and wording
+
+- צבה (`9bh`): says splendour has no cognate
+- צלב (`9lb`): older arc-sliba is glossed "cross"; house wording would be "stake"
+- צקלנ (`9qln`): 2 Kings 4:42 בְּצִקְלֹנוֹ: Ugaritic bṣql suggests fresh growth or grain, not "sack", if the b is part of the word (Watson 2004 for; del Olmo 2019 against)
+- ציצת (`9y9t`): lacks the sense "lock of hair", Ezekiel 8:3 (Syriac's first sense)
+- גרע (`gr3`): has no piel stem, though Job 36:27 is piel
+- גז (`gz`): Aramaic, Sabaic and Arabic "pass" named on no word; name them on "fail" if "pass away" is accepted as the shared idea
+- נקפ (`nqp`): word-level cognate_ids put "encircle" and "strike" on every stem
+- פצה (`p9h`): has no "rescue" sense
+- קבצ (`qb9`): lead: Ugaritic qbṣ "assembly" (KTU 1.161), needs DULAT
+- רפה (`rph`): רְפָאִים probably belongs under רפא (Phoenician, Ugaritic have aleph)
+- סרב (`srb`): Ezekiel 2:6 סָרָבִים: the Targum uses סרב "rebellious" there and סרבן at 2:8; may be "rebellious", not "briers"
+- שאפ (`x2p`): 's gloss has "pant" and "trample" but the entry only "pursue"
+- שבב (`xbb`): lacks the Aramaic שְׁבִיב "flame" (Daniel 3:22, 7:9)
+- יפח (`yp7`): Psalm 27:12 יָפֵחַ, Ugaritic ypḥ "witness": "a witness of violence" rather than "breathing out"
+
+## Words with no cognate of their own
+
+The entry has cognates, but none for these words.
+
+- אהל (`2hl`): "shine"
+- ארה (`2rh`): אֶרְאֵל
+- אוה (`2wh`): "desire"
+- חלל (`7ll`): "begin"
+- חלמ (`7lm`): חַלָּמוּת
+- חנה (`7nh`): "spear"
+- חרש (`7rx`): "woodland", חרישי
+- צלע (`9l3`): "door leaf"
+- בחר (`b7r`): "young man", mnh "time", sbl "labour levy", 7lp מחלפה, xpt אשפת
+- בלה (`blh`): בְּלִיַּעַל, בַּלָּהָה
+- ברח (`br7`): בְּרִיחַ
+- דבש (`dbx`): "hump"
+- גפר (`gpr`): gopher wood
+- הלל (`hll`): "madness"
+- כרה (`krh`): "watering place"
+- כתש (`ktx`): מַכְתֵּשׁ
+- נקב (`nqb`): "blaspheme", "specify"
+- נשה (`nxh`): "neglect"
+- פתח (`pt7`): "drawn sword", "fine robe"
+- פוח (`pw7`): "eye paint"
+- רשא (`rx2`): "accuse" only Sureth
+- סדר (`sdr`): מִסְדְּרוֹן, שְׂדֵרָה
+- שעא (`x32`): "jesting"
+- שעל (`x3l`): "path"
+- שוק (`xwq`): "abound"
+
+## Leads not followed
+
+Most need a source not held here, chiefly the Ugaritic dictionary (DULAT).
+
+- אחלי (`27ly`): Andrason, Aula Orientalis 38/2 (2020) 233-235, confirms Ugaritic ảḥl, KTU 1.19 II 15, 22 (not a registered source)
+- אסטדיא (`2s6dy2`): Coptic C10527 has a sense "arena, stadium" (CS14289), which would support "racecourse"
+- עמצ (`3m9`): Hebrew עצמ "shut the eyes" may be the same root transposed
+- ערצ (`3r9`): Ugaritic ʿrẓ (DULAT)
+- טפסר (`6psr`): Sumerian dubsar (epsd2 o0026174; no Sumerian lang code)
+- חזק (`7zq`): Akkadian izqātu
+- צלמ (`9lm`): (reviewed) has only the Akkadian; Aramaic, Mandaic, Phoenician and Sabaic "image" now in 9lm2 would serve it
+- צפר (`9pr`): Ugaritic ṣpr "bird", on the Anderson-Moser list only, removed (the usual Ugaritic word is ʿṣr)
+- צוא (`9w2`): Mandaic ṢAA "defile" (Drower-Macuch p. 385)
+- צי (`9y`): Coptic ϫⲟⲓ "ship" (C7087)
+- כרפס (`krps`): Noonan
+- מריתא (`mryt2`): Ugaritic mrṯ "must" (DULAT, unchecked)
+- מתנ (`mtn`): Syriac "loins" (SEDRA 1126)
+- מול (`mwl`): "opposite" Akkadian mâla (Jastrow M00482)
+- נצרת (`n9rt`): Jastrow נוֹצְרִי (N00403) and Lane نصرانيّ p. 2803 (n39920)
+- נפס (`nps`): Syriac ܐܦܣ "cast lots" (Payne Smith p. 451); SEDRA 2547 has the verb as "allow"
+- קצצ (`q99`): Ugaritic qṣ "end" (DULAT)
+- קתרס (`qtrs`): Arabic قيثارة qīṯāra, a loan; Wiktionary only, removed
+- קיה (`qyh`): Kogan 2011's Mehri and Jibbali "vomit", cited in qy2
+- קינ (`qyn`): Arabic qayna "slave-girl, singer" (Mukhtar p. 560) for the lament
+- קיר (`qyr`): Ugaritic qr "wall" (DULAT)
+- ספיר (`spyr`): Targumic sapphire words back through Greek (O01128, O01125)
+- סיר (`syr`): "thorn" Egyptian sr.t (tla139070), Coptic ⲥⲟⲩⲣⲉ
+- שעטנז (`x36nz`): Noonan, JBL 2016
+- שבס (`xbs`): Klein's Arabic šubaysa, untraced
+- ירה (`yrh`): "early rain", n6h (DULAT)
+- Mukhtar al-Sihah (held locally)
+- Thompson 1974 on locusts (held locally; may help gbh)
+- Ugaritic ʾalgbṯ "(mineral or stone)" (oracc-ugarit x000003820) for 2lgbyx; Peshitta "cor" (SEDRA roots 883, 884) for kwr
+- Weninger handbook p. 217 supports zīz "breast" (held, not registered as a source)
+- Egyptian nšp "inhale, pant" (TLA 88620) for nxp
+- Egyptian sk.tj "a boat" for שְׂכִיָּה, Isaiah 2:16 (ckh)
+- Ugaritic kšp "sorcerer" (Wiktionary only; needs DULAT) for kxp; Phoenician reading of ḥsp is from context alone
+- Ugaritic ngḥ "gore" (Klein) for ng7
+- Syriac ܐܢܩ "groan" (Payne Smith; not in the New Testament Peshitta, so it can be a cognate) for 2nq
+- Syriac ܒܣܪܐ plural "unripe fruit, sour grapes" (Payne Smith p. 49) for bsr
+- Akkadian isītu "tower" (armep x000036860) for אָשְׁיָה (2x)
+- Syriac word for treading grain with oxen (Payne Smith p. 527) for rbq
+- Ugaritic rks "gird" (needs DULAT) for rks
+- Noonan 2019 for prtm, p6dh, plgx, mxy
+- Ugaritic for xy, dxn (dṯn), g2l (DULAT)
+
+## One root in two entries, by the Peshitta word
+
+The Syriac word is filed in the second entry, apart from the first.
+
+- `lw6` / `l6` "curse"
+- `3cb` / `3sb` "grass"
+- `c6n` / `s6n2` "Satan"
+- `3nb` / `3nbt2` "grapes"
+- `l2h` / `l22` "weary"
+- `xlg` / `tlg2` "snow"
+- `tlh` / `tl2` "hang"
+- `dwh` / `dyt2` "ink"
+- `kss` / `mks2` "tax"
+- `zw3` / `z3` "shake"
+- `3bh` / `3by` "thicken"
+- `pwg` / `pg` "grow cold"
+- `cwk` / `swk2` "branch"
+- `slh` / `sl2` "reject"
+- `knt` / `kn2` "companion"
+- `zwn` / `zyn` "arm"
+- `zwh` / `zwyt2` "corner"
+- `yz3` / `d3t` "sweat"
+- `bl2` / `blh` "wear out"
+- `3cq` / `3sq` "difficult"
+- `3zq` / `3zqt2` "ring"
+- `hl2` / `hl` "far off"
+- `sd` / `sd2` "stocks"
+- `3wp` / `3p` "double"
+- `zrh` / `dr2` "scatter"
+- `gwz` / `gz` "fail"
+- `bq3` / `pq3` "plain"
+- `9wd` / `9d` "catch, net"
+- `n7x` / `n7x2` "copper"
+
+One word is in no entry: ܣܢܝܐ "hateful" (three uses), which would belong in `cn2`.
+
+## Drafts with no cognate at all
+
+אחח (277), אחשתרנ (27xtrn), אבח (2b7), אבוי (2bwy), אבי (2by), אדב (2db), אדרזדא (2drzd2), אגל (2gl), אהי (2hy), אכדנא (2kdn2), אפפ (2pp), אשתופ (2xtwp), חנמל (7nml), חרצב (7r9b), חרס (7rs), צנח (9n7), ביי (byy), שׂקד (cqd), שׂושׂ (cwc), געש (g3x), גה (gh), האח (h27), הצנ (h9n), הדבר (hdbr), המ (hm), כבשנ (kbxn), כפתור (kptwr), כרכב (krkb), לולרא (lwlr2), משׂורה (mcwrh), מרוח (mrw7), מורה (mwrh), משק (mxq), נצא (n92), נתס (nts), נונ (nwn), פטדה (p6dh), פלצ (pl9), פרתמ (prtm), פרשדנה (prxdnh), פתע (pt3), פש (px), קעקע (q3q3), קמשׂ (qmc), רטפש (r6px), רהה (rhh), רוש (rwx), סות (swt), תאה (t2h), תאו (t2w), תכה (tkh), תנכ (tnk), תרשתא (trxt2), תולל (twll), שכה (xkh), שלתא (xlt2), שפתימ (xptym), שספ (xsp), שזפ (xzp), יעז (y3z), יצג (y9g), יצת (y9t), ילפ (ylp), ילק (ylq), ימר (ymr), זבורא (zbwr2)
