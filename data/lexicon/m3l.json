@@ -3,15 +3,16 @@
   "root": "מעל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "robe, breach of faith",
-  "summary": "A garment worn beneath the ephod, woven with an opening for the head. The verb and its accompanying noun describe a betrayal of trust involving sacred property or a neighbor's goods. Their connection with the robe is uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "break faith, wrong one who trusted; breach of faith; robe",
+  "summary": "The verb and its noun מַעַל are to wrong someone who had a right to trust, usually out of his sight. It is said of the wife who goes astray, “and it is hidden from the eyes of her husband” (Num 5:12–13), of the man who denies what a neighbour left in his care (Lev 5:21), and of Achan, who took from what was devoted, stole, deceived, and put it among his own things (Jos 7:1, 11). It is above all done against Yahweh, by misusing what is holy to him or by leaving him (Lev 5:15; 26:40). Arabic maġala, to inform against a man and speak ill of him to the ruler, is also a wrong done behind his back.\n\nמְעִיל, the robe, is Aramaic’s word too, but how it goes with the verb is not shown. בגד likewise has both a garment and dealing treacherously under one spelling, and what covers might hide; that is only a guess, and the robe may be another root.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מְעִיל",
       "pos": "noun",
       "gloss": "robe",
+      "summary": "An outer garment. Its tie to the verb “break faith” is not shown.",
       "bdb": [
         "m.cz.ac"
       ],
@@ -50,6 +51,7 @@
       "lemma": "מַעַל",
       "pos": "noun",
       "gloss": "breach of faith",
+      "summary": "The noun of the verb, and very often its object: “to break faith with a breach of faith”.",
       "bdb": [
         "m.cz.ab"
       ],
@@ -58,7 +60,7 @@
         {
           "id": "breach-of-faith",
           "gloss": "breach of faith",
-          "definition": "A violation of trust. Mishandling sacred property and deceiving a neighbor about entrusted goods both incur this guilt before Yahweh.",
+          "definition": "A wrong done against one who trusted: misuse of what is holy to Yahweh, even by mistake, denying what a neighbour left in one’s care, and Israel’s leaving of Yahweh.",
           "evidence": [
             {
               "ref": "Lev.5.15",
@@ -83,19 +85,20 @@
       "word_id": 2,
       "lemma": "מָעַל",
       "pos": "verb",
-      "gloss": "act unfaithfully",
+      "gloss": "break faith, act unfaithfully",
+      "summary": "To wrong one whose trust one holds, nearly always with בְּ, “against”: Yahweh, a husband, a neighbour.",
       "bdb": [
         "m.cz.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "act unfaithfully",
+          "gloss": "break faith, act unfaithfully",
           "senses": [
             {
               "id": "act-unfaithfully",
-              "gloss": "act unfaithfully",
-              "definition": "To betray a trust, whether by misusing what belongs to Yahweh or by dealing falsely with a neighbor.",
+              "gloss": "break faith, act unfaithfully",
+              "definition": "To betray a trust, whether by misusing what belongs to Yahweh, by dealing falsely with a neighbour, or by walking against Yahweh.",
               "evidence": [
                 {
                   "ref": "Lev.5.15",
@@ -154,5 +157,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Root idea (2026-12-29): wrong one who trusts, behind his back; from Num 5:12–13, Lev 5:21, Jos 7:11, with only Arabic outside Hebrew, so weak. “Cover” as one idea for robe and treachery (compare בגד) was weighed: no verse shows it. Check whether מעיל belongs to a root of its own."
 }

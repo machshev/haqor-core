@@ -3,15 +3,16 @@
   "root": "מטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "metal bar",
-  "summary": "A solid piece of worked metal. The strength of Behemoth’s limbs is compared to bars of iron.",
+  "updated": "2026-12-29",
+  "gloss": "bar of beaten metal; (Syriac) because, therefore",
+  "summary": "מְטִיל is probably metal beaten out long, a bar: Behemoth’s limbs are like bars of iron (Job 40:18). The thought rests on Arabic, where maṭala is to beat iron and draw it out; an Aramaic word for a javelin may support it, but that is not certain, and the verse shows only that the thing is of iron and strong.\n\nThe Syriac מֵטֻל, “because”, and מֵטֻלהָנָא, “for this reason”, have the same letters and a match in Jewish Aramaic and Mandaic. Nothing ties them to the metal.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מְטִיל",
       "pos": "noun",
       "gloss": "metal bar",
+      "summary": "Probably a length of beaten metal, from the Arabic verb of beating iron out; the word is used once.",
       "bdb": [
         "m.br.ab"
       ],
@@ -19,8 +20,8 @@
       "senses": [
         {
           "id": "metal-bar",
-          "gloss": "metal bar",
-          "definition": "A solid piece of worked metal. The strength of Behemoth’s limbs is compared to bars of iron.",
+          "gloss": "bar (of iron)",
+          "definition": "A solid length of worked metal: Behemoth’s limbs are compared to bars of iron for their strength.",
           "evidence": [
             {
               "ref": "Job.40.18",
@@ -40,6 +41,7 @@
       "lang": "syc",
       "pos": "conjunction",
       "gloss": "because, for the sake of",
+      "summary": "An Aramaic linking word, which shares only its spelling with the metal bar.",
       "senses": [
         {
           "id": "syriac-because-for-the-sake-of",
@@ -224,6 +226,7 @@
       "lang": "syc",
       "pos": "particle",
       "gloss": "for this reason, therefore",
+      "summary": "מֵטֻל with “this”: “because of this”.",
       "senses": [
         {
           "id": "syriac-for-this-reason",
@@ -308,5 +311,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Root idea (2026-12-29): beat out long, on Arabic alone, so weak. The “because” words look like a compound of a preposition (Mandaic aminṭul, minṭul) and probably want an entry apart; not followed up."
 }

@@ -3,14 +3,14 @@
   "root": "לונ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "shelter",
     "travel",
     "speech"
   ],
-  "gloss": "spend the night, remain, complain",
-  "summary": "A traveller settles down until morning, and the same verb can describe someone remaining in safety. The wilderness accounts use a similarly spelled verb for voicing a grievance.",
+  "gloss": "spend the night, lodge; remain; complain; lodging place; hut",
+  "summary": "The root is stopping for the night. Jacob lies down where he is because the sun has set (Gen 28:11), and Ugaritic has the same verb beside “lie down”; Punic lyn is one who gives a night’s lodging. מָלוֹן is the place where travellers stop, and מְלוּנָה the watchman’s hut in the field.\n\nWhat lodges stays, and so the verb is used of things: the fat of the feast is not to stay the night until morning (Exo 23:18), weeping may lodge for the evening but joy comes with the morning (Psa 30:6), and righteousness once lodged in Jerusalem (Isa 1:21).\n\nTo complain, with תְּלֻנָּה, is a verb of the same letters, used above all of Israel in the wilderness. How it goes with lodging is not shown, and no cognate has been found for it. The two sounds lie so close that in Psa 59:16 the hungry enemies may either stay the night or growl.",
   "words": [
     {
       "word_id": 0,
@@ -19,16 +19,17 @@
         "l.az.aa"
       ],
       "pos": "verb",
-      "gloss": "lodge, remain",
+      "gloss": "lodge, spend the night; remain",
+      "summary": "To stop where one is until morning; then, of a thing, to stay overnight or stay on.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "lodge or remain",
+          "gloss": "spend the night, lodge; remain",
           "senses": [
             {
               "id": "lodge-for-the-night",
               "gloss": "lodge for the night",
-              "definition": "The sun sets and Jacob lies down where he is. Ruth chooses to lodge wherever Naomi lodges.",
+              "definition": "To stop somewhere until morning: Jacob where the sunset finds him, and Ruth wherever Naomi stops.",
               "evidence": [
                 {
                   "ref": "Gen.28.11",
@@ -46,7 +47,7 @@
             {
               "id": "remain-abide",
               "gloss": "remain, abide",
-              "definition": "What is left overnight remains until morning. The psalm describes the person who fears Yahweh as lodging in goodness.",
+              "definition": "To stay overnight, or to stay on as one who lodges: of the fat of a sacrifice, which is not to be left until morning; of weeping, which stays only for the evening; and of the man who fears Yahweh, whose soul lodges in good.",
               "evidence": [
                 {
                   "ref": "Exo.23.18",
@@ -69,7 +70,7 @@
             {
               "id": "make-one-s-lodging",
               "gloss": "make one’s lodging",
-              "definition": "The eagle lodges on a crag. The one who lives in the shelter of the Most High lodges in his shadow.",
+              "definition": "To have one’s night’s rest and shelter in a place: the eagle on its crag, and the man who lodges in the shadow of the Almighty.",
               "evidence": [
                 {
                   "ref": "Job.39.28",
@@ -96,6 +97,7 @@
       ],
       "pos": "verb",
       "gloss": "complain, grumble",
+      "summary": "Always against someone, Moses, Aaron or Yahweh. It has the letters of “lodge”, but its tie to that verb is not shown.",
       "stems": [
         {
           "stem": "niphal",
@@ -104,7 +106,7 @@
             {
               "id": "complain-against",
               "gloss": "complain against",
-              "definition": "Thirst leads the people to complain against Moses.",
+              "definition": "To speak out in discontent against someone held to blame: the people against Moses and Aaron, for want of water and in fear of the land.",
               "evidence": [
                 {
                   "ref": "Exo.15.24",
@@ -124,7 +126,7 @@
             {
               "id": "voice-a-complaint",
               "gloss": "voice a complaint",
-              "definition": "Moses says Yahweh has heard the people complaining about their food.",
+              "definition": "To raise a complaint against someone. Moses tells the people that what they say against him and Aaron is said against Yahweh.",
               "evidence": [
                 {
                   "ref": "Exo.16.8",
@@ -147,11 +149,12 @@
       ],
       "pos": "noun",
       "gloss": "overnight stopping place",
+      "summary": "The place of the root’s act: where one stops for the night.",
       "senses": [
         {
           "id": "overnight-stopping-place",
           "gloss": "overnight stopping place",
-          "definition": "Joseph’s brother opens his sack to feed his donkey at the overnight stop.",
+          "definition": "A place where travellers stop for the night and see to their animals, as Joseph’s brothers do on the way home.",
           "evidence": [
             {
               "ref": "Gen.42.27",
@@ -176,11 +179,12 @@
       ],
       "pos": "noun",
       "gloss": "hut, shelter",
+      "summary": "A place to pass the night, put up for one who watches a field.",
       "senses": [
         {
           "id": "hut-shelter",
           "gloss": "hut, shelter",
-          "definition": "Isaiah compares isolated Zion with a night shelter in a cucumber field.",
+          "definition": "A slight shelter where one who guards a field spends the night: a picture of Zion left alone, and of the earth swaying.",
           "evidence": [
             {
               "ref": "Isa.1.8",
@@ -205,11 +209,12 @@
       ],
       "pos": "noun",
       "gloss": "complaint",
+      "summary": "The noun of “complain”; it does not share the sense of lodging.",
       "senses": [
         {
           "id": "complaint",
           "gloss": "complaint",
-          "definition": "Moses tells the people that Yahweh hears their complaints.",
+          "definition": "What discontented people say against the one they blame; Israel’s complaints in the wilderness, which Yahweh hears.",
           "evidence": [
             {
               "ref": "Exo.16.7",
@@ -263,5 +268,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The two verbs share consonants. Lodging and complaining are distinguished by syntax and subject. No secure common development is apparent.\n\nCognates (2026-12-03): Punic lyn “innkeeper” (Krahmalkov, marked with a query) is the one cognate found for lodging. Open: Anderson–Moser lists Ugaritic ln “sleep” (UGC002503), not found in Segert or the Oracc Ugarit glossary, so not cited; remain/abide has none of its own; the “complain” verb (niphal, hiphil) and תְּלֻנָּה have no cognate (Jastrow’s לוּן II “murmur, rebel” is Mishnaic Hebrew), so whether they belong to this root is still open.\n\nCognates (2026-12-28): the Ugaritic ln left open above is now cited from Kogan. For “complain”, Lane, Oracc, Drower–Macuch and Dillmann gave nothing."
+  "note": "The two verbs share consonants. Lodging and complaining are distinguished by syntax and subject. No secure common development is apparent.\n\nCognates (2026-12-03): Punic lyn “innkeeper” (Krahmalkov, marked with a query) is the one cognate found for lodging. Open: Anderson–Moser lists Ugaritic ln “sleep” (UGC002503), not found in Segert or the Oracc Ugarit glossary, so not cited; remain/abide has none of its own; the “complain” verb (niphal, hiphil) and תְּלֻנָּה have no cognate (Jastrow’s לוּן II “murmur, rebel” is Mishnaic Hebrew), so whether they belong to this root is still open.\n\nCognates (2026-12-28): the Ugaritic ln left open above is now cited from Kogan. For “complain”, Lane, Oracc, Drower–Macuch and Dillmann gave nothing.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): stop for the night; Ugaritic ln and Punic lyn with Gen 28:11. “Complain” left unexplained: a bridge such as “stay fixed against” was weighed and dropped, since no verse shows it. Psa 59:16 וילינו can be read of either verb (its pointing belongs to the lodging verb or to the hiphil of the other); worth a reviewer’s eye."
 }

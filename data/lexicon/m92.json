@@ -3,7 +3,7 @@
   "root": "מצא",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "finding",
     "seeking",
@@ -12,14 +12,14 @@
     "kingdom",
     "time"
   ],
-  "gloss": "find; come upon, reach; attain; suffice; be found, be present",
-  "summary": "The verb is to find: to come upon what is sought (Joseph found his brothers at Dothan) or unsought (the angel found Hagar), and so to reach, obtain or get (“happy the man who finds wisdom”), to find out what a man is (“God has found out the iniquity of your servants”), and with “hand” to have enough or be able (“if her hand does not find enough for a lamb”). The niphal is to be found, to be caught in an act, or to be present; “to find favour in the eyes of” someone is to be looked on with goodwill; Yahweh is found by those who seek him with all their heart, and sin “finds” the one who does it. The Aramaic of Daniel and the Peshitta use מְטָא, to reach or arrive (the son of man reached the Ancient of Days; the time came and the saints possessed the kingdom), and the Peshitta's מְצָא, spelled as the Hebrew, is to be able; the Akkadian, Ugaritic and Jewish Aramaic cognates mean reach, suffice, be able.",
+  "gloss": "reach, come to, and so find; befall; attain; suffice; be found, be present",
+  "summary": "The root is to reach a thing, to come to it. That is what it means in the older languages, Akkadian maṣû “reach, attain; suffice; be able”, Ugaritic mẓʾ and Sabaic mẓʾ “reach”, and the Aramaic of Daniel keeps it: the son of man reached the Ancient of Days, and the time came for the saints to possess the kingdom (Dan 7:13, 22). In Hebrew the one who comes to a thing has found it, whether he sought it, as Joseph his brothers (Gen 37:17), or not, as the angel came upon Hagar (Gen 16:7).\n\nThe older sense still shows in Hebrew. Trouble and sin “find” a man when they reach him (Num 32:23; Deu 31:17). What reaches as far as is needed suffices, so Moses asks whether all the flocks would be “found” for the people (Num 11:22), and a hand that reaches so far can afford a thing (Lev 12:8). To make a thing reach someone is to bring or deliver it, as Aaron’s sons bring him the blood (Lev 9:12). To reach a harvest, wisdom or favour is to obtain it (Gen 26:12; Pro 3:13).\n\nThe niphal is to be found, to be caught in an act, or to be present, there to be come upon; Yahweh is found by those who seek him with all their heart (Jer 29:13–14). The Peshitta uses מְטָא for reaching and arriving, and its מְצָא, spelled as the Hebrew, is to be able, as in Akkadian; whether that Syriac word is the same or a borrowed one is open.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מָצָא",
       "pos": "verb",
-      "gloss": "find, come upon; meet, befall; find out; attain, get; (with hand) have enough, be able; suffice; (niphal) be found, be caught, be present; (hiphil) bring to, deliver, make find",
+      "gloss": "reach, come upon, find; befall; find out; attain, get; (with hand) afford, be able; suffice; (niphal) be found, be caught, be present; (hiphil) bring to, deliver",
       "bdb": [
         "m.db.aa"
       ],
@@ -34,11 +34,11 @@
         "mand-msa",
         "phn-ms"
       ],
-      "summary": "About 455 uses: some 307 in the qal, 140 in the niphal and 8 in the hiphil. Its core is coming upon something or someone, whether sought or not; the context shows whether the finding is the end of a search, a chance meeting, a discovery of guilt, or reaching enough of something. The cognates (Akkadian maṣû “reach, suffice, be able”, Ugaritic mẓʾ “reach”, Aramaic מְטָא “reach, arrive”) show the older sense “reach, come to”.",
+      "summary": "About 455 uses: some 307 in the qal, 140 in the niphal and 8 in the hiphil. The older sense is “reach, come to”, as the cognates show (Akkadian maṣû “reach, suffice, be able”, Ugaritic mẓʾ “reach”, Aramaic מְטָא “reach, arrive”), and in Hebrew it has become coming upon something or someone, whether sought or not. The context shows whether the finding is the end of a search, a chance meeting, trouble reaching a man, a discovery of guilt, or reaching enough of something.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "find (what is sought); come upon, meet; befall; find out, discover; attain, get; (with hand) have enough, be able; suffice; find favour",
+          "gloss": "reach, come upon, find; befall; find out; attain, get; (with hand) afford, be able; suffice; find favour",
           "senses": [
             {
               "id": "find-sought",
@@ -172,7 +172,7 @@
             {
               "id": "befall",
               "gloss": "befall, come upon (of trouble, sin, judgment)",
-              "definition": "With trouble, evil or sin as subject: it reaches and overtakes a man. With “hand” of a king or of Yahweh, the hand reaches his enemies.",
+              "definition": "With trouble, evil or sin as subject: it reaches and overtakes a man, as in the root’s older sense. Of a king’s hand, it reaches his enemies.",
               "evidence": [
                 {
                   "ref": "Num.32.23",
@@ -331,7 +331,7 @@
             {
               "id": "hand-finds",
               "gloss": "(the hand) finds: have enough, be able",
-              "definition": "With יָד “hand” as subject: to have the means for something, to afford it, or to be able to do it; “do as your hand finds” is to do whatever one is able.",
+              "definition": "With יָד “hand” as subject: the hand reaches far enough, so that one has the means for something, can afford it, or is able to do it; “do as your hand finds” is to do whatever one is able.",
               "evidence": [
                 {
                   "ref": "Lev.12.8",
@@ -373,7 +373,7 @@
             {
               "id": "suffice",
               "gloss": "suffice, be enough (for)",
-              "definition": "With לְ of the persons: to reach the measure needed, to be enough for them.",
+              "definition": "With לְ of the persons: to reach as far as they need, to be enough for them.",
               "evidence": [
                 {
                   "ref": "Num.11.22",
@@ -705,7 +705,7 @@
             {
               "id": "be-enough",
               "gloss": "be enough, suffice",
-              "definition": "With לְ: to be found sufficient for someone; with a negative, to be too little for them.",
+              "definition": "With לְ: to be found to reach far enough for someone; with a negative, to be too little for them.",
               "evidence": [
                 {
                   "ref": "Jos.17.16",
@@ -723,7 +723,7 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "make find, bring upon; deliver (into the hand); bring, hand (to)",
+          "gloss": "make reach: bring upon, deliver (into the hand), hand to",
           "senses": [
             {
               "id": "make-it-find-bring",
@@ -1009,7 +1009,7 @@
       ],
       "root": "מטא",
       "pos": "verb",
-      "gloss": "reach, attain to; come upon; arrive (of a time); reach, arrive; come (of a time); attain; fall to (as a share)",
+      "gloss": "reach, come to; come upon, befall; arrive (also of a time); attain; fall to (as a share)",
       "bdb": [
         "xm.ad.aa"
       ],
@@ -1027,7 +1027,7 @@
       "stems": [
         {
           "stem": "peal",
-          "gloss": "reach, attain to; come upon; arrive; reach, arrive; come (of a time); attain; fall to",
+          "gloss": "reach, arrive; come upon, befall; come (of a time); attain; fall to",
           "senses": [
             {
               "id": "arc-reach",
@@ -1194,7 +1194,7 @@
         "arc-mesa",
         "mand-msa"
       ],
-      "summary": "The Peshitta's ܡܨܐ (mṣā), 14 times in the New Testament, mostly in Revelation: the same spelling as Hebrew מָצָא, meaning “be able”. It answers to the Hebrew “the hand finds”, to have the means or the power, and to Akkadian maṣû “suffice, be able”. Its ṣ, where Daniel's מְטָא has ṭ, leaves open whether it is the same older word or was taken from a neighbouring language.",
+      "summary": "The Peshitta’s ܡܨܐ (mṣā), 14 times in the New Testament, mostly in Revelation: the same spelling as Hebrew מָצָא, meaning “be able”. To be able is to reach far enough, as in the Hebrew “the hand finds” and in Akkadian maṣû “reach, suffice, be able”. Its ṣ, where Daniel’s מְטָא has ṭ, leaves open whether it is the same older word or was taken from a neighbouring language.",
       "stems": [
         {
           "stem": "peal",
@@ -1600,5 +1600,5 @@
       ]
     }
   ],
-  "note": "Root: BDB's key מצא is the verb's own root and no other entry has it. `db lexicon-brief מצא` lists the verb (m.db.aa, 455 tokens: qal 307, niphal 140, hiphil 8). Left out: מְצֹבָיָה (m.db.ad, 1Ch 11:47 “the Mezobaite”, 1 use), a gentilic of a place whose derivation is unknown; it is a people/place name, not a word of this root's sense, and its key is left unclaimed. מַצָּבָה (n.ep.ag, 0 tokens) belongs to נצב. The brief lists εὑρίσκω as a Greek loan: it is not a loan, and is recorded only as a rendering. Sng 8:10 כְּמוֹצְאֵת is counted under the hiphil by the brief; it is cited under the qal “attain” with the reading as hiphil of יָצָא noted. The Aramaic מְטָא is a word of the entry with its own root מטא (xm.ad.aa, 8 uses in Daniel). The Peshitta has two verbs: ܡܛܐ “reach, arrive” (SEDRA lexeme 1741, root 1041 MYA), and ܡܨܐ “be able” (SEDRA lexeme 1826, root 1094 M/A); both are kept as words. Sounds: Ugaritic mẓʾ and Aramaic mṭʾ show ṯ̣ behind צ. Akkadian maṣû cannot show the sound; Syriac and Jewish Aramaic mṣʾ “be able” show ṣ, which, if inherited, would make a second older root (*mṣʾ “suffice, be able” beside *mṯ̣ʾ “reach”); no sound is recorded for them, since they may be borrowed from Akkadian or Hebrew. Open question for the reviewer. Segert is cited from the Archive.org OCR (pp. 147, 192 by running heads); the Ugaritic signs for mẓʾ are written with ʾa, which is a guess at the root's form. Leads not followed: DULAT (del Olmo Lete and Sanmartín) for mẓʾ and mġy; Ge'ez maṣʾa “come” (Dillmann, Leslau; Wiktionary's Hebrew entry compares it, and Fisher 1969 seems to compare mġy with Ge'ez, but the OCR is unreadable); Payne Smith and Brockelmann for ܡܛܐ and ܡܨܐ; CAD M/1 for maṣû; Klein's Arabic comparison; Arabic maḍā (Segert) not checked in Lane. Peshitta verses for ܡܛܐ and ܡܨܐ were found through the Haqor database's SEDRA word links.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְטָא alike, so it is one word with `lang` [\"arc\", \"syc\"]."
+  "note": "Root: BDB's key מצא is the verb's own root and no other entry has it. `db lexicon-brief מצא` lists the verb (m.db.aa, 455 tokens: qal 307, niphal 140, hiphil 8). Left out: מְצֹבָיָה (m.db.ad, 1Ch 11:47 “the Mezobaite”, 1 use), a gentilic of a place whose derivation is unknown; it is a people/place name, not a word of this root's sense, and its key is left unclaimed. מַצָּבָה (n.ep.ag, 0 tokens) belongs to נצב. The brief lists εὑρίσκω as a Greek loan: it is not a loan, and is recorded only as a rendering. Sng 8:10 כְּמוֹצְאֵת is counted under the hiphil by the brief; it is cited under the qal “attain” with the reading as hiphil of יָצָא noted. The Aramaic מְטָא is a word of the entry with its own root מטא (xm.ad.aa, 8 uses in Daniel). The Peshitta has two verbs: ܡܛܐ “reach, arrive” (SEDRA lexeme 1741, root 1041 MYA), and ܡܨܐ “be able” (SEDRA lexeme 1826, root 1094 M/A); both are kept as words. Sounds: Ugaritic mẓʾ and Aramaic mṭʾ show ṯ̣ behind צ. Akkadian maṣû cannot show the sound; Syriac and Jewish Aramaic mṣʾ “be able” show ṣ, which, if inherited, would make a second older root (*mṣʾ “suffice, be able” beside *mṯ̣ʾ “reach”); no sound is recorded for them, since they may be borrowed from Akkadian or Hebrew. Open question for the reviewer. Segert is cited from the Archive.org OCR (pp. 147, 192 by running heads); the Ugaritic signs for mẓʾ are written with ʾa, which is a guess at the root's form. Leads not followed: DULAT (del Olmo Lete and Sanmartín) for mẓʾ and mġy; Ge'ez maṣʾa “come” (Dillmann, Leslau; Wiktionary's Hebrew entry compares it, and Fisher 1969 seems to compare mġy with Ge'ez, but the OCR is unreadable); Payne Smith and Brockelmann for ܡܛܐ and ܡܨܐ; CAD M/1 for maṣû; Klein's Arabic comparison; Arabic maḍā (Segert) not checked in Lane. Peshitta verses for ܡܛܐ and ܡܨܐ were found through the Haqor database's SEDRA word links.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write מְטָא alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nRoot idea (2026-12-29): Root idea (2026-12-29): reach, come to; “find” is its Hebrew development. Strong: Akkadian, Ugaritic, Sabaic and Aramaic agree, and Hebrew keeps it in befall, suffice, afford and the hiphil."
 }
