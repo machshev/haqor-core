@@ -3,7 +3,7 @@
   "root": "תדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "breast",
   "summary": "The part of the body from which an infant nurses. Luke uses it in sayings about the breasts that nursed a child and those that never did.",
   "words": [
@@ -29,7 +29,12 @@
             }
           ],
           "cognate_ids": [
-            "arc-tda"
+            "arc-tda",
+            "ar-thady",
+            "uga-thd",
+            "arc-tadda",
+            "mhr-thodi",
+            "soq-todi"
           ]
         }
       ]
@@ -47,6 +52,76 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-410-1 (breast (of woman))"
+        }
+      ]
+    },
+    {
+      "id": "ar-thady",
+      "lang": "ar",
+      "form": "ثَدْىٌ",
+      "translit": "ṯady",
+      "gloss": "breast, of a woman or a man",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 333, root ثدى, ثَدْىٌ (n4369)"
+        }
+      ]
+    },
+    {
+      "id": "uga-thd",
+      "lang": "uga",
+      "form": "𐎘𐎄",
+      "translit": "ṯd",
+      "gloss": "breast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 204, §93 Glossary, ṯd, KTU 1.4 VI 56 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tadda",
+      "lang": "arc",
+      "form": "תַּדָּא",
+      "translit": "taddā",
+      "gloss": "breast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּדָּא (V00102), Targum to Job 3:11 and Song of Songs 8:1"
+        }
+      ]
+    },
+    {
+      "id": "mhr-thodi",
+      "lang": "sem",
+      "form": "ṯódi",
+      "translit": "ṯódi",
+      "gloss": "Mehri: breast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 217, §6.1.13, *ṯad(y)-, SED I no. 280"
+        }
+      ]
+    },
+    {
+      "id": "soq-todi",
+      "lang": "sem",
+      "form": "tódi",
+      "translit": "tódi",
+      "gloss": "Soqotri: breast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 217, §6.1.13, *ṯad(y)-, SED I no. 280"
         }
       ]
     }

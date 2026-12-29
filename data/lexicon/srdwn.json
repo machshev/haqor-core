@@ -3,7 +3,7 @@
   "root": "סרדונ",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sardius",
   "summary": "A Greek word (σάρδιον) taken into the Syriac for a red precious stone. The one sitting on the throne is like jasper and sardius to look on, and the stone stands twice among the foundations of the new Jerusalem.",
   "words": [
@@ -37,7 +37,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-lf230ba1d2234434cbf9e46c29508b2d2"
+        "gez-lf230ba1d2234434cbf9e46c29508b2d2",
+        "grc-sardion",
+        "cop-c10413"
       ]
     }
   ],
@@ -55,6 +57,37 @@
           "source": "dillmann-1865",
           "locator": "ሰርድዮን, Exodus 28:17 and Revelation 21:20 (TraCES Lf230ba1d2234434cbf9e46c29508b2d2)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lf230ba1d2234434cbf9e46c29508b2d2"
+        }
+      ]
+    },
+    {
+      "id": "grc-sardion",
+      "lang": "grc",
+      "form": "σάρδιον",
+      "translit": "sardion",
+      "gloss": "the sardian stone, sard, of which carnelian is one variety",
+      "relation": "loan",
+      "note": "The Greek word behind the Syriac.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. σάρδιον, Revelation 4:3 and 21:20"
+        }
+      ]
+    },
+    {
+      "id": "cop-c10413",
+      "lang": "egy",
+      "form": "ⲥⲁⲣⲇⲓⲟⲛ",
+      "translit": "sardion",
+      "gloss": "sardian stone",
+      "relation": "loan",
+      "note": "Coptic took the same Greek name of the stone.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10413, ⲥⲁⲣⲇⲓⲟⲛ, sense CS14055 (DDGLC), from Greek σάρδιον",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10413"
         }
       ]
     }

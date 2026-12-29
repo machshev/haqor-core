@@ -3,7 +3,7 @@
   "root": "ספל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bowl, basin",
   "summary": "A vessel for holding liquid. Jael presents milk in a bowl, and Gideon wrings a bowlful of water from the fleece.",
   "words": [
@@ -29,7 +29,9 @@
             }
           ],
           "cognate_ids": [
-            "akk-saplu"
+            "akk-saplu",
+            "uga-spl",
+            "arc-sipla"
           ]
         }
       ],
@@ -51,6 +53,35 @@
           "source": "oracc",
           "locator": "armep, saplu [bowl], x000030390",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000030390.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-spl",
+      "lang": "uga",
+      "form": "𐎒𐎔𐎍",
+      "translit": "spl",
+      "gloss": "platter",
+      "relation": "cognate",
+      "note": "Also written in syllables, sa-ap-lu.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "aemw/ugarit, spl[platter]N, x000002590"
+        }
+      ]
+    },
+    {
+      "id": "arc-sipla",
+      "lang": "arc",
+      "form": "סִפְלָא",
+      "translit": "siplā",
+      "gloss": "bowl",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִפְלָא (O01382), Targum Pseudo-Jonathan Numbers 15:7"
         }
       ]
     }

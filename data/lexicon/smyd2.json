@@ -3,7 +3,7 @@
   "root": "סמידא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fine flour",
   "summary": "A Syriac noun for fine wheat flour. It is among the cargo of Babylon, beside wine and oil, that no one buys any more.",
   "words": [
@@ -33,7 +33,12 @@
         }
       ],
       "cognate_ids": [
-        "ar-samidh"
+        "ar-samidh",
+        "arc-smida",
+        "mand-simad",
+        "akk-samidu",
+        "cop-c3563",
+        "grc-semidalis"
       ]
     }
   ],
@@ -52,8 +57,84 @@
           "locator": "Arabic سميذ (samīḏ), noun"
         }
       ]
+    },
+    {
+      "id": "arc-smida",
+      "lang": "arc",
+      "form": "סְמִידָא",
+      "translit": "smīdā",
+      "gloss": "finest flour",
+      "relation": "cognate",
+      "note": "The Palestinian Targum’s word where the Hebrew has סֹלֶת “fine flour”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְמִידָא (O01082), Targum Pseudo-Jonathan Exodus 29:2 and Gittin 56a"
+        }
+      ]
+    },
+    {
+      "id": "mand-simad",
+      "lang": "arc",
+      "form": "ࡎࡉࡌࡀࡃ",
+      "translit": "simad",
+      "gloss": "Mandaic: fine flour",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 327, simad (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-samidu",
+      "lang": "akk",
+      "form": "samīdu",
+      "translit": "samīdu",
+      "gloss": "a type of groats",
+      "relation": "loan",
+      "note": "Akkadian has the verb samādu “grind into groats” beside the noun, so the Aramaic word is probably borrowed from Akkadian.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "S, p. 115, samīdu B; p. 107, samādu (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_s.pdf"
+        }
+      ]
+    },
+    {
+      "id": "cop-c3563",
+      "lang": "egy",
+      "form": "ⲥⲁⲙⲓⲧ",
+      "translit": "samit",
+      "gloss": "fine flour",
+      "relation": "loan",
+      "note": "Perhaps a loan from Semitic, which is not certain.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C3563, ⲥⲁⲙⲓⲧ, sense CS4056, compared with Greek σεμίδαλις",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C3563"
+        }
+      ]
+    },
+    {
+      "id": "grc-semidalis",
+      "lang": "grc",
+      "form": "σεμίδαλις",
+      "translit": "semidalis",
+      "gloss": "fine wheaten flour",
+      "relation": "loan",
+      "note": "The Greek word at Revelation 18:13, where the Peshitta has this noun. The Greek is probably borrowed from the Semitic word and not its source, since Akkadian has a verb for it.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. σεμίδαλις, Revelation 18:13"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "SEDRA root 1287, lexeme 2152 (flour), used once in the New Testament (Rev 18:13), where the Greek has σεμίδαλις, the Septuagint’s word for סֹלֶת (slt). The Syriac word may be Semitic, with σεμίδαλις borrowed from it, but no cognate has been checked; keyed by SEDRA’s root. Gender m from SEDRA."
+  "note": "SEDRA root 1287, lexeme 2152 (flour), used once in the New Testament (Rev 18:13), where the Greek has σεμίδαλις, the Septuagint’s word for סֹלֶת (slt). Drower and Macuch take the Aramaic word from Akkadian samīdu, and the Greek σεμίδαλις from the Semitic. Keyed by SEDRA’s root. Gender m from SEDRA."
 }

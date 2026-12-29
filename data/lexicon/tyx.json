@@ -3,7 +3,7 @@
   "root": "תיש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "he-goat",
   "summary": "An adult male goat. Jacob distinguishes the he-goats from the she-goats he sends to Esau.",
   "words": [
@@ -30,7 +30,13 @@
           ],
           "cognate_ids": [
             "arc-v00516",
-            "ar-n4243"
+            "ar-n4243",
+            "syc-taysha",
+            "min-tys",
+            "tig-tes",
+            "mhr-tayh",
+            "soq-tes",
+            "akk-dasshu"
           ]
         }
       ],
@@ -65,6 +71,106 @@
         {
           "source": "lane",
           "locator": "Book I, p. 324, تَيْسٌ under تيس (n4243)"
+        }
+      ]
+    },
+    {
+      "id": "syc-taysha",
+      "lang": "syc",
+      "form": "ܬܝܫܐ",
+      "translit": "tayšā",
+      "gloss": "he-goat",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 611, ܬܝܫܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0620.jpg"
+        }
+      ]
+    },
+    {
+      "id": "min-tys",
+      "lang": "sem",
+      "form": "𐩩𐩺𐩪",
+      "translit": "tys¹",
+      "gloss": "Minaic: billy goat",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.2.2, *tayš-, SED II no. 231"
+        }
+      ]
+    },
+    {
+      "id": "tig-tes",
+      "lang": "sem",
+      "form": "tes",
+      "translit": "tes",
+      "gloss": "Tigre: billy goat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.2.2, *tayš-, SED II no. 231"
+        }
+      ]
+    },
+    {
+      "id": "mhr-tayh",
+      "lang": "sem",
+      "form": "táyh",
+      "translit": "táyh",
+      "gloss": "Mehri: billy goat",
+      "relation": "cognate",
+      "note": "Mehri h continues the older š here.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.2.2, *tayš-, SED II no. 231"
+        }
+      ]
+    },
+    {
+      "id": "soq-tes",
+      "lang": "sem",
+      "form": "teš",
+      "translit": "teš",
+      "gloss": "Soqotri: billy goat",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.2.2, *tayš-, SED II no. 231"
+        }
+      ]
+    },
+    {
+      "id": "akk-dasshu",
+      "lang": "akk",
+      "form": "daššu",
+      "translit": "daššu",
+      "gloss": "buck, of gazelles and goats",
+      "relation": "possible",
+      "note": "Also written taššu, for the he-goat. The first consonant does not match regularly.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D, p. 120, daššu A (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_d.pdf"
         }
       ]
     }

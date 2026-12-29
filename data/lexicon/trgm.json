@@ -3,7 +3,7 @@
   "root": "תרגמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "interpret, set out",
   "summary": "To render a writing intelligible in a language. The letter to Artaxerxes is described as set out in Aramaic.",
   "words": [
@@ -35,7 +35,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-tarjama"
+        "ar-tarjama",
+        "arc-targem",
+        "akk-targumannu",
+        "gez-targwama"
       ]
     },
     {
@@ -64,7 +67,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-tarjama"
+        "ar-tarjama",
+        "arc-targem",
+        "akk-targumannu",
+        "gez-targwama"
       ]
     },
     {
@@ -87,7 +93,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-tarjama-noun"
+        "ar-tarjama-noun",
+        "arc-targuma",
+        "akk-targumannu",
+        "gez-targwama"
       ]
     }
   ],
@@ -119,6 +128,66 @@
         {
           "source": "lane",
           "locator": "p. 302, root ترجم, تَرْجَمَةٌ (n3860)"
+        }
+      ]
+    },
+    {
+      "id": "arc-targem",
+      "lang": "arc",
+      "form": "תַּרְגֵּם",
+      "translit": "targēm",
+      "gloss": "interpret, translate, explain; read out the reading from the Prophets",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּרְגֵּם (V00944), Shabbat 10b and Rosh Hashanah 33b"
+        }
+      ]
+    },
+    {
+      "id": "arc-targuma",
+      "lang": "arc",
+      "form": "תַּרְגּוּמָא",
+      "translit": "targūmā",
+      "gloss": "loud speech, song; translation, version",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּרְגּוּמָא (V00940), Targum to Psalm 7:1 and Megillah 3a"
+        }
+      ]
+    },
+    {
+      "id": "akk-targumannu",
+      "lang": "akk",
+      "form": "targumannu",
+      "translit": "targumannu",
+      "gloss": "interpreter, dragoman",
+      "relation": "possible",
+      "note": "Known from the Old Assyrian merchants’ letters onward, far earlier than the Aramaic verb. The verb may be formed from this noun, taken as a loan.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T, pp. 229–230, targumannu (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gez-targwama",
+      "lang": "gez",
+      "form": "ተርጐመ",
+      "translit": "targwama",
+      "gloss": "translate from one language to another; explain, interpret",
+      "relation": "possible",
+      "note": "Its noun ትርጓሜ (tərgwāme) is “translation, interpretation, commentary”. Borrowing from Aramaic is possible.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ተርጐመ, 1 Corinthians 14:5 (TraCES Lcad2c940efe5475dbec9c76ad8f4c109); ትርጓሜ, Matthew 1:23 (TraCES L8ed3d2a3c165426cbbb78fdfcbf5c463)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lcad2c940efe5475dbec9c76ad8f4c109"
         }
       ]
     }

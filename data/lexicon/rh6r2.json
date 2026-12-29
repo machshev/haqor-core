@@ -3,7 +3,7 @@
   "root": "רהטרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "orator, advocate",
   "summary": "A speaker employed to present a legal case. Tertullus brings the charges against Paul before Felix.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "cop-c11192"
+        "cop-c11192",
+        "grc-rhetor"
       ]
     }
   ],
@@ -45,6 +46,21 @@
           "source": "coptic-lexicon",
           "locator": "C11192, ϩⲣⲏⲧⲱⲣ, sense CS15747 (DDGLC), from Greek ῥήτωρ",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C11192"
+        }
+      ]
+    },
+    {
+      "id": "grc-rhetor",
+      "lang": "grc",
+      "form": "ῥήτωρ",
+      "translit": "rhētōr",
+      "gloss": "a public speaker, an orator",
+      "relation": "loan",
+      "note": "The Greek word behind the Syriac. Acts 24:1 uses it of Tertullus.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ῥήτωρ, Acts 24:1"
         }
       ]
     }

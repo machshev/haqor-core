@@ -3,7 +3,7 @@
   "root": "קורינא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Cyrenian",
   "summary": "A person from Cyrene, here Simon who is made to carry the stake.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "cop-c9569"
+        "cop-c9569",
+        "grc-kyrenaios",
+        "gez-qarenawi"
       ]
     }
   ],
@@ -46,6 +48,37 @@
           "source": "coptic-lexicon",
           "locator": "C9569, ⲕⲩⲣⲏⲛⲁⲓⲟⲥ, sense CS12217 (DDGLC), from Greek Κυρηναῖος",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C9569"
+        }
+      ]
+    },
+    {
+      "id": "grc-kyrenaios",
+      "lang": "grc",
+      "form": "Κυρηναῖος",
+      "translit": "kyrēnaios",
+      "gloss": "of Cyrene, a Cyrenean",
+      "relation": "loan",
+      "note": "The Greek name for a person from Cyrene, on the city’s name Κυρήνη. Syriac keeps the name and adds its own ending.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. Κυρηναῖος, Matthew 27:32, Acts 11:20"
+        }
+      ]
+    },
+    {
+      "id": "gez-qarenawi",
+      "lang": "gez",
+      "form": "ቀሬናዊ",
+      "translit": "qarenāwi",
+      "gloss": "Cyrenian",
+      "relation": "loan",
+      "note": "Ethiopic, like Syriac, puts its own ending on the borrowed name of the city.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀሬናዊ, ቅሬናዊ, Cyrenaicus (TraCES L560bf790779d4965b1be9b635df9a082)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L560bf790779d4965b1be9b635df9a082"
         }
       ]
     }

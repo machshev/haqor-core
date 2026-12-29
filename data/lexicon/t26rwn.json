@@ -3,7 +3,7 @@
   "root": "תאטרונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "theater",
   "summary": "A place of public assembly or spectacle. The crowd at Ephesus rushes into the theater with Paul’s companions.",
   "words": [
@@ -39,7 +39,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-v00404"
+        "sem-v00404",
+        "grc-theatron",
+        "cop-c9141"
       ]
     }
   ],
@@ -56,6 +58,37 @@
         {
           "source": "jastrow-1903",
           "locator": "תִּיאַטְרוֹן (V00404), Exodus Rabbah 51, end"
+        }
+      ]
+    },
+    {
+      "id": "grc-theatron",
+      "lang": "grc",
+      "form": "θέατρον",
+      "translit": "theatron",
+      "gloss": "a theatre, also used as a place of assembly; a spectacle, show",
+      "relation": "loan",
+      "note": "The Greek word behind the Syriac. Acts 19:29 uses it of the theatre at Ephesus.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. θέατρον, Acts 19:29, 31"
+        }
+      ]
+    },
+    {
+      "id": "cop-c9141",
+      "lang": "egy",
+      "form": "ⲑⲉⲁⲧⲣⲟⲛ",
+      "translit": "theatron",
+      "gloss": "theatre",
+      "relation": "loan",
+      "note": "Coptic took the same Greek word.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9141, ⲑⲉⲁⲧⲣⲟⲛ, sense CS11319 (DDGLC), from Greek θέατρον",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9141"
         }
       ]
     }
