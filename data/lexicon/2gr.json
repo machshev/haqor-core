@@ -3,15 +3,16 @@
   "root": "אגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "gather in",
-  "summary": "To gather the yield of a crop. The vineyard owner plants and tends vines but the worms consume the grapes before harvest.",
+  "updated": "2026-12-29",
+  "gloss": "gather in; (Aramaic) hire, wages, hired worker; piece of silver",
+  "summary": "The Hebrew verb is to gather in, always of the harvest: the ant gathers its food in the harvest (Pro 6:8), the wise son gathers in summer (Pro 10:5), and the vineyard’s owner will not gather, because the worm eats the grapes (Deu 28:39).\n\nThe other words are about hire. In the Peshitta the verb is to hire, אַגֿרָא is pay or reward, and אַגִֿירָא a hired man, as when a lord goes out to hire labourers for his vineyard and pays them at evening (Mat 20:1, 8). Akkadian agāru is “hire” too, from an early time. אֲגוֹרָה, the small piece of silver a hungry man begs for (1Sa 2:36), goes best here: Punic ʾgrt is a small sum of silver paid to priests.\n\nHiring may be the gathering in of workers, or wages what a worker gathers in, but no verse says so. The two are set side by side here and not made one.",
   "words": [
     {
       "word_id": 0,
       "lemma": "אָגַר",
       "pos": "verb",
       "gloss": "gather in",
+      "summary": "Only of gathering in a harvest: grapes, grain, food against the winter.",
       "bdb": [
         "a.ay.aa"
       ],
@@ -23,7 +24,7 @@
             {
               "id": "gather-in",
               "gloss": "gather in",
-              "definition": "To gather the yield of a crop. The vineyard owner plants and tends vines but the worms consume the grapes before harvest.",
+              "definition": "To bring in the yield of a crop and have it for oneself. The man who plants and tends the vineyard will not gather its fruit, for the worm will eat it.",
               "evidence": [
                 {
                   "ref": "Deu.28.39",
@@ -43,6 +44,7 @@
       "lemma": "אֲגוֹרָה",
       "pos": "noun",
       "gloss": "piece of silver",
+      "summary": "Once (1Sa 2:36). A small sum of silver, as Punic ʾgrt is; it belongs more closely with hire and pay than with gathering in.",
       "gender": "f",
       "bdb": [
         "a.az.ac"
@@ -51,7 +53,7 @@
         {
           "id": "piece-of-silver",
           "gloss": "piece of silver",
-          "definition": "A small payment in silver. A survivor of Eli’s house begs for silver and a loaf of bread from the priest.",
+          "definition": "A small sum of silver, such as is given for a service or begged for. A survivor of Eli’s house begs the priest for one, with a loaf of bread.",
           "evidence": [
             {
               "ref": "1Sa.2.36",
@@ -70,6 +72,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "hire",
+      "summary": "The Peshitta’s verb, the same as in Jewish Aramaic. No verse ties it to the Hebrew “gather in”.",
       "stems": [
         {
           "stem": "peal",
@@ -331,5 +334,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Gather in” rests on the Hebrew alone (Deu 28:39; Pro 6:8; 10:5); Aramaic ʾaggar “heap up” is found in one wordplay on Deu 1:16. “Hire” has the older witnesses: Akkadian agāru (marked possible, as a likely source of the Aramaic) and agru. The same consonants show no difference of older sound, so two roots are not claimed, but the bridges from gathering to hiring are inference only. Jhn 4:36 has wages and gathering of fruit in one verse, but “gather” there is כנש."
 }

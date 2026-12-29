@@ -3,15 +3,16 @@
   "root": "אבב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "ear of grain, fruit",
-  "summary": "Grain at the stage when the ear has formed. The barley was in ear when the hail struck. Abib also names the month of Israel's departure. In Aramaic, אֵב denotes the fruit borne by the tree in the king’s dream. The Syriac אֵבָּא is fruit: trees whose fruit has failed, and the fruit Babylon’s inner being desired.",
+  "updated": "2026-12-29",
+  "gloss": "new growth: green ear of grain, fresh shoot; (Aramaic) fruit",
+  "summary": "The idea is what a plant puts out as it grows: its shoot, its ear, its fruit. The papyrus is still in its אֵב, its fresh growth, not yet cut, when it withers (Job 8:12). אָבִיב is the barley in its new ear, when the flax was in bloom (Exo 9:31), and the month of Israel’s going out is named from it (Exo 13:4). In Aramaic the word goes on to the fruit: of the tree in the king’s dream (Dan 4:9), and in the Peshitta of trees whose fruit has failed (Jud 1:12). The oldest kin have both ends of this: Akkadian inbu is “fruit” and Phoenician ʾbb “ear of grain”.",
   "words": [
     {
       "word_id": 0,
       "lemma": "אָבִיב",
       "pos": "noun",
-      "gloss": "ear of grain",
+      "gloss": "green ear of grain; Abib",
+      "summary": "Grain at the point of putting out its ear, still green enough to be roasted in the fire (Lev 2:14); so also the name of the month when the barley reaches it.",
       "bdb": [
         "a.ab.ac"
       ],
@@ -19,8 +20,8 @@
       "senses": [
         {
           "id": "ear-of-grain",
-          "gloss": "ear of grain",
-          "definition": "Grain at the stage when the ear has formed. The barley was in ear when the hail struck. Abib also names the month of Israel's departure.",
+          "gloss": "ear of grain, new and green; (month of) Abib",
+          "definition": "The new ear that the grain puts out before it is fully ripe. The barley was in ear when the hail struck; the month in which this happens, the month of Israel’s departure, is called Abib.",
           "evidence": [
             {
               "ref": "Exo.9.31",
@@ -50,7 +51,7 @@
       "word_id": 1,
       "lemma": "אֵב",
       "pos": "noun",
-      "gloss": "fresh growth",
+      "gloss": "fresh growth, green shoots",
       "bdb": [
         "a.ab.ab"
       ],
@@ -59,7 +60,7 @@
         {
           "id": "fresh-growth",
           "gloss": "fresh growth",
-          "definition": "The papyrus is still green and standing uncut when it withers.",
+          "definition": "The green growth a plant puts out: the papyrus still in its fresh growth, not yet cut, yet withering before any other plant.",
           "evidence": [
             {
               "ref": "Job.8.12",
@@ -78,6 +79,7 @@
       "lemma": "אֵב",
       "pos": "noun",
       "gloss": "fruit",
+      "summary": "In Aramaic the plant’s growth is its fruit. Daniel writes it with n, אִנְבֵּהּ “its fruit” (Dan 4:9), as Akkadian does in inbu.",
       "lang": "arc",
       "bdb": [
         "xa.aa.ac"
@@ -87,7 +89,7 @@
         {
           "id": "fruit",
           "gloss": "fruit",
-          "definition": "What grows on a tree and supplies food. In the dream its abundance feeds those who live beneath its branches.",
+          "definition": "What a tree puts out and bears, supplying food. In the dream it is plentiful, and there is food in it for all.",
           "evidence": [
             {
               "ref": "Dan.4.9",
@@ -242,5 +244,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Syriac אֵבָּא “fruit” (SEDRA lexeme 4, root 3 אבא; Jud 1:12, Rev 18:14) was added 2026-12-01 for Jude, with SEDRA’s root on the word. Payne Smith: the produce of the earth, especially fruit, and names the Aramaic אֵב as cognate. It is not the Syriac אַבָּא, father, whose word is in 2bh."
+  "note": "Syriac אֵבָּא “fruit” (SEDRA lexeme 4, root 3 אבא; Jud 1:12, Rev 18:14) was added 2026-12-01 for Jude, with SEDRA’s root on the word. Payne Smith: the produce of the earth, especially fruit, and names the Aramaic אֵב as cognate. It is not the Syriac אַבָּא, father, whose word is in 2bh.\n\nRoot idea (2026-12-29): Rests on Akkadian inbu, Phoenician ʾbb and Aramaic ʾebbā/ʾībbā with Job 8:12 and Exo 9:31. The n of inbu and of Dan 4:9 אִנְבֵּהּ makes the Aramaic word look like ʾ-n-b with n taken into b; if so אָבִיב, with b twice, may be only a near relation. Arabic ʾabb “herbage” supports the wider sense and was not needed. Lead: Sng 6:11 אִבֵּי הַנָּחַל could be added as evidence for fresh growth."
 }

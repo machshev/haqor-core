@@ -3,15 +3,15 @@
   "root": "אכפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "pressure, urge on",
-  "summary": "A burden one person lays on another. Elihu assures Job that his demands will not weigh heavily on him.",
+  "updated": "2026-12-29",
+  "gloss": "press on, as a load: pressure; drive on; (Syriac) with pressing care",
+  "summary": "The idea is pressing on someone as a load does. Elihu says it outright: “my אֶכֶף will not be heavy on you” (Job 33:7), and Jewish Aramaic ʾaḵpā is a load. The verb is the same pressure from within: the labourer’s mouth, his hunger, presses on him and makes him work (Pro 16:26). What presses on a person is also what he cares about: Aramaic ʾiḵpat is both “burden” and “care”, and Syriac has “urge” and “be anxious for” in one verb. So the Peshitta says that Timothy cares for the Philippians אַכִֿיפָֿאִיתֿ, earnestly, as one on whom their needs press (Php 2:20).",
   "words": [
     {
       "word_id": 0,
       "lemma": "אֶכֶף",
       "pos": "noun",
-      "gloss": "pressure",
+      "gloss": "pressure, load",
       "bdb": [
         "a.de.ab"
       ],
@@ -20,7 +20,7 @@
         {
           "id": "pressure",
           "gloss": "pressure",
-          "definition": "A burden one person lays on another. Elihu assures Job that his demands will not weigh heavily on him.",
+          "definition": "The weight one person lays on another. Elihu assures Job that his pressure will not lie heavily on him.",
           "evidence": [
             {
               "ref": "Job.33.7",
@@ -38,19 +38,19 @@
       "word_id": 1,
       "lemma": "אָכַף",
       "pos": "verb",
-      "gloss": "urge on",
+      "gloss": "press on, drive on",
       "bdb": [
         "a.de.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "urge on",
+          "gloss": "press on, drive on",
           "senses": [
             {
               "id": "urge-on",
-              "gloss": "urge on",
-              "definition": "To press someone to act. A laborer's own mouth, with its need for food, drives him to work.",
+              "gloss": "press on, drive on",
+              "definition": "To press on someone so that he must act. A labourer’s own mouth, with its need for food, drives him to work.",
               "evidence": [
                 {
                   "ref": "Pro.16.26",
@@ -71,11 +71,12 @@
       "lang": "syc",
       "pos": "adverb",
       "gloss": "diligently, earnestly",
+      "summary": "The care that presses on a person, as an adverb: with urgent concern for another.",
       "senses": [
         {
           "id": "syriac-diligently",
           "gloss": "diligently, earnestly",
-          "definition": "With sustained care for another's needs. Paul singles out Timothy for the diligence with which he looks after the Philippians.",
+          "definition": "With a care that presses on one and will not let one rest: Timothy’s concern for the Philippians, which Paul finds in no one else.",
           "evidence": [
             {
               "ref": "Php.2.20",
@@ -156,5 +157,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Jewish Aramaic ʾaḵpā “load” and ʾiḵpat “burden, care”, Syriac ʾekap̄, and the word כבד “be heavy” in Job 33:7. Akkadian ekēpu “draw near” is only possible and was not used."
 }
