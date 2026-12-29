@@ -3,7 +3,7 @@
   "root": "כרטיסא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "paper, papyrus",
   "summary": "A Greek word (χάρτης) taken into the Syriac for a sheet of papyrus to write on. John has much to write to Kuria but would rather not do it with paper and ink; he hopes to come and speak mouth to mouth.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-qirtas"
+        "ar-qirtas",
+        "gez-kertas",
+        "cop-c10946"
       ]
     }
   ],
@@ -50,6 +52,38 @@
         {
           "source": "wiktionary",
           "locator": "Arabic قرطاس (qirṭās), noun"
+        }
+      ]
+    },
+    {
+      "id": "gez-kertas",
+      "lang": "gez",
+      "form": "ክርታስ",
+      "translit": "kərtās",
+      "gloss": "papyrus, a sheet to write on; writing, book, scroll",
+      "relation": "loan",
+      "note": "Ethiopic took the word from the same Greek χάρτης.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ክርታስ, a foreign noun, χάρτης, Jeremiah 43:6 and Revelation 6:14 (TraCES Lb7e9f150aab54b338411632e2b37627d)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb7e9f150aab54b338411632e2b37627d"
+        }
+      ]
+    },
+    {
+      "id": "cop-c10946",
+      "lang": "egy",
+      "form": "ⲭⲁⲣⲧⲏⲥ",
+      "translit": "chartēs",
+      "gloss": "papyrus, sheet of papyrus; document",
+      "relation": "loan",
+      "note": "Coptic took the word from the same Greek χάρτης.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10946, ⲭⲁⲣⲧⲏⲥ, senses CS15157 and CS15159 (DDGLC), from Greek χάρτης",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10946"
         }
       ]
     }

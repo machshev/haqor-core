@@ -3,7 +3,7 @@
   "root": "לבונתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "frankincense",
   "summary": "An aromatic substance presented with gold and myrrh to the child Jesus.",
   "words": [
@@ -25,7 +25,12 @@
             }
           ],
           "cognate_ids": [
-            "arc-l00056"
+            "arc-l00056",
+            "ar-luban",
+            "phn-lbnt",
+            "akk-labanatu",
+            "sab-lbn",
+            "gez-libanos"
           ]
         }
       ]
@@ -43,6 +48,82 @@
         {
           "source": "jastrow-1903",
           "locator": "לְבוּנְתָּא (L00056), Targum Jonathan on Isaiah 60:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-luban",
+      "lang": "ar",
+      "form": "لُبَانٌ",
+      "translit": "lubān",
+      "gloss": "frankincense, and the tree that yields it",
+      "relation": "cognate",
+      "note": "The tree grows in southern Arabia, and the name may have travelled with the trade.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3007, لُبَانٌ (n43215)"
+        }
+      ]
+    },
+    {
+      "id": "phn-lbnt",
+      "lang": "phn",
+      "form": "𐤋𐤁𐤍𐤕",
+      "translit": "lbnt",
+      "gloss": "Punic: frankincense",
+      "relation": "cognate",
+      "note": "A Punic offering text has finely ground frankincense, qṭrt lbnt dqt.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 253, LBNT, KAI 76 B 6 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-labanatu",
+      "lang": "akk",
+      "form": "labānatu",
+      "translit": "labānatu",
+      "gloss": "frankincense",
+      "relation": "loan",
+      "note": "A rare word in Akkadian, borrowed from a West Semitic language.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "L p. 8, labānatu s. (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-lbn",
+      "lang": "sem",
+      "form": "𐩡𐩨𐩬𐩩",
+      "translit": "lbnt",
+      "gloss": "Sabaic: perhaps frankincense plantations, or an incense altar",
+      "relation": "possible",
+      "note": "The meaning is uncertain, and in this text the word may be a place name.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 257, LBN, R3945/11 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-libanos",
+      "lang": "gez",
+      "form": "ሊባኖስ",
+      "translit": "libānos",
+      "gloss": "frankincense; also a tree, and Mount Lebanon",
+      "relation": "loan",
+      "note": "Ethiopic took the word from Greek λίβανος, itself of Semitic origin.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሊባኖስ, a foreign noun, λίβανος, Jeremiah 48:5 (TraCES L9f2ec145a6a647f4962ff8910c6230e7)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L9f2ec145a6a647f4962ff8910c6230e7"
         }
       ]
     }

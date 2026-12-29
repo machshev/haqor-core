@@ -3,7 +3,7 @@
   "root": "ברולא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "beryl",
   "summary": "A Greek word (βήρυλλος) taken into the Syriac for a precious stone. It is the eighth foundation of the wall of the new Jerusalem.",
   "words": [
@@ -38,7 +38,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-la53ae4ab019042419b6c31bf571fec08"
+        "gez-la53ae4ab019042419b6c31bf571fec08",
+        "cop-c8647"
       ]
     }
   ],
@@ -56,6 +57,52 @@
           "source": "dillmann-1865",
           "locator": "ቢረሌ, Exodus 28:20 and Tobit 13:17 (TraCES La53ae4ab019042419b6c31bf571fec08)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/La53ae4ab019042419b6c31bf571fec08"
+        }
+      ]
+    },
+    {
+      "id": "mand-bilaura",
+      "lang": "arc",
+      "form": "ࡁࡉࡋࡀࡅࡓࡀ",
+      "translit": "bilaura",
+      "gloss": "Mandaic: crystal; also a jewel (bilura)",
+      "relation": "loan",
+      "note": "The same Greek name, with r and l changing places, for clear crystal and not for the green stone.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 60, bilaur, bilaura; bilur 1, bilura 1, which compares βήρυλλος (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-billawr",
+      "lang": "ar",
+      "form": "بِلَّوْرٌ",
+      "translit": "billawr",
+      "gloss": "crystal, rock-crystal; a kind of clear glass",
+      "relation": "loan",
+      "note": "The word looks like the Greek βήρυλλος with r and l changing places. It means crystal, not beryl.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 257, بِلَّوْرٌ (n3301)"
+        }
+      ]
+    },
+    {
+      "id": "cop-c8647",
+      "lang": "egy",
+      "form": "ⲃⲩⲣⲣⲩⲗⲗⲟⲥ",
+      "translit": "byrryllos",
+      "gloss": "beryl",
+      "relation": "loan",
+      "note": "Coptic took the word from the same Greek βήρυλλος.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C8647, ⲃⲩⲣⲣⲩⲗⲗⲟⲥ, sense CS10217 (DDGLC), from Greek βήρυλλος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C8647"
         }
       ]
     }

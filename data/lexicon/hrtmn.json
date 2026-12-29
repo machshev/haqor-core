@@ -3,7 +3,7 @@
   "root": "הרתמנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "there, over there",
   "summary": "Points to a particular place. Jesus warns against believing someone who claims that the Messiah is here or there.",
   "words": [
@@ -27,7 +27,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-over-there"
+        "arc-over-there",
+        "mand-hatam",
+        "arc-tamman",
+        "uga-thm",
+        "ar-thamma"
       ]
     }
   ],
@@ -44,6 +48,66 @@
         {
           "source": "cal",
           "locator": "hrtmn adv., Targum Pseudo-Jonathan Genesis 35:21; Peshitta Luke 17:21"
+        }
+      ]
+    },
+    {
+      "id": "mand-hatam",
+      "lang": "arc",
+      "form": "ࡄࡀࡕࡀࡌ",
+      "translit": "hatam",
+      "gloss": "Mandaic: that place, yonder, there, then",
+      "relation": "cognate",
+      "note": "Mandaic strengthens tam, there, with ha, as the Syriac strengthens tammān.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 128, hatam (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tamman",
+      "lang": "arc",
+      "form": "תַּמָּן",
+      "translit": "tammān",
+      "gloss": "there",
+      "relation": "cognate",
+      "note": "This is the second part of the Syriac word, standing alone.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּמָּן (V00693), Targum Genesis 2:8 and Bava Metzia 84b"
+        }
+      ]
+    },
+    {
+      "id": "uga-thm",
+      "lang": "uga",
+      "form": "𐎘𐎎",
+      "translit": "ṯm",
+      "gloss": "there",
+      "relation": "cognate",
+      "note": "Kin to the second part of the Syriac word.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005240, ṯm [there]"
+        }
+      ]
+    },
+    {
+      "id": "ar-thamma",
+      "lang": "ar",
+      "form": "ثَمَّ",
+      "translit": "ṯamma",
+      "gloss": "there, of a distant place",
+      "relation": "cognate",
+      "note": "Kin to the second part of the Syriac word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 350, ثَمَّ (n4664)"
         }
       ]
     }

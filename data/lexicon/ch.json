@@ -3,7 +3,7 @@
   "root": "שׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "sheep or goat",
   "summary": "An individual animal of the small livestock. Isaac asks his father where the animal for the burnt offering is.",
   "words": [
@@ -33,7 +33,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n23394"
+            "ar-n23394",
+            "akk-shuu",
+            "uga-sh",
+            "phn-sh"
           ]
         }
       ],
@@ -54,6 +57,53 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1623, شَاةٌ (n23394)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shuu",
+      "lang": "akk",
+      "form": "šuʾu",
+      "translit": "šuʾu",
+      "gloss": "sheep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Š/3 p. 417, šuʾu B (šû) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-sh",
+      "lang": "uga",
+      "form": "𐎌",
+      "translit": "š",
+      "gloss": "sheep, ram",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003410, š [ram] N"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 201, §93 Glossary, š “sheep” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-sh",
+      "lang": "phn",
+      "form": "𐤔",
+      "translit": "š",
+      "gloss": "lamb, kid",
+      "relation": "cognate",
+      "note": "The inscription of Azatiwada offers one at ploughing time and one at harvest, beside an ox.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 452, Š II, KAI 26 A II 19–III 2 (read from the page image)"
         }
       ]
     }

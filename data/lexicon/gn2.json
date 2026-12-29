@@ -3,7 +3,7 @@
   "root": "גנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "withdraw, slip away",
   "summary": "To leave without attracting notice. The healed man cannot identify Jesus because Jesus has withdrawn among the crowd.",
   "words": [
@@ -32,6 +32,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gne",
+        "sem-gana"
       ]
     },
     {
@@ -57,7 +61,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-blame"
+        "mand-blame",
+        "sem-gana",
+        "mand-gna-blame"
       ]
     }
   ],
@@ -74,6 +80,51 @@
         {
           "source": "drower-macuch-1963",
           "locator": "gunian, Ginza right 259:3, 6 and 277:8"
+        }
+      ]
+    },
+    {
+      "id": "arc-gne",
+      "lang": "arc",
+      "form": "גְּנֵי",
+      "translit": "gənē",
+      "gloss": "be shaded, lie down, sleep; in the intensive stem cover, protect; in the causative lay down, hide",
+      "relation": "cognate",
+      "note": "Hide me in my room, in Bava Metzia 84b, comes nearest to the Syriac, being out of sight.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּנֵי, also גְּנָא (C01132), Targum Isaiah 4:5 and Bava Metzia 84b"
+        }
+      ]
+    },
+    {
+      "id": "sem-gana",
+      "lang": "sem",
+      "form": "גָּנָה",
+      "translit": "gānāh",
+      "gloss": "rabbinic Hebrew: cover, be covered; in the piel obscure, put to shame, censure",
+      "relation": "cognate",
+      "note": "One verb holds both meanings, covering and shaming, that the Syriac divides between the verb and the noun.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גני, also גָּנָה (C01131), Shabbat 33b and Sanhedrin 92b"
+        }
+      ]
+    },
+    {
+      "id": "mand-gna-blame",
+      "lang": "arc",
+      "form": "ࡂࡍࡀ",
+      "translit": "gna",
+      "gloss": "Mandaic: blame, reproach, rebuke; in the reflexive be disgraced, cower in shame",
+      "relation": "cognate",
+      "note": "The noun gunia, disgrace or shame, comes from this verb.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 95, GNA II; p. 84, gunia 1 (read from the page images)"
         }
       ]
     }

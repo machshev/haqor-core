@@ -33,7 +33,9 @@
         "k.cx.ag"
       ],
       "cognate_ids": [
-        "ar-kurr"
+        "ar-kurr",
+        "akk-kurru",
+        "arc-kor"
       ]
     },
     {
@@ -58,7 +60,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-kurr"
+        "ar-kurr",
+        "akk-kurru",
+        "arc-kor"
       ]
     },
     {
@@ -101,8 +105,43 @@
           "locator": "Arabic كر (kurr), noun"
         }
       ]
+    },
+    {
+      "id": "akk-kurru",
+      "lang": "akk",
+      "form": "kurru",
+      "translit": "kurru",
+      "gloss": "a measure of dry capacity, the gur; the amount of barley in one",
+      "relation": "loan",
+      "note": "Akkadian took the word from Sumerian gur, and the measure spread from there.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K pp. 564–565, kurru A s. (read from the text layer)"
+        },
+        {
+          "source": "ebl",
+          "locator": "kurru I, from Sumerian",
+          "url": "https://www.ebl.lmu.de/api/words/kurru%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-kor",
+      "lang": "arc",
+      "form": "כּוֹרָא",
+      "translit": "kōrā",
+      "gloss": "cor, a measure of capacity",
+      "relation": "loan",
+      "note": "The Targum uses it for the homer of Leviticus 27:16 as well as for the cor of 1 Kings 5.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כּוֹר, כּוֹרָא (K00363), Targum Leviticus 27:16 and Targum 1 Kings 5:25"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

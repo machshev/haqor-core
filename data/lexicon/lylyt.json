@@ -3,7 +3,7 @@
   "root": "לילית",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "night creature",
   "summary": "A being that finds a resting place among the creatures inhabiting desolate Edom. The passage leaves its precise identity open.",
   "words": [
@@ -31,7 +31,9 @@
       ],
       "cognate_ids": [
         "arc-l00477",
-        "akk-lilitu"
+        "akk-lilitu",
+        "syc-lilita",
+        "mand-lilita"
       ]
     }
   ],
@@ -62,6 +64,35 @@
         {
           "source": "oracc",
           "locator": "cmawro x000008950, lilītu, also armep x000101240"
+        }
+      ]
+    },
+    {
+      "id": "syc-lilita",
+      "lang": "syc",
+      "form": "ܠܠܝܬܐ",
+      "translit": "llytʾ",
+      "gloss": "a night spectre, a demon in the form of a woman",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 242, ܠܠܝܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0251.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-lilita",
+      "lang": "arc",
+      "form": "ࡋࡉࡋࡉࡕࡀ",
+      "translit": "lilita",
+      "gloss": "Mandaic: a female demon or spirit, not always harmful",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 236, lilit(a) (read from the page image)"
         }
       ]
     }

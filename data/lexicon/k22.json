@@ -3,7 +3,7 @@
   "root": "כאא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "rebuke",
   "summary": "To issue a stern correction, warning, or command.",
   "words": [
@@ -57,7 +57,9 @@
         }
       ],
       "cognate_ids": [
-        "sureth-5624"
+        "sureth-5624",
+        "mand-kha",
+        "arc-kehi"
       ]
     },
     {
@@ -79,6 +81,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-kha",
+        "arc-kehi"
       ]
     }
   ],
@@ -95,6 +101,36 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 5624, Eastern Syriac, Oraham"
+        }
+      ]
+    },
+    {
+      "id": "mand-kha",
+      "lang": "arc",
+      "form": "ࡊࡄࡀ",
+      "translit": "kha",
+      "gloss": "Mandaic: scold, rebuke, trouble, annoy",
+      "relation": "possible",
+      "note": "The meaning is the same, and so is that of the noun khita, scolding or rebuke. The middle letter is h where the Syriac has aleph, which is not a regular match.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 204, KHA; p. 205, khita (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kehi",
+      "lang": "arc",
+      "form": "כְּהִי",
+      "translit": "kəhī",
+      "gloss": "grow dim; in the intensive stem dim, also be angry, rebuke",
+      "relation": "possible",
+      "note": "The Targum uses it of Eli, who did not rebuke his sons. The middle letter is h where the Syriac has aleph, which is not a regular match.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּהִי (K00157), Pael, Targum 1 Samuel 3:13"
         }
       ]
     }
