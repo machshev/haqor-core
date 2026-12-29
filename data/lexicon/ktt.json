@@ -3,23 +3,23 @@
   "root": "כתת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "crush, beat into shape",
-  "summary": "Pounding yields oil for the lamp and offerings. In Micah, hammering reshapes weapons into farming tools.",
+  "updated": "2026-12-29",
+  "gloss": "pound, crush; beat (metal) into shape; pounded (oil); broken pieces",
+  "summary": "To pound with blow upon blow. What is pounded may be broken up: Moses beats the calf small and grinds it to dust (Deu 9:21), and a potter’s vessel is smashed until no useful shard is left among its מְכִתָּה, its pieces (Isa 30:14). Metal is beaten into another shape: swords into ploughshares (Mic 4:3). Olives are pounded for the clear oil of the lamp, שֶׁמֶן כָּתִית (Exo 27:20). Jewish Aramaic has the same verb for crushing to pieces.",
   "words": [
     {
       "word_id": 0,
       "lemma": "כָּתִית",
       "pos": "adjective",
-      "gloss": "beaten",
+      "gloss": "pounded (of oil)",
       "bdb": [
         "k.dv.ab"
       ],
       "senses": [
         {
           "id": "beaten",
-          "gloss": "beaten",
-          "definition": "Describes the olive oil obtained by pounding, specified for the lamp and the offering.",
+          "gloss": "pounded, beaten",
+          "definition": "Of olive oil got by pounding the olives: the oil required for the lamp and for the daily offering.",
           "evidence": [
             {
               "ref": "Exo.27.20",
@@ -41,19 +41,19 @@
       "word_id": 1,
       "lemma": "כָּתַת",
       "pos": "verb",
-      "gloss": "crush, beat into shape",
+      "gloss": "pound, crush; beat into shape",
       "bdb": [
         "k.dv.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "crush",
+          "gloss": "pound, crush",
           "senses": [
             {
               "id": "crush",
               "gloss": "crush",
-              "definition": "To break down by pressure or repeated blows. The passive participle describes an injury that disqualifies an animal from being offered.",
+              "definition": "To crush by blows or pressure; here of an animal’s crushed parts, an injury that bars it from being offered.",
               "evidence": [
                 {
                   "ref": "Lev.22.24",
@@ -70,7 +70,7 @@
             {
               "id": "beat-into-shape",
               "gloss": "beat into shape",
-              "definition": "Hammer metal into a different form. As the nations cease fighting, they beat swords into plowshares and spears into pruning hooks.",
+              "definition": "To hammer metal into a new form: the nations beat their swords into ploughshares and their spears into pruning hooks.",
               "evidence": [
                 {
                   "ref": "Mic.4.3",
@@ -103,7 +103,7 @@
         {
           "id": "broken-pieces",
           "gloss": "broken pieces",
-          "definition": "The fragments left after a vessel is smashed. Among them no shard remains large enough to carry a coal or scoop water.",
+          "definition": "What is left when a vessel has been smashed small: no piece is big enough to carry a coal or scoop water.",
           "evidence": [
             {
               "ref": "Isa.30.14",
@@ -150,5 +150,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on scripture’s use throughout and Jewish Aramaic; no older cognate is recorded. Neighbours in sound and sense, worth a cross-reference: ktx “pound” and dkk “crush”."
 }

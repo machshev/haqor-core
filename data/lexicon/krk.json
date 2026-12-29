@@ -3,23 +3,23 @@
   "root": "כרכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "mantle, wrap",
-  "summary": "An outer garment worn as part of Mordecai’s royal attire. The account describes it as made of fine linen and purple.",
+  "updated": "2026-12-29",
+  "gloss": "wind round, wrap; go round, travel about; a robe, a scroll, a town",
+  "summary": "To go round a thing or wind something round it. Akkadian karāku is to roll up and wrap, and Mandaic has the one verb for going round, surrounding and rolling up. The Peshitta shows both sides: Joseph winds the linen round the body (Mat 27:59), and Jesus goes round all Galilee (Mat 4:23).\n\nתַּכְרִיךְ is the robe wrapped round Mordecai (Est 8:15), and כֵּרכָּא is the scroll, the writing that is rolled up (2Ti 4:13). כַּרכָֿא, a town, may be the place that a wall goes round; that is a reading of the word, and no verse says it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "תַּכְרִיךְ",
       "pos": "noun",
-      "gloss": "mantle, wrap",
+      "gloss": "robe, wrap",
       "bdb": [
         "k.db.ab"
       ],
       "senses": [
         {
           "id": "mantle-wrap",
-          "gloss": "mantle, wrap",
-          "definition": "An outer garment worn as part of Mordecai’s royal attire. The account describes it as made of fine linen and purple.",
+          "gloss": "robe, wrap",
+          "definition": "A robe wrapped round the body: Mordecai’s, of fine linen and purple, part of the royal dress in which he leaves the king.",
           "evidence": [
             {
               "ref": "Est.8.15",
@@ -41,16 +41,16 @@
       "lemma": "כּרַכֿ",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "go around, wrap",
+      "gloss": "wind round, wrap; go round",
       "stems": [
         {
           "stem": "ethpeel",
-          "gloss": "travel about",
+          "gloss": "go round, travel about",
           "senses": [
             {
               "id": "syriac-travel-about",
-              "gloss": "travel about",
-              "definition": "To go from place to place through an area.",
+              "gloss": "go about, travel round",
+              "definition": "To go round a region from place to place: Jesus through Galilee, the scribes over sea and land, the unclean spirit through dry places.",
               "evidence": [
                 {
                   "ref": "Mat.4.23",
@@ -74,12 +74,12 @@
         },
         {
           "stem": "peal",
-          "gloss": "wrap",
+          "gloss": "wind round, wrap",
           "senses": [
             {
               "id": "syriac-wrap",
               "gloss": "wrap",
-              "definition": "To wind material around something, as Joseph wraps the body for burial.",
+              "definition": "To wind cloth round something, as Joseph wraps the body of Jesus in linen.",
               "evidence": [
                 {
                   "ref": "Mat.27.59",
@@ -105,6 +105,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "town",
+      "summary": "Perhaps first a place with a wall round it, as Mandaic uses the root of surrounding. The parable where it stands says only “towns” (Luk 19:17–19).",
       "senses": [
         {
           "id": "syriac-town",
@@ -133,11 +134,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "scroll, volume",
+      "summary": "The writing as a thing rolled up; Akkadian kerku is also a scroll.",
       "senses": [
         {
           "id": "syriac-scroll",
           "gloss": "scroll, volume",
-          "definition": "A roll containing written material. Of the books Timothy is to bring, Paul singles out the scrolls of parchment.",
+          "definition": "A writing in the form of a roll: the parchment scrolls that Timothy is to bring.",
           "evidence": [
             {
               "ref": "2Ti.4.13",
@@ -260,5 +262,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Akkadian karāku and the Mandaic verb. The town as a walled-round place is an inference. Lead: krr “turn round” and krkb “ledge” may be related in sound, but no link is claimed."
 }

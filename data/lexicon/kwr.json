@@ -3,15 +3,16 @@
   "root": "כור",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "camel saddle, weapon, basin, stove, place of origin, brazier",
-  "summary": "Rachel hides the teraphim in the furnishings of a camel saddle. The term in Jacob’s words about Simeon and Levi designates an instrument of violence whose precise sense and relationship to the saddle are uncertain. In the sanctuary instructions the bronze basin holds water for washing. כִּיר is paired with an oven as a cooking installation. מְכֹרָה denotes a birthplace or origin in the accounts of Jerusalem and the Babylonians.",
+  "updated": "2026-12-29",
+  "gloss": "furnace, stove, brazier, basin; (unexplained) camel saddle, weapon, place of origin; cor",
+  "summary": "One group of these words is of a place or vessel made to hold fire. כּוּר is the furnace in which metal is melted, and Egypt was Israel’s “iron furnace” (Deu 4:20); Akkadian kūru is a kiln. כִּיר is a cooking stove, broken up like the oven beside it (Lev 11:35). כִּיֹּר is a pan of fire among wood (Zec 12:6), and also the great bronze basin for washing (Exo 30:18). In Eli’s day it is one of the pots in which the meat was boiled (1Sa 2:14), so the pan over the fire may join the two; but the basin’s name may be a borrowed one, Akkadian kiūru.\n\nThe rest stand apart. The camel saddle (Gen 31:34), the weapon of Simeon and Levi (Gen 49:5) and מְכֹרָה, the place a people comes from (Ezk 16:3), are not explained by fire or by one another. כּוֹר, the cor, is the borrowed name of a measure.",
   "words": [
     {
       "word_id": 0,
       "lemma": "כָּר",
       "pos": "noun",
       "gloss": "camel saddle",
+      "summary": "Its tie to the furnace words is not shown.",
       "gender": "m",
       "senses": [
         {
@@ -38,6 +39,7 @@
       "lemma": "מְכֵרָה",
       "pos": "noun",
       "gloss": "weapon",
+      "summary": "Used once, in a hard line. Its meaning is gathered from “violence” beside it, and its root is not certain.",
       "gender": "f",
       "senses": [
         {
@@ -60,7 +62,8 @@
       "word_id": 2,
       "lemma": "כִּיֹּר",
       "pos": "noun",
-      "gloss": "basin, brazier, firepan",
+      "gloss": "basin; pan of fire, brazier",
+      "summary": "A metal pan or basin, for water, for fire, or for cooking (1Sa 2:14).",
       "bdb": [
         "k.ax.af"
       ],
@@ -69,7 +72,7 @@
         {
           "id": "basin",
           "gloss": "basin",
-          "definition": "A bronze vessel on a stand from which Aaron and his sons wash their hands and feet.",
+          "definition": "A great bronze bowl on a stand, holding water: Aaron and his sons wash their hands and feet from it before they serve.",
           "evidence": [
             {
               "ref": "Exo.30.18",
@@ -95,8 +98,8 @@
         },
         {
           "id": "brazier",
-          "gloss": "brazier, firepan",
-          "definition": "A vessel holding fire. The leaders of Judah among the surrounding peoples are compared to a brazier among sticks of wood.",
+          "gloss": "pan of fire, brazier",
+          "definition": "A pan holding fire: the leaders of Judah will be like one set among wood, consuming the peoples round about.",
           "evidence": [
             {
               "ref": "Zec.12.6",
@@ -122,7 +125,7 @@
         {
           "id": "cooking-stove",
           "gloss": "cooking stove",
-          "definition": "A cooking installation paired with an oven. If the carcass of one of the listed creatures falls on it, it must be broken up.",
+          "definition": "A small hearth for cooking, named with the oven. If the carcass of an unclean creature falls on it, it must be broken up.",
           "evidence": [
             {
               "ref": "Lev.11.35",
@@ -145,7 +148,7 @@
         {
           "id": "furnace",
           "gloss": "furnace",
-          "definition": "A furnace for working metal. Moses calls Egypt an iron furnace when he recalls Israel’s deliverance from slavery there.",
+          "definition": "A furnace hot enough to melt metal: Egypt, from which Yahweh brought Israel out, is called the iron furnace.",
           "evidence": [
             {
               "ref": "Deu.4.20",
@@ -168,6 +171,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "cor",
+      "summary": "The borrowed name of a Mesopotamian measure; not of this root.",
       "gender": "m",
       "bdb": [
         "xk.ac.ad"
@@ -197,6 +201,7 @@
       "lemma": "מְכֹרָה",
       "pos": "noun",
       "gloss": "place of origin",
+      "summary": "Where a people comes from, set beside birth (Ezk 16:3). Which root it belongs to is not shown.",
       "gender": "f",
       "senses": [
         {
@@ -420,5 +425,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Fire rests on Akkadian kūru and on Lev 11:35, Zec 12:6 and Ezk 22:20. Basin and fire-pan are joined through the cooking pot of 1Sa 2:14; Akkadian kiūru is a loan either way. Lead: מְכֹרָה and מְכֵרָה may belong to כרה “dig” (origin as the place dug from, compare Isa 51:1) or to another root; not shown. כּוֹר belongs with entry kr."
 }

@@ -3,9 +3,9 @@
   "root": "כרר",
   "status": "draft",
   "created": "2026-11-21",
-  "updated": "2026-12-28",
-  "gloss": "pasture, loaf of bread, riding animal, round lid",
-  "summary": "A pasture or fat grazing place. The Psalm uses the plural for the fat of pasture, which vanishes like smoke. In Genesis 13:10, כִּכָּר designates the plain along the Jordan. Lot surveys the whole district and sees that it is well watered. A single loaf, counted as a portion of bread. Gideon asks the people of Succoth for loaves to feed his exhausted followers.",
+  "updated": "2026-12-29",
+  "gloss": "turn round, whirl; a round thing: loaf, disk, talent, the district round the Jordan; pasture; lamb",
+  "summary": "To turn round, and what is round. David whirls before Yahweh as the ark comes up (2Sa 6:14, 16); Ugaritic krkr is to twiddle the fingers, and Ge'ez has a verb of the same shape for a stone or a wheel that rolls.\n\nכִּכָּר is a round thing. Akkadian kakkaru is at once a round loaf and a metal disk weighing a talent, and Hebrew has both: the loaves Gideon asks for (Jdg 8:5) and the disk of lead that covers the ephah (Zec 5:7). From the disk by which metal was weighed comes the talent of Ezra’s Aramaic and of the Peshitta (Ezr 7:22; Mat 25:15). כִּכַּר of the Jordan (Gen 13:10) is the plain about the river; it can be read as the “round” of land lying about it, though no verse explains the name.\n\nHow כַּר, a pasture (Isa 30:23) and a lamb (Deu 32:14), goes with turning is not shown. Nor is it shown for כִּרְכָּרָה, the riding animal of Isa 66:20, though its doubled form is like that of the whirling verb.",
   "words": [
     {
       "word_id": 0,
@@ -13,6 +13,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "pasture; lamb",
+      "summary": "Two meanings in one spelling, the pasture and the lamb that might graze there. Neither is explained by turning or roundness, and no cognate has been found for either.",
       "bdb": [
         "k.cx.af"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "pasture",
           "gloss": "pasture",
-          "definition": "The wicked pass away like the fat of pasture, disappearing like smoke.",
+          "definition": "Open grazing land for livestock, broad and rich when Yahweh gives rain. The Psalm likens the wicked to the best of the pastures, which is soon gone.",
           "evidence": [
             {
               "ref": "Psa.37.20",
@@ -35,7 +36,7 @@
         {
           "id": "lamb",
           "gloss": "lamb",
-          "definition": "A young sheep. The song names its fat alongside milk, rams and goats among the rich provisions given to Israel.",
+          "definition": "A fattened young sheep, whose fat is named with milk, rams and goats among the rich food Yahweh gave Israel.",
           "evidence": [
             {
               "ref": "Deu.32.14",
@@ -48,13 +49,14 @@
     {
       "word_id": 1,
       "gender": "mf",
-      "gloss": "plain, district, loaf of bread, round lid",
+      "gloss": "round thing: loaf of bread, lead disk; the plain round the Jordan",
+      "summary": "What is round, whether a loaf, a disk of metal, or a stretch of country. Akkadian has the loaf and the disk in one word.",
       "greek": [],
       "lemma": "כִּכָּר",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A tract of level land along a river.",
+          "definition": "The stretch of level country about the Jordan, seen by Lot as well watered throughout.",
           "evidence": [
             {
               "note": "The construct phrase כִּכַּר הַיַּרְדֵּן names the land along the Jordan that Lot sees, and כֻלָּהּ מַשְׁקֶה describes the entire tract as well watered.",
@@ -62,13 +64,13 @@
               "role": "defining"
             }
           ],
-          "gloss": "river plain",
+          "gloss": "plain, district (of the Jordan)",
           "id": "river-plain"
         },
         {
           "id": "loaf-of-bread",
           "gloss": "loaf of bread",
-          "definition": "A single loaf, counted as a portion of bread. Gideon asks the people of Succoth for loaves to feed his exhausted followers.",
+          "definition": "A round loaf, counted out as a portion of bread: what Gideon asks of Succoth for his weary men.",
           "evidence": [
             {
               "ref": "Jdg.8.5",
@@ -82,8 +84,8 @@
         },
         {
           "id": "round-lid",
-          "gloss": "round lid",
-          "definition": "A disk of lead that covers the ephah. Lifting it reveals a woman inside, and the lead is thrown back over the opening.",
+          "gloss": "round lid, disk",
+          "definition": "A round disk of lead, lying as a cover on the mouth of the ephah and lifted to show the woman inside.",
           "evidence": [
             {
               "ref": "Zec.5.7",
@@ -115,19 +117,19 @@
       "word_id": 3,
       "lemma": "כָּרַר",
       "pos": "verb",
-      "gloss": "whirl in dance",
+      "gloss": "whirl round, dance",
       "bdb": [
         "k.df.aa"
       ],
       "stems": [
         {
           "stem": "pilpel",
-          "gloss": "whirl in dance",
+          "gloss": "whirl round in dance",
           "senses": [
             {
               "id": "whirl-in-dance",
               "gloss": "whirl in dance",
-              "definition": "To turn about in a dance. Michal sees David leaping and whirling before Yahweh as the ark enters the city.",
+              "definition": "To turn round and round in dancing, as David does with all his strength before Yahweh when the ark enters the city.",
               "evidence": [
                 {
                   "ref": "2Sa.6.14",
@@ -156,6 +158,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "talent",
+      "summary": "A weight, named from the round disk of metal that weighed so much, as in Akkadian.",
       "gender": "f",
       "bdb": [
         "xk.ai.ab"
@@ -214,6 +217,7 @@
       "root": "ככרא",
       "pos": "noun",
       "gloss": "talent",
+      "summary": "The Aramaic weight, first a round disk of metal; in the Gospel a great sum of money.",
       "senses": [
         {
           "id": "syriac-talent",
@@ -263,7 +267,7 @@
       ]
     }
   ],
-  "note": "The source brief files k.cx.af after כפש, but the consecutive rootless heading and unrelated pasture sense make כר the safer root. Verify against the underlying BDB index.\n\nRoot (2026-11-21): Filed under the geminate root כרר with כִּכָּר (kkikkaar), the root of כַּר 'he-lamb' as well; how 'pasture' (Isa 30:23, Psa 65:14) relates to turning or roundness is not clear.\n\nAdded 2026-11-21: כִּכָּר, from its former one-word entry. Filed under the geminate root כרר 'turn round': כִּכָּר stands for *kirkar 'a round' (district, loaf, talent), as its plural כִּכְּרִין and כִּרְכָּרוֹת (Isa 66:20) show, and the verb מְכַרְכֵּר 'whirling' (2Sa 6:14, 16) and Arabic كَرَّ 'turn back, return' (Lane p. 2600) belong with it. כַּר (kkar) goes under the same root.\n\nIts former note: The geographic use is clear in this verse. Its semantic connection to כרר is uncertain.\n\nCognates (2026-12-03): \"talent\" is Ugaritic kkr (Oracc-Ugarit), Phoenician-Punic kkr (Krahmalkov) and Jewish Aramaic כִּכְּרָא (Jastrow, also \"ball\"), named on the Aramaic and Peshitta talent words and on the round lid of Zechariah 5:7, which is a talent (כִּכַּר) of lead; Akkadian kakkartu \"round loaf\" (Oracc) goes with the loaf. Arabic كَرَّ \"turn back\" and كِرْكِرَة \"a camel's breast-callosity\" (Lane) are only possible, on the whirling and the camel. Still open: the pasture and the lamb כַּר, and the river plain, for which nothing turned up.\n\nMerged 2026-12-28: כַּר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: k.df.ab.",
+  "note": "The source brief files k.cx.af after כפש, but the consecutive rootless heading and unrelated pasture sense make כר the safer root. Verify against the underlying BDB index.\n\nRoot (2026-11-21): Filed under the geminate root כרר with כִּכָּר (kkikkaar), the root of כַּר 'he-lamb' as well; how 'pasture' (Isa 30:23, Psa 65:14) relates to turning or roundness is not clear.\n\nAdded 2026-11-21: כִּכָּר, from its former one-word entry. Filed under the geminate root כרר 'turn round': כִּכָּר stands for *kirkar 'a round' (district, loaf, talent), as its plural כִּכְּרִין and כִּרְכָּרוֹת (Isa 66:20) show, and the verb מְכַרְכֵּר 'whirling' (2Sa 6:14, 16) and Arabic كَرَّ 'turn back, return' (Lane p. 2600) belong with it. כַּר (kkar) goes under the same root.\n\nIts former note: The geographic use is clear in this verse. Its semantic connection to כרר is uncertain.\n\nCognates (2026-12-03): \"talent\" is Ugaritic kkr (Oracc-Ugarit), Phoenician-Punic kkr (Krahmalkov) and Jewish Aramaic כִּכְּרָא (Jastrow, also \"ball\"), named on the Aramaic and Peshitta talent words and on the round lid of Zechariah 5:7, which is a talent (כִּכַּר) of lead; Akkadian kakkartu \"round loaf\" (Oracc) goes with the loaf. Arabic كَرَّ \"turn back\" and كِرْكِرَة \"a camel's breast-callosity\" (Lane) are only possible, on the whirling and the camel. Still open: the pasture and the lamb כַּר, and the river plain, for which nothing turned up.\n\nMerged 2026-12-28: כַּר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 2. BDB keys not named, their tokens being those of the key kept: k.df.ab.\n\nRoot idea (2026-12-29): Rests on the oldest witnesses: Akkadian kakkaru/kakkartu, Ugaritic krkr and kkr, Phoenician kkr, with Ge'ez for rolling. Arabic karra “turn back” is only possible and not needed. The river district as a “round” is the old reading, still an inference. Pasture and lamb were not forced; the lamb and the camel might be named from leaping or swaying, but nothing shows it.",
   "tags": [
     "geography"
   ],

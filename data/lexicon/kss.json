@@ -3,15 +3,16 @@
   "root": "כסס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "reckon shares",
-  "summary": "Households count the people who will share each Passover lamb. The allotted number depends on what each person eats.",
+  "updated": "2026-12-29",
+  "gloss": "reckon shares, count portions; the number reckoned; levy",
+  "summary": "To reckon how many shares a thing makes. It is used once, of the Passover lamb: a small household joins its neighbour “by the number of persons; each by what he eats you shall reckon for the lamb” (Exo 12:4). The oldest cognates are of eating and cutting: Akkadian kasāsu “chew, gnaw” and Aramaic “cut, chew”. The verse reckons by mouthfuls, so the counting may have begun as portioning out food. That is an inference, not something the verse says of the word.\n\nמֶכֶס, the levy on the spoil (Num 31:28), is a share too, but it is a borrowed word: Akkadian miksu, a tax.",
   "words": [
     {
       "word_id": 0,
       "lemma": "כָּסַס",
       "pos": "verb",
       "gloss": "reckon shares",
+      "summary": "Used once, and in the same verse as its noun מִכְסָה.",
       "bdb": [
         "k.cl.aa"
       ],
@@ -23,7 +24,7 @@
             {
               "id": "reckon-shares",
               "gloss": "reckon shares",
-              "definition": "To count people according to what each will eat when apportioning a lamb.",
+              "definition": "To work out how many people a lamb will feed, counting each by what he eats, so that none need be left over.",
               "evidence": [
                 {
                   "ref": "Exo.12.4",
@@ -39,7 +40,7 @@
       "word_id": 1,
       "lemma": "מִכְסָה",
       "pos": "noun",
-      "gloss": "allotted number",
+      "gloss": "number reckoned",
       "bdb": [
         "k.cl.ac"
       ],
@@ -47,8 +48,8 @@
       "senses": [
         {
           "id": "allotted-number",
-          "gloss": "allotted number",
-          "definition": "The count of people sharing the Passover animal.",
+          "gloss": "number, count",
+          "definition": "The number reckoned up: the count of persons who are to share one Passover lamb.",
           "evidence": [
             {
               "ref": "Exo.12.4",
@@ -62,7 +63,8 @@
       "word_id": 2,
       "lemma": "מֶכֶס",
       "pos": "noun",
-      "gloss": "levy",
+      "gloss": "levy, tax",
+      "summary": "A borrowed word, from the Akkadian name of a tax. It is kept here for its likeness, not because it comes from the verb.",
       "bdb": [
         "k.cl.ab"
       ],
@@ -71,7 +73,7 @@
         {
           "id": "levy",
           "gloss": "levy",
-          "definition": "A fixed share taken from the spoils of battle. One in five hundred from the warriors’ share is set apart for Yahweh.",
+          "definition": "A fixed share taken from the spoil as Yahweh’s due: from the fighting men’s half, one in five hundred of people and animals.",
           "evidence": [
             {
               "ref": "Num.31.28",
@@ -204,5 +206,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Akkadian kasāsu and Aramaic kəsas, whose sense differs from the Hebrew, bridged only by “each by what he eats” in Exo 12:4. מֶכֶס is from Akkadian miksu (root m-k-s) and would be better in an entry of its own."
 }

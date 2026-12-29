@@ -3,13 +3,13 @@
   "root": "כתר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "encircle",
     "crown"
   ],
-  "gloss": "surround, crown",
-  "summary": "To encircle is to close around someone. Psalm 22 pictures the bulls surrounding the sufferer.",
+  "gloss": "close round, surround; crown; capital of a pillar; wait, stay with",
+  "summary": "To close round. The bulls of Bashan close round the sufferer, beside סבב “go round” (Psa 22:13), and the wicked hem in the righteous (Hab 1:4). כֶּתֶר is the crown that goes round the head (Est 2:17), and כֹּתֶרֶת the capital that crowns a pillar as a crown does the head (1Ki 7:16).\n\nElihu’s “wait for me a little” (Job 36:2) and the Peshitta’s “you have stayed with me in my trials” (Luk 22:28) are of staying where one is. Aramaic has the verb for waiting. Mandaic uses it both of remaining behind and of detaining someone, which may be the link: to be held in one place, as one hemmed in is held. That is an inference.",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "k.dt.aa"
       ],
       "pos": "verb",
-      "gloss": "surround, crown",
+      "gloss": "close round, surround; wait",
       "stems": [
         {
           "stem": "piel",
-          "gloss": "surround",
+          "gloss": "close round, surround",
           "senses": [
             {
               "id": "surround",
               "gloss": "surround",
-              "definition": "The enemies surround the sufferer like bulls.",
+              "definition": "To close round someone on every side, as strong bulls ring the sufferer about.",
               "evidence": [
                 {
                   "ref": "Psa.22.13",
@@ -39,12 +39,12 @@
         },
         {
           "stem": "qal",
-          "gloss": "be patient",
+          "gloss": "wait, be patient",
           "senses": [
             {
               "id": "be-patient",
-              "gloss": "be patient",
-              "definition": "The qal can mean waiting patiently.",
+              "gloss": "wait, be patient",
+              "definition": "To wait and hear a speaker out: Elihu asks for a little longer. The written form is probably a doubled stem, as in Aramaic.",
               "evidence": [
                 {
                   "ref": "Job.36.2",
@@ -60,12 +60,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "surround, hem in",
+          "gloss": "hem in",
           "senses": [
             {
               "id": "hem-in",
-              "gloss": "surround, hem in",
-              "definition": "To close in around someone. The wicked hem in the righteous so that justice comes out distorted.",
+              "gloss": "hem in",
+              "definition": "To close in on someone so that he cannot get free: the wicked do it to the righteous, and judgment comes out bent.",
               "evidence": [
                 {
                   "ref": "Hab.1.4",
@@ -84,12 +84,12 @@
         "k.dt.ac"
       ],
       "pos": "noun",
-      "gloss": "capital, crown molding",
+      "gloss": "capital of a pillar",
       "senses": [
         {
           "id": "capital-crown-molding",
-          "gloss": "capital, crown molding",
-          "definition": "The capital crowns a column and surrounds its top.",
+          "gloss": "capital (of a pillar)",
+          "definition": "The worked top of a pillar, set on its head as a crown is on a man’s: of the bronze pillars of Solomon’s temple.",
           "evidence": [
             {
               "ref": "1Ki.7.16",
@@ -111,11 +111,12 @@
       ],
       "pos": "noun",
       "gloss": "crown",
+      "summary": "What goes round the head. Aramaic has it for a garland as well.",
       "senses": [
         {
           "id": "crown",
           "gloss": "crown",
-          "definition": "A crown is placed on the head of a king.",
+          "definition": "The royal crown, worn round the head: set on Esther when she is made queen, and spoken of with the king’s robe and horse.",
           "evidence": [
             {
               "ref": "Est.2.17",
@@ -138,16 +139,17 @@
       "lemma": "כתר",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "continue with",
+      "gloss": "stay with",
+      "summary": "The waiting side of the root, as in Job 36:2: to stay and not go away.",
       "stems": [
         {
           "stem": "pael",
-          "gloss": "continue with",
+          "gloss": "stay with, continue with",
           "senses": [
             {
               "id": "syriac-pael-continue-with",
-              "gloss": "continue with",
-              "definition": "To stay with someone through difficulty. Jesus addresses those who have continued with him in his trials.",
+              "gloss": "stay with, continue with",
+              "definition": "To stay by someone and not leave: Jesus says it of those who stayed with him in his trials.",
               "evidence": [
                 {
                   "ref": "Luk.22.28",
@@ -224,5 +226,5 @@
     }
   ],
   "doctrine": [],
-  "note": " Added both sibling nouns in the brief."
+  "note": " Added both sibling nouns in the brief.\n\nRoot idea (2026-12-29): Closing round rests on scripture’s use (Psa 22:13; Hab 1:4; also Jdg 20:43), as no Akkadian or Ugaritic cognate is recorded. The waiting sense rests on Aramaic and Mandaic; “detain” is the only bridge. The form in Job 36:2 is pointed כַּתַּר, a piel imperative, though the entry files it as qal."
 }
