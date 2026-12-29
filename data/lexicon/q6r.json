@@ -3,7 +3,7 @@
   "root": "קטר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "worship",
     "sacrifice",
@@ -14,8 +14,8 @@
     "idolatry",
     "binding"
   ],
-  "gloss": "make smoke, send up in smoke; burn incense; (Aramaic) knot, joint",
-  "summary": "To make an offering go up as smoke: the fat, the whole burnt offering and the memorial of the grain offering turned to smoke on the altar as “a scent of rest to Yahweh”, and the sweet incense burned morning and evening before him. The noun קְטֹרֶת is that incense, compounded by Yahweh's own recipe and burned only by Aaron's seed (Num 17:5), whose cloud covered the mercy seat (Lev 16:13) and which David asked to be the likeness of his prayer (Psa 141:2); the piel is almost always the incense of the high places and of other gods. Akkadian qatāru “smoke”, qutru “smoke” and qutrēnu “incense offering”, Ugaritic qṭr “smoke” and Sabaic mqṭr “incense altar” show the same sense. The same spelling also covers “tie, knot”: Daniel's Aramaic קְטַר, the joints of the loins and the knots of hard problems; the Peshitta's verb “be joined together”, its קֵטרָא “bond” and קטִירָא “force”; and perhaps Ezk 46:22 “enclosed”. How that joins the smoke is not clear.",
+  "gloss": "make smoke rise: turn an offering to smoke, burn incense; (apart, Aramaic) tie: knot, joint, bond",
+  "summary": "Two ideas share this spelling, smoke that rises and a knot that is tied, and they are probably two older roots.\n\nMost of its words are of smoke. To make an offering go up as smoke is the priest’s work: the fat, the whole burnt offering and the memorial of the grain offering turned to smoke on the altar as “a scent of rest to Yahweh”, and the sweet incense burned morning and evening before him. The noun קְטֹרֶת is what smokes so, the incense compounded by Yahweh's own recipe and burned only by Aaron's seed (Num 17:5), whose cloud covered the covering lid of the ark (Lev 16:13) and which David asked to be the likeness of his prayer (Psa 141:2); the piel is almost always the incense of the high places and of other gods. The smoke itself is the oldest meaning: Akkadian qatāru “smoke, rise (of smoke)”, qutru “smoke” and qutrēnu “incense offering”, and Ugaritic qṭr “smoke”. Hebrew still has it in קִיטוֹר, the smoke of the burning cities of the plain (Gen 19:28). Sabaic mqṭr is an incense altar.\n\nThe other idea is to tie, and it is chiefly Aramaic. Daniel's קְטַר is the joint where the body is knotted together, and the knot of a hard problem, to be loosed by understanding (Dan 5:6, 12, 16). The Peshitta has the verb “be joined together”, קֵטרָא “bond”, and קטִירָא “force”, perhaps as what binds a man. Ezk 46:22 “enclosed” may be the one Hebrew use. Nothing in scripture joins the tying to the smoke.",
   "words": [
     {
       "word_id": 0,
@@ -656,6 +656,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "thick smoke; vapour",
+      "summary": "The smoke itself, the root’s oldest meaning, as Akkadian qutru and Ugaritic qṭr.",
       "bdb": [
         "s.bg.ab"
       ],
@@ -947,7 +948,7 @@
         "arc-qitra",
         "gez-qwasara"
       ],
-      "summary": "Daniel's Aramaic, three times: the “knots” of the loins are the joints that give way in fear, and “loosening knots” is solving riddles, as the Syriac ܩܛܪܐ is both a joint and a knot or enigma. Its link to the smoke of the Hebrew is not clear.",
+      "summary": "Daniel's Aramaic, three times. What is tied: the “knots” of the loins are the joints that give way in fear, and “loosening knots” is solving riddles, as the Syriac ܩܛܪܐ is both a joint and a knot or enigma. It has no shown link with the smoke of the Hebrew.",
       "senses": [
         {
           "id": "joint",
@@ -1090,7 +1091,7 @@
         {
           "id": "syriac-bond",
           "gloss": "bond",
-          "definition": "Something that holds a person captive: Peter sees Simon “in bonds of iniquity”.",
+          "definition": "What ties a person fast: Peter sees Simon “in bonds of iniquity”.",
           "evidence": [
             {
               "ref": "Act.8.23",
@@ -1107,6 +1108,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "tie, join together",
+      "summary": "The act behind Daniel’s “knot” and the Peshitta’s “bond”.",
       "cognate_ids": [
         "syc-qtr",
         "mand-gtar-tie",
@@ -1121,7 +1123,7 @@
             {
               "id": "syriac-be-held-together",
               "gloss": "be held together",
-              "definition": "To be held together. Paul describes the whole body as joined through each of its joints.",
+              "definition": "To be tied into one, as the whole body is by each of its joints.",
               "evidence": [
                 {
                   "ref": "Eph.4.16",
@@ -1474,5 +1476,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key קטר; no existing entry used it, and no BDB key under it was assigned. Assigned: s.bg.af verb; s.bg.ae קְטֹרֶת; s.bg.ab קִיטוֹר; s.bg.aj מִקְטֶרֶת; s.bg.ac קְטוֹרָה; s.bg.ag קִטֵּר; s.bg.ah מִקְטָר (BDB [מִקְטָר], the brief's lemma מַקְטֵר); s.bg.ai מֻקְטָר (Mal 1:11 only); s.bg.ak מְקַטְּרָה (2Ch 30:14 only); xs.af.ab Aramaic קְטַר; s.bh.aa קָטַר “enclose” (Ezk 46:22); names/keturah.json takes s.bg.ad. The database files the verb's 116 tokens under s.bg.af, s.bg.ai and s.bg.ak alike (spelling), so lexicon-support overstates the uses of מֻקְטָר and מְקַטְּרָה. Left unassigned: s.bh.ab Kitron and s.bh.ac Kattath (places in Zebulun, Jdg 1:30; Jos 19:15; TIPNR counts them as one place, qi6erwon@Jos.19.15, with Kartah; name entries are for people; קַטָּת is spelled with ת and may not be of this root at all); m.df.aq and s.bj.ab (zero-token cross-references to מִקְטֶרֶת and קִיטוֹר); xs.ak.ag קַתְרֹס (Dan 3, the Greek κίθαρις, another root). Two senses in one spelling: smoke/incense (Akkadian, Ugaritic, Arabic, Sabaic, Targumic aphel) and tie/knot (Daniel's Aramaic, Jewish Aramaic, Syriac, Ezk 46:22). ט is not a merged letter, so no sounds separate them; Jastrow's lead (rising in circles) for joining them is not followed to evidence. Ezk 46:22 קְטֻרוֹת: the Targum's מְקַטְּרָן “fenced in” supports the reading; others emend to קְטַנּוֹת “small” (not adopted; the text stands). The Arabic قتر has t where ṭ is expected; kept as cognate for its close sense, with the regular قُطْر “aloes-wood for fumigating”. Leads not followed: Ugaritic qṭr in DULAT (cited only from Wiktionary; KTU 1.17 I 27–28 “his smoke from the earth”); Sabaic mqṭr in Sabaweb (cited from Wiktionary); Ge'ez/Amharic qaṭara “bind” (Dillmann OCR unusable here, Leslau not vendored); Jewish Aramaic קוּטְרָא “smoke”; CAD Q for qatāru and qutrēnu; an Egyptian loan of קְטֹרֶת (k-d-r-t?) not checked in TLA. Peshitta: SEDRA's ܩܛܪ is included as a verb from Ephesians. The Syriac cognate also records ܩܛܪܐ and ܩܛܝܪܐ. Open questions: (1) whether “tie, knot” and “smoke” are one root or two that fell together; (2) whether Mal 1:11 מֻקְטָר is a noun or the hophal participle; (3) the doctrine statements are reasoned conclusions to review. BDB calls קְטוֹרָה masculine and קִטֵּר feminine, and files מֻקְטָר as a noun; the entry follows the forms.\n\nCognates (2026-12-28): Ge'ez ṣ in “tie, knot” beside t in “fumigate” suggests that tying (older ṯ̣) and smoking (ṭ) are two roots."
+  "note": "Drafted 2026-11-18. Root key קטר; no existing entry used it, and no BDB key under it was assigned. Assigned: s.bg.af verb; s.bg.ae קְטֹרֶת; s.bg.ab קִיטוֹר; s.bg.aj מִקְטֶרֶת; s.bg.ac קְטוֹרָה; s.bg.ag קִטֵּר; s.bg.ah מִקְטָר (BDB [מִקְטָר], the brief's lemma מַקְטֵר); s.bg.ai מֻקְטָר (Mal 1:11 only); s.bg.ak מְקַטְּרָה (2Ch 30:14 only); xs.af.ab Aramaic קְטַר; s.bh.aa קָטַר “enclose” (Ezk 46:22); names/keturah.json takes s.bg.ad. The database files the verb's 116 tokens under s.bg.af, s.bg.ai and s.bg.ak alike (spelling), so lexicon-support overstates the uses of מֻקְטָר and מְקַטְּרָה. Left unassigned: s.bh.ab Kitron and s.bh.ac Kattath (places in Zebulun, Jdg 1:30; Jos 19:15; TIPNR counts them as one place, qi6erwon@Jos.19.15, with Kartah; name entries are for people; קַטָּת is spelled with ת and may not be of this root at all); m.df.aq and s.bj.ab (zero-token cross-references to מִקְטֶרֶת and קִיטוֹר); xs.ak.ag קַתְרֹס (Dan 3, the Greek κίθαρις, another root). Two senses in one spelling: smoke/incense (Akkadian, Ugaritic, Arabic, Sabaic, Targumic aphel) and tie/knot (Daniel's Aramaic, Jewish Aramaic, Syriac, Ezk 46:22). ט is not a merged letter, so no sounds separate them; Jastrow's lead (rising in circles) for joining them is not followed to evidence. Ezk 46:22 קְטֻרוֹת: the Targum's מְקַטְּרָן “fenced in” supports the reading; others emend to קְטַנּוֹת “small” (not adopted; the text stands). The Arabic قتر has t where ṭ is expected; kept as cognate for its close sense, with the regular قُطْر “aloes-wood for fumigating”. Leads not followed: Ugaritic qṭr in DULAT (cited only from Wiktionary; KTU 1.17 I 27–28 “his smoke from the earth”); Sabaic mqṭr in Sabaweb (cited from Wiktionary); Ge'ez/Amharic qaṭara “bind” (Dillmann OCR unusable here, Leslau not vendored); Jewish Aramaic קוּטְרָא “smoke”; CAD Q for qatāru and qutrēnu; an Egyptian loan of קְטֹרֶת (k-d-r-t?) not checked in TLA. Peshitta: SEDRA's ܩܛܪ is included as a verb from Ephesians. The Syriac cognate also records ܩܛܪܐ and ܩܛܝܪܐ. Open questions: (1) whether “tie, knot” and “smoke” are one root or two that fell together; (2) whether Mal 1:11 מֻקְטָר is a noun or the hophal participle; (3) the doctrine statements are reasoned conclusions to review. BDB calls קְטוֹרָה masculine and קִטֵּר feminine, and files מֻקְטָר as a noun; the entry follows the forms.\n\nCognates (2026-12-28): Ge'ez ṣ in “tie, knot” beside t in “fumigate” suggests that tying (older ṯ̣) and smoking (ṭ) are two roots.\n\nRoot idea (2026-12-29): two ideas. For two roots: Ge'ez ṣ in “tie” beside t in “fumigate”; both Ge'ez words are only possible, so the sounds are not settled and no origins were set. The idea of smoke rising in curls like a knot was not followed, as nothing shows it."
 }

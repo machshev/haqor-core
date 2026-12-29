@@ -3,25 +3,25 @@
   "root": "פיס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "persuade",
-  "summary": "To induce others by speaking to adopt a course of action.",
+  "updated": "2026-12-29",
+  "gloss": "win over by words, persuade; persuasion; being won over, obedience",
+  "summary": "To win someone over by speaking. The chief priests win over the crowds (Mat 27:20), and Paul will not rest his preaching on words that win by their cleverness (1Co 2:4). Obedience is the other side of it: to be won over is to yield, and so to do what one is asked. In Rom 11:30 the verb “were not obedient” and the noun stand together. Jewish Aramaic has both steps too, “persuade” and, in the passive, “be appeased; yield”.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פיס",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "persuade",
+      "gloss": "persuade, win over",
       "stems": [
         {
           "stem": "aphel",
-          "gloss": "persuade",
+          "gloss": "persuade, win over",
           "senses": [
             {
               "id": "syriac-persuade",
               "gloss": "persuade",
-              "definition": "To induce others by speaking to adopt a course of action.",
+              "definition": "To win others over by words to do something, as the chief priests did with the crowds.",
               "evidence": [
                 {
                   "ref": "Mat.27.20",
@@ -47,12 +47,13 @@
       "lemma": "מֵתּטפִּיסָנֻותָֿא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "obedience",
+      "gloss": "obedience, being won over",
+      "summary": "Being won over, and so yielding to what is asked. Both verses have it with “not”.",
       "senses": [
         {
           "id": "syriac-obedience",
           "gloss": "obedience",
-          "definition": "Compliance with what is asked. In Romans the noun follows an expression of lack to describe a failure to obey.",
+          "definition": "Yielding to one who has the right to ask. In Romans it is always denied: the failure to obey God, in which he has shut up all so as to have mercy on all.",
           "evidence": [
             {
               "ref": "Rom.11.30",
@@ -100,12 +101,13 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "persuasion",
+      "summary": "What one has been won over to.",
       "gender": "m",
       "senses": [
         {
           "id": "syriac-persuasion",
           "gloss": "persuasion",
-          "definition": "The conviction someone has been led to accept. After asking who turned the Galatians from the truth, Paul questions the source of their persuasion.",
+          "definition": "The belief to which someone has been won over. The Galatians’ new persuasion does not come from the one who called them.",
           "evidence": [
             {
               "ref": "Gal.5.8",
@@ -183,5 +185,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): win over by words. The Mandaic line calls the noun a Greek loan “as the Syriac noun is”, so the Aramaic line arc-pys, marked cognate, should probably be marked a loan as well. Lead to check: Greek peisis, or the aorist of peithō."
 }

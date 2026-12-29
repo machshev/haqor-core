@@ -3,15 +3,16 @@
   "root": "פוק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "stumbling block",
-  "summary": "A cause for later distress of conscience. Abigail asks David to consider how shedding blood needlessly would weigh on him when he is king.",
+  "updated": "2026-12-29",
+  "gloss": "totter, be unsteady; what makes one stumble; (a second verb) obtain, bring out to another",
+  "summary": "Two verbs share this spelling, and nothing shows them to be one.\n\nThe first is to totter, to be unsteady on one’s feet: priest and prophet reel in giving judgment (Isa 28:7), an idol is nailed down so that it will not totter (Jer 10:4), and knees give way in a plundered city (Nam 2:11). פּוּקָה is what makes one unsteady, set beside מִכְשׁוֹל, a stumbling block: Abigail would spare David a shedding of blood that would trip his conscience afterwards (1Sa 25:31).\n\nThe second, always hiphil, is to get something into one’s hands: understanding, or favour from Yahweh (Pro 3:13; 8:35). Phoenician pq “acquire, get” is the same verb. Once it is to bring out what is one’s own to the hungry (Isa 58:10).",
   "words": [
     {
       "word_id": 0,
       "lemma": "פּוּקָה",
       "pos": "noun",
       "gloss": "stumbling block",
+      "summary": "What makes a man totter, set beside מִכְשׁוֹל לֵב, a stumbling block of the heart (1Sa 25:31).",
       "gender": "f",
       "bdb": [
         "q.as.ab"
@@ -20,7 +21,7 @@
         {
           "id": "stumbling-block",
           "gloss": "stumbling block",
-          "definition": "A cause for later distress of conscience. Abigail asks David to consider how shedding blood needlessly would weigh on him when he is king.",
+          "definition": "Something that makes one lose one’s footing, here in the conscience: blood shed without cause, which would trouble David’s heart when he is king.",
           "evidence": [
             {
               "ref": "1Sa.25.31",
@@ -37,19 +38,19 @@
       "word_id": 1,
       "lemma": "פּוּק",
       "pos": "verb",
-      "gloss": "stagger, falter",
+      "gloss": "totter, stagger",
       "bdb": [
         "q.as.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "stagger, falter",
+          "gloss": "totter, stagger",
           "senses": [
             {
               "id": "stagger",
               "gloss": "stagger, falter",
-              "definition": "Isaiah describes priests and prophets reeling with drink and stumbling in judgment.",
+              "definition": "To be unsteady and lose one’s footing: said of priests and prophets, dazed with drink, as they give judgment.",
               "evidence": [
                 {
                   "ref": "Isa.28.7",
@@ -66,7 +67,7 @@
             {
               "id": "totter",
               "gloss": "totter, sway",
-              "definition": "An idol must be secured with nails so that it will stand firm.",
+              "definition": "To rock or give way for want of a firm base. An idol is fastened with nails and hammers so that it will not.",
               "evidence": [
                 {
                   "ref": "Jer.10.4",
@@ -93,7 +94,7 @@
         {
           "id": "tottering",
           "gloss": "tottering",
-          "definition": "Nahum describes knees giving way as the city is plundered and hearts melt.",
+          "definition": "Unsteadiness, of knees that give way in terror.",
           "evidence": [
             {
               "ref": "Nam.2.11",
@@ -145,7 +146,7 @@
             {
               "id": "offer-give",
               "gloss": "offer, give",
-              "definition": "To make something of one's own available to another. The command calls for generosity to the hungry and relief for the afflicted.",
+              "definition": "To bring out what is one’s own and make it available to another, as to the hungry.",
               "evidence": [
                 {
                   "ref": "Isa.58.10",
@@ -156,7 +157,7 @@
           ]
         }
       ],
-      "summary": "Its relationship to the word for stumbling is uncertain.",
+      "summary": "To get something into one’s hands, as Phoenician pq “acquire”; and once to bring it out to another. No link with the verb of tottering is shown.",
       "cognate_ids": [
         "phn-pq"
       ]
@@ -194,5 +195,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): two, tottering and obtaining, kept apart because no verse or cognate joins them; the older witness (Phoenician pq) has only the second. Lead to check: Ugaritic pq “obtain”. In Isa 58:10 the object is נַפְשֶׁךָ, “your soul”, which the sense does not say."
 }

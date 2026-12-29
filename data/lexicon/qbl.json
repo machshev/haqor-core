@@ -3,27 +3,27 @@
   "root": "קבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "correspond, accept",
-  "summary": "To stand in matching positions. Loops on one curtain edge face those on the other. In the Piel the verb means accepting a gift or undertaking an obligation. With מֵן, the Syriac קֻובֿלָא is from afar (Rev 18:10, 15).",
+  "updated": "2026-12-29",
+  "gloss": "be face to face: stand opposite, before; meet what comes, receive, accept",
+  "summary": "To be face to face with something. The loops on one curtain edge face those on the other, “each to its sister” (Exo 26:5); Shallum strikes the king in front of the people (2Ki 15:10); and the great image stands facing Nebuchadnezzar (Dan 2:31). Aramaic qŏbēl is “opposite”, and Sabaic l-qbl is “in front of”.\n\nTo receive is to face what comes and take it. Ge'ez has the step in one verb, “go to meet; receive, welcome guests; accept”, and Sabaic too has “accept” beside “in front of”. So Mordecai will not receive the clothes sent to him (Est 4:4), the Jews take on themselves the keeping of the days (Est 9:27), and the holy ones receive the kingdom (Dan 7:18). That receiving comes from facing is a reading of these cognates; no verse says it.\n\nWhat lies before one is also what one goes by, and so the Aramaic “because of” and “in accordance with” (Ezr 4:16; 6:13). In the Peshitta the facing may be hostile, “against” (Mat 5:39; Jhn 19:12), or simply across a space, “opposite” (Mat 21:2) and, with מֵן, “at a distance” (Rev 18:10). Its host is one who receives (Act 17:7), and its קֻובָּלָא is a feast, where guests are received (Luk 5:29).",
   "words": [
     {
       "word_id": 0,
       "lemma": "קָבַל",
       "pos": "verb",
-      "gloss": "correspond, accept",
+      "gloss": "face, stand opposite; receive, accept",
       "bdb": [
         "s.ae.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "correspond",
+          "gloss": "face, be opposite",
           "senses": [
             {
               "id": "correspond",
-              "gloss": "correspond",
-              "definition": "To stand in matching positions. Loops on one curtain edge face those on the other.",
+              "gloss": "face, be opposite",
+              "definition": "To stand facing, each opposite its match: of the loops on one curtain edge and those on the other.",
               "evidence": [
                 {
                   "ref": "Exo.26.5",
@@ -44,7 +44,7 @@
         },
         {
           "stem": "piel",
-          "gloss": "accept, undertake",
+          "gloss": "receive, accept; take on oneself",
           "senses": [
             {
               "id": "accept",
@@ -67,7 +67,7 @@
             {
               "id": "undertake-observance",
               "gloss": "undertake an obligation",
-              "definition": "To accept a practice as binding. The Jews undertake to keep the two days each year and bind their descendants to the observance.",
+              "definition": "To take a duty on oneself as binding. The Jews take on themselves, and on their descendants, the keeping of the two days each year.",
               "evidence": [
                 {
                   "ref": "Est.9.27",
@@ -88,6 +88,7 @@
       "lemma": "קָבָל",
       "pos": "noun",
       "gloss": "in front of, in view of",
+      "summary": "The space facing someone, and so within his sight.",
       "bdb": [
         "s.ae.ab"
       ],
@@ -96,7 +97,7 @@
         {
           "id": "in-front-of-in-view-of",
           "gloss": "in front of, in view of",
-          "definition": "With the following noun, marks those in whose presence something happens. Shallum struck Zechariah in full view of the people.",
+          "definition": "Before the face of others, where they can see. Shallum struck Zechariah down in front of the people.",
           "evidence": [
             {
               "ref": "2Ki.15.10",
@@ -117,7 +118,8 @@
       "lemma": "קֳבֵל",
       "lang": "arc",
       "pos": "preposition",
-      "gloss": "in view of, in accordance with",
+      "gloss": "facing: in view of, because of, in accordance with",
+      "summary": "First “facing, before”, as the image stands before the king (Dan 2:31); then of the fact or the order one has in view.",
       "bdb": [
         "xs.aa.ab"
       ],
@@ -125,7 +127,7 @@
         {
           "id": "in-view-of-because-of",
           "gloss": "in view of, because of",
-          "definition": "Introduces the circumstances that explain an action or a conclusion.",
+          "definition": "Points to the fact one has before one, as the ground for what is done or concluded.",
           "evidence": [
             {
               "ref": "Ezr.4.14",
@@ -148,7 +150,7 @@
         {
           "id": "in-accordance-with",
           "gloss": "in accordance with",
-          "definition": "Marks the instruction to which an action corresponds. The governor and his associates act as Darius has directed.",
+          "definition": "Points to the order one has before one and acts on. The governor and his associates do as Darius has sent word.",
           "evidence": [
             {
               "ref": "Ezr.6.13",
@@ -211,11 +213,12 @@
       "lang": "syc",
       "pos": "preposition",
       "gloss": "against, opposite",
+      "summary": "Facing, whether merely across from someone or set against him.",
       "senses": [
         {
           "id": "syriac-against-opposite",
           "gloss": "against, opposite",
-          "definition": "Marks opposition or a position facing someone or something.",
+          "definition": "Facing someone or something: across from it, or set against it.",
           "evidence": [
             {
               "ref": "Mat.5.39",
@@ -257,7 +260,7 @@
         {
           "id": "syriac-opposite",
           "gloss": "opposite",
-          "definition": "Facing someone from the other side.",
+          "definition": "Facing one, on ahead: of the village the disciples can see before them.",
           "evidence": [
             {
               "ref": "Mat.21.2",
@@ -356,7 +359,7 @@
         {
           "id": "syriac-acceptable",
           "gloss": "acceptable",
-          "definition": "Favorable or welcome. The proclamation Jesus reads announces the acceptable year of the Lord.",
+          "definition": "Received with favour, welcome. Jesus reads of the year acceptable to Yahweh.",
           "evidence": [
             {
               "ref": "Luk.4.19",
@@ -379,11 +382,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "feast",
+      "summary": "The receiving of guests, and so the feast given for them.",
       "senses": [
         {
           "id": "syriac-feast",
           "gloss": "feast",
-          "definition": "A meal given for invited guests. Levi gives a feast for Jesus, and Jesus speaks of whom to invite to such a meal.",
+          "definition": "A meal at which guests are received. Levi gives one for Jesus, and Jesus says whom to invite to such a meal.",
           "evidence": [
             {
               "ref": "Luk.5.29",
@@ -403,11 +407,12 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "opposed, hostile",
+      "summary": "One who sets himself face to face against another.",
       "senses": [
         {
           "id": "syriac-opposed-hostile",
           "gloss": "opposed, hostile",
-          "definition": "Set against another. The accusers describe anyone who makes himself king as an adversary of Caesar.",
+          "definition": "Set against another, as his adversary: said of anyone who makes himself king against Caesar.",
           "evidence": [
             {
               "ref": "Jhn.19.12",
@@ -629,5 +634,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Syriac added 2026-12-01 for Revelation: קֻובֿלָא “far away, opposite” (SEDRA lexeme 2729, root 1615 קבל; Rev 18:10, 18:15)."
+  "note": "Syriac added 2026-12-01 for Revelation: קֻובֿלָא “far away, opposite” (SEDRA lexeme 2729, root 1615 קבל; Rev 18:10, 18:15).\n\nRoot idea (2026-12-29): be face to face. Dan 2:31 and 5:1 have the plain “before, facing” and are not cited on the preposition; add a sense for them. Ezk 26:9 קָבָלּוֹ, the engine set against the walls, would fit the idea and is not in the entry; check where it is filed. Jewish Aramaic qbl also has “seize”, which facing does not explain."
 }

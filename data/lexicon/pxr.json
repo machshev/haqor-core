@@ -3,15 +3,16 @@
   "root": "פשר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "interpretation",
-  "summary": "The wise person knows the meaning of a matter. Daniel uses the corresponding Aramaic word for the explanation of a dream or a mysterious inscription.",
+  "updated": "2026-12-29",
+  "gloss": "loosen, undo: solve a dream or riddle; interpretation, meaning; (Syriac) lukewarm",
+  "summary": "To loosen, to undo what is bound up. A dream, a riddle or a strange writing is a knot, and its פֵּשֶׁר is the undoing of it. Daniel’s book sets the two side by side: he can “interpret interpretations and loosen knots” (Dan 5:16; 5:12). The oldest cognate says the same: Akkadian pašāru is “release, loosen, undo” and then “solve, explain”, and its noun pišru is “interpretation”. Qoheleth asks who knows the פֵּשֶׁר of a matter (Ecc 8:1).\n\nIn Jewish Aramaic, Syriac and Mandaic the verb is also to melt, to dissolve. The Peshitta’s “lukewarm” (Rev 3:16) may come from there, of what has lost its chill; that is an inference, and the verse does not show it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פֵּשֶׁר",
       "pos": "noun",
       "gloss": "interpretation, meaning",
+      "summary": "The undoing of what is hard to understand, and so its meaning.",
       "bdb": [
         "q.dy.ac"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "meaning-of-a-matter",
           "gloss": "interpretation",
-          "definition": "The explanation that makes a matter intelligible. Qoheleth asks who is wise and who knows the meaning of a matter.",
+          "definition": "The solution of a matter that is hard to understand, which the wise man is the one to know.",
           "evidence": [
             {
               "ref": "Ecc.8.1",
@@ -42,6 +43,7 @@
       "lemma": "פְּשַׁר",
       "pos": "noun",
       "gloss": "interpretation",
+      "summary": "The solution of a dream or a writing. Daniel’s book sets it beside the loosening of knots (Dan 5:16).",
       "bdb": [
         "xq.ah.ab"
       ],
@@ -51,7 +53,7 @@
         {
           "id": "interpretation-in-daniel",
           "gloss": "interpretation",
-          "definition": "An explanation of a dream or inscription. The king asks to hear his dream and its interpretation, and later Daniel explains the writing at Belshazzar’s feast.",
+          "definition": "The solution of a dream or a writing, which tells what it signifies.",
           "evidence": [
             {
               "ref": "Dan.2.9",
@@ -84,7 +86,7 @@
       "word_id": 2,
       "lemma": "פְּשַׁר",
       "pos": "verb",
-      "gloss": "interpret",
+      "gloss": "interpret, solve",
       "bdb": [
         "xq.ah.aa"
       ],
@@ -97,7 +99,7 @@
             {
               "id": "explain-writing",
               "gloss": "interpret",
-              "definition": "To give the meaning of something puzzling. Belshazzar calls on Daniel to read the writing and explain it to him.",
+              "definition": "To solve something puzzling and give its meaning, set beside loosening knots. Belshazzar has heard that Daniel can do it.",
               "evidence": [
                 {
                   "ref": "Dan.5.16",
@@ -117,7 +119,7 @@
             {
               "id": "interpret-dreams",
               "gloss": "interpret dreams",
-              "definition": "To explain what a dream signifies, one of the abilities for which Daniel is summoned.",
+              "definition": "To solve dreams and tell what they signify, named with explaining riddles and loosening knots.",
               "evidence": [
                 {
                   "ref": "Dan.5.12",
@@ -145,12 +147,12 @@
       "pos": "adjective",
       "gloss": "lukewarm",
       "lang": "syc",
-      "summary": "The link between this temperature word and the interpretation words is uncertain.",
+      "summary": "Perhaps from the root’s sense “melt, dissolve”, of what is no longer cold. The link is an inference.",
       "senses": [
         {
           "id": "lukewarm",
           "gloss": "lukewarm",
-          "definition": "At a temperature between hot and cold. The message to Laodicea uses the taste of something lukewarm to describe its condition.",
+          "definition": "Neither cold nor hot. The ecclesia at Laodicea is so, and is to be spat out of the mouth.",
           "evidence": [
             {
               "ref": "Rev.3.16",
@@ -268,5 +270,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): loosen, undo; the oldest cognate, Akkadian, has both the act and the interpreting, and Dan 5:12, 16 pair the root with שׁרא “loosen”. “Lukewarm” from “melt, dissolve” is an inference."
 }

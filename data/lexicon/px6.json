@@ -3,15 +3,16 @@
   "root": "פשט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "strip off, make a raid",
-  "summary": "To remove a garment from someone. Joseph’s brothers strip him of his distinctive tunic. To rush out against a target. Zebul tells Abimelech to move against the city at sunrise, and the attacking companies rush against the people in the field.",
+  "updated": "2026-12-29",
+  "gloss": "stretch out, spread out: rush out in a raid; pull off a garment, strip; (Syriac) extend, plain",
+  "summary": "To stretch out and spread. The Aramaic languages keep this plainly: the Peshitta’s verb is to stretch out the hand (Mat 8:3), and Jewish Aramaic and Mandaic have “stretch out, straighten”. In Hebrew, men so spread out against a target in a raid, as Abimelech’s companies rush out over the field (Jdg 9:44) and the Philistines spread out in a valley (1Ch 14:9).\n\nThe Hebrew verb is also to strip off a garment, as Joseph’s brothers strip him of his tunic (Gen 37:23). Jewish Aramaic too has “strip” and “flay” beside “stretch out”. A tunic or a skin pulled off is drawn out to its length, which may be how the two meet; that is an inference, and no verse says it.\n\nThe Syriac nouns and adjectives are of what is laid out straight, with no fold in it: a sound eye (Mat 6:22), simplicity in giving (Rom 12:8), and God’s giving freely (Jas 1:5).",
   "words": [
     {
       "word_id": 0,
       "lemma": "פָּשַׁט",
       "pos": "verb",
-      "gloss": "strip off, make a raid",
+      "gloss": "strip off (a garment); rush out, make a raid",
+      "summary": "Two uses: to pull off what covers someone, and to spread out against a town, a camp or a field. The second is nearer to the Aramaic “stretch out”.",
       "stems": [
         {
           "stem": "hiphil",
@@ -20,7 +21,7 @@
             {
               "id": "strip-off",
               "gloss": "strip off",
-              "definition": "To remove a garment from someone. Joseph’s brothers strip him of his distinctive tunic.",
+              "definition": "To pull a garment off someone, as Joseph’s brothers did with his tunic.",
               "evidence": [
                 {
                   "ref": "Gen.37.23",
@@ -35,12 +36,12 @@
         },
         {
           "stem": "qal",
-          "gloss": "make a raid",
+          "gloss": "rush out, make a raid",
           "senses": [
             {
               "id": "make-a-raid",
               "gloss": "make a raid",
-              "definition": "To rush out against a target. Zebul tells Abimelech to move against the city at sunrise, and the attacking companies rush against the people in the field.",
+              "definition": "To spread out quickly against a target and fall on it, of companies of men against a city or against people in the open field.",
               "evidence": [
                 {
                   "ref": "Jdg.9.33",
@@ -64,16 +65,16 @@
       "lemma": "פּשַט",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "extend",
+      "gloss": "stretch out, extend",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "extend",
+          "gloss": "stretch out, extend",
           "senses": [
             {
               "id": "syriac-extend",
-              "gloss": "extend",
-              "definition": "To reach a hand out toward someone or something.",
+              "gloss": "stretch out, extend",
+              "definition": "To stretch out the hand toward someone or something.",
               "evidence": [
                 {
                   "ref": "Mat.8.3",
@@ -107,7 +108,8 @@
       "lemma": "פּשִיטָא",
       "lang": "syc",
       "pos": "adjective",
-      "gloss": "sound",
+      "gloss": "sound, clear",
+      "summary": "In form “stretched out, straight”, and so plain and simple, with nothing crooked in it.",
       "senses": [
         {
           "id": "syriac-sound",
@@ -132,7 +134,7 @@
         {
           "id": "syriac-simplicity-sincerity",
           "gloss": "simplicity, sincerity",
-          "definition": "Singleness of purpose in giving, without an ulterior motive.",
+          "definition": "Straightforwardness in giving, with no hidden motive.",
           "evidence": [
             {
               "ref": "Rom.12.8",
@@ -155,7 +157,7 @@
         {
           "id": "syriac-freely",
           "gloss": "freely, simply",
-          "definition": "Openly and without holding back. God gives freely to everyone who asks for wisdom and does not reproach.",
+          "definition": "Simply and openly, holding nothing back: the way God gives to all who ask, without reproach.",
           "evidence": [
             {
               "ref": "Jas.1.5",
@@ -245,5 +247,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): stretch out, spread flat, from the Aramaic languages and 1Ch 14:9 וַיִּפְשְׁטוּ. The step to stripping is an inference. Akkadian pašāṭu “efface” would point to baring a surface instead; it is only possible and was not followed. The entry cites no qal of undressing oneself; Hos 7:1 and Nam 3:16 (the locust) are uncited uses that could bear on the two senses."
 }

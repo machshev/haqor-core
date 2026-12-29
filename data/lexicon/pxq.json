@@ -3,16 +3,16 @@
   "root": "פשק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "explain, be easy",
-  "summary": "To make the meaning of a saying clear, or, in the simple stem, to be easy to do.",
+  "updated": "2026-12-29",
+  "gloss": "be easy, free of difficulty; make plain, explain, interpret",
+  "summary": "To be free of difficulty. What is פּשִיק is easy to do or say (Mat 9:5), and to explain a saying is to make it easy, to take the difficulty out of it (Mat 13:36). Mandaic keeps both in one verb, “make clear” and “ease, find relief”, and Jewish Aramaic has the adjective “easy”. When the bond of the deaf man’s tongue is loosed he speaks פּשִיקָאיִת, plainly (Mrk 7:35): the hindrance is gone and the words come clear.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פַּשֵק",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "explain, be easy",
+      "gloss": "be easy; make plain, explain",
       "stems": [
         {
           "stem": "peal",
@@ -21,7 +21,7 @@
             {
               "id": "syriac-be-easy",
               "gloss": "be easy",
-              "definition": "To present little difficulty, as in the question about which saying is easier.",
+              "definition": "To present little difficulty: Jesus asks which of two sayings is the easier.",
               "evidence": [
                 {
                   "ref": "Mat.9.5",
@@ -37,12 +37,12 @@
         },
         {
           "stem": "pael",
-          "gloss": "explain",
+          "gloss": "make plain, explain",
           "senses": [
             {
               "id": "syriac-explain",
               "gloss": "explain",
-              "definition": "To make the meaning of a parable clear.",
+              "definition": "To make a hard saying plain, as the disciples ask Jesus to do with his parables.",
               "evidence": [
                 {
                   "ref": "Mat.13.36",
@@ -67,7 +67,7 @@
             {
               "id": "syriac-be-interpreted",
               "gloss": "be interpreted",
-              "definition": "To have one's meaning expressed in other words.",
+              "definition": "To have its meaning given in plain words, of the name Golgotha.",
               "evidence": [
                 {
                   "ref": "Mat.27.33",
@@ -89,7 +89,7 @@
         {
           "id": "syriac-easy",
           "gloss": "easy",
-          "definition": "Requiring little difficulty. Jesus asks which is easier to say to the paralytic.",
+          "definition": "Without difficulty. Jesus asks which is easier to say to the paralytic.",
           "evidence": [
             {
               "ref": "Mrk.2.9",
@@ -112,7 +112,7 @@
         {
           "id": "syriac-plainly-clearly",
           "gloss": "plainly, clearly",
-          "definition": "In a way others can understand. The man speaks clearly once his tongue is released.",
+          "definition": "Without hindrance, so that others can understand: of the man’s speech once his tongue is loosed.",
           "evidence": [
             {
               "ref": "Mrk.7.35",
@@ -128,6 +128,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "interpretation",
+      "summary": "The making plain of what others cannot understand.",
       "senses": [
         {
           "id": "interpretation",
@@ -210,5 +211,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): make easy. Akkadian pašāqu “be narrow, difficult” is the opposite and is only possible; if it is the same root, the oldest witness goes against the idea."
 }
