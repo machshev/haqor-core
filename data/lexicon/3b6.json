@@ -3,9 +3,9 @@
   "root": "עבט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "pledge, borrow, lend, swerve",
-  "summary": "A borrower gives a pledge as security. The verb describes borrowing on security and extending a loan. In Joel the Piel describes turning aside from a path.",
+  "updated": "2026-12-29",
+  "gloss": "take goods in hold against a debt: pledge; borrow or lend on pledge; swerve (unexplained)",
+  "summary": "The root is taking goods in hold against a debt. The עֲבוֹט is the thing held, such as a poor man’s cloak, which must go back to him at sunset (Deu 24:10–13). The verb is to take such a pledge (Deu 24:10), and Jewish Aramaic uses it of seizing goods for an unpaid debt. From the pledge it widens to the loan itself: the qal is to borrow and the hiphil to lend (Deu 15:6), and where Israel is told to lend a poor brother enough for his need, no pledge is mentioned (Deu 15:8). עַבְטִיט is a heap of pledges, goods that belong to others (Hab 2:6).\n\nJoel’s use of the piel, of marchers who do not swerve from their paths (Jol 2:7), is not explained by this. The sense there is taken from the lines around it.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
         {
           "id": "pledge",
           "gloss": "pledge",
-          "definition": "An article given as security for a loan. A poor man’s pledged garment must be returned by sunset so he can sleep in it.",
+          "definition": "A thing the lender holds until the debt is paid. The borrower brings it out himself, and a poor man’s cloak must be given back by sunset so that he can sleep in it.",
           "evidence": [
             {
               "ref": "Deu.24.10",
@@ -61,7 +61,7 @@
             {
               "id": "lend",
               "gloss": "lend",
-              "definition": "To advance a loan to someone in need. Israel is urged to lend enough to meet the borrower’s lack.",
+              "definition": "To let someone have what he needs as a loan. Israel is to open its hand and lend a poor brother enough.",
               "evidence": [
                 {
                   "ref": "Deu.15.6",
@@ -89,7 +89,7 @@
             {
               "id": "borrow-on-pledge",
               "gloss": "borrow on pledge",
-              "definition": "To borrow on security or take a pledge in a lending transaction. The creditor must wait outside the borrower’s house.",
+              "definition": "To borrow, giving goods in hold, or, on the lender’s side, to take those goods. The lender may not go into the house to fetch them.",
               "evidence": [
                 {
                   "ref": "Deu.15.6",
@@ -148,7 +148,7 @@
         {
           "id": "weight-of-pledges",
           "gloss": "weight of pledges",
-          "definition": "Pledges accumulated like a load. The taunt pictures a man heaping them on himself as he amasses what belongs to others.",
+          "definition": "A load of goods held from others. The taunt pictures a man making himself heavy with what is not his.",
           "evidence": [
             {
               "ref": "Hab.2.6",
@@ -227,5 +227,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Holding goods against a debt rests on Deu 24:10–13 and Jewish Aramaic ʿabaṭ. Akkadian ebuṭṭu, an Old Assyrian loan without interest, would be the oldest witness, but it is only possible. Jol 2:7 stays apart; a pledge reading (“they do not give up their paths”) was considered and rejected as forced, and a change from עבת “twist” is a lead to check."
 }
