@@ -3,7 +3,7 @@
   "root": "אבכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "billow up",
   "summary": "To roll or rise in a mass. The burning thicket sends up columns of smoke.",
   "words": [
@@ -33,9 +33,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-abaku"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-abaku",
+      "lang": "akk",
+      "form": "abāku",
+      "translit": "abāku",
+      "gloss": "overturn, upset",
+      "relation": "possible",
+      "note": "The consonants agree. Smoke turning over upon itself would join the two, but the Akkadian verb is not said of smoke and the Hebrew occurs only in Isaiah 9:17.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000065330, abāku [overturn] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "abāku II"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

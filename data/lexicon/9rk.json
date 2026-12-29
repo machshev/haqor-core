@@ -27,7 +27,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-surka"
+            "arc-surka",
+            "arc-tsorka",
+            "syc-surkana"
           ]
         }
       ]
@@ -57,6 +59,10 @@
                 "arc-surka"
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-tsorka",
+            "syc-surkana"
           ]
         }
       ]
@@ -76,8 +82,36 @@
           "locator": "215-17-450-1 (need, necessity)"
         }
       ]
+    },
+    {
+      "id": "arc-tsorka",
+      "lang": "arc",
+      "form": "צוֹרְכָא",
+      "translit": "ṣōrḵā",
+      "gloss": "need, necessity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צוֹרְכָא (R00256), Targum Onkelos Deuteronomy 2:7 and Targum 1 Kings 5:22"
+        }
+      ]
+    },
+    {
+      "id": "syc-surkana",
+      "lang": "syc",
+      "form": "ܨܘܪܟܢܐ",
+      "translit": "ṣurkānā",
+      "gloss": "poverty, want",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 476, ܨܘܪܟܢܐ, under ܨܪܟ (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03"
+  "updated": "2026-12-28"
 }

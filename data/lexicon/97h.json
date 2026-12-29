@@ -3,7 +3,7 @@
   "root": "צחה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "parched",
   "summary": "Dried out for lack of water. The people's thirst matches the hunger of their leading men.",
   "words": [
@@ -29,7 +29,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-tsehi"
+        "arc-tsehi",
+        "mand-sha",
+        "akk-suau"
       ]
     }
   ],
@@ -45,6 +47,72 @@
         {
           "source": "jastrow-1903",
           "locator": "צְחִי (R00273), Targum Onkelos to Exodus 17:3 and Targum to Ruth 2:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-sha",
+      "lang": "arc",
+      "form": "ࡑࡄࡀ",
+      "translit": "ṣha",
+      "gloss": "Mandaic: be thirsty, parched, dry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 389, ṢHA I"
+        }
+      ]
+    },
+    {
+      "id": "akk-suau",
+      "lang": "akk",
+      "form": "ṣuāʾu",
+      "translit": "ṣuāʾu",
+      "gloss": "be dry",
+      "relation": "possible",
+      "note": "Known from Middle Assyrian, of textiles. Akkadian lost ḥ, so the root cannot be fixed from its spelling.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣuā'u I"
+        }
+      ]
+    },
+    {
+      "id": "ar-saha",
+      "lang": "ar",
+      "form": "صَحَا",
+      "translit": "ṣaḥā",
+      "gloss": "be cloudless, of a day or the sky; recover from drunkenness",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "note": "The consonants agree, but the sense is a clear sky and a clear head, not thirst. That clear weather is dry weather is a guess at the link.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1656, صَحَا (n23842)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sahawa",
+      "lang": "gez",
+      "form": "ጸሐወ",
+      "translit": "ṣaḥawa",
+      "gloss": "be clear, of the sky; wake up, become sober",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "It has the two senses of the Arabic verb and shares its distance from thirst.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጽሕወ and ጸሐወ (TraCES La4eaf0851da94e079fcc48bd6f6623e7)"
         }
       ]
     }

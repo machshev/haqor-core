@@ -3,7 +3,7 @@
   "root": "חוב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "debt",
   "summary": "An obligation for which a pledge may be held. The righteous man returns the debtor’s pledge.",
   "words": [
@@ -25,7 +25,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hawbe"
+            "arc-hawbe",
+            "arc-hoba"
           ]
         }
       ],
@@ -57,6 +58,13 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-hoba",
+            "mand-hauba",
+            "mand-hub",
+            "ar-haba",
+            "sab-hwb"
           ]
         }
       ]
@@ -105,6 +113,13 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-hoba",
+            "mand-hauba",
+            "mand-hub",
+            "ar-haba",
+            "sab-hwb"
           ]
         },
         {
@@ -126,6 +141,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "mand-hub"
           ]
         },
         {
@@ -171,7 +189,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hawbe"
+            "arc-hawbe",
+            "arc-hoba"
           ]
         }
       ]
@@ -200,7 +219,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-hawbe"
+            "arc-hawbe",
+            "arc-hoba"
           ]
         }
       ]
@@ -269,6 +289,9 @@
               "ref": "Rom.5.18",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-hub"
           ]
         }
       ]
@@ -295,6 +318,9 @@
               "ref": "Rom.11.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-hub"
           ]
         }
       ]
@@ -312,6 +338,86 @@
         {
           "source": "ids-aramaic",
           "locator": "215-11-640-1 (debt)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hoba",
+      "lang": "arc",
+      "form": "חוֹבָא",
+      "translit": "ḥōḇā",
+      "gloss": "debt; sin, guilt",
+      "relation": "cognate",
+      "note": "One noun holds both the debt owed and the guilt incurred.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוֹבָא (H00235), Targum Isaiah 3:12 (creditors) and Genesis 20:9 (sin)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hauba",
+      "lang": "arc",
+      "form": "ࡄࡀࡅࡁࡀ",
+      "translit": "hauba",
+      "gloss": "Mandaic: sin, guilt, trespass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 117, hauba"
+        }
+      ]
+    },
+    {
+      "id": "mand-hub",
+      "lang": "arc",
+      "form": "ࡄࡅࡁ",
+      "translit": "hub",
+      "gloss": "Mandaic: be wanting, faulty, guilty; in the doubled stem accuse, declare guilty",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 134, HUB"
+        }
+      ]
+    },
+    {
+      "id": "ar-haba",
+      "lang": "ar",
+      "form": "حَابَ",
+      "translit": "ḥāba",
+      "gloss": "sin, commit a crime",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Arabic has the guilt of a wrong done, not the money debt.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 662, حَابَ (n9398), with حُوبٌ, sin or crime (n9407)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hwb",
+      "lang": "sem",
+      "form": "𐩢𐩥𐩨",
+      "translit": "ḥwb",
+      "gloss": "Sabaic: sin (verb and noun)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The verb is written ḥbt, “she sinned”, and the noun ḥb.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 168, ḤWB, R4938/9 and C539/1",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

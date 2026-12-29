@@ -3,7 +3,7 @@
   "root": "עצד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "metalworking tool",
   "summary": "A tool associated with the smith working over coals and shaping iron with hammers. The verse leaves its exact form open.",
   "words": [
@@ -28,7 +28,11 @@
             }
           ],
           "cognate_ids": [
-            "uga-masd"
+            "uga-masd",
+            "ar-midad",
+            "gez-maedad",
+            "gez-adada",
+            "akk-esedu"
           ]
         }
       ]
@@ -52,6 +56,80 @@
         "ע": "ʿ",
         "צ": "ṣ"
       }
+    },
+    {
+      "id": "ar-midad",
+      "lang": "ar",
+      "form": "مِعْضَدٌ",
+      "translit": "miʿḍad",
+      "gloss": "iron tool like a reaping-hook with which trees are cut or lopped",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ",
+        "צ": "ṣ́"
+      },
+      "note": "The same noun of instrument as the Hebrew. The cut branches are عَضَدٌ (ʿaḍad), and عَاضِدٌ is one who lops trees.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2073, مِعْضَدٌ (n29450)"
+        }
+      ]
+    },
+    {
+      "id": "gez-maedad",
+      "lang": "gez",
+      "form": "ማዕፀድ",
+      "translit": "māʿṣ́ad",
+      "gloss": "sickle, pruning hook",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "The same noun of instrument as the Hebrew, used of the sickle for corn and the hook for vines.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ማዕፀድ (TraCES Lc2d48102b361498b9e979839a5df136b)"
+        }
+      ]
+    },
+    {
+      "id": "gez-adada",
+      "lang": "gez",
+      "form": "ዐፀደ",
+      "translit": "ʿaṣ́ada",
+      "gloss": "mow, reap",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "The verb of cutting from which Ge'ez names the sickle. It bears on the Hebrew tool as a thing that cuts.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐፀደ (TraCES L52c07062151142cea39ba0ba0e9b108a)"
+        }
+      ]
+    },
+    {
+      "id": "akk-esedu",
+      "lang": "akk",
+      "form": "eṣēdu",
+      "translit": "eṣēdu",
+      "gloss": "reap, harvest",
+      "relation": "possible",
+      "note": "Akkadian lost both ʿ and ḥ, so the verb may instead go with Aramaic חֲצַד, reap.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000008830, eṣēdu [harvest] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "eṣēdu II"
+        }
+      ]
     }
   ],
   "doctrine": []

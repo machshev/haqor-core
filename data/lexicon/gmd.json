@@ -3,7 +3,7 @@
   "root": "גמד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "short cubit",
   "summary": "A unit of length used to give the size of Ehud’s sword. The verse does not fix its precise modern equivalent.",
   "words": [
@@ -30,7 +30,9 @@
         "c.ci.ab"
       ],
       "cognate_ids": [
-        "arc-c01359"
+        "arc-c01359",
+        "syc-gurmida",
+        "mand-garmidia"
       ]
     }
   ],
@@ -47,6 +49,66 @@
         {
           "source": "jastrow-1903",
           "locator": "גַּרְמִידָא (C01359), Babylonian Talmud Bava Metzia 64a and Targum Judges 3.16"
+        }
+      ]
+    },
+    {
+      "id": "syc-gurmida",
+      "lang": "syc",
+      "form": "ܓܘܪܡܝܕܐ",
+      "translit": "gurmīḏā",
+      "gloss": "forearm, cubit",
+      "relation": "possible",
+      "note": "The meaning agrees. The r is not in the Hebrew, and whether it was added in Aramaic is not shown.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 66, ܓܘܪܡܝܕܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-garmidia",
+      "lang": "arc",
+      "form": "ࡂࡀࡓࡌࡉࡃࡉࡀ",
+      "translit": "garmidia",
+      "gloss": "Mandaic: cubits",
+      "relation": "possible",
+      "note": "Found only in the plural, for a length of two cubits. It has the same r as the Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 79, garmidia"
+        }
+      ]
+    },
+    {
+      "id": "arc-gemad",
+      "lang": "arc",
+      "form": "גְּמַד",
+      "translit": "gəmaḏ",
+      "gloss": "contract, shrink, be tight",
+      "relation": "possible",
+      "note": "The consonants are those of the Hebrew. A measure shortened by the closed hand would join them, but scripture does not say how the gomed was reckoned.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּמַד (C01002), Babylonian Talmud Pesahim 111a and Targum Judges 3:15"
+        }
+      ]
+    },
+    {
+      "id": "ar-jamada",
+      "lang": "ar",
+      "form": "جَمَدَ",
+      "translit": "jamada",
+      "gloss": "congeal, become solid; dry",
+      "relation": "possible",
+      "note": "The consonants agree, but nothing in the Arabic is of an arm or a measure.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 451, جَمَدَ (n6247)"
         }
       ]
     }
