@@ -3,7 +3,7 @@
   "root": "נסב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "take, receive",
   "summary": "To take something to oneself or accept what is given. In the expression about taking a face, the verb and its related noun describe pretense.",
   "words": [
@@ -230,7 +230,9 @@
               ],
               "cognate_ids": [
                 "arc-nseb",
-                "mand-nsb"
+                "mand-nsb",
+                "arc-n00917",
+                "sureth-9193"
               ]
             },
             {
@@ -332,6 +334,35 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. NSB"
+        }
+      ]
+    },
+    {
+      "id": "arc-n00917",
+      "lang": "arc",
+      "form": "נְסַב",
+      "translit": "nəsaḇ",
+      "gloss": "lift up, take, carry; take a wife; with “face”, be partial, show favour",
+      "relation": "cognate",
+      "note": "Taking a face means showing favour here, and not putting on a false one as in the Peshitta.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְסַב (N00917), Targum Genesis 2:21; 4:19; Targum Onkelos Genesis 32:21"
+        }
+      ]
+    },
+    {
+      "id": "sureth-9193",
+      "lang": "sem",
+      "form": "ܢܣܵܒ݂ܵܐ",
+      "translit": "nsāḇā",
+      "gloss": "Sureth take, receive, take in, take on, obtain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 9193."
         }
       ]
     }

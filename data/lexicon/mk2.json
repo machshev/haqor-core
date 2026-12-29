@@ -3,7 +3,7 @@
   "root": "מכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "from here",
   "summary": "From the present location to another place.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-mikka"
+        "arc-mikka",
+        "mand-mn-ka",
+        "sureth-17948"
       ]
     }
   ],
@@ -44,6 +46,36 @@
         {
           "source": "sokoloff-djpa",
           "locator": "s.v. כה, Jerusalem Talmud Peah 20d(38)"
+        }
+      ]
+    },
+    {
+      "id": "mand-mn-ka",
+      "lang": "arc",
+      "form": "ࡌࡍ ࡊࡀ",
+      "translit": "mn ka",
+      "gloss": "Mandaic: from here, hence",
+      "relation": "cognate",
+      "note": "Written as two words, the preposition mn and ka “here”, the same two that are joined in the Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 194, ka (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sureth-17948",
+      "lang": "sem",
+      "form": "ܡܲܟ݂ܵܐ",
+      "translit": "maḵā",
+      "gloss": "Sureth hence, from this place, starting from here",
+      "relation": "cognate",
+      "note": "Also written ܡܐܵܟ݂ܵܐ.",
+      "evidence": [
+        {
+          "source": "sureth-dictionary",
+          "locator": "Entry 17948, Eastern Syriac."
         }
       ]
     }

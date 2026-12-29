@@ -3,7 +3,7 @@
   "root": "נמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "grow drowsy",
   "summary": "To become sleepy while waiting.",
   "words": [
@@ -33,7 +33,10 @@
         }
       ],
       "cognate_ids": [
-        "gez-noma"
+        "gez-noma",
+        "ar-nama",
+        "arc-num",
+        "mand-num"
       ]
     }
   ],
@@ -49,6 +52,49 @@
         {
           "source": "wiktionary",
           "locator": "Geʿez ኖመ, verb (nomä)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nama",
+      "lang": "ar",
+      "form": "نَامَ",
+      "translit": "nāma",
+      "gloss": "sleep",
+      "relation": "cognate",
+      "note": "The dictionary gives the noun نَوْم (nawm) “sleep” with this verb, which shows the middle w.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root نوم, النَّوْمُ معروف وقد نَامَ يَنَام (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-num",
+      "lang": "arc",
+      "form": "נוּם",
+      "translit": "nūm",
+      "gloss": "slumber, nap, doze",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נוּם (N00367), Targum Isaiah 5:27 and Psalms 121:3–4"
+        }
+      ]
+    },
+    {
+      "id": "mand-num",
+      "lang": "arc",
+      "form": "ࡍࡅࡌ",
+      "translit": "NUM",
+      "gloss": "Mandaic: sleep",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 294, NUM (read from the page image)"
         }
       ]
     }

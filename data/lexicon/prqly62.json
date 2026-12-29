@@ -3,7 +3,7 @@
   "root": "פרקליטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "advocate, helper",
   "summary": "One sent to be with the disciples. Jesus identifies the Advocate as the Holy Spirit that will teach them, remind them of his words, and testify about him.",
   "words": [
@@ -39,7 +39,10 @@
         }
       ],
       "cognate_ids": [
-        "sem-q02004"
+        "sem-q02004",
+        "arc-q02005",
+        "gez-paraqlitos",
+        "cop-c10053"
       ]
     }
   ],
@@ -56,6 +59,52 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּרַקְלִיט (Q02004), Mishnah Avot 4.11"
+        }
+      ]
+    },
+    {
+      "id": "arc-q02005",
+      "lang": "arc",
+      "form": "פְּרַקְלִיטָא",
+      "translit": "pəraqlīṭā",
+      "gloss": "advocate, intercessor",
+      "relation": "loan",
+      "note": "The Targum uses it in Job where the Hebrew has מֵלִיץ, one who speaks for a man. From Greek paraklētos.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַקְלִיטָא (Q02005), Targum Job 33:23 and 16:20"
+        }
+      ]
+    },
+    {
+      "id": "gez-paraqlitos",
+      "lang": "gez",
+      "form": "ጰራቅሊጦስ",
+      "translit": "ṗarāqliṭos",
+      "gloss": "advocate, patron; the Paraclete",
+      "relation": "loan",
+      "note": "From Greek paraklētos. It is the word of the Ethiopic version in John 14:16, 26; 15:26 and 16:7, and in 1 John 2:1.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 1251, ጰራቅሊጦስ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "cop-c10053",
+      "lang": "egy",
+      "form": "ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲥ",
+      "translit": "paraklētos",
+      "gloss": "Paraclete, consoler, advocate",
+      "relation": "loan",
+      "note": "Coptic, from the same Greek word.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C10053, ⲡⲁⲣⲁⲕⲗⲏⲧⲟⲥ, sense CS13212 (DDGLC), from Greek παράκλητος",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C10053"
         }
       ]
     }
