@@ -3,7 +3,7 @@
   "root": "דוב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cause to waste away",
   "summary": "To cause vitality to ebb. In the covenant warning, wasting disease and fever weaken the eyes and drain a person's life.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-pine-away"
+        "mand-pine-away",
+        "syc-dab",
+        "ar-dhaba"
       ]
     }
   ],
@@ -52,6 +54,37 @@
         {
           "source": "drower-macuch-1963",
           "locator": "DUB, CP 455:8; see also DAB; cf. Klein D00195"
+        }
+      ]
+    },
+    {
+      "id": "syc-dab",
+      "lang": "syc",
+      "form": "ܕܒ",
+      "translit": "dāb, root dwb",
+      "gloss": "flow out, issue; melt, waste or pine away; in the pael, waste, consume, emaciate",
+      "relation": "possible",
+      "note": "The meaning is the Hebrew one, even to the wasting of soul and body. But Syriac d here stands for an older ḏ, for which Hebrew has z (זוּב, flow), so the Hebrew verb would be a borrowing from Aramaic, or else a form of דאב, languish.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 84, ܕܘܒ, ܕܒ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0093.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-dhaba",
+      "lang": "ar",
+      "form": "ذَابَ",
+      "translit": "ḏāba",
+      "gloss": "melt, dissolve, flow; (of the body) become lean, emaciated",
+      "relation": "possible",
+      "note": "Arabic ḏ answers to Hebrew z, not d, so this verb belongs first with זוּב, flow. It bears on this root only if the Hebrew was borrowed from Aramaic, which has d in this word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 986, root ذوب, ذَابَ (n14144)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שרב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "scorching heat, parched ground",
   "summary": "The heat that afflicts travelers or the heated ground itself. In the promise of restoration the parched ground becomes a pool.",
   "words": [
@@ -32,7 +32,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-u01914"
+            "arc-u01914",
+            "syc-sharaba",
+            "mand-shirba",
+            "ar-sarab"
           ]
         }
       ]
@@ -117,6 +120,60 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁרַב (U01914), Targum Jonathan on Isaiah 4:6"
+        }
+      ]
+    },
+    {
+      "id": "syc-sharaba",
+      "lang": "syc",
+      "form": "ܫܪܒܐ",
+      "translit": "šrb",
+      "gloss": "sultry wind, simoom; drought",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Two nouns with the same consonants, one for the hot wind and one for drought. The verb ܫܪܒ is to become dry, sapless.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 597, ܫܪܒܐ, two entries; p. 596, verb ܫܪܒ (read from the page images)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0606.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-shirba",
+      "lang": "arc",
+      "form": "ࡔࡉࡓࡁࡀ",
+      "translit": "širba",
+      "gloss": "Mandaic: dry heat, dryness, aridity",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 463, širba, Gy 366:8 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sarab",
+      "lang": "ar",
+      "form": "سَرَابٌ",
+      "translit": "sarāb",
+      "gloss": "mirage, the semblance of water on the ground at midday",
+      "relation": "possible",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The consonants correspond, and a mirage is seen over parched ground in the heat, which would suit Isaiah 35:7, where the שָׁרָב becomes a pool. But Arabic has its own verb سَرَبَ, go away, flow, from which the word may come.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1342, root سرب, سَرَابٌ (n19464); p. 1340, سَرَبَ (n19456)"
         }
       ]
     }

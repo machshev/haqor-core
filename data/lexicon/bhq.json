@@ -3,7 +3,7 @@
   "root": "בהק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "pale skin eruption",
   "summary": "A patch of dull white spots on the skin. The priest recognizes this condition and declares the person clean.",
   "words": [
@@ -28,7 +28,8 @@
             }
           ],
           "cognate_ids": [
-            "ar-n3434"
+            "ar-n3434",
+            "syc-behqita"
           ]
         }
       ]
@@ -46,6 +47,37 @@
         {
           "source": "lane",
           "locator": "Book I, p. 267, بَهَقٌ under بهق (n3434)"
+        }
+      ]
+    },
+    {
+      "id": "syc-behqita",
+      "lang": "syc",
+      "form": "ܒܗܩܝܬܐ",
+      "translit": "behqītā",
+      "gloss": "a skin disease, shiny spots like leprosy but not leprous",
+      "relation": "cognate",
+      "note": "It comes from the verb ܐܒܗܩ (ʾabheq), to shine white, glitter, which is said of clothing white as snow and of a body white with leprosy.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 36, ܒܗܩܝܬܐ and ܒܗܩ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0045.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-behaq",
+      "lang": "arc",
+      "form": "בְּהַק, אַבְהִיק",
+      "translit": "bəhaq, ʾabhīq",
+      "gloss": "shine",
+      "relation": "cognate",
+      "note": "A verb of shining only, not of a skin complaint. The Syriac verb of the same root, to shine white, joins the two.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּהַק (B00185), Targum to 2 Samuel 22:13"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "נהק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bray",
   "summary": "The cry of a wild donkey, also used of people calling out from the bushes.",
   "words": [
@@ -35,7 +35,12 @@
                 }
               ],
               "cognate_ids": [
-                "arc-n00278"
+                "arc-n00278",
+                "uga-nhqt",
+                "ar-nahaqa",
+                "mt-nahaq",
+                "gez-nehqa",
+                "akk-naqu"
               ]
             }
           ]
@@ -55,6 +60,85 @@
         {
           "source": "jastrow-1903",
           "locator": "נְהַק (N00278), Aramaic Targum to Job 24:12"
+        }
+      ]
+    },
+    {
+      "id": "uga-nhqt",
+      "lang": "uga",
+      "form": "𐎐𐎅𐎖𐎚",
+      "translit": "nhqt",
+      "gloss": "braying",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, nhqt (read from the page image)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "ar-nahaqa",
+      "lang": "ar",
+      "form": "نَهَقَ، نُهَاقٌ",
+      "translit": "nahaqa, nuhāq",
+      "gloss": "(of a donkey) bray; its braying",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root نهق, نُهَاقُ الحِمار صوته وقد نَهَقَ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-nahaq",
+      "lang": "sem",
+      "form": "naħaq",
+      "translit": "naħaq",
+      "gloss": "Maltese: bray",
+      "relation": "cognate",
+      "note": "The noun is nħiq, braying.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "naħaq (5200a366e36f237975001098); nħiq (520b9b8be36f2339000007b4)"
+        }
+      ]
+    },
+    {
+      "id": "gez-nehqa",
+      "lang": "gez",
+      "form": "ንህቀ",
+      "translit": "nəhəqä",
+      "gloss": "bray",
+      "relation": "possible",
+      "note": "The source reports the word from another scholar and does not cite a text that has it.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 33, נהק (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-naqu",
+      "lang": "akk",
+      "form": "nâqu",
+      "translit": "nâqu",
+      "gloss": "cry out, wail",
+      "relation": "possible",
+      "note": "Akkadian has lost the middle consonant, so the form would fit the neighbouring root נאק, groan, as well.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000070840, nâqu [cry (out)] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "nâqu I",
+          "url": "https://www.ebl.lmu.de/api/words/nâqu%20I"
         }
       ]
     }

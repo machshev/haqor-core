@@ -14,6 +14,78 @@
           "locator": "זִיעֲתָא (G00391), Genesis Rabbah 78, beginning, and Onkelos Genesis 3.19"
         }
       ]
+    },
+    {
+      "id": "akk-zutu",
+      "lang": "akk",
+      "form": "zūtu",
+      "translit": "zūtu",
+      "gloss": "sweat, exudation, of people and horses",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000020640, zūtu [sweat] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "zūtu I",
+          "url": "https://www.ebl.lmu.de/api/words/zūtu%20I"
+        }
+      ]
+    },
+    {
+      "id": "uga-dt",
+      "lang": "uga",
+      "form": "𐎄𐎓𐎚",
+      "translit": "dʿt",
+      "gloss": "sweat",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ",
+        "ע": "ʿ"
+      },
+      "note": "A noun without the first consonant of the root, as זֵעָה is.",
+      "evidence": [
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 339, dʕt, KTU 1.13:15; 1.16 vi 10; 1.179:14"
+        }
+      ]
+    },
+    {
+      "id": "syc-deet",
+      "lang": "syc",
+      "form": "ܕܥܬ",
+      "translit": "dʿet",
+      "gloss": "sweat, perspire; toil, labour",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "The noun is ܕܘܥܬܐ (duʿtā), sweat. The t of the verb looks like the noun’s feminine ending taken into the root.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 96, ܕܥܬ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0105.jpg"
+        }
+      ]
+    },
+    {
+      "id": "amh-wazza",
+      "lang": "sem",
+      "form": "wäzza",
+      "translit": "wäzza",
+      "gloss": "Amharic: perspire",
+      "relation": "cognate",
+      "note": "Harari and the Gurage languages have the same verb. It keeps the first consonant as w, where the Hebrew has y.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 24, יזע (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -28,7 +100,7 @@
     "body",
     "work"
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -70,7 +142,11 @@
         ]
       },
       "cognate_ids": [
-        "arc-g00391"
+        "arc-g00391",
+        "akk-zutu",
+        "uga-dt",
+        "syc-deet",
+        "amh-wazza"
       ]
     },
     {
@@ -96,7 +172,11 @@
         "j.bd.ab"
       ],
       "cognate_ids": [
-        "arc-g00391"
+        "arc-g00391",
+        "akk-zutu",
+        "uga-dt",
+        "syc-deet",
+        "amh-wazza"
       ]
     }
   ]

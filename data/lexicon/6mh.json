@@ -3,7 +3,7 @@
   "root": "טמה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "be counted dull",
   "summary": "Bildad protests that his companions have been treated as uncomprehending beasts. The verb’s precise force is uncertain.",
   "words": [
@@ -33,9 +33,65 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-tummumu",
+        "arc-temam",
+        "ar-tamma"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "akk-tummumu",
+      "lang": "akk",
+      "form": "ṭummumu",
+      "translit": "ṭummumu",
+      "gloss": "block up (the ears); deaf",
+      "relation": "possible",
+      "note": "The root is ṭ-m-m, with the last consonant doubled, where the Hebrew form points to a weak last consonant. A stopped ear is near to a mind that does not take things in.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000076160, ṭummumu [block (ears)] V; armep x000128290, ṭummumu [deaf one] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "ṭummumu I",
+          "url": "https://www.ebl.lmu.de/api/words/ṭummumu%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-temam",
+      "lang": "arc",
+      "form": "טְמַם, טַמְטֵם",
+      "translit": "ṭəmam, ṭamṭēm",
+      "gloss": "fill up, choke up; in the doubled stem, close",
+      "relation": "possible",
+      "note": "The root is ṭ-m-m. The Targum uses the doubled stem in Isaiah 6:10, in the passage on the people who hear and do not understand.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְמַם (I00555), Targum to Genesis 26:15, Isaiah 6:10 and 44:18"
+        }
+      ]
+    },
+    {
+      "id": "ar-tamma",
+      "lang": "ar",
+      "form": "طَمَّ",
+      "translit": "ṭamma",
+      "gloss": "fill up, choke up (a well); (of water) be abundant, rise high",
+      "relation": "possible",
+      "note": "The root is ṭ-m-m. It is said of wells and of floods, not of the mind.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1877, root طم, طَمَّ (n27043)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

@@ -3,7 +3,7 @@
   "root": "דחק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "press hard, oppress",
   "summary": "To subject people to severe pressure. Israel groans under those who oppress them.",
   "words": [
@@ -28,7 +28,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-dhaq"
+                "arc-dhaq",
+                "arc-dehaq"
               ]
             }
           ]
@@ -62,6 +63,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-dehaq",
+        "ar-dahaqa"
       ]
     }
   ],
@@ -77,6 +82,39 @@
         {
           "source": "ids-aramaic",
           "locator": "215-9-342-1 (press)"
+        }
+      ]
+    },
+    {
+      "id": "arc-dehaq",
+      "lang": "arc",
+      "form": "דְּחַק",
+      "translit": "dəḥaq",
+      "gloss": "push, squeeze, press, hurry on; in the reflexive, be pressed, be distressed",
+      "relation": "cognate",
+      "note": "The noun דְּחַק is oppression, distress.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּחַק I (D00435), Targum to Judges 1:34 and 1 Samuel 13:6; דְּחַק II (D00437), Targum Yerushalmi to Deuteronomy 26:7"
+        }
+      ]
+    },
+    {
+      "id": "ar-dahaqa",
+      "lang": "ar",
+      "form": "دَحَقَ",
+      "translit": "daḥaqa",
+      "gloss": "drive away, remove, put far away; (of the womb) reject, eject",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The Arabic is a pushing away, as the Syriac is. It does not speak of oppressing a people, as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 856, root دحق, دَحَقَهُ (n12201)"
         }
       ]
     }
