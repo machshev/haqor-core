@@ -3,7 +3,7 @@
   "root": "חרכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "roast game, latticework",
   "summary": "To prepare what one has taken in hunting. On this reading the lazy hunter fails even to roast the catch. The precise action is uncertain.",
   "words": [
@@ -31,7 +31,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-h01708"
+                "arc-h01708",
+                "syc-hrak",
+                "mand-hrk"
               ]
             }
           ]
@@ -58,6 +60,10 @@
               "ref": "Sng.2.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-charakka",
+            "uga-hrk"
           ]
         }
       ]
@@ -85,6 +91,11 @@
                   "ref": "Dan.3.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-h01708",
+                "syc-hrak",
+                "mand-hrk"
               ]
             }
           ]
@@ -104,6 +115,68 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲרַךְ (H01708), Aramaic Targum to Job 30:30"
+        }
+      ]
+    },
+    {
+      "id": "syc-hrak",
+      "lang": "syc",
+      "form": "ܚܪܟ",
+      "translit": "ḥrak",
+      "gloss": "burn, scorch, singe",
+      "relation": "cognate",
+      "note": "Its passive is used of the hair of a head not being singed, as in Daniel 3:27.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 157, ܚܪܟ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0166.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-hrk",
+      "lang": "arc",
+      "form": "ࡄࡓࡊ",
+      "translit": "HRK",
+      "gloss": "Mandaic: burn, singe, char, scorch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 153, HRK I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-charakka",
+      "lang": "arc",
+      "form": "חֲרַכָּא",
+      "translit": "ḥărakkā",
+      "gloss": "window; a breaking in",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַכָּא (H01712), Targum of 2 Samuel 6:16 and of 1 Chronicles 15:29"
+        }
+      ]
+    },
+    {
+      "id": "uga-hrk",
+      "lang": "uga",
+      "form": "ḫrk",
+      "translit": "ḫrk",
+      "gloss": "latticework (uncertain)",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Found once, and its meaning is marked as uncertain. If it is this word, the lattice had ḫ.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000005000, ḫrk [latticework?]"
         }
       ]
     }

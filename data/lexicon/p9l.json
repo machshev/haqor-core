@@ -3,7 +3,7 @@
   "root": "פצל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "peeled strip, peel",
   "summary": "Jacob peels bark from rods to expose the white wood. The noun names the stripes he makes in this way.",
   "words": [
@@ -23,6 +23,9 @@
               "ref": "Gen.30.37",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-q01437"
           ]
         }
       ],
@@ -78,6 +81,49 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּצַל (Q01437)"
+        }
+      ]
+    },
+    {
+      "id": "ar-fasala",
+      "lang": "ar",
+      "form": "فَصَلَ",
+      "translit": "faṣala",
+      "gloss": "separate, divide, put one thing apart from another; wean",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The Arabic verb is of parting in general and is not used of bark. Peeling parts the bark from the wood.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2405, n33998, فَصَلَ"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በጸለ, where the Arabic and Hebrew verbs are compared (TraCES L4a48b9aa9c2c4db1b81ea49e9b8f0a16)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4a48b9aa9c2c4db1b81ea49e9b8f0a16"
+        }
+      ]
+    },
+    {
+      "id": "gez-basala",
+      "lang": "gez",
+      "form": "በጸለ",
+      "translit": "baṣṣala",
+      "gloss": "tear, tear in pieces",
+      "relation": "possible",
+      "note": "Geʿez has b where the Hebrew has p, which is not the regular match. Jewish Aramaic also has a form with b, בְּצַל, peel, branch off.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. በጸለ, Jeremiah 15:3 (TraCES L4a48b9aa9c2c4db1b81ea49e9b8f0a16)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4a48b9aa9c2c4db1b81ea49e9b8f0a16"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּצַל (B01093)"
         }
       ]
     }

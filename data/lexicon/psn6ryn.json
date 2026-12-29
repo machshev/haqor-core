@@ -3,7 +3,7 @@
   "root": "פסנטרינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "harp",
   "summary": "A stringed instrument played in the ensemble that signals the people to bow before the image.",
   "words": [
@@ -43,7 +43,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-sintir"
+        "ar-sintir",
+        "grc-psalterion"
       ]
     }
   ],
@@ -64,6 +65,38 @@
         {
           "source": "ei2-mizaf",
           "locator": "s.v. Miʿzaf, discussion of the dulcimer under santūr and sinṭīr"
+        }
+      ]
+    },
+    {
+      "id": "grc-psalterion",
+      "lang": "grc",
+      "form": "ψαλτήριον",
+      "translit": "psaltērion",
+      "gloss": "stringed instrument, harp",
+      "relation": "loan",
+      "note": "The name of the instrument in Daniel is the Greek word. The Aramaic has n where the Greek has l, and keeps the Greek ending -ion as -in.",
+      "evidence": [
+        {
+          "source": "wiktionary",
+          "locator": "Ancient Greek ψαλτήριον, noun",
+          "url": "https://en.wiktionary.org/wiki/ψαλτήριον"
+        }
+      ]
+    },
+    {
+      "id": "syc-psaltir",
+      "lang": "syc",
+      "form": "ܦܣܠܛܝܪ",
+      "translit": "psalṭir",
+      "gloss": "psalter, the book of psalms",
+      "relation": "loan",
+      "note": "Syriac borrowed the same Greek word separately, with its l kept, and for the book and not the instrument.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 452, ܦܣܠܛܝܪ, Greek ψαλτήρ, ψαλτήριον (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0461.jpg"
         }
       ]
     }

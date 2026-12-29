@@ -3,7 +3,7 @@
   "root": "רכס",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "shackle, snare",
   "summary": "רכס denotes a restraint or snare that binds and entangles.",
   "words": [
@@ -26,6 +26,9 @@
               "ref": "Psa.31.21",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-riksu"
           ]
         }
       ]
@@ -119,6 +122,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. RKS"
+        }
+      ]
+    },
+    {
+      "id": "akk-riksu",
+      "lang": "akk",
+      "form": "riksu",
+      "translit": "riksu",
+      "gloss": "band, bond, knot, binding; agreement, contract",
+      "relation": "cognate",
+      "note": "The noun of rakāsu, bind. The related noun rikistu, decree or treaty, is also used of a conspiracy, a binding together of men against another, which comes near to the Hebrew of Psalm 31.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000015750, riksu [binding]; armep x000142180, rikistu [decree], conspiracy"
+        }
+      ]
+    },
+    {
+      "id": "ar-rakasa",
+      "lang": "ar",
+      "form": "رَكَسَ",
+      "translit": "rakasa",
+      "gloss": "turn a thing over, upside down; turn it back",
+      "relation": "possible",
+      "note": "The consonants agree, but the Arabic verb has nothing of binding in it. It may be another root of the same sound.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1146, n16501, رَكَسَهُ"
         }
       ]
     }

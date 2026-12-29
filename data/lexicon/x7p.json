@@ -3,7 +3,7 @@
   "root": "שחפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wasting disease, gull",
   "summary": "Leviticus uses one noun for an illness that drains the sufferer and another for a bird excluded from food. The connection between these words is uncertain.",
   "words": [
@@ -28,7 +28,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-u00686"
+            "arc-u00686",
+            "ar-suhaf",
+            "ar-sahafa"
           ]
         }
       ]
@@ -69,6 +71,58 @@
         {
           "source": "jastrow-1903",
           "locator": "שַׁחַפְתָּא (U00686), Onkelos Leviticus 26:16"
+        }
+      ]
+    },
+    {
+      "id": "ar-suhaf",
+      "lang": "ar",
+      "form": "سُحَافٌ",
+      "translit": "suḥāf",
+      "gloss": "consumption, ulceration of the lungs",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1318, n19100, سُحَافٌ"
+        }
+      ]
+    },
+    {
+      "id": "ar-sahafa",
+      "lang": "ar",
+      "form": "سَحَفَ",
+      "translit": "saḥafa",
+      "gloss": "pare or peel off, strip away, as fat from a sheep or hair from a skin; (of God) afflict with consumption",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "note": "The verb joins the disease to the act of paring away: the flesh is stripped from the body.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1318, n19094, سَحَفَهُ"
+        }
+      ]
+    },
+    {
+      "id": "arc-shachef",
+      "lang": "arc",
+      "form": "שַׁחֵף",
+      "translit": "šaḥḥēp̄",
+      "gloss": "scrape, dredge, clean out",
+      "relation": "cognate",
+      "note": "Used of dredging a canal. It has the sense of scraping away that the Arabic verb has, not the sense of illness.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחַף I (U00680), pael, Moʿed Qatan 4b"
         }
       ]
     }

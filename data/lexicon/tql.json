@@ -3,7 +3,7 @@
   "root": "תקל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "strike, stumble",
   "summary": "A foot can strike a stone. Someone who hinders another’s course can figuratively be a stumbling block.",
   "words": [
@@ -23,6 +23,9 @@
               "ref": "Mat.16.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-tql"
           ]
         }
       ]
@@ -49,7 +52,8 @@
                 }
               ],
               "cognate_ids": [
-                "arc-v00892"
+                "arc-v00892",
+                "mand-tql"
               ]
             }
           ]
@@ -69,6 +73,20 @@
         {
           "source": "jastrow-1903",
           "locator": "תְּקַל II (V00892), Targum Jonathan on Isaiah 8:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-tql",
+      "lang": "arc",
+      "form": "ࡕࡒࡋ",
+      "translit": "TQL",
+      "gloss": "Mandaic: stumble, trip up, offend, make mistakes; (tqala) stumbling-block",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 489, TQL II and tqala (read from the page image)"
         }
       ]
     }
