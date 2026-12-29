@@ -3,7 +3,7 @@
   "root": "הגמונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "governor",
   "summary": "A ruler before whom an accused person may stand.",
   "words": [
@@ -55,6 +55,9 @@
               "ref": "Mat.28.14",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "cop-hegemon"
           ]
         }
       ],
@@ -100,6 +103,22 @@
         {
           "source": "jastrow-1903",
           "locator": "הֶגְמוֹן (E00074), Targum Isaiah 19:15 and Targum Sheni Esther 8:7"
+        }
+      ]
+    },
+    {
+      "id": "cop-hegemon",
+      "lang": "egy",
+      "form": "ϩⲏⲅⲉⲙⲱⲛ",
+      "translit": "hēgemōn",
+      "gloss": "ruler, leader; governor of a province of the Roman empire",
+      "relation": "loan",
+      "note": "Coptic borrowed the same Greek title, and uses it of the same Roman office.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C11109, ϩⲏⲅⲉⲙⲱⲛ, sense CS15546 (DDGLC), from Greek ἡγεμών",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C11109"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "גנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "bridal chamber",
   "summary": "The wedding chamber. Its “sons” are the companions of the bridegroom.",
   "words": [
@@ -23,6 +23,10 @@
               "ref": "Mat.9.15",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-gnana",
+            "akk-ganunu"
           ]
         }
       ],
@@ -50,6 +54,11 @@
                   "ref": "Luk.1.35",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gnan",
+                "ar-janna",
+                "phn-gnn"
               ]
             }
           ]
@@ -69,6 +78,83 @@
         {
           "source": "jastrow-1903",
           "locator": "גִּנּוּן ² (C01107), Targum to Psalm 19:6 and Berakhot 16a"
+        }
+      ]
+    },
+    {
+      "id": "mand-gnana",
+      "lang": "arc",
+      "form": "ࡂࡍࡀࡍࡀ",
+      "translit": "gnana",
+      "gloss": "Mandaic: canopy, canopy over the bridal bed; bride-chamber, bridal couch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 95, gnana"
+        }
+      ]
+    },
+    {
+      "id": "akk-ganunu",
+      "lang": "akk",
+      "form": "ganūnu",
+      "translit": "ganūnu",
+      "gloss": "storeroom; living quarters, private chamber of a house, palace or temple",
+      "relation": "possible",
+      "note": "Akkadian took this word from Sumerian. The Aramaic name of the bridal chamber may be borrowed from it, or may be formed within Aramaic from the root's own sense of covering.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000042240, ganūnu [storeroom] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000042240.html"
+        },
+        {
+          "source": "cad",
+          "locator": "G, pp. 42–43, ganūnu A (read in the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gnan",
+      "lang": "arc",
+      "form": "גְּנַן",
+      "translit": "gənan",
+      "gloss": "to protect, shield",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּנַן (C01151), Onkelos Genesis 7:16 and Targum Exodus 33:22"
+        }
+      ]
+    },
+    {
+      "id": "ar-janna",
+      "lang": "ar",
+      "form": "جَنَّهُ",
+      "translit": "jannahu",
+      "gloss": "it veiled, concealed, covered or protected him",
+      "relation": "cognate",
+      "note": "Said of the night, which covers a man with its darkness.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 462, جَنَّهُ (n6376)"
+        }
+      ]
+    },
+    {
+      "id": "phn-gnn",
+      "lang": "phn",
+      "form": "𐤂𐤍𐤍",
+      "translit": "gnn (yiphil)",
+      "gloss": "cover; roof a building",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 141, G-N-N I, yiphʿil 1. COVER, 2. ROOF a building (read in the text layer)"
         }
       ]
     }

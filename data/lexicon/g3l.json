@@ -3,7 +3,7 @@
   "root": "געל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "loathe, reject, revulsion",
   "summary": "To recoil from someone or something in aversion. Israel may reject Yahweh's ordinances, yet even in exile he promises not to reject Israel utterly.",
   "words": [
@@ -87,6 +87,9 @@
               "ref": "Ezk.16.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-c01191"
           ]
         }
       ],
@@ -114,6 +117,9 @@
                   "ref": "Luk.12.48",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-jaala"
               ]
             }
           ]
@@ -144,6 +150,9 @@
           ],
           "kin": [
             "syriac-aphel-entrust"
+          ],
+          "cognate_ids": [
+            "ar-jul"
           ]
         }
       ]
@@ -161,6 +170,42 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּעַל (C01191), Targum Jonathan on Isaiah 1:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaala",
+      "lang": "ar",
+      "form": "جَعَلَ",
+      "translit": "jaʿala",
+      "gloss": "make, appoint; put, lay down; assign or stipulate to give a man pay",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The letters answer regularly. Appointing a thing to someone lies near the Syriac entrusting, but the Arabic verb is so broad that the tie is uncertain. It has nothing of the Hebrew loathing.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 430, جَعَلَ (n5925)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jul",
+      "lang": "ar",
+      "form": "جُعْلٌ",
+      "translit": "juʿl",
+      "gloss": "wages, pay; a thing appointed to be given to a man for work or service",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Both nouns name what is made over to a person by agreement. The Arabic is pay for service, and the Syriac a trust to be kept and given back.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 431, جُعْلٌ (n5930)"
         }
       ]
     }

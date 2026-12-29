@@ -3,7 +3,7 @@
   "created": "2026-12-13",
   "root": "ביר",
   "status": "draft",
-  "updated": "2026-12-13",
+  "updated": "2026-12-28",
   "tags": [
     "fortresses"
   ],
@@ -22,7 +22,9 @@
         "xb.af.ad"
       ],
       "cognate_ids": [
-        "akk-birtu"
+        "akk-birtu",
+        "arc-birta",
+        "syc-birta"
       ],
       "senses": [
         {
@@ -122,7 +124,9 @@
         "b.bo.am"
       ],
       "cognate_ids": [
-        "akk-birtu"
+        "akk-birtu",
+        "arc-birta",
+        "syc-birta"
       ],
       "senses": [
         {
@@ -158,6 +162,37 @@
         {
           "source": "oracc",
           "locator": "armep x000007800, birtu [fort] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-birta",
+      "lang": "arc",
+      "form": "בִּירְתָא",
+      "translit": "bīrtā",
+      "gloss": "fort, capital",
+      "relation": "loan",
+      "note": "Later Jewish Aramaic keeps the word of Ezra 6:2, often in the names of fortified places. It goes back with it to Akkadian birtu.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בִּירְתָא (B00737), Jerusalem Talmud Berakhot 2, 5a, and Sotah 38b"
+        }
+      ]
+    },
+    {
+      "id": "syc-birta",
+      "lang": "syc",
+      "form": "ܒܝܪܬܐ",
+      "translit": "bīrtā",
+      "gloss": "palace, castle, court, camp",
+      "relation": "loan",
+      "note": "The same loan from Akkadian. Its range, from castle to palace, matches that of the Hebrew.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 43, ܒܝܪܬܐ, ܒܐܪܬܐ or ܒܪܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0052.jpg"
         }
       ]
     }

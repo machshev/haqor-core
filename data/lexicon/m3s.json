@@ -3,7 +3,7 @@
   "root": "מעס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "convulse",
   "summary": "To throw into a fit. The demon convulses the boy as he approaches Jesus.",
   "words": [
@@ -27,6 +27,10 @@
                   "ref": "Luk.9.42",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-masa",
+                "ar-maghs"
               ]
             }
           ]
@@ -50,6 +54,64 @@
         {
           "source": "sureth-dictionary",
           "locator": "Entry 28662, Eastern Syriac."
+        }
+      ]
+    },
+    {
+      "id": "syc-masa",
+      "lang": "syc",
+      "form": "ܡܥܣܐ",
+      "translit": "mʿsʾ",
+      "gloss": "a twisting or griping of the intestines, convulsion; the rubbing of ears of wheat",
+      "relation": "cognate",
+      "note": "The noun of the same verb in later Syriac, also used of infants' convulsions. The verb itself is to dash or trample down and to bruise.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 289, ܡܥܣܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0298.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-maasa",
+      "lang": "ar",
+      "form": "مَعَسَ",
+      "translit": "maʿasa",
+      "gloss": "rub hard, knead a hide in tanning",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "This matches the Syriac verb's wider use, to trample or crush, and the noun's rubbing of ears of wheat. It is not used of convulsions.",
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "root معس, وَمَعَسَهُ مَعْسًا : دَلَكَهُ دَلْكًا شَدِيدًا",
+          "url": "https://www.islamweb.net/ar/library/content/122/7905/"
+        }
+      ]
+    },
+    {
+      "id": "ar-maghs",
+      "lang": "ar",
+      "form": "مَغْسٌ",
+      "translit": "maghs",
+      "gloss": "pain and griping in the belly",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "It agrees closely with the Syriac noun for griping of the bowels. Arabic also has the word as مَغْصٌ, with another last letter, so its older form is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2726, مَغْصٌ (n38779), “as also مَغْسٌ”"
+        },
+        {
+          "source": "lisan-al-arab",
+          "locator": "root مغس, الْمَغْسُ : لُغَةٌ فِي الْمَغْصِ",
+          "url": "https://www.islamweb.net/ar/library/content/122/7921/"
         }
       ]
     }

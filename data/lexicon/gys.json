@@ -3,7 +3,7 @@
   "root": "גיס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "bandit",
   "summary": "A robber against whom armed force might be sent.",
   "words": [
@@ -27,6 +27,10 @@
               "ref": "Mat.27.44",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-gaisa",
+            "ar-jaysh"
           ]
         }
       ],
@@ -48,6 +52,36 @@
         {
           "source": "jastrow-1903",
           "locator": "גַּיָּיסָא (C00709), Jerusalem Talmud Sotah 8, 23a"
+        }
+      ]
+    },
+    {
+      "id": "mand-gaisa",
+      "lang": "arc",
+      "form": "ࡂࡀࡉࡎࡀ",
+      "translit": "gaisa",
+      "gloss": "Mandaic: robber, marauder",
+      "relation": "cognate",
+      "note": "The dictionary marks this meaning with a query. It is used of a plundering demon.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 76, gaisa"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaysh",
+      "lang": "ar",
+      "form": "جَيْشٌ",
+      "translit": "jaysh",
+      "gloss": "army, military force; body of men going to war",
+      "relation": "possible",
+      "note": "Arabic sh can answer to Aramaic s, and the meaning is that of the Aramaic raiding troop. But the Arabic noun may instead belong to its own verb جَاشَ, boil or surge.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 494, جَيْشٌ (n6821)"
         }
       ]
     }
