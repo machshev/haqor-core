@@ -3,7 +3,7 @@
   "root": "סלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be valued",
   "summary": "To be assessed in terms of worth. The sons of Zion once valued against fine gold are now reckoned as earthenware.",
   "words": [
@@ -12,6 +12,9 @@
       "lemma": "סָלָא",
       "pos": "verb",
       "gloss": "be valued",
+      "cognate_ids": [
+        "ar-salaa"
+      ],
       "bdb": [
         "o.bj.aa"
       ],
@@ -61,7 +64,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-o00978"
+        "arc-o00978",
+        "mand-sla"
       ]
     },
     {
@@ -84,7 +88,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-o00978"
+        "arc-o00978",
+        "mand-sla"
       ]
     },
     {
@@ -107,7 +112,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-o00978"
+        "arc-o00978",
+        "mand-sla"
       ]
     }
   ],
@@ -123,6 +129,35 @@
         {
           "source": "jastrow-1903",
           "locator": "סְלֵי (O00978), Targum to Proverbs 3:11"
+        }
+      ]
+    },
+    {
+      "id": "ar-salaa",
+      "lang": "ar",
+      "form": "سَلَأَ",
+      "translit": "salaʾa",
+      "gloss": "pay a sum in ready money, promptly; also clarify butter, press sesame, strip a palm of its prickles",
+      "relation": "possible",
+      "note": "Only the use for paying out money comes near to being valued against gold. The other uses have nothing to do with price.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1398, سَلَأَ السَّمْنَ (n20317), under سَلَأَهُ مِائَةَ دِرْهَمٍ"
+        }
+      ]
+    },
+    {
+      "id": "mand-sla",
+      "lang": "arc",
+      "form": "ࡎࡋࡀ",
+      "translit": "SLA",
+      "gloss": "Mandaic: despise, reject, spoil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 331, SLA (read from the page image)"
         }
       ]
     }

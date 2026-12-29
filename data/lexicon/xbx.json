@@ -3,7 +3,7 @@
   "root": "שבש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "be bewildered",
   "summary": "To be thrown into confusion. The nobles are bewildered when the writing appears and the wise men cannot read it.",
   "words": [
@@ -36,7 +36,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00186"
+        "arc-u00186",
+        "mand-shbsh"
       ]
     }
   ],
@@ -53,6 +54,42 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁבַשׁ (U00186), Babylonian Talmud Yevamot 75b and Pesahim 17a"
+        }
+      ]
+    },
+    {
+      "id": "mand-shbsh",
+      "lang": "arc",
+      "form": "ࡔࡁࡔ",
+      "translit": "ŠBŠ",
+      "gloss": "Mandaic: confuse, bewilder, befool, lead astray, cajole",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 448, ŠBŠ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-shabbesh",
+      "lang": "syc",
+      "form": "ܫܒܫ",
+      "translit": "šabbeš",
+      "gloss": "(pael) wheedle; (ethpaal) be coaxed",
+      "relation": "cognate",
+      "note": "The Syriac has only the sense of coaxing. The Mandaic verb holds both that and bewildering.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 557, ܫܒܫ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0566.jpg"
         }
       ]
     }

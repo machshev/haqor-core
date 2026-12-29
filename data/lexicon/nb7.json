@@ -3,7 +3,7 @@
   "root": "נבח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bark",
   "summary": "To give a dog's warning cry. Mute dogs unable to bark picture watchmen who fail in their duty.",
   "words": [
@@ -32,7 +32,12 @@
               ],
               "cognate_ids": [
                 "mt-nebah",
-                "gez-nabeha"
+                "gez-nabeha",
+                "ar-nabaha",
+                "syc-nbah",
+                "arc-nbah",
+                "mand-nba",
+                "akk-nabahu"
               ]
             }
           ]
@@ -68,6 +73,81 @@
           "source": "dillmann-1865",
           "locator": "s.v. ነብሐ (TraCES Leb008796f0f446a1a03e718c1f19269b)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Leb008796f0f446a1a03e718c1f19269b"
+        }
+      ]
+    },
+    {
+      "id": "ar-nabaha",
+      "lang": "ar",
+      "form": "نَبَحَ",
+      "translit": "nabaḥa",
+      "gloss": "bark (of a dog)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2755, نَبَحَ (n39193)"
+        }
+      ]
+    },
+    {
+      "id": "syc-nbah",
+      "lang": "syc",
+      "form": "ܢܒܚ",
+      "translit": "nbaḥ",
+      "gloss": "bark; speak roughly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 326, ܢܒܚ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0335.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-nbah",
+      "lang": "arc",
+      "form": "נְבַח",
+      "translit": "nəḇaḥ",
+      "gloss": "bark",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְבַח (N00063), Targum to Isaiah 56:10 and Pesahim 113a"
+        }
+      ]
+    },
+    {
+      "id": "mand-nba",
+      "lang": "arc",
+      "form": "ࡍࡁࡀ",
+      "translit": "NBA",
+      "gloss": "Mandaic: bark",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 287, NBA III (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-nabahu",
+      "lang": "akk",
+      "form": "nabāhu",
+      "translit": "nabāḫu",
+      "gloss": "bark",
+      "relation": "possible",
+      "note": "Akkadian keeps an ḫ where the Arabic has ḥ, which Akkadian regularly loses. The word may imitate the sound of a dog.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000063580, nabāhu [bark] V"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "אכמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "black",
   "summary": "The dark color set against white when Jesus speaks of changing a hair.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-a00649"
+            "arc-a00649",
+            "arc-ukkam",
+            "mand-kuma"
           ]
         }
       ]
@@ -43,6 +45,35 @@
         {
           "source": "jastrow-1903",
           "locator": "אוּכְמָא (A00649), Targum Jonathan on Leviticus 22:22"
+        }
+      ]
+    },
+    {
+      "id": "arc-ukkam",
+      "lang": "arc",
+      "form": "אוּכָּם",
+      "translit": "ʾukkām",
+      "gloss": "black, dark-complexioned",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוּכָּם (A00648), Targum to Leviticus 13:31 and Gittin 67b"
+        }
+      ]
+    },
+    {
+      "id": "mand-kuma",
+      "lang": "arc",
+      "form": "ࡏࡊࡅࡌࡀ",
+      "translit": "ʿkuma",
+      "gloss": "Mandaic: black",
+      "relation": "cognate",
+      "note": "Used of oil, of hair and of water.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 349, ʿkuma (read from the page image); p. 17, the verb AKM, become black"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "כרז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "herald, proclaim",
   "summary": "An officer who makes a public announcement. The herald calls aloud to the assembled peoples. The related verb describes the proclamation of Daniel’s rank.",
   "words": [
@@ -12,6 +12,9 @@
       "lemma": "כָּרוֹז",
       "pos": "noun",
       "gloss": "herald",
+      "cognate_ids": [
+        "arc-karoza"
+      ],
       "lang": "arc",
       "bdb": [
         "xk.ah.ac"
@@ -60,7 +63,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-karaza"
+        "ar-karaza",
+        "arc-kraz",
+        "gez-karaza"
       ]
     },
     {
@@ -69,6 +74,9 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "preaching",
+      "cognate_ids": [
+        "mand-kaluza"
+      ],
       "senses": [
         {
           "id": "syriac-preaching",
@@ -158,7 +166,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-karaza"
+        "ar-karaza",
+        "arc-kraz",
+        "gez-karaza"
       ]
     },
     {
@@ -167,6 +177,9 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "herald",
+      "cognate_ids": [
+        "arc-karoza"
+      ],
       "senses": [
         {
           "id": "syriac-herald",
@@ -215,6 +228,66 @@
         {
           "source": "wiktionary",
           "locator": "Arabic كرز (karaza), verb"
+        }
+      ]
+    },
+    {
+      "id": "arc-kraz",
+      "lang": "arc",
+      "form": "כְּרַז",
+      "translit": "kəraz",
+      "gloss": "(aphel) announce, proclaim, cry out",
+      "relation": "loan",
+      "note": "Jewish Aramaic uses the verb in the same causative stem as Daniel 5:29.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּרַז (K01136), Targum Jonathan on Jonah 3:7 and Kiddushin 81a"
+        }
+      ]
+    },
+    {
+      "id": "arc-karoza",
+      "lang": "arc",
+      "form": "כָּרוֹזָא",
+      "translit": "kārōzā",
+      "gloss": "public crier",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כָּרוֹזָא (K01113), Yerushalmi Shekalim 5, 48d, of the Temple crier"
+        }
+      ]
+    },
+    {
+      "id": "mand-kaluza",
+      "lang": "arc",
+      "form": "ࡊࡀࡋࡅࡆࡀ",
+      "translit": "kaluza",
+      "gloss": "Mandaic: cry, voice, acclamation, proclamation, heralding",
+      "relation": "loan",
+      "note": "Mandaic has l for r. The dictionary compares Greek kēryx and an Old Persian word for a cry as the source of the Aramaic words.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 197, kaluza (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-karaza",
+      "lang": "gez",
+      "form": "ከረዘ",
+      "translit": "karaza",
+      "gloss": "proclaim",
+      "relation": "loan",
+      "note": "A church word: its noun takriz is the proclamation made over a cleric at his appointment.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከረዘ (TraCES L4715e68c017e424b9df06045ee3db59f)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4715e68c017e424b9df06045ee3db59f"
         }
       ]
     }

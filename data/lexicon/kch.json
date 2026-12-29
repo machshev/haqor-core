@@ -3,7 +3,7 @@
   "root": "כשׂה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "grow sleek",
   "summary": "To grow well fed. The song places this verb after growing fat and stout in its description of Jeshurun.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-kashia"
+        "ar-kashia",
+        "akk-kashu"
       ]
     }
   ],
@@ -52,6 +53,26 @@
         {
           "source": "lisan-al-arab",
           "locator": "كشأ, construction كشئ من الطعام. Compare Klein K00902."
+        }
+      ]
+    },
+    {
+      "id": "akk-kashu",
+      "lang": "akk",
+      "form": "kašû",
+      "translit": "kašû (kašāʾu)",
+      "gloss": "increase; make profit; be plentifully endowed with",
+      "relation": "possible",
+      "note": "The Akkadian verb is used of profit, of hair and of enlarging a temple, not of a body growing fat. Its older form kašāʾu shows a third consonant that the Hebrew does not.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "kašû II",
+          "url": "https://www.ebl.lmu.de/api/words/ka%C5%A1%C3%BB%20II"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000117470, kašû [increase] V"
         }
       ]
     }
