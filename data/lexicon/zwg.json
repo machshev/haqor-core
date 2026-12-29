@@ -3,7 +3,7 @@
   "root": "זוג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "grape skin",
   "summary": "The outer covering of a grape, paired with the seed to express the full extent of the Nazirite’s abstinence.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zagga"
       ]
     },
     {
@@ -54,6 +57,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zawwaja"
       ]
     },
     {
@@ -80,7 +86,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-zawj"
+        "ar-zawj",
+        "arc-zoga",
+        "mand-zaua",
+        "gez-zawg"
       ]
     },
     {
@@ -105,6 +114,9 @@
             "syriac-join-together"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-zawwaja"
       ]
     }
   ],
@@ -121,6 +133,81 @@
         {
           "source": "wiktionary",
           "locator": "Arabic زوج (zawj), noun"
+        }
+      ]
+    },
+    {
+      "id": "arc-zagga",
+      "lang": "arc",
+      "form": "זַגָּא",
+      "translit": "zaggā",
+      "gloss": "husk, or kernel and flesh, of a single berry; also a bell",
+      "relation": "possible",
+      "note": "The Targum uses it to render this same word in Numbers 6:4, so it may be taken over from the Hebrew. There it is the inside of the grape and not the skin.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זַגָּא (G00055), Targum Pseudo-Jonathan Numbers 6:4"
+        }
+      ]
+    },
+    {
+      "id": "arc-zoga",
+      "lang": "arc",
+      "form": "זוֹגָא",
+      "translit": "zōgā",
+      "gloss": "pair, couple, team, set",
+      "relation": "loan",
+      "note": "The Jewish Aramaic form of the Greek loanword ζεῦγος.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוֹגָא (G00124), Targum 2 Kings 9:25 and Judges 17:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-zaua",
+      "lang": "arc",
+      "form": "ࡆࡀࡅࡀ",
+      "translit": "zaua",
+      "gloss": "Mandaic: spouse, wife, husband; plural, a wedded pair",
+      "relation": "loan",
+      "note": "The same loan from Greek ζεῦγος, without its g.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 157, zaua (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-zawg",
+      "lang": "gez",
+      "form": "ዘውግ",
+      "translit": "zawg",
+      "gloss": "pair; an equal, a fellow",
+      "relation": "loan",
+      "note": "It stands for Greek ζεῦγος in the pair of turtledoves of Leviticus 5:11.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዘውግ, Leviticus 5:11 and Luke 2:24 (TraCES La432cd57e60441ca9604f01b08a40d1d)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zawwaja",
+      "lang": "ar",
+      "form": "زَوَّجَ",
+      "translit": "zawwaja",
+      "gloss": "couple, pair, join a thing to its fellow; give in marriage; زَوَاج (zawāj), marriage",
+      "relation": "loan",
+      "note": "The verb made from زَوْج, the borrowed pair word. It covers both the joining and the marriage of the Syriac.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1266, زوّج شَيْئًا بِشَىْءٍ (n18356); p. 1267, زَوْجِيَّةٌ and زَوَاجٌ (n18365)"
         }
       ]
     }

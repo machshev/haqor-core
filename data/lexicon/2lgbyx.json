@@ -3,7 +3,7 @@
   "root": "אלגביש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "hailstone",
   "summary": "A stone of ice falling in a storm. Together with driving rain and wind, hailstones bring down the plastered wall.",
   "words": [
@@ -38,7 +38,9 @@
         "a.dg.ab"
       ],
       "cognate_ids": [
-        "akk-algamishu"
+        "akk-algamishu",
+        "uga-algbt",
+        "egy-jrqbs"
       ]
     }
   ],
@@ -55,6 +57,39 @@
         {
           "source": "oracc",
           "locator": "armep x000000040, algamišu [a kind of stone], also algamešu"
+        }
+      ]
+    },
+    {
+      "id": "uga-algbt",
+      "lang": "uga",
+      "form": "𐎀𐎍𐎂𐎁𐎘",
+      "translit": "ʾalgbṯ",
+      "gloss": "a mineral or stone",
+      "relation": "possible",
+      "note": "All five consonants answer to the Hebrew, ṯ being the regular match of its š. The Ugaritic names a stone and not hail, and may itself be a foreign word.",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "ʾalgbṯ[(mineral or stone)]N x000003820, also written al-ka-ba-šu"
+        }
+      ]
+    },
+    {
+      "id": "egy-jrqbs",
+      "lang": "egy",
+      "form": "jrqbs",
+      "translit": "jrqbs",
+      "gloss": "rock crystal (?)",
+      "relation": "loan",
+      "note": "Listed as a word borrowed into Egyptian from Semitic. A clear, icy stone would explain the use of the name for hail.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla29900, jrqbs, Wb 1, 116.4"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שוג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "error",
   "summary": "A mistake for which Job claims responsibility as he answers his accusers.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-shege"
+        "arc-shege",
+        "mand-shugiana"
       ]
     },
     {
@@ -69,6 +70,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shug"
       ]
     },
     {
@@ -89,6 +93,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shug"
       ]
     }
   ],
@@ -109,6 +116,42 @@
         {
           "source": "klein-1987",
           "locator": "M04302 משוגה"
+        }
+      ]
+    },
+    {
+      "id": "mand-shug",
+      "lang": "arc",
+      "form": "ࡔࡅࡂ",
+      "translit": "ŠUG",
+      "gloss": "Mandaic: rub; in the causative wash, rinse",
+      "relation": "cognate",
+      "note": "Said of washing a bowl and washing in the jordan. The noun ašagta is the washing or the water used for it.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 453, ŠUG; p. 39, ašagta (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shugiana",
+      "lang": "arc",
+      "form": "ࡔࡅࡂࡉࡀࡍࡀ",
+      "translit": "šugiana",
+      "gloss": "Mandaic: error, oversight, mistake",
+      "relation": "possible",
+      "note": "The meaning is the same as in Job, but the noun is formed from ŠGA, go astray, which answers to שגה. It bears on this word only if שוג is a by-form of that root.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 453, šugiana (read from the page image)"
         }
       ]
     }

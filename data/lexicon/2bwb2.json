@@ -3,7 +3,7 @@
   "root": "אבובא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pipe, flute",
   "summary": "A wind instrument that sounds when blown. Paul pairs the flute with a plucked instrument to illustrate the need for distinct notes.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-ebbu"
+        "akk-ebbu",
+        "arc-abbuv",
+        "mand-ambuba",
+        "ar-unbub"
       ]
     }
   ],
@@ -52,6 +55,51 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܐܒܘܒܐ, noun (ʾabbūḇā)"
+        }
+      ]
+    },
+    {
+      "id": "arc-abbuv",
+      "lang": "arc",
+      "form": "אַבּוּב",
+      "translit": "ʾabbūḇ",
+      "gloss": "flute",
+      "relation": "loan",
+      "note": "The same borrowed instrument name in Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַבּוּב (A00056), Targum Jeremiah 48:36 and Babylonian Talmud Yoma 20b"
+        }
+      ]
+    },
+    {
+      "id": "mand-ambuba",
+      "lang": "arc",
+      "form": "ࡀࡌࡁࡅࡁࡀ",
+      "translit": "ambuba (also anbuba)",
+      "gloss": "Mandaic: tube, flute, reed pipe",
+      "relation": "loan",
+      "note": "It keeps the nasal, mb, where the Syriac has a doubled b.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 21, ambuba, anbuba (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-unbub",
+      "lang": "ar",
+      "form": "أُنْبُوب",
+      "translit": "ʾunbūb",
+      "gloss": "section of a reed between two joints; tube, pipe, spout",
+      "relation": "loan",
+      "note": "Taken from Aramaic. It names the reed and the tube, not the instrument.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2752, أُنْبُوبٌ (n39138) and أُنْبُوبَةٌ (n39139)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "סוח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "street refuse",
   "summary": "Filth left lying in a public place. The bodies of the slain are compared to refuse in the streets.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-suwakh"
       ]
     },
     {
@@ -56,7 +59,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-38074"
+        "sureth-38074",
+        "mand-shuh"
       ]
     },
     {
@@ -81,7 +85,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-34427"
+        "sureth-34427",
+        "mand-shuh"
       ]
     }
   ],
@@ -113,6 +118,39 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 34427, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "ar-suwakh",
+      "lang": "ar",
+      "form": "سُوَّاخ",
+      "translit": "suwwāḫ",
+      "gloss": "ground made very slimy by rain",
+      "relation": "possible",
+      "note": "From سَاخَ (sāḫa), sink into the ground. Mire underfoot is near to the filth of the streets in Isaiah, but the Arabic is said of wet earth and not of refuse.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1460, صَارَتِ الأَرْضُ سُوَاخًا (n21156), with سُوَّاخًا as a variant; سَاخَتْ قَوَائِمُهُ (n21153)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shuh",
+      "lang": "arc",
+      "form": "ࡔࡅࡄ",
+      "translit": "ŠUH",
+      "gloss": "Mandaic: be fitting, worthy (of), desirous, zealous; šiha, hot desire, eagerness",
+      "relation": "possible",
+      "note": "The meaning is that of the Syriac verb and noun, and the dictionary compares the Syriac. But the first letter is š where the Syriac has s, and that is not explained.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 453, ŠUH, ŠIH; p. 460, šiha 2 (read from the page images)"
         }
       ]
     }

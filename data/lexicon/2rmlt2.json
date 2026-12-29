@@ -3,7 +3,7 @@
   "root": "ארמלתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "widow",
   "summary": "A woman whose husband has died.",
   "words": [
@@ -28,6 +28,15 @@
             "arc-aarmalta"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-aarmalta",
+        "arc-armela",
+        "mand-armalta",
+        "ar-armala",
+        "akk-almattu",
+        "uga-almnt",
+        "phn-almt"
       ]
     }
   ],
@@ -43,6 +52,95 @@
         {
           "source": "ids-aramaic",
           "locator": "215-2-760-2 (widow)"
+        }
+      ]
+    },
+    {
+      "id": "arc-armela",
+      "lang": "arc",
+      "form": "אַרְמְלָא",
+      "translit": "ʾarməlā",
+      "gloss": "widow",
+      "relation": "cognate",
+      "note": "The Jewish Aramaic form; also אַרְמַלְתָּא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַרְמְלָא (A03180), Targum Genesis 38:11; אַרְמַלְתָּא (A03183)"
+        }
+      ]
+    },
+    {
+      "id": "mand-armalta",
+      "lang": "arc",
+      "form": "ࡀࡓࡌࡀࡋࡕࡀ",
+      "translit": "armalta",
+      "gloss": "Mandaic: widow; armla, widower",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 38, armalta, ARML and armla (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-armala",
+      "lang": "ar",
+      "form": "أَرْمَلَة",
+      "translit": "ʾarmala",
+      "gloss": "woman without a husband, widow; also a needy person",
+      "relation": "possible",
+      "note": "The consonants agree. Lane derives the Arabic from being destitute, cleaving to the sand (رَمْل, raml), and some allow it only of a widow who is poor. Whether the Arabic is native or came from Aramaic is not settled.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1160, أَرْمَلُ (n16710) and أَرْمَلَةٌ (n16711)"
+        }
+      ]
+    },
+    {
+      "id": "akk-almattu",
+      "lang": "akk",
+      "form": "almattu",
+      "translit": "almattu",
+      "gloss": "widow",
+      "relation": "possible",
+      "note": "Its plural almanātu has l-m-n where the Aramaic has r-m-l. The meaning is the same, but the exchange of consonants is not a regular one.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000021120, almattu [widow]"
+        }
+      ]
+    },
+    {
+      "id": "uga-almnt",
+      "lang": "uga",
+      "form": "𐎀𐎍𐎎𐎐𐎚",
+      "translit": "almnt",
+      "gloss": "widow",
+      "relation": "possible",
+      "note": "It goes with Hebrew אַלְמָנָה, l-m-n against the Aramaic r-m-l.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 179, glossary, almnt (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-almt",
+      "lang": "phn",
+      "form": "𐤀𐤋𐤌𐤕",
+      "translit": "ʾlmt",
+      "gloss": "widow",
+      "relation": "possible",
+      "note": "It goes with Hebrew אַלְמָנָה, with the n assimilated, against the Aramaic r-m-l.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 53, ʾLMT, KAI 14.2–3 and 14.13 (read from the OCR)"
         }
       ]
     }
