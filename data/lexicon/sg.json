@@ -3,7 +3,7 @@
   "root": "סג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "hedge",
   "summary": "A barrier enclosing a vineyard.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-siyaj"
+        "ar-siyaj",
+        "arc-o00617",
+        "arc-o00243"
       ]
     }
   ],
@@ -50,6 +52,35 @@
         }
       ],
       "note": "Arabic borrowed the Aramaic word for a hedge or fence."
+    },
+    {
+      "id": "arc-o00617",
+      "lang": "arc",
+      "form": "סְיָיג",
+      "translit": "səyāḡ",
+      "gloss": "fence, hedge",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְיָיג ² (O00617), Aramaic Targum to Micah 7:4"
+        }
+      ]
+    },
+    {
+      "id": "arc-o00243",
+      "lang": "arc",
+      "form": "סוּג",
+      "translit": "sūḡ",
+      "gloss": "fence in, hedge about",
+      "relation": "cognate",
+      "note": "The verb behind the noun: the fence is what hems in.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּג (O00243), Aramaic Targum to Hosea 2:8 and II Esther 3:3"
+        }
+      ]
     }
   ],
   "doctrine": []

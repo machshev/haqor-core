@@ -3,7 +3,7 @@
   "root": "רג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "desire",
   "summary": "To set one’s longing on a person or thing.",
   "words": [
@@ -30,7 +30,8 @@
               ],
               "cognate_ids": [
                 "arc-t00228",
-                "arc-t00187"
+                "arc-t00187",
+                "mand-rgg"
               ]
             }
           ]
@@ -48,6 +49,9 @@
                   "ref": "Mat.13.17",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-rgg"
               ]
             }
           ]
@@ -73,7 +77,9 @@
           ],
           "cognate_ids": [
             "arc-t00228",
-            "arc-t00187"
+            "arc-t00187",
+            "mand-rgg",
+            "mand-rgaga"
           ]
         }
       ]
@@ -97,7 +103,9 @@
           ],
           "cognate_ids": [
             "arc-t00228",
-            "arc-t00187"
+            "arc-t00187",
+            "mand-rgg",
+            "mand-rgaga"
           ]
         }
       ]
@@ -129,6 +137,36 @@
         {
           "source": "jastrow-1903",
           "locator": "רְגִיגְתָּא (T00187), Aramaic Targum to Psalms 21:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-rgg",
+      "lang": "arc",
+      "form": "ࡓࡂࡂ",
+      "translit": "RGG",
+      "gloss": "desire, covet; (pael) lure, entice",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 423, RGG I, (RUG) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rgaga",
+      "lang": "arc",
+      "form": "ࡓࡂࡀࡂࡀ",
+      "translit": "rgaga",
+      "gloss": "attraction, desirability; desire",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 423, rgaga 1 (read from the page image)"
         }
       ]
     }

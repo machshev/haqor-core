@@ -3,7 +3,7 @@
   "root": "רנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "care",
   "summary": "A concern that occupies a person’s attention and can choke the word.",
   "words": [
@@ -25,6 +25,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-rna",
+        "mand-rnita"
       ]
     },
     {
@@ -61,7 +65,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-t00846"
+        "arc-t00846",
+        "mand-rna"
       ]
     }
   ],
@@ -77,6 +82,51 @@
         {
           "source": "jastrow-1903",
           "locator": "רְנֵי (T00846), Targum to Proverbs 8:7 and 15:28, with variant readings"
+        }
+      ]
+    },
+    {
+      "id": "mand-rna",
+      "lang": "arc",
+      "form": "ࡓࡍࡀ",
+      "translit": "RNA",
+      "gloss": "meditate, consider, ponder, be anxious about",
+      "relation": "cognate",
+      "note": "Mandaic. The one verb has both meanings of the Syriac words, thought and care.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 436, RNA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-rnita",
+      "lang": "arc",
+      "form": "ࡓࡍࡉࡕࡀ",
+      "translit": "rnita",
+      "gloss": "pondering, meditation, anxiety, care, worry",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 436, rnita (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rana",
+      "lang": "ar",
+      "form": "رَنَا",
+      "translit": "ranā",
+      "gloss": "gaze, look continually at; be delighted and taken up with a thing in heart and eyes",
+      "relation": "possible",
+      "note": "The letters agree. Fixing the eyes on a thing may lie behind fixing the mind on it, but Arabic does not use the verb of thought or care.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1167, رَنَا إِلَيْهَا (n16803)"
         }
       ]
     }

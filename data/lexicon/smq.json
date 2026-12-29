@@ -3,7 +3,7 @@
   "root": "סמק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "red",
   "summary": "Having the color of the sky from which the observers forecast the weather. The adjective סֻומָקָא is the red horse and the scarlet beast (Rev 6:4; 17:3).",
   "words": [
@@ -34,7 +34,10 @@
               ],
               "cognate_ids": [
                 "arc-smiq",
-                "mand-smq"
+                "mand-smq",
+                "arc-o01129",
+                "arc-o00351",
+                "mand-sumaqa"
               ]
             }
           ]
@@ -72,7 +75,10 @@
           ],
           "cognate_ids": [
             "arc-smiq",
-            "mand-smq"
+            "mand-smq",
+            "arc-o00351",
+            "arc-o01129",
+            "mand-sumaqa"
           ]
         }
       ]
@@ -105,6 +111,73 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. SMQ"
+        }
+      ]
+    },
+    {
+      "id": "arc-o00351",
+      "lang": "arc",
+      "form": "סוּמַּק",
+      "translit": "summaq",
+      "gloss": "red",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּמַּק (O00351), Targum Onkelos to Leviticus 13:30 and Genesis 25:30"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01129",
+      "lang": "arc",
+      "form": "סְמֵק",
+      "translit": "səmeq",
+      "gloss": "be red; (pael) redden",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְמֵק (O01129), Targum to Genesis 49:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-sumaqa",
+      "lang": "arc",
+      "form": "ࡎࡅࡌࡀࡒࡀ",
+      "translit": "sumaqa",
+      "gloss": "red, ruddy",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 322, s(u)maq(a), sumqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-summaq",
+      "lang": "ar",
+      "form": "سُمَّاقٌ",
+      "translit": "summāq",
+      "gloss": "sumach, the shrub and its sour berry",
+      "relation": "loan",
+      "note": "Borrowed from the Syriac adjective, which is itself used as the name of the sumach. The berry is said to be intensely red.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1430, سُمَّاقٌ (n20750)"
+        },
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 367, ܣܘܡܩܐ, sense b, rhus coriaria (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0376.jpg"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic سماق, noun, from Classical Syriac ܣܘܡܩܐ"
         }
       ]
     }

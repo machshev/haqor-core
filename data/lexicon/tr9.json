@@ -3,7 +3,7 @@
   "root": "תרצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "rush",
   "summary": "To move quickly and headlong, as the herd does toward the lake.",
   "words": [
@@ -57,6 +57,10 @@
               "ref": "Luk.20.21",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-v01000",
+            "akk-tarasu"
           ]
         }
       ]
@@ -80,7 +84,9 @@
           ],
           "cognate_ids": [
             "akk-tarsu",
-            "arc-tris"
+            "arc-tris",
+            "arc-v01000",
+            "mand-trisa"
           ]
         },
         {
@@ -92,6 +98,11 @@
               "ref": "Act.13.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-v01000",
+            "mand-trisa",
+            "akk-tarasu"
           ]
         }
       ]
@@ -117,6 +128,11 @@
               "ref": "Heb.9.10",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-v01053",
+            "akk-tarasu",
+            "mand-tursa"
           ]
         }
       ]
@@ -149,6 +165,79 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-730-1 (straight)"
+        }
+      ]
+    },
+    {
+      "id": "arc-v01000",
+      "lang": "arc",
+      "form": "תְּרִיץ",
+      "translit": "təriṣ",
+      "gloss": "straight, upright",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרִיץ (V01000), Aramaic Targum to Job 1:1 and Psalms 45:7"
+        }
+      ]
+    },
+    {
+      "id": "arc-v01053",
+      "lang": "arc",
+      "form": "תְּרַץ",
+      "translit": "təraṣ",
+      "gloss": "make straight, level; (pael) set aright, settle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרַץ (V01053), Aramaic Targum to Proverbs 3:6 and 11:6"
+        }
+      ]
+    },
+    {
+      "id": "akk-tarasu",
+      "lang": "akk",
+      "form": "tarāṣu",
+      "translit": "tarāṣu",
+      "gloss": "be right, proper, correct; (turruṣu) set straight",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T pp. 215–216, tarāṣu B v. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mand-trisa",
+      "lang": "arc",
+      "form": "ࡕࡓࡉࡑࡀ",
+      "translit": "triṣa",
+      "gloss": "upright, straight, sincere, set right",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 490, triṣ(a) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tursa",
+      "lang": "arc",
+      "form": "ࡕࡅࡓࡑࡀ",
+      "translit": "turṣa",
+      "gloss": "uprightness, honesty, setting upright",
+      "relation": "cognate",
+      "note": "Mandaic. The same noun as the Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 484, turṣa (read from the page image)"
         }
       ]
     }

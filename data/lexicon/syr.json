@@ -36,7 +36,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-lcfb4ab94aa034036954a7d8a7ca6ca01"
+            "gez-lcfb4ab94aa034036954a7d8a7ca6ca01",
+            "egy-zwr",
+            "ar-zir"
           ]
         },
         {
@@ -74,6 +76,49 @@
           "source": "dillmann-1865",
           "locator": "ጽህርት, Sirach 13.2 and Ezekiel 24.3 (TraCES Lcfb4ab94aa034036954a7d8a7ca6ca01)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lcfb4ab94aa034036954a7d8a7ca6ca01"
+        }
+      ]
+    },
+    {
+      "id": "egy-zwr",
+      "lang": "egy",
+      "form": "zwr",
+      "translit": "zwr",
+      "gloss": "drinking bowl; a drink",
+      "relation": "possible",
+      "note": "From the Egyptian verb zwr, drink. Bohairic Coptic has ⲥⲓⲣ, a jar. The Hebrew vessel has been explained as a loan from this word, but the Hebrew pot is for cooking and washing, not drinking.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla130370, zwr, Wb 3, 429.1–2"
+        },
+        {
+          "source": "coptic-lexicon",
+          "locator": "C3689, ⲥⲓⲣ, jar (Bohairic)",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C3689"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Hebrew סיר, noun, from Egyptian zwr"
+        }
+      ]
+    },
+    {
+      "id": "ar-zir",
+      "lang": "ar",
+      "form": "زِيرٌ",
+      "translit": "zīr",
+      "gloss": "large water jar",
+      "relation": "possible",
+      "note": "Called a foreign word in Arabic, and traced to Coptic ⲥⲓⲣ. Arabic z does not answer to Hebrew ס, so if the two are connected it is by borrowing.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1276, زِيرٌ (n18504)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic زير, etymology 2, from Coptic ⲥⲓⲣ"
         }
       ]
     }

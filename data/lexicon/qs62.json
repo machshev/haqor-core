@@ -3,7 +3,7 @@
   "root": "קסטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "jug, pitcher",
   "summary": "A vessel for holding liquid. Jugs are among the vessels washed according to the elders’ tradition.",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "cop-c9906"
+        "cop-c9906",
+        "grc-xestes",
+        "ar-qist"
       ]
     }
   ],
@@ -49,6 +51,40 @@
           "source": "coptic-lexicon",
           "locator": "C9906, ⲝⲉⲥⲧⲏⲥ, sense CS12901 (DDGLC), from Greek ξέστης",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C9906"
+        }
+      ]
+    },
+    {
+      "id": "grc-xestes",
+      "lang": "grc",
+      "form": "ξέστης",
+      "translit": "xestēs",
+      "gloss": "a measure of about a pint; a pitcher of wood or stone",
+      "relation": "loan",
+      "note": "Itself from Latin sextarius. The Syriac word is the Greek one, taken over with its later sense, the vessel.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ξέστης, Mark 7:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-qist",
+      "lang": "ar",
+      "form": "قِسْطٌ",
+      "translit": "qisṭ",
+      "gloss": "a measure of half a ṣāʿ; a vessel for washing before prayer; a mug",
+      "relation": "loan",
+      "note": "The same measure word, taken into Arabic through Aramaic. The Arabic word for equity and for a share, spelt alike, is listed with it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2523, قِسْطٌ (n35637)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic قسط, etymology 1, the measure from Aramaic קִיסְטָא, from Greek ξέστης"
         }
       ]
     }

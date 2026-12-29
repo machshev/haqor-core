@@ -3,7 +3,7 @@
   "root": "תותא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "mulberry tree",
   "summary": "The tree Jesus tells the disciples their faith could command to be uprooted and planted in the sea.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-tut"
+        "ar-tut",
+        "mand-tuta",
+        "akk-tuttu"
       ]
     }
   ],
@@ -44,6 +46,37 @@
         {
           "source": "lane",
           "locator": "p. 321, root توت, تُوتٌ (n4177)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tuta",
+      "lang": "arc",
+      "form": "ࡕࡅࡕࡀ",
+      "translit": "tuta",
+      "gloss": "mulberry",
+      "relation": "cognate",
+      "note": "Mandaic. The Aramaic plant name in its Mandaic form. Where Aramaic had it from is not known.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 484, tuta 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-tuttu",
+      "lang": "akk",
+      "form": "tuttu",
+      "translit": "tuttu",
+      "gloss": "mulberry tree",
+      "relation": "loan",
+      "note": "A foreign word in Neo-Babylonian, found once, of a couch made from the wood. Its meaning is fixed by the Aramaic word.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T p. 498, tuttu A s. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
         }
       ]
     }

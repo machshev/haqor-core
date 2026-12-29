@@ -3,7 +3,7 @@
   "root": "רזא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "mystery",
   "summary": "Something formerly hidden that is made known to the hearer, especially concerning the kingdom.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-t00460"
+        "arc-t00460",
+        "mand-raza",
+        "arc-raza-ids"
       ]
     }
   ],
@@ -44,6 +46,36 @@
         {
           "source": "jastrow-1903",
           "locator": "רָז (T00460), Targum Amos 3:7 and Babylonian Talmud Sanhedrin 31a"
+        }
+      ]
+    },
+    {
+      "id": "mand-raza",
+      "lang": "arc",
+      "form": "ࡓࡀࡆࡀ",
+      "translit": "raza",
+      "gloss": "mystery, secret; symbol; religious rite",
+      "relation": "loan",
+      "note": "Mandaic. The same Iranian loan, compared there with Persian rāz.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 420, raz 3, raza (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-raza-ids",
+      "lang": "arc",
+      "form": "rāzā",
+      "translit": "rāzā",
+      "gloss": "secret",
+      "relation": "loan",
+      "note": "A modern Aramaic form of the same loan.",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-17-360-1 (secret)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "תבע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "demand back",
   "summary": "To require the return of what was entrusted, together with its increase.",
   "words": [
@@ -29,7 +29,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-v00068"
+                "arc-v00068",
+                "ar-tabia",
+                "akk-tebu"
               ]
             }
           ]
@@ -56,6 +58,10 @@
               "ref": "Luk.18.8",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-tabia",
+            "ar-tabi"
           ]
         },
         {
@@ -67,6 +73,9 @@
               "ref": "Luk.21.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-tabi"
           ]
         }
       ]
@@ -87,6 +96,9 @@
               "ref": "Rom.13.4",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-tabi"
           ]
         }
       ]
@@ -104,6 +116,96 @@
         {
           "source": "jastrow-1903",
           "locator": "תְּבַע (V00068), Targum Jonathan on Judges 6:29"
+        }
+      ]
+    },
+    {
+      "id": "ar-tabia",
+      "lang": "ar",
+      "form": "تَبِعَ",
+      "translit": "tabiʿa",
+      "gloss": "follow, go after; prosecute or sue a man for one’s right or due",
+      "relation": "cognate",
+      "note": "To go after a man for what he owes joins the Arabic sense of following to the Aramaic one of demanding.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 293, تَبِعَهُ (n3724)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tabi",
+      "lang": "ar",
+      "form": "تَبِيعٌ",
+      "translit": "tabīʿ",
+      "gloss": "one who prosecutes for a right or due, particularly for blood-revenge; also one so prosecuted",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 295, تَبِيعٌ (n3736)"
+        }
+      ]
+    },
+    {
+      "id": "akk-tebu",
+      "lang": "akk",
+      "form": "tebû",
+      "translit": "tebû",
+      "gloss": "get up, rise, set out; attack; bring proceedings, make a claim",
+      "relation": "cognate",
+      "note": "The legal use is found in Old Babylonian texts from Elam and in Middle Babylonian.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "T pp. 306 and 316, tebû v., sense 6 (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "uga-tb",
+      "lang": "uga",
+      "form": "𐎚𐎁𐎓",
+      "translit": "tbʿ",
+      "gloss": "depart, go",
+      "relation": "cognate",
+      "note": "Ugaritic has only the sense of movement, as Akkadian has beside the legal one. It does not show the meaning demand.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 203, §93 Glossary, /t-b-ʿ/, compared there with Akkadian tebû",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002680, tbʿ [go] V"
+        }
+      ]
+    },
+    {
+      "id": "gez-taba",
+      "lang": "gez",
+      "form": "ተብዐ",
+      "translit": "tabʿa",
+      "gloss": "be steadfast, strong, brave, manly",
+      "relation": "possible",
+      "note": "Compared by Dillmann with the Arabic verb of following. The meaning is far from demanding, and he also brings it near to another Geʿez root.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ተብዐ, Joshua 1:6 and Deuteronomy 31:7 (TraCES Laf88bdac559a42b6bc613cdfd7aba8ac)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Laf88bdac559a42b6bc613cdfd7aba8ac"
         }
       ]
     }
