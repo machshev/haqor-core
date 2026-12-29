@@ -3,7 +3,7 @@
   "root": "תרנוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "throne",
   "summary": "The seat of a ruler or judge.",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-v00965"
+        "sem-v00965",
+        "akk-turunus",
+        "gez-atrones"
       ]
     }
   ],
@@ -48,6 +50,37 @@
         {
           "source": "jastrow-1903",
           "locator": "תְּרוֹנוֹס (V00965), Tanhuma Terumah 9"
+        }
+      ]
+    },
+    {
+      "id": "akk-turunus",
+      "lang": "akk",
+      "form": "turunus",
+      "translit": "turunus",
+      "gloss": "throne",
+      "relation": "loan",
+      "note": "Parthian-period Babylonian took the Greek word too.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "adsd x000006750, turunus ['throne'] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-atrones",
+      "lang": "gez",
+      "form": "አትሮንስ",
+      "translit": "ʾatrons",
+      "gloss": "throne, seat, of a king, of God, or of a bishop",
+      "relation": "loan",
+      "note": "From Greek θρόνος, as the Syriac is.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አትሮንስ, 1 Kings 10:18 and 1 Enoch 24:3 (TraCES L54d885aae4374e5b8c12c89ae5604090)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L54d885aae4374e5b8c12c89ae5604090"
         }
       ]
     }

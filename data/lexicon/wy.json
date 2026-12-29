@@ -3,7 +3,7 @@
   "root": "וי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "woe",
   "summary": "An exclamation announcing grief or judgment upon the person addressed.",
   "words": [
@@ -69,7 +69,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-f00031"
+            "arc-f00031",
+            "mand-uai",
+            "gez-way",
+            "ar-wayl",
+            "akk-ua"
           ]
         }
       ]
@@ -87,6 +91,66 @@
         {
           "source": "jastrow-1903",
           "locator": "וַי (F00031), Aramaic Targum to Proverbs 23:29"
+        }
+      ]
+    },
+    {
+      "id": "mand-uai",
+      "lang": "arc",
+      "form": "ࡅࡀࡉ",
+      "translit": "uai",
+      "gloss": "Mandaic: woe! often repeated, uai uai; with l, woe to",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 155, uai (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-way",
+      "lang": "gez",
+      "form": "ወይ",
+      "translit": "way",
+      "gloss": "alas! woe!",
+      "relation": "cognate",
+      "note": "Used as the Syriac is in Matthew 11:21. A cry of this kind can also arise in each language by itself.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ወይ, Jeremiah 22:18 and Matthew 11:21 (TraCES L49f9dd30f8a647a7b065476acb1a768a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L49f9dd30f8a647a7b065476acb1a768a"
+        }
+      ]
+    },
+    {
+      "id": "ar-wayl",
+      "lang": "ar",
+      "form": "وَيْلٌ",
+      "translit": "wayl",
+      "gloss": "woe, destruction, punishment; waylun lahu, woe to him!",
+      "relation": "possible",
+      "note": "The Arab lexicographers held that wayl is the cry way with an l added.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3062, root ويل, وَيْلٌ لَهُ (n44781); p. 2970, وَيْحٌ (n42417)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ua",
+      "lang": "akk",
+      "form": "ūʾa",
+      "translit": "ūʾa",
+      "gloss": "woe!",
+      "relation": "possible",
+      "note": "A cry of the same sort, but its consonants are not shown to be the same.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017220, ūʾa [woe!] J"
         }
       ]
     }

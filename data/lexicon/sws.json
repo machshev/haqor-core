@@ -36,7 +36,11 @@
           ],
           "cognate_ids": [
             "akk-sisu",
-            "syc-susya"
+            "syc-susya",
+            "uga-ssw",
+            "phn-ss",
+            "arc-susya",
+            "mand-susia"
           ]
         },
         {
@@ -57,7 +61,11 @@
           ],
           "cognate_ids": [
             "akk-sisu",
-            "syc-susya"
+            "syc-susya",
+            "uga-ssw",
+            "phn-ss",
+            "arc-susya",
+            "mand-susia"
           ]
         },
         {
@@ -99,7 +107,13 @@
       "gender": "f",
       "cognate_ids": [
         "akk-sisu",
-        "syc-susya"
+        "syc-susya",
+        "uga-ssw",
+        "uga-sswt",
+        "phn-ss",
+        "arc-susya",
+        "mand-susia",
+        "syc-susta"
       ]
     },
     {
@@ -124,7 +138,14 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "akk-sisu",
+        "uga-ssw",
+        "phn-ss",
+        "arc-susya",
+        "mand-susia"
+      ]
     }
   ],
   "cognates": [
@@ -153,6 +174,91 @@
         {
           "source": "sedra",
           "locator": "lexeme 2095, gloss 3668; Revelation 6:2"
+        }
+      ]
+    },
+    {
+      "id": "uga-ssw",
+      "lang": "uga",
+      "form": "𐎒𐎒𐎆",
+      "translit": "ssw, also śśw",
+      "gloss": "horse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 195, §93 Glossary, ssw, pl. sswm (KTU 1.14:III:24) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-sswt",
+      "lang": "uga",
+      "form": "𐎒𐎒𐎆𐎚",
+      "translit": "sswt",
+      "gloss": "mare",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002640, sswt [mare] N"
+        }
+      ]
+    },
+    {
+      "id": "phn-ss",
+      "lang": "phn",
+      "form": "𐤎𐤎",
+      "translit": "ss",
+      "gloss": "horse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 346, SS (KAI 26 A I 6–7) (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-susya",
+      "lang": "arc",
+      "form": "סוּסְיָא",
+      "translit": "sūsəyā",
+      "gloss": "horse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּסְיָא (O00372), Targum Psalm 32:9 and Onkelos Exodus 15:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-susia",
+      "lang": "arc",
+      "form": "ࡎࡅࡎࡉࡀ",
+      "translit": "susia",
+      "gloss": "Mandaic: horse, mare",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 322, susia (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-susta",
+      "lang": "syc",
+      "form": "ܣܘܣܬܐ",
+      "translit": "sūstā",
+      "gloss": "mare",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 368, ܣܘܣܝܐ, feminine ܣܘܣܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0377.jpg"
         }
       ]
     }

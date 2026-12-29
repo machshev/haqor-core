@@ -3,7 +3,7 @@
   "root": "סדינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "linen garment",
   "summary": "An item of clothing offered as a stake in Samson’s riddle, alongside a change of clothes.",
   "words": [
@@ -35,7 +35,8 @@
       ],
       "cognate_ids": [
         "akk-saddinu",
-        "arc-sedina"
+        "arc-sedina",
+        "gez-sendun"
       ]
     },
     {
@@ -64,7 +65,8 @@
       ],
       "cognate_ids": [
         "akk-saddinu",
-        "arc-sedina"
+        "arc-sedina",
+        "gez-sendun"
       ]
     }
   ],
@@ -96,6 +98,37 @@
         {
           "source": "jastrow-1903",
           "locator": "סְדִינָא (O00186), Targum to Psalm 104:2 and Menahot 40b–41a"
+        }
+      ]
+    },
+    {
+      "id": "gez-sendun",
+      "lang": "gez",
+      "form": "ስንዱን",
+      "translit": "sendun, also sendon",
+      "gloss": "fine linen; a garment made of it",
+      "relation": "possible",
+      "note": "Ge’ez has it from Greek σινδών, as its n shows. Whether the Greek word is itself this Semitic one is not settled.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ስንዱን, Judges 14:12 and Matthew 27:59 (TraCES Lf94a167f75f74fc9bda8b2aace271710)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf94a167f75f74fc9bda8b2aace271710"
+        }
+      ]
+    },
+    {
+      "id": "ar-sadin",
+      "lang": "ar",
+      "form": "سَدِينٌ",
+      "translit": "sadīn",
+      "gloss": "a curtain or veil; the cloth covering a camel litter",
+      "relation": "possible",
+      "note": "A hanging, not a garment. The Arab lexicographers differ on whether its n stands for the l of sadīl, curtain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1335, root سدن, سِدْنٌ, with سَدِينٌ (n19384)"
         }
       ]
     }

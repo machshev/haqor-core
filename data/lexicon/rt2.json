@@ -3,7 +3,7 @@
   "root": "רתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "instruct, admonish",
   "summary": "To give someone guidance. The Ethiopian asks for help understanding Scripture, and Paul recalls his admonitions to the elders.",
   "words": [
@@ -37,7 +37,10 @@
         }
       ],
       "cognate_ids": [
-        "sureth-13948"
+        "sureth-13948",
+        "syc-tra",
+        "arc-atre",
+        "mand-tra"
       ]
     },
     {
@@ -61,7 +64,9 @@
         }
       ],
       "cognate_ids": [
-        "sureth-19176"
+        "sureth-19176",
+        "syc-tra",
+        "mand-tra"
       ]
     }
   ],
@@ -93,6 +98,52 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 19176, Eastern Syriac, Oraham, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "syc-tra",
+      "lang": "syc",
+      "form": "ܬܪܐ",
+      "translit": "tarrī (pael)",
+      "gloss": "instruct, admonish, guide, discipline",
+      "relation": "possible",
+      "note": "The same meaning with the first two consonants in the other order. Whether one is a transposed form of the other is not shown.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 619, ܬܪܐ, pael (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0628.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-atre",
+      "lang": "arc",
+      "form": "אַתְרֵי",
+      "translit": "ʾatrē",
+      "gloss": "warn (aphel)",
+      "relation": "possible",
+      "note": "Its consonants stand in the order t-r, where this Syriac verb has r-t.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּרֵי (V00979), aphel אַתְרֵי, Targum Yerushalmi Numbers 15:33 and Sanhedrin 9a"
+        }
+      ]
+    },
+    {
+      "id": "mand-tra",
+      "lang": "arc",
+      "form": "ࡕࡓࡀ",
+      "translit": "tra",
+      "gloss": "Mandaic: warn, admonish, instruct, discipline",
+      "relation": "possible",
+      "note": "Its consonants stand in the order t-r, where this Syriac verb has r-t.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 490, TRA I (read from the page image)"
         }
       ]
     }

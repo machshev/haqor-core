@@ -3,7 +3,7 @@
   "root": "קש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "elder",
   "summary": "A senior member of the community, especially one exercising authority.",
   "words": [
@@ -75,7 +75,11 @@
         }
       ],
       "cognate_ids": [
-        "arc-s02251"
+        "arc-s02251",
+        "arc-qshash",
+        "mand-qashisha",
+        "ar-qissis",
+        "gez-qasis"
       ]
     },
     {
@@ -126,6 +130,90 @@
         {
           "source": "jastrow-1903",
           "locator": "קַשִּׁישׁ (S02251), Targums to Job 3:18 and 1 Kings 2:22, Bava Metzia 60b"
+        }
+      ]
+    },
+    {
+      "id": "arc-qshash",
+      "lang": "arc",
+      "form": "קְשַׁשׁ",
+      "translit": "qəšaš",
+      "gloss": "be old, grow old",
+      "relation": "cognate",
+      "note": "The verb behind the adjective.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְשַׁשׁ II (S02269), Targum 1 Samuel 12:2, Ketubbot 95b"
+        }
+      ]
+    },
+    {
+      "id": "arc-qashishuta",
+      "lang": "arc",
+      "form": "קַשִּׁישׁוּתָא",
+      "translit": "qaššīšūṯā",
+      "gloss": "old age, seniority",
+      "relation": "cognate",
+      "note": "Seniority in years rather than an elder’s office.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַשִּׁישׁוּתָא (S02252), Bava Batra 142b"
+        }
+      ]
+    },
+    {
+      "id": "mand-qashisha",
+      "lang": "arc",
+      "form": "ࡒࡀࡔࡉࡔࡀ",
+      "translit": "qašiš, qašiša",
+      "gloss": "Mandaic: old, ancient, elder, senior, honoured",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 403, qašiš(a) 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qissis",
+      "lang": "ar",
+      "form": "قِسِّيسٌ",
+      "translit": "qissīs, also qass",
+      "gloss": "a head of the Christians in religion and learning; a presbyter, priest",
+      "relation": "loan",
+      "note": "A church title borrowed from Aramaic, used only of Christian clergy.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2521, root قس, قَسٌّ and قِسِّيسٌ (n35595)"
+        }
+      ]
+    },
+    {
+      "id": "gez-qasis",
+      "lang": "gez",
+      "form": "ቀሲስ",
+      "translit": "qasis",
+      "gloss": "presbyter, priest of the church",
+      "relation": "loan",
+      "note": "It renders elder in Acts 14:23 and Titus 1:5. A church title, borrowed.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ቀሲስ, Titus 1:5 and Acts 14:23 (TraCES L0adab6b4d1fe49e5b11b520107439055)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L0adab6b4d1fe49e5b11b520107439055"
         }
       ]
     }
