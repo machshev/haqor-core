@@ -3,7 +3,7 @@
   "root": "שחח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "humility"
@@ -122,7 +122,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-ishtahahin"
+        "akk-ishtahahin",
+        "arc-shechi"
       ]
     },
     {
@@ -134,6 +135,9 @@
       ],
       "pos": "adjective",
       "gloss": "low, downcast",
+      "cognate_ids": [
+        "arc-shechi"
+      ],
       "senses": [
         {
           "id": "low-downcast",
@@ -164,6 +168,30 @@
           "locator": "aemw/amarna P270939, EA 324 obverse line 8. Klein U00623. Compare CAD Š/III p. 218"
         }
       ]
+    },
+    {
+      "id": "arc-shechi",
+      "lang": "arc",
+      "form": "שְׁחֵי، שִׁחְיָא",
+      "translit": "šəḥē, šiḥyā",
+      "gloss": "be bent, cower; (noun) bending, bowing the head",
+      "relation": "possible",
+      "note": "The Targums use the verb at Psalm 35:14 and Job 38:40, where the Hebrew has this root, so there it may only repeat the Hebrew. The noun is independent of any verse: the Talmud has it of a man bending down to catch an animal. The Aramaic root ends in a weak letter where the Hebrew doubles its ח, and it answers שׁחה more exactly.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחֵי I (U00641), Targum Psalm 35:14 and Job 38:40",
+          "note": "“to be bent, cower”"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁחְיָא (U00644), sense 1, Beitzah 24a and Gittin 70b",
+          "note": "“bending, bowing the head”"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
     }
   ],
   "doctrine": [],

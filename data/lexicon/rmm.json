@@ -3,7 +3,7 @@
   "root": "רממ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "breed worms, rise away",
   "summary": "Manna kept against Moses’ instructions becomes infested overnight. The noun names the worms themselves. A command of the same spelling tells Moses and Aaron to rise away from the people. Its relation to worms is unclear.",
   "words": [
@@ -32,7 +32,8 @@
       "cognate_ids": [
         "ar-rimma",
         "mand-rima",
-        "syc-rimta"
+        "syc-rimta",
+        "arc-rimma"
       ]
     },
     {
@@ -62,7 +63,8 @@
       "cognate_ids": [
         "ar-rimma",
         "mand-rima",
-        "syc-rimta"
+        "syc-rimta",
+        "arc-rimma"
       ]
     },
     {
@@ -70,6 +72,9 @@
       "lemma": "רָמֹם",
       "pos": "verb",
       "gloss": "rise away",
+      "cognate_ids": [
+        "arc-ramma"
+      ],
       "bdb": [
         "t.cz.aa"
       ],
@@ -151,8 +156,40 @@
           "url": "https://en.wiktionary.org/wiki/ܪܡܬܐ"
         }
       ]
+    },
+    {
+      "id": "arc-rimma",
+      "lang": "arc",
+      "form": "רִמָּה",
+      "translit": "rimmâ",
+      "gloss": "worm, the worm in man’s grave",
+      "relation": "possible",
+      "note": "Jastrow’s article is on the Hebrew word, but it quotes the word from Aramaic speech in the midrash: “this body must go to the worms”. It may be the Hebrew word used in an Aramaic sentence; Mandaic rima shows that Aramaic had a word of its own.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִמָּה (T00793), Pesikta de-Rav Kahana, Vayhi, 93b",
+          "note": "“(in Chald. dict.) דהדין גופא אזל לר׳ that this (my) body must go to the worms”"
+        }
+      ]
+    },
+    {
+      "id": "arc-ramma",
+      "lang": "arc",
+      "form": "רָמְמָא",
+      "translit": "rāməmā",
+      "gloss": "high",
+      "relation": "possible",
+      "note": "Jewish Aramaic of the midrash, a form of רָמָא “high” with the מ written twice, as in this niphal. It belongs to רום “be high”, and it describes height, not the act of rising away.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רָמְמָא (T00827), Song of Songs Rabbah on 4:4, plural רָמְמַיָּא",
+          "note": "“= רָמָא, high”; the reading is given again under רָם, רָמָא I (T00783)."
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic, Phoenician or Aramaic word for the maggot found in Oracc, Segert, Krahmalkov or Jastrow (Jastrow's רִמָּה is Mishnaic Hebrew). The niphal “rise away” belongs with רום, not here.\n\nCognates (2026-12-03, second pass): added Mandaic rima “vermin, worms, maggots” (Drower–Macuch p. 433) and Syriac ܪܡܬܐ “worm, worms; dust” (Payne Smith p. 544), both on the maggot noun and the verb “breed worms”. The niphal “rise away” is still without a cognate of its own."
+  "note": " רָמַם \"breed worms\" names no key: t.da.ac lists the same 279 tokens as רוּם (t.bm.aa in rwm), for a verb read once (Exo 16:20).\n\nCognates (2026-12-03): no Akkadian, Ugaritic or Phoenician word for the maggot found in Oracc, Segert or Krahmalkov. Jastrow's רִמָּה (T00793) is Mishnaic Hebrew, but he also quotes it in Aramaic speech, so it is now recorded as possible. The niphal “rise away” belongs with רום, not here.\n\nCognates (2026-12-03, second pass): added Mandaic rima “vermin, worms, maggots” (Drower–Macuch p. 433) and Syriac ܪܡܬܐ “worm, worms; dust” (Payne Smith p. 544), both on the maggot noun and the verb “breed worms”. The niphal “rise away” now names only Aramaic רָמְמָא “high” (Jastrow T00827), as possible, a form of רום."
 }
