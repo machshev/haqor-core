@@ -3,7 +3,7 @@
   "root": "פקד",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "oversight",
     "visitation",
@@ -30,7 +30,9 @@
         "uga-pqd",
         "ar-faqada",
         "sab-fqd",
-        "arc-peqad"
+        "arc-peqad",
+        "gez-faqada",
+        "mand-pqd"
       ],
       "summary": "About three hundred uses, three quarters in the qal, and nearly a third of all of them the counting of Israel in Numbers 1 to 4 and 26. Its senses are one act seen from different sides: to look into a matter with a view to dealing with it. The object and the preposition show which: a person in the accusative is attended to, for good (Gen 21:1) or for punishment; עַל with iniquity is to visit the iniquity on someone (Exo 20:5); a body of men is counted or mustered (Num 1:3); a man עַל something is put in charge of it (Gen 39:4, hiphil). The niphal is to be looked for and not found, “missing” (Num 31:49). The four forms the corpus tags hothpaal (Num 1:47; 2:33; 26:62; 1Ki 20:27) are passives of the hithpael and are counted under it.",
       "stems": [
@@ -1453,7 +1455,8 @@
       "cognate_ids": [
         "arc-puqdana",
         "arc-peqad",
-        "uga-pqd"
+        "uga-pqd",
+        "mand-pqd"
       ],
       "summary": "Only in the Psalms, always plural and always Yahweh's: his precepts, the charges he has laid on his people to keep, as a master lays a charge on one he puts in trust (the qal “charge”, Ezr 1:2). Twenty-one of its twenty-four uses are in Psalm 119. The Peshitta's noun of the same root, פּוּקְדָּנָא, is the New Testament's “commandment”.",
       "senses": [
@@ -1900,7 +1903,8 @@
       "pos": "verb",
       "gloss": "command, charge; appoint; commend",
       "cognate_ids": [
-        "arc-peqad"
+        "arc-peqad",
+        "mand-pqd"
       ],
       "summary": "The Peshitta's verb of this root, about 130 times in the New Testament, nearly always for “command, charge” (ἐντέλλομαι, κελεύω, προστάσσω, παραγγέλλω, διατάσσω). It is the qal's “charge” (Ezr 1:2) and the noun פִּקּוּדִים “precepts”. At Heb 11:22 it is Joseph's charge about his bones, the charge of Gen 50:25 whose Hebrew is פָּקֹד יִפְקֹד.",
       "stems": [
@@ -2087,7 +2091,8 @@
       "gender": "m",
       "gloss": "commandment",
       "cognate_ids": [
-        "arc-puqdana"
+        "arc-puqdana",
+        "mand-pqd"
       ],
       "summary": "The Peshitta's word for ἐντολή, “commandment”, about ninety times; the Syriac counterpart of the Psalms' פִּקּוּדִים.",
       "senses": [
@@ -2137,7 +2142,8 @@
       "gender": "m",
       "gloss": "ordinance, injunction; commendation",
       "cognate_ids": [
-        "arc-puqdana"
+        "arc-puqdana",
+        "mand-pqd"
       ],
       "summary": "Six uses, all plural (פֻּוקָדֵא): men's injunctions and the ordinances of the first covenant, and once letters of commendation.",
       "senses": [
@@ -2405,6 +2411,37 @@
           "locator": "s.v. פּוּקְדָנָא",
           "url": "https://www.sefaria.org/Jastrow,_%D7%A4%D6%BC%D7%95%D6%BC%D7%A7%D6%B0%D7%93%D6%B8%D7%A0%D6%B8%D7%90.1",
           "note": "“(פְּקַד) commandment. Targ. Prov. II, 1. Ib. VI, 23; a. fr. … safe-keeping, trust. Targ. O. Lev. V, 21; 23.”"
+        }
+      ]
+    },
+    {
+      "id": "gez-faqada",
+      "lang": "gez",
+      "form": "ፈቀደ",
+      "translit": "faqada",
+      "gloss": "visit, look after; reckon, number, muster; seek, desire",
+      "relation": "cognate",
+      "note": "It has both the looking after and the counting of the Hebrew; its commonest use, “desire”, is its own.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፈቀደ, Isaiah 13:17; Deuteronomy 10:12; Ecclesiasticus 7:22 (TraCES L8c9c89c063874d298e8ae50ddcdf5394)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8c9c89c063874d298e8ae50ddcdf5394"
+        }
+      ]
+    },
+    {
+      "id": "mand-pqd",
+      "lang": "arc",
+      "form": "ࡐࡒࡃ، ࡐࡀࡒࡀࡃࡕࡀ",
+      "translit": "PQD, paqadta",
+      "gloss": "Mandaic: order, command, charge with, entrust; (paqadta) order, command, commission, charge",
+      "relation": "cognate",
+      "note": "“I appointed guardians over it” is said with this verb, as with the Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 376–377, PQD; p. 362, paqadta 1 (read from the page image)"
         }
       ]
     }

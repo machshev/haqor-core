@@ -3,7 +3,7 @@
   "root": "יבל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "earth",
     "travel",
@@ -62,7 +62,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "arc-tevel"
+        "arc-tevel",
+        "mand-tibil"
       ],
       "greek": [
         {
@@ -135,7 +136,10 @@
       ],
       "cognate_ids": [
         "akk-wabalu",
-        "uga-ybl"
+        "uga-ybl",
+        "sab-wbl",
+        "mand-ybl",
+        "arc-yebal"
       ]
     },
     {
@@ -225,7 +229,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-wabl"
+        "ar-wabl",
+        "arc-yibla"
       ]
     },
     {
@@ -252,7 +257,8 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "ar-wabl"
+        "ar-wabl",
+        "arc-yibla"
       ]
     },
     {
@@ -281,7 +287,10 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-yibla"
+      ]
     },
     {
       "word_id": 7,
@@ -308,7 +317,8 @@
           ],
           "cognate_ids": [
             "akk-yabilu",
-            "phn-ybl"
+            "phn-ybl",
+            "arc-yubla"
           ]
         },
         {
@@ -385,7 +395,9 @@
       "lang": "arc",
       "cognate_ids": [
         "akk-wabalu",
-        "uga-ybl"
+        "uga-ybl",
+        "mand-ybl",
+        "arc-yebal"
       ]
     },
     {
@@ -435,7 +447,9 @@
       "lang": "syc",
       "cognate_ids": [
         "akk-wabalu",
-        "uga-ybl"
+        "uga-ybl",
+        "mand-ybl",
+        "arc-yebal"
       ]
     },
     {
@@ -487,7 +501,9 @@
       "cognate_ids": [
         "akk-biltu",
         "akk-wabalu",
-        "uga-ybl"
+        "uga-ybl",
+        "mand-ybl",
+        "arc-yebal"
       ]
     },
     {
@@ -569,7 +585,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-wabl"
+        "ar-wabl",
+        "akk-biblu"
       ]
     },
     {
@@ -591,6 +608,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-tibil"
       ]
     }
   ],
@@ -718,6 +738,114 @@
           "source": "lane",
           "locator": "p. 3048, root وبل, وَبْلٌ (n44426)",
           "note": "“Violent rain, consisting of large drops; as also وَابِلٌ; a heavy rain”."
+        }
+      ]
+    },
+    {
+      "id": "akk-biblu",
+      "lang": "akk",
+      "form": "biblu, bibbulu, bubbulu",
+      "translit": "biblu, bibbulu, bubbulu",
+      "gloss": "devastating flood",
+      "relation": "cognate",
+      "note": "A noun of abālu, wabālu “carry”: the water that carries off a field. The laws of Hammurabi (§§45, 48) use it of a flooded field.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "B pp. 221–222, biblu B; p. 298, bubbulu (read from the page image)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
+        },
+        {
+          "source": "oracc",
+          "locator": "btto x000001670, bibbulu [flood] N"
+        }
+      ]
+    },
+    {
+      "id": "sab-wbl",
+      "lang": "sem",
+      "form": "𐩥𐩨𐩡",
+      "translit": "wbl",
+      "gloss": "(Sabaic) pay tribute; (hwblt) tribute",
+      "relation": "cognate",
+      "note": "The first letter is w, as in Akkadian wabālu, where Hebrew and Aramaic have y.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 120, WBL (GI 1572/6; J 576/10) (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-ybl",
+      "lang": "arc",
+      "form": "ࡉࡁࡋ",
+      "translit": "YBL",
+      "gloss": "Mandaic: carry a load, bear, bring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 188, YBL (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yebal",
+      "lang": "arc",
+      "form": "יְבַל، אוֹבִיל",
+      "translit": "yəḇal, ʾōḇīl",
+      "gloss": "Jewish Aramaic: (aphel) lead, carry, bring; (ithpeel) be carried",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְבַל, J00049, citing Targ. Isa. X, 32; XXXIX, 6; Erub. 27b"
+        }
+      ]
+    },
+    {
+      "id": "arc-yibla",
+      "lang": "arc",
+      "form": "יִבְלָא",
+      "translit": "yiḇlā",
+      "gloss": "Jewish Aramaic: brook, watercourse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יִבְלָא I, J00051, citing Targ. Lam. III, 48"
+        }
+      ]
+    },
+    {
+      "id": "arc-yubla",
+      "lang": "arc",
+      "form": "יוּבְלָא",
+      "translit": "yūḇlā",
+      "gloss": "Jewish Aramaic: ram; jubilee",
+      "relation": "possible",
+      "note": "The Talmud reports it as the word for a ram in Arabia, in explaining Joshua 6:5. The sense “jubilee” is the Targum’s rendering and is the Hebrew word taken over.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יוּבְלָא, J00153, with יוֹבֵל, J00152, citing R. Hash. 26a"
+        }
+      ]
+    },
+    {
+      "id": "mand-tibil",
+      "lang": "arc",
+      "form": "ࡕࡉࡁࡉࡋ",
+      "translit": "tibil",
+      "gloss": "Mandaic: the earth, the earthly world",
+      "relation": "possible",
+      "note": "Used without the article, like a name, and perhaps borrowed.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 485, tibil (read from the page image)"
         }
       ]
     }

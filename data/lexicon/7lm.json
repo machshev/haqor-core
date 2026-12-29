@@ -3,7 +3,7 @@
   "root": "חלמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "dream, recover strength",
   "summary": "Joseph dreams of sheaves and stars, and describes what he saw to his family. Asaph compares the apparent substance of the wicked to a dream after waking. The verb also describes animals growing strong.",
   "words": [
@@ -42,7 +42,10 @@
                 "ar-dream",
                 "arc-dream",
                 "uga-hlm",
-                "gez-halama"
+                "gez-halama",
+                "sab-hlm",
+                "mand-hilma",
+                "mt-holma"
               ]
             },
             {
@@ -57,7 +60,9 @@
               ],
               "cognate_ids": [
                 "ar-halama-puberty",
-                "arc-hallim"
+                "arc-hallim",
+                "mand-hlm",
+                "ar-halim-fat"
               ]
             }
           ]
@@ -83,7 +88,11 @@
               "cognate_ids": [
                 "arc-hallim",
                 "uga-hlm",
-                "gez-halama"
+                "gez-halama",
+                "sab-hlm",
+                "mand-hilma",
+                "mand-hlm",
+                "mt-holma"
               ]
             }
           ]
@@ -124,7 +133,10 @@
         "ar-dream",
         "arc-dream",
         "uga-hlm",
-        "gez-halama"
+        "gez-halama",
+        "sab-hlm",
+        "mand-hilma",
+        "mt-holma"
       ]
     },
     {
@@ -158,7 +170,10 @@
         "ar-dream",
         "arc-dream",
         "uga-hlm",
-        "gez-halama"
+        "gez-halama",
+        "sab-hlm",
+        "mand-hilma",
+        "mt-holma"
       ]
     },
     {
@@ -213,7 +228,10 @@
       "cognate_ids": [
         "arc-dream",
         "uga-hlm",
-        "gez-halama"
+        "gez-halama",
+        "sab-hlm",
+        "mand-hilma",
+        "mt-holma"
       ]
     },
     {
@@ -239,7 +257,10 @@
       "cognate_ids": [
         "arc-dream",
         "uga-hlm",
-        "gez-halama"
+        "gez-halama",
+        "sab-hlm",
+        "mand-hilma",
+        "mt-holma"
       ]
     },
     {
@@ -263,7 +284,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-hallim"
+        "arc-hallim",
+        "mand-hlm"
       ]
     },
     {
@@ -287,7 +309,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-hallim"
+        "arc-hallim",
+        "mand-hlm"
       ]
     },
     {
@@ -334,7 +357,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-hallim"
+        "arc-hallim",
+        "mand-hlm"
       ]
     }
   ],
@@ -446,6 +470,86 @@
           "source": "jastrow-1903",
           "locator": "חַלִּים, H01049, Ab. Zar. 69a; Ḥull. 123b",
           "note": "“sound, capable of restoration to the original strength or form”; Ḥull. 123b “leather (if split or rent) can be so mended as to regain its original strength”; compare H01081 חָלַם I “to be well”, חָלוּם “sane … well, opp. to חולה”."
+        }
+      ]
+    },
+    {
+      "id": "sab-hlm",
+      "lang": "sem",
+      "form": "𐩢𐩡𐩣",
+      "translit": "ḥlm",
+      "gloss": "(Sabaic) dream; (ḥlmt) dream-seeress",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "One inscription thanks the god for “a dream and an oracular vision”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 177, ḤLM, n. ḥlm (Ir 15/1; J 567/11–12), n. ḥlmt (N 74/6) (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-hilma",
+      "lang": "arc",
+      "form": "ࡄࡉࡋࡌࡀ",
+      "translit": "hilma",
+      "gloss": "Mandaic: dream",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 144, hilma; p. 149, HLM II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hlm",
+      "lang": "arc",
+      "form": "ࡄࡋࡌ",
+      "translit": "HLM",
+      "gloss": "Mandaic: (ethpaal) recover health, be cured",
+      "relation": "cognate",
+      "note": "The dictionary keeps this verb apart from HLM II “dream”, as two verbs of one spelling.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 149, HLM III (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-halim-fat",
+      "lang": "ar",
+      "form": "حَلِيمٌ، تَحَلَّمَ",
+      "translit": "ḥalīm, taḥallama",
+      "gloss": "a fat camel, or one becoming fat; (V) become fat, of a child or of cattle",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Said of the young and of cattle filling out, close to the young of the hinds in Job 39:4; the sense is fatness rather than strength, so it is kept as possible.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 633, art. حلم, حَلِيمٌ (n8939); Book I, p. 632, art. حلم, تحلّم (n8930)"
+        }
+      ]
+    },
+    {
+      "id": "mt-holma",
+      "lang": "sem",
+      "form": "ħolma, ħolom",
+      "translit": "ħolma, ħolom",
+      "gloss": "(Maltese) dream; (ħolom) to dream",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħolma (522d85e86f3bad51370007f2); ħolom (5200a366e36f237975000dba)"
         }
       ]
     }

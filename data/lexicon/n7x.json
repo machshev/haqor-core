@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נחש",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "metals",
@@ -27,7 +27,9 @@
       "cognate_ids": [
         "ar-nuhas",
         "phn-nhst",
-        "arc-nehasha"
+        "arc-nehasha",
+        "gez-nahs",
+        "mand-nhasa"
       ],
       "summary": "The red metal dug from the hills and its alloy with tin, worked since Tubal-cain (Gen 4:22): given and weighed for the tabernacle, cast into the altar, laver and pillars, made into armour, vessels and the serpent of Num 21. Below gold and silver in worth (Isa 60:17), it stands for what is hard and unyielding (Jer 1:18; Deu 28:23), and in the dual נְחֻשְׁתַּיִם for the fetters a captive is bound with.",
       "senses": [
@@ -870,7 +872,9 @@
       ],
       "cognate_ids": [
         "arc-nahesh",
-        "ar-nahs"
+        "ar-nahs",
+        "mand-nhs",
+        "syc-nehsa"
       ],
       "summary": "Only in the piel: to look for and read omens, signs taken from chance events or from an object such as a cup, to learn what is hidden or what is coming. The law forbids it among the practices of the nations. How it is related to the root’s “serpent” and “copper” is not known.",
       "stems": [
@@ -989,7 +993,9 @@
       "cognate_ids": [
         "ar-nuhas",
         "phn-nhst",
-        "arc-nehasha"
+        "arc-nehasha",
+        "gez-nahs",
+        "mand-nhasa"
       ],
       "summary": "A poetic form of נְחֹשֶׁת, all in verse: the metal smelted from stone, the bronze bow and doors, and above all bronze as the figure of what is hard and strong.",
       "senses": [
@@ -1071,7 +1077,9 @@
       "cognate_ids": [
         "ar-nuhas",
         "phn-nhst",
-        "arc-nehasha"
+        "arc-nehasha",
+        "gez-nahs",
+        "mand-nhasa"
       ],
       "summary": "The Aramaic of Daniel for bronze: the belly and thighs of Nebuchadnezzar’s image, the third kingdom, the band on the stump, the gods of bronze, and the fourth beast’s claws.",
       "senses": [
@@ -1150,7 +1158,9 @@
       ],
       "cognate_ids": [
         "arc-nahesh",
-        "ar-nahs"
+        "ar-nahs",
+        "mand-nhs",
+        "syc-nehsa"
       ],
       "summary": "The omen sought by the verb’s practice, twice in Balaam’s story. At Jer 8:17 נְחָשִׁים is not this word but “serpents” that bite (נָחָשׁ).",
       "senses": [
@@ -1202,7 +1212,9 @@
       "cognate_ids": [
         "ar-nuhas",
         "phn-nhst",
-        "arc-nehasha"
+        "arc-nehasha",
+        "gez-nahs",
+        "mand-nhasa"
       ],
       "summary": "Once, in Job’s complaint: made of bronze, and so able to bear anything.",
       "senses": [
@@ -1359,6 +1371,79 @@
           "note": "Targ. Y. II, Num. XXIII, 23."
         }
       ]
+    },
+    {
+      "id": "gez-nahs",
+      "lang": "gez",
+      "form": "ናሕስ",
+      "translit": "nāḥs",
+      "gloss": "copper, bronze",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Recorded from one passage of a law book translated from Arabic, so it may be the Arabic word nuḥās borrowed.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ናሕስ I, Fetha Nagast 19:2 (TraCES L56ecc117aa0d4d3cbcbe28183216d2c2)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L56ecc117aa0d4d3cbcbe28183216d2c2"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhasa",
+      "lang": "arc",
+      "form": "ࡍࡄࡀࡔࡀ",
+      "translit": "nhaša",
+      "gloss": "Mandaic: copper",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 290, nhaša 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhs",
+      "lang": "arc",
+      "form": "ࡍࡄࡔ، ࡍࡄࡀࡔࡀ",
+      "translit": "NHŠ, nhaša",
+      "gloss": "Mandaic: whisper, mutter (incantations, prayers); divine by omen; (nhaša) augury, divination, omen",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The verb runs together with LHŠ “whisper”, as Hebrew has לָחַשׁ beside נָחַשׁ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 292, NHŠ, LHŠ; p. 290, nhaša 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-nehsa",
+      "lang": "syc",
+      "form": "ܢܚܫܐ",
+      "translit": "neḥšā",
+      "gloss": "augury, divination, especially by birds",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The next entries are the augur himself and ܢܚܫܐ “brass”, the same three consonants.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 336, ܢܚܫܐ “augury” (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0345.jpg"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -1497,5 +1582,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-13. BDB keys: n.cw.ab (נְחֹשֶׁת “copper”) and n.cx.ab (נְחֹשֶׁת “lust, harlotry”) list the same 140 tokens; the entry names n.cw.ab only and keeps Ezk 16:36 as a sense of that word (“ezk-16-36”), with its meaning left open. n.cu.ab (serpent, 42 tokens) shares its tokens of the name Nahash with n.cu.ac, so its count includes them. BDB files Jer 8:17 נְחָשִׁים under the noun נַחַשׁ (n.cv.ab) too; it is entered under נָחָשׁ. Left out as names: נָחָשׁ Nahash (n.cu.ac: the Ammonite king(s), the father of Abigail), נְחֻשְׁתָּא Nehushta (n.cw.ae, Jehoiachin’s mother), and the place עִיר נָחָשׁ Ir-nahash (p.cm.ag, 0 tokens); נַחְשׁוֹן Nahshon has its own name entry (names/nahshon.json). נְחֻשְׁתָּן Nehushtan is kept as a word, since it names the bronze serpent, not a person, though TIPNR keeps a Supernatural record for it (ne7uxettaan@2Ki.18.4). Open questions: (1) whether “serpent”, “copper” and “seek omens” are one older root: the cognates show ḥ and š for both serpent (Ugaritic) and copper (Arabic), so no merged-letter split is visible; no verse or cognate ties them, and the summary says so. (2) Arabic naḥs “ill omen” is recorded as possible for the divination words; with only the Jewish Aramaic pael as a sure cognate, the omen words rest mostly on their own verses. (3) Ezk 16:36 נְחֻשְׁתֵּךְ: “your money” from context (16:33–34) is offered as likely, not settled. Leads not followed: Syriac ܢܚܫܐ “copper” and ܢܚܫܐ “augury” (Wiktionary leads; Payne Smith not checked; the Peshitta New Testament has no word of this root in SEDRA); Ge’ez ናሐስ naḥās “copper” (Wiktionary; Dillmann and Leslau not checked); no Akkadian cognate found (Akkadian nēšu “lion”, offered for a Proto-Semitic *naḥaš, is not followed). The verb’s and noun נַחַשׁ’s Septuagint rendering is οἰωνίζομαι / οἰωνισμός, which the New Testament does not use, so no Greek is recorded for them."
+  "note": "Drafted 2026-11-13. BDB keys: n.cw.ab (נְחֹשֶׁת “copper”) and n.cx.ab (נְחֹשֶׁת “lust, harlotry”) list the same 140 tokens; the entry names n.cw.ab only and keeps Ezk 16:36 as a sense of that word (“ezk-16-36”), with its meaning left open. n.cu.ab (serpent, 42 tokens) shares its tokens of the name Nahash with n.cu.ac, so its count includes them. BDB files Jer 8:17 נְחָשִׁים under the noun נַחַשׁ (n.cv.ab) too; it is entered under נָחָשׁ. Left out as names: נָחָשׁ Nahash (n.cu.ac: the Ammonite king(s), the father of Abigail), נְחֻשְׁתָּא Nehushta (n.cw.ae, Jehoiachin’s mother), and the place עִיר נָחָשׁ Ir-nahash (p.cm.ag, 0 tokens); נַחְשׁוֹן Nahshon has its own name entry (names/nahshon.json). נְחֻשְׁתָּן Nehushtan is kept as a word, since it names the bronze serpent, not a person, though TIPNR keeps a Supernatural record for it (ne7uxettaan@2Ki.18.4). Open questions: (1) whether “serpent”, “copper” and “seek omens” are one older root: the cognates show ḥ and š for both serpent (Ugaritic) and copper (Arabic), so no merged-letter split is visible; no verse or cognate ties them, and the summary says so. (2) Arabic naḥs “ill omen” is recorded as possible for the divination words; with only the Jewish Aramaic pael as a sure cognate, the omen words rest mostly on their own verses. (3) Ezk 16:36 נְחֻשְׁתֵּךְ: “your money” from context (16:33–34) is offered as likely, not settled. Leads not followed: Syriac ܢܚܫܐ “copper” and ܢܚܫܐ “augury” (Wiktionary leads; Payne Smith not checked; the Peshitta New Testament has no word of this root in SEDRA); Ge’ez ናሐስ naḥās “copper” (Wiktionary; Dillmann and Leslau not checked); no Akkadian cognate found (Akkadian nēšu “lion”, offered for a Proto-Semitic *naḥaš, is not followed). The verb’s and noun נַחַשׁ’s Septuagint rendering is οἰωνίζομαι / οἰωνισμός, which the New Testament does not use, so no Greek is recorded for them.\n\nCognates (2026-12-28): SEDRA does have ܢܚܫܐ “brass” in the Peshitta New Testament (lexeme 1946, 8 verses, among them Mat 10:9 and Rev 1:15); it is a word still to be added here. Payne Smith p. 336 and Dillmann are now followed."
 }

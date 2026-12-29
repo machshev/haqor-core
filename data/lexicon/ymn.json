@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ימנ",
   "status": "draft",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "direction",
@@ -31,7 +31,10 @@
         "sab-ymn",
         "gez-yaman",
         "arc-yammina",
-        "egy-jmn"
+        "egy-jmn",
+        "akk-imittu",
+        "mand-iamina",
+        "mt-lemin"
       ],
       "gloss": "right hand; right side; south",
       "summary": "The right hand, and the side it is on; with a verb of turning, “to the right”; and, for one facing east, the south. Of a man, the hand that does the work, bears the sword and swears; of a king, the place beside him for the one he honours; of Yahweh, his power at work.",
@@ -240,7 +243,8 @@
           "cognate_ids": [
             "ar-yaman",
             "sab-ymnt",
-            "arc-teymna"
+            "arc-teymna",
+            "mand-timia"
           ],
           "evidence": [
             {
@@ -731,7 +735,10 @@
         "uga-ymn",
         "ar-yamin",
         "sab-ymn",
-        "egy-jmn"
+        "egy-jmn",
+        "akk-imittu",
+        "mand-iamina",
+        "mt-lemin"
       ],
       "gloss": "right, on the right",
       "summary": "The adjective of יָמִין, always with the article: the right ear, thumb and toe of the priest’s consecration and the leper’s cleansing, the right side of the house, and Ezekiel’s right side. Of the temple, which faced east, the right side is the south.",
@@ -872,7 +879,8 @@
         "ar-yaman",
         "sab-ymn",
         "sab-ymnt",
-        "arc-teymna"
+        "arc-teymna",
+        "mand-timia"
       ],
       "gloss": "south, southward; the south wind",
       "summary": "A noun formed from the root with prefixed ת: the right-hand quarter, the south. It marks the south side of the Dwelling and its court, the camps that lay south of it (Num 2:10; 10:6), the southern border of the land, and the south wind. Teman, the region and clan of Edom, has the same spelling; it is a name and is not entered here.",
@@ -1188,7 +1196,10 @@
         "akk-imnu",
         "uga-ymn",
         "ar-yamin",
-        "arc-yammina"
+        "arc-yammina",
+        "akk-imittu",
+        "mand-iamina",
+        "mt-lemin"
       ],
       "gloss": "right hand; the right side",
       "summary": "The Peshitta’s ܝܡܝܢܐ (yammīnā), for δεξιός: the right hand and the right side, the seat at God’s right hand, and the right hand given in pledge.",
@@ -1323,7 +1334,8 @@
       "cognate_ids": [
         "ar-yaman",
         "sab-ymnt",
-        "arc-teymna"
+        "arc-teymna",
+        "mand-timia"
       ],
       "gloss": "the south; the south wind",
       "summary": "The Peshitta’s ܬܝܡܢܐ (taymnā), the same formation as Hebrew תֵּימָן: the south, and the south wind.",
@@ -1622,6 +1634,62 @@
         {
           "source": "tla",
           "locator": "tla26080, jmn “right (hand); western” (Wb 1, 85.11–14)"
+        }
+      ]
+    },
+    {
+      "id": "akk-imittu",
+      "lang": "akk",
+      "form": "imittu",
+      "translit": "imittu",
+      "gloss": "right side",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "asbp x000000200, imittu [right side] N; saao x000000690, imittu [right side] N"
+        }
+      ]
+    },
+    {
+      "id": "mand-iamina",
+      "lang": "arc",
+      "form": "ࡉࡀࡌࡉࡍࡀ",
+      "translit": "iamina",
+      "gloss": "Mandaic: right, the right hand, side or part",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 186, iamin, iamina (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-timia",
+      "lang": "arc",
+      "form": "ࡕࡉࡌࡉࡀ",
+      "translit": "timia",
+      "gloss": "Mandaic: south, south-east",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 485, timia (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-lemin",
+      "lang": "sem",
+      "form": "lemin",
+      "translit": "lemin",
+      "gloss": "(Maltese) right",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "lemin (522d86576f3bad51370012ac)"
         }
       ]
     }

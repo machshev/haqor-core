@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "פרר",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "sacrifice",
     "animals",
@@ -27,7 +27,8 @@
       "cognate_ids": [
         "ar-furar",
         "uga-pr",
-        "akk-parru"
+        "akk-parru",
+        "mand-para"
       ],
       "summary": "The male of the herd, named “a bull, a son of the herd” (פַּר בֶּן־בָּקָר) and set beside the cow (Gen 32:16); not only a young animal, for Gideon's second bull is seven years old (Jdg 6:25). Nearly all its uses are the bull of sacrifice. How it goes back to the verb “break” is not known.",
       "senses": [
@@ -671,6 +672,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-parper"
           ]
         }
       ],
@@ -861,7 +865,8 @@
       "cognate_ids": [
         "ar-furar",
         "uga-prt",
-        "akk-parratu"
+        "akk-parratu",
+        "mand-para"
       ],
       "summary": "The female of פַּר, the cow of the herd. Like פַּר, its tie to the verb “break” is not known; Ugaritic prt and Arabic fem. furāra are the same word.",
       "senses": [
@@ -1157,6 +1162,36 @@
           "source": "jastrow-1903",
           "locator": "s.v. פְּרַר (ch.)",
           "note": "“Ithpe. to be broken, crushed, crumbled. Targ. Ps. XXII, 15 Ms. … Af. to make void, invalidate. Ned. 73ᵃ … Ib. 70ᵃ לא מצי מֵיפַר he has no power to invalidate her vows.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-para",
+      "lang": "arc",
+      "form": "ࡐࡀࡓࡀ، ࡐࡀࡓࡕࡀ",
+      "translit": "para, parta",
+      "gloss": "Mandaic: lamb, male and female",
+      "relation": "possible",
+      "note": "A male and a female of one word, as פַּר and פָּרָה, but of the flock and not the herd, as the Akkadian parru.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 362, para, fem. parta 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-parper",
+      "lang": "arc",
+      "form": "אִתְפַּרְפֵּר",
+      "translit": "ʾiṯparpēr",
+      "gloss": "Jewish Aramaic: be crushed",
+      "relation": "cognate",
+      "note": "The doubled stem, as the Hebrew pilpel.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פַּרְפֵּר, Q01962, citing Targ. Ps. XXII, 15"
         }
       ]
     }

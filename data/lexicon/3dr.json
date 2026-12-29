@@ -3,7 +3,7 @@
   "root": "עדר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "food",
@@ -200,7 +200,8 @@
                 }
               ],
               "cognate_ids": [
-                "ar-omit"
+                "ar-omit",
+                "ar-ghadira"
               ]
             }
           ]
@@ -394,6 +395,24 @@
       "sounds": {
         "ע": "ġ"
       }
+    },
+    {
+      "id": "ar-ghadira",
+      "lang": "ar",
+      "form": "غَدِرَ",
+      "translit": "ġadira",
+      "gloss": "remain or lag behind, as a sheep behind the flock or a man behind his companions",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The simple verb beside غَادَرَ “leave behind”: the one that lags is the one missed at the count.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2231, art. غدر, غَدِرَ in غَدَرَهُ (n31488), -A4-"
+        }
+      ]
     }
   ],
   "doctrine": [],

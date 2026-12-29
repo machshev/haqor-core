@@ -3,7 +3,7 @@
   "root": "צלע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "body"
   ],
@@ -64,7 +64,8 @@
             "mand-rib",
             "meh-rib",
             "jib-rib",
-            "soq-rib"
+            "soq-rib",
+            "arc-board"
           ],
           "kin": [
             "aram-rib"
@@ -98,7 +99,8 @@
           ],
           "cognate_ids": [
             "akk-rib",
-            "ar-rib"
+            "ar-rib",
+            "arc-board"
           ]
         },
         {
@@ -146,6 +148,9 @@
               "role": "defining",
               "note": "The cedar roofing lies above the timbers carried on pillars."
             }
+          ],
+          "cognate_ids": [
+            "arc-board"
           ]
         },
         {
@@ -194,7 +199,8 @@
             "mand-rib",
             "meh-rib",
             "jib-rib",
-            "soq-rib"
+            "soq-rib",
+            "arc-board"
           ],
           "kin": [
             "rib"
@@ -521,6 +527,24 @@
         }
       ],
       "origin": "limp"
+    },
+    {
+      "id": "arc-board",
+      "lang": "arc",
+      "form": "עֲלַע",
+      "translit": "ʿălaʿ",
+      "gloss": "Jewish Aramaic: side, rib; beam, board",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "“A board of my father’s house” is said of a member of the family.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲלַע, P00830, citing Targ. O. Gen. II, 22; Targ. Y. II Gen. XLIV, 19"
+        }
+      ]
     }
   ],
   "note": "Arabic ḍ in the rib word and ẓ in the limping verb point to two older roots. The shared spelling of Zelah does not establish the town name’s meaning. The personal names Zelophehad, Zalaph and Zelek and the place name Zelzah are grouped nearby in the catalogue, but the passages give no derivation from either word."

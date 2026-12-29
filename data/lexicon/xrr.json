@@ -3,7 +3,7 @@
   "root": "שרר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "body"
   ],
@@ -86,7 +86,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-firm"
+            "arc-firm",
+            "mand-srr"
           ]
         }
       ]
@@ -128,7 +129,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-firm"
+            "arc-firm",
+            "mand-srr"
           ]
         }
       ]
@@ -155,6 +157,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-shera",
+        "syc-shara"
       ]
     },
     {
@@ -411,6 +417,54 @@
         {
           "source": "oracc",
           "locator": "tcma x000024510"
+        }
+      ]
+    },
+    {
+      "id": "arc-shera",
+      "lang": "arc",
+      "form": "שֵׁירָא",
+      "translit": "šērā",
+      "gloss": "Jewish Aramaic: bracelet, chain",
+      "relation": "cognate",
+      "note": "The Lamentations midrash has “take a bracelet or a ring, and go to market”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שֵׁיר, U01057, citing Targ. Ps. CV, 18; Lam. R. to II, 12; Y. Sabb. VI, 8b"
+        }
+      ]
+    },
+    {
+      "id": "syc-shara",
+      "lang": "syc",
+      "form": "ܫܐܪܐ",
+      "translit": "šʾrʾ",
+      "gloss": "chain, ankle-chain, bangle, bracelet",
+      "relation": "possible",
+      "note": "The dictionary marks it as a Hebrew word, so it may be borrowed.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 554, ܫܐܪܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0563.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-srr",
+      "lang": "arc",
+      "form": "ࡔࡓࡓ",
+      "translit": "ŠRR",
+      "gloss": "Mandaic: be firm, strong, steady; hold strongly",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 476, ŠRR (read from the page image)"
         }
       ]
     }

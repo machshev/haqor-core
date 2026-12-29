@@ -3,7 +3,7 @@
   "root": "קלל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "lightness",
     "speed",
@@ -33,7 +33,8 @@
             "akk-qalalu",
             "ar-qalla",
             "arc-qelal",
-            "gez-qalala"
+            "gez-qalala",
+            "mand-qll"
           ],
           "senses": [
             {
@@ -118,6 +119,9 @@
                 "worthless",
                 "lightness",
                 "syc-little"
+              ],
+              "cognate_ids": [
+                "sab-qll"
               ]
             }
           ]
@@ -128,7 +132,8 @@
           "cognate_ids": [
             "akk-qalalu",
             "ar-qalla",
-            "arc-qelal"
+            "arc-qelal",
+            "mand-qll"
           ],
           "senses": [
             {
@@ -167,6 +172,9 @@
                   "ref": "Ezk.8.17",
                   "note": "“הֲנָקֵל לְבֵית יְהוּדָה”: is it a light thing to the house of Judah to do these abominations?"
                 }
+              ],
+              "cognate_ids": [
+                "sab-qll"
               ]
             },
             {
@@ -218,7 +226,8 @@
           "gloss": "make light of, revile; curse",
           "cognate_ids": [
             "akk-qalalu",
-            "ar-qalla"
+            "ar-qalla",
+            "mand-qll"
           ],
           "senses": [
             {
@@ -419,7 +428,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-qalalu"
+            "akk-qalalu",
+            "mand-qll"
           ]
         },
         {
@@ -428,7 +438,8 @@
           "cognate_ids": [
             "akk-qalalu",
             "ar-qalla",
-            "arc-qelal"
+            "arc-qelal",
+            "mand-qll"
           ],
           "senses": [
             {
@@ -524,6 +535,9 @@
                   "role": "defining",
                   "note": "The king of Babylon at the fork of the road “קִלְקַל בַּחִצִּים”, shook the arrows, asked the teraphim, looked in the liver."
                 }
+              ],
+              "cognate_ids": [
+                "gez-anqalqala"
               ]
             },
             {
@@ -559,6 +573,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "gez-anqalqala"
           ]
         }
       ],
@@ -830,6 +847,9 @@
           ],
           "kin": [
             "curse"
+          ],
+          "cognate_ids": [
+            "mand-qll"
           ]
         },
         {
@@ -886,6 +906,9 @@
           ],
           "kin": [
             "curse"
+          ],
+          "cognate_ids": [
+            "mand-qll"
           ]
         },
         {
@@ -950,7 +973,8 @@
             "curse"
           ],
           "cognate_ids": [
-            "akk-qulalu"
+            "akk-qulalu",
+            "mand-qll"
           ]
         }
       ],
@@ -1128,7 +1152,8 @@
       "cognate_ids": [
         "akk-qallu",
         "arc-qallil",
-        "gez-qalala"
+        "gez-qalala",
+        "mand-qll"
       ],
       "summary": "Thirteen times, nearly always of speed: the man light of foot, the swift runner, horse, camel, messenger or cloud. Used as an adverb, “swiftly”.",
       "senses": [
@@ -1409,6 +1434,9 @@
             "light-thing"
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-qll"
       ]
     },
     {
@@ -1421,7 +1449,8 @@
       "gloss": "lighten (aphel)",
       "summary": "The Peshitta's verb of the root, ܩܠ; in the aphel “make light”, of the ship in Paul's voyage, where the Greek has κουφίζω.",
       "cognate_ids": [
-        "arc-qelal"
+        "arc-qelal",
+        "mand-qll"
       ],
       "stems": [
         {
@@ -1459,7 +1488,8 @@
       "cognate_ids": [
         "arc-qallil",
         "akk-qallu",
-        "ar-qalla"
+        "ar-qalla",
+        "mand-qll"
       ],
       "senses": [
         {
@@ -1503,6 +1533,9 @@
           ],
           "kin": [
             "be-slight"
+          ],
+          "cognate_ids": [
+            "sab-qll"
           ]
         }
       ]
@@ -1659,6 +1692,52 @@
           "source": "fisher-1969",
           "locator": "pp. 175–176, qll",
           "note": "Ethiopic “light, easy”, with a causative “belittle, vilify, hold in contempt (as Heb, Syr)”."
+        }
+      ]
+    },
+    {
+      "id": "gez-anqalqala",
+      "lang": "gez",
+      "form": "አንቀልቀለ",
+      "translit": "ʾanqalqala",
+      "gloss": "be shaken, sway, totter",
+      "relation": "cognate",
+      "note": "The doubled stem of the root, used of walls, mountains and ships; at Jeremiah 4:24 it stands where the Hebrew has הִתְקַלְקָלוּ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አንቀልቀለ, Ezekiel 26:10, Jeremiah 4:24 (TraCES L8c617f5dc46243b89994185d30802e9a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L8c617f5dc46243b89994185d30802e9a"
+        }
+      ]
+    },
+    {
+      "id": "mand-qll",
+      "lang": "arc",
+      "form": "ࡒࡋࡋ",
+      "translit": "QLL",
+      "gloss": "Mandaic: be light, swift, small, few, hasty, frivolous; belittle, curse, abuse; (pael) lighten, relieve",
+      "relation": "cognate",
+      "note": "One verb for lightness, swiftness and cursing, as in the Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 413, QLL (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-qll",
+      "lang": "sem",
+      "form": "𐩤𐩡𐩡",
+      "translit": "qll",
+      "gloss": "(Sabaic) a little, a small quantity",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 457, QLL, n. qll(m) (J 750/9; Ir 13) (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

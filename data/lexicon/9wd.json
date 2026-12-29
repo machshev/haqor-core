@@ -103,7 +103,8 @@
             "arc-tsud",
             "phn-sd",
             "sab-syd",
-            "uga-swd"
+            "uga-swd",
+            "mand-saida"
           ]
         },
         {
@@ -152,7 +153,9 @@
         "akk-sayyadu",
         "ar-sayd",
         "arc-tsud",
-        "sab-syd"
+        "sab-syd",
+        "arc-sayyad",
+        "mand-saida"
       ]
     },
     {
@@ -243,7 +246,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-metsudta"
+            "arc-metsudta",
+            "uga-msd",
+            "ar-masad",
+            "arc-mesada"
           ]
         },
         {
@@ -264,7 +270,8 @@
           ],
           "cognate_ids": [
             "ar-sayd",
-            "arc-metsudta"
+            "arc-metsudta",
+            "arc-mesada-net"
           ]
         }
       ],
@@ -297,7 +304,12 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "uga-msd",
+        "ar-masad",
+        "arc-mesada"
+      ]
     },
     {
       "word_id": 9,
@@ -320,7 +332,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-metsudta"
+            "arc-metsudta",
+            "arc-mesada-net"
           ]
         },
         {
@@ -506,6 +519,102 @@
           "source": "oracc",
           "locator": "armep x000126980, ṣayyādu [vagrant] N",
           "note": "meanings “hunter; vagrant” (×9)."
+        }
+      ]
+    },
+    {
+      "id": "uga-msd",
+      "lang": "uga",
+      "form": "𐎎𐎕𐎄",
+      "translit": "mṣd",
+      "gloss": "fortress, inaccessible place (?), or hunting place (?)",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The meaning is doubtful in the one text. A second mṣd (1.114:1, 7) is a banquet, or prey and game.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 192, §93 Glossary, mṣd, KTU 1.100:58 (read from the page image)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "ar-masad",
+      "lang": "ar",
+      "form": "مَصَادٌ",
+      "translit": "maṣād",
+      "gloss": "the top of a mountain, a high hill; a place of refuge",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The Arabic scholars differ over whether the m belongs to the root or is a prefix; only if it is a prefix can the word go with צוד.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2719, art. مصد, مَصْدٌ (n38647) and مَصَادٌ (n38650); Book I, p. 1753, art. صيد, مَصَادٌ (n25324)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mesada",
+      "lang": "arc",
+      "form": "מְצָדָא",
+      "translit": "məṣāḏā",
+      "gloss": "Jewish Aramaic: fort, stronghold",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְצָדָא II, M02269, citing Targ. I Sam. XXII, 4–5"
+        }
+      ]
+    },
+    {
+      "id": "arc-mesada-net",
+      "lang": "arc",
+      "form": "מְצָדָא",
+      "translit": "məṣāḏā",
+      "gloss": "Jewish Aramaic: net, trap",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְצָדָא I, M02268, citing Targ. Jer. XLVIII, 43; Targ. Koh. VII, 26"
+        }
+      ]
+    },
+    {
+      "id": "arc-sayyad",
+      "lang": "arc",
+      "form": "צַיָּיד",
+      "translit": "ṣayyāḏ",
+      "gloss": "Jewish Aramaic: fowler, fisher",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צַיָּיד, R00335, citing Targ. Jer. XVI, 16; Gen. R. s. 79"
+        }
+      ]
+    },
+    {
+      "id": "mand-saida",
+      "lang": "arc",
+      "form": "ࡑࡀࡉࡃࡀ",
+      "translit": "ṣaida",
+      "gloss": "Mandaic: fisherman, hunter; also the hunted prey",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 387, ṣaida (read from the page image)"
         }
       ]
     }
