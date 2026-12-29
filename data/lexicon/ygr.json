@@ -3,9 +3,9 @@
   "root": "יגר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "heap, afraid",
-  "summary": "The first element of Laban’s Aramaic name for the heap of stones. Jacob gives it a Hebrew name that likewise calls it a heap of witness.",
+  "updated": "2026-12-29",
+  "gloss": "heap of stones; dread, be afraid",
+  "summary": "Two meanings stand here which nothing joins, though their sounds agree.\n\nThe Aramaic noun is a heap of stones. Laban names the heap יְגַר שָׂהֲדוּתָא, “heap of witness”, and Jacob says the same in Hebrew, גַּלְעֵד (Gen 31:47). It is an old word: Sabaic has it for a mound over a tomb, Geʿez for a hill or heap of rubble, and Syriac for a heap of stones.\n\nThe Hebrew verb is to dread something that threatens: Yahweh's anger (Deu 9:19), the diseases of Egypt (Deu 28:60), the evil that Job feared and that came on him (Job 3:25). Only Arabic, wajira “fear”, has a match for it.",
   "words": [
     {
       "word_id": 0,
@@ -17,7 +17,7 @@
         {
           "id": "heap",
           "gloss": "heap",
-          "definition": "The first element of Laban’s Aramaic name for the heap of stones. Jacob gives it a Hebrew name that likewise calls it a heap of witness.",
+          "definition": "A heap of stones, here one gathered as a witness between Laban and Jacob.",
           "evidence": [
             {
               "ref": "Gen.31.47",
@@ -40,19 +40,19 @@
       "word_id": 1,
       "lemma": "יָגֹר",
       "pos": "verb",
-      "gloss": "fear",
+      "gloss": "dread, fear",
       "bdb": [
         "j.ap.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "fear",
+          "gloss": "dread, fear",
           "senses": [
             {
               "id": "fear",
-              "gloss": "fear",
-              "definition": "To dread a threatened outcome. Moses feared that Yahweh’s anger would bring about Israel’s destruction.",
+              "gloss": "dread, fear",
+              "definition": "To dread a harm that threatens. Moses dreaded Yahweh's anger, which was ready to destroy Israel.",
               "evidence": [
                 {
                   "ref": "Deu.9.19",
@@ -67,7 +67,7 @@
           ]
         }
       ],
-      "summary": "The Hebrew verb expresses fear. Its connection with the Aramaic word for a heap is uncertain.",
+      "summary": "To dread what may come on one, often with מִפְּנֵי, “from the face of”. Its connection with the Aramaic word for a heap is not shown.",
       "cognate_ids": [
         "ar-wajira"
       ]
@@ -76,15 +76,16 @@
       "word_id": 2,
       "lemma": "יָגוֹר",
       "pos": "adjective",
-      "gloss": "afraid",
+      "gloss": "dreading, afraid",
+      "summary": "In the state the verb speaks of, before men who seek one's life.",
       "bdb": [
         "j.ap.ab"
       ],
       "senses": [
         {
           "id": "afraid",
-          "gloss": "afraid",
-          "definition": "In fear of someone. The king is to fall into the very hands of the people he dreads.",
+          "gloss": "afraid, dreading",
+          "definition": "Living in dread of someone. The king will be given into the hand of the very men he dreads; Ebed-melech will not.",
           "evidence": [
             {
               "ref": "Jer.22.25",
@@ -182,5 +183,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The two groups agree in sound (first w in Sabaic, Geʿez and Arabic), so they are held apart by meaning only. Geʿez wagara “throw, pelt with stones” explains the heap as stones thrown together; no bridge from there to dread was found."
 }

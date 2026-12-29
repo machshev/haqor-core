@@ -3,7 +3,7 @@
   "root": "יבל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "earth",
     "travel",
@@ -12,8 +12,8 @@
     "creation",
     "worship"
   ],
-  "gloss": "world, produce, bring",
-  "summary": "The world is both the physical earth and the home of the peoples whom Yahweh judges. The verb describes bringing gifts or leading people, and other nouns name produce and flowing water. In Genesis, מַבּוּל names the flood whose rising waters lifted Noah’s ark. Psalm 29 speaks of Yahweh enthroned over the flood.",
+  "gloss": "carry along, bring; what the land brings, produce; stream, flood; world; ram's horn, jubilee",
+  "summary": "The root is carrying along: bringing a thing or a person from one place to another. It is so in the oldest languages, Akkadian wabālu “bring, carry” and Ugaritic ybl, and in Aramaic. In Hebrew, gifts are brought and people led (Isa 18:7; 55:12), and the servant is led like a sheep to slaughter (Isa 53:7).\n\nWhat the land brings is its yield, יְבוּל and בּוּל. Akkadian biltu is likewise both a load carried and the yield of a field, and Ugaritic ybl is also “produce”. Water that runs along is the watercourse, יָבָל, יוּבַל and אוּבַל, and the great water is מַבּוּל, the flood of Noah, which “lifted” the ark (Gen 7:17). Akkadian has a noun of “carry” for a flood that sweeps a field away. No verse sets the verb beside the water words, so for them the tie rests on the Akkadian.\n\nתֵּבֵל, the world, is the earth where people live, the reverse of a wilderness (Isa 14:17). That it is named as the earth that yields is a reading of the word; no verse says it. יוֹבֵל does not fit: it is an old word for a ram, found in Phoenician and Akkadian, then the ram's horn, then the year the horn proclaims. The blemish יַבָּל is not explained either.",
   "words": [
     {
       "word_id": 0,
@@ -24,11 +24,12 @@
       ],
       "pos": "noun",
       "gloss": "world, inhabited earth",
+      "summary": "The earth as the place where people live, often beside אֶרֶץ. The king of Babylon is blamed for making it like a wilderness and pulling down its cities (Isa 14:17). It may be named as the earth that brings its yield, but no verse says so.",
       "senses": [
         {
           "id": "world-and-its-inhabitants",
           "gloss": "world and its inhabitants",
-          "definition": "Yahweh judges the world with righteousness and its peoples with equity. Psalm 24 pairs the world with those who live in it.",
+          "definition": "The earth with the people who live on it, whom Yahweh judges with righteousness.",
           "evidence": [
             {
               "ref": "Psa.9.9",
@@ -45,7 +46,7 @@
         {
           "id": "world-as-a-physical",
           "gloss": "world as a physical expanse",
-          "definition": "At Yahweh’s rebuke the foundations of the world appear. The witness of the heavens reaches to the ends of the world.",
+          "definition": "The earth as a whole, with its foundations and its ends.",
           "evidence": [
             {
               "ref": "Psa.18.16",
@@ -88,15 +89,16 @@
         "j.ah.aa"
       ],
       "pos": "verb",
-      "gloss": "lead, bring",
+      "gloss": "bring, lead along",
+      "summary": "To take along to a place: a gift, a people, a man to his grave.",
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "conduct or convey",
+          "gloss": "bring, lead along",
           "senses": [
             {
-              "gloss": "conduct or convey",
-              "definition": "Yahweh promises to lead the returning people beside water. Worshippers from beyond the rivers of Cush will bring an offering.",
+              "gloss": "bring, lead along",
+              "definition": "To take a gift or a person along to a place. Yahweh leads the returning people to streams of water, and his worshippers from beyond the rivers of Cush bring his offering.",
               "evidence": [
                 {
                   "ref": "Jer.31.9",
@@ -112,12 +114,12 @@
         },
         {
           "stem": "hophal",
-          "gloss": "be led or brought",
+          "gloss": "be brought, be led",
           "senses": [
             {
               "id": "be-led-or-brought",
               "gloss": "be led or brought",
-              "definition": "The servant is led like a sheep to slaughter. Tribute is brought to Yahweh.",
+              "definition": "To be taken along by another: the servant like a sheep to slaughter, the returning people in peace, tribute to Yahweh.",
               "evidence": [
                 {
                   "ref": "Isa.53.7",
@@ -150,11 +152,12 @@
       ],
       "pos": "noun",
       "gloss": "produce of the land",
+      "summary": "What the land brings in, the harvest.",
       "senses": [
         {
           "id": "produce-of-the-land",
           "gloss": "produce of the land",
-          "definition": "The land yields its produce when rain comes in season. The psalm celebrates the earth giving its increase.",
+          "definition": "What the land brings when the rain comes in season: its crops, the sign of God's blessing.",
           "evidence": [
             {
               "ref": "Lev.26.4",
@@ -181,11 +184,12 @@
       ],
       "pos": "noun",
       "gloss": "produce, growth",
+      "summary": "The shorter word for what the ground brings: food for beasts, and wood from a tree.",
       "senses": [
         {
           "id": "produce-growth",
           "gloss": "produce, growth",
-          "definition": "The hills supply food for the great beast. Isaiah speaks of the product of a tree from which a person fashions an image.",
+          "definition": "What the ground brings: the food the hills give the great beast, and the wood of a tree.",
           "evidence": [
             {
               "ref": "Job.40.20",
@@ -211,11 +215,12 @@
       ],
       "pos": "noun",
       "gloss": "watercourse",
+      "summary": "The bed along which water runs.",
       "senses": [
         {
           "id": "watercourse",
           "gloss": "watercourse",
-          "definition": "Isaiah pictures water running on the mountains and willows growing beside watercourses.",
+          "definition": "The bed or channel along which water runs. Isaiah sees such waters on every high mountain, and willows growing beside them.",
           "evidence": [
             {
               "ref": "Isa.30.25",
@@ -242,11 +247,12 @@
       ],
       "pos": "noun",
       "gloss": "stream",
+      "summary": "Running water, beside which a tree sends out its roots.",
       "senses": [
         {
           "id": "stream",
           "gloss": "stream",
-          "definition": "The person trusting in Yahweh is compared with a tree that sends its roots toward a stream.",
+          "definition": "Running water that does not fail. The one who trusts in Yahweh is like a tree sending its roots out to it.",
           "evidence": [
             {
               "ref": "Jer.17.8",
@@ -300,11 +306,12 @@
       ],
       "pos": "noun",
       "gloss": "ram’s horn, jubilee",
+      "summary": "First a ram, as in Phoenician and Akkadian; so the ram's horn (קֶרֶן הַיּוֹבֵל, Jos 6:5); and so the year that a horn proclaims. How the ram's name goes with carrying is not shown.",
       "senses": [
         {
           "id": "ram-s-horn",
           "gloss": "ram’s horn",
-          "definition": "A long horn blast signals when the people may approach the mountain. The priests at Jericho carry trumpets described as rams’ horns.",
+          "definition": "The horn of a ram, or its sound. Its long blast tells the people when they may come up to the mountain, and the seven priests at Jericho carry trumpets of this kind.",
           "evidence": [
             {
               "ref": "Exo.19.13",
@@ -324,7 +331,7 @@
         {
           "id": "jubilee-year",
           "gloss": "jubilee year",
-          "definition": "A trumpet sounds to proclaim liberty in the fiftieth year. People return to their hereditary property, and the land rests.",
+          "definition": "The fiftieth year, proclaimed by the blowing of a horn: liberty is announced, each returns to his own land and family, and the land rests.",
           "evidence": [
             {
               "ref": "Lev.25.9",
@@ -345,6 +352,7 @@
       ],
       "pos": "adjective",
       "gloss": "having a growth or sore",
+      "summary": "A blemish that bars an animal from the altar. Its tie to the root is not shown.",
       "senses": [
         {
           "id": "having-a-growth-or",
@@ -413,7 +421,7 @@
             {
               "id": "take-or-conduct",
               "gloss": "take or conduct",
-              "definition": "Those who arrested Jesus lead him to the high priest. A Roman officer has a young man brought to the commander.",
+              "definition": "To take a person along to someone. Those who arrested Jesus take him to the high priest, and an officer has a young man taken to the commander.",
               "evidence": [
                 {
                   "ref": "Mat.26.57",
@@ -432,8 +440,8 @@
           "senses": [
             {
               "id": "be-brought-down-or",
-              "gloss": "be brought down or transmitted",
-              "definition": "Stephen describes the tent of testimony passing to the generation that entered the land with Joshua.",
+              "gloss": "be carried on, handed down",
+              "definition": "To be carried along from one time to the next: the tent of testimony, brought into the land with Joshua, was carried on until the days of David.",
               "evidence": [
                 {
                   "ref": "Act.7.45",
@@ -457,11 +465,12 @@
       "lemma": "יוּבָּלָא",
       "pos": "noun",
       "gloss": "course, succession",
+      "summary": "The course along which something runs on.",
       "senses": [
         {
           "id": "course-succession",
           "gloss": "course, succession",
-          "definition": "James pictures the tongue setting the course of life on fire.",
+          "definition": "The run of a thing as it goes on: the tongue sets on fire the course of our generations, which run on like wheels.",
           "evidence": [
             {
               "ref": "Jas.3.6",
@@ -480,11 +489,12 @@
       "lemma": "מוֹבָּלָא",
       "pos": "noun",
       "gloss": "burden, cargo",
+      "summary": "What is carried.",
       "senses": [
         {
           "id": "burden-cargo",
           "gloss": "burden, cargo",
-          "definition": "Jesus calls his burden light. The merchants in Revelation lose the market for their cargo.",
+          "definition": "A load that is carried. Jesus calls his light; in Revelation it is the merchants' cargo.",
           "evidence": [
             {
               "ref": "Mat.11.30",
@@ -513,11 +523,12 @@
       ],
       "gender": "m",
       "gloss": "flood",
+      "summary": "The word for Noah's flood, and Psa 29:10. It is read as the water that runs and carries off, as an Akkadian noun of “carry” is used of a flood that ruins a field. The Hebrew shows the carrying only in the scene, where the waters lift the ark.",
       "lemma": "מַבּוּל",
       "pos": "noun",
       "senses": [
         {
-          "definition": "An inundation in which rising waters cover the land.",
+          "definition": "The great flood of Noah's days: water over the whole earth, rising until it lifted the ark, and destroying all flesh.",
           "evidence": [
             {
               "note": "In מֵי הַמַּבּוּל, “the waters of the flood,” הַמַּבּוּל identifies the flood whose waters drove Noah and his family into the ark.",
@@ -851,5 +862,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The imagery of a productive world suggests a link between world and yield, but the psalms establish the meaning without relying on that derivation. The horn, jubilee and animal blemish have their own scriptural settings.\n\nAdded 2026-11-21: מַבּוּל, from its former one-word entry. Filed under יבל 'flow, carry', with יָבָל and יוּבַל 'stream' (Isa 30:25, Jer 17:8): מַבּוּל is read as *mawbūl, the 'flowing'. Derivations from נבל or a loan from Akkadian have also been proposed.\n\nIts former note: Drafted for Psalms 21–30.\n\nCognates (2026-12-03): Ugaritic ybl “carry” and “produce”, Akkadian biltu “load, yield”; for יוֹבֵל the ram, Phoenician ybl and Akkadian yābilu “ram”, so “ram's horn” is the first sense and the jubilee is named from the horn. Arabic وبل “heavy rain” is a possible match for the water words and מַבּוּל."
+  "note": "The imagery of a productive world suggests a link between world and yield, but the psalms establish the meaning without relying on that derivation. The horn, jubilee and animal blemish have their own scriptural settings.\n\nAdded 2026-11-21: מַבּוּל, from its former one-word entry. Filed under יבל 'flow, carry', with יָבָל and יוּבַל 'stream' (Isa 30:25, Jer 17:8): מַבּוּל is read as *mawbūl, the 'flowing'. Derivations from נבל or a loan from Akkadian have also been proposed.\n\nIts former note: Drafted for Psalms 21–30.\n\nCognates (2026-12-03): Ugaritic ybl “carry” and “produce”, Akkadian biltu “load, yield”; for יוֹבֵל the ram, Phoenician ybl and Akkadian yābilu “ram”, so “ram's horn” is the first sense and the jubilee is named from the horn. Arabic وبل “heavy rain” is a possible match for the water words and מַבּוּל.\n\nRoot idea (2026-12-29): Strong for bring/yield (Akkadian wabālu, biltu; Ugaritic ybl). The water words were taken with carrying on Akkadian biblu rather than with Arabic wabl “heavy rain”, which is only possible. תֵּבֵל as “the yielding earth” is marked as a reading. Leads to check: the ram as the one that leads the flock along (would tie יוֹבֵל to the root); יַבֶּלֶת as a running sore."
 }

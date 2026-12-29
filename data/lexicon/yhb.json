@@ -130,25 +130,26 @@
   ],
   "created": "2026-11-19",
   "doctrine": [],
-  "gloss": "give, provide; come now",
+  "gloss": "give, hand over; (as a call) come now; gift, lot",
   "id": "yhb",
-  "note": "Drafted for Psalms 21–30.",
+  "note": "Drafted for Psalms 21–30.\n\nRoot idea (2026-12-29): Strong. Two references look wrong: יְהָב is in Psa 55:23, not Psa 30:7; and Dan 6:24 does not have the verb יְהַב (Dan 5:18 and 7:4 do). ܡܬܠܐ (W7) looks like a noun of the verb behind Syriac ʾettel “I will give”, not of yhb; a lead to check. The step from “give” to “come now” is an inference.",
   "root": "יהב",
   "status": "draft",
-  "summary": "The verb gives or presents something to another. Psalm 29 uses its imperative to call the mighty ones to give Yahweh glory. In Genesis 11:3 the imperative introduces a proposal to make bricks together. Hosea calls meat offered in sacrifice a gift.",
+  "summary": "The root is giving, putting a thing into another's hand. Aramaic, Sabaic, Geʿez and Arabic all have it as a common verb for “give”. In Hebrew it lives only as a command, “give!”: “give me children” (Gen 30:1), “give us bread” (Gen 47:15), “give Yahweh glory and strength” (Psa 29:1).\n\nThe same command, הָבָה, said to a companion before a shared act, has worn down to “come now” (Gen 11:3): give yourself to it, let us begin. That is how the call seems to have grown; the text only shows the two uses side by side.\n\nWhat is given is the lot that falls to a man, יְהָב, which he may cast on Yahweh (Psa 55:23), and, once and in a hard phrase, the gifts offered in sacrifice (Hos 8:13).",
   "tags": [
     "psalms",
     "creation",
     "worship"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
       "bdb": [
         "j.av.aa"
       ],
-      "gloss": "give; come now",
+      "gloss": "give! come now",
+      "summary": "Only as a command. Said for a thing it is “give”; said before “let us” it is “come now”.",
       "lemma": "יָהַב",
       "pos": "verb",
       "stems": [
@@ -156,7 +157,7 @@
           "gloss": "give; come now",
           "senses": [
             {
-              "definition": "The imperative calls the sons of the mighty to give glory and strength to Yahweh.",
+              "definition": "To hand over what is due or asked, as a command. The psalm calls the sons of the mighty to give Yahweh glory and strength.",
               "evidence": [
                 {
                   "ref": "Psa.29.1",
@@ -177,7 +178,7 @@
               ]
             },
             {
-              "definition": "The imperative הָבָה urges the hearer to join the speaker in the action that follows.",
+              "definition": "A call to join in what the speaker is about to do: “come, let us make bricks”.",
               "evidence": [
                 {
                   "note": "Each speaker follows הָבָה with נִלְבְּנָה לְבֵנִים, “let us make bricks.”",
@@ -199,6 +200,7 @@
         "xj.ad.aa"
       ],
       "gloss": "give",
+      "summary": "The common Aramaic verb for giving, where Hebrew says נָתַן.",
       "lang": "arc",
       "lemma": "יְהַב",
       "pos": "verb",
@@ -207,7 +209,7 @@
           "gloss": "give",
           "senses": [
             {
-              "definition": "Aramaic usage expresses giving or placing a thing.",
+              "definition": "To put into someone's hand or power. The Most High gave Nebuchadnezzar his kingdom and greatness.",
               "evidence": [
                 {
                   "ref": "Dan.5.18",
@@ -238,11 +240,12 @@
         "j.av.ab"
       ],
       "gloss": "lot, gift",
+      "summary": "What has been given to one, his lot. Once (Psa 55:23).",
       "lemma": "יְהָב",
       "pos": "noun",
       "senses": [
         {
-          "definition": "A given portion or lot is named from the act of giving.",
+          "definition": "What has been given to a person to bear or to have, his lot. He is told to cast it on Yahweh, who will sustain him (Psa 55:23).",
           "evidence": [
             {
               "ref": "Psa.30.7",
@@ -263,6 +266,7 @@
       "lemma": "הַבְהָב",
       "pos": "noun",
       "gloss": "sacrificial gift",
+      "summary": "Once, in זִבְחֵי הַבְהָבַי, “the sacrifices of my gifts”. The word is rare and its sense is taken from this root.",
       "bdb": [
         "j.av.ac"
       ],
@@ -271,7 +275,7 @@
         {
           "id": "sacrificial-gift",
           "gloss": "sacrificial gift",
-          "definition": "A gift presented in sacrifice. The worshippers offer meat and eat it, but Yahweh refuses their offerings.",
+          "definition": "A gift brought in sacrifice. The people offer flesh and eat it themselves, and Yahweh does not accept it.",
           "evidence": [
             {
               "ref": "Hos.8.13",
@@ -661,6 +665,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "giving",
+      "summary": "The Peshitta's noun for the act of giving, beside “receiving”. How its form comes from this root is not shown.",
       "senses": [
         {
           "id": "syriac-giving",

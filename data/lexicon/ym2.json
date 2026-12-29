@@ -3,9 +3,9 @@
   "root": "ימא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "swear, oath",
-  "summary": "An oath binds a person’s words. The verb can also place someone else under oath to answer.",
+  "updated": "2026-12-29",
+  "gloss": "swear, bind by oath; oath",
+  "summary": "The root is swearing, binding a person to his word by an oath. It is old: Akkadian has wamāʾu “swear” and māmītu, which is both the oath and the curse that goes with it. The peal is to bind oneself, the aphel to bind another, to put him under oath to answer, as the high priest does with Jesus (Mat 26:63). How firmly the oath holds is seen in Herod, who is grieved, yet acts because of his oaths (Mat 14:7–9).",
   "words": [
     {
       "word_id": 0,
@@ -14,6 +14,7 @@
       "pos": "verb",
       "sedra_root": 823,
       "gloss": "swear, adjure",
+      "summary": "To bind by oath: oneself in the peal, another in the aphel.",
       "stems": [
         {
           "stem": "peal",
@@ -22,7 +23,7 @@
             {
               "id": "syriac-swear",
               "gloss": "swear",
-              "definition": "To bind one's words with an oath.",
+              "definition": "To bind oneself to one's word with an oath, by heaven or by any other thing. Jesus tells his hearers not to swear at all.",
               "evidence": [
                 {
                   "ref": "Mat.5.34",
@@ -72,12 +73,12 @@
         },
         {
           "stem": "aphel",
-          "gloss": "adjure",
+          "gloss": "put under oath, adjure",
           "senses": [
             {
               "id": "syriac-adjure",
-              "gloss": "adjure",
-              "definition": "To call upon another to answer under oath.",
+              "gloss": "adjure, put under oath",
+              "definition": "To bind another by oath to speak the truth. The high priest does so to Jesus, by the living God.",
               "evidence": [
                 {
                   "ref": "Mat.26.63",
@@ -100,11 +101,12 @@
       "pos": "noun",
       "sedra_root": 823,
       "gloss": "oath",
+      "summary": "The word that binds.",
       "senses": [
         {
           "id": "syriac-oath",
           "gloss": "oath",
-          "definition": "A solemn pledge by which a person binds their word.",
+          "definition": "The solemn word by which a person binds himself. It is to be kept; Herod's holds him to what he had promised.",
           "evidence": [
             {
               "ref": "Mat.5.33",
@@ -271,5 +273,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): A single plain meaning in every branch, with Akkadian the oldest. No more concrete act behind “swear” is shown."
 }

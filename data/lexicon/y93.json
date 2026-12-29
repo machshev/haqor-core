@@ -3,15 +3,16 @@
   "root": "יצע",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "couch",
-  "summary": "יצע denotes a couch or bed.",
+  "updated": "2026-12-29",
+  "gloss": "spread out, lay down as bedding; bed, couch; a storey laid along a wall",
+  "summary": "The root is spreading something out to lie on. One spreads sackcloth and ashes under him in a fast (Isa 58:5; Est 4:3), maggots are spread as a bed under the king of Babylon (Isa 14:11), and the psalmist would find Yahweh there even if he spread his bed in the grave (Psa 139:8). The nouns are what is spread: יָצוּעַ and מַצָּע, a bed or couch. Akkadian has a verb “spread out” that fits the meaning, though its last letter is lost and the match cannot be made certain.\n\nיָצִיעַ is a building word, the storeys set against the walls of Solomon's temple (1Ki 6:5–6, 10). That a storey is so named because it is laid out along the wall is a reading of the word; the text does not say it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "יָצוּעַ",
       "pos": "noun",
-      "gloss": "couch",
+      "gloss": "bed, couch",
+      "summary": "What is spread out to lie on.",
       "bdb": [
         "j.ct.ab"
       ],
@@ -19,7 +20,7 @@
         {
           "id": "couch",
           "gloss": "couch",
-          "definition": "A bed or resting place.",
+          "definition": "The bed spread for the night, on which the psalmist lies awake and remembers God.",
           "evidence": [
             {
               "ref": "Psa.63.7",
@@ -33,15 +34,16 @@
       "word_id": 1,
       "lemma": "יָצִיעַ",
       "pos": "noun",
-      "gloss": "floor, bed",
+      "gloss": "side storey, floor",
+      "summary": "In the account of the temple, the low storeys built round the outside of the house against its walls (1Ki 6:5–6, 10). How a building word comes from spreading is not said.",
       "bdb": [
         "j.ct.ac"
       ],
       "senses": [
         {
           "id": "floor-bed",
-          "gloss": "floor, bed",
-          "definition": "A flat surface or couch.",
+          "gloss": "storey, floor",
+          "definition": "A storey or floor laid along the outside wall of the temple, one of three, one above another (1Ki 6:5–6, 10).",
           "evidence": [
             {
               "ref": "Amo.6.4",
@@ -58,19 +60,19 @@
       "word_id": 2,
       "lemma": "יָצַע",
       "pos": "verb",
-      "gloss": "lay, spread",
+      "gloss": "spread out, make a bed",
       "bdb": [
         "j.ct.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "lay, spread",
+          "gloss": "spread out, make a bed",
           "senses": [
             {
               "id": "lay-spread",
-              "gloss": "lay, spread",
-              "definition": "Lay out or spread a bed.",
+              "gloss": "spread out, make one's bed",
+              "definition": "To spread out bedding and lie down on it. The psalmist speaks of making his bed in the grave, and says that Yahweh is there.",
               "evidence": [
                 {
                   "ref": "Psa.139.8",
@@ -91,7 +93,8 @@
       "word_id": 3,
       "lemma": "מַצָּע",
       "pos": "noun",
-      "gloss": "bed",
+      "gloss": "bed, bedding",
+      "summary": "What is spread to lie on. Isaiah's proverb has one too short to stretch out on (Isa 28:20).",
       "bdb": [
         "j.ct.ad"
       ],
@@ -99,7 +102,7 @@
         {
           "id": "bed",
           "gloss": "bed",
-          "definition": "A bed or couch.",
+          "definition": "The bed or bedding a man lies on. Whoever touches the bed of a man with a discharge must wash his clothes and bathe.",
           "evidence": [
             {
               "ref": "Lev.15.5",
@@ -114,7 +117,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 63 coverage.",
+  "note": "Drafted for Psalm 63 coverage.\n\nRoot idea (2026-12-29): The verse cited for יָצִיעַ (Amo 6:4) does not have the word: it reads מִטּוֹת and עַרְשׂוֹתָם. The word stands in 1Ki 6:5, 6, 10, and the sense was reworded to those verses; the reference should be changed. Lev 15:5, cited for מַצָּע, has מִשְׁכָּב; מַצָּע is in Isa 28:20. Psa 139:8 has the hiphil form אַצִּיעָה, though the entry lists it as qal. Arabic waḍaʿa “put down” was not followed: it says nothing of spreading.",
   "cognates": [
     {
       "id": "arc-m02343",
