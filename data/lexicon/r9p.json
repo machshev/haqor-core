@@ -3,14 +3,15 @@
   "root": "רצפ",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "hot stone, pavement, inlay",
-  "summary": "A heated stone or ember used for baking. Elijah finds a cake baked on such stones beside his head. The noun רִצְפָּה names the pavement on which Israel bowed at the dedication of the temple.",
+  "gloss": "fit stones close together: pavement, inlay; (probably a second root) a heated stone for baking",
+  "summary": "Two older roots seem to share this spelling, told apart by the Arabic sound behind צ.\n\nThe first is fitting pieces close together, above all stones. מַרְצֶפֶת and רִצְפָּה are the pavement so laid, under the bronze sea (2Ki 16:17) and in the temple court where Israel bowed (2Ch 7:3); the verb is said of the inside of Solomon’s litter, fitted or inlaid with love (Sng 3:10); and the Peshitta names the place of Pilate’s judgment seat “the Pavement of stones” (Jhn 19:13). Akkadian raṣāpu is “build, erect”, and Aramaic rəṣaf is “join”.\n\nThe second is the stone heated for baking, on which Elijah’s cake was baked (1Ki 19:6); Arabic raḍf, heated stones, has a different sound from raṣafa, “join stones together”. Both have to do with stones, but nothing in scripture draws the pavement from the hearth.",
   "words": [
     {
       "word_id": 0,
       "lemma": "רֶצֶף",
       "pos": "noun",
-      "gloss": "hot stone",
+      "gloss": "hot stone (for baking)",
+      "summary": "By Arabic raḍf, heated stones, this is probably another root than the pavement. The glowing coal the seraph takes from the altar with tongs is רִצְפָּה (Isa 6:6), spelled like the pavement but in meaning closer to this word.",
       "bdb": [
         "t.ei.ab"
       ],
@@ -37,6 +38,7 @@
       "lemma": "מַרְצֶפֶת",
       "pos": "noun",
       "gloss": "pavement",
+      "summary": "A surface of stones laid close together.",
       "bdb": [
         "t.eh.ac"
       ],
@@ -45,7 +47,7 @@
         {
           "id": "pavement",
           "gloss": "pavement",
-          "definition": "A paved surface. Ahaz set the bronze sea on a pavement of stone after removing its supporting oxen.",
+          "definition": "A surface of stones laid close together. Ahaz set the bronze sea on a pavement of stone after removing its supporting oxen.",
           "evidence": [
             {
               "ref": "2Ki.16.17",
@@ -63,6 +65,7 @@
       "lemma": "רִצְפָּה",
       "pos": "noun",
       "gloss": "pavement",
+      "summary": "A floor of stones laid close together; in Est 1:6 of coloured and costly stones.",
       "bdb": [
         "t.eh.ab"
       ],
@@ -71,7 +74,7 @@
         {
           "id": "paved-floor",
           "gloss": "pavement",
-          "definition": "A laid floor or paved surface. When fire descended on the temple, the people bowed with their faces to the pavement.",
+          "definition": "A floor of stones laid close together. When fire descended on the temple, the people bowed with their faces to the pavement.",
           "evidence": [
             {
               "ref": "2Ch.7.3",
@@ -88,19 +91,19 @@
       "word_id": 3,
       "lemma": "רָצַף",
       "pos": "verb",
-      "gloss": "inlay",
+      "gloss": "fit together, inlay",
       "bdb": [
         "t.eh.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "inlay",
+          "gloss": "fit together, inlay",
           "senses": [
             {
               "id": "inlay",
               "gloss": "inlay",
-              "definition": "To fit material into a surface. The interior of Solomon's conveyance is pictured as inlaid with love by the daughters of Jerusalem.",
+              "definition": "To fit pieces closely together over a surface. The inside of Solomon’s litter is pictured as inlaid with love by the daughters of Jerusalem.",
               "evidence": [
                 {
                   "ref": "Sng.3.10",
@@ -126,7 +129,7 @@
         {
           "id": "syriac-pavement",
           "gloss": "pavement",
-          "definition": "A paved surface. Stone Pavement names the place where Pilate sits in judgment.",
+          "definition": "A surface paved with stones. “Pavement of stones” is the name of the place where Pilate sits in judgment.",
           "evidence": [
             {
               "ref": "Jhn.19.13",
@@ -210,5 +213,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29",
+  "note": "Root idea (2026-12-29): the split rests on the Arabic pair raḍf (ṣ́) and raṣafa (ṣ), so on Arabic for the sounds; the fitting together rests on Akkadian and Aramaic. ORIG is not set; an editor may wish to add it. Isa 6:6 רִצְפָּה ‘glowing coal’ has no sense of its own in the entry and should have one, probably with רֶצֶף."
 }

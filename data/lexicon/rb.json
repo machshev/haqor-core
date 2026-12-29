@@ -3,9 +3,9 @@
   "root": "רב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "steward, teacher, ten thousand, uproar",
-  "summary": "Matthew uses these forms for a household manager, a teacher addressed as rabbi, a unit of ten thousand, and a public uproar. The connection among all four uses is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "great, chief: steward, high priest, rabbi; a great number, ten thousand; (apart) uproar, outcry",
+  "summary": "The root is being great, in rank or in number. In rank, the great one is the head or master: Ugaritic rb is “chief”, Phoenician rb “master; chief, head of a group”, and Akkadian rab bīti, “head of the household”, is the Peshitta’s steward word for word (Mat 20:8). So too the high priest is the chief of the priests (Heb 4:15), and רַבִּי and רַבֻּולִי address a teacher as “my master” (Mat 23:8; Jhn 20:16). In number, the great count is the ten thousand (Mat 18:24), as Ugaritic rbt is.\n\nThe uproar before Pilate (Mat 27:24) and the verb of outcry (Act 24:9) are not shown to belong here. The one cognate offered, Arabic rāba “disquiet”, is of another root and only possible.",
   "words": [
     {
       "word_id": 0,
@@ -14,11 +14,12 @@
       "pos": "noun",
       "sedra_root": 1722,
       "gloss": "steward",
+      "summary": "Literally “the great one of the house”, its head under the owner; Akkadian rab bīti is the same title.",
       "senses": [
         {
           "id": "syriac-steward",
           "gloss": "steward",
-          "definition": "The manager to whom the vineyard owner entrusts payment of the workers.",
+          "definition": "The head of a household under its owner, who manages it for him. The vineyard owner entrusts him with paying the workers.",
           "evidence": [
             {
               "ref": "Mat.20.8",
@@ -40,6 +41,7 @@
       "pos": "noun",
       "sedra_root": 1722,
       "gloss": "ten thousand",
+      "summary": "The great number, as Ugaritic rbt “ten thousand” is.",
       "senses": [
         {
           "id": "syriac-ten-thousand",
@@ -68,11 +70,12 @@
       "pos": "noun",
       "sedra_root": 1722,
       "gloss": "rabbi, teacher",
+      "summary": "“My great one”, that is my master, said to a teacher. Jesus sets it against “one is your master” (Mat 23:8).",
       "senses": [
         {
           "id": "syriac-rabbi-teacher",
           "gloss": "rabbi, teacher",
-          "definition": "A title used in addressing a teacher.",
+          "definition": "“My master”, a title of respect used in addressing a teacher.",
           "evidence": [
             {
               "ref": "Mat.8.19",
@@ -111,6 +114,7 @@
       "pos": "noun",
       "sedra_root": 1739,
       "gloss": "uproar",
+      "summary": "How it goes with greatness is not shown; it may be another root.",
       "senses": [
         {
           "id": "syriac-uproar",
@@ -135,11 +139,12 @@
       "pos": "noun",
       "sedra_root": 1722,
       "gloss": "my teacher",
+      "summary": "A fuller form of “my master”, which John explains as “Teacher”.",
       "senses": [
         {
           "id": "syriac-my-teacher",
           "gloss": "my teacher",
-          "definition": "Mary’s address to Jesus when she recognizes him. John explains the address as “Teacher.”",
+          "definition": "“My master”, Mary’s address to Jesus when she recognizes him. John explains it as “Teacher.”",
           "evidence": [
             {
               "ref": "Jhn.20.16",
@@ -162,6 +167,7 @@
       "pos": "verb",
       "sedra_root": 1739,
       "gloss": "raise an outcry",
+      "summary": "The verb beside רַובָּא “uproar”; its tie to greatness is not shown.",
       "stems": [
         {
           "stem": "aphel",
@@ -381,5 +387,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): greatness rests on Ugaritic, Phoenician and Akkadian, for rank and number both. Uproar and outcry (ܪܘܒܐ, ܐܪܝܒ) left apart; they look like a middle-w or middle-y root and might be moved, perhaps compared with the entry ריב. The great-and-many words are in רבב."
 }

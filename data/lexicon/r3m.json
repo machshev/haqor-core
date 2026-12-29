@@ -3,13 +3,13 @@
   "root": "רעמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "weather",
     "sound"
   ],
-  "gloss": "roar, thunder",
-  "summary": "The Hebrew verb can take the sea or Yahweh as its subject. In Psalm 18 the following clause identifies the thunder from heaven with the voice of the Most High.",
+  "gloss": "roar with a deep rolling sound, thunder; (apart) a horse’s mane; a complaint",
+  "summary": "The root is a deep, rolling roar. The sea makes it (Psa 96:11), and so does Yahweh from heaven, where the next words call it the voice of the Most High (Psa 18:14); the noun is thunder, set against the faint whisper men hear of him (Job 26:14). Ge'ez raʿām is likewise both “thunder” and “a thundering voice, loud noise”, and Aramaic, Syriac and Mandaic have the same word for thunder.\n\nTwo words are not clearly joined to it. רַעְמָה clothes the warhorse’s neck (Job 39:19); the same poem has the horse scent from far off the thunder (רַעַם) of the captains (Job 39:25), but what thunder has to do with its neck is not said. The Peshitta’s word for a complaint (Col 3:13) goes with an Aramaic verb “murmur”. It could be a low rumbling of the voice, but an Arabic verb of anger with another sound behind ע suggests it may be a second root.",
   "words": [
     {
       "word_id": 0,
@@ -27,7 +27,7 @@
             {
               "id": "roar",
               "gloss": "roar",
-              "definition": "The sea is called to roar along with the fullness of the world in a song of praise.",
+              "definition": "To give out a deep, loud, rolling sound: of the sea and all that fills it, called on to roar in praise of Yahweh.",
               "evidence": [
                 {
                   "ref": "Psa.96.11",
@@ -47,7 +47,7 @@
             {
               "id": "thunder",
               "gloss": "thunder",
-              "definition": "Yahweh thunders from heaven as David describes his rescue. Job likewise speaks of God thundering with his voice.",
+              "definition": "To make thunder sound: Yahweh thunders from heaven as David describes his rescue, and the thunder is his voice. Job likewise speaks of God thundering with his voice.",
               "evidence": [
                 {
                   "ref": "Psa.18.14",
@@ -84,7 +84,7 @@
         {
           "id": "thunder-thunderous-sound",
           "gloss": "thunder, thunderous sound",
-          "definition": "The psalmist recalls the sound of Yahweh’s thunder in the whirlwind. Job contrasts the faint whisper heard by people with the thunder of God’s power.",
+          "definition": "The rolling roar of the storm, heard as God’s voice and power. The psalmist recalls the sound of Yahweh’s thunder in the whirlwind, and Job contrasts the faint whisper heard by people with the thunder of God’s power.",
           "evidence": [
             {
               "ref": "Psa.77.19",
@@ -112,11 +112,12 @@
       ],
       "pos": "noun",
       "gloss": "mane or quivering neck",
+      "summary": "Once. What clothes the horse’s neck is taken as its mane from the setting. A link with thunder, by its tossing or quivering, is a guess.",
       "senses": [
         {
           "id": "mane-or-quivering-neck",
           "gloss": "mane or quivering neck",
-          "definition": "In the description of the warhorse, God asks who gave it strength and clothed its neck. The image suggests a tossing mane.",
+          "definition": "What clothes the warhorse’s neck, given with its strength by God: probably the mane. The word occurs only here, so the setting alone gives the meaning.",
           "evidence": [
             {
               "ref": "Job.39.19",
@@ -159,6 +160,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "complaint, grievance",
+      "summary": "The noun of an Aramaic verb “be rebellious, murmur”. Whether that is thunder’s low rumbling or another older root is not settled; Arabic taraġġama “become angry” has a different sound behind ע.",
       "senses": [
         {
           "id": "syriac-grievance",
@@ -273,5 +275,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Job’s description of the horse is the sole occurrence clear of the proper name Raamah. The Egyptian name Rameses has an independent origin."
+  "note": "Job’s description of the horse is the sole occurrence clear of the proper name Raamah. The Egyptian name Rameses has an independent origin.\n\nRoot idea (2026-12-29): thunder is shared by Ge'ez, Syriac, Aramaic and Mandaic; no Akkadian or Ugaritic cognate is entered. Two Hebrew uses are not in the entry and should be added: 1Sa 1:6 הַרְּעִמָהּ, Hannah provoked by her rival, which could bridge thunder and complaint, and Ezk 27:35 רָעֲמוּ פָנִים, faces that quake or are troubled. Job 39:25 רַעַם is also uncited."
 }
