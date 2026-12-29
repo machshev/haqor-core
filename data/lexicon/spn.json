@@ -3,27 +3,28 @@
   "root": "ספנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "cover, reserve, hide",
-  "summary": "What is covered can be set aside for someone or concealed from sight. Both spellings occur in Moses’ blessings.",
+  "updated": "2026-12-29",
+  "gloss": "cover over: roof, panel with wood; ceiling; hide; reserve; ship",
+  "summary": "To cover over. The builders cover the temple with beams and boards of cedar, and Solomon’s hall is covered with cedar above (1Ki 6:9; 7:3); סִפֻּן is the ceiling, and Phoenician has its word for a ceiling from the same root. What is covered over is hidden: Moses speaks of the hidden treasures of the sand (Deu 33:19), there spelled with שׂ. What is hidden away can be kept for someone, and so the commander’s portion is “reserved” (Deu 33:21); that step is an inference, though both words stand in the same blessing.\n\nThe ship, סְפִינָה, may be named as the covered or decked vessel, for Jonah goes down into its innermost part (Jon 1:5). No verse says so, and the word may have come from another language with the thing. The Peshitta’s boat and sailor go with the ship.",
   "words": [
     {
       "word_id": 0,
       "lemma": "סָפַן",
       "pos": "verb",
-      "gloss": "reserve",
+      "gloss": "cover with timber; reserve",
+      "summary": "Of buildings it is to cover with wood, overhead or on the walls. The portion “reserved” (Deu 33:21) is taken as one covered and so kept.",
       "bdb": [
         "o.ch.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "reserve",
+          "gloss": "cover with timber; reserve",
           "senses": [
             {
               "id": "reserve",
               "gloss": "reserve",
-              "definition": "To set something aside. In the blessing of Gad the passive participle describes a commander’s portion kept for him.",
+              "definition": "To keep something back for someone. The passive participle describes the commander’s portion kept for Gad.",
               "evidence": [
                 {
                   "ref": "Deu.33.21",
@@ -37,7 +38,7 @@
             {
               "id": "cover-with-timber",
               "gloss": "cover with timber",
-              "definition": "To roof a building or panel its surfaces with wood. The temple roof and the cedar lining of the judgment hall illustrate the work.",
+              "definition": "To cover a building with wood, as a roof overhead or as panelling: the temple roof and the cedar covering of Solomon’s halls.",
               "evidence": [
                 {
                   "ref": "1Ki.6.9",
@@ -65,6 +66,7 @@
       "lemma": "שָׂפַן",
       "pos": "verb",
       "gloss": "hide away",
+      "summary": "The same verb spelled with שׂ: what the sand covers is hidden.",
       "stems": [
         {
           "stem": "qal",
@@ -73,7 +75,7 @@
             {
               "id": "hide-away",
               "gloss": "hide away",
-              "definition": "To conceal. In the blessing of Zebulun and Issachar the participle describes things hidden in the sand.",
+              "definition": "To hide by covering. The participle is used of treasures hidden in the sand.",
               "evidence": [
                 {
                   "ref": "Deu.33.19",
@@ -90,6 +92,7 @@
       "lemma": "סִפֻּן",
       "pos": "noun",
       "gloss": "ceiling",
+      "summary": "The covering overhead, from the verb “cover with timber”.",
       "bdb": [
         "o.ch.ab"
       ],
@@ -120,7 +123,7 @@
       "bdb": [
         "o.ch.ac"
       ],
-      "summary": "The relationship of the ship’s name to the verb for covering is uncertain.",
+      "summary": "It may be the covered or decked vessel, but its tie to the verb for covering is uncertain.",
       "senses": [
         {
           "id": "ship",
@@ -331,5 +334,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on 1Ki 6–7 with Phoenician mspnt. Arabic safana “pare, peel” points the other way and is not followed. Akkadian sapīnatu is marked possible and shows nothing of covering. Jer 22:14 and Hag 1:4 (panelled houses) also have the verb and are not cited. Compare 9pn צפן and 6mn טמן for hiding."
 }

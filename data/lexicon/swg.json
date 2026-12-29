@@ -3,17 +3,17 @@
   "root": "סוג",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalm-35"
   ],
-  "gloss": "turn aside",
-  "summary": "turn aside in Psalm 35",
+  "gloss": "draw back, turn back; move back; (unexplained) dross; (apart) fence in",
+  "summary": "To draw back from where one stood. The verb often goes with אָחוֹר, “backward”: David’s enemies are to be turned back (Psa 35:4), Jonathan’s bow did not draw back (2Sa 1:22), the heart has not drawn back from God (Psa 44:19), and justice is driven back (Isa 59:14). To move a neighbour’s boundary back is to take his land (Deu 19:14). שִׂיג, in Elijah’s mockery, is a going aside (1Ki 18:27). No cognate has been found for this verb, so the idea rests on the Hebrew.\n\nDross, סִיג, is what is left of silver and has to be removed (Isa 1:25; Ezk 22:18). It may be named as what falls back from the metal, but no verse says so. “Fence in” is another verb, which Aramaic also has; nothing ties it to drawing back.",
   "words": [
     {
       "word_id": 0,
       "lemma": "סוּג",
-      "gloss": "turn aside",
+      "gloss": "draw back, turn back; move back",
       "bdb": [
         "o.am.aa"
       ],
@@ -21,12 +21,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "turn back",
+          "gloss": "draw back, turn away",
           "senses": [
             {
               "id": "turn-back",
               "gloss": "turn back",
-              "definition": "The speaker disavows turning back from Yahweh. Elsewhere all have turned aside together.",
+              "definition": "To draw back from someone and leave him. The people promise not to turn back from God; the psalmist finds that all have turned away together.",
               "evidence": [
                 {
                   "ref": "Psa.80.19",
@@ -42,12 +42,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "draw back",
+          "gloss": "draw back, be turned back",
           "senses": [
             {
               "id": "draw-back",
               "gloss": "draw back",
-              "definition": "David asks that people pursuing him for harm retreat in disgrace. Saul’s sword is praised for never returning empty.",
+              "definition": "To go back from where one was pressing on, or to be made to. David asks that those who plan his harm be turned back in shame. Jonathan’s bow did not draw back from the battle.",
               "evidence": [
                 {
                   "ref": "Psa.35.4",
@@ -72,7 +72,7 @@
             {
               "id": "move-back",
               "gloss": "move back",
-              "definition": "Moving a neighbour’s boundary deprives him of inherited land.",
+              "definition": "To shift a boundary mark from its place, and so take part of a neighbour’s inherited land.",
               "evidence": [
                 {
                   "ref": "Deu.19.14",
@@ -93,7 +93,7 @@
             {
               "id": "be-driven-back",
               "gloss": "be driven back",
-              "definition": "Justice is pushed back while righteousness stands at a distance.",
+              "definition": "To be forced back from one’s place. Justice is driven back, and righteousness stands far off.",
               "evidence": [
                 {
                   "ref": "Isa.59.14",
@@ -113,11 +113,12 @@
       ],
       "pos": "noun",
       "gloss": "dross",
+      "summary": "The worthless part, separated from silver in refining. Whether it is named as what draws back from the metal is not shown.",
       "senses": [
         {
           "id": "dross",
           "gloss": "dross",
-          "definition": "Ezekiel compares the house of Israel to the dross left among metals in a furnace. The relation to drawing back is uncertain.",
+          "definition": "The worthless matter left when metal is refined in a furnace. Ezekiel compares the house of Israel to it.",
           "evidence": [
             {
               "ref": "Ezk.22.18",
@@ -140,6 +141,7 @@
       ],
       "pos": "verb",
       "gloss": "fence in",
+      "summary": "A separate verb, as Aramaic sūg “fence in” is; not from drawing back.",
       "stems": [
         {
           "stem": "pilpel",
@@ -169,6 +171,7 @@
       "lemma": "שִׂיג",
       "pos": "noun",
       "gloss": "withdrawal",
+      "summary": "Once, written with שׂ: a drawing aside, as the verb is.",
       "gender": "m",
       "senses": [
         {
@@ -217,5 +220,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage."
+  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Rests on Hebrew use alone. The old sense draw-back gave 2Sa 1:22 to Saul's sword, but the verb there is of Jonathan's bow; corrected. Isa 17:11 תְּשַׂגְשֵׂגִי is taken here as fencing in; it can also be “make grow” (שׂגא, שׂגה). Sng 7:3 סוּגָה “fenced about” is the clearer verse for the fence and is not cited."
 }

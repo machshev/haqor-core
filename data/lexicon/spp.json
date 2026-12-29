@@ -3,15 +3,16 @@
   "root": "ספפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "basin, threshold",
-  "summary": "A vessel holding the blood into which the bunch of hyssop is dipped. The sill at the foot of a doorway. The woman lies at the entrance with her hands on the threshold.",
+  "updated": "2026-12-29",
+  "gloss": "bowl, basin; (apart) threshold, stand at the threshold",
+  "summary": "Two words stand under one spelling. One is a bowl: the basin that holds the blood for the hyssop (Exo 12:22), as Akkadian sappu, Ugaritic sp and Phoenician sp are bowls. The other is the foot of a doorway, the threshold on which the woman’s hands lie (Jdg 19:27). Akkadian has a separate word for it, sippu, the door-post or frame, and Aramaic sippā is the sill or the post. No verse joins the bowl to the doorway.\n\nThe verb is made from the threshold: to stay at the sill of God’s house, on the edge of it, rather than live in the tents of the wicked (Psa 84:11).",
   "words": [
     {
       "word_id": 0,
       "lemma": "סַף",
       "pos": "noun",
       "gloss": "basin; threshold",
+      "summary": "Two meanings with nothing shown to join them. Akkadian keeps them as two words, sappu the bowl and sippu the frame of the door.",
       "bdb": [
         "o.ci.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "basin",
           "gloss": "basin",
-          "definition": "A vessel holding the blood into which the bunch of hyssop is dipped.",
+          "definition": "A bowl or basin for liquid, here holding the blood into which the bunch of hyssop is dipped.",
           "evidence": [
             {
               "ref": "Exo.12.22",
@@ -36,7 +37,7 @@
         {
           "id": "threshold",
           "gloss": "threshold",
-          "definition": "The sill at the foot of a doorway. The woman lies at the entrance with her hands on the threshold.",
+          "definition": "The sill at the foot of a doorway. The woman lies at the entrance with her hands on it.",
           "evidence": [
             {
               "ref": "Jdg.19.27",
@@ -56,6 +57,7 @@
       "lemma": "סָפַף",
       "pos": "verb",
       "gloss": "stand at the threshold",
+      "summary": "Made from סַף “threshold”: to be at the sill, no further in.",
       "bdb": [
         "o.ci.ad"
       ],
@@ -67,7 +69,7 @@
             {
               "id": "stand-at-the-threshold",
               "gloss": "stand at the threshold",
-              "definition": "To take one's place at a doorway. The singer would choose even the threshold of God's house over lodging in the tents of the wicked.",
+              "definition": "To stay at the doorway of a house. The singer would rather be at the threshold of God’s house than live in the tents of the wicked.",
               "evidence": [
                 {
                   "ref": "Psa.84.11",
@@ -175,5 +177,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: סַף is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: o.ci.ac.\n\nCognates (2026-12-28): Akkadian keeps the bowl (sappu) and the doorway (sippu) as two words, though no sound tells them apart."
+  "note": "Merged 2026-12-28: סַף is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1. BDB keys not named, their tokens being those of the key kept: o.ci.ac.\n\nCognates (2026-12-28): Akkadian keeps the bowl (sappu) and the doorway (sippu) as two words, though no sound tells them apart.\n\nRoot idea (2026-12-29): Two ideas because Akkadian separates sappu and sippu; the entry's merger of the Hebrew noun stands, since the sounds do not divide it. Weighed and left out: a sill hollowed like a bowl, which nothing shows. In Exo 12:22 some take סַף as the threshold itself; not mentioned in the text."
 }

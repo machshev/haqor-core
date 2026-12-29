@@ -3,15 +3,16 @@
   "root": "ספח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "skin eruption, self-sown growth, bloodshed, veil",
-  "summary": "Two nouns describe eruptions that the priest examines on the skin. A third designates grain that sprouts after harvest. Their historical connection is uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "attach, join on; scab; self-sown growth; (unexplained) veil, bloodshed, outpouring",
+  "summary": "To attach one thing to another. Isaiah sets the verb beside “be joined”: the sojourner is joined to Israel, and they attach themselves to the house of Jacob (Isa 14:1). A priest’s descendant asks to be attached to one of the priestly duties (1Sa 2:36), and David is driven from having his share in Yahweh’s inheritance (1Sa 26:19). To mix something into a drink is to add it (Hab 2:15). No older language has yet shown this verb, so the idea rests on the Hebrew.\n\nThe scab, סַפַּחַת and מִסְפַּחַת, can be read as what fastens on the skin, and סָפִיחַ, the grain that comes up by itself, as what is added to the harvest. Both are readings of the words; no verse says so.\n\nThe rest does not clearly fit. The veil (Ezk 13:18) may be a thing fastened on the head, or a wrapping, as a like Arabic word is a wrapping garment. The outpouring of water (Job 14:19) and the bloodshed of Isaiah’s vineyard song (Isa 5:7) are nearer to an Arabic verb of pouring out, and how they go with attaching is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מִסְפַּחַת",
       "pos": "noun",
       "gloss": "scab, eruption",
+      "summary": "Perhaps what fastens on the skin; the tie to the verb “attach” is an inference.",
       "bdb": [
         "o.cg.ac"
       ],
@@ -43,6 +44,7 @@
       "lemma": "סַפַּחַת",
       "pos": "noun",
       "gloss": "scab, raised eruption",
+      "summary": "Perhaps what fastens on the skin, like מִסְפַּחַת; the tie to the verb “attach” is an inference.",
       "bdb": [
         "o.cg.ab"
       ],
@@ -70,6 +72,7 @@
       "lemma": "סָפִיחַ",
       "pos": "noun",
       "gloss": "self-sown produce; outpouring",
+      "summary": "The self-sown grain may be named as what is added after the harvest; that is an inference. How the outpouring of Job 14:19 goes with it, or with the verb, is not shown.",
       "bdb": [
         "o.cf.ac"
       ],
@@ -78,7 +81,7 @@
         {
           "id": "self-sown-produce",
           "gloss": "self-sown produce",
-          "definition": "What grows of itself after the previous harvest. The landholder must leave this growth unreaped in the sabbath year and the jubilee.",
+          "definition": "What grows of itself from the grain of the previous harvest. The landholder must leave it unreaped in the sabbath year and the jubilee.",
           "evidence": [
             {
               "ref": "Lev.25.5",
@@ -107,7 +110,8 @@
       "word_id": 3,
       "lemma": "סָפַח",
       "pos": "verb",
-      "gloss": "attach, assign, mix in",
+      "gloss": "attach, join; add, mix in",
+      "summary": "The plain sense is seen in Isa 14:1, where it stands beside “be joined”.",
       "bdb": [
         "o.ce.aa"
       ],
@@ -119,7 +123,7 @@
             {
               "id": "attach-assign",
               "gloss": "attach, assign",
-              "definition": "To give someone a place among others. A descendant of Eli asks to be attached to a priestly duty so he can eat.",
+              "definition": "To give someone a place in a body of people or a duty. A descendant of Eli asks to be attached to one of the priestly duties, so that he may have bread to eat.",
               "evidence": [
                 {
                   "ref": "1Sa.2.36",
@@ -131,12 +135,12 @@
         },
         {
           "stem": "hithpael",
-          "gloss": "join oneself",
+          "gloss": "join oneself, have a share",
           "senses": [
             {
               "id": "join-oneself",
-              "gloss": "join oneself",
-              "definition": "David complains that his pursuers drive him away from sharing in Yahweh’s inheritance.",
+              "gloss": "join oneself, have a share",
+              "definition": "To attach oneself to something and so have a part in it. David says that he has been driven out from having his share in Yahweh’s inheritance.",
               "evidence": [
                 {
                   "ref": "1Sa.26.19",
@@ -152,8 +156,8 @@
           "senses": [
             {
               "id": "be-joined",
-              "gloss": "be joined",
-              "definition": "Isaiah describes foreigners joining Jacob’s household when Israel returns to its land.",
+              "gloss": "attach oneself, be joined",
+              "definition": "To become attached to a people as one of them. Sojourners attach themselves to the house of Jacob when Yahweh settles Israel again on its land.",
               "evidence": [
                 {
                   "ref": "Isa.14.1",
@@ -170,7 +174,7 @@
             {
               "id": "mix-in",
               "gloss": "mix in, add",
-              "definition": "To add something to a mixture. The one who gives his neighbor a drink mixes venom into it and makes him drunk.",
+              "definition": "To add something to a drink. The one who gives his neighbour drink mixes his venom into it to make him drunk.",
               "evidence": [
                 {
                   "ref": "Hab.2.15",
@@ -187,6 +191,7 @@
       "lemma": "שִׂפַּח",
       "pos": "verb",
       "gloss": "afflict with scabs",
+      "summary": "The verb made from the scab. It is written with שׂ, the noun with ס.",
       "bdb": [
         "o.cg.ad"
       ],
@@ -215,6 +220,7 @@
       "lemma": "מִשְׂפָּח",
       "pos": "noun",
       "gloss": "bloodshed, violent injustice",
+      "summary": "Once, written with שׂ, and chosen to sound like מִשְׁפָּט, justice. It has no shown tie to attaching.",
       "bdb": [
         "o.cf.ad"
       ],
@@ -241,6 +247,7 @@
       "lemma": "מִסְפָּחָה",
       "pos": "noun",
       "gloss": "veil",
+      "summary": "It may be a thing fastened on or a thing wrapped round the head; neither is shown.",
       "gender": "f",
       "senses": [
         {
@@ -321,5 +328,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Merged 2026-12-28: סָפִיחַ is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: o.cf.ab."
+  "note": "Merged 2026-12-28: סָפִיחַ is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 4. BDB keys not named, their tokens being those of the key kept: o.cf.ab.\n\nRoot idea (2026-12-29): Attaching rests on Hebrew use alone (Isa 14:1 parallel to נלוה). Job 30:7 יְסֻפָּחוּ, “huddled together” under the thorns, supports it and is not yet cited by any sense. Rejected as the one idea: spreading (Ge’ez safḥa) and pouring out (Arabic safaḥa), both marked possible and neither fitting the verb. Hab 2:15 could itself be pouring out. Isa 5:7 and Job 14:19 may be another root, ś-p-ḥ or s-p-ḥ “pour”."
 }
