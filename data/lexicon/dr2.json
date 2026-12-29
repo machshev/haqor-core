@@ -3,9 +3,9 @@
   "root": "דרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "abhorrence",
-  "summary": "Something that provokes revulsion. Those looking on recoil from the bodies of the rebels.",
+  "updated": "2026-12-29",
+  "gloss": "abhorrence, what is thrust away in disgust; (Peshitta, another root) scatter",
+  "summary": "Two roots in one spelling. דֵּרָאוֹן is what all who see it shrink from: the corpses of the rebels (Isa 66:24), and the lot of some who awake, set beside reproach (Dan 12:2). Arabic has a verb of the same letters for thrusting away, which would make it a thing pushed away in disgust. That rests on Arabic alone.\n\nThe Peshitta’s verb is to scatter, as grain is winnowed. There Aramaic d stands where Hebrew and Akkadian have z: Hebrew זָרָה and Akkadian zarû, “scatter”.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
         {
           "id": "abhorrence",
           "gloss": "abhorrence",
-          "definition": "Something that provokes revulsion. Those looking on recoil from the bodies of the rebels.",
+          "definition": "Something from which people turn away in disgust. The bodies of the rebels are an abhorrence to all flesh.",
           "evidence": [
             {
               "ref": "Isa.66.24",
@@ -38,16 +38,17 @@
       "lemma": "דּרָא",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "shatter, scatter",
+      "gloss": "scatter",
+      "summary": "The Aramaic form of Hebrew זָרָה, “scatter”, and not the root of דֵּרָאוֹן.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "shatter, scatter",
+          "gloss": "scatter",
           "senses": [
             {
               "id": "syriac-shatter-scatter",
-              "gloss": "shatter, scatter",
-              "definition": "To break apart and disperse what the stone strikes.",
+              "gloss": "scatter",
+              "definition": "To throw in every direction, as chaff is winnowed. The stone scatters anyone on whom it falls.",
               "evidence": [
                 {
                   "ref": "Mat.21.44",
@@ -160,5 +161,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The noun’s idea is weak, on Arabic only. The Syriac verb is separate by sound (Aramaic d, Arabic ḏ, Hebrew and Akkadian z). Dan 12:2 is not yet cited on the sense."
 }

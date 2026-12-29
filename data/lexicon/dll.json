@@ -2,23 +2,24 @@
   "id": "dll",
   "root": "דלל",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "be low, poor",
-  "summary": "דלל describes lowliness, weakness and poverty.",
+  "updated": "2026-12-29",
+  "gloss": "dwindle, grow thin and little: weak, poor; be brought low; (unexplained) hanging hair, loom threads",
+  "summary": "To dwindle, to become thin and little. Isaiah has the streams of Egypt dwindle and dry up (Isa 19:6), and the glory of Jacob grow thin as his flesh grows lean (Isa 17:4). Pharaoh’s lean cows are דַּלּוֹת (Gen 41:19), and Saul’s house grows weaker while David grows stronger (2Sa 3:1). Akkadian dalālu is “become small”, and Ugaritic dl is already “poor”.\n\nThe דַּל is therefore the man of little: little wealth, set against the rich (Rut 3:10), or little strength. The verb is to be brought low, and דַּלָּה is the poor of the land.\n\nדַּלָּה is also the hair that hangs from the head and the threads on a loom. Both are thin strands and both hang, and Geʿez has a like word for hanging curls. Which of the two gave the name is not shown, so its tie to dwindling is open.",
   "words": [
     {
       "word_id": 0,
       "lemma": "דַּל",
       "pos": "adjective",
       "gloss": "weak, poor",
+      "summary": "One who has little, in goods or in strength; the opposite of rich (Rut 3:10).",
       "bdb": [
         "d.bo.ab"
       ],
       "senses": [
         {
           "id": "poor",
-          "gloss": "poor",
-          "definition": "A person with little means, entitled to consideration in Psalm 41 and impartial judgment in Exodus.",
+          "gloss": "poor, weak",
+          "definition": "Having little, in means or in strength. Such a person is to be considered kindly, and yet not favoured in a lawsuit for being poor.",
           "evidence": [
             {
               "ref": "Psa.41.2",
@@ -41,19 +42,19 @@
       "word_id": 1,
       "lemma": "דָּלַל",
       "pos": "verb",
-      "gloss": "be brought low",
+      "gloss": "dwindle, be brought low",
       "bdb": [
         "d.bo.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "be brought low",
+          "gloss": "dwindle, be brought low",
           "senses": [
             {
               "id": "be-brought-low",
               "gloss": "be brought low",
-              "definition": "To lose strength or be reduced to a helpless condition.",
+              "definition": "To dwindle in strength until one is helpless. The psalmists say it of themselves when they ask Yahweh for rescue.",
               "evidence": [
                 {
                   "ref": "Psa.79.8",
@@ -79,6 +80,7 @@
       "lemma": "דַּלָּה",
       "pos": "noun",
       "gloss": "hanging hair or threads; the poor",
+      "summary": "Two uses that may be two words. The poor of the land are those of little, from the root’s main sense. The hair and the loom threads are strands that hang; how they go with dwindling is not shown.",
       "bdb": [
         "d.bo.ac"
       ],
@@ -116,7 +118,7 @@
         {
           "id": "the-poor",
           "gloss": "the poor",
-          "definition": "The impoverished people who remained in the land after deportation.",
+          "definition": "Those of the land who had least, whom the king of Babylon left behind when he carried the rest away.",
           "evidence": [
             {
               "ref": "2Ki.24.14",
@@ -135,7 +137,7 @@
     }
   ],
   "doctrine": [],
-  "note": "The two feminine nouns have the same spelling. The objects hanging from a head or loom and the people left on the land distinguish their uses. The connection of the personal name Delilah with weakness is uncertain.\n\nMerged 2026-12-28: דַּלָּה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: d.bo.ad.",
+  "note": "The two feminine nouns have the same spelling. The objects hanging from a head or loom and the people left on the land distinguish their uses. The connection of the personal name Delilah with weakness is uncertain.\n\nMerged 2026-12-28: דַּלָּה is one word (2), its meanings its senses; no cognate shows them different older sounds. Retired: word 3. BDB keys not named, their tokens being those of the key kept: d.bo.ad.\n\nRoot idea (2026-12-29): Follows the older cognates (Akkadian, Ugaritic) and Hebrew use. “Hang down” (Geʿez dəlul, Arabic tadaldala, and Job 28:4) was weighed as the one idea and set aside: it covers the hair but not the older “small, poor”. Leads: Job 28:4 דַּלּוּ “dangle” is not cited; whether it belongs here or with דלה is open.",
   "cognates": [
     {
       "id": "akk-dallu",

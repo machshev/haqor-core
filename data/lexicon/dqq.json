@@ -3,20 +3,21 @@
   "root": "דקק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "thin, lean, grind fine",
-  "summary": "Lacking thickness or flesh. Pharaoh sees thin cows and thin ears of grain beside their well-fed or full counterparts. The verb describes reducing incense or metal to fine particles.",
+  "updated": "2026-12-29",
+  "gloss": "crush fine, be crushed to powder; fine, thin, lean; a thin cloth",
+  "summary": "To crush a thing until it is fine. Moses ground the calf “until it was fine” (Exo 32:20), incense is beaten fine (Exo 30:36), and the new sledge threshes mountains and crushes them (Isa 41:15). Akkadian daqāqu is both to become minute and to crush small, and Punic uses the word of powdered frankincense. Daniel’s Aramaic has it of the statue broken to bits like chaff (Dan 2:35).\n\nWhat is crushed fine is thin and slight, and so דַּק is said of dust (Isa 29:5), of the flakes of manna (Exo 16:14), of thin hair (Lev 13:30), of lean cows and poor ears of grain. דֹּק is a cloth so thin that the heavens can be pictured spread out like it (Isa 40:22).",
   "words": [
     {
       "word_id": 0,
       "lemma": "דַּק",
       "pos": "adjective",
-      "gloss": "thin, lean",
+      "gloss": "fine, thin, lean",
+      "summary": "Fine as a thing crushed small, and then thin in any way: dust, hair, flesh, an ear of grain.",
       "senses": [
         {
           "id": "thin-lean",
           "gloss": "thin, lean",
-          "definition": "Lacking thickness or flesh. Pharaoh sees thin cows and thin ears of grain beside their well-fed or full counterparts.",
+          "definition": "Without thickness or flesh. In Pharaoh’s dream the cows are thin in flesh and the ears of grain are thin, beside others that are fat and full.",
           "evidence": [
             {
               "ref": "Gen.41.3",
@@ -59,19 +60,19 @@
       "word_id": 1,
       "lemma": "דָּקַק",
       "pos": "verb",
-      "gloss": "grind fine",
+      "gloss": "be crushed fine; crush fine",
       "bdb": [
         "d.cd.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "make fine",
+          "gloss": "crush fine",
           "senses": [
             {
               "id": "make-fine-hiphil",
-              "gloss": "make fine",
-              "definition": "The incense is beaten into fine particles for use before the testimony.",
+              "gloss": "crush fine",
+              "definition": "To beat something until it is powder, as the incense is before it is placed before the testimony.",
               "evidence": [
                 {
                   "ref": "Exo.30.36",
@@ -92,12 +93,12 @@
         },
         {
           "stem": "qal",
-          "gloss": "grind fine",
+          "gloss": "be fine, be crushed fine",
           "senses": [
             {
               "id": "grind-fine-qal",
-              "gloss": "grind fine",
-              "definition": "To reduce a solid material to fine particles. Moses grinds the burned calf to powder.",
+              "gloss": "be crushed fine",
+              "definition": "To be reduced to powder. Moses grinds the burned calf until it is fine enough to scatter on water.",
               "evidence": [
                 {
                   "ref": "Exo.32.20",
@@ -123,6 +124,7 @@
       "lemma": "דֹּק",
       "pos": "noun",
       "gloss": "thin curtain",
+      "summary": "Once, of a cloth named for its thinness.",
       "bdb": [
         "d.cd.ac"
       ],
@@ -131,7 +133,7 @@
         {
           "id": "thin-curtain",
           "gloss": "thin curtain",
-          "definition": "A thin expanse of fabric that can be stretched out. The heavens are spread like this curtain and like a tent.",
+          "definition": "A thin cloth that can be spread out. The heavens are stretched out like one.",
           "evidence": [
             {
               "ref": "Isa.40.22",
@@ -161,7 +163,7 @@
             {
               "id": "crush",
               "gloss": "crush",
-              "definition": "To reduce to fragments. The stone breaks the statue into material as fine as chaff.",
+              "definition": "To break in pieces, as iron does and as the stone does to the statue; also of the lions that crush the bones of Daniel’s accusers.",
               "evidence": [
                 {
                   "ref": "Dan.2.34",
@@ -202,7 +204,7 @@
             {
               "id": "be-crushed",
               "gloss": "be crushed",
-              "definition": "All the materials of the statue break into pieces and become like chaff.",
+              "definition": "To fall to fine pieces. The iron, clay, bronze, silver and gold of the statue are crushed together and become like chaff.",
               "evidence": [
                 {
                   "ref": "Dan.2.35",
@@ -227,7 +229,7 @@
             {
               "id": "crush-to-pieces",
               "gloss": "crush to pieces",
-              "definition": "The fourth beast crushes what it devours and stamps on what remains.",
+              "definition": "To grind to bits. The fourth beast crushes what it devours with its iron teeth.",
               "evidence": [
                 {
                   "ref": "Dan.7.7",
@@ -419,5 +421,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Strong: Akkadian shows both becoming small and crushing, and Exo 32:20 shows the grinding ending in “fine”. The qal of Exo 32:20 is what the calf becomes, not what Moses does, so the gloss was turned from “grind fine” to “be crushed fine”."
 }

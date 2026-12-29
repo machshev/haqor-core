@@ -3,14 +3,14 @@
   "root": "דוד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "kinship",
     "love",
     "vessels"
   ],
-  "gloss": "beloved, affection, uncle",
-  "summary": "The Song uses דּוֹד for a beloved man and the plural for expressions of love. In a family genealogy or land transaction the same noun can identify an uncle. David and several other personal names share the spelling.",
+  "gloss": "loved one, love; uncle, aunt; mandrake; (another root) cooking pot, basket; trouble",
+  "summary": "Two groups of words share this spelling, each with its own idea.\n\nThe first is the one who is dear. דּוֹד is the man the bride loves, and its plural is love itself, as in Akkadian dādu, “darling”, and Ugaritic dd, “love”. The same word is a father’s brother, and דֹּדָה his wife or sister; the kinsman may be named as one dear, but the related languages keep the uncle as a plain word of family. The mandrake, דּוּדַי, goes with love in scripture: “there I will give you my love. The mandrakes give fragrance” (Sng 7:13–14). David and several other names share the letters.\n\nThe second is seething. דּוּד is the pot in which meat is boiled (1Sa 2:14), and smoke comes from Leviathan’s nostrils as from a boiling one (Job 41:12). Akkadian dūdu and Ugaritic dd are also a cooking vessel. The Peshitta’s verb is to stir up and trouble, as a pot is stirred by boiling: “let not your heart be troubled” (Jhn 14:1). דּוּד is also a basket, for figs or for carrying loads; it shares the vessel, but not the boiling.",
   "words": [
     {
       "word_id": 0,
@@ -20,12 +20,13 @@
         "d.an.ac"
       ],
       "pos": "noun",
-      "gloss": "beloved, love, uncle",
+      "gloss": "beloved, love; uncle",
+      "summary": "The one who is dear. In the Song it is the man the bride loves, and in the plural their love. In the law and the histories it is a father’s brother, where nothing but the kinship is meant.",
       "senses": [
         {
           "id": "beloved-expressions-of-love",
           "gloss": "beloved, expressions of love",
-          "definition": "The woman calls the man she loves her beloved. The plural describes affection she prizes above wine.",
+          "definition": "The man a woman loves; in the plural, the love they give each other, prized above wine.",
           "evidence": [
             {
               "ref": "Sng.2.16",
@@ -46,7 +47,7 @@
         },
         {
           "gloss": "uncle",
-          "definition": "Jeremiah identifies Hanamel as the son of his uncle Shallum. The law specifies the father’s brother in describing his wife.",
+          "definition": "A father’s brother. Hanamel is the son of Jeremiah’s uncle Shallum, and the law speaks of an uncle’s wife.",
           "evidence": [
             {
               "ref": "Jer.32.7",
@@ -79,8 +80,8 @@
       "senses": [
         {
           "id": "cooking-vessel",
-          "gloss": "cooking vessel",
-          "definition": "The servant dips his fork into a vessel containing cooking meat.",
+          "gloss": "cooking pot",
+          "definition": "A pot in which meat is boiled, as at Shiloh and at Josiah’s Passover.",
           "evidence": [
             {
               "ref": "1Sa.2.14",
@@ -101,7 +102,7 @@
         {
           "id": "basket",
           "gloss": "basket",
-          "definition": "Jeremiah sees baskets holding different kinds of figs. A psalm recalls hands set free from the burden of a basket.",
+          "definition": "A vessel for carrying: the baskets of figs in Jeremiah’s vision, and the load from which Israel’s hands were freed in Egypt.",
           "evidence": [
             {
               "ref": "Jer.24.1",
@@ -118,7 +119,7 @@
         }
       ],
       "gender": "m",
-      "summary": "The texts identify a receptacle. Its connection with love or kinship is unknown. Syriac and Mandaic tie the cooking pot to a verb of seething and turmoil."
+      "summary": "A vessel: the pot for boiling meat, and a basket. Syriac and Mandaic tie the pot to a verb of stirring and turmoil. It has no known link with love or kinship."
     },
     {
       "word_id": 2,
@@ -132,7 +133,7 @@
         {
           "id": "mandrake",
           "gloss": "mandrake",
-          "definition": "Reuben finds the plants in the field at wheat harvest. Rachel asks Leah for some, and the Song describes their fragrance.",
+          "definition": "A plant with a scent, found in the field at wheat harvest and linked with love. Rachel asks Leah for some.",
           "evidence": [
             {
               "ref": "Gen.30.14",
@@ -149,7 +150,7 @@
         }
       ],
       "gender": "m",
-      "summary": "Its association with lovers fits the Song. The derivation of the plant name is uncertain."
+      "summary": "Named beside love in the Song (Sng 7:13–14) and sought by Rachel and Leah. The likeness of its name to דּוֹד suits this, but how the plant was named is uncertain."
     },
     {
       "word_id": 3,
@@ -163,7 +164,7 @@
         {
           "id": "aunt",
           "gloss": "aunt",
-          "definition": "The law names a father’s brother’s wife as an aunt. Jochebed is called Amram’s aunt and elsewhere identified as a daughter of Levi.",
+          "definition": "A father’s brother’s wife or a father’s sister. Jochebed, called Amram’s aunt, was a daughter of Levi.",
           "evidence": [
             {
               "ref": "Lev.18.14",
@@ -227,8 +228,8 @@
           "senses": [
             {
               "id": "disturb",
-              "gloss": "disturb",
-              "definition": "Paul asks who interfered with the Galatians as they were running well.",
+              "gloss": "trouble, disturb",
+              "definition": "To stir someone up and unsettle him, as those did who turned the Galatians from the course they were running well.",
               "evidence": [
                 {
                   "ref": "Gal.5.7",
@@ -247,8 +248,8 @@
           "senses": [
             {
               "id": "be-disturbed",
-              "gloss": "be disturbed",
-              "definition": "Jesus tells the disciples to keep their hearts from being troubled.",
+              "gloss": "be troubled",
+              "definition": "To be stirred up within by fear. Jesus tells his disciples not to let their hearts be troubled.",
               "evidence": [
                 {
                   "ref": "Jhn.14.1",
@@ -266,7 +267,7 @@
         }
       ],
       "lang": "syc",
-      "summary": "Payne Smith calls the verb “akin to seethe” and derives from it ܕܘܕܐ, a kettle. A seething pot pictures a troubled heart. The verb therefore belongs with the Hebrew pot, not with the family terms.",
+      "summary": "In Syriac the verb stands beside a noun for a kettle and is close to the word for seething; Mandaic has a cauldron and a trouble of the same letters. It belongs with the Hebrew pot, not with the family terms.",
       "cognate_ids": [
         "myz-dud"
       ]
@@ -507,5 +508,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The etymologies of the vessel and plant terms are uncertain. The unpointed Syriac verb of disturbance is SEDRA 663. The separate adjective 664 has no attested New Testament occurrence in the database.\n\nCognates (2026-12-03): each set of cognates goes with its own word. \"Love\": Ugaritic dd (Segert) and the Akkadian dādu \"darling\", now named on the sense. \"Pot\": Ugaritic dd \"cauldronful\" (Oracc-Ugarit), Akkadian dūdu \"metal vessel\" (Oracc) and Jewish Aramaic דּוּדָא (Jastrow). \"Uncle\": Jewish Aramaic דּוֹדָא (Jastrow). \"Mandrake\": Ugaritic ddym (Segert), in the same glossary as dd \"love\". Still open: the basket sense, and the Peshitta's \"disturb\"; Arabic دود \"worm\" (Lane p. 929) does not share any of them.\n\nCognates (2026-12-03, second pass): Payne Smith (p. 84) calls the Syriac verb ܕܘܕ “akin to seethe” and lists ܕܘܕܐ “kettle” as its derivative; Mandaic has duda 1 “cauldron” (cauldrons “seethe”) beside duda 2 “trouble” and the verb DUD (Drower–Macuch). So the verb goes with the pot, and the stirred, boiling vessel is its picture. The kinship words are separate: Mandaic dada “paternal uncle”; Klein derives the love and uncle words from a nursery word dad. Arabic دَدٌ “play” (Lane) is only possible. Rejected: Klein’s Arabic miḏwad “manger”, whose ḏ would give Hebrew ז, not ד. Still open: the basket sense."
+  "note": "The etymologies of the vessel and plant terms are uncertain. The unpointed Syriac verb of disturbance is SEDRA 663. The separate adjective 664 has no attested New Testament occurrence in the database.\n\nCognates (2026-12-03): each set of cognates goes with its own word. \"Love\": Ugaritic dd (Segert) and the Akkadian dādu \"darling\", now named on the sense. \"Pot\": Ugaritic dd \"cauldronful\" (Oracc-Ugarit), Akkadian dūdu \"metal vessel\" (Oracc) and Jewish Aramaic דּוּדָא (Jastrow). \"Uncle\": Jewish Aramaic דּוֹדָא (Jastrow). \"Mandrake\": Ugaritic ddym (Segert), in the same glossary as dd \"love\". Still open: the basket sense, and the Peshitta's \"disturb\"; Arabic دود \"worm\" (Lane p. 929) does not share any of them.\n\nCognates (2026-12-03, second pass): Payne Smith (p. 84) calls the Syriac verb ܕܘܕ “akin to seethe” and lists ܕܘܕܐ “kettle” as its derivative; Mandaic has duda 1 “cauldron” (cauldrons “seethe”) beside duda 2 “trouble” and the verb DUD (Drower–Macuch). So the verb goes with the pot, and the stirred, boiling vessel is its picture. The kinship words are separate: Mandaic dada “paternal uncle”; Klein derives the love and uncle words from a nursery word dad. Arabic دَدٌ “play” (Lane) is only possible. Rejected: Klein’s Arabic miḏwad “manger”, whose ḏ would give Hebrew ז, not ד. Still open: the basket sense.\n\nRoot idea (2026-12-29): Two groups, each on Akkadian and Ugaritic. Uncle as “dear one” is an inference; the family word may be a separate nursery word. Trouble as seething rests on Syriac and Mandaic. The basket is not explained by boiling."
 }
