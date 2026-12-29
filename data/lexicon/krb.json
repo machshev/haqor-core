@@ -27,6 +27,149 @@
       "lang": "syc",
       "relation": "cognate",
       "translit": "krūbā"
+    },
+    {
+      "id": "phn-krb",
+      "lang": "phn",
+      "form": "𐤊𐤓𐤁",
+      "translit": "krb, plural krbm",
+      "gloss": "Punic: cherub",
+      "relation": "cognate",
+      "note": "Cherubs engraved beside a falcon in the furnishing of a temple.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 240, KRB, CIS I 5523.2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-keruba",
+      "lang": "arc",
+      "form": "כְּרוּבָא",
+      "translit": "kərūbā",
+      "gloss": "cherub",
+      "relation": "loan",
+      "note": "The Targum’s word for the cherubs of the ark, most likely taken over from the Hebrew it translates.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּרוּבָא (K01104), Targum Exodus 25:18–19"
+        }
+      ]
+    },
+    {
+      "id": "gez-kirub",
+      "lang": "gez",
+      "form": "ኪሩብ",
+      "translit": "kirub",
+      "gloss": "cherub",
+      "relation": "loan",
+      "note": "Marked as a foreign word. It came with the translated scriptures.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኪሩብ (TraCES L1199281b563f4985b77b522ceac2bfe5), Exodus 25:19 and Numbers 7:89",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1199281b563f4985b77b522ceac2bfe5"
+        }
+      ]
+    },
+    {
+      "id": "ar-karubiyyun",
+      "lang": "ar",
+      "form": "كَرُوبِيُّونَ",
+      "translit": "karūbiyyūn",
+      "gloss": "the chiefs of the angels, those nearest the bearers of the throne",
+      "relation": "loan",
+      "note": "Arabic writers explain it from their own word for nearness, but it is the Hebrew or Aramaic word borrowed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2603, الكَرُوبِيُّونَ (n36828)"
+        }
+      ]
+    },
+    {
+      "id": "akk-karabu",
+      "lang": "akk",
+      "form": "karābu",
+      "translit": "karābu",
+      "gloss": "pray, bless, greet with a gesture of worship; dedicate an offering",
+      "relation": "possible",
+      "note": "The Akkadian name of the guardian figure is set beside this verb. The Hebrew has no such verb, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000012150, karābu [pray]"
+        },
+        {
+          "source": "cad",
+          "locator": "K pp. 192–198, karābu, and p. 559, kurību (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "sab-krb",
+      "lang": "sem",
+      "form": "𐩫𐩧𐩨",
+      "translit": "krb",
+      "gloss": "Sabaic: dedicate, offer (uncertain); krbt, blessing",
+      "relation": "possible",
+      "note": "Goes with the Akkadian verb of blessing. Its link to the cherub is not shown, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 251, KRB (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "arc-kerab-plough",
+      "lang": "arc",
+      "form": "כְּרַב",
+      "translit": "kərab",
+      "gloss": "plough",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּרַב II (K01077), Bava Kamma 96b and Shabbat 73b"
+        }
+      ]
+    },
+    {
+      "id": "mand-krab",
+      "lang": "arc",
+      "form": "ࡊࡓࡁ",
+      "translit": "k-r-b, noun kraba",
+      "gloss": "Mandaic: plough; kraba, ploughed field",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 223, KRB; p. 222, kraba 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-karaba",
+      "lang": "ar",
+      "form": "كَرَبَ",
+      "translit": "karaba, noun kirāb",
+      "gloss": "turn over the ground for sowing",
+      "relation": "possible",
+      "note": "The form and meaning agree with the Aramaic, but the word is held to be borrowed from it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2602, كَرَبَ الأَرْضَ, under كَرَبَ (n36811)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 223, KRB, with the Arabic as taken from Aramaic (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -41,7 +184,7 @@
     "sanctuary",
     "glory"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -50,7 +193,11 @@
       ],
       "cognate_ids": [
         "akk-kuribu",
-        "syc-keruba"
+        "syc-keruba",
+        "phn-krb",
+        "arc-keruba",
+        "gez-kirub",
+        "ar-karubiyyun"
       ],
       "gender": "m",
       "gloss": "cherub",
@@ -125,6 +272,13 @@
           ],
           "gloss": "cherub"
         }
+      ],
+      "cognate_ids": [
+        "akk-kuribu",
+        "phn-krb",
+        "arc-keruba",
+        "gez-kirub",
+        "ar-karubiyyun"
       ]
     },
     {
@@ -152,7 +306,12 @@
           ]
         }
       ],
-      "summary": "The relationship of this agricultural use to the cherub is unclear."
+      "summary": "The relationship of this agricultural use to the cherub is unclear.",
+      "cognate_ids": [
+        "arc-kerab-plough",
+        "mand-krab",
+        "ar-karaba"
+      ]
     },
     {
       "word_id": 3,
@@ -172,6 +331,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-kerab-plough",
+        "mand-krab",
+        "ar-karaba"
       ]
     }
   ]

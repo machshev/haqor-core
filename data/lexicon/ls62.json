@@ -3,7 +3,7 @@
   "root": "לסטא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "robber",
   "summary": "One who seizes goods by force, as in the expression “den of robbers.”",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-l00493"
+        "arc-l00493",
+        "cop-c9625",
+        "ar-liss"
       ]
     }
   ],
@@ -47,6 +49,37 @@
         {
           "source": "jastrow-1903",
           "locator": "לִיסְטָא (L00493), Bava Metzia 84a and Ecclesiastes Rabbah on 7:26"
+        }
+      ]
+    },
+    {
+      "id": "cop-c9625",
+      "lang": "egy",
+      "form": "ⲗⲏⲥⲧⲏⲥ",
+      "translit": "lēstēs",
+      "gloss": "robber",
+      "relation": "loan",
+      "note": "The same Greek word λῃστής in Coptic.",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C9625, ⲗⲏⲥⲧⲏⲥ, sense CS12319 (DDGLC), from Greek λῃστής",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C9625"
+        }
+      ]
+    },
+    {
+      "id": "ar-liss",
+      "lang": "ar",
+      "form": "لِصٌّ",
+      "translit": "liṣṣ, dialect liṣt",
+      "gloss": "thief, robber",
+      "relation": "possible",
+      "note": "The dialect form with t stands nearest to Greek λῃστής and Syriac lesṭāyā. A loan is likely, but the dictionary cited does not say so.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2659, لِصٌّ (n37730); p. 2660, لَصْتٌ and لِصْتٌ (n37747)"
         }
       ]
     }

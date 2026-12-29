@@ -3,7 +3,7 @@
   "root": "כתנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "tunic, linen",
   "summary": "Matthew names the tunic as a garment someone might demand in court and linen as the material used to wrap a body.",
   "words": [
@@ -31,7 +31,11 @@
         }
       ],
       "cognate_ids": [
-        "uga-ktn"
+        "uga-ktn",
+        "phn-ktn",
+        "arc-kittuna",
+        "mand-kituna",
+        "gez-ketan"
       ]
     },
     {
@@ -52,6 +56,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-kitana",
+        "akk-kitinnu",
+        "ar-kattan",
+        "gez-ketan"
       ]
     }
   ],
@@ -68,6 +78,117 @@
         {
           "source": "oracc-ugarit",
           "locator": "x000000860, ktn[a type of tunic]N"
+        }
+      ]
+    },
+    {
+      "id": "phn-ktn",
+      "lang": "phn",
+      "form": "𐤊𐤕𐤍",
+      "translit": "ktn",
+      "gloss": "tunic",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 246, KTN I, KAI 24.12–13 (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kittuna",
+      "lang": "arc",
+      "form": "כִּיתּוּנָא",
+      "translit": "kittūnā",
+      "gloss": "linen coat, undergarment, shirt",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כִּיתּוּנָא (K00646), Targum Onkelos Genesis 37:3"
+        }
+      ]
+    },
+    {
+      "id": "mand-kituna",
+      "lang": "arc",
+      "form": "ࡊࡉࡕࡅࡍࡀ",
+      "translit": "kituna",
+      "gloss": "Mandaic: shirt, garment, linen robe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitun(a) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-kitana",
+      "lang": "arc",
+      "form": "ࡊࡉࡕࡀࡍࡀ",
+      "translit": "kitana",
+      "gloss": "Mandaic: flax, linen",
+      "relation": "cognate",
+      "note": "The cloth, beside kituna, the garment, just as in Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitana (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kitinnu",
+      "lang": "akk",
+      "form": "kitinnû",
+      "translit": "kitinnû, also kidinnû",
+      "gloss": "linen as a material; perhaps also a linen towel",
+      "relation": "possible",
+      "note": "A late Babylonian word, connected with kitû “flax, linen”. How the forms with n passed between the languages is not known.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K p. 465, kitinnû (read from the text layer)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitana, which compares it (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kattan",
+      "lang": "ar",
+      "form": "كَتَّانٌ",
+      "translit": "kattān",
+      "gloss": "flax, linen",
+      "relation": "possible",
+      "note": "Held to be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2998, كَتَنٌ for كَتَّانٌ (n42963)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 216, kitana, with the Arabic as a loanword (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ketan",
+      "lang": "gez",
+      "form": "ክታን",
+      "translit": "kətān",
+      "gloss": "linen, linen cloth; a tunic",
+      "relation": "possible",
+      "note": "One text has it for the tunic of 2 Samuel 13:18. It may have come into Ge’ez with the cloth.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ክታን (TraCES L20b7f6da3ee249df8215e88588a4e438)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L20b7f6da3ee249df8215e88588a4e438"
         }
       ]
     }

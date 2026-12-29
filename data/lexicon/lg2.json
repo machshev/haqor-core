@@ -3,7 +3,7 @@
   "root": "לגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "dish",
   "summary": "A vessel from which people at table take food.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-legwen"
+        "gez-legwen",
+        "arc-lugga"
       ]
     }
   ],
@@ -44,6 +45,36 @@
         {
           "source": "dillmann-1865",
           "locator": "s.v. ልጕን, Lad86e78b75d04fc0a7724c19cfb032dc, Gad. T.H."
+        }
+      ]
+    },
+    {
+      "id": "arc-lugga",
+      "lang": "arc",
+      "form": "לוּגָּא",
+      "translit": "luggā, also laggā",
+      "gloss": "small bottle; a liquid measure",
+      "relation": "possible",
+      "note": "The spelling לַגָּא and the double g match the Syriac, which also serves as the name of a measure. The Syriac has the feminine ending, and it is a dish and not a bottle.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לוּגָּא or לַגָּא (L00184), Yoma 83b and Targum Leviticus 14:10"
+        }
+      ]
+    },
+    {
+      "id": "uga-lg",
+      "lang": "uga",
+      "form": "𐎍𐎂",
+      "translit": "lg",
+      "gloss": "a measure for liquids",
+      "relation": "possible",
+      "note": "A measure named from a vessel would fit, but Ugaritic shows only the measure, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000000980, lg [(measure of capacity for liquids)]"
         }
       ]
     }

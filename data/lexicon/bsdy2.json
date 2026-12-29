@@ -3,7 +3,7 @@
   "root": "בסדיא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cushion, pillow",
   "summary": "A support on which to rest the head. Jesus sleeps on one in the stern during the storm.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-be-sadya"
+        "arc-be-sadya",
+        "mand-bisada",
+        "ar-wisad"
       ]
     }
   ],
@@ -44,6 +46,36 @@
         {
           "source": "jastrow-1903",
           "locator": "סַדְיָא (O00182), compound בֵּי סַדְיָא, Babylonian Talmud Berakhot 56a and Shabbat 118a"
+        }
+      ]
+    },
+    {
+      "id": "mand-bisada",
+      "lang": "arc",
+      "form": "ࡁࡉࡎࡀࡃࡀ",
+      "translit": "bisada, also basada, bsada",
+      "gloss": "Mandaic: bolster, pillow",
+      "relation": "cognate",
+      "note": "The same two parts grown into one word, as in Syriac. The dictionary restores an older form bisadia.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 62, bisada (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-wisad",
+      "lang": "ar",
+      "form": "وِسَادٌ",
+      "translit": "wisād",
+      "gloss": "pillow, cushion on which the cheek or head rests",
+      "relation": "cognate",
+      "note": "Answers to the second part of the Syriac word. It is also recorded with an opening hamza, إِسَادَةٌ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2940, وِسَادٌ (n41931)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "דרמסוק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Damascene",
   "summary": "An inhabitant of Damascus. Paul calls Damascus the city of the Damascenes when describing the attempt to seize him there.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-dimashqaya"
+        "akk-dimashqaya",
+        "arc-darmaseq",
+        "ar-dimashq"
       ]
     }
   ],
@@ -45,6 +47,36 @@
         {
           "source": "oracc",
           "locator": "armep, qpn-x-ethnic, Dimašqaya, written URU.di-maš-qa-a.a"
+        }
+      ]
+    },
+    {
+      "id": "arc-darmaseq",
+      "lang": "arc",
+      "form": "דַּרְמָשֶׂק",
+      "translit": "darmāśeq",
+      "gloss": "Damascus",
+      "relation": "cognate",
+      "note": "The Palestinian Targum’s spelling of the city has the same added r as the Syriac.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דַּמֶּשֶׂק (D00914), variant דַּרְמָשֶׂק in Targum Yerushalmi I Genesis 14:15"
+        }
+      ]
+    },
+    {
+      "id": "ar-dimashq",
+      "lang": "ar",
+      "form": "دِمَشْقُ",
+      "translit": "dimašq",
+      "gloss": "Damascus, chief city of Syria",
+      "relation": "possible",
+      "note": "The city’s name in Arabic, without the added r. Whether it was handed down or taken over from Aramaic is not shown.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root دمشق, دِمَشْقُ … قصبة الشام (read from the page image)"
         }
       ]
     }

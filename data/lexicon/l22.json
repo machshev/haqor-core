@@ -3,7 +3,7 @@
   "root": "לאא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "labor, weariness",
   "summary": "Toil leaves a person weary. Jesus invites those worn down by their burdens to come to him.",
   "words": [
@@ -54,7 +54,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-grow-weary"
+        "arc-grow-weary",
+        "ar-lay"
       ]
     },
     {
@@ -109,7 +110,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-grow-weary"
+        "arc-grow-weary",
+        "ar-lay"
       ]
     }
   ],
@@ -126,6 +128,35 @@
         {
           "source": "jastrow-1903",
           "locator": "L00015, Targum Joshua 24:13 and Onkelos Genesis 19:11"
+        }
+      ]
+    },
+    {
+      "id": "ar-lay",
+      "lang": "ar",
+      "form": "لَأْيٌ",
+      "translit": "laʾy",
+      "gloss": "difficulty, trouble, labour, exertion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3007, بَعْدُ لَأْىٍ and لَأْيًا (n43203)"
+        }
+      ]
+    },
+    {
+      "id": "akk-leu",
+      "lang": "akk",
+      "form": "leʾû",
+      "translit": "leʾû",
+      "gloss": "be able, prevail",
+      "relation": "possible",
+      "note": "The consonants agree but the meaning is the opposite of being weary, so this may be a separate root. It is named on no word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000039040, leʾû [be able]"
         }
       ]
     }

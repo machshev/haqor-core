@@ -3,7 +3,7 @@
   "root": "שׂלו",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "quail",
   "summary": "Birds that come up in the evening and cover Israel's camp.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "syc-salway"
+        "syc-salway",
+        "arc-selaw",
+        "ar-salwa"
       ]
     }
   ],
@@ -46,6 +48,36 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܣܠܘܝ, noun (salway)"
+        }
+      ]
+    },
+    {
+      "id": "arc-selaw",
+      "lang": "arc",
+      "form": "סְלָיו",
+      "translit": "səlāw",
+      "gloss": "quail",
+      "relation": "cognate",
+      "note": "The Targum has it for the birds of Exodus 16:13 and Numbers 11:32. Copies vary between ס and שׂ.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְלָיו (O00980), Targum Onkelos Exodus 16:13 and Numbers 11:32"
+        }
+      ]
+    },
+    {
+      "id": "ar-salwa",
+      "lang": "ar",
+      "form": "سَلْوَى",
+      "translit": "salwā",
+      "gloss": "a certain bird, in later use the quail; also honey",
+      "relation": "loan",
+      "note": "An inherited word would have ش in Arabic where Hebrew has שׂ, so this is likely to have come through Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1417, سَلْوَى (n20576)"
         }
       ]
     }
