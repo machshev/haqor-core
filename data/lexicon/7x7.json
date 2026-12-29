@@ -3,9 +3,9 @@
   "root": "חשח",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
-  "gloss": "need, requirement",
-  "summary": "The priests and the temple have needs for which the royal treasury is to provide.",
+  "updated": "2026-12-29",
+  "gloss": "need; what is needed; be of use, fit; use",
+  "summary": "The root idea is need: what a person or a task calls for. Akkadian, the oldest witness, has the verb for needing and desiring. Scripture’s Aramaic keeps to it. The three men have no need to answer the king (Dan 3:16), and the treasury is to give whatever is needed for the priests and the house of God (Ezr 6:9; 7:20).\n\nIn the Peshitta the words have moved to what meets a need, and so is of use. Food was made for use (1Ti 4:3), empty words are of no use (2Ti 2:16), and the man who looks back from the plough is not fit for the kingdom (Luk 9:62). In Romans the noun is the use of the body in sexual relations (Rom 1:26). That step from needed to useful is a reading of the words; no verse states it.",
   "words": [
     {
       "word_id": 0,
@@ -21,7 +21,7 @@
         {
           "id": "requirement",
           "gloss": "requirement",
-          "definition": "Something needed for worship. The decree provides for the priests' daily requirements.",
+          "definition": "What is needed: here the animals, wheat, salt, wine and oil for the offerings, to be given to the priests day by day.",
           "evidence": [
             {
               "ref": "Ezr.6.9",
@@ -48,7 +48,7 @@
         {
           "id": "need",
           "gloss": "need",
-          "definition": "A requirement that remains to be met. The king authorizes Ezra to draw on the treasury for further needs of the temple.",
+          "definition": "What is still needed. Ezra may draw on the king’s treasury for the other needs of the house of God.",
           "evidence": [
             {
               "ref": "Ezr.7.20",
@@ -78,7 +78,7 @@
             {
               "id": "need-aramaic",
               "gloss": "need",
-              "definition": "To have occasion or necessity to do something. The three men say they have no need to answer the king about worshiping the image.",
+              "definition": "To need, have cause to do something. The three men tell the king they have no need to answer him about the image.",
               "evidence": [
                 {
                   "ref": "Dan.3.16",
@@ -99,6 +99,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "be fit",
+      "summary": "To be what is needed, and so to be of use, fit.",
       "stems": [
         {
           "stem": "peal",
@@ -107,7 +108,7 @@
             {
               "id": "syriac-peal-be-fit",
               "gloss": "be fit",
-              "definition": "To be suitable for a purpose. The person who looks back while ploughing is unfit for God's kingdom.",
+              "definition": "To be of use, to be fit for something. The one who looks back while ploughing is not fit for the kingdom of God.",
               "evidence": [
                 {
                   "ref": "Luk.9.62",
@@ -125,11 +126,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "sexual relations",
+      "summary": "The root’s “use”, here of the body: relations between men and women.",
       "senses": [
         {
           "id": "syriac-sexual-relations",
           "gloss": "sexual relations",
-          "definition": "Sexual intercourse, described as a practice that people exchange or abandon.",
+          "definition": "Sexual relations, the use of the body with another. Paul speaks of those who exchanged or left the relations natural to them.",
           "evidence": [
             {
               "ref": "Rom.1.26",
@@ -150,6 +152,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "use",
+      "summary": "The use to which a thing is put.",
       "senses": [
         {
           "id": "syriac-use",
@@ -179,7 +182,7 @@
         {
           "id": "syriac-usefulness",
           "gloss": "usefulness, benefit",
-          "definition": "The good something does for someone. Paul calls certain words empty because they bring no benefit. He uses the same noun of Onesimus, once of no use to Philemon and now useful to him.",
+          "definition": "The quality of being of use. Empty words have none; Onesimus was once of no use to Philemon and now is; a will is of no use while its maker lives.",
           "evidence": [
             {
               "ref": "2Ti.2.16",
@@ -218,5 +221,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on the Akkadian verb and on Ezra and Daniel; “use, be fit” is known here only from the Peshitta’s own words, so the step to it is inferred. The Akkadian is written hašāhu in the cognate line, with h for ḫ."
 }

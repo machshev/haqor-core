@@ -3,15 +3,16 @@
   "root": "חשק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "be attached to, desire, fasten with bands",
-  "summary": "To set one’s affection on someone. Hamor tells Jacob’s family that his son longs for Dinah. In the description of the courtyard, the verb and a related noun refer to fitting the pillars with metal bands.",
+  "updated": "2026-12-29",
+  "gloss": "bind fast: be attached to, set one’s heart on; desire; band with metal; band, spoke",
+  "summary": "The root idea is binding fast. In the courtyard the pillars are bound round with silver, and the bands are named from the verb (Exo 27:10, 17). Jewish Aramaic has it for binding, harnessing and saddling.\n\nA heart is bound in the same way. When Shechem’s soul “is attached” to Dinah (Gen 34:8), the story has already said it with the common verb for clinging: his soul clung to her (Gen 34:3). So Yahweh set his heart on Israel and chose them (Deu 7:7), and the man who clings to Yahweh is delivered (Psa 91:14). חֵשֶׁק is what the heart is fixed on, as all that Solomon desired to build (1Ki 9:1, 19). Punic has the word for joy or delight, in names.\n\nThe spoke of a wheel is probably that which binds rim and hub together (1Ki 7:33); the verse only lists it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָשַׁק",
       "pos": "verb",
-      "gloss": "be attached to, desire",
+      "gloss": "be attached to, set one’s heart on, desire",
+      "summary": "The binding of the heart to someone. Gen 34:3 says the same of Shechem with דָּבַק “cling”.",
       "stems": [
         {
           "stem": "qal",
@@ -19,8 +20,8 @@
           "senses": [
             {
               "id": "be-attached-to-desire",
-              "gloss": "be attached to, desire",
-              "definition": "To set one’s affection on someone. Hamor tells Jacob’s family that his son longs for Dinah.",
+              "gloss": "be attached to, long for",
+              "definition": "To have one’s heart bound to someone, to love and long for them. Hamor tells Jacob’s family that his son’s soul is attached to their daughter.",
               "evidence": [
                 {
                   "ref": "Gen.34.8",
@@ -42,7 +43,7 @@
       "word_id": 1,
       "lemma": "חָשַׁק",
       "pos": "verb",
-      "gloss": "band with metal",
+      "gloss": "bind round with metal",
       "bdb": [
         "h.gw.ad"
       ],
@@ -54,7 +55,7 @@
             {
               "id": "be-banded-pual",
               "gloss": "be banded",
-              "definition": "The courtyard pillars are fitted with silver bands.",
+              "definition": "To be bound round with metal. All the pillars of the courtyard have silver bands.",
               "evidence": [
                 {
                   "ref": "Exo.27.17",
@@ -75,7 +76,7 @@
             {
               "id": "band-with-metal-piel",
               "gloss": "band with metal",
-              "definition": "To fit the courtyard pillars with silver bands.",
+              "definition": "To bind round with metal. The craftsman overlays the tops of the courtyard pillars and bands them with silver.",
               "evidence": [
                 {
                   "ref": "Exo.38.28",
@@ -95,6 +96,7 @@
       "lemma": "חָשׁוּק",
       "pos": "noun",
       "gloss": "band",
+      "summary": "The thing that binds the pillar round.",
       "bdb": [
         "h.gw.ac"
       ],
@@ -103,7 +105,7 @@
         {
           "id": "band",
           "gloss": "band",
-          "definition": "A metal fitting around a pillar, listed alongside its hooks and base.",
+          "definition": "The metal band bound round a pillar, listed with its hooks and base.",
           "evidence": [
             {
               "ref": "Exo.27.10",
@@ -133,6 +135,7 @@
       "lemma": "חִשֻּׁק",
       "pos": "noun",
       "gloss": "spoke",
+      "summary": "Named beside the rim and the hub, and probably the part that binds them together.",
       "bdb": [
         "h.gw.ae"
       ],
@@ -141,7 +144,7 @@
         {
           "id": "spoke",
           "gloss": "spoke",
-          "definition": "One of the cast parts of a chariot-style wheel, understood here as a spoke between the rim and the hub.",
+          "definition": "One of the cast parts of a wheel made like a chariot’s. It is taken to be the spoke, which holds rim and hub together.",
           "evidence": [
             {
               "ref": "1Ki.7.33",
@@ -156,6 +159,7 @@
       "lemma": "חֵשֶׁק",
       "pos": "noun",
       "gloss": "desire",
+      "summary": "What the heart is bound to.",
       "bdb": [
         "h.gw.ab"
       ],
@@ -164,7 +168,7 @@
         {
           "id": "desire",
           "gloss": "desire",
-          "definition": "What someone sets his heart on doing. Solomon builds the houses and everything else he wishes to build.",
+          "definition": "What one’s heart is set on. Solomon finishes the two houses and all else that he desired to build.",
           "evidence": [
             {
               "ref": "1Ki.9.1",
@@ -214,5 +218,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The entry had these as two unexplained verbs. Gen 34:3 with 34:8 (cling / be attached) shows the binding of the heart, and Jewish Aramaic the physical sense. The oldest cognate, Punic ḥšq, has only the feeling (joy, delight), so it supports the word and not the binding. Isa 38:17 “you have חָשַׁקְתָּ my soul from the pit” would suit “hold fast”, but its reading is debated and it is not used."
 }

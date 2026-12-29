@@ -3,13 +3,13 @@
   "root": "חוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "speech",
     "knowledge"
   ],
-  "gloss": "tell, disclose, village",
-  "summary": "In Psalm 19 each night discloses knowledge. Daniel uses the Aramaic counterpart for bringing a previously hidden dream or its meaning to light. The noun for a settlement occurs in the account of Jair. Its connection with telling is unclear.",
+  "gloss": "show, make known, tell; (another word) village of tents",
+  "summary": "The verb’s root idea is showing: setting before someone what he had not seen. Psa 19 puts it plainly. Night shows knowledge to night, and yet there is no speech and there are no words (Psa 19:3–4). In Job it is showing by speech, set beside what the speaker has himself seen: “I will show you; listen to me; and what I have seen I will recount” (Job 15:17). Daniel’s Aramaic uses it for bringing a dream’s hidden meaning to light (Dan 2:4). In the Peshitta it is the plain verb “show”, and its noun is an appearance before the people (Luk 1:80).\n\nThe noun חַוָּה “village” is another word with the same spelling. Phoenician has it for a tent village, and Arabic for a cluster of tents pitched together. Nothing in scripture ties it to showing.",
   "words": [
     {
       "word_id": 0,
@@ -18,7 +18,8 @@
         "h.bc.aa"
       ],
       "pos": "verb",
-      "gloss": "tell, declare",
+      "gloss": "show, tell, declare",
+      "summary": "To show by telling. The two are not kept apart: Jewish Aramaic uses the same verb for both.",
       "stems": [
         {
           "stem": "piel",
@@ -26,8 +27,8 @@
           "senses": [
             {
               "id": "make-known",
-              "gloss": "make known",
-              "definition": "Night communicates knowledge to night. Job’s interlocutors introduce things they will tell him from observation or understanding.",
+              "gloss": "show, make known",
+              "definition": "To set before someone what he does not know. Night shows knowledge to night without a word; the speakers in Job say they will show their hearers what they have seen and understood.",
               "evidence": [
                 {
                   "ref": "Psa.19.3",
@@ -61,11 +62,12 @@
       ],
       "pos": "noun",
       "gloss": "declaration",
+      "summary": "The verb’s noun: what a speaker sets before his hearers.",
       "senses": [
         {
           "id": "declaration",
           "gloss": "declaration",
-          "definition": "Job asks his hearers to listen to his speech and let his declaration enter their ears.",
+          "definition": "What a speaker sets before others. Job asks his hearers to listen, and to let his declaration be in their ears.",
           "evidence": [
             {
               "ref": "Job.13.17",
@@ -87,7 +89,7 @@
         "xh.ad.aa"
       ],
       "pos": "verb",
-      "gloss": "tell, disclose",
+      "gloss": "show, tell, disclose",
       "stems": [
         {
           "stem": "pael",
@@ -96,7 +98,7 @@
             {
               "id": "declare",
               "gloss": "declare",
-              "definition": "The Chaldeans ask the king to tell them the dream so that they may declare its interpretation.",
+              "definition": "To show the meaning of something hidden. The Chaldeans ask the king to tell his dream, and they will show its interpretation.",
               "evidence": [
                 {
                   "ref": "Dan.2.4",
@@ -113,7 +115,7 @@
             {
               "id": "make-known-2",
               "gloss": "make known",
-              "definition": "Nebuchadnezzar requires that the dream and its interpretation be made known to him.",
+              "definition": "To bring to light, make known. Nebuchadnezzar requires the wise men to show him both the dream and its interpretation.",
               "evidence": [
                 {
                   "ref": "Dan.2.6",
@@ -147,7 +149,7 @@
             {
               "id": "show",
               "gloss": "show",
-              "definition": "The Lord tells Ananias that he will show Saul what he must suffer for his name.",
+              "definition": "To show, let someone see. Jesus tells Ananias that he will show Saul how much he must suffer for his name.",
               "evidence": [
                 {
                   "ref": "Act.9.16",
@@ -169,6 +171,7 @@
       "lemma": "חַוָּה",
       "pos": "noun",
       "gloss": "village",
+      "summary": "Not from the verb. Phoenician ḥwt “tent village” and Arabic ḥiwāʾ “a cluster of tents” point to tents pitched together. In scripture it is always the name Havvoth Jair, “the villages of Jair”.",
       "bdb": [
         "h.bb.ab"
       ],
@@ -177,7 +180,7 @@
         {
           "id": "village",
           "gloss": "village",
-          "definition": "A settlement such as those Jair captured and named after himself.",
+          "definition": "A small settlement, probably at first of tents. Jair captured a group of them and called them by his own name.",
           "evidence": [
             {
               "ref": "Num.32.41",
@@ -200,11 +203,12 @@
       "sedra_root": 601,
       "pos": "noun",
       "gloss": "appearance",
+      "summary": "A showing of oneself.",
       "senses": [
         {
           "id": "syriac-appearance",
           "gloss": "appearance",
-          "definition": "A person's public presentation. John stays in the wilderness until his appearance before Israel.",
+          "definition": "A person’s being shown publicly. John stays in the wilderness until the day of his appearance to Israel.",
           "evidence": [
             {
               "ref": "Luk.1.80",
@@ -317,5 +321,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The village term, the Hivite gentilic and the personal name Eve resemble this verb in spelling. The passages cited support the speech and disclosure family."
+  "note": "The village term, the Hivite gentilic and the personal name Eve resemble this verb in spelling. The passages cited support the speech and disclosure family.\n\nRoot idea (2026-12-29): Showing rather than telling is taken as the idea because Psa 19:3–4 has the verb without speech, and Syriac, Mandaic and Jewish Aramaic all have “show”. The older languages give nothing for the verb. The village is kept apart on its older cognates (Phoenician; Ugaritic ḥwt “country” only possible), though the sound ḥ is the same in both, so no origins are recorded; an editor may wish to add them. That it occurs only in Havvoth Jair should be confirmed against the word’s full list (seen: Num 32:41; Deu 3:14; Jos 13:30; Jdg 10:4; 1Ki 4:13)."
 }

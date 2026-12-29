@@ -3,9 +3,9 @@
   "root": "חוב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "debt",
-  "summary": "An obligation for which a pledge may be held. The righteous man returns the debtor’s pledge.",
+  "updated": "2026-12-29",
+  "gloss": "owe: debt; be bound, liable; put at risk; hold guilty, condemn",
+  "summary": "The root idea is owing: to be bound to pay, or to answer for something. The Hebrew noun is a debt, for which a pledge may be held (Ezk 18:7). In the verb Daniel’s overseer fears to make his head owed to the king, to have to answer with his life (Dan 1:10).\n\nWhat is owed may be money or guilt. Jewish Aramaic uses one noun for both, and Sabaic, the oldest cognate, has the word for sin. The Peshitta shows the whole range: a sum owed and cancelled (Mat 18:27), the debts we ask to be forgiven (Mat 6:12), a man bound by his oath (Mat 23:16), and one held liable at judgment, so “condemn” and “condemnation” (Mat 12:37; Rom 5:16).",
   "words": [
     {
       "word_id": 0,
@@ -17,7 +17,7 @@
         {
           "id": "debt",
           "gloss": "debt",
-          "definition": "An obligation for which a pledge may be held. The righteous man returns the debtor’s pledge.",
+          "definition": "What one person owes another, for which a pledge may be held. The righteous man gives the debtor back his pledge.",
           "evidence": [
             {
               "ref": "Ezk.18.7",
@@ -39,6 +39,7 @@
       "lemma": "חוּב",
       "pos": "verb",
       "gloss": "make liable, endanger",
+      "summary": "To make someone owe: here, to make a man’s head forfeit.",
       "bdb": [
         "h.ax.aa"
       ],
@@ -50,7 +51,7 @@
             {
               "id": "make-liable-endanger",
               "gloss": "make liable, endanger",
-              "definition": "To put someone's life at risk. The official fears the youths' appearance will make him answer to the king with his head.",
+              "definition": "To make someone answerable, so that his life is forfeit. The official fears that if the youths look worse than the others, he will owe the king his head.",
               "evidence": [
                 {
                   "ref": "Dan.1.10",
@@ -77,6 +78,7 @@
       "sedra_root": 602,
       "pos": "verb",
       "gloss": "be liable, condemn",
+      "summary": "To owe, and so to be bound by an oath or liable at judgment; in the pael, to hold someone liable, to condemn.",
       "stems": [
         {
           "stem": "pael",
@@ -85,7 +87,7 @@
             {
               "id": "syriac-condemn-be-liable",
               "gloss": "condemn, be liable",
-              "definition": "To hold someone guilty or stand liable to judgment.",
+              "definition": "To be liable, to have to answer for a deed at judgment; and to hold another liable, to condemn.",
               "evidence": [
                 {
                   "ref": "Mat.5.21",
@@ -129,7 +131,7 @@
             {
               "id": "syriac-be-condemned",
               "gloss": "be condemned",
-              "definition": "To have judgment pronounced against oneself.",
+              "definition": "To be found liable, to have judgment given against one.",
               "evidence": [
                 {
                   "ref": "Mat.12.37",
@@ -153,7 +155,7 @@
             {
               "id": "syriac-be-bound",
               "gloss": "be bound",
-              "definition": "To be under an obligation incurred by an oath.",
+              "definition": "To be bound by an oath, to owe what was sworn.",
               "evidence": [
                 {
                   "ref": "Mat.23.16",
@@ -177,11 +179,12 @@
       "sedra_root": 602,
       "pos": "noun",
       "gloss": "debt",
+      "summary": "In the prayer for forgiveness, a debt owed to God.",
       "senses": [
         {
           "id": "syriac-debt",
           "gloss": "debt",
-          "definition": "An obligation for which forgiveness can be requested.",
+          "definition": "What is owed to another through wrongdoing, for which forgiveness is asked.",
           "evidence": [
             {
               "ref": "Mat.6.12",
@@ -233,11 +236,12 @@
       "sedra_root": 602,
       "pos": "adjective",
       "gloss": "debtor",
+      "summary": "One who owes, whether money or a wrong to be forgiven.",
       "senses": [
         {
           "id": "syriac-debtor",
           "gloss": "debtor",
-          "definition": "Someone who owes money or stands under an obligation.",
+          "definition": "One who owes: a servant who owes his master money, or a person who has wronged another.",
           "evidence": [
             {
               "ref": "Mat.6.12",
@@ -279,7 +283,7 @@
         {
           "id": "syriac-condemnation",
           "gloss": "condemnation",
-          "definition": "An adverse verdict. One transgression brings judgment on all.",
+          "definition": "A judgment that holds a person liable. One man’s transgression brought it.",
           "evidence": [
             {
               "ref": "Rom.5.16",
@@ -308,7 +312,7 @@
         {
           "id": "syriac-state-of-condemnation",
           "gloss": "condemnation",
-          "definition": "The state of standing under judgment. Paul speaks of Israel’s condemnation and of freedom from condemnation in Messiah.",
+          "definition": "The state of being held liable. Paul speaks of Israel’s condemnation, and says there is none for those in Jesus the Messiah who do not walk in the flesh.",
           "evidence": [
             {
               "ref": "Rom.8.1",
@@ -422,5 +426,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Owing is taken as the idea because it is the sense of the one Hebrew noun and explains both debt and guilt. Sabaic (the oldest), Mandaic and Arabic have guilt or sin and not the money debt, so the order could be the other way, from wrong to what is owed for it; Hebrew and Jewish Aramaic do not settle it. The Syriac words are the Peshitta’s own and are not independent evidence."
 }
