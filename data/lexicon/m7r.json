@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "מחר",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "time",
     "feasts",
@@ -648,7 +648,9 @@
       ],
       "cognate_ids": [
         "sab-mhr",
-        "akk-maharu"
+        "akk-maharu",
+        "akk-mahiru",
+        "uga-mhr"
       ],
       "summary": "What is given in exchange for a thing or a service: the price of a field, a vineyard, horses, water and wood, or the hire of a priest who teaches for pay. Often with בְּ, “for a price”, and negated, “for no price”, of what is given or taken without payment. Its tie to the root’s “tomorrow” is not understood; a Sabaean mḫr of sale and Akkadian maḫāru “receive” are the nearest leads, both uncertain.",
       "senses": [
@@ -1000,7 +1002,7 @@
       "sounds": {
         "ח": "ḫ"
       },
-      "note": "The Akkadian verb of facing and of receiving (a payment, a gift); the noun of price formed from it would give what is received in exchange, the sense of מְחִיר. The derived noun has not yet been followed to its dictionary page, so the link stays possible. Akkadian maḫru “front; (of time) the past” is the same verb’s noun and points backward in time, not forward, so it is no evidence for מָחָר “tomorrow”.",
+      "note": "The Akkadian verb of facing and of receiving (a payment, a gift); the noun of price formed from it would give what is received in exchange, the sense of מְחִיר. That noun is maḫīru, listed here on its own. Akkadian maḫru “front; (of time) the past” is the same verb’s noun and points backward in time, not forward, so it is no evidence for מָחָר “tomorrow”.",
       "evidence": [
         {
           "source": "oracc",
@@ -1009,6 +1011,42 @@
         {
           "source": "oracc",
           "locator": "cmawro x000010050, maḫru [front] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-mahiru",
+      "lang": "akk",
+      "form": "maḫīru",
+      "translit": "maḫīru",
+      "gloss": "market place; business; tariff, price equivalent, rate; purchase price",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The noun of price beside maḫāru “receive”. It answers מְחִיר in form and meaning. The Hebrew may have been taken from the Akkadian trade word.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 92, maḫīru s. (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "uga-mhr",
+      "lang": "uga",
+      "form": "𐎎𐎃𐎗",
+      "translit": "mḫr",
+      "gloss": "price",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "It goes with מְחִיר and shows ḫ behind its ח. It says nothing of מָחָר “tomorrow”.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001710, mḫr [price] N, three occurrences"
         }
       ]
     }
@@ -1147,5 +1185,5 @@
       ]
     }
   ],
-  "note": "Root key מחר as the corpus keys it. Words: מָחָר (m.bq.ab), מָחֳרָת (m.bq.ac), מְחִיר (m.bq.ad). BDB’s m.bq.ae, the name Mehir (1Ch 4:11), is left for a name entry not written here (not one of this task’s names); its tokens overlap m.bq.ad in the database (1Ki 21:2, Isa 55:1, Pro 17:16, 1Ch 4:11 counted under both), so 1Ch 4:11 is counted under the price word until the name is written. m.bq.ao (מַטְאֲטֵא, broom, Isa 14:23) belongs to טאטא and is left out. The derivation of מָחָר is not settled: some take it as a prefixed form of אחר “be behind” (*maʾḥar, “the later day”), which would make it another root’s word; others as Akkadian maḫru “front”, which in time means the former, not the coming, day. Neither is cited. No Arabic cognate found: Lane’s محر and مخر (a ship cleaving water) are unrelated. Ugaritic “tomorrow” in the letter 3.5:15 (Segert’s glossary) is šḥr, not mḥr. Krahmalkov has no Phoenician mḥr “tomorrow”. Leads not followed: Imperial Aramaic (l)mḥr “tomorrow” (Segert cites it; check CAL); CAD M/1 s.v. maḫīru “price, exchange rate” for מְחִיר (page not checked; Oracc lacks the noun). Doctrine on the morrow after the sabbath: Lev 23 does not name which sabbath; the doctrine rests on the first day of the week of the resurrection, not on settling that question; Jos 5:11 (new grain eaten on the morrow of the Passover) bears on it."
+  "note": "Root key מחר as the corpus keys it. Words: מָחָר (m.bq.ab), מָחֳרָת (m.bq.ac), מְחִיר (m.bq.ad). BDB’s m.bq.ae, the name Mehir (1Ch 4:11), is left for a name entry not written here (not one of this task’s names); its tokens overlap m.bq.ad in the database (1Ki 21:2, Isa 55:1, Pro 17:16, 1Ch 4:11 counted under both), so 1Ch 4:11 is counted under the price word until the name is written. m.bq.ao (מַטְאֲטֵא, broom, Isa 14:23) belongs to טאטא and is left out. The derivation of מָחָר is not settled: some take it as a prefixed form of אחר “be behind” (*maʾḥar, “the later day”), which would make it another root’s word; others as Akkadian maḫru “front”, which in time means the former, not the coming, day. Neither is cited. No Arabic cognate found: Lane’s محر and مخر (a ship cleaving water) are unrelated. Ugaritic “tomorrow” in the letter 3.5:15 (Segert’s glossary) is šḥr, not mḥr. Krahmalkov has no Phoenician mḥr “tomorrow”. Leads not followed: Imperial Aramaic (l)mḥr “tomorrow” (Segert cites it; check CAL). Doctrine on the morrow after the sabbath: Lev 23 does not name which sabbath; the doctrine rests on the first day of the week of the resurrection, not on settling that question; Jos 5:11 (new grain eaten on the morrow of the Passover) bears on it."
 }

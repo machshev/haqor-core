@@ -3,7 +3,7 @@
   "root": "שלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cease, become calm",
   "summary": "The wind ceases, leaving the lake calm. Matthew uses the noun for the stillness after the storm.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u01293"
+        "arc-u01293",
+        "mand-shla",
+        "uga-shlw"
       ]
     },
     {
@@ -102,7 +104,9 @@
       },
       "summary": "Stillness, quiet. Out of quiet (מֵנ שֵליָא) or under it (תּחֵיתֿ שֵליָא) is the Peshitta's \"suddenly\": what breaks in on a calm.",
       "cognate_ids": [
-        "arc-u01295"
+        "arc-u01295",
+        "mand-shla",
+        "uga-shlw"
       ]
     },
     {
@@ -123,6 +127,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shla"
       ]
     },
     {
@@ -145,7 +152,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u01295"
+        "arc-u01295",
+        "mand-shla",
+        "uga-shlw"
       ]
     }
   ],
@@ -177,6 +186,64 @@
         {
           "source": "jastrow-1903",
           "locator": "שִׁלְיָא (U01295), Targum 2 Samuel 3:27"
+        }
+      ]
+    },
+    {
+      "id": "mand-shla",
+      "lang": "arc",
+      "form": "ࡔࡋࡀ",
+      "translit": "ŠLA, šalia",
+      "gloss": "be quiet, still, at ease; desist, be motionless; (šalia) tranquil, calm",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Mandaic. The adjective šalia is said of the sea, as here: “calm and quiet are their seas”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 466, ŠLA I (read from the page image)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 442, šalia, citing Gy 9:7 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-shlw",
+      "lang": "uga",
+      "form": "𐎌𐎍𐎆",
+      "translit": "šlw",
+      "gloss": "rest",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Found once, in the Keret epic: “I will rest in the glance of her eyes”.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 163, no. 53, citing KTU 1.14 iii 45"
+        }
+      ]
+    },
+    {
+      "id": "ar-sala",
+      "lang": "ar",
+      "form": "سَلَا عَنْهُ",
+      "translit": "salā ʿanhu",
+      "gloss": "be forgetful, unmindful or neglectful of a thing; be content without it",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Arabic turned from rest to rest of mind, and so to ceasing to care. It does not speak of wind or water growing still, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1417, سَلَا عَنْهُ (n20569)"
         }
       ]
     }

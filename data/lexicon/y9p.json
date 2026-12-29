@@ -3,7 +3,7 @@
   "root": "יצפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "be anxious, care",
   "summary": "Concern can claim someone's attention. Jesus speaks of anxiety over food, clothing, and tomorrow.",
   "words": [
@@ -51,6 +51,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ysep",
+        "arc-yetsef"
       ]
     },
     {
@@ -75,7 +79,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-ysep"
+            "arc-ysep",
+            "arc-yetsef"
           ]
         }
       ]
@@ -98,6 +103,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yetsef"
       ]
     },
     {
@@ -124,6 +132,9 @@
             "syriac-carefully"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yetsef"
       ]
     }
   ],
@@ -139,6 +150,28 @@
         {
           "source": "ids-aramaic",
           "locator": "215-16-330-1 (anxiety, worry)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yetsef",
+      "lang": "arc",
+      "form": "יְצֵף, יִצְפָּא",
+      "translit": "yəṣēp̄, yiṣpā",
+      "gloss": "be afraid, be anxious; trouble oneself; (noun) care, trouble",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "The Targums use it where the Hebrew has דָּאַג “be anxious”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְצֵף (J00545), Targum Isaiah 57:11; Targum 1 Samuel 9:5; Targum Psalms 38:19"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "noun יְצַף, יִצְפָּא (J00546), Targum Joshua 22:24; Targum Jeremiah 49:23"
         }
       ]
     }

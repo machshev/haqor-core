@@ -3,7 +3,7 @@
   "root": "מרא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "crop of a bird, lord",
   "summary": "The part of a sacrificial bird removed before the rest is burned. The priest discards it with its contents or adhering material at the ash heap east of the altar. Aramaic מָרֵא is a title for a master or lord. Daniel uses it in addressing the king and in speaking of God.",
   "words": [
@@ -28,6 +28,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-mari"
       ]
     },
     {
@@ -119,7 +122,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-marya"
+            "arc-marya",
+            "sab-mr",
+            "mand-mara"
           ]
         }
       ]
@@ -479,7 +484,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-marya"
+            "arc-marya",
+            "sab-mr",
+            "mand-mara"
           ]
         }
       ]
@@ -508,6 +515,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-marya",
+        "sab-mr",
+        "mand-mara",
+        "arc-maruta"
       ]
     },
     {
@@ -608,6 +621,85 @@
         {
           "source": "ids-aramaic",
           "locator": "215-19-410-1 (master)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mari",
+      "lang": "ar",
+      "form": "مَرِىْءٌ",
+      "translit": "marīʾ",
+      "gloss": "gullet, the canal through which food and drink pass; the head of the stomach",
+      "relation": "cognate",
+      "note": "The same part of the body, the passage and mouth of the stomach, in beasts and men.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2703, مَرِىْءٌ (n38396)"
+        }
+      ]
+    },
+    {
+      "id": "sab-mr",
+      "lang": "sem",
+      "form": "𐩣𐩧𐩱",
+      "translit": "mrʾ",
+      "gloss": "(Sabaic) man, person; lord, divine or human",
+      "relation": "cognate",
+      "note": "Used both of a god, “lord of heaven and earth”, and of a king, as Daniel uses מָרֵא.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 283, MRʾ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-mara",
+      "lang": "arc",
+      "form": "ࡌࡀࡓࡀ",
+      "translit": "mara",
+      "gloss": "lord, master, owner",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 251, mara 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mar",
+      "lang": "ar",
+      "form": "مَرْءٌ",
+      "translit": "marʾ",
+      "gloss": "man, human being",
+      "relation": "cognate",
+      "note": "Akin to מָרֵא “lord”: Sabaic mrʾ has both meanings. The Arabic has only “man”, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2702, مَرْءٌ (n38394)"
+        },
+        {
+          "source": "biella-1982",
+          "locator": "p. 283, MRʾ, which compares the Arabic (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-maruta",
+      "lang": "arc",
+      "form": "מָרוּתָא",
+      "translit": "mārūṯā",
+      "gloss": "authority, dominion",
+      "relation": "cognate",
+      "note": "The noun of lordship formed from the Aramaic word for a lord, as the Syriac one is.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מָרוּתָא (M02613), Targum Ezekiel 16:9"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "סכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "act foolishly",
   "summary": "To do what someone judges to be foolish. Laban rebukes Jacob for slipping away without letting him bid his family farewell. Ecclesiastes sets folly opposite wisdom and calls the person who lacks judgment a fool.",
   "words": [
@@ -33,6 +33,13 @@
       ],
       "bdb": [
         "o.bc.aa"
+      ],
+      "cognate_ids": [
+        "arc-o00912",
+        "arc-o00914",
+        "mand-sakla",
+        "mand-skl",
+        "akk-saklu"
       ]
     },
     {
@@ -84,6 +91,13 @@
             "act-foolishly"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00912",
+        "arc-o00914",
+        "mand-sakla",
+        "mand-skl",
+        "akk-saklu"
       ]
     },
     {
@@ -127,7 +141,10 @@
           ],
           "cognate_ids": [
             "arc-o00914",
-            "mand-sakla"
+            "mand-sakla",
+            "arc-o00912",
+            "mand-skl",
+            "akk-saklu"
           ]
         }
       ]
@@ -156,6 +173,13 @@
             "folly"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00912",
+        "arc-o00914",
+        "mand-sakla",
+        "mand-skl",
+        "akk-saklu"
       ]
     },
     {
@@ -177,6 +201,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sekhal"
       ]
     },
     {
@@ -208,6 +235,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-skl"
       ]
     },
     {
@@ -250,7 +280,10 @@
           ],
           "cognate_ids": [
             "arc-o00912",
-            "arc-o00914"
+            "arc-o00914",
+            "mand-sakla",
+            "mand-skl",
+            "akk-saklu"
           ]
         }
       ]
@@ -282,6 +315,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-skl"
       ]
     },
     {
@@ -304,6 +340,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-skl"
       ]
     }
   ],
@@ -348,6 +387,58 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. sakla"
+        }
+      ]
+    },
+    {
+      "id": "mand-skl",
+      "lang": "arc",
+      "form": "ࡎࡊࡋ",
+      "translit": "SKL",
+      "gloss": "be a fool, act foolishly; sin; (with b) injure, sin against",
+      "relation": "cognate",
+      "note": "Mandaic. The one verb runs from folly to wrongdoing, as the Syriac words do.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 331, SKL (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-saklu",
+      "lang": "akk",
+      "form": "saklu",
+      "translit": "saklu",
+      "gloss": "simpleton, simple person; (adjective) barbarous",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "S p. 80, saklu s. and saklu adj. (read from the OCR)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000051290, saklu [simple] AJ"
+        }
+      ]
+    },
+    {
+      "id": "arc-sekhal",
+      "lang": "arc",
+      "form": "סְכַל, סוּכְלְתָן",
+      "translit": "səkal, suklətān",
+      "gloss": "see clearly, be sensible; become wise; explain; (suklətān) intelligent, an intelligent person",
+      "relation": "cognate",
+      "note": "Aramaic writes with ס two verbs that Hebrew keeps apart: this one answers Hebrew שׂכל “have insight”, the other סכל “be foolish”. The Syriac word for understanding goes with this one.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְכַל (O00910), Targum Psalms 94:8; Targum Job 6:24"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "סוּכְלְתָן (O00306), Targum Proverbs 1:5; Targum Deuteronomy 1:13"
         }
       ]
     }

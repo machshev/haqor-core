@@ -3,7 +3,7 @@
   "root": "זפת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "pitch",
   "summary": "A waterproofing material spread on the basket before it is placed among the reeds.",
   "words": [
@@ -29,7 +29,9 @@
           ],
           "cognate_ids": [
             "ar-n17862",
-            "gez-zefet"
+            "gez-zefet",
+            "arc-zifta",
+            "syc-zefta"
           ]
         }
       ]
@@ -68,6 +70,41 @@
         }
       ],
       "note": "The terms agree in form and use. Borrowing between the languages is also possible."
+    },
+    {
+      "id": "arc-zifta",
+      "lang": "arc",
+      "form": "זִפְתָּא",
+      "translit": "ziptā",
+      "gloss": "pitch",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The Targum has this word in Exodus 2:3 itself, for the pitch on the basket, and in Isaiah 34:9.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זֵפָא, also זִיפְתָּא, זִפְתָּא (G00617), Targum Exodus 2:3; Targum Isaiah 34:9"
+        }
+      ]
+    },
+    {
+      "id": "syc-zefta",
+      "lang": "syc",
+      "form": "ܙܦܬܐ",
+      "translit": "zeptā",
+      "gloss": "pitch",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 110, ܙܦܬܐ (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": []

@@ -3,7 +3,7 @@
   "root": "זיזנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "weed, tare",
   "summary": "A weed sown among wheat and separated from it at harvest.",
   "words": [
@@ -55,7 +55,10 @@
         }
       ],
       "cognate_ids": [
-        "cop-c9112"
+        "cop-c9112",
+        "grc-zizanion",
+        "ar-zuan",
+        "arc-zonayya"
       ]
     }
   ],
@@ -73,6 +76,55 @@
           "source": "coptic-lexicon",
           "locator": "C9112, ⲍⲓⲍⲁⲛⲓⲟⲛ, sense CS11253 (DDGLC), from Greek ζιζάνιον",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C9112"
+        }
+      ]
+    },
+    {
+      "id": "grc-zizanion",
+      "lang": "grc",
+      "form": "ζιζάνιον",
+      "translit": "zizanion",
+      "gloss": "a kind of darnel resembling wheat",
+      "relation": "loan",
+      "note": "The Greek of Matthew 13. The word is held to be of Semitic origin.",
+      "evidence": [
+        {
+          "source": "thayer",
+          "locator": "s.v. ζιζάνιον, Matthew 13:25–40"
+        },
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ζιζάνιον, Matthew 13:25–40"
+        }
+      ]
+    },
+    {
+      "id": "ar-zuan",
+      "lang": "ar",
+      "form": "زُؤَانٌ",
+      "translit": "zuʾān, zuwān",
+      "gloss": "a noxious weed that grows among wheat, apparently darnel",
+      "relation": "possible",
+      "note": "The same weed of the wheat field, but the Arabic lacks the second z, and either language may have borrowed the name.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1207, زُؤَانٌ (n17330); p. 1273, زُوَانٌ (n18444)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zonayya",
+      "lang": "arc",
+      "form": "זוֹנַיָּיא",
+      "translit": "zōnayyā (plural)",
+      "gloss": "rye-grass, darnel",
+      "relation": "possible",
+      "note": "Jewish Aramaic. In the Genesis midrash men sow seed and the earth brings forth this weed instead. Like the Arabic, it lacks the second z.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זוֹנַיָּיא (G00201), Genesis Rabbah 28; with זוֹנִין I (G00202), “a weed growing among wheat, darnel or rye-grass”"
         }
       ]
     }

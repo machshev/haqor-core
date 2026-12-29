@@ -3,7 +3,7 @@
   "root": "גזל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "rob, tear away",
   "summary": "The verb describes seizing property by force or fraud. Micah uses it of rulers who strip the skin from the very people they govern.",
   "words": [
@@ -56,6 +56,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00559",
+        "phn-gzl",
+        "mand-gzl",
+        "akk-gazalu"
       ]
     },
     {
@@ -78,6 +84,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-c00559",
+        "phn-gzl",
+        "mand-gzl",
+        "akk-gazalu"
       ]
     },
     {
@@ -105,7 +117,13 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "arc-c00559",
+        "phn-gzl",
+        "mand-gzl",
+        "akk-gazalu"
+      ]
     },
     {
       "word_id": 3,
@@ -132,7 +150,13 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "arc-gozala",
+        "syc-zugala",
+        "ar-jawzal",
+        "phn-gozol"
+      ]
     },
     {
       "word_id": 4,
@@ -225,6 +249,115 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. GZL"
+        }
+      ]
+    },
+    {
+      "id": "arc-gozala",
+      "lang": "arc",
+      "form": "גּוֹזָלָא",
+      "translit": "gōzālā",
+      "gloss": "chick, especially a young pigeon",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The Targums use it, among other places, in Psalms 84:4.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוֹזָלָא I (C00347), Targum Psalms 84:4; Targum Song of Songs 4:1"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוֹזָל (C00346), “brood, chick, esp. pigeon”, the article that gives the meaning"
+        }
+      ]
+    },
+    {
+      "id": "syc-zugala",
+      "lang": "syc",
+      "form": "ܙܘܓܠܐ",
+      "translit": "zūgallā",
+      "gloss": "fledgeling, especially a young dove",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The same word with g and z changed about.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 112, ܙܘܓܠܐ (read from the page image)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 152, no. 15"
+        }
+      ]
+    },
+    {
+      "id": "ar-jawzal",
+      "lang": "ar",
+      "form": "جَوْزَلٌ",
+      "translit": "jawzal",
+      "gloss": "young pigeon",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 152, no. 15, citing Tāj al-ʿarūs 28, p. 204"
+        }
+      ]
+    },
+    {
+      "id": "phn-gozol",
+      "lang": "phn",
+      "form": "gozol",
+      "translit": "gozol",
+      "gloss": "(Punic) chick, birdling",
+      "relation": "cognate",
+      "note": "Known only in Latin letters, in a plant name, atzir gozol, “chick grass”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "pp. 138–139, GZL II, citing Appuleius (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "akk-gazalu",
+      "lang": "akk",
+      "form": "gazālu",
+      "translit": "gazālu",
+      "gloss": "steal, carry off",
+      "relation": "possible",
+      "note": "Found only twice, in Neo-Assyrian, when many Aramaic words entered Akkadian. It may be borrowed from Aramaic and so no separate witness.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000019310, gazālu [steal] V, form igdazlu"
+        }
+      ]
+    },
+    {
+      "id": "ar-jazala",
+      "lang": "ar",
+      "form": "جَزَلَ",
+      "translit": "jazala",
+      "gloss": "cut in two",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The consonants agree, but the Arabic is of cutting and never of robbing, so it is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 420, جَزَلَهُ (n5736)"
         }
       ]
     }

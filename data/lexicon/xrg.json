@@ -3,7 +3,7 @@
   "root": "שרג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "lamp; (ethpalpal) be carried away by fancies",
   "summary": "A light set where it can illuminate a house, or an image for the eye giving light to the body. The doubled verb is to be carried away by fancies: the men who in dreams indulge in fantasies and defile the flesh.",
   "words": [
@@ -33,7 +33,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-u01926"
+            "arc-u01926",
+            "mand-shraga",
+            "ar-siraj"
           ]
         }
       ]
@@ -68,6 +70,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shrg"
       ]
     }
   ],
@@ -83,6 +88,55 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁרָגָא (U01926), Aramaic Targum to Psalms 119:105"
+        }
+      ]
+    },
+    {
+      "id": "mand-shraga",
+      "lang": "arc",
+      "form": "ࡔࡓࡀࡂࡀ",
+      "translit": "šraga",
+      "gloss": "lamp, light",
+      "relation": "cognate",
+      "note": "Mandaic. The same Aramaic word, which is held to have come from Persian čirāgh.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 475, šraga 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shrg",
+      "lang": "arc",
+      "form": "ࡔࡓࡂ",
+      "translit": "ŠRG I; šraga 2",
+      "gloss": "heat, burn, inflame; dream, have an illusion; (šraga) dream, illusion",
+      "relation": "cognate",
+      "note": "Mandaic. A verb formed from the word for a lamp, which means both to burn and to have an illusion. It joins the two meanings the Syriac words show, the lamp and the fancies.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 475, ŠRG I and šraga 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-siraj",
+      "lang": "ar",
+      "form": "سِرَاجٌ",
+      "translit": "sirāj",
+      "gloss": "lamp, lighted wick",
+      "relation": "loan",
+      "note": "Borrowed into Arabic from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1344, سِرَاجٌ (n19494)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 475, šraga 1, which marks the Arabic word as a loan (read from the page image)"
         }
       ]
     }
