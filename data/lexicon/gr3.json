@@ -3,27 +3,28 @@
   "root": "גרע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "diminish",
-  "summary": "To take away from an amount due. Pharaoh forbids any reduction in the daily quota of bricks.",
+  "updated": "2026-12-29",
+  "gloss": "cut back: take off from, diminish; ledge cut back in a wall; (Syriac) shave",
+  "summary": "The root is cutting back, taking something off from a whole. Its opposite is adding: when land passes to another tribe it is “taken off” from one inheritance and “added” to the other (Num 36:3–4). So Pharaoh allows nothing to be taken off the count of bricks (Exo 5:8), and a husband may not cut back a wife’s food, clothing or marriage right (Exo 21:10).\n\nThe same verb is said of a beard cut off (Jer 48:37), and Jewish Aramaic uses it both of shaving and of deducting; in the Peshitta it is the shaving of the head (Act 21:24). The מִגְרָעָה is the place where the temple wall was cut back, storey by storey, to leave a ledge for the beams (1Ki 6:6).",
   "words": [
     {
       "word_id": 0,
       "lemma": "גָּרַע",
       "pos": "verb",
-      "gloss": "diminish",
+      "gloss": "take off from, cut back, diminish",
+      "summary": "To take something off from a whole, the reverse of adding to it.",
       "bdb": [
         "c.dd.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "diminish",
+          "gloss": "take off from, diminish",
           "senses": [
             {
               "id": "diminish-qal",
-              "gloss": "diminish",
-              "definition": "To take away from an amount due. Pharaoh forbids any reduction in the daily quota of bricks.",
+              "gloss": "take off from, diminish",
+              "definition": "To take something off from what is due and so make it less: from the daily count of bricks, or from a wife’s food, clothing and marriage right.",
               "evidence": [
                 {
                   "ref": "Exo.5.8",
@@ -46,12 +47,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be deducted",
+          "gloss": "be taken off, be deducted",
           "senses": [
             {
               "id": "be-deducted-niphal",
               "gloss": "be deducted",
-              "definition": "Pharaoh insists that nothing be deducted from the daily quota of bricks.",
+              "definition": "To be taken off from an amount: nothing of the Israelites’ daily work was to be deducted, though they had no straw given them.",
               "evidence": [
                 {
                   "ref": "Exo.5.11",
@@ -68,6 +69,7 @@
       "lemma": "מִגְרָעָה",
       "pos": "noun",
       "gloss": "recessed ledge",
+      "summary": "Where a wall is cut back, so that it becomes thinner and leaves a ledge.",
       "bdb": [
         "c.dd.ab"
       ],
@@ -76,7 +78,7 @@
         {
           "id": "recessed-ledge",
           "gloss": "recessed ledge",
-          "definition": "A setback in the outer wall that supports the timbers of a side chamber as the stories widen upward.",
+          "definition": "A step where the outer face of a wall is cut back, so that beams can rest there without being let into the wall.",
           "evidence": [
             {
               "ref": "1Ki.6.6",
@@ -92,6 +94,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "shave",
+      "summary": "To cut off the hair. Hebrew has the root of a beard cut off (Jer 48:37).",
       "stems": [
         {
           "stem": "peal",
@@ -100,7 +103,7 @@
             {
               "id": "syriac-shave",
               "gloss": "shave",
-              "definition": "To remove hair. The men completing their vow are to shave their heads.",
+              "definition": "To cut the hair off the head, as those did who were completing a vow.",
               "evidence": [
                 {
                   "ref": "Act.21.24",
@@ -150,5 +153,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Hebrew carries the idea, by the contrast with יסף “add” in Num 36:3–4 and the beard of Isa 15:2 and Jer 48:37; the only cognate is Aramaic. Arabic “gulp” was set aside. Num 36:3–4, Jer 48:37 and Job 15:8; 36:27 (drawing off to oneself) are not cited in the senses."
 }

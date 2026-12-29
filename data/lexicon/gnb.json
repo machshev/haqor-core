@@ -3,28 +3,29 @@
   "root": "גנב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [],
-  "gloss": "steal, thief",
-  "summary": "The law distinguishes a thief caught breaking in from the stolen property found in his possession. The verb also describes kidnapping and the stealth with which one person can gain another’s trust.",
+  "gloss": "take by stealth, steal; steal away; thief; theft",
+  "summary": "The root is doing a thing by stealth, above all taking what belongs to another. Phoenician gnb is “steal, rob”, and the command says simply “you shall not steal” (Exo 20:15). A person can be stolen as well as goods (Gen 40:15; Deu 24:7).\n\nOther uses show that the secrecy matters as much as the taking. Jacob “stole the heart of Laban” by not telling him that he was fleeing (Gen 31:20). Soldiers ashamed of flight steal into the city (2Sa 19:4). A word is brought to Job’s friend by stealth, as a whisper (Job 4:12). Mandaic too has both “steal” and “move stealthily”. גַּנָּב is the thief and גְּנֵבָה the thing stolen, and the Peshitta uses the same family.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גָּנַב",
       "pos": "verb",
       "gloss": "steal, take secretly",
+      "summary": "To take secretly what is another’s; and, where nothing is taken, to do a thing by stealth.",
       "bdb": [
         "c.cn.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "take what belongs to another",
+          "gloss": "steal, take by stealth",
           "senses": [
             {
               "id": "take-what-belongs-to",
-              "gloss": "take what belongs to another",
-              "definition": "The command forbids theft. Kidnapping for sale takes a person, and Laban accuses Jacob of stealing his gods.",
+              "gloss": "steal, take what belongs to another",
+              "definition": "To take secretly what belongs to another, whether goods or a person carried off to be sold.",
               "evidence": [
                 {
                   "ref": "Exo.20.15",
@@ -44,12 +45,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "steal away",
+          "gloss": "steal, win by stealth",
           "senses": [
             {
               "id": "steal-away",
-              "gloss": "steal away",
-              "definition": "Absalom wins the people’s hearts by securing their loyalty to himself. Jeremiah denounces prophets who steal one another’s words.",
+              "gloss": "steal; steal the heart",
+              "definition": "To take by stealth what one has no right to. Absalom stole the hearts of Israel, winning for himself the loyalty owed to his father; prophets stole one another’s words and gave them out as Yahweh’s.",
               "evidence": [
                 {
                   "ref": "2Sa.15.6",
@@ -65,12 +66,12 @@
         },
         {
           "stem": "pual",
-          "gloss": "be stolen",
+          "gloss": "be stolen; be brought by stealth",
           "senses": [
             {
               "id": "be-stolen",
-              "gloss": "be stolen",
-              "definition": "Joseph says he was stolen away from the land of the Hebrews. A word comes to Job’s companion by stealth.",
+              "gloss": "be stolen; be brought by stealth",
+              "definition": "To be carried off by theft, as Joseph was from his land; and, of a word, to be brought secretly, as a whisper in the night.",
               "evidence": [
                 {
                   "ref": "Gen.40.15",
@@ -91,7 +92,7 @@
             {
               "id": "be-stolen-2",
               "gloss": "be stolen",
-              "definition": "The law considers livestock stolen from the care of the person entrusted with it.",
+              "definition": "To be stolen from the care of the one to whom it was entrusted; said in the law of an animal left with a neighbour.",
               "evidence": [
                 {
                   "ref": "Exo.22.11",
@@ -103,12 +104,12 @@
         },
         {
           "stem": "hithpael",
-          "gloss": "steal away",
+          "gloss": "steal away, slip in unseen",
           "senses": [
             {
               "id": "steal-away-2",
               "gloss": "steal away",
-              "definition": "Ashamed after the king mourns for Absalom, the soldiers slip into the city like people fleeing battle.",
+              "definition": "To move by stealth, hoping not to be seen: soldiers slip into the city like men ashamed of having fled in battle.",
               "evidence": [
                 {
                   "ref": "2Sa.19.4",
@@ -130,6 +131,7 @@
       "lemma": "גַּנָּב",
       "pos": "noun",
       "gloss": "thief",
+      "summary": "One who takes by stealth. The law speaks of the man caught in the act of breaking in.",
       "bdb": [
         "c.cn.ac"
       ],
@@ -138,7 +140,7 @@
         {
           "id": "thief",
           "gloss": "thief",
-          "definition": "A housebreaker can be caught in the act. Psalm 50 addresses someone who sees a thief and willingly sides with him.",
+          "definition": "One who takes by stealth what is another’s, found breaking in, and put to shame when he is caught.",
           "evidence": [
             {
               "ref": "Exo.22.1",
@@ -166,6 +168,7 @@
       "lemma": "גְּנֵבָה",
       "pos": "noun",
       "gloss": "stolen property",
+      "summary": "What has been taken by stealth, the thing itself.",
       "bdb": [
         "c.cn.ab"
       ],
@@ -174,7 +177,7 @@
         {
           "id": "stolen-property",
           "gloss": "stolen property",
-          "definition": "The thief makes restitution for what he took. If the animal is found alive in his possession, he pays double.",
+          "definition": "The thing stolen. If it is found alive in the thief’s hand he pays double.",
           "evidence": [
             {
               "ref": "Exo.22.2",
@@ -239,7 +242,7 @@
         {
           "id": "thief-2",
           "gloss": "thief",
-          "definition": "Judas held the money bag and took what was put into it.",
+          "definition": "One who takes by stealth: Judas, who took from the money bag he carried, and the thief who comes at an hour no one knows.",
           "evidence": [
             {
               "ref": "Jhn.12.6",
@@ -401,5 +404,5 @@
     }
   ],
   "doctrine": [],
-  "note": "SEDRA 598–600 attest the Syriac words. Genubath, the son of an Edomite father and an Egyptian mother, has a final ת. The account supplies no basis for reading his name as an instance of the Hebrew verb. Cognates (2026-12-03): Mandaic GNB “steal” (Drower–Macuch p. 95) added."
+  "note": "SEDRA 598–600 attest the Syriac words. Genubath, the son of an Edomite father and an Egyptian mother, has a final ת. The account supplies no basis for reading his name as an instance of the Hebrew verb. Cognates (2026-12-03): Mandaic GNB “steal” (Drower–Macuch p. 95) added.\n\nRoot idea (2026-12-29): Phoenician has only “steal, rob”; the stealth is shown by Hebrew itself (Gen 31:20, 27; 2Sa 19:4; Job 4:12) and by Mandaic. Arabic janaba “put aside”, from janb “side”, and Sabaic gnb “fight on the side of” were weighed: “put aside” could lie behind stealing, but neither means steal, so the text does not use them. Gen 31:20 is not cited in any sense."
 }

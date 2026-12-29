@@ -3,14 +3,15 @@
   "root": "גופ",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "corpse, shut",
-  "summary": "The body of a dead person. The men of Jabesh retrieve the bodies of Saul and his sons for burial. The verb describes shutting a door. Its relation to the noun for a corpse is uncertain.",
+  "gloss": "body, corpse; shut (a door)",
+  "summary": "Two words share these consonants. גּוּפָה is a dead body: the men of Jabesh carry off the bodies of Saul and his sons (1Ch 10:12), where the older account has גְּוִיָּה (1Sa 31:12). גּוּף is to shut a door, of the gates of Jerusalem (Neh 7:3).\n\nJewish Aramaic has both, and does not join them. Arabic sets its verb for shutting a door beside a word for a hollow or the inside of a thing, so the body might be a hollow thing and shutting the closing of one. That rests on Arabic alone, and scripture does not show it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גּוּפָה",
       "pos": "noun",
       "gloss": "corpse",
+      "summary": "The body of one who has died. The older account of the same event has גְּוִיָּה (1Sa 31:12).",
       "bdb": [
         "c.be.ab"
       ],
@@ -19,7 +20,7 @@
         {
           "id": "corpse",
           "gloss": "corpse",
-          "definition": "The body of a dead person. The men of Jabesh retrieve the bodies of Saul and his sons for burial.",
+          "definition": "The body of a dead person: Saul’s and his sons’, carried away by the men of Jabesh to be buried.",
           "evidence": [
             {
               "ref": "1Ch.10.12",
@@ -38,6 +39,7 @@
       "lemma": "גּוּף",
       "pos": "verb",
       "gloss": "shut",
+      "summary": "To close a door or gate. Its relation to the word for a body is not shown.",
       "bdb": [
         "c.be.aa"
       ],
@@ -49,7 +51,7 @@
             {
               "id": "shut",
               "gloss": "shut",
-              "definition": "To close a door. Nehemiah orders the guards to shut the city gates and secure them with bars.",
+              "definition": "To close a door or gate; said of the gates of Jerusalem, which were to be shut and barred while the guards still stood by.",
               "evidence": [
                 {
                   "ref": "Neh.7.3",
@@ -129,5 +131,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29",
+  "note": "Root idea (2026-12-29): “Hollow, closed in” weighed and not adopted: only Arabic jawf supports it. The entry gwh has the like word גְּוִיָּה “body”; whether the two are related is a lead to check."
 }

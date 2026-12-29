@@ -3,9 +3,9 @@
   "root": "גשמ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "rain",
-  "summary": "גֶּשֶׁם is rain given from heaven.",
+  "updated": "2026-12-29",
+  "gloss": "rain, heavy rain; be rained upon; (Aramaic) body, bodily",
+  "summary": "Two words share these consonants, and nothing shown joins them.\n\nHebrew גֶּשֶׁם is rain, as Ugaritic gšm is. It is used for a downpour: the forty days of the flood (Gen 7:12), and the great rain that ended the drought in Elijah’s time (1Ki 18:45). The verb is to be rained upon (Ezk 22:24).\n\nAramaic גְּשֵׁם is the body, the whole bulk of a person. The fire had no power over the bodies of the three men (Dan 3:27). The Peshitta has the same word for Jesus’ body (Mat 26:12) and makes from it “bodily” (Col 2:9). Arabic also has it. One might guess that a heavy rain is a rain of great bulk, but no verse and no old cognate says so.",
   "words": [
     {
       "word_id": 0,
@@ -16,11 +16,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "rain",
+      "summary": "Rain, often a heavy fall of it. מָטָר is the more general word.",
       "senses": [
         {
           "id": "rain",
           "gloss": "rain",
-          "definition": "Yahweh sends a rain of gifts and refreshes his inheritance.",
+          "definition": "Rain falling in plenty. In the psalm God sheds a generous rain and makes his weary inheritance firm again.",
           "evidence": [
             {
               "ref": "Psa.68.10",
@@ -40,6 +41,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "body",
+      "summary": "The body as a solid whole. Not shown to be related to the Hebrew word for rain.",
       "bdb": [
         "xc.ah.ae"
       ],
@@ -47,7 +49,7 @@
         {
           "id": "body",
           "gloss": "body",
-          "definition": "The body or physical frame.",
+          "definition": "A person’s body, as a solid thing that can be burned or wetted: the bodies of the three men in the furnace, over which the fire had no power.",
           "evidence": [
             {
               "ref": "Dan.3.27",
@@ -74,6 +76,7 @@
       ],
       "pos": "verb",
       "gloss": "be rained upon",
+      "summary": "The verb of גֶּשֶׁם “rain”, in the passive.",
       "stems": [
         {
           "stem": "qal",
@@ -82,7 +85,7 @@
             {
               "id": "be-rained-upon",
               "gloss": "be rained upon",
-              "definition": "A land receives rain from the heavens.",
+              "definition": "To receive rain. The land is told that it has had none in the day of indignation, a sign of anger.",
               "evidence": [
                 {
                   "ref": "Ezk.22.24",
@@ -108,7 +111,7 @@
         {
           "id": "syriac-body",
           "gloss": "body",
-          "definition": "The physical frame of a person, here the body anointed in anticipation of burial.",
+          "definition": "A person’s body: Jesus speaks of his own, anointed beforehand for burial.",
           "evidence": [
             {
               "ref": "Mat.26.12",
@@ -133,7 +136,7 @@
         {
           "id": "syriac-bodily",
           "gloss": "bodily",
-          "definition": "In bodily form. The adverb describes how the fullness of divinity dwells in the Messiah.",
+          "definition": "In a body, in bodily form: said of the fullness of divinity that dwells in the Messiah.",
           "evidence": [
             {
               "ref": "Col.2.9",
@@ -149,7 +152,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.",
+  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Kept apart because the oldest cognate, Ugaritic, has only rain, and the body word is known only from Aramaic and Arabic. Both show the same š, so sound does not prove two roots; use does not show one. The rain sense’s earlier text named Yahweh where Psa 68:10 has אֱלֹהִים, now corrected. The sense cites only Psa 68:10; Gen 7:12, Lev 26:4 and 1Ki 18:45 would serve it better.",
   "cognates": [
     {
       "id": "uga-gsm",

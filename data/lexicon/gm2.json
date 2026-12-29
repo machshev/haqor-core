@@ -3,24 +3,25 @@
   "root": "גמא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "give a drink, papyrus",
-  "summary": "To let someone swallow some liquid. Abraham’s servant asks Rebekah for a little water from her jar. The noun names the papyrus used to make a basket for Moses.",
+  "updated": "2026-12-29",
+  "gloss": "swallow: let someone drink a little; (apart) papyrus",
+  "summary": "The verb is swallowing. Abraham’s servant asks Rebekah to let him swallow a little water from her jar (Gen 24:17), and in Job the war-horse, in its shaking and rage, “swallows the ground” as it gallops (Job 39:24).\n\nגֹּמֶא is papyrus, the plant of the basket made for Moses. It could be called the plant that drinks, since it grows in water, but no verse says so, and the name may instead be Egyptian. It is best kept apart.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גָּמָא",
       "pos": "verb",
-      "gloss": "give a drink",
+      "gloss": "swallow; (causing it) give a drink",
+      "summary": "To swallow. The stem used of Rebekah’s jar makes another do it: “let me swallow”. In Job 39:24 the horse itself swallows the ground, a picture of its speed.",
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "give a drink",
+          "gloss": "let swallow, give a drink",
           "senses": [
             {
               "id": "give-a-drink",
               "gloss": "give a drink",
-              "definition": "To let someone swallow some liquid. Abraham’s servant asks Rebekah for a little water from her jar.",
+              "definition": "To let someone swallow a little: a small drink of water given from the jar to a thirsty traveller.",
               "evidence": [
                 {
                   "ref": "Gen.24.17",
@@ -40,6 +41,7 @@
       "lemma": "גֹּמֶא",
       "pos": "noun",
       "gloss": "papyrus",
+      "summary": "The water plant whose stems were woven into boats and baskets. Its name may be borrowed from Egyptian, and its tie to the verb “swallow” is not shown.",
       "bdb": [
         "c.ch.ab"
       ],
@@ -48,7 +50,7 @@
         {
           "id": "papyrus",
           "gloss": "papyrus",
-          "definition": "The plant material from which Moses' mother makes the waterproofed basket.",
+          "definition": "The papyrus plant, whose stems were woven into light vessels that float, such as the basket in which Moses was laid.",
           "evidence": [
             {
               "ref": "Exo.2.3",
@@ -100,5 +102,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The idea rests on scripture's two uses of the verb alone; no cognate of the verb is recorded. Job 39:24 (יְגַמֶּא, piel) has no sense in the entry and should be given one. “Papyrus, the drinker” weighed and not adopted: the Egyptian qmꜣ is a possible source, though its q does not match Hebrew g. Job 8:11 and Isa 18:2; 35:7 also have גֹּמֶא and could be cited."
 }

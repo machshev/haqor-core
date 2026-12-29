@@ -3,21 +3,22 @@
   "root": "גרמ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "bone, crush bones, leave for later",
-  "summary": "Bone as the substance of a sturdy frame. Issachar is likened to a strong-boned donkey. The corresponding verb describes crushing an enemy’s bones. A verb of the same spelling describes what evening wolves leave for morning.",
+  "updated": "2026-12-29",
+  "gloss": "bone; gnaw or crush bones; (perhaps) leave gnawed over; (Syriac) decide",
+  "summary": "The root is bone, and the verb is what teeth do to bone. Issachar is a strong-boned donkey (Gen 49:14), and Aramaic has the same noun as its common word for bone (Dan 6:25). In Balaam’s oracle Israel devours the nations and crushes their bones (Num 24:8), and Jewish Aramaic uses the verb of picking a bone clean.\n\nThe wolves of Zep 3:3 belong here if the line means that they “gnaw no bones for the morning”: they have left nothing over. The line is hard, and the older rendering “leave for later” is the sense of the whole.\n\nHow the Peshitta’s verb “decide” (Rom 9:28) goes with bone is not shown. It stands there beside “cut short”, and may be another verb.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גֶּרֶם",
       "pos": "noun",
       "gloss": "bone, strong frame",
+      "summary": "Bone, and the strong frame made of it. The usual Hebrew word for bone is עֶצֶם.",
       "gender": "m",
       "senses": [
         {
           "id": "bone-strong-frame",
           "gloss": "bone, strong frame",
-          "definition": "Bone as the substance of a sturdy frame. Issachar is likened to a strong-boned donkey.",
+          "definition": "Bone, as what gives a body its strength: Issachar is a donkey of bone, strongly built.",
           "evidence": [
             {
               "ref": "Gen.49.14",
@@ -39,19 +40,20 @@
       "word_id": 1,
       "lemma": "גָּרַם",
       "pos": "verb",
-      "gloss": "crush bones",
+      "gloss": "crush, gnaw bones",
+      "summary": "A verb made from “bone”: to break or gnaw bones, as a beast does with its prey.",
       "bdb": [
         "c.db.ac"
       ],
       "stems": [
         {
           "stem": "piel",
-          "gloss": "crush bones",
+          "gloss": "crush, gnaw bones",
           "senses": [
             {
               "id": "crush-bones",
               "gloss": "crush bones",
-              "definition": "To break an adversary’s bones, an image of overwhelming victory in Balaam’s oracle.",
+              "definition": "To break or gnaw the bones of an enemy, as a beast of prey does; a picture of complete victory.",
               "evidence": [
                 {
                   "ref": "Num.24.8",
@@ -100,6 +102,7 @@
       "lemma": "גָּרַם",
       "pos": "verb",
       "gloss": "leave for later",
+      "summary": "Once, in a hard line about evening wolves. It can be read as the bone verb: they gnaw nothing in the morning, since nothing is left to gnaw. “Leave for later” gives the sense of the line, but no cognate has that meaning.",
       "bdb": [
         "c.db.aa"
       ],
@@ -111,7 +114,7 @@
             {
               "id": "leave-for-later",
               "gloss": "leave for later",
-              "definition": "To save some of what one has for another time. Jerusalem’s judges are likened to evening wolves that leave nothing of their prey for morning.",
+              "definition": "To leave some of the prey over. Jerusalem’s judges are like evening wolves that leave nothing for the morning, not a bone to gnaw.",
               "evidence": [
                 {
                   "ref": "Zep.3.3",
@@ -163,7 +166,7 @@
             {
               "id": "syriac-decide",
               "gloss": "decide",
-              "definition": "To settle a matter decisively. The Lord determines what he will carry out on earth.",
+              "definition": "To settle a matter so that it is finally fixed, said of the Lord’s word, which he has decided and cut short and will carry out on the earth.",
               "evidence": [
                 {
                   "ref": "Rom.9.28",
@@ -174,7 +177,7 @@
           ]
         }
       ],
-      "summary": "The connection between this Syriac use and the other senses of this root is unclear."
+      "summary": "To settle a matter for good. Its link with bone is not shown. In its verse it stands beside “cut short”, so it may be a different verb, of cutting off."
     }
   ],
   "cognates": [
@@ -267,5 +270,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Bone is the thing from which the verb is made (compare the note on arc-garem). Zep 3:3 as “gnaw no bone” is a reading; Arabic jarama “cut off” was weighed for it and for the Syriac “decide” (beside פסק, Rom 9:28) and is only possible. Ezk 23:34 תְּגָרֵמִי, of gnawing the shards of a cup, is not cited and should be added to the piel; it supports “gnaw” rather than “crush”."
 }
