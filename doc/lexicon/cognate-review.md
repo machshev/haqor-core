@@ -6,10 +6,12 @@ and glosses were left alone. These are the points it met that
 need a decision. They come from the search notes and have not each been checked
 again, so look at the entry before acting on one.
 
-## General questions
+## Less independent witnesses
 
-- About 21 drafts list Mishnaic or Rabbinic Hebrew words as cognates (language `sem`). These are later Hebrew, not a sister language, and no reviewed entry does this. Keep them, or move them to notes?
-- Several Syriac cognates are the entry's own Peshitta words. Keep them as cognates, or drop them?
+Decided on 29 December 2026: these stay listed as cognates, and are weighed in review as less independent witnesses.
+
+- Mishnaic or Rabbinic Hebrew words (language `sem`), in about 21 drafts. They are later Hebrew, not a sister language.
+- Syriac cognates that are also the entry's own Peshitta words.
 
 ## One word whose senses had different older sounds
 
