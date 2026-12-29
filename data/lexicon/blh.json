@@ -3,7 +3,7 @@
   "root": "בלה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "negation",
     "clothing"
@@ -337,7 +337,9 @@
       ],
       "cognate_ids": [
         "ar-balin",
-        "gez-balya"
+        "gez-balya",
+        "mand-bla",
+        "arc-blei"
       ]
     },
     {
@@ -365,7 +367,9 @@
       ],
       "cognate_ids": [
         "ar-balin",
-        "gez-balya"
+        "gez-balya",
+        "mand-bla",
+        "arc-blei"
       ]
     },
     {
@@ -394,7 +398,8 @@
       ],
       "cognate_ids": [
         "ar-balin",
-        "gez-balya"
+        "gez-balya",
+        "mand-bla"
       ]
     },
     {
@@ -420,7 +425,10 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "akk-belu"
+      ]
     },
     {
       "word_id": 10,
@@ -485,6 +493,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-biltu"
       ]
     },
     {
@@ -517,7 +528,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-balya"
+        "gez-balya",
+        "mand-bla",
+        "arc-blei"
       ]
     },
     {
@@ -548,7 +561,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-balya"
+        "gez-balya",
+        "mand-bla",
+        "arc-blei"
       ]
     }
   ],
@@ -652,6 +667,65 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000672 bly [worn] V, GEZ001083 balya [old] V"
+        }
+      ]
+    },
+    {
+      "id": "mand-bla",
+      "lang": "arc",
+      "form": "ࡁࡋࡀ",
+      "translit": "bla",
+      "gloss": "Mandaic: be worn out, fail, decay, grow old, waste away; (pael) consume; (blaita) worn-out fragment, rag",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 65, BLA II and blaita (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-blei",
+      "lang": "arc",
+      "form": "בְּלֵי",
+      "translit": "bəlē",
+      "gloss": "be worn out, go to ruin, grow old; (pael) wear out, destroy",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it for the garments that did not wear out in Deu 8:4.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בְּלֵי I (B00855), Targ. Deut. VIII, 4; Targ. Is. III, 15"
+        }
+      ]
+    },
+    {
+      "id": "akk-belu",
+      "lang": "akk",
+      "form": "balû, belû",
+      "translit": "balû, belû",
+      "gloss": "become extinguished, come to an end; (bullû) put out, exterminate",
+      "relation": "possible",
+      "note": "Said of a fire going out and of a life coming to an end. The consonants fit and the ending matches תַּבְלִית, but the Akkadian verb does not mean “wear out”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "B pp. 72–73, balû (belû) v. (p. 73 read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-biltu",
+      "lang": "akk",
+      "form": "biltu",
+      "translit": "biltu",
+      "gloss": "load; yield; tax payable to the king; tribute",
+      "relation": "possible",
+      "note": "A loan into Aramaic, if it is the source. Assyrian kings name biltu beside maddattu “tribute”, as Ezra sets בְלוֹ beside מִנְדָּה; but the Aramaic lacks the t. The Akkadian is a noun of abālu “carry”, so it has nothing to do with wearing out.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "B p. 229, biltu s., mngs. 4 and 5; p. 235, biltu u maddattu (read from the text layer)"
         }
       ]
     }

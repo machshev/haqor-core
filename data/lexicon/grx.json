@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "גרש",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "land",
     "inheritance",
@@ -186,7 +186,8 @@
       "cognate_ids": [
         "uga-grs",
         "phn-grs",
-        "arc-gerash"
+        "arc-gerash",
+        "moab-grs"
       ],
       "stems": [
         {
@@ -687,7 +688,8 @@
       ],
       "cognate_ids": [
         "uga-grs",
-        "phn-grs"
+        "phn-grs",
+        "moab-grs"
       ],
       "senses": [
         {
@@ -849,6 +851,26 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000093 grš [eject] V, AKK002806 garāšu [move] V"
+        }
+      ]
+    },
+    {
+      "id": "moab-grs",
+      "lang": "sem",
+      "form": "גרש",
+      "translit": "grš",
+      "gloss": "(Moabite) drive out",
+      "relation": "cognate",
+      "note": "In Mesha's own inscription, of his god driving the king of Israel out before him (ויגרשה כמש מפני), as Yahweh drives the nations out before Israel.",
+      "evidence": [
+        {
+          "source": "compston-1919",
+          "locator": "KAI 181, line 19",
+          "url": "https://en.wikisource.org/wiki/The_Inscription_on_the_Stele_of_M%C3%A9%C5%A1a%CA%BF/The_Text_in_Hebrew_Square_Script"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "p. 241, no. 27 grš, Moabite grš ‘to drive away’"
         }
       ]
     }

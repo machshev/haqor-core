@@ -3,7 +3,7 @@
   "root": "אוה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "desire",
     "appetite"
@@ -34,7 +34,9 @@
       ],
       "cognate_ids": [
         "ar-aya",
-        "akk-ittu"
+        "akk-ittu",
+        "arc-at",
+        "mand-ata"
       ]
     },
     {
@@ -356,7 +358,9 @@
       ],
       "cognate_ids": [
         "ar-aya",
-        "akk-ittu"
+        "akk-ittu",
+        "arc-at",
+        "mand-ata"
       ]
     },
     {
@@ -414,7 +418,9 @@
       ],
       "cognate_ids": [
         "ar-aya",
-        "akk-ittu"
+        "akk-ittu",
+        "arc-at",
+        "mand-ata"
       ]
     },
     {
@@ -440,6 +446,9 @@
             "syriac-sign"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-at"
       ]
     }
   ],
@@ -526,6 +535,35 @@
           "locator": "armep x000083550, ayyû [(a bird)] N",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000083550.html",
           "note": "6 instances, Neo-Assyrian."
+        }
+      ]
+    },
+    {
+      "id": "arc-at",
+      "lang": "arc",
+      "form": "אָת، אָתָא",
+      "translit": "ʾāṯ, ʾāṯā",
+      "gloss": "sign, type; letter",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it for the sign of Exo 13:16 and for the lights set for signs in Gen 1:14.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אָת, אָתָא I (A03394), Targ. Ex. XIII, 16; Targ. Gen. I, 14; Targ. Is. VII, 11"
+        }
+      ]
+    },
+    {
+      "id": "mand-ata",
+      "lang": "arc",
+      "form": "ࡀࡕࡀ",
+      "translit": "ata",
+      "gloss": "Mandaic: mark, sign",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 42, ata 1, plural atuata (read from the page image)"
         }
       ]
     }

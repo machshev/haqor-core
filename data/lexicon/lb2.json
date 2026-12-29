@@ -3,7 +3,7 @@
   "root": "לבא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "lions",
   "summary": "לְבָאִים are lions, the fierce enemies pictured in Psalm 57.",
   "words": [
@@ -29,7 +29,9 @@
           "cognate_ids": [
             "akk-labu",
             "ar-n37452",
-            "phn-lb2"
+            "phn-lb2",
+            "sab-lb",
+            "uga-lbu"
           ]
         }
       ]
@@ -89,7 +91,9 @@
           "cognate_ids": [
             "akk-labu",
             "ar-n37452",
-            "phn-lb2"
+            "phn-lb2",
+            "sab-lb",
+            "uga-lbu"
           ]
         }
       ]
@@ -151,6 +155,40 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2644, لَبُؤَةٌ (n37453)"
+        }
+      ]
+    },
+    {
+      "id": "sab-lb",
+      "lang": "sem",
+      "form": "𐩡𐩨𐩱",
+      "translit": "lbʾ",
+      "gloss": "Sabaic: lion",
+      "relation": "cognate",
+      "note": "Of real lions, hunted and killed in a pit.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 256, LBʾ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "uga-lbu",
+      "lang": "uga",
+      "form": "𐎍𐎁𐎜",
+      "translit": "lbu",
+      "gloss": "lion",
+      "relation": "cognate",
+      "note": "Also in a man's name meaning “Uncle of Lion”.",
+      "evidence": [
+        {
+          "source": "minunno-2022",
+          "locator": "p. 153, s.v. lbʾ/lbt, Ugaritic lbu"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "§43.4, compound personal names, KTU 4.165:7 and 4.344:6 “Uncle of Lion” (read from the OCR)"
         }
       ]
     }

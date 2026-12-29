@@ -3,7 +3,7 @@
   "root": "הפכ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms"
   ],
@@ -79,7 +79,8 @@
         "phn-hpk",
         "uga-hpk",
         "ar-afaka",
-        "akk-abaku"
+        "akk-abaku",
+        "mand-apk"
       ]
     },
     {
@@ -108,7 +109,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-afaka"
+        "ar-afaka",
+        "mand-apk"
       ]
     },
     {
@@ -140,7 +142,9 @@
         "phn-hpk",
         "uga-hpk",
         "ar-afaka",
-        "akk-abaku"
+        "akk-abaku",
+        "mand-apk",
+        "arc-hafekhta"
       ]
     },
     {
@@ -190,7 +194,8 @@
       "cognate_ids": [
         "phn-hpk",
         "uga-hpk",
-        "ar-afaka"
+        "ar-afaka",
+        "mand-apk"
       ]
     },
     {
@@ -219,7 +224,9 @@
         "phn-hpk",
         "uga-hpk",
         "ar-afaka",
-        "akk-abaku"
+        "akk-abaku",
+        "mand-apk",
+        "arc-hafekhta"
       ]
     },
     {
@@ -244,7 +251,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-afaka"
+        "ar-afaka",
+        "mand-apk"
       ]
     },
     {
@@ -345,7 +353,8 @@
       ],
       "cognate_ids": [
         "phn-hpk",
-        "uga-hpk"
+        "uga-hpk",
+        "mand-apk"
       ]
     },
     {
@@ -427,7 +436,9 @@
         "phn-hpk",
         "uga-hpk",
         "ar-afaka",
-        "akk-abaku"
+        "akk-abaku",
+        "mand-apk",
+        "arc-hafekhta"
       ]
     }
   ],
@@ -524,6 +535,36 @@
           "locator": "armep x000065330, abāku [overturn] V",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000065330.html",
           "note": "Senses “overturn”, “overturning”."
+        }
+      ]
+    },
+    {
+      "id": "mand-apk",
+      "lang": "arc",
+      "form": "ࡀࡐࡊ، ࡄࡐࡊ",
+      "translit": "apk, hpk",
+      "gloss": "Mandaic: turn, reverse, turn back, pervert, twist, overturn; (passive participle) overturned, perverse",
+      "relation": "cognate",
+      "note": "The one verb has the turning, the overthrowing and the perverting that the Hebrew words share out. It is usually written without h.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 31, APK, ʿPK I; p. 151, HPK, a doublet of APK (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hafekhta",
+      "lang": "arc",
+      "form": "הֲפֵכְתָּא",
+      "translit": "hăp̄ēḵtā",
+      "gloss": "destruction, overthrow",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum's word for the overthrow of Sodom, Gen 19:29, where the Hebrew has הֲפֵכָה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הֲפֵכְתָּא (E00747), Targ. Gen. XIX, 29; Targ. O. Deut. XXIX, 20 (manuscript מַהֲפֶיכְתָּא)"
         }
       ]
     }

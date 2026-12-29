@@ -3,7 +3,7 @@
   "root": "יבש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms-21-30"
   ],
@@ -81,7 +81,8 @@
         "ar-yabisa",
         "sab-ybs",
         "arc-yevesh",
-        "gez-yabsa"
+        "gez-yabsa",
+        "mand-ybs"
       ]
     },
     {
@@ -112,7 +113,9 @@
       "gender": "f",
       "cognate_ids": [
         "ar-yabisa",
-        "sab-ybs"
+        "sab-ybs",
+        "mand-iabsa",
+        "arc-yabbashta"
       ]
     },
     {
@@ -142,7 +145,8 @@
       "cognate_ids": [
         "ar-yabisa",
         "arc-yevesh",
-        "gez-yabsa"
+        "gez-yabsa",
+        "mand-ybs"
       ]
     },
     {
@@ -169,7 +173,9 @@
       "gender": "f",
       "cognate_ids": [
         "ar-yabisa",
-        "sab-ybs"
+        "sab-ybs",
+        "mand-iabsa",
+        "arc-yabbashta"
       ]
     },
     {
@@ -197,7 +203,9 @@
       "lang": "arc",
       "cognate_ids": [
         "ar-yabisa",
-        "sab-ybs"
+        "sab-ybs",
+        "mand-iabsa",
+        "arc-yabbashta"
       ]
     },
     {
@@ -228,7 +236,8 @@
       "cognate_ids": [
         "ar-yabisa",
         "arc-yevesh",
-        "gez-yabsa"
+        "gez-yabsa",
+        "mand-ybs"
       ]
     },
     {
@@ -252,7 +261,8 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-yabisa",
-        "arc-yevesh"
+        "arc-yevesh",
+        "mand-ybs"
       ]
     },
     {
@@ -276,7 +286,9 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-yabisa",
-        "sab-ybs"
+        "sab-ybs",
+        "mand-iabsa",
+        "arc-yabbashta"
       ]
     }
   ],
@@ -355,6 +367,58 @@
           "locator": "cols. 1071–1072, የብሰ (read from the OCR; the headword line is garbled)",
           "url": "https://archive.org/details/lexiconlinguaeae00dilluoft",
           "note": "“siccum vel aridum esse vel fieri, siccescere, exarescere … de terra Gen. 8, 14; … pane Jos. 9, 10; plantis … Jes. 15, 6; … de ossibus … Hes. 37, 11 … b) torpere, torpescere, de manu: 3 Reg. 13, 4 [OCR “18, 4”]; Matth. 12, 10”."
+        }
+      ]
+    },
+    {
+      "id": "mand-ybs",
+      "lang": "arc",
+      "form": "ࡉࡁࡔ",
+      "translit": "ybš",
+      "gloss": "Mandaic: dry (up), wither; (iabiša) dry",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 188, YBŠ; p. 184, iabuša, iabiša (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "mand-iabsa",
+      "lang": "arc",
+      "form": "ࡉࡀࡁࡔࡀ",
+      "translit": "iabša",
+      "gloss": "Mandaic: dryness, dry place, dry land",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 184, iabša (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yabbashta",
+      "lang": "arc",
+      "form": "יַבַּשְׁתָּא",
+      "translit": "yabbaštā",
+      "gloss": "dry land",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum's word for the dry land of Gen 1:9.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יַבַּשְׁתָּא (J00075), Targ. Gen. I, 9; Targ. Ps. XCV, 5"
         }
       ]
     }
