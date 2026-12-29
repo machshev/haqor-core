@@ -3,7 +3,7 @@
   "root": "ממונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wealth",
   "summary": "Material possessions personified as a master a person may serve.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-m01652"
+        "arc-m01652",
+        "phn-mammon",
+        "mand-minuna"
       ]
     }
   ],
@@ -43,6 +45,36 @@
         {
           "source": "jastrow-1903",
           "locator": "מָמוֹן (M01652), Targums to Genesis 37:26 and Exodus 21:30 and Bava Kamma 15a"
+        }
+      ]
+    },
+    {
+      "id": "phn-mammon",
+      "lang": "phn",
+      "form": "mammon",
+      "translit": "mammon",
+      "gloss": "Punic: wealth, gain",
+      "relation": "cognate",
+      "note": "Recorded in Latin letters by Augustine, who gives its meaning as lucrum, gain.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 294, MMN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-minuna",
+      "lang": "arc",
+      "form": "ࡌࡉࡍࡅࡍࡀ",
+      "translit": "minuna, rarely manuna",
+      "gloss": "Mandaic: wealth, riches, possessions",
+      "relation": "possible",
+      "note": "It stands where the Gospel saying has mammon: do not love minuna. The first m has become n if it is the same word, and that is not certain.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 268, minuna, Ginza 366:6 (read from the page image)"
         }
       ]
     }

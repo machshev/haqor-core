@@ -3,7 +3,7 @@
   "root": "פתורא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "table",
   "summary": "A raised surface for food or for the business of exchanging money.",
   "words": [
@@ -39,7 +39,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-pashshurum"
+        "akk-pashshurum",
+        "arc-patora",
+        "mand-patura",
+        "ar-fathur"
       ]
     }
   ],
@@ -64,6 +67,50 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܦܬܘܪܐ, noun (pāṯūrā)"
+        }
+      ]
+    },
+    {
+      "id": "arc-patora",
+      "lang": "arc",
+      "form": "פָּתוֹרָא",
+      "translit": "pāṯōrā",
+      "gloss": "table; money-changer’s table",
+      "relation": "loan",
+      "note": "Used in the Targums for the table of the tabernacle and for a money-changer’s table, the two uses the Syriac word has.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פָּתוֹר, פָּתוֹרָא (Q02138), Targum of Exodus 25:23 and Targum Yerushalmi of Genesis 23:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-patura",
+      "lang": "arc",
+      "form": "ࡐࡀࡕࡅࡓࡀ",
+      "translit": "patura",
+      "gloss": "Mandaic: platter, dish, tray, table",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 366, patura (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-fathur",
+      "lang": "ar",
+      "form": "فَاثُورٌ",
+      "translit": "fāṯūr",
+      "gloss": "basin; large tray used as a table; table of marble, silver or gold",
+      "relation": "loan",
+      "note": "Given as a word of the people of Syria and Mesopotamia, which fits a borrowing from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2339, فَاثُورٌ (n33012)"
         }
       ]
     }

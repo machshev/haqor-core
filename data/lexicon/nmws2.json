@@ -3,7 +3,7 @@
   "root": "נמוסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "law",
   "summary": "The body of instruction associated with Moses and often paired with the prophets.",
   "words": [
@@ -47,7 +47,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00682"
+        "arc-n00682",
+        "grc-nomos",
+        "mand-nimusa",
+        "ar-namus"
       ]
     }
   ],
@@ -63,6 +66,50 @@
         {
           "source": "jastrow-1903",
           "locator": "נִימוֹסָא (N00682), Targum to Psalm 1:2 and Genesis Rabbah 48"
+        }
+      ]
+    },
+    {
+      "id": "grc-nomos",
+      "lang": "grc",
+      "form": "νόμος",
+      "translit": "nomos",
+      "gloss": "usage, custom, law",
+      "relation": "loan",
+      "note": "The Greek word that Aramaic borrowed.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. νόμος"
+        }
+      ]
+    },
+    {
+      "id": "mand-nimusa",
+      "lang": "arc",
+      "form": "ࡍࡉࡌࡅࡎࡀ",
+      "translit": "nimusa",
+      "gloss": "Mandaic: law, religious law; system, custom, way of life",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 298, nimusa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-namus",
+      "lang": "ar",
+      "form": "نَامُوسٌ",
+      "translit": "nāmūs",
+      "gloss": "the law of God, revelation; also a secret, and one who shares a secret",
+      "relation": "loan",
+      "note": "The sense law is the Greek word. The sense secret may belong to a native Arabic root for concealing, from which some derive the whole word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2854, نَامُوسٌ (n40574)"
         }
       ]
     }

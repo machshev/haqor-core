@@ -3,7 +3,7 @@
   "root": "קדלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "neck",
   "summary": "The part of the body supporting the head. In Stephen’s rebuke a stiff neck expresses stubborn resistance.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-qdala"
+            "arc-qdala",
+            "arc-qedala",
+            "ar-qadhal"
           ]
         }
       ]
@@ -43,6 +45,39 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-280-1 (neck)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qedala",
+      "lang": "arc",
+      "form": "קְדָלָא",
+      "translit": "qəḏālā",
+      "gloss": "back of the head with the neck; neck, back",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְדָל, קְדָלָא (S00148), Targum of Leviticus 5:8 and Genesis 49:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-qadhal",
+      "lang": "ar",
+      "form": "قَذَالٌ",
+      "translit": "qaḏāl",
+      "gloss": "the back of the head, down to the hollow of the neck",
+      "relation": "cognate",
+      "note": "Arabic ḏ regularly answers Aramaic d.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2986, art. قذل, القَذَال (n42596; the text layer misprints the headword with ف)"
+        },
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "art. قذل, القَذَالُ جماع مؤخر الرأس (read from the page image)"
         }
       ]
     }

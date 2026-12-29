@@ -34,7 +34,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-nawraj"
+        "ar-nawraj",
+        "arc-moriga",
+        "ar-naraja"
       ]
     }
   ],
@@ -53,8 +55,38 @@
           "locator": "Arabic نورج, noun (nawraj)"
         }
       ]
+    },
+    {
+      "id": "arc-moriga",
+      "lang": "arc",
+      "form": "מוֹרִיגָא",
+      "translit": "mōrīgā",
+      "gloss": "threshing sledge; also palate",
+      "relation": "cognate",
+      "note": "The Targums use it in the same verses as the Hebrew word, so Hebrew influence there cannot be ruled out. The Babylonian Talmud also has it in an Aramaic saying.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוֹרִיגָא (M00641), Targum of Isaiah 41:15 and 2 Samuel 24:22; Temurah 18a"
+        }
+      ]
+    },
+    {
+      "id": "ar-naraja",
+      "lang": "ar",
+      "form": "نَرَجَ",
+      "translit": "naraja",
+      "gloss": "thresh wheat with a nawraj, the threshing sledge",
+      "relation": "possible",
+      "note": "The verb goes with the implement’s name نَوْرَج (nawraj), in the speech of Yemen نُورَج (nūraj). It has n where the Hebrew and Aramaic have m, which is no regular correspondence.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2783, نَرَجَ (n39636), نَوْرَجٌ (n39637)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-04"
+  "updated": "2026-12-28"
 }

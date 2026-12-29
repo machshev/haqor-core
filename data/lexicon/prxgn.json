@@ -3,7 +3,7 @@
   "root": "פרשגנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "copy",
   "summary": "A reproduction of a letter. The narrator introduces the text of the officials' correspondence with this term.",
   "words": [
@@ -39,7 +39,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-q02211"
+        "arc-q02211",
+        "syc-parshagna"
       ]
     },
     {
@@ -65,7 +66,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-q02211"
+        "arc-q02211",
+        "syc-parshagna"
       ]
     }
   ],
@@ -82,6 +84,37 @@
         {
           "source": "jastrow-1903",
           "locator": "פַּתְשֶׁגֶן (Q02211), Targum Onkelos Deuteronomy 17.18 and Targum Joshua 8.32"
+        }
+      ]
+    },
+    {
+      "id": "syc-parshagna",
+      "lang": "syc",
+      "form": "ܦܪܫܓܢܐ",
+      "translit": "paršagnā",
+      "gloss": "copy of a book; an astronomical table",
+      "relation": "loan",
+      "note": "The same Persian word, with r as in Ezra.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 466, ܦܪܫܓܢܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0475.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-parshigna",
+      "lang": "arc",
+      "form": "ࡐࡀࡓࡔࡉࡂࡍࡀ",
+      "translit": "paršigna",
+      "gloss": "Mandaic: report, explanation, information, declaration, reply",
+      "relation": "loan",
+      "note": "The same Persian word, but in Mandaic it has moved from the copy to the message itself, so it does not support the meaning copy.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 365, paršigna (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "senior military official",
   "summary": "In Jeremiah, מָג occurs in the Babylonian title רַב־מָג borne by Nergal-sharezer.",
   "words": [
@@ -34,7 +34,8 @@
         }
       ],
       "cognate_ids": [
-        "akk-rab-mugi"
+        "akk-rab-mugi",
+        "akk-mugu"
       ]
     }
   ],
@@ -51,6 +52,21 @@
         {
           "source": "oracc",
           "locator": "rab mūgi, armep x000151790 and saao x000052070"
+        }
+      ]
+    },
+    {
+      "id": "akk-mugu",
+      "lang": "akk",
+      "form": "mūgu",
+      "translit": "mūgu",
+      "gloss": "contingent",
+      "relation": "loan",
+      "note": "The second element of the title, listed by itself. Neo-Assyrian. It points to a body of men under command, which suits an officer’s title.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "saao x000004990, mūgu [contingent]"
         }
       ]
     }
