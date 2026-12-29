@@ -406,3 +406,10 @@ A save is checked first (schema, verses, sources, across the whole lexicon)
 and nothing is written if it fails. Files are kept in the layout `jq .`
 writes, which is also the layout the page saves in, so a save's diff shows
 only what changed.
+
+## Links to other roots
+
+A root named in a summary or a doctrine statement is a link to its entry in the
+app. Write the root without points (כון, שׁוב; the dot of a shin or sin is
+allowed) and a word with them (כֵּן): only unpointed letters are read as a root.
+"written מאן" describes a spelling and is not linked.

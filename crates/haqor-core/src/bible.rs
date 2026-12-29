@@ -859,6 +859,48 @@ pub struct NameRoot {
     pub gloss: String,
 }
 
+/// The roots lexicon prose names: its runs of Hebrew letters written without
+/// points, but for the dot of a shin or sin. "written כון" speaks of how a word
+/// is spelled, not of a root, and is passed over.
+fn prose_roots(text: &str) -> impl Iterator<Item = &str> {
+    let hebrew = |c: char| ('\u{0591}'..='\u{05F4}').contains(&c) && c != '\u{05BE}';
+    let mut from = 0;
+    std::iter::from_fn(move || {
+        while let Some(start) = text[from..].find(hebrew).map(|i| from + i) {
+            let end = text[start..]
+                .find(|c| !hebrew(c))
+                .map_or(text.len(), |i| start + i);
+            from = end;
+            let run = &text[start..end];
+            let letters = run.chars().filter(|c| c.is_alphabetic()).count();
+            let bare = run
+                .chars()
+                .all(|c| matches!(c, 'א'..='ת' | '\u{05C1}' | '\u{05C2}'));
+            if bare && letters >= 2 && !text[..start].ends_with("written ") {
+                return Some(run);
+            }
+        }
+        None
+    })
+}
+
+/// A root as prose writes it (כון, שׁוב) as the lexicon keys it: no final
+/// letter forms, and a dot only on a sin.
+fn prose_root_key(written: &str) -> String {
+    written
+        .chars()
+        .filter(|c| *c != '\u{05C1}')
+        .map(|c| match c {
+            'ך' => 'כ',
+            'ם' => 'מ',
+            'ן' => 'נ',
+            'ף' => 'פ',
+            'ץ' => 'צ',
+            c => c,
+        })
+        .collect()
+}
+
 /// One root a looked-up word can be read under, for the word-info sheet's root
 /// selector.
 ///
@@ -5097,6 +5139,56 @@ impl Bible {
                 })
             })
             .collect()
+    }
+
+    /// The other roots the prose of the Haqor entry written as `json` names,
+    /// each with the entry it leads to, for its text to link. Prose writes a
+    /// root without points (כון) and a word with them (כֵּן), so only an
+    /// unpointed run of letters is read as a root ([`prose_roots`]).
+    /// [`NameRoot::root`] is the root as the prose writes it. A root with no
+    /// entry is left out, as is one leading to the entry `id` itself.
+    pub fn haqor_lexicon_prose_roots(
+        &self,
+        id: Option<&str>,
+        json: &str,
+    ) -> rusqlite::Result<Vec<NameRoot>> {
+        let Ok(entry) = serde_json::from_str::<serde_json::Value>(json) else {
+            return Ok(Vec::new());
+        };
+        let items = |key: &str| {
+            entry
+                .get(key)
+                .and_then(|v| v.as_array())
+                .into_iter()
+                .flatten()
+        };
+        let texts = std::iter::once(entry.get("summary"))
+            .chain(items("words").map(|w| w.get("summary")))
+            .chain(items("doctrine").map(|d| d.get("statement")))
+            .filter_map(|v| v?.as_str());
+        let mut found: Vec<NameRoot> = Vec::new();
+        for written in texts.flat_map(prose_roots) {
+            if found.iter().any(|r| r.root == written) {
+                continue;
+            }
+            let Some(target) = self.haqor_lexicon_entry_for_root(&prose_root_key(written))? else {
+                continue;
+            };
+            if id == Some(target.as_str()) {
+                continue;
+            }
+            let gloss = self
+                .haqor_lexicon_review_entry(&target, false)?
+                .and_then(|json| serde_json::from_str::<serde_json::Value>(&json).ok())
+                .and_then(|e| e.get("gloss")?.as_str().map(str::to_string))
+                .unwrap_or_default();
+            found.push(NameRoot {
+                root: written.to_string(),
+                entry: target,
+                gloss,
+            });
+        }
+        Ok(found)
     }
 
     /// The `name_entity` ids of the people the Haqor name entry `id` names.
@@ -10228,6 +10320,41 @@ mod tests {
         // BDB's entries carry their keys, to tell the covered ones apart.
         let tree = bible.hebrew_bdb_by_root("אמר").unwrap();
         assert!(tree.iter().any(|e| e.key == "a.ea.aa"));
+    }
+
+    #[test]
+    fn prose_names_a_root_without_points() {
+        let roots = |text| prose_roots(text).collect::<Vec<_>>();
+        assert_eq!(
+            roots("“Establish” is כּוֹנֵן, from the sister root כון; see שׁוב."),
+            ["כון", "שׁוב"]
+        );
+        // How a word is spelled, a lone letter and a pointed phrase are none.
+        assert_eq!(roots("written מאן, with ע, in אַל־תִּירָא"), [""; 0]);
+        assert_eq!(prose_root_key("כון"), "כונ");
+        assert_eq!(prose_root_key("שׁוב"), "שוב");
+        assert_eq!(prose_root_key("שׂרד"), "שׂרד");
+    }
+
+    #[test]
+    fn haqor_lexicon_prose_links_other_roots() {
+        require_data!();
+        let bible = Bible::open(data_dir()).unwrap();
+        if !bible.has_table("haqor_lexicon").unwrap() {
+            eprintln!("skipping: data/haqor.db has no Haqor lexicon tables");
+            return;
+        }
+        // The root written twice is given once, the entry's own not at all,
+        // and one no entry is filed under is left out.
+        let json = r#"{"summary": "כננ, sister of כון and again כון, not צצצ.",
+            "words": [{"summary": "Beside אמר."}]}"#;
+        let found = bible.haqor_lexicon_prose_roots(Some("knn"), json).unwrap();
+        let links: Vec<_> = found
+            .iter()
+            .map(|r| (r.root.as_str(), r.entry.as_str()))
+            .collect();
+        assert_eq!(links, [("כון", "kwn"), ("אמר", "2mr")]);
+        assert!(found.iter().all(|r| !r.gloss.is_empty()));
     }
 
     /// Israel's page gives each of his names, the one his record goes by
