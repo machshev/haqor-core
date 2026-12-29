@@ -3,13 +3,13 @@
   "root": "טרפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "animals",
     "food"
   ],
-  "gloss": "tear prey, supply food",
-  "summary": "A lion seizes and tears what it means to eat. The noun can name prey or the food a household receives. The olive leaf the dove brings Noah is described as freshly plucked.",
+  "gloss": "tear: tear prey; prey, food; freshly plucked; leaf; (Syriac) beat, buffet; distress",
+  "summary": "The idea is tearing. A lion tears its prey (Psa 17:12), and Hosea sets the verb over against healing: “he has torn, and he will heal us” (Hos 6:1). What a beast has torn is טְרֵפָה. What is torn is also what is eaten: Nahum’s lion tears enough for his cubs and fills his dens with טֶרֶף (Nam 2:13). So טֶרֶף is prey, and then simply food, for a household or for those who fear Yahweh (Pro 31:15; Psa 111:5). The one hiphil, “let me have the bread of my portion”, follows it (Pro 30:8).\n\nThe olive leaf in the dove’s beak is טָרָף, torn off and so fresh (Gen 8:11). The leaves themselves, טֶרֶף in Ezekiel and טַרְפָּא in the Peshitta, may be named as what is plucked from the tree, but no verse says so (Ezk 17:9; Mat 24:32).\n\nIn the Peshitta the verb is to beat, of men beating their breasts, and to be buffeted, of a ship and of people hard pressed (Luk 18:13; Act 27:27; 2Co 4:8). Mandaic has tearing off and beating in one verb. How the one passes into the other is not shown. The distress of Luk 2:48 goes with being buffeted.",
   "words": [
     {
       "word_id": 0,
@@ -19,6 +19,7 @@
       ],
       "pos": "verb",
       "gloss": "tear prey, seize, supply food",
+      "summary": "To tear as a beast does; in the hiphil, once, to give someone his food.",
       "stems": [
         {
           "stem": "qal",
@@ -26,7 +27,7 @@
           "senses": [
             {
               "gloss": "seize and tear prey",
-              "definition": "Jacob supposes a wild animal has eaten Joseph when he sees the bloodied tunic. The psalmist pictures a pursuer as a lion tearing its prey apart. Genesis also has a passive form in Jacob’s account of Joseph.",
+              "definition": "To seize and tear apart, as a beast does its prey. Jacob supposes it of Joseph when he sees the bloodied tunic, and the psalmist fears it from a pursuer who is like a lion.",
               "evidence": [
                 {
                   "ref": "Gen.37.33",
@@ -61,7 +62,7 @@
             {
               "id": "be-torn-by-a",
               "gloss": "be torn by a beast",
-              "definition": "The remains of a torn animal serve as evidence for the keeper of livestock. A person who goes outside the watched city is pictured as torn by a leopard.",
+              "definition": "To be torn by a wild beast. In the law the torn remains of an animal clear its keeper; in Jeremiah a leopard tears whoever goes out of the city.",
               "evidence": [
                 {
                   "ref": "Exo.22.12",
@@ -87,7 +88,7 @@
             {
               "id": "be-torn-to-pieces",
               "gloss": "be torn to pieces",
-              "definition": "The passive form in the repeated expression voices Jacob’s conclusion about Joseph.",
+              "definition": "To be torn apart. Doubled with the verb’s other form, it voices Jacob’s certainty that Joseph is dead.",
               "evidence": [
                 {
                   "ref": "Gen.37.33",
@@ -110,7 +111,7 @@
             {
               "id": "provide-food",
               "gloss": "provide food",
-              "definition": "Agur asks for neither poverty nor riches but for the bread allotted to him. This is the only occurrence of this stem.",
+              "definition": "To let someone have his food. Agur asks for neither poverty nor riches, only the bread allotted to him. This is the only use of this stem.",
               "evidence": [
                 {
                   "ref": "Pro.30.8",
@@ -148,10 +149,11 @@
       ],
       "pos": "noun",
       "gloss": "prey, provisions, foliage",
+      "summary": "What is torn: a lion’s prey, and from that food in general. Foliage, in Ezekiel alone, may be what is plucked off, but that is not shown.",
       "senses": [
         {
           "gloss": "prey",
-          "definition": "The lions roar for prey and seek their food from God. The lion has something in its grasp when it growls.",
+          "definition": "What a beast of prey tears and eats. The lions roar for it, seeking their food from God, and a lion growls over it when he has it.",
           "evidence": [
             {
               "ref": "Psa.104.21",
@@ -174,7 +176,7 @@
         },
         {
           "gloss": "food, provisions",
-          "definition": "A woman rises before dawn to provide food for her household. Bringing the tithe fills the storehouse with provisions.",
+          "definition": "Food for a household, what is brought in for it to live on. The good wife gives it out before dawn, and the tithe brings it into Yahweh’s house.",
           "evidence": [
             {
               "ref": "Pro.31.15",
@@ -188,7 +190,7 @@
         },
         {
           "gloss": "foliage",
-          "definition": "Ezekiel describes the freshly sprouted foliage of the uprooted vine withering. Its relation to prey is uncertain.",
+          "definition": "The fresh leaves of a sprouting plant, which wither when the vine is pulled up. How the word goes with “prey” is uncertain.",
           "evidence": [
             {
               "ref": "Ezk.17.9",
@@ -217,7 +219,7 @@
       "senses": [
         {
           "gloss": "what a wild beast has torn",
-          "definition": "A keeper produces the torn remains as evidence. Israel is told to throw such flesh to the dogs.",
+          "definition": "An animal, or its flesh, that a wild beast has torn. A keeper brings it as evidence, and Israel may not eat it but throws it to the dogs.",
           "evidence": [
             {
               "ref": "Exo.22.12",
@@ -249,11 +251,12 @@
       ],
       "pos": "adjective",
       "gloss": "freshly plucked",
+      "summary": "Torn off the tree, and so still fresh.",
       "senses": [
         {
           "id": "freshly-plucked",
           "gloss": "freshly plucked",
-          "definition": "The dove returns to Noah carrying an olive leaf plucked from the tree. The leaf shows that the water has subsided.",
+          "definition": "Torn off the tree and still fresh. The olive leaf in the dove’s beak shows Noah that the water has gone down.",
           "evidence": [
             {
               "ref": "Gen.8.11",
@@ -272,6 +275,7 @@
       "pos": "verb",
       "sedra_root": 759,
       "gloss": "beat, buffet",
+      "summary": "The Peshitta’s verb is beating, not tearing. Mandaic has both in one verb.",
       "stems": [
         {
           "stem": "peal",
@@ -280,7 +284,7 @@
             {
               "id": "beat",
               "gloss": "beat",
-              "definition": "The tax collector beats his breast in prayer. People returning from Jesus’ death on the stake beat their breasts.",
+              "definition": "To strike with the hand, here one’s own breast in grief. The tax collector does so in prayer, and so do the people returning from Jesus’ death on the stake.",
               "evidence": [
                 {
                   "ref": "Luk.18.13",
@@ -304,7 +308,7 @@
             {
               "id": "afflict",
               "gloss": "afflict",
-              "definition": "Hebrews includes people who suffered harsh treatment among the faithful.",
+              "definition": "To treat harshly, to buffet: said of the faithful who went about in need and ill-treated.",
               "evidence": [
                 {
                   "ref": "Heb.11.37",
@@ -321,7 +325,7 @@
             {
               "id": "be-buffeted-pressed",
               "gloss": "be buffeted, pressed",
-              "definition": "Paul describes his ship being driven about in the storm, and describes himself and his companions as pressed on every side.",
+              "definition": "To be struck from every side: a ship driven about by the storm, and Paul and his companions beaten on by their troubles.",
               "evidence": [
                 {
                   "ref": "Act.27.27",
@@ -346,6 +350,7 @@
       "pos": "noun",
       "sedra_root": 759,
       "gloss": "leaf",
+      "summary": "The common Aramaic word for a leaf. It may be what is plucked off, as in Gen 8:11, but no text says so.",
       "senses": [
         {
           "gloss": "leaf of a tree",
@@ -376,11 +381,12 @@
       "pos": "noun",
       "sedra_root": 760,
       "gloss": "distress",
+      "summary": "The state of one who is buffeted, as in the verb.",
       "senses": [
         {
           "id": "distress",
           "gloss": "distress",
-          "definition": "Jesus’ parents speak of the distress of looking for him. Paul also names distress among the consequences of doing evil.",
+          "definition": "The anguish of one who is hard pressed. Jesus’ parents felt it while they looked for him, and Paul says it comes on everyone who does evil.",
           "evidence": [
             {
               "ref": "Luk.2.48",
@@ -471,5 +477,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Peshitta has the senses beat, leaf and distress. Their connections to tearing and to one another are uncertain. Genesis 37:33 and 44:28 preserve differently vocalised passives in the same emphatic expression."
+  "note": "The Peshitta has the senses beat, leaf and distress. Their connections to tearing and to one another are uncertain. Genesis 37:33 and 44:28 preserve differently vocalised passives in the same emphatic expression.\n\nRoot idea (2026-12-29): Tearing is the only Hebrew verb sense (Hos 6:1 against רפא; Nam 2:13 joins tearing and food). Mandaic “tear off, beat, buffet, smite” is the one witness joining the Hebrew and Syriac meanings. Leaf from “plucked” is inference; the Aramaic leaf word may be separate. Hos 6:1, Nam 2:13 and Psa 111:5 are not cited under senses and could be."
 }

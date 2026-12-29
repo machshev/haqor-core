@@ -3,9 +3,9 @@
   "root": "חצא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "waist, pluck out",
-  "summary": "A belt encircles the waist. The verb describes pulling out an offending eye. The connection between the two meanings is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "(1) waist, loins; (2) pluck out",
+  "summary": "Two words that seem to be spelled alike only by chance.\n\nחַצָא is the waist, where John wears his leather belt (Mat 3:4). Mandaic has the word both with an l and without it, so the Syriac has probably lost an l.\n\nחצָא is to pluck out, said of the eye that makes one stumble (Mat 5:29). Jewish Aramaic has the same verb for picking and pecking out. It has no l, and nothing joins it to the waist.",
   "words": [
     {
       "word_id": 0,
@@ -14,11 +14,12 @@
       "pos": "noun",
       "sedra_root": 672,
       "gloss": "waist",
+      "summary": "Probably from an older form with l, as in Mandaic halṣa; if so, it is not from the root of “pluck out”.",
       "senses": [
         {
           "id": "syriac-waist",
           "gloss": "waist",
-          "definition": "The part of the body around which a belt is worn.",
+          "definition": "The middle of the body, where a belt is tied, the loins. John wears a leather belt there.",
           "evidence": [
             {
               "ref": "Mat.3.4",
@@ -39,6 +40,7 @@
       "pos": "verb",
       "sedra_root": 673,
       "gloss": "pluck out",
+      "summary": "The same verb as Jewish Aramaic’s for birds that peck out.",
       "stems": [
         {
           "stem": "peal",
@@ -47,7 +49,7 @@
             {
               "id": "syriac-pluck-out",
               "gloss": "pluck out",
-              "definition": "To pull something out, as in the warning about the offending eye.",
+              "definition": "To pull a thing out of its place, as the eye that makes one stumble is to be plucked out.",
               "evidence": [
                 {
                   "ref": "Mat.5.29",
@@ -118,5 +120,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Separated by the l of Mandaic halṣa. Lead: Hebrew חֲלָצַיִם “loins” (root חלצ, 7l9) would be the full form. Akkadian ilṣu is only possible. The verb should be compared with the Syriac ḥṣā under חצה (79h)."
 }

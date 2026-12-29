@@ -3,21 +3,22 @@
   "root": "טלל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "dew, roof over",
-  "summary": "Moisture that settles from the night air. Isaac speaks of the dew of heaven alongside the richness of the earth. The verb describes roofing a gate. Its relation to the noun for dew is uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "(1) dew, moisture; (2) cover from above: roof over, find shade, overshadow",
+  "summary": "Two older roots are spelled alike here, and the older languages keep them apart.\n\nThe first is dew. Ugaritic ṭl is dew, and has a verb for its falling, and Hebrew and Aramaic טַל are the same word: the fine moisture that settles from the sky (Gen 27:28; Dan 4:12). The Peshitta’s moisture for a seedling, תַּלִילֻותָֿא, appears to belong here, though it is written with ת (Luk 8:6).\n\nThe second is covering from above. Ugaritic ẓl is shade, Sabaic ẓll is to roof over, and it is the root of Hebrew צֵל “shade”; with ט it has its Aramaic form. Shallun roofs the gate (Neh 3:15), the beasts find shade under the tree (Dan 4:9), and the bright cloud overshadows those on the mountain (Mat 17:5).\n\nNo verse joins the two.",
   "words": [
     {
       "word_id": 0,
       "lemma": "טַל",
       "pos": "noun",
       "gloss": "dew",
+      "summary": "The first root: dew, the same word in Ugaritic, Ge’ez and Aramaic.",
       "gender": "m",
       "senses": [
         {
           "id": "dew",
           "gloss": "dew",
-          "definition": "Moisture that settles from the night air. Isaac speaks of the dew of heaven alongside the richness of the earth.",
+          "definition": "The fine moisture that settles from the night air and waters the ground. Isaac asks for it from heaven, beside the richness of the earth.",
           "evidence": [
             {
               "ref": "Gen.27.28",
@@ -46,6 +47,7 @@
       "lemma": "טָלַל",
       "pos": "verb",
       "gloss": "roof over",
+      "summary": "The second root, covering from above, in its Aramaic form. Hebrew’s own form of it has צ, as in צֵל “shade”.",
       "bdb": [
         "i.aw.aa"
       ],
@@ -57,7 +59,7 @@
             {
               "id": "roof-over",
               "gloss": "roof over",
-              "definition": "To put a covering over a structure. Shallun roofs the Fountain Gate as part of rebuilding it.",
+              "definition": "To put a covering over the top of a building. Shallun does so to the Fountain Gate as part of rebuilding it.",
               "evidence": [
                 {
                   "ref": "Neh.3.15",
@@ -80,6 +82,7 @@
       "lemma": "טְלַל",
       "pos": "verb",
       "gloss": "find shade",
+      "summary": "The second root: to come under a cover from the sun.",
       "lang": "arc",
       "bdb": [
         "xi.aa.ah"
@@ -92,7 +95,7 @@
             {
               "id": "find-shade",
               "gloss": "find shade",
-              "definition": "To shelter beneath a covering. The beasts find shade under the great tree in the dream.",
+              "definition": "To shelter under something that covers from the sun, as the beasts do under the great tree in the dream.",
               "evidence": [
                 {
                   "ref": "Dan.4.9",
@@ -116,6 +119,7 @@
       "lemma": "טַל",
       "pos": "noun",
       "gloss": "dew",
+      "summary": "The first root: the same word as Hebrew טַל.",
       "lang": "arc",
       "bdb": [
         "xi.aa.ag"
@@ -125,7 +129,7 @@
         {
           "id": "dew-aramaic",
           "gloss": "dew",
-          "definition": "Moisture that settles from the sky. The king's body is wet with dew while he lives in the open.",
+          "definition": "The moisture that settles from the sky at night. The king’s body is wet with it while he lives in the open.",
           "evidence": [
             {
               "ref": "Dan.4.12",
@@ -165,6 +169,7 @@
       "root": "טל",
       "pos": "verb",
       "gloss": "overshadow",
+      "summary": "The second root: to be a cover above someone.",
       "stems": [
         {
           "stem": "aphel",
@@ -173,7 +178,7 @@
             {
               "id": "syriac-overshadow",
               "gloss": "overshadow",
-              "definition": "To cover with shade, as the bright cloud covers those on the mountain.",
+              "definition": "To come over someone as a cover, as the bright cloud does on the mountain.",
               "evidence": [
                 {
                   "ref": "Mat.17.5",
@@ -200,11 +205,12 @@
       "root": "תל",
       "pos": "noun",
       "gloss": "moisture",
+      "summary": "It goes best with the first root, dew and wetness; Ge’ez has a verb “be moist”. Its first letter is ת and not ט, so the tie is not certain.",
       "senses": [
         {
           "id": "syriac-moisture",
           "gloss": "moisture",
-          "definition": "Water available for growth. The seedling on the rock withers because it lacks moisture.",
+          "definition": "Wetness in the ground, which a plant needs to grow. The seedling on the rock withers for lack of it.",
           "evidence": [
             {
               "ref": "Luk.8.6",
@@ -425,5 +431,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Two roots by the older sounds: ṭ-l-l dew (Ugaritic ṭl, Arabic ṭall) and ẓ-l-l cover, shade (Ugaritic ẓl, Sabaic ẓll). No ORIG groups are set in the entry; an editor should add them (dew: W0, W3, W5; cover: W1, W2, W4). W5 is written with ת in the Peshitta (תַּלִילֻותָֿא), so it may belong under another root; check. Sister entries: טל (6l), צלל (9ll)."
 }
