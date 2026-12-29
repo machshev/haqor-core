@@ -22,6 +22,9 @@ pub mod greek;
 /// Quiz questions on one chapter at a time, each signed off on its own.
 pub mod chapter_quiz;
 
+/// The words of a run of chapters, counted by root.
+pub mod chapter_words;
+
 /// Haqor's games: a Bible quiz and "who/what/where am I?", graded by age.
 pub mod games;
 
