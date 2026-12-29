@@ -167,6 +167,64 @@
           "locator": "G, s.v. gaggurītu, variant gangurītu, Hg. D 46 and Hg. B IV 43"
         }
       ]
+    },
+    {
+      "id": "phn-grr",
+      "lang": "phn",
+      "form": "𐤂𐤓𐤓",
+      "translit": "grr",
+      "gloss": "sawyer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 144, GRR, pl. GRM, CIS i 4873.3 (Pu); KAI 37 A 16, B 10 (Ph)"
+        }
+      ]
+    },
+    {
+      "id": "akk-gararu",
+      "lang": "akk",
+      "form": "garāru",
+      "translit": "garāru",
+      "gloss": "roll, writhe, turn over",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G pp. 47–48, garāru A (read from the text layer)"
+        }
+      ],
+      "note": "The consonants agree. Rolling and turning suits the whirling storm of Jeremiah 30:23, but not dragging."
+    },
+    {
+      "id": "arc-gerara",
+      "lang": "arc",
+      "form": "גְּרָרָא",
+      "translit": "gərārā",
+      "gloss": "cud (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּרָרָא I (C01396), Targ. Y. II Deut. 14:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-jarjara",
+      "lang": "ar",
+      "form": "جَرْجَرَ",
+      "translit": "ǧarǧara",
+      "gloss": "bray in the windpipe; gulp water down the throat",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 400, جَرْجَرَ (n5383)"
+        }
+      ],
+      "note": "It names a noise of the throat and not the throat itself, and may only imitate the sound."
     }
   ],
   "doctrine": [],
@@ -178,7 +236,7 @@
   "summary": "Habakkuk pictures a conqueror dragging captives in a fishing net. The dietary laws use the same consonants for bringing up the cud. A saw and the stones cut with it form another pair in the account of Solomon’s building work. Isaiah compares the survivors to the few olives still hanging on a tree after its branches have been beaten. Proverbs pictures instruction worn around the neck like a pendant. The image gives wisdom a place both on the body and in the heart.",
   "tags": [],
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -224,7 +282,8 @@
           "senses": [
             {
               "cognate_ids": [
-                "ar-chew"
+                "ar-chew",
+                "arc-gerara"
               ],
               "definition": "Bring previously swallowed food back up for chewing.",
               "evidence": [
@@ -247,7 +306,9 @@
           "gloss": "be sawn",
           "senses": [
             {
-              "cognate_ids": [],
+              "cognate_ids": [
+                "phn-grr"
+              ],
               "definition": "Be cut by drawing a saw through the material.",
               "evidence": [
                 {
@@ -269,7 +330,9 @@
           "gloss": "sweep or whirl",
           "senses": [
             {
-              "cognate_ids": [],
+              "cognate_ids": [
+                "akk-gararu"
+              ],
               "definition": "Describe a storm moving violently.",
               "evidence": [
                 {
@@ -339,6 +402,9 @@
             "ruminate"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-gerara"
       ]
     },
     {
@@ -378,6 +444,9 @@
             "sawn"
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-grr"
       ]
     },
     {
@@ -483,6 +552,9 @@
             "akk-gullet"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jarjara"
       ]
     },
     {
@@ -504,6 +576,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jarjara",
+        "mand-throat",
+        "akk-gullet"
       ]
     }
   ]

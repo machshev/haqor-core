@@ -3,7 +3,7 @@
   "root": "שבט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "rod",
     "sceptre",
@@ -34,7 +34,8 @@
           "cognate_ids": [
             "akk-shabbitu",
             "arc-shivta",
-            "syc-shabta"
+            "syc-shabta",
+            "egy-shbd"
           ],
           "kin": [
             "syc-rod-staff"
@@ -89,7 +90,9 @@
             "akk-shabatu",
             "arc-shevat-strike",
             "syc-shabta",
-            "gez-zabata"
+            "gez-zabata",
+            "egy-shbd",
+            "syc-shbat"
           ],
           "kin": [
             "syc-rod-staff"
@@ -1028,6 +1031,36 @@
           "source": "dillmann-1865",
           "locator": "col. 1051, ዘበጠ",
           "note": "“Verberare, percutere, plagas infligere, ferire, pulsare … percutere (triturare) frumentum … malleo percutere et ducere metallum.”"
+        }
+      ]
+    },
+    {
+      "id": "egy-shbd",
+      "lang": "egy",
+      "form": "šbd",
+      "translit": "šbd",
+      "gloss": "stick (for beating)",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla153600, Wb 4, 442.13–14"
+        }
+      ],
+      "note": "The entry points to a study of Semitic words in Egyptian but does not itself call this one a loan. Egyptian d for ṭ would have to be explained."
+    },
+    {
+      "id": "syc-shbat",
+      "lang": "syc",
+      "form": "ܫܒܛ",
+      "translit": "šbaṭ",
+      "gloss": "(pael) beat out, hammer",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 556, ܫܒܛ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0565.jpg"
         }
       ]
     }

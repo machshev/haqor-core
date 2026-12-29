@@ -3,7 +3,7 @@
   "root": "חרב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "weapons",
     "war",
@@ -111,6 +111,10 @@
               "ref": "Mat.26.52",
               "note": "“All who take a sword will perish by a sword.”"
             }
+          ],
+          "cognate_ids": [
+            "mand-harba",
+            "egy-hrp"
           ]
         },
         {
@@ -119,7 +123,8 @@
           "definition": "A cutting blade other than a weapon: the flint knives of circumcision, a blade used as a barber’s razor, the tool that dresses stone, and the iron tools that break down towers.",
           "cognate_ids": [
             "uga-hrb",
-            "akk-harbu-plough"
+            "akk-harbu-plough",
+            "mand-harba"
           ],
           "evidence": [
             {
@@ -152,7 +157,9 @@
           "definition": "The sword named for what it does: war and death by violence. It “passes through” a land, “devours”, pursues and bereaves; Yahweh brings it, calls for it and puts it in a king’s hand, and it stands first among his judgments with famine and plague. Its absence is peace.",
           "cognate_ids": [
             "ar-harb",
-            "gez-harb"
+            "gez-harb",
+            "mand-harba",
+            "xsa-hrb"
           ],
           "evidence": [
             {
@@ -758,7 +765,8 @@
               "cognate_ids": [
                 "ar-khariba",
                 "akk-harabu",
-                "arc-harev"
+                "arc-harev",
+                "mand-hrb"
               ],
               "kin": [
                 "chorbah-ruin"
@@ -808,7 +816,8 @@
               "cognate_ids": [
                 "ar-khariba",
                 "akk-harabu",
-                "arc-harev"
+                "arc-harev",
+                "mand-hrb"
               ],
               "kin": [
                 "chorbah-ruin"
@@ -838,7 +847,8 @@
               "cognate_ids": [
                 "ar-khariba",
                 "akk-harabu",
-                "arc-harev"
+                "arc-harev",
+                "mand-hrb"
               ],
               "kin": [
                 "chorbah-ruin",
@@ -1458,7 +1468,9 @@
           "cognate_ids": [
             "ar-kharab",
             "akk-harbu",
-            "arc-harev"
+            "arc-harev",
+            "mand-harub",
+            "arc-harov"
           ],
           "kin": [
             "charev-waste",
@@ -1650,7 +1662,8 @@
       "cognate_ids": [
         "ar-haraba",
         "ar-harb",
-        "gez-harb"
+        "gez-harb",
+        "xsa-hrb"
       ],
       "stems": [
         {
@@ -1749,7 +1762,8 @@
       "cognate_ids": [
         "ar-khariba",
         "akk-harabu",
-        "arc-harev"
+        "arc-harev",
+        "mand-hrb"
       ],
       "stems": [
         {
@@ -1801,7 +1815,9 @@
           ],
           "cognate_ids": [
             "ar-harb",
-            "gez-harb"
+            "gez-harb",
+            "mand-harba",
+            "egy-hrp"
           ],
           "evidence": [
             {
@@ -1851,7 +1867,8 @@
           ],
           "cognate_ids": [
             "ar-harb",
-            "gez-harb"
+            "gez-harb",
+            "mand-harba"
           ],
           "evidence": [
             {
@@ -1968,7 +1985,8 @@
       "cognate_ids": [
         "ar-khariba",
         "akk-harabu",
-        "arc-harev"
+        "arc-harev",
+        "mand-hrb"
       ],
       "stems": [
         {
@@ -2027,7 +2045,9 @@
       "cognate_ids": [
         "ar-kharab",
         "akk-harbu",
-        "arc-harev"
+        "arc-harev",
+        "mand-harub",
+        "arc-harov"
       ],
       "senses": [
         {
@@ -2360,6 +2380,100 @@
           "note": "1) “heat, dryness”, Targ. Psa 90:6; 2) “desolation, waste”, Targ. Ezk 29:10."
         }
       ]
+    },
+    {
+      "id": "mand-harba",
+      "lang": "arc",
+      "form": "ࡄࡀࡓࡁࡀ",
+      "translit": "harba, hirba",
+      "gloss": "Mandaic: sword, knife; fighting, war; destruction, ruin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 126, harba, hirba (read from the page image)"
+        }
+      ],
+      "origin": "sword"
+    },
+    {
+      "id": "mand-hrb",
+      "lang": "arc",
+      "form": "ࡄࡓࡁ",
+      "translit": "HRB",
+      "gloss": "Mandaic: destroy, ruin, despoil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 152–153, HRB I (read from the page image)"
+        }
+      ],
+      "origin": "dry"
+    },
+    {
+      "id": "mand-harub",
+      "lang": "arc",
+      "form": "ࡄࡀࡓࡅࡁ",
+      "translit": "harub",
+      "gloss": "Mandaic: waste, ruined, desolate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 127, harub (read from the page image)"
+        }
+      ],
+      "origin": "dry"
+    },
+    {
+      "id": "arc-harov",
+      "lang": "arc",
+      "form": "חָרוֹב",
+      "translit": "ḥārōḇ",
+      "gloss": "ruined, desolate (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חָרוֹב (H01610), Targ. Hag. 1:4, 9"
+        }
+      ],
+      "origin": "dry"
+    },
+    {
+      "id": "xsa-hrb",
+      "lang": "sem",
+      "form": "𐩢𐩧𐩨",
+      "translit": "ḥrb",
+      "gloss": "Sabaic: fight, ravage",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 186, ḤRB (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "origin": "sword"
+    },
+    {
+      "id": "egy-hrp",
+      "lang": "egy",
+      "form": "ḥrp",
+      "translit": "ḥrp",
+      "gloss": "dagger, short sword",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla109060, Wb 3, 149.6"
+        }
+      ],
+      "origin": "sword",
+      "note": "A Semitic word borrowed into Egyptian."
     }
   ],
   "doctrine": [

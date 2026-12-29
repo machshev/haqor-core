@@ -3,7 +3,7 @@
   "root": "כנפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "clothing",
@@ -60,7 +60,8 @@
           "cognate_ids": [
             "ar-kanaf",
             "arc-kenaf",
-            "gez-kenf"
+            "gez-kenf",
+            "ar-kanafa"
           ]
         },
         {
@@ -99,13 +100,15 @@
           ],
           "cognate_ids": [
             "ar-kanaf",
-            "gez-kenf"
+            "gez-kenf",
+            "xsa-knf"
           ]
         }
       ],
       "gender": "f",
       "cognate_ids": [
-        "syc-kenpa"
+        "syc-kenpa",
+        "mand-kanpa"
       ]
     },
     {
@@ -134,6 +137,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kanafa"
       ]
     },
     {
@@ -157,7 +163,9 @@
           ],
           "cognate_ids": [
             "ar-kanaf",
-            "gez-kenf"
+            "gez-kenf",
+            "mand-kanpa",
+            "xsa-knf"
           ]
         },
         {
@@ -178,7 +186,8 @@
           ],
           "cognate_ids": [
             "arc-kenaf",
-            "gez-kenf"
+            "gez-kenf",
+            "mand-kanpa"
           ]
         },
         {
@@ -304,6 +313,48 @@
           "source": "jastrow-1903",
           "locator": "s.v. כְּנַף II, K00874",
           "note": "“wing, lap. Targ. I Kings VI, 24 … B. Mets. 85ᵃ בכַנְפֵיה דרבו in the lap of Rabbi's garment … Trnsf. protection. Targ. II Esth. IX, 14”."
+        }
+      ]
+    },
+    {
+      "id": "ar-kanafa",
+      "lang": "ar",
+      "form": "كَنَفَ",
+      "translit": "kanafa",
+      "gloss": "surround and guard; (kanīf) that which covers or screens",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كنف, كَنَفَهُ حاطه وصانه and الكَنِيفُ الساتر (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-kanpa",
+      "lang": "arc",
+      "form": "ࡊࡀࡍࡐࡀ",
+      "translit": "kanpa",
+      "gloss": "Mandaic: wing, side, arm; border, end, edge; lap, bosom; protection, shelter; company, army",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 199, kanpa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "xsa-knf",
+      "lang": "sem",
+      "form": "𐩫𐩬𐩰",
+      "translit": "knf",
+      "gloss": "Sabaic: border, frontier",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 250, KNF (read from the page image)"
         }
       ]
     }

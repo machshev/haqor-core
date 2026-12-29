@@ -3,7 +3,7 @@
   "root": "צפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "birds"
@@ -80,6 +80,9 @@
             {
               "ref": "Psa.124.7"
             }
+          ],
+          "cognate_ids": [
+            "akk-sibaru"
           ]
         }
       ],
@@ -87,7 +90,9 @@
       "cognate_ids": [
         "phn-spr",
         "ar-usfur",
-        "akk-issuru"
+        "akk-issuru",
+        "mand-sipra",
+        "arc-tsippar"
       ],
       "greek": [
         {
@@ -135,7 +140,9 @@
       "cognate_ids": [
         "phn-spr",
         "ar-usfur",
-        "akk-issuru"
+        "akk-issuru",
+        "mand-sipra",
+        "arc-tsippar"
       ],
       "origin": "bird"
     },
@@ -186,6 +193,10 @@
               "ref": "Isa.28.5",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-tsefar-garland",
+            "ar-dafira"
           ]
         },
         {
@@ -234,7 +245,8 @@
         "ar-zufr",
         "akk-supru",
         "gez-sefr",
-        "arc-tupra"
+        "arc-tupra",
+        "mand-tupra"
       ],
       "origin": "nail"
     },
@@ -264,7 +276,10 @@
         }
       ],
       "gender": "m",
-      "origin": "uncertain"
+      "origin": "uncertain",
+      "cognate_ids": [
+        "arc-tsefir"
+      ]
     },
     {
       "word_id": 6,
@@ -293,7 +308,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "ar-difdi"
+        "ar-difdi",
+        "arc-urdea"
       ],
       "origin": "frog"
     },
@@ -324,7 +340,10 @@
       "cognate_ids": [
         "phn-spr",
         "ar-usfur",
-        "akk-issuru"
+        "akk-issuru",
+        "mand-sipra",
+        "arc-tsippar",
+        "akk-sibaru"
       ],
       "origin": "bird"
     },
@@ -351,7 +370,9 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "arc-tsafra"
+        "arc-tsafra",
+        "mand-sipra-dawn",
+        "akk-sipparatu"
       ],
       "origin": "uncertain"
     },
@@ -378,7 +399,10 @@
         }
       ],
       "lang": "syc",
-      "origin": "uncertain"
+      "origin": "uncertain",
+      "cognate_ids": [
+        "arc-tsefir"
+      ]
     },
     {
       "word_id": 10,
@@ -403,7 +427,10 @@
           ]
         }
       ],
-      "origin": "uncertain"
+      "origin": "uncertain",
+      "cognate_ids": [
+        "arc-tsefir"
+      ]
     },
     {
       "word_id": 11,
@@ -436,7 +463,8 @@
         "ar-zufr",
         "akk-supru",
         "gez-sefr",
-        "arc-tupra"
+        "arc-tupra",
+        "mand-tupra"
       ],
       "origin": "nail"
     },
@@ -473,7 +501,8 @@
             "ar-zufr",
             "akk-supru",
             "gez-sefr",
-            "arc-tupra"
+            "arc-tupra",
+            "mand-tupra"
           ]
         },
         {
@@ -521,7 +550,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-difdi"
+        "ar-difdi",
+        "arc-urdea"
       ],
       "origin": "frog"
     }
@@ -694,6 +724,173 @@
         }
       ],
       "origin": "frog"
+    },
+    {
+      "id": "mand-sipra",
+      "lang": "arc",
+      "form": "ࡑࡉࡐࡓࡀ",
+      "translit": "ṣipra",
+      "gloss": "Mandaic: little bird, sparrow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 394, ṣipra 1 (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "origin": "bird"
+    },
+    {
+      "id": "arc-tsippar",
+      "lang": "arc",
+      "form": "צִפַּר",
+      "translit": "ṣippar",
+      "gloss": "fowl, bird (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צִפַּר (R00717), Targ. O. Gen. 7:14; Targ. O. Lev. 14:5"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "origin": "bird"
+    },
+    {
+      "id": "akk-sibaru",
+      "lang": "akk",
+      "form": "ṣibāru",
+      "translit": "ṣibāru",
+      "gloss": "sparrow",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000075970, ṣibāru [sparrow] N"
+        }
+      ],
+      "origin": "bird",
+      "note": "The b does not answer the Hebrew p, and Akkadian has a verb ṣabāru “twitter” that could be its source."
+    },
+    {
+      "id": "mand-sipra-dawn",
+      "lang": "arc",
+      "form": "ࡑࡉࡐࡓࡀ",
+      "translit": "ṣipra",
+      "gloss": "Mandaic: dawn, early morning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 394, ṣipra 2 (read from the page image)"
+        }
+      ],
+      "origin": "uncertain"
+    },
+    {
+      "id": "akk-sipparatu",
+      "lang": "akk",
+      "form": "ṣipparātu",
+      "translit": "ṣipparātu",
+      "gloss": "morning, early morning",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000059130, ṣipparātu [morning] N"
+        }
+      ],
+      "origin": "uncertain",
+      "note": "The meaning and consonants agree with the Aramaic morning word, but whether one language borrowed it from the other is not settled."
+    },
+    {
+      "id": "mand-tupra",
+      "lang": "arc",
+      "form": "ࡈࡅࡐࡓࡀ",
+      "translit": "ṭupra",
+      "gloss": "Mandaic: claw, nail, talon, hoof",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 178, ṭupra (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "origin": "nail"
+    },
+    {
+      "id": "arc-tsefir",
+      "lang": "arc",
+      "form": "צְפִיר",
+      "translit": "ṣəp̄īr",
+      "gloss": "young he-goat (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְפִיר (R00697), Targ. Lev. 16:9; Targ. Gen. 37:31"
+        }
+      ],
+      "origin": "uncertain",
+      "note": "Ezra’s Aramaic has the word too, and the Hebrew may have come from Aramaic."
+    },
+    {
+      "id": "arc-tsefar-garland",
+      "lang": "arc",
+      "form": "צְפַר",
+      "translit": "ṣəp̄ar",
+      "gloss": "circle, garland; (plural) golden wreaths (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְפַר III (R00714), Y. Yoma 1, end, 39b; Koh. R. to 9:18"
+        }
+      ],
+      "origin": "uncertain"
+    },
+    {
+      "id": "ar-dafira",
+      "lang": "ar",
+      "form": "ضَفِيرَة",
+      "translit": "ḍafīra",
+      "gloss": "plaited lock of hair",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1796, ضَفِيرَةٌ (n25915)"
+        }
+      ],
+      "origin": "uncertain",
+      "note": "Arabic ḍ would answer Aramaic ʿ, but the Aramaic garland word has ṣ. The two comparisons for the diadem cannot both be right."
+    },
+    {
+      "id": "arc-urdea",
+      "lang": "arc",
+      "form": "אוּרְדְּעָה",
+      "translit": "ʾūrdəʿā",
+      "gloss": "frog (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוּרְדְּעָה (A00856), Koh. R. to 5:8; Lev. R. s. 22"
+        }
+      ],
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "origin": "frog",
+      "note": "Aramaic weakened its ʿ, the regular answer to ṣ́, to ʾ before the second ʿ. The p of the Hebrew has no match here."
     }
   ],
   "doctrine": [],

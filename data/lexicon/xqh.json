@@ -167,6 +167,66 @@
           "note": "“irrigation; pool; בֵּית שַׁ׳, גִּינַת שַׁ׳ irrigated soil, garden. Targ. Gen. XIII, 10 (h. text משקה)”."
         }
       ]
+    },
+    {
+      "id": "xsa-sqy",
+      "lang": "sem",
+      "form": "𐩪𐩤𐩺",
+      "translit": "sqy",
+      "gloss": "Sabaic: water, irrigate; irrigation; drink",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 344, SQY (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The noun msqy in the same article is land irrigated by canals, or a canal."
+    },
+    {
+      "id": "mand-shqa",
+      "lang": "arc",
+      "form": "ࡔࡒࡀ",
+      "translit": "ŠQA",
+      "gloss": "Mandaic: give to drink, give water, water",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 473, ŠQA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashqu",
+      "lang": "akk",
+      "form": "mašqû",
+      "translit": "mašqû",
+      "gloss": "watering place, drinking place; drinking vessel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000027440, mašqû [watering place] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashqitu",
+      "lang": "akk",
+      "form": "mašqītu",
+      "translit": "mašqītu",
+      "gloss": "watering place; drink; potion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000012910, mašqītu [watering place] N"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -180,7 +240,7 @@
   "tags": [
     "drink"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -227,12 +287,16 @@
                 "akk-saqu",
                 "ar-saqa",
                 "arc-shaqya",
-                "gez-saqaya"
+                "gez-saqaya",
+                "xsa-sqy"
               ]
             }
           ],
           "stem": "hiphil"
         }
+      ],
+      "cognate_ids": [
+        "mand-shqa"
       ]
     },
     {
@@ -274,7 +338,8 @@
           "id": "well-watered-land",
           "cognate_ids": [
             "akk-saqu",
-            "arc-shaqya"
+            "arc-shaqya",
+            "xsa-sqy"
           ]
         }
       ]
@@ -285,7 +350,9 @@
         "v.fo.ab"
       ],
       "cognate_ids": [
-        "arc-m02964"
+        "arc-m02964",
+        "xsa-sqy",
+        "akk-mashqitu"
       ],
       "gender": "m",
       "gloss": "watering",
@@ -336,6 +403,10 @@
             "ar-saqa"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-mashqu",
+        "akk-mashqitu"
       ]
     },
     {

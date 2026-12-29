@@ -3,7 +3,7 @@
   "root": "דבב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-28",
   "tags": [
     "animals",
     "speech"
@@ -120,6 +120,11 @@
             "akk-words"
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-dabub",
+        "arc-devav",
+        "mand-tiba"
       ]
     },
     {
@@ -408,6 +413,50 @@
           "locator": "tsae x000003680"
         }
       ]
+    },
+    {
+      "id": "ar-dabub",
+      "lang": "ar",
+      "form": "دَبُوب",
+      "translit": "dabūb",
+      "gloss": "one who creeps about with calumny, a slanderer",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 841, دَبُوبٌ (n11957)"
+        }
+      ],
+      "note": "In Arabic this grows out of “creep”, so it may only be a parallel turn of meaning."
+    },
+    {
+      "id": "arc-devav",
+      "lang": "arc",
+      "form": "דְּבָב",
+      "translit": "dəbāb",
+      "gloss": "whisper, evil speech; (with baʿal) opponent, informer (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּבָב (D00041), Cant. R. to 7:10; Sifra B’ḥuck. Par. 2, ch. 4"
+        }
+      ]
+    },
+    {
+      "id": "mand-tiba",
+      "lang": "arc",
+      "form": "ࡈࡉࡁࡀ",
+      "translit": "ṭiba",
+      "gloss": "Mandaic: calumny, evil report, scandal",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 179, ṭiba 2 (read from the page image)"
+        }
+      ],
+      "note": "The meaning is the same, but ṭ for d is not regular."
     }
   ],
   "doctrine": [],

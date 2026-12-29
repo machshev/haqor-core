@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "בלל",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "offering",
     "worship",
@@ -36,7 +36,9 @@
                 "akk-balalu",
                 "phn-bll",
                 "ar-balla",
-                "arc-balbel"
+                "arc-balbel",
+                "syc-bal",
+                "mand-bll"
               ],
               "evidence": [
                 {
@@ -192,7 +194,10 @@
               "cognate_ids": [
                 "akk-balalu",
                 "ar-balbala",
-                "arc-balbel"
+                "arc-balbel",
+                "syc-bal",
+                "syc-balbel",
+                "mand-bll"
               ],
               "evidence": [
                 {
@@ -216,7 +221,8 @@
               "gloss": "give fodder",
               "definition": "Once, from the noun בְּלִיל: to give mixed fodder to the beasts.",
               "cognate_ids": [
-                "phn-bll"
+                "phn-bll",
+                "syc-blila"
               ],
               "kin": [
                 "belil-fodder"
@@ -257,6 +263,10 @@
                   "ref": "Hos.7.11",
                   "note": "He calls to Egypt and goes to Assyria."
                 }
+              ],
+              "cognate_ids": [
+                "syc-bal",
+                "mand-bll"
               ]
             }
           ]
@@ -458,7 +468,8 @@
       "cognate_ids": [
         "phn-bll",
         "akk-balalu",
-        "ar-balla"
+        "ar-balla",
+        "syc-blila"
       ],
       "senses": [
         {
@@ -532,6 +543,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-bal",
+        "syc-balbel",
+        "mand-bll"
       ]
     },
     {
@@ -755,6 +771,65 @@
           "source": "biella-1982",
           "locator": "p. 44, BLL",
           "note": "“adj: WET, MOIST [cf Ar ball id.] C547/10-1: the god made their watercourses flow mn mwm qlim wbllm ‘with water in small quantity, but wet’.”"
+        }
+      ]
+    },
+    {
+      "id": "syc-bal",
+      "lang": "syc",
+      "form": "ܒܠ",
+      "translit": "bal",
+      "gloss": "confuse, confound; (participle) mixed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 46, ܒܠ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0055.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-balbel",
+      "lang": "syc",
+      "form": "ܒܠܒܠ",
+      "translit": "balbel",
+      "gloss": "confound, confuse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 46, ܒܠܒܠ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0055.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-blila",
+      "lang": "syc",
+      "form": "ܒܠܝܠܐ",
+      "translit": "blīlā",
+      "gloss": "mixed fodder; cleansed wheat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 46, ܒܠܝܠܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0055.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-bll",
+      "lang": "arc",
+      "form": "ࡁࡋࡋ",
+      "translit": "BLL",
+      "gloss": "Mandaic: mix together, confuse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 66, BLL (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "בשׂר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "flesh",
@@ -31,7 +31,9 @@
         "ar-bashar",
         "uga-bshr",
         "phn-bshr",
-        "arc-bisra"
+        "arc-bisra",
+        "xsa-bsr-flesh",
+        "mand-bisra"
       ],
       "summary": "About 270 times. Flesh with bones, sinews and skin is the stuff of a living body (Job 10:11; Ezk 37:6–8); the same word is meat on the table and on the altar. Flesh also stands for the whole man in his body, for his kin, and, in “all flesh”, for every living creature, often mankind as weak and mortal set against God and against spirit.",
       "senses": [
@@ -805,7 +807,9 @@
         "arc-bisra",
         "ar-bashar",
         "uga-bshr",
-        "phn-bshr"
+        "phn-bshr",
+        "xsa-bsr-flesh",
+        "mand-bisra"
       ],
       "summary": "Daniel's Aramaic, three times, with the Hebrew noun's meanings: meat eaten, all that lives, and mankind as distinct from gods.",
       "senses": [
@@ -860,7 +864,9 @@
         "arc-bisra",
         "ar-bashar",
         "uga-bshr",
-        "phn-bshr"
+        "phn-bshr",
+        "xsa-bsr-flesh",
+        "mand-bisra"
       ],
       "summary": "The Peshitta's word for flesh, about 120 verses, for σάρξ: the body of flesh and bones, “flesh and blood” for man, and “all flesh” for mankind. In Jhn 6:51–56 it uses פַּגרָא “body” instead.",
       "senses": [
@@ -946,7 +952,9 @@
         "akk-bussuru",
         "gez-basara",
         "arc-bassar",
-        "syc-sbr"
+        "syc-sbr",
+        "xsa-bsr-announce",
+        "uga-bshr-news"
       ],
       "summary": "Piel only, with one hithpael: 24 times. The messenger who runs from a battle with word of it is the מְבַשֵּׂר, and what he brings may be defeat and death (1Sa 4:17), so that “good” is added when the news is good (1Ki 1:42; 2Sa 18:27). In the Psalms and Isaiah the herald proclaims Yahweh's salvation, his righteousness, and his reign in Zion. How the verb is tied to בָּשָׂר “flesh” scripture does not show; see the root's summary and the Arabic cognates.",
       "stems": [
@@ -1140,7 +1148,9 @@
       ],
       "cognate_ids": [
         "ar-bushra",
-        "akk-bussurtu"
+        "akk-bussurtu",
+        "xsa-bsr-announce",
+        "uga-bshr-news"
       ],
       "summary": "Six times, all in the stories of runners bringing news to a king. It is news as such: Joab can say the day's news is unfit for Ahimaaz, and the king adds “good” when he hopes it is (2Sa 18:27). It is also the reward given for bringing it (2Sa 4:10).",
       "senses": [
@@ -1415,6 +1425,62 @@
         {
           "source": "sedra",
           "locator": "root 1231 SBR (B); lexemes 2060 SBR (preach; declare), 2061 SBRTA (good tidings; Gospel; message), 2058 MSBRNA (evangelist)"
+        }
+      ]
+    },
+    {
+      "id": "xsa-bsr-flesh",
+      "lang": "sem",
+      "form": "𐩨𐩦𐩧",
+      "translit": "bs²r",
+      "gloss": "Sabaic: flesh; flesh offering",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 61, BŠR II (read from the page image), continued on p. 62 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bisra",
+      "lang": "arc",
+      "form": "ࡁࡉࡎࡓࡀ",
+      "translit": "bisra",
+      "gloss": "Mandaic: flesh, meat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 62, bisra (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "xsa-bsr-announce",
+      "lang": "sem",
+      "form": "𐩩𐩨𐩦𐩧",
+      "translit": "tbs²r",
+      "gloss": "Sabaic: announce (of an oracle); (tbs²rt) announcement",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 61, BŠR I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-bshr-news",
+      "lang": "uga",
+      "form": "𐎁𐎌𐎗, 𐎁𐎌𐎗𐎚",
+      "translit": "bšr, bšrt",
+      "gloss": "get news, most often good news; (bšrt) good news",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 182, §93 Glossary, b-š-r; bšrt KTU 1.10 III 33 (read from the OCR)"
         }
       ]
     }

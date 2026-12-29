@@ -3,7 +3,7 @@
   "root": "ערפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "weather",
     "darkness",
@@ -45,7 +45,12 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "akk-erpetu",
+        "akk-erepu",
+        "arc-arpela"
+      ]
     },
     {
       "word_id": 1,
@@ -74,7 +79,10 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-urpu"
+        "akk-urpu",
+        "akk-erpetu",
+        "akk-erepu",
+        "arc-arpela"
       ]
     },
     {
@@ -247,6 +255,11 @@
             "mand-arpila"
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-erpetu",
+        "akk-erepu",
+        "arc-arpela"
       ]
     }
   ],
@@ -350,6 +363,53 @@
           "note": "Meaning: (a part of the neck); Seleucid."
         }
       ]
+    },
+    {
+      "id": "akk-erpetu",
+      "lang": "akk",
+      "form": "erpetu, urpatu",
+      "translit": "erpetu, urpatu",
+      "gloss": "cloud",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000067020, erpetu [cloud] N"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000037510, urpatu [cloud] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-erepu",
+      "lang": "akk",
+      "form": "erēpu",
+      "translit": "erēpu",
+      "gloss": "cloud over, grow dark, become overcast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000041990, erēpu [cloud over] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-arpela",
+      "lang": "arc",
+      "form": "עַרְפְּלָא",
+      "translit": "ʿarpəlā",
+      "gloss": "thick cloud (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עַרְפְּלָא (P01437), Targ. II Sam. 22:12; Targ. Ps. 18:12"
+        }
+      ],
+      "note": "In the Targum it stands where the Hebrew has clouds and darkness, so it may owe something to the Hebrew word."
     }
   ],
   "doctrine": [],

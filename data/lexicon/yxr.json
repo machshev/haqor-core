@@ -3,7 +3,7 @@
   "root": "ישר",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "uprightness",
     "righteousness",
@@ -736,7 +736,8 @@
                 }
               ],
               "cognate_ids": [
-                "phn-yshr"
+                "phn-yshr",
+                "xsa-ysr"
               ]
             },
             {
@@ -880,6 +881,9 @@
           "kin": [
             "straight-way",
             "make-straight"
+          ],
+          "cognate_ids": [
+            "xsa-mysr"
           ]
         },
         {
@@ -924,6 +928,9 @@
               "ref": "2Ch.26.10",
               "note": "Uzziah “had much cattle, both in the lowland and in the plateau”."
             }
+          ],
+          "cognate_ids": [
+            "xsa-mysr"
           ]
         },
         {
@@ -1402,6 +1409,40 @@
           "note": "Compares Arabic يَسِير “easy, plain, simple”."
         }
       ]
+    },
+    {
+      "id": "xsa-mysr",
+      "lang": "sem",
+      "form": "𐩣𐩺𐩪𐩧",
+      "translit": "mysr",
+      "gloss": "Sabaic: plain, level land",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 233, YSR (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "xsa-ysr",
+      "lang": "sem",
+      "form": "𐩺𐩪𐩧",
+      "translit": "ysr",
+      "gloss": "Sabaic: cause to go straight, send",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 232, YSR (read from the OCR), continued on p. 233 (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
     }
   ],
   "doctrine": [
