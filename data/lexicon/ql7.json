@@ -3,7 +3,7 @@
   "created": "2026-12-16",
   "root": "קלח",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "vessel",
     "cooking",
@@ -24,7 +24,8 @@
       ],
       "cognate_ids": [
         "uga-qlht",
-        "egy-qrht"
+        "egy-qrht",
+        "akk-qulliu"
       ],
       "senses": [
         {
@@ -114,7 +115,27 @@
           "locator": "C7690, ϭⲁⲗⲁϩⲧ (S) f. “pot”, “semitisches Lehnwort” (CD 813b–814a)"
         }
       ]
+    },
+    {
+      "id": "akk-qulliu",
+      "lang": "akk",
+      "form": "qulliu",
+      "translit": "qulliu",
+      "gloss": "a bowl, of bronze in one list",
+      "relation": "possible",
+      "note": "Found in Middle and Neo-Assyrian. Akkadian loses ḥ, so the form could answer to q-l-ḥ, but nothing in the Akkadian shows that a third consonant was lost.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep/x000029940, qulliu [(a vessel)]"
+        },
+        {
+          "source": "cad",
+          "locator": "vol. Q, p. 297, qulliu (read from the text layer)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
+        }
+      ]
     }
   ],
-  "note": "Moved out of qlh.json (קלה) on 2026-12-16. BDB files קַלַּחַת under קלה (s.bo.ac), with the “held light” words; the key is kept so the entry joins to the corpus tokens, but the ח is its own third consonant and no sense ties a boiling pot to קלה. The older sound of the ח: Egyptian qrḥ.t has ḥ; the Ugaritic ḫ is from a scribe who elsewhere in the same list wrote ḫ for ḥ, so it is not evidence against ḥ. Arabic looked up 2026-12-16: Lane p. 2557 قلخ is a camel’s braying, pulling up a tree, striking a dry thing on a dry thing, hollow reeds; p. 2556 قلح is yellowness of the teeth; neither has a vessel (Wiktionary’s Arabic adds none). Ugaritic looked up the same day, at second hand: the Semantics of Ancient Hebrew Database entry קַלַּחַת “stewpot” (de Moor, de Hoop and Sanders, sahd-online.com, 2011, updated 2026, marked work in progress) and Noonan, “Egyptian Loanwords as Evidence for the Authenticity of the Exodus and Wilderness Traditions”, pp. 57–58 with table 3 (qlḫt, KTU 5.22:16, once; Hebrew קַלַּחַת in his table of Egyptian loans). Neither is a registered source in sources.json, so they are named here and in the cognate notes and not cited as evidence rows. Not opened: KTU itself, DULAT, Dietrich–Loretz–Sanmartín 1975, Hoch (Semitic Words in Egyptian Texts, pp. 331–332), Lambdin 1953, Noonan 2019 pp. 192–193. SAHD’s other leads, not taken up: Assyrian qulliu, a bowl of clay or bronze (CAD Q 297–98), if the form was qlḥ; a Ugaritic divine name qlḥ; 4QSamᵃ lacks the word at 1Sa 2:14. SAHD renders the word “stewpot”, a fairly deep pot of clay or metal with a wide mouth."
+  "note": "Moved out of qlh.json (קלה) on 2026-12-16. BDB files קַלַּחַת under קלה (s.bo.ac), with the “held light” words; the key is kept so the entry joins to the corpus tokens, but the ח is its own third consonant and no sense ties a boiling pot to קלה. The older sound of the ח: Egyptian qrḥ.t has ḥ; the Ugaritic ḫ is from a scribe who elsewhere in the same list wrote ḫ for ḥ, so it is not evidence against ḥ. Arabic looked up 2026-12-16: Lane p. 2557 قلخ is a camel’s braying, pulling up a tree, striking a dry thing on a dry thing, hollow reeds; p. 2556 قلح is yellowness of the teeth; neither has a vessel (Wiktionary’s Arabic adds none). Ugaritic looked up the same day, at second hand: the Semantics of Ancient Hebrew Database entry קַלַּחַת “stewpot” (de Moor, de Hoop and Sanders, sahd-online.com, 2011, updated 2026, marked work in progress) and Noonan, “Egyptian Loanwords as Evidence for the Authenticity of the Exodus and Wilderness Traditions”, pp. 57–58 with table 3 (qlḫt, KTU 5.22:16, once; Hebrew קַלַּחַת in his table of Egyptian loans). Neither is a registered source in sources.json, so they are named here and in the cognate notes and not cited as evidence rows. Not opened: KTU itself, DULAT, Dietrich–Loretz–Sanmartín 1975, Hoch (Semitic Words in Egyptian Texts, pp. 331–332), Lambdin 1953, Noonan 2019 pp. 192–193. SAHD’s other leads, not taken up: Assyrian qulliu, a bowl of clay or bronze (CAD Q 297–98), if the form was qlḥ; a Ugaritic divine name qlḥ; 4QSamᵃ lacks the word at 1Sa 2:14. SAHD renders the word “stewpot”, a fairly deep pot of clay or metal with a wide mouth. CAD Q 297 opened 2026-12-28: qulliu is now recorded as possible."
 }

@@ -3,7 +3,7 @@
   "root": "פסק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "cut off",
   "summary": "To sever something from what supports it, whether a tree, a branch, or a part of the body.",
   "words": [
@@ -66,7 +66,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-q01351"
+        "arc-q01351",
+        "mand-psq"
       ]
     },
     {
@@ -87,6 +88,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-pisqa"
       ]
     },
     {
@@ -130,7 +134,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-q01351"
+        "arc-q01351",
+        "mand-psq",
+        "arc-pisqa"
       ]
     }
   ],
@@ -146,6 +152,50 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּסַק (Q01351), Targums to Judges 16:9 and 2 Samuel 10:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-psq",
+      "lang": "arc",
+      "form": "ࡐࡎࡒ",
+      "translit": "psq",
+      "gloss": "Mandaic: cut off; stop, cease; leave out",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 375–376, PSQ (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "arc-pisqa",
+      "lang": "arc",
+      "form": "פִּסְקָא",
+      "translit": "pisqā",
+      "gloss": "a cut; a break in the writing that marks a new section, paragraph",
+      "relation": "cognate",
+      "note": "It joins the act of cutting to the section of a text.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּסְקָא (Q01353), Hullin 112a and Megillah 18a"
+        }
+      ]
+    },
+    {
+      "id": "ar-fasaqa",
+      "lang": "ar",
+      "form": "فَسَقَ",
+      "translit": "fasaqa",
+      "gloss": "come forth from its skin, of a ripe date; depart from the right way",
+      "relation": "possible",
+      "note": "The consonants match, but the Arabic is of going out and not of cutting, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2397, فَسَقَ (n33865)"
         }
       ]
     }

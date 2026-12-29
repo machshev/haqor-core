@@ -3,7 +3,7 @@
   "root": "קרקע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "floor",
   "summary": "The ground surface inside a building. The priest takes dust from the floor of the tabernacle.",
   "words": [
@@ -30,7 +30,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-qaqqarum"
+        "akk-qaqqarum",
+        "he-qarqa",
+        "mand-qirqa",
+        "ar-qarqar"
       ]
     }
   ],
@@ -54,6 +57,50 @@
         {
           "source": "wiktionary",
           "locator": "Hebrew קרקע, noun (karká)"
+        }
+      ]
+    },
+    {
+      "id": "he-qarqa",
+      "lang": "sem",
+      "form": "קַרְקַע",
+      "translit": "qarqaʿ",
+      "gloss": "Mishnaic Hebrew: ground, soil, bottom; landed property",
+      "relation": "cognate",
+      "note": "The later Hebrew use of the same word, among other things for the floor of a booth.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַרְקַע (S02174), Jerusalem Talmud, Sukkah 1, 51d"
+        }
+      ]
+    },
+    {
+      "id": "mand-qirqa",
+      "lang": "arc",
+      "form": "ࡒࡉࡓࡒࡀ",
+      "translit": "qirqa",
+      "gloss": "Mandaic: soil, ground, bottom",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 412, qirqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qarqar",
+      "lang": "ar",
+      "form": "قَرْقَرٌ",
+      "translit": "qarqar",
+      "gloss": "a low and soft tract of ground",
+      "relation": "possible",
+      "note": "It has no ʿayn. It may be the simple doubled form that also lies behind Akkadian qaqqaru.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2428, under فَقْعٌ (n34332), in the saying أَذَلُّ مِنْ فَقْعِ قَرْقَرٍ"
         }
       ]
     }

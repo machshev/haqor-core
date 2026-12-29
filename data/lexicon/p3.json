@@ -3,7 +3,7 @@
   "root": "פע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "gloss": "wound",
   "summary": "To injure in a physical attack. The sons of Sceva flee wounded after the man overpowers them. The beast’s head is as though wounded to death (Rev 13:3).",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01389"
       ]
     },
     {
@@ -55,10 +58,30 @@
             "syriac-wound"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-q01389"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-q01389",
+      "lang": "arc",
+      "form": "פְּעַע",
+      "translit": "pəʿaʿ",
+      "gloss": "crush",
+      "relation": "cognate",
+      "note": "The Targum’s word, in one edition, for the blow that crushed Sisera’s head; other editions have פצע there.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּעַע (Q01389), Targum to Judges 5:26, ed. Lagarde",
+          "url": "https://www.sefaria.org/api/words/פעע"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "Syriac added 2026-12-01 for Revelation: פּעִיעָא “wounded” (SEDRA lexeme 3519, root 1514 פע; Rev 13:3)."
 }

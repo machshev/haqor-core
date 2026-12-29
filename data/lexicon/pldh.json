@@ -3,7 +3,7 @@
   "root": "פלדה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "iron, steel",
   "summary": "Nahum describes chariots gleaming like fire as they are readied for battle. The plural noun names the metal that catches the light.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-fuladh"
+        "ar-fuladh",
+        "syc-palda",
+        "mand-pulad"
       ]
     }
   ],
@@ -47,6 +49,37 @@
         {
           "source": "lane",
           "locator": "p. 2439, root فلذ, فُولَاذٌ (n34500)"
+        }
+      ]
+    },
+    {
+      "id": "syc-palda",
+      "lang": "syc",
+      "form": "ܦܠܕܐ",
+      "translit": "pldʾ",
+      "gloss": "steel",
+      "relation": "possible",
+      "note": "Marked as a Persian word. It has the three consonants of the Hebrew noun.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 447, ܦܠܕܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0456.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-pulad",
+      "lang": "arc",
+      "form": "ࡐࡅࡋࡀࡃ",
+      "translit": "pulad",
+      "gloss": "Mandaic: steel",
+      "relation": "possible",
+      "note": "Taken from Persian pūlād, as the Arabic word was.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 367, pulad (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "נתפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pull away",
   "summary": "To draw material away, as a new patch pulls on old cloth.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-natafa"
+        "ar-natafa",
+        "gez-natafa",
+        "akk-natapu"
       ]
     }
   ],
@@ -50,6 +52,36 @@
         {
           "source": "wiktionary",
           "locator": "نتف, Arabic verb, form I, natafa"
+        }
+      ]
+    },
+    {
+      "id": "gez-natafa",
+      "lang": "gez",
+      "form": "ነተፈ",
+      "translit": "natafa",
+      "gloss": "tear apart, tear to pieces; cut in pieces",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 662, ነተፈ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "akk-natapu",
+      "lang": "akk",
+      "form": "naṭāpu",
+      "translit": "naṭāpu, natāpu",
+      "gloss": "tear out; be plucked, torn out",
+      "relation": "possible",
+      "note": "The meaning agrees, but the Akkadian is mostly taken to have ṭ, where the Syriac and Arabic have t.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. N/2, p. 128, naṭāpu (natāpu) (read from the page image)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
         }
       ]
     }

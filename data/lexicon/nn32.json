@@ -3,7 +3,7 @@
   "root": "ננעא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "mint",
   "summary": "An herb on which the scrupulous pay a tithe.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-n00909"
+        "arc-n00909",
+        "ar-nana",
+        "akk-ananihu"
       ]
     }
   ],
@@ -43,6 +45,48 @@
         {
           "source": "jastrow-1903",
           "locator": "נַנְעָא (N00909), Jerusalem Talmud, Maaserot 5, 52a"
+        }
+      ]
+    },
+    {
+      "id": "ar-nana",
+      "lang": "ar",
+      "form": "نَعْنَعٌ",
+      "translit": "naʿnaʿ, also naʿnāʿ",
+      "gloss": "mint",
+      "relation": "possible",
+      "note": "Clearly the same plant name, but the consonants stand in another order, and one language may have borrowed it from the other. Al-Rāzī says only that it is a green herb.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root نعع, النَّعْنَاعُ بقلة وكذا النَّعْنَعُ (read from the page image)"
+        },
+        {
+          "source": "wiktionary",
+          "locator": "Arabic نعناع (naʿnāʿ), noun, mint"
+        }
+      ],
+      "sounds": {
+        "ע": "ʿ"
+      }
+    },
+    {
+      "id": "akk-ananihu",
+      "lang": "akk",
+      "form": "ananiḫu",
+      "translit": "ananiḫu, naniḫu",
+      "gloss": "a garden plant, equated with urnû, which is taken to be mint",
+      "relation": "possible",
+      "note": "The lists of plants give it as another name for urnû. Akkadian ḫ is not the regular match for ע, so it may be a borrowed plant name.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tcma/x000015770, ananihu [(a garden herb)]"
+        },
+        {
+          "source": "cad",
+          "locator": "vol. A/2, p. 111, ananiḫu (read from the text layer)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
         }
       ]
     }
