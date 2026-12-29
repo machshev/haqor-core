@@ -3,9 +3,9 @@
   "root": "סער",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "storm",
-  "summary": "סַעַר is a storm or tempest that sweeps violently.",
+  "updated": "2026-12-29",
+  "gloss": "storm, rage, whirl away; (apart, Syriac) visit, see to; deed",
+  "summary": "In Hebrew the idea is the whirling rage of a storm. A great storm comes on the sea and the sea goes on raging (Jon 1:4, 11). The wind blows chaff from the threshing floor (Hos 13:3), and Yahweh so scatters a people among the nations (Zec 7:14). The heart of the king of Aram stormed within him (2Ki 6:11).\n\nThe Peshitta’s words are of another kind: to visit the sick and see to them (Mat 25:36), the visitor or overseer (1Pe 2:25), a visitation (Luk 19:44), and what is done or takes place (Mat 14:2; Luk 1:1). Aramaic has the same “visit, examine”. Nothing shows how seeing to someone goes with a storm, and these may be another root.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
         {
           "id": "storm",
           "gloss": "storm",
-          "definition": "A violent storm or tempest.",
+          "definition": "A violent wind that throws everything about. The psalmist longs to escape it; the one Yahweh sent on the sea nearly broke up Jonah’s ship.",
           "evidence": [
             {
               "ref": "Psa.55.9",
@@ -46,7 +46,7 @@
         {
           "id": "storm-2",
           "gloss": "storm",
-          "definition": "A storm or whirlwind raised by Yahweh carries away the wicked and the sea.",
+          "definition": "A storm wind. At Yahweh’s word it rises and lifts up the waves of the sea.",
           "evidence": [
             {
               "ref": "Psa.55.9",
@@ -63,7 +63,7 @@
       "word_id": 2,
       "lemma": "סָעַר",
       "pos": "verb",
-      "gloss": "storm, rage",
+      "gloss": "storm, rage; whirl away",
       "bdb": [
         "o.ca.aa"
       ],
@@ -74,8 +74,8 @@
           "senses": [
             {
               "id": "storm-3",
-              "gloss": "storm",
-              "definition": "The sea storms and warriors storm forward.",
+              "gloss": "rage, be stormy",
+              "definition": "To rage as a storm does. The sea grows rougher and rougher around Jonah’s ship.",
               "evidence": [
                 {
                   "ref": "Jon.1.11",
@@ -92,7 +92,7 @@
             {
               "id": "be-enraged",
               "gloss": "be enraged",
-              "definition": "The king of Aram was enraged.",
+              "definition": "To be in a storm within. The king of Aram’s heart raged because his plans were known.",
               "evidence": [
                 {
                   "ref": "2Ki.6.11",
@@ -104,12 +104,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "scatter with a whirlwind",
+          "gloss": "whirl away, scatter",
           "senses": [
             {
               "id": "scatter",
               "gloss": "scatter",
-              "definition": "Yahweh scatters a people with a whirlwind.",
+              "definition": "To whirl away as a storm wind does chaff. Yahweh scatters his people among nations they had not known.",
               "evidence": [
                 {
                   "ref": "Zec.7.14",
@@ -127,7 +127,8 @@
       "lang": "syc",
       "pos": "verb",
       "sedra_root": 1298,
-      "gloss": "visit, perform",
+      "gloss": "visit, see to; (passive) be done",
+      "summary": "To go to someone and see to him, and so, of works, to be carried out. It is not explained by the storm.",
       "stems": [
         {
           "stem": "ethpeel",
@@ -135,8 +136,8 @@
           "senses": [
             {
               "id": "syriac-be-performed",
-              "gloss": "be performed",
-              "definition": "To take effect, as the mighty works reported to Herod.",
+              "gloss": "be performed, be done",
+              "definition": "To be carried out, of the mighty works that Herod heard of.",
               "evidence": [
                 {
                   "ref": "Mat.14.2",
@@ -153,7 +154,7 @@
             {
               "id": "syriac-visit",
               "gloss": "visit",
-              "definition": "To come to someone in need of attention or care.",
+              "definition": "To go to someone in need and see to him. The sick man was visited, or was left alone.",
               "evidence": [
                 {
                   "ref": "Mat.25.36",
@@ -182,6 +183,7 @@
       "pos": "noun",
       "sedra_root": 1298,
       "gloss": "event, deed, visitation",
+      "summary": "What is seen to or done: an event, a deed, or a visitation.",
       "senses": [
         {
           "id": "syriac-event",
@@ -197,7 +199,7 @@
         {
           "id": "syriac-visitation",
           "gloss": "visitation",
-          "definition": "An intervention in the life of a people. Jesus laments that Jerusalem failed to recognize the time of its visitation.",
+          "definition": "A coming to see to a people. Jerusalem did not recognize the time when it was visited.",
           "evidence": [
             {
               "ref": "Luk.19.44",
@@ -211,7 +213,7 @@
         {
           "id": "syriac-deed",
           "gloss": "deed",
-          "definition": "An action carried out. Joseph dissents from the council’s decision and deed.",
+          "definition": "What has been carried out. Joseph had not agreed with the council’s decision and deed.",
           "evidence": [
             {
               "ref": "Luk.23.51",
@@ -233,7 +235,7 @@
         {
           "id": "syriac-overseer",
           "gloss": "overseer, visitor",
-          "definition": "One who visits and looks after those in his care. The straying sheep have returned to the shepherd and overseer of their lives.",
+          "definition": "One who sees to those in his care. The straying sheep have returned to the shepherd and overseer of their lives.",
           "evidence": [
             {
               "ref": "1Pe.2.25",
@@ -252,7 +254,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 55 coverage.",
+  "note": "Drafted for Psalm 55 coverage.\n\nRoot idea (2026-12-29): Arabic saʿara (make a fire blaze; make a circuit) might bridge storm and visiting, but it is Arabic alone and only possible, so no bridge is stated. Psa 55:9 is cited under both סַעַר and סְעָרָה; it has סַעַר only. The spelling with sin (שְׂעָרָה, Job 9:17; Nam 1:3) belongs to this storm word: to check with x3r.",
   "cognates": [
     {
       "id": "arc-o01294",

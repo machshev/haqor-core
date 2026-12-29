@@ -3,15 +3,16 @@
   "root": "רקק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "only, surely",
-  "summary": "רק is a restrictive particle marking limitation or emphasis.",
+  "updated": "2026-12-29",
+  "gloss": "thin: wafer, temple of the head; only, surely; (apart) spit, spittle",
+  "summary": "One idea here is thinness. Akkadian raqqu and Ge’ez raqiq are “thin, fine”; Pharaoh’s lean cows are “thin of flesh”, רַקּוֹת בָּשָׂר (Gen 41:19); and the wafer, רָקִיק, is a cake made thin (Exo 29:2). The temple of the head, רַקָּה, which Ugaritic also has, is probably named as the thin place in the skull (Jdg 4:21), but no verse says so.\n\nThe small word רַק, “only”, may be the same word, a thing thinned down until nothing else is left: “only evil all the day” (Gen 6:5). That is a reading of the spelling; scripture does not show the step.\n\nSpitting and spittle (Lev 15:8; Job 7:19) are spelled with the same letters. Aramaic has them too, and nothing ties them to thinness. They are best held apart.",
   "words": [
     {
       "word_id": 0,
       "lemma": "רַק",
       "pos": "particle",
       "gloss": "only, surely",
+      "summary": "It shuts out everything but the thing named: only, nothing but. Sometimes it stresses instead, “surely” (Deu 4:6). It may come from “thin”, but that is not shown.",
       "bdb": [
         "t.ep.ab"
       ],
@@ -19,7 +20,7 @@
         {
           "id": "only",
           "gloss": "only",
-          "definition": "Marks a restriction or emphatic limitation.",
+          "definition": "Shuts out all but the thing named, or stresses it: only, nothing but, surely. In the psalm it makes the promise sure: the flood of great waters will not reach the one who prays.",
           "evidence": [
             {
               "ref": "Psa.32.6",
@@ -37,11 +38,12 @@
       ],
       "pos": "noun",
       "gloss": "wafer",
+      "summary": "A cake made thin; Akkadian raqqu is “thin, fine”.",
       "senses": [
         {
           "id": "wafer",
           "gloss": "wafer",
-          "definition": "Thin unleavened cakes brushed with oil accompany the consecration offering.",
+          "definition": "A thin cake of unleavened bread. Wafers brushed with oil go with the thicker loaves in the offering for consecrating the priests.",
           "evidence": [
             {
               "ref": "Exo.29.2",
@@ -69,11 +71,12 @@
       ],
       "pos": "noun",
       "gloss": "temple of the head",
+      "summary": "The side of the head by the eye, which Ugaritic names with the same word. It is probably “the thin place”, though no verse says so.",
       "senses": [
         {
           "id": "temple-of-the-head",
           "gloss": "temple of the head",
-          "definition": "Jael drives a tent peg through Sisera’s temple. In the Song the temple is visible behind a veil.",
+          "definition": "The side of the head beside the eye. Jael drives a tent peg through Sisera’s temple. In the Song it shows behind a veil, coloured like a slice of pomegranate.",
           "evidence": [
             {
               "ref": "Jdg.4.21",
@@ -99,6 +102,7 @@
       ],
       "pos": "verb",
       "gloss": "spit",
+      "summary": "Aramaic has the same verb. It is not shown to belong with thinness.",
       "stems": [
         {
           "stem": "qal",
@@ -107,7 +111,7 @@
             {
               "id": "spit",
               "gloss": "spit",
-              "definition": "The law prescribes washing when a person with a discharge spits on someone clean.",
+              "definition": "To spit. When a man with a discharge spits on someone clean, that person must wash and is unclean until evening.",
               "evidence": [
                 {
                   "ref": "Lev.15.8",
@@ -136,7 +140,7 @@
         {
           "id": "spittle",
           "gloss": "spittle",
-          "definition": "Isaiah describes enduring blows and spitting. Job asks for time enough to swallow his saliva.",
+          "definition": "What is spat, or the saliva in the mouth. Isaiah’s speaker did not hide his face from spitting. Job asks to be let alone long enough to swallow his saliva.",
           "evidence": [
             {
               "ref": "Isa.50.6",
@@ -157,7 +161,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted from Psalms 32–33 audit.",
+  "note": "Drafted from Psalms 32–33 audit.\n\nRoot idea (2026-12-29): “Thin” rests on Akkadian raqqu, Ge’ez raqiq and Gen 41:19. The adjective רַק “thin” (Gen 41:19, 20, 27) has no word of its own in the entry and should be added. The particle and the temple are joined to it by inference. The spitting words may be a second root; no sound tells them apart. They share cognates with entry rq.",
   "cognates": [
     {
       "id": "arc-raq",

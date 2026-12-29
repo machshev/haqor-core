@@ -79,13 +79,13 @@
     }
   ],
   "created": "2026-11-20",
-  "gloss": "slacken, cease",
+  "gloss": "go slack: hang limp, weak; let go, cease; (uncertain tie) the dead",
   "id": "rph",
-  "note": "Drafted for Psalm 37 coverage. Separate from existing רפא entry.",
+  "note": "Drafted for Psalm 37 coverage. Separate from existing רפא entry.\n\nRoot idea (2026-12-29): The idea rests on the Hebrew hands and grip and on Aramaic. The summary formerly told only the anger of Psa 37. The Rephaim are kept as before with their doubt; Isa 14:10 uses חלה, not רפה. Exo 5:17 נִרְפִּים “idle” (niphal) fits the idea but has no sense in the entry.",
   "root": "רפה",
   "status": "draft",
-  "summary": "To slacken or leave off anger and wrath.",
-  "updated": "2026-12-28",
+  "summary": "The idea is going slack, as a hand does when its grip or its strength goes. Hands hang limp in fear (Zep 3:16; Jer 47:3), and “strengthen the slack hands” stands beside “steady the tottering knees” (Isa 35:3). To make slack is to let go: the woman held her beloved “and would not let him go” (Sng 3:4), and to let go of anger is to cease from it (Psa 37:8). Jewish Aramaic rəpē is likewise “slack, weak”.\n\nThe Peshitta’s verb lets the anchors go into the sea (Act 27:40), and its adjective is said of Esau, who let what was sacred go for a meal (Heb 12:16).\n\nרְפָאִים, the dead, may be “the slack, the strengthless”, but this is not shown. The word is written with aleph, and so are its Phoenician and Ugaritic kin, which name the dead or the gods below; none of them shows this root.",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
@@ -96,7 +96,7 @@
         "arc-t00945",
         "mand-rpa"
       ],
-      "gloss": "slacken, cease, let go",
+      "gloss": "go slack; let go, cease",
       "lemma": "רָפָה",
       "pos": "verb",
       "stems": [
@@ -104,20 +104,20 @@
           "gloss": "let go, cease",
           "senses": [
             {
-              "definition": "The Psalm calls the angry to cease from anger and forsake wrath.",
+              "definition": "To slacken one’s hold on something and so leave it off. The psalm tells the reader to let go of anger, beside “forsake wrath”.",
               "evidence": [
                 {
                   "ref": "Psa.37.8",
                   "role": "defining"
                 }
               ],
-              "gloss": "cease",
+              "gloss": "cease, let go of",
               "id": "cease"
             },
             {
               "id": "let-go",
               "gloss": "let go",
-              "definition": "To release someone from one's grasp. The woman holds her beloved and refuses to let him go.",
+              "definition": "To loosen one’s grasp on someone. The woman holds her beloved and will not let him go.",
               "evidence": [
                 {
                   "ref": "Sng.3.4",
@@ -135,7 +135,7 @@
             {
               "id": "go-slack",
               "gloss": "go slack, hang limp",
-              "definition": "To lose strength or tension. The call to Zion to take courage pictures fear as hands hanging limp.",
+              "definition": "To lose strength or tension. Zion is told not to fear and not to let her hands hang limp: hands gone slack are the picture of lost courage.",
               "evidence": [
                 {
                   "ref": "Zep.3.16",
@@ -157,7 +157,7 @@
       "pos": "adjective",
       "senses": [
         {
-          "definition": "Ahithophel proposes striking David while he is weary and weak. Isaiah calls for weak hands to be strengthened.",
+          "definition": "Without strength, most often of the hands. Ahithophel plans to fall on David while he is weary and slack-handed; Isaiah calls for slack hands to be strengthened.",
           "evidence": [
             {
               "ref": "2Sa.17.2",
@@ -188,7 +188,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "Fathers fail to turn back for their children because their hands hang helpless in the face of the invader.",
+          "definition": "The limpness of hands that have lost their strength. Fathers do not turn back for their children because their hands hang helpless before the invader.",
           "evidence": [
             {
               "ref": "Jer.47.3",
@@ -211,6 +211,7 @@
       ],
       "gender": "m",
       "gloss": "the dead",
+      "summary": "The dead in the grave. The dead kings tell the king of Babylon that he has become weak like them (Isa 14:10), but the verb there is another one. The older kin in Phoenician and Ugaritic have aleph and give no meaning of slackness, so the tie to this root stays uncertain.",
       "lemma": "רְפָאִים",
       "pos": "noun",
       "senses": [
@@ -250,7 +251,7 @@
             {
               "id": "syriac-let-go",
               "gloss": "let go",
-              "definition": "To release something and leave it behind. The sailors leave the severed anchors in the sea.",
+              "definition": "To loose something from one’s hold and leave it. The sailors cut the anchors away and let them go into the sea.",
               "evidence": [
                 {
                   "ref": "Act.27.40",
@@ -277,7 +278,7 @@
         {
           "id": "syriac-profane-dissolute",
           "gloss": "profane, dissolute",
-          "definition": "Careless with what is sacred. Esau, who gave up his birthright for one meal, illustrates this disposition.",
+          "definition": "Loose in conduct, careless with what is sacred. It is said of one like Esau, who gave up his birthright for a single meal.",
           "evidence": [
             {
               "ref": "Heb.12.16",

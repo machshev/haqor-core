@@ -3,21 +3,22 @@
   "root": "סעפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "cleft, bough, lop off branches",
-  "summary": "A split or recess in a rock. Samson stays in the cleft of the rock of Etam. In Ezekiel’s picture of the cedar, the boughs spread wide enough for birds to nest in them.",
+  "updated": "2026-12-29",
+  "gloss": "split, fork: cleft of a rock; branch, lop branches; divided in loyalty",
+  "summary": "The idea is a splitting or forking, where one thing parts into two. The same noun, סָעִיף, is the cleft in a rock (Jdg 15:8; Isa 2:21) and the branch of a fruit tree (Isa 17:6). A tree’s boughs are where it forks (Ezk 31:5–6), and the verb formed from them is to lop them off (Isa 10:33).\n\nPeople fork too. Elijah asks how long Israel will limp on “the two סְעִפִּים”, the two forks, Yahweh or Baal (1Ki 18:21), and the psalmist hates the divided, סֵעֲפִים (Psa 119:113).\n\nNo old cognate is known. Arabic has the palm branch, and a word for cracked skin that is only possible, so the idea rests on the Hebrew.",
   "words": [
     {
       "word_id": 0,
       "lemma": "סָעִיף",
       "pos": "noun",
       "gloss": "cleft, fissure",
+      "summary": "A split in a rock, wide enough to stay in. In Isa 17:6 the same noun is the branch of a fruit tree, which shows cleft and branch to be one word.",
       "gender": "m",
       "senses": [
         {
           "id": "cleft-fissure",
           "gloss": "cleft, fissure",
-          "definition": "A split or recess in a rock. Samson stays in the cleft of the rock of Etam.",
+          "definition": "A split in a rock, in which a man can stay hidden. Samson stays in the cleft of the rock of Etam.",
           "evidence": [
             {
               "ref": "Jdg.15.8",
@@ -41,13 +42,13 @@
       "word_id": 1,
       "lemma": "סְעִפָּה",
       "pos": "noun",
-      "gloss": "divided loyalties",
+      "gloss": "divided opinions, a fork",
       "gender": "m",
       "senses": [
         {
           "id": "divided-loyalties",
-          "gloss": "divided loyalties",
-          "definition": "The rival courses between which a person wavers. Elijah asks the people to choose whether to follow Yahweh or Baal.",
+          "gloss": "divided opinions",
+          "definition": "The two ways between which a person wavers, like the two sides of a fork. Elijah asks the people how long they will limp between Yahweh and Baal.",
           "evidence": [
             {
               "ref": "1Ki.18.21",
@@ -72,7 +73,7 @@
         {
           "id": "double-minded",
           "gloss": "double-minded",
-          "definition": "Divided in loyalty. The speaker contrasts his hatred of those who waver with his love for God's teaching.",
+          "definition": "Divided in heart, going two ways at once. The psalmist hates such people and loves God’s teaching.",
           "evidence": [
             {
               "ref": "Psa.119.113",
@@ -87,6 +88,7 @@
       "lemma": "סָעַף",
       "pos": "verb",
       "gloss": "lop off branches",
+      "summary": "Formed from the word for a branch: to take the branches off.",
       "bdb": [
         "o.bz.ad"
       ],
@@ -98,7 +100,7 @@
             {
               "id": "lop-off-branches",
               "gloss": "lop off branches",
-              "definition": "To cut the boughs from a tree. The felling of lofty trees pictures the humbling of the proud.",
+              "definition": "To cut the branches from a tree. Yahweh lops the lofty trees, a picture of the proud brought low.",
               "evidence": [
                 {
                   "ref": "Isa.10.33",
@@ -118,12 +120,13 @@
       "lemma": "סַרְעַפָּה",
       "pos": "noun",
       "gloss": "limb, bough",
+      "summary": "The word for a branch with an r in it.",
       "gender": "f",
       "senses": [
         {
           "id": "limb-bough",
           "gloss": "limb, bough",
-          "definition": "A large branch of a tree. The well-watered cedar multiplies its limbs as it rises above the other trees.",
+          "definition": "A branch where the tree forks out. The well-watered cedar has many of them and rises above the other trees.",
           "evidence": [
             {
               "ref": "Ezk.31.5",
@@ -149,7 +152,7 @@
         {
           "id": "branch",
           "gloss": "branch",
-          "definition": "A branch spreading from a tree. Birds nest in the cedar’s branches, and the nations shelter in its shade.",
+          "definition": "A branch parting from the trunk. Birds nest in the cedar’s branches, and nations live in its shade.",
           "evidence": [
             {
               "ref": "Ezk.31.6",
@@ -208,5 +211,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The best evidence is סָעִיף in both senses (Isa 2:21; 17:6). The “branch” sense at Isa 17:6 has no sense of its own under word 0 and should be added. שְׂעִפִּים “disquieting thoughts” (Job 4:13; 20:2), spelled with sin, is a lead to check beside 1Ki 18:21."
 }

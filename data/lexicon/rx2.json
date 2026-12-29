@@ -3,9 +3,9 @@
   "root": "רשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "accuse",
-  "summary": "To bring a charge against someone. Pilate tells the accusers that his examination has failed to establish their charges.",
+  "updated": "2026-12-29",
+  "gloss": "have a claim or right: accuse, a charge; grant",
+  "summary": "One idea may lie behind the two verbs: a claim or right over someone. Jewish Aramaic rəšē is “have power, be permitted”, also “claim a debt”, and in the causative “permit”. To grant is then to give someone the right to a thing, as Festus wishes to grant the Jews a favour (Act 25:9). To accuse would be to press a claim against a man, as his accusers do before Pilate (Luk 23:14), and the charge is that claim.\n\nThe step to accusing is a reading of the words; no verse and no cognate shows it.",
   "words": [
     {
       "word_id": 0,
@@ -13,7 +13,7 @@
       "lang": "syc",
       "pos": "verb",
       "sedra_root": 1790,
-      "gloss": "accuse",
+      "gloss": "accuse, bring a charge",
       "stems": [
         {
           "stem": "aphel",
@@ -22,7 +22,7 @@
             {
               "id": "syriac-aphel-accuse",
               "gloss": "accuse",
-              "definition": "To bring a charge against someone. Pilate tells the accusers that his examination has failed to establish their charges.",
+              "definition": "To bring a charge against someone. Pilate tells the accusers that he has found no ground for their charges.",
               "evidence": [
                 {
                   "ref": "Luk.23.14",
@@ -48,7 +48,7 @@
         {
           "id": "syriac-charge",
           "gloss": "charge",
-          "definition": "An allegation of wrongdoing. Festus recounts what Paul’s accusers brought against him.",
+          "definition": "What someone is accused of. Festus says that Paul’s accusers brought no such crime against him as he had expected.",
           "evidence": [
             {
               "ref": "Act.25.18",
@@ -72,6 +72,7 @@
       "pos": "verb",
       "sedra_root": 1791,
       "gloss": "grant",
+      "summary": "Near to the Aramaic causative “permit, empower”. That it is one verb with “accuse” is likely from the form but not shown by any verse.",
       "stems": [
         {
           "stem": "aphel",
@@ -80,7 +81,7 @@
             {
               "id": "syriac-grant",
               "gloss": "grant",
-              "definition": "To bestow something on a person. Festus wants to grant the Jews a favor.",
+              "definition": "To give someone what he has no claim to, as a favour. Festus wants to grant one to the Jews.",
               "evidence": [
                 {
                   "ref": "Act.25.9",
@@ -173,5 +174,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on one Jewish Aramaic verb; “claim a debt” → “accuse” is inference. Akkadian rašû is only possible. See rxh, the same Aramaic verb."
 }
