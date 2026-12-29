@@ -3,7 +3,7 @@
   "root": "רוצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "messages"
@@ -43,7 +43,9 @@
               "cognate_ids": [
                 "gez-rawasa",
                 "akk-rasu",
-                "uga-rz"
+                "uga-rz",
+                "arc-rhat",
+                "mand-rht"
               ]
             },
             {
@@ -60,7 +62,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-rawasa"
+                "gez-rawasa",
+                "arc-rhat",
+                "mand-rht"
               ]
             }
           ]
@@ -83,7 +87,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-rawasa"
+                "gez-rawasa",
+                "arc-rhat",
+                "mand-rht"
               ]
             }
           ]
@@ -103,7 +109,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-rawasa"
+                "gez-rawasa",
+                "arc-rhat",
+                "mand-rht"
               ]
             }
           ]
@@ -130,7 +138,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-rawasa"
+            "gez-rawasa",
+            "arc-rhat",
+            "mand-rht"
           ]
         }
       ],
@@ -159,7 +169,9 @@
             }
           ],
           "cognate_ids": [
-            "gez-rawasa"
+            "gez-rawasa",
+            "arc-rhat",
+            "mand-rht"
           ]
         }
       ],
@@ -235,6 +247,46 @@
         }
       ],
       "note": "Not in Segert’s glossary or the Oracc Ugarit glossary; not yet checked in DULAT."
+    },
+    {
+      "id": "arc-rhat",
+      "lang": "arc",
+      "form": "rhaṭ",
+      "translit": "rhaṭ",
+      "gloss": "run",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "The last letter answers regularly if the older sound was ṯ̣. The middle h for w is not regular.",
+      "evidence": [
+        {
+          "source": "ids-aramaic",
+          "locator": "215-10-460-1 (run)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 100, item 26, *rwṯ̣"
+        }
+      ]
+    },
+    {
+      "id": "mand-rht",
+      "lang": "arc",
+      "form": "ࡓࡄࡈ",
+      "translit": "RHṬ",
+      "gloss": "Mandaic: run, hasten, move quickly",
+      "relation": "possible",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "The same verb as the other Aramaic one, with the same doubt about h.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 426, RHṬ"
+        }
+      ]
     }
   ],
   "doctrine": [],

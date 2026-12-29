@@ -3,7 +3,7 @@
   "root": "יעא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sprout",
   "summary": "To appear above ground as a plant begins to grow.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-yea"
+        "arc-yea",
+        "mand-ya",
+        "akk-wasu"
       ]
     }
   ],
@@ -50,6 +52,39 @@
         {
           "source": "cal",
           "locator": "yʿy verb, Genesis Apocryphon VI 1; Targum Onqelos Numbers 17:23"
+        }
+      ]
+    },
+    {
+      "id": "mand-ya",
+      "lang": "arc",
+      "form": "ࡉࡏࡀ",
+      "translit": "YʿA",
+      "gloss": "Mandaic: bloom; in the aphel, let bloom",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 193, YʿA II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-wasu",
+      "lang": "akk",
+      "form": "waṣû, aṣû",
+      "translit": "waṣû",
+      "gloss": "go out; come out; (of plants) grow, sprout",
+      "relation": "possible",
+      "note": "If ע here stands for an older ṣ́, as in Aramaic ארעא beside Hebrew ארץ, this is the Aramaic form of the verb “go out”. The Akkadian verb is used of plants sprouting.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000003120, waṣû [go out] V"
+        },
+        {
+          "source": "cad",
+          "locator": "A/2 p. 356, aṣû (text layer of the scan)"
         }
       ]
     }

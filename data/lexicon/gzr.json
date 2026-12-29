@@ -3,7 +3,7 @@
   "root": "גזר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cut, section, form",
   "summary": "A section of an animal that has been divided. The smoking firepot and flaming torch pass between the pieces Abram has laid out. In the rite of יוֹם הַכִּפֻּרִים, the day of the coverings, גְּזֵרָה describes the isolated land into which the goat is sent. גִּזְרָה can describe a person’s figure or a separate area of the temple precinct.",
   "words": [
@@ -25,7 +25,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-gzara"
+            "arc-gzara",
+            "arc-gizra-piece",
+            "uga-gzr",
+            "arc-gzar"
           ]
         }
       ],
@@ -51,6 +54,10 @@
               "ref": "Lev.16.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-jazira",
+            "ar-jazara"
           ]
         }
       ]
@@ -74,6 +81,11 @@
               "ref": "2Sa.12.31",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gzar",
+            "mand-gzr",
+            "ar-jazara"
           ]
         }
       ]
@@ -104,6 +116,11 @@
                   "ref": "1Ki.3.26",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gzar",
+                "mand-gzr",
+                "ar-jazara"
               ]
             }
           ]
@@ -144,6 +161,9 @@
               "ref": "Ezk.41.13",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "ar-jazira"
           ]
         }
       ]
@@ -200,6 +220,11 @@
                   "ref": "Dan.2.34",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gzar",
+                "mand-gzr",
+                "ar-jazara"
               ]
             }
           ]
@@ -217,6 +242,11 @@
                   "ref": "Dan.2.45",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "arc-gzar",
+                "mand-gzr",
+                "ar-jazara"
               ]
             }
           ]
@@ -247,6 +277,10 @@
               "ref": "Dan.4.21",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-gzerta",
+            "mand-gzr"
           ]
         }
       ]
@@ -273,7 +307,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-gazara"
+                "gez-gazara",
+                "arc-gzar",
+                "mand-gzr"
               ]
             }
           ]
@@ -293,7 +329,9 @@
                 }
               ],
               "cognate_ids": [
-                "gez-gazara"
+                "gez-gazara",
+                "arc-gzar",
+                "mand-gzr"
               ]
             }
           ]
@@ -316,6 +354,10 @@
               "ref": "Luk.12.32",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gizra-flock",
+            "ar-jazar"
           ]
         }
       ]
@@ -336,6 +378,12 @@
               "ref": "Jhn.7.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-gzurta",
+            "arc-gzerta",
+            "gez-gazara",
+            "arc-gzar"
           ]
         }
       ]
@@ -398,7 +446,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-gzirta"
+            "arc-gzirta",
+            "ar-jazira"
           ]
         }
       ]
@@ -419,6 +468,11 @@
               "ref": "Act.10.45",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gzar",
+            "mand-gzr",
+            "gez-gazara"
           ]
         }
       ]
@@ -465,6 +519,198 @@
           "source": "dillmann-1865",
           "locator": "s.v. ገዘረ (TraCES L2bb0727598974a0ea931ea7498ea48a3)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L2bb0727598974a0ea931ea7498ea48a3"
+        }
+      ]
+    },
+    {
+      "id": "arc-gzar",
+      "lang": "arc",
+      "form": "גְּזַר",
+      "translit": "gzar",
+      "gloss": "cut, split; circumcise",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּזַר (C00574), Targum of Psalms 74:13 and Genesis 17:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-gzr",
+      "lang": "arc",
+      "form": "ࡂࡆࡓ",
+      "translit": "GZR",
+      "gloss": "Mandaic: cut off, hew; decree, condemn; circumcise",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 87, GZR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gzurta",
+      "lang": "arc",
+      "form": "ࡂࡆࡅࡓࡕࡀ",
+      "translit": "gzurta",
+      "gloss": "Mandaic: circumcision",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 86, gzurta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gzerta",
+      "lang": "arc",
+      "form": "גְּזֵירְתָא",
+      "translit": "gzērtā",
+      "gloss": "decree; circumcision",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּזֵירְתָא (C00556), Targum Onkelos Exodus 1:8"
+        }
+      ]
+    },
+    {
+      "id": "arc-gizra-piece",
+      "lang": "arc",
+      "form": "גִּזְרָא",
+      "translit": "gizrā",
+      "gloss": "piece",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The Targum has it of the child to be cut in two.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּזְרָא I (C00577), Targum of 1 Kings 3:25"
+        }
+      ]
+    },
+    {
+      "id": "arc-gizra-flock",
+      "lang": "arc",
+      "form": "גִּזְרָא",
+      "translit": "gizrā",
+      "gloss": "fold, flock",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּזְרָא (C00578), Targum of 1 Kings 20:27"
+        }
+      ]
+    },
+    {
+      "id": "uga-gzr",
+      "lang": "uga",
+      "form": "𐎂𐎇𐎗",
+      "translit": "gzr",
+      "gloss": "piece",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 66, item 16, *gzr"
+        }
+      ]
+    },
+    {
+      "id": "ar-jazara",
+      "lang": "ar",
+      "form": "جَزَرَ",
+      "translit": "jazara",
+      "gloss": "cut, cut off; slaughter",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 418, جَزَرَ (n5685)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jazira",
+      "lang": "ar",
+      "form": "جَزِيرَةٌ",
+      "translit": "jazīra",
+      "gloss": "island; land that a flood surrounds but does not cover",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Explained in Arabic as land cut off from the mainland.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 419, جَزِيرَةٌ (n5696)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jazar",
+      "lang": "ar",
+      "form": "جَزَرٌ",
+      "translit": "jazar",
+      "gloss": "fat sheep or goats, those fit for slaughter",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "In Arabic the animals are named from slaughter, which need not be the reason for the Aramaic name.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 418, جَزَرٌ (n5690)"
+        }
+      ]
+    },
+    {
+      "id": "sab-gzr",
+      "lang": "sem",
+      "form": "𐩴𐩸𐩧",
+      "translit": "gzr",
+      "gloss": "Sabaic: slaughter an offering",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The meaning has narrowed to slaughter, as in Arabic, so no word here names it.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 71, GZR (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

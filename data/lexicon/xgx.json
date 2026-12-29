@@ -3,7 +3,7 @@
   "root": "שגש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "disturb, uproar",
   "summary": "A crowd can make a commotion, and waves can disturb a boat. The noun names the public disorder the authorities fear.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-shgsh"
+        "mand-shgsh",
+        "arc-shgash",
+        "ar-sajisa"
       ]
     },
     {
@@ -60,7 +62,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-shgsh"
+        "mand-shgsh",
+        "arc-shgash",
+        "ar-sajisa"
       ]
     },
     {
@@ -83,7 +87,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-shgsh"
+        "mand-shgsh",
+        "arc-shgash",
+        "arc-shagosha"
       ]
     }
   ],
@@ -99,6 +105,71 @@
         {
           "source": "drower-macuch-1963",
           "locator": "ŠGŠ, Book of John 19:8 and Right Ginza 17:9–10"
+        }
+      ]
+    },
+    {
+      "id": "arc-shgash",
+      "lang": "arc",
+      "form": "שַׁגֵּישׁ",
+      "translit": "šaggēš",
+      "gloss": "confuse, throw into disorder; in the ithpaal, be confused, be stirred up",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Targum uses it where the Hebrew has the panic Yahweh sends on an army, and of a city in uproar.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁגַשׁ (U00244), Targum Onkelos Deuteronomy 7:23; Targum of 1 Kings 1:41"
+        }
+      ]
+    },
+    {
+      "id": "arc-shagosha",
+      "lang": "arc",
+      "form": "שָׁגוֹשָׁא",
+      "translit": "šāgōšā",
+      "gloss": "one who makes trouble, a mischief-maker",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שָׁגוֹשָׁא (U00217), Targum of Proverbs 26:20"
+        }
+      ]
+    },
+    {
+      "id": "ar-sajisa",
+      "lang": "ar",
+      "form": "سَجِسَ",
+      "translit": "sajisa",
+      "gloss": "(of water) become turbid, thick or muddy; be stirred up",
+      "relation": "possible",
+      "note": "The letters answer regularly. The Arabic is used of water only.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1309, سَجِسَ (n18943); سجّسهُ, make water turbid (n18944)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shagashu",
+      "lang": "akk",
+      "form": "šagāšu",
+      "translit": "šagāšu",
+      "gloss": "kill, slaughter",
+      "relation": "possible",
+      "note": "The letters answer, but the meaning is killing, not disturbance, so no word here names it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000061500, šagāšu [kill] V"
         }
       ]
     }

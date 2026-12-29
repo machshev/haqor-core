@@ -3,7 +3,7 @@
   "root": "זככ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "pure; glass",
   "summary": "Free of admixture or impurity, as required of the oil for the lamp and the sacred incense. The Syriac זגֻֿוגִֿיתָֿא is the glass of the sea before the throne and of the city’s gold (Rev 4:6; 21:18).",
   "words": [
@@ -29,6 +29,11 @@
               "ref": "Exo.30.34",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-zaku",
+            "arc-zekhe",
+            "mand-zka"
           ]
         }
       ]
@@ -55,6 +60,11 @@
                   "ref": "Job.9.30",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaku",
+                "arc-zekhe",
+                "mand-zka"
               ]
             }
           ]
@@ -76,6 +86,11 @@
                   "ref": "Job.25.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaku",
+                "arc-zekhe",
+                "mand-zka"
               ]
             }
           ]
@@ -105,7 +120,9 @@
           "cognate_ids": [
             "arc-g00061",
             "arc-g00446",
-            "ar-n17472"
+            "ar-n17472",
+            "mand-zgagita",
+            "akk-zakakatu"
           ]
         }
       ]
@@ -152,7 +169,10 @@
           ],
           "cognate_ids": [
             "arc-g00061",
-            "arc-g00446"
+            "arc-g00446",
+            "mand-zgagita",
+            "akk-zakakatu",
+            "ar-n17472"
           ]
         }
       ]
@@ -201,6 +221,86 @@
         }
       ],
       "note": "The Arabic and Aramaic glass names are close in sound and meaning. The route of transmission is uncertain."
+    },
+    {
+      "id": "mand-zgagita",
+      "lang": "arc",
+      "form": "ࡆࡂࡀࡂࡉࡕࡀ",
+      "translit": "zgagita",
+      "gloss": "Mandaic: glass",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 162, zgagita, zgauita (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zakakatu",
+      "lang": "akk",
+      "form": "zakakatu",
+      "translit": "zakakatu, zakukutu",
+      "gloss": "glass, glaze",
+      "relation": "cognate",
+      "note": "A late word, used of the blue glaze on a temple wall.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Z p. 15, zakakatu (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zaku",
+      "lang": "akk",
+      "form": "zakû",
+      "translit": "zakû",
+      "gloss": "be clear, pure; clear, pure",
+      "relation": "possible",
+      "note": "It ends in a weak letter where this root repeats its second. The two roots look like by-forms of one another.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017400, zakû [be(come) clear] V; armep x000005260, zakû [pure] AJ"
+        }
+      ]
+    },
+    {
+      "id": "arc-zekhe",
+      "lang": "arc",
+      "form": "זְכֵי",
+      "translit": "zəkhē",
+      "gloss": "be clear, pure; go unpunished",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "A by-form with a weak last letter, as in Akkadian.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְכֵי (G00456), Targum of Job 9:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-zka",
+      "lang": "arc",
+      "form": "ࡆࡊࡀ",
+      "translit": "ZKA",
+      "gloss": "Mandaic: be pure, innocent, free of guilt",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "A by-form with a weak last letter, as in Akkadian.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 168, ZKA (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],

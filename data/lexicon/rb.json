@@ -3,7 +3,7 @@
   "root": "רב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "steward, teacher, ten thousand, uproar",
   "summary": "Matthew uses these forms for a household manager, a teacher addressed as rabbi, a unit of ten thousand, and a public uproar. The connection among all four uses is unclear.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "uga-rb"
+        "uga-rb",
+        "phn-rb",
+        "akk-rab-biti"
       ]
     },
     {
@@ -53,7 +55,10 @@
       ],
       "cognate_ids": [
         "uga-rbt",
-        "ar-rubba"
+        "ar-rubba",
+        "phn-rb-myriad",
+        "arc-ribbo",
+        "mand-ruban"
       ]
     },
     {
@@ -93,7 +98,10 @@
         }
       ],
       "cognate_ids": [
-        "uga-rb"
+        "uga-rb",
+        "phn-rb",
+        "mand-rba",
+        "ar-rabb"
       ]
     },
     {
@@ -113,6 +121,9 @@
               "ref": "Mat.27.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-raba"
           ]
         }
       ]
@@ -138,7 +149,10 @@
         }
       ],
       "cognate_ids": [
-        "uga-rb"
+        "uga-rb",
+        "phn-rb",
+        "mand-rba",
+        "ar-rabb"
       ]
     },
     {
@@ -162,6 +176,9 @@
                   "ref": "Act.24.9",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-raba"
               ]
             }
           ]
@@ -199,7 +216,8 @@
       ],
       "summary": "A compound of the title for a chief and the word for a priest.",
       "cognate_ids": [
-        "uga-rb"
+        "uga-rb",
+        "phn-rb"
       ]
     }
   ],
@@ -244,6 +262,121 @@
         {
           "source": "lane",
           "locator": "p. 1005, root رب, رُبَّةٌ (n14372)"
+        }
+      ]
+    },
+    {
+      "id": "phn-rb",
+      "lang": "phn",
+      "form": "𐤓𐤁",
+      "translit": "rb",
+      "gloss": "master; chief, head of a group",
+      "relation": "cognate",
+      "note": "The title “chief of the priests”, rb khnm, is close to the Syriac for “high priest”.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 439, RB III; RB V, KAI 59.2"
+        }
+      ]
+    },
+    {
+      "id": "akk-rab-biti",
+      "lang": "akk",
+      "form": "rab bīti",
+      "translit": "rab bīti",
+      "gloss": "head of the household, major-domo",
+      "relation": "cognate",
+      "note": "The same two words in the same order. The Syriac title may have been formed on it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000151400, rab bīti [major-domo] N"
+        }
+      ]
+    },
+    {
+      "id": "mand-rba",
+      "lang": "arc",
+      "form": "ࡓࡁࡀ",
+      "translit": "rba",
+      "gloss": "Mandaic: great; a teacher, master, instructor",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 422, rba (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-rabb",
+      "lang": "ar",
+      "form": "رَبٌّ",
+      "translit": "rabb",
+      "gloss": "lord, owner, master",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1003, رَبٌّ (n14368)"
+        }
+      ]
+    },
+    {
+      "id": "phn-rb-myriad",
+      "lang": "phn",
+      "form": "𐤓𐤁",
+      "translit": "rb",
+      "gloss": "ten thousand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 438, RB II"
+        }
+      ]
+    },
+    {
+      "id": "arc-ribbo",
+      "lang": "arc",
+      "form": "רִבּוֹתָא",
+      "translit": "ribbōtā",
+      "gloss": "ten thousand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רִבּוֹא (T00065), Targum of Deuteronomy 32:30"
+        }
+      ]
+    },
+    {
+      "id": "mand-ruban",
+      "lang": "arc",
+      "form": "ࡓࡅࡁࡀࡍ",
+      "translit": "ruban",
+      "gloss": "Mandaic: ten thousand, a myriad",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 428, ruban (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-raba",
+      "lang": "ar",
+      "form": "رَابَ",
+      "translit": "rāba",
+      "gloss": "cause disquiet, disturbance or agitation of mind",
+      "relation": "possible",
+      "note": "The Arabic root has y in the middle, and speaks of the mind, not of a crowd.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1197, رَابَنِى (n17211)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "זינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "arm, armour",
   "summary": "An armed man guards his property. When a stronger man defeats him, he takes the armour on which the guard relied.",
   "words": [
@@ -30,7 +30,9 @@
                 }
               ],
               "cognate_ids": [
-                "mand-zyn"
+                "mand-zyn",
+                "arc-zeyna",
+                "mand-zaina"
               ]
             }
           ]
@@ -54,6 +56,10 @@
               "ref": "Luk.11.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-zeyna",
+            "mand-zaina"
           ]
         }
       ]
@@ -72,6 +78,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. ZYN"
+        }
+      ]
+    },
+    {
+      "id": "arc-zeyna",
+      "lang": "arc",
+      "form": "זֵין",
+      "translit": "zēn",
+      "gloss": "weapon, arms",
+      "relation": "loan",
+      "note": "The noun is held to be a borrowing from Iranian, shared by the Aramaic dialects.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זֵין II (G00379), Targum Onkelos Genesis 41:44 and Deuteronomy 22:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-zaina",
+      "lang": "arc",
+      "form": "ࡆࡀࡉࡍࡀ",
+      "translit": "zaina",
+      "gloss": "Mandaic: weapon, armour, equipment",
+      "relation": "loan",
+      "note": "The same borrowed noun.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 158, zaina 1, with its derivation from Avestan zaēna (read from the page image)"
         }
       ]
     }

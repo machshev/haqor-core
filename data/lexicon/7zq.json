@@ -3,7 +3,7 @@
   "root": "חזק",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "strength",
     "courage",
@@ -547,6 +547,9 @@
               ],
               "kin": [
                 "syc-gird"
+              ],
+              "cognate_ids": [
+                "arc-hizqa"
               ]
             },
             {
@@ -2058,7 +2061,8 @@
       "gloss": "bond",
       "cognate_ids": [
         "syc-hzq",
-        "ar-hazaqa"
+        "ar-hazaqa",
+        "arc-hizqa"
       ],
       "summary": "The Peshitta's noun for σύνδεσμος, “that which binds together”: the bond of peace and the bond of perfection.",
       "senses": [
@@ -2143,6 +2147,21 @@
         {
           "source": "sedra",
           "locator": "root 615 KZX; lexemes 1005 KZX (gird; journey), 1006 KZXA (bond; belt; band)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hizqa",
+      "lang": "arc",
+      "form": "חִיזְקָא",
+      "translit": "ḥizqā",
+      "gloss": "clasp, ring",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, given to explain the rings of Isaiah 3:21. It belongs with the binding side of the root.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חִיזְקָא (H00700), Jerusalem Talmud, Shabbat 6, 8b"
         }
       ]
     }

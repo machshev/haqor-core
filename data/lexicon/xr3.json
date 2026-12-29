@@ -3,7 +3,7 @@
   "root": "שרע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "stumble; trespass",
   "summary": "To stumble, to trip and fall short; the noun is the wrong step itself. James says all stumble in many ways, and the trespass of one person has brought death to many.",
   "words": [
@@ -87,7 +87,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-u02000"
+        "arc-u02000",
+        "mand-shra",
+        "arc-sharata"
       ]
     }
   ],
@@ -104,6 +106,36 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁרַע (U02000), Jerusalem Talmud, Beṣah 1, 60c; Berakhot 5, 9a"
+        }
+      ]
+    },
+    {
+      "id": "mand-shra",
+      "lang": "arc",
+      "form": "ࡔࡓࡀ",
+      "translit": "ŠRA",
+      "gloss": "Mandaic: break down, fall into pieces",
+      "relation": "possible",
+      "note": "Said of columns that broke and fell. The meaning is near to stumbling, not the same.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 474, ŠRA II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sharata",
+      "lang": "arc",
+      "form": "שְׁרַעְתָּא",
+      "translit": "šəraʿtā",
+      "gloss": "slope, slippery ground",
+      "relation": "cognate",
+      "note": "The noun of the Aramaic verb “slip”, used of a slippery river bank.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁרַעְתָּא (U02002), Bava Kamma 29a"
         }
       ]
     }

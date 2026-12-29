@@ -61,7 +61,12 @@
             }
           ],
           "cognate_ids": [
-            "ar-donkey"
+            "ar-donkey",
+            "arc-donkey",
+            "mand-hamara",
+            "uga-hmr-donkey",
+            "sab-hmr",
+            "akk-imeru"
           ]
         },
         {
@@ -135,6 +140,9 @@
               "ref": "Lev.27.16",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-imeru-measure"
           ]
         },
         {
@@ -183,7 +191,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-ferment"
+                "arc-ferment",
+                "ar-khamir",
+                "mand-hmr-ferment"
               ]
             },
             {
@@ -231,7 +241,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-wine"
+        "ar-wine",
+        "arc-wine",
+        "mand-hamra",
+        "uga-hmr-wine"
       ],
       "origin": "wine"
     },
@@ -262,6 +275,10 @@
               "ref": "Gen.14.10",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-humar",
+            "arc-hemara"
           ]
         }
       ],
@@ -290,7 +307,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-wine"
+        "ar-wine",
+        "arc-wine",
+        "mand-hamra",
+        "uga-hmr-wine"
       ],
       "origin": "wine"
     },
@@ -317,6 +337,10 @@
               "ref": "1Ki.5.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-yahmur",
+            "arc-yahmura"
           ]
         }
       ],
@@ -342,6 +366,13 @@
               "ref": "Mat.21.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-donkey",
+            "mand-hamara",
+            "uga-hmr-donkey",
+            "sab-hmr",
+            "akk-imeru"
           ]
         }
       ],
@@ -374,7 +405,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-wine"
+        "ar-wine",
+        "arc-wine",
+        "mand-hamra",
+        "uga-hmr-wine"
       ],
       "origin": "wine"
     }
@@ -430,6 +464,313 @@
         }
       ],
       "origin": "wine"
+    },
+    {
+      "id": "arc-donkey",
+      "lang": "arc",
+      "form": "חֲמָר",
+      "translit": "ḥămār",
+      "gloss": "donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲמָר (H01223), Targum of Exodus 13:13"
+        }
+      ],
+      "origin": "donkey"
+    },
+    {
+      "id": "mand-hamara",
+      "lang": "arc",
+      "form": "ࡄࡀࡌࡀࡓࡀ",
+      "translit": "hamara",
+      "gloss": "Mandaic: ass, donkey, pack-animal",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 122, hamara 1 (read from the page image)"
+        }
+      ],
+      "origin": "donkey"
+    },
+    {
+      "id": "uga-hmr-donkey",
+      "lang": "uga",
+      "form": "𐎈𐎎𐎗",
+      "translit": "ḥmr",
+      "gloss": "donkey",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004730, ḥmr [donkey] N"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.3.1, *ḥimār-"
+        }
+      ],
+      "origin": "donkey"
+    },
+    {
+      "id": "sab-hmr",
+      "lang": "sem",
+      "form": "𐩢𐩣𐩧",
+      "translit": "ḥmr",
+      "gloss": "Sabaic: ass",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 180, ḤMR (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.3.1, *ḥimār-"
+        }
+      ],
+      "origin": "donkey"
+    },
+    {
+      "id": "akk-imeru",
+      "lang": "akk",
+      "form": "imēru",
+      "translit": "imēru",
+      "gloss": "donkey",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Akkadian loses ḥ but keeps ḫ, so its missing first letter points to ḥ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005850, imēru [donkey] N"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 206, §5.1.3.1, *ḥimār-"
+        }
+      ],
+      "origin": "donkey"
+    },
+    {
+      "id": "akk-imeru-measure",
+      "lang": "akk",
+      "form": "imēru",
+      "translit": "imēru",
+      "gloss": "homer, a measure of capacity and of area",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "In Akkadian the measure has the same name as the donkey, as if a donkey’s load.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tcma x000002490, imēru [unit] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-wine",
+      "lang": "arc",
+      "form": "חֲמַר",
+      "translit": "ḥămar",
+      "gloss": "wine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲמַר III (H01222), Targum of Numbers 6:3"
+        }
+      ],
+      "origin": "wine"
+    },
+    {
+      "id": "mand-hamra",
+      "lang": "arc",
+      "form": "ࡄࡀࡌࡓࡀ",
+      "translit": "hamra",
+      "gloss": "Mandaic: wine",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 123, hamra (read from the page image)"
+        }
+      ],
+      "origin": "wine"
+    },
+    {
+      "id": "uga-hmr-wine",
+      "lang": "uga",
+      "form": "𐎃𐎎𐎗",
+      "translit": "ḫmr",
+      "gloss": "wine",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 241, *ḫamr-"
+        }
+      ],
+      "origin": "wine"
+    },
+    {
+      "id": "ar-khamir",
+      "lang": "ar",
+      "form": "خَمِيرٌ",
+      "translit": "ḫamīr",
+      "gloss": "leavened dough; leaven",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 809, خَمِيرٌ (n11487)"
+        }
+      ],
+      "origin": "wine"
+    },
+    {
+      "id": "mand-hmr-ferment",
+      "lang": "arc",
+      "form": "ࡄࡌࡓ",
+      "translit": "HMR",
+      "gloss": "Mandaic: ferment",
+      "relation": "cognate",
+      "note": "The source of its words for wine and leaven.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 150, HMR II (read from the page image)"
+        }
+      ],
+      "origin": "wine"
+    },
+    {
+      "id": "akk-emeru",
+      "lang": "akk",
+      "form": "emēru",
+      "translit": "emēru",
+      "gloss": "be swollen; have colic",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Used of the bowels, as Hebrew is in Lamentations 1:20 and 2:11. It points to ḥ, where wine and ferment have ḫ, so it counts against joining the bowels verse to the foaming of wine. No word here names it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000089940, emēru [swell] V"
+        },
+        {
+          "source": "cad",
+          "locator": "E p. 148, emēru A (text layer of the scan)"
+        },
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 231, *ḥmr"
+        }
+      ]
+    },
+    {
+      "id": "ar-ihmarra",
+      "lang": "ar",
+      "form": "اِحْمَرَّ",
+      "translit": "iḥmarra",
+      "gloss": "become red",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "It suits the face reddened with weeping in Job 16:16, but has ḥ, where wine and ferment have ḫ. No word here names it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 640, احمرّ (n9059)"
+        }
+      ]
+    },
+    {
+      "id": "ar-humar",
+      "lang": "ar",
+      "form": "حُمَرٌ",
+      "translit": "ḥumar",
+      "gloss": "asphalt, bitumen",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Known from a medical writer; it may be borrowed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 640, حُمَرٌ, second sense (n9062)"
+        }
+      ]
+    },
+    {
+      "id": "ar-yahmur",
+      "lang": "ar",
+      "form": "يَحْمُورٌ",
+      "translit": "yaḥmūr",
+      "gloss": "wild ass; or a wild animal like the she-goat",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 642, يَحْمُورٌ (n9092)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yahmura",
+      "lang": "arc",
+      "form": "יַחְמוּרָא",
+      "translit": "yaḥmūrā",
+      "gloss": "a wild animal allowed for food",
+      "relation": "possible",
+      "note": "The Targum has it where the Hebrew has the same word, and may only be repeating it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יַחְמוּרָא (J00298), Targum Onkelos Deuteronomy 14:5"
+        }
+      ]
+    },
+    {
+      "id": "arc-hemara",
+      "lang": "arc",
+      "form": "חֵימָרָא",
+      "translit": "ḥēmārā",
+      "gloss": "asphalt, used as mortar",
+      "relation": "possible",
+      "note": "The Targum has it where the Hebrew has the same word, and may only be repeating it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֵימָרָא (H00810), Targum Onkelos Genesis 11:3; Targum of Exodus 2:3"
+        }
+      ]
     }
   ],
   "doctrine": [],

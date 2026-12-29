@@ -3,7 +3,7 @@
   "root": "קבל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "correspond, accept",
   "summary": "To stand in matching positions. Loops on one curtain edge face those on the other. In the Piel the verb means accepting a gift or undertaking an obligation. With מֵן, the Syriac קֻובֿלָא is from afar (Rev 18:10, 15).",
   "words": [
@@ -35,7 +35,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-s00058"
+                "arc-s00058",
+                "ar-qabala",
+                "arc-qovel"
               ]
             }
           ]
@@ -55,7 +57,11 @@
                 }
               ],
               "cognate_ids": [
-                "mand-qbl"
+                "mand-qbl",
+                "arc-qabbel",
+                "ar-qabila",
+                "sab-qbl",
+                "gez-taqabbala"
               ]
             },
             {
@@ -98,7 +104,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n42518"
+            "ar-n42518",
+            "arc-qovel",
+            "sab-l-qbl",
+            "ar-qabala"
           ]
         }
       ]
@@ -130,6 +139,10 @@
               "ref": "Ezr.7.14",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-qovel",
+            "sab-l-qbl"
           ]
         },
         {
@@ -141,6 +154,9 @@
               "ref": "Ezr.6.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-qovel"
           ]
         }
       ]
@@ -178,7 +194,11 @@
                 }
               ],
               "cognate_ids": [
-                "mand-qbl"
+                "mand-qbl",
+                "arc-qabbel",
+                "ar-qabila",
+                "sab-qbl",
+                "gez-taqabbala"
               ]
             }
           ]
@@ -219,7 +239,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n42518"
+            "ar-n42518",
+            "arc-qovel",
+            "sab-l-qbl",
+            "ar-qabala"
           ]
         }
       ]
@@ -242,7 +265,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n42518"
+            "ar-n42518",
+            "arc-qovel",
+            "sab-l-qbl",
+            "ar-qabala"
           ]
         }
       ]
@@ -309,7 +335,11 @@
                 }
               ],
               "cognate_ids": [
-                "mand-qbl"
+                "mand-qbl",
+                "arc-qabbel",
+                "ar-qabila",
+                "sab-qbl",
+                "gez-taqabbala"
               ]
             }
           ]
@@ -332,6 +362,13 @@
               "ref": "Luk.4.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-qbl",
+            "arc-qabbel",
+            "ar-qabila",
+            "sab-qbl",
+            "gez-taqabbala"
           ]
         }
       ]
@@ -376,6 +413,9 @@
               "ref": "Jhn.19.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-qabala"
           ]
         }
       ]
@@ -396,6 +436,11 @@
               "ref": "Act.17.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-qbl",
+            "arc-qabbel",
+            "gez-taqabbala"
           ]
         }
       ]
@@ -424,6 +469,11 @@
           ],
           "kin": [
             "syriac-opposite"
+          ],
+          "cognate_ids": [
+            "arc-qovel",
+            "sab-l-qbl",
+            "ar-qabala"
           ]
         }
       ]
@@ -470,6 +520,110 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. QBL"
+        }
+      ]
+    },
+    {
+      "id": "arc-qabbel",
+      "lang": "arc",
+      "form": "קַבֵּל",
+      "translit": "qabbēl",
+      "gloss": "receive, take, accept",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְבַל (S00058), pael, Targum of Exodus 23:8"
+        }
+      ]
+    },
+    {
+      "id": "ar-qabila",
+      "lang": "ar",
+      "form": "قَبِلَ",
+      "translit": "qabila",
+      "gloss": "take or receive willingly, accept",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2983, قَبِلَ (n42509)"
+        }
+      ]
+    },
+    {
+      "id": "sab-qbl",
+      "lang": "sem",
+      "form": "𐩤𐩨𐩡",
+      "translit": "qbl",
+      "gloss": "Sabaic: accept, receive",
+      "relation": "cognate",
+      "note": "Said of a god accepting an offering.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 441, QBL (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-taqabbala",
+      "lang": "gez",
+      "form": "ተቀበለ",
+      "translit": "taqabbala",
+      "gloss": "go to meet; receive, welcome guests; accept",
+      "relation": "cognate",
+      "note": "Used of welcoming a guest in Luke 10:38, and of accepting a person or a gift.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "col. 435, ተቀበለ (read from the OCR; column marks uncertain)",
+          "url": "https://archive.org/details/lexiconlinguaeae00dilluoft"
+        }
+      ]
+    },
+    {
+      "id": "arc-qovel",
+      "lang": "arc",
+      "form": "קֳבֵל",
+      "translit": "qŏbēl",
+      "gloss": "towards, corresponding to, opposite",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קִבְלָא (S00065), Targum Onkelos Genesis 28:17"
+        }
+      ]
+    },
+    {
+      "id": "sab-l-qbl",
+      "lang": "sem",
+      "form": "𐩡𐩤𐩨𐩡",
+      "translit": "l-qbl",
+      "gloss": "Sabaic: in front of; because of",
+      "relation": "cognate",
+      "note": "It has both meanings of the Aramaic preposition.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 442, QBL (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-qabala",
+      "lang": "ar",
+      "form": "قَابَلَ",
+      "translit": "qābala",
+      "gloss": "face, be opposite; correspond to; oppose",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2983, قَابَلَهُ (n42510)"
         }
       ]
     }
