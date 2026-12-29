@@ -3,7 +3,7 @@
   "root": "טעה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "lead astray",
   "summary": "To mislead others. The prophets announce peace where there is no peace.",
   "words": [
@@ -35,7 +35,10 @@
         "i.bd.aa"
       ],
       "cognate_ids": [
-        "arc-i00595"
+        "arc-i00595",
+        "ar-tagha",
+        "mand-taa",
+        "gez-taot"
       ]
     }
   ],
@@ -51,6 +54,54 @@
         {
           "source": "jastrow-1903",
           "locator": "טָעוּ (I00595), Targums to Jeremiah 3:8 and Isaiah 19:14"
+        }
+      ]
+    },
+    {
+      "id": "ar-tagha",
+      "lang": "ar",
+      "form": "طَغَى",
+      "translit": "ṭaġā",
+      "gloss": "exceed the just limit, be excessive, especially in disobedience; of water, rise high",
+      "relation": "cognate",
+      "note": "Going beyond the bound, where Hebrew and Aramaic have going off the way.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1856, root طغو and طغى, طَغَى (n26772)"
+        }
+      ]
+    },
+    {
+      "id": "mand-taa",
+      "lang": "arc",
+      "form": "ࡈࡀࡀ",
+      "translit": "ṬAA",
+      "gloss": "Mandaic: stray, err, deviate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 171, ṬAA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-taot",
+      "lang": "gez",
+      "form": "ጣዖት",
+      "translit": "ṭāʿot",
+      "gloss": "error in religion, defection from the true God; idol",
+      "relation": "possible",
+      "note": "The simple verb is not in use in Ge’ez, so the noun may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጣዖት, Jeremiah 5:6 and Isaiah 10:11 (TraCES Le5edd144aba54927b8ca18a2ef72b81a); root ጠዐወ, not itself in use (TraCES L1a8ef072928b498caee722a4d477f0c0)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le5edd144aba54927b8ca18a2ef72b81a"
         }
       ]
     }

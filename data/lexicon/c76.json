@@ -3,7 +3,7 @@
   "root": "שׂחט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "squeeze",
   "summary": "To press liquid out of fruit. The cupbearer squeezes grapes directly into Pharaoh’s cup.",
   "words": [
@@ -35,7 +35,8 @@
         "u.au.aa"
       ],
       "cognate_ids": [
-        "arc-sehat"
+        "arc-sehat",
+        "akk-sahatu"
       ]
     }
   ],
@@ -52,6 +53,29 @@
         {
           "source": "jastrow-1903",
           "locator": "סְחַט (O00453), Bava Metzia 114b, manuscript F"
+        }
+      ]
+    },
+    {
+      "id": "akk-sahatu",
+      "lang": "akk",
+      "form": "ṣaḫātu",
+      "translit": "ṣaḫātu",
+      "gloss": "extract sesame oil, process wine and plant juices, draw off the liquid",
+      "relation": "possible",
+      "note": "It is used of drawing wine from grapes, as the cupbearer does. The first consonant is ṣ, not the ś the Hebrew would lead one to expect, and the act meant may be drawing off the juice, not squeezing the fruit.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. Ṣ, pp. 60–61, ṣaḫātu (read from the page image)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_s_tsade.pdf"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000025410, ṣahātu [press] V"
         }
       ]
     }

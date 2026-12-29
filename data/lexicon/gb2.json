@@ -3,7 +3,7 @@
   "root": "גבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cistern, pool",
   "summary": "A hollow holding water. A potsherd might ordinarily serve to dip water from it.",
   "words": [
@@ -28,6 +28,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jaba",
+        "ar-jabiya",
+        "gez-gebb",
+        "akk-gubbu"
       ]
     },
     {
@@ -91,6 +97,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-jaba",
+        "arc-gebi",
+        "mand-gba",
+        "arc-gba"
       ]
     },
     {
@@ -112,6 +124,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-gabia"
       ]
     },
     {
@@ -149,6 +164,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ijtaba",
+        "mand-gba"
       ]
     },
     {
@@ -199,6 +218,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ijtaba",
+        "mand-gba"
       ]
     },
     {
@@ -231,6 +254,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-ijtaba",
+        "mand-gba"
       ]
     }
   ],
@@ -246,6 +273,128 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-210-2 (collect, gather)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jaba",
+      "lang": "ar",
+      "form": "جَبَى",
+      "translit": "jabā",
+      "gloss": "collect water in a trough for beasts; collect a tax or other property",
+      "relation": "cognate",
+      "note": "One verb covers both the gathered water of the Hebrew pool and the collecting of the Aramaic verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 378, root جبو and جبى, جَبَى (n5024)"
+        }
+      ]
+    },
+    {
+      "id": "ar-jabiya",
+      "lang": "ar",
+      "form": "جَابِيَةٌ",
+      "translit": "jābiya",
+      "gloss": "watering-trough in which water is collected for camels",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 379, root جبو and جبى, جَابِيَةٌ (n5039)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ijtaba",
+      "lang": "ar",
+      "form": "اِجْتَبَى",
+      "translit": "ijtabā",
+      "gloss": "choose, select for oneself; collect by way of choice",
+      "relation": "cognate",
+      "note": "The eighth stem of jabā, collect: choosing is gathering out for oneself.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 378, root جبو and جبى, اجتباهُ under جَبَى (n5024) and اِجْتِبَآءٌ (n5027)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gebi",
+      "lang": "arc",
+      "form": "גְּבִי",
+      "translit": "gəbī",
+      "gloss": "collect, tax; seize for a debt",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּבִי (C00074), Targum Onkelos Deuteronomy 22:19 and Bava Metzia 12b"
+        }
+      ]
+    },
+    {
+      "id": "mand-gba",
+      "lang": "arc",
+      "form": "ࡂࡁࡀ",
+      "translit": "GBA",
+      "gloss": "Mandaic: choose out, select, gather",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 79, GBA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gabia",
+      "lang": "arc",
+      "form": "ࡂࡀࡁࡉࡀ",
+      "translit": "gabia",
+      "gloss": "Mandaic: collector of dues",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 73, gabia (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-gebb",
+      "lang": "gez",
+      "form": "ግብ",
+      "translit": "gəbb",
+      "gloss": "pit, ditch; cistern, well; cave",
+      "relation": "possible",
+      "note": "The meaning is near, but this word doubles its b and has no third consonant answering the aleph.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ግብ, plural ግበብ, Matthew 12:11, Jeremiah 48:9 and Genesis 37:20 (TraCES Lf9752ae786124d3b96b0566ffce42a9b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf9752ae786124d3b96b0566ffce42a9b"
+        }
+      ]
+    },
+    {
+      "id": "akk-gubbu",
+      "lang": "akk",
+      "form": "gubbu",
+      "translit": "gubbu",
+      "gloss": "cistern, well",
+      "relation": "possible",
+      "note": "Neo-Assyrian and Neo-Babylonian. It too doubles its b and shows no aleph, so it may belong to a neighbouring root.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000042570, gubbu [cistern] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "gubbu I",
+          "url": "https://www.ebl.lmu.de/api/words/gubbu%20I"
         }
       ]
     }

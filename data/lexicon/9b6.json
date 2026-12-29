@@ -34,11 +34,13 @@
         }
       ],
       "cognate_ids": [
-        "gez-ldadeb7dbacc74a11bf3f70e22e7d7a4a"
+        "gez-ldadeb7dbacc74a11bf3f70e22e7d7a4a",
+        "ar-dabata",
+        "akk-sabatu"
       ]
     }
   ],
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "cognates": [
     {
       "id": "gez-ldadeb7dbacc74a11bf3f70e22e7d7a4a",
@@ -53,6 +55,44 @@
           "source": "dillmann-1865",
           "locator": "ፀበጠ, stem I.1, Exodus 17:5 (TraCES Ldadeb7dbacc74a11bf3f70e22e7d7a4a)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Ldadeb7dbacc74a11bf3f70e22e7d7a4a"
+        }
+      ]
+    },
+    {
+      "id": "ar-dabata",
+      "lang": "ar",
+      "form": "ضَبَطَ",
+      "translit": "ḍabaṭa",
+      "gloss": "take, hold or keep a thing firmly; guard, manage with care",
+      "relation": "cognate",
+      "note": "The Arabic is a firm hold, not an offering; in Ruth 2:14 what is held is held out to another.",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1765, root ضبط, ضَبَطَهُ (n25496)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sabatu",
+      "lang": "akk",
+      "form": "ṣabātu",
+      "translit": "ṣabātu",
+      "gloss": "seize, take, hold",
+      "relation": "possible",
+      "note": "The last consonant is t where the Hebrew, Arabic and Ge’ez have ṭ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000004510, ṣabātu [seize] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "ṣabātu I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3ab%C4%81tu%20I"
         }
       ]
     }

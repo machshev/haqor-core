@@ -3,7 +3,7 @@
   "root": "קרמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cover with skin",
   "summary": "To draw a covering over something. Skin spreads over the flesh of the reassembled bones.",
   "words": [
@@ -33,7 +33,9 @@
               ],
               "cognate_ids": [
                 "akk-qaramu",
-                "mand-qrm"
+                "mand-qrm",
+                "arc-qeram",
+                "ar-miqrama"
               ]
             }
           ]
@@ -68,7 +70,9 @@
                 "cover-with-skin"
               ],
               "cognate_ids": [
-                "mand-qrm"
+                "mand-qrm",
+                "arc-qeram",
+                "ar-miqrama"
               ]
             }
           ]
@@ -104,6 +108,35 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. QRM"
+        }
+      ]
+    },
+    {
+      "id": "arc-qeram",
+      "lang": "arc",
+      "form": "קְרַם",
+      "translit": "qəram",
+      "gloss": "form a skin; cover, overlay",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְרַם (S02088), Targum to Proverbs 7:16 and 26:23"
+        }
+      ]
+    },
+    {
+      "id": "ar-miqrama",
+      "lang": "ar",
+      "form": "مِقْرَمَةٌ",
+      "translit": "miqrama, qirām",
+      "gloss": "coverlet of a bed; thin or figured curtain",
+      "relation": "possible",
+      "note": "Only the nouns for a covering agree. The Arabic verb of the same letters means gnaw, so the nouns may have been borrowed.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2987, root قرم, مِقْرَمَةٌ (n42631)"
         }
       ]
     }

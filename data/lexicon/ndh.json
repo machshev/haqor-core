@@ -3,7 +3,7 @@
   "root": "נדה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "exclude, gift, payment",
   "summary": "To put someone out of a community. The hearers are hated and excluded by their own kin for Yahweh's name.",
   "words": [
@@ -33,6 +33,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-nadu",
+        "sab-ndy",
+        "mand-nda"
       ]
     },
     {
@@ -76,6 +81,52 @@
         {
           "source": "oracc",
           "locator": "armep x000014210, nidnu [gift] N"
+        }
+      ]
+    },
+    {
+      "id": "akk-nadu",
+      "lang": "akk",
+      "form": "nadû",
+      "translit": "nadû",
+      "gloss": "throw, throw down, cast off, abandon; also lay, place",
+      "relation": "cognate",
+      "note": "The Akkadian verb is far wider than the Hebrew, which keeps only casting a person out.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000040410, nadû [throw (down)] V"
+        }
+      ]
+    },
+    {
+      "id": "sab-ndy",
+      "lang": "sem",
+      "form": "𐩬𐩵𐩺",
+      "translit": "ndy",
+      "gloss": "Sabaic: drive out a man from the temple; pursue, harass",
+      "relation": "cognate",
+      "note": "One text fines whoever drives a man out of the temple, close to the exclusion in Isaiah 66:5.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 294, NDY, C 548/7 and Ry 510/4–5 (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-nda",
+      "lang": "arc",
+      "form": "ࡍࡃࡀ",
+      "translit": "NDA",
+      "gloss": "Mandaic: shake, shake off, get rid of, banish",
+      "relation": "cognate",
+      "note": "Some of its forms are shared with neighbouring verbs of shaking and moving.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 289, NDA I (read from the page image)"
         }
       ]
     }

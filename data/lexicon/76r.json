@@ -3,7 +3,7 @@
   "root": "חטר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "rod, shoot",
   "summary": "A slim stem or stick. Proverbs places a rod of pride in the fool's mouth, while Isaiah pictures a shoot growing from Jesse's stump.",
   "words": [
@@ -34,7 +34,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-h00303"
+        "arc-h00303",
+        "ar-khitr",
+        "akk-hutaru",
+        "mand-hutra"
       ]
     }
   ],
@@ -50,6 +53,60 @@
         {
           "source": "jastrow-1903",
           "locator": "חוֹטֶר (H00303), Targums to Numbers 17:17, Psalm 45:7 and Genesis 30:37"
+        }
+      ]
+    },
+    {
+      "id": "ar-khitr",
+      "lang": "ar",
+      "form": "خِطْرٌ",
+      "translit": "ḫiṭr",
+      "gloss": "a branch of a tree; also a dye plant, and a large herd of camels",
+      "relation": "cognate",
+      "note": "Only the branch belongs with the Hebrew shoot; the article joins several unlike meanings.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 764, root خطر, خِطْرٌ (n11001)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hutaru",
+      "lang": "akk",
+      "form": "ḫuṭāru",
+      "translit": "ḫuṭāru, ḫuṭartu",
+      "gloss": "stick, staff; a sacred staff",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. Ḫ, pp. 264–265, ḫuṭartu A and ḫuṭāru A (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_h.pdf"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000043720, huṭāru [branch] N; armep x000145870, huṭartu [stick] N"
+        }
+      ]
+    },
+    {
+      "id": "mand-hutra",
+      "lang": "arc",
+      "form": "ࡄࡅࡈࡓࡀ",
+      "translit": "huṭra",
+      "gloss": "Mandaic: staff, sceptre, flail",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 135, huṭra (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "צלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pray",
   "summary": "To petition God on someone's behalf. The priests are to pray for the lives of the king and his sons.",
   "words": [
@@ -34,6 +34,14 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sullu",
+        "arc-tsele",
+        "mand-sla",
+        "gez-sallaya",
+        "sab-slt",
+        "ar-salla"
       ]
     },
     {
@@ -108,6 +116,14 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sullu",
+        "arc-tsele",
+        "mand-sla",
+        "gez-sallaya",
+        "sab-slt",
+        "ar-salla"
       ]
     },
     {
@@ -142,7 +158,13 @@
         }
       ],
       "cognate_ids": [
-        "akk-sulu"
+        "akk-sulu",
+        "akk-sullu",
+        "arc-tsele",
+        "mand-sla",
+        "gez-sallaya",
+        "sab-slt",
+        "ar-salla"
       ]
     }
   ],
@@ -158,6 +180,99 @@
         {
           "source": "oracc",
           "locator": "armep x000059150, ṣulû [supplication]"
+        }
+      ]
+    },
+    {
+      "id": "akk-sullu",
+      "lang": "akk",
+      "form": "ṣullû",
+      "translit": "ṣullû",
+      "gloss": "beseech, pray to, supplicate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000049480, ṣullû [beseech] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsele",
+      "lang": "arc",
+      "form": "צְלֵי",
+      "translit": "ṣəlē",
+      "gloss": "turn, incline; bend the ear, listen; (pael) pray",
+      "relation": "cognate",
+      "note": "Here the older sense, to bend or incline, stands beside praying.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְלֵי (R00507), Targums to Psalm 102:12 and Proverbs 22:17"
+        }
+      ]
+    },
+    {
+      "id": "mand-sla",
+      "lang": "arc",
+      "form": "ࡑࡋࡀ",
+      "translit": "ṢLA",
+      "gloss": "Mandaic: bend down, turn, incline, deviate; (pael) pray, but also pervert",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 395, ṢLA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sallaya",
+      "lang": "gez",
+      "form": "ጸለየ",
+      "translit": "ṣallaya",
+      "gloss": "pray to God, make petition; intercede for someone",
+      "relation": "cognate",
+      "note": "Used with a preposition for praying on another’s behalf, as Darius asks in Ezra 6:10. Beside it stands ጸለወ, to incline the ear.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጸለየ, stem I.2, Matthew 6:5, Job 42:8 and Isaiah 37:4 (TraCES L4fcf5a6f75494be2a19263f02491000b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L4fcf5a6f75494be2a19263f02491000b"
+        }
+      ]
+    },
+    {
+      "id": "sab-slt",
+      "lang": "sem",
+      "form": "𐩮𐩡𐩩",
+      "translit": "ṣlt",
+      "gloss": "Sabaic: prayers",
+      "relation": "possible",
+      "note": "A noun only. It may itself have been borrowed from Aramaic with the thing it names.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 423, ṢLW I, noun ṣlt (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "ar-salla",
+      "lang": "ar",
+      "form": "صَلَّى",
+      "translit": "ṣallā",
+      "gloss": "pray, supplicate; perform the appointed prayer (صَلَاة)",
+      "relation": "loan",
+      "note": "The noun ṣalāt is taken here as borrowed from Aramaic צְלוֹתָא, and the verb as formed on it. The other Arabic words of this root concern the back.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1720, root صلو, صلّى (n24818) and صَلَاةٌ (n24821)"
         }
       ]
     }
