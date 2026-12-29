@@ -3,7 +3,7 @@
   "root": "סאתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "measure",
   "summary": "A container or quantity for measuring dry goods.",
   "words": [
@@ -29,7 +29,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-o00023"
+            "arc-o00023",
+            "akk-sutu"
           ]
         }
       ]
@@ -47,6 +48,25 @@
         {
           "source": "jastrow-1903",
           "locator": "סָאתָא I (O00023), Targum Jonathan on Isaiah 27:8"
+        }
+      ]
+    },
+    {
+      "id": "akk-sutu",
+      "lang": "akk",
+      "form": "sūtu",
+      "translit": "sūtu",
+      "gloss": "a vessel; a measuring vessel of standard size, and the volume it holds",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tcma x000002130, sūtu [unit]; armep x000016170, sūtu [(a capacity measure)]"
+        },
+        {
+          "source": "cad",
+          "locator": "S p. 420, sūtu A (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_s.pdf"
         }
       ]
     }

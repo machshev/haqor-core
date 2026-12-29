@@ -3,7 +3,7 @@
   "root": "סוכנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "rudder",
   "summary": "A ship’s steering device. The crew loosens the rudders’ fastenings as it prepares to run ashore.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-sukana"
+        "mand-sukana",
+        "akk-sikkannu",
+        "ar-sukkan"
       ]
     }
   ],
@@ -44,6 +46,41 @@
         {
           "source": "drower-macuch-1963",
           "locator": "sukana, Mandaean Book of John 152:1–2 and 162:1"
+        }
+      ]
+    },
+    {
+      "id": "akk-sikkannu",
+      "lang": "akk",
+      "form": "sikkannu",
+      "translit": "sikkannu, sikkānu",
+      "gloss": "rudder, steering paddle of a boat",
+      "relation": "loan",
+      "note": "Akkadian took the word from Sumerian, and Aramaic took it from Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000016040, sikkānu [(boat's) steering paddle]"
+        },
+        {
+          "source": "cad",
+          "locator": "S p. 246, sikkannu (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_s.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ar-sukkan",
+      "lang": "ar",
+      "form": "سُكَّانٌ",
+      "translit": "sukkān",
+      "gloss": "rudder of a ship or boat",
+      "relation": "loan",
+      "note": "Taken to be borrowed from Aramaic, though the Arab lexicographers call it an Arabic word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1394, سُكَّانٌ (n20269); as a loan-word, Drower and Macuch, p. 321, sukana"
         }
       ]
     }

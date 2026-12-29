@@ -3,7 +3,7 @@
   "root": "שט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "despise",
   "summary": "To regard someone with contempt, as in the contrast between serving two masters.",
   "words": [
@@ -29,7 +29,11 @@
                 }
               ],
               "cognate_ids": [
-                "akk-satu"
+                "akk-satu",
+                "akk-shetu",
+                "akk-shetutu",
+                "arc-shut-despise",
+                "mand-shut-despise"
               ]
             }
           ]
@@ -54,6 +58,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-satu",
+        "akk-shetu",
+        "akk-shetutu",
+        "arc-shut-despise",
+        "mand-shut-despise"
       ]
     }
   ],
@@ -70,6 +81,63 @@
           "source": "oracc",
           "locator": "tsae, šâṭu [despise], x000012090",
           "url": "https://oracc.museum.upenn.edu/tsae/cbd/akk/x000012090.html"
+        }
+      ]
+    },
+    {
+      "id": "akk-shetu",
+      "lang": "akk",
+      "form": "šêṭu",
+      "translit": "šêṭu",
+      "gloss": "miss; neglect, disregard, disdain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000095740, šêṭu [miss (accidentally)]"
+        }
+      ]
+    },
+    {
+      "id": "akk-shetutu",
+      "lang": "akk",
+      "form": "šēṭūtu",
+      "translit": "šēṭūtu",
+      "gloss": "scorn, neglect",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000039060, šēṭūtu [scorn]"
+        }
+      ]
+    },
+    {
+      "id": "arc-shut-despise",
+      "lang": "arc",
+      "form": "שׁוּט",
+      "translit": "šûṭ",
+      "gloss": "despise",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּט ² (U00375), Targum Genesis 25:34; Targum 1 Samuel 10:27"
+        }
+      ]
+    },
+    {
+      "id": "mand-shut-despise",
+      "lang": "arc",
+      "form": "ࡔࡅࡈ",
+      "translit": "ŠUṬ",
+      "gloss": "Mandaic: take lightly, despise, bring contempt on",
+      "relation": "cognate",
+      "note": "The passive participle means despicable.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 454, ŠUṬ I (read from the page image)"
         }
       ]
     }

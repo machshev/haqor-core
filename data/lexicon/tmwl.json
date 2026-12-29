@@ -3,7 +3,7 @@
   "root": "תמול",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "yesterday, formerly",
   "summary": "The immediately preceding day or, with “the day before,” a previous state of affairs. Jacob observes that Laban’s attitude has changed from what it was before.",
   "words": [
@@ -33,7 +33,12 @@
         "w.ay.ab"
       ],
       "cognate_ids": [
-        "arc-v00689"
+        "arc-v00689",
+        "arc-ittemal",
+        "mand-etmal",
+        "syc-tmal",
+        "akk-timali",
+        "gez-temalem"
       ]
     }
   ],
@@ -50,6 +55,82 @@
         {
           "source": "jastrow-1903",
           "locator": "תְּמָלֵי (V00689), Targum 1 Samuel 20.27 and 2 Samuel 3.17"
+        }
+      ]
+    },
+    {
+      "id": "arc-ittemal",
+      "lang": "arc",
+      "form": "אִיתְּמָל",
+      "translit": "ʾittəmāl",
+      "gloss": "yesterday",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִיתְּמָל (A01654), Targum to Exodus 4:10 and Eruvin 15a"
+        }
+      ]
+    },
+    {
+      "id": "mand-etmal",
+      "lang": "arc",
+      "form": "ࡏࡕࡌࡀࡋ",
+      "translit": "ʿtmal",
+      "gloss": "Mandaic: yesterday",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 358, ʿtmal (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-tmal",
+      "lang": "syc",
+      "form": "ܬܡܠ",
+      "translit": "tml",
+      "gloss": "yesterday; in phrases, formerly, as before",
+      "relation": "cognate",
+      "note": "The longer form with aleph in front is the commoner one.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 615, ܬܡܠ"
+        }
+      ]
+    },
+    {
+      "id": "akk-timali",
+      "lang": "akk",
+      "form": "timāli",
+      "translit": "timāli",
+      "gloss": "yesterday",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000018910, timāli [yesterday]"
+        },
+        {
+          "source": "cad",
+          "locator": "T p. 416, timāli adv. (read from the text layer)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_t.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gez-temalem",
+      "lang": "gez",
+      "form": "ትማልም",
+      "translit": "təmāləm",
+      "gloss": "yesterday",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ትማልም (TraCES L5972abbd5faf4da9b4c0147340445825), Genesis 31:29 and John 4:52"
         }
       ]
     }

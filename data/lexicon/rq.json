@@ -3,7 +3,7 @@
   "root": "רק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "spit, Raka",
   "summary": "Matthew describes spitting as an act of contempt and records Raka as a contemptuous address. The two words’ historical relationship is unclear.",
   "words": [
@@ -33,7 +33,13 @@
                 }
               ],
               "cognate_ids": [
-                "arc-raq"
+                "arc-raq",
+                "arc-reqaq",
+                "mand-rqq",
+                "arc-roq",
+                "mand-ruqa",
+                "gez-waraqa",
+                "gez-meraq"
               ]
             }
           ]
@@ -58,6 +64,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-reqa"
       ]
     },
     {
@@ -78,6 +87,16 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-roq",
+        "mand-ruqa",
+        "arc-raq",
+        "arc-reqaq",
+        "mand-rqq",
+        "gez-waraqa",
+        "gez-meraq",
+        "ar-riq"
       ]
     }
   ],
@@ -93,6 +112,122 @@
         {
           "source": "ids-aramaic",
           "locator": "215-4-560-1 (spit)"
+        }
+      ]
+    },
+    {
+      "id": "arc-reqaq",
+      "lang": "arc",
+      "form": "רְקַק",
+      "translit": "rəqaq",
+      "gloss": "spit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְקַק (T01051), Targum Onkelos to Leviticus 15:8"
+        }
+      ]
+    },
+    {
+      "id": "arc-roq",
+      "lang": "arc",
+      "form": "רוֹק",
+      "translit": "rōq",
+      "gloss": "spittle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רוֹק ² (T00434), Targum to Job 7:19"
+        }
+      ]
+    },
+    {
+      "id": "mand-rqq",
+      "lang": "arc",
+      "form": "ࡓࡒࡒ",
+      "translit": "RQQ",
+      "gloss": "Mandaic: spit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 437, RQQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ruqa",
+      "lang": "arc",
+      "form": "ࡓࡅࡒࡀ",
+      "translit": "ruqa",
+      "gloss": "Mandaic: saliva, spittle, slaver",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 431, ruqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-waraqa",
+      "lang": "gez",
+      "form": "ወረቀ",
+      "translit": "waraqa",
+      "gloss": "spit, spit on",
+      "relation": "possible",
+      "note": "The meaning is the same, but the root begins with w, which the Aramaic does not show.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወረቀ (TraCES Lf74dcced310b4a85bcb20c2d593d39bb), John 9:6"
+        }
+      ]
+    },
+    {
+      "id": "gez-meraq",
+      "lang": "gez",
+      "form": "ምራቅ",
+      "translit": "məraq",
+      "gloss": "spittle, saliva",
+      "relation": "possible",
+      "note": "The noun of the Geʿez verb waraqa, spit, and as uncertain as that verb.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምራቅ (TraCES Lbab670676c9e4a06ba9ef14b454099b6), John 9:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-riq",
+      "lang": "ar",
+      "form": "رِيقٌ",
+      "translit": "rīq",
+      "gloss": "saliva, the water of the mouth",
+      "relation": "possible",
+      "note": "The meaning is the same, but the Arabic root is r-y-q, with a weak middle letter where the Aramaic verb doubles the last.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1203, رِيقٌ (n17291)"
+        }
+      ]
+    },
+    {
+      "id": "arc-reqa",
+      "lang": "arc",
+      "form": "רֵיקָא",
+      "translit": "rêqā",
+      "gloss": "empty; as a word of contempt, good for nothing",
+      "relation": "possible",
+      "note": "Used in address as Raka is. Its root is r-y-q, be empty, not the root of spitting, and its first vowel differs from the Syriac word’s.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רֵיקָא (T00693), Taanit 20b"
         }
       ]
     }

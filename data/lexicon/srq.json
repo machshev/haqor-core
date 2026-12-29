@@ -3,7 +3,7 @@
   "root": "סרק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "empty, in vain",
   "summary": "An empty house has no occupant. Worship performed in vain fails to achieve its purpose.",
   "words": [
@@ -25,6 +25,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-sriqa",
+        "mand-srq",
+        "arc-seriquta"
       ]
     },
     {
@@ -50,7 +55,8 @@
               ],
               "cognate_ids": [
                 "arc-o01663",
-                "mand-sriqa"
+                "mand-sriqa",
+                "mand-srq"
               ]
             }
           ]
@@ -75,6 +81,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-sriqa",
+        "mand-srq",
+        "arc-seriquta"
       ]
     },
     {
@@ -95,7 +106,10 @@
             }
           ],
           "cognate_ids": [
-            "mand-sriqa"
+            "mand-sriqa",
+            "arc-o01663",
+            "mand-srq",
+            "arc-seriquta"
           ]
         }
       ]
@@ -128,6 +142,49 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. sriqa"
+        }
+      ]
+    },
+    {
+      "id": "arc-seriquta",
+      "lang": "arc",
+      "form": "סְרִיקוּתָא",
+      "translit": "sərīqūṯā",
+      "gloss": "idleness, vanity, recklessness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְרִיקוּתָא II (O01631), Targum to Psalms 2:1 and 73:13"
+        }
+      ]
+    },
+    {
+      "id": "mand-srq",
+      "lang": "arc",
+      "form": "ࡎࡓࡒ",
+      "translit": "SRQ",
+      "gloss": "Mandaic: be empty, vain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 338, SRQ II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sriquta",
+      "lang": "arc",
+      "form": "ࡎࡓࡉࡒࡅࡕࡀ",
+      "translit": "sriquta",
+      "gloss": "Mandaic: idleness, vagabondage, pilfering",
+      "relation": "cognate",
+      "note": "The same noun as the Syriac for vain things, turned to the idle life and its thefts, so no word names it.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 337, sriquta (read from the page image)"
         }
       ]
     }

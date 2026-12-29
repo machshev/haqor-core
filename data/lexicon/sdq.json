@@ -3,7 +3,7 @@
   "root": "סדק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "tear, split",
   "summary": "The verb describes the heavens being torn open at Jesus’ baptism. The noun names the rip in a garment that a new patch can make worse.",
   "words": [
@@ -31,6 +31,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o00194",
+        "arc-sidqa",
+        "mand-sdq",
+        "mand-sadqa",
+        "gez-sataqa"
       ]
     },
     {
@@ -51,7 +58,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-o00194"
+            "arc-o00194",
+            "arc-sidqa",
+            "mand-sdq",
+            "mand-sadqa",
+            "gez-sataqa"
           ]
         }
       ]
@@ -69,6 +80,64 @@
         {
           "source": "jastrow-1903",
           "locator": "סְדַק (O00194), Targum Jonathan on I Kings 11:30"
+        }
+      ]
+    },
+    {
+      "id": "arc-sidqa",
+      "lang": "arc",
+      "form": "סִדְקָא",
+      "translit": "sidqā",
+      "gloss": "split, slit, rent",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִדְקָא (O00196), Targum Jonathan on 1 Kings 11:30 and 2 Kings 2:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-sdq",
+      "lang": "arc",
+      "form": "ࡎࡃࡒ",
+      "translit": "SDQ",
+      "gloss": "Mandaic: rend, tear, separate, split",
+      "relation": "cognate",
+      "note": "Used of a torn garment and torn shoes.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 318, SDQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sadqa",
+      "lang": "arc",
+      "form": "ࡎࡀࡃࡒࡀ",
+      "translit": "sadqa",
+      "gloss": "Mandaic: cleft, fissure, split",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 310, sadqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sataqa",
+      "lang": "gez",
+      "form": "ሠጠቀ",
+      "translit": "śaṭaqa",
+      "gloss": "split, cleave, tear",
+      "relation": "possible",
+      "note": "The meaning is the same, but Geʿez has ś and ṭ where the Aramaic has s and d, which is not the regular match.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሠጠቀ (TraCES L6401eb5c3c70442184f058a0023c0b7a)"
         }
       ]
     }

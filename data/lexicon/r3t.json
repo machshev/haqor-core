@@ -3,7 +3,7 @@
   "root": "רעת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "foam at the mouth; foam",
   "summary": "To produce froth at the lips. The father describes his son foaming, and the same sign appears when the boy falls to the ground. The noun is the foam itself: the raging waves of the sea show their shame by it.",
   "words": [
@@ -35,6 +35,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-raghwa",
+        "ar-raghgha",
+        "mt-raghwa"
       ]
     },
     {
@@ -66,7 +71,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-raghwa"
+        "ar-raghwa",
+        "ar-raghgha",
+        "mt-raghwa"
       ]
     }
   ],
@@ -89,6 +96,39 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܪܘܥܬܐ, noun (rūʿəṯā)"
+        }
+      ]
+    },
+    {
+      "id": "ar-raghgha",
+      "lang": "ar",
+      "form": "رَغَّى",
+      "translit": "raġġā",
+      "gloss": "froth, have froth on it, said of milk",
+      "relation": "cognate",
+      "note": "The verb beside the noun raḡwa, froth. The Arabic root ends in w; the t of the Syriac is the feminine ending of the noun, from which the Syriac verb was then made.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1115, رغّى (n16047), and the noun رَغْوَةٌ (n16051), root رغو"
+        }
+      ],
+      "sounds": {
+        "ע": "ġ"
+      }
+    },
+    {
+      "id": "mt-raghwa",
+      "lang": "sem",
+      "form": "ragħwa",
+      "translit": "ragħwa",
+      "gloss": "Maltese: foam, froth, scum",
+      "relation": "cognate",
+      "note": "The Arabic noun as Maltese keeps it.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "Maltese lexeme 522d86016f3bad5137000a63"
         }
       ]
     }
