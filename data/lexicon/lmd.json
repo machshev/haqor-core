@@ -3,7 +3,7 @@
   "root": "למד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "learning",
     "instruction"
@@ -164,7 +164,11 @@
       "gender": "m",
       "cognate_ids": [
         "akk-lamadu",
-        "uga-lmd"
+        "uga-lmd",
+        "arc-v00609",
+        "mand-tarmida",
+        "akk-talmidu",
+        "ar-tilmidh"
       ]
     },
     {
@@ -188,7 +192,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "uga-lmd"
+        "uga-lmd",
+        "arc-v00609",
+        "mand-tarmida",
+        "akk-talmidu",
+        "ar-tilmidh"
       ]
     },
     {
@@ -211,7 +219,8 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "uga-lmd"
+        "uga-lmd",
+        "arc-v00609"
       ]
     },
     {
@@ -261,7 +270,8 @@
         }
       ],
       "cognate_ids": [
-        "uga-lmd"
+        "uga-lmd",
+        "arc-v00609"
       ]
     }
   ],
@@ -315,6 +325,65 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000207 lmd [learn] V, GEZ003124 lamada [familiar] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-v00609",
+      "lang": "arc",
+      "form": "תַּלְמִידָא",
+      "translit": "talmīḏā",
+      "gloss": "disciple, pupil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּלְמִידָא (V00609)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tarmida",
+      "lang": "arc",
+      "form": "ࡕࡀࡓࡌࡉࡃࡀ",
+      "translit": "tarmida",
+      "gloss": "Mandaic: priest, originally disciple",
+      "relation": "cognate",
+      "note": "The l has become r.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 481–482, tarmida (p. 481 read from the page image, p. 482 from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "akk-talmidu",
+      "lang": "akk",
+      "form": "talmīdu",
+      "translit": "talmīdu",
+      "gloss": "apprentice, pupil",
+      "relation": "cognate",
+      "note": "It is formed from lamādu “learn” as תַּלְמִיד is from לָמַד.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005920, talmīdu [apprentice] N"
+        }
+      ]
+    },
+    {
+      "id": "ar-tilmidh",
+      "lang": "ar",
+      "form": "تِلْمِيذٌ",
+      "translit": "tilmīḏ",
+      "gloss": "disciple, pupil",
+      "relation": "loan",
+      "note": "Its ḏ does not answer to ד by descent, but it is what Aramaic d after a vowel sounded like, so the word was borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 313, تِلْمِيذٌ (n4055)"
         }
       ]
     }

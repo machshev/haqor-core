@@ -3,7 +3,7 @@
   "root": "רהב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "act boldly, bluster",
   "summary": "Isaiah describes the young acting insolently toward their elders. In Psalm 40, trust in Yahweh releases a person from having to look to the arrogant. The name Rahab also evokes the proud force brought low by God.",
@@ -145,6 +145,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-t00273"
       ]
     },
     {
@@ -173,6 +176,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-raabu"
           ]
         },
         {
@@ -190,6 +196,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-raabu"
           ]
         },
         {
@@ -207,6 +216,9 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "akk-raabu"
           ]
         },
         {
@@ -224,6 +236,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-o01546",
+            "mand-srhb"
           ]
         },
         {
@@ -245,6 +261,10 @@
                 }
               ]
             }
+          ],
+          "cognate_ids": [
+            "arc-o01546",
+            "mand-srhb"
           ]
         }
       ],
@@ -270,6 +290,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01546",
+        "arc-o01550",
+        "mand-srhb"
       ]
     },
     {
@@ -290,6 +315,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01550",
+        "arc-o01546",
+        "mand-srhb"
       ]
     },
     {
@@ -310,6 +340,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-o01546",
+        "mand-srhb"
       ]
     },
     {
@@ -376,6 +410,69 @@
         {
           "source": "jastrow-1903",
           "locator": "רַהְבָּא, T00273, Targum Psalms 89:11"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01546",
+      "lang": "arc",
+      "form": "סַרְהֵב",
+      "translit": "sarhēḇ",
+      "gloss": "press, hurry; hasten, be quick",
+      "relation": "cognate",
+      "note": "The Targum uses it at Esther 7:7.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַרְהֵב (O01546)"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01550",
+      "lang": "arc",
+      "form": "סַרְהוֹבְיָא",
+      "translit": "sarhōḇyā",
+      "gloss": "anxiety, hurry; (with b-) quickly",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַרְהוֹבְיָא (O01550)"
+        }
+      ]
+    },
+    {
+      "id": "mand-srhb",
+      "lang": "arc",
+      "form": "ࡎࡓࡄࡁ",
+      "translit": "srhb",
+      "gloss": "Mandaic: be quick, hasten, hurry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 337, SRHB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-raabu",
+      "lang": "akk",
+      "form": "raʾābu",
+      "translit": "raʾābu, raḫābu",
+      "gloss": "tremble; be angry, furious",
+      "relation": "possible",
+      "note": "Akkadian has two verbs of this form, or one with two meanings. Hebrew ה would be lost or written ʾ in Akkadian.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000040350, raʾābu [shake] V"
+        },
+        {
+          "source": "cad",
+          "locator": "R pp. 1–2, raʾābu A, B (read from the page image)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_r.pdf"
         }
       ]
     }

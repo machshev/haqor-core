@@ -3,7 +3,7 @@
   "root": "שלדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "corpse",
   "summary": "The dead body taken away for burial.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-shlanda"
+        "mand-shlanda",
+        "arc-u01213",
+        "akk-shalamtu"
       ]
     }
   ],
@@ -44,6 +46,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "šlanda, Ginza Right 6:21–22 and 283:12"
+        }
+      ]
+    },
+    {
+      "id": "arc-u01213",
+      "lang": "arc",
+      "form": "שִׁלְדָּא",
+      "translit": "šildā",
+      "gloss": "decayed carcass",
+      "relation": "cognate",
+      "note": "The Targum uses it at Job 20:23.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁלְדָּא (U01213)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shalamtu",
+      "lang": "akk",
+      "form": "šalamtu",
+      "translit": "šalamtu, šalamdu",
+      "gloss": "corpse",
+      "relation": "possible",
+      "note": "The spelling šalamdu has the same l and d as the Aramaic, and the Mandaic word has a nasal where the Akkadian has m. The Aramaic word may be borrowed from it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000018240, šalamtu [corpse] N"
         }
       ]
     }

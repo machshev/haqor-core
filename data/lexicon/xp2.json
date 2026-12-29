@@ -3,7 +3,7 @@
   "root": "שפא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "level, upright",
   "summary": "Even or straight, of terrain, and upright or sincere, of the heart that receives the word.",
   "words": [
@@ -38,7 +38,10 @@
         }
       ],
       "cognate_ids": [
-        "sureth-15006"
+        "sureth-15006",
+        "arc-u01735",
+        "mand-shpa",
+        "syc-shappi"
       ]
     }
   ],
@@ -55,6 +58,58 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 15006, Eastern Syriac"
+        }
+      ]
+    },
+    {
+      "id": "arc-u01735",
+      "lang": "arc",
+      "form": "שְׁפֵי",
+      "translit": "šəp̄ē",
+      "gloss": "rub; plane, smooth",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁפֵי (U01735)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shpa",
+      "lang": "arc",
+      "form": "ࡔࡐࡀ",
+      "translit": "špa",
+      "gloss": "Mandaic: be quiet, smooth, clear, at ease; cleanse, purify",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 471, ŠPA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-shappi",
+      "lang": "syc",
+      "form": "ܫܦܝ",
+      "translit": "šappi",
+      "gloss": "hew smooth; make plain, even, as a rugged road; calm",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The verb from which this adjective comes, in its doubled stem.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 590, the Pael (read from the page image)"
         }
       ]
     }

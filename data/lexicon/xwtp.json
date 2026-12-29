@@ -3,7 +3,7 @@
   "root": "שותפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "share, be joined",
   "summary": "To come together in union, as of husband and wife. A partner shares in an undertaking and can share responsibility for it.",
   "words": [
@@ -31,6 +31,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-u02132"
       ]
     },
     {
@@ -51,7 +54,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-u00586"
+            "arc-u00586",
+            "mand-shutapa",
+            "akk-shutapu",
+            "gez-sutafe"
           ]
         }
       ]
@@ -83,6 +89,11 @@
               "ref": "Rom.15.26",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-u00588",
+            "akk-shutaputu",
+            "gez-sutafe"
           ]
         }
       ]
@@ -100,6 +111,99 @@
         {
           "source": "jastrow-1903",
           "locator": "שׁוּתָּף ² (U00586), Targum Jerusalem, Numbers 31:50"
+        }
+      ]
+    },
+    {
+      "id": "arc-u02132",
+      "lang": "arc",
+      "form": "שְׁתַף",
+      "translit": "šəṯap̄",
+      "gloss": "go into partnership; be joined",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁתַף (U02132)"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00588",
+      "lang": "arc",
+      "form": "שׁוּתָּפוּתָא",
+      "translit": "šuttāp̄ūṯā",
+      "gloss": "partnership",
+      "relation": "cognate",
+      "note": "The Targum uses it at Leviticus 5:21 for goods left in partnership.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוּתָּפוּתָא (U00588)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shutapa",
+      "lang": "arc",
+      "form": "ࡔࡅࡕࡀࡐࡀ",
+      "translit": "šutapa",
+      "gloss": "Mandaic: companion, partner",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 458, šutapa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shutapu",
+      "lang": "akk",
+      "form": "šutāpu",
+      "translit": "šutāpu, šutappû",
+      "gloss": "partner, co-worker",
+      "relation": "loan",
+      "note": "The word is written with the Sumerian signs ŠU.TAB from an early date, and the Aramaic word is borrowed from it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000125990, šutāpu [associate] N"
+        },
+        {
+          "source": "cad",
+          "locator": "Š/3 p. 397, šutāpu (read from the page image)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_s_shin_3.pdf"
+        }
+      ]
+    },
+    {
+      "id": "akk-shutaputu",
+      "lang": "akk",
+      "form": "šutāpūtu",
+      "translit": "šutāpūtu",
+      "gloss": "partnership",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000035260, šutāpūtu [partnership] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-sutafe",
+      "lang": "gez",
+      "form": "ሱታፌ",
+      "translit": "sutāfe",
+      "gloss": "communion, partnership; partner, companion",
+      "relation": "loan",
+      "note": "It translates “fellowship” in 2 Corinthians 13:14. It has the vowels of the Aramaic noun, from which it appears to be borrowed.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሱታፌ, 2 Corinthians 13:14 and Proverbs 28:24 (TraCES L71250ccb0b22458397ce4cf12d7a9aa3)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L71250ccb0b22458397ce4cf12d7a9aa3"
         }
       ]
     }

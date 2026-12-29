@@ -3,7 +3,7 @@
   "root": "שחר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "time-light"
   ],
@@ -37,7 +37,9 @@
           ],
           "cognate_ids": [
             "uga-shr",
-            "ar-n19078"
+            "ar-n19078",
+            "akk-sheru",
+            "arc-u00712"
           ]
         }
       ],
@@ -68,6 +70,12 @@
                 {
                   "ref": "Hos.5.15"
                 }
+              ],
+              "cognate_ids": [
+                "akk-sheru-verb",
+                "arc-u00709",
+                "arc-u00705",
+                "mand-shhr-search"
               ]
             }
           ]
@@ -98,7 +106,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-shir"
+                "arc-shir",
+                "arc-u00707",
+                "mand-shhr-black"
               ]
             }
           ]
@@ -128,7 +138,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-shir"
+            "arc-shir",
+            "arc-u00707",
+            "mand-shhr-black"
           ]
         }
       ],
@@ -152,6 +164,11 @@
               "ref": "Lam.4.8",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shir",
+            "arc-u00707",
+            "mand-shhr-black"
           ]
         }
       ],
@@ -177,7 +194,12 @@
             }
           ],
           "cognate_ids": [
-            "uga-shr"
+            "uga-shr",
+            "akk-sheru",
+            "arc-u00712",
+            "arc-shir",
+            "arc-u00707",
+            "mand-shhr-black"
           ]
         }
       ],
@@ -201,6 +223,11 @@
               "ref": "Lev.13.31",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shir",
+            "arc-u00707",
+            "mand-shhr-black"
           ]
         }
       ],
@@ -227,7 +254,9 @@
           ],
           "cognate_ids": [
             "uga-shr",
-            "ar-n19078"
+            "ar-n19078",
+            "akk-sheru",
+            "arc-u00712"
           ]
         }
       ],
@@ -255,7 +284,9 @@
               ],
               "cognate_ids": [
                 "uga-shr",
-                "ar-n19078"
+                "ar-n19078",
+                "akk-sheru",
+                "arc-u00712"
               ]
             }
           ]
@@ -288,6 +319,10 @@
                   "ref": "Mat.27.32",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-u00710",
+                "ar-sakhkhara"
               ]
             }
           ]
@@ -371,6 +406,180 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1317, سَحَرٌ (n19078)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sheru",
+      "lang": "akk",
+      "form": "šēru",
+      "translit": "šēru",
+      "gloss": "morning, dawn",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Akkadian loses ḥ and keeps ḫ, so the lost consonant was ḥ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000018710, šēru [morning] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00712",
+      "lang": "arc",
+      "form": "שַׁחֲרָא",
+      "translit": "šaḥărā",
+      "gloss": "dawn",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Targum uses it at Genesis 19:15 and 32:27.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁחֲרָא (U00712)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sheru-verb",
+      "lang": "akk",
+      "form": "šêru",
+      "translit": "šêru",
+      "gloss": "rise early, do in the morning",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000044540, šêru [rise early] V"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00709",
+      "lang": "arc",
+      "form": "שְׁחַר",
+      "translit": "šəḥar",
+      "gloss": "get up early; do early or diligently",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחַר III (U00709)"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00705",
+      "lang": "arc",
+      "form": "שְׁחַר",
+      "translit": "šəḥar",
+      "gloss": "search, inquire",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחַר I (U00705)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shhr-search",
+      "lang": "arc",
+      "form": "ࡔࡄࡓ",
+      "translit": "šhr",
+      "gloss": "Mandaic: search, investigate",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 451, ŠHR III (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00707",
+      "lang": "arc",
+      "form": "שְׁחַר",
+      "translit": "šəḥar",
+      "gloss": "get black; (pael) blacken",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחַר II (U00707)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shhr-black",
+      "lang": "arc",
+      "form": "ࡔࡄࡓ",
+      "translit": "šhr",
+      "gloss": "Mandaic: become black",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 451, ŠHR II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-u00710",
+      "lang": "arc",
+      "form": "שְׁחַר",
+      "translit": "šəḥar",
+      "gloss": "confiscate, press into public service",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The Targum uses it at Numbers 16:15.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁחַר IV (U00710)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sakhkhara",
+      "lang": "ar",
+      "form": "سَخَّرَ",
+      "translit": "saḫḫara",
+      "gloss": "compel, make someone work without wages",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ",
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1324, سخّرهُ (n19194)"
         }
       ]
     }

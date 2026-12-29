@@ -3,7 +3,7 @@
   "root": "יש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "existence",
     "possession"
@@ -38,7 +38,13 @@
               "ref": "Gen.28.16"
             }
           ],
-          "id": "exists"
+          "id": "exists",
+          "cognate_ids": [
+            "uga-ith",
+            "phn-ash",
+            "arc-a01639",
+            "mand-it"
+          ]
         },
         {
           "id": "have-be-available-to",
@@ -55,7 +61,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-ishu"
+            "akk-ishu",
+            "arc-a01639"
           ]
         },
         {
@@ -114,7 +121,11 @@
       "lang": "arc",
       "root": "איתי",
       "cognate_ids": [
-        "akk-ishu"
+        "akk-ishu",
+        "uga-ith",
+        "phn-ash",
+        "arc-a01639",
+        "mand-it"
       ]
     },
     {
@@ -144,7 +155,11 @@
       "lang": "syc",
       "root": "אית",
       "cognate_ids": [
-        "akk-ishu"
+        "akk-ishu",
+        "uga-ith",
+        "phn-ash",
+        "arc-a01639",
+        "mand-it"
       ]
     },
     {
@@ -166,7 +181,11 @@
         }
       ],
       "lang": "syc",
-      "root": "אית"
+      "root": "אית",
+      "cognate_ids": [
+        "mand-it",
+        "arc-a01639"
+      ]
     },
     {
       "word_id": 4,
@@ -267,6 +286,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-l00533",
+        "akk-lashshu",
+        "ar-laysa"
       ]
     }
   ],
@@ -282,6 +306,124 @@
         {
           "source": "oracc",
           "locator": "armep/x000003830, išû [have]"
+        }
+      ]
+    },
+    {
+      "id": "uga-ith",
+      "lang": "uga",
+      "form": "𐎛𐎘",
+      "translit": "iṯ",
+      "gloss": "there is",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "Ugaritic ṯ answers to Hebrew ש and Aramaic ת, so the three particles agree in their last consonant.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004280, ʾiṯ [be]"
+        },
+        {
+          "source": "segert-1984",
+          "locator": "p. 180, §93 Glossary, iṯ (read from the page image)",
+          "url": "https://archive.org/details/segert-a-basic-grammar-of-the-ugaritic-language-1984"
+        }
+      ]
+    },
+    {
+      "id": "phn-ash",
+      "lang": "phn",
+      "form": "𐤀𐤔",
+      "translit": "ʾš",
+      "gloss": "there is, there are",
+      "relation": "cognate",
+      "note": "Punic.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 80, ʾŠ V (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-a01639",
+      "lang": "arc",
+      "form": "אִית",
+      "translit": "ʾīṯ",
+      "gloss": "there is, there are; (with l-) have",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "note": "With l- it says that someone has something, as Hebrew יֵשׁ לְ does.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִית (A01639)"
+        }
+      ]
+    },
+    {
+      "id": "mand-it",
+      "lang": "arc",
+      "form": "ࡏࡉࡕ",
+      "translit": "ʿit",
+      "gloss": "Mandaic: being, substance; there is",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "ṯ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 348, ʿit (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-l00533",
+      "lang": "arc",
+      "form": "לַיִת",
+      "translit": "layiṯ",
+      "gloss": "there is not",
+      "relation": "cognate",
+      "note": "It joins the negative לָא to אִית.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לַיִת (L00533)"
+        }
+      ]
+    },
+    {
+      "id": "akk-lashshu",
+      "lang": "akk",
+      "form": "laššu",
+      "translit": "laššu",
+      "gloss": "there is not",
+      "relation": "possible",
+      "note": "It appears to join a negative to the verb išû “have, exist”, as the Aramaic word joins לָא to אִית.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000008710, laššu [(there) is not]"
+        }
+      ]
+    },
+    {
+      "id": "ar-laysa",
+      "lang": "ar",
+      "form": "لَيْسَ",
+      "translit": "laysa",
+      "gloss": "is not",
+      "relation": "possible",
+      "note": "The s is not the Arabic sound expected beside Ugaritic ṯ, so the link is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2684, لَيْسَ (n38170)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "זקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wineskin",
   "summary": "A skin container for wine that may burst if old and filled with new wine.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-ziqq"
+        "ar-ziqq",
+        "arc-g00405",
+        "akk-ziqqu",
+        "gez-zeqq"
       ]
     }
   ],
@@ -51,6 +54,57 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܙܩܐ, noun (zeqqā)"
+        }
+      ]
+    },
+    {
+      "id": "arc-g00405",
+      "lang": "arc",
+      "form": "זִיקָא",
+      "translit": "zīqā",
+      "gloss": "skin for wine or water",
+      "relation": "cognate",
+      "note": "The Targum uses the plural for the wineskins of Joshua 9:4.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זִיקָא II (G00405)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ziqqu",
+      "lang": "akk",
+      "form": "ziqqu",
+      "translit": "ziqqu",
+      "gloss": "wineskin",
+      "relation": "loan",
+      "note": "Found in an Assyrian royal banquet list of ten thousand skins of wine. It is probably borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tsae x000034090, ziqqu [wineskin]"
+        },
+        {
+          "source": "cad",
+          "locator": "Z p. 129, ziqqu B (read from the page image)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_z.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gez-zeqq",
+      "lang": "gez",
+      "form": "ዝቅ",
+      "translit": "zəqq",
+      "gloss": "wineskin, leather bottle",
+      "relation": "possible",
+      "note": "It stands in Joshua 9 and Matthew 9:17. The word may have travelled with the thing, so descent from a common source is not certain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዝቅ, Joshua 9 and Matthew 9:17 (TraCES L5d01c06f3b194ac48608246dcae59d44)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L5d01c06f3b194ac48608246dcae59d44"
         }
       ]
     }

@@ -38,7 +38,8 @@
               ],
               "cognate_ids": [
                 "akk-dakaku",
-                "ar-dakka"
+                "ar-dakka",
+                "arc-d00780"
               ]
             }
           ]
@@ -66,7 +67,8 @@
           ],
           "cognate_ids": [
             "akk-dakaku",
-            "ar-dakka"
+            "ar-dakka",
+            "arc-d00780"
           ]
         },
         {
@@ -78,6 +80,11 @@
               "ref": "Psa.90.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-dakaku",
+            "ar-dakka",
+            "arc-d00780"
           ]
         }
       ],
@@ -119,6 +126,12 @@
                   "ref": "Mat.23.26",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dke",
+                "arc-d00772",
+                "mand-dka",
+                "akk-zaku"
               ]
             }
           ]
@@ -142,7 +155,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-dke"
+                "arc-dke",
+                "arc-d00772",
+                "mand-dka",
+                "akk-zaku"
               ]
             }
           ]
@@ -164,6 +180,12 @@
                   "ref": "Mat.11.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-dke",
+                "arc-d00772",
+                "mand-dka",
+                "akk-zaku"
               ]
             }
           ]
@@ -212,7 +234,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-dke"
+            "arc-dke",
+            "arc-d00772",
+            "mand-dka",
+            "akk-zaku"
           ]
         }
       ]
@@ -237,6 +262,12 @@
               "ref": "1Co.7.7",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-dke",
+            "arc-d00772",
+            "mand-dka",
+            "akk-zaku"
           ]
         }
       ]
@@ -257,6 +288,12 @@
               "ref": "Php.1.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-dke",
+            "arc-d00772",
+            "mand-dka",
+            "akk-zaku"
           ]
         }
       ]
@@ -285,6 +322,12 @@
           ],
           "kin": [
             "syriac-cleanse"
+          ],
+          "cognate_ids": [
+            "arc-dke",
+            "arc-d00772",
+            "mand-dka",
+            "akk-zaku"
           ]
         }
       ]
@@ -334,6 +377,65 @@
         }
       ],
       "note": "Arabic doubles the second radical. Its relationship to the Hebrew verb ending in aleph is uncertain."
+    },
+    {
+      "id": "arc-d00780",
+      "lang": "arc",
+      "form": "דְּכַךְ",
+      "translit": "dəḵaḵ",
+      "gloss": "crush, be crushed; (participle) crushed, melancholy",
+      "relation": "possible",
+      "note": "The root repeats its k where the Hebrew ends in א. The Targum uses it at Proverbs 17:22 and Job 4:19.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּכַךְ (D00780)"
+        }
+      ]
+    },
+    {
+      "id": "arc-d00772",
+      "lang": "arc",
+      "form": "דְּכִי",
+      "translit": "dəḵī",
+      "gloss": "be clean, pure",
+      "relation": "cognate",
+      "note": "The Targum uses it at Leviticus 12:7 and 16:30. The Hebrew form of this root is זָכָה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּכִי (D00772)"
+        }
+      ]
+    },
+    {
+      "id": "mand-dka",
+      "lang": "arc",
+      "form": "ࡃࡊࡀ",
+      "translit": "dka",
+      "gloss": "Mandaic: be clean, pure; purify, cleanse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 109, DKA, ZKA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zaku",
+      "lang": "akk",
+      "form": "zakû",
+      "translit": "zakû",
+      "gloss": "be or become clear, clean",
+      "relation": "cognate",
+      "note": "Akkadian z answers to Aramaic d here, as in Hebrew זָכָה.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000017400, zakû [be(come) clear] V"
+        }
+      ]
     }
   ],
   "doctrine": [],

@@ -44,6 +44,67 @@
           "locator": "s.v. mrida"
         }
       ]
+    },
+    {
+      "id": "arc-m02530",
+      "lang": "arc",
+      "form": "מְרַד",
+      "translit": "məraḏ",
+      "gloss": "rebel, run away",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַד (M02530)"
+        }
+      ]
+    },
+    {
+      "id": "arc-m02533",
+      "lang": "arc",
+      "form": "מֵרַד",
+      "translit": "mēraḏ",
+      "gloss": "rebellion",
+      "relation": "cognate",
+      "note": "The Targum uses it at Joshua 22:22.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מֵרַד (M02533)"
+        }
+      ]
+    },
+    {
+      "id": "arc-m02660",
+      "lang": "arc",
+      "form": "מְרִידָא",
+      "translit": "mərīḏā",
+      "gloss": "rebellious",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרִידָא (M02660)"
+        }
+      ]
+    },
+    {
+      "id": "ar-marada",
+      "lang": "ar",
+      "form": "مَرَدَ، تَمَرَّدَ، مَارِدٌ",
+      "translit": "marada, tamarrada; mārid",
+      "gloss": "be insolent and bold in rebellion or disobedience; (mārid) audacious rebel",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2705, مَرَدَ (n38443)"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2706, مَارِدٌ (n38453)"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -57,7 +118,7 @@
   "tags": [
     "kingship"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -82,7 +143,9 @@
               "id": "rebel-against-a-ruler",
               "cognate_ids": [
                 "mt-tmarrad",
-                "mand-mrd"
+                "mand-mrd",
+                "arc-m02530",
+                "ar-marada"
               ]
             }
           ],
@@ -114,6 +177,12 @@
               "ref": "Jos.22.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02533",
+            "mand-mrd",
+            "mt-tmarrad",
+            "ar-marada"
           ]
         }
       ]
@@ -137,6 +206,12 @@
               "ref": "1Sa.20.30",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02533",
+            "mand-mrd",
+            "mt-tmarrad",
+            "ar-marada"
           ]
         }
       ]
@@ -164,6 +239,11 @@
               "ref": "Ezr.4.15",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02660",
+            "mand-mrida",
+            "ar-marada"
           ]
         }
       ]
@@ -188,6 +268,12 @@
               "ref": "Ezr.4.19",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02533",
+            "mand-mrd",
+            "mt-tmarrad",
+            "ar-marada"
           ]
         }
       ]
@@ -210,7 +296,9 @@
             }
           ],
           "cognate_ids": [
-            "mand-mrida"
+            "mand-mrida",
+            "arc-m02660",
+            "ar-marada"
           ]
         }
       ]
@@ -232,6 +320,12 @@
               "ref": "2Th.2.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-m02533",
+            "mand-mrd",
+            "mt-tmarrad",
+            "ar-marada"
           ]
         }
       ]
@@ -254,7 +348,9 @@
             }
           ],
           "cognate_ids": [
-            "mand-mrida"
+            "mand-mrida",
+            "arc-m02660",
+            "ar-marada"
           ]
         }
       ]

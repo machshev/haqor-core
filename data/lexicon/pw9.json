@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "פוצ",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "scattering",
     "exile",
@@ -412,7 +412,8 @@
           "stem": "polel",
           "gloss": "shatter",
           "cognate_ids": [
-            "akk-paasu"
+            "akk-paasu",
+            "ar-fadda"
           ],
           "senses": [
             {
@@ -433,7 +434,8 @@
           "stem": "pilpel",
           "gloss": "dash to pieces",
           "cognate_ids": [
-            "akk-paasu"
+            "akk-paasu",
+            "ar-fadda"
           ],
           "senses": [
             {
@@ -454,7 +456,8 @@
           "stem": "hithpolel",
           "gloss": "be shattered",
           "cognate_ids": [
-            "akk-paasu"
+            "akk-paasu",
+            "ar-fadda"
           ],
           "senses": [
             {
@@ -780,6 +783,9 @@
           ],
           "kin": [
             "shatter"
+          ],
+          "cognate_ids": [
+            "ar-fadda"
           ]
         }
       ]
@@ -884,6 +890,24 @@
         {
           "source": "oracc",
           "locator": "armep x000049820, paʾṣu [crushed] AJ"
+        }
+      ]
+    },
+    {
+      "id": "ar-fadda",
+      "lang": "ar",
+      "form": "فَضَّ",
+      "translit": "faḍḍa",
+      "gloss": "break asunder, break in pieces; disperse, scatter (a party of people)",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "The Arabic verb doubles its last consonant, as the stems for shattering do in Hebrew. It joins breaking and scattering in one verb.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2408, فَضَّهُ (n34029)"
         }
       ]
     }

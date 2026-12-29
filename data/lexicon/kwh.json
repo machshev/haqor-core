@@ -3,7 +3,7 @@
   "root": "כוה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "fire",
     "body"
@@ -41,7 +41,9 @@
       ],
       "cognate_ids": [
         "ar-kawa",
-        "arc-kevaah"
+        "arc-kevaah",
+        "mand-kwa",
+        "arc-k00244"
       ]
     },
     {
@@ -53,7 +55,10 @@
       ],
       "gloss": "be scorched",
       "cognate_ids": [
-        "ar-kawa"
+        "ar-kawa",
+        "mand-kwa",
+        "arc-k00244",
+        "akk-kawu"
       ],
       "stems": [
         {
@@ -106,7 +111,9 @@
       ],
       "cognate_ids": [
         "ar-kawa",
-        "arc-kevaah"
+        "arc-kevaah",
+        "mand-kwa",
+        "arc-k00244"
       ]
     },
     {
@@ -132,7 +139,8 @@
       ],
       "cognate_ids": [
         "ar-kawa",
-        "arc-kevaah"
+        "arc-kevaah",
+        "mand-kwa"
       ]
     },
     {
@@ -143,7 +151,9 @@
       "pos": "verb",
       "gloss": "be seared",
       "cognate_ids": [
-        "ar-kawa"
+        "ar-kawa",
+        "mand-kwa",
+        "arc-k00244"
       ],
       "stems": [
         {
@@ -191,7 +201,8 @@
         "xk.ac.ac"
       ],
       "cognate_ids": [
-        "arc-kavta"
+        "arc-kavta",
+        "ar-kuwwa"
       ],
       "summary": "This Aramaic noun shares the spelling of the Hebrew root. Its connection with burning is uncertain."
     },
@@ -223,7 +234,8 @@
       "lang": "syc",
       "root": "כותא",
       "cognate_ids": [
-        "arc-kavta"
+        "arc-kavta",
+        "ar-kuwwa"
       ],
       "summary": "The Peshitta's form of the Aramaic noun כַּוָּה; its tie to burning is as unclear."
     }
@@ -270,8 +282,68 @@
           "locator": "Aramaic lemma with variant כַּוְּתָא, Targum Jonathan to Zep 2:14"
         }
       ]
+    },
+    {
+      "id": "mand-kwa",
+      "lang": "arc",
+      "form": "ࡊࡅࡀ",
+      "translit": "kwa",
+      "gloss": "Mandaic: burn, char, sear, cauterize",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 205, KWA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-k00244",
+      "lang": "arc",
+      "form": "כְּוִי",
+      "translit": "kəwī",
+      "gloss": "be burnt",
+      "relation": "cognate",
+      "note": "The Targum uses it at Proverbs 6:28, where Hebrew has כָּוָה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּוִי (K00244)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kawu",
+      "lang": "akk",
+      "form": "kawû",
+      "translit": "kawû, kamû",
+      "gloss": "bake, roast",
+      "relation": "cognate",
+      "note": "An Old Babylonian letter has the order to bake bread.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K p. 131, kamû B (kawû) (read from the page image)",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_k.pdf"
+        }
+      ]
+    },
+    {
+      "id": "ar-kuwwa",
+      "lang": "ar",
+      "form": "كُوَّةٌ",
+      "translit": "kuwwa, kawwa",
+      "gloss": "opening in a wall or room",
+      "relation": "possible",
+      "note": "It may be borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 3004, كُوَّةٌ (n43156)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "The particle כִּי belongs to ki. Key k.at.ab merges its occurrences with the proposed noun in Isa 3:24, so assigning it would count thousands of conjunctions as brands. The two zero-token cross-reference headings have no independent uses. SEDRA lexemes 1478 and 1505 distinguish the Syriac verb and window noun. Daniel’s window and its Syriac counterpart have separate Aramaic lexical support. Is the last word pair in Isa 3:24 a nominal contrast like the others? The proposed Akkadian roasting verb still needs direct attestation."
+  "note": "The particle כִּי belongs to ki. Key k.at.ab merges its occurrences with the proposed noun in Isa 3:24, so assigning it would count thousands of conjunctions as brands. The two zero-token cross-reference headings have no independent uses. SEDRA lexemes 1478 and 1505 distinguish the Syriac verb and window noun. Daniel’s window and its Syriac counterpart have separate Aramaic lexical support. Is the last word pair in Isa 3:24 a nominal contrast like the others? The proposed Akkadian roasting verb still needs direct attestation.\n\nCognates (2026-12-28): the Akkadian verb is now attested directly, in an Old Babylonian letter about baking bread."
 }
