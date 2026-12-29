@@ -3,27 +3,27 @@
   "root": "סכר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "shut",
-  "summary": "סכר describes shutting or closing.",
+  "updated": "2026-12-29",
+  "gloss": "stop up, as a dam does: shut; stop the mouth, be silent; shield",
+  "summary": "To stop up an opening so that nothing comes through. Akkadian sekēru is “shut off”, and Aramaic uses the verb of damming water. Hebrew shows the same picture when the springs of the deep are stopped and the flood ends (Gen 8:2). A mouth is stopped in the same way: the mouth of those who speak lies (Psa 63:12), and in the Peshitta that of the unclean spirit, “Shut your mouth” (Mrk 1:25). The Syriac shield may be named as what stops the darts before they reach a man; that is a reading of the word, and no verse says it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "סָכַר",
       "pos": "verb",
-      "gloss": "shut",
+      "gloss": "stop up, shut",
       "bdb": [
         "o.bg.aa"
       ],
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "shut",
+          "gloss": "be stopped up, be shut",
           "senses": [
             {
               "id": "shut",
-              "gloss": "shut",
-              "definition": "Close or shut.",
+              "gloss": "be stopped, be shut",
+              "definition": "To be stopped up so that nothing more comes out: here the mouth of those who speak lies.",
               "evidence": [
                 {
                   "ref": "Psa.63.12",
@@ -48,16 +48,16 @@
       "lemma": "סכַֿר",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "shut, be silent",
+      "gloss": "shut (the mouth)",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "shut, be silent",
+          "gloss": "shut (the mouth)",
           "senses": [
             {
               "id": "syriac-shut-be-silent",
-              "gloss": "shut, be silent",
-              "definition": "To close the mouth and cease speaking. Jesus commands the unclean spirit to be quiet.",
+              "gloss": "shut (the mouth)",
+              "definition": "To stop one’s mouth and say no more: Jesus’ command to the unclean spirit.",
               "evidence": [
                 {
                   "ref": "Mrk.1.25",
@@ -85,11 +85,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "shield",
+      "summary": "The shield held before the body. That it is named as what stops a blow is an inference from the verb.",
       "senses": [
         {
           "id": "syriac-shield",
           "gloss": "shield",
-          "definition": "A piece of armor held in front of the body to intercept a blow or missile. Paul compares faith to a shield that quenches burning darts.",
+          "definition": "A piece of armour held before the body to stop what is thrown at it. Faith is such a shield, against the burning darts of the evil one.",
           "evidence": [
             {
               "ref": "Eph.6.16",
@@ -101,7 +102,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 63 coverage.",
+  "note": "Drafted for Psalm 63 coverage.\n\nRoot idea (2026-12-29): Rests on Akkadian sekēru, Jewish Aramaic səḵar (used of the fountains of the deep) and Gen 8:2, which no sense cites yet; to add. Isa 19:4 (piel, “hand over”) looks like a by-form of סגר בְּיַד, and Ezr 4:5 (“hiring”) belongs to שׂכר; neither has a sense here.",
   "cognates": [
     {
       "id": "akk-sekeru",

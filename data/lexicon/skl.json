@@ -3,9 +3,9 @@
   "root": "סכל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "act foolishly",
-  "summary": "To do what someone judges to be foolish. Laban rebukes Jacob for slipping away without letting him bid his family farewell. Ecclesiastes sets folly opposite wisdom and calls the person who lacks judgment a fool.",
+  "updated": "2026-12-29",
+  "gloss": "lack sense, be a fool: act foolishly, folly; do wrong, wrongdoing; (another root) understanding",
+  "summary": "To be without sense. Akkadian saklu is a simple person, and in Hebrew the סָכָל is the opposite of the wise man (Ecc 2:19); Jeremiah calls such people sons without understanding (Jer 4:22). He is the man who shows on the road that he has no sense (Ecc 10:3).\n\nFrom folly the word goes on to wrongdoing. Saul says it of himself, “I have sinned … I have played the fool and gone far astray” (1Sa 26:21), and David says it when he has counted the people (2Sa 24:10). Aramaic goes further: in Mandaic and in the Peshitta the same verb is to sin against someone, and its nouns are the wrong and the wrongdoer.\n\nThe Syriac word for one who understands is of another root, and means the opposite. It answers to Hebrew שׂכל, “look closely, have insight”, and only looks the same because Aramaic writes both roots with ס.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
             {
               "id": "act-foolishly",
               "gloss": "act foolishly",
-              "definition": "To do what someone judges to be foolish. Laban rebukes Jacob for slipping away without letting him bid his family farewell.",
+              "definition": "To act without good sense, and so to do wrong. Laban says it of Jacob, who slipped away and gave him no chance to kiss his family goodbye.",
               "evidence": [
                 {
                   "ref": "Gen.31.28",
@@ -56,7 +56,7 @@
         {
           "id": "folly",
           "gloss": "folly",
-          "definition": "A lack of sound judgment in speech or conduct. Wisdom excels it as light excels darkness, yet a little of it can outweigh wisdom and honor.",
+          "definition": "Lack of good sense in what one says and does. Wisdom is better than it as light is better than darkness, yet a little of it can outweigh wisdom and honour.",
           "evidence": [
             {
               "ref": "Ecc.2.13",
@@ -113,7 +113,7 @@
         {
           "id": "fool",
           "gloss": "fool",
-          "definition": "Someone who lacks good judgment. Qoheleth wonders whether his successor will be wise or foolish and describes the fool as multiplying words.",
+          "definition": "One who lacks good sense, the opposite of the wise man: he talks on and on, and shows everyone what he is. Jeremiah says it of a people who do not know Yahweh.",
           "evidence": [
             {
               "ref": "Ecc.2.19",
@@ -154,6 +154,7 @@
       "lemma": "סֶכֶל",
       "pos": "noun",
       "gloss": "folly in high office",
+      "summary": "Folly itself, spoken of as if it were a man given high office.",
       "bdb": [
         "o.bc.ac"
       ],
@@ -162,7 +163,7 @@
         {
           "id": "folly-in-office",
           "gloss": "folly",
-          "definition": "Foolishness, personified as someone given high rank. Qoheleth sees folly elevated while the rich sit in low places.",
+          "definition": "Lack of sense, pictured as a man set in high places while the rich sit low.",
           "evidence": [
             {
               "ref": "Ecc.10.6",
@@ -188,12 +189,13 @@
       "lang": "syc",
       "pos": "adjective",
       "sedra_root": 1270,
-      "gloss": "understanding",
+      "gloss": "understanding, wise",
+      "summary": "Not from “be a fool”, but from the other root, Hebrew שׂכל “have insight”, which Aramaic also writes with ס.",
       "senses": [
         {
           "id": "syriac-understanding",
-          "gloss": "understanding",
-          "definition": "Able to understand or exercise judgment.",
+          "gloss": "wise, understanding",
+          "definition": "Having insight, set beside the wise: those from whom these things are hidden, while they are shown to infants.",
           "evidence": [
             {
               "ref": "Mat.11.25",
@@ -212,16 +214,17 @@
       "lang": "syc",
       "pos": "verb",
       "sedra_root": 1271,
-      "gloss": "sin against",
+      "gloss": "do wrong, sin against",
+      "summary": "The verb of folly, used of the wrong a man does to another.",
       "stems": [
         {
           "stem": "aphel",
-          "gloss": "sin against",
+          "gloss": "do wrong, sin against",
           "senses": [
             {
               "id": "syriac-sin-against",
-              "gloss": "sin against",
-              "definition": "To do wrong to another person.",
+              "gloss": "do wrong to, sin against",
+              "definition": "To do wrong to another person, as a brother may, once or many times.",
               "evidence": [
                 {
                   "ref": "Mat.18.15",
@@ -251,7 +254,7 @@
         {
           "id": "syriac-foolish",
           "gloss": "foolish",
-          "definition": "Lacking the judgment needed to act wisely.",
+          "definition": "Without good sense: the man who builds on sand, or those who take no oil for their lamps.",
           "evidence": [
             {
               "ref": "Mat.7.26",
@@ -294,12 +297,12 @@
       "lang": "syc",
       "pos": "noun",
       "sedra_root": 1271,
-      "gloss": "transgression",
+      "gloss": "wrongdoing, transgression",
       "senses": [
         {
           "id": "syriac-transgression",
-          "gloss": "transgression",
-          "definition": "A wrong committed against another for which forgiveness may be given.",
+          "gloss": "wrongdoing, offence",
+          "definition": "A wrong done to someone, which he may forgive or hold against the one who did it.",
           "evidence": [
             {
               "ref": "Mat.6.14",
@@ -332,7 +335,7 @@
         {
           "id": "syriac-offender-wrongdoer",
           "gloss": "offender, wrongdoer",
-          "definition": "The person responsible for an injury. Paul distinguishes the offender from the person who suffered the wrong.",
+          "definition": "The one who did the wrong, as against the one it was done to.",
           "evidence": [
             {
               "ref": "2Co.7.12",
@@ -443,5 +446,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Folly rests on Akkadian saklu, Aramaic skl and the Hebrew use. The step to sin is shown by 1Sa 26:21, 2Sa 24:10 and 1Sa 13:13, and by Mandaic SKL. None of these verses is cited by a sense yet, nor the piel “make foolish” (2Sa 15:31; Isa 44:25, written with שׂ); to add. ܣܟܘܠܬܢܐ belongs with entry ckl."
 }

@@ -3,21 +3,22 @@
   "root": "סדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "porch, vestibule",
-  "summary": "An area through which Ehud leaves the upper room. Its position on his way out is clearer than its architectural form.",
+  "updated": "2026-12-29",
+  "gloss": "row, rank, order; rows of roof boards; (tie not shown) a porch",
+  "summary": "To set things in a row. Akkadian sadāru is “place in order”, and in Aramaic the noun is a row: of the stones on the breastpiece, or of men drawn up for battle. In Hebrew סֵדֶר is order, which the land of darkness lacks (Job 10:22). שְׂדֵרָה, written with the other s, is a row or rank: the ranks of guards in the temple (2Ki 11:8, 15), and something of cedar laid with the beams of its roof (1Ki 6:9), most likely boards laid in rows.\n\nThe מִסְדְּרוֹן by which Ehud went out (Jdg 3:23) may be named from a row of pillars, but that is a guess, and nothing in the verse says it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מִסְדְּרוֹן",
       "pos": "noun",
       "gloss": "porch, vestibule",
+      "summary": "Once, the way by which Ehud left the upper room. What it looked like, and how it goes with a row, is not shown.",
       "gender": "m",
       "senses": [
         {
           "id": "porch-vestibule",
           "gloss": "porch, vestibule",
-          "definition": "An area through which Ehud leaves the upper room. Its position on his way out is clearer than its architectural form.",
+          "definition": "The place through which Ehud went out after shutting the doors of the upper room. That it was on his way out is clear; what kind of place it was is not.",
           "evidence": [
             {
               "ref": "Jdg.3.23",
@@ -34,7 +35,8 @@
       "word_id": 1,
       "lemma": "שְׂדֵרָה",
       "pos": "noun",
-      "gloss": "roof board",
+      "gloss": "row, rank; roof boards laid in rows",
+      "summary": "A row, written with שׂ. In Kings it is used of the ranks of guards (2Ki 11:8, 15) and of cedar work in the temple roof (1Ki 6:9).",
       "bdb": [
         "o.ak.ac"
       ],
@@ -42,8 +44,8 @@
       "senses": [
         {
           "id": "roof-board",
-          "gloss": "roof board",
-          "definition": "A length of cedar laid with the beams to roof the temple.",
+          "gloss": "rows of roof boards",
+          "definition": "Cedar work laid with the beams to roof the temple, named as set in rows.",
           "evidence": [
             {
               "ref": "1Ki.6.9",
@@ -66,7 +68,7 @@
         {
           "id": "order",
           "gloss": "order",
-          "definition": "An intelligible arrangement. Job imagines the land of darkness as a place where all order is absent.",
+          "definition": "Things standing each in its place. Job calls the land of darkness a land without any order, where even the light is like gloom.",
           "evidence": [
             {
               "ref": "Job.10.22",
@@ -160,5 +162,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Akkadian sadāru and the Aramaic row words. The ranks of 2Ki 11:8, 15 and 2Ch 23:14 have no sense of their own under שְׂדֵרָה; to add. מִסְדְּרוֹן as a colonnade is a guess and is called one."
 }

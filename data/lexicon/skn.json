@@ -3,15 +3,16 @@
   "root": "סכנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "storage, be accustomed, be endangered, be impoverished",
-  "summary": "Describes the cities built for Pharaoh to hold supplies. In Balaam’s account the verb describes habitual behavior. Its relation to the storage noun is uncertain. The woodcutter in Ecclesiastes faces the danger of injury.",
+  "updated": "2026-12-29",
+  "gloss": "no one idea shown: be used to doing; stores; be in danger; be poor",
+  "summary": "These words share letters, but no one idea is shown to join them.\n\nThe verb of habit is the clearest. Balaam’s donkey asks whether she has been used to treating him so (Num 22:30), and the psalmist says that Yahweh is familiar with all his ways (Psa 139:3). With it probably go the steward, סֹכֵן, set over the king’s house (Isa 22:15), and the young woman who looked after David (1Ki 1:2, 4), for in the old letters from Canaan the verb is “see to, care for”. The stores of Pharaoh’s cities could be goods seen to and kept, but that is a guess; the word may instead be borrowed.\n\nTo be in danger is said once in Hebrew (Ecc 10:9) and is common in later Aramaic, and nothing ties it to the rest. The words for the poor come most likely from an Akkadian word for a man of low standing, and so are not formed from this root at all.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מִסְכְּנוֹת",
       "pos": "noun",
-      "gloss": "storage",
+      "gloss": "stores, storage (cities)",
+      "summary": "Always of places where goods are laid up. Whether the word belongs to this root or is borrowed is not settled.",
       "bdb": [
         "o.bd.ab"
       ],
@@ -19,8 +20,8 @@
       "senses": [
         {
           "id": "storage",
-          "gloss": "storage",
-          "definition": "Describes the cities built for Pharaoh to hold supplies.",
+          "gloss": "stores, storage",
+          "definition": "Places where supplies are laid up. Israel built such cities for Pharaoh.",
           "evidence": [
             {
               "ref": "Exo.1.11",
@@ -37,19 +38,20 @@
       "word_id": 1,
       "lemma": "סָכַן",
       "pos": "verb",
-      "gloss": "be accustomed",
+      "gloss": "be used to, be in the habit of",
+      "summary": "To be used to a thing or a person. The noun for a steward, one who sees to a house (Isa 22:15), is probably of the same root.",
       "bdb": [
         "o.bd.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "be accustomed",
+          "gloss": "be used to, be in the habit of",
           "senses": [
             {
               "id": "be-accustomed",
-              "gloss": "be accustomed",
-              "definition": "To act habitually in a particular way. Balaam’s donkey asks whether she has ever made a practice of treating him this way.",
+              "gloss": "be used to, be in the habit of",
+              "definition": "To do a thing as one’s regular way. Balaam’s donkey asks whether she has ever been used to treating him like this.",
               "evidence": [
                 {
                   "ref": "Num.22.30",
@@ -72,7 +74,7 @@
       "bdb": [
         "o.be.aa"
       ],
-      "summary": "The link between danger here and the verb of habitual action is uncertain.",
+      "summary": "Once in Hebrew. Jewish Aramaic has the same verb for being in danger; how it goes with the verb of habit is not shown.",
       "stems": [
         {
           "stem": "niphal",
@@ -80,8 +82,8 @@
           "senses": [
             {
               "id": "be-endangered",
-              "gloss": "be endangered",
-              "definition": "To be exposed to injury. The person splitting wood faces danger just as the person quarrying stones may be hurt by them.",
+              "gloss": "be in danger",
+              "definition": "To run the risk of being hurt: the man who splits wood is in danger from it, as the man who quarries stones is hurt by them.",
               "evidence": [
                 {
                   "ref": "Ecc.10.9",
@@ -101,20 +103,20 @@
       "word_id": 3,
       "lemma": "סָכַן",
       "pos": "verb",
-      "gloss": "be impoverished",
+      "gloss": "be too poor (?)",
       "bdb": [
         "o.bf.aa"
       ],
-      "summary": "The connection between this word and the root's other words is uncertain.",
+      "summary": "Once, in a hard line about the making of an idol. It is probably formed from מִסְכֵּן, “poor”, which is thought to be an Akkadian word, and not from the other verbs here.",
       "stems": [
         {
           "stem": "pual",
-          "gloss": "be impoverished",
+          "gloss": "be too poor (?)",
           "senses": [
             {
               "id": "be-impoverished",
-              "gloss": "be impoverished",
-              "definition": "To lack the means for a costly offering. In the account of idol making, the impoverished person selects durable wood.",
+              "gloss": "be too poor (?)",
+              "definition": "To be too poor for a costly offering. The man so described chooses wood that will not rot for his idol. The line is hard, and the sense is not certain.",
               "evidence": [
                 {
                   "ref": "Isa.40.20",
@@ -132,11 +134,12 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "poor",
+      "summary": "From the Aramaic word for a poor man, which was most likely borrowed from Akkadian.",
       "senses": [
         {
           "id": "syriac-poor",
           "gloss": "poor",
-          "definition": "Lacking resources, also used of those described as poor in spirit.",
+          "definition": "Having little or nothing to live on; also of the poor in spirit, to whom the kingdom belongs.",
           "evidence": [
             {
               "ref": "Mat.5.3",
@@ -181,7 +184,7 @@
             {
               "id": "syriac-become-poor",
               "gloss": "become poor",
-              "definition": "Come into a state of poverty. Paul says that the Messiah, though rich, became poor for the Corinthians’ sake.",
+              "definition": "To come down to having nothing, as the Messiah, who was rich, did for the sake of others.",
               "evidence": [
                 {
                   "ref": "2Co.8.9",
@@ -208,7 +211,7 @@
         {
           "id": "syriac-poverty",
           "gloss": "poverty",
-          "definition": "A condition of having little. The Macedonians gave generously out of deep poverty, and Paul speaks of the poverty through which the Messiah enriched others.",
+          "definition": "The state of having little: the poverty out of which the Macedonians gave freely, and the poverty of the Messiah by which others are made rich.",
           "evidence": [
             {
               "ref": "2Co.8.2",
@@ -397,5 +400,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Weighed and not claimed: “see to” (Akkadian sakānu in the Amarna letters, Ugaritic and Phoenician skn “governor”) covers the hiphil, the steward (Isa 22:15) and the nurse (1Ki 1:2, 4), but not danger or poverty. Missing words to add: סֹכֵן Isa 22:15; סֹכֶנֶת 1Ki 1:2, 4; the qal “be of use” Job 15:3; 22:2; 34:9; 35:3; and the hiphil at Job 22:21 and Psa 139:3. The poor words overlap with entry mskn (מסכנ) and might move there. מִסְכְּנוֹת also at 1Ki 9:19 and 2Ch 32:28 (stores for grain, wine and oil)."
 }

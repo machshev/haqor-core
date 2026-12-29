@@ -3,15 +3,16 @@
   "root": "סממ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "aromatic ingredient",
-  "summary": "A fragrant substance used in making the incense burned before Yahweh.",
+  "updated": "2026-12-29",
+  "gloss": "drug, strong-working stuff: fragrant spice for incense; poison",
+  "summary": "A stuff prepared for its strong effect, whether for good or harm. Jewish Aramaic sammā is drug, medicine and poison alike, and in Mandaic the plural is healing herbs. In Hebrew the word is always plural and always for the incense: stacte, onycha and galbanum are סַמִּים, to be mixed in equal parts with frankincense (Exo 30:34). The Peshitta has the other side of it, the poison of death that will not harm those who drink it (Mrk 16:18).",
   "words": [
     {
       "word_id": 0,
       "lemma": "סַם",
       "pos": "noun",
-      "gloss": "aromatic ingredient",
+      "gloss": "fragrant spices (for incense)",
+      "summary": "Only in the plural, of the stuffs mixed for the holy incense. That the spice and the drug are one word is read from the kindred languages.",
       "bdb": [
         "o.bu.ab"
       ],
@@ -19,8 +20,8 @@
       "senses": [
         {
           "id": "aromatic-ingredient",
-          "gloss": "aromatic ingredient",
-          "definition": "A fragrant substance used in making the incense burned before Yahweh.",
+          "gloss": "fragrant spices",
+          "definition": "The fragrant stuffs from which the incense was made that was burned before Yahweh morning and evening.",
           "evidence": [
             {
               "ref": "Exo.25.6",
@@ -53,11 +54,12 @@
       "sedra_root": 1282,
       "pos": "noun",
       "gloss": "poison",
+      "summary": "The drug on its harmful side. In Mark it is “the poison of death”.",
       "senses": [
         {
           "id": "syriac-poison",
           "gloss": "poison",
-          "definition": "A substance capable of causing harm when swallowed. Jesus speaks of people drinking it without injury.",
+          "definition": "A drug that kills when it is drunk. Jesus says that it will not harm those who believe.",
           "evidence": [
             {
               "ref": "Mrk.16.18",
@@ -164,5 +166,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The tie between spice and drug rests on Jewish Aramaic and Mandaic sammā. Akkadian šammu “plant, herb; drug” would give “herb” as the oldest meaning, but its š does not match, so it was not used in the text."
 }

@@ -3,15 +3,16 @@
   "root": "סלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "be valued",
-  "summary": "To be assessed in terms of worth. The sons of Zion once valued against fine gold are now reckoned as earthenware.",
+  "updated": "2026-12-29",
+  "gloss": "throw aside: reject, rejection, despised; (tie not shown) be valued, weighed against",
+  "summary": "In Aramaic the root is to throw a thing aside as no good. So the Peshitta has it for the stone the builders rejected (Mat 21:42), for the rejection of Israel as against their being taken back (Rom 11:15), and for the despised whom God chose (1Co 1:28).\n\nThe one Hebrew use is almost the opposite. The sons of Zion are precious, set in worth against fine gold (Lam 4:2). The sister root סלה has the same two sides, to be valued and to cast aside. How they go together is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "סָלָא",
       "pos": "verb",
-      "gloss": "be valued",
+      "gloss": "be valued, be weighed against",
+      "summary": "Once, of worth measured against fine gold; the sister סָלָה is used so of wisdom (Job 28:16, 19). Its tie to throwing aside is not shown.",
       "cognate_ids": [
         "ar-salaa"
       ],
@@ -21,12 +22,12 @@
       "stems": [
         {
           "stem": "pual",
-          "gloss": "be valued",
+          "gloss": "be valued, be weighed against",
           "senses": [
             {
               "id": "valued-against-gold",
-              "gloss": "be valued",
-              "definition": "To be assessed in terms of worth. The sons of Zion once valued against fine gold are now reckoned as earthenware.",
+              "gloss": "be valued, be worth",
+              "definition": "To have one’s worth set against something precious. The sons of Zion were worth their weight in fine gold, and are now counted as clay pots.",
               "evidence": [
                 {
                   "ref": "Lam.4.2",
@@ -43,16 +44,16 @@
       "lemma": "סלָא",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "reject",
+      "gloss": "reject, throw aside",
       "stems": [
         {
           "stem": "aphel",
-          "gloss": "reject",
+          "gloss": "reject, throw aside",
           "senses": [
             {
               "id": "syriac-reject",
               "gloss": "reject",
-              "definition": "To discard something judged unsuitable, as builders reject a stone.",
+              "definition": "To throw aside as unfit, as the builders did with a stone that was then made the head of the corner.",
               "evidence": [
                 {
                   "ref": "Mat.21.42",
@@ -78,7 +79,7 @@
         {
           "id": "syriac-rejection",
           "gloss": "rejection",
-          "definition": "The setting aside of people, contrasted with their subsequent restoration.",
+          "definition": "The throwing aside of a people, as against their being taken back.",
           "evidence": [
             {
               "ref": "Rom.11.15",
@@ -97,12 +98,12 @@
       "lemma": "מַסליָא",
       "lang": "syc",
       "pos": "adjective",
-      "gloss": "despised",
+      "gloss": "despised, rejected",
       "senses": [
         {
           "id": "despised",
           "gloss": "despised",
-          "definition": "Held in low esteem. Paul includes the despised among those whom God chose.",
+          "definition": "Thought to be worth nothing, and so passed over. God chose such people.",
           "evidence": [
             {
               "ref": "1Co.1.28",
@@ -162,5 +163,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Throw aside” rests on Jewish Aramaic səlē and Mandaic SLA, and in the sister entry slh on Akkadian salû “despised”. For “be valued” only Arabic salaʾa “pay promptly” comes near, and it is only possible. A bridge through casting a thing into the scales was considered; nothing supports it."
 }

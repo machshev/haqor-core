@@ -3,15 +3,15 @@
   "root": "סבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "intend, plan",
-  "summary": "To conceive a purpose. The horn intends to change times and law.",
+  "updated": "2026-12-29",
+  "gloss": "look out for: suppose, intend, hope; good news; (tie unclear) endure, food",
+  "summary": "To look out for a thing, first with the eyes and then with the mind. Jewish Aramaic səḇar has the whole range, “look out for, hope; plan, intend; think”, and Hebrew has the same root as שָׂבַר, of Nehemiah looking closely at the walls (Neh 2:13). In Daniel it is to have a thing in view and mean to do it: the horn intends to change times and law (Dan 7:25). In the Peshitta it is to suppose, to expect, and to look to someone in hope (Mat 12:21), with the noun for hope.\n\nThe good news and the one who brings it may be named from the hope they give, but no verse says so. The words for enduring, for endurance and for food are harder. They share a thought of being kept up, and enduring may be a waiting in hope, but that is only an inference.",
   "words": [
     {
       "word_id": 0,
       "lemma": "סְבַר",
       "pos": "verb",
-      "gloss": "intend, plan",
+      "gloss": "intend, have in view",
       "lang": "arc",
       "bdb": [
         "xo.ac.aa"
@@ -24,7 +24,7 @@
             {
               "id": "intend-plan",
               "gloss": "intend, plan",
-              "definition": "To conceive a purpose. The horn intends to change times and law.",
+              "definition": "To have a thing in view and mean to do it: the horn has it in mind to change the times and the law.",
               "evidence": [
                 {
                   "ref": "Dan.7.25",
@@ -45,7 +45,7 @@
       "lang": "syc",
       "pos": "verb",
       "sedra_root": 1230,
-      "gloss": "suppose, hope",
+      "gloss": "suppose, expect, hope",
       "stems": [
         {
           "stem": "aphel",
@@ -54,7 +54,7 @@
             {
               "id": "syriac-suppose",
               "gloss": "suppose",
-              "definition": "To assume something is so.",
+              "definition": "To think that a thing is so, often wrongly: “do not suppose …”.",
               "evidence": [
                 {
                   "ref": "Mat.3.9",
@@ -75,7 +75,7 @@
             {
               "id": "syriac-suppose-expect",
               "gloss": "suppose, expect",
-              "definition": "To form an opinion or expect a particular outcome.",
+              "definition": "To think or look for a thing to be so or to come: to suppose that many words will be heard, to expect more pay, or to be met by a master at an hour not looked for.",
               "evidence": [
                 {
                   "ref": "Mat.6.7",
@@ -112,7 +112,7 @@
             {
               "id": "syriac-hope",
               "gloss": "hope",
-              "definition": "To look to someone in expectation.",
+              "definition": "To look to someone for good that is still to come: the nations will hope in his name.",
               "evidence": [
                 {
                   "ref": "Mat.12.21",
@@ -138,7 +138,8 @@
       "lang": "syc",
       "pos": "verb",
       "sedra_root": 1231,
-      "gloss": "endure, receive good news",
+      "gloss": "endure; receive good news",
+      "summary": "Two uses that do not plainly belong together: to bear up under a thing, and to be told good news. How either goes with looking out for something is not shown.",
       "stems": [
         {
           "stem": "paiel",
@@ -147,7 +148,7 @@
             {
               "id": "syriac-endure",
               "gloss": "endure",
-              "definition": "To bear with another or persist despite adversity.",
+              "definition": "To bear up under something and not give way: under persecution until the end, or with people who are slow to believe.",
               "evidence": [
                 {
                   "ref": "Mat.10.22",
@@ -224,6 +225,7 @@
       "pos": "noun",
       "sedra_root": 1231,
       "gloss": "food",
+      "summary": "Food, as what keeps a person going. It goes with the verb “endure, bear up”; its tie to hoping is not shown.",
       "senses": [
         {
           "id": "syriac-food",
@@ -261,7 +263,7 @@
         {
           "id": "syriac-expectation-of-good",
           "gloss": "hope",
-          "definition": "The expectation of good. The angels proclaim good hope, and Jesus tells lenders not to cut off another person's hope.",
+          "definition": "The looking for good to come. The angels proclaim good hope to men, and Jesus tells lenders not to cut off anyone’s hope.",
           "evidence": [
             {
               "ref": "Luk.2.14",
@@ -310,7 +312,7 @@
       "lang": "syc",
       "pos": "noun",
       "sedra_root": 1231,
-      "gloss": "evangelist",
+      "gloss": "evangelist, bringer of good news",
       "senses": [
         {
           "id": "syriac-evangelist",
@@ -427,5 +429,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Look out for” rests on Jewish Aramaic səḇar and on the Hebrew sister cbr (שׂבר), whose entry stands on “keep the eyes on”. Mandaic “learn, believe” fits the later steps. Arabic sabara “probe” has s where sh is expected and is only possible. The paiel ܣܝܒܪ “bear, sustain, feed”, with its nouns, may be a separate formation or root; to check in a Syriac dictionary."
 }
