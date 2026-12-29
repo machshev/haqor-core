@@ -2,7 +2,7 @@
   "id": "mnn",
   "root": "מננ",
   "status": "draft",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "gloss": "share, portion",
   "summary": "A noun “share, portion”, read in one verse only: the last word of Psalm 68:24, where the dogs’ tongues have their share of the enemies. Scripture has no verb of this root: the root מננ is reconstructed from that one word, which keeps its doubled נ (מִנֵּהוּ). The reading is uncertain, since the same letters can be the preposition מִן with a suffix, “from it”.",
   "words": [
@@ -11,6 +11,7 @@
       "lemma": "מֵן",
       "pos": "noun",
       "gloss": "share, portion",
+      "summary": "If it is a noun, it may be a short form from the root of counting out (מָנָה, with מְנָת “portion”); if not, it is only the preposition, “from it”. The one verse does not decide.",
       "gender": "m",
       "senses": [
         {
@@ -67,7 +68,7 @@
       ]
     }
   ],
-  "note": "OSHB parses מִנֵּהוּ as a noun with a possessive suffix. Reading the preposition מִן with a suffix gives “from him” or “from it.” The musical term in men-strings and the common preposition in min have other keys. Broad spelling matches in the brief overcount this rare noun.\n\nRoot (2026-11-21): Filed under the geminate root מננ: מִנֵּהוּ (Psa 68:24) keeps the doubled נ. If the word is read as the preposition 'from it', it belongs in mn.json (מנ), where מֵן 'strings' already sits.\n\nReview 2026-12-01: `db lexicon-support` counts 1,404 uses for this word. That is an artifact: m.co.ab shares Strong's 4480 with the preposition (m.cl.aa), and the lexical index keys by the number alone, so every מִן token is counted. OSHB marks only Psa 68:24 as 4480 b (the noun); the true count is 1. mn.json leaves m.co.ab unnamed for the same reason. The key is therefore dropped from the word.",
+  "note": "OSHB parses מִנֵּהוּ as a noun with a possessive suffix. Reading the preposition מִן with a suffix gives “from him” or “from it.” The musical term in men-strings and the common preposition in min have other keys. Broad spelling matches in the brief overcount this rare noun.\n\nRoot (2026-11-21): Filed under the geminate root מננ: מִנֵּהוּ (Psa 68:24) keeps the doubled נ. If the word is read as the preposition 'from it', it belongs in mn.json (מנ), where מֵן 'strings' already sits.\n\nReview 2026-12-01: `db lexicon-support` counts 1,404 uses for this word. That is an artifact: m.co.ab shares Strong's 4480 with the preposition (m.cl.aa), and the lexical index keys by the number alone, so every מִן token is counted. OSHB marks only Psa 68:24 as 4480 b (the noun); the true count is 1. mn.json leaves m.co.ab unnamed for the same reason. The key is therefore dropped from the word.\n\nRoot idea (2026-12-29): No idea of its own is claimed. If the word is a noun it goes best with mnh (מנה, “count out”), where Ugaritic mnt and Mandaic mnata belong.",
   "created": "2026-11-19",
   "doctrine": []
 }

@@ -3,12 +3,12 @@
   "root": "מלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "speech"
   ],
-  "gloss": "speak, word, signal with the feet",
-  "summary": "Psalm 19 says that the heavens’ words reach the end of the world. Job repeatedly asks his hearers to attend to his words. In the description of secret gestures, מָלַל refers to a movement of the feet.",
+  "gloss": "speak, utter; word, matter; (apart) wither, be cut off; ear of grain; sign with the feet",
+  "summary": "Two ideas stand here in the same letters. The first is speaking. Aramaic is where the verb is at home: Daniel speaks to the king from the lions’ pit (Dan 6:22), and the Peshitta uses it throughout. Hebrew keeps it mostly for poetry and for Sarah’s wonder, “who would have said to Abraham?” (Gen 21:7). מִלָּה is what is spoken, a word on the tongue (Psa 139:4), and in Aramaic also the matter spoken of (Dan 2:5), as Hebrew דָּבָר is both.\n\nThe second is a group of rare words: grass that withers (Psa 37:2), arrows cut off or blunted (Psa 58:8), ears of grain (Deu 23:26) and a sign made with the feet (Pro 6:13). One verse joins the grain to the withering: the high are cut off, or wither, “like the head of an ear of grain” (Job 24:24). Rubbing or crushing would suit the ears, which are rubbed out in the hand, and the feet; but that is a reading of the words, and no verse says it. Nothing joins this group to speaking.",
   "words": [
     {
       "word_id": 0,
@@ -22,7 +22,7 @@
         {
           "id": "word-utterance",
           "gloss": "word, utterance",
-          "definition": "A word may still be on the tongue, or it may already have reached a hearer.",
+          "definition": "What is spoken, a word or a speech: a word may still be on the tongue, or it may already have reached its hearer.",
           "evidence": [
             {
               "ref": "Psa.19.5",
@@ -62,7 +62,7 @@
             {
               "id": "say-recount",
               "gloss": "say, recount",
-              "definition": "Sarah asks who would have told Abraham that she would nurse children.",
+              "definition": "To put into words, tell out: Sarah asks who would have said to Abraham that she would nurse children, and the psalm asks who can tell the mighty deeds of Yahweh.",
               "evidence": [
                 {
                   "ref": "Gen.21.7",
@@ -98,7 +98,7 @@
             {
               "id": "speak",
               "gloss": "speak",
-              "definition": "Daniel speaks to the king from the lions’ pit.",
+              "definition": "To speak, address someone: Daniel to the king from the lions’ pit, and the mouth in the vision that speaks great things.",
               "evidence": [
                 {
                   "ref": "Dan.6.22",
@@ -131,7 +131,7 @@
         {
           "id": "word-matter",
           "gloss": "word, matter",
-          "definition": "The king demands an answer concerning the matter he has made known to the wise men.",
+          "definition": "What is spoken, and the matter it speaks of: the king’s word, and the thing he asks of the wise men.",
           "evidence": [
             {
               "ref": "Dan.2.5",
@@ -157,7 +157,8 @@
       "word_id": 4,
       "lemma": "מָלַל",
       "pos": "verb",
-      "gloss": "crush, wither",
+      "gloss": "wither; be cut off or blunted",
+      "summary": "Of grass and flowers that fade and are gone (Psa 37:2; Job 14:2), and once of arrows (Psa 58:8). Job 24:24 has it of the heads of grain, where it may be “cut off” or “wither”. No cognate has been found for it, and it has nothing to do with speaking.",
       "bdb": [
         "m.ci.aa",
         "m.ch.aa"
@@ -187,7 +188,7 @@
             {
               "id": "wither",
               "gloss": "wither",
-              "definition": "The wicked wither quickly like grass and fade like green vegetation.",
+              "definition": "To wither, as grass and green plants do when their short season is over. It is said of the wicked, who will soon be gone.",
               "evidence": [
                 {
                   "ref": "Psa.37.2",
@@ -204,6 +205,7 @@
       "lemma": "מְלִילָה",
       "pos": "noun",
       "gloss": "ear of grain",
+      "summary": "The head of grain that is plucked by hand. It may be named from being rubbed out or from being cut off (compare Job 24:24); neither is shown.",
       "bdb": [
         "m.cg.ab"
       ],
@@ -212,7 +214,7 @@
         {
           "id": "ear-of-grain",
           "gloss": "ear of grain",
-          "definition": "A head of standing grain that a traveler may pluck by hand in a neighbor’s field.",
+          "definition": "A head of standing grain, which may be plucked by hand in a neighbour’s field, though no sickle may be used.",
           "evidence": [
             {
               "ref": "Deu.23.26",
@@ -230,6 +232,7 @@
       "lemma": "מָלַל",
       "pos": "verb",
       "gloss": "signal with the feet",
+      "summary": "Once, beside a wink of the eye and a pointing finger (Pro 6:13). The movement may be a rubbing or shuffling of the feet. It is some sign other than words, so it is kept apart from “speak”.",
       "bdb": [
         "m.cg.aa"
       ],
@@ -241,7 +244,7 @@
             {
               "id": "signal-with-the-feet",
               "gloss": "signal with the feet",
-              "definition": "To communicate by moving or rubbing the feet. The gesture belongs to the same sequence as winking and pointing with the fingers.",
+              "definition": "To make a sign by moving or rubbing the feet, where words are not used. The gesture goes with winking and pointing with the fingers.",
               "evidence": [
                 {
                   "ref": "Pro.6.13",
@@ -539,11 +542,12 @@
       "root": "מל",
       "pos": "adjective",
       "gloss": "rational",
+      "summary": "Made from the verb “speak”: what goes by word and reason.",
       "senses": [
         {
           "id": "syriac-rational",
           "gloss": "rational",
-          "definition": "Involving the exercise of reason. Paul applies the adjective to the service rendered by those who present their bodies to God.",
+          "definition": "Of the mind and reason. Paul applies it to the service of those who present their bodies to God.",
           "evidence": [
             {
               "ref": "Rom.12.1",
@@ -661,5 +665,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The similarly spelled verbs for rubbing, withering and circumcising have distinct uses. The brief lists the same withering forms under m.ci.aa and m.ch.aa. The hithpael form at Psalm 58:8 has arrows as its immediate context.\n\nCognates (2026-12-03): Jewish Aramaic מְלַל “speak” (Jastrow; Targum throughout) is named on the speaking words, and Targumic מְלִילָא renders מְלִילֹת “ears of grain” in Deut 23:26. Akkadian millû “word” is only Neo-Assyrian and may be borrowed from Aramaic, so it is possible. No cognate outside Hebrew yet for “wither, be cut off” or “signal with the feet”: Jastrow’s מָלַל “rub ears, crush” is Mishnaic Hebrew, and Lane’s root مل (bake in hot ashes; be weary of) shares neither."
+  "note": "The similarly spelled verbs for rubbing, withering and circumcising have distinct uses. The brief lists the same withering forms under m.ci.aa and m.ch.aa. The hithpael form at Psalm 58:8 has arrows as its immediate context.\n\nCognates (2026-12-03): Jewish Aramaic מְלַל “speak” (Jastrow; Targum throughout) is named on the speaking words, and Targumic מְלִילָא renders מְלִילֹת “ears of grain” in Deut 23:26. Akkadian millû “word” is only Neo-Assyrian and may be borrowed from Aramaic, so it is possible. No cognate outside Hebrew yet for “wither, be cut off” or “signal with the feet”: Jastrow’s מָלַל “rub ears, crush” is Mishnaic Hebrew, and Lane’s root مل (bake in hot ashes; be weary of) shares neither.\n\nRoot idea (2026-12-29): “Speak” rests on Aramaic; Akkadian millû is late and possible only, so no older witness is claimed. In the second group the one inner link is Job 24:24 (וּכְרֹאשׁ שִׁבֹּלֶת יִמָּלוּ). “Rub, crush” has only Mishnaic Hebrew behind it (see the note above) and is called a reading. The sister root is מול “circumcise” (mwl); whether the withering forms belong there is open."
 }

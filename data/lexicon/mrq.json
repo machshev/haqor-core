@@ -3,15 +3,15 @@
   "root": "מרק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "be scoured, broth, cosmetics, beauty treatment, cleansing",
-  "summary": "A bronze vessel is scoured and rinsed after meat has been boiled in it. In Esther, תַּמְרוּק denotes the cosmetics supplied to the women and מָרוּק their course of treatment. Another noun of this spelling, מָרָק, denotes the broth that Gideon brings with the meat. Proverbs applies the language of cleansing to correction.",
+  "updated": "2026-12-29",
+  "gloss": "rub clean: scour, polish; cleansing, beauty treatment, cosmetics; (tie not shown) broth",
+  "summary": "The idea is rubbing, until a thing is clean and smooth. Akkadian marāqu is “crush fine” and then “rub smooth, cleanse”; Jewish Aramaic and Syriac have the verb for scouring and polishing. A bronze pot is scoured and rinsed after the offering has been boiled in it (Lev 6:21), spears are polished for battle (Jer 46:4), and the bronze vessels of the house are burnished (2Ch 4:16).\n\nThe same rubbing is done to the body. In Esther מָרוּק is the women’s year of treatment, with oil of myrrh and with perfumes, and תַּמְרוּק what is used for it (Est 2:3, 12). Proverbs has תַּמְרוּק for a scouring within: blows that wound scour away evil (Pro 20:30).\n\nמָרָק, the broth that Gideon pours out (Jdg 6:19–20), is a word shared with Arabic and Ge’ez. How it goes with rubbing is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מָרַק",
       "pos": "verb",
-      "gloss": "be scoured",
+      "gloss": "be scoured, rubbed clean",
       "bdb": [
         "m.do.aa"
       ],
@@ -23,7 +23,7 @@
             {
               "id": "be-scoured",
               "gloss": "be scoured",
-              "definition": "To be rubbed clean. A bronze vessel in which the offering was boiled is scoured and rinsed with water.",
+              "definition": "To be rubbed hard until clean, as a bronze vessel is before it is rinsed with water.",
               "evidence": [
                 {
                   "ref": "Lev.6.21",
@@ -48,12 +48,13 @@
       "lemma": "מָרָק",
       "pos": "noun",
       "gloss": "broth",
+      "summary": "The liquid that meat has been boiled in. Arabic and Ge’ez have the same word with the same sense; its tie to scouring is not shown.",
       "gender": "m",
       "senses": [
         {
           "id": "broth",
           "gloss": "broth",
-          "definition": "The liquid from cooking meat. Gideon brings the meat in a basket and the broth in a pot, then pours out the broth.",
+          "definition": "The liquid in which meat has been boiled. Gideon carries it in a pot and pours it out on the rock.",
           "evidence": [
             {
               "ref": "Jdg.6.19",
@@ -79,6 +80,7 @@
       "lemma": "תַּמְרוּק",
       "pos": "noun",
       "gloss": "cosmetics, cleansing",
+      "summary": "The rubbing clean, and what it is done with: in Esther the cosmetics, in Proverbs the cleansing itself.",
       "bdb": [
         "m.do.ac"
       ],
@@ -86,7 +88,7 @@
         {
           "id": "cosmetics",
           "gloss": "cosmetics",
-          "definition": "Preparations supplied to the women before their audience with the king. Hegai provides them for Esther along with her food allowance.",
+          "definition": "The oils and perfumes used on the body, given to the women before they go in to the king.",
           "evidence": [
             {
               "ref": "Est.2.9",
@@ -109,7 +111,7 @@
         {
           "id": "cleansing",
           "gloss": "cleansing",
-          "definition": "The removal of evil through correction. The proverb pictures blows reaching deep within a person.",
+          "definition": "A scouring away: blows that wound are said to scour out evil, and to reach the innermost parts of a man.",
           "evidence": [
             {
               "ref": "Pro.20.30",
@@ -133,6 +135,7 @@
       "lemma": "מָרוּק",
       "pos": "noun",
       "gloss": "beauty treatment",
+      "summary": "The rubbing of the body with oil and perfumes, as a set course of treatment.",
       "bdb": [
         "m.do.ab"
       ],
@@ -140,7 +143,7 @@
         {
           "id": "beauty-treatment",
           "gloss": "beauty treatment",
-          "definition": "The course of bodily preparation required of each woman. The days of her treatment comprise six months with myrrh oil and six with perfumes and cosmetics.",
+          "definition": "The course of rubbing and anointing that each woman goes through: six months with oil of myrrh and six with perfumes and cosmetics.",
           "evidence": [
             {
               "ref": "Est.2.12",
@@ -299,5 +302,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Akkadian’s commonest sense is crushing fine, so rubbing hard may be the older picture. The active qal (Jer 46:4; 2Ch 4:16 passive participle) has no sense in the entry. The exact force of Pro 20:30 is difficult. A broth as what is rubbed or boiled down is a guess and is left out of the text."
 }

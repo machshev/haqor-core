@@ -211,17 +211,17 @@
   ],
   "created": "2026-11-19",
   "doctrine": [],
-  "gloss": "count, assign, apportion",
+  "gloss": "count out: number; allot, appoint; share, portion; mina",
   "id": "mnh",
-  "note": "The place names Timnath-serah and Timnath-heres occur in parallel accounts with the last consonants of the second element reversed. The rare word מָנוֹן in Proverbs 29:21 has an uncertain sense and no secure connection with counting or allotment.",
+  "note": "The place names Timnath-serah and Timnath-heres occur in parallel accounts with the last consonants of the second element reversed. The rare word מָנוֹן in Proverbs 29:21 has an uncertain sense and no secure connection with counting or allotment.\n\nRoot idea (2026-12-29): Count → count out → allot is shown by the nouns of portion and by the Phoenician verb; Arabic maniyya “fate” and Sabaic mnyt “fate” (marked doubtful) show the allotting. Isa 65:11–12 plays on מְנִי, “Destiny”, and וּמָנִיתִי; the god’s name is not in the entry. מָנוֹן stays unexplained.",
   "root": "מנה",
   "status": "draft",
-  "summary": "A count establishes how many there are. To assign is to designate a task, a provision or a share. Psalm 11 speaks of the share in a cup of judgment, while Psalm 16 names Yahweh as the speaker’s portion.",
+  "summary": "The idea is counting out, one by one. Akkadian manû is “count”, and the Phoenician verb is to count out money in payment. Abram’s offspring are like the dust of the earth, which no one can count (Gen 13:16), and David sends to count Israel (2Sa 24:1).\n\nWhat is counted out to someone is his share: Elkanah gives his wives their portions of the sacrifice (1Sa 1:4), the priests and Levites have the portion owed them (2Ch 31:4), and the speaker of Psalm 16 calls Yahweh himself the portion of his inheritance and his cup (Psa 16:5). So the verb is also to allot or appoint: the king allots the youths their daily food (Dan 1:5), and Yahweh appoints the fish, the plant, the worm and the wind (Jon 2:1; 4:6). Isaiah has the verb for doom allotted, “I will appoint you for the sword” (Isa 65:12).\n\nThe mina, מָנֶה, is a counted weight of silver, and Daniel reads the word on the wall by the verb: God has numbered the days of the kingdom (Dan 5:26). מֹנֶה is a time that is counted, “ten times” (Gen 31:7). The word מָנוֹן (Pro 29:21), for what an indulged servant becomes, is not explained by counting.",
   "tags": [
     "counting",
     "allotment"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
@@ -233,7 +233,7 @@
         "syc-mna",
         "mand-mna"
       ],
-      "gloss": "count, assign",
+      "gloss": "count out: number; allot, appoint",
       "lemma": "מָנָה",
       "pos": "verb",
       "stems": [
@@ -241,7 +241,7 @@
           "gloss": "count or number",
           "senses": [
             {
-              "definition": "God likens Abram’s descendants to the dust of the earth, beyond anyone’s power to count. Moses asks for wisdom to number the days of life.",
+              "definition": "To count one by one, so as to know how many there are: the dust of the earth, which is past counting; the people; the days of a life.",
               "evidence": [
                 {
                   "ref": "Gen.13.16",
@@ -268,7 +268,7 @@
           "gloss": "be counted, be counted among",
           "senses": [
             {
-              "definition": "Isaiah’s servant is counted among transgressors, words that Jesus applies to himself.",
+              "definition": "To be counted in with others and take their lot. Isaiah’s servant is counted among transgressors, words that Jesus applies to himself.",
               "evidence": [
                 {
                   "ref": "Isa.53.12"
@@ -305,10 +305,10 @@
           "stem": "niphal"
         },
         {
-          "gloss": "appoint or assign",
+          "gloss": "allot, appoint",
           "senses": [
             {
-              "definition": "The king allocates daily provisions, while Yahweh appoints a fish, a plant, a worm and a wind in Jonah’s story.",
+              "definition": "To give out to each what is measured for him, and so to appoint: the king allots daily food, and Yahweh appoints a fish, a plant, a worm and a wind in Jonah’s story.",
               "evidence": [
                 {
                   "ref": "Dan.1.5",
@@ -322,7 +322,7 @@
                   "to": "Jon.4.8"
                 }
               ],
-              "gloss": "appoint or assign",
+              "gloss": "allot, appoint",
               "id": "assign",
               "cognate_ids": [
                 "ar-maniyya"
@@ -335,7 +335,7 @@
           "gloss": "be appointed",
           "senses": [
             {
-              "definition": "Levites are appointed over sanctuary vessels and supplies.",
+              "definition": "To be given a task as one’s charge, as the Levites are set over the vessels and supplies of the sanctuary.",
               "evidence": [
                 {
                   "ref": "1Ch.9.29",
@@ -360,11 +360,12 @@
       ],
       "gender": "f",
       "gloss": "share, portion",
+      "summary": "What is counted out to someone: his share of the meal.",
       "lemma": "מָנָה",
       "pos": "noun",
       "senses": [
         {
-          "definition": "Elkanah distributes portions at the sacrificial meal. Samuel reserves a particular portion for Saul.",
+          "definition": "The share of food given to one person at a meal, above all at a sacrifice. Samuel keeps one back for Saul.",
           "evidence": [
             {
               "ref": "1Sa.1.4",
@@ -395,11 +396,12 @@
       ],
       "gender": "f",
       "gloss": "allotted portion",
+      "summary": "The share counted out to someone, whether food owed to him or the lot that falls to him.",
       "lemma": "מְנָת",
       "pos": "noun",
       "senses": [
         {
-          "definition": "The wicked receive a cup of judgment as their share. The speaker of Psalm 16 calls Yahweh the portion of his inheritance and his cup.",
+          "definition": "What is allotted to someone as his lot, for good or ill: the cup of judgement for the wicked, and Yahweh himself for the speaker of Psalm 16.",
           "evidence": [
             {
               "ref": "Psa.11.6",
@@ -419,7 +421,7 @@
           ]
         },
         {
-          "definition": "Judah is instructed to give the portion owed to the priests and Levites. Nehemiah learns that the Levites have gone without theirs.",
+          "definition": "The share of the people’s gifts that is owed to the priests and Levites for their living.",
           "evidence": [
             {
               "ref": "2Ch.31.4",
@@ -452,11 +454,12 @@
       ],
       "gender": "m",
       "gloss": "mina, a unit of weight",
+      "summary": "A counted weight of silver, reckoned in shekels. As a trade word it may have passed from one language to another.",
       "lemma": "מָנֶה",
       "pos": "noun",
       "senses": [
         {
-          "definition": "The mina measures silver contributed for the temple. Ezekiel sets out the shekel reckoning for a mina.",
+          "definition": "A weight for silver, reckoned as a set number of shekels. It measures the silver given for the temple.",
           "evidence": [
             {
               "ref": "Ezr.2.69",
@@ -482,7 +485,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "Jacob tells Laban and his daughters that Laban changed his wages ten times.",
+          "definition": "One of a number of times, counted: Jacob says that Laban changed his wages ten times.",
           "evidence": [
             {
               "ref": "Gen.31.7",
@@ -519,7 +522,7 @@
           "gloss": "number",
           "senses": [
             {
-              "definition": "Daniel interprets the writing on the wall by saying God has numbered the days of Belshazzar’s kingdom.",
+              "definition": "To count, and so to set an end: Daniel reads the writing as saying that God has numbered the days of Belshazzar’s kingdom.",
               "evidence": [
                 {
                   "ref": "Dan.5.26",
@@ -542,7 +545,7 @@
           "gloss": "appoint",
           "senses": [
             {
-              "definition": "Officials have been appointed over Babylon, and Ezra receives authority to appoint judges.",
+              "definition": "To give someone a charge, set him over it: officials over the province of Babylon, and the judges Ezra is told to appoint.",
               "evidence": [
                 {
                   "ref": "Dan.3.12",
@@ -575,7 +578,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "The offerings at the dedication include twelve male goats according to the number of the tribes of Israel.",
+          "definition": "The number reached by counting: twelve male goats, by the number of the tribes of Israel.",
           "evidence": [
             {
               "ref": "Ezr.6.17",
@@ -605,6 +608,7 @@
         "uga-mn"
       ],
       "gloss": "Mene, a weight name",
+      "summary": "The weight, read by Daniel through the verb “count”: numbered (Dan 5:26).",
       "lang": "arc",
       "lemma": "מְנֵא",
       "pos": "noun",
@@ -639,7 +643,7 @@
           "gloss": "count",
           "senses": [
             {
-              "definition": "Peter speaks of Judas as one counted among the apostles.",
+              "definition": "To count someone in as one of a number, as Judas was among the apostles.",
               "evidence": [
                 {
                   "ref": "Act.1.17",
@@ -740,7 +744,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "Paul gives thanks to the Father for a share in the inheritance of the holy ones.",
+          "definition": "The part allotted to someone. Paul thanks the Father for a share in the inheritance of the holy ones.",
           "evidence": [
             {
               "ref": "Col.1.12",
