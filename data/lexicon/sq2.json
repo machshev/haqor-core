@@ -3,7 +3,7 @@
   "root": "סקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sackcloth",
   "summary": "Coarse clothing worn as a sign of mourning or repentance.",
   "words": [
@@ -27,7 +27,12 @@
         }
       ],
       "cognate_ids": [
-        "gez-saqq"
+        "gez-saqq",
+        "arc-o01441",
+        "mand-saqa",
+        "akk-saqqu",
+        "cop-c3407",
+        "grc-sakkos"
       ]
     }
   ],
@@ -44,6 +49,80 @@
         {
           "source": "wiktionary",
           "locator": "Geʿez ሠቅ, noun (śäḳḳ)"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01441",
+      "lang": "arc",
+      "form": "סַק",
+      "translit": "saq",
+      "gloss": "sackcloth; sack, bag",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַק (O01441), Targum Amos 8:10, Psalm 35:13 and Joel 1:13"
+        }
+      ]
+    },
+    {
+      "id": "mand-saqa",
+      "lang": "arc",
+      "form": "ࡎࡀࡒࡀ",
+      "translit": "saqa",
+      "gloss": "Mandaic: sack, sackcloth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 314, saqa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-saqqu",
+      "lang": "akk",
+      "form": "saqqu",
+      "translit": "saqqu",
+      "gloss": "sack(cloth)",
+      "relation": "possible",
+      "note": "Recorded only in Neo-Assyrian and Neo-Babylonian. Its s, where š would be expected beside Hebrew שׂ, suggests a word borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000114290, saqqu [sack(cloth)] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000114290.html"
+        }
+      ]
+    },
+    {
+      "id": "cop-c3407",
+      "lang": "egy",
+      "form": "ⲥⲟⲕ",
+      "translit": "sok",
+      "gloss": "sack, sackcloth, bag",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "coptic-lexicon",
+          "locator": "C3407, ⲥⲟⲕ, sense CS3880",
+          "url": "https://coptic-dictionary.org/entry.cgi?tla=C3407"
+        }
+      ]
+    },
+    {
+      "id": "grc-sakkos",
+      "lang": "grc",
+      "form": "σάκκος",
+      "translit": "sakkos",
+      "gloss": "coarse cloth, sackcloth; sack",
+      "relation": "loan",
+      "note": "The Greek has this word in Matthew 11:21, where the Syriac has ܣܩܐ.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "σάκκος, Matthew 11:21 and Genesis 42:25"
         }
       ]
     }

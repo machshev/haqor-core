@@ -3,7 +3,7 @@
   "root": "סלונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "thorn, brier",
   "summary": "A prickly plant that wounds. Ezekiel pictures hostile neighbors as thorns pressing against Israel.",
   "words": [
@@ -34,7 +34,10 @@
         "o.bm.af"
       ],
       "cognate_ids": [
-        "arc-o00960"
+        "arc-o00960",
+        "mand-silua",
+        "syc-salwa",
+        "ar-sulla"
       ]
     }
   ],
@@ -51,6 +54,51 @@
         {
           "source": "jastrow-1903",
           "locator": "סִלְוָא (O00960), Babylonian Talmud Avodah Zarah 28b"
+        }
+      ]
+    },
+    {
+      "id": "mand-silua",
+      "lang": "arc",
+      "form": "ࡎࡉࡋࡅࡀ",
+      "translit": "silua",
+      "gloss": "Mandaic: shaft, pointed arrow, rod; first a thorn",
+      "relation": "possible",
+      "note": "Like the Jewish Aramaic word, it lacks the final n of the Hebrew.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 326, silua (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-salwa",
+      "lang": "syc",
+      "form": "ܣܠܘܐ",
+      "translit": "salwā",
+      "gloss": "thorn",
+      "relation": "possible",
+      "note": "The meaning agrees, but the ending differs from the Hebrew.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 378, ܣܠܘܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sulla",
+      "lang": "ar",
+      "form": "سُلَّاءٌ",
+      "translit": "sullāʾ",
+      "gloss": "prickles of the palm tree",
+      "relation": "possible",
+      "note": "The doubled l agrees with the Hebrew, but the ending differs.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1398, root سلأ, سُلَّأءٌ (n20319)"
         }
       ]
     }

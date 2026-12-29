@@ -3,7 +3,7 @@
   "root": "סס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "cloth-eating grub",
   "summary": "A creature that consumes wool. Its work parallels that of a moth eating a garment.",
   "words": [
@@ -28,6 +28,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-sasu",
+        "mand-sasa",
+        "arc-o01271",
+        "ar-sus"
       ]
     },
     {
@@ -53,7 +59,9 @@
           ],
           "cognate_ids": [
             "akk-sasu",
-            "mand-sasa"
+            "mand-sasa",
+            "arc-o01271",
+            "ar-sus"
           ]
         }
       ]
@@ -87,6 +95,35 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. sasa"
+        }
+      ]
+    },
+    {
+      "id": "arc-o01271",
+      "lang": "arc",
+      "form": "סָסָא",
+      "translit": "sāsā",
+      "gloss": "moth, worm; wood-worm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סָסָא (O01271), Targum Proverbs 25:20 and Jerusalem Talmud Betzah 61c"
+        }
+      ]
+    },
+    {
+      "id": "ar-sus",
+      "lang": "ar",
+      "form": "سُوسٌ",
+      "translit": "sūs",
+      "gloss": "grub that attacks wool, cloth, grain and wood",
+      "relation": "cognate",
+      "note": "Lane also gives the form سَاسٌ, whose vowel is that of the Hebrew.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1466, root سوس, سُوسٌ (n21224)"
         }
       ]
     }

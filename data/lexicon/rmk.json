@@ -3,7 +3,7 @@
   "root": "רמכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "breeding stock, broodmares",
   "summary": "The stock from which the royal couriers’ mounts are bred, in the expression בְּנֵי הָרַמָּכִים. The wording identifies the mounts by descent, but the precise kind of stock is uncertain.",
   "words": [
@@ -29,7 +29,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-ramaka"
+        "ar-ramaka",
+        "arc-t00824"
       ]
     }
   ],
@@ -46,6 +47,36 @@
         {
           "source": "lane",
           "locator": "p. 1158, root رمك, رَمَكَةٌ (n16692)"
+        }
+      ]
+    },
+    {
+      "id": "arc-t00824",
+      "lang": "arc",
+      "form": "רַמָּכָא",
+      "translit": "rammāḵā",
+      "gloss": "a kind of mule that takes no bridle; plural, mules",
+      "relation": "possible",
+      "note": "The Targum uses this word in the same verse, so it may have been taken from the Hebrew. Its use in the Talmud is for the animals themselves.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רַמָּכָא (T00824), Targum Esther 8:10, Jerusalem Talmud Kilayim 31c and Babylonian Talmud Taanit 23a"
+        }
+      ]
+    },
+    {
+      "id": "syc-ramka",
+      "lang": "syc",
+      "form": "ܪܡܟܐ",
+      "translit": "ramkā",
+      "gloss": "herd of swine or camels; troop, crowd",
+      "relation": "possible",
+      "note": "The Syriac names a herd of any animals, not breeding stock. An Arab grammarian traced the Arabic رمك to Persian رمه, herd, so the words may all be borrowed.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 543, ܪܡܟܐ (read from the page image)"
         }
       ]
     }
