@@ -3,7 +3,7 @@
   "root": "זהב",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "gold",
     "wealth",
@@ -29,7 +29,9 @@
       "cognate_ids": [
         "ar-dhahab",
         "syc-dahba",
-        "arc-dahava"
+        "arc-dahava",
+        "sab-dhb",
+        "mand-dahba"
       ],
       "summary": "About 390 times, the commonest of scripture's words for gold (beside the rarer כֶּתֶם, פָּז and חָרוּץ, which are other roots).",
       "senses": [
@@ -469,7 +471,9 @@
       "cognate_ids": [
         "ar-dhahab",
         "syc-dahba",
-        "arc-dahava"
+        "arc-dahava",
+        "sab-dhb",
+        "mand-dahba"
       ],
       "summary": "Twenty-three times in Daniel and Ezra: the Aramaic form of זָהָב, with ד for the older ḏ where Hebrew has ז.",
       "senses": [
@@ -535,6 +539,12 @@
       "root": "דהב",
       "pos": "noun",
       "gloss": "gold",
+      "cognate_ids": [
+        "ar-dhahab",
+        "arc-dahava",
+        "sab-dhb",
+        "mand-dahba"
+      ],
       "senses": [
         {
           "id": "syriac-gold",
@@ -569,6 +579,9 @@
       "pos": "verb",
       "gloss": "gild",
       "summary": "A verb made from דַּהבָֿא, gold.",
+      "cognate_ids": [
+        "ar-dhahab"
+      ],
       "stems": [
         {
           "stem": "aphel",
@@ -663,6 +676,43 @@
           "note": "“gold. Targ. Gen. II, 11 … B. Bath. 166ᵃ ד׳ פריכא broken pieces of gold.”"
         }
       ]
+    },
+    {
+      "id": "sab-dhb",
+      "lang": "sem",
+      "form": "𐩹𐩠𐩨",
+      "translit": "ḏhb",
+      "gloss": "Sabaic: gold; sometimes also of objects made of bronze",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "Statues “of gold” are often dedicated in the inscriptions. A second ḏhb is a kind of incense, perhaps called golden from its colour.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 91, ḎHB I, J559/3–4 and R4184/4 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-dahba",
+      "lang": "arc",
+      "form": "ࡃࡀࡄࡁࡀ",
+      "translit": "dahba, also zahba",
+      "gloss": "Mandaic: gold",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "The form with d is the regular Aramaic one; Mandaic also writes zahba.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 98, dahba, zahba (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -751,5 +801,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key זהב (BDB g.al.aa root heading, g.al.ab the noun); Aramaic דְּהַב under its own root key דהב (xd.ac.ac). No Hebrew or Biblical Aramaic verb of the root occurs; Arabic, Syriac and later Hebrew make one (gild) from the noun, and the Peshitta’s Revelation has the Syriac verb in its passive participle, gilded (Rev 17:4; 18:16; SEDRA lexeme 658, added 2026-12-01). Its lemma stays unpointed, as SEDRA gives no vocalised base form (the aphel participle מַדֿהבָֿנ is the only one in the text); Payne Smith gives the denominative verb with a pael and an aphel. Names: m.bt.ab מֵי זָהָב is names/mezahab (Gen 36:39; 1Ch 1:50). d.bg.ab דִּי זָהָב (Deu 1:1) is a place (TIPNR ddiy-zaahaab@Deu.1.1), with no person to tag, and is left unassigned. Both name keys are counted by spelling on every unpointed זָהָב token (the brief marks them “also d.bg.ab, m.bt.ab”), so their counts are inflated. The sense “golden oil” rests on Zec 4:12 alone; Job 37:22 may be golden light or literal gold from the north, and is left as an example. Not consulted: Old and Imperial Aramaic (CAL); Payne Smith for ܕܗܒܐ beyond SEDRA; Sabaean ḏhb, which Wiktionary glosses “bronze” (SabaWeb, Biella not checked; if confirmed, a `possible` cognate with ḏ). Akkadian and Ugaritic use ḫurāṣu/ḫrṣ (the Hebrew חָרוּץ) for gold and show no ḏhb; the brief's Oracc matches on z-b (ezēbu “leave”, zâbu “melt”) share no sense and are not recorded. Klein compares צהב “gleam, be yellow” (Lev 13:30 צָהֹב): a lead only, not followed; the sounds (ṣ against ḏ) do not match. Open questions: (1) whether Zec 4:12's הַזָּהָב is the oil named by its colour or the gold of the lamp's fittings; (2) the doctrine statements are reasoned conclusions to review.\n\nSyriac added 2026-12-01 for Revelation: דהב “gild (aphel; passive ptc gilded)” (SEDRA lexeme 658, root 419 דהב; Rev 17:4, 18:16)."
+  "note": "Drafted 2026-11-18. Root key זהב (BDB g.al.aa root heading, g.al.ab the noun); Aramaic דְּהַב under its own root key דהב (xd.ac.ac). No Hebrew or Biblical Aramaic verb of the root occurs; Arabic, Syriac and later Hebrew make one (gild) from the noun, and the Peshitta’s Revelation has the Syriac verb in its passive participle, gilded (Rev 17:4; 18:16; SEDRA lexeme 658, added 2026-12-01). Its lemma stays unpointed, as SEDRA gives no vocalised base form (the aphel participle מַדֿהבָֿנ is the only one in the text); Payne Smith gives the denominative verb with a pael and an aphel. Names: m.bt.ab מֵי זָהָב is names/mezahab (Gen 36:39; 1Ch 1:50). d.bg.ab דִּי זָהָב (Deu 1:1) is a place (TIPNR ddiy-zaahaab@Deu.1.1), with no person to tag, and is left unassigned. Both name keys are counted by spelling on every unpointed זָהָב token (the brief marks them “also d.bg.ab, m.bt.ab”), so their counts are inflated. The sense “golden oil” rests on Zec 4:12 alone; Job 37:22 may be golden light or literal gold from the north, and is left as an example. Not consulted: Old and Imperial Aramaic (CAL); Payne Smith for ܕܗܒܐ beyond SEDRA; Sabaean ḏhb, which Wiktionary glosses “bronze” (SabaWeb, Biella not checked; if confirmed, a `possible` cognate with ḏ). Akkadian and Ugaritic use ḫurāṣu/ḫrṣ (the Hebrew חָרוּץ) for gold and show no ḏhb; the brief's Oracc matches on z-b (ezēbu “leave”, zâbu “melt”) share no sense and are not recorded. Klein compares צהב “gleam, be yellow” (Lev 13:30 צָהֹב): a lead only, not followed; the sounds (ṣ against ḏ) do not match. Open questions: (1) whether Zec 4:12's הַזָּהָב is the oil named by its colour or the gold of the lamp's fittings; (2) the doctrine statements are reasoned conclusions to review.\n\nSyriac added 2026-12-01 for Revelation: דהב “gild (aphel; passive ptc gilded)” (SEDRA lexeme 658, root 419 דהב; Rev 17:4, 18:16).\n\nCognates (2026-12-28): Sabaic ḏhb checked in Biella, who gives “gold”, and of bronze objects sometimes; added with Mandaic dahba."
 }

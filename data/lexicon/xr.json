@@ -3,7 +3,7 @@
   "root": "שר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "true, truly",
   "summary": "Someone true can be relied upon in speech and teaching. The adverb affirms a statement as true.",
   "words": [
@@ -13,6 +13,9 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "true",
+      "cognate_ids": [
+        "mand-srara"
+      ],
       "senses": [
         {
           "id": "syriac-true",
@@ -61,6 +64,9 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "confirm",
+      "cognate_ids": [
+        "mand-srr"
+      ],
       "stems": [
         {
           "stem": "aphel",
@@ -107,7 +113,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-u01989"
+            "arc-u01989",
+            "mand-srara"
           ]
         }
       ]
@@ -119,6 +126,9 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "steadfastness",
+      "cognate_ids": [
+        "mand-srara"
+      ],
       "senses": [
         {
           "id": "syriac-steadfastness",
@@ -139,6 +149,10 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "firm, sure",
+      "cognate_ids": [
+        "arc-firm",
+        "mand-srr"
+      ],
       "senses": [
         {
           "id": "syriac-firm",
@@ -170,6 +184,75 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁרִירוּתָא (U01989), Aramaic Targum to Proverbs 8:6"
+        }
+      ]
+    },
+    {
+      "id": "arc-firm",
+      "lang": "arc",
+      "form": "שָׁרִיר",
+      "translit": "šārīr",
+      "gloss": "strong, firm",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שָׁרִיר (U01987), Babylonian Talmud Shabbat 145b"
+        }
+      ]
+    },
+    {
+      "id": "mand-srr",
+      "lang": "arc",
+      "form": "ࡔࡓࡓ",
+      "translit": "šrr",
+      "gloss": "Mandaic: be firm, strong, steady; (causative) confirm, hold firmly",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The causative is used of confirming someone and of confirming a seal, as the Syriac causative is.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 476, ŠRR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-srara",
+      "lang": "arc",
+      "form": "ࡔࡓࡀࡓࡀ",
+      "translit": "šrara",
+      "gloss": "Mandaic: reality, truth, steadfastness, certainty, firmness, strength",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "One noun holds both truth and firmness: “the place of truth”, and “his feet will stand firmly”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 475, šrara (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sarara",
+      "lang": "gez",
+      "form": "ሣረረ",
+      "translit": "śārara",
+      "gloss": "found, lay a foundation",
+      "relation": "possible",
+      "note": "The proper sense would be “make firm”. The better manuscripts mostly write it with ś, which does not answer to Aramaic š, so the link is not sure. It is named on no word, since its meaning is “found”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሣረረ, Job 38:4 and Isaiah 14:32 (TraCES L13f629197d414269a6db7febfb852cfe)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L13f629197d414269a6db7febfb852cfe"
         }
       ]
     }

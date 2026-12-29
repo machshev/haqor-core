@@ -43,6 +43,78 @@
           "locator": "215-3-580-1 (nest)"
         }
       ]
+    },
+    {
+      "id": "arc-qinna",
+      "lang": "arc",
+      "form": "קִנָּא",
+      "translit": "qinnā",
+      "gloss": "nest; swarm; also a place where things stand close together",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קֵן, קִנָּא (S01506), Targum Onkelos Deuteronomy 22:6 and Targum Isaiah 10:14"
+        }
+      ]
+    },
+    {
+      "id": "syc-qenna",
+      "lang": "syc",
+      "form": "ܩܢܐ",
+      "translit": "qennā",
+      "gloss": "nest, brood; also an ant-hill or a bee-hive",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 509, ܩܢ, ܩܢܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-aqen",
+      "lang": "syc",
+      "form": "ܐܩܢ",
+      "translit": "aqqen",
+      "gloss": "build a nest, of birds, ants and bees; breed, of worms",
+      "relation": "cognate",
+      "note": "A verb made from the noun, as the Hebrew piel is.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 509, ܩܢ, Aphel (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qina",
+      "lang": "arc",
+      "form": "ࡒࡉࡍࡀ",
+      "translit": "qina",
+      "gloss": "Mandaic: nest, brood; home, family; also a pile of ritual food",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 410–411, qina 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qnn",
+      "lang": "arc",
+      "form": "ࡒࡍࡍ",
+      "translit": "qnn, qna",
+      "gloss": "Mandaic: make a nest, found a family",
+      "relation": "cognate",
+      "note": "A verb made from the noun qina, “nest”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 414, QNA III, QNN III (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -57,7 +129,7 @@
     "birds",
     "building"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -80,7 +152,10 @@
           "gloss": "bird’s nest",
           "cognate_ids": [
             "akk-qinnu",
-            "arc-qenna"
+            "arc-qenna",
+            "arc-qinna",
+            "syc-qenna",
+            "mand-qina"
           ]
         },
         {
@@ -108,6 +183,11 @@
       "greek": [],
       "lemma": "קָנַן",
       "pos": "verb",
+      "cognate_ids": [
+        "akk-qananu",
+        "syc-aqen",
+        "mand-qnn"
+      ],
       "stems": [
         {
           "gloss": "make a nest",

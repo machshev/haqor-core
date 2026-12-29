@@ -3,7 +3,7 @@
   "root": "תוה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "writing",
     "distress"
@@ -149,6 +149,10 @@
         "xw.ac.aa"
       ],
       "gloss": "be astounded",
+      "cognate_ids": [
+        "arc-tevah",
+        "mand-tihua"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -184,6 +188,10 @@
       "lemma": "תּוַה",
       "pos": "verb",
       "gloss": "be amazed, disturbed",
+      "cognate_ids": [
+        "arc-tevah",
+        "mand-tihua"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -234,7 +242,9 @@
           ],
           "cognate_ids": [
             "mand-tihua",
-            "ar-taha"
+            "ar-taha",
+            "arc-tevah",
+            "arc-tivha"
           ]
         }
       ],
@@ -319,6 +329,35 @@
           "source": "lane",
           "locator": "Book I, p. 323, root توه, n4210",
           "note": "Perplexity is explicit, alongside the concrete sense of losing one’s way."
+        }
+      ]
+    },
+    {
+      "id": "arc-tevah",
+      "lang": "arc",
+      "form": "תְּוַהּ",
+      "translit": "təwah",
+      "gloss": "be perplexed; fear, be anxious; also shudder, be disgusted",
+      "relation": "cognate",
+      "note": "The Targums use it for trembling and dread, as of Isaac in Genesis 27:33. In a later saying “all the people were perplexed” it is close to wonder.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּוַהּ (V00162), Targum Onkelos Genesis 27:33, Targum Jeremiah 36:24 and Tanhuma Emor 10"
+        }
+      ]
+    },
+    {
+      "id": "arc-tivha",
+      "lang": "arc",
+      "form": "תִּוְהָא",
+      "translit": "tiwhā",
+      "gloss": "anxiety, terror; disgust",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תִּוְהָא (V00164), Targum Onkelos Genesis 27:33"
         }
       ]
     }

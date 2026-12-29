@@ -2,7 +2,7 @@
   "id": "cyb",
   "root": "שׂיב",
   "status": "draft",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "age",
     "old-age",
@@ -23,7 +23,11 @@
       ],
       "cognate_ids": [
         "ar-shaba",
-        "akk-shibutu"
+        "akk-shibutu",
+        "akk-shibtu",
+        "gez-sibat",
+        "arc-sevu",
+        "mand-sibuta"
       ],
       "senses": [
         {
@@ -89,7 +93,9 @@
         "xu.ad.aa"
       ],
       "cognate_ids": [
-        "akk-shibu"
+        "akk-shibu",
+        "arc-siv",
+        "mand-saba"
       ],
       "senses": [
         {
@@ -119,7 +125,10 @@
         "u.az.aa"
       ],
       "cognate_ids": [
-        "ar-shaba"
+        "ar-shaba",
+        "akk-shiabu",
+        "uga-syb",
+        "mand-sab"
       ],
       "stems": [
         {
@@ -156,7 +165,11 @@
         "u.az.ab"
       ],
       "cognate_ids": [
-        "ar-shaba"
+        "ar-shaba",
+        "akk-shibutu",
+        "gez-sibat",
+        "arc-sevu",
+        "mand-sibuta"
       ],
       "senses": [
         {
@@ -182,7 +195,10 @@
         "u.ab.ad"
       ],
       "cognate_ids": [
-        "ar-shaba"
+        "ar-shaba",
+        "uga-syb",
+        "arc-siv",
+        "mand-saba"
       ],
       "senses": [
         {
@@ -207,6 +223,11 @@
       "sedra_root": 1226,
       "pos": "adjective",
       "gloss": "old",
+      "cognate_ids": [
+        "akk-shibu",
+        "arc-siv",
+        "mand-saba"
+      ],
       "senses": [
         {
           "id": "syriac-old",
@@ -229,6 +250,12 @@
       "sedra_root": 1226,
       "pos": "noun",
       "gloss": "old age",
+      "cognate_ids": [
+        "akk-shibutu",
+        "gez-sibat",
+        "arc-sevu",
+        "mand-sibuta"
+      ],
       "senses": [
         {
           "id": "syriac-old-age",
@@ -250,6 +277,12 @@
       "root": "סאב",
       "pos": "verb",
       "gloss": "grow old",
+      "cognate_ids": [
+        "ar-shaba",
+        "akk-shiabu",
+        "uga-syb",
+        "mand-sab"
+      ],
       "stems": [
         {
           "stem": "peal",
@@ -311,6 +344,136 @@
         {
           "source": "oracc",
           "locator": "armep/x000018590, šībūtu: old age; status of elder"
+        }
+      ]
+    },
+    {
+      "id": "akk-shiabu",
+      "lang": "akk",
+      "form": "šiābu",
+      "translit": "šiābu",
+      "gloss": "be or become old",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000095650, šiābu [be(come) old] V"
+        }
+      ]
+    },
+    {
+      "id": "akk-shibtu",
+      "lang": "akk",
+      "form": "šībtu",
+      "translit": "šībtu",
+      "gloss": "grey hair, greyness; also old woman",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000075190, šībtu [greyness] N"
+        }
+      ]
+    },
+    {
+      "id": "uga-syb",
+      "lang": "uga",
+      "form": "𐎌𐎊𐎁",
+      "translit": "*šyb",
+      "gloss": "be grey, old",
+      "relation": "cognate",
+      "note": "The asterisk is the source’s: the root is inferred, and this spelling is not itself quoted from a text.",
+      "evidence": [
+        {
+          "source": "fisher-1969",
+          "locator": "p. 194, *šyb (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sibat",
+      "lang": "gez",
+      "form": "ሢበት",
+      "translit": "śibat",
+      "gloss": "grey hair, hoariness; sometimes old age, or the old",
+      "relation": "cognate",
+      "note": "It stands in Leviticus 19:32 and Proverbs 20:29, where the Hebrew has שֵׂיבָה. Its ś is the regular match of Hebrew שׂ.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሢበት, Hosea 7:9, Leviticus 19:32 and Ruth 4:15 (TraCES L86ea32098f7c4c4cb9daf77fe91d14fa)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L86ea32098f7c4c4cb9daf77fe91d14fa"
+        }
+      ]
+    },
+    {
+      "id": "arc-siv",
+      "lang": "arc",
+      "form": "סִיב",
+      "translit": "sīḇ",
+      "gloss": "grey, old; elder, scholar",
+      "relation": "cognate",
+      "note": "The Targum has it of Abraham in Genesis 25:8. Aramaic s is the regular match of Hebrew שׂ.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִיב I (O00523), Targum Genesis 25:8 and Proverbs 20:29"
+        }
+      ]
+    },
+    {
+      "id": "arc-sevu",
+      "lang": "arc",
+      "form": "סֵיבוּ",
+      "translit": "sēḇū",
+      "gloss": "grey head, old age",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סֵיבוּ, סֵיבוּתָא (O00530), Targum Genesis 15:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-sab",
+      "lang": "arc",
+      "form": "ࡎࡀࡁ",
+      "translit": "sab, sib",
+      "gloss": "Mandaic: be or grow old, grey-headed",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 308, SAB I or SIB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-saba",
+      "lang": "arc",
+      "form": "ࡎࡀࡁࡀ",
+      "translit": "saba",
+      "gloss": "Mandaic: old man, greybeard; elder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 308, saba 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sibuta",
+      "lang": "arc",
+      "form": "ࡎࡉࡁࡅࡕࡀ",
+      "translit": "sibuta",
+      "gloss": "Mandaic: old age",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 324, sibuta (read from the page image)"
         }
       ]
     }
