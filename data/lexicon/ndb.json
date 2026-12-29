@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "נדב",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "giving",
     "offering",
@@ -143,6 +143,9 @@
               "ref": "Sng.6.12",
               "note": "מַרְכְּבוֹת עַמִּי־נָדִיב, “the chariots of my noble people”: the same two words as the name עַמִּינָדָב."
             }
+          ],
+          "cognate_ids": [
+            "phn-ndb"
           ]
         },
         {
@@ -150,7 +153,8 @@
           "gloss": "noble-minded, generous; noble things",
           "definition": "Noble in what one plans and does: open-handed and honourable, not by birth but by conduct; the feminine plural נְדִיבוֹת is “noble things”.",
           "cognate_ids": [
-            "ar-nadb"
+            "ar-nadb",
+            "phn-ndb"
           ],
           "kin": [
             "nobility"
@@ -665,7 +669,8 @@
           "stem": "qal",
           "gloss": "move, prompt (of the heart or spirit)",
           "cognate_ids": [
-            "ar-nadaba"
+            "ar-nadaba",
+            "mand-ndb"
           ],
           "senses": [
             {
@@ -952,6 +957,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "phn-ndb"
       ]
     }
   ],
@@ -1018,6 +1026,51 @@
           "source": "jastrow-1903",
           "locator": "s.v. נְדַב ch.",
           "note": "“Pa. נַדֵּב, Ithpa. אִתְנַדֵּב … to donate; to be devoted to. Targ. Is. XIII, 2 מְנַדְּבִין … Targ. Ps. CX, 3. Pes. 50ᵃ … ומִתְנַדְּבֵי Israelites will … offer donations.”"
+        }
+      ]
+    },
+    {
+      "id": "phn-ndb",
+      "lang": "phn",
+      "form": "𐤍𐤃𐤁",
+      "translit": "ndb",
+      "gloss": "be noble, generous (in personal names)",
+      "relation": "cognate",
+      "note": "Found only in names, such as ʾbndb, the Phoenician match of Hebrew Abinadab.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 325, N-D-B, in the names ʾbndb and ʾḥndb (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ndb",
+      "lang": "arc",
+      "form": "ࡍࡃࡁ",
+      "translit": "ndb",
+      "gloss": "Mandaic: urge, rouse (oneself), prompt, incite; flee",
+      "relation": "cognate",
+      "note": "The prompting sense of the Hebrew qal, where the heart moves a person to give.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 290, NDB, “andab”, urge thyself on (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-ndb",
+      "lang": "sem",
+      "form": "𐩬𐩵𐩨",
+      "translit": "ndb",
+      "gloss": "Sabaic: carry out a project zealously (?)",
+      "relation": "possible",
+      "note": "Known from one text and its meaning is uncertain, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 293, NDB, C448/1 (read from the OCR)"
         }
       ]
     }

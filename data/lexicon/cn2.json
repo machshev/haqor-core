@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שׂנא",
   "status": "draft",
-  "updated": "2026-11-13",
+  "updated": "2026-12-28",
   "tags": [
     "hatred",
     "enmity",
@@ -27,7 +27,9 @@
       "cognate_ids": [
         "ar-shania",
         "uga-sna",
-        "arc-sena"
+        "arc-sena",
+        "mand-sna",
+        "mt-xena"
       ],
       "summary": "About 145 uses. The qal’s active participle שֹׂנֵא is often a noun, “one who hates, enemy”, and its passive participle שְׂנוּאָה “the hated (wife)”; the piel is found only as the participle מְשַׂנֵּא, in the same sense as שֹׂנֵא, and the niphal twice, “be hated”.",
       "stems": [
@@ -1076,7 +1078,12 @@
       "cognate_ids": [
         "arc-sena",
         "ar-shania",
-        "sab-sna"
+        "sab-sna",
+        "uga-snu",
+        "qat-sna",
+        "mand-sna",
+        "mt-xena",
+        "akk-shannau"
       ],
       "summary": "Biblical Aramaic, once, as the participle “those who hate you”, beside עָר “adversary”.",
       "stems": [
@@ -1114,7 +1121,9 @@
       "summary": "The Peshitta’s ܣܢܐ (snā), where the Greek has μισέω: the Aramaic form of the root, with s for ś.",
       "cognate_ids": [
         "arc-sena",
-        "ar-shania"
+        "ar-shania",
+        "mand-sna",
+        "mt-xena"
       ],
       "stems": [
         {
@@ -1182,7 +1191,10 @@
       "cognate_ids": [
         "arc-sena",
         "ar-shania",
-        "sab-sna"
+        "sab-sna",
+        "uga-snu",
+        "qat-sna",
+        "akk-shannau"
       ],
       "senses": [
         {
@@ -1218,7 +1230,8 @@
       "summary": "The Peshitta’s ܣܢܝܐܐ (snīʾā), the passive “hated”.",
       "cognate_ids": [
         "arc-sena",
-        "ar-shania"
+        "ar-shania",
+        "mand-sna"
       ],
       "senses": [
         {
@@ -1353,6 +1366,80 @@
           "source": "jastrow-1903",
           "locator": "s.v. סַנְאָה",
           "note": "“hater, enemy. Targ. Ex. XXIII, 5”; plural at Targ. Ps. XXXV, 19."
+        }
+      ]
+    },
+    {
+      "id": "uga-snu",
+      "lang": "uga",
+      "form": "𐎌𐎐𐎜",
+      "translit": "šnʾu",
+      "gloss": "enemy",
+      "relation": "cognate",
+      "note": "The participle “hater” used for an enemy, as the Peshitta's is.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 165, item 60, KTU 1.4 vii 36 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "qat-sna",
+      "lang": "sem",
+      "form": "𐩦𐩬𐩱",
+      "translit": "s²nʾ",
+      "gloss": "Qatabanic: enemy",
+      "relation": "cognate",
+      "note": "The same word as the Sabaic.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 165, item 60 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sna",
+      "lang": "arc",
+      "form": "ࡎࡍࡀ",
+      "translit": "sna",
+      "gloss": "Mandaic: hate, detest; be hateful, ugly",
+      "relation": "cognate",
+      "note": "Hating set against loving, as in Mal 1:2–3 and Pro 8:36. The adjective snia is “hateful”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 333–334, SNA, “hiia snun umuta rhim”, they hated life and loved death (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-xena",
+      "lang": "sem",
+      "form": "xena",
+      "translit": "xena",
+      "gloss": "Maltese: hate",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "xena (5200a366e36f237975001597)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shannau",
+      "lang": "akk",
+      "form": "šannāʾu",
+      "translit": "šannāʾu",
+      "gloss": "one who hates",
+      "relation": "possible",
+      "note": "Found once only, and perhaps borrowed from a West Semitic language.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 165, item 60 (read from the page image)"
         }
       ]
     }

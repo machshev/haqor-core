@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "שכנ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "dwelling",
     "presence-of-god",
@@ -29,7 +29,8 @@
           "gloss": "settle, rest; dwell, stay",
           "cognate_ids": [
             "ar-sakana",
-            "arc-shekan"
+            "arc-shekan",
+            "uga-shkn"
           ],
           "senses": [
             {
@@ -700,6 +701,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shkn"
       ]
     },
     {
@@ -1333,7 +1337,9 @@
       ],
       "cognate_ids": [
         "arc-shekan",
-        "ar-sakana"
+        "ar-sakana",
+        "uga-shkn",
+        "mand-shkn"
       ],
       "stems": [
         {
@@ -1500,7 +1506,9 @@
       "gloss": "dwell, lodge (Peshitta)",
       "cognate_ids": [
         "arc-shekan",
-        "ar-sakana"
+        "ar-sakana",
+        "uga-shkn",
+        "mand-shkn"
       ],
       "stems": [
         {
@@ -1642,6 +1650,39 @@
           "source": "jastrow-1903",
           "locator": "s.v. שְׁכַן, שְׁכֵין",
           "note": "“to dwell, sit, nest”; Targ. Ps. 104:12; Pa. “to cause to dwell”, Targ. Cant. 3:10."
+        }
+      ]
+    },
+    {
+      "id": "uga-shkn",
+      "lang": "uga",
+      "form": "𐎌𐎋𐎐",
+      "translit": "škn",
+      "gloss": "settle, stay",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "The simple verb beside the Ugaritic noun for a dwelling, with the same š.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 181, item 32, KTU 1.14 ii 51, tškn šd “you will settle in the field” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shkn",
+      "lang": "arc",
+      "form": "ࡔࡊࡍ",
+      "translit": "škn",
+      "gloss": "Mandaic: dwell, settle in, found a settlement, cause to settle",
+      "relation": "cognate",
+      "note": "It has both the settling of the simple stem and the causing to dwell of the Hebrew piel and hiphil.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 466, ŠKN I, “hiia škinta škan”, the Life founded a dwelling (read from the page image)"
         }
       ]
     }

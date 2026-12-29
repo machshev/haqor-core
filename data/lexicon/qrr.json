@@ -57,6 +57,65 @@
           "locator": "s.v. QRR I"
         }
       ]
+    },
+    {
+      "id": "syc-qar",
+      "lang": "syc",
+      "form": "ܩܪ",
+      "translit": "qar",
+      "gloss": "grow cold; cool",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 516, ܩܪ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "tigrinya-qwarara",
+      "lang": "sem",
+      "form": "ḳʷärärä",
+      "translit": "ḳʷärärä",
+      "gloss": "Tigrinya: be cold",
+      "relation": "cognate",
+      "note": "The same form as the Ge'ez verb.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 31, item 15, “cold” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qarta",
+      "lang": "arc",
+      "form": "קָרְתָא",
+      "translit": "qartā",
+      "gloss": "cold",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it at Pro 25:20, where the Hebrew has קָרָה.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קָרְתָא (S02204), Targum of Proverbs 25:20"
+        }
+      ]
+    },
+    {
+      "id": "arc-qora",
+      "lang": "arc",
+      "form": "קוֹרָא",
+      "translit": "qōrā",
+      "gloss": "cold",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it at Gen 8:22, where the Hebrew has קֹר.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קוֹרָא (S00561), Targum of Genesis 8:22"
+        }
+      ]
     }
   ],
   "created": "2026-11-20",
@@ -70,7 +129,7 @@
   "tags": [
     "weather"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -112,7 +171,13 @@
         ],
         "parallels": [],
         "phrases": []
-      }
+      },
+      "cognate_ids": [
+        "syc-qar",
+        "tigrinya-qwarara",
+        "arc-qarta",
+        "arc-qora"
+      ]
     },
     {
       "word_id": 1,
@@ -204,6 +269,12 @@
             "mand-qrr"
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-qar",
+        "tigrinya-qwarara",
+        "arc-qarta",
+        "arc-qora"
       ]
     },
     {
@@ -232,6 +303,10 @@
             "mand-qrr"
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-qar",
+        "tigrinya-qwarara"
       ]
     }
   ]

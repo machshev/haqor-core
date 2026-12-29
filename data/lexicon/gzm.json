@@ -3,7 +3,7 @@
   "root": "גזמ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [
     "animals"
   ],
@@ -45,7 +45,8 @@
             "ar-cut",
             "arc-cut",
             "gez-cut",
-            "syc-cut"
+            "syc-cut",
+            "sab-gzm"
           ]
         }
       ]
@@ -74,6 +75,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-gzm"
       ]
     },
     {
@@ -94,6 +98,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-gzm"
       ]
     }
   ],
@@ -163,6 +170,42 @@
         {
           "source": "payne-smith-1903",
           "locator": "s.v. ܓܙܡ, root meaning and derived noun for a severed branch"
+        }
+      ]
+    },
+    {
+      "id": "sab-gzm",
+      "lang": "sem",
+      "form": "𐩴𐩸𐩣",
+      "translit": "gzm",
+      "gloss": "Sabaic: cut to pieces, destroy (an enemy); swear an oath, decree",
+      "relation": "possible",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Shares the cutting sense that may explain the locust's name. The oath and decree come from “cut”, as the Syriac “decree” does.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 70, GZM, J575/2 and J576/3 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gzm",
+      "lang": "arc",
+      "form": "ࡂࡆࡌ",
+      "translit": "gzm",
+      "gloss": "Mandaic: threaten, rush at threateningly, be violent",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "The rushing attack of the Peshitta's verb and noun.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 87, GZM, “gazim unahim”, he threatens and roars (read from the page image)"
         }
       ]
     }

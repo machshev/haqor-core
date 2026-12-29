@@ -3,7 +3,7 @@
   "root": "נכה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "striking",
     "war",
@@ -1111,6 +1111,10 @@
           "kin": [
             "strike-blow",
             "be-struck"
+          ],
+          "cognate_ids": [
+            "sab-nky",
+            "soqotri-monki"
           ]
         },
         {
@@ -1546,7 +1550,10 @@
       "gloss": "harm, hurt; be opposed to",
       "cognate_ids": [
         "arc-neke",
-        "ar-nikaya"
+        "ar-nikaya",
+        "gez-nakaya",
+        "jibbali-enke",
+        "mand-niaka"
       ],
       "summary": "The Peshitta's ܢܟܐ (nkā), with final ā where the Hebrew writes ה: to hurt, harm. It is rare in the New Testament (three times in two verses) and has no sense of a blow of the hand; for “strike” the Peshitta uses ܡܚܐ (mḥā), as at Mat 26:31 (דֵּאמחֵא לרָעיָא, “I will strike the shepherd”). What it keeps of the root is the injury done.",
       "stems": [
@@ -1659,6 +1666,79 @@
           "locator": "s.v. נְכֵי, נְכָא (ch.)",
           "url": "https://www.sefaria.org/Jastrow,_%D7%A0%D6%B0%D7%9B%D6%B5%D7%99.1",
           "note": "“Pa. to deduct … Ithpe. to be injured, suffer. Y. Ab. Zar. II, 41d top: the first drank and did not die, but were sick … let him cross, he shall not be injured … Af. to harm. Y. Sabb. III, 6a bot.: can he harm her in any manner?”"
+        }
+      ]
+    },
+    {
+      "id": "gez-nakaya",
+      "lang": "gez",
+      "form": "ነከየ",
+      "translit": "nakaya",
+      "gloss": "harm, injure, hurt",
+      "relation": "cognate",
+      "note": "The sense of the Peshitta's verb. The Ethiopic Bible uses it at Isa 11:9 and Luk 10:19, of doing no hurt.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነከየ, Isaiah 11:9 and Luke 10:19 (TraCES L17b789a2e7034c08a575834b55edb370)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nky",
+      "lang": "sem",
+      "form": "𐩬𐩫𐩺𐩩",
+      "translit": "nkyt",
+      "gloss": "Sabaic: injury",
+      "relation": "cognate",
+      "note": "In prayers to be kept “from harm, injury, magic and evil eye of (any) enemy”.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 304, NKY n², nkytm (R4938/24), with n¹ nkym “injurer(s)” (J563/14) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "soqotri-monki",
+      "lang": "sem",
+      "form": "mónki",
+      "translit": "mónki",
+      "gloss": "Soqotri: wound",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 76, item 42 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "jibbali-enke",
+      "lang": "sem",
+      "form": "enké",
+      "translit": "enké",
+      "gloss": "Jibbali: hurt",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 76, item 42 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-niaka",
+      "lang": "arc",
+      "form": "ࡍࡉࡀࡊࡀ",
+      "translit": "niaka",
+      "gloss": "Mandaic: harm, pain, bane",
+      "relation": "cognate",
+      "note": "A noun of the same root as the Peshitta's verb.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 296, niaka 2, “niaka hauibẖ”, there will be harm in it (read from the page image)"
         }
       ]
     }

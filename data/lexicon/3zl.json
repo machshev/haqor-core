@@ -3,7 +3,7 @@
   "root": "עזל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "spin; remove, set apart",
   "summary": "The spelling stands for two older roots. One is “spin”: in the Peshitta the lilies neither toil nor spin. The other is “remove, set apart, go away”, which scripture has only in the name עֲזָאזֵל (Azazel), the goat that is sent away into the wilderness bearing Israel’s iniquities: “for entire removal”.",
   "origins": [
@@ -34,7 +34,8 @@
         "ar-spin",
         "uga-gzl",
         "arc-azal",
-        "mand-azl"
+        "mand-azl",
+        "mt-ghazel"
       ],
       "pos": "verb",
       "gloss": "spin",
@@ -151,6 +152,37 @@
           "source": "drower-macuch-1963",
           "locator": "p. 12, AZL III (ʿZL I) and azla (read from the OCR)",
           "note": "“AZL III, (ʿZL I) … to twist round, twine, spin, weave; to stir (around). PE.: ʿzlat she span. Inf. with suff. mizlun DC 36 their weaving, twisting”; “azla (rt. AZL III = ʿZL) net. Pl. azlia … all the meshes”."
+        }
+      ]
+    },
+    {
+      "id": "mt-ghazel",
+      "lang": "sem",
+      "form": "għażel",
+      "translit": "għażel",
+      "gloss": "Maltese: spin",
+      "relation": "cognate",
+      "origin": "spin",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "għażel (5200a366e36f237975001703)"
+        }
+      ]
+    },
+    {
+      "id": "mt-ghazel-select",
+      "lang": "sem",
+      "form": "għażel",
+      "translit": "għażel",
+      "gloss": "Maltese: select; (passive) be chosen, set apart",
+      "relation": "cognate",
+      "origin": "remove",
+      "note": "Choosing as setting apart, beside Arabic ʿazala. Maltese writes ʿ and ġ alike as għ, so the two Maltese verbs look the same.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "għażel (5200a366e36f237975001705), with ngħażel (5200a366e36f237975001708)"
         }
       ]
     }

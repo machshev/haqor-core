@@ -3,7 +3,7 @@
   "root": "שלט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ruling, ruler",
   "summary": "Having authority over a territory. Joseph is identified as the ruler who sells grain to the people of the land.",
   "words": [
@@ -30,6 +30,10 @@
       ],
       "bdb": [
         "v.dn.ab"
+      ],
+      "cognate_ids": [
+        "uga-shlyt",
+        "akk-shaltu-authority"
       ]
     },
     {
@@ -80,6 +84,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-shlyt",
+        "akk-shaltu-authority"
       ]
     },
     {
@@ -145,6 +153,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-sallata"
       ]
     },
     {
@@ -252,6 +263,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-sallata"
       ]
     },
     {
@@ -359,6 +373,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shaltu-authority"
       ]
     },
     {
@@ -470,6 +487,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-sallata",
+        "mand-shlt"
       ]
     },
     {
@@ -493,6 +514,10 @@
             "arc-sultana"
           ]
         }
+      ],
+      "cognate_ids": [
+        "uga-shlyt",
+        "akk-shaltu-authority"
       ]
     },
     {
@@ -519,6 +544,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-shlt"
       ]
     }
   ],
@@ -591,6 +619,84 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1405, سُلْطَانٌ under سلط (n20434)"
+        }
+      ]
+    },
+    {
+      "id": "uga-shlyt",
+      "lang": "uga",
+      "form": "𐎌𐎍𐎊𐎉",
+      "translit": "šlyṭ",
+      "gloss": "powerful one, tyrant",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Said of the seven-headed serpent that Baal struck down. Ugaritic writes š here, so the first letter is an older š.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, šlyṭ, 1.5:I:3 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sallata",
+      "lang": "gez",
+      "form": "ሠለጠ",
+      "translit": "śallaṭa",
+      "gloss": "rule, have power, exercise authority",
+      "relation": "cognate",
+      "note": "The Ethiopic Bible uses it at 1Co 6:12, “I will not be brought under the power of any”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሠለጠ, Matthew 20:25 and 1 Corinthians 6:12 (TraCES Lfd8bd7aad9404fbaab13c0e7119c375f)"
+        }
+      ]
+    },
+    {
+      "id": "mand-shlt",
+      "lang": "arc",
+      "form": "ࡔࡋࡈ",
+      "translit": "šlṭ",
+      "gloss": "Mandaic: give power or authority, appoint; be given power, be permitted",
+      "relation": "cognate",
+      "note": "The doubled stem gives authority, as the Peshitta's aphel does. The reflexive “be permitted” is near to “be lawful”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 468, ŠLṬ, “šalṭan”, he set me in authority (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shaltu-authority",
+      "lang": "akk",
+      "form": "šalṭu",
+      "translit": "šalṭu",
+      "gloss": "authoritative, authorized",
+      "relation": "cognate",
+      "note": "The adjective of šalāṭu “rule”, in Old Babylonian and Neo-Assyrian texts.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000057900, šalṭu [authoritative] AJ"
+        }
+      ]
+    },
+    {
+      "id": "akk-shaltu-case",
+      "lang": "akk",
+      "form": "šalṭu",
+      "translit": "šalṭu",
+      "gloss": "bow-case, quiver",
+      "relation": "possible",
+      "note": "A soldier's gear, as שֶׁלֶט is, and perhaps the same word. The Akkadian holds the bow or arrows, but the Hebrew is a shield, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000051320, šalṭu [bow-case] N"
         }
       ]
     }

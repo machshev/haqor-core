@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "פאה",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "measure",
     "land",
@@ -30,7 +30,8 @@
         "akk-putu",
         "akk-patu",
         "uga-pat",
-        "arc-pata"
+        "arc-pata",
+        "syc-pata"
       ],
       "senses": [
         {
@@ -153,6 +154,9 @@
               "ref": "Num.24.17",
               "note": "The star out of Jacob “shall strike through the פַּאֲתֵי of Moab”; Jer 48:45 takes up the words with קָדְקֹד, the temples of Moab’s head."
             }
+          ],
+          "cognate_ids": [
+            "mand-puta"
           ]
         },
         {
@@ -459,6 +463,66 @@
           "locator": "SEM001262 pʾw [split] V, ARB025299 faA^awa"
         }
       ]
+    },
+    {
+      "id": "syc-pata",
+      "lang": "syc",
+      "form": "ܦܐܬܐ",
+      "translit": "pātā",
+      "gloss": "edge, side, corner; corner of the beard; face, forehead, cheek",
+      "relation": "cognate",
+      "note": "It has both sides of the Hebrew word, the edge or corner of a thing and the edge of the beard, as in Lev 19:27.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 433, ܦܐܬܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-puta",
+      "lang": "arc",
+      "form": "ࡐࡅࡕࡀ",
+      "translit": "puta",
+      "gloss": "Mandaic: forehead",
+      "relation": "possible",
+      "note": "The front of the head, as Akkadian pūtu. It may have come into Mandaic from Akkadian.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 369, puta 1, a sign made three times on the forehead (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "amh-fit",
+      "lang": "sem",
+      "form": "fit",
+      "translit": "fit",
+      "gloss": "Amharic: face, front",
+      "relation": "cognate",
+      "note": "Means the front, a sense akin to Akkadian pūtu but not one the Hebrew has, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 220, §6.2.1.2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "soqotri-fio",
+      "lang": "sem",
+      "form": "fío",
+      "translit": "fío",
+      "gloss": "Soqotri: front",
+      "relation": "cognate",
+      "note": "As the Amharic, it means the front, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 220, §6.2.1.2 (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -514,5 +578,5 @@
       ]
     }
   ],
-  "note": "Refs follow the Hebrew versification (Jer 9:25 is English 9:26). The Num 24:17 star prophecy is treated under derek.json (star-out-of-jacob), so it is only noted here. Leads not cited for want of a local or listed source checked: Syriac ܦܐܬܐ paʾtā “side, edge” (payne-smith-1903, page not checked), Ge'ez/Amharic fit “face, front” (leslau-1987, mentioned by Fisher p. 161). The Ugaritic page in Fisher is read from OCR (p. 161, between printed 159 and 161); the §53 page in Segert is not printed in the OCR. Neh 9:22 לְפֵאָה is single and its sense uncertain."
+  "note": "Refs follow the Hebrew versification (Jer 9:25 is English 9:26). The Num 24:17 star prophecy is treated under derek.json (star-out-of-jacob), so it is only noted here. Leads not cited for want of a local or listed source checked: Syriac ܦܐܬܐ paʾtā “side, edge” (payne-smith-1903, page not checked), Ge'ez/Amharic fit “face, front” (leslau-1987, mentioned by Fisher p. 161). The Ugaritic page in Fisher is read from OCR (p. 161, between printed 159 and 161); the §53 page in Segert is not printed in the OCR. Neh 9:22 לְפֵאָה is single and its sense uncertain. Since then the Syriac word (payne-smith-1903, p. 433) and Amharic fit (kogan-2011-lexicon, p. 220) have been read and added as cognates."
 }

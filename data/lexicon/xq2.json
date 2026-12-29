@@ -3,7 +3,7 @@
   "root": "שקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "give to drink",
   "summary": "To provide someone with water or another drink.",
   "words": [
@@ -54,6 +54,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-ashqe",
+        "mand-shqa",
+        "sab-sqy",
+        "mehri-hequ",
+        "soqotri-heshe"
       ]
     }
   ],
@@ -133,6 +140,82 @@
           "source": "dillmann-1865",
           "locator": "col. 354, ሰቀየ (read from the OCR)",
           "note": "“rigare, irrigare, c. Acc. Gen. 2, 6. 10; Deut. 11, 10 … c. dupl. Acc. … 1 Cor. 3, 6”; III,1 ተሰቅየ “rigari, irrigari”."
+        }
+      ]
+    },
+    {
+      "id": "arc-ashqe",
+      "lang": "arc",
+      "form": "אַשְׁקֵי",
+      "translit": "ʾašqē",
+      "gloss": "give to drink; water",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the same causative stem as the Peshitta's verb, of watering people and flocks.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁקֵי II, Af. אַשְׁקֵי (U01850), Targum of Genesis 24:18 and 29:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-shqa",
+      "lang": "arc",
+      "form": "ࡔࡒࡀ",
+      "translit": "šqa",
+      "gloss": "Mandaic: (causative) give to drink; water",
+      "relation": "cognate",
+      "note": "The same causative stem as the Peshitta's verb.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 473, ŠQA, “ašqian”, he gave me to drink (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-sqy",
+      "lang": "sem",
+      "form": "𐩪𐩤𐩺",
+      "translit": "s¹qy",
+      "gloss": "Sabaic: irrigate, provide with water; (of a god) water with rain",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "Of watering land, and once of camels that carry water.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 343–344, SQY, J735/13 and C657/3 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mehri-hequ",
+      "lang": "sem",
+      "form": "həḳū",
+      "translit": "həḳū",
+      "gloss": "Mehri: provide with water",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 239, §9.4 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "soqotri-heshe",
+      "lang": "sem",
+      "form": "héṣ̌e",
+      "translit": "héṣ̌e",
+      "gloss": "Soqotri: provide with water",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 239, §9.4 (read from the page image)"
         }
       ]
     }

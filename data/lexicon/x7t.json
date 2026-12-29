@@ -3,7 +3,7 @@
   "root": "שחת",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "destruction",
     "corruption",
@@ -28,7 +28,8 @@
       "cognate_ids": [
         "ar-sahata",
         "arc-shechat",
-        "phn-shht"
+        "phn-shht",
+        "sab-sht"
       ],
       "summary": "About 150 times, in the piel and hiphil above all, with a few niphal and hophal forms (no qal). Its core is spoiling: what is שָׁחַת is no longer fit for its use (the loincloth “good for nothing”, Jer 13:7), and what is spoiled is destroyed. A people's way or deeds can be spoiled too, and that is corruption, which in Genesis 6 is filled with violence and brings the flood. Its opposite is sparing: “do not destroy it, for a blessing is in it” (Isa 65:8), and Yahweh, being merciful, “did not destroy” (Psa 78:38).",
       "stems": [
@@ -811,7 +812,8 @@
       ],
       "cognate_ids": [
         "ar-sahata",
-        "phn-shht"
+        "phn-shht",
+        "sab-sht"
       ],
       "summary": "The hiphil participle used as a noun: one who destroys, whether an angel sent by God, an army of raiders, a lion, a wind or a nation; and, with לְ, destruction itself.",
       "senses": [
@@ -1058,6 +1060,9 @@
               "ref": "Job.9.31",
               "note": "“You would plunge me into the pit, and my own clothes would abhor me”: a filthy ditch."
             }
+          ],
+          "cognate_ids": [
+            "arc-shachata"
           ]
         },
         {
@@ -1291,7 +1296,8 @@
       ],
       "cognate_ids": [
         "ar-sahata",
-        "phn-shht"
+        "phn-shht",
+        "sab-sht"
       ],
       "summary": "Once, in כְּלִי מַשְׁחֵתוֹ “his weapon of destroying”, the weapon of each of the six executioners sent through Jerusalem.",
       "senses": [
@@ -1384,7 +1390,8 @@
       ],
       "cognate_ids": [
         "arc-shechat",
-        "ar-sahata"
+        "ar-sahata",
+        "sab-sht"
       ],
       "summary": "Biblical Aramaic, only as the feminine passive participle שְׁחִיתָה used as a noun: a corrupt word, a fault in conduct.",
       "stems": [
@@ -1555,6 +1562,58 @@
           "source": "oracc",
           "locator": "cmawro x000028020, šuḫtu [verdigris] N",
           "note": "“patina”."
+        }
+      ]
+    },
+    {
+      "id": "sab-sht",
+      "lang": "sem",
+      "form": "𐩪𐩢𐩩",
+      "translit": "s¹ḥt",
+      "gloss": "Sabaic: destroy; extirpate; (noun) destruction, defeat",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š",
+        "ח": "ḥ"
+      },
+      "note": "Used of armies and fortresses destroyed in war, in the causative as the Hebrew hiphil is. It keeps š and ḥ, as the Arabic shows.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 330–331, SḤT, causative hs¹ḥt (J575/7) and noun (J643b/4) (p. 330 read from the OCR, p. 331 from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sehta",
+      "lang": "gez",
+      "form": "ስሕተ",
+      "translit": "səḥta",
+      "gloss": "err, go astray, sin",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "The same consonants with the sense “err, sin”. Hebrew comes nearest to it in “act corruptly”, but no word here means “err”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ስሕተ, Job 6:24 and Proverbs 14:8 (TraCES Le5cdbc8375fa4f548698c274f5af82bb)"
+        }
+      ]
+    },
+    {
+      "id": "arc-shachata",
+      "lang": "arc",
+      "form": "שַׁחֲתָא",
+      "translit": "šaḥătā",
+      "gloss": "pit",
+      "relation": "possible",
+      "note": "Jewish Aramaic. The Targum uses it for the Hebrew word itself, and may have taken it over from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁחֲתָא (U00728), Targum of Psalm 94:13"
         }
       ]
     }
