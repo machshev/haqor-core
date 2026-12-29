@@ -3,9 +3,9 @@
   "root": "גבע",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "hill, hill country",
-  "summary": "גבעה is a hill or elevated ground. Psalm 65 pictures the hills clothed with flocks and valleys covered with grain.",
+  "updated": "2026-12-29",
+  "gloss": "hill, a rounded height; and things of that shape (?): cup, bud, the priests’ cap",
+  "summary": "A rounded height. גִּבְעָה is the hill, lower than the mountain it is so often paired with (Psa 72:3; Isa 40:4), and Ugaritic has the same word with the same meaning.\n\nThe root’s other nouns may be named from that shape: the cup with its rounded bowl, the bud swelling on the flax, and the cap bound on the heads of Aaron’s sons. This is a reading of the words; no verse says it, and no cognate is known for these three.",
   "words": [
     {
       "word_id": 0,
@@ -16,11 +16,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "hill",
+      "summary": "The hill, often set beside הַר, the mountain. Ugaritic gbʿ is the same word.",
       "senses": [
         {
           "id": "hill",
           "gloss": "hill",
-          "definition": "A hill is elevated land, pictured as rejoicing and clothed by Yahweh's provision.",
+          "definition": "A height lower than a mountain. In the psalm the hills are clothed with joy when Yahweh waters the land.",
           "evidence": [
             {
               "ref": "Psa.65.13",
@@ -46,11 +47,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "cup, bowl",
+      "summary": "A drinking cup or bowl: Joseph’s cup (Gen 44:12), the bowls of wine set before the Rechabites (Jer 35:5), and the cups on the lampstand, shaped like almond blossoms (Exo 25:33). It may be named from its rounded bowl; no verse shows it.",
       "senses": [
         {
           "id": "cup",
           "gloss": "cup",
-          "definition": "A bowl or cup holds liquid or food.",
+          "definition": "A cup or bowl to drink from; on the lampstand, the golden cups that adorn its shaft and branches.",
           "evidence": [
             {
               "ref": "Exo.25.31",
@@ -68,12 +70,13 @@
       ],
       "pos": "noun",
       "gender": "m",
-      "gloss": "bud",
+      "gloss": "bud, flower-head (of flax)",
+      "summary": "Once, of flax struck by the hail in Egypt when it was already in bud (Exo 9:31). It may be named from the swelling head of the plant.",
       "senses": [
         {
           "id": "bud",
-          "gloss": "bud",
-          "definition": "A bud is the emerging growth of a plant.",
+          "gloss": "bud, flower-head",
+          "definition": "The head of a plant when it swells and flowers, before the seed is ripe.",
           "evidence": [
             {
               "ref": "Isa.18.5",
@@ -91,12 +94,13 @@
       ],
       "pos": "noun",
       "gender": "f",
-      "gloss": "headgear, turban",
+      "gloss": "caps, headgear (of the priests)",
+      "summary": "The headgear made for Aaron’s sons and bound on their heads (Exo 28:40; Lev 8:13), a different word from the turban of the high priest (Exo 39:28). It may be named from its raised shape.",
       "senses": [
         {
           "id": "headgear",
           "gloss": "headgear",
-          "definition": "A head covering worn as clothing or priestly attire.",
+          "definition": "A covering bound on the head, worn by Aaron’s sons as part of their priestly dress.",
           "evidence": [
             {
               "ref": "Ezk.24.17",
@@ -107,7 +111,7 @@
       ]
     }
   ],
-  "note": "Proper place spellings גִּבְעָה, גִּבְעוֹן and גֶּבַע, and personal/place name גִּבְעָא, remain omitted from words. The names database marks these records as places, while lexicon name entries accept people, so they require place-name support rather than fabricated person records.",
+  "note": "Proper place spellings גִּבְעָה, גִּבְעוֹן and גֶּבַע, and personal/place name גִּבְעָא, remain omitted from words. The names database marks these records as places, while lexicon name entries accept people, so they require place-name support rather than fabricated person records.\n\nRoot idea (2026-12-29): Hill rests on Ugaritic. Cup, bud and cap are joined by shape only, an inference; weak. The bald words of גבח and the heights of גבה and גבן are near in sound and shape, a lead only. Evidence to correct: Isa 18:5 does not have גִּבְעֹל, whose one verse is Exo 9:31; Ezk 24:17 has פְּאֵר and not מִגְבָּעוֹת (Exo 28:40; 29:9; 39:28; Lev 8:13); Psa 18:8 cited for the hill has הָרִים, not גִּבְעָה.",
   "cognates": [
     {
       "id": "uga-gba",

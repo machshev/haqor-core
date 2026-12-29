@@ -3,15 +3,15 @@
   "root": "גדר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "wall",
-  "summary": "גדר denotes a wall or fence.",
+  "updated": "2026-12-29",
+  "gloss": "wall in: build a wall round; a wall of stones, a pen for the flock",
+  "summary": "To close a place in with a wall. גָּדֵר is the wall itself, the kind built of stones round a field or vineyard (Num 22:24; Pro 24:31; Isa 5:5), and גְּדֵרָה is also the pen it makes for a flock (Num 32:16). The verb is to build such a wall, to close up its breaches (Ezk 22:30; Amo 9:11), and in a figure to wall a man in so that he cannot get out (Lam 3:7). A breach, פֶּרֶץ, is what undoes it. Punic and Minaic have the same word for a wall, and Ugaritic for a hedge.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גָּדֵר",
       "pos": "noun",
-      "gloss": "wall",
+      "gloss": "wall (of stones, round a field or vineyard)",
       "bdb": [
         "c.at.ab"
       ],
@@ -19,7 +19,7 @@
         {
           "id": "wall",
           "gloss": "wall",
-          "definition": "A wall or boundary fence.",
+          "definition": "A wall that closes in a piece of ground. In the psalm a man under attack is like a wall pushed until it falls.",
           "evidence": [
             {
               "ref": "Psa.62.4",
@@ -40,7 +40,8 @@
       "lemma": "גְּדֵרָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "wall, pen",
+      "gloss": "wall; pen for a flock",
+      "summary": "The wall, and the space it closes in: “pens of a flock” (Num 32:16; Zep 2:6).",
       "bdb": [
         "c.at.ad"
       ],
@@ -48,7 +49,7 @@
         {
           "id": "wall-pen",
           "gloss": "wall, pen",
-          "definition": "A wall or enclosure for animals.",
+          "definition": "A wall that closes a place in, or the pen it makes. The psalm says that Yahweh has broken through all the walls of his anointed.",
           "evidence": [
             {
               "ref": "Psa.89.41",
@@ -70,19 +71,19 @@
       "word_id": 2,
       "lemma": "גָּדַר",
       "pos": "verb",
-      "gloss": "wall up, build",
+      "gloss": "wall in, wall up, build a wall",
       "bdb": [
         "c.at.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "wall up",
+          "gloss": "wall in, wall up",
           "senses": [
             {
               "id": "wall-up",
-              "gloss": "wall up",
-              "definition": "Build or repair a wall.",
+              "gloss": "build a wall, wall up",
+              "definition": "To build a wall or close the breaches in it: of the man Yahweh looked for to wall up the wall and stand in the gap, and of the breaches he himself will wall up in David’s fallen booth.",
               "evidence": [
                 {
                   "ref": "Ezk.22.30",
@@ -103,7 +104,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 62 coverage.",
+  "note": "Drafted for Psalm 62 coverage.\n\nRoot idea (2026-12-29): The noun is old and even in meaning. Num 22:24; 32:16; Isa 5:5; Lam 3:7, 9; Hos 2:8 are looked up and could be added as evidence. In Psa 62:4 the wall may picture the man attacked or the attackers; the definition takes the first.",
   "cognates": [
     {
       "id": "ar-n5213",

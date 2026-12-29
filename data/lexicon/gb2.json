@@ -3,15 +3,16 @@
   "root": "גבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "cistern, pool",
-  "summary": "A hollow holding water. A potsherd might ordinarily serve to dip water from it.",
+  "updated": "2026-12-29",
+  "gloss": "gather: a pool of gathered water; (Syriac) collect, sort out, choose; the chosen; side",
+  "summary": "To gather into one place. The Hebrew noun is a hollow where water has gathered, from which a potsherd might scoop a little (Isa 30:14); the pools beside Ezekiel’s river are left to salt (Ezk 47:11). In the Peshitta the verb is to gather: the tares are gathered out from the wheat, and the good fish from the bad (Mat 13:30, 48).\n\nTo gather out is to choose, and so the root gives the Syriac words for the chosen and for election. Mandaic has choose and gather in one verb. The officer of Mat 5:25 is named as a collector: the same word in Mandaic is a collector of dues.\n\nThe link between the pool and the gathering is best seen in Arabic, where one verb is to collect water in a trough and to collect a tax; the older languages have only the gathering. How the Syriac word for “side” belongs is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גֶּבֶא",
       "pos": "noun",
-      "gloss": "cistern, pool",
+      "gloss": "pool, cistern",
+      "summary": "A place where water has gathered.",
       "bdb": [
         "c.ae.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "cistern-pool",
           "gloss": "cistern, pool",
-          "definition": "A hollow holding water. A potsherd might ordinarily serve to dip water from it.",
+          "definition": "A hollow where water has gathered. A piece of a broken pot might serve to scoop water from it, but here not even that is left.",
           "evidence": [
             {
               "ref": "Isa.30.14",
@@ -42,16 +43,16 @@
       "lang": "syc",
       "pos": "verb",
       "sedra_root": 334,
-      "gloss": "collect, sort",
+      "gloss": "gather, collect, sort out",
       "stems": [
         {
           "stem": "pael",
-          "gloss": "collect, sort",
+          "gloss": "gather, sort out",
           "senses": [
             {
               "id": "syriac-collect-sort",
-              "gloss": "collect, sort",
-              "definition": "To pick out and gather things, as workers do at harvest.",
+              "gloss": "gather, sort out",
+              "definition": "To gather things out from among others, as reapers gather the tares from the wheat and fishermen sort the good fish from the bad.",
               "evidence": [
                 {
                   "ref": "Mat.13.28",
@@ -87,7 +88,7 @@
             {
               "id": "syriac-be-gathered",
               "gloss": "be gathered",
-              "definition": "To be collected together, as weeds are before burning.",
+              "definition": "To be gathered together, as the tares are for burning.",
               "evidence": [
                 {
                   "ref": "Mat.13.40",
@@ -111,7 +112,8 @@
       "lang": "syc",
       "pos": "noun",
       "sedra_root": 334,
-      "gloss": "officer",
+      "gloss": "officer (a collector)",
+      "summary": "Named from collecting; the same word in Mandaic is a collector of dues. In its one verse here he takes a man from the judge and puts him in prison.",
       "senses": [
         {
           "id": "syriac-officer",
@@ -136,11 +138,12 @@
       "pos": "adjective",
       "sedra_root": 334,
       "gloss": "chosen",
+      "summary": "Gathered out from among others.",
       "senses": [
         {
           "id": "syriac-chosen",
           "gloss": "chosen",
-          "definition": "Selected from among others, as in the distinction between those called and those chosen.",
+          "definition": "Picked out from among many: many are called, but few are chosen.",
           "evidence": [
             {
               "ref": "Mat.20.16",
@@ -177,6 +180,7 @@
       "pos": "noun",
       "sedra_root": 386,
       "gloss": "side",
+      "summary": "How this word goes with gathering is not shown.",
       "senses": [
         {
           "id": "syriac-side",
@@ -206,7 +210,7 @@
         {
           "id": "syriac-election",
           "gloss": "election",
-          "definition": "God’s choice of people. The choice concerning Rebecca’s sons precedes anything either has done.",
+          "definition": "God’s choosing of people. His choice between Rebecca’s sons was made known before either was born or had done anything.",
           "evidence": [
             {
               "ref": "Rom.9.11",
@@ -235,7 +239,7 @@
         {
           "id": "syriac-gracious-choice",
           "gloss": "election",
-          "definition": "The act of choosing. Paul traces the continuing existence of a remnant to a gracious choice.",
+          "definition": "The act of choosing. The remnant is left because grace chose it.",
           "evidence": [
             {
               "ref": "Rom.11.5",
@@ -246,7 +250,7 @@
         {
           "id": "syriac-the-chosen",
           "gloss": "the chosen",
-          "definition": "Collectively, the people selected. Those chosen obtained what Israel sought.",
+          "definition": "Those chosen, taken together. They found what Israel was seeking.",
           "evidence": [
             {
               "ref": "Rom.11.7",
@@ -399,5 +403,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Two halves: Aramaic gather/choose is well attested; the Hebrew pool is tied to it by Arabic jabā/jābiya only, since the Akkadian and Ge’ez pit words double the b and are marked possible. If those older words are the true kin of גבא, the pool belongs to גוב/גבב “hollow” and not here. Ezk 47:11 is quoted but not yet cited as evidence. גַּבָּא “side” may belong with גב “back, side”; not followed."
 }

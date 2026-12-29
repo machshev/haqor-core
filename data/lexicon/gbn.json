@@ -2,15 +2,16 @@
   "id": "gbn",
   "root": "גבנ",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "mountain peak, hump, curd",
-  "summary": "The mountains of Bashan rise in a series of peaks. Other words of the same consonants describe a bodily feature and the curds that form from milk.",
+  "updated": "2026-12-29",
+  "gloss": "a hump standing out: rounded peak, hunchbacked, brow of a hill; (apart) cheese",
+  "summary": "A rounded hump that stands out. The mountains of Bashan are humped with peak after peak (Psa 68:16–17), the גִּבֵּן is a man with a hump on his back (Lev 21:20), and the Syriac word is the brow of the hill at Nazareth (Luk 4:29). Jewish Aramaic has the same two words for a humpbacked man and for the eyebrow, the ridge standing out over the eye.\n\nCheese is milk that has thickened (Job 10:10). It might be named as the lump that forms, but that is only a guess: Syriac has the same word for cheese, and nothing there or in scripture ties it to the hump.",
   "words": [
     {
       "word_id": 0,
       "lemma": "גַּבְנֹן",
       "pos": "noun",
       "gloss": "peak, rounded summit",
+      "summary": "Always in the plural, of Bashan’s mountains: heights that rise in a row of humps.",
       "gender": "m",
       "bdb": [
         "c.ak.ad"
@@ -19,7 +20,7 @@
         {
           "id": "peak-rounded-summit",
           "gloss": "peak, rounded summit",
-          "definition": "The psalm addresses Bashan’s many peaks as mountains looking toward the mountain God chose. Both occurrences stand together in this passage.",
+          "definition": "One of the rounded tops of a many-peaked mountain. Bashan’s peaks look with envy at the mountain God chose to live on.",
           "evidence": [
             {
               "ref": "Psa.68.16",
@@ -41,6 +42,7 @@
       "lemma": "גִּבֵּן",
       "pos": "adjective",
       "gloss": "hunchbacked",
+      "summary": "Named from the hump on the back, as in Jewish Aramaic.",
       "bdb": [
         "c.ak.ab"
       ],
@@ -48,7 +50,7 @@
         {
           "id": "hunchbacked",
           "gloss": "hunchbacked",
-          "definition": "A bodily condition named among those that disqualify a priest from approaching the altar. The list alone leaves its precise appearance open.",
+          "definition": "Having a hump on the back, one of the conditions that keep a priest from coming near to offer. The list only names it, so its exact form is judged from the related Aramaic word.",
           "evidence": [
             {
               "ref": "Lev.21.20",
@@ -66,6 +68,7 @@
       "lemma": "גְּבִינָה",
       "pos": "noun",
       "gloss": "cheese, curd",
+      "summary": "How cheese goes with the hump is not shown; Syriac has the same word for it.",
       "gender": "f",
       "cognate_ids": [
         "ar-cheese",
@@ -79,7 +82,7 @@
         {
           "id": "cheese-curd",
           "gloss": "cheese, curd",
-          "definition": "Job compares the formation of his body to milk poured out and then curdled into cheese.",
+          "definition": "Milk thickened into curd or cheese. Job says God curdled him like cheese when he formed him.",
           "evidence": [
             {
               "ref": "Job.10.10",
@@ -96,11 +99,12 @@
       "root": "גבינא",
       "pos": "noun",
       "gloss": "brow of a hill",
+      "summary": "In the related Aramaic word this is the eyebrow; the hill’s brow is named from it, as in English.",
       "senses": [
         {
           "id": "syriac-brow-of-a-hill",
           "gloss": "brow of a hill",
-          "definition": "The high edge of a slope. The people lead Jesus there intending to throw him down.",
+          "definition": "The edge of a hill that stands out over the drop. The people bring Jesus there to throw him down.",
           "evidence": [
             {
               "ref": "Luk.4.29",
@@ -116,7 +120,7 @@
       ]
     }
   ],
-  "note": "A raised or rounded shape could connect a peak and a hump. The cheese word has its own cognate and its relation to either shape is uncertain.",
+  "note": "A raised or rounded shape could connect a peak and a hump. The cheese word has its own cognate and its relation to either shape is uncertain.\n\nRoot idea (2026-12-29): Hump, peak and brow agree in shape; the oldest cognate (Ugaritic gabīni “hillock”) is doubtful, so the weight is on Jewish Aramaic. Cheese left unexplained; “lump” is a guess.",
   "cognates": [
     {
       "id": "ar-cheese",

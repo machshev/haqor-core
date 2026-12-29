@@ -3,9 +3,9 @@
   "root": "גל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "wave, speck of straw",
-  "summary": "One noun describes the waves covering a boat. The other names the small speck someone sees in a brother’s eye. Their relationship is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "wave, water that rolls up; (apart) speck of straw",
+  "summary": "Two Syriac nouns that share a spelling. The wave is the same word as Hebrew גַּל, from the root גלל “roll”: water that rolls up and over, as the waves cover the boat (Mat 8:24).\n\nThe other is a bit of straw, the speck someone sees in a brother’s eye (Mat 7:3). Jewish Aramaic and Mandaic have the same word for straw and stubble. How it goes with rolling is not shown.",
   "words": [
     {
       "word_id": 0,
@@ -14,11 +14,12 @@
       "pos": "noun",
       "sedra_root": 370,
       "gloss": "wave",
+      "summary": "Hebrew has the same word, גַּל, for the waves of the sea (Jer 5:22), among the words for rolling.",
       "senses": [
         {
           "id": "syriac-wave",
           "gloss": "wave",
-          "definition": "A swell of water that rises over a boat in a storm.",
+          "definition": "Water that rolls up in a swell, high enough in a storm to cover a boat.",
           "evidence": [
             {
               "ref": "Mat.8.24",
@@ -44,11 +45,12 @@
       "pos": "noun",
       "sedra_root": 371,
       "gloss": "speck of straw",
+      "summary": "The common Aramaic word for straw. No tie to the wave is shown.",
       "senses": [
         {
           "id": "syriac-speck-of-straw",
           "gloss": "speck of straw",
-          "definition": "A small piece of straw in someone’s eye, contrasted with a beam.",
+          "definition": "A tiny bit of straw, such as gets into the eye: a brother’s small fault, set against the beam in one’s own eye.",
           "evidence": [
             {
               "ref": "Mat.7.3",
@@ -178,5 +180,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The wave rests on the sister entry gll (גַּל “heap, wave”). For the straw, Psa 83:14 sets a whirling thing (גַּלְגַּל) beside stubble (קַשׁ) before the wind, so straw as what is rolled along by the wind is a lead, but the verse uses another word for the stubble; not put in the text."
 }

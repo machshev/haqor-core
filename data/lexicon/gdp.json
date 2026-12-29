@@ -3,9 +3,9 @@
   "root": "גדפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
-  "gloss": "blaspheme",
-  "summary": "The root is associated with blaspheme.",
+  "updated": "2026-12-29",
+  "gloss": "revile, cut at with words: blaspheme, taunt; reviling, blasphemy",
+  "summary": "To attack someone with words that tear down his honour. It stands beside חרף “reproach” nearly everywhere: of the enemy who mocks Israel (Psa 44:17), of the king of Assyria against the Holy One of Israel (Isa 37:23), and in the nouns for the taunts of Moab and Ammon (Zep 2:8; Isa 51:7). When it is God who is reviled, it is blasphemy, and the man who sins with a high hand does it by his deed (Num 15:30).\n\nUnder the reviling there may be a plain act of cutting: Mandaic uses the one verb for scraping or cutting away and for reviling. No other language in view shows it and no verse says it, so this is a lead only.\n\nThe Peshitta uses the same verb and its nouns both of reviling a man (Mat 27:39) and of blaspheming God (Mat 9:3).",
   "words": [
     {
       "word_id": 0,
@@ -14,16 +14,16 @@
         "c.as.aa"
       ],
       "pos": "verb",
-      "gloss": "blaspheme",
+      "gloss": "revile, blaspheme",
       "stems": [
         {
           "stem": "piel",
-          "gloss": "blaspheme",
+          "gloss": "revile, blaspheme",
           "senses": [
             {
               "id": "blaspheme",
-              "gloss": "blaspheme",
-              "definition": "Scripture uses this word in the sense of blaspheme.",
+              "gloss": "revile, blaspheme",
+              "definition": "To speak of someone, above all of God, so as to dishonour him. In the psalm it is the voice of the enemy who reproaches and reviles.",
               "evidence": [
                 {
                   "ref": "Psa.44.17",
@@ -49,11 +49,12 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "taunt",
+      "summary": "Once, beside חֶרְפָּה “reproach”.",
       "senses": [
         {
           "id": "taunt",
           "gloss": "taunt",
-          "definition": "A reviling taunt or insult.",
+          "definition": "A thing for others to revile: what Jerusalem becomes to the nations round about her when she is judged.",
           "evidence": [
             {
               "ref": "Ezk.5.15",
@@ -76,11 +77,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "revilings",
+      "summary": "Always plural: the words with which people tear another down.",
       "senses": [
         {
           "id": "revilings",
           "gloss": "revilings",
-          "definition": "Words of reviling or blasphemy.",
+          "definition": "Words that tear down a person or people: what Israel is given over to, what Moab and Ammon threw at Yahweh’s people, and what those who know righteousness are told not to fear.",
           "evidence": [
             {
               "ref": "Isa.43.28",
@@ -105,16 +107,16 @@
       "lemma": "גדפ",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "blaspheme",
+      "gloss": "revile, blaspheme",
       "stems": [
         {
           "stem": "pael",
-          "gloss": "blaspheme",
+          "gloss": "revile, blaspheme",
           "senses": [
             {
               "id": "syriac-blaspheme",
               "gloss": "blaspheme",
-              "definition": "To speak abusively of someone or utter words treated as an affront to God.",
+              "definition": "To speak so as to dishonour: to revile a man, as the passers-by do to Jesus, or to blaspheme God, as the scribes and the high priest say he has done.",
               "evidence": [
                 {
                   "ref": "Mat.9.3",
@@ -144,12 +146,12 @@
       "lemma": "גֻּודָּפָֿא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "blasphemy",
+      "gloss": "blasphemy, reviling",
       "senses": [
         {
           "id": "syriac-blasphemy",
           "gloss": "blasphemy",
-          "definition": "Speech that reviles or dishonors.",
+          "definition": "Speech that reviles and dishonours, whether God or other people.",
           "evidence": [
             {
               "ref": "Mat.12.31",
@@ -177,12 +179,12 @@
       "lang": "syc",
       "pos": "noun",
       "gender": "m",
-      "gloss": "blasphemer",
+      "gloss": "blasphemer, reviler",
       "senses": [
         {
           "id": "syriac-blasphemer",
           "gloss": "blasphemer",
-          "definition": "Someone who speaks abusively of God or what belongs to him. Paul calls himself a former blasphemer as he recalls persecuting believers.",
+          "definition": "One who speaks so as to dishonour God or people. Paul says that he was one before he received mercy.",
           "evidence": [
             {
               "ref": "1Ti.1.13",
@@ -263,5 +265,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for coverage of Psa.44.17; cognate research remains open."
+  "note": "Drafted for coverage of Psa.44.17; cognate research remains open.\n\nRoot idea (2026-12-29): Reviling is the sure meaning. Cutting is a lead from Mandaic alone, whose two senses could be two words; Ge’ez “throw away, reject” is only possible and points another way. Isa 37:23, Num 15:30 and 2Ki 19:6 have the Hebrew verb and could be cited as evidence."
 }
