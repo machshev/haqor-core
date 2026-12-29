@@ -35,18 +35,18 @@
       "word_id": 1,
       "lemma": "רָגַם",
       "pos": "verb",
-      "gloss": "hurl stones at, stone",
+      "gloss": "to stone, hurl stones at",
       "bdb": [
         "t.as.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "hurl stones at, stone",
+          "gloss": "to stone, hurl stones at",
           "senses": [
             {
               "id": "stone",
-              "gloss": "hurl (stones) at, pelt, stone",
+              "gloss": "to stone, hurl stones at",
               "definition": "To hurl stones at someone, nearly always until he dies and by the whole people together: as a sentence, or in revolt, as against Rehoboam's officer. The stone may be the object of the verb, with the person after “upon” or “at”.",
               "evidence": [
                 {
@@ -119,15 +119,15 @@
       "lemma": "רגַֿמ",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "stone",
+      "gloss": "to stone",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "stone",
+          "gloss": "to stone",
           "senses": [
             {
               "id": "syriac-stone",
-              "gloss": "stone",
+              "gloss": "to stone, pelt with stones",
               "definition": "To pelt with stones: the tenants so treat the owner's servants, and Jerusalem those who are sent to her.",
               "evidence": [
                 {
@@ -150,7 +150,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Two groups of cognates: voice (Akkadian, Ugaritic, the oldest) and stones (Aramaic, Mandaic, Arabic), with Ge'ez ‘curse’ between. Weighed: ‘hurl words or stones at’ as one idea; stated only as an inference because the Hebrew has nothing of speech. Fault to fix: Psa 68:28 is cited under the verb ‘stone’ but has only the noun רִגְמָתָם. Lev 24:14, 23; Num 15:35; Jos 7:25 could be added.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 68:28 removed (`stone`).\n\nRe-centred on hurling (2026-12-29, at the user's suggestion): the ground in scripture is the construction in Ezk 23:47, 1Ki 12:18 and 2Ch 10:18, where אבן is the object. Only Lev 24:14 and 24:16 leave the stone unnamed. The direction is open: the oldest witnesses have speech only, so “hurl” as the base of the whole root stays marked as an inference. מַרְגֵּמָה: ‘heap of stones’ taken out of the glosses; the case for it is Arabic rujma (Lane p. 1048), a different formation. Compare ירה, throw and teach.",
+  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Two groups of cognates: voice (Akkadian, Ugaritic, the oldest) and stones (Aramaic, Mandaic, Arabic), with Ge'ez ‘curse’ between. Weighed: ‘hurl words or stones at’ as one idea; stated only as an inference because the Hebrew has nothing of speech. Fault to fix: Psa 68:28 is cited under the verb ‘stone’ but has only the noun רִגְמָתָם. Lev 24:14, 23; Num 15:35; Jos 7:25 could be added.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 68:28 removed (`stone`).\n\nRe-centred on hurling (2026-12-29, at the user's suggestion): the ground in scripture is the construction in Ezk 23:47, 1Ki 12:18 and 2Ch 10:18, where אבן is the object. Only Lev 24:14 and 24:16 leave the stone unnamed. The direction is open: the oldest witnesses have speech only, so “hurl” as the base of the whole root stays marked as an inference. מַרְגֵּמָה: ‘heap of stones’ taken out of the glosses; the case for it is Arabic rujma (Lane p. 1048), a different formation. Compare ירה, throw and teach. The Arabic heap is taken as a custom named from the casting (user, 2026-12-29), so it is no ground for a base ‘heap’; Lane states no direction for the grave stones.",
   "cognates": [
     {
       "id": "arc-t00212",
@@ -171,15 +171,19 @@
       "lang": "ar",
       "form": "رَجَمَ",
       "translit": "rajama",
-      "gloss": "cast stones at, stone; curse, revile; speak by guess",
+      "gloss": "cast stones at, put to death by stoning; curse, revile; speak by guess",
       "relation": "cognate",
       "evidence": [
         {
           "source": "lane",
           "locator": "p. 1047, رَجْمٌ (n14968)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1048, رَجْمَةٌ (n14977) and رُجْمَةٌ (n14978); p. 1049, رَجِيمَةٌ (n14982)"
         }
       ],
-      "note": "Lane gives casting stones as the primary meaning, and cursing, reviling and speaking conjecturally as figures from it. The same root also has rujma, stones heaped on a grave."
+      "note": "Lane gives casting stones as the primary meaning, and cursing, reviling and speaking conjecturally as figures from it. The stones heaped on a grave (rujma) are best read as named from the casting, not the casting from the heap: Lane has rajma as any heap of stones thrown together, and rajīma as a mountain at which stones are cast."
     },
     {
       "id": "ar-mirjama",
@@ -201,7 +205,7 @@
       "lang": "arc",
       "form": "ࡓࡂࡌ",
       "translit": "RGM",
-      "gloss": "Mandaic: stone, pelt with stones; in magic texts, paralyse",
+      "gloss": "Mandaic: to stone, pelt with stones; in magic texts, paralyse",
       "relation": "cognate",
       "evidence": [
         {
