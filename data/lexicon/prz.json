@@ -3,15 +3,16 @@
   "root": "פרז",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "open settlement, village life, villagers",
-  "summary": "A settlement without fortifications. Moses contrasts these villages with cities secured by high walls, gates and bars. Esther uses פְּרָזָה of the unwalled towns whose inhabitants keep the feast on the fourteenth of Adar.",
+  "updated": "2026-12-29",
+  "gloss": "open, with no wall: unwalled settlement, open country, its villagers; (tie not shown) warriors",
+  "summary": "The words name what lies open, with no wall round it, and scripture says so itself. Moses sets the towns of the פְּרָזִי against cities “fortified with high walls, gates and bars” (Deu 3:5), and Ezekiel explains “a land of פְּרָזוֹת” as people “dwelling without a wall”, with no bars or gates (Ezk 38:11). In Esther the Jews of the unwalled towns keep the fourteenth of Adar, apart from those in Susa (Est 9:18–19). פְּרָזוֹן in Deborah's song is taken as the life and people of such places (Jdg 5:7). No sure cognate has been found, so the idea rests on these verses.\n\nHow פֶּרֶז, those who storm out in Hab 3:14, goes with the open country is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פְּרָזִי",
       "pos": "noun",
-      "gloss": "open settlement",
+      "gloss": "open country; unwalled settlement",
+      "summary": "Of the open country: what has no wall, gates or bars (Deu 3:5).",
       "bdb": [
         "q.cw.ac"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "open-settlement",
           "gloss": "open settlement",
-          "definition": "A settlement without fortifications. Moses contrasts these villages with cities secured by high walls, gates and bars.",
+          "definition": "A settlement of the open country, with no wall round it: the opposite of the cities with high walls, gates and bars.",
           "evidence": [
             {
               "ref": "Deu.3.5",
@@ -38,12 +39,13 @@
       "lemma": "פְּרָזוֹן",
       "pos": "noun",
       "gloss": "village life, villagers",
+      "summary": "The people of the open, unwalled places, or their life there. The song does not explain the word; the sense is drawn from its sister words.",
       "gender": "m",
       "senses": [
         {
           "id": "village-life-villagers",
           "gloss": "village life, villagers",
-          "definition": "The people and life of the open settlements. Deborah sings of village life ceasing and later celebrates Yahweh’s deeds for his villagers.",
+          "definition": "The people of the open settlements and their life there. In Deborah's song it had ceased in Israel until she arose, and Yahweh's righteous acts toward his villagers are sung at the watering places.",
           "evidence": [
             {
               "ref": "Jdg.5.7",
@@ -68,6 +70,7 @@
       "lemma": "פְּרָזָה",
       "pos": "noun",
       "gloss": "unwalled settlement",
+      "summary": "A place lying open. Ezekiel explains it: “dwelling without a wall”, with no bars or gates (Ezk 38:11).",
       "bdb": [
         "q.cw.ab"
       ],
@@ -75,7 +78,7 @@
         {
           "id": "unwalled-settlement",
           "gloss": "unwalled settlement",
-          "definition": "Open country where people live in unwalled towns. Esther distinguishes the villages that celebrate on the fourteenth of Adar from Susa.",
+          "definition": "A town or land lying open, without a wall. The Jews who live in such towns keep the fourteenth of Adar, as Susa does not.",
           "evidence": [
             {
               "ref": "Est.9.19",
@@ -153,5 +156,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on scripture's own contrast and gloss (Deu 3:5; Ezk 38:11, not yet cited by any sense, nor Zec 2:8). Arabic barāz differs in its first letter and faraza in meaning; neither carries the idea."
 }

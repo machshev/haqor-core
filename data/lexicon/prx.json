@@ -3,21 +3,22 @@
   "root": "פרש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "horseman, dung, make clear, detailed account, sting, pierce",
-  "summary": "A mounted rider. Horsemen accompany the chariots in the procession to bury Jacob. The law for the consecration offering uses the noun for the bull’s dung. The verb פָּרַשׁ describes making a decision clear to those awaiting it. The noun פָּרָשָׁה denotes a detailed statement. In the comparison with a viper, the verb describes its sting.",
+  "updated": "2026-12-29",
+  "gloss": "set apart: separate, tell apart, make clear; exact account; Pharisee; (other roots) horseman; dung; sting",
+  "summary": "Several roots share this spelling. The largest group is setting one thing apart from another. The Peshitta's verb separates sheep from goats and the evil from the righteous (Mat 25:32; 13:49). To see things apart is to discern them, as the signs of the time (Mat 16:3). To set a matter out part by part is to make it clear: that is the sense of the Hebrew and Aramaic verb, of Yahweh's decision (Lev 24:12) and of a letter read out (Ezr 4:18), and פָּרָשָׁה is an exact account (Est 4:7). Mandaic has separate, discern and explain in one verb, and Punic purša is “explain!”. Hebrew scripture itself uses this verb only of making clear; that it began as setting apart rests on the Aramaic languages. The Pharisee, פּרִישָא, is by the form of his name “one set apart”, though no verse explains it.\n\nפָּרָשׁ, the horseman, goes with the horse, not with separating: Sabaic frs is “horse” and also “horsemen”, and Ge'ez and Arabic have the same word. פֶּרֶשׁ, the dung in the gut, had another last sound, ṯ, as Syriac pertā and Arabic farṯ show, so it is a different root. The verb of the viper's sting (Pro 23:32) stands alone; an Aramaic word for a goad may be its kin.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פָּרָשׁ",
       "pos": "noun",
       "gloss": "horseman",
+      "summary": "The man named from the horse: Sabaic, Ge'ez and Arabic have one word for the horse and, in Sabaic and Ge'ez, for horsemen. It has no shown tie to separating.",
       "gender": "m",
       "senses": [
         {
           "id": "horseman",
           "gloss": "horseman",
-          "definition": "A mounted rider. Horsemen accompany the chariots in the procession to bury Jacob.",
+          "definition": "A mounted rider, often one of an army's riders beside its chariots. Horsemen went up with the chariots in the procession to bury Jacob.",
           "evidence": [
             {
               "ref": "Gen.50.9",
@@ -41,6 +42,7 @@
       "lemma": "פֶּרֶשׁ",
       "pos": "noun",
       "gloss": "dung",
+      "summary": "A root of its own, whose last sound was ṯ, as Syriac pertā shows.",
       "bdb": [
         "q.dr.ab"
       ],
@@ -69,6 +71,7 @@
       "lemma": "פָּרַשׁ",
       "pos": "verb",
       "gloss": "make clear",
+      "summary": "To set a matter out so that it can be told apart from doubt. Num 15:34 says the same of a man held in custody: “it had not been made clear what should be done to him”.",
       "bdb": [
         "q.dp.aa"
       ],
@@ -80,7 +83,7 @@
             {
               "id": "make-clear",
               "gloss": "make clear",
-              "definition": "To state a matter distinctly. The man is held in custody while the people await Yahweh's decision about him.",
+              "definition": "To set a matter out distinctly, so that people know what is to be done. The man is held in custody until Yahweh's decision about him is made clear.",
               "evidence": [
                 {
                   "ref": "Lev.24.12",
@@ -113,7 +116,7 @@
             {
               "id": "make-clear-aramaic",
               "gloss": "make clear",
-              "definition": "To make something intelligible. The participle describes how the letter was read before the king.",
+              "definition": "To set out distinctly. The participle says how the letter was read before the king: part by part, so that it was clear.",
               "evidence": [
                 {
                   "ref": "Ezr.4.18",
@@ -134,14 +137,15 @@
       "lemma": "פָּרָשָׁה",
       "pos": "noun",
       "gloss": "detailed account",
+      "summary": "A matter set out part by part, the noun of the verb “make clear”.",
       "bdb": [
         "q.dp.ab"
       ],
       "senses": [
         {
           "id": "detailed-account",
-          "gloss": "detailed account",
-          "definition": "A precise statement of a matter. Mordecai gives the amount of silver Haman pledged, and the royal chronicle records the particulars of Mordecai’s greatness.",
+          "gloss": "exact account, full statement",
+          "definition": "A matter set out in its parts: the exact sum of silver Haman promised, and the full account of Mordecai's greatness in the royal chronicle.",
           "evidence": [
             {
               "ref": "Est.4.7",
@@ -172,7 +176,7 @@
             {
               "id": "sting-pierce",
               "gloss": "sting, pierce",
-              "definition": "To strike with a penetrating bite. The final effect of wine is compared to the sting of a viper.",
+              "definition": "To strike and pierce, as a viper does. So wine strikes in the end.",
               "evidence": [
                 {
                   "ref": "Pro.23.32",
@@ -194,11 +198,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "Pharisee",
+      "summary": "In form “one set apart”, from the verb “separate”; no verse explains the name.",
       "senses": [
         {
           "id": "syriac-pharisee",
           "gloss": "Pharisee",
-          "definition": "A member of the group called the Pharisees in Matthew.",
+          "definition": "One of the group of the Pharisees, strict keepers of the law among the Jews.",
           "evidence": [
             {
               "ref": "Mat.3.7",
@@ -341,7 +346,7 @@
       "lemma": "פּרַש",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "separate, distinguish",
+      "gloss": "set apart, separate; tell apart, discern",
       "stems": [
         {
           "stem": "pael",
@@ -350,7 +355,7 @@
             {
               "id": "syriac-separate",
               "gloss": "separate",
-              "definition": "To divide people or things into distinct groups.",
+              "definition": "To part one from another what is together: the evil from among the righteous, sheep from goats, and the husband and wife whom God has joined.",
               "evidence": [
                 {
                   "ref": "Mat.13.49",
@@ -379,7 +384,7 @@
             {
               "id": "syriac-discern",
               "gloss": "discern",
-              "definition": "To recognize the difference between signs or conditions.",
+              "definition": "To tell one thing from another and so understand what it means, as the signs of the time.",
               "evidence": [
                 {
                   "ref": "Mat.16.3",
@@ -431,11 +436,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "distinction",
+      "summary": "The setting apart of one from another, a difference made between them.",
       "senses": [
         {
           "id": "syriac-distinction",
           "gloss": "distinction",
-          "definition": "A difference drawn between persons. Paul says the righteousness of God extends to all who believe.",
+          "definition": "A difference by which some would be set apart from others. Paul says there is none among those who believe: God's righteousness is for them all.",
           "evidence": [
             {
               "ref": "Rom.3.22",
@@ -451,11 +457,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "discernment",
+      "summary": "The power to tell things apart.",
       "senses": [
         {
           "id": "discernment",
           "gloss": "discernment",
-          "definition": "The ability to distinguish one thing from another. In the list of gifts it is the capacity to distinguish between spirits.",
+          "definition": "The power to tell one thing from another; as a gift, to tell which spirits are of God.",
           "evidence": [
             {
               "ref": "1Co.12.10",
@@ -499,7 +506,7 @@
         {
           "id": "syriac-discerner",
           "gloss": "one who discerns, judge",
-          "definition": "One who distinguishes between people and passes judgment on them. By favouring the rich man, the assembly has become judges with evil thoughts.",
+          "definition": "One who sets people apart from each other and so judges between them. By favouring the rich man the assembly have become judges with evil thoughts.",
           "evidence": [
             {
               "ref": "Jas.2.4",
@@ -521,11 +528,12 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "diverse, manifold",
+      "summary": "Set apart into many kinds.",
       "senses": [
         {
           "id": "syriac-diverse",
           "gloss": "diverse, manifold",
-          "definition": "Distinguished into many kinds. Each is to serve with the gift he received, as good stewards of the diverse grace of God.",
+          "definition": "Set apart into many kinds: the grace of God, given to each in a different gift.",
           "evidence": [
             {
               "ref": "1Pe.4.10",
@@ -726,5 +734,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Grouped by sound and use: פֶּרֶשׁ dung has ṯ (Syriac, Arabic); the horse word is its own noun in Sabaic, Ge'ez and Arabic; “sting” has only a possible kin, perhaps a Sumerian loan. Set apart → make clear rests on Mandaic (all three senses in one verb), Jewish Aramaic and Punic; Num 15:34 and Neh 8:8 (מְפֹרָשׁ) show the Hebrew verb only as “make clear”. Lead: Ezk 34:12 נִפְרָשׁוֹת, of a flock parted, is filed under פרשׂ (prc) but is written with שׁ, and could be the Hebrew “separate” itself."
 }

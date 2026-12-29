@@ -2,15 +2,16 @@
   "id": "prs",
   "root": "פרס",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "divide, split",
-  "summary": "Bread is divided to feed someone else, and an animal’s split hoof marks its kind. Daniel uses the Aramaic verb to explain the writing that foretells the division of a kingdom.",
+  "updated": "2026-12-29",
+  "gloss": "break into parts, split: share out bread; split hoof; be divided; portion; (tie not shown) a bird; spread",
+  "summary": "The root is breaking or splitting a whole into parts. Bread is broken to be shared with the hungry or the mourner (Isa 58:7; Jer 16:7), and Jewish Aramaic uses the same verb of breaking bread. An animal “splits the hoof” (Lev 11:3), and Daniel reads פְּרֵס on the wall as a kingdom divided (Dan 5:28). Akkadian parāsu “cut, divide” and persu “division” show the same act in the oldest language. The Peshitta's פְּרָסָא, a portion of food, is the share given out.\n\nפַּרְסָה, the hoof, stands beside the verb in the law of clean animals, and may be named for its split. But the word is also used of horses, whose hoof is not split (Isa 5:28), and Syriac parstā is the sole of the foot and the footstep, so this is not certain.\n\nTwo words stand apart. Why the bird פֶּרֶס is so called is not shown; a “breaker” of prey or bones is only a guess. The Peshitta's verb for spreading clothes on the road (Luk 19:36) answers to another Hebrew root, פָּרַשׂ “spread”, whose last letter Aramaic writes as ס.",
   "words": [
     {
       "word_id": 0,
       "lemma": "פַּרְסָה",
       "pos": "noun",
       "gloss": "hoof",
+      "summary": "Set beside the verb, “splits the hoof” (Lev 11:3), so perhaps named for the split; but it is used of horses too (Isa 5:28).",
       "gender": "f",
       "bdb": [
         "q.de.ac"
@@ -19,7 +20,7 @@
         {
           "id": "hoof",
           "gloss": "hoof",
-          "definition": "Hooves distinguish kinds of animals. Moses tells Pharaoh that Israel’s herds must leave without even one hoof remaining behind.",
+          "definition": "The hard foot of an animal. Whether it is split or whole marks which animals Israel may eat, and “not a hoof” means not one animal of the herd (Exo 10:26).",
           "evidence": [
             {
               "ref": "Exo.10.26",
@@ -45,7 +46,7 @@
       "word_id": 1,
       "lemma": "פָּרַס",
       "pos": "verb",
-      "gloss": "divide, have a divided hoof",
+      "gloss": "break, share out; split the hoof",
       "cognate_ids": [
         "akk-cut",
         "arc-pras-break"
@@ -60,8 +61,8 @@
           "senses": [
             {
               "id": "divide-share-out",
-              "gloss": "divide, share out",
-              "definition": "Bread is divided for someone who is hungry or bereaved.",
+              "gloss": "break, share out",
+              "definition": "To break bread in pieces so as to give it to another: to the hungry, and to those who mourn the dead.",
               "evidence": [
                 {
                   "ref": "Isa.58.7",
@@ -76,7 +77,7 @@
             {
               "id": "cut-in-pieces",
               "gloss": "cut in pieces",
-              "definition": "Divide flesh into pieces for cooking. Micah likens the rulers’ treatment of the people to cutting up meat for a pot. The verb is spelled with שׂ here.",
+              "definition": "To cut flesh up into pieces for the pot. Micah says it of rulers who devour the people. The verb is spelled with שׂ here.",
               "evidence": [
                 {
                   "ref": "Mic.3.3",
@@ -92,8 +93,8 @@
           "senses": [
             {
               "id": "have-a-divided-hoof",
-              "gloss": "have a divided hoof",
-              "definition": "The laws of food describe the hoof split into two. The bull in Psalm 69 has horns and divided hooves.",
+              "gloss": "split the hoof, have a divided hoof",
+              "definition": "To have the hoof split in two. With chewing the cud it marks the animals that may be eaten; the bull of Psalm 69 has horns and a split hoof.",
               "evidence": [
                 {
                   "ref": "Lev.11.3",
@@ -118,6 +119,7 @@
       "lemma": "פֶּרֶס",
       "pos": "noun",
       "gloss": "a bird of prey",
+      "summary": "The name is not explained. It may mean “breaker”, but no verse says so.",
       "bdb": [
         "q.de.ab"
       ],
@@ -144,6 +146,7 @@
       "lemma": "פְּרַס",
       "pos": "verb",
       "gloss": "divide; spread",
+      "summary": "Two verbs in one spelling: Daniel's “divide”, and the Peshitta's “spread”, which goes with Hebrew פָּרַשׂ.",
       "lang": [
         "arc",
         "syc"
@@ -162,7 +165,7 @@
             {
               "id": "be-divided",
               "gloss": "be divided",
-              "definition": "Daniel interprets the writing as the division of Belshazzar’s kingdom and its transfer to the Medes and Persians.",
+              "definition": "To be broken into parts. Daniel reads it of Belshazzar's kingdom, divided and given to the Medes and Persians.",
               "evidence": [
                 {
                   "ref": "Dan.5.28",
@@ -212,7 +215,7 @@
         {
           "id": "division-portion",
           "gloss": "division, portion",
-          "definition": "The word on the wall appears first in the plural. Daniel repeats it in the singular and explains it by the division of the kingdom.",
+          "definition": "A part broken off from a whole. It is the last word on the wall, first in the plural and then in the singular, and Daniel explains it by the verb: the kingdom is divided.",
           "evidence": [
             {
               "ref": "Dan.5.25",
@@ -237,7 +240,7 @@
         {
           "id": "loaf",
           "gloss": "loaf",
-          "definition": "The believers share bread in their homes.",
+          "definition": "Bread for a meal, which the believers broke together at home.",
           "evidence": [
             {
               "ref": "Act.2.46",
@@ -253,12 +256,13 @@
       "pos": "noun",
       "sedra_root": 1541,
       "gloss": "portion",
+      "summary": "The share broken off for each, as Jewish Aramaic pəras is a serf's allowance of food.",
       "lang": "syc",
       "senses": [
         {
           "id": "portion",
           "gloss": "portion",
-          "definition": "The steward distributes the household’s portion of food at the proper time.",
+          "definition": "The share of food measured out to each one of a household, which the steward gives at the proper time.",
           "evidence": [
             {
               "ref": "Luk.12.42",
@@ -390,7 +394,7 @@
       ]
     }
   ],
-  "note": "Daniel plays on the sound of Persia and division. Persia is an Iranian country name and the verse gives no Semitic derivation. The relation of the bird name to breaking is open. The Syriac verb for dividing (SEDRA 2597) has no indexed NT token.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write פְּרַס alike, so it is one word with `lang` [\"arc\", \"syc\"].",
+  "note": "Daniel plays on the sound of Persia and division. Persia is an Iranian country name and the verse gives no Semitic derivation. The relation of the bird name to breaking is open. The Syriac verb for dividing (SEDRA 2597) has no indexed NT token.\n\nAramaic and Syriac (2026-12-07): Biblical Aramaic and the Peshitta write פְּרַס alike, so it is one word with `lang` [\"arc\", \"syc\"].\n\nRoot idea (2026-12-29): Rests on Akkadian parāsu and on Lev 11:3 and Dan 5:28, where noun and verb stand together. Loaf (ܦܪܝܣܬܐ, Act 2:46) may be bread broken or bread spread flat; not decided, so its word is left without a tie. Isa 5:28 added from the text as a check on “split hoof”. The Syriac “spread” belongs by sound to פרשׂ (entry prc); consider moving it, and the Mandaic cognate with it.",
   "created": "2026-11-19",
   "doctrine": []
 }
