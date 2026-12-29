@@ -48,10 +48,8 @@ Every citation was then scanned for the letters of its word. Neighbouring
 verses cited for context were left, as in the signed-off entries. The scan
 cannot catch a different word with the same letters.
 
-Still to settle:
+Still to do:
 
-- `nb3`: נְבִיעוּתָא cites Jas 3:11, which has מַבֻּועָא, and the word is not in the Peshitta text here. It may be a duplicate to drop.
-- `hwm`: הִים may only repeat הוּם; both cite the one form in Psa 55:3.
 - `7p6`, `n6l`, `nbb`, `nw2`, `xkk`, `xd`: more verses could be cited; see the note.
 
 ## Uses with no sense
