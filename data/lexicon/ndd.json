@@ -3,27 +3,28 @@
   "root": "נדד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "flee, wander, drive away",
-  "summary": "נדד describes movement away from a place, whether a person flees or wanders, or something is driven away. In Psalm 31 the singer's acquaintances are driven far from him.",
+  "updated": "2026-12-29",
+  "gloss": "start away: flee, wander, drive off; restlessness; a woman’s impurity; (apart) a heap",
+  "summary": "The idea is starting away: a quick movement off from where one is. A bird moves its wing (Isa 10:14), locusts are off when the sun rises (Nam 3:17), sleep flees from the eyes (Gen 31:40; Dan 6:19), and those who see the singer in the street flee from him (Psa 31:12). Ugaritic has the verb for sudden or fast movement, and Jewish Aramaic for being restless and fleeing. נְדוּד is the tossing of a man who cannot lie still, and in the hiphil the wicked man is driven off out of the world (Job 18:18).\n\nנִדָּה, the impurity of a woman’s monthly bleeding, is best read as what is kept away or drawn back from. In Ezekiel gold becomes נִדָּה when men throw their silver into the streets (Ezk 7:19), and one Mandaic verb means both “flee away” and “be loathsome”. That is a reading of the words; the law does not explain the name.\n\nנֵד, the standing heap of water, is not explained by starting away, and is kept here for its spelling only.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נָדַד",
       "pos": "verb",
-      "gloss": "flee, wander, drive away",
+      "gloss": "start away: flee, wander; drive away",
+      "summary": "To be off from a place, in fright, in haste or without rest.",
       "bdb": [
         "n.bd.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "flee, wander",
+          "gloss": "flee, be off, wander",
           "senses": [
             {
               "id": "flee-or-wander-away",
               "gloss": "flee or wander away",
-              "definition": "To move away from a place or person in flight or wandering.",
+              "definition": "To be off from a place or a person, in fright or in haste, or to move about with no resting place. Kings of armies flee, and acquaintances flee at the sight of the singer.",
               "evidence": [
                 {
                   "ref": "Psa.31.12",
@@ -49,7 +50,7 @@
             {
               "id": "drive-away",
               "gloss": "drive away",
-              "definition": "To cause someone or something to move away.",
+              "definition": "To make someone be gone: the wicked man is chased out of the world.",
               "evidence": [
                 {
                   "ref": "Job.18.18",
@@ -61,12 +62,12 @@
         },
         {
           "stem": "hithpolel",
-          "gloss": "flee, recoil",
+          "gloss": "start back, recoil",
           "senses": [
             {
               "id": "flee-recoil",
               "gloss": "flee, recoil",
-              "definition": "When the plotters’ tongues bring them down, those who see them draw back.",
+              "definition": "To start back at a sight: all who see the plotters brought down by their own tongues recoil.",
               "evidence": [
                 {
                   "ref": "Psa.64.9",
@@ -83,7 +84,7 @@
             {
               "id": "be-driven-away",
               "gloss": "be driven away",
-              "definition": "The wicked are like thorns cast aside.",
+              "definition": "To be thrown off out of the way, like thorns that no hand will take hold of.",
               "evidence": [
                 {
                   "ref": "2Sa.23.6",
@@ -100,7 +101,7 @@
             {
               "id": "fly-away",
               "gloss": "fly away",
-              "definition": "Locusts settle on a wall in the cold and fly away when the sun appears.",
+              "definition": "To be up and off: locusts settle on a wall in the cold and are gone when the sun rises.",
               "evidence": [
                 {
                   "ref": "Nam.3.17",
@@ -123,6 +124,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "heap, standing mass",
+      "summary": "Always of water in the verses given here: it stands up like a heap when Yahweh holds it back. How it goes with the verb of fleeing is not shown.",
       "bdb": [
         "n.be.ab"
       ],
@@ -155,6 +157,7 @@
       "lemma": "נְדוּד",
       "pos": "noun",
       "gloss": "restless tossing",
+      "summary": "The noun of the verb: being unable to stay still.",
       "bdb": [
         "n.bd.ab"
       ],
@@ -162,7 +165,7 @@
         {
           "id": "restless-tossing",
           "gloss": "restless tossing",
-          "definition": "Unable to sleep, Job tosses until dawn.",
+          "definition": "The restless turning of one who cannot sleep: Job has his fill of it until dawn.",
           "evidence": [
             {
               "ref": "Job.7.4",
@@ -177,6 +180,7 @@
       "lemma": "נִדָּה",
       "pos": "noun",
       "gloss": "menstrual impurity, exclusion",
+      "summary": "Probably what is kept away or drawn back from. Mandaic joins “flee away” and “be loathsome” in one verb.",
       "bdb": [
         "n.bd.ac"
       ],
@@ -184,7 +188,7 @@
         {
           "id": "menstrual-impurity-exclusion",
           "gloss": "menstrual impurity, exclusion",
-          "definition": "The law specifies the period of impurity associated with menstruation. Ezekiel uses that condition as a figure for the people’s conduct.",
+          "definition": "The impurity of a woman’s monthly bleeding, during which contact with her makes others unclean. Ezekiel uses it as a figure for the people’s conduct.",
           "evidence": [
             {
               "ref": "Lev.15.19",
@@ -206,6 +210,7 @@
       "lemma": "נִידָה",
       "pos": "noun",
       "gloss": "object of avoidance",
+      "summary": "Once, of Jerusalem. It is close in form and sense to נִדָּה, which Lam 1:17 uses of her.",
       "bdb": [
         "n.bd.ad"
       ],
@@ -213,7 +218,7 @@
         {
           "id": "object-of-avoidance",
           "gloss": "object of avoidance",
-          "definition": "Those who once honoured Jerusalem despise her when her disgrace is exposed.",
+          "definition": "A thing people draw back from. Those who once honoured Jerusalem despise her when her disgrace is exposed.",
           "evidence": [
             {
               "ref": "Lam.1.8",
@@ -231,6 +236,7 @@
       "lemma": "נְדַד",
       "pos": "verb",
       "gloss": "depart",
+      "summary": "Once, of sleep, as the Hebrew verb is used in Gen 31:40.",
       "lang": "arc",
       "bdb": [
         "xn.ad.aa"
@@ -243,7 +249,7 @@
             {
               "id": "depart",
               "gloss": "depart",
-              "definition": "After Daniel is thrown to the lions, sleep departs from the king.",
+              "definition": "Of sleep, to flee from someone: the king lies awake while Daniel is in the lions’ den.",
               "evidence": [
                 {
                   "ref": "Dan.6.19",
@@ -261,7 +267,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted from the lexicon brief. The noun נֵד shares the spelling family but its relation to the movement sense needs further lexical review.",
+  "note": "Drafted from the lexicon brief. The noun נֵד shares the spelling family but its relation to the movement sense needs further lexical review.\n\nRoot idea (2026-12-29): Idea: start away, on Ugaritic, Jewish Aramaic and the birds, locusts and sleep of the Hebrew; Arabic nadda (a camel bolting) agrees but is not needed. Akkadian nadādu “give way” is doubtful. Leads: (1) Ugaritic ndd is mostly “rise to one's feet”, and נֵד is water that stands up (Exo 15:8; Psa 78:13), so “rise suddenly” might join them, but no verse does and it is not claimed. (2) נִידָה (Lam 1:8) may come instead from נוד, a shaking of the head at her. (3) Isa 17:11 נֵד קָצִיר, a harvest heap, has no sense or citation here.",
   "cognates": [
     {
       "id": "arc-n00212",

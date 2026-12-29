@@ -3,15 +3,16 @@
   "root": "נגר",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "pour out",
-  "summary": "נגר describes pouring or flowing.",
+  "updated": "2026-12-29",
+  "gloss": "run on, flow, pour out; (Syriac) be long, patient; (apart) carpenter",
+  "summary": "The idea is running on, as water does when it is let go. Water spilt on the ground runs away and cannot be gathered (2Sa 14:14), waters pour down a steep place (Mic 1:4), and an eye runs with tears that do not stop (Lam 3:49). In Psa 77:3 a hand is held out through the night and does not slacken, which is the running on without the water.\n\nJewish Aramaic nəḡar is both “flow” and “be prolonged”, and this explains the Syriac words. A long time is one that runs on, and patience is a long spirit: “draw out your spirit toward me” is how the servant begs for time (Mat 18:26), and love is “long of spirit” (1Co 13:4).\n\nThe carpenter, נַגָּרָא, is a separate word. It is an old trade name, found in Akkadian and Phoenician, and has nothing to do with flowing.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נָגַר",
       "pos": "verb",
-      "gloss": "pour",
+      "gloss": "run, flow; pour out",
+      "summary": "Of water and tears, to run; in the hiphil, to make to run, to pour.",
       "bdb": [
         "n.ay.aa"
       ],
@@ -22,8 +23,8 @@
           "senses": [
             {
               "id": "pour",
-              "gloss": "pour",
-              "definition": "Pour out or cause to flow.",
+              "gloss": "pour out, give over",
+              "definition": "To make to run, to pour out. In Psa 63:11 those who seek the singer’s life are poured out to the power of the sword.",
               "evidence": [
                 {
                   "ref": "Psa.63.11",
@@ -35,12 +36,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "flow, stream, be stretched out",
+          "gloss": "run, flow; be held out without slackening",
           "senses": [
             {
               "id": "flow-stream-be-stretched",
               "gloss": "flow, stream, be stretched out",
-              "definition": "Waters spilled onto the ground run away, and the speaker in Lamentations compares his eye to a stream of tears. The psalm describes his hand extending through the night without slackening.",
+              "definition": "To run on without being held: water spilt on the ground, or an eye streaming with tears. So also of a hand held out all night without slackening.",
               "evidence": [
                 {
                   "ref": "2Sa.14.14",
@@ -70,6 +71,7 @@
       "pos": "verb",
       "sedra_root": 1139,
       "gloss": "be patient",
+      "summary": "With “spirit”: to let one’s spirit run long, that is, to be patient.",
       "stems": [
         {
           "stem": "aphel",
@@ -78,7 +80,7 @@
             {
               "id": "syriac-be-patient",
               "gloss": "be patient",
-              "definition": "To allow time for someone to fulfill an obligation.",
+              "definition": "To be patient, to give a debtor time; literally, to draw out one’s spirit toward him.",
               "evidence": [
                 {
                   "ref": "Mat.18.26",
@@ -101,6 +103,7 @@
       "pos": "noun",
       "sedra_root": 1140,
       "gloss": "carpenter",
+      "summary": "A trade name, most likely from Akkadian nagāru, and not from the verb of flowing.",
       "senses": [
         {
           "id": "syriac-carpenter",
@@ -127,11 +130,12 @@
       "pos": "noun",
       "sedra_root": 1139,
       "gloss": "patience",
+      "summary": "With “spirit”: the drawing out of one’s spirit, patience.",
       "senses": [
         {
           "id": "syriac-patience",
           "gloss": "patience",
-          "definition": "The willingness to listen without impatience. Paul asks Agrippa to hear him patiently.",
+          "definition": "Patience in hearing someone out, a drawing out of the spirit. Paul asks Agrippa to hear him so.",
           "evidence": [
             {
               "ref": "Act.26.3",
@@ -148,11 +152,12 @@
       "pos": "noun",
       "sedra_root": 1139,
       "gloss": "a long time",
+      "summary": "Time that runs on. Jewish Aramaic nugrā is the same word.",
       "senses": [
         {
           "id": "syriac-a-long-time",
           "gloss": "a long time",
-          "definition": "A considerable length of time. Paul says his accusers have known him for a long time.",
+          "definition": "A length of time that has run on. Paul says his accusers have long known him.",
           "evidence": [
             {
               "ref": "Act.26.5",
@@ -172,12 +177,13 @@
       "lang": "syc",
       "pos": "adjective",
       "sedra_root": 1139,
-      "gloss": "long, patient",
+      "gloss": "long; (with “spirit”) patient",
+      "summary": "Drawn out long; “long of spirit” is patient.",
       "senses": [
         {
           "id": "long-patient",
           "gloss": "long, patient",
-          "definition": "Lasting or slow to give way. Applied to the spirit, the adjective describes the patience that love shows.",
+          "definition": "Long, and with “spirit” patient, slow to give way. Love is long of spirit.",
           "evidence": [
             {
               "ref": "1Co.13.4",
@@ -195,12 +201,12 @@
       "sedra_root": 1139,
       "gloss": "patience, forbearance",
       "gender": "f",
-      "summary": "The connection between this Syriac sense and pouring out is unclear.",
+      "summary": "Length, always here of spirit: the patience that holds out.",
       "senses": [
         {
           "id": "syriac-patience-forbearance",
           "gloss": "patience, forbearance",
-          "definition": "The ability to bear difficulty over time. Paul names patience of spirit alongside gentleness among the marks of his ministry.",
+          "definition": "Patience, literally length of spirit: holding out under difficulty over time. Paul names it beside gentleness among the marks of his ministry.",
           "evidence": [
             {
               "ref": "2Co.6.6",
@@ -212,7 +218,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 63 coverage.",
+  "note": "Drafted for Psalm 63 coverage.\n\nRoot idea (2026-12-29): Idea: run on. The bridge from flowing to long time and patience is Jewish Aramaic nəḡar, which has both meanings, with Psa 77:3; the word 6 caution (“connection unclear”) is dropped for that reason. The carpenter is apart: Akkadian nagāru. Aramaic nəḡar also means scrape, saw, which might be formed from the trade.",
   "cognates": [
     {
       "id": "arc-nugra",

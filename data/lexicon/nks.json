@@ -3,15 +3,16 @@
   "root": "נכס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "riches, possessions",
-  "summary": "Property of value. Joshua speaks of the returning tribes’ riches alongside their livestock, metals and clothing. The Lamb is the one slaughtered, נכִֿיסָא (Rev 5:6, 12).",
+  "updated": "2026-12-29",
+  "gloss": "riches, possessions; (apart, Syriac) slaughter, slaughtered",
+  "summary": "Two words of different origin share this spelling. The first is wealth, first of all wealth as it is reckoned up: it is borrowed from Akkadian nikkassu, an account and then property. Joshua names it with livestock, metals and clothing (Jos 22:8), and in Ezra’s Aramaic it is what expenses and fines are paid from (Ezr 6:8; 7:26).\n\nThe second is to cut down, and so to slaughter. Akkadian nakāsu has both meanings, and Punic uses the verb of cutting a man off. The Peshitta has it of the fattened calf and the Passover (Luk 15:30; 22:7), and the Lamb is the one slaughtered, נכִֿיסָא (Rev 5:6, 12). Jewish Aramaic uses the possession word of herds too, but nothing shows that it came from the slaughtering.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נֶכֶס",
       "pos": "noun",
       "gloss": "riches, possessions",
+      "summary": "Wealth as counted goods, from the Akkadian word for an account.",
       "bdb": [
         "n.dm.ad"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "riches-possessions",
           "gloss": "riches, possessions",
-          "definition": "Property of value. Joshua speaks of the returning tribes’ riches alongside their livestock, metals and clothing.",
+          "definition": "Wealth, goods owned. Joshua speaks of the returning tribes’ riches along with their livestock, metals and clothing.",
           "evidence": [
             {
               "ref": "Jos.22.8",
@@ -40,6 +41,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "possessions, wealth",
+      "summary": "Property that can be drawn on or fined.",
       "gender": "m",
       "bdb": [
         "xn.ai.ac"
@@ -48,7 +50,7 @@
         {
           "id": "possessions-wealth",
           "gloss": "possessions, wealth",
-          "definition": "Property from which expenses may be paid or against which a penalty may be levied.",
+          "definition": "Property, seen as means that can be drawn on: the king’s, from which expenses are paid, or a man’s, which may be taken as a penalty.",
           "evidence": [
             {
               "ref": "Ezr.6.8",
@@ -104,6 +106,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "slaughter",
+      "summary": "To kill a beast for a meal or for sacrifice. The older sense is to cut, as in Akkadian.",
       "stems": [
         {
           "stem": "peal",
@@ -112,7 +115,7 @@
             {
               "id": "syriac-peal-slaughter",
               "gloss": "slaughter",
-              "definition": "To kill an animal. The elder son complains that his father slaughtered the fattened calf for his brother.",
+              "definition": "To kill an animal for eating or for sacrifice. The elder son complains that his father slaughtered the fattened calf for his brother.",
               "evidence": [
                 {
                   "ref": "Luk.15.30",
@@ -157,6 +160,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "slaughter",
+      "summary": "The noun of נכַֿס, slaughter.",
       "senses": [
         {
           "id": "syriac-slaughter",
@@ -315,5 +319,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Syriac added 2026-12-01 for Revelation: נכִֿיסָא “slaughtered” (SEDRA lexeme 3538, root 1177 נכס; Rev 5:12, 5:6)."
+  "note": "Syriac added 2026-12-01 for Revelation: נכִֿיסָא “slaughtered” (SEDRA lexeme 3538, root 1177 נכס; Rev 5:12, 5:6).\n\nRoot idea (2026-12-29): Two origins on the cognates' evidence: nikkassu (loan) and nakāsu. The file has no origins block; one could be added. That Aramaic niḵsīn is also “herds” has suggested beasts for slaughter, but the Akkadian account-word explains the property sense without it."
 }

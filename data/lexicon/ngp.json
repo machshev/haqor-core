@@ -3,15 +3,16 @@
   "root": "נגפ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "strike a blow",
-  "summary": "A blow can come from a person or an animal. The same verb and its nouns describe a plague from Yahweh.",
+  "updated": "2026-12-29",
+  "gloss": "knock against, strike; a blow, a plague; defeat; stumbling",
+  "summary": "The idea is a knock: one thing runs hard against another. An ox knocks against another ox and kills it (Exo 21:35), men in a fight knock against a woman with child (Exo 21:22), a foot strikes on a stone (Psa 91:12), and Isaiah’s “stone of נֶגֶף” is one that people run against and stumble on (Isa 8:14). Jewish Aramaic has the verb as strike and push. Akkadian nakāpu, to push or gore, is close in meaning, but its middle consonant does not match.\n\nWhen Yahweh is the one who strikes, the blow is a plague or a sudden death (Exo 12:23; 32:35), and both nouns are used so. An army struck before its enemies is a beaten army (1Sa 4:2).",
   "words": [
     {
       "word_id": 0,
       "lemma": "מַגֵּפָה",
       "pos": "noun",
       "gloss": "plague",
+      "summary": "The blow Yahweh deals to a people: the noun of the verb, used here of the plagues on Egypt.",
       "bdb": [
         "n.ax.ac"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "plague",
           "gloss": "plague",
-          "definition": "A destructive blow sent upon Pharaoh, his officials and his people.",
+          "definition": "A blow from Yahweh that falls on a whole people. In Exodus he sends his plagues on Pharaoh, his officials and his people.",
           "evidence": [
             {
               "ref": "Exo.9.14",
@@ -34,7 +35,8 @@
       "word_id": 1,
       "lemma": "נֶגֶף",
       "pos": "noun",
-      "gloss": "destructive blow",
+      "gloss": "blow; plague",
+      "summary": "A knock or blow. It is the stumbling in Isaiah’s “stone of stumbling” (Isa 8:14), and elsewhere the blow of a plague.",
       "bdb": [
         "n.ax.ab"
       ],
@@ -43,7 +45,7 @@
         {
           "id": "destructive-blow",
           "gloss": "destructive blow",
-          "definition": "A stroke that can bring death, from which the marked houses are spared at Passover.",
+          "definition": "A blow from Yahweh that brings death. The houses marked with blood are spared it at the Passover, and the ransom paid at the numbering keeps it from Israel.",
           "evidence": [
             {
               "ref": "Exo.12.13",
@@ -61,19 +63,20 @@
       "word_id": 2,
       "lemma": "נָגַף",
       "pos": "verb",
-      "gloss": "strike",
+      "gloss": "knock against, strike",
+      "summary": "Of an ox, of men fighting, of a foot on a stone, and of Yahweh striking a people.",
       "bdb": [
         "n.ax.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "strike",
+          "gloss": "knock against, strike",
           "senses": [
             {
               "id": "strike",
               "gloss": "strike",
-              "definition": "To deal a blow. The verb describes both a bodily collision and Yahweh striking Egypt.",
+              "definition": "To hit against, or deal a blow. Men in a fight strike a woman with child; Yahweh strikes Egypt with frogs and with death, and strikes Israel for the calf.",
               "evidence": [
                 {
                   "ref": "Exo.7.27",
@@ -156,5 +159,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Idea: knock against, from Exo 21:35, Psa 91:12, Pro 3:23, Jer 13:16 and Isa 8:14, uses that “strike a blow” alone does not explain. The one sense has no citation for the stumbling foot or for defeat in battle (1Sa 4:2; 2Ki 14:12, niphal), nor the hithpael (Jer 13:16): senses are wanted. Ge'ez nagafa “knock off, throw down” would suit but is only possible."
 }

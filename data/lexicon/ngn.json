@@ -3,14 +3,14 @@
   "root": "נגנ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "music",
     "worship",
     "mockery"
   ],
-  "gloss": "play strings, string music, song",
-  "summary": "David’s playing on the lyre shows what the verb means in practice. Psalm headings call for string accompaniment. A song can praise Yahweh or make another person an object of ridicule.",
+  "gloss": "play on strings: string music; a song, a mocking song",
+  "summary": "The idea is playing on strings by hand. The man sought for Saul is to play the lyre “with his hand”, and David does so (1Sa 16:16, 23). נְגִינָה is the music of the strings, called for in the headings of psalms, and then the song that goes with it, as playing and song are named together in Isa 23:16. A song can also be sung at a man’s expense: Job and the speaker in Lamentations have become the tune on other people’s lips (Job 30:9; Lam 3:14, 63).",
   "words": [
     {
       "word_id": 0,
@@ -20,6 +20,7 @@
       ],
       "pos": "verb",
       "gloss": "play a stringed instrument",
+      "summary": "Always of an instrument with strings where the verse names one.",
       "stems": [
         {
           "stem": "piel",
@@ -28,7 +29,7 @@
             {
               "id": "play-an-instrument",
               "gloss": "play an instrument",
-              "definition": "Saul asks for a skilled player. David takes the lyre and plays with his hand. Elisha also calls for a musician.",
+              "definition": "To play on strings with the hand, as David does on the lyre for Saul. Elisha too calls for a player.",
               "evidence": [
                 {
                   "ref": "1Sa.16.16",
@@ -58,7 +59,7 @@
             {
               "id": "play-in-procession",
               "gloss": "play in procession",
-              "definition": "The players in the procession follow the singers and are distinguished from the girls playing timbrels.",
+              "definition": "To play as one walks: the players in the procession come after the singers, with girls beating timbrels around them.",
               "evidence": [
                 {
                   "ref": "Psa.68.26",
@@ -81,10 +82,11 @@
       ],
       "pos": "noun",
       "gloss": "string music, song",
+      "summary": "First the playing of the strings, then the song sung with it.",
       "senses": [
         {
           "gloss": "music for strings",
-          "definition": "The heading of Psalm 4 directs the leader to use string accompaniment. Hezekiah speaks of playing his music in Yahweh’s house.",
+          "definition": "Music played on strings. Headings of psalms call for it, and Hezekiah will play his in Yahweh’s house.",
           "evidence": [
             {
               "ref": "Psa.4.1",
@@ -107,7 +109,7 @@
         },
         {
           "gloss": "song, including a mocking song",
-          "definition": "The psalmist recalls his song in the night. Job and the speaker in Lamentations have become the subject of other people’s songs.",
+          "definition": "A song, as sung to strings: the one the psalmist remembers in the night, or one that others sing about a man to mock him, as they do of Job and of the speaker in Lamentations.",
           "evidence": [
             {
               "ref": "Psa.77.7",
@@ -136,11 +138,12 @@
       ],
       "pos": "noun",
       "gloss": "mocking song",
+      "summary": "A song made up about someone, to mock him.",
       "senses": [
         {
           "id": "mocking-song",
           "gloss": "mocking song",
-          "definition": "The speaker asks Yahweh to look at those who make him their song as they sit and rise.",
+          "definition": "A song sung to mock someone. The speaker asks Yahweh to see how his enemies, sitting or rising, make him their song.",
           "evidence": [
             {
               "ref": "Lam.3.63",
@@ -192,5 +195,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The heading in Psalm 4 gives the type of accompaniment without identifying an instrument. The hand and the lyre are explicit in 1 Samuel 16:23."
+  "note": "The heading in Psalm 4 gives the type of accompaniment without identifying an instrument. The hand and the lyre are explicit in 1 Samuel 16:23.\n\nRoot idea (2026-12-29): Idea from 1 Samuel 16. Whether the act was first a touching or a plucking is not shown by any cognate. Akkadian nigûtu “joyful music” is from nagû, with a weak last letter, and is left as possible only. In Psa 68:26 the text reads “singers went before, after them players”."
 }

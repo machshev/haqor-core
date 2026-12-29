@@ -3,15 +3,16 @@
   "root": "נכא",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "aromatic gum, spice, crushed, stricken",
-  "summary": "An aromatic commodity carried to Egypt. It appears among the caravan’s goods and the gifts Jacob sends with his sons. The adjective נָכֵא describes a spirit crushed by grief.",
+  "updated": "2026-12-29",
+  "gloss": "beat down: be beaten out; crushed (of spirit); (apart) an aromatic gum",
+  "summary": "The idea is beating down. It is a sister of נכה, “strike”, and Jewish Aramaic nəkē is to be injured. Outcasts are beaten out of the land (Job 30:8), and the נָכֵא spirit is one that sorrow has beaten down: it is set against the glad heart, and it dries up the bones (Pro 15:13; 17:22; 18:14).\n\nנְכֹאת, an aromatic that Ishmaelites and Jacob’s sons carry to Egypt (Gen 37:25; 43:11), is not explained by the beating. It may be the name of a plant or its gum, and Akkadian has an aromatic plant of somewhat like name.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נְכֹאת",
       "pos": "noun",
       "gloss": "aromatic gum, spice",
+      "summary": "How the spice goes with the beating down is not shown; the likeness may be of spelling only.",
       "gender": "f",
       "senses": [
         {
@@ -41,19 +42,20 @@
       "word_id": 1,
       "lemma": "נָכָא",
       "pos": "verb",
-      "gloss": "be scourged",
+      "gloss": "be beaten out",
+      "summary": "Once, of men with no name, beaten out of the land.",
       "bdb": [
         "n.di.aa"
       ],
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "be scourged",
+          "gloss": "be beaten out",
           "senses": [
             {
               "id": "be-scourged",
-              "gloss": "be scourged",
-              "definition": "To be beaten and driven away. Job describes people forced from the land.",
+              "gloss": "be beaten out",
+              "definition": "To be driven from a place with blows. Job says it of outcasts who are forced from the land.",
               "evidence": [
                 {
                   "ref": "Job.30.8",
@@ -69,7 +71,8 @@
       "word_id": 2,
       "lemma": "נָכֵא",
       "pos": "adjective",
-      "gloss": "crushed, stricken",
+      "gloss": "beaten down, crushed",
+      "summary": "In Proverbs always of the spirit. נכה has the same phrase, “stricken of spirit” (Isa 66:2).",
       "bdb": [
         "n.di.ac"
       ],
@@ -77,7 +80,7 @@
         {
           "id": "crushed-stricken",
           "gloss": "crushed, stricken",
-          "definition": "Bowed down by sorrow or distress. A crushed spirit saps bodily strength and can itself be hard to bear.",
+          "definition": "Beaten down by sorrow, of the spirit. Such a spirit dries up the bones, and who can bear it?",
           "evidence": [
             {
               "ref": "Pro.15.13",
@@ -164,5 +167,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Idea shared with נכה (see its note 2, which proposes joining the two entries). Ge'ez nakaya has y and may belong there. Arabic nakaʾa “peel a scab” is narrower and was not followed. That נְכֹאת is gum beaten or bruised out is sometimes guessed; nothing here shows it. Isa 16:7 נְכָאִים has no sense yet."
 }
