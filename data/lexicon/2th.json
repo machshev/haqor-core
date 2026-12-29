@@ -3,9 +3,9 @@
   "root": "אתה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "come, bring, entrance",
-  "summary": "אתה means to come or arrive, and in a causative stem to bring. Biblical Aramaic uses the same root for coming and bringing. The noun אִיתוֹן names an entrance or entryway.",
+  "updated": "2026-12-29",
+  "gloss": "come, arrive; (causative) make come, bring; a coming; entrance, the way in",
+  "summary": "The idea is coming: to reach the place or person toward which one moves. It is the poets’ and prophets’ word beside the common בּוֹא. “What I dreaded has come to me” follows it with that verb (Job 3:25), and so does the coming of the kingdom to Zion (Mic 4:8). Ugaritic, Sabaic and all the Aramaic dialects have it, and in Aramaic it is the ordinary word for “come”.\n\nTo bring is to make come: water to the thirsty (Isa 21:14), men before the king (Dan 3:13), the loaves to Jesus (Mat 14:18). The Peshitta’s nouns are the coming of the Son (Mat 24:27) and Paul’s being present once he has come (2Co 10:10). אִיתוֹן, once, is the gate “of the entrance” in Ezekiel’s temple, where one comes in.",
   "words": [
     {
       "word_id": 0,
@@ -15,6 +15,7 @@
       ],
       "pos": "verb",
       "gloss": "come",
+      "summary": "Almost always in poetry and prophecy, where בּוֹא is the everyday word and often stands beside it (Job 3:25; Mic 4:8).",
       "stems": [
         {
           "stem": "qal",
@@ -23,7 +24,7 @@
             {
               "id": "come",
               "gloss": "come",
-              "definition": "People, events and appointed things come or arrive, including the coming of Yahweh's kingdom and the nations to his worship.",
+              "definition": "To come to a place or person, or, of a time or event, to arrive. Morning comes, the kingdom comes to Zion, and envoys come from Egypt.",
               "evidence": [
                 {
                   "ref": "Psa.68.32",
@@ -49,12 +50,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "bring",
+          "gloss": "make come, bring",
           "senses": [
             {
               "id": "bring",
               "gloss": "bring",
-              "definition": "A person brings water or brings animals for food.",
+              "definition": "To cause to come, to bring: water to the thirsty, the beasts of the field to eat.",
               "evidence": [
                 {
                   "ref": "Isa.21.14",
@@ -85,12 +86,12 @@
       "stems": [
         {
           "stem": "haphel",
-          "gloss": "bring",
+          "gloss": "make come, bring",
           "senses": [
             {
               "id": "bring-2",
               "gloss": "bring",
-              "definition": "People are brought before the king or brought to judgment.",
+              "definition": "To have someone brought: the three men before the king, Daniel’s accusers to the lions’ den.",
               "evidence": [
                 {
                   "ref": "Dan.3.13",
@@ -116,7 +117,7 @@
             {
               "id": "come-2",
               "gloss": "come",
-              "definition": "People come to an appointed place, and the son of man comes with the clouds.",
+              "definition": "To come to a person or place. Officials come to the dedication, and one like a son of man comes with the clouds.",
               "evidence": [
                 {
                   "ref": "Dan.3.2",
@@ -144,7 +145,7 @@
             {
               "id": "be-brought",
               "gloss": "be brought",
-              "definition": "A person or object is brought and set before a ruler.",
+              "definition": "To be brought, of a thing or person. A stone is brought and laid on the mouth of the den.",
               "evidence": [
                 {
                   "ref": "Dan.6.18",
@@ -174,11 +175,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "entrance",
+      "summary": "Once, of the outer gate of Ezekiel’s temple: the place of coming in. Arabic forms a like noun from this verb, “a way of access”.",
       "senses": [
         {
           "id": "entrance",
           "gloss": "entrance",
-          "definition": "An entrance is a way into a place.",
+          "definition": "The place where one comes in, here the outer gate of the temple.",
           "evidence": [
             {
               "ref": "Ezk.40.15",
@@ -213,7 +215,7 @@
             {
               "id": "come-3",
               "gloss": "come",
-              "definition": "The Syriac word says that a person or event comes, including the promised return.",
+              "definition": "To come, of a person or an event. Jesus says that he will come again, and he comes with the clouds.",
               "evidence": [
                 {
                   "ref": "Jhn.14.3",
@@ -237,7 +239,7 @@
             {
               "id": "bring-3",
               "gloss": "bring",
-              "definition": "Jesus asks the disciples to bring the loaves and fish to him.",
+              "definition": "To make come, to bring. Jesus asks for the loaves and fish to be brought to him.",
               "evidence": [
                 {
                   "ref": "Mat.14.18",
@@ -269,7 +271,7 @@
         {
           "id": "coming",
           "gloss": "coming",
-          "definition": "The coming or arrival of the Son is announced as a future event.",
+          "definition": "The coming of a person, above all of the Son of Man, which will be seen as lightning is.",
           "evidence": [
             {
               "ref": "Mat.24.27",
@@ -294,7 +296,7 @@
         {
           "id": "presence-arrival",
           "gloss": "presence, arrival",
-          "definition": "Paul’s critics contrast his weighty letters with his weak bodily presence.",
+          "definition": "A person’s coming, and his presence when he has come. Paul’s critics call it weak beside his letters.",
           "evidence": [
             {
               "ref": "2Co.10.10",
@@ -313,7 +315,7 @@
       ]
     }
   ],
-  "note": "The Syriac verb and both nouns are words of the Peshitta (SEDRA root 234, lexemes 316–318). The similarly spelled sign and letter are separate lexemes. Etham is an Egyptian place name of uncertain origin.",
+  "note": "The Syriac verb and both nouns are words of the Peshitta (SEDRA root 234, lexemes 316–318). The similarly spelled sign and letter are separate lexemes. Etham is an Egyptian place name of uncertain origin.\n\nRoot idea (2026-12-29): Idea “come, arrive” is the plain sense in every cognate, Ugaritic and Sabaic first. Ge'ez “come home, return” is a narrowing. אִיתוֹן (Ezk 40:15, a hapax with a written/read variant) is tied by form and sense only. Sense bring-2: Dan 6:25 is the accusers thrown to the lions, not a judgment scene, so the definition was mended.",
   "cognates": [
     {
       "id": "ar-come",

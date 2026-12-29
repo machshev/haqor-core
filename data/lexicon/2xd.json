@@ -3,15 +3,16 @@
   "root": "אשד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "slope",
-  "summary": "The sloping ground of the ravines extending toward Ar on Moab’s border.",
+  "updated": "2026-12-29",
+  "gloss": "pour out; slope, where the ground falls away and the wadis run down",
+  "summary": "The idea is pouring out. In the Peshitta the verb is said of wine that runs from a burst skin and of blood that is shed (Mat 9:17; 26:28), and Jewish Aramaic and Mandaic have the same verb for water, rain, tears and blood.\n\nThe Hebrew nouns name sloping ground. אֶשֶׁד is said of the wadis, whose waters pour down it toward Ar (Num 21:15), and the slopes of Pisgah fall away to the sea of the Arabah (Deu 3:17). That a slope is named as the place where water pours down is a reading of the words; no verse says it, but the wadis of Num 21:15 suit it well.",
   "words": [
     {
       "word_id": 0,
       "lemma": "אֶשֶׁד",
       "pos": "noun",
       "gloss": "slope",
+      "summary": "Once, “the אֶשֶׁד of the wadis”: where they pour down.",
       "bdb": [
         "a.gc.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "slope",
           "gloss": "slope",
-          "definition": "The sloping ground of the ravines extending toward Ar on Moab’s border.",
+          "definition": "The ground down which the wadis run, falling toward Ar on Moab’s border.",
           "evidence": [
             {
               "ref": "Num.21.15",
@@ -35,6 +36,7 @@
       "lemma": "אֲשֵׁדָה",
       "pos": "noun",
       "gloss": "slope",
+      "summary": "The falling ground below a height, above all below Pisgah. In Joshua the slopes are a kind of country, listed beside hill country and lowland (Jos 10:40; 12:8).",
       "bdb": [
         "a.gc.ac"
       ],
@@ -43,7 +45,7 @@
         {
           "id": "slopes-below-pisgah",
           "gloss": "slope",
-          "definition": "The descending ground below Pisgah, used to locate the eastern side of the Sea of the Arabah.",
+          "definition": "The ground that falls away below a height. The slopes of Pisgah mark the eastern side by the sea of the Arabah.",
           "evidence": [
             {
               "ref": "Deu.3.17",
@@ -63,15 +65,16 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "pour out",
+      "summary": "The verb behind the root’s idea, here always of what is poured out or shed.",
       "stems": [
         {
           "stem": "ethpeel",
-          "gloss": "pour out",
+          "gloss": "be poured out, be shed",
           "senses": [
             {
               "id": "syriac-pour-out",
-              "gloss": "pour out",
-              "definition": "To cause liquid to flow out, as wine from a burst skin or blood shed in death.",
+              "gloss": "be poured out, be shed",
+              "definition": "To be poured out, of wine from a burst skin; to be shed, of blood. Jesus’ blood is shed for many.",
               "evidence": [
                 {
                   "ref": "Mat.9.17",
@@ -141,5 +144,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Idea “pour out” rests on Jewish Aramaic and Mandaic; no older cognate is in the entry. Slope from pouring is inference, supported by Num 21:15. The ethpeel is passive in all three verses, so its gloss was mended from “pour out” to “be poured out”. Lead: Akkadian and Ugaritic words for pouring from a like root (šadû, ṯdy) were not checked."
 }

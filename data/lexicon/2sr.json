@@ -3,14 +3,14 @@
   "root": "אסר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "binding",
     "imprisonment",
     "vows"
   ],
-  "gloss": "tie, bind, imprison, obligate",
-  "summary": "A rope can bind a person and an oath can bind the person who speaks it. Psalm 2 uses bands and cords for the rule the kings wish to throw off. Daniel uses a related Aramaic noun for the royal prohibition on prayer.",
+  "gloss": "tie fast, bind: tether, harness; put in bonds, imprison; bind oneself by oath; bond, prisoner",
+  "summary": "The idea is tying fast. A donkey is tethered to a vine, horses are harnessed to a chariot, and Samson is tied with new ropes (Gen 49:11; Exo 14:6; Jdg 16:12). Ugaritic, Ge'ez and Mandaic have the same verb, “bind”, and Akkadian esēru is “shut in, confine”.\n\nFrom tying a man comes holding him. The bound are those in custody, the אָסִיר is the prisoner, and the “house of bonds” is the prison, whether or not a rope is on him. The bond is what Yahweh loosens: “you have undone my bonds” (Psa 116:16).\n\nWords tie too. One who swears an oath “binds a bond upon his soul” (Num 30:3), and the Aramaic noun in Daniel is the king’s ban on prayer, which binds a whole people (Dan 6:8). Psalm 2 speaks of rule as bands and cords, and Ezekiel of the bond of the covenant (Psa 2:3; Ezk 20:37). Ge'ez also has “bind by obligation”.\n\nIn the Peshitta the belt is what is tied about the waist, and the bundle what is tied together. The small coin of Mat 10:29 is a borrowed name for a coin and has nothing to do with binding.",
   "words": [
     {
       "word_id": 0,
@@ -23,12 +23,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "bind",
+          "gloss": "tie, bind",
           "senses": [
             {
               "id": "tie-or-harness",
               "gloss": "tie or harness",
-              "definition": "An animal can be tethered to a vine and horses harnessed to a chariot. Samson is tied with new ropes.",
+              "definition": "To tie an animal or a person fast with rope or harness: a donkey to a vine, horses to a chariot, Samson with new ropes.",
               "evidence": [
                 {
                   "ref": "Gen.49.11",
@@ -48,7 +48,7 @@
             {
               "id": "put-in-custody",
               "gloss": "put in custody",
-              "definition": "Joseph binds Simeon before the brothers’ eyes. Those confined in the king’s prison are described as bound.",
+              "definition": "To bind a person so as to hold him, and so to imprison him. Joseph binds Simeon before his brothers’ eyes, and those kept in the king’s prison are called the bound.",
               "evidence": [
                 {
                   "ref": "Gen.42.24",
@@ -66,7 +66,7 @@
             {
               "id": "bind-oneself-by-a",
               "gloss": "bind oneself by a commitment",
-              "definition": "The speaker takes on a binding obligation by the words of a vow or oath.",
+              "definition": "To tie oneself by one’s own words, in a vow or oath, to do or not to do a thing.",
               "evidence": [
                 {
                   "ref": "Num.30.3",
@@ -82,12 +82,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be bound or detained",
+          "gloss": "be tied, be held in bonds",
           "senses": [
             {
               "id": "be-held-in-bonds",
               "gloss": "be held in bonds",
-              "definition": "One brother is to remain in custody while the others return home. Delilah asks how Samson can be bound.",
+              "definition": "To be bound, whether tied with ropes, as Delilah asks how Samson can be, or kept in custody, as one brother is while the others go home.",
               "evidence": [
                 {
                   "ref": "Gen.42.19",
@@ -141,11 +141,12 @@
       ],
       "pos": "noun",
       "gloss": "prisoner",
+      "summary": "The one who is bound, and so one held captive.",
       "senses": [
         {
           "id": "prisoner",
           "gloss": "prisoner",
-          "definition": "The prisoner is one held captive, whose groaning reaches Yahweh and whose freedom he can restore.",
+          "definition": "One who is bound and held captive. Yahweh hears the prisoner’s groaning and sets him free.",
           "evidence": [
             {
               "ref": "Psa.102.21",
@@ -176,11 +177,12 @@
         "a.ew.af"
       ],
       "pos": "noun",
-      "gloss": "binding obligation",
+      "gloss": "bond laid on oneself, binding obligation",
+      "summary": "The bond that spoken words tie. The verb stands beside it: “to bind a bond upon his soul” (Num 30:3).",
       "senses": [
         {
           "gloss": "obligation undertaken by oath",
-          "definition": "The oath puts an obligation upon the person who speaks it. The law says when the obligation stands or can be annulled.",
+          "definition": "The bond a person lays on himself by an oath. It stands and must be kept, unless the law allows it to be annulled.",
           "evidence": [
             {
               "ref": "Num.30.3",
@@ -204,11 +206,11 @@
         "m.az.ak"
       ],
       "pos": "noun",
-      "gloss": "band, fetter",
+      "gloss": "band, fetter, what ties",
       "senses": [
         {
           "gloss": "bond that restrains",
-          "definition": "The bands about a captive’s neck can be loosened. In Psalm 2 the rulers speak of tearing bands apart and casting away cords to reject the rule imposed on them.",
+          "definition": "What ties a captive: the bands on his neck, which can be loosened. So also the rule of a king, which the rulers of Psalm 2 want to tear off and throw away.",
           "evidence": [
             {
               "ref": "Isa.52.2",
@@ -246,7 +248,7 @@
         {
           "id": "bond-place-of-confinement",
           "gloss": "bond, place of confinement",
-          "definition": "Samson’s bonds fall from his hands. A house of bonds is a prison, as in the confinement of Jeremiah.",
+          "definition": "What binds a person. Samson’s bonds fall from his hands. The “house of the bond” is a prison, as for Jeremiah.",
           "evidence": [
             {
               "ref": "Jdg.15.14",
@@ -273,11 +275,12 @@
       ],
       "pos": "noun",
       "gloss": "captive",
+      "summary": "A form beside אָסִיר, with the same meaning: the one who is bound.",
       "senses": [
         {
           "id": "captive",
           "gloss": "captive",
-          "definition": "A person confined in a pit or dungeon, who can be brought out into the light.",
+          "definition": "One who is bound and shut away, in a pit or dungeon, and who can be brought out into the light.",
           "evidence": [
             {
               "ref": "Isa.42.7",
@@ -309,12 +312,13 @@
         "m.ct.ab"
       ],
       "pos": "noun",
-      "gloss": "binding force",
+      "gloss": "bond",
+      "summary": "Once, “the bond of the covenant”: what ties the people to Yahweh. The noun is read from this root’s “bind”.",
       "senses": [
         {
           "id": "binding-force",
-          "gloss": "binding force",
-          "definition": "Yahweh brings his people under the rod and into the bond of the covenant. The noun occurs only here.",
+          "gloss": "bond (of the covenant)",
+          "definition": "What ties the people to the covenant. Yahweh brings them under the rod and into its bond.",
           "evidence": [
             {
               "ref": "Ezk.20.37",
@@ -335,12 +339,13 @@
         "xa.bd.ac"
       ],
       "pos": "noun",
-      "gloss": "binding prohibition",
+      "gloss": "ban, binding prohibition",
+      "summary": "The king’s written word that ties all his people: the Aramaic fellow of the Hebrew oath-bond.",
       "senses": [
         {
           "id": "binding-prohibition",
           "gloss": "binding prohibition",
-          "definition": "Daniel’s opponents ask the king to sign a prohibition on petitions to anyone except the king for thirty days.",
+          "definition": "A decree that ties people from doing a thing: here, from making a petition to anyone but the king for thirty days.",
           "evidence": [
             {
               "ref": "Dan.6.8",
@@ -368,7 +373,7 @@
         {
           "id": "band-imprisonment",
           "gloss": "band, imprisonment",
-          "definition": "An iron and bronze band encircles the stump in Nebuchadnezzar’s dream. In Ezra the plural describes confinement as a penalty.",
+          "definition": "What binds: the band of iron and bronze about the stump in Nebuchadnezzar’s dream. In the plural, bonds as a penalty, that is, imprisonment.",
           "evidence": [
             {
               "ref": "Dan.4.12",
@@ -407,7 +412,7 @@
             {
               "id": "tie-or-put-in",
               "gloss": "tie or put in bonds",
-              "definition": "The colt is tied where the disciples are sent to find it, and Agabus binds his feet and hands with Paul’s belt. Jesus also speaks of binding and loosing as acts of authority.",
+              "definition": "To tie fast, of a colt or of a man’s hands and feet, and to put in bonds. Jesus sets binding against loosing, of what is held bound or let go on earth and in heaven.",
               "evidence": [
                 {
                   "ref": "Mrk.11.2",
@@ -473,7 +478,7 @@
         {
           "id": "chain-fetter",
           "gloss": "chain, fetter",
-          "definition": "The jailer finds the doors open and the prisoners’ bonds loosened. Paul points to his bonds when addressing Agrippa.",
+          "definition": "What a prisoner is bound with. The jailer finds the prisoners’ bonds loosened, and Paul points to his own before Agrippa.",
           "evidence": [
             {
               "ref": "Act.16.26",
@@ -504,7 +509,7 @@
         {
           "id": "bondage",
           "gloss": "bondage",
-          "definition": "Jesus asks whether the daughter of Abraham ought to be loosed from the bondage under which she has suffered.",
+          "definition": "The state of being bound. The daughter of Abraham was bound for eighteen years, and should be loosed from her bond.",
           "evidence": [
             {
               "ref": "Luk.13.16",
@@ -532,7 +537,7 @@
         {
           "id": "a-prisoner-or-one",
           "gloss": "a prisoner or one under arrest",
-          "definition": "Barabbas is called a notorious prisoner. Paul speaks of himself as a prisoner for the sake of others.",
+          "definition": "One who is bound, held in custody. Barabbas is a well-known prisoner, and Paul calls himself a prisoner for the sake of others.",
           "evidence": [
             {
               "ref": "Mat.27.15",
@@ -579,11 +584,12 @@
       "pos": "noun",
       "sedra_root": 176,
       "gloss": "belt or binding",
+      "summary": "What is tied on, or what ties: the belt about the waist, and the bond of a tongue.",
       "senses": [
         {
           "id": "belt-or-binding",
           "gloss": "belt or binding",
-          "definition": "John wears a leather belt. Mark uses the word in describing the binding of a man’s tongue coming loose.",
+          "definition": "What is tied round or ties: a leather belt about the waist, or the bond that held a man’s tongue.",
           "evidence": [
             {
               "ref": "Mat.3.4",
@@ -611,11 +617,12 @@
       "pos": "noun",
       "sedra_root": 176,
       "gloss": "bundle",
+      "summary": "What is tied together.",
       "senses": [
         {
           "id": "bundle",
           "gloss": "bundle",
-          "definition": "Reapers are instructed to tie weeds into bundles for burning.",
+          "definition": "Things tied together: the weeds tied up for burning.",
           "evidence": [
             {
               "ref": "Mat.13.30",
@@ -637,6 +644,7 @@
       "pos": "noun",
       "sedra_root": 177,
       "gloss": "coin",
+      "summary": "The borrowed name of a small coin. It only looks like this root.",
       "senses": [
         {
           "id": "syriac-coin",
@@ -790,5 +798,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Moserah and Moseroth are wilderness stations (Deuteronomy 10:6 and Numbers 33:30). Their derivation from a band is uncertain. Esarhaddon bears an Assyrian royal name and Esther’s longer name gives no evidence of this root. Neither is assigned here. The similar Syriac word for a copper coin in Matthew 10:29 is a loan corresponding to ἀσσάριον. The word for wood in the Aramaic index belongs to ets."
+  "note": "Moserah and Moseroth are wilderness stations (Deuteronomy 10:6 and Numbers 33:30). Their derivation from a band is uncertain. Esarhaddon bears an Assyrian royal name and Esther’s longer name gives no evidence of this root. Neither is assigned here. The similar Syriac word for a copper coin in Matthew 10:29 is a loan corresponding to ἀσσάριον. The word for wood in the Aramaic index belongs to ets.\n\nRoot idea (2026-12-29): Idea “tie fast” rests on the Ugaritic, Sabaic, Ge'ez, Mandaic and Arabic verb and on uses with rope and harness; Akkadian esēru gives “confine”. Num 30:3 (verb with its own noun) carries the oath sense. The coin (Mat 10:29) is a loan and stays apart. Not yet in the entry: “bind the battle”, open the fight (1Ki 20:14; 2Ch 13:3), which could be a sense of the qal. מָסֹרֶת (Ezk 20:37) is sometimes read from מסר; kept here with its א dropped."
 }

@@ -3,9 +3,9 @@
   "root": "אסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "heal, foundation",
-  "summary": "Jesus heals the sick, and those who are sick need a physician. Matthew also uses a noun of this spelling for the foundation on which a house stands. Its connection with healing is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "heal, make whole; physician; healing; (tie not shown) foundation, wall",
+  "summary": "The verb is to heal, to make the sick whole. The physician is the one who does it, and the healing is what he gives. Akkadian asû is the physician, the oldest witness, and Jewish Aramaic, Mandaic and Ge'ez have words for healing from the same root.\n\nTwo building words share the spelling: the foundation on which a house stands (Mat 7:25), and the wall (Act 23:3). Nothing ties them to healing. They go rather with words for a building’s base, as Arabic ʾuss, but their own root is not settled.",
   "words": [
     {
       "word_id": 0,
@@ -14,6 +14,7 @@
       "pos": "verb",
       "sedra_root": 166,
       "gloss": "heal",
+      "summary": "Mandaic has the same verb as “heal, make whole, strengthen”.",
       "stems": [
         {
           "stem": "pael",
@@ -22,7 +23,7 @@
             {
               "id": "syriac-heal",
               "gloss": "heal",
-              "definition": "To restore a sick person to health.",
+              "definition": "To make a sick person well, to rid him of disease or weakness.",
               "evidence": [
                 {
                   "ref": "Mat.4.23",
@@ -103,7 +104,7 @@
             {
               "id": "syriac-be-healed",
               "gloss": "be healed",
-              "definition": "To recover from illness through healing.",
+              "definition": "To be made well, to recover from sickness.",
               "evidence": [
                 {
                   "ref": "Mat.8.8",
@@ -152,11 +153,12 @@
       "pos": "noun",
       "sedra_root": 166,
       "gloss": "physician",
+      "summary": "The one who heals. The Akkadian physician has the same name, and the Aramaic title may have come from it.",
       "senses": [
         {
           "id": "syriac-physician",
           "gloss": "physician",
-          "definition": "A healer whose services are needed by the sick.",
+          "definition": "One who heals. The sick need him, and the healthy do not.",
           "evidence": [
             {
               "ref": "Mat.9.12",
@@ -178,11 +180,12 @@
       "pos": "noun",
       "sedra_root": 178,
       "gloss": "foundation",
+      "summary": "A building word, not shown to belong with healing.",
       "senses": [
         {
           "id": "syriac-foundation",
           "gloss": "foundation",
-          "definition": "The supporting base on which a house stands.",
+          "definition": "What a building rests on. The house whose foundation is laid on rock does not fall.",
           "evidence": [
             {
               "ref": "Mat.7.25",
@@ -206,7 +209,7 @@
         {
           "id": "syriac-healing-cure",
           "gloss": "healing, cure",
-          "definition": "The restoration of health. Jesus gives healing to the sick and speaks of the cures he performs.",
+          "definition": "The making well of the sick, or one act of it, a cure.",
           "evidence": [
             {
               "ref": "Luk.9.11",
@@ -233,11 +236,12 @@
       "pos": "noun",
       "sedra_root": 178,
       "gloss": "wall",
+      "summary": "A building word. Mandaic “wall” is the same word. No tie with healing is shown.",
       "senses": [
         {
           "id": "syriac-wall",
           "gloss": "wall",
-          "definition": "An upright built surface. Paul likens the man who orders him struck to a whitewashed wall.",
+          "definition": "The wall of a building. Paul calls the man who orders him struck a whitewashed wall.",
           "evidence": [
             {
               "ref": "Act.23.3",
@@ -388,5 +392,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Healing rests on Akkadian asû (marked possible, perhaps the source of the Aramaic title) and on Aramaic, Mandaic and Ge'ez. Foundation and wall were weighed as “make firm” (Mandaic “strengthen”) and rejected as forced. Lead: both building words may belong with entry 2x (אש, foundation; Akkadian uššu)."
 }

@@ -135,11 +135,11 @@
   "created": "2026-11-19",
   "gloss": "coastland, where?, non-, woe!",
   "id": "2y",
-  "note": "The Phoenician noun supports the two consonants. The database files the noun under אוה, whose desire words are in taavah. Egyptian jw, “island” (TLA 21940), also resembles it, but a direction of borrowing is uncertain.\n\nMerged from `i-coastland`, `ay-where` on 2026-11-20: one root, one entry.\n\nMerged 2026-12-28: אִי is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3, 4. BDB keys not named, their tokens being those of the key kept: a.cw.aa.",
+  "note": "The Phoenician noun supports the two consonants. The database files the noun under אוה, whose desire words are in taavah. Egyptian jw, “island” (TLA 21940), also resembles it, but a direction of borrowing is uncertain.\n\nMerged from `i-coastland`, `ay-where` on 2026-11-20: one root, one entry.\n\nMerged 2026-12-28: אִי is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 3, 4. BDB keys not named, their tokens being those of the key kept: a.cw.aa.\n\nRoot idea (2026-12-29): No idea shown, and none forced: Phoenician keeps island, where? and not as separate words of one spelling. An island as “the where, a place” was thought of and rejected as empty.",
   "root": "אי",
   "status": "draft",
-  "summary": "Tyre trades by sea with the coastlands. The kings of Tarshish and the islands bring tribute to the king in Psalm 72. The same consonants also spell the question word אֵי, “where?”, with which Yahweh asks Cain about Abel’s whereabouts.\n\nThe question asks someone’s location. In Genesis 3:9 God addresses the man directly. In Genesis 4:9 he asks Cain where Abel is. The cry אִי introduces a lament over the one who falls alone or a land with a boy for its king.",
-  "updated": "2026-12-28",
+  "summary": "Short words that share a spelling, with no one idea shown to join them.\n\nThe noun אִי is land that is reached by sea, an island or a coast, and the people who live there. Phoenician, the tongue of a seafaring people, has the same noun. Isaiah calls on the coastlands to listen from far away (Isa 49:1), and the kings of Tarshish and the islands bring tribute (Psa 72:10).\n\nאֵי and אַי ask “where?”, as in Ugaritic: “Where are you?” (Gen 3:9), “Where is Abel your brother?” (Gen 4:9). Once אִי is “not”, in “not innocent” (Job 22:30), as in Phoenician and Ge'ez. Twice it is a cry, “woe!”, over the one who falls alone and over a land whose king is a boy (Ecc 4:10; 10:16).",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
@@ -153,7 +153,7 @@
       "pos": "noun",
       "senses": [
         {
-          "definition": "Land approached by sea, also its inhabitants. Ezekiel describes the islands in the sea trembling at Tyre’s fall. Isaiah calls on the distant coastlands to listen.",
+          "definition": "Land reached by sea, an island or a coast, and those who live there. The islands tremble at Tyre’s fall, and Isaiah calls on the far coastlands to listen.",
           "evidence": [
             {
               "ref": "Ezk.26.18",
@@ -186,7 +186,7 @@
         {
           "id": "non-un",
           "gloss": "non-, un-",
-          "definition": "The particle negates the description “innocent” in Eliphaz’s promise of rescue.",
+          "definition": "Turns the next word into its opposite: “not innocent”.",
           "evidence": [
             {
               "ref": "Job.22.30",
@@ -201,7 +201,7 @@
         {
           "id": "woe",
           "gloss": "woe!",
-          "definition": "An outcry over someone in trouble. Woe to the one who falls alone with no companion to help, and to the land whose princes feast in the morning.",
+          "definition": "A cry over someone in trouble: the one who falls with no companion to lift him, and the land whose princes feast in the morning.",
           "evidence": [
             {
               "ref": "Ecc.4.10",
@@ -226,7 +226,7 @@
       "pos": "particle",
       "senses": [
         {
-          "definition": "Introduces a question asking where someone or something is.",
+          "definition": "Asks the place of a person or thing. Yahweh asks Cain where Abel his brother is.",
           "evidence": [
             {
               "note": "Yahweh asks אֵי הֶבֶל אָחִיךָ, “Where is Abel your brother?” Cain answers that he does not know.",
@@ -257,7 +257,7 @@
       "pos": "adverb",
       "senses": [
         {
-          "definition": "Ask the location of a person identified by name or by a pronominal suffix.",
+          "definition": "Asks where a named person is, or, with an ending, where “you” or “he” may be: “Where are you?”",
           "evidence": [
             {
               "note": "God calls to the man. The suffix in אַיֶּכָּה identifies him as the person being asked, “Where are you?”",
@@ -270,7 +270,7 @@
               "role": "defining"
             }
           ],
-          "gloss": "ask where someone is",
+          "gloss": "where is …?",
           "id": "ask-where-someone-is",
           "cognate_ids": [
             "uga-iy",
