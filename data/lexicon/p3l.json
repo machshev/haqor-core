@@ -3,14 +3,14 @@
   "root": "פעל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "work",
     "conduct",
     "wages"
   ],
-  "gloss": "do, make, work, wages",
-  "summary": "A person may make a thing or do a deed. The nouns name the work itself and the pay due to the person who did it. Psalm 5 identifies the workers by the evil they practise.",
+  "gloss": "do work, make; a deed, work done, and the wages it earns",
+  "summary": "The idea is doing work, and it covers both the thing made and the deed done. Phoenician pʿl is its everyday verb for “do, make”, and pʿl there is also a workman; Sabaic has the same root for making and for craftsmen. In Hebrew it is a rarer word than עָשָׂה, and is mostly found in poetry. A smith works iron and a man makes a god (Isa 44:12; 44:15). God’s deeds are his work (Psa 46:9). The wicked are “workers of wickedness”, people whose work it is (Psa 5:6).\n\nWork earns its pay, and the nouns name both. פֹּעַל is the Rock’s perfect work (Deu 32:4), and also what the man in Jeremiah does not give the neighbour he has made to work for nothing (Jer 22:13). פְּעֻלָּה is likewise labour and its reward (2Ch 15:7; Lev 19:13).",
   "words": [
     {
       "word_id": 0,
@@ -20,6 +20,7 @@
       ],
       "pos": "verb",
       "gloss": "do, make, work",
+      "summary": "To do or make by one’s own work. The craftsman’s making and the wrongdoer’s doing are one act with different objects.",
       "stems": [
         {
           "stem": "qal",
@@ -28,7 +29,7 @@
             {
               "id": "make-produce",
               "gloss": "make, produce",
-              "definition": "A craftsman makes an image. The psalmist pictures someone falling into the pit he himself made.",
+              "definition": "To make a thing by working at it. A craftsman makes a god of wood. In the psalm a man falls into the pit he himself made.",
               "evidence": [
                 {
                   "ref": "Isa.44.15",
@@ -47,7 +48,7 @@
             {
               "id": "do-practise",
               "gloss": "do, practise",
-              "definition": "The object identifies the conduct: Psalm 5 calls evildoers people who practise wickedness, while Psalm 15 speaks of doing righteousness.",
+              "definition": "To do as one’s work. What follows the verb tells what kind: “workers of wickedness” make evil their business, while Psalm 15 speaks of the man who does what is right.",
               "evidence": [
                 {
                   "ref": "Psa.5.6",
@@ -81,12 +82,12 @@
         "q.ce.ab"
       ],
       "pos": "noun",
-      "gloss": "deed, work, wages",
+      "gloss": "work, deed; wages",
       "senses": [
         {
           "id": "deed-work",
           "gloss": "deed, work",
-          "definition": "Moses calls the Rock’s work perfect. The psalmist asks for repayment corresponding to the deeds of the wicked.",
+          "definition": "What someone has done, his work. The Rock’s is perfect. The psalmist asks that the wicked be repaid for theirs.",
           "evidence": [
             {
               "ref": "Deu.32.4",
@@ -106,7 +107,7 @@
         },
         {
           "gloss": "wages",
-          "definition": "Job compares the labourer waiting for his pay to a slave longing for shade.",
+          "definition": "What the work has earned. A hired man looks for it at the day’s end, and Jeremiah cries woe on the man who does not pay it.",
           "evidence": [
             {
               "ref": "Job.7.2",
@@ -131,7 +132,7 @@
         "q.ce.ac"
       ],
       "pos": "noun",
-      "gloss": "work, recompense",
+      "gloss": "work; its wages, reward",
       "senses": [
         {
           "id": "work-labour-performed",
@@ -151,7 +152,7 @@
         {
           "id": "payment-or-reward",
           "gloss": "payment or reward",
-          "definition": "A hired person’s pay must not be held back overnight. The servant entrusts his reward to God.",
+          "definition": "What is owed for work done. A hired man’s must not be kept back overnight. The servant leaves his with God.",
           "evidence": [
             {
               "ref": "Lev.19.13",
@@ -183,7 +184,7 @@
         {
           "id": "work-thing-made",
           "gloss": "work, thing made",
-          "definition": "Wisdom speaks of the time before Yahweh’s works of long ago.",
+          "definition": "A thing made, a work. Wisdom says that Yahweh had her before his works of old.",
           "evidence": [
             {
               "ref": "Pro.8.22",
@@ -234,6 +235,7 @@
       "bdb": [],
       "pos": "noun",
       "gloss": "worker, labourer",
+      "summary": "One who works for his hire. Phoenician and Sabaic also call the workman by a noun of this root.",
       "senses": [
         {
           "id": "worker-labourer",
@@ -369,5 +371,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The masculine and feminine nouns with prefixed mem share a source token list. Proverbs 8:22 has the masculine plural suffix, whereas the two psalms use the plural in -ot."
+  "note": "The masculine and feminine nouns with prefixed mem share a source token list. Proverbs 8:22 has the masculine plural suffix, whereas the two psalms use the plural in -ot.\n\nRoot idea (2026-12-29): Phoenician pʿl, the everyday verb there, is the oldest sure witness; Ugaritic bʿl, with b, is only possible."
 }

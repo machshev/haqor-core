@@ -3,15 +3,15 @@
   "root": "נשא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "deceive; entice",
-  "summary": "The serpent deceives the woman, and a king warns against letting a rival mislead his listeners. Psalm 55 gives the verb a striking subject in its read wording: death. In dealings between creditors and borrowers, the verb and related nouns describe lending and claims on a debtor.",
+  "updated": "2026-12-29",
+  "gloss": "lead astray, deceive; also lend, hold a claim against a debtor; ruin",
+  "summary": "The spelling holds two ideas, and nothing in scripture joins them.\n\nThe first is to lead someone astray with false hopes or a false show. The serpent did so to the woman (Gen 3:13), Hezekiah is accused of doing it to Jerusalem (2Ki 18:29), and the princes of Memphis, themselves misled, lead Egypt astray (Isa 19:13). מַשָּׁאוֹן is the guile that covers hatred (Pro 26:26). In the read text of Psa 55:16 it is death that is to take the wicked unawares.\n\nThe second is to give on credit, and so to have a claim on someone. The one with a claim is the נֹשֶׁא (1Sa 22:2), the thing lent is the מַשָּׁאָה (Deu 24:10), and the claim pressed on the debtor is the מַשָּׁא (Neh 5:7). Arabic nasaʾa, to defer payment and to grant credit, answers to it. The same act is also spelled with ה, נָשָׁה.\n\nמַשּׁוּאָה, ruin, fits neither, and its origin is not known.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נָשָׁא",
       "pos": "verb",
-      "gloss": "deceive; entice",
+      "gloss": "lead astray, deceive",
       "bdb": [
         "n.fq.aa"
       ],
@@ -23,7 +23,7 @@
             {
               "id": "deceive",
               "gloss": "deceive",
-              "definition": "To deceive or entice someone through misleading conduct.",
+              "definition": "To lead someone to trust what is false. The serpent does it to the woman, and the Assyrian officer warns Jerusalem not to let Hezekiah do it to them.",
               "evidence": [
                 {
                   "ref": "Gen.3.13",
@@ -37,7 +37,7 @@
             {
               "id": "take-unawares",
               "gloss": "take unawares",
-              "definition": "In the read wording the speaker asks that death overtake his enemies by surprise.",
+              "definition": "To come upon someone who thinks himself safe. In the read wording the speaker asks that death overtake his enemies so.",
               "evidence": [
                 {
                   "ref": "Psa.55.16",
@@ -54,7 +54,7 @@
             {
               "id": "be-deceived",
               "gloss": "be deceived",
-              "definition": "The princes of Memphis have been misled and in turn lead Egypt astray.",
+              "definition": "To be led astray by a false hope. The princes of Memphis are misled, and in turn make Egypt go astray.",
               "evidence": [
                 {
                   "ref": "Isa.19.13",
@@ -123,13 +123,14 @@
           ]
         }
       ],
-      "summary": "The relationship of the loan term to the verb for deceiving is uncertain."
+      "summary": "What is given on credit, from the verb of lending. No link with deceiving is shown."
     },
     {
       "word_id": 3,
       "lemma": "נָשָׁא",
       "pos": "verb",
       "gloss": "act as creditor",
+      "summary": "To have given on credit and so to hold a claim. The claim is said to be “on” or “against” the debtor, with בְּ (Isa 24:2). The oath laid on a man in 1Ki 8:31 has the same construction, and seems to be a claim pressed on him; but the verb there can also be read as נָשָׂא “lift up”.",
       "bdb": [
         "n.fp.aa"
       ],
@@ -141,7 +142,7 @@
             {
               "id": "act-as-creditor",
               "gloss": "act as creditor",
-              "definition": "To hold a claim for a debt. Among those who join David are men who have a creditor pressing them.",
+              "definition": "To hold a claim for a debt. Among the men who gather to David are those with a creditor pressing them.",
               "evidence": [
                 {
                   "ref": "1Sa.22.2",
@@ -155,7 +156,7 @@
             {
               "id": "impose-an-oath",
               "gloss": "impose an oath",
-              "definition": "To lay an oath upon another person and require him to swear. Solomon describes a dispute brought before the altar.",
+              "definition": "To lay an oath on another person, as a claim he must answer. Solomon describes a man brought to swear before the altar.",
               "evidence": [
                 {
                   "ref": "1Ki.8.31",
@@ -175,6 +176,7 @@
       "lemma": "מַשָּׁא",
       "pos": "noun",
       "gloss": "claim on a debtor",
+      "summary": "The claim itself, from the verb of lending: what the creditor presses for and may also let go (Neh 5:10; 10:32).",
       "bdb": [
         "n.fp.ab"
       ],
@@ -183,7 +185,7 @@
         {
           "id": "claim-on-a-debtor",
           "gloss": "claim on a debtor",
-          "definition": "A creditor’s demand on a borrower. Nehemiah urges creditors to give up the charge they are making on their fellow Judeans.",
+          "definition": "What a creditor demands of a borrower. Nehemiah charges the nobles with pressing such claims, each on his brother, and urges them to let the claims go.",
           "evidence": [
             {
               "ref": "Neh.5.7",
@@ -210,6 +212,7 @@
       "lemma": "מַשָּׁאוֹן",
       "pos": "noun",
       "gloss": "guile",
+      "summary": "From the verb of leading astray: the false face put on ill will.",
       "bdb": [
         "n.fq.ab"
       ],
@@ -218,7 +221,7 @@
         {
           "id": "guile",
           "gloss": "guile",
-          "definition": "Deception used to disguise ill will. Hatred can be covered in this way until the wrong is exposed before the assembly.",
+          "definition": "A false show that hides ill will. Hatred covers itself with it, until its evil is uncovered before the assembly.",
           "evidence": [
             {
               "ref": "Pro.26.26",
@@ -229,7 +232,7 @@
       ]
     }
   ],
-  "note": "Psalm 55:16 reads two words, יַשִּׁי מָוֶת, with death as the subject. The single written form ישימות is indexed under יְשִׁימָה in yashimon. The relationship of the devastation noun to the deception verb remains uncertain.\n\nCognates (2026-12-28): none found for “deceive”, “guile” or “ruin”.",
+  "note": "Psalm 55:16 reads two words, יַשִּׁי מָוֶת, with death as the subject. The single written form ישימות is indexed under יְשִׁימָה in yashimon. The relationship of the devastation noun to the deception verb remains uncertain.\n\nCognates (2026-12-28): none found for “deceive”, “guile” or “ruin”.\n\nRoot idea (2026-12-29): Two ideas by use, not by a known difference of older sound. Weighed and rejected: joining them through “put off” (a debtor put off, a dupe put off with promises), which no verse shows. Leads: Psa 89:23 לֹא־יַשִּׁיא אוֹיֵב בּוֹ has the בְּ of the lending verb and could be “exact from”; Oba 1:7 and Jer 49:16 are further uses of “deceive”. 1Ki 8:31 is often read as נָשָׂא “lift up (an oath)”. The lending words share their idea with the entry nxh.",
   "cognates": [
     {
       "id": "ar-nasaa",

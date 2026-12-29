@@ -46,29 +46,30 @@
   ],
   "created": "2026-11-21",
   "doctrine": [],
-  "gloss": "drive away",
+  "gloss": "blow, of wind; make to fly off with a puff, drive away",
   "id": "nxb",
-  "note": "",
+  "note": "\n\nRoot idea (2026-12-29): Hebrew itself has “blow” (Isa 40:7 qal; Psa 147:18 hiphil), but the entry has no sense for either verse; a qal “blow” and a hiphil “make blow” sense should be added. Arabic ʾansaba, of wind driving dust, joins the two meanings but is only possible, and nothing rests on it.",
   "root": "נשב",
   "status": "draft",
-  "summary": "In Genesis 15:11 the Hiphil describes driving birds away. Abram acts when birds of prey descend on the carcasses.",
+  "summary": "The idea is the blowing of wind. Scripture’s own verses show it: Yahweh’s breath blows on the grass and it withers (Isa 40:7), and “he makes his wind blow and the waters flow” (Psa 147:18). Jewish Aramaic has the same verb for blowing, the Peshitta uses it of the winds that beat on the house (Mat 7:25), and its noun is the blast that strikes the ship (Act 27:14).\n\nIn Gen 15:11 Abram “makes” the birds of prey “blow” away from the carcasses. The verb has the same form there as in the psalm. So the driving away is most simply a blowing or puffing at them, or sending them off as the wind sends chaff. That is a reading of the word; the verse says only that he drove them off.",
   "tags": [
     "movement"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
-      "gloss": "drive away",
+      "gloss": "blow; (hiphil) make to fly off, drive away",
+      "summary": "The hiphil is “make to blow” in Psa 147:18, of wind. In Gen 15:11 the thing made to go is the birds.",
       "greek": [],
       "lemma": "נָשַׁב",
       "pos": "verb",
       "stems": [
         {
-          "gloss": "drive away",
+          "gloss": "make to fly off, drive away",
           "senses": [
             {
-              "definition": "To make birds or other intruders leave a place.",
+              "definition": "To send off something that has settled, as a puff of wind would. Abram does it to the birds of prey that come down on the carcasses.",
               "evidence": [
                 {
                   "note": "Birds of prey descend on the carcasses, and Abram drives them off. The plural אֹתָם picks up the collective הָעַיִט.",
@@ -98,6 +99,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "blow",
+      "summary": "The same verb as the Hebrew, in its plain sense: the wind blows.",
       "stems": [
         {
           "stem": "peal",
@@ -106,7 +108,7 @@
             {
               "id": "syriac-blow",
               "gloss": "blow",
-              "definition": "To move as wind and strike an exposed structure.",
+              "definition": "Of wind: to blow, here with force against a house.",
               "evidence": [
                 {
                   "ref": "Mat.7.25",
@@ -133,11 +135,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "blast",
+      "summary": "The noun of the verb: a blowing, a blast of wind.",
       "senses": [
         {
           "id": "syriac-blast",
           "gloss": "blast",
-          "definition": "A sudden force of wind. A blast strikes the ship as it sails along Crete.",
+          "definition": "A sudden strong blowing of the wind. One strikes the ship as it sails along Crete.",
           "evidence": [
             {
               "ref": "Act.27.14",

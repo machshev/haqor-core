@@ -3,13 +3,13 @@
   "root": "נשק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "affection",
     "equipment"
   ],
-  "gloss": "kiss, touch, be equipped",
-  "summary": "A kiss can welcome a relative, express affection or show submission. The same consonants also occur with carrying weapons, though the historical relationship of the two uses is unclear.",
+  "gloss": "kiss, touch lightly; also weapons, be armed",
+  "summary": "The spelling holds two older roots, which Ugaritic still keeps apart: nšq “kiss” and nṯq “missiles”.\n\nThe first is to put the mouth to someone or something. Akkadian našāqu and Aramaic nəšaq are the same verb, and in Aramaic it is also “touch”. So Isaac calls his son near to kiss him (Gen 27:26), Samuel kisses the king he anoints (1Sa 10:1), and men kiss an image of Baal in worship (1Ki 19:18). In Ezk 3:13 the living creatures’ wings touch one another, “each to her sister”.\n\nThe second is weapons. נֶשֶׁק is a warrior’s gear, laid up in a house or an armoury (Isa 22:8; Neh 3:19), and spelled out by Ezekiel as shields, bow and arrows, clubs and spears (Ezk 39:9). The men “armed with the bow” (1Ch 12:2; Psa 78:9) go with it. What act lies behind this word is not known.",
   "words": [
     {
       "word_id": 0,
@@ -19,6 +19,7 @@
       ],
       "pos": "verb",
       "gloss": "kiss, touch, be equipped",
+      "summary": "Two verbs in one spelling. “Kiss” and “touch” are the older nšq. “Armed with a bow” goes with נֶשֶׁק, weapons, which had another sound in the middle.",
       "stems": [
         {
           "stem": "qal",
@@ -27,7 +28,7 @@
             {
               "id": "kiss-in-greeting-affection",
               "gloss": "kiss in greeting, affection or homage",
-              "definition": "Isaac asks his son to come near for a kiss. Samuel kisses Saul when he anoints him. In Psalm 2 the kiss belongs to the appeal for submission to the king.",
+              "definition": "To put the mouth to someone in love, greeting or homage. Isaac asks his son for a kiss. Samuel kisses Saul when he anoints him. Those who kiss Baal’s image own him as their god, and in Psalm 2 kings are called to kiss in submission.",
               "evidence": [
                 {
                   "ref": "Gen.27.26",
@@ -54,7 +55,7 @@
             {
               "id": "be-equipped-with-a",
               "gloss": "be equipped with a bow",
-              "definition": "Men with bows are identified by what they carry. The sons of Ephraim are described as armed bowmen.",
+              "definition": "To carry a bow as one’s weapon. It names the bowmen of Benjamin and Ephraim.",
               "evidence": [
                 {
                   "ref": "1Ch.12.2",
@@ -99,8 +100,8 @@
           "senses": [
             {
               "id": "make-contact",
-              "gloss": "make contact",
-              "definition": "Ezekiel hears the sound of the living creatures’ wings touching one another.",
+              "gloss": "touch, brush against",
+              "definition": "To touch lightly, one against another. Ezekiel hears the sound of the living creatures’ wings as each touches the next.",
               "evidence": [
                 {
                   "ref": "Ezk.3.13",
@@ -126,11 +127,12 @@
       ],
       "pos": "noun",
       "gloss": "equipment, weapons",
+      "summary": "From the second root. Ugaritic nṯq, missiles, shows that its middle letter was not that of “kiss”.",
       "senses": [
         {
           "id": "equipment-weapons",
           "gloss": "equipment, weapons",
-          "definition": "Weapons appear among the gifts brought to Solomon. Isaiah speaks of turning to the weapons in the House of the Forest.",
+          "definition": "A warrior’s gear, his weapons and armour. Such things are brought to Solomon as gifts, and Jerusalem looks to those stored in the House of the Forest.",
           "evidence": [
             {
               "ref": "1Ki.10.25",
@@ -155,10 +157,11 @@
       ],
       "pos": "noun",
       "gloss": "kiss",
+      "summary": "From the first root: the putting of mouth to mouth or cheek.",
       "senses": [
         {
           "gloss": "kiss",
-          "definition": "The woman in the Song longs for kisses from her beloved. Proverbs warns that an enemy can give kisses as well.",
+          "definition": "The touch of the mouth. The woman in the Song longs for it from her beloved. Proverbs warns that an enemy gives many.",
           "evidence": [
             {
               "ref": "Sng.1.2",
@@ -372,5 +375,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The verb keys return identical token lists and are counted once. The weapon uses rest on their own contexts. The difficult complement בַר in Psalm 2:12 does not alter the usual reading of the imperative as kiss."
+  "note": "The verb keys return identical token lists and are counted once. The weapon uses rest on their own contexts. The difficult complement בַר in Psalm 2:12 does not alter the usual reading of the imperative as kiss.\n\nRoot idea (2026-12-29): Two roots on the Ugaritic š and ṯ. Rejected: weapons as things “fitted or joined on” the body, from “touch”; Ge’ez nasaqa “set in order” is only possible. Gen 41:40 (עַל־פִּיךָ יִשַּׁק) is hard and not placed in the entry."
 }

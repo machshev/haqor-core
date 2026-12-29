@@ -3,15 +3,16 @@
   "root": "ניר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "weaver’s beam, tillable ground, break up ground",
-  "summary": "A substantial wooden beam used in weaving. Goliath’s spear shaft is likened to a weaver’s beam. In Proverbs נִיר is ground that can yield a crop.",
+  "updated": "2026-12-29",
+  "gloss": "crosspiece of wood: weaver’s beam, yoke; ground broken up by ploughing",
+  "summary": "The idea is a wooden crosspiece. Akkadian nīru is first the yoke, the bar laid across the necks of a team, and also a crosspiece in a door or a loom. Hebrew has the loom’s in מָנוֹר, the weaver’s beam, thick enough to picture the shaft of Goliath’s spear (1Sa 17:7). Aramaic has the yoke, and so in the Peshitta Jesus says, “Take my yoke upon you” (Mat 11:29).\n\nנִיר, ground broken up for sowing, and its verb may come from the yoke: ground worked with a yoked team. Hosea has the two pictures side by side, Ephraim’s neck and Judah ploughing, and then “break up for yourselves new ground” (Hos 10:11–12). But he does not call the yoke by this name, and no other language has the word for tilled land. So this link is an inference.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מָנוֹר",
       "pos": "noun",
       "gloss": "weaver’s beam",
+      "summary": "The heavy crosspiece of a loom. Akkadian uses its word for “yoke” of a part of the loom too.",
       "gender": "m",
       "bdb": [
         "n.dh.ab"
@@ -20,7 +21,7 @@
         {
           "id": "weaver-s-beam",
           "gloss": "weaver’s beam",
-          "definition": "A substantial wooden beam used in weaving. Goliath’s spear shaft is likened to a weaver’s beam.",
+          "definition": "The thick wooden bar across a loom. The shaft of Goliath’s spear is compared with it for size.",
           "evidence": [
             {
               "ref": "1Sa.17.7",
@@ -52,7 +53,7 @@
         {
           "id": "tillable-ground",
           "gloss": "tillable ground",
-          "definition": "Land that can be worked for a crop. Even the poor person's ground can produce abundant food.",
+          "definition": "Ground broken up by the plough, ready to bear. Even a poor man’s can give much food.",
           "evidence": [
             {
               "ref": "Pro.13.23",
@@ -61,13 +62,14 @@
           ]
         }
       ],
-      "summary": "The connection between the agricultural term and the word for a weaver's beam is uncertain."
+      "summary": "Ground opened by the plough. It may be named from the yoke of the ploughing team, but this is not shown."
     },
     {
       "word_id": 2,
       "lemma": "נִיר",
       "pos": "verb",
       "gloss": "break up ground",
+      "summary": "To do the work that makes נִיר, always in the phrase “break up for yourselves new ground”.",
       "bdb": [
         "n.dg.aa"
       ],
@@ -79,7 +81,7 @@
             {
               "id": "break-up-ground",
               "gloss": "break up ground",
-              "definition": "To plow land that has lain untilled. Yahweh commands Judah to break up its ground before sowing.",
+              "definition": "To open up ground that has lain unworked, before sowing. Jeremiah and Hosea both use it as a call to Judah and Israel to make ready for Yahweh.",
               "evidence": [
                 {
                   "ref": "Jer.4.3",
@@ -105,11 +107,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "yoke",
+      "summary": "The oldest known meaning of the root’s noun: the bar across the neck.",
       "senses": [
         {
           "id": "syriac-yoke",
           "gloss": "yoke",
-          "definition": "A fitting used to bear a load, used by Jesus of the service he invites people to undertake.",
+          "definition": "The bar laid on the neck for drawing or bearing a load. Jesus says it of the service he calls people to, and says that his is pleasant.",
           "evidence": [
             {
               "ref": "Mat.11.29",
@@ -220,5 +223,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Cognates (2026-12-28): none was found for the tilled ground or breaking it up; the yoke and the loom’s crosspiece are the only meanings the other languages show."
+  "note": "Cognates (2026-12-28): none was found for the tilled ground or breaking it up; the yoke and the loom’s crosspiece are the only meanings the other languages show.\n\nRoot idea (2026-12-29): Rests on Akkadian nīru and Aramaic nīr. The Arabic, probably from Aramaic, is not leaned on. The tilled ground is joined only by inference from Hos 10:11–12. The other נִיר, a lamp (1Ki 11:36), belongs to nwr."
 }
