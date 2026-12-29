@@ -3,7 +3,7 @@
   "root": "בזע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "tear, rend",
   "summary": "The verb describes tearing something apart. The noun denotes the opening left in torn cloth.",
   "words": [
@@ -33,7 +33,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-b00459"
+        "arc-b00459",
+        "mand-bza"
       ]
     },
     {
@@ -56,7 +57,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-b00459"
+        "arc-b00459",
+        "mand-bza"
       ]
     }
   ],
@@ -73,6 +75,39 @@
         {
           "source": "jastrow-1903",
           "locator": "בְּזַע (B00459), Jerusalem Talmud Moed Katan 3, 83d"
+        }
+      ]
+    },
+    {
+      "id": "mand-bza",
+      "lang": "arc",
+      "form": "ࡁࡆࡀ",
+      "translit": "BZA",
+      "gloss": "Mandaic: split, cleave, rend, slit, tear, make a hole",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 57, BZA"
+        }
+      ]
+    },
+    {
+      "id": "ar-bazagha",
+      "lang": "ar",
+      "form": "بَزَغَ",
+      "translit": "bazaġa",
+      "gloss": "come forth, cleaving the flesh, of a tooth; begin to rise, of the sun; scarify, make a slight incision with a lancet",
+      "relation": "possible",
+      "note": "The consonants answer regularly, Arabic ġ to Aramaic ʿ, and both speak of opening a surface. But the Arabic verb is said first of coming forth and of a small cut, not of tearing apart, so the link is not sure.",
+      "sounds": {
+        "ז": "z",
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 199, بُزُوغٌ (n2468)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "גחכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "laugh",
   "summary": "To laugh in derision, as the mourners do when Jesus speaks about the girl.",
   "words": [
@@ -29,7 +29,11 @@
                 }
               ],
               "cognate_ids": [
-                "arc-ghak"
+                "arc-ghak",
+                "arc-gehak",
+                "mand-ghk",
+                "mlahso-ghk",
+                "ar-dahika"
               ]
             }
           ]
@@ -56,6 +60,9 @@
           ],
           "kin": [
             "syriac-laugh"
+          ],
+          "cognate_ids": [
+            "arc-guhaka"
           ]
         }
       ]
@@ -73,6 +80,82 @@
         {
           "source": "ids-aramaic",
           "locator": "215-16-250-1 (laugh)"
+        }
+      ]
+    },
+    {
+      "id": "arc-gehak",
+      "lang": "arc",
+      "form": "גְּחַךְ",
+      "translit": "gəḥaḵ",
+      "gloss": "laugh, jest",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּחַךְ (C00590), Targum Yerushalmi of Genesis 18:13 and 15"
+        }
+      ]
+    },
+    {
+      "id": "arc-guhaka",
+      "lang": "arc",
+      "form": "גּוּחֲכָא",
+      "translit": "gūḥăḵā",
+      "gloss": "laughter, sneer",
+      "relation": "cognate",
+      "note": "The same noun as the Syriac. The Targum has it in Proverbs 14:13, for laughter in which the heart is sad, and in Psalm 79:4, for scorn.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוּחֲכָא (C00356), Targum of Proverbs 14:13 and Psalm 79:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-ghk",
+      "lang": "arc",
+      "form": "ࡂࡄࡊ",
+      "translit": "GHK",
+      "gloss": "Mandaic: laugh",
+      "relation": "cognate",
+      "note": "A by-form of Mandaic AHK, with the same meaning.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 81, GHK"
+        }
+      ]
+    },
+    {
+      "id": "mlahso-ghk",
+      "lang": "arc",
+      "form": "gḥk",
+      "translit": "gḥk, gḥx",
+      "gloss": "Mlaḥsô: laugh",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "barsky-2018-mlahso",
+          "locator": "p. 228, TO LAUGH, JM 157 and RG 86, 98"
+        }
+      ]
+    },
+    {
+      "id": "ar-dahika",
+      "lang": "ar",
+      "form": "ضَحِكَ",
+      "translit": "ḍaḥika",
+      "gloss": "laugh",
+      "relation": "possible",
+      "note": "The meaning is the same and so is the middle consonant, but Arabic ḍ does not regularly answer to Aramaic g. The words are kin only if the first consonant has changed in Aramaic.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1771, ضَحِكَ (n25591)"
         }
       ]
     }

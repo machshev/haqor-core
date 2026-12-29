@@ -3,7 +3,7 @@
   "root": "גרבא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pitcher",
   "summary": "A vessel for carrying liquid. The disciples are to follow a man carrying a pitcher of water.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-c01233"
+        "arc-c01233",
+        "sem-garab"
       ]
     }
   ],
@@ -44,6 +45,54 @@
         {
           "source": "jastrow-1903",
           "locator": "גְּרַב (C01233), Targum Jeremiah 13:12 and 1 Samuel 25:18"
+        }
+      ]
+    },
+    {
+      "id": "sem-garab",
+      "lang": "sem",
+      "form": "גָּרָב",
+      "translit": "gārāḇ",
+      "gloss": "Rabbinic Hebrew bottle, keg, as a measure of wine or oil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גָּרָב I (C01232), Mishnah Terumot 10.8 and Babylonian Talmud Shabbat 13b"
+        }
+      ]
+    },
+    {
+      "id": "akk-gurabu",
+      "lang": "akk",
+      "form": "gurābu",
+      "translit": "gurābu",
+      "gloss": "bag of leather or linen; wrapping around an earthenware jar",
+      "relation": "loan",
+      "note": "A Late Babylonian word borrowed from Aramaic. It is the bag or the casing of a jar, not the jar itself.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G p. 136, gurābu A"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000004340, gurābu [sack]"
+        }
+      ]
+    },
+    {
+      "id": "ar-jirab",
+      "lang": "ar",
+      "form": "جِرَابٌ",
+      "translit": "jirāb",
+      "gloss": "provision-bag for travellers, a receptacle, in one account of sheepskin and for dry things only; the inside of a well",
+      "relation": "possible",
+      "note": "The consonants answer regularly and both are receptacles for carrying, but the Arabic is a bag and not a vessel for liquid, and it may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 403, جِرَابٌ (n5439)"
         }
       ]
     }

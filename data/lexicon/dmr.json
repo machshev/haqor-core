@@ -3,7 +3,7 @@
   "root": "דמר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "wonder",
   "summary": "A remarkable deed arouses astonishment. The verb describes the response and the noun the thing that evokes it.",
   "words": [
@@ -53,7 +53,8 @@
                 }
               ],
               "cognate_ids": [
-                "mand-dmr"
+                "mand-dmr",
+                "arc-dmar"
               ]
             }
           ]
@@ -80,6 +81,10 @@
               "ref": "Mat.21.42",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "mand-dmr",
+            "arc-dmar"
           ]
         }
       ]
@@ -100,6 +105,10 @@
               "ref": "Mrk.5.42",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-dmr",
+            "arc-dmar"
           ]
         }
       ]
@@ -118,6 +127,21 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. DMR I"
+        }
+      ]
+    },
+    {
+      "id": "arc-dmar",
+      "lang": "arc",
+      "form": "אִתְדַּמַּר",
+      "translit": "ʾitdammar",
+      "gloss": "be stupefied, astonished",
+      "relation": "cognate",
+      "note": "Found in the Targum of Proverbs 6:30, in the same passive and reflexive stem as the Syriac verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דְּמַר (D00913), Targum of Proverbs 6:30"
         }
       ]
     }

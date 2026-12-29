@@ -3,7 +3,7 @@
   "root": "כובא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "thorn",
   "summary": "A prickly growth that can crowd out seed or make fruit gathering impossible.",
   "words": [
@@ -33,7 +33,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-k00180"
+            "arc-k00180",
+            "sem-kub",
+            "mand-kuba",
+            "ar-kubb"
           ]
         }
       ]
@@ -51,6 +54,49 @@
         {
           "source": "jastrow-1903",
           "locator": "כּוּבָּא I (K00180), Aramaic Targum to Proverbs 26:9"
+        }
+      ]
+    },
+    {
+      "id": "sem-kub",
+      "lang": "sem",
+      "form": "כּוּב",
+      "translit": "kūḇ",
+      "gloss": "Rabbinic Hebrew thorn, a prickly salt-plant",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כּוּב (K00179), Genesis Rabbah 49"
+        }
+      ]
+    },
+    {
+      "id": "mand-kuba",
+      "lang": "arc",
+      "form": "ࡊࡅࡁࡀ",
+      "translit": "kuba",
+      "gloss": "Mandaic: thorn, thistle, prickle",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 205, kuba 2"
+        }
+      ]
+    },
+    {
+      "id": "ar-kubb",
+      "lang": "ar",
+      "form": "كُبٌّ",
+      "translit": "kubb",
+      "gloss": "a plant or tree of the salt kind, with joints and thorns, good for kindling",
+      "relation": "cognate",
+      "note": "The Arabic names one thorny plant of salty ground, where Aramaic uses the word of thorns in general.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2582, كُبٌّ (n36518)"
         }
       ]
     }
