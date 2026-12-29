@@ -3,7 +3,7 @@
   "root": "מגש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Magus",
   "summary": "One of the Magi who come from the east seeking the newborn king of the Jews.",
   "words": [
@@ -35,7 +35,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-m00146"
+        "arc-m00146",
+        "ar-majusi",
+        "akk-magushu",
+        "mand-magushaiia"
       ]
     }
   ],
@@ -52,6 +55,51 @@
         {
           "source": "jastrow-1903",
           "locator": "מָגוֹשָׁא (M00146), Babylonian Talmud Sotah 22a and Yoma 35a, Munich manuscript"
+        }
+      ]
+    },
+    {
+      "id": "ar-majusi",
+      "lang": "ar",
+      "form": "مَجُوسِيٌّ",
+      "translit": "majūsī",
+      "gloss": "a Magian, a man of the religion of the Magians",
+      "relation": "loan",
+      "note": "Lane reports that the Arabs knew the collective مَجُوس as a Persian word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2691, المَجُوسُ, singular مَجُوسِىٌّ (n38239)"
+        }
+      ]
+    },
+    {
+      "id": "akk-magushu",
+      "lang": "akk",
+      "form": "magušu",
+      "translit": "magušu",
+      "gloss": "magus, a member of a priestly class in ancient Media and Persia",
+      "relation": "loan",
+      "note": "An Old Persian word, used in Late Babylonian. Darius calls Gaumata, whom he killed, by this title.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1, p. 48, magušu (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-magushaiia",
+      "lang": "arc",
+      "form": "ࡌࡀࡂࡅࡔࡀࡉࡉࡀ",
+      "translit": "magušaiia",
+      "gloss": "Mandaic: Magians (plural)",
+      "relation": "loan",
+      "note": "The Ginza names them beside the scribes.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 238, magušaiia (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "speech",
   "summary": "The words a person utters, including the manner of speaking that identifies Peter.",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-m01175"
+        "arc-m01175",
+        "mand-mamlala",
+        "ar-amalla"
       ]
     }
   ],
@@ -47,6 +49,36 @@
         {
           "source": "jastrow-1903",
           "locator": "מִילּוּל (M01175), Targum Onkelos to Exodus 4:10 and Targum to Isaiah 6:4"
+        }
+      ]
+    },
+    {
+      "id": "mand-mamlala",
+      "lang": "arc",
+      "form": "ࡌࡀࡌࡋࡀࡋࡀ",
+      "translit": "mamlala",
+      "gloss": "Mandaic: word, speech",
+      "relation": "cognate",
+      "note": "The same noun as the Syriac, from the verb MLL, speak.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 246, mamlala (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-amalla",
+      "lang": "ar",
+      "form": "أَمَلَّ",
+      "translit": "amalla",
+      "gloss": "dictate a writing to someone",
+      "relation": "possible",
+      "note": "Speaking words for another to write down. The Arabic root otherwise means to weary of a thing or to bake in hot ashes, and أَمْلَى, from another root, has the same sense, so the link with the Aramaic verb is not certain.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root ملل, أَمَلَّ عليه أيضا بمعنى أَمْلَى يقال أَمللت عليه الكتاب (read from the page image)"
         }
       ]
     }

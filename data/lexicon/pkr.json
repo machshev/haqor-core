@@ -3,7 +3,7 @@
   "root": "פכר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bind",
   "summary": "To put someone in restraints. The commander fears the consequences of having bound a Roman citizen.",
   "words": [
@@ -29,7 +29,9 @@
                 }
               ],
               "cognate_ids": [
-                "mand-pkr"
+                "mand-pkr",
+                "arc-pekar",
+                "akk-pukkuru"
               ]
             }
           ]
@@ -50,6 +52,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. PKR"
+        }
+      ]
+    },
+    {
+      "id": "arc-pekar",
+      "lang": "arc",
+      "form": "פְּכַר",
+      "translit": "pəkar",
+      "gloss": "insert, interlace, clasp; entangle",
+      "relation": "cognate",
+      "note": "Used of clasping the hands together, and of a man caught in his own sins. The same spelling also means to split or break open, which the Syriac verb in this passage does not share.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּכַר (Q00924), Shabbat 10a and Targum Proverbs 5:22"
+        }
+      ]
+    },
+    {
+      "id": "akk-pukkuru",
+      "lang": "akk",
+      "form": "pukkuru",
+      "translit": "pukkuru",
+      "gloss": "fetter, tie up",
+      "relation": "loan",
+      "note": "Borrowed from Aramaic. It is said of the hands and of a person.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "pukkuru I"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מרגניתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pearl",
   "summary": "A precious object for which a merchant might give all he owns.",
   "words": [
@@ -35,7 +35,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-m02526"
+        "arc-m02526",
+        "mand-marganita",
+        "ar-marjan",
+        "grc-margarites"
       ]
     }
   ],
@@ -55,6 +58,51 @@
         {
           "source": "cal",
           "locator": "mrgny, mrgnytˀ, Jewish Babylonian Aramaic, Shabbat 90a(22)"
+        }
+      ]
+    },
+    {
+      "id": "mand-marganita",
+      "lang": "arc",
+      "form": "ࡌࡀࡓࡂࡀࡍࡉࡕࡀ",
+      "translit": "marganita",
+      "gloss": "Mandaic: pearl",
+      "relation": "loan",
+      "note": "One Mandaic saying compares a wise man’s words to a fool with pearls to a sow, as in Matthew 7:6.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 252, marg(a)nita 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-marjan",
+      "lang": "ar",
+      "form": "مَرْجَانٌ",
+      "translit": "marjān",
+      "gloss": "small pearls; coral",
+      "relation": "loan",
+      "note": "The Arabic philologists could not agree on its root. It came into Arabic from Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2704, مَرْجَانٌ (n38418)"
+        }
+      ]
+    },
+    {
+      "id": "grc-margarites",
+      "lang": "grc",
+      "form": "μαργαρίτης",
+      "translit": "margaritēs",
+      "gloss": "a pearl",
+      "relation": "loan",
+      "note": "Greek and Aramaic share the name, which came to both from Iranian.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. μαργαρίτης, Matthew 13:45–46"
         }
       ]
     }
