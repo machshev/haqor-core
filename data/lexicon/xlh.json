@@ -29,11 +29,20 @@
               "definition": "To live untroubled, with nothing to disturb or threaten. It may be the peace asked for those who love Jerusalem, or the ease of the wicked that puzzles the righteous.",
               "evidence": [
                 {
-                  "ref": "Psa.30.7",
+                  "ref": "Psa.122.6",
                   "role": "defining"
                 },
                 {
-                  "ref": "Job.21.23"
+                  "ref": "Job.12.6",
+                  "role": "example"
+                },
+                {
+                  "ref": "Jer.12.1",
+                  "role": "example"
+                },
+                {
+                  "ref": "Job.3.26",
+                  "role": "example"
                 }
               ],
               "cognate_ids": [
@@ -63,8 +72,12 @@
           "definition": "Untroubled and secure, or thinking oneself so: of a man who dies in full ease, of a city or nation that feels safe, of the wicked who are always at ease.",
           "evidence": [
             {
-              "ref": "Job.12.6",
+              "ref": "Job.21.23",
               "role": "defining"
+            },
+            {
+              "ref": "Psa.73.12",
+              "role": "example"
             }
           ],
           "cognate_ids": [
@@ -92,11 +105,16 @@
           "definition": "The state of being untroubled: peace in a home or a city, and also the false security of those who think nothing can touch them.",
           "evidence": [
             {
-              "ref": "Psa.30.7",
+              "ref": "Psa.122.7",
               "role": "defining"
             },
             {
-              "ref": "Pro.1.32"
+              "ref": "Pro.17.1",
+              "role": "example"
+            },
+            {
+              "ref": "Pro.1.32",
+              "role": "example"
             }
           ],
           "cognate_ids": [
@@ -147,10 +165,10 @@
         {
           "id": "quietness",
           "gloss": "quietness",
-          "definition": "Quiet, away from others: Joab takes Abner aside to speak with him “in quiet” (2Sa 3:27).",
+          "definition": "Quiet, away from others: Joab takes Abner aside to speak with him “in quiet”.",
           "evidence": [
             {
-              "ref": "Job.21.23",
+              "ref": "2Sa.3.27",
               "role": "defining"
             }
           ],
@@ -169,22 +187,28 @@
       "bdb": [
         "v.dk.aa"
       ],
-      "pos": "noun",
+      "pos": "verb",
       "gloss": "draw out",
       "summary": "A word apart. It is read at Job 27:8, of God taking away a man’s life. Nothing ties it to being at rest.",
-      "senses": [
+      "stems": [
         {
-          "id": "draw-out",
+          "stem": "qal",
           "gloss": "draw out",
-          "definition": "To draw out or take away: God takes away the life of the godless (Job 27:8).",
-          "evidence": [
+          "senses": [
             {
-              "ref": "Job.21.23",
-              "role": "defining"
+              "id": "draw-out",
+              "gloss": "draw out",
+              "definition": "To draw out or take away: God takes away the life of the godless.",
+              "evidence": [
+                {
+                  "ref": "Job.27.8",
+                  "role": "defining"
+                }
+              ],
+              "cognate_ids": [
+                "arc-shalei-draw"
+              ]
             }
-          ],
-          "cognate_ids": [
-            "arc-shalei-draw"
           ]
         }
       ]
@@ -202,10 +226,10 @@
         {
           "id": "afterbirth",
           "gloss": "afterbirth",
-          "definition": "What comes out from the mother after the child is born (Deu 28:57).",
+          "definition": "What comes out from the mother after the child is born.",
           "evidence": [
             {
-              "ref": "Job.3.16",
+              "ref": "Deu.28.57",
               "role": "defining"
             }
           ],
@@ -542,5 +566,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The brief combines quietness and extraction under two roots with shared spelling. Shiloh and Shelah are proper names. This is Judah’s son. The ancestor of Eber in Genesis 10:24 has a final ḥeth.\n\nRoot idea (2026-12-29): The idea rests on Job 3:26 (three verbs of resting against רֹגֶז), Jer 49:31, Ugaritic šlw and Jewish Aramaic šəlē, where ease runs into neglect as in Ezr 4:22. The niphal of 2Ch 29:11 (“do not be negligent”) and the hiphil of 2Ki 4:28 (“do not lull/deceive me”) show the same turn in Hebrew and have no sense here. A wider idea “be slack, let loose”, covering drawing out and the afterbirth, was weighed and not claimed.\nWrong verses to fix: שְׁלִי “quietness” cites Job 21:23, but its verse is 2Sa 3:27; שָׁלָה “draw out” cites Job 21:23, but its verse is Job 27:8; שִׁלְיָה cites Job 3:16, but its verse is Deu 28:57. The verb’s Psa 30:7 and Job 21:23 are the noun and the adjective (verb: Job 3:26; 12:6; Psa 122:6; Jer 12:1; Lam 1:5); the adjective’s Job 12:6 is the verb (adjective: Job 21:23; Jer 49:31; Psa 73:12; Zec 7:7); שַׁלְוָה’s Psa 30:7 is the noun of W3 (add Psa 122:7; Pro 17:1; Dan 8:25). “Draw out” is labelled a noun but is a verb."
+  "note": "The brief combines quietness and extraction under two roots with shared spelling. Shiloh and Shelah are proper names. This is Judah’s son. The ancestor of Eber in Genesis 10:24 has a final ḥeth.\n\nRoot idea (2026-12-29): The idea rests on Job 3:26 (three verbs of resting against רֹגֶז), Jer 49:31, Ugaritic šlw and Jewish Aramaic šəlē, where ease runs into neglect as in Ezr 4:22. The niphal of 2Ch 29:11 (“do not be negligent”) and the hiphil of 2Ki 4:28 (“do not lull/deceive me”) show the same turn in Hebrew and have no sense here. A wider idea “be slack, let loose”, covering drawing out and the afterbirth, was weighed and not claimed.\nWrong verses to fix: שְׁלִי “quietness” cites Job 21:23, but its verse is 2Sa 3:27; שָׁלָה “draw out” cites Job 21:23, but its verse is Job 27:8; שִׁלְיָה cites Job 3:16, but its verse is Deu 28:57. The verb’s Psa 30:7 and Job 21:23 are the noun and the adjective (verb: Job 3:26; 12:6; Psa 122:6; Jer 12:1; Lam 1:5); the adjective’s Job 12:6 is the verb (adjective: Job 21:23; Jer 49:31; Psa 73:12; Zec 7:7); שַׁלְוָה’s Psa 30:7 is the noun of W3 (add Psa 122:7; Pro 17:1; Dan 8:25). “Draw out” is labelled a noun but is a verb.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: the verses for ease and rest are now each under the word they hold; 2Sa 3:27 for quietness, Job 27:8 for the verb “draw out”, Deu 28:57 for the afterbirth."
 }
