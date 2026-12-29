@@ -3,15 +3,16 @@
   "root": "זור",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
-  "gloss": "be a stranger, turn aside, press",
-  "summary": "A stranger can be a foreigner or someone outside a particular household or priestly office. Psalm 69 describes estrangement within a family. Other words of this spelling describe squeezing out liquid, a rim and a sense of revulsion.",
+  "updated": "2026-12-29",
+  "gloss": "turn aside: be a stranger, estranged; and, apart, press tight: squeeze; rim, wound; loathing",
+  "summary": "Two ideas share this spelling, and nothing in scripture joins them.\n\nThe first is to turn aside. Job’s acquaintances have turned away from him (Job 19:13), and Israel has “turned away backward” from Yahweh (Isa 1:4). So the זָר is one who stands off to the side of the group: a foreigner, a man outside the household, or anyone not of Aaron’s line (Num 17:5). Jewish Aramaic has the verb “turn away”, and Phoenician zr is “another, different”. Loathing may belong here, as what one turns from: Job’s breath is זָרָה to his wife a few lines after his friends have turned from him (Job 19:17), and the meat becomes loathsome to the people (Num 11:20). That is a reading of the words; an Akkadian verb for disliking may instead stand behind them.\n\nThe second is to press tight. Gideon squeezes the fleece and wrings out the dew (Jdg 6:38), and wounds are pressed, bound and softened with oil (Isa 1:6). Jewish Aramaic has the same verb, for pressing and for tying up. מָזוֹר, the wound, may be named from the pressing it needs. The gold rim that runs round the ark, and the creature “girt” about the loins (Pro 30:31), would suit something drawn tight round, but this is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "זוּר",
       "pos": "verb",
-      "gloss": "be a stranger, become estranged",
+      "gloss": "turn aside, become estranged; (participle) stranger, outsider",
+      "summary": "To turn aside from someone, or to be the one who is outside. The stranger is named by the participle.",
       "cognate_ids": [
         "arc-turn"
       ],
@@ -21,12 +22,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "turn aside, be estranged",
+          "gloss": "turn aside; (participle) stranger, outsider",
           "senses": [
             {
               "id": "turn-aside-be-estranged",
               "gloss": "turn aside, be estranged",
-              "definition": "Job’s acquaintances draw away from him. The psalm compares those who speak lies to people who have strayed from birth.",
+              "definition": "To turn away from someone, or from the right way. Job’s acquaintances have turned from him, and the wicked have turned aside from birth.",
               "evidence": [
                 {
                   "ref": "Job.19.13",
@@ -44,8 +45,8 @@
             },
             {
               "id": "outsider-unauthorized",
-              "gloss": "outsider, unauthorized",
-              "definition": "Used substantivally, the participle names an outsider. A person outside Aaron’s line may not offer incense. In the psalm, strangers rise against the singer.",
+              "gloss": "stranger, outsider",
+              "definition": "The participle as a noun: one who is outside the group in question. No one outside Aaron’s line may offer incense or eat the holy food, and strangers rise up against the psalmist.",
               "evidence": [
                 {
                   "ref": "Num.17.5",
@@ -74,7 +75,7 @@
             {
               "id": "become-estranged",
               "gloss": "become estranged",
-              "definition": "Israel turns away from Yahweh and is estranged from him by idols.",
+              "definition": "To turn away from one to whom one belonged. Israel has turned its back on Yahweh and is estranged from him by its idols.",
               "evidence": [
                 {
                   "ref": "Isa.1.4",
@@ -95,7 +96,7 @@
             {
               "id": "be-made-a-stranger",
               "gloss": "be made a stranger",
-              "definition": "The singer has become a stranger even to his brothers, an outsider to the sons of his own mother.",
+              "definition": "To be treated as an outsider by one’s own. The singer has become a stranger to his brothers.",
               "evidence": [
                 {
                   "ref": "Psa.69.9",
@@ -112,6 +113,7 @@
       "lemma": "זוּר",
       "pos": "verb",
       "gloss": "be offensive",
+      "summary": "Once. It may be the verb “be strange, turned from” used of what others turn away from, or a separate verb of disliking.",
       "bdb": [
         "g.az.aa"
       ],
@@ -123,7 +125,7 @@
             {
               "id": "be-repulsive",
               "gloss": "be repulsive",
-              "definition": "Job says his breath has become offensive to his wife. Estrangement is also possible in this setting.",
+              "definition": "To be a thing that others turn from. Job says his breath is offensive to his wife; it can also be read “is strange to my wife”.",
               "evidence": [
                 {
                   "ref": "Job.19.17",
@@ -143,6 +145,7 @@
       "lemma": "זוּר",
       "pos": "verb",
       "gloss": "press, squeeze",
+      "summary": "To press a thing so that what is in it comes out.",
       "bdb": [
         "g.ba.aa"
       ],
@@ -153,8 +156,8 @@
           "senses": [
             {
               "id": "squeeze-out",
-              "gloss": "squeeze out",
-              "definition": "Gideon squeezes the dew from a fleece. Isaiah lists the pressing of wounds with binding and soothing them.",
+              "gloss": "squeeze, press out",
+              "definition": "To press something so that the liquid in it comes out: dew from a fleece, matter from a wound before it is bound.",
               "evidence": [
                 {
                   "ref": "Jdg.6.38",
@@ -178,6 +181,7 @@
       "lemma": "זֵר",
       "pos": "noun",
       "gloss": "rim, border",
+      "summary": "The gold border round the ark, the table and the altar of incense. A tie to pressing or binding round is a guess.",
       "cognate_ids": [
         "arc-rim"
       ],
@@ -188,7 +192,7 @@
         {
           "id": "rim-border",
           "gloss": "rim, border",
-          "definition": "A gold rim runs around the ark and around the table.",
+          "definition": "A border of gold running all the way round the ark and the table.",
           "evidence": [
             {
               "ref": "Exo.25.11",
@@ -207,6 +211,7 @@
       "lemma": "מָזוֹר",
       "pos": "noun",
       "gloss": "wound, sore",
+      "summary": "Perhaps named from the pressing out of a wound (Isa 1:6); no verse says so.",
       "bdb": [
         "g.ba.ad"
       ],
@@ -214,7 +219,7 @@
         {
           "id": "wound-sore",
           "gloss": "wound, sore",
-          "definition": "Judah looks abroad for help with a wound, but the king cannot heal it.",
+          "definition": "A wound that needs treatment. Judah’s cannot be healed by the foreign king to whom Ephraim sends.",
           "evidence": [
             {
               "ref": "Hos.5.13",
@@ -233,6 +238,7 @@
       "lemma": "זָרָא",
       "pos": "noun",
       "gloss": "loathing",
+      "summary": "What a person turns from in disgust. It is spelled with א at the end, and its tie to turning aside is a reading.",
       "bdb": [
         "g.az.ab"
       ],
@@ -240,7 +246,7 @@
         {
           "id": "loathing",
           "gloss": "loathing",
-          "definition": "The people demand meat and are told they will eat it until they find it revolting.",
+          "definition": "Disgust at a thing one can no longer bear. The people will eat meat for a month, until it is loathsome to them.",
           "evidence": [
             {
               "ref": "Num.11.20",
@@ -258,6 +264,7 @@
       "lemma": "זַרְזִיר",
       "pos": "adjective",
       "gloss": "girt about the loins",
+      "summary": "Once, with “loins”. The sense “girt” would go with binding tight, but neither the meaning nor the creature is certain.",
       "bdb": [
         "g.ba.ac"
       ],
@@ -265,7 +272,7 @@
         {
           "id": "striding-creature",
           "gloss": "striding creature",
-          "definition": "The expression describes one of several creatures stately in their walk. The verse leaves the animal’s identity uncertain.",
+          "definition": "A creature named by its loins, one of four that are stately in their walk. Which animal it is remains uncertain.",
           "evidence": [
             {
               "ref": "Pro.30.29",
@@ -413,5 +420,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The catalog assigns the same set of forms to several keys. Psalm 69:9 is the Hophal participle of estrangement. The pressing of wounds in Isaiah 1:6 belongs to the squeezing verb. How the rim, the wound and the striding creature relate historically is uncertain."
+  "note": "The catalog assigns the same set of forms to several keys. Psalm 69:9 is the Hophal participle of estrangement. The pressing of wounds in Isaiah 1:6 belongs to the squeezing verb. How the rim, the wound and the striding creature relate historically is uncertain.\n\nRoot idea (2026-12-29): Two ideas kept apart; the entry gives no sounds that divide them. Turn aside: Job 19:13; Isa 1:4; Psa 78:30 (not cited), with Jewish Aramaic zūr, Phoenician zr. Press: Jdg 6:38; Isa 1:6 (also Job 39:15; Isa 59:5, crush), with zayyēr. Akkadian zâru “twist” might join the two (twist away, wring), but it is only possible and names neither. Rim and girt creature as “bound round” is inference."
 }

@@ -3,13 +3,13 @@
   "root": "זיד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "pride",
     "food"
   ],
-  "gloss": "act presumptuously, boil; Ziphite",
-  "summary": "The law distinguishes deliberate defiance from error. The same consonants occur in a kitchen setting when Jacob cooks a stew.\n\nThe gentilic adjective for people of Ziph, the Judean place where David hid.",
+  "gloss": "boil up, seethe: cook a stew; raging (waters); act presumptuously, insolent",
+  "summary": "To boil up. It is the pot: Jacob boils a stew, verb and noun together, וַיָּזֶד נָזִיד (Gen 25:29). It is water: the raging waters that would have swept over Israel are הַזֵּידוֹנִים, the seething ones (Psa 124:5). And it is people who boil over the bounds set for them: the man who will not listen to priest or judge (Deu 17:12), the Egyptians against Israel (Exo 18:11), the one who kills his neighbour by design (Exo 21:14). Proverbs puts heat and insolence together, “the rage of presumption” (Pro 21:24).\n\nThat presumption is a boiling over is a reading of these verses; none says it outright. Mandaic has a noun from the root for rage and fury, and Jewish Aramaic one for haughtiness and violence. The cooking sense is found only in the Hebrew.",
   "words": [
     {
       "word_id": 0,
@@ -19,11 +19,12 @@
       ],
       "pos": "adjective",
       "gloss": "insolent, presumptuous",
+      "summary": "One who boils over the limits set for him. In Psa 19:14 it can also be read of presumptuous acts.",
       "senses": [
         {
           "id": "insolent-presumptuous",
           "gloss": "insolent, presumptuous",
-          "definition": "The psalmist asks to be restrained from the presumptuous lest they rule over him. Isaiah speaks of bringing arrogant people low.",
+          "definition": "Of people who defy the limits set for them. The psalmist asks to be kept from them, or from presumptuous acts, and Yahweh will put an end to their pride.",
           "evidence": [
             {
               "ref": "Psa.19.14",
@@ -46,16 +47,17 @@
         "g.be.aa"
       ],
       "pos": "verb",
-      "gloss": "act arrogantly, cook",
+      "gloss": "boil, cook; act presumptuously",
+      "summary": "Of the pot, to boil; of people, to act in defiance, knowing what they do.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "act arrogantly",
+          "gloss": "act presumptuously",
           "senses": [
             {
               "id": "act-arrogantly",
-              "gloss": "act arrogantly",
-              "definition": "Jethro recalls how the Egyptians acted against Israel.",
+              "gloss": "act presumptuously",
+              "definition": "To behave with insolent force toward others. Jethro says it of what the Egyptians did to Israel.",
               "evidence": [
                 {
                   "ref": "Exo.18.11",
@@ -70,12 +72,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "act deliberately, cook",
+          "gloss": "boil, cook; act presumptuously, by design",
           "senses": [
             {
               "id": "act-deliberately-cook",
-              "gloss": "act deliberately, cook",
-              "definition": "The law describes a man acting deliberately against his neighbour. In the account of Jacob and Esau the verb describes cooking a stew.",
+              "gloss": "act by design; boil, cook",
+              "definition": "Of a man, to act against his neighbour in knowing defiance, by design and not by mistake. Of food, to boil: Jacob is boiling a stew when Esau comes in.",
               "evidence": [
                 {
                   "ref": "Exo.21.14",
@@ -98,11 +100,12 @@
       ],
       "pos": "noun",
       "gloss": "presumption",
+      "summary": "Defiance that swells past what is allowed. It is set against the wisdom of the modest (Pro 11:2).",
       "senses": [
         {
           "id": "presumption",
           "gloss": "presumption",
-          "definition": "Refusal to heed the priest or judge constitutes an act of presumption.",
+          "definition": "Defiance of a rightful authority. The man who will not listen to the priest or the judge acts in it, and disgrace follows it.",
           "evidence": [
             {
               "ref": "Deu.17.12",
@@ -127,11 +130,12 @@
       ],
       "pos": "adjective",
       "gloss": "raging, turbulent",
+      "summary": "Once, of waters: the root’s boiling, seen in a flood.",
       "senses": [
         {
           "id": "raging-turbulent",
           "gloss": "raging, turbulent",
-          "definition": "The psalm imagines raging waters sweeping over the people.",
+          "definition": "Of water, boiling up in flood. The psalm says such waters would have gone over Israel’s head had Yahweh not been for them.",
           "evidence": [
             {
               "ref": "Psa.124.5",
@@ -152,11 +156,12 @@
       ],
       "pos": "noun",
       "gloss": "stew",
+      "summary": "What is boiled: the noun of the verb Jacob’s cooking uses (Gen 25:29).",
       "senses": [
         {
           "id": "stew",
           "gloss": "stew",
-          "definition": "Esau asks for the red food Jacob has cooked. Elisha’s disciples also prepare stew in a pot.",
+          "definition": "Food boiled in a pot. Jacob’s is of lentils, and Elisha has one boiled for the sons of the prophets.",
           "evidence": [
             {
               "ref": "Gen.25.29",
@@ -176,6 +181,7 @@
       "lemma": "זוּד",
       "pos": "verb",
       "gloss": "act arrogantly",
+      "summary": "The Aramaic form, of a king whose spirit grew too strong for him.",
       "lang": "arc",
       "bdb": [
         "xg.ac.aa"
@@ -187,8 +193,8 @@
           "senses": [
             {
               "id": "act-arrogantly-aramaic",
-              "gloss": "act arrogantly",
-              "definition": "To behave presumptuously. Daniel describes the pride that preceded Nebuchadnezzar's fall from his throne.",
+              "gloss": "act presumptuously",
+              "definition": "To be carried by pride past one’s place. Nebuchadnezzar’s spirit grew strong in this way, and he was brought down from his throne.",
               "evidence": [
                 {
                   "ref": "Dan.5.20",
@@ -254,5 +260,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The source of the connection between cooking and presumption is uncertain. Psalm 19 uses a masculine plural which can refer to insolent people or, in context, presumptuous acts.\n\nThe corpus has no accepted זיף root key, so this separate homograph entry retains the BDB bridge root זיד while its sense is the Ziph place-name and must not be read as the presumptuousness root.\n\nMerged from `zid`, `zif` on 2026-11-20: one root, one entry."
+  "note": "The source of the connection between cooking and presumption is uncertain. Psalm 19 uses a masculine plural which can refer to insolent people or, in context, presumptuous acts.\n\nThe corpus has no accepted זיף root key, so this separate homograph entry retains the BDB bridge root זיד while its sense is the Ziph place-name and must not be read as the presumptuousness root.\n\nMerged from `zid`, `zif` on 2026-11-20: one root, one entry.\n\nRoot idea (2026-12-29): Rests on Gen 25:29 (verb with נזיד), Psa 124:5 and Pro 21:24, with Mandaic zida “rage, fury”. No Akkadian or Ugaritic witness is in the entry; Arabic zāda “exceed” is only possible. “Ziphite” dropped from the gloss and summary: the entry holds no word for it (the name of the people of Ziph, זיף, was merged in from `zif`); it needs a home elsewhere. Lead: the noun נזיד and the hiphil might be split in the sense that holds both “cook” and “act by design”."
 }

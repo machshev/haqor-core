@@ -3,9 +3,9 @@
   "root": "זקפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "raise up",
-  "summary": "To lift a person onto a timber for execution under the penalty specified in the decree.",
+  "updated": "2026-12-29",
+  "gloss": "set upright: raise up the bowed; raise on a stake; stake",
+  "summary": "To set upright. Yahweh straightens up those who are bowed down (Psa 145:14; 146:8), where the word is the opposite of being bent. In Darius’s decree a beam is pulled from the offender’s house and he is raised upright on it (Ezr 6:11). Akkadian zaqāpu is to fix a thing upright, and its zaqīpu is the stake.\n\nThe Peshitta’s זקִיפָֿא is the same: the upright stake on which Jesus was put to death. Its verb is to raise a person on it.",
   "words": [
     {
       "word_id": 0,
@@ -13,18 +13,19 @@
       "lang": "arc",
       "pos": "verb",
       "gloss": "raise up",
+      "summary": "Once, of a man set upright on a beam to die.",
       "bdb": [
         "xg.ai.aa"
       ],
       "stems": [
         {
           "stem": "peil",
-          "gloss": "raise up",
+          "gloss": "be raised upright",
           "senses": [
             {
               "id": "raise-up",
-              "gloss": "raise up",
-              "definition": "To lift a person onto a timber for execution under the penalty specified in the decree.",
+              "gloss": "raise upright",
+              "definition": "To set a person upright on a beam as a punishment. The beam is taken from the house of anyone who alters the king’s decree.",
               "evidence": [
                 {
                   "ref": "Ezr.6.11",
@@ -46,6 +47,7 @@
       "lemma": "זָקַף",
       "pos": "verb",
       "gloss": "raise upright",
+      "summary": "Twice, both times of Yahweh and the bowed down.",
       "bdb": [
         "g.ce.aa"
       ],
@@ -57,7 +59,7 @@
             {
               "id": "raise-upright",
               "gloss": "raise upright",
-              "definition": "To straighten someone who is bent down. Yahweh raises the bowed alongside his care for those who fall or cannot see.",
+              "definition": "To make someone who is bent down stand straight again. Yahweh does this for all who are bowed down, as he holds up those who fall and opens the eyes of the blind.",
               "evidence": [
                 {
                   "ref": "Psa.145.14",
@@ -88,7 +90,7 @@
         {
           "id": "syriac-stake",
           "gloss": "stake",
-          "definition": "An upright raised for execution, from זקף “raise up”: the stake on which Jesus was lifted up, also used of the burden taken up by a follower of Jesus.",
+          "definition": "An upright stake set up for putting a person to death: the one on which Jesus died. In his sayings it is what each follower must take up.",
           "evidence": [
             {
               "ref": "Mat.10.38",
@@ -297,5 +299,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Akkadian, the oldest witness, has both the verb and the stake; Hebrew has only the verb, with its opposite “bowed down” (כפופים) beside it in both verses."
 }

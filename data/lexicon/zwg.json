@@ -3,15 +3,16 @@
   "root": "זוג",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "grape skin",
-  "summary": "The outer covering of a grape, paired with the seed to express the full extent of the Nazirite’s abstinence.",
+  "updated": "2026-12-29",
+  "gloss": "a pair, two joined: join together, marriage; and, apart, grape skin",
+  "summary": "Two unlike things share this spelling. The Syriac words are all from one borrowed noun, the Greek ζεῦγος, a pair: זַוגָּא is a pair of turtledoves or of oxen (Luk 2:24; 14:19). From it come the verb, to join two people as a pair (Mat 19:6), and the noun for marriage (Heb 13:4).\n\nThe Hebrew זָג is a part of the grape, named with the seeds to cover everything the Nazirite may not eat (Num 6:4). It has nothing to do with a pair. It is usually taken as the skin, though the Targum’s form of the word means the inside of the berry.",
   "words": [
     {
       "word_id": 0,
       "lemma": "זָג",
       "pos": "noun",
       "gloss": "grape skin",
+      "summary": "Once, and its exact sense rests on the verse: the grape’s other part, beside the seeds. It is not tied to the Syriac words.",
       "bdb": [
         "g.ag.ab"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "grape-skin",
           "gloss": "grape skin",
-          "definition": "The outer covering of a grape, paired with the seed to express the full extent of the Nazirite’s abstinence.",
+          "definition": "Part of the grape, most likely its skin. “From the seeds to the skin” means every part of it, all forbidden to the Nazirite.",
           "evidence": [
             {
               "ref": "Num.6.4",
@@ -39,6 +40,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "join together",
+      "summary": "Made from the noun “pair”: to make two into one pair.",
       "stems": [
         {
           "stem": "pael",
@@ -47,7 +49,7 @@
             {
               "id": "syriac-join-together",
               "gloss": "join together",
-              "definition": "To unite two people in marriage.",
+              "definition": "To join two people as a pair, in marriage. What God has joined, no one is to separate.",
               "evidence": [
                 {
                   "ref": "Mat.19.6",
@@ -68,11 +70,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "pair",
+      "summary": "The borrowed Greek word from which the other Syriac words here are made.",
       "senses": [
         {
           "id": "syriac-pair",
           "gloss": "pair",
-          "definition": "Two taken together. Luke counts turtledoves by the pair and oxen by the yoke.",
+          "definition": "Two of a kind taken together, as two turtledoves for an offering or two oxen that work side by side.",
           "evidence": [
             {
               "ref": "Luk.2.24",
@@ -99,11 +102,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "marriage",
+      "summary": "The joining of two as a pair.",
       "senses": [
         {
           "id": "syriac-marriage",
           "gloss": "marriage",
-          "definition": "The union of spouses. Hebrews calls marriage honorable and speaks of the purity of the marriage bed.",
+          "definition": "The joining of husband and wife. It is to be held in honour by all, and its bed kept pure.",
           "evidence": [
             {
               "ref": "Heb.13.4",
@@ -212,5 +216,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): The pair words are a loan and prove nothing about a Semitic root. זג is a separate word; its only cognate may be copied from the Hebrew. The old entry gloss named only the grape skin."
 }

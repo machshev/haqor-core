@@ -3,15 +3,15 @@
   "root": "זונ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "provisions, kind or variety, be well fed",
-  "summary": "Food supplied for a journey. Joseph sends grain, bread and other provisions for his father on the road. The noun זַן distinguishes the kinds of aromatics on Asa’s burial bed. Its relationship to מָזוֹן, “provisions,” is uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "feed: food, provisions, be fed; and, apart, kind, variety",
+  "summary": "To feed, to give a creature what it lives on. In Nebuchadnezzar’s dream the tree has food for all, and all flesh is fed from it (Dan 4:9), noun and verb together. Joseph sends his father grain, bread and food for the road (Gen 45:23), and Jeremiah’s stallions are well fed (Jer 5:8). Ugaritic znt is sustenance, and Aramaic and Mandaic have the verb.\n\nזַן, “kind, sort”, is another matter: kinds of spices on Asa’s burial bed (2Ch 16:14), kinds of music (Dan 3:5), kinds of tongues (1Co 12:10). Nothing ties it to feeding.",
   "words": [
     {
       "word_id": 0,
       "lemma": "מָזוֹן",
       "pos": "noun",
-      "gloss": "provisions",
+      "gloss": "food, provisions",
       "gender": "m",
       "cognate_ids": [
         "arc-zun",
@@ -22,8 +22,8 @@
       "senses": [
         {
           "id": "provisions",
-          "gloss": "provisions",
-          "definition": "Food supplied for a journey. Joseph sends grain, bread and other provisions for his father on the road.",
+          "gloss": "food, provisions",
+          "definition": "Food to live on. Joseph sends it to his father for the road, with grain and bread.",
           "evidence": [
             {
               "ref": "Gen.45.23",
@@ -41,6 +41,7 @@
       "lemma": "זַן",
       "pos": "noun",
       "gloss": "kind, variety",
+      "summary": "A sort of thing among others. It is not shown to belong with feeding.",
       "bdb": [
         "g.bs.ah"
       ],
@@ -49,7 +50,7 @@
         {
           "id": "kind-variety",
           "gloss": "kind, variety",
-          "definition": "A class or variety of something. Different kinds of prepared spices perfumed Asa’s burial bed.",
+          "definition": "One sort of a thing among several. Asa’s burial bed was filled with spices of various kinds.",
           "evidence": [
             {
               "ref": "2Ch.16.14",
@@ -84,7 +85,7 @@
             {
               "id": "be-well-fed",
               "gloss": "be well fed",
-              "definition": "To be amply nourished. Jeremiah likens the men to well-fed stallions neighing after their neighbors' wives.",
+              "definition": "To be given plenty to eat. Jeremiah likens the men to well-fed stallions, each neighing after his neighbour’s wife.",
               "evidence": [
                 {
                   "ref": "Jer.5.8",
@@ -104,6 +105,7 @@
       "lemma": "זַן",
       "pos": "noun",
       "gloss": "kind, sort",
+      "summary": "The Aramaic form of the same word for a sort.",
       "lang": "arc",
       "bdb": [
         "xg.ag.ac"
@@ -113,7 +115,7 @@
         {
           "id": "kind-sort",
           "gloss": "kind, sort",
-          "definition": "A class or variety. The summons includes instruments of every kind.",
+          "definition": "One sort among several. The people are to bow at the sound of every kind of music.",
           "evidence": [
             {
               "ref": "Dan.3.5",
@@ -158,7 +160,7 @@
         {
           "id": "food",
           "gloss": "food",
-          "definition": "What sustains living creatures. The great tree supplies food for all.",
+          "definition": "What keeps a creature alive. The great tree has enough of it for all.",
           "evidence": [
             {
               "ref": "Dan.4.9",
@@ -195,7 +197,7 @@
             {
               "id": "be-fed",
               "gloss": "be fed",
-              "definition": "To receive nourishment. Every living creature is fed from the tree in the dream.",
+              "definition": "To be given the food one lives on. All living things are fed from the tree in the dream.",
               "evidence": [
                 {
                   "ref": "Dan.4.9",
@@ -320,5 +322,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Ugaritic znt, Jewish Aramaic and Mandaic zūn; Dan 4:9 has noun and verb together. Akkadian zanānu “provide” is only possible. “Kind”: the note of entry zmr calls זן a loan from Old Persian zana through Aramaic; to check, and if right to mark as a loan here."
 }

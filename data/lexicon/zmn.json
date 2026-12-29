@@ -3,9 +3,9 @@
   "root": "זמנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "time, appoint",
-  "summary": "The Aramaic noun marks an occasion. The Hebrew verb describes times fixed in advance. The Hebrew noun marks a time set for a return or an observance.",
+  "updated": "2026-12-29",
+  "gloss": "fix a time beforehand: set time, occasion; appoint, agree together, invite",
+  "summary": "To fix a time beforehand. Nehemiah gives the king a זְמָן, a time set for his return (Neh 2:6), and the days of Purim are kept each year “according to their set time” (Est 9:27). The Hebrew verb is found only of “set times” for people to come (Ezr 10:14). Jewish Aramaic has the verb for appointing, summoning and preparing.\n\nThe Aramaic noun can be weaker, simply the time or occasion when something happens (Ezr 5:3). Two uses follow from arranging a thing beforehand. The king’s wise men have settled together what they will say (Dan 2:9), and in the Peshitta the guests of the wedding feast are those already bidden when the servants go to call them (Mat 22:3).",
   "words": [
     {
       "word_id": 0,
@@ -13,6 +13,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "time",
+      "summary": "Used of set times and also, more loosely, of the time when something happens.",
       "gender": "m",
       "bdb": [
         "xg.af.aa"
@@ -21,7 +22,7 @@
         {
           "id": "time",
           "gloss": "time",
-          "definition": "A particular occasion. The phrase “at that time” places Tattenai's visit during the rebuilding.",
+          "definition": "A time or occasion at which something happens. “At that time” Tattenai came, while the house of God was being rebuilt.",
           "evidence": [
             {
               "ref": "Ezr.5.3",
@@ -42,19 +43,19 @@
       "word_id": 1,
       "lemma": "זָמַן",
       "pos": "verb",
-      "gloss": "appoint",
+      "gloss": "appoint, set (a time)",
       "bdb": [
         "g.bp.aa"
       ],
       "stems": [
         {
           "stem": "pual",
-          "gloss": "appoint",
+          "gloss": "be appointed, be set",
           "senses": [
             {
               "id": "appoint",
-              "gloss": "appoint",
-              "definition": "To fix a time in advance. The assembly proposes appointed times for the hearings.",
+              "gloss": "be appointed, set",
+              "definition": "Of times: to be fixed in advance, so that people know when to come. Those who had married foreign women were to come at set times with the elders of their cities.",
               "evidence": [
                 {
                   "ref": "Ezr.10.14",
@@ -73,7 +74,7 @@
       "word_id": 2,
       "lemma": "זְמָן",
       "pos": "noun",
-      "gloss": "appointed time",
+      "gloss": "set time, appointed time",
       "bdb": [
         "g.bp.ab"
       ],
@@ -82,7 +83,7 @@
         {
           "id": "appointed-time",
           "gloss": "appointed time",
-          "definition": "A time fixed for something to happen. When the king asks when he will return, Nehemiah gives him a time.",
+          "definition": "A time fixed for something. Nehemiah gives the king a time for his return, Purim has its set time each year, and in Ecclesiastes everything has its own.",
           "evidence": [
             {
               "ref": "Neh.2.6",
@@ -112,6 +113,7 @@
       "lemma": "זְמַן",
       "pos": "verb",
       "gloss": "agree together",
+      "summary": "The root’s fixing beforehand, done by several people together: they settle a matter among themselves.",
       "lang": "arc",
       "bdb": [
         "xg.af.ab"
@@ -124,7 +126,7 @@
             {
               "id": "agree-together",
               "gloss": "agree together",
-              "definition": "To arrange a course of action jointly. The king accuses the court specialists of agreeing on a deceptive answer.",
+              "definition": "To settle something together beforehand. The king accuses his wise men of having agreed on a false answer to give him.",
               "evidence": [
                 {
                   "ref": "Dan.2.9",
@@ -142,6 +144,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "invite",
+      "summary": "To invite is to bid someone beforehand to a feast.",
       "stems": [
         {
           "stem": "pael",
@@ -150,7 +153,7 @@
             {
               "id": "syriac-invite",
               "gloss": "invite",
-              "definition": "To ask someone to attend a feast.",
+              "definition": "To bid someone to a feast before the day comes.",
               "evidence": [
                 {
                   "ref": "Mat.22.8",
@@ -176,7 +179,7 @@
         {
           "id": "syriac-invited-guest",
           "gloss": "invited guest",
-          "definition": "A person called to attend a wedding feast.",
+          "definition": "A person bidden beforehand to a feast. The servants go to call those who had already been invited.",
           "evidence": [
             {
               "ref": "Mat.22.3",
@@ -316,5 +319,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Neh 2:6, Ezr 10:14 (also Neh 10:35; 13:31, the same phrase עתים מזמנים), Est 9:27 and Dan 2:9, with Jewish Aramaic zammēn. Akkadian simānu is only possible (its s does not answer to z) and is not used. “Time” may be the older sense, with “fix a time” made from the noun; the entry does not settle it."
 }
