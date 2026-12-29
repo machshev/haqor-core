@@ -3,14 +3,14 @@
   "root": "צלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "light",
     "shelter",
     "time"
   ],
-  "gloss": "shade, shadow, grow dark, sink, loaf, cake, cymbals, whirring, bells",
-  "summary": "Shade comes between the sun and the one sheltered. Psalm 17 draws on this everyday experience to describe the safety sought under Yahweh’s wings. A verb of the same spelling describes the Egyptians sinking like lead. The dual noun names the cymbals used by the temple musicians.",
+  "gloss": "shade, shadow, grow dark; (another root) ring: cymbals, bells; (apart) sink; loaf",
+  "summary": "At least two older roots share this spelling. The first is shade, what comes between a man and the sun. Jonah sits in it (Jon 4:5), the cedar gives it (Ezk 31:3), and the gates of Jerusalem fall into it at evening (Neh 13:19). So it is shelter, above all under Yahweh’s wings (Psa 17:8; 36:8), and, because a shadow does not stay, the shortness of life (Psa 102:12; 144:4). Akkadian and Ugaritic have the same word, shade and shelter together.\n\nThe second is a ringing, quivering sound: ears that ring at terrible news (1Sa 3:11), lips that quiver (Hab 3:16), cymbals and horses’ bells, and the whirring of wings (Isa 18:1). Ugaritic has the cymbal player, and Aramaic the verb “vibrate, ring”. Arabic and Aramaic keep its first sound apart from that of the shade.\n\nThe rest stand alone. The Egyptians “sank like lead” (Exo 15:10), and no cognate has been found to join that verb to shade or to sound. The devouring insect may be named for its whirr, as its doubled form suggests, but no verse says so. The loaf and the fishing spear are unexplained.",
   "words": [
     {
       "word_id": 0,
@@ -24,7 +24,7 @@
         {
           "id": "shade-cast-by-an",
           "gloss": "shade cast by an object",
-          "definition": "Jonah sits in the shade of a shelter and welcomes the plant that shades his head. The movement of a shadow on steps marks time in Hezekiah’s sign.",
+          "definition": "The shade a thing casts by coming between the ground and the sun: relief from heat for Jonah, and, as it moves over the steps, a measure of time in Hezekiah’s sign.",
           "evidence": [
             {
               "ref": "Jon.4.5",
@@ -39,7 +39,7 @@
         {
           "id": "shelter-or-protection",
           "gloss": "shelter or protection",
-          "definition": "The psalmist asks to be hidden in the shadow of Yahweh’s wings. A traveler in another psalm has Yahweh as shade at his right hand.",
+          "definition": "Shelter, as shade is shelter from the sun: safety under Yahweh’s wings, or with Yahweh as the shade at one’s right hand.",
           "evidence": [
             {
               "ref": "Psa.17.8",
@@ -56,7 +56,7 @@
         {
           "id": "passing-shadow",
           "gloss": "passing shadow",
-          "definition": "Days that stretch out like an evening shadow or pass like a shadow give the psalmists an image of life’s brevity.",
+          "definition": "A shadow as a thing that does not stay: a man’s days lengthen like an evening shadow and are gone.",
           "evidence": [
             {
               "ref": "Psa.102.12",
@@ -86,6 +86,7 @@
       ],
       "pos": "verb",
       "gloss": "grow dark, give shade",
+      "summary": "The verb of the shade: to be overshadowed, to give shade.",
       "stems": [
         {
           "stem": "qal",
@@ -94,7 +95,7 @@
             {
               "id": "grow-dark",
               "gloss": "grow dark",
-              "definition": "As evening falls before the sabbath the gates of Jerusalem grow dark. Nehemiah commands them to be shut.",
+              "definition": "To fall into shadow: the gates of Jerusalem as evening comes on before the sabbath, when Nehemiah has them shut.",
               "evidence": [
                 {
                   "ref": "Neh.13.19",
@@ -111,7 +112,7 @@
             {
               "id": "give-shade",
               "gloss": "give shade",
-              "definition": "A great cedar’s spreading growth gives shade.",
+              "definition": "To overshadow: the great cedar’s thick branches shade what is under them.",
               "evidence": [
                 {
                   "ref": "Ezk.31.3",
@@ -135,11 +136,12 @@
       ],
       "pos": "noun",
       "gloss": "deep darkness, shadow of death",
+      "summary": "The darkness of the deepest shade. The word is written as “shadow of death”, and may be that or simply “deep darkness”.",
       "senses": [
         {
           "id": "deep-darkness-shadow-of",
           "gloss": "deep darkness, shadow of death",
-          "definition": "A traveler passes through a dark valley with Yahweh beside him. Job uses the expression of the darkness of the land to which he expects to go; Isaiah sets it against the light that dawns.",
+          "definition": "Darkness as deep as death: of a valley walked through with Yahweh near, of the land from which Job says he will not return, and of the land whose people see a great light.",
           "evidence": [
             {
               "ref": "Psa.23.4",
@@ -162,6 +164,7 @@
       "lemma": "צָלַל",
       "pos": "verb",
       "gloss": "sink",
+      "summary": "Once, of the Egyptians in the sea. It is not shown to go with the shade or with the ringing.",
       "bdb": [
         "r.cb.aa"
       ],
@@ -234,6 +237,7 @@
       "lemma": "צָלַל",
       "pos": "verb",
       "gloss": "make the ears ring",
+      "summary": "To ring or quiver: the ears at dreadful news, and in Hab 3:16 the lips.",
       "bdb": [
         "r.ca.aa"
       ],
@@ -245,7 +249,7 @@
             {
               "id": "make-the-ears-ring",
               "gloss": "make the ears ring",
-              "definition": "Of news so shocking that the hearer’s ears tingle. Yahweh uses the expression when announcing judgment on Eli’s house.",
+              "definition": "Of news so terrible that the ears of all who hear it ring: Yahweh’s judgment on Eli’s house.",
               "evidence": [
                 {
                   "ref": "1Sa.3.11",
@@ -262,7 +266,7 @@
             {
               "id": "ears-tingle",
               "gloss": "ring, tingle",
-              "definition": "Judgment on Jerusalem will make the ears of anyone who hears of it tingle.",
+              "definition": "Of the ears, to ring from the shock of dreadful news: the disaster coming on Jerusalem and Judah.",
               "evidence": [
                 {
                   "ref": "2Ki.21.12",
@@ -287,6 +291,7 @@
       "lemma": "צֶלְצְלִים",
       "pos": "noun",
       "gloss": "cymbals",
+      "summary": "Named for their clashing ring, with the sound doubled in the word.",
       "bdb": [
         "r.ca.ae"
       ],
@@ -295,7 +300,7 @@
         {
           "id": "cymbals",
           "gloss": "cymbals",
-          "definition": "Percussion instruments sounded in the celebration as the ark travels with David.",
+          "definition": "Instruments that ring or clash when struck, played before Yahweh as the ark is brought up.",
           "evidence": [
             {
               "ref": "2Sa.6.5",
@@ -315,6 +320,7 @@
       "lemma": "מְצִלְתַּיִם",
       "pos": "noun",
       "gloss": "cymbals",
+      "summary": "The pair of plates that ring when struck together.",
       "bdb": [
         "r.ca.ag"
       ],
@@ -394,6 +400,7 @@
       "lemma": "צִלְצָל",
       "pos": "noun",
       "gloss": "whirring",
+      "summary": "A whirr or buzz, from the ringing sound; the wings may be those of insects or an image of something else.",
       "bdb": [
         "r.ca.ab"
       ],
@@ -402,7 +409,7 @@
         {
           "id": "whirring",
           "gloss": "whirring",
-          "definition": "A vibrating sound. Wings characterize the land beyond the rivers of Cush in the oracle's opening line.",
+          "definition": "A whirring or buzzing sound: the land beyond the rivers of Cush is a land of whirring wings.",
           "evidence": [
             {
               "ref": "Isa.18.1",
@@ -420,6 +427,7 @@
       "lemma": "מְצִלָּה",
       "pos": "noun",
       "gloss": "bell",
+      "summary": "Named for its ringing.",
       "bdb": [
         "r.ca.af"
       ],
@@ -428,7 +436,7 @@
         {
           "id": "horse-bell",
           "gloss": "bell",
-          "definition": "A metal ornament on a horse’s harness. Zechariah pictures even the horses’ bells inscribed “Holy to Yahweh.”",
+          "definition": "A small bell that rings on a horse’s harness. In that day even these will bear the words “Holy to Yahweh”.",
           "evidence": [
             {
               "ref": "Zec.14.20",
@@ -662,5 +670,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The vocalization of צַלְמָוֶת suggests “shadow of death”; its use for deep darkness is clear even where death is not explicit. The same Hebrew consonants also spell verbs for ringing and sinking, with distinct meanings."
+  "note": "The vocalization of צַלְמָוֶת suggests “shadow of death”; its use for deep darkness is clear even where death is not explicit. The same Hebrew consonants also spell verbs for ringing and sinking, with distinct meanings.\n\nRoot idea (2026-12-29): Shade (older ṯ̣) and ringing (ṣ) kept apart on their cognates; the entry has no ORIG and should be given one. Sinking: Ge’ez ṣallala “float” only possible and opposite in meaning. Weighed: sinking as going down into shadow (Exo 15:10 with Neh 13:19), and the loaf as something round that rolls (Jdg 7:13); neither shown. Hab 3:16 is not cited under צָלַל “ring”."
 }
