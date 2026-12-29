@@ -3,7 +3,7 @@
   "root": "עוק",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "press, oppress",
   "summary": "The root describes pressure that makes someone totter, and the distress produced by oppression.",
   "words": [
@@ -33,6 +33,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-uq"
       ]
     },
     {
@@ -56,6 +59,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-uq"
       ]
     },
     {
@@ -79,6 +85,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-uq",
+        "mand-aqta"
       ]
     },
     {
@@ -100,6 +110,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-uq",
+        "ar-daqa"
       ]
     },
     {
@@ -121,7 +135,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-aaqta"
+            "arc-aaqta",
+            "arc-uq",
+            "mand-aqta",
+            "ar-daqa"
           ]
         }
       ]
@@ -140,6 +157,68 @@
         {
           "source": "ids-aramaic",
           "locator": "215-16-320-1 (grief, sorrow, sadness)"
+        }
+      ]
+    },
+    {
+      "id": "arc-uq",
+      "lang": "arc",
+      "form": "עוּק",
+      "translit": "ʿūq",
+      "gloss": "be narrow, pressed; be in distress; in the Afel press, trouble, distress",
+      "relation": "cognate",
+      "note": "Aramaic ʿ here answers to Arabic ḍ and to the צ of Hebrew צוק “press”. The Hebrew words with ע may therefore have come from Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוּק ² (P00327), Targum Isaiah 49:20; Afel, Targum Exodus 23:9 and 23:22"
+        }
+      ]
+    },
+    {
+      "id": "mand-aqta",
+      "lang": "arc",
+      "form": "ࡀࡒࡕࡀ",
+      "translit": "aqta",
+      "gloss": "Mandaic: distress, need, adversity, hardship, want",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 34, aqta; the root is AUQ, as under aquta on the same page"
+        }
+      ]
+    },
+    {
+      "id": "ar-daqa",
+      "lang": "ar",
+      "form": "ضَاقَ",
+      "translit": "ḍāqa",
+      "gloss": "be narrow, strait; of the mind, be straitened",
+      "relation": "cognate",
+      "note": "Kin to the Aramaic words, whose ʿ answers to Arabic ḍ. It is the same Arabic verb that stands beside Hebrew צוק.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1815, root ضيق, ضَاقَ (n26230)"
+        }
+      ]
+    },
+    {
+      "id": "ar-aqa",
+      "lang": "ar",
+      "form": "عَاقَهُ",
+      "translit": "ʿāqahu",
+      "gloss": "hinder, hold back, turn away",
+      "relation": "possible",
+      "note": "The letters match the Hebrew, but the sense is holding back, not pressing or distress. If the Hebrew ע answers to Arabic ḍ, as the Aramaic does, this is another root.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2198, root عوق, عَاقَهُ (n31038)"
         }
       ]
     }

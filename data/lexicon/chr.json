@@ -3,7 +3,7 @@
   "root": "שׂהר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "crescent ornament",
   "summary": "A crescent-shaped pendant. Gideon takes these ornaments from the necks of the captured kings’ camels.",
   "words": [
@@ -35,7 +35,11 @@
       ],
       "cognate_ids": [
         "ar-shahr",
-        "uga-shhr"
+        "uga-shhr",
+        "syc-sahrane",
+        "mand-sira",
+        "sab-shr",
+        "gez-sahr"
       ]
     }
   ],
@@ -67,6 +71,67 @@
         {
           "source": "oracc-ugarit",
           "locator": "aemw/ugarit, šhr[crescent-shaped sickle?]N, x000006120"
+        }
+      ]
+    },
+    {
+      "id": "syc-sahrane",
+      "lang": "syc",
+      "form": "ܣܗܪܢܐ",
+      "translit": "sahrānē",
+      "gloss": "crescents, crescent-shaped ornaments hung on camels’ necks (plural)",
+      "relation": "cognate",
+      "note": "The same formation with -ān as the Hebrew, from ܣܗܪܐ “moon”.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 363, ܣܗܪܢܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0372.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-sira",
+      "lang": "arc",
+      "form": "ࡎࡉࡓࡀ",
+      "translit": "sira",
+      "gloss": "Mandaic: moon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 329, sira 1"
+        }
+      ]
+    },
+    {
+      "id": "sab-shr",
+      "lang": "sem",
+      "form": "𐩦𐩠𐩧",
+      "translit": "s²hr",
+      "gloss": "Sabaic: new moon",
+      "relation": "cognate",
+      "note": "Perhaps once a title of the god Wadd.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 512, ŠHR, second noun, šhrm",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-sahr",
+      "lang": "gez",
+      "form": "ሣህር",
+      "translit": "śāhr",
+      "gloss": "new moon; found only in the plural, for the new-moon feasts",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሣህር (TraCES L25a09434473a427f8f1d0e478da8aea6), Numbers 10:10 and Isaiah 1:13",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L25a09434473a427f8f1d0e478da8aea6"
         }
       ]
     }

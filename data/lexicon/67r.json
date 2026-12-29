@@ -3,7 +3,7 @@
   "root": "טחר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "swellings",
   "summary": "A bodily affliction named among boils and skin complaints. This is the read form in the list of curses. The exact diagnosis is uncertain.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-swellings"
+        "arc-swellings",
+        "syc-thore"
       ]
     }
   ],
@@ -47,6 +48,76 @@
         {
           "source": "jastrow-1903",
           "locator": "I00262, Targum Deuteronomy 28:27 and Targum Psalms 78:66"
+        }
+      ]
+    },
+    {
+      "id": "syc-thore",
+      "lang": "syc",
+      "form": "ܛܚܘܪܐ",
+      "translit": "ṭḥorē",
+      "gloss": "piles, haemorrhoids (plural)",
+      "relation": "cognate",
+      "note": "Used of the models of the swellings in 1 Samuel 6. The Syriac verb of the same root shows that the noun is at home in the language.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 171, ܛܚܘܪܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0180.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-thar",
+      "lang": "syc",
+      "form": "ܛܚܪ",
+      "translit": "ṭḥar",
+      "gloss": "suffer from constrained bowels; the noun ܛܚܪܐ is straining at stool",
+      "relation": "cognate",
+      "note": "It names the straining, not the swelling, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 171, ܛܚܪ and ܛܚܪܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0180.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-tahara",
+      "lang": "ar",
+      "form": "طَحَرَ",
+      "translit": "ṭaḥara",
+      "gloss": "throw out, as the eye its motes; breathe loudly, with a sound like a groan of straining",
+      "relation": "possible",
+      "note": "The letters match. The loud breath of straining is near the Syriac verb, but Arabic has no swelling or disease of this root here.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "root طحر, طَحَرَتِ الْعَيْنُ قَذَاهَا and الطحير من الصوت مثل الزحير أو فوقه",
+          "url": "https://www.islamweb.net/ar/library/content/122/4996/"
+        }
+      ]
+    },
+    {
+      "id": "gez-tehra",
+      "lang": "gez",
+      "form": "ጥሕረ",
+      "translit": "ṭəḥra",
+      "gloss": "roar, of a lion",
+      "relation": "possible",
+      "note": "Dillmann compares the Syriac and Arabic verbs. The sense is far from the Hebrew noun.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጥሕረ (TraCES L64425243853f452f8a3accd073355cf5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L64425243853f452f8a3accd073355cf5"
         }
       ]
     }

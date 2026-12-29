@@ -3,7 +3,7 @@
   "root": "פשׂע",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "step",
   "summary": "The short distance covered by one stride. David tells Jonathan that only a step lies between himself and death.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-q01342"
+        "arc-q01342",
+        "syc-pasa"
       ]
     },
     {
@@ -61,7 +62,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-q01342"
+        "arc-q01342",
+        "syc-psa",
+        "mand-psa"
       ]
     },
     {
@@ -100,6 +103,51 @@
         {
           "source": "jastrow-1903",
           "locator": "פְּסַע (Q01342), Babylonian Talmud Pesahim 111b"
+        }
+      ]
+    },
+    {
+      "id": "syc-psa",
+      "lang": "syc",
+      "form": "ܦܣܥ",
+      "translit": "psaʿ",
+      "gloss": "step, go forward, advance; overstep, transgress; tread on",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 452, ܦܣܥ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0461.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-pasa",
+      "lang": "syc",
+      "form": "ܦܣܥܐ",
+      "translit": "pāsʿā",
+      "gloss": "a step, pace; also a measure of two cubits",
+      "relation": "cognate",
+      "note": "Also written ܦܣܥܬܐ.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 452, ܦܣܥܐ, ܦܣܥܬܐ",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0461.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-psa",
+      "lang": "arc",
+      "form": "ࡐࡎࡀ",
+      "translit": "PSA",
+      "gloss": "Mandaic: tread on, step on, overstep, scorn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 375, PSA"
         }
       ]
     }

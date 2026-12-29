@@ -3,7 +3,7 @@
   "root": "רצע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "pierce",
   "summary": "The servant’s ear is pierced at the door. The instrument used for this is an awl.",
   "words": [
@@ -59,6 +59,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-arsa",
+        "ar-rasaa"
       ]
     }
   ],
@@ -74,6 +78,41 @@
         {
           "source": "ids-aramaic",
           "locator": "215-6-370-1 (awl)"
+        }
+      ]
+    },
+    {
+      "id": "arc-arsa",
+      "lang": "arc",
+      "form": "אַרְצַע",
+      "translit": "ʾarṣaʿ",
+      "gloss": "bore through (Afel)",
+      "relation": "cognate",
+      "note": "The one place cited is the Targum of the same law, so it may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְצַע (T00992), Afel, Targum Onkelos to Exodus 21:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-rasaa",
+      "lang": "ar",
+      "form": "رَصَعَهُ",
+      "translit": "raṣaʿahu",
+      "gloss": "stab him so hard with a spear that the whole head goes in",
+      "relation": "cognate",
+      "note": "This is one use of the Arabic verb. It also means tie in a knot, and other words of the root mean stick fast and set jewels.",
+      "sounds": {
+        "צ": "ṣ",
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "root رصع, وَرَصَعَهُ بِالرُّمْحِ ... طَعَنَهُ طَعْنًا شَدِيدًا غَيَّبَ السِّنَانَ كُلَّهُ فِيهِ",
+          "url": "https://www.islamweb.net/ar/library/content/122/3156/"
         }
       ]
     }

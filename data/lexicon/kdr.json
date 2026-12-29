@@ -3,7 +3,7 @@
   "root": "כדר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "battle onset",
   "summary": "The encounter for which a king stands ready. Eliphaz compares overwhelming distress to a king poised to attack.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-inkadara"
+        "ar-inkadara",
+        "akk-kadaru"
       ]
     }
   ],
@@ -47,6 +48,31 @@
         {
           "source": "lisan-al-arab",
           "locator": "كدر, انكدر عليهم القوم, vol. 5 p. 135, and قضض on the descent of a hawk. Compare Klein K00333."
+        }
+      ]
+    },
+    {
+      "id": "akk-kadaru",
+      "lang": "akk",
+      "form": "kadāru",
+      "translit": "kadāru",
+      "gloss": "rear up; of an enemy or battle, rise in opposition; in the causative stem stir up, incite battle",
+      "relation": "possible",
+      "note": "Used of battle, as the Hebrew noun is, and its adjective kadru, rearing up, aggressive, is used of kings. The Hebrew noun stands once only, so the link cannot be tested.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "kadāru II",
+          "url": "https://www.ebl.lmu.de/api/words/kad%C4%81ru%20II"
+        },
+        {
+          "source": "ebl",
+          "locator": "kadru I",
+          "url": "https://www.ebl.lmu.de/api/words/kadru%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000031300, kadāru [rear up] V"
         }
       ]
     }
