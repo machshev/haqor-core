@@ -3,13 +3,13 @@
   "created": "2026-11-28",
   "root": "תנה",
   "status": "draft",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "speech",
     "song"
   ],
-  "gloss": "recount, hire, payment",
-  "summary": "Judges uses the piel for recounting deeds in song or lament. In Hosea a verb of the same spelling describes Ephraim hiring allies, and a noun denotes a lover’s payment. The relationship between recounting and hiring is uncertain.",
+  "gloss": "tell over again, recount; (another root) hire with a lover's payment",
+  "summary": "Two roots seem to meet in this spelling. The first is to do a thing a second time, and so to tell it over: Ugaritic, Akkadian and Aramaic all have a verb “repeat”, and in Akkadian and Aramaic it is also “recount”. Judges uses it of the righteous deeds of Yahweh told over at the watering places, and of the daughters of Israel for Jephthah's daughter year by year (Jdg 5:11; 11:40).\n\nThe second is a lover's payment. In Hosea Israel calls her vines and figs the אֶתְנָה her lovers gave her (Hos 2:14), and Ephraim hires lovers and allies among the nations (Hos 8:9–10). Nothing ties the payment to telling over again. Ugaritic has a like word for a gift, and Hosea himself explains the noun by giving, “which my lovers gave me”, so it may belong nearer to “give”.",
   "words": [
     {
       "word_id": 0,
@@ -26,7 +26,7 @@
         "uga-tny",
         "mand-tna"
       ],
-      "summary": "Twice, in Judges, in the piel: to tell over again, rehearse. Spelled with ת, as Aramaic writes the older ṯ that Hebrew writes ש, it is the Aramaic form of שָׁנָה “repeat”; Aramaic tənē and Akkadian šanû both mean “repeat” and “recount”. Its tie to שׁנה “repeat” rests on those cognates; the Septuagint reads Jdg 11:40 as “lament”.",
+      "summary": "Twice, in Judges, in the piel: to tell over again, rehearse. Spelled with ת, as Aramaic writes the older sound that Hebrew writes ש, it is the Aramaic form of שָׁנָה “repeat”; Aramaic tənē and Akkadian šanû both mean “repeat” and “recount”. Its tie to שׁנה “repeat” rests on those cognates. In Jdg 11:40 the telling over is mourning, and some read the verb there as “lament”.",
       "stems": [
         {
           "stem": "piel",
@@ -35,7 +35,7 @@
             {
               "id": "recount-rehearse-in-song",
               "gloss": "recount, rehearse (in song or lament)",
-              "definition": "To tell over again, in song or lament, what was done.",
+              "definition": "To tell again, in song or lament, what was done: Yahweh's righteous deeds at the watering places, and the daughter of Jephthah, for four days every year.",
               "evidence": [
                 {
                   "ref": "Jdg.5.11",
@@ -70,6 +70,7 @@
       "lemma": "אֶתְנָה",
       "pos": "noun",
       "gloss": "payment from a lover",
+      "summary": "What a lover gives. Not tied to telling over again; the verse sets it beside the verb “give”.",
       "bdb": [
         "w.bb.ab"
       ],
@@ -78,7 +79,7 @@
         {
           "id": "payment-from-a-lover",
           "gloss": "payment from a lover",
-          "definition": "A payment received from a lover. Israel speaks of her vines and fig trees as the payment her lovers gave her.",
+          "definition": "What a lover gives in payment. Israel calls her vines and fig trees the payment her lovers gave her.",
           "evidence": [
             {
               "ref": "Hos.2.14",
@@ -95,7 +96,8 @@
       "word_id": 2,
       "lemma": "תָּנָה",
       "pos": "verb",
-      "gloss": "hire",
+      "gloss": "hire, win by payment",
+      "summary": "To give the lover's payment, as אֶתְנָה is the payment received.",
       "bdb": [
         "w.bb.aa"
       ],
@@ -107,7 +109,7 @@
             {
               "id": "hire-lovers",
               "gloss": "hire lovers",
-              "definition": "To secure someone’s favor by paying for it. Ephraim goes to Assyria and is pictured hiring lovers.",
+              "definition": "To win lovers by paying them. Ephraim, gone up to Assyria for help, is pictured as one who hires her lovers.",
               "evidence": [
                 {
                   "ref": "Hos.8.9",
@@ -124,7 +126,7 @@
             {
               "id": "hire-allies",
               "gloss": "hire allies",
-              "definition": "To pay for support. Ephraim seeks allies among the nations.",
+              "definition": "To win support by paying for it, as with the lovers of the verse before. Ephraim hires among the nations.",
               "evidence": [
                 {
                   "ref": "Hos.8.10",
@@ -256,5 +258,5 @@
       ]
     }
   ],
-  "note": "Moved out of שנה (xnh) on review, 2026-11-28: Hebrew spells the word with ת, so it is filed under its own root תנה; its tie to שׁנה “repeat” (the ṯ root) is by cognates only. The sense's kin link to xnh's “repeat-matter” was dropped, as kin names a sense of the same entry. BDB w.bc.aa also counts Mal 1:3 לְתַנּוֹת, “jackals”, by spelling; that is of תַּן. Open question: the LXX's θρηνέω reads Jdg 11:40 as “lament”, not “rehearse”."
+  "note": "Moved out of שנה (xnh) on review, 2026-11-28: Hebrew spells the word with ת, so it is filed under its own root תנה; its tie to שׁנה “repeat” (the ṯ root) is by cognates only. The sense's kin link to xnh's “repeat-matter” was dropped, as kin names a sense of the same entry. BDB w.bc.aa also counts Mal 1:3 לְתַנּוֹת, “jackals”, by spelling; that is of תַּן. Open question: the LXX's θρηνέω reads Jdg 11:40 as “lament”, not “rehearse”.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): two apart. (1) do a second time → tell over, on Ugaritic ṯny, Akkadian šanû, Aramaic tənē. (2) lover's payment; Ugaritic ʾitnn “gift” is only possible, and the verb in Hosea 8 may be made from the noun. Compare אֶתְנַן, now under tnn: the two nouns should stand together. The mention of an ancient version in word 0 was taken out of reader text."
 }

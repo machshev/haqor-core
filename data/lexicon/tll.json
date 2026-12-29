@@ -3,15 +3,16 @@
   "root": "תלל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "cheat, deceive, curls, lofty",
-  "summary": "To deal dishonestly with someone. Jacob accuses Laban of cheating him by repeatedly changing his wages.",
+  "updated": "2026-12-29",
+  "gloss": "a heap, mound; lofty; curls; (apart from these) cheat, make sport of",
+  "summary": "Two unlike things stand under this spelling. The first is the heap that rises above the ground: תֵּל is the mound of a city, whether burnt and left for ever (Deu 13:17) or still lived on (Jos 11:13), and תָּלוּל is what rises so, set beside גָּבֹהַּ “high” (Ezk 17:22). Akkadian and Aramaic have the same word for a mound. The curls of Sng 5:11 may be locks lying in heaps, one upon another, but that is only a reading of the word.\n\nThe second is to cheat: Laban makes a fool of Jacob by changing his wages (Gen 31:7), and the people ask their seers for delusions (Isa 30:10). It does not come from the heap. It looks like the same word as Elijah's mocking (1Ki 18:27).",
   "words": [
     {
       "word_id": 0,
       "lemma": "תָּלַל",
       "pos": "verb",
       "gloss": "cheat, deceive",
+      "summary": "Not tied to the mound. The form appears to be that of the verb “mock” in 1Ki 18:27.",
       "stems": [
         {
           "stem": "hiphil",
@@ -20,7 +21,7 @@
             {
               "id": "cheat-deceive",
               "gloss": "cheat, deceive",
-              "definition": "To deal dishonestly with someone. Jacob accuses Laban of cheating him by repeatedly changing his wages.",
+              "definition": "To make a fool of someone by dealing falsely with him. Jacob says it of Laban, who changed his wages time after time.",
               "evidence": [
                 {
                   "ref": "Gen.31.7",
@@ -39,7 +40,7 @@
       "word_id": 1,
       "lemma": "תֵּל",
       "pos": "noun",
-      "gloss": "ruin heap",
+      "gloss": "mound, ruin heap",
       "bdb": [
         "w.at.ab"
       ],
@@ -47,8 +48,8 @@
       "senses": [
         {
           "id": "ruin-heap",
-          "gloss": "ruin heap",
-          "definition": "A mound of debris remaining after a city is burned. The law says the city is to remain a heap forever.",
+          "gloss": "mound, ruin heap",
+          "definition": "The raised mass of earth and rubble that a city leaves. A city burnt for turning to other gods is to be a mound for ever and never rebuilt.",
           "evidence": [
             {
               "ref": "Deu.13.17",
@@ -63,7 +64,7 @@
           ]
         }
       ],
-      "summary": "The relationship of the mound to the verb for cheating is uncertain."
+      "summary": "What rises in a heap: the raised ground on which a city stands or stood. It has no tie to the verb for cheating."
     },
     {
       "word_id": 2,
@@ -74,12 +75,12 @@
         "w.at.ag"
       ],
       "gender": "f",
-      "summary": "The connection with the other words of this spelling is uncertain.",
+      "summary": "Perhaps locks lying heap upon heap; no cognate or verse shows it.",
       "senses": [
         {
           "id": "curls",
           "gloss": "curls",
-          "definition": "Waves or curls in the hair. The word gives the shape of the beloved's locks before the raven supplies their color.",
+          "definition": "Waves or curls in the hair. The word gives the shape of the beloved's locks before the raven gives their colour.",
           "evidence": [
             {
               "ref": "Sng.5.11",
@@ -93,7 +94,8 @@
       "word_id": 3,
       "lemma": "מַהֲתַלּוֹת",
       "pos": "noun",
-      "gloss": "illusions",
+      "gloss": "illusions, delusions",
+      "summary": "Goes with the verb for cheating, not with the mound.",
       "bdb": [
         "w.au.ab"
       ],
@@ -117,11 +119,12 @@
       "lemma": "תָּלוּל",
       "pos": "adjective",
       "gloss": "lofty",
+      "summary": "Risen like a mound: the adjective beside תֵּל.",
       "senses": [
         {
           "id": "lofty",
           "gloss": "lofty",
-          "definition": "Rising high above the surroundings. Yahweh plants the tender cedar shoot on a lofty mountain.",
+          "definition": "Rising high above the ground around it. Yahweh plants the tender cedar shoot on a high and lofty mountain.",
           "evidence": [
             {
               "ref": "Ezk.17.22",
@@ -208,5 +211,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Root idea (2026-12-29): rise in a heap, for תֵּל and תָּלוּל; curls by inference only. Cheat and illusions belong with התל (entry htl): consider moving words 0 and 3 there. Arabic talla “throw down” shares no Hebrew meaning and was not used."
 }

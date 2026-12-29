@@ -3,13 +3,13 @@
   "root": "תלע",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "worm",
     "scarlet"
   ],
-  "gloss": "worm, scarlet dye",
-  "summary": "A worm supplies the image of humiliation in Psalm 22. The same word names scarlet material elsewhere.",
+  "gloss": "worm; scarlet, called by the worm's name; be dressed in scarlet; (tie unshown) jaw-teeth",
+  "summary": "The oldest meaning is the worm. Akkadian and Aramaic have the same word for it and for nothing else, and in scripture worms breed in the manna kept overnight (Exo 16:20). It is the lowest of creatures, and the speaker of Psalm 22 calls himself one (Psa 22:7).\n\nScarlet bears the same name: sins red as תּוֹלָע (Isa 1:18), and the warriors of Nam 2:4 “clad in scarlet” by a verb made from the noun. That the dye was named from the small creature it came from is the likely link, but no verse says it.\n\nTwo words do not fit. מְתַלְּעוֹת, the teeth of the devourer (Job 29:17; Pro 30:14), is not explained by the worm, and תַּלְפִּיּוֹת (Sng 4:4), a word of uncertain meaning used of a tower, is not shown to belong to the root at all.",
   "words": [
     {
       "word_id": 0,
@@ -23,7 +23,7 @@
         {
           "id": "worm-scarlet",
           "gloss": "worm, scarlet",
-          "definition": "The speaker calls himself a worm rather than a man, expressing humiliation.",
+          "definition": "The worm, lowest of living things: the speaker of Psalm 22 calls himself a worm and not a man. The same name is given to scarlet, as in Isaiah's red that will become white as wool.",
           "evidence": [
             {
               "ref": "Psa.22.7",
@@ -54,7 +54,7 @@
         {
           "id": "worm-scarlet-2",
           "gloss": "worm, scarlet",
-          "definition": "The word names a worm and scarlet material.",
+          "definition": "The shorter form of the same word: the worm, and also the red dye and the cloth coloured with it. Isaiah sets it beside שָׁנִים, scarlet, and against the whiteness of wool.",
           "evidence": [
             {
               "ref": "Psa.22.7",
@@ -80,12 +80,13 @@
         "w.aw.ag"
       ],
       "pos": "noun",
-      "gloss": "teeth",
+      "gloss": "jaw-teeth, fangs",
+      "summary": "How the teeth go with the worm is not shown.",
       "senses": [
         {
           "id": "teeth",
-          "gloss": "teeth",
-          "definition": "The teeth of the lions are described as weapons.",
+          "gloss": "jaw-teeth, fangs",
+          "definition": "The teeth that seize and devour, named beside the common word for teeth. Job breaks those of the unjust so that he drops his prey; in Proverbs those of a cruel generation are knives that eat up the poor.",
           "evidence": [
             {
               "ref": "Job.29.17",
@@ -107,6 +108,7 @@
       ],
       "pos": "verb",
       "gloss": "clad in scarlet",
+      "summary": "Made from the noun תּוֹלָע in its sense of scarlet.",
       "stems": [
         {
           "stem": "pual",
@@ -115,7 +117,7 @@
             {
               "id": "clad-in-scarlet",
               "gloss": "be dressed in scarlet",
-              "definition": "To be clothed in scarlet. The participle describes the warriors’ dress in the line parallel to the one describing their red shields.",
+              "definition": "To be clothed in scarlet, תּוֹלָע. It is said of warriors, in the line beside the one about their red shields.",
               "evidence": [
                 {
                   "ref": "Nam.2.4",
@@ -135,11 +137,12 @@
       ],
       "pos": "noun",
       "gloss": "tower-like structure",
+      "summary": "The word stands only here, and nothing ties it to the worm or the scarlet.",
       "senses": [
         {
           "id": "tower-like-structure",
           "gloss": "tower-like structure",
-          "definition": "The word occurs in the description of a tower and its weapons.",
+          "definition": "A word of uncertain meaning, telling how the tower of David was built, on which a thousand shields hang. The beloved's neck is compared to it.",
           "evidence": [
             {
               "ref": "Sng.4.4",
@@ -231,5 +234,5 @@
     }
   ],
   "doctrine": [],
-  "note": " Added all nonzero ordinary words from the brief. Tola and its gentilic are handled as name entries."
+  "note": " Added all nonzero ordinary words from the brief. Tola and its gentilic are handled as name entries.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): worm, then scarlet. The step from worm to dye is an inference (the dye insect); no cognate line here gives “scarlet”. The jaw-teeth are left unexplained: Psa 58:7 has the form מַלְתְּעוֹת, so a root לתע should be weighed. תַּלְפִּיּוֹת has no ע and probably should leave this entry. Psa 22:7 has the form תּוֹלַעַת and Isa 1:18 תּוֹלָע; both verses are cited under both words."
 }
