@@ -3,9 +3,9 @@
   "root": "בקא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "gnat, examine",
-  "summary": "Jesus speaks both of straining out a gnat and of examining the signs of the sky. The link between the noun and verb is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "search out: examine, consider; proven character; also gnat",
+  "summary": "The verb is to search a thing out by looking closely, as Jewish Aramaic bəqā is “search, investigate, examine”. The Peshitta uses it of reading the look of the sky (Mat 16:3) and of considering how the lilies grow (Mat 6:28). בּוּקְיָא is the proven character that patience brings about: what is found in a man when he has been searched and tried (Rom 5:4).\n\nThe gnat is another word. Akkadian baqqu and Arabic baqq name the same small insect, and nothing ties it to searching.",
   "words": [
     {
       "word_id": 0,
@@ -14,11 +14,12 @@
       "pos": "noun",
       "sedra_root": 303,
       "gloss": "gnat",
+      "summary": "The name of the insect, old in the related languages (Akkadian baqqu). Its likeness to the verb “examine” is only in the letters.",
       "senses": [
         {
           "id": "syriac-gnat",
           "gloss": "gnat",
-          "definition": "A tiny insect that the hearers picture being strained out.",
+          "definition": "A tiny flying insect, the least of things to strain out of a drink, set against the camel that is swallowed.",
           "evidence": [
             {
               "ref": "Mat.23.24",
@@ -48,7 +49,7 @@
             {
               "id": "syriac-consider",
               "gloss": "consider",
-              "definition": "To attend closely to an example, as Jesus asks his hearers to consider the lilies.",
+              "definition": "To look at something closely so as to learn from it: Jesus tells his hearers to consider how the lilies grow.",
               "evidence": [
                 {
                   "ref": "Mat.6.28",
@@ -65,7 +66,7 @@
             {
               "id": "syriac-examine",
               "gloss": "examine",
-              "definition": "To inspect signs in order to interpret them.",
+              "definition": "To look a thing over so as to judge what it means, as men do with the face of the sky.",
               "evidence": [
                 {
                   "ref": "Mat.16.3",
@@ -88,6 +89,7 @@
       "pos": "noun",
       "sedra_root": 304,
       "gloss": "proven character",
+      "summary": "From the verb “examine”: the state of one who has been examined and found sound. The verse gives it as the fruit of patience.",
       "senses": [
         {
           "id": "syriac-proven-character",
@@ -180,5 +182,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Search out, for the verb and בוקיא. The noun has no cognate line of its own; “tried and found sound” follows from the verb and Rom 5:4. The gnat is unrelated in sense. Hebrew בקר “look into, search” is a like word with a third letter; no kinship is claimed."
 }

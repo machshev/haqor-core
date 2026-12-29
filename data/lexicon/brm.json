@@ -3,9 +3,9 @@
   "root": "ברמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "however, multicolored cloth",
-  "summary": "Introduces a qualification. After recounting the temple's destruction, the elders turn to Cyrus's order to rebuild it. The Hebrew plural בְּרֹמִים occurs in Tyre’s list of costly textiles.",
+  "updated": "2026-12-29",
+  "gloss": "however, but; (Hebrew) multicoloured cloth",
+  "summary": "Two unlike words share these letters, and nothing shown joins them. Aramaic בְּרַם, “however”, turns from what has been said to what stands against it, in Ezra and in the Peshitta alike (Ezr 5:13; Mat 26:39).\n\nHebrew בְּרֹמִים is a cloth of many colours, among the costly goods traded with Tyre (Ezk 27:24). Akkadian birmu is the same, “multicoloured cloth”.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
         {
           "id": "however",
           "gloss": "however",
-          "definition": "Introduces a qualification. After recounting the temple's destruction, the elders turn to Cyrus's order to rebuild it.",
+          "definition": "But, all the same: it sets a new fact against what was just said. The temple was destroyed; however, Cyrus gave an order to build it again.",
           "evidence": [
             {
               "ref": "Ezr.5.13",
@@ -37,14 +37,14 @@
       "word_id": 1,
       "lemma": "בְּרֹמִים",
       "pos": "noun",
-      "gloss": "multicolored cloth",
+      "gloss": "multicoloured cloth",
       "gender": "m",
-      "summary": "How this use relates to the other words under the same root spelling is uncertain.",
+      "summary": "Once, in the list of Tyre’s goods. It is the same word as Akkadian birmu, a cloth named for its colours. It has no known tie to the conjunction.",
       "senses": [
         {
           "id": "multicolored-cloth",
-          "gloss": "multicolored cloth",
-          "definition": "A textile among Tyre’s luxury goods, packed with cords in the traders’ cargo. Its precise weave is uncertain.",
+          "gloss": "multicoloured cloth",
+          "definition": "Cloth of several colours, one of the costly goods traded with Tyre, packed with cords. How it was woven is not known.",
           "evidence": [
             {
               "ref": "Ezk.27.24",
@@ -71,7 +71,7 @@
         {
           "id": "syriac-but-nevertheless",
           "gloss": "but, nevertheless",
-          "definition": "Signals a qualification or reversal of the preceding expectation.",
+          "definition": "But, even so: it sets what follows against what was just said or wished, as in “yet not as I will, but as you will”.",
           "evidence": [
             {
               "ref": "Mat.11.22",
@@ -139,5 +139,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): No idea joins the conjunction and the cloth. For the cloth, Akkadian (many-coloured) was followed before Arabic (twisted of two strands). Senses here are cited Ezr 5:13; Mat 11:22, 24; 26:39 for the conjunction."
 }
