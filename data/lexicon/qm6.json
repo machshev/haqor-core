@@ -3,27 +3,27 @@
   "root": "קמט",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "shrivel, be swept away",
-  "summary": "Job describes his own body shriveling. Eliphaz uses the passive form of people swept away before their time.",
+  "updated": "2026-12-29",
+  "gloss": "grip, draw tight: shrivel; be snatched away; (Syriac) wrinkle",
+  "summary": "The idea is gripping a thing so that it is drawn tight together. Job’s body is drawn up and shrivelled, and his leanness stands as a witness against him (Job 16:8). Jewish Aramaic has the verb for pressing and binding, Mandaic for seizing and holding fast, and Syriac has both sides in one verb: a dog grips a weasel, and a face or cheek contracts. So the wicked who are carried off before their time (Job 22:16) are people gripped and snatched away, and a wrinkle (Eph 5:27) is a place where the surface is drawn together.",
   "words": [
     {
       "word_id": 0,
       "lemma": "קָמַט",
       "pos": "verb",
-      "gloss": "shrivel",
+      "gloss": "grip, shrivel; (pual) be snatched away",
       "bdb": [
         "s.bw.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "shrivel",
+          "gloss": "shrivel, draw tight",
           "senses": [
             {
               "id": "shrivel",
               "gloss": "shrivel",
-              "definition": "Job describes his body drawn tight, his leanness itself appearing to testify against him.",
+              "definition": "To draw a body tight together, to shrivel it: Job says it has been done to him, and his leanness speaks against him as a witness.",
               "evidence": [
                 {
                   "ref": "Job.16.8",
@@ -35,12 +35,12 @@
         },
         {
           "stem": "pual",
-          "gloss": "be swept away",
+          "gloss": "be seized, snatched away",
           "senses": [
             {
               "id": "be-swept-away",
-              "gloss": "be swept away",
-              "definition": "Eliphaz pictures people carried off before their time, their foundation washed away.",
+              "gloss": "be snatched away",
+              "definition": "To be gripped and carried off: Eliphaz says it of the wicked, taken before their time, their foundation washed away by a flood.",
               "evidence": [
                 {
                   "ref": "Job.22.16",
@@ -65,11 +65,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "wrinkle",
+      "summary": "The Peshitta’s word for a wrinkle or crease, a place where skin or cloth is drawn together.",
       "senses": [
         {
           "id": "syriac-wrinkle",
           "gloss": "wrinkle",
-          "definition": "A crease or fold in a surface. Paul pictures the ecclesia presented in glory, free from any stain or wrinkle.",
+          "definition": "A crease where a surface is drawn together. The ecclesia is to be presented in glory, without stain or wrinkle.",
           "evidence": [
             {
               "ref": "Eph.5.27",
@@ -150,5 +151,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Three Aramaic branches agree, and Syriac holds seizing and shrinking together. For Job 22:16 “snatched” is the gripping; “swept away” in the former text belonged to the flood in the second half of the verse. Arabic qamaṭa “bind tightly” agrees and was not needed."
 }

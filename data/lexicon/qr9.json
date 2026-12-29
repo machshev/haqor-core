@@ -3,17 +3,18 @@
   "root": "קרצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalm-35"
   ],
-  "gloss": "wink",
-  "summary": "wink in Psalm 35",
+  "gloss": "pinch, nip: wink; be pinched off (of clay); biting fly; slander, accuse",
+  "summary": "The idea is pinching, two edges closing on something and nipping it. Elihu says he was “pinched off” from clay, as a potter nips off a lump (Job 33:6), and Akkadian karāṣu is that very act. To wink is to pinch the eye, a sly signal (Psa 35:19; Pro 6:13), and the lips can be pinched together too (Pro 16:30). קֶרֶץ, the pest that comes on Egypt from the north (Jer 46:20), is the nipper, a biting fly: Ugaritic and Aramaic have the root for biting.\n\nIn Daniel men “ate the pieces” of the Jews, that is, denounced them (Dan 3:8), and the Peshitta says the same of those who accused Jesus (Mat 12:10; 27:12). The pieces are what is nipped off, and the slanderer eats his man a bite at a time. Akkadian has the same phrase, eating someone’s pieces, for slander.",
   "words": [
     {
       "word_id": 0,
       "lemma": "קָרַץ",
-      "gloss": "wink",
+      "gloss": "pinch: wink, signal slyly; be pinched off",
+      "summary": "To pinch, of the eye in a wink (Psa 35:19; Pro 6:13; 10:10), of the lips (Pro 16:30), and once in the passive of a lump nipped off from clay (Job 33:6).",
       "bdb": [
         "s.dj.aa"
       ],
@@ -21,12 +22,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "signal by a pinch or wink",
+          "gloss": "pinch: wink; be pinched off",
           "senses": [
             {
               "id": "signal-by-a-pinch",
-              "gloss": "signal by a pinch or wink",
-              "definition": "A secret wink links the conspirators, and Proverbs describes one who signals with his eyes and feet. Job says he was pinched off from clay.",
+              "gloss": "wink, signal slyly; be pinched off",
+              "definition": "To pinch: with the eye, to wink as a sly signal between enemies or by a man planning harm; and in the passive, to be nipped off as a lump of clay, said by Elihu of how he was formed.",
               "evidence": [
                 {
                   "ref": "Psa.35.19",
@@ -58,12 +59,12 @@
         "s.dj.ab"
       ],
       "pos": "noun",
-      "gloss": "biting insect",
+      "gloss": "biting insect, gadfly",
       "senses": [
         {
           "id": "biting-insect",
           "gloss": "biting insect",
-          "definition": "A biting pest from the north comes against Egypt, depicted as a beautiful heifer. The specific insect is uncertain.",
+          "definition": "An insect that nips, perhaps a gadfly: the pest from the north that comes on Egypt, the beautiful heifer. Which insect is uncertain.",
           "evidence": [
             {
               "ref": "Jer.46.20",
@@ -86,13 +87,14 @@
         "xs.ak.ae"
       ],
       "pos": "noun",
-      "gloss": "accusation",
+      "gloss": "piece bitten off; (eat the pieces of) accuse, denounce",
+      "summary": "Only in the phrase “eat the pieces of” someone, to denounce him. Akkadian has the same phrase, with karṣu.",
       "lang": "arc",
       "senses": [
         {
           "id": "accusation",
           "gloss": "accusation",
-          "definition": "In the expression literally involving eating pieces of someone, the speakers denounce others before the king.",
+          "definition": "What is bitten off a person, in the phrase “eat the pieces of” someone: to denounce him before the king, as was done to the Jews and to Daniel.",
           "evidence": [
             {
               "ref": "Dan.3.8",
@@ -116,12 +118,13 @@
       "lemma": "קַרצָא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "accuse",
+      "gloss": "piece bitten off; (eat the pieces of) accuse",
+      "summary": "The Peshitta’s form of Daniel’s word, in the same phrase, “eat the pieces of” someone.",
       "senses": [
         {
           "id": "syriac-accuse",
-          "gloss": "accuse",
-          "definition": "To bring a charge against someone.",
+          "gloss": "accusation; (with “eat”) accuse",
+          "definition": "In the phrase “eat the pieces of” someone, to bring charges against him: said of those who looked for a charge against Jesus, and of the chief priests before Pilate.",
           "evidence": [
             {
               "ref": "Mat.12.10",
@@ -276,5 +279,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage."
+  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Akkadian karāṣu (pinch off; slander) and Ugaritic qrṣ (bite) are the oldest witnesses and cover every use. That the “pieces” of the phrase are bites is read from the two words together; the phrase may have passed from Akkadian into Aramaic, or the other way. Job 33:6 is pual, and is filed under the qal; it wants a stem and sense of its own. Pro 10:10 and 16:30 are not cited in the sense and could be added."
 }

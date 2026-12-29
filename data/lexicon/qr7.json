@@ -3,16 +3,16 @@
   "root": "קרח",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "make bald; bald, ice",
-  "summary": "קרח covers making the head bald, baldness and bald people, and the separate noun ice or frost. Personal names formed from the baldness sense are kept in dedicated name entries.",
+  "updated": "2026-12-29",
+  "gloss": "be bare, bald: baldness, a bald spot; (tie not shown) ice, frost",
+  "summary": "The idea is a surface laid bare where there should be a covering. It is mostly the head without hair, by nature (Lev 13:40), by hard labour, with the shoulder rubbed bare beside it (Ezk 29:18), or shaved in mourning (Mic 1:16; Jer 16:6). But the same word for a bald spot is used of a worn place on cloth or leather (Lev 13:55), so it is the bareness that is named, not only the hair. Jewish Aramaic has the same verb and adjective.\n\nקֶרַח, ice or frost, has its own old match in Akkadian qarḫu, “ice”. It might be water with a bare, smooth face, but nothing in scripture says so, and it may be a separate word in the same spelling.",
   "words": [
     {
       "word_id": 0,
       "lemma": "קָרְחָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "baldness",
+      "gloss": "baldness, a shaved bare patch",
       "bdb": [
         "s.dd.ac"
       ],
@@ -20,7 +20,7 @@
         {
           "id": "baldness",
           "gloss": "baldness",
-          "definition": "A bald patch or shaved baldness, especially in mourning for the dead.",
+          "definition": "A place on the head made bare by shaving, a sign of mourning for the dead, which the law forbids to Israel.",
           "evidence": [
             {
               "ref": "Deu.14.1",
@@ -42,6 +42,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "ice, frost",
+      "summary": "Ice, and the frost of a cold night (Job 37:10; Gen 31:40). Akkadian qarḫu is the same word. How it goes with baldness is not shown.",
       "bdb": [
         "s.de.ab"
       ],
@@ -69,7 +70,7 @@
       "word_id": 2,
       "lemma": "קָרַח",
       "pos": "verb",
-      "gloss": "make bald",
+      "gloss": "make bald, make bare",
       "bdb": [
         "s.dd.aa"
       ],
@@ -81,7 +82,7 @@
             {
               "id": "make-bald",
               "gloss": "make bald",
-              "definition": "To make the head bald in mourning.",
+              "definition": "To shave the head bare in mourning: a city is told to do it for the children taken from her into exile.",
               "evidence": [
                 {
                   "ref": "Mic.1.16",
@@ -101,7 +102,7 @@
             {
               "id": "be-bald",
               "gloss": "be bald",
-              "definition": "To become or be made bald.",
+              "definition": "To shave oneself bald for the dead: so many will die that no one will do it for them.",
               "evidence": [
                 {
                   "ref": "Jer.16.6",
@@ -121,7 +122,7 @@
             {
               "id": "make-bald-2",
               "gloss": "make bald",
-              "definition": "To make another bald.",
+              "definition": "To shave one’s head bare in mourning, as the seamen do for Tyre.",
               "evidence": [
                 {
                   "ref": "Ezk.27.31",
@@ -141,7 +142,7 @@
             {
               "id": "be-made-bald",
               "gloss": "be made bald",
-              "definition": "To have the head made bald.",
+              "definition": "To be rubbed bare: the heads of Nebuchadnezzar’s soldiers, worn bald by the long labour against Tyre.",
               "evidence": [
                 {
                   "ref": "Ezk.29.18",
@@ -164,7 +165,8 @@
       "lemma": "קָרַחַת",
       "pos": "noun",
       "gender": "f",
-      "gloss": "bald spot",
+      "gloss": "bald spot, bare place",
+      "summary": "A bare place at the back of the head, set beside another word for one at the front (Lev 13:42); also of a bare place worn on cloth or leather (Lev 13:55).",
       "bdb": [
         "s.dd.ad"
       ],
@@ -172,7 +174,7 @@
         {
           "id": "bald-spot",
           "gloss": "bald spot",
-          "definition": "A bald area on the back or front of the head or skin.",
+          "definition": "A bare place on the head where the hair has gone, at the back as against the front.",
           "evidence": [
             {
               "ref": "Lev.13.42",
@@ -197,7 +199,7 @@
         {
           "id": "bald",
           "gloss": "bald",
-          "definition": "Having a bare or hairless head.",
+          "definition": "Without hair on the head: a man so by nature is clean; boys call it at Elisha as an insult.",
           "evidence": [
             {
               "ref": "Lev.13.40",
@@ -216,7 +218,7 @@
     }
   ],
   "doctrine": [],
-  "note": "Proper names קֹרַח and קָרֵחַ are represented by names/korah.json and names/kareah.json. Arabic qaraḥ and Akkadian qarḫu are leads in the brief and require source citations before adding as cognates.",
+  "note": "Proper names קֹרַח and קָרֵחַ are represented by names/korah.json and names/kareah.json. Arabic qaraḥ and Akkadian qarḫu are leads in the brief and require source citations before adding as cognates.\n\nRoot idea (2026-12-29): “Bare” is read from Lev 13:55 (a garment) and Ezk 29:18, with Jewish Aramaic “bald”. Ice is left apart: Akkadian qarḫu shows ḫ, while no older sound is shown for the baldness words, and Arabic qarāḥ (bare open land, clear water), with ḥ, is only possible. If the baldness words had ḥ, these would be two older roots; to check. The hiphil Ezk 27:31 is of the mourners’ own heads, not another’s.",
   "cognates": [
     {
       "id": "arc-qrah",

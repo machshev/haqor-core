@@ -3,9 +3,9 @@
   "root": "קלס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
-  "gloss": "mockery",
-  "summary": "The root is associated with mockery.",
+  "updated": "2026-12-29",
+  "gloss": "mock, scoff, make sport of; mockery; (Syriac, tie not shown) praise",
+  "summary": "The Hebrew words are for making open sport of someone. Boys jeer at Elisha on the road, “Go up, bald head!” (2Ki 2:23); the invader mocks kings, and in the next words rulers are a laughter to him (Hab 1:10). The nouns stand beside reproach and derision, of a people or a city laughed at by its neighbours (Psa 44:14; Ezk 22:4). No sure cognate has this meaning.\n\nThe Peshitta’s word is the opposite, praise, set against slander (2Co 6:8), and Jewish Aramaic has it so too. Both are ways of speaking openly about someone, but nothing shows that the one came from the other.",
   "words": [
     {
       "word_id": 0,
@@ -14,13 +14,13 @@
         "s.bs.ab"
       ],
       "pos": "noun",
-      "gloss": "mockery",
+      "gloss": "mockery, derision",
       "gender": "m",
       "senses": [
         {
           "id": "mockery",
           "gloss": "mockery",
-          "definition": "Scripture uses this word for mockery.",
+          "definition": "Mockery: laughing scorn shown to someone by those around him. Israel is made a reproach, a derision and a mockery to its neighbours.",
           "evidence": [
             {
               "ref": "Psa.44.14",
@@ -40,16 +40,16 @@
         "s.bs.aa"
       ],
       "pos": "verb",
-      "gloss": "mock, scoff",
+      "gloss": "mock, scoff at, make sport of",
       "stems": [
         {
           "stem": "piel",
-          "gloss": "mock",
+          "gloss": "mock, scorn",
           "senses": [
             {
               "id": "mock",
               "gloss": "mock",
-              "definition": "To mock or scoff at someone.",
+              "definition": "To make sport of someone or treat a thing with scorn: boys jeer at a prophet, nations at a guilty city, an invader at kings; Jerusalem scorns even a harlot’s hire.",
               "evidence": [
                 {
                   "ref": "2Ki.2.23",
@@ -70,7 +70,7 @@
         },
         {
           "stem": "hithpael",
-          "gloss": "scoff at",
+          "gloss": "scoff at, make sport of",
           "senses": [
             {
               "id": "scoff-at",
@@ -103,7 +103,7 @@
         {
           "id": "derision",
           "gloss": "derision",
-          "definition": "Mockery or derision.",
+          "definition": "An object of mockery: what Jerusalem, guilty of blood and idols, is made to all the lands.",
           "evidence": [
             {
               "ref": "Ezk.22.4",
@@ -124,7 +124,7 @@
       "pos": "noun",
       "gloss": "praise, commendation",
       "gender": "m",
-      "summary": "The connection between this Syriac sense and mockery is unclear.",
+      "summary": "The Peshitta’s word for praise, set against slander in the one verse. How it goes with the Hebrew words for mockery is not shown.",
       "senses": [
         {
           "id": "syriac-praise-commendation",
@@ -191,5 +191,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for coverage of Psa.44.14; cognate research remains open."
+  "note": "Drafted for coverage of Psa.44.14; cognate research remains open.\n\nRoot idea (2026-12-29): The idea is read from the Hebrew verses alone. Jewish Aramaic qallāsā “shouting, derision” is a doubtful reading and only possible; if it stood, “cry out about someone” might join mockery and praise. Ge'ez tasālaqa “mock” has the consonants in another order. Whether the Aramaic “praise” is from a Greek word is a lead to check. Under the piel sense [mock], 2Ki 2:23, Ezk 22:5 and Hab 1:10 are hithpael; only Ezk 16:31 is piel."
 }
