@@ -3,7 +3,7 @@
   "root": "אתנוס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Athenian",
   "summary": "An inhabitant of Athens. Paul addresses the Athenians when he speaks about their worship.",
   "words": [
@@ -32,7 +32,8 @@
         }
       ],
       "cognate_ids": [
-        "gez-atenawi"
+        "gez-atenawi",
+        "grc-athenaios"
       ]
     }
   ],
@@ -49,6 +50,36 @@
         {
           "source": "dillmann-1865",
           "locator": "col. 1418, index of names under Athenae, አቴናዊ Atheniensis"
+        }
+      ]
+    },
+    {
+      "id": "grc-athenaios",
+      "lang": "grc",
+      "form": "Ἀθηναῖος",
+      "translit": "Athēnaios",
+      "gloss": "Athenian",
+      "relation": "loan",
+      "note": "Syriac borrowed the name of the city and added its own ending for a person who belongs there.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. Ἀθηναῖος, Acts 17:21–22"
+        }
+      ]
+    },
+    {
+      "id": "arc-atinas",
+      "lang": "arc",
+      "form": "אַתִּינָס",
+      "translit": "ʾattīnas",
+      "gloss": "Athens",
+      "relation": "loan",
+      "note": "Jewish Aramaic, also written אתונא and אתינה. It names the city, as in “the elders of Athens”, and not a person who lives there.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַתִּינָס (A03417), Babylonian Talmud Bekhorot 8b"
         }
       ]
     }

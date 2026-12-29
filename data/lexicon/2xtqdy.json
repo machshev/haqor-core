@@ -3,7 +3,7 @@
   "root": "אשתקדי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "last year",
   "summary": "In the preceding year. Paul dates both the Corinthians’ first steps toward giving and Achaia’s readiness to contribute to the previous year.",
   "words": [
@@ -31,7 +31,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-a03389"
+        "arc-a03389",
+        "akk-shaddaqda"
       ]
     }
   ],
@@ -47,6 +48,26 @@
         {
           "source": "jastrow-1903",
           "locator": "אֶשְׁתָּקַד (A03389), Jerusalem Talmud Gittin 3, 45b, of the previous year's crop"
+        }
+      ]
+    },
+    {
+      "id": "akk-shaddaqda",
+      "lang": "akk",
+      "form": "šaddaqda",
+      "translit": "šaddaqda (also šaddaqdi, šaddagad, Neo-Assyrian šaddaqdiš)",
+      "gloss": "last year",
+      "relation": "cognate",
+      "note": "Akkadian joins its word for “year”, šattu, to the root qdm, “before”. The Aramaic word is the same compound. Whether Aramaic inherited it or took it from Akkadian is not settled.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000008180, šaddaqda [last year]"
+        },
+        {
+          "source": "ebl",
+          "locator": "šaddaqda I, from šattu and qdm",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1addaqda%20I"
         }
       ]
     }

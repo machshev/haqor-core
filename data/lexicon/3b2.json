@@ -3,7 +3,7 @@
   "root": "עבא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "forest, thicket",
   "summary": "A forest, a thick stand of trees. James sets the small fire beside the many forests it sets ablaze, and likens the world of sin to a forest that the tongue sets alight.",
   "words": [
@@ -30,7 +30,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-aaba"
+            "arc-aaba",
+            "ar-ghaba",
+            "mand-ababia"
           ]
         }
       ]
@@ -50,8 +52,41 @@
           "locator": "215-1-410-2 (woods, forest)"
         }
       ]
+    },
+    {
+      "id": "ar-ghaba",
+      "lang": "ar",
+      "form": "غَابَةٌ",
+      "translit": "ġāba",
+      "gloss": "thicket, wood, dense collection of trees; bed of reeds; low ground",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "The Arabic lexicographers explain the word from hiding: the trees conceal what is among them.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2313, غَابَةٌ under غيب (n32686)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ababia",
+      "lang": "arc",
+      "form": "ࡀࡁࡀࡁࡉࡀ",
+      "translit": "ababia",
+      "gloss": "Mandaic: thickets, dense growth",
+      "relation": "possible",
+      "note": "Used of the thicket where the lion roars. The dictionary takes it from a root meaning “be thick, dense”, so its likeness to the Syriac word may be of meaning only.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 1, ababia, Drower Collection 45 and 46 (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "note": "Check whether Hebrew עָב “thicket” (Jer 4:29, filed in 3wb) is this word; cognates not yet gathered."
+  "note": "Check whether Hebrew עָב “thicket” (Jer 4:29, filed in 3wb) is this word."
 }

@@ -3,7 +3,7 @@
   "root": "צלמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "image",
   "summary": "A likeness such as the ruler’s portrait stamped on a coin.",
   "words": [
@@ -25,7 +25,11 @@
             }
           ],
           "cognate_ids": [
-            "akk-image"
+            "akk-image",
+            "arc-tselem",
+            "mand-silma",
+            "phn-slm",
+            "sab-slm"
           ]
         }
       ]
@@ -43,6 +47,66 @@
         {
           "source": "oracc",
           "locator": "cmawro/x000022910"
+        }
+      ]
+    },
+    {
+      "id": "arc-tselem",
+      "lang": "arc",
+      "form": "צַלְמָא",
+      "translit": "ṣalmā, also ṣəlem",
+      "gloss": "image, idol; painting",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צֶלֶם ² (R00527), Targum Genesis 1:26, Exodus 20:4; Babylonian Talmud Bava Qamma 23b"
+        }
+      ]
+    },
+    {
+      "id": "mand-silma",
+      "lang": "arc",
+      "form": "ࡑࡉࡋࡌࡀ",
+      "translit": "ṣilma",
+      "gloss": "Mandaic: image, idol, picture, shape, form",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 393, ṣilma (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-slm",
+      "lang": "phn",
+      "form": "𐤑𐤋𐤌",
+      "translit": "ṣlm",
+      "gloss": "statue",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 417, ṢLM, CIS i 88.5–6, where the second letter is restored (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-slm",
+      "lang": "sem",
+      "form": "𐩮𐩡𐩣",
+      "translit": "ṣlm",
+      "gloss": "Sabaic: statue",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "note": "Very common in dedications, such as a statue of gold given to a god.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 425, ṢLM, noun 1, J650/4 (read from the page image)"
         }
       ]
     }

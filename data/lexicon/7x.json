@@ -3,7 +3,7 @@
   "root": "חש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "suffer",
   "summary": "To undergo pain or distress.",
   "words": [
@@ -41,7 +41,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-hush"
+        "arc-hush",
+        "mand-hush",
+        "ar-hiss"
       ]
     },
     {
@@ -64,7 +66,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-hush"
+        "arc-hush",
+        "mand-hush"
       ]
     },
     {
@@ -87,7 +90,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-hush"
+        "arc-hush",
+        "mand-hush",
+        "ar-hiss"
       ]
     }
   ],
@@ -103,6 +108,43 @@
         {
           "source": "jastrow-1903",
           "locator": "חוּשׁ (H00488), Targum to Psalm 73:21 and Shabbat 140a"
+        }
+      ]
+    },
+    {
+      "id": "mand-hush",
+      "lang": "arc",
+      "form": "ࡄࡅࡔ",
+      "translit": "huš, hšš",
+      "gloss": "Mandaic: feel, be affected, be troubled, be sorrowful, suffer; ponder",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "note": "From it come the nouns huš, “pain, suffering”, and hašta, “suffering, passion”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 138, HUŠ, HŠŠ and huš 4; p. 128, hašta 2 (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hiss",
+      "lang": "ar",
+      "form": "حِسٌّ",
+      "translit": "ḥiss; verb ʾaḥassa",
+      "gloss": "a sense, perception; the pain that follows childbirth, the first touch of a fever; (verb) perceive by the senses",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "ש": "š"
+      },
+      "note": "The root’s wider sense is feeling. The noun is also used of pain that is felt, which is where Syriac has settled.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 564, حِسٌّ (n7924); p. 563, أَحَسَّ الشَّيْءَ (n7918)"
         }
       ]
     }

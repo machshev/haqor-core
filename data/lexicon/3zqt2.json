@@ -3,7 +3,7 @@
   "root": "עזקתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ring",
   "summary": "An ornament worn on the hand. The father orders a ring to be put on the returning son's hand.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-aezqta"
+            "arc-aezqta",
+            "arc-izqa",
+            "mand-isqta"
           ]
         }
       ]
@@ -43,6 +45,35 @@
         {
           "source": "ids-aramaic",
           "locator": "215-6-730-1 (ring (for finger))"
+        }
+      ]
+    },
+    {
+      "id": "arc-izqa",
+      "lang": "arc",
+      "form": "עִזְקְתָא",
+      "translit": "ʿizqəṯā, also ʿizqā",
+      "gloss": "clasp, ring, signet ring",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִזְקָא ² (P00421), variant עִזְקְתָא, Targum Onkelos Genesis 38:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-isqta",
+      "lang": "arc",
+      "form": "ࡏࡎࡒࡕࡀ",
+      "translit": "ʿsqta, also ʿzqta",
+      "gloss": "Mandaic: ring, seal ring, impression of a seal",
+      "relation": "cognate",
+      "note": "The z of the root has become s before q.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 354, ʿsqta (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "חלולא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wedding feast",
   "summary": "The marriage celebration to which those who are ready accompany the bridegroom.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "mand-hilula"
+        "mand-hilula",
+        "arc-hillula"
       ]
     }
   ],
@@ -44,6 +45,43 @@
         {
           "source": "drower-macuch-1963",
           "locator": "hilula 1, Ginza Right 67:16 and 147:23"
+        }
+      ]
+    },
+    {
+      "id": "arc-hillula",
+      "lang": "arc",
+      "form": "הִילּוּלָא",
+      "translit": "hillūlā",
+      "gloss": "wedding, wedding feast",
+      "relation": "possible",
+      "note": "The meaning is the same, but the word begins with ה where Syriac has ḥ. It may be the Syriac word with a weakened first sound, or a separate word from הלל, “praise”, for the singing before the bride.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הִילּוּלָא (E00395), Babylonian Talmud Berakhot 6b and 31a"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 144, hilula 1, where the Jewish Aramaic form is derived from the one with ḥ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-halil",
+      "lang": "ar",
+      "form": "حَلِيلٌ",
+      "translit": "ḥalīl, feminine ḥalīla",
+      "gloss": "fellow lodger in one house; husband, (feminine) wife",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "An old word for a married partner. It would fit a word for a wedding, but Arabic explains it from sharing a dwelling, and the step to a feast is not shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 621, حَلِيلٌ (n8753)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "עקמ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "crooked, perverse",
   "summary": "Turned away from what is right. The term describes a generation and the speech of people who draw disciples away.",
   "words": [
@@ -29,7 +29,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-aqim"
+            "arc-aqim",
+            "arc-aqam"
           ]
         }
       ]
@@ -62,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-aqam"
       ]
     }
   ],
@@ -77,6 +81,21 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-740-1 (crooked)"
+        }
+      ]
+    },
+    {
+      "id": "arc-aqam",
+      "lang": "arc",
+      "form": "עֲקַם",
+      "translit": "ʿăqam; pael ʿaqqēm, passive participle məʿaqqam",
+      "gloss": "be crooked; (pael) curve, twist, make crooked",
+      "relation": "cognate",
+      "note": "The Targums use the pael and its passive participle of crooked paths and dealings (Isaiah 59:8, Micah 3:9, Proverbs 2:15).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲקַם (P01198), Targum Isaiah 59:8, Micah 3:9, Proverbs 2:15"
         }
       ]
     }

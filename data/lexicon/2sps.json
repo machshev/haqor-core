@@ -3,7 +3,7 @@
   "root": "אספס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "asp",
   "summary": "A venomous snake. The venom under the speakers’ lips likens harmful words to its poison.",
   "words": [
@@ -25,9 +25,32 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "grc-aspis"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "grc-aspis",
+      "lang": "grc",
+      "form": "ἀσπίς",
+      "translit": "aspis",
+      "gloss": "an asp, a small and very venomous snake",
+      "relation": "loan",
+      "note": "The Greek word that Syriac borrowed.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ἀσπίς, Romans 3:13"
+        },
+        {
+          "source": "thayer",
+          "locator": "s.v. ἀσπίς"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }
