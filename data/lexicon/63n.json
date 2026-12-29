@@ -3,9 +3,9 @@
   "root": "טענ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "load, pierce",
-  "summary": "To put a burden on a pack animal. Pharaoh instructs Joseph’s brothers to load their beasts for the trip to Canaan.",
+  "updated": "2026-12-29",
+  "gloss": "load a burden, carry; (another root) pierce",
+  "summary": "Two older roots share this spelling. One is to load a burden on, and so to carry it: Pharaoh tells Joseph’s brothers to load their beasts for Canaan (Gen 45:17), and in the Peshitta the same verb is “carry”, of one who bears the infirmities of others (Mat 8:17), and its noun is a ship’s cargo or a care taken on. Akkadian ṣênu and Ge’ez ṣaʿana, “load”, are the same verb.\n\nThe other is to run through with a weapon (Isa 14:19), as in Arabic ṭaʿana and Jewish Aramaic. Arabic keeps the two apart by their first letter, and nothing in scripture joins them.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
             {
               "id": "load",
               "gloss": "load",
-              "definition": "To put a burden on a pack animal. Pharaoh instructs Joseph’s brothers to load their beasts for the trip to Canaan.",
+              "definition": "To put a burden on a pack animal for a journey.",
               "evidence": [
                 {
                   "ref": "Gen.45.17",
@@ -46,11 +46,11 @@
       "word_id": 1,
       "lemma": "טָעַן",
       "pos": "verb",
-      "gloss": "pierced",
+      "gloss": "be pierced",
       "bdb": [
         "i.bg.aa"
       ],
-      "summary": "The connection between this word and the root's other words is uncertain.",
+      "summary": "Once. Not of the root “load”: Arabic writes the two with different first letters.",
       "stems": [
         {
           "stem": "pual",
@@ -81,6 +81,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "carry",
+      "summary": "To have a load on oneself and bear it.",
       "stems": [
         {
           "stem": "peal",
@@ -89,7 +90,7 @@
             {
               "id": "syriac-carry",
               "gloss": "carry",
-              "definition": "To carry a burden, here the infirmities borne for others.",
+              "definition": "To take a burden on oneself and bear it, here the infirmities of others.",
               "evidence": [
                 {
                   "ref": "Mat.8.17",
@@ -115,11 +116,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "burden, cargo",
+      "summary": "What is loaded on: a ship’s cargo, or the care a man takes on himself for others.",
       "senses": [
         {
           "id": "syriac-cargo",
           "gloss": "cargo",
-          "definition": "A load carried by a ship. The vessel stops at Tyre to unload.",
+          "definition": "The load a ship carries, put off at Tyre.",
           "evidence": [
             {
               "ref": "Act.21.3",
@@ -130,7 +132,7 @@
         {
           "id": "syriac-care-burden",
           "gloss": "care, burden",
-          "definition": "A responsibility taken on for others. Tertullus praises Felix for the care he has taken for the people.",
+          "definition": "A charge taken on for others, as a load is taken up: Tertullus praises Felix for the care he has taken for the people.",
           "evidence": [
             {
               "ref": "Act.24.2",
@@ -290,5 +292,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Cognates (2026-12-28): Arabic divides the words between two roots, ẓ-ʿ-n (load, carry) and ṭ-ʿ-n (pierce). The letter that shows it is ט, which `sounds` does not record."
+  "note": "Cognates (2026-12-28): Arabic divides the words between two roots, ẓ-ʿ-n (load, carry) and ṭ-ʿ-n (pierce). The letter that shows it is ט, which `sounds` does not record.\n\nRoot idea (2026-12-29): Two roots by the first letter: Arabic ẓ (load, journey) and ṭ (pierce), with Akkadian and Ge'ez ṣ for the first. The entry has no origins recorded; two could be set on the words."
 }
