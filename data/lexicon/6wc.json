@@ -3,7 +3,7 @@
   "root": "טושׂ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "swoop",
   "summary": "An eagle’s swift downward rush toward its prey illustrates the speed with which Job’s days pass.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-tus"
+        "arc-tus",
+        "syc-tas",
+        "mand-tus"
       ]
     }
   ],
@@ -52,6 +54,52 @@
         {
           "source": "jastrow-1903",
           "locator": "טוּס ² (I00190), Targum to Job 5:7 and 39:18"
+        }
+      ]
+    },
+    {
+      "id": "syc-tas",
+      "lang": "syc",
+      "form": "ܛܣ",
+      "translit": "ṭs",
+      "gloss": "fly on high, circle in the air as a bird of prey",
+      "relation": "cognate",
+      "note": "Used of flying mightily as an eagle, the bird of Job 9:26.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 169, ܛܣ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0178.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-tus",
+      "lang": "arc",
+      "form": "ࡈࡅࡎ",
+      "translit": "ṭus",
+      "gloss": "Mandaic: fly, flutter, float",
+      "relation": "cognate",
+      "note": "Used of an eagle flying from a tree.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 178, ṬUS, ṬSS"
+        }
+      ]
+    },
+    {
+      "id": "ar-tasha",
+      "lang": "ar",
+      "form": "طَاشَ",
+      "translit": "ṭāša",
+      "gloss": "be light, unsteady, fickle; (of an arrow) turn aside from the mark",
+      "relation": "possible",
+      "note": "Arabic š answers regularly to Hebrew שׂ and Aramaic s. The meaning is unsteadiness and not flight.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1905, طَاشَ (n27468) and اطاشهُ (n27469)"
         }
       ]
     }

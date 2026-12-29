@@ -3,7 +3,7 @@
   "root": "חרז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "string of beads",
   "summary": "An ornament of beads strung together. The woman's neck is adorned with them as her cheeks are adorned with jewelry.",
   "words": [
@@ -28,7 +28,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n10313"
+            "ar-n10313",
+            "arc-haraz",
+            "syc-hraz"
           ]
         }
       ]
@@ -52,6 +54,35 @@
         "ח": "ḫ",
         "ז": "z"
       }
+    },
+    {
+      "id": "arc-haraz",
+      "lang": "arc",
+      "form": "חֲרַז",
+      "translit": "ḥăraz",
+      "gloss": "string beads or pearls; pierce, sting",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַז (H01647), Canticles Rabbah to 1:10 and Yevamot 75b"
+        }
+      ]
+    },
+    {
+      "id": "syc-hraz",
+      "lang": "syc",
+      "form": "ܚܪܙ",
+      "translit": "ḥrz",
+      "gloss": "pierce for stringing together, as pearls for a necklace; hang as a necklace; set in order",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 156, ܚܪܙ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0165.jpg"
+        }
+      ]
     }
   ],
   "doctrine": []

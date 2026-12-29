@@ -3,7 +3,7 @@
   "root": "לשד",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "moisture, juice",
   "summary": "לשד is the fresh moisture or sap of a living body.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-lb081eed00bd345b1a6af0170b3b13c52"
+        "gez-lb081eed00bd345b1a6af0170b3b13c52",
+        "ar-lasada",
+        "akk-lishdu"
       ]
     }
   ],
@@ -50,6 +52,44 @@
           "source": "dillmann-1865",
           "locator": "ለስድ, Proverbs 24:68 in the Geʿez numbering (TraCES Lb081eed00bd345b1a6af0170b3b13c52)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lb081eed00bd345b1a6af0170b3b13c52"
+        }
+      ]
+    },
+    {
+      "id": "ar-lasada",
+      "lang": "ar",
+      "form": "لَسَدَ",
+      "translit": "lasada",
+      "gloss": "(of a lamb or kid) suck its mother, or suck out all that is in the udder; lick a vessel",
+      "relation": "possible",
+      "note": "The consonants agree regularly. The Arabic names the sucking and the Hebrew the moisture, so the link rests on taking לָשָׁד as what is sucked out.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2659, لَسَدَ (n37726)"
+        }
+      ]
+    },
+    {
+      "id": "akk-lishdu",
+      "lang": "akk",
+      "form": "lišdu",
+      "translit": "lišdu",
+      "gloss": "cream",
+      "relation": "possible",
+      "note": "The rich moisture of milk. In Numbers 11:8 the Hebrew word goes with oil. The Akkadian is only ever the dairy product.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "lišdu I",
+          "url": "https://www.ebl.lmu.de/api/words/li%C5%A1du%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000101190, lišdu [cream]"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "עקה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "parapet",
   "summary": "A barrier around the roof of a house that keeps someone from falling and the household from incurring bloodguilt.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "phn-maq"
+        "phn-maq",
+        "ar-aqa"
       ]
     }
   ],
@@ -47,6 +48,42 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 300, MʿQ, citing Magnanini p. 122 no. 11, dedication to Anat by the king of Kition and Idalion."
+        }
+      ]
+    },
+    {
+      "id": "ar-aqa",
+      "lang": "ar",
+      "form": "عَقَا",
+      "translit": "ʿaqā",
+      "gloss": "hinder, prevent, withhold",
+      "relation": "possible",
+      "note": "A parapet holds a man back from falling. But the Arabic lexicographers explain this verb as a rearrangement of ʿāqa, of the same meaning, so it may not be an old root of its own.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2117, عَقَا الأَمْرَ, with عَقَاهُ (n30022)"
+        }
+      ]
+    },
+    {
+      "id": "ar-aqwa",
+      "lang": "ar",
+      "form": "عَقْوَةٌ",
+      "translit": "ʿaqwa",
+      "gloss": "the surroundings of a house; its open court",
+      "relation": "possible",
+      "note": "It belongs to the house, as the parapet does, but names the ground about it and not a wall.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2117, عَقْوَةٌ (n30024)"
         }
       ]
     }

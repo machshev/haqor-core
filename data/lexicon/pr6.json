@@ -3,7 +3,7 @@
   "root": "פרט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fallen grapes",
   "summary": "Loose grapes left in the vineyard after gathering. The grower leaves them for the poor and the resident alien. In Amos the verb describes making music to a harp. Its connection with fallen grapes is uncertain.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-peret"
+        "arc-peret",
+        "syc-prat"
       ]
     },
     {
@@ -75,6 +76,72 @@
         {
           "source": "jastrow-1903",
           "locator": "פֶּרֶט ² (Q01766), Targum Yerushalmi II to Leviticus 19:10"
+        }
+      ]
+    },
+    {
+      "id": "syc-prat",
+      "lang": "syc",
+      "form": "ܦܪܛ",
+      "translit": "prṭ",
+      "gloss": "rend, tear away, burst open as a seam; drop off, as fruit",
+      "relation": "cognate",
+      "note": "The dropping of fruit is just what the Hebrew noun names, the grapes that fall by themselves.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 460, ܦܪܛ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0469.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-perat",
+      "lang": "arc",
+      "form": "פְּרַט",
+      "translit": "pəraṭ",
+      "gloss": "break, divide; (of the lips) be parted; specify",
+      "relation": "cognate",
+      "note": "The breaking up into single pieces. It has no use for music, and none for fallen grapes.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַט (Q01764), Babylonian Talmud, Nedarim 91b and Bava Kamma 117a"
+        }
+      ]
+    },
+    {
+      "id": "akk-paratu",
+      "lang": "akk",
+      "form": "parāṭu",
+      "translit": "parāṭu",
+      "gloss": "tear or clear away (?)",
+      "relation": "possible",
+      "note": "The dictionary itself queries the meaning.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "parāṭu I",
+          "url": "https://www.ebl.lmu.de/api/words/par%C4%81%E1%B9%ADu%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000096520, parāṭu [tear away]"
+        }
+      ]
+    },
+    {
+      "id": "ar-farata",
+      "lang": "ar",
+      "form": "فَرَطَ",
+      "translit": "faraṭa",
+      "gloss": "go before, be first; (of speech) come out hastily, without forethought",
+      "relation": "possible",
+      "note": "The consonants agree, but the meaning is going ahead. The hasty, unplanned word is the nearest it comes to the verb in Amos, and that is not a use for singing.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2375, فَرَطَ (n33589)"
         }
       ]
     }

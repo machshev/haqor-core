@@ -3,7 +3,7 @@
   "root": "זבד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "endow, gift",
   "summary": "Leah uses both the noun and the verb when she describes the birth of her son as a good gift God has given her.",
   "words": [
@@ -25,7 +25,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n17354"
+            "ar-n17354",
+            "syc-zebda",
+            "mand-zabda",
+            "sab-zbd"
           ]
         }
       ],
@@ -59,6 +62,11 @@
       ],
       "bdb": [
         "g.ad.aa"
+      ],
+      "cognate_ids": [
+        "ar-zabada",
+        "syc-zbad",
+        "arc-zebad"
       ]
     }
   ],
@@ -79,6 +87,101 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "ar-zabada",
+      "lang": "ar",
+      "form": "زَبَدَ",
+      "translit": "zabada",
+      "gloss": "give someone a gift; give a little of one’s property",
+      "relation": "cognate",
+      "note": "The Arabic lexicographers derive this use from feeding someone with fresh butter, zubd, which is the common meaning of the root in Arabic.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1209, زَبَدَهُ (n17350)"
+        }
+      ]
+    },
+    {
+      "id": "syc-zbad",
+      "lang": "syc",
+      "form": "ܙܒܕ",
+      "translit": "zbd",
+      "gloss": "endow, give a dowry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 109, ܙܒܕ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0118.jpg"
+        }
+      ]
+    },
+    {
+      "id": "syc-zebda",
+      "lang": "syc",
+      "form": "ܙܒܕܐ",
+      "translit": "zbdʾ",
+      "gloss": "a dowry, marriage portion",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 109, ܙܒܕܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0118.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-zebad",
+      "lang": "arc",
+      "form": "זְבַד",
+      "translit": "zəbad",
+      "gloss": "present with, outfit",
+      "relation": "cognate",
+      "note": "Found in the Targum at the very verse where the Hebrew verb stands, so it may only repeat the Hebrew word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְבַד (G00009), Targum Yerushalmi to Genesis 30:20"
+        }
+      ]
+    },
+    {
+      "id": "mand-zabda",
+      "lang": "arc",
+      "form": "ࡆࡀࡁࡃࡀ",
+      "translit": "zabda",
+      "gloss": "Mandaic: outfit, dowry",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 156, zabda"
+        }
+      ]
+    },
+    {
+      "id": "sab-zbd",
+      "lang": "sem",
+      "form": "𐩸𐩨𐩵",
+      "translit": "zbd",
+      "gloss": "Sabaic: gift, gifts",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 157–158, ZBD",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "doctrine": []

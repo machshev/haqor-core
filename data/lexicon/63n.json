@@ -3,7 +3,7 @@
   "root": "טענ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "load, pierce",
   "summary": "To put a burden on a pack animal. Pharaoh instructs Joseph’s brothers to load their beasts for the trip to Canaan.",
   "words": [
@@ -33,6 +33,13 @@
       ],
       "bdb": [
         "i.bf.aa"
+      ],
+      "cognate_ids": [
+        "arc-tean-load",
+        "mand-tan",
+        "gez-saana",
+        "akk-senu",
+        "ar-zaun"
       ]
     },
     {
@@ -62,6 +69,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-taana",
+        "arc-tean-pierce"
       ]
     },
     {
@@ -91,6 +102,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-taan",
+        "arc-tean-load",
+        "mand-tan"
       ]
     },
     {
@@ -122,6 +138,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-tuna"
       ]
     }
   ],
@@ -139,7 +158,137 @@
           "locator": "215-10-610-1 (carry (bear))"
         }
       ]
+    },
+    {
+      "id": "arc-tean-load",
+      "lang": "arc",
+      "form": "טְעַן",
+      "translit": "ṭəʿan",
+      "gloss": "be laden; carry, bear; lade, harness a beast",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְעַן ² (I00617), Targum Onkelos to Genesis 44:1 and 45:17"
+        }
+      ]
+    },
+    {
+      "id": "mand-tan",
+      "lang": "arc",
+      "form": "ࡈࡀࡍ",
+      "translit": "ṭan",
+      "gloss": "Mandaic: bear, carry; (passive participle) laden",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 175, ṬAN"
+        }
+      ]
+    },
+    {
+      "id": "mand-tuna",
+      "lang": "arc",
+      "form": "ࡈࡅࡍࡀ",
+      "translit": "ṭuna",
+      "gloss": "Mandaic: burden, load; and so fruit, as what a tree bears",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 177, ṭuna"
+        }
+      ]
+    },
+    {
+      "id": "gez-saana",
+      "lang": "gez",
+      "form": "ጸዐነ",
+      "translit": "ṣaʿana",
+      "gloss": "load a beast, a wagon or a ship; lay a burden on it",
+      "relation": "cognate",
+      "note": "Geʿez has ṣ and Arabic ẓ where Aramaic has ṭ. That is the regular pattern for one older sound, which Hebrew itself turns into צ. The Hebrew verb with ט therefore has the Aramaic form of the root.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጸዐነ (TraCES L3a9cb68a72cb454187f871fdfcb08cd3)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L3a9cb68a72cb454187f871fdfcb08cd3"
+        }
+      ]
+    },
+    {
+      "id": "akk-senu",
+      "lang": "akk",
+      "form": "ṣênu",
+      "translit": "ṣênu",
+      "gloss": "load (up), heap up",
+      "relation": "cognate",
+      "note": "Akkadian has ṣ for the older sound that is ṭ in Aramaic, and has lost the ʿ.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ṣênu I",
+          "url": "https://www.ebl.lmu.de/api/words/%E1%B9%A3%C3%AAnu%20I"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000023290, ṣênu [load]"
+        }
+      ]
+    },
+    {
+      "id": "ar-zaun",
+      "lang": "ar",
+      "form": "ظَعُونٌ",
+      "translit": "ẓaʿūn",
+      "gloss": "a camel used for work and for bearing burdens",
+      "relation": "cognate",
+      "note": "From the verb ẓaʿana, “journey, depart”. A related noun, ẓiʿān, is the rope with which a load is bound. Arabic ẓ answers to Aramaic ṭ.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1911, ظَعُونٌ (n27558) and ظِعَانٌ (n27557)"
+        }
+      ]
+    },
+    {
+      "id": "ar-taana",
+      "lang": "ar",
+      "form": "طَعَنَ",
+      "translit": "ṭaʿana",
+      "gloss": "pierce, stab or thrust with a spear",
+      "relation": "cognate",
+      "note": "Arabic keeps this verb, with ṭ, apart from ẓaʿana, the root of loading and journeying.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1855, طَعَنَهُ بِالرُّمْحِ (n26754)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tean-pierce",
+      "lang": "arc",
+      "form": "מְטַעֲנִין",
+      "translit": "məṭaʿănīn",
+      "gloss": "struck with a spear, wounded",
+      "relation": "cognate",
+      "note": "It renders the Hebrew “thrust through” in Jeremiah 37:10.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְעַן III (I00618), Targum to Jeremiah 37:10"
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Cognates (2026-12-28): Arabic divides the words between two roots, ẓ-ʿ-n (load, carry) and ṭ-ʿ-n (pierce). The letter that shows it is ט, which `sounds` does not record."
 }

@@ -3,7 +3,7 @@
   "root": "בוע",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "blisters",
   "summary": "Eruptions that break out with the boils on people and animals.",
   "words": [
@@ -35,7 +35,9 @@
       ],
       "cognate_ids": [
         "akk-bubutu",
-        "arc-buta"
+        "arc-buta",
+        "syc-babuita",
+        "mand-buia"
       ]
     }
   ],
@@ -67,6 +69,54 @@
         {
           "source": "halot",
           "locator": "אבעבעת, Targumic בועתא. Compare del Olmo Lete under bʿ."
+        }
+      ]
+    },
+    {
+      "id": "syc-babuita",
+      "lang": "syc",
+      "form": "ܒܥܒܘܥܝܬܐ",
+      "translit": "bʿbwʿytʾ",
+      "gloss": "a bubble, especially of rain or mist",
+      "relation": "cognate",
+      "note": "The two letters b-ʿ are doubled as in the Hebrew. The verb ܐܬܒܥܒܥ, “raise bubbles”, is made from it.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 50, ܒܥܒܘܥܝܬܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0059.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-buia",
+      "lang": "arc",
+      "form": "ࡁࡅࡉࡀ",
+      "translit": "buia",
+      "gloss": "Mandaic: a boil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 55, buia"
+        }
+      ]
+    },
+    {
+      "id": "ar-tabawwagha",
+      "lang": "ar",
+      "form": "تَبَوَّغَ",
+      "translit": "tabawwagha",
+      "gloss": "(of blood) be stirred up and overcome a man",
+      "relation": "possible",
+      "note": "The swelling up of blood may be the same action as the rising of a blister. The Arabic dictionary also reports the view that the word is a rearrangement of another root, b-ġ-y.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root بوغ, تَبَوَّغَ الدم بصاحبه فقتله"
         }
       ]
     }

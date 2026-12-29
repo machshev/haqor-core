@@ -3,7 +3,7 @@
   "root": "גיר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "chalk",
   "summary": "A soft stone readily broken to pieces. Pulverized chalk illustrates what must become of the altar stones.",
   "words": [
@@ -26,6 +26,12 @@
               "ref": "Isa.27.9",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-gira",
+            "syc-gera",
+            "ar-jir",
+            "sab-gyr"
           ]
         }
       ]
@@ -52,7 +58,11 @@
             }
           ],
           "cognate_ids": [
-            "gez-gayara"
+            "gez-gayara",
+            "arc-gira",
+            "syc-gera",
+            "ar-jir",
+            "sab-gyr"
           ]
         }
       ]
@@ -563,6 +573,66 @@
           "source": "dillmann-1865",
           "locator": "s.v. ገየረ (TraCES Ld44e0f576a2a491ea52afcde103e4292)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Ld44e0f576a2a491ea52afcde103e4292"
+        }
+      ]
+    },
+    {
+      "id": "arc-gira",
+      "lang": "arc",
+      "form": "גִּיר",
+      "translit": "gīr",
+      "gloss": "lime, plaster",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּיר (C00805), Targum Onkelos to Exodus 16:14"
+        }
+      ]
+    },
+    {
+      "id": "syc-gera",
+      "lang": "syc",
+      "form": "ܓܪܐ",
+      "translit": "grʾ",
+      "gloss": "lime, mortar, plaster",
+      "relation": "cognate",
+      "note": "Written without the middle y.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 76, ܓܪܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0085.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ar-jir",
+      "lang": "ar",
+      "form": "جِيرٌ، جَيَّارٌ",
+      "translit": "jīr, jayyār",
+      "gloss": "gypsum; quicklime, and the plaster made with it for tanks and baths",
+      "relation": "cognate",
+      "note": "A building term of this kind may have passed from one language to its neighbours.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 493, جِيرٌ (n6812) and جَيَّارٌ (n6813)"
+        }
+      ]
+    },
+    {
+      "id": "sab-gyr",
+      "lang": "sem",
+      "form": "𐩴𐩺𐩧",
+      "translit": "gyr",
+      "gloss": "Sabaic: plaster, lime; as a verb, plaster a cistern",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 71, GYR",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

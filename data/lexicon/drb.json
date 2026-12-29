@@ -3,7 +3,7 @@
   "root": "דרב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "goad",
   "summary": "A pointed implement for urging an animal on. The Philistine smiths also service the goads used by Israelite farmers.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-darraba"
+        "ar-darraba",
+        "ar-dhariba"
       ]
     },
     {
@@ -55,7 +56,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-darraba"
+        "ar-darraba",
+        "ar-dhariba"
       ]
     }
   ],
@@ -72,6 +74,37 @@
         {
           "source": "klein-1987",
           "locator": "D00777 דרב and D00780 דָּרְבָן"
+        }
+      ]
+    },
+    {
+      "id": "ar-dhariba",
+      "lang": "ar",
+      "form": "ذَرِبَ",
+      "translit": "ḏariba",
+      "gloss": "be sharp, cutting, penetrating (of a sword or spear-head); also, sharpen",
+      "relation": "possible",
+      "note": "The meaning suits the iron point of a goad. But Arabic ḏ answers to Hebrew ז and to Aramaic ד, so the word could belong here only if Hebrew took דרבן from Aramaic, which is not shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "pp. 958–959, ذَرِبَ (n13753) and ذرّب (n13754)"
+        }
+      ]
+    },
+    {
+      "id": "gez-darbaya",
+      "lang": "gez",
+      "form": "ደርበየ",
+      "translit": "darbaya",
+      "gloss": "hurl a spear, throw it so that it sticks fast; strike with a missile",
+      "relation": "possible",
+      "note": "A verb of four letters, used of Saul’s spear in 1 Samuel 19:10. The pointed weapon is like the goad, but the action is throwing, and the added y is not explained.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ደርበየ (TraCES Lf87a2f53a5234fe0a60c14931e692cd5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf87a2f53a5234fe0a60c14931e692cd5"
         }
       ]
     }

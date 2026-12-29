@@ -3,7 +3,7 @@
   "root": "צנק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "neck iron",
   "summary": "A restraint used on a prisoner. Shemaiah's letter calls for the stocks and the neck iron to be used against a man who claims to prophesy.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-zinaq"
+        "ar-zinaq",
+        "mand-zinqa"
       ]
     }
   ],
@@ -53,7 +54,42 @@
           "locator": "צִינוֹק I (R00316)"
         }
       ]
+    },
+    {
+      "id": "mand-zinqa",
+      "lang": "arc",
+      "form": "ࡆࡉࡍࡒࡀ",
+      "translit": "zinqa",
+      "gloss": "Mandaic: fetter, chain",
+      "relation": "possible",
+      "note": "The meaning fits well. But it begins with z, as the Arabic word does, where the Hebrew has צ, and the dictionary derives it from an Akkadian word with s, sinqu. The three first letters do not correspond regularly, so the word may have travelled as a loan.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 167, zinqa"
+        }
+      ]
+    },
+    {
+      "id": "sab-snq",
+      "lang": "sem",
+      "form": "𐩮𐩬𐩤",
+      "translit": "ṣnq",
+      "gloss": "Sabaic: distress, especially from loss of property (?)",
+      "relation": "possible",
+      "note": "The one word found whose three letters all agree with the Hebrew. Distress could come from being held tight, but no Sabaic text uses the word of a restraint.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 427, ṢNQ",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Cognates (2026-12-28): sought also in Jastrow, Oracc, Dillmann and Payne Smith (by its English). Nothing found there with a regular equivalent of צ."
 }
