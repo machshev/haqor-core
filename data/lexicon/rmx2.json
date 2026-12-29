@@ -3,7 +3,7 @@
   "root": "רמשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "evening",
   "summary": "The time of day as daylight gives way to night.",
   "words": [
@@ -49,7 +49,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-ramsa"
+            "arc-ramsa",
+            "arc-remash",
+            "mand-ramsha"
           ]
         }
       ]
@@ -67,6 +69,41 @@
         {
           "source": "ids-aramaic",
           "locator": "215-14-460-1 (evening)"
+        }
+      ]
+    },
+    {
+      "id": "arc-remash",
+      "lang": "arc",
+      "form": "רְמַשׁ",
+      "translit": "rəmaš",
+      "gloss": "evening",
+      "relation": "cognate",
+      "note": "The Targum's word for evening in Genesis 1:5, where the Hebrew has עֶרֶב.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְמַשׁ (T00838), Targum of Genesis 1:5 and Isaiah 21:13"
+        }
+      ]
+    },
+    {
+      "id": "mand-ramsha",
+      "lang": "arc",
+      "form": "ࡓࡀࡌࡔࡀ",
+      "translit": "ramša, ramšia",
+      "gloss": "Mandaic: evening, twilight",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 421, ramša, ramšia 1"
         }
       ]
     }

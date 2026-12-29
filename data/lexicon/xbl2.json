@@ -3,7 +3,7 @@
   "root": "שבלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ear of grain",
   "summary": "The seed-bearing head the disciples pluck from the stalk.",
   "words": [
@@ -25,7 +25,12 @@
             }
           ],
           "cognate_ids": [
-            "akk-ear"
+            "akk-ear",
+            "arc-shubal",
+            "mand-shumbulta",
+            "ar-sunbul",
+            "uga-shblt",
+            "gez-sabl"
           ]
         }
       ]
@@ -43,6 +48,91 @@
         {
           "source": "oracc",
           "locator": "armep x000058610, šubultu, ear of corn"
+        }
+      ]
+    },
+    {
+      "id": "arc-shubal",
+      "lang": "arc",
+      "form": "שׁוּבְּלִין",
+      "translit": "šubbəlīn",
+      "gloss": "ears of grain; clusters of olives on a branch",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שׁוֹבַל (U00323), Targum Onkelos of Genesis 41:5 and Targum of Zechariah 4:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-shumbulta",
+      "lang": "arc",
+      "form": "ࡔࡅࡌࡁࡅࡋࡕࡀ",
+      "translit": "šumbulta, plural šumblia",
+      "gloss": "Mandaic: ear of grain; Virgo",
+      "relation": "cognate",
+      "note": "The m breaks up the doubled b. The plural, like the Syriac word here, has no t.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 455, šumbulta"
+        }
+      ]
+    },
+    {
+      "id": "ar-sunbul",
+      "lang": "ar",
+      "form": "سُنْبُلٌ",
+      "translit": "sunbul, also sabal",
+      "gloss": "ears of grain; also spikenard",
+      "relation": "cognate",
+      "note": "The n breaks up the doubled b. The form سَبَل, without it, has the same meaning.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1440, سُنْبُلٌ (n20875); p. 1301, سَبَلٌ (n18815)"
+        }
+      ]
+    },
+    {
+      "id": "uga-shblt",
+      "lang": "uga",
+      "form": "𐎌𐎁𐎍𐎚",
+      "translit": "šblt",
+      "gloss": "ear of grain",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 278, quoting KTU 1.19 ii 19–21 under mdrt (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sabl",
+      "lang": "gez",
+      "form": "ሰብል",
+      "translit": "sabl",
+      "gloss": "ear of grain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሰብል, Mark 4:28 (TraCES Lf8f8aac533cc4c5f8038e2cd008387ed)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf8f8aac533cc4c5f8038e2cd008387ed"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "סיב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "defile; defilement",
   "summary": "To make someone unclean, as Jesus teaches concerning what proceeds from the heart. Its nouns are defilement and abomination, and its participle the defiled (Rev 17:4–5; 21:8, 27).",
   "words": [
@@ -59,7 +59,10 @@
         }
       ],
       "cognate_ids": [
-        "sureth-34083"
+        "sureth-34083",
+        "arc-saev",
+        "mand-sub",
+        "gez-seebat"
       ]
     },
     {
@@ -91,6 +94,11 @@
             "syriac-defile"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-saev",
+        "mand-sub",
+        "gez-seebat"
       ]
     },
     {
@@ -125,6 +133,11 @@
             "syriac-defile"
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-saev",
+        "mand-sub",
+        "gez-seebat"
       ]
     },
     {
@@ -152,7 +165,10 @@
         }
       ],
       "cognate_ids": [
-        "sureth-34091"
+        "sureth-34091",
+        "arc-saev",
+        "mand-sub",
+        "gez-seebat"
       ]
     }
   ],
@@ -184,6 +200,51 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 34091, Eastern Syriac, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "arc-saev",
+      "lang": "arc",
+      "form": "סָאֵב",
+      "translit": "sāʾēḇ",
+      "gloss": "soil, defile, make unclean",
+      "relation": "cognate",
+      "note": "Jewish Aramaic keeps an aleph where Syriac has y. The Targum uses it in Leviticus 15:31, where the Hebrew has טָמֵא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְאֵב I, Pa. (O00004), Targum of Leviticus 15:31 and Genesis 34:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-sub",
+      "lang": "arc",
+      "form": "ࡎࡅࡁ",
+      "translit": "SUB, participle msaiba",
+      "gloss": "Mandaic: pollute, defile",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 320, SUB I"
+        }
+      ]
+    },
+    {
+      "id": "gez-seebat",
+      "lang": "gez",
+      "form": "ሥእበት",
+      "translit": "śəʾbat",
+      "gloss": "pollution, defilement, first of all by a bodily discharge",
+      "relation": "cognate",
+      "note": "Ge’ez has the aleph too, and its ś answers regularly to Aramaic s. Hebrews 13:4 has it for the bed that is without defilement.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሥእበት, Deuteronomy 23:11 and Hebrews 13:4 (TraCES L133d5a1ae3804e308b1450da5d92f118)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L133d5a1ae3804e308b1450da5d92f118"
         }
       ]
     }

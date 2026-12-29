@@ -3,7 +3,7 @@
   "root": "שאריא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "silk",
   "summary": "A Syriac word for silk, from Greek σηρικός. Scarlet silk is among the cargo of Babylon that the merchants of the earth can no longer sell.",
   "words": [
@@ -33,7 +33,9 @@
         }
       ],
       "cognate_ids": [
-        "cop-c11155"
+        "cop-c11155",
+        "mand-sharaia",
+        "arc-shira"
       ]
     }
   ],
@@ -51,6 +53,36 @@
           "source": "coptic-lexicon",
           "locator": "C11155, ϩⲟⲗⲟⲥⲏⲣⲓⲕⲕⲟⲛ, sense CS15630 (DDGLC), from Greek ὁλοσηρικόν",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C11155"
+        }
+      ]
+    },
+    {
+      "id": "mand-sharaia",
+      "lang": "arc",
+      "form": "ࡔࡀࡓࡀࡉࡀ",
+      "translit": "šaraia",
+      "gloss": "Mandaic: silk",
+      "relation": "loan",
+      "note": "The same Aramaic loan from Greek σηρικός, used of a garment of silk and of the silkworm.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 445, šaraia 1"
+        }
+      ]
+    },
+    {
+      "id": "arc-shira",
+      "lang": "arc",
+      "form": "שִׁירָא",
+      "translit": "šīrā, plural šīrāʾīn",
+      "gloss": "silk",
+      "relation": "loan",
+      "note": "The Talmud speaks of being buried in silk, and of the worm in silk.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שִׁירָא ² (U01061), with the meaning silk given under טְמַם (I00555), Babylonian Talmud Megillah 27b, and תְּכַךְ II (V00536), Shabbat 90a"
         }
       ]
     }

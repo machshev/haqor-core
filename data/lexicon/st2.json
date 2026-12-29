@@ -3,7 +3,7 @@
   "root": "סתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "winter, stormy weather",
   "summary": "The cold season that makes flight difficult, or the unsettled weather signaled by the sky.",
   "words": [
@@ -23,6 +23,9 @@
               "ref": "Mat.16.3",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-situa"
           ]
         },
         {
@@ -36,7 +39,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-satwa"
+            "arc-satwa",
+            "arc-sitwa",
+            "mand-situa",
+            "ar-shita"
           ]
         }
       ]
@@ -67,7 +73,10 @@
                 }
               ],
               "cognate_ids": [
-                "arc-satwa"
+                "arc-satwa",
+                "arc-sitwa",
+                "mand-situa",
+                "ar-shita"
               ]
             }
           ]
@@ -87,6 +96,50 @@
         {
           "source": "ids-aramaic",
           "locator": "215-14-740-1 (winter)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sitwa",
+      "lang": "arc",
+      "form": "סִתְוָא",
+      "translit": "sitwā",
+      "gloss": "winter",
+      "relation": "cognate",
+      "note": "The Targum's word in Genesis 8:22, where the Hebrew has חֹרֶף.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סִתְוָא (O01684), Targum of Genesis 8:22 and Isaiah 18:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-situa",
+      "lang": "arc",
+      "form": "ࡎࡉࡕࡅࡀ",
+      "translit": "situa",
+      "gloss": "Mandaic: winter; in a word list, storm",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 330, situa, with the glossary entry 97:1 explained as tempestas"
+        }
+      ]
+    },
+    {
+      "id": "ar-shita",
+      "lang": "ar",
+      "form": "شِتَآءٌ",
+      "translit": "šitāʾ",
+      "gloss": "winter",
+      "relation": "cognate",
+      "note": "Arabic š answers regularly to this Aramaic s, as in Arabic ʿašr and Aramaic ʿsar, ten.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1504, شِتَآءٌ (n21694)"
         }
       ]
     }

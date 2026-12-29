@@ -3,7 +3,7 @@
   "root": "סנר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "helmet",
   "summary": "A helmet protects the head. Paul uses it as an image of deliverance in Ephesians and of the hope of life in Thessalonians.",
   "words": [
@@ -32,7 +32,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-o01201"
+        "arc-o01201",
+        "mand-sinuara"
       ]
     }
   ],
@@ -49,6 +50,36 @@
         {
           "source": "jastrow-1903",
           "locator": "סַנְוַורְתָּא (O01201), Babylonian Talmud Shabbat 62a, including the Munich manuscript variant"
+        }
+      ]
+    },
+    {
+      "id": "mand-sinuara",
+      "lang": "arc",
+      "form": "ࡎࡉࡍࡅࡀࡓࡀ",
+      "translit": "sinuara",
+      "gloss": "Mandaic: helmet",
+      "relation": "loan",
+      "note": "The Aramaic words for the helmet are traced to Middle Persian sarvār.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 328, sinuara"
+        }
+      ]
+    },
+    {
+      "id": "ar-sanawwar",
+      "lang": "ar",
+      "form": "سَنَوَّرٌ",
+      "translit": "sanawwar",
+      "gloss": "coat of thongs worn in war like a coat of mail; armour or weapons of iron in general",
+      "relation": "possible",
+      "note": "A piece of armour with the same consonants, but for the body and not the head. Whether it is the same borrowed word is not shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1445, سَنَوَّرٌ (n20951)"
         }
       ]
     }
