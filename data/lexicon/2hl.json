@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "אהל",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "dwelling",
     "household",
@@ -31,7 +31,8 @@
           "definition": "A dwelling of curtains stretched on poles and held by cords and pegs, pitched and taken down as its people moved: the home of those who keep flocks and herds, of the fathers in the land, of armies in the field.",
           "cognate_ids": [
             "uga-ahl",
-            "arc-ahala"
+            "arc-ahala",
+            "egy-jhr"
           ],
           "evidence": [
             {
@@ -156,7 +157,8 @@
             "ar-ahl",
             "phn-ahl",
             "sab-ahl",
-            "akk-alu"
+            "akk-alu",
+            "syc-yahla"
           ],
           "evidence": [
             {
@@ -278,7 +280,8 @@
           "definition": "The tent Yahweh had Israel make for him in the wilderness, spread over the מִשְׁכָּן, where he met his people and spoke with Moses, at whose entrance offerings were brought and the congregation gathered; called אֹהֶל מוֹעֵד “tent of meeting” and אֹהֶל הָעֵדֻת “tent of the testimony”; after it, the tent David pitched for the ark, and the name carried over to the house that replaced it.",
           "cognate_ids": [
             "uga-ahl",
-            "arc-ahala"
+            "arc-ahala",
+            "egy-jhr"
           ],
           "evidence": [
             {
@@ -715,7 +718,8 @@
       ],
       "cognate_ids": [
         "uga-ahl",
-        "arc-ahala"
+        "arc-ahala",
+        "egy-jhr"
       ],
       "stems": [
         {
@@ -813,6 +817,9 @@
       "summary": "Four times, in the plural (אֲהָלִים, אֲהָלוֹת), a fragrant wood or tree named with myrrh and spices. It is most likely the name of a foreign tree, and no link to the root’s “tent” is known; it shares only the spelling. Balaam plays on the two: “how good are your tents (אֹהָלֶיךָ) … like aloes (כַּאֲהָלִים) Yahweh has planted” (Num 24:5–6).",
       "bdb": [
         "a.bn.aa"
+      ],
+      "cognate_ids": [
+        "arc-ahala-aloe"
       ],
       "senses": [
         {
@@ -980,6 +987,51 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000558 ʾhl [tribe], AKK000420 ālu [city]"
+        }
+      ]
+    },
+    {
+      "id": "egy-jhr",
+      "lang": "egy",
+      "form": "jhr",
+      "translit": "jhr",
+      "gloss": "tent (of the nomads)",
+      "relation": "loan",
+      "note": "A Semitic word borrowed into Egyptian, which writes r for l. It shows the meaning “tent” for the word among Egypt’s Semitic neighbours.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla30350, jhr, Wb 1, 119.5, marked as a Semitic loan word"
+        }
+      ]
+    },
+    {
+      "id": "syc-yahla",
+      "lang": "syc",
+      "form": "ܝܗܠܐ",
+      "translit": "yahlā",
+      "gloss": "a tribe of Arabs; a troop, band, cohort",
+      "relation": "possible",
+      "note": "The sense goes with Arabic ʾahl, “family, people”; the y for an older ʾ is not regular, and the word may have come from Arabic.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 189, ܝܗܠܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ahala-aloe",
+      "lang": "arc",
+      "form": "אַהֲלָא",
+      "translit": "ʾahălā",
+      "gloss": "aloe, used as a medicine; also a plant used as soap",
+      "relation": "possible",
+      "note": "Jewish Aramaic. The dictionary compares אֲהָלִים with a question; the medicinal aloe and the fragrant wood are different plants, so the names may agree by chance or by transfer.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַהֲלָא (A00504), sense 2, Talmud Shabbat 110b and Gittin 69b"
         }
       ]
     }

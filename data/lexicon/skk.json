@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "סככ",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "shelter",
     "covering",
@@ -329,6 +329,9 @@
           "id": "covering",
           "gloss": "covering",
           "definition": "Something spread over a thing to cover or shelter it.",
+          "cognate_ids": [
+            "uga-sk-coverlet"
+          ],
           "evidence": [
             {
               "ref": "2Sa.17.19",
@@ -457,7 +460,9 @@
               ],
               "cognate_ids": [
                 "ar-sakka",
-                "akk-sakaku"
+                "akk-sakaku",
+                "mand-skk",
+                "arc-sekakh"
               ]
             },
             {
@@ -520,7 +525,9 @@
               ],
               "cognate_ids": [
                 "ar-sakka",
-                "akk-sakaku"
+                "akk-sakaku",
+                "mand-skk",
+                "arc-sekakh"
               ]
             },
             {
@@ -725,12 +732,14 @@
           ],
           "cognate_ids": [
             "ar-sakka",
-            "akk-sakaku"
+            "akk-sakaku",
+            "mand-skk"
           ]
         }
       ],
       "cognate_ids": [
-        "arc-sekakh"
+        "arc-sekakh",
+        "mand-skk"
       ]
     },
     {
@@ -769,6 +778,9 @@
       "gloss": "covering",
       "bdb": [
         "o.ba.ac"
+      ],
+      "cognate_ids": [
+        "uga-sk-coverlet"
       ],
       "senses": [
         {
@@ -922,6 +934,35 @@
         {
           "source": "jastrow-1903",
           "locator": "O00904 סְכַךְ, Lev. Rabbah 22"
+        }
+      ]
+    },
+    {
+      "id": "mand-skk",
+      "lang": "arc",
+      "form": "ࡎࡊࡊ",
+      "translit": "SKK",
+      "gloss": "Mandaic: pin down, hold down, stop, obstruct, enclose",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 330, SKK, the first entry so spelled (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-sk-coverlet",
+      "lang": "uga",
+      "form": "𐎒𐎋",
+      "translit": "sk",
+      "gloss": "coverlet",
+      "relation": "possible",
+      "note": "A covering of cloth, near the sense of מָסָךְ and מְסֻכָּה. The source gives only the meaning, so its tie to this root is not shown.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000002570, sk [coverlet] N, form skm"
         }
       ]
     }

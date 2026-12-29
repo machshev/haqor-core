@@ -3,7 +3,7 @@
   "root": "רמח",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "spear",
   "summary": "A shaft with a piercing point, such as the weapon Phinehas takes in his hand.",
   "words": [
@@ -30,7 +30,10 @@
           "cognate_ids": [
             "arc-rumha",
             "ar-n16599",
-            "gez-rameh"
+            "gez-rameh",
+            "arc-rumcha",
+            "uga-mrh",
+            "egy-mrh"
           ]
         }
       ]
@@ -56,7 +59,10 @@
           "cognate_ids": [
             "arc-rumha",
             "ar-n16599",
-            "gez-rameh"
+            "gez-rameh",
+            "arc-rumcha",
+            "uga-mrh",
+            "egy-mrh"
           ]
         }
       ]
@@ -106,6 +112,54 @@
           "source": "dillmann-1865",
           "locator": "s.v. ረምሕ (TraCES Lfad28787165f49a1b189bdb7ceb02657)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lfad28787165f49a1b189bdb7ceb02657"
+        }
+      ]
+    },
+    {
+      "id": "arc-rumcha",
+      "lang": "arc",
+      "form": "רוּמְחָא",
+      "translit": "rūmḥā",
+      "gloss": "spear",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum of Numbers 25:7, where the Hebrew has רֹמַח.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רוּמְחָא (T00387), Targum of Numbers 25:7"
+        }
+      ]
+    },
+    {
+      "id": "uga-mrh",
+      "lang": "uga",
+      "form": "𐎎𐎗𐎈",
+      "translit": "mrḥ",
+      "gloss": "lance",
+      "relation": "possible",
+      "note": "The same three consonants with the first two in the other order, and the same weapon. The change of order is not a regular one, so the link is argued, not shown.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000001450, mrḥ [lance] N"
+        }
+      ]
+    },
+    {
+      "id": "egy-mrh",
+      "lang": "egy",
+      "form": "mrḥ",
+      "translit": "mrḥ",
+      "gloss": "lance",
+      "relation": "loan",
+      "note": "A Semitic word borrowed into Egyptian, with the consonants in the order of the Ugaritic.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla72830, mrḥ, Wb 2, 112.4, marked as a Semitic loan word"
         }
       ]
     }

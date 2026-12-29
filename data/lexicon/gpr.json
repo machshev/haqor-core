@@ -41,6 +41,36 @@
       "lang": "ar",
       "relation": "cognate",
       "translit": "kibrīt"
+    },
+    {
+      "id": "arc-gufrita",
+      "lang": "arc",
+      "form": "גּוּפְרִיתָא, כַּבָּרִיתָא",
+      "translit": "gūp̄rīṯā, kabbārīṯā",
+      "gloss": "sulphur",
+      "relation": "cognate",
+      "note": "Jewish Aramaic has the word both with the g and p of the Hebrew and with the k and b of the other languages; at Genesis 19:24 the Targums differ between the two. The form with g may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גּוּפְרִיתָא (C00465), Targum Onkelos of Genesis 19:24; כַּבָּרִיתָא (K00078), Targum of Psalm 11:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-kibrit",
+      "lang": "arc",
+      "form": "ࡊࡉࡁࡓࡉࡕ",
+      "translit": "kibrit, kibrita",
+      "gloss": "Mandaic: sulphur",
+      "relation": "cognate",
+      "note": "Taken by its dictionary, with the other Aramaic forms, as a loan from Akkadian.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 212, kibrit(a) (read from the page image)"
+        }
+      ]
     }
   ],
   "created": "2026-11-19",
@@ -56,7 +86,7 @@
     "judgment",
     "wood"
   ],
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -66,7 +96,9 @@
       "cognate_ids": [
         "syc-kebritha",
         "akk-kibritu",
-        "ar-kibrit"
+        "ar-kibrit",
+        "arc-gufrita",
+        "mand-kibrit"
       ],
       "gender": "f",
       "gloss": "sulphur, brimstone",
@@ -114,7 +146,9 @@
       "cognate_ids": [
         "syc-kebritha",
         "akk-kibritu",
-        "ar-kibrit"
+        "ar-kibrit",
+        "arc-gufrita",
+        "mand-kibrit"
       ],
       "gender": "f",
       "gloss": "sulphur",

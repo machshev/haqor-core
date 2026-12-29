@@ -44,6 +44,80 @@
       "sounds": {
         "ח": "ḫ"
       }
+    },
+    {
+      "id": "arc-chuta",
+      "lang": "arc",
+      "form": "חוּטָא",
+      "translit": "ḥūṭā",
+      "gloss": "thread; also a border-line",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum of Genesis 14:23, where the Hebrew has חוּט.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חוּטָא (H00299), Targum of Genesis 14:23"
+        }
+      ]
+    },
+    {
+      "id": "syc-chuta",
+      "lang": "syc",
+      "form": "ܚܘܛܐ",
+      "translit": "ḥūṭā",
+      "gloss": "thread, string, measuring-line; a fillet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 131, ܚܘܛܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-khata",
+      "lang": "ar",
+      "form": "خَاطَ",
+      "translit": "ḫāṭa",
+      "gloss": "he sewed, sewed together, sewed up (a garment)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 831, root خيط, خَاطَ (n11834)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hut",
+      "lang": "arc",
+      "form": "ࡄࡅࡈ",
+      "translit": "HUṬ",
+      "gloss": "Mandaic: sew, stitch together",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 135, HUṬ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-hajt",
+      "lang": "sem",
+      "form": "ħajt",
+      "translit": "ħajt",
+      "gloss": "Maltese: thread",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħajt, lexeme 56307df2260dc22b2ad70788"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -56,7 +130,7 @@
   "tags": [
     "textiles"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -82,7 +156,10 @@
           "id": "thread",
           "cognate_ids": [
             "arc-huta",
-            "ar-n11836"
+            "ar-n11836",
+            "arc-chuta",
+            "syc-chuta",
+            "mt-hajt"
           ]
         }
       ],
@@ -140,7 +217,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-hat"
+                "arc-hat",
+                "ar-khata",
+                "mand-hut"
               ]
             }
           ]

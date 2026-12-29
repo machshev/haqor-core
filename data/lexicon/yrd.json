@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "ירד",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "death",
@@ -28,7 +28,8 @@
         "akk-waradu",
         "uga-yrd",
         "phn-yrd",
-        "sab-wrd"
+        "sab-wrd",
+        "gez-warada"
       ],
       "stems": [
         {
@@ -168,7 +169,8 @@
               "gloss": "go down to water: a spring, a river, the sea",
               "definition": "Go down to a spring, a river or the sea, to draw water, wash or sail.",
               "cognate_ids": [
-                "ar-warada"
+                "ar-warada",
+                "gez-warada"
               ],
               "evidence": [
                 {
@@ -1285,6 +1287,10 @@
           "id": "morad-descent",
           "gloss": "descent, slope",
           "definition": "The way down from a height, a slope or pass; set against the ascent (מַעֲלֶה).",
+          "cognate_ids": [
+            "gez-murad",
+            "akk-muraddu"
+          ],
           "kin": [
             "yarad-descend"
           ],
@@ -1440,6 +1446,55 @@
           "source": "lane",
           "locator": "p. 2936, مَوْرِدٌ (n41863)",
           "note": "“A place of coming to water: a watering-place”; a road by which one comes to water."
+        }
+      ]
+    },
+    {
+      "id": "gez-warada",
+      "lang": "gez",
+      "form": "ወረደ",
+      "translit": "warada",
+      "gloss": "go down, descend",
+      "relation": "cognate",
+      "note": "The ordinary Geʿez verb for going down: from a mountain (Exodus 32:1), into Egypt (Genesis 12:10), to the grave (Baruch 3:19). It keeps the older w and the Hebrew sense.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ወረደ, citing Exodus 19:24; Genesis 12:10 (TraCES L95fc07a7dfdd40eeb40419f92caaa983)"
+        }
+      ]
+    },
+    {
+      "id": "gez-murad",
+      "lang": "gez",
+      "form": "ሙራድ",
+      "translit": "murād",
+      "gloss": "a sloping place, a descent",
+      "relation": "cognate",
+      "note": "The noun of place from warada, formed as מוֹרָד is, and used in Joshua 7:5 and 10:11, where the Hebrew has מוֹרָד.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሙራድ, citing Joshua 7:5 and 10:11 (TraCES L7d5155d3178941a48764bdda066d02cb)"
+        }
+      ]
+    },
+    {
+      "id": "akk-muraddu",
+      "lang": "akk",
+      "form": "mūraddu",
+      "translit": "mūraddu",
+      "gloss": "descent, downward slope",
+      "relation": "cognate",
+      "note": "The noun of place from warādu, as מוֹרָד is from יָרַד. An Assyrian king fills “height and descent” with the slain.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000137530, mūraddu [descent] N"
+        },
+        {
+          "source": "cad",
+          "locator": "M/2 p. 215, muqtablu, quoting mūlâ u muraddu umalla (read from the page image)"
         }
       ]
     }

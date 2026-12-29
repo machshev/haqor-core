@@ -3,7 +3,7 @@
   "root": "נקה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "justice",
     "purity"
@@ -58,7 +58,8 @@
               ],
               "id": "clear",
               "cognate_ids": [
-                "pun-nqt"
+                "pun-nqt",
+                "arc-neqe"
               ]
             },
             {
@@ -102,7 +103,8 @@
       "cognate_ids": [
         "ar-naqqa",
         "uga-nqy",
-        "sab-nqy"
+        "sab-nqy",
+        "arc-neqe"
       ]
     },
     {
@@ -152,7 +154,8 @@
             "clear"
           ],
           "cognate_ids": [
-            "pun-nqt"
+            "pun-nqt",
+            "arc-neqe"
           ]
         },
         {
@@ -170,7 +173,9 @@
       "cognate_ids": [
         "ar-naqqa",
         "uga-nqy",
-        "sab-nqy"
+        "sab-nqy",
+        "arc-neqe",
+        "mand-naqia"
       ]
     },
     {
@@ -218,7 +223,9 @@
       "cognate_ids": [
         "ar-naqqa",
         "uga-nqy",
-        "sab-nqy"
+        "sab-nqy",
+        "arc-neqe",
+        "mand-naqia"
       ]
     },
     {
@@ -250,7 +257,9 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "akk-naqu"
+        "akk-naqu",
+        "mand-naquta",
+        "akk-maqqitu"
       ]
     },
     {
@@ -261,6 +270,13 @@
       "lang": "arc",
       "bdb": [
         "xn.ao.ab"
+      ],
+      "cognate_ids": [
+        "arc-neqe",
+        "mand-naqia",
+        "ar-naqqa",
+        "uga-nqy",
+        "sab-nqy"
       ],
       "senses": [
         {
@@ -360,6 +376,68 @@
           "source": "krahmalkov-2000",
           "locator": "p. 335, NQT",
           "note": "“[cf. Heb. naqî, free from financial obligation] n.f. QUITTANCE (from context)”, KAI 50.3/6 (Pu) “when I shall have paid back the loa[n …], you shall send me the quittance” (OCR read)."
+        }
+      ]
+    },
+    {
+      "id": "arc-neqe",
+      "lang": "arc",
+      "form": "נְקֵי",
+      "translit": "nəqē, pael naqqē",
+      "gloss": "(pael) cleanse, clear; clear oneself by an oath; be free of an obligation",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. “Clear thyself by means of an oath” and “free from the obligation of an oath” are the uses of the Hebrew in Genesis 24:8 and 24:41.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְקֵי, נְקָא (N01194), Targum of Isaiah 1:25 and Talmud Ketubot 87a"
+        }
+      ]
+    },
+    {
+      "id": "mand-naqia",
+      "lang": "arc",
+      "form": "ࡍࡀࡒࡉࡀ",
+      "translit": "naqia",
+      "gloss": "Mandaic: clean, pure",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 286, naqia 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-naquta",
+      "lang": "arc",
+      "form": "ࡍࡀࡒࡅࡕࡀ",
+      "translit": "naquta",
+      "gloss": "Mandaic: libations",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 286, naquta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-maqqitu",
+      "lang": "akk",
+      "form": "maqqītu",
+      "translit": "maqqītu",
+      "gloss": "libation, offering; once, a libation vessel",
+      "relation": "cognate",
+      "note": "From naqû, “pour”, formed much as מְנַקִּיָּה is: “you set up a libation vessel with thirty silas of wine”.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 253, maqqītu (read from the page image)"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000009710, maqqītu [libation] N"
         }
       ]
     }

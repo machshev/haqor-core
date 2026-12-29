@@ -3,7 +3,7 @@
   "root": "גדה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "kid, young goat, riverbank, young she-goat",
   "summary": "A young goat. Rebekah asks Jacob to fetch two kids from the flock, and Judah promises Tamar a kid. The land along the edge of a river. The Jordan overflows its banks at harvest and again fills them after the priests leave its bed.",
   "words": [
@@ -44,7 +44,10 @@
             "uga-gdy",
             "arc-gadya",
             "ar-n5277",
-            "akk-x000091130"
+            "akk-x000091130",
+            "phn-gda",
+            "mand-gadia",
+            "mt-gidi"
           ]
         }
       ],
@@ -66,6 +69,10 @@
           "id": "riverbank",
           "gloss": "riverbank",
           "definition": "The land along the edge of a river. The Jordan overflows its banks at harvest and again fills them after the priests leave its bed.",
+          "cognate_ids": [
+            "ar-judda",
+            "mand-gada"
+          ],
           "evidence": [
             {
               "ref": "Jos.3.15",
@@ -161,6 +168,79 @@
           "source": "oracc",
           "locator": "armep, gadû [young goat], x000091130",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000091130.html"
+        }
+      ]
+    },
+    {
+      "id": "phn-gda",
+      "lang": "phn",
+      "form": "𐤂𐤃𐤀",
+      "translit": "gdʾ",
+      "gloss": "Punic: kid",
+      "relation": "cognate",
+      "note": "In a tariff of sacrifices, beside the lamb.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 136, GD III, cited there as KAI 6.9 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gadia",
+      "lang": "arc",
+      "form": "ࡂࡀࡃࡉࡀ",
+      "translit": "gadia",
+      "gloss": "Mandaic: kid, young goat; Capricorn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 73, gadia (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-gidi",
+      "lang": "sem",
+      "form": "gidi",
+      "translit": "gidi",
+      "gloss": "Maltese: kid",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "gidi, lexeme 5abb2c6df999d33f8430d273"
+        }
+      ]
+    },
+    {
+      "id": "ar-judda",
+      "lang": "ar",
+      "form": "جُدَّةٌ",
+      "translit": "judda",
+      "gloss": "the bank or side of a river; the shore of the sea; also a streak, a beaten way",
+      "relation": "possible",
+      "note": "The meaning is the same, but the Arabic root doubles its d (j-d-d, “cut”) where גָּדָה has a weak last letter. One Arabic authority held the word to be borrowed from Nabataean.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 386, root جد, جُدَّةٌ (n5165)"
+        }
+      ]
+    },
+    {
+      "id": "mand-gada",
+      "lang": "arc",
+      "form": "ࡂࡀࡃࡀ",
+      "translit": "gada",
+      "gloss": "Mandaic: bank (of the river)",
+      "relation": "possible",
+      "note": "Used of the bank of the Jordan. Its dictionary makes it a form of gdada, from a root with doubled d, so the link with גָּדָה is close in form and meaning but not settled.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 73, gada 2 (read from the page image)"
         }
       ]
     }

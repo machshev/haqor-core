@@ -3,7 +3,7 @@
   "root": "שׂהד",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "witness, testimony",
   "summary": "The second element in the Aramaic name Laban gives the stone heap. Jacob’s Hebrew name for the same heap and the declaration that it is a witness explain the expression.",
   "words": [
@@ -28,7 +28,11 @@
             "mt-xhieda",
             "mt-xhud",
             "ar-n23186",
-            "ar-n23197"
+            "ar-n23197",
+            "arc-sahada",
+            "arc-sahadu",
+            "mand-sahda",
+            "mand-sahduta"
           ]
         }
       ],
@@ -59,7 +63,9 @@
           "cognate_ids": [
             "mt-xhud",
             "ar-n23186",
-            "ar-n23197"
+            "ar-n23197",
+            "arc-sahada",
+            "mand-sahda"
           ]
         }
       ]
@@ -121,6 +127,64 @@
         {
           "source": "lane",
           "locator": "Book I, p. 1611, شَاهِدٌ under شهد (n23197)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sahada",
+      "lang": "arc",
+      "form": "סָהֲדָא",
+      "translit": "sāhăḏā",
+      "gloss": "witness",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, also written with שׂ, as in scripture.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סָהֲדָא (O00213), Targum of Deuteronomy 19:18"
+        }
+      ]
+    },
+    {
+      "id": "arc-sahadu",
+      "lang": "arc",
+      "form": "סַהֲדוּ, סַהֲדוּתָא",
+      "translit": "sahăḏū, sahăḏūṯā",
+      "gloss": "testimony, evidence; warning",
+      "relation": "cognate",
+      "note": "The same Aramaic noun as שָׂהֲדוּ in Genesis 31:47, in the later spelling with ס.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַהֲדוּ, סַהֲדוּתָא (O00214), Targum of Deuteronomy 5:17 and Isaiah 8:20"
+        }
+      ]
+    },
+    {
+      "id": "mand-sahda",
+      "lang": "arc",
+      "form": "ࡎࡀࡄࡃࡀ",
+      "translit": "sahda",
+      "gloss": "Mandaic: witness",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 310, sahda (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sahduta",
+      "lang": "arc",
+      "form": "ࡎࡀࡄࡃࡅࡕࡀ",
+      "translit": "sahduta",
+      "gloss": "Mandaic: testimony, evidence",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 310, sahduta (read from the page image)"
         }
       ]
     }

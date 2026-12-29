@@ -3,7 +3,7 @@
   "root": "חלב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "food",
@@ -36,7 +36,8 @@
             }
           ],
           "cognate_ids": [
-            "phn-heleb"
+            "phn-heleb",
+            "syc-chelba"
           ]
         },
         {
@@ -56,7 +57,8 @@
             }
           ],
           "cognate_ids": [
-            "phn-heleb"
+            "phn-heleb",
+            "syc-chelba"
           ]
         },
         {
@@ -73,7 +75,8 @@
             }
           ],
           "cognate_ids": [
-            "phn-heleb"
+            "phn-heleb",
+            "syc-chelba"
           ]
         }
       ],
@@ -125,7 +128,12 @@
         "ar-halaba",
         "syc-halba",
         "uga-hlb",
-        "phn-halab"
+        "phn-halab",
+        "gez-halib",
+        "arc-chalba",
+        "mand-halba",
+        "mt-halib",
+        "akk-halapu"
       ]
     },
     {
@@ -136,6 +144,10 @@
       ],
       "pos": "noun",
       "gloss": "galbanum",
+      "cognate_ids": [
+        "syc-chelbanita",
+        "arc-chelbenita"
+      ],
       "senses": [
         {
           "id": "galbanum",
@@ -191,7 +203,13 @@
       "lang": "syc",
       "cognate_ids": [
         "uga-hlb",
-        "phn-halab"
+        "phn-halab",
+        "gez-halib",
+        "arc-chalba",
+        "mand-halba",
+        "mt-halib",
+        "akk-halapu",
+        "ar-halaba"
       ]
     }
   ],
@@ -288,6 +306,163 @@
           "source": "krahmalkov-2000",
           "locator": "p. 183, ḤLB II [Heb. ḥēleb] FAT",
           "note": "KAI 69.14 (Pu): “for milk and for fat and for any sacrifice that a person shall sacrifice”."
+        }
+      ]
+    },
+    {
+      "id": "gez-halib",
+      "lang": "gez",
+      "form": "ሐሊብ",
+      "translit": "ḥalib; verb ḥalaba",
+      "gloss": "milk; the milky juice of plants; (verb) to milk",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐሊብ (TraCES L880d72f5babc47a58932adc7de6c900d); s.v. ሐለበ, citing Job 10:10 (TraCES L86de40d066db41b59a790a4b8a952818)"
+        }
+      ]
+    },
+    {
+      "id": "arc-chalba",
+      "lang": "arc",
+      "form": "חַלְבָּא",
+      "translit": "ḥalbā",
+      "gloss": "milk",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum of Genesis 18:8, where the Hebrew has חָלָב.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲלָב, חַלְבָּא (H00967), Targum of Genesis 18:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-halba",
+      "lang": "arc",
+      "form": "ࡄࡀࡋࡁࡀ",
+      "translit": "halba",
+      "gloss": "Mandaic: milk; milky juice",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 121, halba (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-halib",
+      "lang": "sem",
+      "form": "ħalib",
+      "translit": "ħalib",
+      "gloss": "Maltese: milk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ħalib, lexeme 522d862d6f3bad5137000e9b"
+        }
+      ]
+    },
+    {
+      "id": "akk-halapu",
+      "lang": "akk",
+      "form": "ḫalāpu",
+      "translit": "ḫalāpu, or ḫalābu",
+      "gloss": "to milk",
+      "relation": "possible",
+      "note": "Known only from Assyrian texts. Akkadian regularly loses the ḥ that Arabic, Ugaritic and Geʿez have here, so its ḫ is not the expected sound; the verb may have come in from a neighbouring language.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 36, ḫalāpu B (or ḫalābu) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-chelba",
+      "lang": "syc",
+      "form": "ܚܠܒܐ",
+      "translit": "ḥelbā",
+      "gloss": "fat; membrane, the diaphragm; peel, rind",
+      "relation": "cognate",
+      "note": "Spelled like ḥalbā, “milk”, but with another vowel, as חֵלֶב stands beside חָלָב. The fatty membrane about the inward parts joins the two meanings.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 142, ܚܠܒܐ, the second entry so spelled (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-khilb",
+      "lang": "ar",
+      "form": "خِلْبٌ",
+      "translit": "ḫilb",
+      "gloss": "the diaphragm or midriff; a thin white thing adhering to the liver",
+      "relation": "possible",
+      "note": "Near the Syriac ḥelbā, “fat, membrane, diaphragm”, and the fat over the liver in the offerings; but it does not mean fat, and it shows ḫ where the milk words show ḥ. If it is kin to חֵלֶב, fat and milk would be two older roots.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 782, root خلب, خِلْبٌ (n11203)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hlb",
+      "lang": "sem",
+      "form": "𐩢𐩡𐩨",
+      "translit": "ḥlb",
+      "gloss": "Sabaic: date wine",
+      "relation": "cognate",
+      "note": "The root of the milk words, used of another drink; Biella compares the Geʿez word, used of the juice of figs and dates. It shares neither the milk nor the fat of the Hebrew.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 176, ḤLB (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "syc-chelbanita",
+      "lang": "syc",
+      "form": "ܚܠܒܢܝܬܐ",
+      "translit": "ḥelbānīṯā",
+      "gloss": "galbanum, a fragrant resin",
+      "relation": "cognate",
+      "note": "The name of a traded gum may have passed between the languages.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 142, ܚܠܒܢܝܬܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-chelbenita",
+      "lang": "arc",
+      "form": "חִלְבְּנֵיתָא",
+      "translit": "ḥilbənēṯā",
+      "gloss": "galbanum",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in Targum Onkelos of Exodus 30:34, where the Hebrew has חֶלְבְּנָה; it may follow the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חִלְבְּנֵיתָא (H00977), Targum Onkelos of Exodus 30:34"
         }
       ]
     }

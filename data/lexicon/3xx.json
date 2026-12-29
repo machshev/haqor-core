@@ -3,7 +3,7 @@
   "root": "עשש",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "animals"
   ],
@@ -83,7 +83,9 @@
           "cognate_ids": [
             "akk-moth",
             "ar-moth",
-            "syc-moth"
+            "syc-moth",
+            "arc-asha",
+            "gez-ede"
           ]
         }
       ],
@@ -216,6 +218,36 @@
         }
       ],
       "origin": "weaken"
+    },
+    {
+      "id": "arc-asha",
+      "lang": "arc",
+      "form": "עָשָׁא",
+      "translit": "ʿāšā",
+      "gloss": "moth",
+      "relation": "possible",
+      "note": "Jewish Aramaic, in the Targum of Isaiah 50:9, where the Hebrew has עָשׁ. Aramaic should have t where Arabic has ṯ, so its š suggests the word was taken over from the Hebrew.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עָשָׁא (P01462), Targum of Isaiah 50:9, the Aramaic of עָשׁ II (P01461)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ede",
+      "lang": "gez",
+      "form": "ዕፄ",
+      "translit": "ʿəḍe",
+      "gloss": "worm, maggot, grub; the moth that eats cloth",
+      "relation": "possible",
+      "note": "It stands for the moth in Job 4:19, where the Hebrew has עָשׁ, and for the worm in Isaiah 66:24. Its second consonant is not the regular answer to the ṯ of the Arabic, so the link is uncertain.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዕፄ, citing Job 4:19 and Isaiah 66:24 (TraCES L0420b06d669944149eecf477c6225580)"
+        }
+      ]
     }
   ],
   "note": "Job 9:9 names a constellation alongside Orion and the Pleiades. The Aramaic grass in Daniel 4–5 belongs to a separate word. In Matthew 6:19 the Peshitta uses a different Syriac word for moth, ܣܣܐ. The Arabic comparison for the verb would distinguish its initial consonant from that of the moth. The Hebrew contexts establish wasting away but cannot decide the historical relationship."

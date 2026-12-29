@@ -3,7 +3,7 @@
   "root": "בטח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "trust",
     "security",
@@ -249,7 +249,8 @@
                 "securities"
               ],
               "cognate_ids": [
-                "ar-bataha"
+                "ar-bataha",
+                "phn-batiti"
               ]
             }
           ]
@@ -452,7 +453,8 @@
         "b.bi.ab"
       ],
       "cognate_ids": [
-        "arc-betach"
+        "arc-betach",
+        "phn-batiti"
       ],
       "summary": "Mostly adverbial, לָבֶטַח or בֶּטַח “in security”, with יָשַׁב or שָׁכַן “dwell” or שָׁכַב “lie down”. The security is either Yahweh's gift, chiefly to Israel in the land, or the ease of those who do not see danger coming.",
       "senses": [
@@ -564,13 +566,17 @@
             "be-secure"
           ],
           "cognate_ids": [
-            "ar-bataha"
+            "ar-bataha",
+            "phn-batiti"
           ]
         },
         {
           "id": "unsuspecting",
           "gloss": "at ease, unsuspecting, off guard",
           "definition": "The ease of a people or city that does not expect attack, or that thinks itself beyond harm; the security of the proud before judgment.",
+          "cognate_ids": [
+            "phn-batiti"
+          ],
           "evidence": [
             {
               "ref": "Gen.34.25",
@@ -952,6 +958,10 @@
         "b.bi.ae"
       ],
       "summary": "Once, plural, in Job 12:6; its sense rests on that verse and on the noun בֶּטַח.",
+      "cognate_ids": [
+        "phn-batiti",
+        "arc-betach"
+      ],
       "senses": [
         {
           "id": "securities",
@@ -984,7 +994,9 @@
       ],
       "cognate_ids": [
         "ar-bittikh",
-        "arc-avattikha"
+        "arc-avattikha",
+        "syc-pattiha",
+        "mt-bettieh"
       ],
       "summary": "Once, plural אֲבַטִּחִים, among the foods Israel remembered from Egypt. A separate word in the same spelling: the Arabic shows ḫ behind ח where the trust root's only Arabic candidate shows ḥ, and no link to “trust” is known. The word for the fruit is shared by Aramaic and Arabic and may have travelled with the fruit.",
       "senses": [
@@ -1102,6 +1114,50 @@
         }
       ],
       "origin": "melon"
+    },
+    {
+      "id": "phn-batiti",
+      "lang": "phn",
+      "form": "ba-ṭi-i-ti",
+      "translit": "baṭīti",
+      "gloss": "I am safe (Canaanite of Tyre, in cuneiform)",
+      "relation": "cognate",
+      "note": "In a letter from Tyre to Egypt: “because of the strong arm of the king, my lord, I am at ease and safe”. The same dictionary article has the later Phoenician imperative, “Trust in my word!” (KAI 50), so one verb has both senses, as in Hebrew.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 100, B-Ṭ-Ḥ 2, EA 147.54–56 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-pattiha",
+      "lang": "syc",
+      "form": "ܦܛܝܚܐ",
+      "translit": "paṭṭīḥā",
+      "gloss": "melon, pumpkin",
+      "relation": "possible",
+      "note": "The same fruit, with p where the Hebrew and Arabic have b. The name of a traded fruit may have passed from language to language.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 442, ܦܛܝܚܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-bettieh",
+      "lang": "sem",
+      "form": "bettieħ",
+      "translit": "bettieħ",
+      "gloss": "Maltese: melon",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "bettieħ, lexeme 522d862c6f3bad5137000e83"
+        }
+      ]
     }
   ],
   "doctrine": [
