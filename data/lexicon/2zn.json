@@ -3,7 +3,7 @@
   "root": "אזנ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "hearing",
@@ -51,7 +51,11 @@
         "syc-edna",
         "arc-udna",
         "gez-ezn",
-        "egy-jdn"
+        "egy-jdn",
+        "sab-udhn",
+        "meh-haydhen",
+        "mand-udna",
+        "mt-widna"
       ],
       "summary": "About 187 times, mostly dual אָזְנַיִם. Set beside the eye as the two senses Yahweh made (Pro 20:12; Psa 94:9), and beside the heart, which understands what the ear hears (Isa 6:10; Pro 2:2).",
       "senses": [
@@ -821,7 +825,10 @@
       "cognate_ids": [
         "ar-wazana",
         "uga-mznm",
-        "gez-mazzana"
+        "gez-mazzana",
+        "arc-mozna",
+        "mand-muzania",
+        "mt-wizen"
       ],
       "summary": "Fifteen times, always dual: the pair of pans in which silver and goods are weighed. Its cognates show a root wzn “weigh” with z behind ז, not the ḏ of the ear; the Hebrew spelling with א joins it to אזנ.",
       "senses": [
@@ -1017,7 +1024,10 @@
       "cognate_ids": [
         "ar-wazana",
         "uga-mznm",
-        "gez-mazzana"
+        "gez-mazzana",
+        "arc-mozna",
+        "mand-muzania",
+        "mt-wizen"
       ],
       "summary": "Scripture's Aramaic, once. It is spelled with ז, where Aramaic writes ד for the ḏ of the ear (אֻדְנָא): the Aramaic itself shows that the scales are not the ear's root.",
       "senses": [
@@ -1049,7 +1059,8 @@
       ],
       "cognate_ids": [
         "ar-wazana",
-        "gez-mazzana"
+        "gez-mazzana",
+        "mt-wizen"
       ],
       "summary": "Once, of Qoheleth. Read with the scales, “weigh” (as Arabic wazana and Ge'ez mazzana); the context, with “search out” and “set in order” proverbs, fits weighing his words, though “give ear” cannot be ruled out.",
       "stems": [
@@ -1153,7 +1164,18 @@
           ]
         }
       ],
-      "origin": "ear"
+      "origin": "ear",
+      "cognate_ids": [
+        "sab-udhn",
+        "meh-haydhen",
+        "mand-udna",
+        "mt-widna",
+        "ar-udhun",
+        "akk-uznu",
+        "uga-udn",
+        "arc-udna",
+        "gez-ezn"
+      ]
     }
   ],
   "cognates": [
@@ -1404,6 +1426,129 @@
         }
       ],
       "origin": "ear"
+    },
+    {
+      "id": "sab-udhn",
+      "origin": "ear",
+      "lang": "sem",
+      "form": "𐩱𐩹𐩬",
+      "translit": "ʾḏn",
+      "gloss": "(Sabaic) ear",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 221, §6.2.2.2, *ʾuḏn-, SED I no. 4 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "meh-haydhen",
+      "origin": "ear",
+      "lang": "sem",
+      "form": "ḥə-yḏēn",
+      "translit": "ḥə-yḏēn",
+      "gloss": "ear (Mehri)",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "note": "The first syllable is a Mehri prefix. Jibbali and Soqotri have the same word.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 221, §6.2.2.2, *ʾuḏn-, SED I no. 4 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-udna",
+      "origin": "ear",
+      "lang": "arc",
+      "form": "ࡏࡅࡃࡍࡀ",
+      "translit": "ʿudna",
+      "gloss": "ear; side, corner (Mandaic)",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "ḏ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 342, ʿudna (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-widna",
+      "origin": "ear",
+      "lang": "sem",
+      "form": "widna",
+      "translit": "widna",
+      "gloss": "ear (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "widna (522d85eb6f3bad5137000840)"
+        }
+      ]
+    },
+    {
+      "id": "arc-mozna",
+      "origin": "weigh",
+      "lang": "arc",
+      "form": "מוֹזַנְיָא",
+      "translit": "mōzanyā",
+      "gloss": "scales, balance (Jewish Aramaic)",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוֹזְנַיָּא, M00450",
+          "note": "Citing the Targum at Lev 19:36 and Isa 40:12, 15; the form מוֹזַנְיָא is given from the Amsterdam edition."
+        }
+      ]
+    },
+    {
+      "id": "mand-muzania",
+      "origin": "weigh",
+      "lang": "arc",
+      "form": "ࡌࡅࡆࡀࡍࡉࡀ",
+      "translit": "muzania",
+      "gloss": "scales, balance; measure, weight (Mandaic)",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 261, muzania (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-wizen",
+      "origin": "weigh",
+      "lang": "sem",
+      "form": "wiżen, miżien",
+      "translit": "wiżen, miżien",
+      "gloss": "weigh, consider; (noun) scales, balance (Maltese)",
+      "relation": "cognate",
+      "note": "The verb is used both of weighing and of considering, as the piel is at Ecc 12:9.",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "wiżen (5200a366e36f2379750014db), root w-ż-n; miżien (522d85a56f3bad5137000185)"
+        }
+      ]
     }
   ],
   "doctrine": [

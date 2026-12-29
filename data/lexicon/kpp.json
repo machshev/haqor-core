@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "כפפ",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "body",
     "hand",
@@ -29,7 +29,11 @@
         "akk-kappu",
         "uga-kp",
         "ar-kaff",
-        "arc-kappa"
+        "arc-kappa",
+        "syc-kappa",
+        "mand-kapa",
+        "meh-kaf",
+        "mt-keff"
       ],
       "summary": "The hollow of the hand, and then of the foot and of anything curved or cupped. Its 192 uses run from the literal palm that holds oil or flour, through the hand as a man’s deeds and as power over another, to fixed gestures (palms spread to God, palms struck in joy, scorn or pledge) and to vessels and hollows named from the cupped hand.",
       "senses": [
@@ -1024,7 +1028,9 @@
       "cognate_ids": [
         "akk-kapapu",
         "arc-kephaph",
-        "phn-kpp"
+        "phn-kpp",
+        "mand-kipa",
+        "akk-kippatu"
       ],
       "summary": "Five uses, all of bowing: the head bent like a rush, the self bowed under distress, those bowed down whom Yahweh straightens, and a man bowing himself before God. The rarity is offset by Akkadian kapāpu and Aramaic כְּפַף, both “bend”, and by the Peshitta’s use of the root for bowing the knee.",
       "stems": [
@@ -1189,7 +1195,9 @@
       "gloss": "bend, bow; (passive participle) bent",
       "summary": "The Peshitta’s ܟܦ (kap), for bowing the face or the knee, and in the passive participle ܟܦܝܦ, bent over. It shows the root’s bending sense in use in the apostles’ own time.",
       "cognate_ids": [
-        "arc-kephaph"
+        "arc-kephaph",
+        "mand-kipa",
+        "akk-kippatu"
       ],
       "stems": [
         {
@@ -1387,6 +1395,92 @@
         {
           "source": "krahmalkov-2000",
           "locator": "p. 238, K-P-P"
+        }
+      ]
+    },
+    {
+      "id": "syc-kappa",
+      "lang": "syc",
+      "form": "ܟܦܐ",
+      "translit": "kappā",
+      "gloss": "palm, hollow of the hand; a handful, sheaf; anything hollow: a pan, bowl, spoon, the hollow of a sling, a vault",
+      "relation": "cognate",
+      "note": "The hand, the pan and the hollow of the sling (compare 1Sa 25:29) stand together here as in Hebrew.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 222, ܟܦܐ (two articles, read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-kapa",
+      "lang": "arc",
+      "form": "ࡊࡀࡐࡀ",
+      "translit": "kapa",
+      "gloss": "hand, palm of the hand, handful; bundle, sheaf; vault (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 200, kapa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "meh-kaf",
+      "lang": "sem",
+      "form": "kaf",
+      "translit": "kaf",
+      "gloss": "palm of the hand (Mehri)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 223, §6.3.1.1, *kapp-, SED I no. 148"
+        }
+      ]
+    },
+    {
+      "id": "mt-keff",
+      "lang": "sem",
+      "form": "keff",
+      "translit": "keff",
+      "gloss": "inner part of the hand; one of a pair of weighing scales; hem of a garment (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "keff, noun (520b9b7ae36f23390000060b), root k-f-f"
+        }
+      ]
+    },
+    {
+      "id": "mand-kipa",
+      "lang": "arc",
+      "form": "ࡊࡉࡐࡀ",
+      "translit": "kipa",
+      "gloss": "bent, bowed; (noun) something bent or arched: arch, bow, vault, the instep of the foot (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 215, kipa 2 and kipa 3 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-kippatu",
+      "lang": "akk",
+      "form": "kippatu",
+      "translit": "kippatu",
+      "gloss": "loop, hoop, tendril; circle, circumference",
+      "relation": "cognate",
+      "note": "The noun of the Akkadian verb for bending, kapāpu: what is bent round.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K p. 397, kippatu s. (read from the page image)"
         }
       ]
     }

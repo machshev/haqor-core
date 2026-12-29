@@ -3,7 +3,7 @@
   "created": "2026-11-15",
   "root": "מאה",
   "status": "draft",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "number",
     "hundred",
@@ -34,7 +34,10 @@
         "akk-meatu",
         "sab-mt",
         "moab-mtn",
-        "arc-meah-targum"
+        "arc-meah-targum",
+        "gez-meet",
+        "mand-ma",
+        "mt-mija"
       ],
       "summary": "The numeral a hundred: a feminine noun, absolute מֵאָה and construct מְאַת, standing before or after the thing counted (מֵאָה שָׁנָה, מְאַת שָׁנָה, אַמָּה מֵאָה). Its dual is מָאתַיִם, two hundred, and its plural מֵאוֹת, with the digits for three hundred and upward and by itself for the “hundreds” of an army. The written text of 2Ki 11:4, 9, 10 spells the plural המאיות, read הַמֵּאוֹת.",
       "senses": [
@@ -685,7 +688,10 @@
       "cognate_ids": [
         "arc-meah-targum",
         "ar-mia",
-        "sab-mt"
+        "sab-mt",
+        "gez-meet",
+        "mand-ma",
+        "mt-mija"
       ],
       "summary": "The Aramaic of Ezra and Daniel has the Hebrew’s word with its own vowels: מְאָה a hundred, dual מָאתַיִן two hundred, and for four hundred the digit with the singular, אַרְבַּע מְאָה, where Hebrew has the plural אַרְבַּע מֵאוֹת.",
       "senses": [
@@ -771,7 +777,10 @@
         "arc-meah-targum",
         "ar-mia",
         "uga-mit",
-        "akk-meatu"
+        "akk-meatu",
+        "gez-meet",
+        "mand-ma",
+        "mt-mija"
       ],
       "summary": "The Peshitta’s ܡܐܐ (mā), a hundred, with ܡܐܬܝܢ (mātēn) two hundred. “A hundredfold” is חַד בַּמָאא, “one in a hundred”, and “by hundreds” is the word doubled, מָאא מָאא. The higher hundreds join the digit to it in one word: תְּלָתמָאא three hundred, אַרְבַּעמָאא four hundred, חַמֵשׁמָאא five hundred, שֵׁתמָאא six hundred.",
       "senses": [
@@ -955,6 +964,14 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-meet",
+        "mand-ma",
+        "phn-mtm",
+        "moab-mtn",
+        "uga-mit",
+        "arc-meah-targum"
       ]
     }
   ],
@@ -1156,6 +1173,49 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000251 mʾt [hundred] N, ARM014348 mʾh [hundred]"
+        }
+      ]
+    },
+    {
+      "id": "gez-meet",
+      "lang": "gez",
+      "form": "ምእት",
+      "translit": "məʾət",
+      "gloss": "a hundred; a company of a hundred",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምእት (TraCES L3c56a0b06ebc436ab7ba07568938b9cb)",
+          "note": "centum; centuria, citing Gen 17:17 and 33:19."
+        }
+      ]
+    },
+    {
+      "id": "mand-ma",
+      "lang": "arc",
+      "form": "ࡌࡀ",
+      "translit": "ma",
+      "gloss": "a hundred; (matin) two hundred (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 238, ma 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-mija",
+      "lang": "sem",
+      "form": "mija",
+      "translit": "mija",
+      "gloss": "a hundred (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "mija (522d86156f3bad5137000c45)"
         }
       ]
     }

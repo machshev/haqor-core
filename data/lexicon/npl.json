@@ -3,7 +3,7 @@
   "root": "נפל",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "falling",
     "death",
@@ -27,7 +27,9 @@
       "cognate_ids": [
         "uga-npl",
         "phn-npl",
-        "arc-nepal"
+        "arc-nepal",
+        "mand-npl",
+        "sab-nfl"
       ],
       "summary": "About 430 times, mostly in the qal (367) and the hiphil (61), with five hithpael and one pilpel. The qal's core is the movement down to the ground; the preposition and context say whether a man falls dead, falls on his face, falls upon an enemy, falls away to another king, or whether a lot, a portion or a word “falls”.",
       "stems": [
@@ -1273,7 +1275,8 @@
       ],
       "cognate_ids": [
         "phn-mplt",
-        "akk-nappaltu"
+        "akk-nappaltu",
+        "arc-mappalta"
       ],
       "senses": [
         {
@@ -1368,7 +1371,8 @@
       "cognate_ids": [
         "phn-mplt",
         "phn-npl",
-        "akk-nappaltu"
+        "akk-nappaltu",
+        "arc-mappalta"
       ],
       "summary": "Three times in Isaiah, of a city overthrown; spelled מַפָּלָה in Isa 17:1 and מַפֵּלָה in Isa 23:13 and 25:2, the same word.",
       "senses": [
@@ -1552,7 +1556,9 @@
       "cognate_ids": [
         "arc-nepal",
         "phn-npl",
-        "uga-npl"
+        "uga-npl",
+        "mand-npl",
+        "sab-nfl"
       ],
       "summary": "The Aramaic of Daniel and Ezra, eleven times. Most are Nebuchadnezzar's command to fall down and worship the golden image, which the three Jews refused. The Peshitta's common verb “fall”, about 157 times in the New Testament, used in every way the Hebrew verb is.",
       "stems": [
@@ -1795,7 +1801,8 @@
       "gloss": "fall, collapse",
       "cognate_ids": [
         "phn-mplt",
-        "akk-nappaltu"
+        "akk-nappaltu",
+        "arc-mappalta"
       ],
       "summary": "The Peshitta's noun “fall”, three times, formed as Hebrew מַפֶּלֶת is.",
       "senses": [
@@ -1967,6 +1974,51 @@
           "locator": "armep x000108560, nappaltu [(building) rubble] N",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000108560.html",
           "note": "Meanings: (building) rubble, debris; Neo-Assyrian."
+        }
+      ]
+    },
+    {
+      "id": "mand-npl",
+      "lang": "arc",
+      "form": "ࡍࡐࡋ",
+      "translit": "NPL",
+      "gloss": "fall (Mandaic); (noun npala) a fall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 303, NPL and npala (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nfl",
+      "lang": "sem",
+      "form": "𐩬𐩰𐩡",
+      "translit": "nfl",
+      "gloss": "(Sabaic) fall upon an enemy, make an attack; (noun nflt) an attack",
+      "relation": "cognate",
+      "note": "In one of the inscriptions “those who fell, were killed” is also a possible reading.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 309, NFL (read from the OCR)",
+          "note": "FALL UPON an enemy, MAKE AN ATTACK (?), compared with the Hebrew."
+        }
+      ]
+    },
+    {
+      "id": "arc-mappalta",
+      "lang": "arc",
+      "form": "מַפַּלְתָּא",
+      "translit": "mappaltā",
+      "gloss": "fall, downfall, ruin; (plural) ruinous houses (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַפַּלְתָּא, M02221",
+          "note": "Citing the Targum at Ezk 31:13, 16, where it answers to מַפֶּלֶת; “ruinous houses were there”, Jerusalem Talmud Taanit 3."
         }
       ]
     }

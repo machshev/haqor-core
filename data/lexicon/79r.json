@@ -3,7 +3,7 @@
   "created": "2026-11-13",
   "root": "חצר",
   "status": "draft",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "sanctuary",
     "worship",
@@ -64,7 +64,11 @@
             "sab-hsr",
             "ar-hasara",
             "sab-hdr",
-            "phn-hsr-court"
+            "phn-hsr-court",
+            "gez-hasara",
+            "tig-hassara",
+            "akk-hasaru",
+            "akk-hisaru"
           ],
           "evidence": [
             {
@@ -108,7 +112,11 @@
             "sab-hsr",
             "ar-hasara",
             "sab-hdr",
-            "phn-hsr-court"
+            "phn-hsr-court",
+            "gez-hasara",
+            "tig-hassara",
+            "akk-hasaru",
+            "akk-hisaru"
           ],
           "evidence": [
             {
@@ -225,7 +233,11 @@
             "ar-hazira",
             "sab-hzr",
             "sab-hsr",
-            "ar-hasara"
+            "ar-hasara",
+            "gez-hasara",
+            "tig-hassara",
+            "akk-hasaru",
+            "akk-hisaru"
           ],
           "evidence": [
             {
@@ -828,7 +840,8 @@
           "definition": "The green growth of the ground that God makes to spring up with rain on the hills, eaten by cattle and horses, and that withers when the water fails.",
           "cognate_ids": [
             "ar-khadir",
-            "arc-hatsira"
+            "arc-hatsira",
+            "akk-hasartu"
           ],
           "evidence": [
             {
@@ -1384,6 +1397,98 @@
         }
       ],
       "origin": "trumpet"
+    },
+    {
+      "id": "gez-hasara",
+      "origin": "court",
+      "lang": "gez",
+      "form": "ሐጸረ፣ ሐጹር",
+      "translit": "ḥaṣara, ḥaṣur",
+      "gloss": "surround with a fence or wall; (noun) an enclosed place, enclosure, fence, wall",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Ge'ez writes ṣ for two older sounds, those of Arabic ḥaẓara “fence off” and ḥaṣara “surround”, so it does not decide between them.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐጸረ (TraCES L4d845ce78329415ab923619d548be3f5)",
+          "note": "circumdare vel cingere sepimento, muro; compared with חָצֵר and with both Arabic verbs."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐጹር (TraCES Lf1cd0c6968ef4927a223ce3a06e8114c)",
+          "note": "locus circumseptus, septum, citing Gen 33:17 and Ezk 40:5."
+        }
+      ]
+    },
+    {
+      "id": "tig-hassara",
+      "origin": "court",
+      "lang": "sem",
+      "form": "ḥaṣṣära",
+      "translit": "ḥaṣṣära",
+      "gloss": "enclose (Tigre)",
+      "relation": "cognate",
+      "note": "Tigrinya ḥaṣärä and Amharic aṭṭärä “fence in” are the same verb.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 21, חצר (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hasaru",
+      "origin": "court",
+      "lang": "akk",
+      "form": "ḫaṣāru",
+      "translit": "ḫaṣāru, ḫaṣīru",
+      "gloss": "enclosure for sheep, sheepfold; enclosed place where dates are delivered",
+      "relation": "possible",
+      "note": "Known from Mari and from late Babylonian. An older ḥ is usually lost in Akkadian, so the ḫ suggests a word taken over from a West Semitic language.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 130, ḫaṣāru s. (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hisaru",
+      "origin": "court",
+      "lang": "akk",
+      "form": "ḫiṣāru",
+      "translit": "ḫiṣāru",
+      "gloss": "enclosure, court (Mari, in the name of a goddess, “the Lady of the Enclosure”)",
+      "relation": "loan",
+      "note": "A West Semitic word written in Akkadian at Mari.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 202, ḫiṣāru s., “WSem. word” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-hasartu",
+      "origin": "grass",
+      "lang": "akk",
+      "form": "ḫaṣartu",
+      "translit": "ḫaṣartu",
+      "gloss": "wool or cloth of a certain colour, probably green; green mucus",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "If the colour is rightly taken as green, it goes with Arabic ʾaḫḍar “green” and shows the greenness from which the grass is named.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 130, ḫaṣartu s., comparing Arabic aḫḍar (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": [

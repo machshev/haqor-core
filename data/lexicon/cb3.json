@@ -107,7 +107,10 @@
         "ar-shabia",
         "akk-sebu",
         "uga-sbc",
-        "mand-sba"
+        "mand-sba",
+        "arc-seba",
+        "gez-sagba",
+        "mt-xaba"
       ]
     },
     {
@@ -145,7 +148,10 @@
         "ar-shabia",
         "akk-sebu",
         "uga-sbc",
-        "mand-sba"
+        "mand-sba",
+        "arc-seba",
+        "gez-sagba",
+        "mt-xaba"
       ]
     },
     {
@@ -184,7 +190,9 @@
         "akk-sebu",
         "uga-sbc",
         "mand-sba",
-        "phn-sba"
+        "phn-sba",
+        "arc-seba",
+        "gez-sagba"
       ],
       "gender": "m"
     },
@@ -223,7 +231,9 @@
         "ar-shabia",
         "akk-sebu",
         "uga-sbc",
-        "mand-sba"
+        "mand-sba",
+        "arc-seba",
+        "gez-sagba"
       ],
       "gender": "f"
     },
@@ -261,7 +271,9 @@
         "akk-sebu",
         "uga-sbc",
         "mand-sba",
-        "phn-sba"
+        "phn-sba",
+        "arc-seba",
+        "gez-sagba"
       ],
       "gender": "m"
     },
@@ -318,7 +330,10 @@
         "ar-shabia",
         "akk-sebu",
         "uga-sbc",
-        "mand-sba"
+        "mand-sba",
+        "arc-seba",
+        "gez-sagba",
+        "mt-xaba"
       ]
     },
     {
@@ -345,7 +360,10 @@
             "ar-shabia",
             "akk-sebu",
             "uga-sbc",
-            "mand-sba"
+            "mand-sba",
+            "arc-seba",
+            "gez-sagba",
+            "mt-xaba"
           ]
         },
         {
@@ -367,7 +385,9 @@
             "akk-sebu",
             "uga-sbc",
             "mand-sba",
-            "phn-sba"
+            "phn-sba",
+            "arc-seba",
+            "gez-sagba"
           ]
         }
       ],
@@ -481,6 +501,66 @@
           "source": "drower-macuch-1963",
           "locator": "p. 316, SBA (read from the OCR)",
           "note": "“to have enough, be satiated, surfeited”: mn kupna sba DC 34 “its hunger was sated”; nisimta mlat usbat DC 48 (the person was filled and satisfied); pael sabath Gy 218:1 “thou didst satiate him”; derivative saba 2 “full, satisfying”."
+        }
+      ]
+    },
+    {
+      "id": "arc-seba",
+      "lang": "arc",
+      "form": "שְׂבַע, סִבְעָא",
+      "translit": "səḇaʿ, siḇʿā",
+      "gloss": "be satisfied, saturated; (noun) plenty (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׂבַע, U00161",
+          "note": "“to be satisfied, saturated”, citing the Targum at Exo 16:8 and Psa 104:16."
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "סִבְעָא, O00082",
+          "note": "“plenty”, citing Targum Onkelos Gen 41:29–31 and Deu 23:25."
+        }
+      ]
+    },
+    {
+      "id": "gez-sagba",
+      "lang": "gez",
+      "form": "ጸግበ፣ ጽጋብ",
+      "translit": "ṣagba, ṣəgāb",
+      "gloss": "be satisfied, be full (of food); (noun) fullness, plenty of crops",
+      "relation": "possible",
+      "note": "The meaning is the same throughout, but the sounds are not the regular ones: Ge'ez has ṣ for the first letter and g, set before the b, for the last.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጸግበ (TraCES Ld28cd30c6c6f4198a2ff4f1081f66ea7)",
+          "note": "satiari, saturari, citing Exo 16:3 and Lev 25:19; compared there with the Hebrew."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጽጋብ (TraCES L72a7103aa7e7410aa6625c565dce6b45)",
+          "note": "satietas; abundantia, ubertas frugum, Gen 41:29."
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 51, שׂבע",
+          "note": "Judges the comparison “probably right”."
+        }
+      ]
+    },
+    {
+      "id": "mt-xaba",
+      "lang": "sem",
+      "form": "xaba’",
+      "translit": "xaba’",
+      "gloss": "be satiated, have had enough (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "xaba' (5200a366e36f2379750014f1), root x-b-għ"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "משח",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "anointing",
     "oil",
@@ -29,7 +29,8 @@
         "arc-meshach",
         "akk-mussuu",
         "uga-msh",
-        "gez-masha"
+        "gez-masha",
+        "mand-msha"
       ],
       "summary": "About seventy times, in the qal and niphal. The act is smearing or rubbing on (wafers rubbed with oil, a house painted with vermilion, a shield oiled), and in most of its uses the pouring or smearing of holy oil on a thing or a man to set him apart to Yahweh: “he poured some of the oil of anointing on the head of Aaron and anointed him, to consecrate him” (Lev 8:12). Who anoints is the prophet or priest, the people or elders, and in the end Yahweh himself (“I anointed you king”, 2Sa 12:7).",
       "stems": [
@@ -462,7 +463,8 @@
         "ar-masaha",
         "arc-meshach",
         "ar-masih",
-        "gez-masih"
+        "gez-masih",
+        "sab-msh"
       ],
       "summary": "The passive form of the verb, “anointed”, used once of a shield and otherwise of a man: the anointed priest in Leviticus, and from Hannah's song on the king, “the anointed of Yahweh”, the man whom no one may touch. It is used of men never anointed with oil (Cyrus, the patriarchs), so that it names the one Yahweh has chosen and set apart. Psa 2 and Dan 9 speak of the anointed one to come; the New Testament gives the word in Greek letters, Μεσσίας, and translates it Χριστός (Jhn 1:41).",
       "senses": [
@@ -1107,7 +1109,8 @@
       "summary": "The Peshitta's ܡܫܚ (mšaḥ), where the Greek has χρίω and ἀλείφω: the anointing of the head and of the sick with oil, of Jesus' feet and body, and God's anointing of Jesus and of believers.",
       "cognate_ids": [
         "arc-meshach",
-        "ar-masaha"
+        "ar-masaha",
+        "mand-msha"
       ],
       "stems": [
         {
@@ -1327,7 +1330,8 @@
       "summary": "The Peshitta's second ܡܫܚ (mšaḥ), for μετρέω in Revelation: to measure the temple and the city. Same spelling as “anoint”; Jewish Aramaic and Arabic have both verbs too. Whether the two are one root is not shown (see the entry's note).",
       "cognate_ids": [
         "arc-meshach-measure",
-        "ar-masaha-measure"
+        "ar-masaha-measure",
+        "akk-mashahu"
       ],
       "stems": [
         {
@@ -1379,7 +1383,8 @@
       "summary": "The Peshitta's ܡܫܘܚܬܐ, for μέτρον: a measure, and above all the measure God allots to each, of faith, of grace, of the gift of the Messiah.",
       "cognate_ids": [
         "arc-meshach-measure",
-        "ar-masaha-measure"
+        "ar-masaha-measure",
+        "akk-mashahu"
       ],
       "senses": [
         {
@@ -1608,6 +1613,54 @@
           "source": "dillmann-1865",
           "locator": "col. 176, መሲሕ",
           "note": "“(adj. pergr.) unctus: epitheton honorificum regum Israeliticorum … 2) Messias, Christus (Ps. 2, 2)”."
+        }
+      ]
+    },
+    {
+      "id": "mand-msha",
+      "lang": "arc",
+      "form": "ࡌࡔࡀ",
+      "translit": "MŠA II",
+      "gloss": "anoint, consecrate by anointing (Mandaic)",
+      "relation": "cognate",
+      "note": "Mandaic has lost the last letter; a fuller spelling MŠH is also recorded.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 279, MŠA II, MŠH (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-msh",
+      "lang": "sem",
+      "form": "𐩣𐩪𐩢",
+      "translit": "ms¹ḥ",
+      "gloss": "(Sabaic) the Anointed One, Messiah",
+      "relation": "loan",
+      "note": "From a Christian inscription: “the might, help and mercy of the Merciful One, his Messiah and the Holy Spirit”. The word was borrowed from Hebrew or Syriac.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 280, MSḤ, C 541/1–3 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "akk-mashahu",
+      "lang": "akk",
+      "form": "mašāḫu",
+      "translit": "mašāḫu",
+      "gloss": "measure (a field, a wall); compute",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "It shares the meaning of the measuring words, but its ḫ does not match the ḥ of Arabic masaḥa “measure land”. It is late (Middle Babylonian on), so borrowing is possible.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 352, mašāḫu A v. (read from the page image)"
         }
       ]
     }

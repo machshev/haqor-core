@@ -76,7 +76,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-kakkartu"
+            "akk-kakkartu",
+            "akk-kakkaru"
           ]
         },
         {
@@ -96,7 +97,8 @@
           "cognate_ids": [
             "uga-kkr",
             "phn-kkr",
-            "arc-kikkera"
+            "arc-kikkera",
+            "akk-kakkaru"
           ]
         }
       ],
@@ -140,6 +142,10 @@
                 "ar-karra"
               ]
             }
+          ],
+          "cognate_ids": [
+            "uga-krkr",
+            "gez-ankwarkwara"
           ]
         }
       ]
@@ -168,7 +174,8 @@
           "cognate_ids": [
             "uga-kkr",
             "phn-kkr",
-            "arc-kikkera"
+            "arc-kikkera",
+            "akk-kakkaru"
           ]
         }
       ]
@@ -249,7 +256,8 @@
           "cognate_ids": [
             "uga-kkr",
             "phn-kkr",
-            "arc-kikkera"
+            "arc-kikkera",
+            "akk-kakkaru"
           ]
         }
       ]
@@ -357,6 +365,56 @@
           "source": "lane",
           "locator": "p. 2601, root كر, كِرْكِرَةٌ (n36807)",
           "note": "“The callosity, or callous protuberance, upon the breast of the camel, which, when the animal lies down, touches [and rests] upon the ground … like a cake of bread”."
+        }
+      ]
+    },
+    {
+      "id": "akk-kakkaru",
+      "lang": "akk",
+      "form": "kakkaru",
+      "translit": "kakkaru",
+      "gloss": "metal disk weighing one talent; round loaf of bread",
+      "relation": "cognate",
+      "note": "Known chiefly from Mari, Alalakh and the Amarna letters. The one word is both the talent, as a round disk of metal, and the round loaf, as in Hebrew.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K p. 49, kakkaru s. (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-krkr",
+      "lang": "uga",
+      "form": "𐎋𐎗𐎋𐎗",
+      "translit": "krkr",
+      "gloss": "twiddle (the fingers)",
+      "relation": "cognate",
+      "note": "The same doubled form as the Hebrew, of a turning movement of the fingers.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 190, §93 Glossary, /k-r-k-r/; KTU 1.4 IV 29 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ankwarkwara",
+      "lang": "gez",
+      "form": "አንኰርኰረ",
+      "translit": "ʾankʷarkʷara",
+      "gloss": "roll, be rolled, turn round (of a stone, a wheel); roll something",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አንኰርኰረ (TraCES L0bd34870bce7476b84de325c401a8381)",
+          "note": "volvi, volutari, rotari, citing Jdg 7:13 and Mar 16:4."
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኰርኰረ (TraCES Lddcb39f532004568811cb182fd248d82)",
+          "note": "The root, compared with Hebrew כִּרְכֵּר."
         }
       ]
     }

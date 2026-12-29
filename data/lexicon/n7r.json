@@ -3,7 +3,7 @@
   "root": "נחר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "snort, nostril, snorting",
   "summary": "The warhorse terrifies its hearers with its snort. The related noun names the nostrils from which Leviathan breathes smoke.",
   "words": [
@@ -29,7 +29,12 @@
           ],
           "cognate_ids": [
             "gez-nehera",
-            "ar-n39545"
+            "ar-n39545",
+            "arc-nechar",
+            "syc-nhar",
+            "mand-nhr",
+            "akk-naharu",
+            "mt-nahar"
           ]
         }
       ]
@@ -58,7 +63,11 @@
             "akk-nahiru",
             "arc-nhira",
             "mt-manhar",
-            "ar-n39551"
+            "ar-n39551",
+            "arc-nechira",
+            "syc-nhira",
+            "mand-nhira",
+            "meh-nekhrir"
           ]
         }
       ]
@@ -87,7 +96,12 @@
             "snort"
           ],
           "cognate_ids": [
-            "gez-nehera"
+            "gez-nehera",
+            "arc-nechar",
+            "syc-nhar",
+            "mand-nhr",
+            "akk-naharu",
+            "mt-nahar"
           ]
         }
       ]
@@ -178,6 +192,141 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2777, مَنْخِرٌ (n39551)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nechar",
+      "lang": "arc",
+      "form": "נְחַר",
+      "translit": "nəḥar",
+      "gloss": "blow the nose, sneeze; give a warning by a sound through the nose, snort at (Jewish Aramaic)",
+      "relation": "cognate",
+      "note": "The same article has a sense “stab”, which does not belong to the snorting.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְחַר, N00516, sense 2"
+        }
+      ]
+    },
+    {
+      "id": "arc-nechira",
+      "lang": "arc",
+      "form": "נְחִירָא",
+      "translit": "nəḥīrā",
+      "gloss": "nostril (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְחִירָא, N00492",
+          "note": "Citing the Targum at Job 39:20 and Psa 115:6."
+        }
+      ]
+    },
+    {
+      "id": "syc-nhar",
+      "lang": "syc",
+      "form": "ܢܚܪ",
+      "translit": "nḥar",
+      "gloss": "breathe heavily, as from illness; snore",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 335, ܢܚܪ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-nhira",
+      "lang": "syc",
+      "form": "ܢܚܝܪܐ",
+      "translit": "nḥīrā",
+      "gloss": "nose, nostrils; nozzle of a lamp",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 335, ܢܚܝܪܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhr",
+      "lang": "arc",
+      "form": "ࡍࡄࡓ",
+      "translit": "NHR II",
+      "gloss": "breathe, sniff, inhale, snuff up (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 292, NHR II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhira",
+      "lang": "arc",
+      "form": "ࡍࡄࡉࡓࡀ",
+      "translit": "nhira",
+      "gloss": "nose (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 291, nhira (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-naharu",
+      "lang": "akk",
+      "form": "naḫāru",
+      "translit": "naḫāru",
+      "gloss": "snore",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "N/1 p. 128, naḫāru B v. (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "meh-nekhrir",
+      "lang": "sem",
+      "form": "nəḫrīr",
+      "translit": "nəḫrīr",
+      "gloss": "nose (Mehri)",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Jibbali naḫrér and Soqotri náḥrir are the same word. In these languages it has become the ordinary word for the nose.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 221, §6.2.2.3, *naḫīr-, SED I no. 198"
+        }
+      ]
+    },
+    {
+      "id": "mt-nahar",
+      "lang": "sem",
+      "form": "naħar",
+      "translit": "naħar",
+      "gloss": "snore (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "naħar (5200a366e36f23797500109a), root n-ħ-r"
         }
       ]
     }

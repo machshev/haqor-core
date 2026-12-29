@@ -3,7 +3,7 @@
   "root": "חלק",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "portion",
     "inheritance",
@@ -660,7 +660,8 @@
           "cognate_ids": [
             "ar-khalaq",
             "arc-chulaq",
-            "syc-helqa"
+            "syc-helqa",
+            "mand-hilqa"
           ],
           "kin": [
             "divide-share"
@@ -796,7 +797,8 @@
             "ar-khalaq",
             "arc-chulaq",
             "syc-helqa",
-            "phn-hlq"
+            "phn-hlq",
+            "mand-hilqa"
           ],
           "evidence": [
             {
@@ -871,7 +873,8 @@
           "cognate_ids": [
             "ar-khalaq",
             "syc-helqa",
-            "phn-hlq"
+            "phn-hlq",
+            "mand-hilqa"
           ],
           "kin": [
             "allot"
@@ -1446,7 +1449,8 @@
           "definition": "What falls to someone; a share in a land.",
           "cognate_ids": [
             "arc-chulaq",
-            "syc-helqa"
+            "syc-helqa",
+            "mand-hilqa"
           ],
           "kin": [
             "portion-share",
@@ -1738,6 +1742,56 @@
           "source": "biella-1982",
           "locator": "p. 204, ḪLQ",
           "note": "“Part of irrigation apparatus (?) [Cf Ar ḫalaqa ‘measure’; Heb ḥālaq ‘divide, share.’ … ‘water-distributor’ or the like, a ‘measurer’ or ‘sharer-out’ of water.]”"
+        }
+      ]
+    },
+    {
+      "id": "mand-hilqa",
+      "lang": "arc",
+      "form": "ࡄࡉࡋࡒࡀ",
+      "translit": "hilqa",
+      "gloss": "fate, lot, portion, destiny, luck (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 145, hilqa 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-halaqu",
+      "lang": "akk",
+      "form": "ḫalāqu",
+      "translit": "ḫalāqu",
+      "gloss": "be lost, disappear, perish; (causative) destroy",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "The letters match exactly, but the meaning is neither that of sharing nor of smoothness, so it is named on no word. It may be a third root of the same sound.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000024870, ḫalāqu [be(come) lost] V"
+        }
+      ]
+    },
+    {
+      "id": "uga-hlq",
+      "lang": "uga",
+      "form": "𐎃𐎍𐎖",
+      "translit": "ḫlq",
+      "gloss": "perish",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "It goes with the Akkadian word for being lost, and shares no meaning with the Hebrew words. It is named on none of them.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004930, ḫlq [perish] V"
         }
       ]
     }

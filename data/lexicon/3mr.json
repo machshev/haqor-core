@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "עמר",
   "status": "draft",
-  "updated": "2026-12-12",
+  "updated": "2026-12-28",
   "tags": [
     "harvest",
     "measure",
@@ -290,7 +290,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-wool"
+        "arc-wool",
+        "mand-amra",
+        "gez-damr"
       ]
     },
     {
@@ -332,7 +334,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-dwell"
+        "arc-dwell",
+        "ar-amara",
+        "mand-amr-dwell",
+        "mt-ghamar"
       ]
     },
     {
@@ -356,7 +361,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-dwell"
+        "arc-dwell",
+        "ar-amara",
+        "mand-amr-dwell",
+        "mt-ghamar"
       ]
     },
     {
@@ -388,7 +396,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-dwell"
+        "arc-dwell",
+        "ar-amara",
+        "mand-amr-dwell",
+        "mt-ghamar"
       ]
     },
     {
@@ -417,7 +428,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-dwell"
+        "arc-dwell",
+        "ar-amara",
+        "mand-amr-dwell",
+        "mt-ghamar"
       ]
     },
     {
@@ -445,7 +459,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-wool"
+        "arc-wool",
+        "mand-amra",
+        "gez-damr"
       ]
     }
   ],
@@ -542,6 +558,84 @@
         {
           "source": "jastrow-1903",
           "locator": "P00929 עֲמַר II, Targum Pro 30:28 and 25:24"
+        }
+      ]
+    },
+    {
+      "id": "ar-amara",
+      "lang": "ar",
+      "form": "عَمَرَ",
+      "translit": "ʿamara",
+      "gloss": "remain, dwell in a place; (of a place) be inhabited; live long",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The dwelling words have ʿ. The Arabic word set beside the omer has ġ, though that comparison is only possible.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2153, root عمر, عَمِرَ (n30513)",
+          "note": "“عَمَرَ بِمَكَانٍ He remained, continued, stayed, resided, dwelt, or abode, in a place.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-amr-dwell",
+      "lang": "arc",
+      "form": "ࡀࡌࡓ",
+      "translit": "AMR II",
+      "gloss": "dwell, live in, stay (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 23, AMR II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-ghamar",
+      "lang": "sem",
+      "form": "għamar",
+      "translit": "għamar",
+      "gloss": "dwell in a place, reside, make a home (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "għamar (5200a366e36f237975001699), root għ-m-r"
+        }
+      ]
+    },
+    {
+      "id": "mand-amra",
+      "lang": "arc",
+      "form": "ࡀࡌࡓࡀ, ࡀࡒࡀࡌࡓࡀ",
+      "translit": "amra, aqamra",
+      "gloss": "wool, fleece (Mandaic)",
+      "relation": "cognate",
+      "note": "The second spelling, with q, keeps the older Aramaic way of writing the sound that Hebrew has as צ in צֶמֶר.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 23, amra 1, naming aqamra as its doublet (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-damr",
+      "lang": "gez",
+      "form": "ፀምር",
+      "translit": "ḍamr",
+      "gloss": "wool; woollen garment",
+      "relation": "cognate",
+      "note": "The match of the Aramaic word for wool and of Hebrew צֶמֶר: Ge'ez ḍ, Hebrew צ and Aramaic ע all stand here for one older sound.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ፀምር (TraCES Ld753a05763cc46ef92004e87058b89d0)",
+          "note": "lana, citing Deu 22:11 and Dan 7:9; compared with צֶמֶר and the Syriac."
         }
       ]
     }

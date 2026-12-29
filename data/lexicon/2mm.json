@@ -97,7 +97,9 @@
             "akk-ammatu",
             "sab-amt",
             "arc-ammeta",
-            "uga-amt"
+            "uga-amt",
+            "gez-emat",
+            "mand-ama"
           ]
         },
         {
@@ -115,7 +117,9 @@
             "akk-ammatu",
             "sab-amt",
             "arc-ammeta",
-            "uga-amt"
+            "uga-amt",
+            "gez-emat",
+            "mand-ama"
           ]
         },
         {
@@ -266,7 +270,9 @@
         "ar-umm",
         "sab-em",
         "gez-emm",
-        "arc-imma"
+        "arc-imma",
+        "mand-ima",
+        "mt-omm"
       ],
       "summary": "About 220 times, in every part of scripture, nearly always with a pronoun (“his mother”, “my mother”). The mother bears, nurses, teaches and comforts, and with the father is to be honoured. By figure a people, a city or a land is the mother of those born in it, and Israel the mother whom Yahweh put away for her transgressions. The other Semitic languages have the same word, and Phoenician also calls a city “mother” of its colonies.",
       "senses": [
@@ -281,7 +287,9 @@
             "ar-umm",
             "sab-em",
             "gez-emm",
-            "arc-imma"
+            "arc-imma",
+            "mand-ima",
+            "mt-omm"
           ],
           "evidence": [
             {
@@ -945,7 +953,9 @@
         "akk-ammatu",
         "sab-amt",
         "arc-ammeta",
-        "uga-amt"
+        "uga-amt",
+        "gez-emat",
+        "mand-ama"
       ],
       "summary": "The Aramaic of Daniel and Ezra, four times, always the plural אַמִּין, in the same sense as the Hebrew.",
       "senses": [
@@ -985,7 +995,9 @@
         "ar-umm",
         "sab-em",
         "gez-emm",
-        "arc-imma"
+        "arc-imma",
+        "mand-ima",
+        "mt-omm"
       ],
       "summary": "The Peshitta’s ܐܡܐ (ʾemmā), in about 83 verses, for μήτηρ: a person’s mother, the mother of Jesus, and by figure the Jerusalem above and Babylon.",
       "senses": [
@@ -1053,7 +1065,9 @@
         "akk-ammatu",
         "sab-amt",
         "arc-ammeta",
-        "uga-amt"
+        "uga-amt",
+        "gez-emat",
+        "mand-ama"
       ],
       "summary": "The Peshitta’s ܐܡܬܐ “cubit”, in four verses, for πῆχυς: a man’s stature (Mat 6:27), a distance from shore (Jhn 21:8) and the wall of the new Jerusalem (Rev 21:17). The same letters spell “handmaid”, a word of another root.",
       "senses": [
@@ -1421,6 +1435,67 @@
         {
           "source": "oracc",
           "locator": "armep x000085910, ammatu [earth] N"
+        }
+      ]
+    },
+    {
+      "id": "gez-emat",
+      "lang": "gez",
+      "form": "እመት",
+      "translit": "ʾəmmat",
+      "gloss": "forearm; cubit",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እመት (TraCES L38c716b0ff1c41649ba35f4acccfa761)",
+          "note": "cubitus, ulna; as a measure, citing Exo 25:10 and Mat 6:27."
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 11, אמה, with Tigrinya ʾammat (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ama",
+      "lang": "arc",
+      "form": "ࡀࡌࡀ",
+      "translit": "ama",
+      "gloss": "forearm; ell, cubit (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 21, ama 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ima",
+      "lang": "arc",
+      "form": "ࡏࡌࡀ",
+      "translit": "ʿma",
+      "gloss": "mother (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 352, ʿma 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mt-omm",
+      "lang": "sem",
+      "form": "omm",
+      "translit": "omm",
+      "gloss": "mother (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "omm (522d862f6f3bad5137000ed4)"
         }
       ]
     }

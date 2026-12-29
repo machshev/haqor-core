@@ -3,7 +3,7 @@
   "root": "גננ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "protection",
     "gardening"
@@ -49,7 +49,9 @@
       ],
       "cognate_ids": [
         "phn-gnn",
-        "akk-gananu"
+        "akk-gananu",
+        "ar-janna-cover",
+        "arc-aggen"
       ]
     },
     {
@@ -138,7 +140,11 @@
       "cognate_ids": [
         "ar-janna",
         "uga-gn",
-        "sab-gnn"
+        "sab-gnn",
+        "arc-ginta",
+        "mand-ginta",
+        "gez-gannat",
+        "mt-gnien"
       ]
     },
     {
@@ -172,7 +178,11 @@
       "cognate_ids": [
         "ar-janna",
         "uga-gn",
-        "sab-gnn"
+        "sab-gnn",
+        "arc-ginta",
+        "mand-ginta",
+        "gez-gannat",
+        "mt-gnien"
       ]
     },
     {
@@ -198,7 +208,8 @@
       ],
       "gender": "f",
       "cognate_ids": [
-        "phn-gnn"
+        "phn-gnn",
+        "ar-janna-cover"
       ]
     },
     {
@@ -232,7 +243,9 @@
         }
       ],
       "cognate_ids": [
-        "phn-mgn-give"
+        "phn-mgn-give",
+        "akk-magannu",
+        "arc-maggan"
       ]
     },
     {
@@ -264,7 +277,11 @@
       "lang": "syc",
       "cognate_ids": [
         "ar-janna",
-        "uga-gn"
+        "uga-gn",
+        "arc-ginta",
+        "mand-ginta",
+        "gez-gannat",
+        "mt-gnien"
       ]
     },
     {
@@ -288,7 +305,11 @@
         }
       ],
       "cognate_ids": [
-        "uga-gn"
+        "uga-gn",
+        "arc-ginta",
+        "mand-ginta",
+        "gez-gannat",
+        "mt-gnien"
       ]
     }
   ],
@@ -428,6 +449,127 @@
           "locator": "pp. 73–74, GNW (ʾgnw “gardens (?)”), GNY (gnyn “garden crops”), GNN t-stem “gather garden crops; harvest”",
           "url": "https://archive.org/details/DOOSA",
           "note": "C74/13 gtnnn ṯmt ʾsrrn “let (them) gather the garden crops of those valleys”; J650/6 bn qyẓn wgnyn “from the summer harvest and the garden crops”."
+        }
+      ]
+    },
+    {
+      "id": "ar-janna-cover",
+      "lang": "ar",
+      "form": "جَنَّ",
+      "translit": "ǧanna",
+      "gloss": "veil, conceal, cover, protect",
+      "relation": "cognate",
+      "note": "Said of the night covering a man with its darkness. It joins the protecting of the Hebrew verb to the covering of the heart.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 462, root جن, جَنَّهُ (n6376)",
+          "note": "“It veiled, concealed, hid, covered, or protected, him.”"
+        }
+      ]
+    },
+    {
+      "id": "arc-aggen",
+      "lang": "arc",
+      "form": "אַגֵּין",
+      "translit": "ʾaggēn",
+      "gloss": "(aphel) protect (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּנַן, C01151, Af.",
+          "note": "Citing Targum Onkelos Gen 7:16 and the Targum at Exo 33:22; “does protect”, Sotah 21a."
+        }
+      ]
+    },
+    {
+      "id": "arc-ginta",
+      "lang": "arc",
+      "form": "גִּינְּתָא",
+      "translit": "ginntā",
+      "gloss": "garden (Jewish Aramaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גִּינְּתָא, C00771",
+          "note": "Citing Targum Onkelos Gen 2:8 and the Targum at Deu 11:10."
+        }
+      ]
+    },
+    {
+      "id": "mand-ginta",
+      "lang": "arc",
+      "form": "ࡂࡉࡍࡕࡀ",
+      "translit": "ginta",
+      "gloss": "garden (Mandaic)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 91, ginta (read from the page image); p. 96, GNN, naming ginta as its derivative"
+        }
+      ]
+    },
+    {
+      "id": "gez-gannat",
+      "lang": "gez",
+      "form": "ገነት",
+      "translit": "gannat",
+      "gloss": "garden; the garden of Eden",
+      "relation": "possible",
+      "note": "It may have been borrowed from Aramaic along with the scriptures, since Ge'ez has no verb of this root in use.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ገነት (TraCES L35366d21a3d74ab4bc858fcbe02e0216)",
+          "note": "hortus, citing Isa 58:11 and Joh 18:1."
+        }
+      ]
+    },
+    {
+      "id": "mt-gnien",
+      "lang": "sem",
+      "form": "ġnien",
+      "translit": "ġnien",
+      "gloss": "garden (Maltese)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "ġnien (5200a389e36f2379880004c1)"
+        }
+      ]
+    },
+    {
+      "id": "akk-magannu",
+      "lang": "akk",
+      "form": "magannu",
+      "translit": "magannu",
+      "gloss": "gift, present; (ina magāni) for nothing, in vain",
+      "relation": "possible",
+      "note": "The Akkadian word is itself held to be borrowed from Indo-Iranian. If the Hebrew and Phoenician verb of giving goes with it, that verb is not from the root of the shield.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 31, magannu A s., “Indo-Iranian lw.” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-maggan",
+      "lang": "arc",
+      "form": "מַגָּן",
+      "translit": "maggān",
+      "gloss": "undeserved gift; for nothing, in vain (Jewish Aramaic)",
+      "relation": "possible",
+      "note": "Close in meaning to giving over freely, but it may be the same travelling word as Akkadian magannu “gift”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַגָּן, M00191",
+          "note": "Citing the Targum at Gen 29:15 and Exo 20:7."
         }
       ]
     }
