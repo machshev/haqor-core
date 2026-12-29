@@ -2,9 +2,9 @@
   "id": "k2b",
   "root": "כאב",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "ache, cause pain",
-  "summary": "Flesh aches after injury and the heart aches in sorrow. The verb can also describe what causes that hurt, from a thorn to words that break a person’s spirit.",
+  "updated": "2026-12-29",
+  "gloss": "hurt: ache, be in pain, cause pain; pain, sorrow; (Syriac) illness",
+  "summary": "The root is hurt, felt in the flesh or in the heart by the same word. The men of Shechem hurt from their wounds (Gen 34:25), and a heart may hurt even in laughter (Pro 14:13). In the hiphil something gives the hurt: a thorn (Ezk 28:24), or God, who hurts and then binds up (Job 5:18). Ezekiel sets it beside כאה: Yahweh had not hurt the righteous whose heart the false prophets cowed (Ezk 13:22). The nouns are the pain itself, a wound that will not heal or a grief carried (Jer 15:18; Isa 53:4). Jewish Aramaic and Mandaic have the same two sides, to ache and to give pain.\n\nIn the Peshitta the noun reaches from the pain to the illness that brings it (Mat 4:23), and so Matthew can read Isaiah’s “our pains he carried” of Jesus healing the sick (Mat 8:17).",
   "words": [
     {
       "word_id": 0,
@@ -19,7 +19,7 @@
         {
           "id": "pain",
           "gloss": "pain",
-          "definition": "Pain or sorrow suffered by a person.",
+          "definition": "What hurts a person, in body or in mind: the many pains of the wicked, the pain of those God has struck, and the sorrows the servant of Yahweh carries for others.",
           "evidence": [
             {
               "ref": "Psa.32.10",
@@ -50,7 +50,7 @@
       "word_id": 1,
       "lemma": "כָּאַב",
       "pos": "verb",
-      "gloss": "ache, inflict pain",
+      "gloss": "hurt, ache; give pain",
       "cognate_ids": [
         "arc-pain",
         "mand-kib",
@@ -62,12 +62,12 @@
       "stems": [
         {
           "stem": "qal",
-          "gloss": "ache",
+          "gloss": "hurt, ache",
           "senses": [
             {
               "id": "ache",
               "gloss": "ache",
-              "definition": "The circumcised men suffer bodily pain. The psalmist asks God to deliver him in his pain, and a proverb describes a heart aching even in laughter.",
+              "definition": "To be in pain: from a wound in the flesh, as the men circumcised at Shechem, in affliction, or in the heart, which may hurt while the face laughs.",
               "evidence": [
                 {
                   "ref": "Gen.34.25",
@@ -90,12 +90,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "cause pain or injury",
+          "gloss": "give pain, wound",
           "senses": [
             {
               "id": "cause-pain-or-injury",
               "gloss": "cause pain or injury",
-              "definition": "A thorn hurts whoever brushes against it. Job contrasts the wound God inflicts with his healing.",
+              "definition": "To make someone hurt: as a thorn does, or as God does when he wounds in order to heal.",
               "evidence": [
                 {
                   "ref": "Ezk.28.24",
@@ -128,7 +128,7 @@
         {
           "id": "pain-grief",
           "gloss": "pain, grief",
-          "definition": "Jeremiah compares lasting pain to an unhealed wound. Isaiah speaks of crying out from an aching heart.",
+          "definition": "The hurt itself, whether lasting pain like a wound that will not heal, or the ache of a heart in grief.",
           "evidence": [
             {
               "ref": "Jer.15.18",
@@ -146,7 +146,7 @@
       "word_id": 3,
       "lemma": "כְּאֵב",
       "pos": "verb",
-      "gloss": "suffer",
+      "gloss": "be in pain, suffer",
       "lang": "syc",
       "cognate_ids": [
         "arc-pain",
@@ -157,12 +157,12 @@
       "stems": [
         {
           "stem": "peal",
-          "gloss": "suffer",
+          "gloss": "be in pain",
           "senses": [
             {
               "id": "suffer",
-              "gloss": "suffer",
-              "definition": "When one member suffers, the other members share its suffering.",
+              "gloss": "be in pain, suffer",
+              "definition": "To hurt, of one part of the body; the other parts then suffer with it.",
               "evidence": [
                 {
                   "ref": "1Co.12.26",
@@ -179,6 +179,7 @@
       "lemma": "כֵּאבָא",
       "pos": "noun",
       "gloss": "pain, illness",
+      "summary": "The pain, and also the illness that brings it. Mandaic uses its noun in the same way, of pain and of the sickness or sore.",
       "lang": "syc",
       "cognate_ids": [
         "arc-pain",
@@ -188,7 +189,7 @@
         {
           "id": "pain-illness",
           "gloss": "pain, illness",
-          "definition": "Jesus heals illnesses. In the vision of the new creation pain passes away with death and mourning.",
+          "definition": "Bodily pain, and the illness that brings it: what Jesus healed among the people, and what will be no more when God makes all things new.",
           "evidence": [
             {
               "ref": "Mat.4.23",
@@ -216,7 +217,7 @@
         {
           "id": "painful",
           "gloss": "painful",
-          "definition": "A painful sore afflicts those who bear the mark of the beast.",
+          "definition": "Giving pain: of the sore on those who bear the mark of the beast.",
           "evidence": [
             {
               "ref": "Rev.16.2",
@@ -240,7 +241,7 @@
         {
           "id": "afflicted",
           "gloss": "afflicted",
-          "definition": "The host sends for the afflicted alongside the poor, blind and lame.",
+          "definition": "Having a sickness or hurt: people in pain, called in to the feast with the poor, the lame and the blind.",
           "evidence": [
             {
               "ref": "Luk.14.21",
@@ -252,7 +253,7 @@
     }
   ],
   "doctrine": [],
-  "note": "SEDRA lexemes 1453–1456 distinguish the Syriac verb, noun and two adjectives. Matthew applies the bearing of infirmities in Isaiah to Jesus’ healings. Cognates (2026-12-03): Mandaic KIB “pain, afflict” and kiba “pain, sickness, sore” (Drower–Macuch p. 211) added, on every word.",
+  "note": "SEDRA lexemes 1453–1456 distinguish the Syriac verb, noun and two adjectives. Matthew applies the bearing of infirmities in Isaiah to Jesus’ healings. Cognates (2026-12-03): Mandaic KIB “pain, afflict” and kiba “pain, sickness, sore” (Drower–Macuch p. 211) added, on every word.\n\nRoot idea (2026-12-29): The cognates are Aramaic and Mandaic for both sides; Arabic has only the grief and was not leaned on. No older (Akkadian, Ugaritic) word is recorded in the entry. כאה stands beside it in Ezk 13:22 and may be a sister root; not claimed.",
   "cognates": [
     {
       "id": "arc-pain",

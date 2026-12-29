@@ -3,9 +3,9 @@
   "root": "כהה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "grow dim, faded",
-  "summary": "To lose the ability to see clearly. Isaac’s eyes have grown dim in his old age. The adjective describes a mark on the skin whose color is faint.",
+  "updated": "2026-12-29",
+  "gloss": "grow dim, faint, faded; check, rebuke; a lessening",
+  "summary": "The root is to grow dim, as a light or a colour loses its force. Eyes grow dim with age (Gen 27:1); a mark on the skin that has turned dull is no longer spreading (Lev 13:6); and the wick that burns dim is one step from going out (Isa 42:3). Jewish Aramaic kəhī is likewise to grow dim and to lose one’s sight. A spirit can grow dim too, when hearts melt and hands hang down (Ezk 21:12).\n\nכֵּהָה is the same lessening said of a hurt: for the king of Assyria’s wound there is none (Nam 3:19). The piel, once, is to rebuke or restrain: Eli did not check his sons (1Sa 3:13). It may be to take the force out of what someone is doing. That is an inference; Mandaic too has a verb of these letters meaning “rebuke”.",
   "words": [
     {
       "word_id": 0,
@@ -20,7 +20,7 @@
             {
               "id": "grow-dim",
               "gloss": "grow dim",
-              "definition": "To lose the ability to see clearly. Isaac’s eyes have grown dim in his old age.",
+              "definition": "Of the eyes, to lose their sight: Isaac in his old age could no longer see.",
               "evidence": [
                 {
                   "ref": "Gen.27.1",
@@ -42,7 +42,7 @@
       "word_id": 1,
       "lemma": "כֵּהֶה",
       "pos": "adjective",
-      "gloss": "faint, faded",
+      "gloss": "dim, faint, faded",
       "bdb": [
         "k.aq.ab"
       ],
@@ -50,7 +50,7 @@
         {
           "id": "faint-faded",
           "gloss": "faint, faded",
-          "definition": "Dull in color or diminished in brightness. The priest distinguishes a faded mark on the skin from one that is spreading.",
+          "definition": "Dull, having lost its strength of colour. A mark on the skin that is dull and does not spread is a good sign to the priest.",
           "evidence": [
             {
               "ref": "Lev.13.21",
@@ -80,6 +80,7 @@
       "lemma": "כָּהָה",
       "pos": "verb",
       "gloss": "rebuke, restrain",
+      "summary": "Once, of what Eli failed to do. If it is of this root, it is to make someone’s doings lose their force. Mandaic kha, “rebuke”, has the same letters and sense.",
       "bdb": [
         "k.ar.aa"
       ],
@@ -91,7 +92,7 @@
             {
               "id": "rebuke-restrain",
               "gloss": "rebuke, restrain",
-              "definition": "To check someone’s wrongdoing. Eli knew what his sons were doing and failed to restrain them.",
+              "definition": "To check a person in his wrongdoing. Eli knew what his sons were doing and did not check them.",
               "evidence": [
                 {
                   "ref": "1Sa.3.13",
@@ -114,13 +115,13 @@
       "bdb": [
         "k.aq.ac"
       ],
-      "gloss": "relief, easing",
+      "gloss": "lessening, relief",
       "gender": "f",
       "senses": [
         {
           "id": "relief",
-          "gloss": "relief, easing",
-          "definition": "A lessening of the harm caused by an injury. Nahum says there is no such relief for the king whose wound is grievous.",
+          "gloss": "lessening, relief",
+          "definition": "The dying down of a hurt. Nahum says there is none for the king of Assyria, whose wound is past healing.",
           "evidence": [
             {
               "ref": "Nam.3.19",
@@ -178,5 +179,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Dimness is the physical sense and the only one in the regular Aramaic cognate. For the piel, the entry for Syriac כאא records Jewish Aramaic kəhī in the intensive as “dim, also be angry, rebuke”, which would support one root, though the Targum’s use is of Eli and may follow the Hebrew. Isa 42:3–4 and Ezk 21:12 could be added to the senses. כבה (go out) stands beside it in Isa 42:3."
 }

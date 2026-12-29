@@ -3,16 +3,16 @@
   "root": "כנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "surname, fellow",
-  "summary": "One form indicates that a person has an additional name. Another identifies someone of the same standing, as in “fellow servant.” Their relationship is unclear.",
+  "updated": "2026-12-29",
+  "gloss": "be surnamed; fellow, companion",
+  "summary": "Two words of the Peshitta stand here, each with its own idea, and nothing shows a tie between them. The verb is to call by an added name: Lebbaeus “was surnamed Thaddaeus” (Mat 10:3). Jewish Aramaic and Mandaic have the same verb, and so has Hebrew (כנה, give a title). The noun is a fellow, one of equal standing, as servants of one master are (Mat 18:28); it is the word Ezra uses of the officials’ colleagues. Akkadian kinattu, a fellow of the same household or rank, is close to it, but may be its source rather than its kin.",
   "words": [
     {
       "word_id": 0,
       "lemma": "כנא",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "surnamed",
+      "gloss": "be surnamed",
       "stems": [
         {
           "stem": "ethpaal",
@@ -21,7 +21,7 @@
             {
               "id": "syriac-surnamed",
               "gloss": "surnamed",
-              "definition": "Known by an additional name, as Lebbaeus is called Thaddaeus.",
+              "definition": "To be called by a further name besides one’s own, as Lebbaeus was called Thaddaeus.",
               "evidence": [
                 {
                   "ref": "Mat.10.3",
@@ -44,6 +44,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "fellow, companion",
+      "summary": "One of the same standing. Ezra’s Aramaic has the same noun for fellow officials (Ezr 4:9).",
       "senses": [
         {
           "id": "syriac-fellow-companion",
@@ -139,5 +140,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): No sound shows two older roots; they are kept apart because the meanings do not meet and the Akkadian noun has nothing to do with naming. See knh for the Hebrew verb and knt for Ezra’s noun."
 }

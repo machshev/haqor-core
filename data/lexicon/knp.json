@@ -3,14 +3,14 @@
   "root": "כנפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "animals",
     "clothing",
     "geography"
   ],
-  "gloss": "wing, hem, outer edge",
-  "summary": "A bird spreads its wings to cover its young. This image gives the psalmist language for seeking shelter with Yahweh. The same noun designates the projecting edge of cloth or land.",
+  "gloss": "wing; what spreads at the side: hem of a garment, edge of the land; be hidden",
+  "summary": "The root is the wing, as already in Ugaritic knp and Akkadian kappu, and the other uses follow from what a wing is and does. It stands out at the side, so the word is the loose edge of a garment (Num 15:38; 1Sa 24:12) and the four edges of the land (Isa 11:12; Ezk 7:2). It spreads over the young and covers them, so it is shelter (Psa 17:8; 91:4). Ruth has both: Boaz says she has come for refuge under Yahweh’s wings, and she then asks Boaz to spread his own “wing”, the edge of his cloak, over her (Rut 2:12; 3:9).\n\nThe verb, once, is to be hidden (Isa 30:20), as what is under a wing is covered; that is an inference from the noun. In the Peshitta the word is also the outer height of the temple, the hem of Jesus’ garment, and a bay, a side of the sea (Mat 4:5; 14:36; Act 27:39).",
   "words": [
     {
       "word_id": 0,
@@ -19,12 +19,12 @@
         "k.ce.ab"
       ],
       "pos": "noun",
-      "gloss": "wing, hem, outer edge",
+      "gloss": "wing; hem; edge",
       "senses": [
         {
           "id": "wing",
           "gloss": "wing",
-          "definition": "The eagle spreads its wings over its young. The carved cherubs spread theirs over the cover of the ark.",
+          "definition": "The limb with which a bird flies and covers its young; also the wings of the cherubs, spread over the cover of the ark.",
           "evidence": [
             {
               "ref": "Deu.32.11",
@@ -44,7 +44,7 @@
         {
           "id": "sheltering-wing",
           "gloss": "sheltering wing",
-          "definition": "The speaker asks to be hidden in the shadow of Yahweh’s wings. Boaz uses the same image of refuge when he blesses Ruth.",
+          "definition": "The wing as protection, from the bird that covers its young: people take refuge in the shadow of Yahweh’s wings.",
           "evidence": [
             {
               "ref": "Psa.17.8",
@@ -66,8 +66,8 @@
         },
         {
           "id": "corner-of-a-garment",
-          "gloss": "corner of a garment",
-          "definition": "Israelites attach tassels to the corners of their garments. David shows Saul the piece he cut from the edge of Saul’s robe.",
+          "gloss": "edge, corner of a garment",
+          "definition": "The loose edge of a garment, where the tassels were tied. David cut off Saul’s, and Ruth asks Boaz to spread his over her.",
           "evidence": [
             {
               "ref": "Num.15.38",
@@ -87,8 +87,8 @@
         },
         {
           "id": "extremity-of-the-land",
-          "gloss": "extremity of the land",
-          "definition": "The four extremities mark the whole extent of the land under judgment or the places from which scattered people are gathered.",
+          "gloss": "edge of the land",
+          "definition": "The far edge of the land or the earth. “The four wings” are its edges on every side, the whole of it.",
           "evidence": [
             {
               "ref": "Ezk.7.2",
@@ -119,6 +119,7 @@
       ],
       "pos": "verb",
       "gloss": "be hidden",
+      "summary": "Once. It is taken to come from the noun: to be covered, as by a wing. The verse shows that it is the opposite of being seen.",
       "stems": [
         {
           "stem": "niphal",
@@ -127,7 +128,7 @@
             {
               "id": "be-hidden",
               "gloss": "be hidden",
-              "definition": "Isaiah promises that the teacher will again be visible to the people. The negative clause describes the end of concealment.",
+              "definition": "To be covered from sight. Isaiah promises that the people’s teacher will no longer be hidden, and that their eyes will see him.",
               "evidence": [
                 {
                   "ref": "Isa.30.20",
@@ -151,7 +152,7 @@
         {
           "id": "outer-edge",
           "gloss": "outer edge",
-          "definition": "The adversary sets Jesus on the outer height of the temple.",
+          "definition": "The part that stands out at the edge: the height of the temple where the false accuser sets Jesus.",
           "evidence": [
             {
               "ref": "Mat.4.5",
@@ -171,7 +172,7 @@
         {
           "id": "garment-border",
           "gloss": "garment border",
-          "definition": "Those seeking healing ask to touch the hem of Jesus’ garment.",
+          "definition": "The edge or hem of a garment, which the sick asked to touch in order to be healed.",
           "evidence": [
             {
               "ref": "Mat.14.36",
@@ -193,7 +194,7 @@
         {
           "id": "bay",
           "gloss": "bay",
-          "definition": "As daylight comes the sailors make out a bay with a beach.",
+          "definition": "An arm of the sea at the edge of the land, with a beach, seen by the sailors at daybreak.",
           "evidence": [
             {
               "ref": "Act.27.39",
@@ -360,5 +361,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Isaiah 30:20 provides the only biblical example of the verb. The context supports concealment but leaves the precise image behind it uncertain.\n\nCognates (2026-12-03): Ugaritic knp, Akkadian kappu, Ge'ez kənf (with all four of the Hebrew noun's senses), Arabic kanaf “side, shelter”, Jewish Aramaic kənaf. No cognate yet for the niphal “be hidden” (Isaiah 30:20)."
+  "note": "Isaiah 30:20 provides the only biblical example of the verb. The context supports concealment but leaves the precise image behind it uncertain.\n\nCognates (2026-12-03): Ugaritic knp, Akkadian kappu, Ge'ez kənf (with all four of the Hebrew noun's senses), Arabic kanaf “side, shelter”, Jewish Aramaic kənaf. No cognate yet for the niphal “be hidden” (Isaiah 30:20).\n\nRoot idea (2026-12-29): A named thing is the oldest meaning (Akkadian, Ugaritic); edge and shelter are in Sabaic (border), Ge'ez and Arabic. The Arabic verb “guard, screen” supports the niphal but is not needed for the idea. The Hebrew at Isa 30:20 may be singular or plural of “teacher”."
 }
