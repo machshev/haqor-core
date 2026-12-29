@@ -3,7 +3,7 @@
   "root": "פיס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "persuade",
   "summary": "To induce others by speaking to adopt a course of action.",
   "words": [
@@ -37,7 +37,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-pys"
+        "arc-pys",
+        "sem-piyyes",
+        "mand-piasa"
       ]
     },
     {
@@ -62,6 +64,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-itpis"
       ]
     },
     {
@@ -84,7 +89,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-pys"
+        "arc-pys",
+        "sem-piyyes",
+        "mand-piasa"
       ]
     },
     {
@@ -108,7 +115,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-pys"
+        "arc-pys",
+        "sem-piyyes",
+        "mand-piasa"
       ]
     }
   ],
@@ -125,6 +134,51 @@
         {
           "source": "sokoloff-djpa",
           "locator": "pys V, paʿel 2, Jerusalem Talmud Ḥagigah 76d and Nedarim 42b"
+        }
+      ]
+    },
+    {
+      "id": "sem-piyyes",
+      "lang": "sem",
+      "form": "פִּיֵּיס",
+      "translit": "piyyēs",
+      "gloss": "post-biblical Hebrew: pacify, conciliate, persuade",
+      "relation": "loan",
+      "note": "Used of persuading and soothing with words.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּיס (Q00741), piel, Babylonian Talmud Berakhot 28b"
+        }
+      ]
+    },
+    {
+      "id": "mand-piasa",
+      "lang": "arc",
+      "form": "ࡐࡉࡀࡎࡀ",
+      "translit": "piasa",
+      "gloss": "Mandaic: persuasion, reasoning with, explanation, argument",
+      "relation": "loan",
+      "note": "Borrowed from Greek, as the Syriac noun is.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 369, piasa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-itpis",
+      "lang": "arc",
+      "form": "אִיתְּפִיס",
+      "translit": "ʾittəp̄īs",
+      "gloss": "be appeased; yield",
+      "relation": "loan",
+      "note": "The passive stem of the same verb. To yield is the step from being persuaded to obeying.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פִּיס ² (Q00742), ithpeel, sense 2, Targum to Proverbs 6:35"
         }
       ]
     }

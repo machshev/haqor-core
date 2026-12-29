@@ -3,7 +3,7 @@
   "root": "פרת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "crumb",
   "summary": "A small piece that falls from food on a table.",
   "words": [
@@ -26,6 +26,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-perat"
       ]
     },
     {
@@ -55,7 +58,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-prt"
+        "mand-prt",
+        "arc-perat",
+        "ar-faratha"
       ]
     }
   ],
@@ -71,6 +76,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "PRT, peal, with the parted-lips idiom in Right Ginza 247:12–13"
+        }
+      ]
+    },
+    {
+      "id": "arc-perat",
+      "lang": "arc",
+      "form": "פְּרַת",
+      "translit": "pəraṯ",
+      "gloss": "(pael) divide, dismember; (ithpeel) be broken off, separated",
+      "relation": "cognate",
+      "note": "The Talmud calls an egg a piece of food broken off (from the hen), which is near the Syriac crumb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פְּרַת I (Q02043), Targum to Isaiah 14:29 and Babylonian Talmud Beitzah 2a"
+        }
+      ]
+    },
+    {
+      "id": "ar-faratha",
+      "lang": "ar",
+      "form": "فَرَثَ، اِنْفَرَثَ",
+      "translit": "faraṯa, infaraṯa",
+      "gloss": "rip open and scatter the contents; (seventh form, of the stomach) be ripped and its contents scattered",
+      "relation": "cognate",
+      "note": "Arabic ṯ answers to Aramaic t. The seventh form is close to Acts 1:18, where the man bursts open and his bowels pour out.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2358, root فرث, فَرَثْتُ الكَرِشَ (n33358) and انفرثت كَرِشُهُ (n33360)"
         }
       ]
     }

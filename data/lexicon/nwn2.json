@@ -3,7 +3,7 @@
   "root": "נונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fish",
   "summary": "An animal caught in the water and eaten as food.",
   "words": [
@@ -51,7 +51,10 @@
         }
       ],
       "cognate_ids": [
-        "akk-nunum"
+        "akk-nunum",
+        "arc-nuna",
+        "mand-nuna",
+        "ar-nun"
       ]
     }
   ],
@@ -76,6 +79,53 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܢܘܢܐ, name (nūnē)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nuna",
+      "lang": "arc",
+      "form": "נוּנָא",
+      "translit": "nūnā",
+      "gloss": "fish",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נוּן, נוּנָא (N00379), Targum to Jonah 2:1"
+        }
+      ]
+    },
+    {
+      "id": "mand-nuna",
+      "lang": "arc",
+      "form": "ࡍࡅࡍࡀ",
+      "translit": "nuna",
+      "gloss": "Mandaic: fish; the sign Pisces",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 294, nuna (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-nun",
+      "lang": "ar",
+      "form": "نُونٌ",
+      "translit": "nūn",
+      "gloss": "fish",
+      "relation": "loan",
+      "note": "Dhū l-Nūn, “he of the fish”, is a title of Jonah. The Arabic word is thought to have come from Aramaic.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "s.v. نون: النُّونُ الحُوتُ, with the plurals أَنْوَان and نِينَان (read from the page image)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 294, nuna, on the Arabic word as from Aramaic (read from the page image)"
         }
       ]
     }

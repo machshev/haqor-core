@@ -3,7 +3,7 @@
   "root": "נד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "shake; earthquake",
   "summary": "To move the head back and forth as a gesture of derision. Its noun נַודָּא is the earthquake of Revelation’s judgments (Rev 6:12; 16:18).",
   "words": [
@@ -32,6 +32,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nud",
+        "mand-nud"
       ]
     },
     {
@@ -59,6 +63,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-ndd"
       ]
     },
     {
@@ -102,7 +109,8 @@
             "syriac-shake"
           ],
           "cognate_ids": [
-            "arc-nawda"
+            "arc-nawda",
+            "mand-nauda"
           ]
         }
       ]
@@ -120,6 +128,64 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-450-1 (earthquake)"
+        }
+      ]
+    },
+    {
+      "id": "arc-nud",
+      "lang": "arc",
+      "form": "נוּד",
+      "translit": "nūḏ",
+      "gloss": "move, be unsteady; (aphel) shake, and with “the head”, shake the head or nod",
+      "relation": "cognate",
+      "note": "The causative stem shakes the head in derision, as the Syriac does in Matthew 27:39.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נוּד ² (N00308), aphel, Targum to 2 Kings 19:21 and Babylonian Talmud Sanhedrin 95a"
+        }
+      ]
+    },
+    {
+      "id": "mand-nud",
+      "lang": "arc",
+      "form": "ࡍࡅࡃ",
+      "translit": "nud",
+      "gloss": "Mandaic: shake, quake, tremble",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 293, NUD (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-nauda",
+      "lang": "arc",
+      "form": "ࡍࡀࡅࡃࡀ",
+      "translit": "nauda",
+      "gloss": "Mandaic: unrest, disquiet, turmoil, earthquake",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 282, nauda (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ndd",
+      "lang": "arc",
+      "form": "ࡍࡃࡃ",
+      "translit": "ndd",
+      "gloss": "Mandaic: repulse, be loathsome, abominable; flee away; (aphel) also shake",
+      "relation": "cognate",
+      "note": "Its participle ndid(a) means loathsome, abominable. The aphel also means shake, so the two meanings meet in this verb.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 290, NDD and ndid(a) (read from the page image)"
         }
       ]
     }
