@@ -124,19 +124,20 @@
   ],
   "created": "2026-11-21",
   "doctrine": [],
-  "gloss": "barren, hamstring, uproot, family member",
+  "gloss": "the root or stock; pull up by the root, uproot; hamstring; barren; one of a family’s stock",
   "id": "3qr",
   "root": "עקר",
   "status": "draft",
-  "summary": "The adjective עָקָר describes an inability to have children. Genesis 11:30 uses its feminine form of Sarai and explains that she had no child. The verb describes hamstringing an ox. Its relationship to barrenness is unclear. עֵקֶר names a member of a resident alien's family. Its connection with the other words in this entry is uncertain. In Ecclesiastes, pulling up a plant is the counterpart of planting it.",
+  "summary": "The idea is the root of a plant, the stock it stands on, and pulling it up. Daniel’s Aramaic has both: the stump, עִקַּר, is left in the ground with its roots (Dan 4:12), and three horns are pulled up by the roots (Dan 7:8). In Hebrew the verb is the opposite of planting (Ecc 3:2), and Zephaniah plays with it on the name of a city: Ekron “will be uprooted” (Zep 2:4). The Peshitta uses the same root for the root of a tree and for pulling a plant up.\n\nTo hamstring an ox or a horse is to cut it off at the legs it stands on; Jewish Aramaic uses one verb for uprooting and for hamstringing. עֵקֶר, one of a resident alien’s family (Lev 25:47), is best understood as one of the family’s stock, as we speak of a family’s root.\n\nעָקָר, barren, would then be one with no living root, from whom nothing can grow. That is a reading of the words; no verse says it, though the Mandaic word for barren is also placed under the root “uproot”.",
   "tags": [
     "childbearing"
   ],
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "words": [
     {
       "word_id": 0,
       "gloss": "barren",
+      "summary": "Read from the root’s idea, one who is like a plant pulled up, from which nothing grows. The verses give only the meaning, that she had no child (Gen 11:30).",
       "lemma": "עָקָר",
       "pos": "adjective",
       "senses": [
@@ -164,6 +165,7 @@
       "lemma": "עִקֵּר",
       "pos": "verb",
       "gloss": "hamstring",
+      "summary": "The same act as uprooting, done to an animal: it is cut off at the legs it stands on.",
       "stems": [
         {
           "stem": "piel",
@@ -172,7 +174,7 @@
             {
               "id": "hamstring",
               "gloss": "hamstring",
-              "definition": "To disable an animal by cutting the sinews of its legs. Jacob recalls the ox his sons maimed in their anger.",
+              "definition": "To disable an animal by cutting the sinews of its legs, so that it can no longer stand or run. Jacob recalls the ox his sons maimed in their anger.",
               "evidence": [
                 {
                   "ref": "Gen.49.6",
@@ -195,7 +197,7 @@
       "word_id": 2,
       "lemma": "עֵקֶר",
       "pos": "noun",
-      "gloss": "member of a family",
+      "gloss": "one of a family’s stock",
       "bdb": [
         "p.ez.ab"
       ],
@@ -204,7 +206,7 @@
         {
           "id": "member-of-a-family",
           "gloss": "member of a family",
-          "definition": "One who belongs to a family by descent. An impoverished Israelite may sell himself to a resident alien or to a member of the alien's family.",
+          "definition": "One who comes of a family’s stock, belonging to it by descent. An impoverished Israelite may sell himself to a resident alien or to a member of the alien’s family.",
           "evidence": [
             {
               "ref": "Lev.25.47",
@@ -230,7 +232,7 @@
             {
               "id": "uproot",
               "gloss": "uproot",
-              "definition": "To pull what has been planted out of the ground. Qoheleth pairs the time to plant with the time to uproot.",
+              "definition": "To pull out of the ground, roots and all, what has been planted. Qoheleth pairs the time to plant with the time to uproot.",
               "evidence": [
                 {
                   "ref": "Ecc.3.2",
@@ -252,7 +254,7 @@
             {
               "id": "be-uprooted",
               "gloss": "be uprooted",
-              "definition": "To be removed from one’s place. Ekron is pictured as uprooted alongside other cities emptied of their people.",
+              "definition": "To be torn out of one’s place, as a plant is pulled from the ground. Ekron, whose name sounds like the verb, is to be uprooted, alongside other cities emptied of their people.",
               "evidence": [
                 {
                   "ref": "Zep.2.4",
@@ -453,5 +455,5 @@
       ]
     }
   ],
-  "note": "Root (2026-11-21): Kept under עקר: scripture's verb עָקַר \"uproot, hamstring\" (Gen 49:6; Ecc 3:2) has the same consonants, and Arabic عَاقِرٌ \"barren\" stands under عقر."
+  "note": "Root (2026-11-21): Kept under עקר: scripture's verb עָקַר \"uproot, hamstring\" (Gen 49:6; Ecc 3:2) has the same consonants, and Arabic عَاقِرٌ \"barren\" stands under عقر.\n\nRoot idea (2026-12-29): One idea: root-stock and uprooting. It rests on Dan 4:12 with Dan 7:8, Ecc 3:2 and the Aramaic verb that both uproots and hamstrings. The noun may be the older and the verb formed from it, or the reverse; not decided. “Barren” and “member of a family” are tied by inference, and the summary says so. Lead: Akkadian and Ugaritic words for barren or for offspring from ʿqr, not checked."
 }
