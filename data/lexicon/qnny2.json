@@ -3,7 +3,7 @@
   "root": "קנניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Cananaean",
   "summary": "The epithet used to distinguish Simon in the list of the Twelve.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "cop-c9292"
+        "cop-c9292",
+        "arc-qanan",
+        "phn-qna",
+        "gez-qanea"
       ]
     }
   ],
@@ -45,6 +48,50 @@
           "source": "coptic-lexicon",
           "locator": "C9292, ⲕⲁⲛⲁⲛⲁⲓⲟⲥ, sense CS11634 (DDGLC), from Greek Καναναῖος",
           "url": "https://coptic-dictionary.org/entry.cgi?tla=C9292"
+        }
+      ]
+    },
+    {
+      "id": "arc-qanan",
+      "lang": "arc",
+      "form": "קַנְאָן",
+      "translit": "qanʾān",
+      "gloss": "zealous, jealous",
+      "relation": "cognate",
+      "note": "The Targums use it of God in the commandments. Luke gives Simon’s title in Greek as the Zealot (Luke 6:15).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קַנַּאי ², also קַנְאָן (S01514), Targums to Exodus 20:5 and 34:14"
+        }
+      ]
+    },
+    {
+      "id": "phn-qna",
+      "lang": "phn",
+      "form": "𐤒𐤍𐤀",
+      "translit": "qnʾ",
+      "gloss": "Punic: zealous, pious; as a verb, be zealous",
+      "relation": "cognate",
+      "note": "A title of king Micipsa, the Zealous One.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 428, Q-N-ʾ I and QNʾ II, KAI 161.3 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-qanea",
+      "lang": "gez",
+      "form": "ቀንአ",
+      "translit": "qanʾa",
+      "gloss": "be jealous, envy; be zealous",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቀንአ, zelotypum esse, zelare, Numbers 5:14 and 25:11 (read from the OCR)"
         }
       ]
     }

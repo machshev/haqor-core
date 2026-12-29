@@ -3,7 +3,7 @@
   "root": "קטמא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "ashes",
   "summary": "The residue of burning, used with sackcloth to express repentance.",
   "words": [
@@ -25,7 +25,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-qetma"
+            "arc-qetma",
+            "arc-qitma",
+            "mand-gitma"
           ]
         }
       ]
@@ -43,6 +45,35 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-840-1 (ashes)"
+        }
+      ]
+    },
+    {
+      "id": "arc-qitma",
+      "lang": "arc",
+      "form": "קִטְמָא",
+      "translit": "qiṭmā",
+      "gloss": "ashes, powder",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "קְטַם III, קִטְמָא (S00789), Targums to Genesis 18:27 and Leviticus 1:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-gitma",
+      "lang": "arc",
+      "form": "ࡂࡉࡈࡌࡀ",
+      "translit": "giṭma",
+      "gloss": "Mandaic: ash, ashes",
+      "relation": "cognate",
+      "note": "Mandaic often has g where other Aramaic has q before ṭ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 89, giṭma (read from the page image)"
         }
       ]
     }

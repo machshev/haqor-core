@@ -3,7 +3,7 @@
   "root": "מקדוניא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Macedonian",
   "summary": "Of Macedonia or one of its inhabitants. Gaius and Aristarchus are identified as Macedonian companions of Paul.",
   "words": [
@@ -32,7 +32,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-mwqdwn"
+        "arc-mwqdwn",
+        "arc-muqdonya",
+        "grc-makedon"
       ]
     }
   ],
@@ -49,6 +51,36 @@
         {
           "source": "jastrow-1903",
           "locator": "אֲלֶכְסַנְדְּרוֹס (A01894), Targum to Song of Songs 6:8 and Second Targum to Esther 1:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-muqdonya",
+      "lang": "arc",
+      "form": "מוּקְדּוֹנְיָא",
+      "translit": "muqdōnyā",
+      "gloss": "Macedonia, the Greek empire of Alexander and his successors",
+      "relation": "loan",
+      "note": "The country’s name, borrowed from Greek. It stands for Hebrew Javan in the Targums.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מוּקְדּוֹנְיָא (M00586), Targum Pseudo-Jonathan to Genesis 10:2 and Targum to 1 Chronicles 1:5"
+        }
+      ]
+    },
+    {
+      "id": "grc-makedon",
+      "lang": "grc",
+      "form": "Μακεδών",
+      "translit": "Makedōn",
+      "gloss": "a Macedonian",
+      "relation": "loan",
+      "note": "Syriac took the country’s name, Μακεδονία, and uses it for the people as well.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. Μακεδών, Acts 19:29, 27:2; s.v. Μακεδονία, Acts 16:9"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "נוג",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "shipwreck",
   "summary": "The loss of a ship at sea. Paul counts three shipwrecks among the dangers he survived.",
   "words": [
@@ -28,7 +28,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-33150"
+        "sureth-33150",
+        "grc-nauagos"
       ]
     }
   ],
@@ -45,6 +46,25 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 33150, Eastern Syriac"
+        }
+      ]
+    },
+    {
+      "id": "grc-nauagos",
+      "lang": "grc",
+      "form": "ναυαγός",
+      "translit": "nauagos",
+      "gloss": "shipwrecked",
+      "relation": "loan",
+      "note": "The Greek word that Syriac borrowed. Greek has the verb ναυαγέω, to suffer shipwreck, at 2 Corinthians 11:25.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 330, ܢܘܓ, ναυαγέω, and the following entry, ναυαγός, shipwrecked (read from the page image)"
+        },
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ναυαγέω, 2 Corinthians 11:25"
         }
       ]
     }

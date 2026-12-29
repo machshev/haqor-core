@@ -3,7 +3,7 @@
   "root": "מדרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "soil",
   "summary": "Earth in which a seed can put down roots.",
   "words": [
@@ -25,7 +25,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-medra"
+            "arc-medra",
+            "ar-madar",
+            "gez-medr",
+            "sab-mdr"
           ]
         }
       ]
@@ -43,6 +46,52 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-212-2 (earth=ground, soil)"
+        }
+      ]
+    },
+    {
+      "id": "ar-madar",
+      "lang": "ar",
+      "form": "مَدَرٌ",
+      "translit": "madar",
+      "gloss": "lumps of dry, tough clay; cohesive earth",
+      "relation": "cognate",
+      "note": "The verb مَدَرَ (madara) is to plaster a place or a water trough with clay.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2698, مَدَرٌ (n38342) and مَدَرَهُ (n38339)"
+        }
+      ]
+    },
+    {
+      "id": "gez-medr",
+      "lang": "gez",
+      "form": "ምድር",
+      "translit": "mədr",
+      "gloss": "earth; land, region; field; ground",
+      "relation": "cognate",
+      "note": "The ordinary Ge'ez word for the earth, as in Genesis 1:1, and for a field or a country.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ምድር, terra, Genesis 1:1 and 1:10; ager, Matthew 27:7 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-mdr",
+      "lang": "sem",
+      "form": "𐩣𐩵𐩧",
+      "translit": "mdr",
+      "gloss": "Sabaic: earth, soil; in the plural, country districts",
+      "relation": "cognate",
+      "note": "One inscription speaks of the soil of a tomb.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 267, MDR (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

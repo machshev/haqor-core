@@ -3,7 +3,7 @@
   "root": "קלפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "scale",
   "summary": "A flake or plate. Saul’s recovery of sight is described as something like scales falling from his eyes.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-s01405"
+        "arc-s01405",
+        "akk-quliptu",
+        "mand-qlapta"
       ]
     }
   ],
@@ -43,6 +45,65 @@
         {
           "source": "jastrow-1903",
           "locator": "קַלְפָא (S01405), Palestinian Targum to Leviticus 13:2"
+        }
+      ]
+    },
+    {
+      "id": "akk-quliptu",
+      "lang": "akk",
+      "form": "quliptu",
+      "translit": "quliptu",
+      "gloss": "scale, scaly skin of a snake or fish; husk, rind, bark, peel",
+      "relation": "cognate",
+      "note": "From the verb qalāpu, to peel.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Q p. 296, quliptu (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-qlapta",
+      "lang": "arc",
+      "form": "ࡒࡋࡀࡐࡕࡀ",
+      "translit": "qlapta, qlupta",
+      "gloss": "Mandaic: shell, carapace, hard skin; a fish’s scales",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 413, qlapta and qlupta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-qulfa",
+      "lang": "ar",
+      "form": "قُلْفَةٌ",
+      "translit": "qulfa",
+      "gloss": "foreskin; قَلَّفَ (qallafa), pull out a finger-nail by the root",
+      "relation": "cognate",
+      "note": "The covering skin, but of the body, not a scale. The Arabic is named on no word here.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2992, قُلْفَةٌ (n42803) and اقْتَلَفَ الظُّفْرَ (n42802)"
+        }
+      ]
+    },
+    {
+      "id": "gez-qwalaf",
+      "lang": "gez",
+      "form": "ቈላፍ",
+      "translit": "qʷalāf",
+      "gloss": "uncircumcised",
+      "relation": "cognate",
+      "note": "Related through the covering skin, as in Arabic. It is named on no word here.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ቈለፈ, ቈላፍ, Exodus 12:48 and Jeremiah 9:25 (read from the OCR)"
         }
       ]
     }
