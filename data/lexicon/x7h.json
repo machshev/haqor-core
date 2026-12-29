@@ -3,7 +3,7 @@
   "root": "שחה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "worship",
     "homage",
@@ -618,7 +618,8 @@
           "stem": "qal",
           "gloss": "bow low, lie down",
           "cognate_ids": [
-            "arc-shechi"
+            "arc-shechi",
+            "mand-sha"
           ],
           "senses": [
             {
@@ -639,7 +640,8 @@
           "stem": "hiphil",
           "gloss": "weigh down, bow (the heart)",
           "cognate_ids": [
-            "arc-shechi"
+            "arc-shechi",
+            "mand-sha"
           ],
           "senses": [
             {
@@ -877,6 +879,9 @@
           ],
           "kin": [
             "shechut-pit"
+          ],
+          "cognate_ids": [
+            "akk-shuttatu"
           ]
         }
       ]
@@ -905,6 +910,9 @@
           ],
           "kin": [
             "shechit-pit"
+          ],
+          "cognate_ids": [
+            "akk-shuttatu"
           ]
         }
       ]
@@ -1014,6 +1022,41 @@
           "source": "jastrow-1903",
           "locator": "s.v. שִׁחְיָא (ch.), citing Bets. 24a",
           "note": "“Bending, bowing the head.”"
+        }
+      ]
+    },
+    {
+      "id": "mand-sha",
+      "lang": "arc",
+      "form": "ࡔࡄࡀ",
+      "translit": "šha",
+      "gloss": "Mandaic: bend down (?)",
+      "relation": "possible",
+      "note": "One passage, “thou wert found bending down”, and its meaning is itself in doubt.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 450, ŠHA II (read from the page image)",
+          "note": "“to bend down? … šihkat ušhit … thou wert found bending down (?)”."
+        }
+      ]
+    },
+    {
+      "id": "akk-shuttatu",
+      "lang": "akk",
+      "form": "šuttatu",
+      "translit": "šuttatu",
+      "gloss": "pitfall, grave",
+      "relation": "possible",
+      "note": "The meaning is that of שְׁחִית and שְׁחוּת, a pit to fall into and the grave. Akkadian loses ḥ, so the word could stand for š-ḥ-t, but the dictionary gives no derivation for it.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Š/3 p. 404, šuttatu s. fem. (read from the page image)",
+          "note": "“pitfall, grave”; “let them throw into a pit (the demon) who comes up from a well”."
         }
       ]
     }

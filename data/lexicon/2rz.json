@@ -3,7 +3,7 @@
   "root": "ארז",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms"
   ],
@@ -39,7 +39,9 @@
         "ar-arz",
         "uga-arz",
         "gez-arz",
-        "arc-arza"
+        "arc-arza",
+        "syc-arza",
+        "mand-arza"
       ]
     },
     {
@@ -68,7 +70,9 @@
         "ar-arz",
         "uga-arz",
         "gez-arz",
-        "arc-arza"
+        "arc-arza",
+        "syc-arza",
+        "mand-arza"
       ]
     },
     {
@@ -89,6 +93,9 @@
               "ref": "Ezk.27.24",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-araza"
           ]
         }
       ]
@@ -178,6 +185,60 @@
           "source": "jastrow-1903",
           "locator": "s.v. אַרְזָא, A03049",
           "note": "Targ. Lev. XIV, 4; pl. אַרְזִין, Targ. Num. XXIV, 6."
+        }
+      ]
+    },
+    {
+      "id": "syc-arza",
+      "lang": "syc",
+      "form": "ܐܪܙܐ",
+      "translit": "ʾarzā",
+      "gloss": "cedar or pine",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 28, ܐܪܙܐ (read from the page image)",
+          "note": "“the cedar or pine; as a cedar of Lebanon”."
+        }
+      ]
+    },
+    {
+      "id": "mand-arza",
+      "lang": "arc",
+      "form": "ࡀࡓࡆࡀ",
+      "translit": "arza",
+      "gloss": "Mandaic: cedar",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 37, arza 1 (read from the page image)",
+          "note": "“arza rama … a high cedar; arzia bliban”, cedars in Lebanon."
+        }
+      ]
+    },
+    {
+      "id": "ar-araza",
+      "lang": "ar",
+      "form": "أَرَزَ",
+      "translit": "ʾaraza",
+      "gloss": "draw together, contract into itself (of a snake into its hole)",
+      "relation": "possible",
+      "note": "What is drawn tight is firm, which would suit אָרוּז, said of the cords or chests of Ezekiel 27:24; but the Arabic word is not itself used of firmness here, and the Hebrew word occurs once.",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root أرز, إن الإسلام لَيَأْرِزُ إلى المدينة كما تأرز الحية إلى جحرها أي ينضم ويجتمع بعضه إلى بعض (read from the page image)"
         }
       ]
     }

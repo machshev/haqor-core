@@ -3,7 +3,7 @@
   "root": "נצב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "standing",
     "pillar",
@@ -29,7 +29,8 @@
       "cognate_ids": [
         "ar-nasaba",
         "uga-nsb",
-        "phn-nsb"
+        "phn-nsb",
+        "sab-nsb"
       ],
       "summary": "About seventy-five times, in three stems. The niphal is never plain “stand” (that is עָמַד): it is standing placed, set at a spot for a purpose or set firm, and its participle names men set over others. The hiphil is the causative, to set something up so that it stands. The hithpael “take one's stand” (הִתְיַצֵּב) belongs to the root יצב, a different spelling, and is left to that root.",
       "stems": [
@@ -283,7 +284,8 @@
           "stem": "hiphil",
           "gloss": "set up, erect; make stand, set, place; fix (boundaries); set apart",
           "cognate_ids": [
-            "arc-netsav"
+            "arc-netsav",
+            "mand-nsb"
           ],
           "senses": [
             {
@@ -552,7 +554,8 @@
       ],
       "cognate_ids": [
         "ar-nasaba",
-        "phn-nsb"
+        "phn-nsb",
+        "sab-nsb"
       ],
       "summary": "A stone set up on end, the thing the hiphil sets up (Gen 35:14). The patriarchs set them up to Yahweh, as memorials and as witnesses; the law forbids it and commands Israel to break the pillars of Canaan.",
       "senses": [
@@ -741,7 +744,8 @@
       ],
       "cognate_ids": [
         "ar-nasaba",
-        "phn-nsb"
+        "phn-nsb",
+        "sab-nsb"
       ],
       "summary": "What is set and stands at a place: a body of soldiers posted in a land, or the officer set there; once Lot's wife, a pillar of salt.",
       "senses": [
@@ -951,7 +955,8 @@
       ],
       "cognate_ids": [
         "ar-nasaba",
-        "phn-nsb"
+        "phn-nsb",
+        "sab-nsb"
       ],
       "summary": "The hophal participle used as a noun, “what is set up”. In Gen 28:12 the same spelling is the verb's participle.",
       "senses": [
@@ -1067,7 +1072,8 @@
       "gloss": "plant",
       "cognate_ids": [
         "syc-nsb",
-        "arc-netsav"
+        "arc-netsav",
+        "mand-nsb"
       ],
       "summary": "The Peshitta's verb for planting, φυτεύω in the Greek: setting a tree or vine upright in the ground. The Hebrew never plants with this root (it uses נָטַע), but the Jewish Aramaic verb is both “put up” and “plant”, which ties the planting to the setting up.",
       "stems": [
@@ -1161,7 +1167,8 @@
       "gloss": "plant",
       "cognate_ids": [
         "syc-nsb",
-        "arc-netsav"
+        "arc-netsav",
+        "mand-nsb"
       ],
       "senses": [
         {
@@ -1311,6 +1318,44 @@
           "source": "wiktionary",
           "locator": "Classical Syriac ܢܨܒܬܐ, noun",
           "note": "“plant, shoot, slip, sucker … planting … sown place, plantation”; the etymology compares Arabic naṣba."
+        }
+      ]
+    },
+    {
+      "id": "sab-nsb",
+      "lang": "sem",
+      "form": "𐩬𐩮𐩨",
+      "translit": "nṣb, mnṣbt",
+      "gloss": "Sabaic: erect (a temple); (noun nṣb) funerary stele; (mnṣbt) pillars",
+      "relation": "cognate",
+      "note": "The verb is the Hebrew hiphil and the nouns are its standing stones: a curse is laid on whoever carries off the nṣb of a dead man.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 311, NṢB (read from the OCR)",
+          "note": "“ERECT … the house of (the god) W. which he erected”; “FUNERARY STELA”; “PILLARS”.",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-nsb",
+      "lang": "arc",
+      "form": "ࡍࡑࡁ",
+      "translit": "nṣb",
+      "gloss": "Mandaic: plant, implant, transplant; set up, fix, establish",
+      "relation": "cognate",
+      "note": "Used of planting and, in a figure, of taking a wife and of creating.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 305, NṢB (read from the page image)"
         }
       ]
     }

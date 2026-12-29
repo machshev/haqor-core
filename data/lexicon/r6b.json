@@ -3,7 +3,7 @@
   "root": "רטב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "moist, be drenched",
   "summary": "The adjective describes a thriving plant full of moisture. The verb describes people drenched by rain in the mountains.",
   "words": [
@@ -30,7 +30,9 @@
             "akk-ratbu",
             "ar-n15788",
             "ar-n15791",
-            "gez-rateba"
+            "gez-rateba",
+            "arc-retav",
+            "mand-rtb"
           ]
         }
       ]
@@ -57,6 +59,15 @@
                   "ref": "Job.24.8",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-ruttubu",
+                "akk-ratbu",
+                "ar-n15788",
+                "ar-n15791",
+                "gez-rateba",
+                "arc-retav",
+                "mand-rtb"
               ]
             }
           ]
@@ -83,6 +94,13 @@
                   "ref": "Luk.16.24",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-ruttubu",
+                "ar-n15788",
+                "gez-rateba",
+                "arc-retav",
+                "mand-rtb"
               ]
             }
           ]
@@ -110,7 +128,9 @@
             "akk-ratbu",
             "ar-n15788",
             "ar-n15791",
-            "gez-rateba"
+            "gez-rateba",
+            "arc-retav",
+            "mand-rtb"
           ]
         }
       ]
@@ -172,6 +192,55 @@
           "source": "dillmann-1865",
           "locator": "s.v. ረጥበ (TraCES Lf91c39a90fd94d0085a5443d413f3018)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lf91c39a90fd94d0085a5443d413f3018"
+        }
+      ]
+    },
+    {
+      "id": "arc-retav",
+      "lang": "arc",
+      "form": "רְטַב; רַטִּיב",
+      "translit": "rəṭaḇ; raṭṭīḇ",
+      "gloss": "be green, moist; moisten; (adjective) moist, succulent, fresh, green",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum of Job 8:16 has the adjective for רָטֹב.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְטַב I (T00550); רַטִּיב (T00561), Targum Job 8:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-rtb",
+      "lang": "arc",
+      "form": "ࡓࡈࡁ",
+      "translit": "rṭb",
+      "gloss": "Mandaic: be moist, wet, sappy, juicy, soft",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 432, RṬB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ruttubu",
+      "lang": "akk",
+      "form": "ruṭṭubu",
+      "translit": "ruṭṭubu, raṭābu",
+      "gloss": "soak, drench",
+      "relation": "cognate",
+      "note": "The verb of raṭbu. A field is drenched with water, as men are drenched with the mountain rain in Job 24:8.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "R p. 438, ruṭṭubu v. (read from the page image)",
+          "note": "“1. to soak: … I drenched the field”."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000032460, raṭābu [be damp] V"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "נחשא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "copper money",
   "summary": "Base-metal money mentioned alongside gold and silver in the instructions to the Twelve.",
   "words": [
@@ -27,7 +27,10 @@
           "cognate_ids": [
             "arc-nhasa",
             "ar-nuhas",
-            "phn-nhst"
+            "phn-nhst",
+            "arc-nehash",
+            "mand-nhasha",
+            "gez-nahs"
           ]
         }
       ]
@@ -73,6 +76,61 @@
         {
           "source": "krahmalkov-2000",
           "locator": "pp. 326–327, NḤŠT n.m. BRONZE; KAI 10.3/4, 31.1, 43.12/13, 66.1; EA 69.28"
+        }
+      ]
+    },
+    {
+      "id": "arc-nehash",
+      "lang": "arc",
+      "form": "נְחָשׁ",
+      "translit": "nəḥāš",
+      "gloss": "copper",
+      "relation": "cognate",
+      "note": "Jewish Aramaic of the Targums and Talmud, which speaks of copper rising and falling in price against silver.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְחָשׁ (N00524), Targum Jeremiah 15:20; Targum Numbers 21:9; Yerushalmi Kiddushin I, 58d"
+        }
+      ]
+    },
+    {
+      "id": "mand-nhasha",
+      "lang": "arc",
+      "form": "ࡍࡄࡀࡔࡀ",
+      "translit": "nhaša",
+      "gloss": "Mandaic: copper",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 290, nhaša 1 (read from the page image)",
+          "note": "“mania d-nhaša … copper vessels”."
+        }
+      ]
+    },
+    {
+      "id": "gez-nahs",
+      "lang": "gez",
+      "form": "ናሕስ",
+      "translit": "nāḥs",
+      "gloss": "copper, bronze",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ናሕስ I (TraCES L56ecc117aa0d4d3cbcbe28183216d2c2)",
+          "note": "“aes, cuprum”.",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L56ecc117aa0d4d3cbcbe28183216d2c2"
         }
       ]
     }

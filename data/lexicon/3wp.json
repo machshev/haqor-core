@@ -3,7 +3,7 @@
   "root": "עופ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "birds",
@@ -86,7 +86,10 @@
       "cognate_ids": [
         "phn-bird",
         "uga-fly",
-        "ar-afat-tayr"
+        "ar-afat-tayr",
+        "arc-opha",
+        "syc-awpa",
+        "gez-of"
       ]
     },
     {
@@ -129,7 +132,10 @@
       "gender": "m",
       "cognate_ids": [
         "phn-bird",
-        "uga-fly"
+        "uga-fly",
+        "arc-opha",
+        "syc-awpa",
+        "gez-of"
       ]
     },
     {
@@ -160,7 +166,10 @@
       "lang": "arc",
       "cognate_ids": [
         "phn-bird",
-        "uga-fly"
+        "uga-fly",
+        "arc-opha",
+        "syc-awpa",
+        "gez-of"
       ]
     },
     {
@@ -234,6 +243,9 @@
               "ref": "Job.10.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-upu"
           ]
         }
       ]
@@ -256,6 +268,9 @@
               "ref": "Job.11.17",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-upu"
           ]
         }
       ]
@@ -279,6 +294,9 @@
               "ref": "Isa.8.22",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-upu"
           ]
         }
       ]
@@ -302,6 +320,9 @@
               "ref": "Isa.8.23",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-upu"
           ]
         }
       ]
@@ -380,6 +401,67 @@
           "source": "lane",
           "locator": "p. 2198, root عوف, عَافَتِ الطَّيْرُ (n31031)",
           "note": "“The birds circled over a thing, or over the water, or over carcasses or corpses: or circled over a thing, going to and fro and not going away, desiring to alight”."
+        }
+      ]
+    },
+    {
+      "id": "arc-opha",
+      "lang": "arc",
+      "form": "עוֹף",
+      "translit": "ʿōp̄",
+      "gloss": "bird, fowl; birds",
+      "relation": "cognate",
+      "note": "Jewish Aramaic of the Targums, the noun that renders עוֹף itself.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עוֹף ² (P00316), Targum Genesis 1:20; plural עוֹפִין, עוֹפַיָּא"
+        }
+      ]
+    },
+    {
+      "id": "syc-awpa",
+      "lang": "syc",
+      "form": "ܥܘܦܐ",
+      "translit": "ʿawpā",
+      "gloss": "fowl, winged creatures, especially birds of prey; (plural) high branches, tree tops",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 406, ܥܘܦܐ (read from the page image)",
+          "note": "“fowl, winged creatures, esp. birds of prey … wild fowl … domestic fowls”."
+        }
+      ]
+    },
+    {
+      "id": "gez-of",
+      "lang": "gez",
+      "form": "ዖፍ",
+      "translit": "ʿof",
+      "gloss": "bird, birds, any winged creature; flight",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዖፍ (TraCES Lb0bc4296651d474f89b7a45f3d19c7e7)",
+          "note": "“volatus … alites, animalia volucria cujusvis generis, in specie aves”.",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb0bc4296651d474f89b7a45f3d19c7e7"
+        }
+      ]
+    },
+    {
+      "id": "akk-upu",
+      "lang": "akk",
+      "form": "upû",
+      "translit": "upû",
+      "gloss": "cloud",
+      "relation": "possible",
+      "note": "Its meaning is near the gloom words, for cloud darkens the sky, but Akkadian has lost the first consonant and the word could belong to another root.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000119670, upû [cloud] N"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "מצא",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "finding",
     "seeking",
@@ -27,7 +27,12 @@
         "akk-masu",
         "uga-mza",
         "arc-meta",
-        "arc-mesa"
+        "arc-mesa",
+        "sab-mz",
+        "gez-masa",
+        "mand-mta",
+        "mand-msa",
+        "phn-ms"
       ],
       "summary": "About 455 uses: some 307 in the qal, 140 in the niphal and 8 in the hiphil. Its core is coming upon something or someone, whether sought or not; the context shows whether the finding is the end of a search, a chance meeting, a discovery of guilt, or reaching enough of something. The cognates (Akkadian maṣû “reach, suffice, be able”, Ugaritic mẓʾ “reach”, Aramaic מְטָא “reach, arrive”) show the older sense “reach, come to”.",
       "stems": [
@@ -1012,7 +1017,11 @@
         "akk-masu",
         "arc-meta",
         "uga-mgy",
-        "uga-mza"
+        "uga-mza",
+        "sab-mz",
+        "gez-masa",
+        "mand-mta",
+        "phn-ms"
       ],
       "summary": "The Aramaic of Daniel, eight times. It answers to Hebrew מָצָא as Aramaic ṭ answers to Hebrew צ where the older sound was ṯ̣ (Ugaritic mẓʾ, with ẓ, keeps it apart). It keeps the older sense “reach, come to” where the Hebrew has mostly moved to “find”. The Peshitta's ܡܛܐ (mṭā), 66 times in the New Testament: the same verb as the Aramaic of Daniel. It is used of travellers arriving, of a time or an hour that has come, and of attaining a goal. The Peshitta's word for “find” is another verb, ܫܟܚ.",
       "stems": [
@@ -1182,7 +1191,8 @@
       "gloss": "be able; (ethpeel) be able, prevail",
       "cognate_ids": [
         "akk-masu",
-        "arc-mesa"
+        "arc-mesa",
+        "mand-msa"
       ],
       "summary": "The Peshitta's ܡܨܐ (mṣā), 14 times in the New Testament, mostly in Revelation: the same spelling as Hebrew מָצָא, meaning “be able”. It answers to the Hebrew “the hand finds”, to have the means or the power, and to Akkadian maṣû “suffice, be able”. Its ṣ, where Daniel's מְטָא has ṭ, leaves open whether it is the same older word or was taken from a neighbouring language.",
       "stems": [
@@ -1356,6 +1366,91 @@
           "source": "jastrow-1903",
           "locator": "s.v. מְצִי I, מְצָא (M02307)",
           "note": "“to reach, be able; to master. B. Mets. 114ᵇ בארבעה לא מָצִינָא I could not master four orders of the Talmud, how could I master six?”"
+        }
+      ]
+    },
+    {
+      "id": "sab-mz",
+      "lang": "sem",
+      "form": "𐩣𐩼𐩱",
+      "translit": "mẓʾ",
+      "gloss": "Sabaic: reach, arrive, come to; (causative) cause to arrive, deliver, make an offering, cede property",
+      "relation": "cognate",
+      "note": "Used of men, of floodwaters and of an order that reaches its hearers. Its causative “deliver, hand over” stands beside the Hebrew hiphil. Sabaic writes ẓ here, as Ugaritic does, and so shows the older sound behind צ.",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 273, MẒʾ (read from the OCR)",
+          "note": "“REACH, ARRIVE, COME TO … he defeated him until he reached the sea … hmẓʾ CAUSE TO ARRIVE, DELIVER”. The OCR drops the dot of ẓ.",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "gez-masa",
+      "lang": "gez",
+      "form": "መጽአ",
+      "translit": "maṣʾa",
+      "gloss": "come, arrive; come upon, befall",
+      "relation": "cognate",
+      "note": "The common Ge'ez verb for coming; with a person as its object it is “come upon”, as trouble comes upon Job (Job 3:5), the Hebrew “befall”.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መጽአ (TraCES Lf2a4e68eb1f9494d8c4beae1396707d5)",
+          "note": "“venire … supervenire alicui, invadere aliquem”.",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lf2a4e68eb1f9494d8c4beae1396707d5"
+        }
+      ]
+    },
+    {
+      "id": "mand-mta",
+      "lang": "arc",
+      "form": "ࡌࡈࡀ",
+      "translit": "mṭa",
+      "gloss": "Mandaic: come, arrive, reach, happen to, overtake, attain to",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 264, MṬA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-msa",
+      "lang": "arc",
+      "form": "ࡌࡑࡀ",
+      "translit": "mṣa",
+      "gloss": "Mandaic: be a match for, be able; attain to, reach, achieve",
+      "relation": "cognate",
+      "note": "It has ṣ where mṭa has ṭ, like Syriac and Jewish Aramaic “be able”, so the same doubt hangs over it: an old word in another form, or one borrowed.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 276, MṢA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-ms",
+      "lang": "phn",
+      "form": "𐤌𐤑𐤀",
+      "translit": "mṣʾ",
+      "gloss": "come, arrive; acquire",
+      "relation": "cognate",
+      "note": "Phoenician and Punic. In one Neo-Punic text a man “acquires” high regard, as the Hebrew finds favour.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 303, M-Ṣ-ʾ I and M-Ṣ-ʾ II (from text extraction)",
+          "note": "“v. piʿel COME, ARRIVE”; “v. qal ACQUIRE” (KAI 165.4)."
         }
       ]
     }

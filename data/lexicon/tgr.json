@@ -3,7 +3,7 @@
   "root": "תגר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "trade",
   "summary": "A merchant seeks goods of value. A person can conduct trade and gain more than the sum originally entrusted to them.",
   "words": [
@@ -26,7 +26,8 @@
           ],
           "cognate_ids": [
             "arc-v00088",
-            "arc-v00096"
+            "arc-v00096",
+            "mand-tangaruta"
           ]
         }
       ]
@@ -67,7 +68,8 @@
               "cognate_ids": [
                 "arc-v00088",
                 "arc-v00096",
-                "ar-n3777"
+                "ar-n3777",
+                "mand-tangaruta"
               ]
             }
           ]
@@ -93,7 +95,9 @@
           ],
           "cognate_ids": [
             "arc-v00090",
-            "ar-n3783"
+            "ar-n3783",
+            "akk-tamkaru",
+            "mand-tangara"
           ]
         }
       ]
@@ -167,6 +171,56 @@
         {
           "source": "lane",
           "locator": "Book I, p. 297, تَاجِرٌ under تجر (n3783)"
+        }
+      ]
+    },
+    {
+      "id": "akk-tamkaru",
+      "lang": "akk",
+      "form": "tamkāru",
+      "translit": "tamkāru, tankāru",
+      "gloss": "merchant, trader, moneylender",
+      "relation": "loan",
+      "note": "The source of the Aramaic noun: Akkadian also writes it tankāru, Mandaic keeps the n in tangara, and in Syriac the n is no longer written. The verb “trade” was made from the noun.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000001730, tamkāru [merchant] N",
+          "note": "Written forms include tamkāru and tankāru."
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 479, tangara 1 (read from the page image)",
+          "note": "Derives the Aramaic, Syriac and Mandaic word from Akkadian tamgāru, tamkāru."
+        }
+      ]
+    },
+    {
+      "id": "mand-tangara",
+      "lang": "arc",
+      "form": "ࡕࡀࡍࡂࡀࡓࡀ",
+      "translit": "tangara",
+      "gloss": "Mandaic: dealer, trader, merchant",
+      "relation": "cognate",
+      "note": "It still has the n of the older form.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 479, tangara 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-tangaruta",
+      "lang": "arc",
+      "form": "ࡕࡀࡍࡂࡀࡓࡅࡕࡀ",
+      "translit": "tangaruta",
+      "gloss": "Mandaic: trade, commerce, wares",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 479, tangaruta (read from the page image)"
         }
       ]
     }

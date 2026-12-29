@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "אזוב",
   "status": "draft",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "hyssop",
   "summary": "Hyssop grows from walls and can be gathered in a bunch. Israel uses it to apply the Passover blood and in rites of cleansing. The psalmist draws on that practice in asking to be made clean.",
@@ -77,7 +77,8 @@
           "cognate_ids": [
             "uga-herb",
             "arc-herb",
-            "gez-herb"
+            "gez-herb",
+            "akk-zupu"
           ],
           "kin": [
             "syc-herb"
@@ -134,6 +135,9 @@
           ],
           "kin": [
             "herb"
+          ],
+          "cognate_ids": [
+            "akk-zupu"
           ]
         }
       ]
@@ -190,6 +194,22 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "akk-zupu",
+      "lang": "akk",
+      "form": "zūpu",
+      "translit": "zūpu",
+      "gloss": "origanum, a garden herb",
+      "relation": "possible",
+      "note": "Known from a Neo-Babylonian list of plants in a royal garden. It goes with Aramaic zūpā, the hyssop, and may be borrowed from it; its p against the b of אֵזוֹב and the missing first syllable leave the tie to the Hebrew name uncertain.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Z p. 163, zūpu s. (read from the page image)",
+          "note": "“origanum; NB … Connect with Aram. zūpā, zōpā”."
+        }
+      ]
     }
   ],
   "note": "The passages describe the plant’s growth and use but leave its botanical species uncertain. The Aramaic and Geʿez forms occur in biblical traditions, where a plant name could have passed between languages. The Syriac noun is SEDRA lexeme 870."

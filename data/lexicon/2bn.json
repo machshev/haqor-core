@@ -3,7 +3,7 @@
   "root": "אבנ",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "stone",
     "building",
@@ -32,7 +32,9 @@
         "phn-abn",
         "arc-abna",
         "syc-abna",
-        "gez-ebn"
+        "gez-ebn",
+        "sab-bn",
+        "mand-abna"
       ],
       "summary": "About 270 times. Feminine (Gen 28:22 “this (הַזֹּאת) stone”; 1Sa 17:49 “the stone sank (וַתִּטְבַּע)”). The word for any stone, from a pebble in a sling to a great block of the temple; its uses spread out from the stone itself to what is made of it, what is measured by it, and what is like it.",
       "senses": [
@@ -927,7 +929,9 @@
         "phn-abn",
         "arc-abna",
         "syc-abna",
-        "gez-ebn"
+        "gez-ebn",
+        "sab-bn",
+        "mand-abna"
       ],
       "summary": "The Aramaic of Daniel and Ezra, eight times, emphatic אַבְנָא: the stone of Nebuchadnezzar's dream, the stone on the mouth of the lions' den, the stone of idols, and the great stones of the rebuilt house of God.",
       "senses": [
@@ -1181,6 +1185,38 @@
         {
           "source": "anderson-moser-2024",
           "locator": "SEM000002 abn [stone], GEZ000047 ʾEbn [stone]"
+        }
+      ]
+    },
+    {
+      "id": "sab-bn",
+      "lang": "sem",
+      "form": "𐩱𐩨𐩬",
+      "translit": "ʾbn",
+      "gloss": "Sabaic: stone",
+      "relation": "cognate",
+      "note": "Used of building stone, with lime, and for facing a dam.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 2, ʾBN (read from the OCR)",
+          "note": "“STONE … ʾbnm wgyrm ‘stone and lime’ … facing with stones”.",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "mand-abna",
+      "lang": "arc",
+      "form": "ࡀࡁࡍࡀ",
+      "translit": "abna",
+      "gloss": "Mandaic: stone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 4, abna (read from the page image)",
+          "note": "“they stoned me with stones”."
         }
       ]
     }

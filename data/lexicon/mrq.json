@@ -3,7 +3,7 @@
   "root": "מרק",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "be scoured, broth, cosmetics, beauty treatment, cleansing",
   "summary": "A bronze vessel is scoured and rinsed after meat has been boiled in it. In Esther, תַּמְרוּק denotes the cosmetics supplied to the women and מָרוּק their course of treatment. Another noun of this spelling, מָרָק, denotes the broth that Gideon brings with the meat. Proverbs applies the language of cleansing to correction.",
   "words": [
@@ -29,6 +29,14 @@
                   "ref": "Lev.6.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "mand-marqa",
+                "mand-murqa",
+                "arc-meraq",
+                "syc-mraq",
+                "mand-mrq",
+                "akk-maraqu"
               ]
             }
           ]
@@ -92,6 +100,10 @@
               "ref": "Est.2.12",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-tamruqa",
+            "arc-meraq"
           ]
         },
         {
@@ -106,7 +118,11 @@
           ],
           "cognate_ids": [
             "mand-marqa",
-            "mand-murqa"
+            "mand-murqa",
+            "arc-meraq",
+            "syc-mraq",
+            "mand-mrq",
+            "akk-maraqu"
           ]
         }
       ],
@@ -130,6 +146,10 @@
               "ref": "Est.2.12",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-tamruqa",
+            "arc-meraq"
           ]
         }
       ],
@@ -193,6 +213,88 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. murqa"
+        }
+      ]
+    },
+    {
+      "id": "arc-meraq",
+      "lang": "arc",
+      "form": "מְרַק",
+      "translit": "məraq",
+      "gloss": "polish, cleanse; clear (a property of claims); (passive) be scoured; be used for toilet, be perfumed",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum of Leviticus 6:21 has it in the very verse where the Hebrew pot is scoured.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְרַק (M02761), Targum Onkelos Leviticus 6:21; Targum Isaiah 21:5; Targum Yerushalmi Exodus 30:32"
+        }
+      ]
+    },
+    {
+      "id": "arc-tamruqa",
+      "lang": "arc",
+      "form": "תַּמְרוּקָא",
+      "translit": "tamrūqā",
+      "gloss": "anointing",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, the same noun as תַּמְרוּק, in the Targum of the day when Israel is to afflict its soul.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּמְרוּקָא (V00709), Targum Yerushalmi Leviticus 16:29; Numbers 29:7"
+        }
+      ]
+    },
+    {
+      "id": "syc-mraq",
+      "lang": "syc",
+      "form": "ܡܪܩ",
+      "translit": "mraq",
+      "gloss": "rub off rust, scour, polish, cleanse; purify",
+      "relation": "cognate",
+      "note": "Used of armour, of the teeth and of the soul.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 303, ܡܪܩ (read from the page image)",
+          "note": "“to rub off rust, scour, polish, cleanse his armour; the teeth; metaph. to cleanse, purify, purge away”."
+        }
+      ]
+    },
+    {
+      "id": "mand-mrq",
+      "lang": "arc",
+      "form": "ࡌࡓࡒ",
+      "translit": "mrq",
+      "gloss": "Mandaic: cleanse, wash off",
+      "relation": "cognate",
+      "note": "The verb of the nouns marqa and murqa.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 279, MRQ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-maraqu",
+      "lang": "akk",
+      "form": "marāqu",
+      "translit": "marāqu",
+      "gloss": "crush fine, grind (the teeth); rub smooth, cleanse",
+      "relation": "cognate",
+      "note": "Its commonest use is crushing fine; the Neo-Assyrian sense “rub smooth, cleanse” is the one shared with the Hebrew scouring.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "M/1 p. 266, marāqu v. (read from the page image)",
+          "note": "“1. to crush fine, to crush with the teeth, to grind the teeth, 2. to break”; of ingredients for making perfume among others."
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000041770, marāqu [rub something smooth] V",
+          "note": "Meanings: be(come) squashed, cleanse, crush."
         }
       ]
     }

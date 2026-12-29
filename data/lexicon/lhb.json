@@ -3,7 +3,7 @@
   "root": "להב",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms"
   ],
@@ -34,7 +34,10 @@
             "arc-salhebita",
             "ar-n38022",
             "gez-lahaba",
-            "gez-liheb"
+            "gez-liheb",
+            "arc-lahava",
+            "arc-shalhev",
+            "phn-lhbt"
           ]
         }
       ]
@@ -64,7 +67,9 @@
           "cognate_ids": [
             "arc-lahba",
             "arc-salhebita",
-            "ar-n38022"
+            "ar-n38022",
+            "arc-lahava",
+            "phn-lhbt"
           ]
         }
       ]
@@ -93,7 +98,10 @@
             "arc-salhebita",
             "ar-n38022",
             "gez-lahaba",
-            "gez-liheb"
+            "gez-liheb",
+            "arc-lahava",
+            "arc-shalhev",
+            "phn-lhbt"
           ]
         }
       ]
@@ -122,7 +130,10 @@
             "arc-salhebita",
             "ar-n38022",
             "gez-lahaba",
-            "gez-liheb"
+            "gez-liheb",
+            "arc-lahava",
+            "arc-shalhev",
+            "phn-lhbt"
           ]
         }
       ]
@@ -149,7 +160,10 @@
             "arc-salhebita",
             "ar-n38022",
             "gez-lahaba",
-            "gez-liheb"
+            "gez-liheb",
+            "arc-lahava",
+            "arc-shalhev",
+            "phn-lhbt"
           ]
         }
       ]
@@ -225,6 +239,51 @@
           "source": "dillmann-1865",
           "locator": "s.v. ላህብ (TraCES La14d01184b254c609a695b1a0a011a74)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/La14d01184b254c609a695b1a0a011a74"
+        }
+      ]
+    },
+    {
+      "id": "arc-lahava",
+      "lang": "arc",
+      "form": "לַהֲבָא",
+      "translit": "lahăḇā",
+      "gloss": "flame",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum of the burning bush (Exodus 3:2).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "לַהֲבָא (L00154), Targum Yerushalmi Exodus 3:2; Deuteronomy 33:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-shalhev",
+      "lang": "arc",
+      "form": "שַׁלְהֵב",
+      "translit": "šalhēḇ",
+      "gloss": "burn, set aflame; (passive) flame",
+      "relation": "cognate",
+      "note": "Jewish Aramaic: the verb of שַׁלְהֶבֶת, in the Targum of Psalm 106:18.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שַׁלְהֵב (U01217), Targum Psalms 106:18; Targum Onkelos Exodus 9:24"
+        }
+      ]
+    },
+    {
+      "id": "phn-lhbt",
+      "lang": "phn",
+      "form": "λαβοθ",
+      "translit": "laboth",
+      "gloss": "Punic: flame (?), in the name of a herb",
+      "relation": "possible",
+      "note": "Known only in Greek letters from an ancient list of plant names, where both the reading and the translation “white flame” are in doubt.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 254, LHBT (problematic) (read from the page image)"
         }
       ]
     }

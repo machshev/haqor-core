@@ -3,7 +3,7 @@
   "root": "מלל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "speech"
   ],
@@ -41,7 +41,9 @@
       "cognate_ids": [
         "arc-comparison",
         "arc-malel",
-        "akk-millu"
+        "akk-millu",
+        "mand-mll",
+        "mand-minilta"
       ]
     },
     {
@@ -75,7 +77,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-malel"
+        "arc-malel",
+        "mand-mll",
+        "ar-amalla"
       ]
     },
     {
@@ -110,7 +114,9 @@
       ],
       "lang": "arc",
       "cognate_ids": [
-        "arc-malel"
+        "arc-malel",
+        "mand-mll",
+        "ar-amalla"
       ]
     },
     {
@@ -142,7 +148,9 @@
       "cognate_ids": [
         "arc-malel",
         "akk-millu",
-        "arc-comparison"
+        "arc-comparison",
+        "mand-mll",
+        "mand-minilta"
       ]
     },
     {
@@ -361,7 +369,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-malel"
+        "arc-malel",
+        "mand-mll",
+        "ar-amalla"
       ]
     },
     {
@@ -496,7 +506,9 @@
           ],
           "cognate_ids": [
             "arc-malel",
-            "arc-comparison"
+            "arc-comparison",
+            "mand-mll",
+            "mand-minilta"
           ]
         },
         {
@@ -600,6 +612,50 @@
           "source": "oracc",
           "locator": "armep x000062140, millû [word] N",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000062140.html"
+        }
+      ]
+    },
+    {
+      "id": "mand-mll",
+      "lang": "arc",
+      "form": "ࡌࡋࡋ",
+      "translit": "mll",
+      "gloss": "Mandaic: speak, talk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 273, MLL I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-minilta",
+      "lang": "arc",
+      "form": "ࡌࡉࡍࡉࡋࡕࡀ",
+      "translit": "minilta, milta",
+      "gloss": "Mandaic: word, talk, speech",
+      "relation": "cognate",
+      "note": "The n is a later splitting of the doubled l; the older milta is also found.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 268, minilta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-amalla",
+      "lang": "ar",
+      "form": "أَمَلَّ",
+      "translit": "ʾamalla",
+      "gloss": "dictate (a writing) to someone",
+      "relation": "possible",
+      "note": "Dictating is speaking aloud for another to write. The same sense belongs to أَمْلَى from another root, so the doubled l may not be original, and the rest of the Arabic root (be weary, bake in hot ashes) has nothing of speech.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root ملل, أَمَلَّ عليه بمعنى أَمْلَى يقال أَمْلَلْتُ عليه الكتاب (read from the page image)"
         }
       ]
     }
