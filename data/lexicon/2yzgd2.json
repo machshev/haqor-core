@@ -3,7 +3,7 @@
   "root": "איזגדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "envoy",
   "summary": "A representative sent to speak on behalf of others. A king sends envoys to seek peace, and citizens send a delegation to oppose a ruler.",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-a01190"
+        "arc-a01190",
+        "mand-ashganda",
+        "akk-ashgandu"
       ]
     }
   ],
@@ -47,6 +49,37 @@
         {
           "source": "jastrow-1903",
           "locator": "אִיזְגַּד (A01190), Targum to Isaiah 18:2 and Palestinian Targum to Genesis 49:21"
+        }
+      ]
+    },
+    {
+      "id": "mand-ashganda",
+      "lang": "arc",
+      "form": "ࡀࡔࡂࡀࡍࡃࡀ",
+      "translit": "ašganda",
+      "gloss": "Mandaic: helper, assistant, servant; messenger",
+      "relation": "possible",
+      "note": "Thought to be borrowed from Iranian. If the Syriac word is the same loan, the sound š beside z and the added n still need explaining.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 40, ašganda (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-ashgandu",
+      "lang": "akk",
+      "form": "ašgandu",
+      "translit": "ašgandu",
+      "gloss": "messenger; found chiefly as a Neo-Babylonian family name",
+      "relation": "possible",
+      "note": "A borrowing from Iranian. The meaning rests on the Mandaic word, since the Akkadian is mostly a name.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "ašgandu I",
+          "url": "https://www.ebl.lmu.de/api/words/a%C5%A1gandu%20I"
         }
       ]
     }

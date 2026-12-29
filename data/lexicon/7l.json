@@ -3,7 +3,7 @@
   "root": "חל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "vinegar, dust",
   "summary": "One noun names the sour drink offered at his death on the stake. The other denotes the dust the disciples are to shake off their feet. Their relationship is unclear.",
   "words": [
@@ -30,7 +30,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-h00962"
+            "arc-h00962",
+            "ar-khall",
+            "mand-hala-vinegar"
           ]
         }
       ]
@@ -52,6 +54,10 @@
               "ref": "Mat.10.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "mand-hala-dust",
+            "ar-hal"
           ]
         }
       ]
@@ -73,6 +79,9 @@
               "ref": "Jhn.18.11",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "ar-khilla"
           ]
         }
       ]
@@ -90,6 +99,102 @@
         {
           "source": "jastrow-1903",
           "locator": "חָלָא III (H00962), Onkelos Numbers 6:3"
+        }
+      ]
+    },
+    {
+      "id": "ar-khall",
+      "lang": "ar",
+      "form": "خَلٌّ",
+      "translit": "ḫall",
+      "gloss": "vinegar",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 779, root خل, خَلٌّ (n11166)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hala-vinegar",
+      "lang": "arc",
+      "form": "ࡄࡀࡋࡀ",
+      "translit": "hala",
+      "gloss": "Mandaic: vinegar",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 121, hala 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-halla",
+      "lang": "akk",
+      "form": "ḫallâ",
+      "translit": "ḫallâ",
+      "gloss": "vinegar",
+      "relation": "loan",
+      "note": "Neo-Babylonian, borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. Ḫ, p. 43, ḫallâ",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_h.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mand-hala-dust",
+      "lang": "arc",
+      "form": "ࡄࡀࡋࡀ, ࡄࡉࡋࡀ",
+      "translit": "hala, hila",
+      "gloss": "Mandaic: sand, soil, dust",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 121, hala 1, hila 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hal",
+      "lang": "ar",
+      "form": "حَالٌ",
+      "translit": "ḥāl",
+      "gloss": "black mud; soft earth; hot ashes",
+      "relation": "possible",
+      "note": "The Arabic word may instead come from the verb for changing.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 675, root حول, حَالٌ (n9581), sense A5"
+        }
+      ]
+    },
+    {
+      "id": "ar-khilla",
+      "lang": "ar",
+      "form": "خِلَّةٌ",
+      "translit": "ḫilla",
+      "gloss": "the leather-covered scabbard of a sword, or its lining",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 780, root خل, خِلَّةٌ (n11171), sense A5"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "טפש",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "grow dull, be insensitive",
   "summary": "To become thick or unresponsive. The psalm compares an insensitive heart to fat and sets it beside the speaker's delight in the teaching.",
   "words": [
@@ -31,7 +31,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-i00682"
+                "arc-i00682",
+                "akk-tapashu",
+                "mand-tpsh"
               ]
             }
           ]
@@ -51,6 +53,36 @@
         {
           "source": "jastrow-1903",
           "locator": "טְפֵשׁ (I00682)"
+        }
+      ]
+    },
+    {
+      "id": "akk-tapashu",
+      "lang": "akk",
+      "form": "ṭapāšu",
+      "translit": "ṭapāšu",
+      "gloss": "become plump",
+      "relation": "cognate",
+      "note": "One text says of its speaker that he has grown plump with food. The psalm likewise sets the verb beside fat.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. Ṭ, p. 49, ṭapāšu v.",
+          "url": "https://isac-assets.s3.amazonaws.com/isac-publications/cad_tet.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mand-tpsh",
+      "lang": "arc",
+      "form": "ࡈࡐࡔ",
+      "translit": "ṬPŠ",
+      "gloss": "Mandaic: be dirty, unclean, fat, gross, obdurate; (noun ṭupša) dirt, filth, grossness, fat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 182, ṬPŠ; p. 178, ṭupša (read from the page images)"
         }
       ]
     }

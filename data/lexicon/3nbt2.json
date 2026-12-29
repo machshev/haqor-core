@@ -3,7 +3,7 @@
   "root": "ענבתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "gloss": "grapes",
   "summary": "The fruit borne on a grapevine, contrasted with what a thornbush produces.\n\nArabic ʿinab begins with ʿ and Ugaritic ġnb with ġ. Both comparisons concern the same fruit.",
   "words": [
@@ -28,7 +28,9 @@
       ],
       "cognate_ids": [
         "ar-inab",
-        "uga-ghnb"
+        "uga-ghnb",
+        "arc-inba",
+        "mand-nibta"
       ]
     }
   ],
@@ -69,6 +71,69 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܥܢܒܬܐ, noun (ʿinbəṯā)"
+        }
+      ]
+    },
+    {
+      "id": "arc-inba",
+      "lang": "arc",
+      "form": "עִנְּבָא, עֵנַבְתָּא",
+      "translit": "ʿinnəbā, ʿenabtā",
+      "gloss": "(ʿinnəbā) cluster, grape; (ʿenabtā) berry, berry-like swelling",
+      "relation": "cognate",
+      "note": "The second form is built like the Syriac.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִנְּבָא (P00943), Targum Genesis 40:10; עֵנַבְתָּא (P00947), Avodah Zarah 28a"
+        }
+      ]
+    },
+    {
+      "id": "mand-nibta",
+      "lang": "arc",
+      "form": "ࡏࡍࡉࡁࡕࡀ",
+      "translit": "ʿnibta (pl. ʿnbia)",
+      "gloss": "Mandaic: grape, raisin",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 353, ʿnibta (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nb",
+      "lang": "sem",
+      "form": "𐩱𐩲𐩬𐩨",
+      "translit": "ʾʿnb",
+      "gloss": "Sabaic: vineyards",
+      "relation": "cognate",
+      "note": "A plural. The word names the planted vines, not the fruit.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 373, ʿNB, J620/12 and G1441/3",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "akk-inbu",
+      "lang": "akk",
+      "form": "inbu",
+      "translit": "inbu",
+      "gloss": "fruit",
+      "relation": "cognate",
+      "note": "Fruit in general, not the grape alone.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000025620, inbu [fruit]"
         }
       ]
     }

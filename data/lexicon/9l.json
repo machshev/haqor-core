@@ -3,7 +3,7 @@
   "root": "צל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "strain out",
   "summary": "To remove a small object by filtering, as in the image of removing a gnat.",
   "words": [
@@ -33,7 +33,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-selal"
+        "arc-selal",
+        "ar-salla"
       ]
     }
   ],
@@ -54,6 +55,38 @@
         {
           "source": "klein-1987",
           "locator": "R00415 צלל I"
+        }
+      ]
+    },
+    {
+      "id": "ar-salla",
+      "lang": "ar",
+      "form": "صَلَّ، مِصَلَّةٌ",
+      "translit": "ṣalla, miṣalla",
+      "gloss": "clear wine or another drink; pour water on grain to part it from dirt; (miṣalla) a vessel in which wine is cleared",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1709, root صل, صَلَّ (n24646), sense A4; p. 1711, مِصَلَّةٌ (n24670)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sll",
+      "lang": "arc",
+      "form": "ࡑࡋࡋ",
+      "translit": "ṢLL",
+      "gloss": "Mandaic: be light, clear; shine",
+      "relation": "cognate",
+      "note": "Being clear, not the act of straining that makes a drink clear.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 395, ṢLL I (read from the page image)"
         }
       ]
     }

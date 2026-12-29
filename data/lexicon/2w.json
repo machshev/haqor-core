@@ -3,7 +3,7 @@
   "root": "או",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "or",
   "summary": "Introduces an alternative. Abraham’s servant asks whether he must turn to the right or to the left.",
   "words": [
@@ -44,7 +44,12 @@
             }
           ],
           "cognate_ids": [
-            "gez-aaw"
+            "gez-aaw",
+            "ar-aw",
+            "akk-u",
+            "uga-u",
+            "sab-aw",
+            "arc-o"
           ]
         }
       ],
@@ -264,7 +269,12 @@
             }
           ],
           "cognate_ids": [
-            "gez-aaw"
+            "gez-aaw",
+            "ar-aw",
+            "akk-u",
+            "uga-u",
+            "sab-aw",
+            "arc-o"
           ]
         }
       ]
@@ -283,6 +293,77 @@
           "source": "dillmann-1865",
           "locator": "s.v. አው (TraCES Lad86aebb3314489e946cea574fce8c75)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lad86aebb3314489e946cea574fce8c75"
+        }
+      ]
+    },
+    {
+      "id": "ar-aw",
+      "lang": "ar",
+      "form": "أَوْ",
+      "translit": "ʾaw",
+      "gloss": "or; a particle of doubt or of choice",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 122, root او, أَوْ (n1445)"
+        }
+      ]
+    },
+    {
+      "id": "akk-u",
+      "lang": "akk",
+      "form": "ū",
+      "translit": "ū",
+      "gloss": "or",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000005180, ū [or]"
+        }
+      ]
+    },
+    {
+      "id": "uga-u",
+      "lang": "uga",
+      "form": "𐎜",
+      "translit": "ʾu",
+      "gloss": "or",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004290, ʾu [or]"
+        }
+      ]
+    },
+    {
+      "id": "sab-aw",
+      "lang": "sem",
+      "form": "𐩱𐩥",
+      "translit": "ʾw",
+      "gloss": "Sabaic: or",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 7, ʾW, C548/2 and C74/14–5",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "arc-o",
+      "lang": "arc",
+      "form": "אוֹ",
+      "translit": "ʾo",
+      "gloss": "or",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוֹ (A00517), Targum Exodus 21:20"
         }
       ]
     }

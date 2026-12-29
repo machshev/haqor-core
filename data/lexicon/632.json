@@ -3,7 +3,7 @@
   "root": "טעא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "go astray, deceive",
   "summary": "A sheep can stray and a person can err or forget. Someone who leads others astray is a deceiver, and the attraction of wealth can itself be a deception.",
   "words": [
@@ -70,6 +70,10 @@
                   "ref": "Mat.24.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-i00602",
+                "mand-taa"
               ]
             },
             {
@@ -158,7 +162,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-i00602"
+        "arc-i00602",
+        "mand-taa",
+        "gez-taot"
       ]
     },
     {
@@ -192,7 +198,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-i00602"
+        "arc-i00602",
+        "mand-taa"
       ]
     },
     {
@@ -247,6 +254,54 @@
         {
           "source": "jastrow-1903",
           "locator": "טְעֵי (I00602), Targums to Isaiah 28:7, Proverbs 2:17 and Deuteronomy 27:18"
+        }
+      ]
+    },
+    {
+      "id": "ar-tagha",
+      "lang": "ar",
+      "form": "طَغَى",
+      "translit": "ṭaġā",
+      "gloss": "exceed the just limit, be excessive, especially in disobedience; of water, rise high",
+      "relation": "cognate",
+      "note": "Going beyond the bound, where Aramaic has going off the way.",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1856, root طغو and طغى, طَغَى (n26772)"
+        }
+      ]
+    },
+    {
+      "id": "mand-taa",
+      "lang": "arc",
+      "form": "ࡈࡀࡀ",
+      "translit": "ṬAA",
+      "gloss": "Mandaic: stray, err, deviate; (noun ṭʿia) error, going astray",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 171, ṬAA; p. 181, ṭʿia (read from the page images)"
+        }
+      ]
+    },
+    {
+      "id": "gez-taot",
+      "lang": "gez",
+      "form": "ጣዖት",
+      "translit": "ṭāʿot",
+      "gloss": "error in religion, turning away from the true God; idol",
+      "relation": "possible",
+      "note": "It may have been borrowed from Aramaic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ጣዖት, Jeremiah 5:6 and Isaiah 10:11 (TraCES Le5edd144aba54927b8ca18a2ef72b81a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le5edd144aba54927b8ca18a2ef72b81a"
         }
       ]
     }
