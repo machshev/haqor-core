@@ -3,27 +3,28 @@
   "root": "עפל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "presume, hill, be puffed up",
-  "summary": "To venture on a course in defiance of a warning. The people insist on climbing into the hill country after Moses warns them against it. The noun denotes the rise that Gehazi reached on his way home. Its connection with the verb is uncertain. Habakkuk uses the Pual of a heart swollen with pride.",
+  "updated": "2026-12-29",
+  "gloss": "swell up: be puffed up, act with presumption; a rise in the ground, hill",
+  "summary": "To swell up. Habakkuk says it of a soul: “it is puffed up, it is not upright within him” (Hab 2:4). עֹפֶל is a swelling of the ground, a rise, as at Gehazi’s town (2Ki 5:24). Moabite has the word for the fortified height of a town, as Jerusalem has its Ophel (2Ch 27:3). The bodily swelling itself is found in Arabic.\n\nWhen Israel went up into the hill country against Yahweh’s word (Num 14:44), the verb can be read as swelling with presumption; Moses tells the same act with a verb for acting proudly (Deu 1:43). It could instead be another root, “be heedless”, which Arabic has with ġ, and the verse alone does not settle it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "עָפַל",
       "pos": "verb",
-      "gloss": "presume",
+      "gloss": "act with presumption",
+      "summary": "Either swelling with pride, of one root with Hab 2:4 and the hill, or heedlessness, from an older root with ġ. Deu 1:43, “you acted proudly and went up”, favours the first.",
       "bdb": [
         "p.ef.aa"
       ],
       "stems": [
         {
           "stem": "hiphil",
-          "gloss": "presume",
+          "gloss": "act with presumption",
           "senses": [
             {
               "id": "presume",
               "gloss": "presume",
-              "definition": "To venture on a course in defiance of a warning. The people insist on climbing into the hill country after Moses warns them against it.",
+              "definition": "To go ahead in a swollen confidence of one’s own, against a plain warning. Israel did so in going up into the hill country without Yahweh or Moses.",
               "evidence": [
                 {
                   "ref": "Num.14.44",
@@ -43,12 +44,13 @@
       "lemma": "עֹפֶל",
       "pos": "noun",
       "gloss": "hill, rise",
+      "summary": "The ground swollen up into a height. Moabite uses the word of a citadel.",
       "gender": "m",
       "senses": [
         {
           "id": "hill-rise",
           "gloss": "hill, rise",
-          "definition": "A rise in the ground. Gehazi reached it before taking the gifts into the house.",
+          "definition": "A height swelling up from the ground, here near Gehazi’s house; in Jerusalem and other towns the fortified height.",
           "evidence": [
             {
               "ref": "2Ki.5.24",
@@ -71,7 +73,7 @@
         "p.ee.aa"
       ],
       "pos": "verb",
-      "gloss": "be puffed up",
+      "gloss": "be swollen, puffed up",
       "stems": [
         {
           "stem": "pual",
@@ -80,7 +82,7 @@
             {
               "id": "be-puffed-up",
               "gloss": "be puffed up",
-              "definition": "To be swollen with pride. The heart described as puffed up lacks uprightness, while the righteous person lives by faithfulness.",
+              "definition": "To be swollen with pride, of a soul that is not upright, set against the righteous who lives by his faithfulness.",
               "evidence": [
                 {
                   "ref": "Hab.2.4",
@@ -149,5 +151,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on Hab 2:4 with the hill, the hill having Moabite; the plain sense “swelling” itself is only in Arabic, so fair. Num 14:44 is supported by וַתָּזִדוּ in Deu 1:43. Missing from the entry: the written text’s עפלים “tumours” (Deu 28:27; 1Sa 5:6 and following, read טחרים), which would be strong support; to be checked."
 }

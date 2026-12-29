@@ -3,13 +3,13 @@
   "root": "עגל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "movement",
     "animals"
   ],
-  "gloss": "track, round, calf",
-  "summary": "The track in Psalm 17 guides the speaker’s steps. The same consonants appear in words for round objects, wagons and young cattle.",
+  "gloss": "be round, roll: round, ring, wagon, wheel-track; quickly; (tie not shown) calf, heifer",
+  "summary": "Most of these words come from being round and rolling. עָגֹל is round, said of the bronze sea, ten cubits from lip to lip with a line of thirty cubits about it (1Ki 7:23), and Jewish Aramaic has the same word as a verb, “be round”. The Peshitta’s verb is to roll, of the stone at the tomb (Mrk 16:4).\n\nThe ring for the ear is round. The wagon, עֲגָלָה, goes on wheels: Isaiah speaks of the wheel (גִּלְגַּל) of the thresher’s cart (Isa 28:28), and Punic has the same noun. מַעְגָּל is then the track that wheels wear in the ground, and so any beaten course that feet hold to (Psa 17:5; Pro 4:26). That step is a reading of the words; no verse shows the wheel making the track. The Aramaic and Syriac “quickly” may come from rolling along.\n\nThe calf and the heifer, עֵגֶל and עֶגְלָה, are old names of the animal, found already in Ugaritic and Punic. How they go with roundness is not shown.",
   "words": [
     {
       "word_id": 0,
@@ -19,11 +19,12 @@
       ],
       "pos": "noun",
       "gloss": "track, path, encampment",
+      "summary": "The beaten course one goes along, as if worn by wagon wheels. In Saul’s camp it is either the ring of men and baggage or the line of the wagons; the verses do not settle which.",
       "senses": [
         {
           "id": "track-or-course",
-          "gloss": "track or course",
-          "definition": "In Psalm 17 the speaker’s feet hold to God’s tracks. The shepherd leads along right paths in Psalm 23.",
+          "gloss": "track, course",
+          "definition": "A beaten way that feet keep to, and so a person’s course of life. The psalmist’s steps hold to God’s tracks, the shepherd leads in right ones, and the violent have no justice in theirs.",
           "evidence": [
             {
               "ref": "Psa.17.5",
@@ -40,7 +41,7 @@
         {
           "id": "encampment",
           "gloss": "encampment",
-          "definition": "David finds Saul lying with his men around him, his spear stuck in the ground at his head.",
+          "definition": "The place in an army’s camp where Saul lay with his men around him, and where David came to the army. It is either the ring of the camp or the line of its wagons.",
           "evidence": [
             {
               "ref": "1Sa.17.20",
@@ -67,7 +68,7 @@
         {
           "id": "round",
           "gloss": "round",
-          "definition": "The bronze sea is circular, and the stands have rounded openings.",
+          "definition": "Having the form of a circle, set against square: the bronze sea is round, and so are the openings of the stands, whose panels are square.",
           "evidence": [
             {
               "ref": "1Ki.7.23",
@@ -94,11 +95,12 @@
       ],
       "pos": "noun",
       "gloss": "cart or wagon",
+      "summary": "The thing that rolls on wheels (Isa 28:28). Punic has the same noun, in the title of a wagon maker.",
       "senses": [
         {
           "id": "cart-or-wagon",
           "gloss": "cart or wagon",
-          "definition": "Joseph sends wagons to carry his father’s household. Oxen draw the wagons supplied for transporting the tabernacle.",
+          "definition": "A vehicle on wheels, drawn by cattle, for carrying people or loads. Joseph sends wagons for his father’s household, and the leaders give six for the tabernacle.",
           "evidence": [
             {
               "ref": "Gen.45.19",
@@ -134,7 +136,7 @@
         {
           "id": "ring-earring",
           "gloss": "ring, earring",
-          "definition": "Gold earrings are listed among the spoils given as an offering. Ezekiel describes earrings placed on Jerusalem’s ears.",
+          "definition": "A round ornament of gold worn in the ear.",
           "evidence": [
             {
               "ref": "Num.31.50",
@@ -159,10 +161,11 @@
       ],
       "pos": "noun",
       "gloss": "calf",
+      "summary": "The old name of the animal, the same in Ugaritic and Punic. Nothing in scripture ties it to being round or rolling.",
       "senses": [
         {
           "gloss": "young bovine",
-          "definition": "Aaron presents a calf as an offering. The image made from gold at Sinai takes the shape of a calf.",
+          "definition": "The young of cattle, brought as an offering; also the image of one, cast in gold at Sinai.",
           "evidence": [
             {
               "ref": "Lev.9.8",
@@ -199,7 +202,7 @@
         {
           "id": "young-cow",
           "gloss": "young cow",
-          "definition": "The elders take a heifer that has never borne a yoke. Samson calls the source of the answer to his riddle his heifer.",
+          "definition": "A young cow, here one that has not yet borne a yoke. Samson uses the word for his wife in his riddle.",
           "evidence": [
             {
               "ref": "Deu.21.3",
@@ -228,7 +231,7 @@
       "word_id": 6,
       "lemma": "עַגֵּל",
       "pos": "verb",
-      "gloss": "roll away",
+      "gloss": "roll, roll away",
       "stems": [
         {
           "stem": "pael",
@@ -237,7 +240,7 @@
             {
               "id": "roll",
               "gloss": "roll",
-              "definition": "The women look up and see that the stone has been rolled away from the tomb.",
+              "definition": "To move a round or heavy thing by rolling it: the stone had been rolled away from the tomb.",
               "evidence": [
                 {
                   "ref": "Mrk.16.4",
@@ -258,6 +261,7 @@
       "lemma": "עֲגַל",
       "pos": "adverb",
       "gloss": "quickly",
+      "summary": "Jewish Aramaic has the same adverb. Speed may come from rolling along, but no verse shows it.",
       "senses": [
         {
           "id": "quickly",
@@ -343,11 +347,12 @@
       "lemma": "עוּרְגָּלָא",
       "pos": "noun",
       "gloss": "wallowing",
+      "summary": "The rolling of an animal in mud, in keeping with the Peshitta’s verb “roll”.",
       "senses": [
         {
           "id": "wallowing",
           "gloss": "wallowing",
-          "definition": "The proverb describes a washed sow returning to wallow in the mud.",
+          "definition": "Rolling about in mud, as the washed sow of the proverb does.",
           "evidence": [
             {
               "ref": "2Pe.2.22",
@@ -580,5 +585,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Aramaic words independently support the senses round and calf. The biblical uses do not establish a single historical derivation for both. At Saul’s camp the noun identifies where he lay surrounded by his men; the precise physical arrangement is uncertain."
+  "note": "The Aramaic words independently support the senses round and calf. The biblical uses do not establish a single historical derivation for both. At Saul’s camp the noun identifies where he lay surrounded by his men; the precise physical arrangement is uncertain.\n\nRoot idea (2026-12-29): Idea “be round, roll” rests on 1Ki 7:23, 31, Isa 28:28 (גִּלְגַּל עֶגְלָתוֹ), Mrk 16:4, Jewish Aramaic ʿăgal and Punic ʿglt. Track from wheel-track is inference. The calf was weighed (rolling, frisking; or the wagon as the thing cattle draw) and left unexplained: the oldest witnesses, Ugaritic and Punic ʿgl, mean only the animal. Lead: the sister root גלל “roll”."
 }

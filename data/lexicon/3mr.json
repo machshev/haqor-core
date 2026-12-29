@@ -3,7 +3,7 @@
   "created": "2026-11-09",
   "root": "עמר",
   "status": "draft",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "harvest",
     "measure",
@@ -11,8 +11,8 @@
     "food",
     "slavery"
   ],
-  "gloss": "sheaf; omer (a measure); bind sheaves",
-  "summary": "עֹמֶר is a sheaf of cut grain, the bundle a reaper leaves in the field, and also the measure of the manna, an omer a head a day, a tenth of an ephah (Exo 16:16, 36). עָמִיר is the cut grain or sheaves gathered for the threshing floor, and the piel is binding sheaves. In Lev 23 the עֹמֶר of the first of the harvest is waved before Yahweh, and the count to the feast of weeks begins from it. The hithpael, used twice of treating a captive woman or a stolen man as goods to be sold, has no link to the sheaf shown by the verses. Jewish Aramaic uses the same words for sheaf, omer and binding sheaves. Aramaic עֲמַר denotes wool in the comparison with white hair. In Syriac the verb עמַר means to dwell (Mat 2:23), and its nouns name the inhabitant and the dwelling. Neither wool nor dwelling has a demonstrated link to binding sheaves.",
+  "gloss": "gather cut grain into a sheaf; sheaf, omer; (Aramaic) wool; (Syriac) dwell, dwelling",
+  "summary": "Three groups of words share this spelling, and nothing shows them to be one.\n\nThe Hebrew words are of cut grain gathered into a bundle. עָמִיר is the grain that lies behind the reaper and is gathered to the threshing floor (Jer 9:21; Mic 4:12), עֹמֶר is the sheaf left in the field or brought to the priest as the first of the harvest (Deu 24:19; Lev 23:10), and the piel is to bind it. עֹמֶר is also the measure of the manna, an omer a head a day, a tenth of an ephah (Exo 16:16, 36). It too is what a person gathers, and Jewish Aramaic has one word for both, but no verse says how the measure got its name. The hithpael, used twice of treating a captive woman or a stolen man as goods to be sold, has no link to the sheaf shown by the verses.\n\nAramaic עֲמַר, with the Peshitta’s word, is wool. It is the Aramaic form of Hebrew צֶמֶר, and Geʿez ḍamr shows the older sound behind both.\n\nIn Syriac the verb עמַר is to settle and stay in a place (Mat 2:23), and its nouns name the inhabitant and the dwelling. Arabic ʿamara is likewise “remain, dwell”.",
   "words": [
     {
       "word_id": 0,
@@ -28,7 +28,7 @@
         {
           "id": "sheaf",
           "gloss": "sheaf",
-          "definition": "A bundle of cut grain, as left in the field behind the reapers, carried, or brought to the priest as the first of the harvest.",
+          "definition": "Cut grain gathered into a bundle: left in the field behind the reapers, carried, or brought to the priest as the first of the harvest.",
           "evidence": [
             {
               "ref": "Deu.24.19",
@@ -142,6 +142,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "cut grain, sheaves",
+      "summary": "The cut stalks as they lie or are gathered, before threshing. Jewish Aramaic has the word for these and for cut grass.",
       "bdb": [
         "p.dn.ad"
       ],
@@ -271,6 +272,7 @@
       "lemma": "עֲמַר",
       "pos": "noun",
       "gloss": "wool",
+      "summary": "The Aramaic form of Hebrew צֶמֶר, “wool”, and no kin of the sheaf.",
       "lang": "arc",
       "bdb": [
         "xp.ah.ac"
@@ -280,7 +282,7 @@
         {
           "id": "wool",
           "gloss": "wool",
-          "definition": "The hair of a fleece. The pure wool in Daniel's comparison shows the color of the Ancient of Days' hair.",
+          "definition": "The fleece of sheep. The hair of the Ancient of Days is like pure wool.",
           "evidence": [
             {
               "ref": "Dan.7.9",
@@ -302,6 +304,7 @@
       "pos": "verb",
       "sedra_root": 1398,
       "gloss": "dwell",
+      "summary": "To settle and stay. No Hebrew word of this spelling has the meaning, and nothing ties it to the sheaf.",
       "stems": [
         {
           "stem": "peal",
@@ -310,7 +313,7 @@
             {
               "id": "syriac-dwell",
               "gloss": "dwell",
-              "definition": "To live or settle in a place.",
+              "definition": "To settle in a place and stay there, of people, of an unclean spirit, and of God in his temple.",
               "evidence": [
                 {
                   "ref": "Mat.2.23",
@@ -351,7 +354,7 @@
         {
           "id": "syriac-habitation",
           "gloss": "habitation",
-          "definition": "The place where people live. Paul speaks of God setting boundaries for the habitation of the nations.",
+          "definition": "The place where people settle and live. God set the bounds of the nations’ habitation.",
           "evidence": [
             {
               "ref": "Act.17.26",
@@ -414,7 +417,7 @@
         {
           "id": "syriac-dwelling",
           "gloss": "dwelling",
-          "definition": "A place where someone lives. Paul describes the believers as being built together into a dwelling for God through the Spirit.",
+          "definition": "A place to live in. The believers are built together into one for God, and fallen Babylon becomes one for demons.",
           "evidence": [
             {
               "ref": "Eph.2.22",
@@ -442,6 +445,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "wool",
+      "summary": "The same word as the wool of Daniel 7:9, Hebrew צֶמֶר.",
       "senses": [
         {
           "id": "syriac-wool",
@@ -704,5 +708,5 @@
       ]
     }
   ],
-  "note": "BDB keys p.dn.ab (עֹמֶר “sheaf”) and p.dn.ac (עֹמֶר “omer”) list the same 14 tokens, so one word with two senses carries p.dn.ab; p.do.aa (עָמַר “deal tyrannically”) and p.dn.ae (עִמֵּר “bind sheaves”, denominative) likewise both list Psa 129:7, Deu 21:14 and 24:7, so one verb carries p.do.aa. Left out: the names עֲמֹרָה Gomorrah, עָמְרִי Omri, עַמְרָם Amram and the gentilic עַמְרָמִי (names/ entries); עֲמָשָׂא, עֲמָשַׂי and עֲמַשְׁסַי, which BDB files nearby but are spelled with שׂ, not ר, so are not this root at all; and Biblical Aramaic עֲמַר “wool” (Dan 7:9, key xp.ah.ac), which answers to Hebrew צֶמֶר, Aramaic writing ע where Hebrew has צ for the older ṣ́, as in אֲרַע “earth” (Dan 2:39) for אֶרֶץ, and Jer 10:11, which writes the same word both אַרְקָא and אַרְעָא; it belongs in a צמר entry. The Peshitta’s ܥܡܪ “dwell” and its nouns ܥܘܡܪܐ “abode”, ܡܥܡܪܐ “habitation”, ܥܡܘܪܐ “inhabitant” (SEDRA lexemes 2357–2360) answer to Arabic عَمَرَ “inhabit, live long” (ʿ), which no Hebrew word of this spelling shares; they are left out on the precedent of alah’s enter-verbs, not included on spelling alone; and ܥܡܪܐ “wool” (2361) goes with צמר as above. Cognates checked 2026-11-09: Jastrow עוּמְרָא, עָמִירָא, עֲמַר I–III, עָמַר; Lane roots عمر (pp. 2153–2157) and غمر (pp. 2291–2293). Not recorded, leads only: Lane غَمِير (p. 2293, n32401), green herbage under dry, or the grain that falls from the ears of the grass بُهْمَى, as a possible match for עָמִיר; Lane مَغْمُور (n32407) “overcome, subdued, oppressed”, a figurative use of “covered by water”, and غِمْر “rancour” (n32391), as possible matches for the hithpael — all with ġ, so if any held, the Hebrew ע would be ġ throughout. Syriac ܥܡܝܪܐ “grass, hay, fodder” is reported by Wiktionary only (not in the Peshitta NT per SEDRA); Payne Smith not checked. No Ugaritic, Phoenician, Akkadian or Ge’ez cognate found in the brief, Krahmalkov or Oracc (Akkadian has no ʿ to search by). Open questions for review: (1) Whether the measure עֹמֶר and the sheaf are one word (the Aramaic usage says so; the text does not show how) or two homographs. (2) The hithpael’s link to the root: it currently has no cognate and counts the Aramaic ones against it. (3) Whether the Peshitta’s ʿmr “dwell” words should enter this entry under “one spelling, one entry”. (4) The first-sheaf doctrine sets Lev 23:10–16 beside 1Co 15:20–23 and Mrk 16, and says what the texts do not state; check it is wanted."
+  "note": "BDB keys p.dn.ab (עֹמֶר “sheaf”) and p.dn.ac (עֹמֶר “omer”) list the same 14 tokens, so one word with two senses carries p.dn.ab; p.do.aa (עָמַר “deal tyrannically”) and p.dn.ae (עִמֵּר “bind sheaves”, denominative) likewise both list Psa 129:7, Deu 21:14 and 24:7, so one verb carries p.do.aa. Left out: the names עֲמֹרָה Gomorrah, עָמְרִי Omri, עַמְרָם Amram and the gentilic עַמְרָמִי (names/ entries); עֲמָשָׂא, עֲמָשַׂי and עֲמַשְׁסַי, which BDB files nearby but are spelled with שׂ, not ר, so are not this root at all; and Biblical Aramaic עֲמַר “wool” (Dan 7:9, key xp.ah.ac), which answers to Hebrew צֶמֶר, Aramaic writing ע where Hebrew has צ for the older ṣ́, as in אֲרַע “earth” (Dan 2:39) for אֶרֶץ, and Jer 10:11, which writes the same word both אַרְקָא and אַרְעָא; it belongs in a צמר entry. The Peshitta’s ܥܡܪ “dwell” and its nouns ܥܘܡܪܐ “abode”, ܡܥܡܪܐ “habitation”, ܥܡܘܪܐ “inhabitant” (SEDRA lexemes 2357–2360) answer to Arabic عَمَرَ “inhabit, live long” (ʿ), which no Hebrew word of this spelling shares; they are left out on the precedent of alah’s enter-verbs, not included on spelling alone; and ܥܡܪܐ “wool” (2361) goes with צמר as above. Cognates checked 2026-11-09: Jastrow עוּמְרָא, עָמִירָא, עֲמַר I–III, עָמַר; Lane roots عمر (pp. 2153–2157) and غمر (pp. 2291–2293). Not recorded, leads only: Lane غَمِير (p. 2293, n32401), green herbage under dry, or the grain that falls from the ears of the grass بُهْمَى, as a possible match for עָמִיר; Lane مَغْمُور (n32407) “overcome, subdued, oppressed”, a figurative use of “covered by water”, and غِمْر “rancour” (n32391), as possible matches for the hithpael — all with ġ, so if any held, the Hebrew ע would be ġ throughout. Syriac ܥܡܝܪܐ “grass, hay, fodder” is reported by Wiktionary only (not in the Peshitta NT per SEDRA); Payne Smith not checked. No Ugaritic, Phoenician, Akkadian or Ge’ez cognate found in the brief, Krahmalkov or Oracc (Akkadian has no ʿ to search by). Open questions for review: (1) Whether the measure עֹמֶר and the sheaf are one word (the Aramaic usage says so; the text does not show how) or two homographs. (2) The hithpael’s link to the root: it currently has no cognate and counts the Aramaic ones against it. (3) Whether the Peshitta’s ʿmr “dwell” words should enter this entry under “one spelling, one entry”. (4) The first-sheaf doctrine sets Lev 23:10–16 beside 1Co 15:20–23 and Mrk 16, and says what the texts do not state; check it is wanted.\n\nRoot idea (2026-12-29): Kept apart: sheaf (Jewish Aramaic the same), wool (= צמר, by Geʿez ḍ, Mandaic q), dwell (Arabic ʿ). “Stay together in a heap” was weighed as a bridge from sheaf to dwell and rejected as invention. The entry has no ORIG line; the wool group at least deserves one. The hithpael remains unexplained."
 }

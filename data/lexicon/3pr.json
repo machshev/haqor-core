@@ -3,14 +3,14 @@
   "root": "עפר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "earth",
     "animals",
     "metals"
   ],
-  "gloss": "dust, loose earth",
-  "summary": "Dust can be gathered in the hand, scattered by wind or heaped over something. Returning to dust expresses human mortality. Names, the fawn and the metal lead share consonants with dust, but their histories are uncertain.",
+  "gloss": "dust, loose earth; pelt with dust; made of dust; (tie uncertain) fawn; lead",
+  "summary": "The thing itself comes first: dust, the loose dry soil of the ground, and it is the same in Akkadian, Ugaritic and Phoenician. It fills wells, covers blood and is blown by the wind. Man was formed of it and returns to it (Gen 2:7; 3:19), so it stands for death and defeat, and its grains cannot be counted (Gen 13:16). The verb is made from the noun: Shimei “dusted with dust” (2Sa 16:13). The Peshitta’s adjective is “made of dust”, of the first man (1Co 15:47).\n\nThe fawn, עֹפֶר, may be named from its dusty colour, as Arabic names a gazelle; but another Arabic word for a young wild goat has ġ, which would make it no kin of dust, and the two cannot both be right. The metal lead, עֹפֶרֶת, is not explained: scripture says that iron is taken out of the dust (Job 28:2), but says no such thing of lead.",
   "words": [
     {
       "word_id": 0,
@@ -22,8 +22,8 @@
       "gloss": "dust, loose earth",
       "senses": [
         {
-          "gloss": "loose earth",
-          "definition": "Yahweh forms the man from dust from the ground. Loose soil can fill a well or cover spilled blood.",
+          "gloss": "dust, loose earth",
+          "definition": "The dry, loose soil of the ground. Yahweh God formed the man of it; it can stop up a well or cover spilled blood.",
           "evidence": [
             {
               "ref": "Gen.2.7",
@@ -46,7 +46,7 @@
         {
           "id": "dust-of-death-or",
           "gloss": "dust of death or defeat",
-          "definition": "Man returns to dust in death. The singer imagines his honour laid in the dust and compares beaten enemies to dust blown before the wind.",
+          "definition": "Dust as what man goes back to at death, and as the low place of the beaten: honour is laid in it, and enemies are ground small like it before the wind.",
           "evidence": [
             {
               "ref": "Gen.3.19",
@@ -68,8 +68,8 @@
         },
         {
           "id": "countless-particles",
-          "gloss": "countless particles",
-          "definition": "The promise compares Abraham’s offspring to the dust of the earth, which no one can count.",
+          "gloss": "dust, as past counting",
+          "definition": "The grains of dust as a picture of a number no one can count: so many will Abraham’s offspring be.",
           "evidence": [
             {
               "ref": "Gen.13.16",
@@ -96,6 +96,7 @@
       ],
       "pos": "verb",
       "gloss": "throw dust",
+      "summary": "Made from the noun: to dust someone with dust.",
       "stems": [
         {
           "stem": "piel",
@@ -104,7 +105,7 @@
             {
               "id": "pelt-with-dust",
               "gloss": "pelt with dust",
-              "definition": "Shimei curses David as he goes along the hillside, throwing stones and flinging dust. The noun for dust follows the verb.",
+              "definition": "To throw dust at someone, as Shimei does at David along with stones and curses.",
               "evidence": [
                 {
                   "ref": "2Sa.16.13",
@@ -130,11 +131,12 @@
       ],
       "pos": "noun",
       "gloss": "fawn",
+      "summary": "Whether the fawn is named from the dust is not settled. Arabic has a gazelle named for its dusty colour, but also a word for a young wild goat whose first sound does not fit “dust”.",
       "senses": [
         {
           "id": "fawn",
           "gloss": "fawn",
-          "definition": "The woman compares her beloved to a gazelle or a young stag springing over mountains. The paired young animals in another comparison are twins.",
+          "definition": "The young of a deer or gazelle, a picture of the beloved’s quickness and, as twins, of beauty.",
           "evidence": [
             {
               "ref": "Sng.2.9",
@@ -165,11 +167,12 @@
       ],
       "pos": "noun",
       "gloss": "lead",
+      "summary": "The metal. Nothing shown ties it to dust, and the Akkadian name set beside it, abāru, is only a possible match.",
       "senses": [
         {
           "id": "lead",
           "gloss": "lead",
-          "definition": "The pursuers sink like lead in the waters. Numbers lists the metal with tin and iron among the spoils that pass through fire.",
+          "definition": "The heavy metal lead: the pursuers sink like it in the waters, and it is one of the metals of the spoil that pass through fire.",
           "evidence": [
             {
               "ref": "Exo.15.10",
@@ -228,7 +231,7 @@
         {
           "id": "made-of-dust-earthy",
           "gloss": "made of dust, earthy",
-          "definition": "Paul calls the first man earthy and compares those who belong to him with the man made of dust.",
+          "definition": "Of dust, from the earth, as the first man was and as those who belong to him are.",
           "evidence": [
             {
               "ref": "1Co.15.47",
@@ -435,5 +438,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Song consistently uses עֹפֶר for the young animal. Scripture supplies no derivation connecting it or the metal to loose soil.\n\nCognates (2026-12-03): the metal עֹפֶרֶת “lead” has only Akkadian abāru as a possible match (b for p, no ע); nothing yet ties it to “dust”. The fawn עֹפֶר is tied to dust through Arabic يَعْفُور, the dust-coloured gazelle (Lane p. 2091)."
+  "note": "The Song consistently uses עֹפֶר for the young animal. Scripture supplies no derivation connecting it or the metal to loose soil.\n\nCognates (2026-12-03): the metal עֹפֶרֶת “lead” has only Akkadian abāru as a possible match (b for p, no ע); nothing yet ties it to “dust”. The fawn עֹפֶר is tied to dust through Arabic يَعْفُور, the dust-coloured gazelle (Lane p. 2091).\n\nRoot idea (2026-12-29): A concrete noun as the oldest sense, strongly attested. Fawn and lead are left out of the idea. Job 28:2, 6 (iron from the dust, “dusts of gold”) is a lead for the metal, not evidence."
 }
