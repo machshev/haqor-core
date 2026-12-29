@@ -3,9 +3,9 @@
   "root": "חרצ",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "gold",
-  "summary": "חָרוּץ is refined gold. The adjective also describes a sharp threshing sledge and can name the implement itself.",
+  "updated": "2026-12-29",
+  "gloss": "cut: sharp, threshing sledge, decide, decision, trench; (another root) gold; (not explained) grape kernels, loin",
+  "summary": "Two older roots stand behind this spelling.\n\nThe larger is to cut. Jewish Aramaic has it as “cut into”. The threshing sledge is the sharp thing with teeth (Isa 41:15; Amo 1:3), cheese comes in cuts (1Sa 17:18), and an animal that is cut may not be offered (Lev 22:22). To decide is to cut a matter off: the king tells the man who has given judgment on himself, “you have decided it” (1Ki 20:40), Job says that a man’s days are fixed (Job 14:5), and Isaiah speaks of an end that is decided (Isa 10:22–23). So Joel’s valley is the valley of decision, though it may also be heard as the valley of the sledge (Jol 4:14). In Dan 9:25 the word is something cut in the ground, a trench.\n\nThe diligent are perhaps the sharp ones, set against the slack hand (Pro 10:4); that is a reading of the word.\n\nGold, חָרוּץ, is a different word. Ugaritic writes it ḫrṣ and Akkadian ḫurāṣu, with another first sound, while Arabic and Aramaic set the cutting apart from it. It is the poets’ word beside כֶּסֶף, silver (Psa 68:14; Pro 3:14).\n\nThe grape kernels and the Aramaic “loin” are not explained by either.",
   "words": [
     {
       "word_id": 0,
@@ -16,11 +16,12 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "gold; sharp, diligent; decision, trench",
+      "summary": "Two words in one spelling. “Sharp”, “sledge”, “decision” and “trench” come from cutting. “Gold” is an old name of the metal, with another first sound in Ugaritic.",
       "senses": [
         {
           "id": "gold",
           "gloss": "gold",
-          "definition": "The dove’s pinions are overlaid with gleaming gold.",
+          "definition": "Gold, in poetry, often beside silver. The dove’s feathers are covered with it and gleam.",
           "evidence": [
             {
               "ref": "Psa.68.14",
@@ -35,8 +36,8 @@
         },
         {
           "id": "sharp-diligent",
-          "gloss": "sharp, diligent",
-          "definition": "Sharp or diligent.",
+          "gloss": "diligent",
+          "definition": "Keen at one’s work. The hand of such people makes rich, while the slack hand makes poor.",
           "evidence": [
             {
               "ref": "Pro.10.4",
@@ -47,7 +48,7 @@
         {
           "id": "threshing-sledge",
           "gloss": "sharp threshing sledge",
-          "definition": "Used as a noun for a sharp threshing implement. Damascus is accused of threshing Gilead with iron sledges.",
+          "definition": "A heavy board with sharp teeth, dragged over grain to cut and thresh it. Damascus is accused of doing this to Gilead with sledges of iron.",
           "evidence": [
             {
               "ref": "Amo.1.3",
@@ -63,7 +64,7 @@
         {
           "id": "decision",
           "gloss": "decision",
-          "definition": "A decisive judgment or trench.",
+          "definition": "A matter cut off and settled. Joel names a valley from it, where the crowds are gathered for judgment and Yahweh’s day is near.",
           "evidence": [
             {
               "ref": "Jol.4.14",
@@ -81,6 +82,7 @@
       "lemma": "חָרַץ",
       "pos": "verb",
       "gloss": "cut, decide",
+      "summary": "To cut, and so to settle a matter: what is decided is cut off and cannot be changed.",
       "bdb": [
         "h.gc.aa"
       ],
@@ -92,7 +94,7 @@
             {
               "id": "cut-decide",
               "gloss": "cut, decide",
-              "definition": "Cut sharply or determine decisively.",
+              "definition": "To cut, and so to fix a matter so that it stands. Isaiah says it of an end that has been decided upon, overflowing with righteousness.",
               "evidence": [
                 {
                   "ref": "Isa.10.22",
@@ -113,7 +115,8 @@
       "word_id": 4,
       "lemma": "חָרִיץ",
       "pos": "noun",
-      "gloss": "cut, sharp tool",
+      "gloss": "cut piece, cutting tool",
+      "summary": "What is cut, as the ten cuts of cheese (1Sa 17:18), or what cuts, as the iron tools of 2Sa 12:31.",
       "bdb": [
         "h.gc.af"
       ],
@@ -121,7 +124,7 @@
         {
           "id": "cut",
           "gloss": "cut",
-          "definition": "A cut or sharp instrument.",
+          "definition": "A piece cut off, or a tool that cuts. It is said of cheese brought to an army officer, and of iron picks.",
           "evidence": [
             {
               "ref": "1Sa.13.21",
@@ -142,6 +145,7 @@
       "lemma": "חַרְצַנִּים",
       "pos": "noun",
       "gloss": "grape kernels",
+      "summary": "The hard part left of the grape, named with the skin. Jewish Aramaic has a like word for the stones of a fruit. No tie to cutting is shown.",
       "bdb": [
         "h.gc.ag"
       ],
@@ -149,7 +153,7 @@
         {
           "id": "grape-kernels",
           "gloss": "grape kernels",
-          "definition": "Seeds or kernels of grapes.",
+          "definition": "The seeds of grapes, or what is hard in them. The Nazirite may eat nothing of the vine, from these to the skin.",
           "evidence": [
             {
               "ref": "Num.6.4",
@@ -168,6 +172,7 @@
       "lemma": "חֲרַץ",
       "pos": "noun",
       "gloss": "loin",
+      "summary": "The waist or hips. No tie to cutting is shown.",
       "bdb": [
         "xh.ao.ab"
       ],
@@ -175,7 +180,7 @@
         {
           "id": "loin",
           "gloss": "loin",
-          "definition": "The loin of an animal.",
+          "definition": "The part of the body round the hips. When the king sees the writing, the joints of his loins give way and his knees knock together.",
           "evidence": [
             {
               "ref": "Dan.5.6",
@@ -186,7 +191,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.\n\nMerged 2026-12-28: חָרוּץ is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1, 2. BDB keys not named, their tokens being those of the key kept: h.gc.ab, h.gc.ac, h.gc.ad.",
+  "note": "Drafted for Psalm 68 coverage.\n\nMerged 2026-12-28: חָרוּץ is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 1, 2. BDB keys not named, their tokens being those of the key kept: h.gc.ab, h.gc.ac, h.gc.ad.\n\nRoot idea (2026-12-29): The sounds part them: Ugaritic ḫrṣ and Akkadian ḫurāṣu for gold against Arabic ḥaraṣa for cutting (and possibly Ugaritic ḥrṣ). The merge note says no cognate shows different older sounds, which the entry’s own cognate lines contradict; an ORIG should be considered. FAULTS TO FIX: sense “decision” cites Psa 68:14, which is the gold verse; sense “cut” cites 1Sa 13:21, whose text has no חָרִיץ (the verses are 1Sa 17:18; 2Sa 12:31; 1Ch 20:3); the trench of Dan 9:25, the verb in 1Ki 20:40, Job 14:5, Dan 9:26–27 and the maimed animal of Lev 22:22 are uncited.",
   "cognates": [
     {
       "id": "akk-hurasu",

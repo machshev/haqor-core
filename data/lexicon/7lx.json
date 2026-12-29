@@ -3,15 +3,16 @@
   "root": "חלש",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "defeat, weak",
-  "summary": "Joshua overcomes Amalek in battle. At Sinai Moses distinguishes the sound he hears from a cry of defeat. Joel sets the weak man opposite the warrior.",
+  "updated": "2026-12-29",
+  "gloss": "be weak; weaken an enemy, defeat; the weak man; defeat",
+  "summary": "The idea is weakness, the opposite of a warrior’s strength. Scripture sets the two side by side: at Sinai Moses hears neither the sound of strength (גְּבוּרָה) nor the sound of weakness (חֲלוּשָׁה), and Joel has the weak man say “I am a warrior (גִּבּוֹר)” (Exo 32:18; Jol 4:10). Jewish Aramaic has the same verb, “be weak”, and in its doubled stem “weaken”.\n\nTo defeat is to bring down to weakness: Joshua does so to Amalek (Exo 17:13), and the king of Babylon did so to the nations (Isa 14:12). Job uses the verb of a man himself, who dies and is laid low (Job 14:10). The Peshitta’s adjective is the frail human being (Jas 2:20).",
   "words": [
     {
       "word_id": 0,
       "lemma": "חֲלוּשָׁה",
       "pos": "noun",
-      "gloss": "defeat",
+      "gloss": "weakness, defeat",
+      "summary": "The state of the side that has been brought low, the opposite of גְּבוּרָה, strength (Exo 32:18).",
       "bdb": [
         "h.dc.ac"
       ],
@@ -20,7 +21,7 @@
         {
           "id": "defeat",
           "gloss": "defeat",
-          "definition": "The outcome announced by the cry of the losing side, contrasted with a victor's cry.",
+          "definition": "The weakness of the losing side. Moses says that what he hears is neither the cry of strength nor the cry of defeat.",
           "evidence": [
             {
               "ref": "Exo.32.18",
@@ -34,19 +35,20 @@
       "word_id": 1,
       "lemma": "חָלַשׁ",
       "pos": "verb",
-      "gloss": "defeat",
+      "gloss": "weaken, defeat",
+      "summary": "To bring an enemy down to weakness. The Aramaic verb has both “be weak” and, in the doubled stem, “weaken”.",
       "bdb": [
         "h.dc.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "defeat",
+          "gloss": "weaken, defeat",
           "senses": [
             {
               "id": "defeat-in-exodus",
               "gloss": "defeat",
-              "definition": "To overcome an opponent. Joshua defeats Amalek and his people in battle.",
+              "definition": "To break an enemy’s strength, so that he can no longer stand. Joshua defeats Amalek and his people with the sword.",
               "evidence": [
                 {
                   "ref": "Exo.17.13",
@@ -73,7 +75,7 @@
         {
           "id": "weak",
           "gloss": "weak",
-          "definition": "Lacking strength. As the nations arm for battle, even the weak man is told to call himself a warrior.",
+          "definition": "Lacking a warrior’s strength. As the nations arm for battle, even the weak man is told to call himself a warrior.",
           "evidence": [
             {
               "ref": "Jol.4.10",
@@ -163,5 +165,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on the pair גבורה/חלושה (Exo 32:18) and חלש/גבור (Jol 4:10), with Jewish Aramaic ḥălaš “be weak; (doubled) weaken” and Mandaic. Job 14:10 and Isa 14:12 were looked up and named in the summary but are not among the cited verses; an editor may add them. Job 14:10 is the one verse where the Hebrew qal is of the man himself."
 }

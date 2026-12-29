@@ -3,21 +3,22 @@
   "root": "חמל",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "compassion, cherished object",
-  "summary": "Pity that moves someone to give aid. The messengers take Lot and his family by the hand because of Yahweh’s compassion for him.",
+  "updated": "2026-12-29",
+  "gloss": "keep back, spare: have pity; what one holds dear; (Syriac) gather in and store",
+  "summary": "The idea is to keep something back and not let it go to harm or be used up. Job shows it plainly: the wicked man keeps evil under his tongue, “he spares it and does not let it go, and holds it back in his mouth” (Job 20:13). Archers are told to spare no arrow (Jer 50:14), and the rich man spared his own flock and took the poor man’s lamb (2Sa 12:4).\n\nSaid of a person, it is to keep him from harm, and so to have pity. Saul spared Agag (1Sa 15:9), Pharaoh’s daughter spared the crying child (Exo 2:6), and in Yahweh’s sparing of Lot the messengers took him by the hand and brought him out (Gen 19:16). מַחְמָל is what the soul holds on to and will not give up (Ezk 24:21).\n\nThe Peshitta’s verb is to gather a harvest into the store (Mat 6:26), which is also a keeping; Mandaic has it as “collect”. That the storing and the sparing are one is a reading of the words; no verse joins them.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חֶמְלָה",
       "pos": "noun",
       "gloss": "compassion",
+      "summary": "The pity that keeps someone from harm.",
       "gender": "f",
       "senses": [
         {
           "id": "compassion",
           "gloss": "compassion",
-          "definition": "Pity that moves someone to give aid. The messengers take Lot and his family by the hand because of Yahweh’s compassion for him.",
+          "definition": "Pity that keeps a person from harm. When Lot lingers, the messengers take him and his family by the hand and bring them out, because of Yahweh’s compassion for him.",
           "evidence": [
             {
               "ref": "Gen.19.16",
@@ -37,19 +38,19 @@
       "word_id": 1,
       "lemma": "חָמַל",
       "pos": "verb",
-      "gloss": "have compassion",
+      "gloss": "keep back, spare, have pity",
       "bdb": [
         "h.dh.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "have compassion",
+          "gloss": "spare, have pity",
           "senses": [
             {
               "id": "have-compassion",
-              "gloss": "have compassion",
-              "definition": "Pharaoh's daughter sees the child crying and takes pity on him.",
+              "gloss": "have compassion, spare",
+              "definition": "To pity someone and keep him from harm. Pharaoh’s daughter sees the child crying and spares him, though she knows he is a Hebrew.",
               "evidence": [
                 {
                   "ref": "Exo.2.6",
@@ -69,12 +70,13 @@
       "lemma": "מַחְמָל",
       "pos": "noun",
       "gloss": "cherished object",
+      "summary": "What the soul holds on to and would not give up. It stands beside מַחְמַד, the delight of the eyes, with which it nearly rhymes.",
       "gender": "m",
       "senses": [
         {
           "id": "cherished-object",
           "gloss": "cherished object",
-          "definition": "Something on which one’s affections are set. Israel cherishes the sanctuary as the desire of its eyes.",
+          "definition": "What a person holds dear and would not give up. The sanctuary is this to Israel, and Yahweh says he will profane it.",
           "evidence": [
             {
               "ref": "Ezk.24.21",
@@ -93,6 +95,7 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "gather in",
+      "summary": "To bring in and keep. It may be the same keeping back that the Hebrew shows in sparing.",
       "stems": [
         {
           "stem": "peal",
@@ -101,7 +104,7 @@
             {
               "id": "syriac-gather-in",
               "gloss": "gather in",
-              "definition": "To bring produce into storage after harvest.",
+              "definition": "To bring produce in and keep it in store. The birds do not do so, and yet the Father feeds them.",
               "evidence": [
                 {
                   "ref": "Mat.6.26",
@@ -152,5 +155,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Rests on the verses where the object is a thing (Job 20:13, beside לא יעזבנה and וימנענה; Jer 50:14; 2Sa 12:4; 1Sa 15:9), all looked up; none is yet cited under a sense, and the qal could well be given a second sense “spare, hold back (a thing)”. Arabic iḥtamala “be forbearing” (from carrying) is only possible and was not used. The Syriac tie is inference, with Mandaic beside it."
 }

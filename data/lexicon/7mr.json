@@ -3,10 +3,10 @@
   "root": "חמר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [],
-  "gloss": "foam, wine, clay, heap, donkey",
-  "summary": "The waters in Psalm 46 roar and foam. Wine can foam in a cup, and the song of Moses calls grape juice wine. The same Hebrew consonants also occur in words for clay, a heap, a measure of grain and the donkey.",
+  "gloss": "ferment, foam up; wine; (other roots) donkey, homer; clay, mortar, bitumen, heap",
+  "summary": "The spelling holds at least two older roots, told apart by the sound behind ח.\n\nThe first is to ferment and foam up. Its oldest witness is wine: Ugaritic has the noun, and the Aramaic of Daniel and Ezra and the song of Moses have it too (Deu 32:14; Dan 5:1). The verb is what wine does in the cup (Psa 75:9), then what the sea does when it roars and foams (Psa 46:4). In Lamentations the bowels churn with grief (Lam 1:20; 2:11), which may be the same picture. Jewish Aramaic has the verb as “ferment”.\n\nThe second is the donkey, one of the oldest names of the animal, with the other sound in Ugaritic and in Akkadian imēru. Akkadian uses that same word for a measure, as if a donkey’s load, and the Hebrew homer is probably named so; no verse says it.\n\nClay, mortar, bitumen and heap are not placed. Clay, mortar and bitumen are all soft stuff that is worked and spread, and at Babel two of them stand together (Gen 11:3), but the text does not say what they are named from. Heaps are what the dead frogs were piled in (Exo 8:10), and Samson plays on heap and donkey, which sound alike (Jdg 15:16). The verb “coat with bitumen” (Exo 2:3) is made from the word for bitumen.",
   "origins": [
     {
       "id": "donkey",
@@ -36,6 +36,7 @@
       "lemma": "חֲמוֹר",
       "pos": "noun",
       "gloss": "donkey; heap",
+      "summary": "The old name of the animal, the same in Ugaritic, Sabaic and Akkadian. “Heap” is heard in it only in Samson’s play on words (Jdg 15:16).",
       "bdb": [
         "h.dq.ab",
         "h.dp.ad"
@@ -45,7 +46,7 @@
         {
           "id": "donkey",
           "gloss": "donkey",
-          "definition": "Abraham saddles the animal for his journey. Grain loads are carried home on donkeys.",
+          "definition": "The donkey, ridden and used to carry loads. Abraham saddles his for the journey, and Joseph’s brothers load theirs with grain.",
           "evidence": [
             {
               "ref": "Gen.22.3",
@@ -72,7 +73,7 @@
         {
           "id": "heap-2",
           "gloss": "heap",
-          "definition": "Samson plays on the sound of donkey and heap as he describes the men he struck with a donkey’s jawbone.",
+          "definition": "A heap, in Samson’s play on two words that sound alike: with a donkey’s jawbone he has made heap upon heap of the men he struck.",
           "evidence": [
             {
               "ref": "Jdg.15.16",
@@ -88,6 +89,7 @@
       "lemma": "חֹמֶר",
       "pos": "noun",
       "gloss": "clay, mortar; homer, a dry measure; heap",
+      "summary": "One word for the potter’s clay and the builder’s mortar, for a measure and for a heap. The measure is probably a donkey’s load, since Akkadian imēru means both donkey and homer. How clay and heap go with it is not shown.",
       "bdb": [
         "h.do.ad"
       ],
@@ -96,7 +98,7 @@
         {
           "id": "clay",
           "gloss": "clay",
-          "definition": "The potter shapes and reshapes the clay in his hands. Isaiah likens the people and their Maker to clay and potter.",
+          "definition": "Soft clay that a potter shapes and shapes again. It is a picture of people in the hands of their Maker.",
           "evidence": [
             {
               "ref": "Jer.18.4",
@@ -111,7 +113,7 @@
         {
           "id": "mortar",
           "gloss": "mortar",
-          "definition": "The builders of Babel replace ordinary mortar with bitumen.",
+          "definition": "Wet clay or mud laid between bricks. At Babel they used bitumen in its place, and in Egypt Israel worked in mortar and bricks.",
           "evidence": [
             {
               "ref": "Gen.11.3",
@@ -126,7 +128,7 @@
         {
           "id": "homer-a-dry-measure",
           "gloss": "homer, a dry measure",
-          "definition": "Ezekiel sets a common standard for the ephah and the bath at one tenth of a homer.",
+          "definition": "A large dry measure, of ten ephahs. Ezekiel makes it the standard: the ephah and the bath are each a tenth of it.",
           "evidence": [
             {
               "ref": "Ezk.45.11",
@@ -148,7 +150,7 @@
         {
           "id": "heap",
           "gloss": "heap",
-          "definition": "The dead frogs are gathered into heaps and the land stinks. Habakkuk pictures the sea’s waters massed together.",
+          "definition": "A mass piled up. The dead frogs are piled in heaps; in Habakkuk it is the heaped waters of the sea, though that line may also be read of their churning.",
           "evidence": [
             {
               "ref": "Exo.8.10",
@@ -167,19 +169,19 @@
       "word_id": 3,
       "lemma": "חָמַר",
       "pos": "verb",
-      "gloss": "foam, churn, coat with bitumen",
+      "gloss": "foam up, churn; coat with bitumen",
       "bdb": [
         "h.do.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "foam or churn",
+          "gloss": "foam up, churn; coat with bitumen",
           "senses": [
             {
               "id": "foam-or-churn",
               "gloss": "foam or churn",
-              "definition": "The sea roars and foams. Wine foams in a cup held out to drink.",
+              "definition": "To foam up from within, as wine does while it ferments. The psalms say it of wine in Yahweh’s cup and of the roaring sea.",
               "evidence": [
                 {
                   "ref": "Psa.46.4",
@@ -199,7 +201,7 @@
             {
               "id": "coat-with-bitumen",
               "gloss": "coat with bitumen",
-              "definition": "Moses’ mother seals the reed basket with bitumen and pitch. The verb here takes its meaning from the material named alongside it.",
+              "definition": "To smear with bitumen, so that water cannot come in. Moses’ mother does this to the basket of reeds.",
               "evidence": [
                 {
                   "ref": "Exo.2.3",
@@ -210,7 +212,7 @@
           ]
         }
       ],
-      "summary": "Doubled forms describe the churning of a sufferer’s inward parts in Lamentations 1:20 and 2:11. In Job 16:16 the face is reddened by weeping.",
+      "summary": "To foam up as fermenting wine does. Doubled forms describe the churning of a sufferer’s bowels in Lam 1:20 and 2:11, and in Job 16:16 a face reddened by weeping; whether these are from foaming is not shown. The coating of the basket (Exo 2:3) is made from the noun חֵמָר, bitumen.",
       "origin": "wine"
     },
     {
@@ -218,6 +220,7 @@
       "lemma": "חֲמַר",
       "pos": "noun",
       "gloss": "wine",
+      "summary": "The fermented drink, the Aramaic word for wine. Ugaritic has the same noun.",
       "bdb": [
         "xh.aj.ae"
       ],
@@ -227,7 +230,7 @@
         {
           "id": "wine",
           "gloss": "wine",
-          "definition": "The king drinks wine at his feast, and supplies for the temple include wine and oil.",
+          "definition": "Wine, the fermented juice of grapes. The king drinks it at his feast, and it is among the supplies for the temple.",
           "evidence": [
             {
               "ref": "Dan.5.1",
@@ -253,6 +256,7 @@
       "lemma": "חֵמָר",
       "pos": "noun",
       "gloss": "bitumen",
+      "summary": "The sticky black stuff from the ground, used at Babel for mortar. What it is named from is not shown.",
       "bdb": [
         "h.do.ac"
       ],
@@ -261,7 +265,7 @@
         {
           "id": "bitumen",
           "gloss": "bitumen",
-          "definition": "Babel’s builders use bitumen for mortar. Moses’ mother coats the basket before she leaves it among the reeds.",
+          "definition": "Natural pitch, found in pits by the Salt Sea. It served as mortar at Babel and kept water out of the basket.",
           "evidence": [
             {
               "ref": "Gen.11.3",
@@ -289,6 +293,7 @@
       "lemma": "חֶמֶר",
       "pos": "noun",
       "gloss": "wine",
+      "summary": "The fermented drink; the poetic word beside the common יַיִן.",
       "bdb": [
         "h.do.ab"
       ],
@@ -297,7 +302,7 @@
         {
           "id": "wine-2",
           "gloss": "wine",
-          "definition": "The drink comes from the blood of grapes in the song of Moses.",
+          "definition": "Wine, called the blood of the grape in the song of Moses.",
           "evidence": [
             {
               "ref": "Deu.32.14",
@@ -319,6 +324,7 @@
       "lemma": "יַחְמוּר",
       "pos": "noun",
       "gloss": "a wild game animal",
+      "summary": "A game animal named only in lists. Whether its name goes with the donkey’s is not shown.",
       "bdb": [
         "h.dq.ae"
       ],
@@ -386,6 +392,7 @@
       "lemma": "חַמְרָא",
       "pos": "noun",
       "gloss": "wine",
+      "summary": "The Peshitta’s common word for wine, the same as the Aramaic of Daniel and Ezra.",
       "lang": "syc",
       "senses": [
         {
@@ -774,5 +781,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The doubled forms describe inward churning in Lamentations 1:20 and 2:11 and a face reddened with weeping in Job 16:16. The source calls their stem pealal. The spelling of the donkey is also Hamor’s name. Hamran (1Ch 1:41) corresponds to Hemdan (Gen 36:26), so its derivation is uncertain. SEDRA 1073 and 1075 distinguish the donkey and wine. An historical connection between the measure, heaping, clay and fermentation is uncertain.\n\nMerged 2026-12-28: חֲמוֹר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 8.\n\nMerged 2026-12-28: חֹמֶר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2, 6. BDB keys not named, their tokens being those of the key kept: h.dp.ac, h.dp.ab."
+  "note": "The doubled forms describe inward churning in Lamentations 1:20 and 2:11 and a face reddened with weeping in Job 16:16. The source calls their stem pealal. The spelling of the donkey is also Hamor’s name. Hamran (1Ch 1:41) corresponds to Hemdan (Gen 36:26), so its derivation is uncertain. SEDRA 1073 and 1075 distinguish the donkey and wine. An historical connection between the measure, heaping, clay and fermentation is uncertain.\n\nMerged 2026-12-28: חֲמוֹר is one word (0), its meanings its senses; no cognate shows them different older sounds. Retired: word 8.\n\nMerged 2026-12-28: חֹמֶר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 2, 6. BDB keys not named, their tokens being those of the key kept: h.dp.ac, h.dp.ab.\n\nRoot idea (2026-12-29): Follows ORIG: wine ḫ, donkey ḥ, the rest open. Foaming from fermenting rests on Psa 75:9 and Aramaic ḥămar “ferment”. The homer as a donkey’s load rests on Akkadian imēru (both senses); it is said as probable. For the bowels verses, Akkadian emēru “be swollen” (possible) points to the other sound, so the tie to foaming is left as “may be”. A single “red” idea (red wine, clay, donkey, face) was weighed and rejected: it rests on Arabic alone and crosses the sounds. Hab 3:15 חֹמֶר מַיִם is read as heap or as foaming."
 }

@@ -3,9 +3,9 @@
   "root": "חמא",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "curds, butter",
-  "summary": "Abraham offers curds and milk with the calf he has prepared. The psalm uses the smoothness of a milk product to describe soothing words that conceal hostility.",
+  "updated": "2026-12-29",
+  "gloss": "thickened milk: curds, butter, smooth words; (another root) father-in-law, mother-in-law",
+  "summary": "The spelling holds more than one older root, told apart by the sound behind ח.\n\nThe Hebrew words name a thing, the thick part of milk that comes when milk is pressed or churned: “pressing milk brings out חֶמְאָה” (Pro 30:33). Ugaritic, Akkadian and Sabaic have the same noun for butter. Abraham sets it before his guests (Gen 18:8). Its smoothness gives the picture of Psa 55:22, where a man’s mouth is smoother than butter and his heart is war.\n\nThe Syriac father-in-law and mother-in-law are old names of the kin gained by marriage, as Akkadian emu and emētu show. They had another first sound and have nothing to do with butter.\n\nThe Syriac “wither” (Mrk 4:6) belongs to neither. Matthew’s account of the same moment has the verb “grow hot” (Mat 13:6), and this may be that verb.",
   "words": [
     {
       "word_id": 0,
@@ -15,11 +15,12 @@
       ],
       "pos": "noun",
       "gloss": "curds, butter",
+      "summary": "The thick part drawn out of milk. The one word covers what we call curds and what we call butter.",
       "senses": [
         {
           "id": "curds-butter",
           "gloss": "curds, butter",
-          "definition": "Working milk produces butter. Together with milk or honey, the thickened milk appears as food set before a guest.",
+          "definition": "The thick, fatty part of milk, brought out by pressing or churning it. It is eaten with milk or honey, and is set before guests.",
           "evidence": [
             {
               "ref": "Pro.30.33",
@@ -50,11 +51,12 @@
       ],
       "pos": "noun",
       "gloss": "buttery words",
+      "summary": "Words as smooth as butter. The next line says the same of oil: “his words were softer than oil”.",
       "senses": [
         {
           "id": "buttery-words",
           "gloss": "buttery words",
-          "definition": "The man’s mouth is smooth while his heart is at war. The parallel calls his words softer than oil yet drawn swords. The form occurs only here and has also been read as an explicit comparison with butter.",
+          "definition": "Speech as smooth as butter. The man’s mouth is smooth while his heart is at war; his words are softer than oil, yet they are drawn swords.",
           "evidence": [
             {
               "ref": "Psa.55.22",
@@ -109,6 +111,7 @@
       "pos": "verb",
       "sedra_root": 640,
       "gloss": "wither",
+      "summary": "Not tied to butter or to the names for kin. It may be the verb “grow hot”, which Mat 13:6 has in the same sentence.",
       "stems": [
         {
           "stem": "peal",
@@ -388,5 +391,5 @@
       ]
     }
   ],
-  "note": "The comparison in Psalm 55 points to dairy fat. The Aramaic word for fury with a similar spelling is in yacham. The Hebrew word for marrow is in moach. At Mrk 4:6 the surface form is tagged SEDRA 1063, but the verbal reading is 1065."
+  "note": "The comparison in Psalm 55 points to dairy fat. The Aramaic word for fury with a similar spelling is in yacham. The Hebrew word for marrow is in moach. At Mrk 4:6 the surface form is tagged SEDRA 1063, but the verbal reading is 1065.\n\nRoot idea (2026-12-29): Sounds: ḫ for butter (Ugaritic, Sabaic, Akkadian ḫimētu), ḥ for the in-laws (Akkadian loses it: emu, emētu). No verb “be thick” is shown, so the thing itself is taken as the oldest meaning. Mrk 4:6 חמָא beside Mat 13:6 חַמ: the entry’s earlier note already says the verbal reading is SEDRA 1065; an editor should check whether the word and its gloss “wither” belong in 7m."
 }

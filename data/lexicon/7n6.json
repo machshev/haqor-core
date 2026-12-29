@@ -3,21 +3,22 @@
   "root": "חנט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "embalming, wheat, embalm",
-  "summary": "Joseph has his father’s body embalmed, and the narrative specifies the time the treatment takes. The wheat harvest in the story of Reuben supplies a separate agricultural use under this filing key.",
+  "updated": "2026-12-29",
+  "gloss": "ripen; wheat; embalm, treat a body with spices",
+  "summary": "Two meanings stand side by side here, and nothing in scripture joins them.\n\nOne is ripening. The fig tree ripens its early figs (Sng 2:13), and Arabic has the same verb of seed or a tree that comes to maturity. Wheat, חִטָּה, may be named as the ripened grain: the Aramaic חִנְטָה and the Arabic keep the n that Hebrew has lost. But Ugaritic, the oldest witness, has only the name of the grain, and the step from the verb rests on Arabic, so it is weak.\n\nThe other is treating a dead body with spices, as the physicians did for Jacob over forty days (Gen 50:2–3). Ge’ez has the verb as preserving a corpse with aromatics, and the Peshitta’s noun is the myrrh and aloes that Nicodemus brought (Jhn 19:39).",
   "words": [
     {
       "word_id": 0,
       "lemma": "חֲנֻטִים",
       "pos": "noun",
       "gloss": "embalming",
+      "summary": "The treatment itself, which took forty days. Ge’ez speaks of preserving a corpse with aromatics.",
       "gender": "m",
       "senses": [
         {
           "id": "embalming",
           "gloss": "embalming",
-          "definition": "The treatment of a dead body for preservation. The account of Jacob’s burial specifies the days required for embalming.",
+          "definition": "The treating of a dead body so that it keeps. For Jacob it took the full forty days.",
           "evidence": [
             {
               "ref": "Gen.50.3",
@@ -41,12 +42,12 @@
       "pos": "noun",
       "gloss": "wheat",
       "gender": "f",
-      "summary": "The wheat noun is indexed here in the Genesis review. Its relationship to embalming is uncertain.",
+      "summary": "The old name of the grain, already in Ugaritic. The doubled ט hides an n, which the Aramaic חִנְטָה keeps. It may be the ripened grain, from the verb of Sng 2:13, but that rests on Arabic. It has no shown tie to embalming.",
       "senses": [
         {
           "id": "wheat",
           "gloss": "wheat",
-          "definition": "A cereal crop. Reuben finds mandrakes in the fields during the wheat harvest.",
+          "definition": "Wheat, whose harvest marks a season of the year. In those days Reuben finds mandrakes in the field.",
           "evidence": [
             {
               "ref": "Gen.30.14",
@@ -70,15 +71,16 @@
       "lemma": "חָנַט",
       "pos": "verb",
       "gloss": "embalm, ripen",
+      "summary": "Two uses that no verse joins: the fig tree ripening its fruit, and physicians treating the dead.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "embalm, ripen",
+          "gloss": "ripen; embalm",
           "senses": [
             {
               "id": "embalm",
               "gloss": "embalm",
-              "definition": "To treat a body for preservation before burial. Joseph instructs the physicians to embalm his father.",
+              "definition": "To treat a dead body so that it keeps. Joseph has the physicians do this for his father, and it is done for Joseph too.",
               "evidence": [
                 {
                   "ref": "Gen.50.2",
@@ -98,7 +100,7 @@
             {
               "id": "ripen",
               "gloss": "ripen",
-              "definition": "To bring developing fruit toward maturity. The fig tree is ripening its first figs while the vines are in blossom.",
+              "definition": "To bring fruit on toward ripeness. The fig tree is ripening its early figs while the vines are in blossom.",
               "evidence": [
                 {
                   "ref": "Sng.2.13",
@@ -122,6 +124,7 @@
       "lang": "arc",
       "pos": "noun",
       "gloss": "wheat",
+      "summary": "The Aramaic form of חִטָּה, with the n kept.",
       "gender": "f",
       "bdb": [
         "xh.aj.af"
@@ -130,7 +133,7 @@
         {
           "id": "wheat-aramaic",
           "gloss": "wheat",
-          "definition": "Grain supplied to the priests and measured out by the cor.",
+          "definition": "Wheat, among the supplies to be given for the offerings, and measured out by the cor.",
           "evidence": [
             {
               "ref": "Ezr.6.9",
@@ -199,7 +202,7 @@
         {
           "id": "syriac-burial-spices",
           "gloss": "burial spices",
-          "definition": "An aromatic preparation for burial. Nicodemus brings a mixture of myrrh and aloes.",
+          "definition": "Spices for a burial. Nicodemus brings a mixture of myrrh and aloes, about a hundred pounds of it.",
           "evidence": [
             {
               "ref": "Jhn.19.39",
@@ -380,5 +383,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): All the words have ḥ, so the sounds do not part them. Ripening to wheat rests on Arabic alone (ḥanaṭa, ḥinṭa): weak. A bridge from ripening to embalming (colouring, scent) was weighed and left out: no cognate line shows it. Ugaritic ḥṭt and Akkadian uṭṭatu are bare names of grain."
 }

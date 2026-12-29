@@ -3,21 +3,22 @@
   "root": "חרט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "diviner, court magician, engraving tool",
-  "summary": "A specialist summoned by Pharaoh to explain dreams. Pharaoh recounts his dreams to the diviners of Egypt, who cannot interpret them for him. Aaron uses a tool of this name in making the gold calf. The bag in which Naaman tied silver has an uncertain connection with these words.",
+  "updated": "2026-12-29",
+  "gloss": "cut into, carve: engraving tool, stylus; bag; (Egyptian loan) diviner, magician-priest",
+  "summary": "The Hebrew tool is one that scrapes or cuts a surface. With a חֶרֶט Aaron works the gold for the calf (Exo 32:4), and with one Isaiah writes on a large tablet (Isa 8:1). Punic has a noun from the same letters for carved work, and Arabic a verb for planing wood smooth.\n\nThe diviners are not named from this tool, as far as can be shown. חַרְטֹם is probably the title of an Egyptian priest, taken over from Egypt, where Pharaoh calls for them (Gen 41:8). The Assyrians had it too, for Egyptian interpreters of dreams. Daniel uses it for the same kind of men in Babylon (Dan 2:10).\n\nThe bag, חָרִיט, in which Naaman tied up silver (2Ki 5:23), has the same letters. Arabic has the word as “pouch”, but how it would go with scraping is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חַרְטֹם",
       "pos": "noun",
       "gloss": "diviner, court magician",
+      "summary": "Probably an Egyptian title, shortened, and not a Hebrew word for one who writes or engraves.",
       "gender": "m",
       "senses": [
         {
           "id": "diviner-court-magician",
           "gloss": "diviner, court magician",
-          "definition": "A specialist summoned by Pharaoh to explain dreams. Pharaoh recounts his dreams to the diviners of Egypt, who cannot interpret them for him.",
+          "definition": "One of the learned men of Egypt whom Pharaoh calls to explain what is hidden. They cannot tell him the meaning of his dreams.",
           "evidence": [
             {
               "ref": "Gen.41.8",
@@ -42,7 +43,8 @@
       "word_id": 1,
       "lemma": "חֶרֶט",
       "pos": "noun",
-      "gloss": "engraving tool",
+      "gloss": "engraving tool, stylus",
+      "summary": "A pointed or edged tool that marks a surface. Isaiah writes with one on a tablet (Isa 8:1).",
       "bdb": [
         "h.fq.ab"
       ],
@@ -51,7 +53,7 @@
         {
           "id": "engraving-tool",
           "gloss": "engraving tool",
-          "definition": "An implement with which Aaron fashions the gold into a calf.",
+          "definition": "A tool for cutting or marking a surface. With it Aaron shapes the gold for the calf.",
           "evidence": [
             {
               "ref": "Exo.32.4",
@@ -70,6 +72,7 @@
       "lemma": "חָרִיט",
       "pos": "noun",
       "gloss": "bag, purse",
+      "summary": "A pouch tied shut. Arabic has the same noun; its tie to the tool is not shown.",
       "bdb": [
         "h.fr.ab"
       ],
@@ -96,6 +99,7 @@
       "lemma": "חַרְטֹם",
       "pos": "noun",
       "gloss": "magician-priest",
+      "summary": "The same title as the Hebrew, used of men at the court of Babylon.",
       "lang": "arc",
       "bdb": [
         "xh.an.ab"
@@ -105,7 +109,7 @@
         {
           "id": "magician-priest",
           "gloss": "magician-priest",
-          "definition": "A member of the group the Babylonian kings consult about dreams and mysteries. Daniel is appointed chief over them.",
+          "definition": "One of the learned men whom the kings of Babylon ask about dreams and mysteries. Daniel is made chief over them.",
           "evidence": [
             {
               "ref": "Dan.2.10",
@@ -218,5 +222,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Tool: Isa 8:1 (looked up; not cited in the entry, and it should be), Punic “sculpture, carved work”; the scraping is Arabic. A tie of חַרְטֹם to the stylus (“one who writes”) was weighed and rejected in favour of the Egyptian loan the entry already gives. Isa 3:22 has חֲרִיטִים among women’s finery, also uncited."
 }

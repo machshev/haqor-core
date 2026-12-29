@@ -3,17 +3,18 @@
   "root": "חנפ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalm-35"
   ],
-  "gloss": "godless",
-  "summary": "godless in Psalm 35",
+  "gloss": "be fouled, polluted: pollute, corrupt; godless; godlessness; (Syriac) Gentile",
+  "summary": "The idea is being fouled by wrongdoing. Scripture says it first of the land. Blood pollutes the land, and the next verse says the same with the common word for making unclean (Num 35:33–34). The land was polluted with blood, and the people became unclean (Psa 106:38–39). Unfaithfulness pollutes it too (Jer 3:1–2), and so does a people that breaks the covenant (Isa 24:5).\n\nSaid of a person, חָנֵף is one who is fouled so: he does evil and speaks folly (Isa 9:16), and he gnashes his teeth at David (Psa 35:16). The nouns are what such a man does and what spreads from him; from the prophets of Jerusalem it went out into all the land (Jer 23:15). A letter from Jerusalem written in Akkadian already uses the root for “villainy”.\n\nThe Peshitta’s word means a Gentile, one outside Israel (Mat 10:5), and Mandaic has it as “pagan”. That a pagan is so called as one defiled is likely, but no verse says it.",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָנֵף",
-      "gloss": "godless",
+      "gloss": "godless, profane",
+      "summary": "One who is fouled by his own wrongdoing. It stands beside “evildoer” (Isa 9:16).",
       "bdb": [
         "h.eb.ac"
       ],
@@ -22,7 +23,7 @@
         {
           "id": "profane-godless",
           "gloss": "profane, godless",
-          "definition": "David describes the people who gnash their teeth at him. Isaiah associates the same description with an evildoer and a mouth speaking folly.",
+          "definition": "Fouled by wrongdoing and without regard for God. David says it of the mockers who gnash their teeth at him, and Isaiah of a whole people who do evil and speak folly.",
           "evidence": [
             {
               "ref": "Psa.35.16",
@@ -48,7 +49,7 @@
         "h.eb.aa"
       ],
       "pos": "verb",
-      "gloss": "be polluted",
+      "gloss": "be polluted; pollute, corrupt",
       "stems": [
         {
           "stem": "qal",
@@ -57,7 +58,7 @@
             {
               "id": "be-polluted",
               "gloss": "be polluted",
-              "definition": "Jeremiah asks whether the land would be defiled by the conduct he describes. Isaiah says the land is polluted by its inhabitants.",
+              "definition": "To be fouled by what is done in it. Of the land, when a people is unfaithful, breaks the laws and sheds blood.",
               "evidence": [
                 {
                   "ref": "Jer.3.1",
@@ -78,7 +79,7 @@
             {
               "id": "pollute-corrupt",
               "gloss": "pollute, corrupt",
-              "definition": "The addressee has polluted the land through wrongdoing. Daniel speaks of corrupting covenant breakers by flattery.",
+              "definition": "To foul. Israel has polluted the land with her unfaithfulness. In Daniel a king corrupts with smooth words those who act wickedly against the covenant.",
               "evidence": [
                 {
                   "ref": "Jer.3.2",
@@ -102,11 +103,12 @@
       ],
       "pos": "noun",
       "gloss": "impiety",
+      "summary": "What a fouled man does and says.",
       "senses": [
         {
           "id": "impiety",
           "gloss": "impiety",
-          "definition": "Isaiah describes a fool practising impiety, speaking error about Yahweh and depriving the hungry.",
+          "definition": "Godless conduct. The fool practises it: he speaks error about Yahweh and leaves the hungry empty.",
           "evidence": [
             {
               "ref": "Isa.32.6",
@@ -128,12 +130,13 @@
         "h.eb.ad"
       ],
       "pos": "noun",
-      "gloss": "profaneness",
+      "gloss": "pollution, godlessness",
+      "summary": "The same fouling as something that spreads.",
       "senses": [
         {
           "id": "profaneness",
           "gloss": "profaneness",
-          "definition": "Profaneness spreads from the prophets of Jerusalem throughout the land.",
+          "definition": "Godlessness that fouls others. It has gone out from the prophets of Jerusalem into all the land.",
           "evidence": [
             {
               "ref": "Jer.23.15",
@@ -154,11 +157,12 @@
       "lang": "syc",
       "pos": "adjective",
       "gloss": "Gentile",
+      "summary": "The outsider to Israel and its worship; Mandaic has the same word for a pagan. The sense of defilement is not felt in these verses.",
       "senses": [
         {
           "id": "syriac-gentile",
           "gloss": "Gentile",
-          "definition": "Someone outside Israel, as in the instructions about prayer and the mission of the disciples.",
+          "definition": "A person outside Israel. The disciples are told not to pray with many words as the Gentiles do, and not to go on the road to them.",
           "evidence": [
             {
               "ref": "Mat.6.7",
@@ -244,5 +248,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage.\n\nCognates (2026-12-28): Arabic حنف “incline, turn aside” has ḥ where the Akkadian writing shows ḫ, so it was not taken."
+  "note": "Drafted for Psalm 35 coverage.\n\nCognates (2026-12-28): Arabic حنف “incline, turn aside” has ḥ where the Akkadian writing shows ḫ, so it was not taken.\n\nRoot idea (2026-12-29): Rests on the pairing with טמא in Num 35:33–34 and Psa 106:38–39 (looked up; not cited under a sense, and good additions). The Akkadian is a West Semitic word in Abdi-Ḫepa’s letter, marked loan: it dates the word but is not independent. Arabic ḥanafa “incline” was already set aside for its sound. Mic 4:11 also has the verb."
 }

@@ -3,14 +3,14 @@
   "root": "חנק",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "hang oneself",
-  "summary": "To take one’s life by hanging. Ahithophel returns home, sets his affairs in order and hangs himself.",
+  "gloss": "squeeze the throat: strangle, choke, hang oneself; noose",
+  "summary": "The idea is squeezing the throat shut. Akkadian has the verb as “strangle” and also “constrict”.\n\nThe lion strangles prey for its lionesses (Nam 2:13), and Ahithophel does it to himself by hanging (2Sa 17:23). Job would choose strangling over his sickness (Job 7:15). In the Peshitta a servant seizes his fellow by the throat (Mat 18:28), and thorns choke the young plants (Mat 13:7). Meat from a strangled animal is among the things to be avoided (Act 15:29), and the noose, which closes round the neck, is Paul’s picture for a rule that would bind his hearers (1Co 7:35).",
   "words": [
     {
       "word_id": 0,
       "lemma": "חָנַק",
       "pos": "verb",
-      "gloss": "hang oneself",
+      "gloss": "strangle; hang oneself",
       "bdb": [
         "h.ec.aa"
       ],
@@ -22,7 +22,7 @@
             {
               "id": "hang-oneself",
               "gloss": "hang oneself",
-              "definition": "To take one’s life by hanging. Ahithophel returns home, sets his affairs in order and hangs himself.",
+              "definition": "To strangle oneself by hanging. Ahithophel goes home, sets his house in order and hangs himself.",
               "evidence": [
                 {
                   "ref": "2Sa.17.23",
@@ -43,7 +43,7 @@
             {
               "id": "strangle-prey",
               "gloss": "strangle",
-              "definition": "To kill by choking. The lion strangles prey for its young and its lionesses.",
+              "definition": "To kill by squeezing the throat. The lion strangles prey for its lionesses and fills its den.",
               "evidence": [
                 {
                   "ref": "Nam.2.13",
@@ -77,7 +77,7 @@
         {
           "id": "strangling",
           "gloss": "strangling",
-          "definition": "Death through loss of breath. Job says that he would choose it over his present bodily suffering.",
+          "definition": "Death by having the throat shut. Job says that he would choose it over his present suffering.",
           "evidence": [
             {
               "ref": "Job.7.15",
@@ -109,7 +109,7 @@
             {
               "id": "syriac-choke",
               "gloss": "choke",
-              "definition": "To cut off growth or breath by crowding or gripping tightly.",
+              "definition": "To squeeze so that breath or growth is cut off. Thorns do it to seedlings, cares to the word, and a servant to the man who owes him money. It is also the word for Judas hanging himself.",
               "evidence": [
                 {
                   "ref": "Mat.13.7",
@@ -151,7 +151,7 @@
         {
           "id": "syriac-what-is-strangled",
           "gloss": "what is strangled",
-          "definition": "Meat from an animal killed by strangling. It is among the foods the letter asks believers to avoid.",
+          "definition": "Meat from an animal killed by strangling. The letter from Jerusalem asks the believers to keep from it.",
           "evidence": [
             {
               "ref": "Act.15.29",
@@ -179,11 +179,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "noose",
+      "summary": "The thing that squeezes: a loop drawn tight.",
       "senses": [
         {
           "id": "noose",
           "gloss": "noose",
-          "definition": "A loop that catches or restrains. Paul pictures his advice about marriage as something that could be thrown over his hearers to bind them.",
+          "definition": "A loop drawn tight to catch or hold. Paul says that his advice about marriage is not a noose thrown over his hearers.",
           "evidence": [
             {
               "ref": "1Co.7.35",
@@ -344,5 +345,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29",
+  "note": "Root idea (2026-12-29): Akkadian ḫanāqu has both “strangle” and “constrict, compress”. Every use fits."
 }
