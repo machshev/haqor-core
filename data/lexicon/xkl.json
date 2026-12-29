@@ -3,17 +3,17 @@
   "root": "שכל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "psalm-35"
   ],
-  "gloss": "bereave",
-  "summary": "The verb describes losing children or depriving someone of them. Malachi applies the same image to a vine that loses its fruit.",
+  "gloss": "lose one’s children; bereave; miscarry; bereavement, childless",
+  "summary": "The root is one hard thing, the loss of a child. Ugaritic has the noun already, and Arabic and Aramaic share it. Jacob says his sons have bereaved him (Gen 42:36), and Samuel answers the mothers Agag’s sword had bereaved with the bereavement of Agag’s own mother (1Sa 15:33). The child may be lost before birth, so the verb is also to miscarry (Hos 9:14). From there it passes to beasts and plants: the bear robbed of her cubs (Hos 13:8), and the vine that drops its fruit unripe (Mal 3:11). Zion bereaved of her children will find the place too small for those who are born to her (Isa 49:20–21).",
   "words": [
     {
       "word_id": 0,
       "lemma": "שָׁכֹל",
-      "gloss": "bereave",
+      "gloss": "lose one’s children; bereave; miscarry",
       "bdb": [
         "v.dc.aa"
       ],
@@ -26,7 +26,7 @@
             {
               "id": "lose-one-s-children",
               "gloss": "lose one’s children",
-              "definition": "Rebekah fears losing both sons on one day. Samuel says the mothers deprived of children by Agag’s sword will be answered by his own mother’s loss.",
+              "definition": "To have one’s children taken by death. Rebekah fears to lose both sons in one day, and Agag’s mother is to be left childless as other mothers were.",
               "evidence": [
                 {
                   "ref": "Gen.27.45",
@@ -53,7 +53,7 @@
             {
               "id": "bereave",
               "gloss": "bereave",
-              "definition": "To cause loss of children.",
+              "definition": "To take a person’s children from him. Jacob says his sons have done this to him, with Joseph and Simeon gone and Benjamin to go.",
               "evidence": [
                 {
                   "ref": "Gen.42.36",
@@ -68,7 +68,7 @@
             {
               "id": "drop-unripe-fruit",
               "gloss": "drop fruit before it ripens",
-              "definition": "Of a vine, to shed its fruit before it matures.",
+              "definition": "Of a vine: to lose its fruit before it is ripe, as a mother loses a child.",
               "evidence": [
                 {
                   "ref": "Mal.3.11",
@@ -81,12 +81,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "cause miscarriage",
+          "gloss": "miscarry",
           "senses": [
             {
               "id": "cause-miscarriage",
-              "gloss": "cause miscarriage",
-              "definition": "Hosea names a womb that miscarries alongside breasts that give no milk.",
+              "gloss": "miscarry",
+              "definition": "Of a womb: to lose the child before birth. Hosea names it beside breasts that give no milk.",
               "evidence": [
                 {
                   "ref": "Hos.9.14",
@@ -114,7 +114,7 @@
         {
           "id": "bereavement",
           "gloss": "bereavement",
-          "definition": "The loss of children or descendants.",
+          "definition": "The loss of one’s children. The psalmist uses it for the desolation his enemies have brought on him in return for good.",
           "evidence": [
             {
               "ref": "Psa.35.12",
@@ -143,7 +143,7 @@
         {
           "id": "bereaved-childless",
           "gloss": "bereaved, childless",
-          "definition": "Zion marvels to see children around her after she had been bereaved and left alone.",
+          "definition": "Of a woman whose children have been taken from her. Zion, left so and alone, wonders whose the children around her are.",
           "evidence": [
             {
               "ref": "Isa.49.21",
@@ -161,7 +161,7 @@
     {
       "word_id": 3,
       "lemma": "מְשַׁכֶּלֶת",
-      "gloss": "barrenness",
+      "gloss": "loss of offspring, miscarrying",
       "bdb": [
         "v.dc.af"
       ],
@@ -171,7 +171,7 @@
         {
           "id": "loss-of-offspring",
           "gloss": "loss of offspring",
-          "definition": "The people of Jericho connect the bad water with the land’s loss of offspring. Elisha declares the waters healed.",
+          "definition": "The losing of young before or at birth. The people of Jericho blame their bad water, and Elisha says it will cause this no more.",
           "evidence": [
             {
               "ref": "2Ki.2.19",
@@ -194,7 +194,7 @@
     {
       "word_id": 4,
       "lemma": "שַׁכּוּל",
-      "gloss": "bereaved",
+      "gloss": "bereft of young",
       "bdb": [
         "v.dc.ad"
       ],
@@ -203,7 +203,7 @@
         {
           "id": "bereft-of-young",
           "gloss": "bereft of young",
-          "definition": "A bear deprived of her cubs illustrates a dangerous and enraged attacker.",
+          "definition": "Of a she-bear whose cubs have been taken: enraged, and a picture of a fierce attacker.",
           "evidence": [
             {
               "ref": "2Sa.17.8",
@@ -235,7 +235,7 @@
         {
           "id": "bereavement-2",
           "gloss": "bereavement",
-          "definition": "The children born after Zion’s bereavement say the place is too small for them.",
+          "definition": "The time when Zion lost her children. Those born to her after it say there is no room for them.",
           "evidence": [
             {
               "ref": "Isa.49.20",
@@ -393,5 +393,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 35 coverage."
+  "note": "Drafted for Psalm 35 coverage.\n\nRoot idea (2026-12-29): Ugaritic, Arabic and Aramaic all give the same plain thing, with ṯ behind ש. The hiphil gloss was changed from “cause miscarriage” to “miscarry”, as the womb is the subject in Hos 9:14."
 }

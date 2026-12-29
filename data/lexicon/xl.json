@@ -3,14 +3,14 @@
   "root": "של",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "fault, belonging to",
-  "summary": "The act for which Uzzah is struck when he reaches out to steady the ark. The possessive particle occurs in the Aramean king’s question about which of his men belongs to the other side. Its connection to the noun is uncertain.",
+  "gloss": "fault, offence; (another word) belonging to, of",
+  "summary": "Two words stand in these letters, and nothing joins them. שַׁל is found once, for what Uzzah did when he took hold of the ark and was struck (2Sa 6:7). “Fault” is read from that scene; Akkadian has a noun for impudence and blasphemy, and Jewish Aramaic one for carelessness, and neither is a sure match. שֶׁל is a joining of small words, “which” and “to”, and means “belonging to” (2Ki 6:11).",
   "words": [
     {
       "word_id": 0,
       "lemma": "שַׁל",
       "pos": "noun",
-      "gloss": "fault, offense",
+      "gloss": "fault, offence",
       "bdb": [
         "v.dg.ac"
       ],
@@ -18,8 +18,8 @@
       "senses": [
         {
           "id": "fault-offense",
-          "gloss": "fault, offense",
-          "definition": "The act for which Uzzah is struck when he reaches out to steady the ark.",
+          "gloss": "fault, offence",
+          "definition": "A wrong act for which a man is struck. Uzzah’s was to take hold of the ark. The word is found only here, and its exact shade is not known.",
           "evidence": [
             {
               "ref": "2Sa.6.7",
@@ -42,6 +42,7 @@
       "lemma": "שֶׁל",
       "pos": "particle",
       "gloss": "belonging to, of",
+      "summary": "Built from the relative שֶׁ, “which”, and לְ, “to”: “which is to us”, that is, ours.",
       "bdb": [
         "v.ab.aa"
       ],
@@ -49,7 +50,7 @@
         {
           "id": "belonging-to-of",
           "gloss": "belonging to, of",
-          "definition": "Expresses belonging. With the prefixed preposition and the first-person plural suffix, the king's question asks which of his own men favors Israel.",
+          "definition": "Belonging to. The king of Aram asks which “of ours” is on the side of the king of Israel.",
           "evidence": [
             {
               "ref": "2Ki.6.11",
@@ -116,5 +117,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29",
+  "note": "Root idea (2026-12-29): No idea claimed. The noun would be impudence on the Akkadian and carelessness on the Aramaic; the verse does not choose."
 }
