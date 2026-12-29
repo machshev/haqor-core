@@ -128,6 +128,20 @@ fn word_lang<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<String>, D::E
     })
 }
 
+/// A `sedra_root`: a key, or a list of them.
+fn one_or_many<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<i64>, D::Error> {
+    #[derive(Deserialize)]
+    #[serde(untagged)]
+    enum Roots {
+        One(i64),
+        Many(Vec<i64>),
+    }
+    Ok(match Roots::deserialize(d)? {
+        Roots::One(root) => vec![root],
+        Roots::Many(roots) => roots,
+    })
+}
+
 /// The languages of a word in an entry's JSON, as [`Word::lang`] reads them,
 /// with `he` for a Hebrew word (no `lang`).
 pub fn json_word_langs(word: &serde_json::Value) -> Vec<String> {
@@ -378,9 +392,10 @@ pub struct Word {
     pub root: Option<String>,
     /// SEDRA's key (`keyRoot`) for a Peshitta word's root, where SEDRA has
     /// more than one root spelled like it (ܒܪ "son" and "outside"): the
-    /// Peshitta word sheet finds the entry by this, not by the letters.
-    #[serde(default)]
-    pub sedra_root: Option<i64>,
+    /// Peshitta word sheet finds the entry by this, not by the letters. A list
+    /// where the word covers several of them (ܡܫܚ "anoint" and "measure").
+    #[serde(default, deserialize_with = "one_or_many")]
+    pub sedra_root: Vec<i64>,
     /// The `id` of the entry's origin (older root) this word is formed from,
     /// where the entry lists `origins`.
     #[serde(default)]

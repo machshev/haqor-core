@@ -127,7 +127,7 @@ pub fn build_haqor_lexicon(db: &Connection, dir: &Path, src_texts: &Path) -> Res
             for word in &entry.words {
                 // A Peshitta word whose letters SEDRA gives to several roots
                 // claims its own by id (`haqor_lexicon_sedra_root`) instead.
-                if let Some(root) = word.root.as_ref().filter(|_| word.sedra_root.is_none()) {
+                if let Some(root) = word.root.as_ref().filter(|_| word.sedra_root.is_empty()) {
                     root_row.execute(params![root, entry.id])?;
                 }
                 for key in &word.bdb {
@@ -211,7 +211,7 @@ fn root_entries(lexicon: &Lexicon) -> HashMap<&str, &str> {
     entries.sort_by(|a, b| a.id.cmp(&b.id));
     for entry in &entries {
         for word in &entry.words {
-            if let Some(root) = word.root.as_deref().filter(|_| word.sedra_root.is_none()) {
+            if let Some(root) = word.root.as_deref().filter(|_| word.sedra_root.is_empty()) {
                 out.entry(root).or_insert(&entry.id);
             }
         }
@@ -352,7 +352,7 @@ impl SedraRoots {
             for word in &entry.words {
                 let at = || format!("entry `{}`, word {}", entry.id, word.lemma);
                 if !word.lang.iter().any(|l| l == "syc") {
-                    if word.sedra_root.is_some() {
+                    if !word.sedra_root.is_empty() {
                         claims
                             .faults
                             .push(format!("{}: sedra_root on a word not `syc`", at()));
@@ -367,19 +367,10 @@ impl SedraRoots {
                         .collect::<Vec<_>>()
                         .join(", ")
                 };
-                let id = match (word.sedra_root, ids) {
-                    // SEDRA may file the word under a root spelled otherwise
-                    // (חַן under חנ in an entry of חננ): any of its roots will do.
-                    (Some(id), _) if self.0.values().any(|ids| ids.contains(&id)) => id,
-                    (Some(id), _) => {
-                        claims
-                            .faults
-                            .push(format!("{}: sedra_root {id} is not a SEDRA root", at()));
-                        continue;
-                    }
-                    (None, [id]) => *id,
-                    (None, []) => continue,
-                    (None, _) => {
+                let claimed = match (word.sedra_root.as_slice(), ids) {
+                    ([], []) => continue,
+                    ([], [id]) => vec![*id],
+                    ([], _) => {
                         claims.faults.push(format!(
                             "{}: SEDRA has roots {} spelled {letters}; set sedra_root",
                             at(),
@@ -387,9 +378,18 @@ impl SedraRoots {
                         ));
                         continue;
                     }
+                    (named, _) => named.to_vec(),
                 };
-                if seen.insert((id, entry.id.clone())) {
-                    claims.roots.push((id, entry.id.clone()));
+                for id in claimed {
+                    // SEDRA may file the word under a root spelled otherwise
+                    // (חַן under חנ in an entry of חננ): any of its roots will do.
+                    if !self.0.values().any(|ids| ids.contains(&id)) {
+                        claims
+                            .faults
+                            .push(format!("{}: sedra_root {id} is not a SEDRA root", at()));
+                    } else if seen.insert((id, entry.id.clone())) {
+                        claims.roots.push((id, entry.id.clone()));
+                    }
                 }
             }
         }
@@ -481,6 +481,15 @@ mod tests {
         named["sedra_root"] = 314.into();
         let claims = sedra.claims(&lexicon(serde_json::json!([named]))?);
         assert_eq!(claims.roots, vec![(314, "bnh".to_string())]);
+        assert!(claims.faults.is_empty());
+        // One word may cover several roots.
+        let mut both = son.clone();
+        both["sedra_root"] = serde_json::json!([313, 314]);
+        let claims = sedra.claims(&lexicon(serde_json::json!([both]))?);
+        assert_eq!(
+            claims.roots,
+            vec![(313, "bnh".to_string()), (314, "bnh".to_string())]
+        );
         assert!(claims.faults.is_empty());
         // SEDRA may file a word under a root of another spelling; an id it
         // lacks, or one on a Hebrew word, is a fault.
