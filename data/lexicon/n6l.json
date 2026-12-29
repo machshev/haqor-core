@@ -3,26 +3,26 @@
   "root": "נטל",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "lay before, offer, burden, weight",
-  "summary": "To set choices before someone. Through Gad, Yahweh presents David with three alternatives. The adjective describes people laden with silver.",
+  "gloss": "lift, bear a load: lay a load on; burden, weight; laden; (Aramaic) lift up",
+  "summary": "The root is lifting a load. Isaiah sets the verb beside the common word for carrying, וַיְנַטְּלֵם וַיְנַשְּׂאֵם, “he lifted them up and carried them” (Isa 63:9). Daniel's Aramaic has the plain lifting: the king lifts his eyes to heaven, and the beast is lifted from the ground (Dan 4:31; 7:4).\n\nA load can be lifted onto someone: Yahweh holds three things over David to choose from (2Sa 24:12), and the sufferer sits alone because it has been laid on him (Lam 3:28). נֵטֶל is what is felt in the lifting, the weight of sand, set beside the heaviness of a stone (Pro 27:3), and נְטִילֵי כָסֶף are those who carry silver (Zep 1:11). Syriac has the same verb for being heavy and for laying a burden on someone.",
   "words": [
     {
       "word_id": 0,
       "lemma": "נָטַל",
       "pos": "verb",
-      "gloss": "lay before, offer",
+      "gloss": "lift, lay (a load) upon",
       "bdb": [
         "n.da.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "lay before, offer",
+          "gloss": "lift over, lay (a load) upon",
           "senses": [
             {
               "id": "lay-before-offer",
-              "gloss": "lay before, offer",
-              "definition": "To set choices before someone. Through Gad, Yahweh presents David with three alternatives.",
+              "gloss": "hold over, lay upon",
+              "definition": "To lift a load over someone so that it comes on him. Yahweh holds three punishments over David, who must choose the one to be laid on him.",
               "evidence": [
                 {
                   "ref": "2Sa.24.12",
@@ -42,6 +42,7 @@
       "lemma": "נֵטֶל",
       "pos": "noun",
       "gloss": "burden, weight",
+      "summary": "The weight of a thing as it is lifted; in its one verse it stands beside כֹּבֶד, heaviness.",
       "bdb": [
         "n.da.ab"
       ],
@@ -50,7 +51,7 @@
         {
           "id": "burden-weight",
           "gloss": "burden, weight",
-          "definition": "Something heavy to carry. Sand supplies a familiar measure of weight against which a fool's provocation is weighed.",
+          "definition": "The heaviness of a load to be lifted. Sand is heavy, but a fool's provocation is heavier to bear.",
           "evidence": [
             {
               "ref": "Pro.27.3",
@@ -80,7 +81,7 @@
             {
               "id": "lift-raise",
               "gloss": "lift, raise",
-              "definition": "To move upward. The king lifts his eyes toward heaven as his understanding returns.",
+              "definition": "To raise something up. The king lifts his eyes toward heaven, and his understanding returns.",
               "evidence": [
                 {
                   "ref": "Dan.4.31",
@@ -100,7 +101,7 @@
             {
               "id": "be-lifted",
               "gloss": "be lifted",
-              "definition": "The lion-like beast is raised from the ground and made to stand upright.",
+              "definition": "To be raised up from where one was. The lion-like beast is lifted from the ground and made to stand upright like a man.",
               "evidence": [
                 {
                   "ref": "Dan.7.4",
@@ -116,7 +117,7 @@
       "word_id": 3,
       "lemma": "נָטִיל",
       "pos": "adjective",
-      "gloss": "laden",
+      "gloss": "laden, weighed down with",
       "bdb": [
         "n.da.ac"
       ],
@@ -124,7 +125,7 @@
         {
           "id": "laden",
           "gloss": "laden",
-          "definition": "Carrying a load. Among the merchants of the Maktesh, those described as laden carry silver.",
+          "definition": "Carrying a load. The merchants of the Maktesh are those laden with silver.",
           "evidence": [
             {
               "ref": "Zep.1.11",
@@ -191,5 +192,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29",
+  "note": "Root idea (2026-12-29): Rests on Isa 63:9 (piel, beside נשׂא) and Dan 4:31; 7:4. The piel of Isa 63:9 and the qal of Lam 3:28 are not cited under a sense and should be. The parallel 1Ch 21:10 has נֹטֶה “stretching” for נוֹטֵל. Zep 1:11 can also be read “those who weigh out silver”, which suits Syriac “turn the scale”. Akkadian naṭālu “look” not used."
 }
