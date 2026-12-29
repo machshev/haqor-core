@@ -3,28 +3,28 @@
   "root": "בטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "cease, stop",
-  "summary": "In Ecclesiastes the women who grind grain stop their work. In the Aramaic of Ezra, work on the temple ceases and officials order the builders to stop.",
+  "updated": "2026-12-29",
+  "gloss": "stop, cease; be idle; bring to nothing",
+  "summary": "The root is work coming to a stop. Akkadian baṭālu is “cease”, and in scripture it is said first of hands that stop working: the building of God’s house ceases (Ezr 4:24), and the women who grind stop because they are few (Ecc 12:3).\n\nOne who has stopped, or never started, is idle, as the men standing in the marketplace (Mat 20:3); an idle word does no useful work, and a gathering “idly” called has no purpose to give. To make a command idle is to annul it (Mat 15:6).\n\nTwo Syriac words go the other way: “carefully” (Mrk 7:3) and “eagerness” (Mrk 6:25) describe one who is busy about a thing. How they come from idleness is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "בְּטֵל",
       "lang": "arc",
       "pos": "verb",
-      "gloss": "cease, stop",
+      "gloss": "cease; (pael) make to stop",
       "bdb": [
         "xb.af.aa"
       ],
       "stems": [
         {
           "stem": "pael",
-          "gloss": "stop",
+          "gloss": "make to stop",
           "senses": [
             {
               "id": "stop",
               "gloss": "stop",
-              "definition": "To cause work to cease. The officials enforce the order to stop the builders.",
+              "definition": "To make others stop work, by order or by force.",
               "evidence": [
                 {
                   "ref": "Ezr.4.21",
@@ -56,7 +56,7 @@
             {
               "id": "cease",
               "gloss": "cease",
-              "definition": "To come to a halt. Work on the house of God ceases until the reign of Darius.",
+              "definition": "Of work: to come to a stop and stand still.",
               "evidence": [
                 {
                   "ref": "Ezr.4.24",
@@ -88,7 +88,7 @@
             {
               "id": "cease-grinding",
               "gloss": "stop working",
-              "definition": "To stop an activity. The women grinding grain cease because few of them remain.",
+              "definition": "To stop working, as the women at the mill do when few are left.",
               "evidence": [
                 {
                   "ref": "Ecc.12.3",
@@ -116,7 +116,7 @@
         {
           "id": "syriac-idle-useless",
           "gloss": "idle, useless",
-          "definition": "Standing without work or failing to serve a useful purpose.",
+          "definition": "Standing without work; of a servant, one who has done nothing useful.",
           "evidence": [
             {
               "ref": "Mat.20.3",
@@ -146,15 +146,16 @@
       "lang": "syc",
       "pos": "verb",
       "gloss": "annul",
+      "summary": "To make a thing idle, so that it no longer does its work.",
       "stems": [
         {
           "stem": "pael",
-          "gloss": "annul",
+          "gloss": "annul, make of no effect",
           "senses": [
             {
               "id": "syriac-annul",
               "gloss": "annul",
-              "definition": "To deprive a command of its effect.",
+              "definition": "To make a command idle, so that it no longer has effect.",
               "evidence": [
                 {
                   "ref": "Mat.15.6",
@@ -171,12 +172,12 @@
       "lemma": "בַּטָלָא",
       "lang": "syc",
       "pos": "adjective",
-      "gloss": "idle",
+      "gloss": "idle, useless",
       "senses": [
         {
           "id": "syriac-idle",
           "gloss": "idle",
-          "definition": "Without work or useful effect, of workers or of speech.",
+          "definition": "Doing no work: of men not hired, and of a word that serves no good.",
           "evidence": [
             {
               "ref": "Mat.12.36",
@@ -200,6 +201,7 @@
       "lang": "syc",
       "pos": "adverb",
       "gloss": "carefully, diligently",
+      "summary": "How care and attention go with a root of ceasing is not shown.",
       "senses": [
         {
           "id": "syriac-carefully-diligently",
@@ -220,6 +222,7 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "eagerness",
+      "summary": "With the adverb “carefully”, this stands against the root’s idleness; the link is not shown.",
       "senses": [
         {
           "id": "syriac-eagerness",
@@ -239,12 +242,12 @@
       "lemma": "בַּטָלָאיִתֿ",
       "lang": "syc",
       "pos": "adverb",
-      "gloss": "without purpose",
+      "gloss": "idly, without purpose",
       "senses": [
         {
           "id": "syriac-without-purpose",
           "gloss": "without purpose",
-          "definition": "Without grounds that one can give for an action. The city official warns the crowd about its disorderly assembly.",
+          "definition": "Idly, with no purpose or reason that could be given for it.",
           "evidence": [
             {
               "ref": "Act.19.40",
@@ -361,5 +364,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Strong from Akkadian downward. Open: Syriac bṭīlāʾīt and bṭīlūtā. Lead to check: a Syriac use of the passive participle bṭīl with l-, “be taken up with, concerned for” (idle for = free for, given over to), which would join them; no cognate line in the entry gives it."
 }

@@ -3,27 +3,27 @@
   "root": "בעה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-28",
-  "gloss": "inquire, bulge, boil",
-  "summary": "The watchman invites his hearers to inquire. Elsewhere the same spelling describes a wall bulging and water bubbling over a fire. The relationship between these uses is uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "seek: inquire, ask, petition; (apart) swell up: bulge, boil",
+  "summary": "Most of the words are one act, seeking: going after what one wants to find or to have. Akkadian buʾʾû is “look for”, and Aramaic uses the verb both of men searching for Daniel (Dan 2:13) and of asking a king or God for something (Dan 2:16, 18). In Hebrew the watchman’s hearers may “seek” by asking him again (Isa 21:12), and Esau’s hidden treasures are “sought out” (Oba 1:6). A petition is the seeking put into words, a question or dispute is a matter being searched out, and what is sought after is, in Syriac, what is needed.\n\nTwice the Hebrew letters picture something swelling up: water coming to the boil over a fire (Isa 64:1) and a high wall bulging before it falls (Isa 30:13). These two go together, but no verse ties them to seeking. Arabic says of a wound that it “seeks” when it swells and festers; that is late and slight evidence, and the link stays open.",
   "words": [
     {
       "word_id": 0,
       "lemma": "בָּעָה",
       "pos": "verb",
-      "gloss": "inquire, bulge, boil",
+      "gloss": "seek, inquire; (apart) swell: boil, bulge",
       "bdb": [
         "b.cf.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "inquire, boil",
+          "gloss": "seek, inquire; (apart) boil up",
           "senses": [
             {
               "id": "inquire",
-              "gloss": "inquire",
-              "definition": "To ask for an answer. The watchman invites those asking about the night to come and ask again.",
+              "gloss": "inquire, seek an answer",
+              "definition": "To seek an answer by asking: the watchman tells his questioners to come back and ask again if they will.",
               "evidence": [
                 {
                   "ref": "Isa.21.12",
@@ -41,7 +41,7 @@
             {
               "id": "boil-bubble-up",
               "gloss": "boil, bubble up",
-              "definition": "Of water heated by fire, to bubble up. The motion is paired with brushwood catching fire.",
+              "definition": "To swell and bubble up, of water over a fire.",
               "evidence": [
                 {
                   "ref": "Isa.64.1",
@@ -58,7 +58,7 @@
             {
               "id": "bulge-out",
               "gloss": "bulge out",
-              "definition": "To swell outward. A bulge in a high wall signals that it is about to collapse.",
+              "definition": "To swell outward, of a high wall about to break.",
               "evidence": [
                 {
                   "ref": "Isa.30.13",
@@ -77,7 +77,7 @@
       "word_id": 1,
       "lemma": "בְּעָא",
       "pos": "verb",
-      "gloss": "seek, ask",
+      "gloss": "seek; ask, petition",
       "lang": "arc",
       "bdb": [
         "xb.ak.aa"
@@ -90,7 +90,7 @@
             {
               "id": "seek-a-person-or-grounds-for-a-charge",
               "gloss": "seek a person or grounds for a charge",
-              "definition": "To look for someone or something. Men search for Daniel, and officials look for grounds to accuse him.",
+              "definition": "To go looking for someone, or for something that can be used against him.",
               "evidence": [
                 {
                   "ref": "Dan.2.13",
@@ -108,7 +108,7 @@
             {
               "id": "ask-petition",
               "gloss": "ask, petition",
-              "definition": "To ask someone for what is wanted. Daniel requests time from the king and mercy from God.",
+              "definition": "To seek something from one who can give it: to ask a king or God for it.",
               "evidence": [
                 {
                   "ref": "Dan.2.16",
@@ -160,7 +160,7 @@
             {
               "id": "seek-out",
               "gloss": "seek out",
-              "definition": "When Nebuchadnezzar is restored, his counselors and nobles come looking for him.",
+              "definition": "To come seeking someone, as counsellors and nobles seek out their restored king.",
               "evidence": [
                 {
                   "ref": "Dan.4.33",
@@ -188,6 +188,7 @@
       "lemma": "בָּעוּ",
       "pos": "noun",
       "gloss": "petition",
+      "summary": "What is sought, put as a request.",
       "lang": "arc",
       "bdb": [
         "xb.ak.ab"
@@ -222,7 +223,7 @@
       "lang": "syc",
       "root": "בעא",
       "pos": "verb",
-      "gloss": "seek, ask, need",
+      "gloss": "seek; ask, beg; (passive) be needed",
       "stems": [
         {
           "stem": "peal",
@@ -231,7 +232,7 @@
             {
               "id": "syriac-seek-peal",
               "gloss": "seek",
-              "definition": "To look for someone or pursue something desired.",
+              "definition": "To look for a person or thing, or to go after what one wants to have.",
               "evidence": [
                 {
                   "ref": "Mat.2.13",
@@ -313,7 +314,7 @@
             {
               "id": "syriac-ask-implore-peal",
               "gloss": "ask, implore",
-              "definition": "To appeal to someone for something, often urgently.",
+              "definition": "To seek something from someone by asking, often urgently.",
               "evidence": [
                 {
                   "ref": "Mat.8.5",
@@ -365,7 +366,7 @@
             {
               "id": "syriac-be-needed",
               "gloss": "be needed",
-              "definition": "To be necessary for some purpose.",
+              "definition": "To be sought for, and so to be needed or required.",
               "evidence": [
                 {
                   "ref": "Mat.6.8",
@@ -407,12 +408,13 @@
       "lang": "syc",
       "root": "בעא",
       "pos": "noun",
-      "gloss": "dispute, question",
+      "gloss": "question, dispute",
+      "summary": "A matter sought into between two sides.",
       "senses": [
         {
           "id": "syriac-dispute-question",
           "gloss": "dispute, question",
-          "definition": "A matter under discussion between parties, here a dispute over purification.",
+          "definition": "A question argued between two sides, here about purification.",
           "evidence": [
             {
               "ref": "Jhn.3.25",
@@ -564,5 +566,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Seek” is carried by Akkadian and Aramaic; Ugaritic bġy is only possible. The sound behind ע is ġ if Ugaritic/Arabic belong; both Arabic “seek” and “swell” show ġ, so the letters do not divide the two groups, but nothing older than Arabic joins them. A widening “press past the bounds” (Arabic, valley in flood) was weighed and rejected as resting on Arabic alone. Oba 1:6 נִבְעוּ (niphal, beside נֶחְפְּשׂוּ) has no sense in the entry: add “be sought out”; the niphal now shows only “bulge out”. Lead: Hebrew נבע/בוע “spring up, blister” as nearer kin of the swelling uses."
 }

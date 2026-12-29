@@ -3,7 +3,7 @@
   "root": "בעל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "ownership",
     "marriage",
@@ -12,8 +12,8 @@
     "idolatry",
     "covenant"
   ],
-  "gloss": "own, be lord of; marry, be husband; owner, husband, lord; Baal",
-  "summary": "To own and to be lord of something, above all of a wife: the verb is to marry or be husband to a woman, and twice to be lord over a people; the noun בַּעַל is the owner of an ox or a house, a woman's husband, the lords or citizens of a city, and before another noun the one who has or is marked by it (“master of dreams”, “possessor of wrath”). Its feminine בַּעֲלָה is a mistress, and Aramaic בְּעֵל is “lord of” a decree; the Peshitta's בַּעלָא is a husband, its בּעִילתָּא a married woman, and its compounds “lord of enmity” and “lord of judgment” an enemy and an adversary at law. As a title, “the lord”, it became the name of the Canaanite god הַבַּעַל, whose worship scripture sets against Yahweh as a wife's adultery against her husband: Yahweh is Israel's true husband (Isa 54:5; Jer 31:32), who will no longer be called “my Baal” but “my man” (Hos 2:18). Arabic baʿl “husband, lord, owner”, Ugaritic and Phoenician bʿl, and Akkadian bēlu “lord” show the same word across the Semitic languages.",
+  "gloss": "own, be lord of; be husband to, marry; owner, husband, lord; Baal",
+  "summary": "The root is to have as one’s own and be lord over it. Akkadian bēlu is “lord, owner” and its verb “rule over, take possession of”; Ugaritic and Phoenician bʿl are owner, lord and the god, and the Sabaic verb is “acquire, possess”.\n\nThe noun בַּעַל is the owner of an ox or a house, a woman’s husband, the lords or citizens of a city, and before another noun the one who has or is marked by it (“master of dreams”, “possessor of wrath”). The verb is to become or be a woman’s בַּעַל, to marry her, and twice to be lord over a people. The feminine בַּעֲלָה is a mistress, and Aramaic בְּעֵל is “lord of” a decree; the Peshitta’s בַּעלָא is a husband, its בּעִילתָּא a married woman, and its compounds “lord of enmity” and “lord of judgment” an enemy and an adversary at law.\n\nAs a title, “the lord”, it became the name of the Canaanite god הַבַּעַל, whose worship scripture sets against Yahweh as a wife’s adultery against her husband: Yahweh is Israel’s true husband (Isa 54:5; Jer 31:32), who will no longer be called “my Baal” but “my man” (Hos 2:18).",
   "words": [
     {
       "word_id": 0,
@@ -777,7 +777,7 @@
         {
           "id": "syriac-husband",
           "gloss": "husband",
-          "definition": "A man in relation to the woman to whom he is married.",
+          "definition": "The man to whom a woman is married.",
           "evidence": [
             {
               "ref": "Mat.1.19",
@@ -820,6 +820,7 @@
       "pos": "adjective",
       "sedra_root": 297,
       "gloss": "enemy",
+      "summary": "Literally “lord of” hostile speech: the one who has a quarrel with another. Akkadian bēl dabābi, “lord of the lawsuit”, is the same phrase, and stands behind the Aramaic.",
       "senses": [
         {
           "id": "syriac-enemy",
@@ -870,11 +871,12 @@
       "pos": "noun",
       "sedra_root": 297,
       "gloss": "enmity",
+      "summary": "The state of being an enemy, formed from the word for “enemy”.",
       "senses": [
         {
           "id": "syriac-enmity",
           "gloss": "enmity",
-          "definition": "Hostility between people. Luke describes the former relationship of Herod and Pilate before they became friends.",
+          "definition": "The state of being enemies, as Herod and Pilate were before they became friends.",
           "evidence": [
             {
               "ref": "Luk.23.12",
@@ -895,7 +897,8 @@
       "lang": "syc",
       "pos": "noun",
       "sedra_root": 297,
-      "gloss": "adversary",
+      "gloss": "adversary at law",
+      "summary": "“Lord of judgment”: the one who has a case against another. Akkadian bēl dīni is the same two words with the same meaning.",
       "senses": [
         {
           "id": "syriac-adversary",
@@ -921,12 +924,13 @@
       "pos": "noun",
       "sedra_root": 297,
       "gloss": "married woman",
+      "summary": "The woman who has a husband, as the Hebrew passive participle בְּעוּלָה.",
       "gender": "f",
       "senses": [
         {
           "id": "syriac-married-woman",
           "gloss": "married woman",
-          "definition": "A woman who has a husband. The children of the married woman are compared with those of the deserted woman.",
+          "definition": "A woman who has a husband, set against the one left without.",
           "evidence": [
             {
               "ref": "Gal.4.27",
@@ -1282,5 +1286,5 @@
       ]
     }
   ],
-  "note": "BDB keys: the noun takes b.ci.ab and b.ci.ac. In the database b.ci.ab's 318 tokens include בְּרִית tokens filed by spelling (they are b.da.ab, the barah entry's word), and b.ci.ac holds בַּעַל tokens of every sense, including the god, the Reubenite and Benjamite named Baal, and the place Baal of Simeon (1Ch 4:33); the two keys overlap, and both are named so the noun's tokens are counted. Left out, as place names: בַּעֲלָה Baalah (b.ci.ap, whose tokens in the database are יְהוּדָה, filed by spelling), בַּעֲלָת, בְּעָלוֹת, בַּעֲלַת בְּאֵר (tokens are בְּאֵר), and the compounds Baal-gad, Baal-hamon, Baal-hazor, Baal-hermon, Baal-meon, Baal-perazim, Baal-zephon, Baal-shalishah, Baal-tamar (b.ci.ad–an; their tokens are the second element, filed by spelling), and Baal-peor (b.ci.aj), which is the god Baal of Peor and is tagged under names/baal. Names written: names/baal (the god and two men), jerubbaal, merib-baal, beeliada, bealiah, ethbaal, baal-zebub, bel, belshazzar. Already elsewhere: Baal-berith (names/baal-berith, under ברה), Baal-hanan (names/baal-hanan, under חננ), Eshbaal (names/eshbaal, under איש). Not written, root uncertain: בַּעֲלִיס Baalis, the Ammonite king (b.ci.ax), and בַּעֲנָא / בַּעֲנָה Baana, Baanah (b.ci.az, b.ci.ba), which may be בֶּן־עֲנָה or not of this root at all. The verb b.br.an and b.bz.ac are cross-references to Bel and Belshazzar. Open questions: (1) Jer 3:14 and 31:32 בָּעַלְתִּי could be “I have been lord over” rather than “husband”; the marriage context (Jer 3:1–14; 31:32 with the covenant) favours husband, kept so. (2) Peshitta forms in Rom 7:2, 11:4, Mat 5:25 and Gal 4:27 checked in the text 2026-12-01; SEDRA tags construct בּעֵל in Mat 5:25 as lexeme 436 בעלא, and Rom 11:4 לבַֿעלָא as Baal (lexeme 440, root 298), which no word of the entry covers. (3) Wiktionary's Hebrew “ownership” abstract בַּעֲלוּת is post-biblical and not entered. The fifth token of the בַּעֲלַת key (Jos 19:8) is the place Baalath-beer."
+  "note": "BDB keys: the noun takes b.ci.ab and b.ci.ac. In the database b.ci.ab's 318 tokens include בְּרִית tokens filed by spelling (they are b.da.ab, the barah entry's word), and b.ci.ac holds בַּעַל tokens of every sense, including the god, the Reubenite and Benjamite named Baal, and the place Baal of Simeon (1Ch 4:33); the two keys overlap, and both are named so the noun's tokens are counted. Left out, as place names: בַּעֲלָה Baalah (b.ci.ap, whose tokens in the database are יְהוּדָה, filed by spelling), בַּעֲלָת, בְּעָלוֹת, בַּעֲלַת בְּאֵר (tokens are בְּאֵר), and the compounds Baal-gad, Baal-hamon, Baal-hazor, Baal-hermon, Baal-meon, Baal-perazim, Baal-zephon, Baal-shalishah, Baal-tamar (b.ci.ad–an; their tokens are the second element, filed by spelling), and Baal-peor (b.ci.aj), which is the god Baal of Peor and is tagged under names/baal. Names written: names/baal (the god and two men), jerubbaal, merib-baal, beeliada, bealiah, ethbaal, baal-zebub, bel, belshazzar. Already elsewhere: Baal-berith (names/baal-berith, under ברה), Baal-hanan (names/baal-hanan, under חננ), Eshbaal (names/eshbaal, under איש). Not written, root uncertain: בַּעֲלִיס Baalis, the Ammonite king (b.ci.ax), and בַּעֲנָא / בַּעֲנָה Baana, Baanah (b.ci.az, b.ci.ba), which may be בֶּן־עֲנָה or not of this root at all. The verb b.br.an and b.bz.ac are cross-references to Bel and Belshazzar. Open questions: (1) Jer 3:14 and 31:32 בָּעַלְתִּי could be “I have been lord over” rather than “husband”; the marriage context (Jer 3:1–14; 31:32 with the covenant) favours husband, kept so. (2) Peshitta forms in Rom 7:2, 11:4, Mat 5:25 and Gal 4:27 checked in the text 2026-12-01; SEDRA tags construct בּעֵל in Mat 5:25 as lexeme 436 בעלא, and Rom 11:4 לבַֿעלָא as Baal (lexeme 440, root 298), which no word of the entry covers. (3) Wiktionary's Hebrew “ownership” abstract בַּעֲלוּת is post-biblical and not entered. The fifth token of the בַּעֲלַת key (Jos 19:8) is the place Baalath-beer.\n\nRoot idea (2026-12-29): The senses were already well worded; the summary now puts the idea and the oldest cognates first. Whether “owner” or “lord” is the earlier shade is not shown: both are present in the oldest languages."
 }

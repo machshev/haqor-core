@@ -3,13 +3,13 @@
   "root": "בהל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "fear",
     "haste"
   ],
-  "gloss": "be dismayed, terrify, hurry",
-  "summary": "Alarm can stop a person from speaking or send someone hurrying into action. In Psalm 6 the speaker’s distress reaches bones and inner being, while Psalm 2 pictures the rulers being terrified by Yahweh’s reply.",
+  "gloss": "be startled: be dismayed, terrify; hurry, rush; sudden terror",
+  "summary": "The root is a sudden shock that shakes a person out of rest. It may leave him unable to act, or send him rushing, and so the one verb is both “be dismayed” and “hurry”. The kings at Zion show both at once: “they were dismayed, they fled in haste” (Psa 48:6).\n\nThe suddenness is scripture’s own: “sudden dread dismays you” (Job 22:10), and terror falls on a city “suddenly” (Jer 15:8). Joseph’s brothers are so shaken they cannot answer (Gen 45:3); the couriers go out hurried and pressed (Est 8:14); and the preacher sets the word beside “be quick”: do not be rash with your mouth (Ecc 5:1). Daniel’s Aramaic has both sides too, the king alarmed by his visions and Arioch in haste (Dan 4:2; 2:25). Jewish Aramaic bəhal is “be agitated or hurried”; nothing older is known.\n\nThe Peshitta’s verb is the reverse, to stop and be quiet (Act 21:32, 40). How it goes with alarm is not shown.",
   "words": [
     {
       "word_id": 0,
@@ -18,16 +18,16 @@
         "b.ak.aa"
       ],
       "pos": "verb",
-      "gloss": "be dismayed, alarm, hurry",
+      "gloss": "be dismayed, startled; terrify; hurry",
       "stems": [
         {
           "stem": "niphal",
-          "gloss": "be dismayed, sudden",
+          "gloss": "be dismayed, startled; be sudden, hasty",
           "senses": [
             {
               "id": "be-dismayed",
               "gloss": "be dismayed",
-              "definition": "When Joseph reveals his identity his brothers are so alarmed that they cannot answer. Psalm 6 describes both bones and inner being in distress.",
+              "definition": "To be so shaken by a shock or by distress that one cannot answer or stand firm.",
               "evidence": [
                 {
                   "ref": "Gen.45.3",
@@ -47,8 +47,8 @@
             },
             {
               "id": "sudden",
-              "gloss": "sudden",
-              "definition": "Coming upon someone swiftly. The participle describes the complete end Yahweh will bring upon the inhabitants of the earth.",
+              "gloss": "sudden, swift",
+              "definition": "Coming in a rush, with no time to escape: of the end Yahweh will make of those who live in the land.",
               "evidence": [
                 {
                   "ref": "Zep.1.18",
@@ -65,7 +65,7 @@
             {
               "id": "terrify-throw-into-confusion",
               "gloss": "terrify, throw into confusion",
-              "definition": "Yahweh’s angry reply terrifies the rulers. The speaker in Psalm 83 asks for opponents to be thrown into confusion.",
+              "definition": "To shake people with sudden fear so that their plans break up, as Yahweh does to rulers who oppose him.",
               "evidence": [
                 {
                   "ref": "Psa.2.5",
@@ -83,12 +83,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "alarm or hurry",
+          "gloss": "dismay; hurry someone",
           "senses": [
             {
               "id": "cause-alarm",
               "gloss": "cause alarm",
-              "definition": "Job says that God has made his heart faint and the Almighty has terrified him.",
+              "definition": "To fill with dismay, as the Almighty has shaken Job.",
               "evidence": [
                 {
                   "ref": "Job.23.16",
@@ -101,8 +101,8 @@
             },
             {
               "id": "hurry-someone-along",
-              "gloss": "hurry someone along",
-              "definition": "The officials hurry Haman to the banquet before the conversation has ended.",
+              "gloss": "hurry, make haste",
+              "definition": "To act in a rush, here in fetching someone without delay.",
               "evidence": [
                 {
                   "ref": "Est.6.14",
@@ -122,7 +122,7 @@
             {
               "id": "be-hurried",
               "gloss": "be hurried",
-              "definition": "The royal couriers rush out under the pressure of the king’s command.",
+              "definition": "To be driven on in haste, under the pressure of a command.",
               "evidence": [
                 {
                   "ref": "Est.8.14",
@@ -147,16 +147,16 @@
         "xb.ad.aa"
       ],
       "pos": "verb",
-      "gloss": "alarm, hurry",
+      "gloss": "alarm; (passive stems) hurry, be alarmed",
       "stems": [
         {
           "stem": "pael",
-          "gloss": "cause alarm",
+          "gloss": "alarm, trouble",
           "senses": [
             {
               "id": "cause-alarm-2",
               "gloss": "cause alarm",
-              "definition": "The king’s visions trouble him. Daniel in turn is alarmed by the thoughts the dream provokes.",
+              "definition": "Of dreams, visions or thoughts: to trouble and shake the one who has them.",
               "evidence": [
                 {
                   "ref": "Dan.4.2",
@@ -174,12 +174,12 @@
         },
         {
           "stem": "hithpeel",
-          "gloss": "act in haste",
+          "gloss": "(noun form) haste",
           "senses": [
             {
               "id": "act-in-haste",
-              "gloss": "act in haste",
-              "definition": "Arioch brings Daniel before the king in haste. Nebuchadnezzar leaps up when he sees what happens in the furnace.",
+              "gloss": "in haste",
+              "definition": "With בְּ, “in haste”: of one who rushes off or leaps up under the pressure of what he has heard or seen.",
               "evidence": [
                 {
                   "ref": "Dan.2.25",
@@ -205,7 +205,7 @@
             {
               "id": "become-alarmed",
               "gloss": "become alarmed",
-              "definition": "The king’s altered appearance shows the alarm he feels when the writing cannot be read.",
+              "definition": "To be badly shaken, so that it shows in the face.",
               "evidence": [
                 {
                   "ref": "Dan.5.9",
@@ -231,12 +231,13 @@
         "b.ak.ab"
       ],
       "pos": "noun",
-      "gloss": "sudden terror or calamity",
+      "gloss": "sudden terror, calamity",
+      "summary": "The shock itself, or the disaster that brings it.",
       "senses": [
         {
           "id": "sudden-terror-or-calamity",
           "gloss": "sudden terror or calamity",
-          "definition": "Terror comes suddenly upon a mother in Jeremiah’s account. Leviticus puts terror among the calamities Israel will suffer.",
+          "definition": "Terror or disaster that falls without warning and cuts life short.",
           "evidence": [
             {
               "ref": "Jer.15.8",
@@ -267,7 +268,7 @@
             {
               "id": "stop-an-action-or",
               "gloss": "stop an action or fall silent",
-              "definition": "The crowd stops beating Paul when the soldiers arrive. Its attention to his address is later marked by silence.",
+              "definition": "To leave off what one is doing, or to become quiet.",
               "evidence": [
                 {
                   "ref": "Act.21.32",
@@ -285,7 +286,7 @@
         }
       ],
       "lang": "syc",
-      "summary": "The Syriac accounts describe a disturbance coming to a stop. The historical link with alarm is uncertain."
+      "summary": "To leave off and be still. The Syriac accounts describe a disturbance coming to a stop, the opposite of the Hebrew agitation; the link with alarm is not shown."
     },
     {
       "word_id": 4,
@@ -301,7 +302,7 @@
         {
           "id": "haste",
           "gloss": "haste",
-          "definition": "Speed in acting. On hearing the king's letter, the officials hurry to Jerusalem.",
+          "definition": "Hurry in acting; with בְּ, “in haste”.",
           "evidence": [
             {
               "ref": "Ezr.4.23",
@@ -332,5 +333,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The Syriac evidence concerns stopping or falling silent. It does not establish that the Hebrew verb means become quiet.\n\nCognates sought 2026-12-28: none added. Arabic بَهَلَ (Lane p. 267) is to leave a she-camel unbound, or to curse, and Ge’ez ብህለ is to say; neither shows a tie to alarm or haste."
+  "note": "The Syriac evidence concerns stopping or falling silent. It does not establish that the Hebrew verb means become quiet.\n\nCognates sought 2026-12-28: none added. Arabic بَهَلَ (Lane p. 267) is to leave a she-camel unbound, or to curse, and Ge’ez ብህለ is to say; neither shows a tie to alarm or haste.\n\nRoot idea (2026-12-29): The idea rests on the Hebrew parallels (פתאם Job 22:10 and Jer 15:8; נחפזו Psa 48:6; ימהר Ecc 5:1) and on Aramaic holding both alarm and haste; no older cognate is recorded. Syriac “be quiet” might be struck still by the shock (Gen 45:3), but no evidence supports that, so it is left unexplained. The haste uses of the piel and niphal (Ecc 5:1; 7:9; 8:3; Est 2:9; Pro 28:22; 2Ch 35:21) have no sense of their own in the entry."
 }

@@ -3,14 +3,14 @@
   "root": "בדק",
   "status": "draft",
   "created": "2026-11-30",
-  "gloss": "breach, damage; repair",
-  "summary": "A damaged part of a building that needs repair. Joash directed that funds be used to repair such places in the temple. The overseers paid workmen to repair and strengthen the temple.",
+  "gloss": "breach, crack, damaged place; mend a breach; (Syriac) show",
+  "summary": "The noun is a gap broken open in something that should be whole: the damage in the walls of the temple (2Ki 12:6), and the cracks of a ship that its craftsmen make tight (Ezk 27:9). In Aramaic it is the breach that water bursts through and widens.\n\nThe verb, once, is to see to the breaches and mend them, beside “strengthen” (2Ch 34:10). Akkadian batqu, if it is the same word, likewise covers both the damage and its repair.\n\nThe Peshitta’s verb is “show, make plain” (Luk 20:37). It might be a laying open, but nothing shows how it goes with the breach.",
   "words": [
     {
       "word_id": 0,
       "lemma": "בֶּדֶק",
       "pos": "noun",
-      "gloss": "breach, damage",
+      "gloss": "breach, crack, damaged place",
       "bdb": [
         "b.ai.ab"
       ],
@@ -19,7 +19,7 @@
         {
           "id": "breach-damage",
           "gloss": "breach, damage",
-          "definition": "A damaged part of a building that needs repair. Joash directed that funds be used to repair such places in the temple.",
+          "definition": "A place where a building, or a ship, has broken open and needs mending.",
           "evidence": [
             {
               "ref": "2Ki.12.6",
@@ -58,7 +58,7 @@
       "word_id": 1,
       "lemma": "בָּדַק",
       "pos": "verb",
-      "gloss": "repair",
+      "gloss": "mend breaches, repair",
       "bdb": [
         "b.ai.ac"
       ],
@@ -70,7 +70,7 @@
             {
               "id": "repair",
               "gloss": "repair",
-              "definition": "To mend a damaged structure. The overseers paid workmen to repair and strengthen the temple.",
+              "definition": "To deal with the breaches of a building and make it sound.",
               "evidence": [
                 {
                   "ref": "2Ch.34.10",
@@ -90,7 +90,8 @@
       "lemma": "בּדַּק",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "show",
+      "gloss": "show, make plain",
+      "summary": "How it goes with the breach is not shown.",
       "stems": [
         {
           "stem": "pael",
@@ -99,7 +100,7 @@
             {
               "id": "syriac-pael-show",
               "gloss": "show",
-              "definition": "To make something evident. Moses shows that the dead are raised by calling the Lord the God of the patriarchs.",
+              "definition": "To make a thing plain: Moses showed that the dead rise, when at the bush he named the God of Abraham, Isaac and Jacob.",
               "evidence": [
                 {
                   "ref": "Luk.20.37",
@@ -161,5 +162,6 @@
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29",
+  "note": "Root idea (2026-12-29): The oldest cognate, Akkadian batqu, has the wrong dental and is only possible, so the idea stands on scripture and Aramaic. Lead: the later Hebrew and Aramaic verb “examine, search”, which could join “find the cracks” (2Ch 34:10) with Syriac “show”; no cognate line gives it."
 }

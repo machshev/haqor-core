@@ -2,27 +2,28 @@
   "id": "b9r",
   "root": "בצר",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "cut off, fortify, dense",
-  "summary": "בצר describes cutting off or making inaccessible, and a fortified stronghold.",
+  "updated": "2026-12-29",
+  "gloss": "cut off: gather grapes; put out of reach, fortify; stronghold; drought; (Syriac) be less",
+  "summary": "The root is cutting off. The Akkadian verb is “tear off”, and is used of harvesting grapes, as the Hebrew verb is (Lev 25:5), with its noun בָּצִיר, the vintage. In Psa 76:13 Yahweh cuts off the spirit of princes.\n\nA place cut off is one that cannot be got at. The cities of Canaan and the high walls Israel trusted in are בְּצֻרוֹת, fortified (Num 13:28; Deu 28:52), and a מִבְצָר is a stronghold. The same is said of plans and knowledge: nothing the builders of Babel plan will be cut off from them, that is, beyond their reach (Gen 11:6; Job 42:2), and Yahweh tells Jeremiah “great and בְּצֻרוֹת things”, out of reach until he makes them known (Jer 33:3).\n\nThe drought, בַּצֹּרֶת, is probably the rain or the food cut off, and in Aramaic what is cut away from is less: hence the Peshitta’s words for “least”, “less” and “decline”. The fold (Mic 2:12), if that is the word there, is a place shut off for sheep, and the dense forest (Zec 11:2) one that cannot be entered. How the ore, בֶּצֶר, belongs is not shown.",
   "words": [
     {
       "word_id": 0,
       "lemma": "בָּצַר",
       "pos": "verb",
-      "gloss": "cut off, fortify",
+      "gloss": "cut off; gather grapes; put out of reach, fortify",
+      "summary": "To cut off: grapes from the vine, the spirit from princes, and a place from those who would get into it. The passive participle בָּצוּר is “fortified”.",
       "bdb": [
         "b.cp.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "cut off, fortify",
+          "gloss": "cut off; gather grapes",
           "senses": [
             {
               "id": "cut-off-fortify",
-              "gloss": "cut off, fortify",
-              "definition": "The verb denotes making a place inaccessible or secure, as Yahweh is said to do in the cited Psalm.",
+              "gloss": "cut off",
+              "definition": "To cut off or bring low: Yahweh cuts off the spirit of princes, their breath or their pride, and is feared by kings.",
               "evidence": [
                 {
                   "ref": "Psa.76.13",
@@ -33,7 +34,7 @@
             {
               "id": "gather-grapes",
               "gloss": "gather grapes",
-              "definition": "The sabbath-year law forbids harvesting the grapes of untrimmed vines.",
+              "definition": "To cut the grapes from the vine at harvest.",
               "evidence": [
                 {
                   "ref": "Lev.25.5",
@@ -53,12 +54,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be beyond reach",
+          "gloss": "be cut off from, be beyond reach",
           "senses": [
             {
               "id": "be-beyond-reach",
               "gloss": "be beyond reach",
-              "definition": "At Babel nothing the builders intend will be beyond them.",
+              "definition": "Of a plan: to be cut off from someone, so that he cannot carry it out.",
               "evidence": [
                 {
                   "ref": "Gen.11.6",
@@ -74,12 +75,12 @@
         },
         {
           "stem": "piel",
-          "gloss": "fortify",
+          "gloss": "make impossible to get at, fortify",
           "senses": [
             {
               "id": "fortify",
               "gloss": "fortify",
-              "definition": "Houses are pulled down to fortify Jerusalem’s wall.",
+              "definition": "To strengthen a wall or a height so that no enemy can get at it.",
               "evidence": [
                 {
                   "ref": "Isa.22.10",
@@ -100,6 +101,7 @@
       "lemma": "בָּצִיר",
       "pos": "noun",
       "gloss": "vintage; dense, impenetrable",
+      "summary": "The grapes cut from the vine. In Zec 11:2 the same spelling, read by the margin, is a forest one cannot get into, as a fortified city is; the written text has the form “fortified”.",
       "bdb": [
         "b.cp.ai"
       ],
@@ -107,7 +109,7 @@
         {
           "id": "vintage",
           "gloss": "vintage",
-          "definition": "The grape harvest or vintage, the crop cut from the vine.",
+          "definition": "The cutting of the grapes, and the season and crop of it, between the threshing and the sowing.",
           "evidence": [
             {
               "ref": "Lev.26.5",
@@ -121,7 +123,7 @@
         {
           "id": "dense-forest",
           "gloss": "dense, impenetrable",
-          "definition": "In the qere, הַבָּצִיר describes the dense growth of the forest that falls with the oaks of Bashan. The ketiv reads הבצור.",
+          "definition": "Not to be got into, of a thick forest that is nevertheless brought down.",
           "evidence": [
             {
               "ref": "Zec.11.2",
@@ -140,14 +142,15 @@
       "lemma": "מִבְצָר",
       "pos": "noun",
       "gloss": "fortification, stronghold",
+      "summary": "A place cut off from attackers by its walls.",
       "bdb": [
         "b.cp.aj"
       ],
       "senses": [
         {
           "id": "fortification",
-          "gloss": "fortification",
-          "definition": "A fortified place made inaccessible to enemies.",
+          "gloss": "fortified place, stronghold",
+          "definition": "A place walled off so that an enemy cannot get in, set against an open camp.",
           "evidence": [
             {
               "ref": "Num.13.19",
@@ -161,7 +164,8 @@
       "word_id": 3,
       "lemma": "בֶּצֶר",
       "pos": "noun",
-      "gloss": "precious ore",
+      "gloss": "gold ore, precious ore",
+      "summary": "Only in Job 22:24–25, beside the gold of Ophir and silver, so its meaning comes from the verse. It may be ore as cut from the rock, but nothing shows this.",
       "bdb": [
         "b.cp.ab"
       ],
@@ -169,7 +173,7 @@
         {
           "id": "ore",
           "gloss": "precious ore",
-          "definition": "Ore or metal found in a fortified rock seam.",
+          "definition": "Gold or gold-bearing ore, named beside the gold of Ophir and silver as the wealth a man should count as dust.",
           "evidence": [
             {
               "ref": "Job.22.24",
@@ -187,11 +191,12 @@
       ],
       "pos": "noun",
       "gloss": "stronghold",
+      "summary": "A place no one can break into; formed like מִבְצָר.",
       "senses": [
         {
           "id": "stronghold",
           "gloss": "stronghold",
-          "definition": "The prisoners of hope are summoned back to a stronghold.",
+          "definition": "A place safe from attack, to which the prisoners of hope are called to return.",
           "evidence": [
             {
               "ref": "Zec.9.12",
@@ -209,11 +214,12 @@
       ],
       "pos": "noun",
       "gloss": "drought",
+      "summary": "A time when the rain, or the food that depends on it, is cut off. The Hebrew verb is not used so elsewhere; the Aramaic word for scarcity is close, but may come from the Hebrew.",
       "senses": [
         {
           "id": "drought",
           "gloss": "drought",
-          "definition": "In a year of drought the tree planted beside the water still bears fruit.",
+          "definition": "A time when rain fails and food is scarce.",
           "evidence": [
             {
               "ref": "Jer.17.8",
@@ -238,11 +244,12 @@
       ],
       "pos": "noun",
       "gloss": "fold, enclosed place for sheep",
+      "summary": "If a common noun, a place shut off for sheep. The same letters are the city Bozrah, and the verse can be read “sheep of Bozrah”.",
       "senses": [
         {
           "id": "fold-enclosed-place-for",
           "gloss": "fold, enclosed place for sheep",
-          "definition": "The gathered remnant is compared to sheep enclosed together. Another reading takes Bozrah as a place name.",
+          "definition": "A place shut off to keep sheep together, if the word is not the name of the city Bozrah.",
           "evidence": [
             {
               "ref": "Mic.2.12",
@@ -260,11 +267,12 @@
       ],
       "pos": "noun",
       "gloss": "dearth, extreme distress",
+      "summary": "If this is a word of the root, it is want, when supply is cut off, as the drought is. The same letters can be read as בְּ with צָרָה, the ordinary word for distress.",
       "senses": [
         {
           "id": "dearth-extreme-distress",
           "gloss": "dearth, extreme distress",
-          "definition": "The fugitives in the south country pass through distress and anguish. The form may also be read as a preposition with the ordinary word for distress.",
+          "definition": "Want or distress, a time when help and supply are cut off. The form may also be read as “in distress”, with the ordinary word for distress.",
           "evidence": [
             {
               "ref": "Isa.8.22",
@@ -283,11 +291,12 @@
       "lemma": "בָּצוּר",
       "pos": "adjective",
       "gloss": "fortified",
+      "summary": "The verb’s passive participle: cut off, made impossible to get into. It is said of cities and walls (Num 13:28; Deu 28:52).",
       "senses": [
         {
           "id": "fortified",
           "gloss": "fortified",
-          "definition": "Protected against attack by defensive works. The horn sounds against fortified cities and their high corner towers.",
+          "definition": "Of cities and walls: made so strong and high that they cannot be entered.",
           "evidence": [
             {
               "ref": "Zep.1.16",
@@ -302,12 +311,13 @@
       "lemma": "בּצִירָא",
       "lang": "syc",
       "pos": "adjective",
-      "gloss": "least",
+      "gloss": "least, less",
+      "summary": "Cut down, and so smaller than others.",
       "senses": [
         {
           "id": "syriac-least",
           "gloss": "least",
-          "definition": "Lowest in rank or importance.",
+          "definition": "Less than all others in rank or importance.",
           "evidence": [
             {
               "ref": "Mat.5.19",
@@ -326,7 +336,7 @@
       "lemma": "בּצַר",
       "lang": "syc",
       "pos": "verb",
-      "gloss": "be least",
+      "gloss": "be less, be least",
       "stems": [
         {
           "stem": "peal",
@@ -335,7 +345,7 @@
             {
               "id": "syriac-be-least",
               "gloss": "be least",
-              "definition": "To occupy the lowest place in a comparison of importance.",
+              "definition": "To be less than others, of lower rank or importance.",
               "evidence": [
                 {
                   "ref": "Mat.2.6",
@@ -356,12 +366,12 @@
       "lemma": "בּצִירֻותָֿא",
       "lang": "syc",
       "pos": "noun",
-      "gloss": "smallness, decline",
+      "gloss": "smallness; lessening, decline",
       "senses": [
         {
           "id": "small-matter",
           "gloss": "small matter",
-          "definition": "Smallness in importance. Paul counts a human verdict on him a small matter.",
+          "definition": "Smallness, a thing that counts for little: so Paul regards being judged by men.",
           "evidence": [
             {
               "ref": "1Co.4.3",
@@ -372,7 +382,7 @@
         {
           "id": "decline",
           "gloss": "decline",
-          "definition": "A change for the worse. Paul says the Corinthians have sunk lower when they gather together.",
+          "definition": "A becoming less, a change for the worse and not for the better.",
           "evidence": [
             {
               "ref": "1Co.11.17",
@@ -396,7 +406,7 @@
         {
           "id": "syriac-less-to-a-lesser-degree",
           "gloss": "less, to a lesser degree",
-          "definition": "Marks a reduction in degree. As Paul’s love for the Corinthians increases, he finds himself loved less in return.",
+          "definition": "Less, in a smaller measure than before or than another.",
           "evidence": [
             {
               "ref": "2Co.12.15",
@@ -411,7 +421,7 @@
       ]
     }
   ],
-  "note": "The verb can describe cutting grapes, cutting off life or placing something beyond reach. Job 22:24–25 pairs the ore word with Ophir. Bozrah and Bezer also occur as place names.\n\nMerged 2026-12-28: בָּצִיר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 9.",
+  "note": "The verb can describe cutting grapes, cutting off life or placing something beyond reach. Job 22:24–25 pairs the ore word with Ophir. Bozrah and Bezer also occur as place names.\n\nMerged 2026-12-28: בָּצִיר is one word (1), its meanings its senses; no cognate shows them different older sounds. Retired: word 9.\n\nRoot idea (2026-12-29): Akkadian baṣāru (of grapes) and Aramaic bṣar “be cut off, be less” agree on cutting; strong. “Fortified” from “cut off, out of reach” is shown by Gen 11:6, Job 42:2 and Jer 33:3 more than by any cognate. Corrected: the sense [cut-off-fortify] spoke of making a place secure, but its verse, Psa 76:13, is of the spirit of princes; it may also be a figure from the vintage. The definition of the ore had it “in a fortified rock seam”, which Job 22:24 does not say. Check: word 7 cites Isa 8:22, but the Hebrew there is צָרָה with no ב; the form בַּצָּרָה stands in Psa 9:10 and 10:1 (לְעִתּוֹת בַּצָּרָה), and the old definition's “south country” is Isa 30:6 (also צָרָה). Arabic buṣr “thickness” is not needed for Zec 11:2.",
   "created": "2026-11-19",
   "cognates": [
     {
