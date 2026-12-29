@@ -3,7 +3,7 @@
   "root": "אפדנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "palace, royal pavilion",
   "summary": "The royal residence is pictured as tents pitched between the seas and the holy mountain.",
   "words": [
@@ -30,7 +30,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-fadan"
+        "ar-fadan",
+        "akk-appadan",
+        "syc-apadna",
+        "mand-apuna"
       ]
     }
   ],
@@ -47,6 +50,50 @@
         {
           "source": "lane",
           "locator": "p. 2353, root فدن, فَدَنٌ (n33277)"
+        }
+      ]
+    },
+    {
+      "id": "akk-appadan",
+      "lang": "akk",
+      "form": "appadān",
+      "translit": "appadān",
+      "gloss": "colonnaded audience hall",
+      "relation": "loan",
+      "note": "The Persian palace word in a Babylonian inscription of Artaxerxes II, of the hall built by Darius.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "A/2, p. 178, appadān(u)"
+        }
+      ]
+    },
+    {
+      "id": "syc-apadna",
+      "lang": "syc",
+      "form": "ܐܦܕܢܐ",
+      "translit": "ʾpdnʾ",
+      "gloss": "palace, citadel",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 26, ܐܦܕܢܐ"
+        }
+      ]
+    },
+    {
+      "id": "mand-apuna",
+      "lang": "arc",
+      "form": "ࡀࡐࡅࡍࡀ",
+      "translit": "apuna",
+      "gloss": "palace; hill",
+      "relation": "loan",
+      "note": "Mandaic, a worn-down form of the Syriac word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 31, apuna 1"
         }
       ]
     }

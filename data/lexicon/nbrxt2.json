@@ -3,7 +3,7 @@
   "root": "נברשתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "lampstand",
   "summary": "A fixture that holds a light. It stands opposite the wall on which the hand writes.",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-nibras"
+        "ar-nibras",
+        "syc-nbrshta",
+        "arc-nebrashta"
       ]
     }
   ],
@@ -50,6 +52,42 @@
           "locator": "Arabic نبراس (nibrās), noun"
         }
       ]
+    },
+    {
+      "id": "syc-nbrshta",
+      "lang": "syc",
+      "form": "ܢܒܪܫܬܐ",
+      "translit": "nbrštʾ",
+      "gloss": "flame, bright fire",
+      "relation": "cognate",
+      "note": "A noun of the Syriac verb ܢܒܪܫ, to kindle or set on fire. It names the flame, where Daniel's word names what holds the light.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 326, ܢܒܪܫܬܐ and the verb ܢܒܪܫ"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
+    },
+    {
+      "id": "arc-nebrashta",
+      "lang": "arc",
+      "form": "נֶבְרַשְׁתָּא",
+      "translit": "neḇraštā",
+      "gloss": "lamp, candle",
+      "relation": "cognate",
+      "note": "The same word in later Jewish Aramaic.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נֶבְרַשְׁתָּא (N00111), Targum of Zephaniah 1:12 and Jerusalem Talmud Yoma 3, 41a"
+        }
+      ],
+      "sounds": {
+        "ש": "š"
+      }
     }
   ],
   "doctrine": []

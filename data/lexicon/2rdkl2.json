@@ -3,7 +3,7 @@
   "root": "ארדכלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "master builder",
   "summary": "A skilled builder who directs construction. Paul likens his work of laying a foundation for others to the work of a master builder.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-a03004"
+        "arc-a03004",
+        "akk-arad-ekalli",
+        "mand-ardikla"
       ]
     }
   ],
@@ -44,6 +46,36 @@
         {
           "source": "jastrow-1903",
           "locator": "אַרְדִּיכְלָא (A03004), Targum 2 Samuel 5:11 and Psalm 118:22"
+        }
+      ]
+    },
+    {
+      "id": "akk-arad-ekalli",
+      "lang": "akk",
+      "form": "arad ekalli",
+      "translit": "arad ekalli",
+      "gloss": "slave of the palace; in Neo-Babylonian, a man of a particular trade, connected with building work",
+      "relation": "loan",
+      "note": "The Aramaic word for a builder probably comes from this Akkadian title.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "A/2, pp. 210–211, arad ekalli"
+        }
+      ]
+    },
+    {
+      "id": "mand-ardikla",
+      "lang": "arc",
+      "form": "ࡀࡓࡃࡉࡊࡋࡀ",
+      "translit": "ardikla",
+      "gloss": "architect, master-mason, builder",
+      "relation": "loan",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 36, ardikla"
         }
       ]
     }

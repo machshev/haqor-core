@@ -3,7 +3,7 @@
   "root": "הכר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "mistreat",
   "summary": "Job accuses his friends of repeatedly reproaching him without shame. The exact action conveyed by this rare verb is uncertain.",
   "words": [
@@ -33,9 +33,28 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-hakara"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-hakara",
+      "lang": "ar",
+      "form": "حَكَرَ",
+      "translit": "ḥakara",
+      "gloss": "wrong someone, act injuriously towards him; also withhold (goods)",
+      "relation": "possible",
+      "note": "The meaning, wronging a person and impugning his character, suits Job's complaint closely. The sounds do not match: Arabic ḥ answers to Hebrew ח, and the received text of Job 19:3 has ה.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 615, حَكَرَ, form I (n8690)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

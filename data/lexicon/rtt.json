@@ -24,6 +24,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ratatu",
+        "mand-rtt",
+        "arc-retet",
+        "arc-retita"
       ]
     },
     {
@@ -50,7 +56,9 @@
               ],
               "cognate_ids": [
                 "akk-ratatu",
-                "mand-rtt"
+                "mand-rtt",
+                "arc-retet",
+                "arc-retita"
               ]
             }
           ]
@@ -76,6 +84,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-ratatu",
+        "mand-rtt",
+        "arc-retet",
+        "arc-retita"
       ]
     }
   ],
@@ -109,10 +123,53 @@
           "locator": "s.v. RTT"
         }
       ]
+    },
+    {
+      "id": "arc-retet",
+      "lang": "arc",
+      "form": "רְתֵת",
+      "translit": "rəṯēṯ",
+      "gloss": "tremble, be frightened; in the derived stems, frighten",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְתֵת (T01149), Targum of Esther 5:9 and Psalm 33:8"
+        }
+      ]
+    },
+    {
+      "id": "arc-retita",
+      "lang": "arc",
+      "form": "רְתִיתָא",
+      "translit": "rəṯīṯā",
+      "gloss": "trembling",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְתִיתָא (T01137), Targum of Psalm 2:11 and Hosea 13:11"
+        }
+      ]
+    },
+    {
+      "id": "ar-ratta",
+      "lang": "ar",
+      "form": "رُتَّةٌ",
+      "translit": "rutta",
+      "gloss": "impediment or hastiness in speech, so that one does not speak distinctly",
+      "relation": "possible",
+      "note": "The consonants agree. The Arabic speaks only of faltering speech and never of trembling, though Hosea too joins this word with speaking.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1024, رُتَّةٌ (n14657), with the verb رَتَّ (n14653)"
+        }
+      ]
     }
   ],
   "doctrine": [],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "trembling",
   "summary": "Shaking with fear. Hosea recalls the trembling that accompanied Ephraim’s speech when Ephraim held a high place in Israel."
 }

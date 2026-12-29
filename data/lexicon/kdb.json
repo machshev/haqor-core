@@ -3,7 +3,7 @@
   "root": "כדב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "falsehood",
   "summary": "What is false, qualifying those who claim the standing of a messiah or prophet.",
   "words": [
@@ -25,6 +25,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kadhaba",
+        "arc-kadba",
+        "arc-kedab",
+        "mand-kdb"
       ]
     },
     {
@@ -45,6 +51,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-kadhaba",
+        "arc-kaddaba",
+        "arc-kedab",
+        "mand-kdb"
       ]
     },
     {
@@ -70,7 +82,9 @@
               ],
               "cognate_ids": [
                 "arc-kdab",
-                "mand-kdb"
+                "mand-kdb",
+                "ar-kadhaba",
+                "arc-kedab"
               ]
             }
           ]
@@ -105,6 +119,78 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. KDB"
+        }
+      ]
+    },
+    {
+      "id": "ar-kadhaba",
+      "lang": "ar",
+      "form": "كَذَبَ",
+      "translit": "kaḏaba",
+      "gloss": "lie, speak falsely",
+      "relation": "cognate",
+      "note": "Arabic ḏ regularly answers to Aramaic d, and to z in the Hebrew form of the root, כזב.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2597, كَذَبَ, form I (n36773)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kedab",
+      "lang": "arc",
+      "form": "כְּדַב",
+      "translit": "kədab",
+      "gloss": "be false, lie, deny",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּדַב (K00103), Targum of Hosea 4:2 and Genesis 18:15"
+        }
+      ]
+    },
+    {
+      "id": "arc-kadba",
+      "lang": "arc",
+      "form": "כַּדְבָא",
+      "translit": "kadbā",
+      "gloss": "falsehood, lie",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּדְבָא (K00104), Targum of Psalm 5:7 and Judges 16:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-kaddaba",
+      "lang": "arc",
+      "form": "כַּדָּבָא",
+      "translit": "kaddābā",
+      "gloss": "liar; false",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּדָּבָא (K00105), Targum of Proverbs 19:22 and Isaiah 30:9"
+        }
+      ]
+    },
+    {
+      "id": "akk-kazabu",
+      "lang": "akk",
+      "form": "kazābu",
+      "translit": "kazābu",
+      "gloss": "tell lies",
+      "relation": "loan",
+      "note": "Known from the Amarna letters and taken there from a West Semitic language, so it is no separate Akkadian witness.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "kazābu II"
         }
       ]
     }

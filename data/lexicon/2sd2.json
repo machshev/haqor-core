@@ -3,7 +3,7 @@
   "root": "אסדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "headrest, place for the head",
   "summary": "The place where the head rests. One angel sits where Jesus’ head had lain and the other at his feet.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-a01400"
+        "arc-a01400",
+        "ar-wisad",
+        "mand-bisada"
       ]
     }
   ],
@@ -43,6 +45,36 @@
         {
           "source": "jastrow-1903",
           "locator": "אִיסָדָא (A01400), Targum to Genesis 28:11 and Berakhot 56a"
+        }
+      ]
+    },
+    {
+      "id": "ar-wisad",
+      "lang": "ar",
+      "form": "وِسَادٌ",
+      "translit": "wisād",
+      "gloss": "pillow, cushion on which one rests the head or cheek",
+      "relation": "cognate",
+      "note": "Also written with an opening hamza, إِسَادَةٌ, as the Aramaic has an aleph.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2940, وِسَادٌ (n41931)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bisada",
+      "lang": "arc",
+      "form": "ࡁࡉࡎࡀࡃࡀ",
+      "translit": "bisada",
+      "gloss": "bolster, pillow",
+      "relation": "cognate",
+      "note": "Mandaic. The opening b is the preposition “at”, grown into the noun.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 62, bisada"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "אמתי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "when",
   "summary": "Introduces the time or circumstances in which an event occurs.",
   "words": [
@@ -71,7 +71,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-emat"
+        "arc-emat",
+        "ar-mata",
+        "akk-mati",
+        "mand-imat"
       ]
     }
   ],
@@ -87,6 +90,54 @@
         {
           "source": "jastrow-1903",
           "locator": "אֵימַת (A01356), Targum Pseudo-Jonathan to Leviticus 23:42 and Avodah Zarah 53b"
+        }
+      ]
+    },
+    {
+      "id": "ar-mata",
+      "lang": "ar",
+      "form": "مَتَى",
+      "translit": "matā",
+      "gloss": "when?",
+      "relation": "cognate",
+      "note": "The question word without the opening syllable of the Aramaic.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3017, مَتَى (n43498)"
+        }
+      ]
+    },
+    {
+      "id": "akk-mati",
+      "lang": "akk",
+      "form": "mati",
+      "translit": "mati",
+      "gloss": "when?; (with ina, as immati) when?",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "mati I"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000025590, mati [when?]"
+        }
+      ]
+    },
+    {
+      "id": "mand-imat",
+      "lang": "arc",
+      "form": "ࡏࡌࡀࡕ",
+      "translit": "ʿmat",
+      "gloss": "when; (with kul) whenever",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 352, ʿmat"
         }
       ]
     }
