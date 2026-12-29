@@ -3,7 +3,7 @@
   "root": "בז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "plunder",
   "summary": "To seize and carry off another person’s belongings.",
   "words": [
@@ -33,7 +33,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-bezaz"
+        "arc-bezaz",
+        "ar-bazza",
+        "mand-bzz",
+        "uga-bz"
       ]
     }
   ],
@@ -49,6 +52,52 @@
         {
           "source": "jastrow-1903",
           "locator": "בְּזַז I (B00430), Targum to Hosea 7:9 and 10:2"
+        }
+      ]
+    },
+    {
+      "id": "ar-bazza",
+      "lang": "ar",
+      "form": "بَزَّ",
+      "translit": "bazza",
+      "gloss": "take away, seize or carry off by force",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 198, root بز, بَزَّهُ (n2444)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bzz",
+      "lang": "arc",
+      "form": "ࡁࡆࡆ",
+      "translit": "BZZ",
+      "gloss": "Mandaic: plunder, pillage, take surreptitiously",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 58, BZZ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-bz",
+      "lang": "uga",
+      "form": "𐎁𐎇",
+      "translit": "bz",
+      "gloss": "plunder(?)",
+      "relation": "possible",
+      "note": "The glossary marks the meaning as doubtful.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 181, §93 Glossary, bz, KTU 1.80:4 (read from the OCR)"
         }
       ]
     }

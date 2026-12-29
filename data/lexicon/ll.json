@@ -3,7 +3,7 @@
   "root": "לל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "fool",
   "summary": "An insult directed at someone in anger.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-6819"
+        "sureth-6819",
+        "akk-lillu"
       ]
     },
     {
@@ -50,7 +51,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-6820"
+        "sureth-6820",
+        "akk-lillutu"
       ]
     }
   ],
@@ -82,6 +84,40 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 6820, Urmiah"
+        }
+      ]
+    },
+    {
+      "id": "akk-lillu",
+      "lang": "akk",
+      "form": "lillu",
+      "translit": "lillu, feminine lillatu",
+      "gloss": "fool, idiot",
+      "relation": "possible",
+      "note": "The Akkadian word is old and is also written with the Sumerian sign LIL. Whether the Syriac took it from Akkadian, or both have it from an older source, is not shown.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000069430, lillu [idiot] N"
+        },
+        {
+          "source": "cad",
+          "locator": "L p. 189, lillu A s. (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "akk-lillutu",
+      "lang": "akk",
+      "form": "lillūtu",
+      "translit": "lillūtu",
+      "gloss": "idiocy",
+      "relation": "possible",
+      "note": "The abstract noun of lillu, as the Syriac noun is of its own word for a fool.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000008940, lillūtu [idiocy] N"
         }
       ]
     }

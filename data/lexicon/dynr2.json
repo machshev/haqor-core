@@ -3,7 +3,7 @@
   "root": "דינרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "denarius",
   "summary": "A coin used to reckon wages, debts, and prices.",
   "words": [
@@ -47,7 +47,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-dinar"
+        "ar-dinar",
+        "arc-dinara",
+        "mand-dinara",
+        "gez-dinar"
       ]
     }
   ],
@@ -64,6 +67,50 @@
         {
           "source": "wiktionary",
           "locator": "Arabic دينار (dīnār), noun"
+        }
+      ]
+    },
+    {
+      "id": "arc-dinara",
+      "lang": "arc",
+      "form": "דִּינָרָא",
+      "translit": "dīnārā",
+      "gloss": "denar, a coin",
+      "relation": "loan",
+      "note": "The same Latin coin name, denarius.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "דִּינָר ², דִּינָרָא (D00650), Targum Yerushalmi Exodus 30:13; Avodah Zarah 52b"
+        }
+      ]
+    },
+    {
+      "id": "mand-dinara",
+      "lang": "arc",
+      "form": "ࡃࡉࡍࡀࡓࡀ",
+      "translit": "dinara",
+      "gloss": "Mandaic: dinar, a coin",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 108, dinara 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-dinar",
+      "lang": "gez",
+      "form": "ዲናር",
+      "translit": "dinār",
+      "gloss": "denarius, a silver coin; also a gold coin",
+      "relation": "loan",
+      "note": "It stands in Matthew 18:28 and 20:2, where the Peshitta has this word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዲናር (TraCES Ld55f0853ff864c51a0c4e2e9a4e8ec63; article read from the OCR)"
         }
       ]
     }

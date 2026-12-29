@@ -3,7 +3,7 @@
   "root": "דעת",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sweat",
   "summary": "Moisture from the body. As Jesus prays in anguish, his sweat falls to the ground like drops of blood.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-d00673"
+        "arc-d00673",
+        "akk-zutu",
+        "uga-dt",
+        "syc-deet"
       ]
     }
   ],
@@ -44,6 +47,59 @@
         {
           "source": "jastrow-1903",
           "locator": "דִּיעֲתָא (D00673), Targum Onkelos to Genesis 3:19, variant cited by Berliner"
+        }
+      ]
+    },
+    {
+      "id": "akk-zutu",
+      "lang": "akk",
+      "form": "zūtu",
+      "translit": "zūtu, zuʾtu",
+      "gloss": "sweat, exudation, of people and horses",
+      "relation": "cognate",
+      "note": "Akkadian has z where the Syriac has d, the regular outcomes of an older ḏ.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000020640, zūtu [sweat] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "zūtu I",
+          "url": "https://www.ebl.lmu.de/api/words/z%C5%ABtu%20I"
+        }
+      ]
+    },
+    {
+      "id": "uga-dt",
+      "lang": "uga",
+      "form": "𐎄𐎓𐎚",
+      "translit": "dʿt",
+      "gloss": "sweat",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "watson-2015-anatomy",
+          "locator": "p. 339, dʕt (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "syc-deet",
+      "lang": "syc",
+      "form": "ܕܥܬ",
+      "translit": "dʿet",
+      "gloss": "sweat, perspire; toil, labour",
+      "relation": "cognate",
+      "note": "The verb beside the Peshitta’s noun. It does not occur in the New Testament.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 96, ܕܥܬ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0105.jpg"
         }
       ]
     }

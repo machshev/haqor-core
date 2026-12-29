@@ -3,7 +3,7 @@
   "root": "כרס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "belly, womb",
   "summary": "The interior of the body, either as the stomach or as the place where a child develops.",
   "words": [
@@ -33,7 +33,13 @@
             }
           ],
           "cognate_ids": [
-            "arc-k01245"
+            "arc-k01245",
+            "akk-karshu",
+            "ar-karish",
+            "gez-kars",
+            "mand-karsa",
+            "meh-kiresh",
+            "uga-krs"
           ]
         }
       ]
@@ -51,6 +57,113 @@
         {
           "source": "jastrow-1903",
           "locator": "כַּרְסָא (K01245), Targum Jonathan on Numbers 5:21"
+        }
+      ]
+    },
+    {
+      "id": "akk-karshu",
+      "lang": "akk",
+      "form": "karšu",
+      "translit": "karšu",
+      "gloss": "stomach; insides, also womb; mind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000045660, karšu [stomach] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "karšu I",
+          "url": "https://www.ebl.lmu.de/api/words/kar%C5%A1u%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-karish",
+      "lang": "ar",
+      "form": "كَرِشٌ",
+      "translit": "kariš",
+      "gloss": "stomach of a ruminant; by extension that of a man",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2606, root كرش, كَرِشٌ (n36894)"
+        }
+      ]
+    },
+    {
+      "id": "gez-kars",
+      "lang": "gez",
+      "form": "ከርሥ",
+      "translit": "karś",
+      "gloss": "belly, stomach",
+      "relation": "cognate",
+      "note": "It stands in Matthew 12:40 and 15:17, where the Peshitta has this word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ከርሥ (TraCES L9569b69bb8954e48b939e7bf1f88277a)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L9569b69bb8954e48b939e7bf1f88277a"
+        }
+      ]
+    },
+    {
+      "id": "mand-karsa",
+      "lang": "arc",
+      "form": "ࡊࡀࡓࡎࡀ",
+      "translit": "karsa",
+      "gloss": "Mandaic: belly, stomach; womb; pregnancy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 201, karsa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "meh-kiresh",
+      "lang": "sem",
+      "form": "kīrəŝ",
+      "translit": "kīrəŝ",
+      "gloss": "Mehri: stomach",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 219, under *kariŝ- “stomach” (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "uga-krs",
+      "lang": "uga",
+      "form": "𐎋𐎗𐎒",
+      "translit": "krs",
+      "gloss": "belly(?)",
+      "relation": "possible",
+      "note": "The glossary doubts both the meaning and the reading, and offers a word for a belt instead.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 190, §93 Glossary, krs, KTU 1.5 I 4 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-krsh",
+      "lang": "phn",
+      "form": "𐤊𐤓𐤔",
+      "translit": "krš",
+      "gloss": "Punic: figure, form, body",
+      "relation": "possible",
+      "note": "Said of the figure of a god on a carved stone. The meaning differs, and the link with the belly is only proposed.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 243, KRŠ, KAI 78 (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "הכנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "in this way",
   "summary": "Points to the manner of an action or draws a comparison with another.",
   "words": [
@@ -151,7 +151,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-hakhen"
+        "arc-hakhen",
+        "uga-kn",
+        "phn-kn",
+        "akk-akanna"
       ]
     }
   ],
@@ -168,6 +171,56 @@
         {
           "source": "jastrow-1903",
           "locator": "E00515, Targum Proverbs 23:7 and Isaiah 51:6; E00510, Jerusalem Talmud Yoma 39c"
+        }
+      ]
+    },
+    {
+      "id": "uga-kn",
+      "lang": "uga",
+      "form": "𐎋𐎐",
+      "translit": "kn",
+      "gloss": "so, thus",
+      "relation": "possible",
+      "note": "It has the second part of the word, kn, without hā before it.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 189, §93 Glossary, kn, KTU 1.12 II 53 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-kn",
+      "lang": "phn",
+      "form": "𐤊𐤍",
+      "translit": "kn",
+      "gloss": "so, thus",
+      "relation": "possible",
+      "note": "It has the second part of the word, kn, without hā before it.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 235, KN IV (read from the text layer)"
+        }
+      ]
+    },
+    {
+      "id": "akk-akanna",
+      "lang": "akk",
+      "form": "akanna",
+      "translit": "akanna",
+      "gloss": "so, thus",
+      "relation": "possible",
+      "note": "Built like the Aramaic word, with another opening. Whether its kanna is the same element is not settled.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "tcma x000001120, akanna [so, thus] AV"
+        },
+        {
+          "source": "ebl",
+          "locator": "akanna I",
+          "url": "https://www.ebl.lmu.de/api/words/akanna%20I"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "בול",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "mind, attention",
   "summary": "The faculty one directs toward a purpose. The king sets his mind on rescuing Daniel.",
   "words": [
@@ -29,7 +29,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-bala"
+            "arc-bala",
+            "ar-bal",
+            "mand-bala"
           ]
         }
       ]
@@ -47,6 +49,35 @@
         {
           "source": "ids-aramaic",
           "locator": "215-17-110-1 (mind)"
+        }
+      ]
+    },
+    {
+      "id": "ar-bal",
+      "lang": "ar",
+      "form": "بَالٌ",
+      "translit": "bāl",
+      "gloss": "state, condition; care, concern; the heart or mind",
+      "relation": "cognate",
+      "note": "In خَطَرَ بِبَالِى (ḫaṭara bi-bālī), “it occurred to my mind”, it is the mind a thing comes into, as in Daniel it is the mind set on a purpose.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 277, root بول, بَالٌ (n3569)"
+        }
+      ]
+    },
+    {
+      "id": "mand-bala",
+      "lang": "arc",
+      "form": "ࡁࡀࡋࡀ",
+      "translit": "bal, bala",
+      "gloss": "Mandaic: heart, mind, mindfulness; state, condition; preoccupation",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 47, bal, bala 1 (read from the page image)"
         }
       ]
     }
