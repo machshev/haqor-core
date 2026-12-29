@@ -3,9 +3,9 @@
   "created": "2026-11-19",
   "root": "קרה",
   "status": "draft",
-  "updated": "2026-12-28",
-  "gloss": "city, happen, roof beam, opposition",
-  "summary": "קִרְיָה names a settled city. The verb קָרָה describes what happens to someone and, in the piel, laying beams, while קוֹרָה names a roof timber. Their relationship is uncertain. קְרִי names the hostility expressed in refusing to heed Yahweh. The noun מִקְרֶה names what happens to someone, including a chance encounter or a fate shared by all.",
+  "updated": "2026-12-29",
+  "gloss": "meet, come upon: happen, befall; chance; hostility; (link not shown) city; roof beam, lay beams",
+  "summary": "The verb קָרָה is to meet, to come upon someone. God meets Balaam (Num 23:4), Amalek met Israel on the road and struck the stragglers (Deu 25:18), and Ugaritic qry is “meet”. What happens to a man is what meets him: so the verb is “befall”, and מִקְרֶה is what one comes upon, whether Ruth's chance arrival at the field of Boaz (Rut 2:3) or the one end that meets wise and fool alike (Ecc 2:14). קָרֶה is what befalls a man in the night. קְרִי is meeting as an opponent: Israel walks against Yahweh, and he walks against them (Lev 26:21–24). Mandaic has one word for the mishap, the night emission and the quarrel.\n\nTwo groups are not explained by meeting. קִרְיָה and קֶרֶת, “city”, are as old as Ugaritic qrt and Phoenician qrt, and neither says why a city is so named; a place where people meet is only a guess. קוֹרָה is a roof beam, and the piel is to lay beams (Neh 2:8). Beams are laid so that they meet across a space, but that too is a reading of the words; no verse says it.",
   "words": [
     {
       "word_id": 0,
@@ -13,6 +13,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "city",
+      "summary": "The word is old, shared with Ugaritic and Phoenician. How it goes with the verb “meet, befall” is not shown.",
       "bdb": [
         "s.dc.ah"
       ],
@@ -43,16 +44,17 @@
       "word_id": 1,
       "lemma": "קָרָה",
       "pos": "verb",
-      "gloss": "happen; lay beams",
+      "gloss": "meet, happen, befall; (piel) lay beams",
+      "summary": "To come upon someone. The piel, to lay beams, goes with the noun קוֹרָה “beam”; its tie to meeting is not shown.",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "happen",
+          "gloss": "happen, befall",
           "senses": [
             {
               "id": "happen",
-              "gloss": "happen",
-              "definition": "To befall someone. Jacob’s sons recount what happened to them in Egypt.",
+              "gloss": "happen, befall",
+              "definition": "To befall someone: of events that come upon people, as all that happened to Jacob's sons in Egypt, and the harm Jacob fears may come to Benjamin.",
               "evidence": [
                 {
                   "ref": "Gen.42.29",
@@ -112,12 +114,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "bring about",
+          "gloss": "cause to meet, bring about",
           "senses": [
             {
               "id": "bring-about",
               "gloss": "bring about",
-              "definition": "To cause an encounter or event. Abraham’s servant asks God to bring about the meeting he needs that day.",
+              "definition": "To make something meet a person, to bring it before him at the right time: the encounter Abraham's servant asks of Yahweh, and the game Jacob claims Yahweh put in his way.",
               "evidence": [
                 {
                   "ref": "Gen.24.12",
@@ -147,12 +149,13 @@
       "lemma": "קוֹרָה",
       "pos": "noun",
       "gloss": "roof beam",
+      "summary": "A timber laid across to carry a roof. Its tie to the verb “meet” is not shown.",
       "gender": "f",
       "senses": [
         {
           "id": "roof-beam",
           "gloss": "roof beam",
-          "definition": "A timber supporting a roof. Lot speaks of guests who have come under the shelter of his roof.",
+          "definition": "A timber laid across to carry a roof. “The shadow of my beam” is the shelter of a man's house, which Lot's guests have come under.",
           "evidence": [
             {
               "ref": "Gen.19.8",
@@ -174,6 +177,7 @@
       "lemma": "קְרִי",
       "pos": "noun",
       "gloss": "hostility, opposition",
+      "summary": "The root's meeting as a clash: going against someone and not with him.",
       "bdb": [
         "s.dc.ac"
       ],
@@ -182,7 +186,7 @@
         {
           "id": "hostility-opposition",
           "gloss": "hostility, opposition",
-          "definition": "A posture of resistance expressed in refusing to listen. The covenant warnings speak both of Israel walking in opposition to Yahweh and of Yahweh responding in kind.",
+          "definition": "Opposition, going against someone: the stance of a people who will not listen to Yahweh. He answers in kind and goes against them.",
           "evidence": [
             {
               "ref": "Lev.26.21",
@@ -232,7 +236,7 @@
         {
           "id": "nocturnal-emission",
           "gloss": "nocturnal emission",
-          "definition": "An occurrence during the night that makes a man temporarily unclean and requires him to leave the camp.",
+          "definition": "What befalls a man in the night, an emission that makes him unclean for a time, so that he must leave the camp.",
           "evidence": [
             {
               "ref": "Deu.23.11",
@@ -250,7 +254,7 @@
       "word_id": 5,
       "lemma": "מִקְרֶה",
       "pos": "noun",
-      "gloss": "chance, occurrence, fate",
+      "gloss": "what one meets with: chance, occurrence, fate",
       "gender": "m",
       "bdb": [
         "s.dc.ad"
@@ -259,7 +263,7 @@
         {
           "id": "chance",
           "gloss": "chance, happenstance",
-          "definition": "An event someone comes upon by chance. Ruth sets out to glean and happens upon the portion of the field belonging to Boaz. The verb וַיִּקֶר and the noun מִקְרֶהָ describe the same encounter.",
+          "definition": "What someone meets with unplanned. Ruth sets out to glean and comes by chance on the field of Boaz; the Philistines ask whether their trouble was sent, or only happened to them.",
           "evidence": [
             {
               "ref": "Rut.2.3",
@@ -770,5 +774,5 @@
       ]
     }
   ],
-  "note": "Syriac ܩܪܝܐ supplies the city cognate.\n\nRoot (2026-11-21): Filed under the third-weak root קרה: קִרְיָה is qiry- with the feminine ־ָה, the same as Arabic قَرْيَةٌ 'town, village' under q-r-y (Lane p. 2988), and קֶרֶת (Pro 8:3, 9:3) is a shorter form. One spelling, one entry: קָרָה “meet, befall” and “lay beams” (Neh 2:8) share the spelling, so they are one verb (merged 2026-12-07, BDB s.dc.aa + s.dc.af); no cognate yet shows how the two senses connect.\n\nCognates (2026-12-03): the city words share Ugaritic qrt / qryt, Phoenician qrt and Arabic قَرْيَةٌ (and the Syriac already listed, now named on them); “happen, meet” shares Ugaritic qry “meet”; the beam words share Jewish Babylonian Aramaic קוֹרָא “beam”. No cognate ties city, meeting and beam together. Open: קְרִי “hostility”, קָרֶה “nocturnal emission”, “common fate” and the Peshitta’s “field” have none. The existing arc-qarya is written in Syriac script under lang arc; its language may want correcting to syc.\n\nPeshitta beam (2026-12-07): קָרִיתָּא “beam” (SEDRA root 1709, Mat 7:3–5) moved here from קרא, beside קוֹרָה; SEDRA keeps it apart from the village word (root 1708)."
+  "note": "Syriac ܩܪܝܐ supplies the city cognate.\n\nRoot (2026-11-21): Filed under the third-weak root קרה: קִרְיָה is qiry- with the feminine ־ָה, the same as Arabic قَرْيَةٌ 'town, village' under q-r-y (Lane p. 2988), and קֶרֶת (Pro 8:3, 9:3) is a shorter form. One spelling, one entry: קָרָה “meet, befall” and “lay beams” (Neh 2:8) share the spelling, so they are one verb (merged 2026-12-07, BDB s.dc.aa + s.dc.af); no cognate yet shows how the two senses connect.\n\nCognates (2026-12-03): the city words share Ugaritic qrt / qryt, Phoenician qrt and Arabic قَرْيَةٌ (and the Syriac already listed, now named on them); “happen, meet” shares Ugaritic qry “meet”; the beam words share Jewish Babylonian Aramaic קוֹרָא “beam”. No cognate ties city, meeting and beam together. Open: קְרִי “hostility”, קָרֶה “nocturnal emission”, “common fate” and the Peshitta’s “field” have none. The existing arc-qarya is written in Syriac script under lang arc; its language may want correcting to syc.\n\nPeshitta beam (2026-12-07): קָרִיתָּא “beam” (SEDRA root 1709, Mat 7:3–5) moved here from קרא, beside קוֹרָה; SEDRA keeps it apart from the village word (root 1708).\n\nRoot idea (2026-12-29): “Meet” rests on scripture's use (Num 23:4, 16; Exo 3:18; Deu 25:18, read in the text, not cited as evidence) and on Ugaritic qry. Mandaic qra “meet, join, contest” and qiria support both קְרִי and קָרֶה. City and beam are left outside: Num 35:11 has the hiphil with cities (“make cities meet for you”), but the noun there is עָרִים, so it does not tie קִרְיָה to the verb. The Peshitta beam word (W10, Mat 7:3) is also an entry of its own, קריתא."
 }

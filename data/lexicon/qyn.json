@@ -3,15 +3,16 @@
   "root": "קינ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "Kain, lament, spear",
-  "summary": "Balaam addresses the Kenites as Kain. David sings a lament over the dead. In the account of Ishbi-benob the same consonants designate his spear. The relationship among these uses is uncertain.",
+  "updated": "2026-12-29",
+  "gloss": "smith, metalworker; spear; (apart) lament, tune",
+  "summary": "Two groups share these letters, and no link between them is shown. One is metalwork. The Peshitta's קַינָיָא is a smith (2Ti 4:14), as in Jewish Aramaic, and קַיִן is a spear, named with the weight of its bronze (2Sa 21:16). That the spear is so called as the smith's work is an inference; no verse says it.\n\nThe other is song. קִינָה is the lament sung over the dead, and its verb is what David does for Saul and Jonathan (2Sa 1:17) and for Abner (2Sa 3:33). The Syriac noun is a single note or tune (1Co 14:7), so the word may name the melody before the grief.\n\nBalaam also addresses the Kenites as Kain; his words do not say what the name means.",
   "words": [
     {
       "word_id": 0,
       "lemma": "קִינֵן",
       "pos": "verb",
       "gloss": "sing a lament",
+      "summary": "Formed with the noun קִינָה: to sing such a song.",
       "bdb": [
         "s.bk.ai"
       ],
@@ -23,7 +24,7 @@
             {
               "id": "sing-a-lament",
               "gloss": "sing a lament",
-              "definition": "To voice grief for the dead in a formal lament. David does this for Saul and Jonathan and again for Abner.",
+              "definition": "To sing a lament over the dead, a set song of grief, as David does for Saul and Jonathan and again for Abner.",
               "evidence": [
                 {
                   "ref": "2Sa.1.17",
@@ -47,6 +48,7 @@
       "lemma": "קִינָה",
       "pos": "noun",
       "gloss": "lament",
+      "summary": "A song sung over the dead. The Syriac word for a note or tune suggests the melody, but only the lament is found in the Hebrew.",
       "bdb": [
         "s.bk.ah"
       ],
@@ -73,6 +75,7 @@
       "lemma": "קַיִן",
       "pos": "noun",
       "gloss": "spear",
+      "summary": "Perhaps named as forged work, beside the word for a smith; this is an inference.",
       "bdb": [
         "s.bk.ab"
       ],
@@ -81,7 +84,7 @@
         {
           "id": "spear",
           "gloss": "spear",
-          "definition": "A weapon whose bronze weight is given when Ishbi-benob threatens David.",
+          "definition": "A spear, whose bronze weighed three hundred shekels: the weapon of Ishbi-benob, who meant to strike David.",
           "evidence": [
             {
               "ref": "2Sa.21.16",
@@ -105,7 +108,7 @@
         {
           "id": "note-tune",
           "gloss": "note, tune",
-          "definition": "A distinguishable musical sound. A listener recognizes what is played by hearing the difference between one note and the next.",
+          "definition": "A musical note or tune, by whose difference from another a listener knows what is being played.",
           "evidence": [
             {
               "ref": "1Co.14.7",
@@ -126,7 +129,7 @@
       "pos": "noun",
       "gender": "m",
       "gloss": "smith, metalworker",
-      "summary": "The verse establishes the trade. Its relationship to the other words of this spelling is uncertain.",
+      "summary": "The verse establishes the trade. It may go with קַיִן “spear”; its tie to the lament is not shown.",
       "senses": [
         {
           "id": "syriac-smith",
@@ -229,5 +232,6 @@
       ]
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): “Work metal” rests on the Aramaic smith (with Arabic qayn); the spear is joined to it by inference. Gen 4:22, Tubal-cain the forger of bronze and iron, is a lead for the name, not used in the text. The Ge'ez comparisons for lament and spear are only possible."
 }

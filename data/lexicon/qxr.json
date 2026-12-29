@@ -3,24 +3,25 @@
   "root": "קשר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "bind, be vigorous",
-  "summary": "To fasten something, literally or figuratively. The midwife ties a thread on a child’s hand, and Judah describes his father’s life as bound up with Benjamin’s.",
+  "updated": "2026-12-29",
+  "gloss": "tie, bind together: conspiracy; sash; well-knit, vigorous",
+  "summary": "The root is tying one thing to another. The midwife ties a scarlet thread on the child's hand (Gen 38:28), and Rahab ties the cord in her window (Jos 2:18). Lives are tied as well: Jacob's is bound up with Benjamin's (Gen 44:30), and Jonathan's with David's (1Sa 18:1).\n\nA conspiracy, קֶשֶׁר, is men bound together against their ruler (2Sa 15:12). קִשֻּׁרִים are bands tied on as finery (Isa 3:20). The stronger animals of Laban's flock are called “bound”, against others that are faint (Gen 30:41–42); that they are named as firmly knit together is an inference, but the contrast suits it. Jewish Aramaic qəṭar is likewise “tie, bind”.",
   "words": [
     {
       "word_id": 0,
       "lemma": "קָשַׁר",
       "pos": "verb",
-      "gloss": "tie, bind",
+      "gloss": "tie, bind; (of animals) be well knit, vigorous",
+      "summary": "To tie one thing to another, or one life to another. Of flocks it means strong, perhaps as firmly knit.",
       "stems": [
         {
           "stem": "pual",
-          "gloss": "be vigorous",
+          "gloss": "be well knit, vigorous",
           "senses": [
             {
               "id": "be-vigorous",
               "gloss": "be vigorous",
-              "definition": "Describes the stronger animals when they come into heat. Jacob treats them differently from the feebler animals.",
+              "definition": "To be strong, perhaps as firmly knit together: said of the stronger animals in heat, which Jacob set apart from the feeble.",
               "evidence": [
                 {
                   "ref": "Gen.30.41",
@@ -37,7 +38,7 @@
             {
               "id": "tie-bind",
               "gloss": "tie, bind",
-              "definition": "To fasten something, literally or figuratively. The midwife ties a thread on a child’s hand, and Judah describes his father’s life as bound up with Benjamin’s.",
+              "definition": "To tie one thing to another: a thread on a child's hand, or one person's life to another's, so that a father cannot live without his son.",
               "evidence": [
                 {
                   "ref": "Gen.38.28",
@@ -56,7 +57,7 @@
             {
               "id": "vigorous-flock",
               "gloss": "vigorous",
-              "definition": "The participle describes the stronger animals in contrast to the feebler ones.",
+              "definition": "Strong, perhaps as firmly knit: the participle for the stronger animals of the flock, the opposite of the faint ones.",
               "evidence": [
                 {
                   "ref": "Gen.30.42",
@@ -79,6 +80,7 @@
       "lemma": "קֶשֶׁר",
       "pos": "noun",
       "gloss": "conspiracy",
+      "summary": "The binding together of men against a ruler.",
       "bdb": [
         "s.dw.ab"
       ],
@@ -87,7 +89,7 @@
         {
           "id": "conspiracy",
           "gloss": "conspiracy",
-          "definition": "A concerted move against a ruler. Absalom’s conspiracy against David gains strength as people join him.",
+          "definition": "A conspiracy: people bound together against their ruler, as those who joined Absalom against David.",
           "evidence": [
             {
               "ref": "2Sa.15.12",
@@ -105,6 +107,7 @@
       "lemma": "קִשֻּׁרִים",
       "pos": "noun",
       "gloss": "sash, band",
+      "summary": "Something tied on: a band worn as finery.",
       "bdb": [
         "s.dw.ac"
       ],
@@ -113,7 +116,7 @@
         {
           "id": "sash-band",
           "gloss": "sash, band",
-          "definition": "An ornamental band worn on the body. It appears in the inventory of finery taken from Zion's daughters.",
+          "definition": "A band or sash tied on as an ornament, listed among the finery taken from Zion's daughters.",
           "evidence": [
             {
               "ref": "Isa.3.20",
@@ -198,5 +201,6 @@
       }
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Jos 2:18, 1Sa 18:1 and Neh 3:38 (the wall “bound together” to half its height) were read in the text and support the idea. The vigorous flock as “well knit” is an inference from the contrast in Gen 30:42. Akkadian kaṣāru and Ge'ez qʷaṣara agree in meaning, but their consonants do not, so they are not named."
 }
