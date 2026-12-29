@@ -3,14 +3,14 @@
   "root": "שחק",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "sky",
     "dust",
     "movement"
   ],
-  "gloss": "grind fine, dust, clouds",
-  "summary": "David uses the plural for the clouds surrounding Yahweh and the verb for reducing his enemies to dust later in the same song.",
+  "gloss": "grind to dust: wear away; fine dust; clouds, skies; (Syriac) crush, harass",
+  "summary": "To grind a thing to fine dust. Incense is ground fine for the sanctuary (Exo 30:36), water wears away stones (Job 14:19), and David grinds his enemies “like dust before the wind” (Psa 18:43). The noun is that dust, the film on a balance that weighs nothing (Isa 40:15). In the plural it is the clouds, and so the skies: the fine dust of the air. No verse says this of the word itself, but Nahum says it of the thing, “cloud is the dust of his feet” (Nam 1:3), and Psalm 18 uses both the clouds and the grinding (Psa 18:12, 43).\n\nJewish Aramaic has the grinding and the clouds, and Mandaic the crushing and harassing. So the Peshitta uses the verb of a spirit that crushes a boy (Luk 9:39), and the noun of people wearing on one another (1Ti 6:5).",
   "words": [
     {
       "word_id": 0,
@@ -19,7 +19,7 @@
         "v.cn.aa"
       ],
       "pos": "verb",
-      "gloss": "grind, wear away",
+      "gloss": "grind fine, wear away",
       "stems": [
         {
           "stem": "qal",
@@ -28,7 +28,7 @@
             {
               "id": "grind-fine-or-wear",
               "gloss": "grind fine or wear down",
-              "definition": "Incense is ground to powder for the sanctuary. David describes beating down his enemies until they resemble windblown dust. Job sees water wearing away stones.",
+              "definition": "To grind something to powder, or wear it away little by little: incense beaten fine, stones worn by water, enemies ground like dust before the wind.",
               "evidence": [
                 {
                   "ref": "Exo.30.36",
@@ -62,11 +62,12 @@
       ],
       "pos": "noun",
       "gloss": "fine dust, clouds, skies",
+      "summary": "One word for the finest dust and, mostly in the plural, for the clouds. That clouds are named as the dust of the air is a reading, helped by Nam 1:3.",
       "senses": [
         {
           "id": "fine-dust",
           "gloss": "fine dust",
-          "definition": "Isaiah compares the nations on a balance to a trace of fine dust.",
+          "definition": "Dust so fine that it does not move the scales. The nations count for no more than this before Yahweh.",
           "evidence": [
             {
               "ref": "Isa.40.15",
@@ -80,7 +81,7 @@
         {
           "id": "clouds-or-skies",
           "gloss": "clouds or skies",
-          "definition": "Clouds gathering around Yahweh form his shelter in David’s song. The skies pour out water in a psalm recalling his passage through the sea.",
+          "definition": "Clouds, and the skies where they are. Yahweh makes thick clouds his covert and rides on them to help his people, and the skies give voice in the storm.",
           "evidence": [
             {
               "ref": "Psa.18.12",
@@ -104,16 +105,17 @@
       "word_id": 2,
       "lemma": "שחק",
       "pos": "verb",
-      "gloss": "batter, wear down",
+      "gloss": "crush, batter",
+      "summary": "The grinding done to a person.",
       "stems": [
         {
           "stem": "peal",
-          "gloss": "batter",
+          "gloss": "crush, batter",
           "senses": [
             {
               "id": "batter",
-              "gloss": "batter",
-              "definition": "A father describes his son being violently shaken and left battered.",
+              "gloss": "crush, batter",
+              "definition": "To crush and wear a person down. A father says it of the spirit that seizes his son and hardly leaves him.",
               "evidence": [
                 {
                   "ref": "Luk.9.39",
@@ -135,11 +137,12 @@
       "lemma": "שַׁחְקָא",
       "pos": "noun",
       "gloss": "harassment, continual friction",
+      "summary": "The wearing of people on one another.",
       "senses": [
         {
           "id": "harassment-continual-friction",
           "gloss": "harassment, continual friction",
-          "definition": "The letter describes friction among people consumed by disputes.",
+          "definition": "The wearing of people on one another, harassment without end, among those whose minds are corrupted and who are deprived of the truth.",
           "evidence": [
             {
               "ref": "1Ti.6.5",
@@ -228,5 +231,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Isaiah’s balance illustrates the fine dust sense directly. The clouds sense predominates in the plural. The Peshitta uses its related verb and noun for severe wear or friction (SEDRA 3169–3170)."
+  "note": "Isaiah’s balance illustrates the fine dust sense directly. The clouds sense predominates in the plural. The Peshitta uses its related verb and noun for severe wear or friction (SEDRA 3169–3170).\n\nRoot idea (2026-12-29): Root idea (2026-12-29): grinding to dust. Clouds as fine dust is an inference supported by Nam 1:3 (another word for dust, אָבָק) and Isa 40:15; a rival, that the clouds are the skies “beaten out” thin, was weighed (Job 37:18) and has less in its favour."
 }

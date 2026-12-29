@@ -3,24 +3,24 @@
   "root": "שחט",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-28",
-  "gloss": "slaughter",
-  "summary": "To kill a person or animal with a blade. Abraham takes the knife to slaughter his son, and Joseph’s brothers slaughter a goat.",
+  "updated": "2026-12-29",
+  "gloss": "slaughter with the knife; (apart) beaten, of gold; (Syriac) corrupter",
+  "summary": "To kill with the knife. Abraham takes the knife to slaughter his son (Gen 22:10), Joseph's brothers slaughter a goat (Gen 37:31), and the Levites the Passover animals (2Ch 30:17). In Ugaritic the word names the slaughterer, and in Jewish Aramaic, as in Arabic, the verb is to cut the throat.\n\nHow the gold “beaten” for Solomon's shields (1Ki 10:16–17) goes with slaughter is not shown. The Syriac “corrupter” (Act 24:5) is one who harms others; Ge'ez has a like word for harming, but the step from slaughter to harm is not shown either.",
   "words": [
     {
       "word_id": 0,
       "lemma": "שָׁחַט",
       "pos": "verb",
-      "gloss": "slaughter",
+      "gloss": "slaughter; (passive participle, of gold) beaten",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "slaughter",
+          "gloss": "slaughter; (passive participle, of gold) beaten",
           "senses": [
             {
               "id": "slaughter",
               "gloss": "slaughter",
-              "definition": "To kill a person or animal with a blade. Abraham takes the knife to slaughter his son, and Joseph’s brothers slaughter a goat.",
+              "definition": "To kill a person or an animal with a knife, as one kills for sacrifice or for meat.",
               "evidence": [
                 {
                   "ref": "Gen.22.10",
@@ -40,7 +40,7 @@
             {
               "id": "beat-out-metal",
               "gloss": "beat out metal",
-              "definition": "To work metal by beating it. The passive participle describes the gold from which Solomon’s shields are made.",
+              "definition": "Beaten, of gold worked for shields. Only the passive participle, שָׁחוּט, is used so, and the sense is taken from the setting.",
               "evidence": [
                 {
                   "ref": "1Ki.10.16",
@@ -124,11 +124,12 @@
       "lang": "syc",
       "pos": "noun",
       "gloss": "corrupter",
+      "summary": "The Peshitta's word for what Paul's accuser calls him. Its tie to slaughter is not shown.",
       "senses": [
         {
           "id": "syriac-corrupter",
           "gloss": "corrupter",
-          "definition": "Someone accused of spreading harm among others. Tertullus uses the term in his accusation against Paul.",
+          "definition": "One who does harm among others and spoils them: the word of Paul's accuser, beside “stirring up an uproar among all the Jews”.",
           "evidence": [
             {
               "ref": "Act.24.5",
@@ -215,5 +216,6 @@
       }
     }
   ],
-  "doctrine": []
+  "doctrine": [],
+  "note": "Root idea (2026-12-29): Root idea (2026-12-29): slaughter with the blade. “Beaten” gold (1Ki 10:16–17; 2Ch 9:15–16) and the arrow of Jer 9:7 (שָׁחוּט / שׁוֹחֵט), which no sense cites, may be another root or a metal-worker's term; not resolved. The Syriac noun is formed like a causative with n, and may belong with שׁחת “spoil, corrupt” in sense: a lead to check."
 }

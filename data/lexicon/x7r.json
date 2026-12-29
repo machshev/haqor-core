@@ -3,12 +3,12 @@
   "root": "שחר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "time-light"
   ],
-  "gloss": "dawn, seek early, black",
-  "summary": "Dawn marks the rising of light, while the related verb describes seeking at first light. The same consonants also describe blackness and dark colour.",
+  "gloss": "dawn; seek early, seek earnestly; (ties not shown) black; (Syriac) compel; be left",
+  "summary": "The dawn, the first light that comes up and ends the night (Gen 32:27), as Ugaritic šḥr and Akkadian šēru name it. The verb made from it is to seek as one who is up at dawn. Akkadian has the like verb for rising early, and Isaiah sets it beside the night: “my soul desires you in the night, my spirit within me seeks you early” (Isa 26:9). From this it is to seek earnestly, at whatever hour, and in Hosea it answers the common verb “seek” (Hos 5:15).\n\nA second family is black: hair black as a raven (Sng 5:11), skin blackened by disease (Job 30:30). Aramaic and Mandaic have it too. Dawn is the edge of the dark, and in Joel it is spread on the mountains on a day of darkness (Jol 2:2), but no verse draws blackness from dawn, and the two are best kept apart. The Syriac verb “compel” agrees with an Arabic verb of another h-sound, and so is likely another root. How the Syriac “be left” belongs here is not known.",
   "words": [
     {
       "word_id": 0,
@@ -22,7 +22,7 @@
         {
           "id": "dawn",
           "gloss": "dawn",
-          "definition": "Dawn comes up and marks the beginning of day. The psalm addresses Yahweh from the dawn.",
+          "definition": "The first light, which comes up and ends the night. Yahweh's coming is as sure as the dawn. The heading of Psalm 22 names “the doe of the dawn”.",
           "evidence": [
             {
               "ref": "Psa.22.1",
@@ -52,16 +52,17 @@
         "v.cp.ac"
       ],
       "pos": "verb",
-      "gloss": "seek early",
+      "gloss": "seek early, seek earnestly",
+      "summary": "To be up at dawn for something. The hour is still felt in Isa 26:9, beside the night; elsewhere it is the earnestness that counts, even “in their distress” (Hos 5:15).",
       "stems": [
         {
           "stem": "piel",
-          "gloss": "seek diligently",
+          "gloss": "seek early, seek earnestly",
           "senses": [
             {
               "id": "seek-diligently",
-              "gloss": "seek diligently",
-              "definition": "Those who seek Yahweh early are promised to find him.",
+              "gloss": "seek earnestly, seek early",
+              "definition": "To seek as one who rises at dawn to do it. Wisdom promises that those who seek her so will find her, and Israel in distress will seek Yahweh.",
               "evidence": [
                 {
                   "ref": "Pro.8.17",
@@ -90,6 +91,7 @@
       ],
       "pos": "verb",
       "gloss": "be black",
+      "summary": "How black goes with the dawn is not shown.",
       "stems": [
         {
           "stem": "qal",
@@ -98,7 +100,7 @@
             {
               "id": "be-black",
               "gloss": "be black",
-              "definition": "The sufferer describes skin blackened by disease.",
+              "definition": "To be or turn black: Job's skin, in his disease.",
               "evidence": [
                 {
                   "ref": "Job.30.30",
@@ -127,7 +129,7 @@
         {
           "id": "black",
           "gloss": "black",
-          "definition": "The word describes black or dark appearance.",
+          "definition": "Black, as a raven is: of hair, and of skin.",
           "evidence": [
             {
               "ref": "Sng.5.11",
@@ -154,11 +156,12 @@
       ],
       "pos": "noun",
       "gloss": "blackness",
+      "summary": "In Lam 4:8 it is the measure of darkness: faces once bright are now darker than this.",
       "senses": [
         {
           "id": "blackness",
           "gloss": "blackness",
-          "definition": "Blackness names a dark appearance.",
+          "definition": "Blackness, as of soot, to which the starved faces of Jerusalem's nobles are compared.",
           "evidence": [
             {
               "ref": "Lam.4.8",
@@ -181,12 +184,13 @@
         "v.co.ad"
       ],
       "pos": "noun",
-      "gloss": "blackness, dawn",
+      "gloss": "youth, prime (the dawn of life, or the time of black hair)",
+      "summary": "Once, in Ecc 11:10, beside יַלְדוּת “youth”: both are a breath. It is either life's dawn or the years when hair is black, and the verse fits both.",
       "senses": [
         {
           "id": "blackness-dawn",
-          "gloss": "blackness, dawn",
-          "definition": "The noun holds together dawn and blackness as the colour word develops.",
+          "gloss": "youth, prime",
+          "definition": "The early time of life, named from the dawn or from the black hair of the young.",
           "evidence": [
             {
               "ref": "Job.3.9",
@@ -213,11 +217,12 @@
       ],
       "pos": "adjective",
       "gloss": "blackish",
+      "summary": "Black with the root's last letters doubled. The woman of the Song says it of her skin, which the sun has scorched (Sng 1:6).",
       "senses": [
         {
           "id": "blackish",
           "gloss": "blackish",
-          "definition": "The repeated form describes something darkish.",
+          "definition": "Black, darkish, of the colour of skin.",
           "evidence": [
             {
               "ref": "Lev.13.31",
@@ -245,7 +250,7 @@
         {
           "id": "dawn-2",
           "gloss": "dawn",
-          "definition": "The dawn is a time of early rising.",
+          "definition": "The dawn, in “the womb of the dawn”, from which the dew comes.",
           "evidence": [
             {
               "ref": "Psa.110.3",
@@ -275,7 +280,7 @@
             {
               "id": "dawn-onset",
               "gloss": "dawn, onset",
-              "definition": "The arrival of something as at daybreak. Babylon cannot tell when the disaster coming upon it will begin. The phrase is difficult.",
+              "definition": "The dawning of a thing, its first coming: Babylon will not know the dawn of the disaster that comes upon her. The phrase is difficult.",
               "evidence": [
                 {
                   "ref": "Isa.47.11",
@@ -301,6 +306,7 @@
       "pos": "verb",
       "sedra_root": 1845,
       "gloss": "compel",
+      "summary": "To press a person into service. Arabic has the verb with ḫ, where the dawn has ḥ, so it is likely another root in the same spelling.",
       "stems": [
         {
           "stem": "pael",
@@ -309,7 +315,7 @@
             {
               "id": "syriac-compel",
               "gloss": "compel",
-              "definition": "To require a person to go or carry something by force of authority.",
+              "definition": "To press a person into going somewhere or carrying something: to go a mile, or to bear another's stake.",
               "evidence": [
                 {
                   "ref": "Mat.5.41",
@@ -585,5 +591,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The personal names filed under this spelling receive separate name entries where needed. The black and dawn senses are retained together by the corpus spelling. Added all nonzero brief keys; the three proper names receive separate files below."
+  "note": "The personal names filed under this spelling receive separate name entries where needed. The black and dawn senses are retained together by the corpus spelling. Added all nonzero brief keys; the three proper names receive separate files below.\n\nRoot idea (2026-12-29): Root idea (2026-12-29): dawn, from Ugaritic and Akkadian, with seeking as rising early for a thing (Akkadian šêru, Isa 26:9). Black from “the dark before dawn” was weighed and left as unproved; no cognate shows which h stands in “black”. Compel: Arabic ḫ against ḥ, so an ORIG split could be recorded. Verses to correct: שַׁחֲרוּת cites Job 3:9, but the word stands only in Ecc 11:10; שְׁחַרְחֹר cites Lev 13:31, but the word stands only in Sng 1:6."
 }
