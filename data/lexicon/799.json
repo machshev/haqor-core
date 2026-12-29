@@ -3,7 +3,7 @@
   "root": "חצצ",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-16",
+  "updated": "2026-12-28",
   "tags": [
     "archery",
     "stones"
@@ -65,7 +65,11 @@
           ],
           "id": "arrow",
           "cognate_ids": [
-            "ar-hazwa"
+            "ar-hazwa",
+            "uga-hz",
+            "phn-hs",
+            "gez-has",
+            "akk-usu"
           ]
         }
       ],
@@ -94,6 +98,10 @@
                   "ref": "Pro.30.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "sab-hss",
+                "ar-hissa"
               ]
             }
           ]
@@ -111,6 +119,10 @@
                   "ref": "Job.21.21",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "sab-hss",
+                "ar-hissa"
               ]
             }
           ]
@@ -161,7 +173,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-hasa"
+            "ar-hasa",
+            "arc-hatsatsa",
+            "akk-hissu",
+            "gez-hotsa"
           ]
         }
       ],
@@ -221,6 +236,174 @@
           "locator": "s.v. חֲצַץ, pael, Targum Judges 5:8"
         }
       ]
+    },
+    {
+      "id": "uga-hz",
+      "lang": "uga",
+      "form": "𐎈𐎑",
+      "translit": "ḥẓ",
+      "gloss": "arrow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 185, §93 Glossary, ḥẓ"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004870, ḥẓ [arrow] N"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṯ̣"
+      },
+      "origin": "arrow"
+    },
+    {
+      "id": "phn-hs",
+      "lang": "phn",
+      "form": "𐤇𐤑",
+      "translit": "ḥṣ",
+      "gloss": "arrow, arrowhead",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 193, ḤṢ I"
+        }
+      ],
+      "origin": "arrow"
+    },
+    {
+      "id": "gez-has",
+      "lang": "gez",
+      "form": "ሐጽ",
+      "translit": "ḥaṣ",
+      "gloss": "arrow, dart",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐጽ, Isaiah 49:2 (TraCES L1a55921a8d064281b52c5ed4971a3303)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L1a55921a8d064281b52c5ed4971a3303"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "origin": "arrow"
+    },
+    {
+      "id": "akk-usu",
+      "lang": "akk",
+      "form": "ūṣu",
+      "translit": "ūṣu",
+      "gloss": "arrow, arrowhead",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, ūṣu [arrow], project armep x000144980",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000144980.html"
+        }
+      ],
+      "origin": "arrow"
+    },
+    {
+      "id": "sab-hss",
+      "lang": "sem",
+      "form": "𐩢𐩮𐩮",
+      "translit": "ḥṣṣ",
+      "gloss": "Sabaic: sections of land, parcels divided by walls",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 184, ḤṢṢ (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "origin": "divide"
+    },
+    {
+      "id": "ar-hissa",
+      "lang": "ar",
+      "form": "حِصَّةٌ",
+      "translit": "ḥiṣṣa",
+      "gloss": "portion, lot, share",
+      "relation": "cognate",
+      "note": "Some derive it from the verb ḥaṣṣa, “cut off”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 580, حِصَّةٌ n8169"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 579, حَصَّهُ n8162"
+        }
+      ],
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "origin": "divide"
+    },
+    {
+      "id": "arc-hatsatsa",
+      "lang": "arc",
+      "form": "חֲצָצָא",
+      "translit": "ḥăṣāṣā",
+      "gloss": "gravel, sand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲצָצָא (H01537), Targum Proverbs 20:17"
+        }
+      ],
+      "origin": "gravel"
+    },
+    {
+      "id": "akk-hissu",
+      "lang": "akk",
+      "form": "ḫiṣṣu",
+      "translit": "ḫiṣṣu",
+      "gloss": "rubble, gravel",
+      "relation": "possible",
+      "note": "Found only in late Babylonian texts, so it may be borrowed from Aramaic. Its ḫ does not match the ḥ of the Arabic word.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ p. 204, ḫiṣṣu s. (read from the page image)"
+        }
+      ],
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "origin": "gravel"
+    },
+    {
+      "id": "gez-hotsa",
+      "lang": "gez",
+      "form": "ኆጻ",
+      "translit": "ḫoṣā",
+      "gloss": "gravel, sand",
+      "relation": "possible",
+      "note": "The manuscripts mostly write ḫ, where the Arabic word has ḥ; the dictionary doubts the spelling.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ኆጻ, Matthew 7:26 (TraCES La00a2881cd8e44ddb4bbe45ba3f64a83)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/La00a2881cd8e44ddb4bbe45ba3f64a83"
+        }
+      ],
+      "origin": "gravel"
     }
   ],
   "doctrine": [],

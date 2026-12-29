@@ -3,7 +3,7 @@
   "root": "ספד",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "psalms",
     "creation",
@@ -39,7 +39,13 @@
                 }
               ],
               "cognate_ids": [
-                "akk-sapadu"
+                "akk-sapadu",
+                "arc-sefad",
+                "mand-spd",
+                "akk-sipittu",
+                "uga-msspdt",
+                "akk-sapdu",
+                "akk-sipdu"
               ]
             }
           ]
@@ -70,7 +76,12 @@
           ],
           "cognate_ids": [
             "akk-sapdu",
-            "akk-sipdu"
+            "akk-sipdu",
+            "arc-sefad",
+            "mand-spd",
+            "akk-sipittu",
+            "uga-msspdt",
+            "akk-sapadu"
           ]
         }
       ],
@@ -120,6 +131,87 @@
           "source": "oracc",
           "locator": "cmawro, sipdu [wailing], x000016810",
           "url": "https://oracc.museum.upenn.edu/cmawro/cbd/akk/x000016810.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-sefad",
+      "lang": "arc",
+      "form": "סְפַד",
+      "translit": "səpad",
+      "gloss": "mourn; (noun מִסְפְּדָא) mourning",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְפַד (O01316), Targum Genesis 23:2"
+        },
+        {
+          "source": "jastrow-1903",
+          "locator": "מִסְפְּדָא (M01987), Targum Genesis 50:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-spd",
+      "lang": "arc",
+      "form": "ࡎࡐࡃ",
+      "translit": "spd",
+      "gloss": "Mandaic: mourn",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 335, SPD (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sipittu",
+      "lang": "akk",
+      "form": "sipittu",
+      "translit": "sipittu",
+      "gloss": "mourning, mourning rites",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep, sipittu [mourning (rites)], project armep x000142850",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000142850.html"
+        }
+      ]
+    },
+    {
+      "id": "uga-msspdt",
+      "lang": "uga",
+      "form": "𐎎𐎌𐎒𐎔𐎄𐎚",
+      "translit": "mšspdt",
+      "gloss": "wailing women",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 68, §54.44, mšspdt"
+        },
+        {
+          "source": "fisher-1969",
+          "locator": "p. 146, spd (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-spad",
+      "lang": "syc",
+      "form": "ܣܦܕ",
+      "translit": "spad",
+      "gloss": "tremble; wring the hands",
+      "relation": "cognate",
+      "note": "The meaning is of movement, not of mourning itself, so no word here is matched with it.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 385, ܣܦܕ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0394.jpg"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "סגר",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "tags": [
     "confinement",
     "craftsmanship"
@@ -41,7 +41,9 @@
                 }
               ],
               "cognate_ids": [
-                "uga-sgr"
+                "uga-sgr",
+                "syc-sgar",
+                "mand-sgr"
               ]
             },
             {
@@ -83,6 +85,11 @@
                   "to": "Num.12.15",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sgar",
+                "mand-sgr",
+                "phn-sgr"
               ]
             }
           ],
@@ -123,6 +130,11 @@
                 {
                   "ref": "Isa.24.10"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sgar",
+                "mand-sgr",
+                "phn-sgr"
               ]
             }
           ],
@@ -144,6 +156,11 @@
                   "to": "Lev.13.5",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sgar",
+                "mand-sgr",
+                "phn-sgr"
               ]
             },
             {
@@ -192,6 +209,10 @@
                   "ref": "Dan.6.23",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-sgar",
+                "mand-sgr"
               ]
             }
           ]
@@ -222,7 +243,8 @@
             }
           ],
           "cognate_ids": [
-            "uga-sgr"
+            "uga-sgr",
+            "arc-masgera"
           ]
         },
         {
@@ -262,7 +284,9 @@
       ],
       "gender": "m",
       "cognate_ids": [
-        "akk-shigaru"
+        "akk-shigaru",
+        "mand-sugara",
+        "ar-sajur"
       ]
     },
     {
@@ -288,7 +312,9 @@
             }
           ],
           "cognate_ids": [
-            "uga-sgr"
+            "uga-sgr",
+            "phn-sgr",
+            "arc-masgera"
           ]
         },
         {
@@ -376,7 +402,11 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "cognate_ids": [
+        "syc-sagra",
+        "arc-sagrira"
+      ]
     }
   ],
   "cognates": [
@@ -435,6 +465,127 @@
         {
           "source": "oracc",
           "locator": "armep x000051670, šigāru [(wooden) clamp] N, “neck-stock”"
+        }
+      ]
+    },
+    {
+      "id": "syc-sgar",
+      "lang": "syc",
+      "form": "ܣܓܪ",
+      "translit": "sgar",
+      "gloss": "shut up, keep in, confine, as one suspected of leprosy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 361, ܣܓܪ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0370.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-sgr",
+      "lang": "arc",
+      "form": "ࡎࡂࡓ",
+      "translit": "sgr",
+      "gloss": "Mandaic: shut up, keep in",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 318, SGR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "phn-sgr",
+      "lang": "phn",
+      "form": "𐤎𐤂𐤓",
+      "translit": "sgr",
+      "gloss": "(causative) lock up, imprison",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 340, S-G-R, KAI 14.9 and 14.21"
+        }
+      ]
+    },
+    {
+      "id": "arc-masgera",
+      "lang": "arc",
+      "form": "מַסְגֵּרָא",
+      "translit": "masgērā",
+      "gloss": "enclosure, prison",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַסְגֵּרָא (M01849), Targum Psalms 142:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-sugara",
+      "lang": "arc",
+      "form": "ࡎࡅࡂࡀࡓࡀ",
+      "translit": "sugara",
+      "gloss": "Mandaic: lock, bolt, bar; halter, noose, leash",
+      "relation": "possible",
+      "note": "It may go with the verb “shut” or, like the Hebrew word, with Akkadian šigāru.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 321, sugara (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sajur",
+      "lang": "ar",
+      "form": "سَاجُورٌ",
+      "translit": "sājūr",
+      "gloss": "a wooden piece or a collar on a dog’s neck",
+      "relation": "loan",
+      "note": "The Mandaic dictionary counts the Arabic word a loan.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1308, سَاجُورٌ n18935"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 321, sugara (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-sagra",
+      "lang": "syc",
+      "form": "ܣܓܪܐ",
+      "translit": "sagrā",
+      "gloss": "heavy rain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 361, ܣܓܪܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0370.jpg"
+        }
+      ]
+    },
+    {
+      "id": "arc-sagrira",
+      "lang": "arc",
+      "form": "סַגְרִירָא",
+      "translit": "sagrīrā",
+      "gloss": "heavy rain",
+      "relation": "possible",
+      "note": "It stands in the Targum of the one verse that has the Hebrew word, and may only repeat it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סַגְרִירָא (O00173), Targum Proverbs 27:15"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "created": "2026-11-19",
   "root": "ידה",
   "status": "draft",
-  "updated": "2026-12-07",
+  "updated": "2026-12-28",
   "tags": [
     "thanksgiving",
     "praise",
@@ -109,7 +109,8 @@
           "stem": "hiphil",
           "gloss": "give thanks, praise; acknowledge, confess",
           "cognate_ids": [
-            "arc-awdi"
+            "arc-awdi",
+            "mand-audia"
           ],
           "senses": [
             {
@@ -242,7 +243,8 @@
           "stem": "hithpael",
           "gloss": "confess (sin); give thanks",
           "cognate_ids": [
-            "arc-awdi"
+            "arc-awdi",
+            "mand-audia"
           ],
           "senses": [
             {
@@ -429,7 +431,8 @@
         "j.at.ad"
       ],
       "cognate_ids": [
-        "arc-awdi"
+        "arc-awdi",
+        "mand-audia"
       ],
       "summary": "32 uses: the noun of the hiphil, the thanks itself, the peace offering brought for it, the confession of sin, and in Nehemiah the companies that sang it on the wall.",
       "senses": [
@@ -478,6 +481,9 @@
             {
               "ref": "Psa.147.7"
             }
+          ],
+          "cognate_ids": [
+            "arc-todta"
           ]
         },
         {
@@ -538,6 +544,9 @@
             {
               "ref": "2Ch.33.16"
             }
+          ],
+          "cognate_ids": [
+            "arc-todta"
           ]
         },
         {
@@ -652,7 +661,8 @@
         "xj.ab.aa"
       ],
       "cognate_ids": [
-        "arc-awdi"
+        "arc-awdi",
+        "mand-audia"
       ],
       "summary": "Twice, both of Daniel, with ה or א for the Hebrew’s ה and the same w: מְהוֹדֵא, מוֹדֵא. The Peshitta’s verb, about 80 times. Its aphel ܐܘܕܝ (ʾawdī), with the same w as the Hebrew hiphil, renders both ἐξομολογέω and εὐχαριστέω and ὁμολογέω: thanks, confession of sins, and confession of Christ. Its eshtaphal ܐܫܬܘܕܝ is to promise or agree, a sense the Hebrew does not show.",
       "stems": [
@@ -807,7 +817,8 @@
       "gender": "f",
       "gloss": "thanksgiving; confession",
       "cognate_ids": [
-        "arc-awdi"
+        "arc-awdi",
+        "mand-audia"
       ],
       "summary": "The Peshitta’s ܬܘܕܝܬܐ (tawdītā), 17 times, the Syriac form of תּוֹדָה: thanksgiving (εὐχαριστία) and the confession of faith (ὁμολογία).",
       "senses": [
@@ -832,6 +843,9 @@
               "ref": "2Co.9.11",
               "to": "2Co.9.12"
             }
+          ],
+          "cognate_ids": [
+            "arc-todta"
           ]
         },
         {
@@ -989,6 +1003,36 @@
           "source": "jastrow-1903",
           "locator": "s.v. יְדִי, J00101",
           "note": "Pa. וַדֵּי, Ithpa. אִתְוַדֵּי “to confess”, Targ. O. Lev. V, 5; Af. אוֹדִי, הוֹדִי, Targ. Prov. XXVIII, 13; Targ. Gen. XLIX, 8; “he must offer thanks”."
+        }
+      ]
+    },
+    {
+      "id": "mand-audia",
+      "lang": "arc",
+      "form": "ࡀࡅࡃࡉࡀ",
+      "translit": "audia",
+      "gloss": "Mandaic: confess, acknowledge, praise",
+      "relation": "cognate",
+      "note": "In form it has run together with “make known”, from the verb “know”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 188–189, YDA, ʿDA II, af. (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-todta",
+      "lang": "arc",
+      "form": "תּוֹדְתָא",
+      "translit": "tōdətā",
+      "gloss": "thanksgiving, thank offering",
+      "relation": "cognate",
+      "note": "It renders the Hebrew noun and may have been shaped by it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תּוֹדְתָא (V00160), Targum Leviticus 7:12 and Targum Jeremiah 30:19"
         }
       ]
     }

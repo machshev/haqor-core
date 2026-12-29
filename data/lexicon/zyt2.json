@@ -3,7 +3,7 @@
   "root": "זיתא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "olive",
   "summary": "The tree named in the designation Mount of Olives.",
   "words": [
@@ -34,7 +34,11 @@
           ],
           "cognate_ids": [
             "arc-zayta",
-            "ar-zayt"
+            "ar-zayt",
+            "mand-zaita",
+            "uga-zt",
+            "phn-zt",
+            "gez-zayt"
           ]
         }
       ]
@@ -66,6 +70,70 @@
         {
           "source": "lane",
           "locator": "p. 1268, زتن, زَيْتُون"
+        }
+      ]
+    },
+    {
+      "id": "mand-zaita",
+      "lang": "arc",
+      "form": "ࡆࡀࡉࡕࡀ",
+      "translit": "zaita",
+      "gloss": "Mandaic: olive, olive tree",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 158, zaita (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "uga-zt",
+      "lang": "uga",
+      "form": "𐎇𐎚",
+      "translit": "zt",
+      "gloss": "olive, olive tree",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 185, §93 Glossary, zt"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000003400, zt [olive] N"
+        }
+      ],
+      "sounds": {
+        "ז": "z"
+      }
+    },
+    {
+      "id": "phn-zt",
+      "lang": "phn",
+      "form": "𐤆𐤕",
+      "translit": "zt",
+      "gloss": "olive(s)",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 174, ZT, KAI 51.6"
+        }
+      ]
+    },
+    {
+      "id": "gez-zayt",
+      "lang": "gez",
+      "form": "ዘይት",
+      "translit": "zayt",
+      "gloss": "olive tree; olive; oil",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዘይት, Psalm 127:4 and James 3:12 (TraCES L824f98653d32464fb34759226a30e58b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L824f98653d32464fb34759226a30e58b"
         }
       ]
     }

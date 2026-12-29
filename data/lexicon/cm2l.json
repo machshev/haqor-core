@@ -42,6 +42,101 @@
           "locator": "Book I, p. 1601, شِمَالٌ (n23052)"
         }
       ]
+    },
+    {
+      "id": "uga-shmal",
+      "lang": "uga",
+      "form": "𐎌𐎎𐎀𐎍",
+      "translit": "šmal",
+      "gloss": "left",
+      "relation": "cognate",
+      "note": "One letter is restored in the text cited.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 202, §93 Glossary, šmal, KTU 1.103:37"
+        },
+        {
+          "source": "anderson-moser-2024",
+          "locator": "UGC004046, šmal [left]"
+        }
+      ]
+    },
+    {
+      "id": "mand-smala",
+      "lang": "arc",
+      "form": "ࡎࡌࡀࡋࡀ",
+      "translit": "smala",
+      "gloss": "Mandaic: left, left hand, left side",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 332, smal(a) (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hshml",
+      "lang": "sem",
+      "form": "𐩠𐩦𐩱𐩣𐩡",
+      "translit": "hs²ʾml",
+      "gloss": "Sabaic: go to the left, turn aside from",
+      "relation": "cognate",
+      "note": "Found once, in the causative, as in Hebrew.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 510, ŠʾML, C432/6 (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "arc-asmeil",
+      "lang": "arc",
+      "form": "אַשְׂמְאִיל",
+      "translit": "ʾaśməʾīl",
+      "gloss": "show the left side",
+      "relation": "cognate",
+      "note": "Used in a comment on Abraham’s words to Lot, and may echo the Hebrew verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שמאל ² (U01414), Koheleth Rabbah 10:2, on Genesis 13:9"
+        }
+      ]
+    },
+    {
+      "id": "ar-shama-left",
+      "lang": "ar",
+      "form": "شَأْمَةٌ",
+      "translit": "šaʾma",
+      "gloss": "the left, the left side",
+      "relation": "possible",
+      "note": "A shorter root without l. How it is related to the longer one is not settled.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1490, شَأْمَةٌ n21499"
+        }
+      ]
+    },
+    {
+      "id": "sab-sham",
+      "lang": "sem",
+      "form": "𐩦𐩱𐩣",
+      "translit": "s²ʾm, s²ʾmt",
+      "gloss": "Sabaic: left; (s²ʾmt) north",
+      "relation": "possible",
+      "note": "A shorter root without l, but left and north go together in it, as they do in Hebrew.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 510, ŠʾM II (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -54,7 +149,7 @@
   "tags": [
     "direction"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -77,7 +172,11 @@
           "cognate_ids": [
             "arc-smala",
             "akk-x000000310",
-            "ar-n23052"
+            "ar-n23052",
+            "uga-shmal",
+            "mand-smala",
+            "ar-shama-left",
+            "sab-sham"
           ]
         },
         {
@@ -95,7 +194,10 @@
             }
           ],
           "gloss": "north",
-          "id": "north"
+          "id": "north",
+          "cognate_ids": [
+            "sab-sham"
+          ]
         },
         {
           "id": "left-hand-of-body",
@@ -114,7 +216,11 @@
           "cognate_ids": [
             "arc-smala",
             "akk-x000000310",
-            "ar-n23052"
+            "ar-n23052",
+            "uga-shmal",
+            "mand-smala",
+            "ar-shama-left",
+            "sab-sham"
           ]
         }
       ]
@@ -138,7 +244,11 @@
                 }
               ],
               "gloss": "go left",
-              "id": "go-left"
+              "id": "go-left",
+              "cognate_ids": [
+                "sab-hshml",
+                "arc-asmeil"
+              ]
             }
           ],
           "stem": "hiphil"
@@ -177,7 +287,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-smala"
+            "arc-smala",
+            "uga-shmal",
+            "mand-smala",
+            "akk-x000000310",
+            "ar-n23052"
           ]
         }
       ]
@@ -221,7 +335,11 @@
             }
           ],
           "cognate_ids": [
-            "arc-smala"
+            "arc-smala",
+            "uga-shmal",
+            "mand-smala",
+            "akk-x000000310",
+            "ar-n23052"
           ]
         }
       ]

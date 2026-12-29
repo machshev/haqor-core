@@ -3,7 +3,7 @@
   "root": "זמרגדא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "emerald",
   "summary": "A Greek word (σμάραγδος) taken into the Syriac for a green precious stone. The rainbow around the throne looks like emerald, and it is the fourth foundation of the wall of the new Jerusalem.",
   "words": [
@@ -42,7 +42,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-g00551"
+        "arc-g00551",
+        "ar-zumurrudh",
+        "gez-zamaragd"
       ]
     }
   ],
@@ -58,6 +60,37 @@
         {
           "source": "jastrow-1903",
           "locator": "זְמַרְגַּד (G00551), Targum to Proverbs 25:12, Greek σμάραγδος"
+        }
+      ]
+    },
+    {
+      "id": "ar-zumurrudh",
+      "lang": "ar",
+      "form": "زُمُرُّذٌ",
+      "translit": "zumurruḏ",
+      "gloss": "emerald",
+      "relation": "loan",
+      "note": "A foreign word in Arabic too, taken in from Persian.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1251, زُمُرُّذٌ n18113"
+        }
+      ]
+    },
+    {
+      "id": "gez-zamaragd",
+      "lang": "gez",
+      "form": "ዘመረግድ",
+      "translit": "zamaragd, maragd",
+      "gloss": "emerald",
+      "relation": "loan",
+      "note": "A foreign word standing for Greek σμάραγδος.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. መረግድ, col. 170, Revelation 4:3 and 21:19 (TraCES Lb629c0cdd5d745cf950dccc107d77382)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb629c0cdd5d745cf950dccc107d77382"
         }
       ]
     }
