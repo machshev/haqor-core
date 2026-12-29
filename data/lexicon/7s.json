@@ -3,7 +3,7 @@
   "root": "חס",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "far be it",
   "summary": "An exclamation rejecting an outcome, as Peter protests the prediction of Jesus’ death.",
   "words": [
@@ -25,7 +25,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-h01329"
+            "arc-h01329",
+            "mand-has"
           ]
         }
       ]
@@ -43,6 +44,54 @@
         {
           "source": "jastrow-1903",
           "locator": "חַס ² (H01329), Onkelos Genesis 44:7"
+        }
+      ]
+    },
+    {
+      "id": "mand-has",
+      "lang": "arc",
+      "form": "ࡄࡀࡎ",
+      "translit": "has",
+      "gloss": "Mandaic: God forbid, far be it, beware lest",
+      "relation": "cognate",
+      "note": "It is always followed by “to” and the person, as in “far be it from you that…”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 125, has (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hus",
+      "lang": "arc",
+      "form": "ࡄࡅࡎ",
+      "translit": "hus",
+      "gloss": "Mandaic: have compassion, take pity on, spare",
+      "relation": "cognate",
+      "note": "The exclamation seems to come from this verb, “spare”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 136, HUS (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hassa",
+      "lang": "ar",
+      "form": "حَسَّ لَهُ",
+      "translit": "ḥassa lahu",
+      "gloss": "be tender or compassionate towards someone",
+      "relation": "possible",
+      "note": "The meaning is that of the Aramaic verb. The Arabic root doubles its s and mostly speaks of feeling and sensing, so the likeness may be chance.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 563, root حس, حَسَّ لَهُ in the first article (no article id)"
         }
       ]
     }

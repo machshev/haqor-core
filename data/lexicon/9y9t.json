@@ -3,7 +3,7 @@
   "root": "ציצת",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "tassel",
   "summary": "A fringe attached to the edge of a garment with a blue cord to remind the wearer of the commandments.",
   "words": [
@@ -34,7 +34,9 @@
         }
       ],
       "cognate_ids": [
-        "akk-sissiktu"
+        "akk-sissiktu",
+        "syc-tsutsita",
+        "arc-tsitsita"
       ]
     }
   ],
@@ -55,6 +57,39 @@
         {
           "source": "kosior-tassels",
           "locator": "discussion of proposed Akkadian origins, manuscript p. 6"
+        }
+      ]
+    },
+    {
+      "id": "syc-tsutsita",
+      "lang": "syc",
+      "form": "ܨܘܨܝܬܐ",
+      "translit": "ṣūṣīṯā",
+      "gloss": "a lock of hair, forelock; also fringes, threads",
+      "relation": "cognate",
+      "note": "It joins the two things the Hebrew word means, the lock of hair by which Ezekiel is lifted (Eze 8:3) and the fringe of a garment.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 476, ܨܘܨܝܬܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tsitsita",
+      "lang": "arc",
+      "form": "צִיצִיתָא",
+      "translit": "ṣīṣīṯā",
+      "gloss": "lock of hair; the fringe worn by command",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The sense of the commanded fringe follows the Hebrew of Numbers 15. The lock of hair, in the Targum to the Song of Songs, is the word’s own.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צִיצִית ² (R00441), Targum to Song of Songs 5:2 and Palestinian Targum to Numbers 15:38–39"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "צלב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "stake",
   "summary": "An upright for execution, from צלב “hang up, impale”. Jesus tells the man with many possessions to take up the stake and follow him.",
   "words": [
@@ -25,7 +25,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-sliba"
+            "arc-sliba",
+            "arc-tseliva",
+            "mand-slb",
+            "ar-salib"
           ]
         }
       ]
@@ -71,6 +74,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sliba",
+        "arc-tselav",
+        "mand-slb",
+        "ar-salaba",
+        "gez-taslba"
       ]
     }
   ],
@@ -86,6 +96,99 @@
         {
           "source": "ids-aramaic",
           "locator": "215-12-770-1 (cross)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tselav",
+      "lang": "arc",
+      "form": "צְלַב",
+      "translit": "ṣəlaḇ",
+      "gloss": "hang, impale",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it for the hanging of the baker and of Haman.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְלַב (R00480), Targum to Genesis 40:19 and Esther 7:9"
+        }
+      ]
+    },
+    {
+      "id": "arc-tseliva",
+      "lang": "arc",
+      "form": "צְלִיבָא",
+      "translit": "ṣəlīḇā",
+      "gloss": "one hanged; the pole for hanging",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְלִיבָא (R00511), Jerusalem Talmud Sanhedrin 6, 23c, “bring the pole”"
+        }
+      ]
+    },
+    {
+      "id": "mand-slb",
+      "lang": "arc",
+      "form": "ࡑࡋࡁ",
+      "translit": "ṣlb",
+      "gloss": "Mandaic: set up a stake; put on a stake",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 395, ṢLB (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-salaba",
+      "lang": "ar",
+      "form": "صَلَبَ",
+      "translit": "ṣalaba",
+      "gloss": "put to death on a stake",
+      "relation": "loan",
+      "note": "Borrowed from Aramaic. The native Arabic root speaks of hardness and of drawing the marrow from bones.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1711, root صلب, in the first article (n24675)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 395, ṢLB, giving the Arabic as taken from the Aramaic (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-salib",
+      "lang": "ar",
+      "form": "صَلِيبٌ",
+      "translit": "ṣalīb",
+      "gloss": "the stake, as the Christians’ emblem",
+      "relation": "loan",
+      "note": "Borrowed from Aramaic, as the verb is.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1712, root صلب, صَلِيبٌ (n24683)"
+        }
+      ]
+    },
+    {
+      "id": "gez-taslba",
+      "lang": "gez",
+      "form": "ተጸልበ",
+      "translit": "taṣalba",
+      "gloss": "be hung on a stake, be put on a stake",
+      "relation": "possible",
+      "note": "A rare word beside the usual Ge’ez verb ተሰቅለ. It may have been borrowed from Aramaic or Arabic.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ተጸልበ, Revelation 11:8 (TraCES Le9954a28aa9a491687d773b451872c63)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le9954a28aa9a491687d773b451872c63"
         }
       ]
     }

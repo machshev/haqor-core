@@ -3,7 +3,7 @@
   "root": "עסב",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "plant",
   "summary": "The young growth that appears above the soil after sowing.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "ar-ushb"
+        "ar-ushb",
+        "arc-isba",
+        "akk-ishbabtu"
       ]
     }
   ],
@@ -50,6 +52,36 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܥܣܒܐ, noun (ʕesbā)"
+        }
+      ]
+    },
+    {
+      "id": "arc-isba",
+      "lang": "arc",
+      "form": "עִסְבָּא",
+      "translit": "ʿisbā",
+      "gloss": "herb, plants",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it for the Hebrew עֵשֶׂב.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עִסְבָּא (P01034), Targum to Genesis 1:29 and Psalm 37:2"
+        }
+      ]
+    },
+    {
+      "id": "akk-ishbabtu",
+      "lang": "akk",
+      "form": "išbabtu",
+      "translit": "išbabtu",
+      "gloss": "a grass or weed",
+      "relation": "possible",
+      "note": "The meaning is near, but the root does not explain the second b.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000096940, išbabtu [(a grass or weed)] N"
         }
       ]
     }

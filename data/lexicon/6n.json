@@ -3,7 +3,7 @@
   "root": "טנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "zealous, Zealot",
   "summary": "Characterized by zeal. Used as the designation that distinguishes Simon the Zealot in the list of apostles.",
   "words": [
@@ -25,6 +25,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tenan"
       ]
     },
     {
@@ -45,7 +48,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-i00579"
+            "arc-i00579",
+            "arc-tenan"
           ]
         }
       ]
@@ -74,6 +78,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-tenan",
+        "arc-i00579"
       ]
     }
   ],
@@ -89,6 +97,55 @@
         {
           "source": "jastrow-1903",
           "locator": "טְנָנָא (I00579), Aramaic Targum to Psalms 69:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-tenan",
+      "lang": "arc",
+      "form": "טְנַן",
+      "translit": "ṭənan",
+      "gloss": "be jealous, zealous, agitated",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum has it for the Hebrew קנא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְנַן (I00578), Targum to Psalm 73:3 and Proverbs 3:31"
+        }
+      ]
+    },
+    {
+      "id": "mand-tnn",
+      "lang": "arc",
+      "form": "ࡈࡍࡍ",
+      "translit": "ṭnn",
+      "gloss": "Mandaic: suspect, suppose, think, hesitate",
+      "relation": "cognate",
+      "note": "The Mandaic has the thought of suspicion and not of zeal. It is recorded only in an old word list.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 181, ṬNN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zanna",
+      "lang": "ar",
+      "form": "ظَنَّ",
+      "translit": "ẓanna",
+      "gloss": "think, suppose, conjecture; the noun ẓinna is suspicion",
+      "relation": "possible",
+      "note": "Arabic ẓ regularly answers to Aramaic ṭ. The step from suspicion to jealousy is easy, but no text shows it being made.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1924, root ظن, ظَنَّ (n27693)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 1925, root ظن, ظِنَّةٌ (n27697)"
         }
       ]
     }

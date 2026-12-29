@@ -3,7 +3,7 @@
   "root": "חקלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "field",
   "summary": "Open ground where plants grow or people work.",
   "words": [
@@ -30,7 +30,11 @@
           ],
           "cognate_ids": [
             "arc-haqla",
-            "gez-haqel"
+            "gez-haqel",
+            "ar-haql",
+            "sab-hql",
+            "akk-eqlu",
+            "arc-haqal"
           ]
         }
       ]
@@ -63,6 +67,74 @@
           "source": "dillmann-1865",
           "locator": "s.v. ሐቅል (TraCES Lfd1be6e79de14699bce61fefd9f718a5)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/Lfd1be6e79de14699bce61fefd9f718a5"
+        }
+      ]
+    },
+    {
+      "id": "ar-haql",
+      "lang": "ar",
+      "form": "حَقْلٌ",
+      "translit": "ḥaql",
+      "gloss": "clear land good for sowing; also a crop in its first green leaf",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 612, root حقل, حَقْلٌ (n8637)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hql",
+      "lang": "sem",
+      "form": "𐩢𐩤𐩡",
+      "translit": "ḥql",
+      "gloss": "Sabaic: cultivated land, open country as against the town",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 186, ḤQL (read from the page image)",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "akk-eqlu",
+      "lang": "akk",
+      "form": "eqlu",
+      "translit": "eqlu",
+      "gloss": "field, land, terrain",
+      "relation": "cognate",
+      "note": "Akkadian loses ḥ and turns the a beside it into e.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000002850, eqlu [field] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-haqal",
+      "lang": "arc",
+      "form": "חֲקַל",
+      "translit": "ḥăqal",
+      "gloss": "field; also an estate or farm",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, also in the form חַקְלָא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲקַל (H01559), Targum to Genesis 2:5; חֲקַל (H01560), Targum to Isaiah 5:8"
         }
       ]
     }

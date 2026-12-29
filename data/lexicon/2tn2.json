@@ -3,7 +3,7 @@
   "root": "אתנא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "donkey",
   "summary": "A beast of burden, here the animal named in the prophecy of the king’s entry.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-atan"
+        "ar-atan",
+        "akk-atanu",
+        "arc-atna",
+        "mand-atana"
       ]
     }
   ],
@@ -47,6 +50,48 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܐܬܢܐ, noun (ʾăṯānā)"
+        }
+      ]
+    },
+    {
+      "id": "akk-atanu",
+      "lang": "akk",
+      "form": "atānu",
+      "translit": "atānu",
+      "gloss": "female donkey; also mare",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000020330, atānu [she-ass] N"
+        }
+      ]
+    },
+    {
+      "id": "arc-atna",
+      "lang": "arc",
+      "form": "אַתְנָא",
+      "translit": "ʾatnā",
+      "gloss": "female donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַתְנָא (A03431), Targum of Numbers 22:21 and Genesis 32:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-atana",
+      "lang": "arc",
+      "form": "ࡀࡕࡀࡍࡀ",
+      "translit": "atana",
+      "gloss": "Mandaic: female donkey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 42, atana 1 (read from the page image)"
         }
       ]
     }

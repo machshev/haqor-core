@@ -3,7 +3,7 @@
   "root": "טופסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "example, pattern",
   "summary": "An action given for others to imitate. Jesus asks the disciples to do for one another what he has done for them.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-i00209"
+        "arc-i00209",
+        "grc-typos",
+        "mand-tupsa"
       ]
     }
   ],
@@ -43,6 +45,36 @@
         {
           "source": "jastrow-1903",
           "locator": "טוּפְסָא (I00209), Palestinian Targum to Exodus 32:4, from the Greek τύπος family"
+        }
+      ]
+    },
+    {
+      "id": "grc-typos",
+      "lang": "grc",
+      "form": "τύπος",
+      "translit": "typos",
+      "gloss": "the mark of a blow; a stamp, figure, form; an example, pattern",
+      "relation": "loan",
+      "note": "The Syriac word is this Greek one.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. τύπος, 1 Thessalonians 1:7 and Hebrews 8:5"
+        }
+      ]
+    },
+    {
+      "id": "mand-tupsa",
+      "lang": "arc",
+      "form": "ࡈࡅࡐࡎࡀ",
+      "translit": "ṭupsa",
+      "gloss": "Mandaic: type, archetype, example, mould, form, exemplar",
+      "relation": "loan",
+      "note": "The same Greek word. It is also used of a scroll from which copies are made.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 178, ṭupsa (read from the page image)"
         }
       ]
     }

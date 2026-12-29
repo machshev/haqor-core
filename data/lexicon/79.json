@@ -3,7 +3,7 @@
   "root": "חצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "shroud; tightly, firmly",
   "summary": "Binding tight. The noun is the cloth wrapped around a body for burial, and the adverb is doing a thing tightly, as one binds on a garment.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "sureth-21957"
+        "sureth-21957",
+        "ar-hiyasa",
+        "mand-hus"
       ]
     },
     {
@@ -58,7 +60,8 @@
         }
       ],
       "cognate_ids": [
-        "sureth-4397"
+        "sureth-4397",
+        "mand-hus"
       ]
     }
   ],
@@ -90,6 +93,61 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 4397, Eastern Syriac"
+        }
+      ]
+    },
+    {
+      "id": "ar-hasa",
+      "lang": "ar",
+      "form": "حَاصَ",
+      "translit": "ḥāṣa",
+      "gloss": "sew, sew up or together",
+      "relation": "cognate",
+      "note": "It joins what is torn by drawing it tight.",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 669, root حوص, حَاصَهُ (n9502)"
+        }
+      ]
+    },
+    {
+      "id": "ar-hiyasa",
+      "lang": "ar",
+      "form": "حِيَاصَةٌ",
+      "translit": "ḥiyāṣa",
+      "gloss": "a leather strap that ties a saddle girth; anything bound round the waist",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 670, root حوص, حِيَاصَةٌ (n9510)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hus",
+      "lang": "arc",
+      "form": "ࡄࡅࡑ",
+      "translit": "huṣ",
+      "gloss": "Mandaic: press together, hold tight, bind up, build by binding",
+      "relation": "cognate",
+      "note": "It is said of tying reeds together to make a booth.",
+      "sounds": {
+        "צ": "ṣ"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 137, HUṢ (read from the page image)"
         }
       ]
     }

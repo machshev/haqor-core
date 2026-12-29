@@ -3,7 +3,7 @@
   "root": "עפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "doubly, twice over",
   "summary": "In double measure. Paul had planned his travel so that the Corinthians might receive a blessing twice over. The verb is to double: Babylon is to be repaid double (Rev 18:6).",
   "words": [
@@ -28,7 +28,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-if"
+        "arc-if",
+        "mand-app",
+        "ar-dif",
+        "gez-asafa"
       ]
     },
     {
@@ -52,7 +55,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-if"
+        "arc-if",
+        "mand-app",
+        "ar-dif",
+        "gez-asafa"
       ]
     },
     {
@@ -85,7 +91,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-if"
+        "arc-if",
+        "mand-app",
+        "gez-asafa"
       ]
     },
     {
@@ -129,7 +137,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-if"
+        "arc-if",
+        "mand-app",
+        "ar-dif",
+        "gez-asafa"
       ]
     }
   ],
@@ -146,6 +157,52 @@
         {
           "source": "jastrow-1903",
           "locator": "עִיף II (P00637), Targum to Exodus 26:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-app",
+      "lang": "arc",
+      "form": "ࡀࡐࡐ",
+      "translit": "app",
+      "gloss": "Mandaic: double, redouble, fold over, wrap",
+      "relation": "cognate",
+      "note": "It is said of folding cloth over the mouth and of a merchant doubling his wealth.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 32, APP, ʿPP (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-dif",
+      "lang": "ar",
+      "form": "ضِعْفٌ",
+      "translit": "ḍiʿf",
+      "gloss": "the like of a thing, that doubles it; the double, twice as much or more",
+      "relation": "possible",
+      "note": "Aramaic turns the older sound behind Arabic ḍ into ʿ. If this is the same word, the root once began with two ʿ together and lost one of them.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1791, root ضعف, ضِعْفُ الشَّىْءِ (n25844)"
+        }
+      ]
+    },
+    {
+      "id": "gez-asafa",
+      "lang": "gez",
+      "form": "ዐጸፈ",
+      "translit": "ʿaṣafa",
+      "gloss": "fold together, double",
+      "relation": "possible",
+      "note": "It translates the doubling of the curtain in Exodus 26:9, where the Targum has the Aramaic verb. It has the consonants of the Arabic word with the first two in the other order.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐጸፈ, Exodus 26:9 (TraCES L2d0cfb9e867a4ae39f394d2cfe6fed65)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L2d0cfb9e867a4ae39f394d2cfe6fed65"
         }
       ]
     }

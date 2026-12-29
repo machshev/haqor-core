@@ -3,7 +3,7 @@
   "root": "אונגליונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "gospel, good news",
   "summary": "The good news concerning Jesus the Messiah. Mark uses the word in the opening line of his account.",
   "words": [
@@ -27,7 +27,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l36543c25ea2d43fbabf6c5612f167817"
+        "gez-l36543c25ea2d43fbabf6c5612f167817",
+        "grc-euangelion",
+        "ar-injil"
       ]
     }
   ],
@@ -45,6 +47,36 @@
           "source": "dillmann-1865",
           "locator": "ወንጌል, Matthew 24:14 and Mark 14:9 (TraCES L36543c25ea2d43fbabf6c5612f167817)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L36543c25ea2d43fbabf6c5612f167817"
+        }
+      ]
+    },
+    {
+      "id": "grc-euangelion",
+      "lang": "grc",
+      "form": "εὐαγγέλιον",
+      "translit": "euangelion",
+      "gloss": "a reward for good tidings; good news; in the New Testament the gospel",
+      "relation": "loan",
+      "note": "The Syriac word is this Greek one.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. εὐαγγέλιον, Mark 1:15"
+        }
+      ]
+    },
+    {
+      "id": "ar-injil",
+      "lang": "ar",
+      "form": "الإِنْجِيلُ",
+      "translit": "al-ʾinjīl",
+      "gloss": "the book of Jesus, the Gospel",
+      "relation": "loan",
+      "note": "The same Greek word in Arabic. The Arabic dictionary files it under n-j-l, with which it has nothing to do.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root نجل, الإِنْجِيلُ كتاب عيسى عليه السلام (read from the page image)"
         }
       ]
     }
