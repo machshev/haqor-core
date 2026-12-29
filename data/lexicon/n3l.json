@@ -3,9 +3,9 @@
   "root": "נעל",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-28",
-  "gloss": "sandal, shoe, fasten",
-  "summary": "A sandal protects the foot and is held by a strap. Removing and handing one over could confirm a transfer of rights. The same consonants also describe bolting a door.",
+  "updated": "2026-12-29",
+  "gloss": "fasten: sandal, put sandals on; bolt (a door), a bolt",
+  "summary": "The words can all be read from making a thing fast. A door is bolted, so that it takes a key to open it (Jdg 3:23–25), and a garden is locked, like a spring that is sealed (Sng 4:12). A sandal is what is fastened on the foot by its strap (Gen 14:23), and to put sandals on someone is the same verb (Ezk 16:10; 2Ch 28:15). Jewish Aramaic uses it of tying on a shoe.\n\nThat door and foot share one idea is a reading of the words; no verse says it. Elsewhere the root is known only of the sandal, and it may be that the sandal is the older meaning and the bolting a separate word. In Deuteronomy 33:25 either would do: Asher’s iron and bronze may be bolts or shoes.",
   "words": [
     {
       "word_id": 0,
@@ -15,11 +15,12 @@
       ],
       "pos": "noun",
       "gloss": "sandal",
+      "summary": "What is fastened under the foot by a strap. Taking it off marks holy ground (Exo 3:5), and handing it over confirms a transfer (Rut 4:7).",
       "senses": [
         {
           "id": "sandal",
           "gloss": "sandal",
-          "definition": "Moses is told to take his sandals off his feet. In Ruth the man hands his sandal to the other party to confirm the transaction. In the psalm the sandal is thrown over Edom in a claim of dominion.",
+          "definition": "A sole fastened to the foot by a strap. It is taken off on holy ground, handed over to confirm a transfer of rights, and thrown over Edom in a claim of dominion.",
           "evidence": [
             {
               "ref": "Exo.3.5",
@@ -59,7 +60,7 @@
             {
               "id": "bolt-lock",
               "gloss": "bolt, lock",
-              "definition": "Ehud first shuts the doors, then secures them so that a key is needed.",
+              "definition": "To make a door or gate fast so that it cannot be opened without a key. A garden so closed is a figure for the bride.",
               "evidence": [
                 {
                   "ref": "Jdg.3.23",
@@ -84,16 +85,16 @@
         "n.ec.ac"
       ],
       "pos": "verb",
-      "gloss": "shoe, fit with sandals, provide with shoes",
+      "gloss": "put sandals on (someone)",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "shoe, fit with sandals",
+          "gloss": "put sandals on",
           "senses": [
             {
               "id": "shoe-fit-with-sandals",
-              "gloss": "shoe, fit with sandals",
-              "definition": "Among the garments given to Jerusalem are shoes of fine leather.",
+              "gloss": "put sandals on",
+              "definition": "To fasten sandals on someone’s feet. Yahweh gives Jerusalem hers in fine leather.",
               "evidence": [
                 {
                   "ref": "Ezk.16.10",
@@ -105,12 +106,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "provide with shoes",
+          "gloss": "provide with sandals",
           "senses": [
             {
               "id": "provide-with-shoes",
-              "gloss": "provide with shoes",
-              "definition": "The captives receive clothes and shoes before they are taken home.",
+              "gloss": "provide with sandals",
+              "definition": "To give sandals to people who have none, as is done for the captives before they are taken home.",
               "evidence": [
                 {
                   "ref": "2Ch.28.15",
@@ -134,11 +135,12 @@
       ],
       "pos": "noun",
       "gloss": "bolt",
+      "summary": "What makes a gate or door fast.",
       "senses": [
         {
           "id": "bolt",
           "gloss": "bolt",
-          "definition": "The builders set bolts and bars on the city gates.",
+          "definition": "The fastening that holds a gate or door shut, set with the bars in a city gate.",
           "evidence": [
             {
               "ref": "Neh.3.3",
@@ -164,7 +166,7 @@
         {
           "id": "bolt-or-fastening",
           "gloss": "bolt or fastening",
-          "definition": "Asher’s protection is described as iron and bronze. Both a gate fastening and footwear have been proposed for the image.",
+          "definition": "Something of iron and bronze that keeps Asher safe: the bolts of his gates, or shoes for his feet.",
           "evidence": [
             {
               "ref": "Deu.33.25",
@@ -224,5 +226,5 @@
       ]
     }
   ],
-  "note": "The foot and the door can both be fastened. A common historical derivation remains uncertain.\n\nCognates (2026-12-28): no language was found with this root for bolting a door. Ugaritic nʿl (KTU 1.4 I 36) stands among pieces of furniture and is not surely a sandal (Kogan p. 177)."
+  "note": "The foot and the door can both be fastened. A common historical derivation remains uncertain.\n\nCognates (2026-12-28): no language was found with this root for bolting a door. Ugaritic nʿl (KTU 1.4 I 36) stands among pieces of furniture and is not surely a sandal (Kogan p. 177).\n\nRoot idea (2026-12-29): an inference from the Hebrew, since no language has the root for bolting. The sandal is the only meaning with cognates (Mandaic, Arabic, Jewish Aramaic), so “shoe a door with a bar” in the other direction is also possible. Weak."
 }

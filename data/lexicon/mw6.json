@@ -3,13 +3,13 @@
   "root": "מוט",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tags": [
     "movement",
     "stability"
   ],
-  "gloss": "slip, totter, carrying pole",
-  "summary": "A slipping foot illustrates the loss of security. Psalm 10 puts a boast of security in the mouth of the wicked, while Psalms 15 and 16 associate stability with integrity and trust in Yahweh.",
+  "gloss": "give way: slip, totter, be shaken; (apart) carrying pole, yoke bar",
+  "summary": "The verb is to give way, first of the foot that loses its hold (Deu 32:35; Psa 17:5; 66:9), then of the hand of a man who can no longer support himself (Lev 25:35), of hills, and of the whole earth, which totters and reels like a drunkard (Isa 24:19–20; 54:10). Jewish Aramaic has the same verb, “totter, slip”. Not to be moved is the opposite of this, to stand secure: the wicked man boasts of it (Psa 10:6), and the one who walks uprightly, with Yahweh at his right hand, is promised it (Psa 15:5; 16:8).\n\nHow the pole and the yoke bar go with tottering is not shown. A pole that sways between two bearers (Num 13:23) would make a link, but no verse or cognate says so.",
   "words": [
     {
       "word_id": 0,
@@ -18,15 +18,15 @@
         "m.aw.aa"
       ],
       "pos": "verb",
-      "gloss": "slip, totter, be shaken",
+      "gloss": "give way, slip, totter, be shaken",
       "stems": [
         {
           "stem": "qal",
-          "gloss": "slip or lose support",
+          "gloss": "give way, slip",
           "senses": [
             {
-              "gloss": "slip or lose support",
-              "definition": "The foot of the wrongdoer slips in due time. A poor brother whose hand gives way needs support.",
+              "gloss": "slip, give way",
+              "definition": "To lose its hold, of a foot that slips from under a person; and of the hand of a brother who has grown poor and can no longer support himself.",
               "evidence": [
                 {
                   "ref": "Deu.32.35",
@@ -46,12 +46,12 @@
         },
         {
           "stem": "niphal",
-          "gloss": "be shaken",
+          "gloss": "be made to give way, be shaken",
           "senses": [
             {
               "id": "lose-footing-or-stability",
               "gloss": "lose footing or stability",
-              "definition": "The petitioner fears that his enemies will celebrate if he falters. Another psalm speaks of feet that have not slipped from the paths.",
+              "definition": "To be shaken from one’s footing and so fall. The petitioner fears his enemies will rejoice at it, and says that his steps have held to Yahweh’s paths.",
               "evidence": [
                 {
                   "ref": "Psa.13.5",
@@ -64,8 +64,8 @@
             },
             {
               "id": "be-secure-against-a",
-              "gloss": "be secure against a fall",
-              "definition": "The wicked man boasts that he cannot be shaken. Psalm 15 promises stability to a person of integrity, and Psalm 16 grounds it in Yahweh’s presence.",
+              "gloss": "(not) be shaken, stand secure",
+              "definition": "With “not” or “never”: to stand firm, beyond the reach of a fall. The wicked man claims this for himself; it belongs to the upright, and to the one who keeps Yahweh before him.",
               "evidence": [
                 {
                   "ref": "Psa.10.6",
@@ -83,12 +83,12 @@
         },
         {
           "stem": "hiphil",
-          "gloss": "bring down upon",
+          "gloss": "make slip down upon",
           "senses": [
             {
               "id": "bring-down-upon",
               "gloss": "bring down upon",
-              "definition": "Enemies bring trouble upon the speaker and harass him in anger.",
+              "definition": "To make trouble slide down on someone, as enemies do to the speaker.",
               "evidence": [
                 {
                   "ref": "Psa.55.4",
@@ -100,12 +100,12 @@
         },
         {
           "stem": "hithpolel",
-          "gloss": "shake violently",
+          "gloss": "totter to and fro",
           "senses": [
             {
               "id": "shake-violently",
-              "gloss": "shake violently",
-              "definition": "The earth staggers under judgment. Repeated verbal forms describe it breaking, splitting and shaking.",
+              "gloss": "totter, be shaken violently",
+              "definition": "To totter to and fro until it falls, of the earth under judgment.",
               "evidence": [
                 {
                   "ref": "Isa.24.19",
@@ -129,12 +129,13 @@
         "m.aw.ab"
       ],
       "pos": "noun",
-      "gloss": "slipping, carrying pole, yoke bar",
+      "gloss": "slipping; carrying pole, yoke bar",
+      "summary": "Two things under one spelling: the slipping of the foot, which is the verb’s own meaning, and a pole or bar of wood, whose tie to the verb is not shown.",
       "senses": [
         {
           "id": "pole-for-carrying-a",
           "gloss": "pole for carrying a load",
-          "definition": "Two scouts carry a cluster of grapes on a pole between them. The sanctuary vessels can likewise be placed on a carrying frame.",
+          "definition": "A pole, or a carrying frame, borne between two or more people with the load upon it: the cluster of grapes from Eshcol, or the vessels of the sanctuary.",
           "evidence": [
             {
               "ref": "Num.13.23",
@@ -151,7 +152,7 @@
         {
           "id": "bar-of-a-yoke",
           "gloss": "bar of a yoke",
-          "definition": "The promise to break the oppressor’s bar is paired with tearing off the bonds.",
+          "definition": "The wooden bar of a yoke, laid on the neck. Yahweh promises to break the oppressor’s bar from off his people.",
           "evidence": [
             {
               "ref": "Nam.1.13",
@@ -161,8 +162,8 @@
         },
         {
           "id": "a-slipping-of-the",
-          "gloss": "a slipping of the foot",
-          "definition": "The psalm credits God with keeping the foot from giving way. The expression can also be read with the verbal infinitive “to slip.”",
+          "gloss": "a slipping (of the foot)",
+          "definition": "The foot’s giving way, from which God keeps his people. The expression can also be read as the verb, “to slip”.",
           "evidence": [
             {
               "ref": "Psa.66.9",
@@ -188,11 +189,12 @@
       ],
       "pos": "noun",
       "gloss": "yoke bar",
+      "summary": "The bar of a yoke, and so the yoke and the servitude it stands for. Its tie to the verb “give way” is not shown.",
       "senses": [
         {
           "id": "yoke-bar",
           "gloss": "yoke bar",
-          "definition": "Yahweh breaks the bars of Israel’s yoke when he frees the people from Egypt. Jeremiah carries a yoke as a sign of servitude, and Isaiah calls for the breaking of every yoke.",
+          "definition": "The bar of a yoke, and by it the whole yoke and the servitude it stands for. Yahweh broke the bars of Egypt’s; Jeremiah wears them as a sign; Isaiah calls for every one to be broken.",
           "evidence": [
             {
               "ref": "Lev.26.13",
@@ -257,5 +259,5 @@
     }
   ],
   "doctrine": [],
-  "note": "The pole and bar nouns carry loads or constrain movement. Their exact relationship to the verb for tottering is uncertain.\n\nCognates (2026-12-28): Arabic and Geʿez have only m-y-ṭ, added as possible. Nothing found for the pole or yoke bar."
+  "note": "The pole and bar nouns carry loads or constrain movement. Their exact relationship to the verb for tottering is uncertain.\n\nCognates (2026-12-28): Arabic and Geʿez have only m-y-ṭ, added as possible. Nothing found for the pole or yoke bar.\n\nRoot idea (2026-12-29): the verb's idea rests on scripture and Jewish Aramaic. Weighed for the pole: that it sways in the carrying, or that it bends under a load. Neither has evidence, so the pole words are left apart."
 }
