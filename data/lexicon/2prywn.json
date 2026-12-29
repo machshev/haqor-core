@@ -3,7 +3,7 @@
   "root": "אפריונ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "palanquin",
   "summary": "A conveyance with a seat for its rider. Solomon makes one from Lebanon timber and fits it with posts, a support and a purple seat.",
   "words": [
@@ -34,7 +34,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-pyrywm"
+        "arc-pyrywm",
+        "arc-puryoma",
+        "syc-paryuta"
       ]
     }
   ],
@@ -51,6 +53,36 @@
         {
           "source": "cal",
           "locator": "pyrywm, noun, bridal litter. Compare Klein A01908 and Song of Songs 3:9–11"
+        }
+      ]
+    },
+    {
+      "id": "arc-puryoma",
+      "lang": "arc",
+      "form": "פּוּרְיוֹמָא",
+      "translit": "puryomā",
+      "gloss": "litter",
+      "relation": "possible",
+      "note": "The rabbis explain the Hebrew word in Song of Songs by this one. Its last consonant is m and it has no first aleph, so the two may be separate borrowings.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "פּוּרְיוֹמָא (Q00347), Song of Songs Rabbah on 3:10 and Jerusalem Talmud Ketubot 2, 26a"
+        }
+      ]
+    },
+    {
+      "id": "syc-paryuta",
+      "lang": "syc",
+      "form": "ܦܪܝܘܬܐ",
+      "translit": "prywtʾ",
+      "gloss": "cradle, litter for a child",
+      "relation": "possible",
+      "note": "Taken as the Greek φορεῖον, a litter. Whether the Hebrew word is from the same Greek is not settled.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 460, ܦܪܝܘܬܐ (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "רשה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "authorization",
   "summary": "Permission to carry out a project. Cyrus's authorization allows the builders to obtain cedar.",
   "words": [
@@ -30,7 +30,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-t01081"
+        "arc-t01081",
+        "arc-reshe"
       ]
     }
   ],
@@ -47,6 +48,56 @@
         {
           "source": "jastrow-1903",
           "locator": "רְשׁוּתָא (T01081), Jerusalem Talmud Gittin 4, 50c and Babylonian Talmud Sanhedrin 5a"
+        }
+      ]
+    },
+    {
+      "id": "arc-reshe",
+      "lang": "arc",
+      "form": "רְשֵׁי",
+      "translit": "rəšē",
+      "gloss": "have power, be permitted; claim a debt, lend; in the causative, empower, permit",
+      "relation": "cognate",
+      "note": "The verb behind the noun of permission. Its other use, a lender's claim on a debtor, is a power over someone too.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רְשֵׁי (T01083), Targum to Psalm 106:2 and Onkelos Deuteronomy 15:2"
+        }
+      ]
+    },
+    {
+      "id": "mand-rsa",
+      "lang": "arc",
+      "form": "ࡓࡔࡀ",
+      "translit": "RŠA",
+      "gloss": "Mandaic: lend; bribe, corrupt",
+      "relation": "cognate",
+      "note": "This keeps the lender's side of the Aramaic verb and not that of permission, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 437, RŠA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-rashu",
+      "lang": "akk",
+      "form": "rašû",
+      "translit": "rašû",
+      "gloss": "obtain, acquire, come to have",
+      "relation": "possible",
+      "note": "The š of the Akkadian verb goes back to an older ṯ, for which Aramaic would have t. If the words are connected, the Aramaic was borrowed from Akkadian. Acquiring is not permitting, so this is named on no word.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "R pp. 193–194, rašû A (read from the text layer)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 82, item 66 and note 301, on the older ṯ"
         }
       ]
     }

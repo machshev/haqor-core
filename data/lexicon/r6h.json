@@ -3,7 +3,7 @@
   "root": "רטה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "cast into",
   "summary": "Job says that God has thrown him into the hands of the wicked.",
   "words": [
@@ -29,6 +29,9 @@
                   "ref": "Job.16.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "ar-warrata"
               ]
             }
           ]
@@ -36,6 +39,22 @@
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "ar-warrata",
+      "lang": "ar",
+      "form": "وَرَّطَ",
+      "translit": "warraṭa",
+      "gloss": "make someone fall into a وَرْطَة, a mire, pit or trouble from which he cannot free himself",
+      "relation": "possible",
+      "note": "It suits Job, given over into the hands of the wicked. It agrees with the Hebrew only if יִרְטֵנִי is from ירט, whose first letter answers to Arabic w, and not from רטה.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2937, ورّطهُ (n41883), and p. 2938, وَرْطَهٌ (n41887)"
+        }
+      ]
+    }
+  ],
   "doctrine": []
 }

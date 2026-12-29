@@ -3,7 +3,7 @@
   "root": "כמס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "store away",
   "summary": "To put something out of sight for safekeeping. The passive participle stands alongside being sealed up among treasures.",
   "words": [
@@ -31,7 +31,8 @@
                 }
               ],
               "cognate_ids": [
-                "mand-kms"
+                "mand-kms",
+                "akk-kamasu"
               ]
             }
           ]
@@ -52,6 +53,26 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. KMS"
+        }
+      ]
+    },
+    {
+      "id": "akk-kamasu",
+      "lang": "akk",
+      "form": "kamāsu",
+      "translit": "kamāsu",
+      "gloss": "gather in, collect (barley, animals, people, documents); pack, deposit",
+      "relation": "cognate",
+      "note": "Barley is gathered in to the palace store with this verb. A second Akkadian verb of the same form, “kneel”, is a different word.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "K pp. 114–116, kamāsu A (read from the text layer)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000006610, kamāsu [gather in] V"
         }
       ]
     }

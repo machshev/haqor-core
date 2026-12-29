@@ -3,7 +3,7 @@
   "root": "לעז",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "speak a foreign language",
   "summary": "To speak a language unfamiliar to the hearer. Israel's departure from Egypt is described as leaving a people whose speech was foreign to Jacob's household.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-laoza"
+        "arc-laoza",
+        "syc-lez",
+        "ar-alghaza"
       ]
     }
   ],
@@ -52,6 +54,40 @@
         {
           "source": "jastrow-1903",
           "locator": "לָעוֹזָא (L00600), Makkot 6b"
+        }
+      ]
+    },
+    {
+      "id": "syc-lez",
+      "lang": "syc",
+      "form": "ܠܥܙ",
+      "translit": "lʿaz",
+      "gloss": "make indistinct or soft sounds, as birds and insects do; chant, lisp; speak a foreign language; whisper",
+      "relation": "cognate",
+      "note": "The noun ܠܥܙܐ is a sound, speech or tongue, and so a foreign speech or a dialect. Neither word is in the Peshitta's New Testament.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 244, ܠܥܙ and ܠܥܙܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-alghaza",
+      "lang": "ar",
+      "form": "أَلْغَزَ",
+      "translit": "ʾalġaza",
+      "gloss": "make one's speech obscure, speak in riddles; of a jerboa, dig a winding burrow",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ġ",
+        "ז": "z"
+      },
+      "note": "The simple verb لَغَزَ is to turn a thing from its proper way, to distort it. The Arabic speech is hard to follow by design, the Hebrew because it is foreign.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2664, أَلْغَزَ (form IV, after n37835) and لَغَزَهُ (n37834)"
         }
       ]
     }

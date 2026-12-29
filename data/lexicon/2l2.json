@@ -3,7 +3,7 @@
   "root": "אלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "but, except, wail",
   "summary": "The conjunction introduces a contrast, condition, or exception. The verb and noun describe mourning aloud. The relationship between these uses is unclear.",
   "words": [
@@ -270,7 +270,9 @@
             }
           ],
           "cognate_ids": [
-            "arc-a01772"
+            "arc-a01772",
+            "ar-illa",
+            "gez-alla"
           ]
         }
       ]
@@ -298,7 +300,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-ela-lament"
+                "arc-ela-lament",
+                "mand-ala",
+                "arc-ilya"
               ]
             }
           ]
@@ -322,6 +326,10 @@
               "ref": "Mat.2.18",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-ilya",
+            "mand-ala"
           ]
         }
       ]
@@ -361,6 +369,64 @@
       "lang": "arc",
       "relation": "cognate",
       "translit": "ʾălā"
+    },
+    {
+      "id": "ar-illa",
+      "lang": "ar",
+      "form": "إِلَّا",
+      "translit": "ʾillā",
+      "gloss": "except, save; but; but not",
+      "relation": "cognate",
+      "note": "Arabic keeps this apart from إِنْ لَا, “if not”, which is two words.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 76, إِلَّا (n1045)"
+        }
+      ]
+    },
+    {
+      "id": "gez-alla",
+      "lang": "gez",
+      "form": "አላ",
+      "translit": "ʾallā",
+      "gloss": "but, mostly after a negative",
+      "relation": "possible",
+      "note": "It is used as the Syriac word is, and ends in the same negative. Its first vowel differs, and its first part may be another particle.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አላ (TraCES L59f09d8fc0424c9ea4f9cc899f2d20fe), Genesis 3:5 and 17:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-ala",
+      "lang": "arc",
+      "form": "ࡀࡋࡀ",
+      "translit": "ALA",
+      "gloss": "Mandaic: shriek, wail, howl, lament",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 18, ALA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-ilya",
+      "lang": "arc",
+      "form": "אִילְיָא",
+      "translit": "ʾilyā",
+      "gloss": "mourning, lamentation, dirge",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אִילְיָא (A01288), Targum to 2 Samuel 1:17 and 2 Chronicles 35:25"
+        }
+      ]
     }
   ],
   "doctrine": []

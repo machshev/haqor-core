@@ -3,7 +3,7 @@
   "root": "זוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "supply provisions",
   "summary": "To furnish what travelers need. The islanders supply Paul and his companions when they depart.",
   "words": [
@@ -30,7 +30,10 @@
               ],
               "cognate_ids": [
                 "ar-n18369",
-                "ar-n18372"
+                "ar-n18372",
+                "syc-zwada",
+                "arc-zewad",
+                "mand-zauada"
               ]
             }
           ]
@@ -72,6 +75,49 @@
       "sounds": {
         "ז": "z"
       }
+    },
+    {
+      "id": "syc-zwada",
+      "lang": "syc",
+      "form": "ܙܘܕܐ",
+      "translit": "zwādā",
+      "gloss": "provision for a journey, victuals; also of communion given to the dying",
+      "relation": "cognate",
+      "note": "The noun of the same verb. It is mostly plural, and is not in the Peshitta's New Testament.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 112, ܙܘܕܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zewad",
+      "lang": "arc",
+      "form": "זְוַד",
+      "translit": "zəwaḏ",
+      "gloss": "in the pael, fit out for a journey, endow; in the reflexive, lay in provision for a journey",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְוַד (G00131), Targum to Joshua 9:12; the noun זְוָדָא, provision for a journey (G00132), Onkelos Genesis 42:25"
+        }
+      ]
+    },
+    {
+      "id": "mand-zauada",
+      "lang": "arc",
+      "form": "ࡆࡀࡅࡀࡃࡀ",
+      "translit": "zauada, zuada, zauadta",
+      "gloss": "Mandaic: food for a journey, provisions",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 157, zauada (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": []
