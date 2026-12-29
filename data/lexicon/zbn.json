@@ -3,7 +3,7 @@
   "root": "זבנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "buy, gain time",
   "summary": "To obtain something as in a purchase. The king accuses his advisers of buying time by delaying their answer.",
   "words": [
@@ -37,6 +37,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zban",
+        "arc-zeban",
+        "mand-zbn"
       ]
     },
     {
@@ -148,6 +153,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-zban",
+        "arc-zeban",
+        "mand-zbn"
       ]
     }
   ],
@@ -163,6 +173,49 @@
         {
           "source": "ids-aramaic",
           "locator": "215-11-810-1 (buy)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zeban",
+      "lang": "arc",
+      "form": "זְבַן",
+      "translit": "zəban",
+      "gloss": "bargain, buy; in the doubled stem sell",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְבַן (G00052), Targum to Genesis 25:10, 31 and 33"
+        }
+      ]
+    },
+    {
+      "id": "mand-zbn",
+      "lang": "arc",
+      "form": "ࡆࡁࡍ",
+      "translit": "zbn",
+      "gloss": "Mandaic: buy, barter; in the doubled stem sell",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 161, ZBN (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-zabun",
+      "lang": "ar",
+      "form": "زَبُونٌ",
+      "translit": "zabūn",
+      "gloss": "dealer, purchaser (in the speech of Basra); dupe",
+      "relation": "loan",
+      "note": "A later Arabic word, not of the desert Arabs, taken from the Aramaic verb. The native Arabic root z-b-n means push away.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1213, root زبن, زَبُونٌ (n17448), with زَبَنَهُ (n17434)"
         }
       ]
     }

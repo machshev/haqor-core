@@ -3,7 +3,7 @@
   "root": "כרשׂ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "belly",
   "summary": "The part of the body filled by swallowing food. Nebuchadnezzar is pictured as a monster filling his belly with Jerusalem's delicacies.",
   "words": [
@@ -29,7 +29,12 @@
           ],
           "cognate_ids": [
             "gez-kares",
-            "ar-n36894"
+            "ar-n36894",
+            "akk-karshu",
+            "arc-karsa",
+            "mand-karsa",
+            "mt-kirxa",
+            "meh-kiresh"
           ]
         }
       ]
@@ -62,6 +67,83 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2606, كَرِشٌ (n36894)"
+        }
+      ]
+    },
+    {
+      "id": "akk-karshu",
+      "lang": "akk",
+      "form": "karšu",
+      "translit": "karšu",
+      "gloss": "stomach; interior; mind",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000045660, karšu [stomach] N"
+        },
+        {
+          "source": "ebl",
+          "locator": "karšu I",
+          "url": "https://www.ebl.lmu.de/api/words/kar%C5%A1u%20I"
+        }
+      ]
+    },
+    {
+      "id": "arc-karsa",
+      "lang": "arc",
+      "form": "כַּרְסָא",
+      "translit": "karsā",
+      "gloss": "stomach, belly; womb",
+      "relation": "cognate",
+      "note": "Aramaic writes with s the sound that Hebrew writes with sin.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כַּרְסָא (K01245), Targum to Job 31:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-karsa",
+      "lang": "arc",
+      "form": "ࡊࡀࡓࡎࡀ",
+      "translit": "karsa",
+      "gloss": "Mandaic: belly, stomach; womb; pregnancy",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 201, karsa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "meh-kiresh",
+      "lang": "sem",
+      "form": "kīrəŝ",
+      "translit": "kīrəŝ",
+      "gloss": "Mehri: stomach",
+      "relation": "cognate",
+      "note": "Mehri keeps the sound ŝ that Hebrew writes with sin.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 219, under *kariŝ- “stomach”, citing SED I no. 151"
+        }
+      ]
+    },
+    {
+      "id": "mt-kirxa",
+      "lang": "sem",
+      "form": "kirxa",
+      "translit": "kirxa",
+      "gloss": "Maltese: tripe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "gabra",
+          "locator": "Maltese lexeme 522d86a56f3bad5137001a1d"
         }
       ]
     }

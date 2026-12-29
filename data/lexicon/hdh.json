@@ -3,7 +3,7 @@
   "root": "הדה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "stretch out",
   "summary": "To extend a limb toward something. A weaned child reaches a hand toward a snake's den.",
   "words": [
@@ -35,7 +35,10 @@
         }
       ],
       "cognate_ids": [
-        "ar-hada"
+        "ar-hada",
+        "syc-hda",
+        "mand-hda",
+        "sab-hdy"
       ]
     }
   ],
@@ -52,6 +55,52 @@
         {
           "source": "halot",
           "locator": "הדה, Isaiah 11:8. Compare Klein E00249."
+        }
+      ]
+    },
+    {
+      "id": "syc-hda",
+      "lang": "syc",
+      "form": "ܗܕܐ",
+      "translit": "hdā",
+      "gloss": "lead, direct; in the passive be led, guided",
+      "relation": "possible",
+      "note": "The passive is used of being led by the hand. The letters agree with the Hebrew verb, but Syriac speaks of guiding a person, not of stretching out the hand itself.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 100, ܗܕܐ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0109.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-hda",
+      "lang": "arc",
+      "form": "ࡄࡃࡀ",
+      "translit": "hda",
+      "gloss": "Mandaic: lead, direct",
+      "relation": "possible",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 131, HDA II (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hdy",
+      "lang": "sem",
+      "form": "𐩠𐩵𐩺",
+      "translit": "hdy",
+      "gloss": "Sabaic: lead, guide",
+      "relation": "possible",
+      "note": "One text has it of guiding a caravan.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 105, HDY (read from the OCR)",
+          "url": "https://archive.org/details/DOOSA"
         }
       ]
     }

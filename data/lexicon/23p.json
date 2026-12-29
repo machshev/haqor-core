@@ -3,7 +3,7 @@
   "root": "אעפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "twice",
   "summary": "Marks a twofold measure in comparing the convert with those who won him.",
   "words": [
@@ -28,7 +28,11 @@
       ],
       "cognate_ids": [
         "sem-apipa",
-        "arc-if"
+        "arc-if",
+        "ar-dif",
+        "mand-app",
+        "gez-asafa",
+        "akk-esepu"
       ]
     }
   ],
@@ -60,6 +64,75 @@
         {
           "source": "jastrow-1903",
           "locator": "עִיף II (P00637), Targum to Exodus 26:9"
+        }
+      ]
+    },
+    {
+      "id": "ar-dif",
+      "lang": "ar",
+      "form": "ضِعْفٌ",
+      "translit": "ḍiʿf",
+      "gloss": "the like of a thing, that doubles it; the double, twice as much or more",
+      "relation": "cognate",
+      "note": "Aramaic turns the older sound behind Arabic ḍ into ʿ. The root then began with two ʿ together, and the first became the ʾ of the Syriac noun.",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1791, root ضعف, ضِعْفُ الشَّىْءِ (n25844)"
+        }
+      ]
+    },
+    {
+      "id": "mand-app",
+      "lang": "arc",
+      "form": "ࡀࡐࡐ",
+      "translit": "app",
+      "gloss": "Mandaic: double, fold over, wrap",
+      "relation": "possible",
+      "note": "It doubles the p, as the Sureth adjective does.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 32, APP, ʿPP (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-asafa",
+      "lang": "gez",
+      "form": "ዐጸፈ",
+      "translit": "ʿaṣafa",
+      "gloss": "fold together, double",
+      "relation": "possible",
+      "note": "It translates the doubling of the curtain in Exodus 26:9. It has the consonants of the Arabic word with the first two in the other order.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ዐጸፈ, Exodus 26:9 (TraCES L2d0cfb9e867a4ae39f394d2cfe6fed65)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L2d0cfb9e867a4ae39f394d2cfe6fed65"
+        }
+      ]
+    },
+    {
+      "id": "akk-esepu",
+      "lang": "akk",
+      "form": "eṣēpu",
+      "translit": "eṣēpu",
+      "gloss": "double",
+      "relation": "possible",
+      "note": "It goes with the Ge’ez verb, whose order of consonants it shares.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000019150, eṣēpu [double] V"
+        },
+        {
+          "source": "ebl",
+          "locator": "eṣēpu I",
+          "url": "https://www.ebl.lmu.de/api/words/e%E1%B9%A3%C4%93pu%20I"
         }
       ]
     }

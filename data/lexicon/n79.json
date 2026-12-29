@@ -3,7 +3,7 @@
   "root": "נחצ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "press, urge",
   "summary": "To press for speed. David explains his lack of weapons by saying that the king’s business was urgent.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-nehats"
+        "arc-nehats",
+        "ar-nahada"
       ]
     }
   ],
@@ -52,6 +53,26 @@
         {
           "source": "jastrow-1903",
           "locator": "N00514, Jerusalem Talmud Megillah 3, 74c"
+        }
+      ]
+    },
+    {
+      "id": "ar-nahada",
+      "lang": "ar",
+      "form": "نَحَضَ",
+      "translit": "naḥaḍa",
+      "gloss": "strip meat from the bone; press a person with insistent asking",
+      "relation": "possible",
+      "note": "The Arabic itself explains the pressing as asking until it is like stripping meat from a bone, so it may be a figure that grew up within Arabic. Its ḍ answers to Hebrew ṣ, but not to the ṣ of an Aramaic word.",
+      "sounds": {
+        "ח": "ḥ",
+        "צ": "ṣ́"
+      },
+      "evidence": [
+        {
+          "source": "lisan-al-arab",
+          "locator": "root نحض, نحضت فلانا إذا تلححت عليه في السؤال and نحض اللحم",
+          "url": "https://www.islamweb.net/ar/library/content/122/8142/"
         }
       ]
     }

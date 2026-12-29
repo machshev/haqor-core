@@ -3,7 +3,7 @@
   "root": "הות",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "destroy",
   "summary": "הות describes ruinous destruction.",
   "words": [
@@ -35,7 +35,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-hawwata"
+        "ar-hawwata",
+        "ar-hatta"
       ]
     }
   ],
@@ -54,6 +55,36 @@
         {
           "source": "klein-1987",
           "locator": "E00449, הות. Compare HALOT הות, Psalm 62:4."
+        }
+      ]
+    },
+    {
+      "id": "ar-hatta",
+      "lang": "ar",
+      "form": "هَتَّ",
+      "translit": "hatta",
+      "gloss": "break a thing into small pieces, trample it to pieces; rend clothes; tear at a person’s reputation",
+      "relation": "possible",
+      "note": "The meaning fits an attack on a man in the psalm. The Arabic root doubles its t (h-t-t), so the comparison holds only if the Hebrew form is from a doubled root or a by-form of one.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2876, root هت, هَتَّ (n40860)"
+        }
+      ]
+    },
+    {
+      "id": "ar-huta",
+      "lang": "ar",
+      "form": "هُوتَةٌ",
+      "translit": "hūta",
+      "gloss": "low or sunken tract of land; deep place",
+      "relation": "possible",
+      "note": "The letters agree with the Hebrew root, but the word names a hollow in the ground. It gives no support to the sense destroy.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2905, root هوت, هُوتَةٌ (n41389)"
         }
       ]
     }

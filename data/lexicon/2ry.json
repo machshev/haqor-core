@@ -3,7 +3,7 @@
   "root": "ארי",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "manger, feeding stall",
   "summary": "The place where livestock feed. Mary lays her newborn there, and Jesus speaks of untying an animal from its stall to water it.",
   "words": [
@@ -31,6 +31,10 @@
               "ref": "Luk.2.16",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-urya",
+            "ar-ari"
           ]
         },
         {
@@ -44,7 +48,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-aorya"
+            "arc-aorya",
+            "arc-urya",
+            "ar-ari",
+            "akk-uru"
           ]
         }
       ]
@@ -62,6 +69,49 @@
         {
           "source": "ids-aramaic",
           "locator": "215-3-190-1 (stable, stall)"
+        }
+      ]
+    },
+    {
+      "id": "arc-urya",
+      "lang": "arc",
+      "form": "אוּרְיָא",
+      "translit": "ʾūryā",
+      "gloss": "crib; stable",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אוּרְיָא ³ (A00879), Targum to Isaiah 1:3 and Moed Katan 10b"
+        }
+      ]
+    },
+    {
+      "id": "ar-ari",
+      "lang": "ar",
+      "form": "آرِىٌّ",
+      "translit": "ʾāriyy",
+      "gloss": "place where a beast is confined; rope or loop that tethers it; loosely, manger",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 51, root ارى, آرِىٌّ (n643)"
+        }
+      ]
+    },
+    {
+      "id": "akk-uru",
+      "lang": "akk",
+      "form": "urû",
+      "translit": "urû",
+      "gloss": "stable, stall",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000032410, urû [stable] N",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000032410.html"
         }
       ]
     }
