@@ -3,7 +3,7 @@
   "root": "אסטואיקו",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Stoic",
   "summary": "An adherent of the philosophical school whose members dispute with Paul in Athens.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "cop-stoichos"
+        "cop-stoichos",
+        "grc-stoikos"
       ]
     }
   ],
@@ -45,6 +46,21 @@
           "source": "coptic-scriptorium-bohairic",
           "locator": "Acts 17:18, 05_Acts_17, ⲛⲓⲥⲧⲟⲓⲭⲟⲥ",
           "url": "https://github.com/CopticScriptorium/corpora/blob/6fb51458e7156dd5387c2b2dca207aac1692e4d0/bohairic.nt/bohairic.nt_CONLLU/05_Acts_17.conllu"
+        }
+      ]
+    },
+    {
+      "id": "grc-stoikos",
+      "lang": "grc",
+      "form": "Στωϊκός",
+      "translit": "Stōikos",
+      "gloss": "Stoic",
+      "relation": "loan",
+      "note": "The Greek name that Syriac borrowed.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. Στωικός, Acts 17:18"
         }
       ]
     }

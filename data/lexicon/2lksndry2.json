@@ -3,7 +3,7 @@
   "root": "אלכסנדריא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Alexandrian",
   "summary": "From Alexandria. The term describes members of a synagogue and ships from that city.",
   "words": [
@@ -31,7 +31,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-aleksandria"
+        "arc-aleksandria",
+        "grc-alexandreus",
+        "gez-eskendrawi"
       ]
     }
   ],
@@ -48,6 +50,37 @@
         {
           "source": "jastrow-1903",
           "locator": "קוּמָּא (S00381), Babylonian Talmud Shabbat 110a, קומא אלכסנדריא"
+        }
+      ]
+    },
+    {
+      "id": "grc-alexandreus",
+      "lang": "grc",
+      "form": "Ἀλεξανδρεύς",
+      "translit": "Alexandreus",
+      "gloss": "an Alexandrian",
+      "relation": "loan",
+      "note": "The Greek of Acts 6:9 has this noun, and that of Acts 28:11, for the ship, the adjective Ἀλεξανδρινός.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. Ἀλεξανδρεύς, Acts 6:9, 18:24; s.v. Ἀλεξανδρινός, Acts 27:6, 28:11"
+        }
+      ]
+    },
+    {
+      "id": "gez-eskendrawi",
+      "lang": "gez",
+      "form": "እስክንድራዊ",
+      "translit": "ʾəskəndrāwi",
+      "gloss": "Alexandrian",
+      "relation": "loan",
+      "note": "From the city's name እስክንድርያ, which has lost the al- of Alexandria.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እስክንድራዊ, Alexandrinus (TraCES Lb6174698608240a1947caa3206a7a7bc)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb6174698608240a1947caa3206a7a7bc"
         }
       ]
     }

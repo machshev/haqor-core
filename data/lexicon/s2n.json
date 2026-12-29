@@ -3,7 +3,7 @@
   "root": "סאנ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "soldier's boot, tramp, march",
   "summary": "Isaiah brings the marching soldier and his boot together in one phrase. The boot, like the bloodstained clothing of battle, will be burned.",
   "words": [
@@ -30,7 +30,11 @@
         }
       ],
       "cognate_ids": [
-        "syc-sauna"
+        "syc-sauna",
+        "akk-shenu",
+        "gez-saan",
+        "arc-sena",
+        "mand-sina"
       ]
     },
     {
@@ -83,6 +87,16 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "syc-sauna",
+        "akk-shenu",
+        "akk-meshenu",
+        "gez-saan",
+        "arc-sena",
+        "arc-mesan",
+        "mand-sina",
+        "mand-msania"
       ]
     },
     {
@@ -109,6 +123,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-shenu-verb",
+        "gez-asana"
       ]
     }
   ],
@@ -124,6 +142,138 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܣܐܘܢܐ, noun"
+        }
+      ]
+    },
+    {
+      "id": "akk-shenu",
+      "lang": "akk",
+      "form": "šēnu",
+      "translit": "šēnu",
+      "gloss": "sandal, shoe",
+      "relation": "cognate",
+      "note": "Akkadian š, Ge'ez ś and Aramaic s answer to one older sound, for which Hebrew would be expected to write שׂ. The ס of the Hebrew words follows the Aramaic, or the later exchange of the two letters.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000018620, šēnu [sandal]"
+        }
+      ]
+    },
+    {
+      "id": "akk-shenu-verb",
+      "lang": "akk",
+      "form": "šênu",
+      "translit": "šênu",
+      "gloss": "put on shoes",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "šênu I"
+        }
+      ]
+    },
+    {
+      "id": "akk-meshenu",
+      "lang": "akk",
+      "form": "mešēnu",
+      "translit": "mešēnu",
+      "gloss": "sandal, shoe",
+      "relation": "cognate",
+      "note": "Neo-Assyrian, with the same m- before the root as Aramaic and Syriac.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000054870, mešēnu [sandal]"
+        }
+      ]
+    },
+    {
+      "id": "gez-saan",
+      "lang": "gez",
+      "form": "ሣእን",
+      "translit": "śāʾn",
+      "gloss": "shoe, sandal",
+      "relation": "cognate",
+      "note": "The middle aleph is kept, as in Hebrew and Syriac.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሣእን, Matthew 3:11, Exodus 3:5 (TraCES Lb78e84c589e84013b2a4551d50b15e7b)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lb78e84c589e84013b2a4551d50b15e7b"
+        }
+      ]
+    },
+    {
+      "id": "gez-asana",
+      "lang": "gez",
+      "form": "አሥአነ",
+      "translit": "ʾaśʾana",
+      "gloss": "put shoes on someone",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አሥአነ, stem II.1, 2 Chronicles 28:15, printed there as 18:15 (TraCES L891bf921d12a441cb6c53899a2612f90)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L891bf921d12a441cb6c53899a2612f90"
+        }
+      ]
+    },
+    {
+      "id": "arc-sena",
+      "lang": "arc",
+      "form": "סֵינָא",
+      "translit": "sēnā",
+      "gloss": "shoe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סֵינָא (O00724), Targum Onkelos to Exodus 3:5 and Deuteronomy 25:9"
+        }
+      ]
+    },
+    {
+      "id": "arc-mesan",
+      "lang": "arc",
+      "form": "מְסַן",
+      "translit": "məsan",
+      "gloss": "shoe",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְסַן (M01973), Targum Onkelos to Genesis 14:23, Targum to Ezekiel 16:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-sina",
+      "lang": "arc",
+      "form": "ࡎࡉࡍࡉࡀ",
+      "translit": "sinia",
+      "gloss": "Mandaic: shoes",
+      "relation": "cognate",
+      "note": "The plural of sina.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 328, sinia, plural of sina 3 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-msania",
+      "lang": "arc",
+      "form": "ࡌࡎࡀࡍࡉࡀ",
+      "translit": "msania",
+      "gloss": "Mandaic: boots, shoes, sandals",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 276, msania (read from the page image)"
         }
       ]
     }

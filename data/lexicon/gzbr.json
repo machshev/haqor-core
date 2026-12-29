@@ -3,7 +3,7 @@
   "root": "גזבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "treasurer",
   "summary": "An officer entrusted with valuables. Mithredath counts out the temple vessels for Sheshbazzar.",
   "words": [
@@ -30,7 +30,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-c00521"
+        "arc-c00521",
+        "akk-ganzabaru",
+        "syc-gezabra",
+        "mand-ganzibra"
       ]
     },
     {
@@ -57,7 +60,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-c00521"
+        "arc-c00521",
+        "akk-ganzabaru",
+        "syc-gezabra",
+        "mand-ganzibra"
       ]
     },
     {
@@ -88,7 +94,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-c00521"
+        "arc-c00521",
+        "akk-ganzabaru",
+        "syc-gezabra",
+        "mand-ganzibra"
       ]
     }
   ],
@@ -104,6 +113,50 @@
         {
           "source": "jastrow-1903",
           "locator": "גִּזְבָּרָא (C00521), Targum to Esther 10:3, title for a senior official, from the Iranian treasury title"
+        }
+      ]
+    },
+    {
+      "id": "akk-ganzabaru",
+      "lang": "akk",
+      "form": "ganzabaru",
+      "translit": "ganzabaru",
+      "gloss": "treasurer",
+      "relation": "loan",
+      "note": "Late Babylonian, borrowed from Old Persian as the Hebrew and Aramaic words were. It keeps the n that they have lost.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. G, p. 43, ganzabaru (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-gezabra",
+      "lang": "syc",
+      "form": "ܓܙܒܪܐ",
+      "translit": "gezabrā",
+      "gloss": "treasurer, steward",
+      "relation": "loan",
+      "note": "Also spelt ܓܝܙܒܪܐ, where the lengthened vowel may make up for a lost n.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 67, ܓܙܒܪܐ or ܓܝܙܒܪܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ganzibra",
+      "lang": "arc",
+      "form": "ࡂࡀࡍࡆࡉࡁࡓࡀ",
+      "translit": "ganzibra",
+      "gloss": "Mandaic: treasurer; the priestly rank above that of tarmida",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 77, ganzibra (read from the page image)"
         }
       ]
     }

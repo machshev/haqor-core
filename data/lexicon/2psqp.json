@@ -3,7 +3,7 @@
   "root": "אפסקפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "overseer",
   "summary": "A person entrusted with watching over others. Paul tells the elders that they have been made overseers of the flock.",
   "words": [
@@ -27,7 +27,10 @@
         }
       ],
       "cognate_ids": [
-        "gez-l10261e3cf596490286816ca4b206046f"
+        "gez-l10261e3cf596490286816ca4b206046f",
+        "grc-episkopos",
+        "ar-usquff",
+        "mand-apisqupa"
       ]
     }
   ],
@@ -45,6 +48,50 @@
           "source": "dillmann-1865",
           "locator": "ኤጲስቆጶስ, Didascalia 4 and Canons of Antioch 8 (TraCES L10261e3cf596490286816ca4b206046f)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L10261e3cf596490286816ca4b206046f"
+        }
+      ]
+    },
+    {
+      "id": "grc-episkopos",
+      "lang": "grc",
+      "form": "ἐπίσκοπος",
+      "translit": "episkopos",
+      "gloss": "overseer, guardian",
+      "relation": "loan",
+      "note": "The Greek word that Syriac borrowed, built on σκοπός, a watcher.",
+      "evidence": [
+        {
+          "source": "abbott-smith",
+          "locator": "s.v. ἐπίσκοπος"
+        }
+      ]
+    },
+    {
+      "id": "ar-usquff",
+      "lang": "ar",
+      "form": "أُسْقُفٌّ",
+      "translit": "ʾusquff",
+      "gloss": "bishop",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1383, أُسْقُفٌّ, from the Greek (n20117)"
+        }
+      ]
+    },
+    {
+      "id": "mand-apisqupa",
+      "lang": "arc",
+      "form": "ࡀࡐࡉࡎࡒࡅࡐࡀ",
+      "translit": "apisqupa",
+      "gloss": "Mandaic: bishop",
+      "relation": "loan",
+      "note": "Taken from the Greek by way of Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 31, apisqupa (read from the page image)"
         }
       ]
     }
