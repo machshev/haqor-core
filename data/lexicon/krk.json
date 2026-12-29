@@ -3,7 +3,7 @@
   "root": "כרכ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "mantle, wrap",
   "summary": "An outer garment worn as part of Mordecai’s royal attire. The account describes it as made of fine linen and purple.",
   "words": [
@@ -27,7 +27,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-krak"
+            "arc-krak",
+            "arc-takhrikha",
+            "akk-karaku",
+            "mand-krk"
           ]
         }
       ],
@@ -89,6 +92,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-krak",
+        "akk-karaku",
+        "mand-krk"
       ]
     },
     {
@@ -135,6 +143,10 @@
               "ref": "2Ti.4.13",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-kerakha",
+            "akk-kerku"
           ]
         }
       ]
@@ -166,6 +178,84 @@
         {
           "source": "ids-aramaic",
           "locator": "215-19-150-2 (city, town)"
+        }
+      ]
+    },
+    {
+      "id": "arc-takhrikha",
+      "lang": "arc",
+      "form": "תַּכְרִיכָא",
+      "translit": "taḵrīḵā",
+      "gloss": "cloak, garment; shroud",
+      "relation": "cognate",
+      "note": "The same formation as the Hebrew word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּכְרִיכָא (V00558), Targum to Ezekiel 27:16 and Targum Yerushalmi to Deuteronomy 26:14"
+        }
+      ]
+    },
+    {
+      "id": "akk-karaku",
+      "lang": "akk",
+      "form": "karāku",
+      "translit": "karāku",
+      "gloss": "roll up, wrap, twine; gather, collect; block a watercourse",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000012450, karāku [roll up]"
+        },
+        {
+          "source": "ebl",
+          "locator": "karāku I",
+          "url": "https://www.ebl.lmu.de/api/words/kar%C4%81ku%20I"
+        }
+      ]
+    },
+    {
+      "id": "mand-krk",
+      "lang": "arc",
+      "form": "ࡊࡓࡊ",
+      "translit": "KRK",
+      "gloss": "go round, surround, roll up, fold up; in the causative stem, wrap",
+      "relation": "cognate",
+      "note": "Mandaic. The causative is said of winding a cloth round the mouth.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 223, KRK (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kerakha",
+      "lang": "arc",
+      "form": "כְּרָכָא",
+      "translit": "kərāḵā",
+      "gloss": "roll; in the plural, matting that can be rolled up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּרָכָא (K01190), Bava Batra 14b and Shabbat 19b"
+        }
+      ]
+    },
+    {
+      "id": "akk-kerku",
+      "lang": "akk",
+      "form": "kerku",
+      "translit": "kerku",
+      "gloss": "roll, scroll",
+      "relation": "cognate",
+      "note": "Known from Neo-Assyrian texts, written when Aramaic was also in use, so a borrowing from Aramaic is possible.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "atae x000021080, kerku [roll]"
         }
       ]
     }

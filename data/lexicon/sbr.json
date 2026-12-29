@@ -3,7 +3,7 @@
   "root": "סבר",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "intend, plan",
   "summary": "To conceive a purpose. The horn intends to change times and law.",
   "words": [
@@ -34,6 +34,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sebar"
       ]
     },
     {
@@ -123,6 +126,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sebar",
+        "mand-sbr"
       ]
     },
     {
@@ -372,6 +379,50 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. sibra"
+        }
+      ]
+    },
+    {
+      "id": "arc-sebar",
+      "lang": "arc",
+      "form": "סְבַר",
+      "translit": "səḇar",
+      "gloss": "look out for, hope; plan, intend; think, imagine, believe; understand",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סְבַר (O00085), Targum to Hosea 12:7, Psalm 106:13, Exodus 10:10 and Genesis 37:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-sbr",
+      "lang": "arc",
+      "form": "ࡎࡁࡓ",
+      "translit": "SBR",
+      "gloss": "learn, believe, be convinced, have confidence; in the causative stem, teach, instruct",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 316–317, SBR (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabara",
+      "lang": "ar",
+      "form": "سَبَرَ",
+      "translit": "sabara",
+      "gloss": "probe a wound to find its depth; examine, test; judge a measure by conjecture",
+      "relation": "possible",
+      "note": "Testing and judging lie close to supposing. If the Aramaic word is the same as Hebrew שׂבר, hope, Arabic should have sh and not s, so the kinship is uncertain.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1293, سَبَرَ الجُرْحَ (n18701)"
         }
       ]
     }

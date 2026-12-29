@@ -3,7 +3,7 @@
   "root": "מטל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "metal bar",
   "summary": "A solid piece of worked metal. The strength of Behemoth’s limbs is compared to bars of iron.",
   "words": [
@@ -28,6 +28,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-matala",
+        "arc-metal"
       ]
     },
     {
@@ -210,7 +214,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-m00979"
+        "arc-m00979",
+        "mand-amintul"
       ]
     },
     {
@@ -233,7 +238,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-m00979"
+        "arc-m00979",
+        "mand-amintul"
       ]
     }
   ],
@@ -249,6 +255,55 @@
         {
           "source": "jastrow-1903",
           "locator": "מְטוּל (M00979), Targum to Psalms 1:5–6 and 44:27, including the expression for therefore"
+        }
+      ]
+    },
+    {
+      "id": "ar-matala",
+      "lang": "ar",
+      "form": "مَطَلَ",
+      "translit": "maṭala",
+      "gloss": "beat iron and draw it out to lengthen it; put off paying a debt",
+      "relation": "cognate",
+      "note": "The passive participle mamṭūl is iron, or a sword, beaten into a long shape. This fits the bars of iron in Job 40:18.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root مطل, مَطَلَ الحديدة ضربها ومدها (read from the page image)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3021, مَمْطُولٌ (n43639)"
+        }
+      ]
+    },
+    {
+      "id": "arc-metal",
+      "lang": "arc",
+      "form": "מְטָל",
+      "translit": "məṭāl",
+      "gloss": "javelin for thrusting",
+      "relation": "possible",
+      "note": "The Targum uses it for a warrior’s weapon, and some copies use it for the Hebrew word itself at Job 40:18. It may instead come from the root נטל.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מְטָל (M00998), Targum to 1 Samuel 17:6 and Job 40:18"
+        }
+      ]
+    },
+    {
+      "id": "mand-amintul",
+      "lang": "arc",
+      "form": "ࡀࡌࡉࡍࡈࡅࡋ",
+      "translit": "aminṭul",
+      "gloss": "because, because of, for the sake of",
+      "relation": "cognate",
+      "note": "Mandaic, also minṭul, with an n before the ṭ.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 22, aminṭul, minṭul (read from the page image)"
         }
       ]
     }

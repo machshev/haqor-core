@@ -3,7 +3,7 @@
   "root": "אסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "heal, foundation",
   "summary": "Jesus heals the sick, and those who are sick need a physician. Matthew also uses a noun of this spelling for the foundation on which a house stands. Its connection with healing is unclear.",
   "words": [
@@ -137,6 +137,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-asa",
+        "arc-asi",
+        "mand-asa",
+        "gez-asot"
       ]
     },
     {
@@ -159,7 +165,8 @@
           ],
           "cognate_ids": [
             "arc-aasya",
-            "akk-x000020070"
+            "akk-x000020070",
+            "ar-asa"
           ]
         }
       ]
@@ -183,6 +190,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-uss"
       ]
     },
     {
@@ -208,6 +218,12 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-asa",
+        "arc-asi",
+        "mand-asuta",
+        "gez-asot"
       ]
     },
     {
@@ -229,6 +245,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-ashita"
       ]
     }
   ],
@@ -262,6 +281,111 @@
         }
       ],
       "note": "The Aramaic title may have entered through Akkadian."
+    },
+    {
+      "id": "ar-asa",
+      "lang": "ar",
+      "form": "أَسَا",
+      "translit": "ʾasā",
+      "gloss": "dress a wound, treat it",
+      "relation": "cognate",
+      "note": "Its agent noun āsin is a physician.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 60, أَسَا الجُرْحَ (n788); p. 61, آسٍ (n807)"
+        }
+      ]
+    },
+    {
+      "id": "arc-asi",
+      "lang": "arc",
+      "form": "אֲסִי",
+      "translit": "ʾăsī",
+      "gloss": "cure; be cured, recover",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲסִי (A02427), Targum Onkelos to Genesis 20:17 and Targum to Joshua 5:8"
+        }
+      ]
+    },
+    {
+      "id": "mand-asa",
+      "lang": "arc",
+      "form": "ࡀࡎࡀ",
+      "translit": "ASA",
+      "gloss": "heal, make whole, strengthen",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 27, ASA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "mand-asuta",
+      "lang": "arc",
+      "form": "ࡀࡎࡅࡕࡀ",
+      "translit": "asuta",
+      "gloss": "healing, cure, remedy",
+      "relation": "cognate",
+      "note": "Mandaic.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 28, asuta 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-asot",
+      "lang": "gez",
+      "form": "አሶት",
+      "translit": "ʾasot",
+      "gloss": "healing, the art of healing",
+      "relation": "cognate",
+      "note": "It translates the gifts of healing in 1 Corinthians 12.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አሶት, Sirach 38:13 and 1 Corinthians 12:9, 28, 30 (TraCES L800c890ee14f4d5a91e580cfa9f69d69)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L800c890ee14f4d5a91e580cfa9f69d69"
+        }
+      ]
+    },
+    {
+      "id": "ar-uss",
+      "lang": "ar",
+      "form": "أُسٌّ",
+      "translit": "ʾuss",
+      "gloss": "foundation, lowest part of a building or wall",
+      "relation": "possible",
+      "note": "It has the meaning of the Syriac foundation, but its root is ʾ-s-s with a doubled s, and the Syriac word’s own root is not settled.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 56, أُسٌّ (n716)"
+        }
+      ]
+    },
+    {
+      "id": "mand-ashita",
+      "lang": "arc",
+      "form": "ࡀࡔࡉࡕࡀ",
+      "translit": "ašita",
+      "gloss": "wall",
+      "relation": "cognate",
+      "note": "Mandaic. It keeps sh and a vowel before the t, where Syriac has s next to the t.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 40, ašita, which sets the Syriac word beside it (read from the page image)"
+        }
+      ]
     }
   ],
   "doctrine": []

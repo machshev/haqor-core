@@ -3,7 +3,7 @@
   "root": "כחל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "apply eye paint",
   "summary": "To color the eyes as part of dressing for an encounter. The woman washes, paints her eyes and puts on ornaments to receive her visitors. In Syriac Laodicea is told to apply eyesalve so that it may see (Rev 3:18).",
   "words": [
@@ -36,6 +36,13 @@
       ],
       "bdb": [
         "k.be.aa"
+      ],
+      "cognate_ids": [
+        "gez-kwahala",
+        "ar-kahala",
+        "arc-kehal",
+        "syc-kahla",
+        "akk-guhlu"
       ]
     },
     {
@@ -73,6 +80,13 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "gez-kwahala",
+        "ar-kahala",
+        "arc-kehal",
+        "syc-kahla",
+        "akk-guhlu"
       ]
     }
   ],
@@ -89,6 +103,72 @@
           "source": "dillmann-1865",
           "locator": "s.v. ኰሐለ (TraCES L5c21d5e57f5e4cd0be3c748a9e4ac64a)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L5c21d5e57f5e4cd0be3c748a9e4ac64a"
+        }
+      ]
+    },
+    {
+      "id": "ar-kahala",
+      "lang": "ar",
+      "form": "كَحَلَ",
+      "translit": "kaḥala",
+      "gloss": "apply kohl to the eye; the noun kuḥl is the kohl itself",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كحل, كَحَلَ عينه and الكُحْل (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-kehal",
+      "lang": "arc",
+      "form": "כְּחַל",
+      "translit": "kəḥal",
+      "gloss": "paint the eyes",
+      "relation": "cognate",
+      "note": "The Targum uses it where Jezebel paints her eyes before Jehu arrives.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כְּחַל I (K00464), Targum to 2 Kings 9:30 and Shabbat 80a"
+        }
+      ]
+    },
+    {
+      "id": "syc-kahla",
+      "lang": "syc",
+      "form": "ܟܚܠܐ",
+      "translit": "kḥlʾ",
+      "gloss": "kohl, antimony, eye-salve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 212, ܟܚܠܐ, under the root ܟܚܠ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0221.jpg"
+        }
+      ]
+    },
+    {
+      "id": "akk-guhlu",
+      "lang": "akk",
+      "form": "guḫlu",
+      "translit": "guḫlu",
+      "gloss": "antimony, used as eye paint",
+      "relation": "loan",
+      "note": "The name of the paint itself. Assyrian kings list it among tribute, some of it from Arabia. The g in place of k suggests a borrowed word.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G p. 125, guḫlu s. (read from the text layer)"
+        },
+        {
+          "source": "oracc",
+          "locator": "armep x000057290, guhlu [kohl]"
         }
       ]
     }
