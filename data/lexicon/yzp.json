@@ -3,7 +3,7 @@
   "root": "יזפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "borrow",
   "summary": "To ask to receive something that will be repaid.",
   "words": [
@@ -34,6 +34,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-yzap",
+        "arc-yezaf",
+        "mand-yzp"
       ]
     }
   ],
@@ -49,6 +54,41 @@
         {
           "source": "ids-aramaic",
           "locator": "215-11-620-1 (borrow)"
+        }
+      ]
+    },
+    {
+      "id": "arc-yezaf",
+      "lang": "arc",
+      "form": "יִזַף",
+      "translit": "yizap̄",
+      "gloss": "borrow; also lend",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "note": "Jewish Aramaic. The Targum of Deuteronomy 15:6 and 28:12 uses it of Israel, who shall lend and not borrow.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יִזַף (J00264), Targum Onkelos of Deuteronomy 15:6; 28:12"
+        }
+      ]
+    },
+    {
+      "id": "mand-yzp",
+      "lang": "arc",
+      "form": "ࡉࡆࡐ",
+      "translit": "YZP, iazip",
+      "gloss": "Mandaic: borrow; (af.) lend, give in plenty",
+      "relation": "cognate",
+      "sounds": {
+        "ז": "z"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 191, YZP"
         }
       ]
     }

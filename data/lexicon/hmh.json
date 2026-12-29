@@ -3,7 +3,7 @@
   "root": "המה",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-01",
+  "updated": "2026-12-28",
   "tags": [
     "sound",
     "sea",
@@ -21,7 +21,8 @@
         "e.bt.aa"
       ],
       "cognate_ids": [
-        "arc-hami"
+        "arc-hami",
+        "sem-hamam"
       ],
       "pos": "verb",
       "gloss": "roar, growl, moan; be in commotion; be stirred within",
@@ -968,7 +969,8 @@
         "e.bt.ac"
       ],
       "cognate_ids": [
-        "arc-hami"
+        "arc-hami",
+        "sem-hamam"
       ],
       "pos": "noun",
       "gender": "f",
@@ -1085,6 +1087,36 @@
           "source": "wiktionary",
           "locator": "Arabic همهمة (hamhama), noun, root ه م ه م",
           "note": "verbal noun of هَمْهَمَ (form Iq); humming."
+        }
+      ]
+    },
+    {
+      "id": "ar-hama",
+      "lang": "ar",
+      "form": "هَمَى",
+      "translit": "hamā",
+      "gloss": "(of water and tears) flow",
+      "relation": "possible",
+      "note": "The same three consonants, but it tells of flowing, not of sound. No text joins it to the Hebrew roar of waters.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "همى, هَمَى المَاءُ والدَّمْعُ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "sem-hamam",
+      "lang": "sem",
+      "form": "hamäm bela",
+      "translit": "hamäm bela",
+      "gloss": "Tigre: hum, make noise; Tigrinya həməm bälä, roar; Amharic həmhəm alä, murmur",
+      "relation": "possible",
+      "note": "Sound-words of Ethiopia with the m doubled or the pair repeated, like Arabic hamhama. They may each imitate the noise afresh.",
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 18, המה"
         }
       ]
     }

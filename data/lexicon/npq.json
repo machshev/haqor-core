@@ -3,7 +3,7 @@
   "root": "נפק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "go out, bring out, outlay",
   "summary": "Vessels are brought out of a treasury, and a financial outlay is paid from royal revenues. In Daniel the simple stem describes what comes out, from a decree issued to men emerging from a furnace.",
   "words": [
@@ -75,6 +75,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-npaq",
+        "mand-npq",
+        "arc-nfaq"
       ]
     },
     {
@@ -103,6 +108,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nafquta",
+        "ar-nafaqa"
       ]
     },
     {
@@ -123,6 +132,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-mapqana",
+        "ar-nafaq"
       ]
     },
     {
@@ -450,6 +463,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-npaq",
+        "mand-npq",
+        "arc-nfaq"
       ]
     },
     {
@@ -490,6 +508,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-nafquta",
+        "ar-nafaqa"
       ]
     },
     {
@@ -514,7 +536,8 @@
             "syriac-go-out"
           ],
           "cognate_ids": [
-            "mand-nipqa"
+            "mand-nipqa",
+            "arc-mapqana"
           ]
         }
       ]
@@ -562,6 +585,119 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. NPQ"
+        }
+      ]
+    },
+    {
+      "id": "arc-nfaq",
+      "lang": "arc",
+      "form": "נְפַק",
+      "translit": "nəp̄aq",
+      "gloss": "go out, come out; result, end",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, the Targums' common verb for the Hebrew יָצָא.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְפַק (N01075), Targum Onkelos of Genesis 8:16"
+        }
+      ]
+    },
+    {
+      "id": "arc-mapqana",
+      "lang": "arc",
+      "form": "מַפְקָנָא",
+      "translit": "map̄qānā",
+      "gloss": "a coming forth, a spring; the exit of a building; the exodus or march of a host",
+      "relation": "cognate",
+      "note": "It covers both the outlet and the departure. The Targum has it in Numbers 33:2 for Israel's goings out.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "מַפְקָנָא (M02239), Targum of 2 Kings 2:21; Numbers 33:2"
+        }
+      ]
+    },
+    {
+      "id": "arc-nafquta",
+      "lang": "arc",
+      "form": "נַפְקוּתָא",
+      "translit": "nap̄qūṯā",
+      "gloss": "expense, outlay",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נַפְקוּתָא (N01078), Nedarim 7a, Bava Metzia 105a"
+        }
+      ]
+    },
+    {
+      "id": "ar-nafaqa",
+      "lang": "ar",
+      "form": "نَفَقَةٌ",
+      "translit": "nafaqa",
+      "gloss": "what one spends on himself and his household; (IV أَنْفَقَ) spend money",
+      "relation": "cognate",
+      "note": "Money that goes out, as in Aramaic. Both languages use the root so; whether one learned it from the other is not shown.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 3036, نَفَقَةٌ (n44085), أَنْفَقَ (n44082)"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "p. 315, on Aramaic npq (read from the OCR)",
+          "note": "Joins the Aramaic verb to Arabic nfq, “to go out from its hole; to die; to be spent”."
+        }
+      ]
+    },
+    {
+      "id": "ar-nafaq",
+      "lang": "ar",
+      "form": "نَفَقٌ",
+      "translit": "nafaq",
+      "gloss": "a burrow or passage in the ground with a way out at another place",
+      "relation": "cognate",
+      "note": "The way out, kept in Arabic for the underground passage.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "نفق, سَرَبٌ في الأرض له مَخْلَصٌ إلى مكان (read from the page image)"
+        },
+        {
+          "source": "lane",
+          "locator": "p. 3036, نَفَقٌ (n44084)"
+        }
+      ]
+    },
+    {
+      "id": "sab-nfq",
+      "lang": "sem",
+      "form": "𐩬𐩰𐩤",
+      "translit": "nfq",
+      "gloss": "Sabaic: be indebted; (nfqm) binding",
+      "relation": "possible",
+      "note": "A legal word. It may start from money spent, or from a judgement that has gone out.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 310, NFQ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-nafaqa",
+      "lang": "gez",
+      "form": "ነፈቀ",
+      "translit": "nafaqa",
+      "gloss": "split, divide in two",
+      "relation": "possible",
+      "note": "The consonants match, but it tells of dividing, not of going out.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ነፈቀ (TraCES L03fa62b79c57446f8f054d77b5014a55)"
         }
       ]
     }

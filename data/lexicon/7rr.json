@@ -12,7 +12,11 @@
       "pos": "verb",
       "gloss": "burn, grow parched",
       "cognate_ids": [
-        "ar-hot"
+        "ar-hot",
+        "arc-harar",
+        "gez-harra",
+        "uga-hrr",
+        "akk-ereru"
       ],
       "bdb": [
         "h.gg.aa"
@@ -89,7 +93,9 @@
       "pos": "noun",
       "gloss": "parched place",
       "cognate_ids": [
-        "ar-hot"
+        "ar-hot",
+        "gez-harra",
+        "akk-ereru"
       ],
       "bdb": [
         "h.gg.ab"
@@ -114,7 +120,9 @@
       "pos": "noun",
       "gloss": "burning heat",
       "cognate_ids": [
-        "ar-hot"
+        "ar-hot",
+        "gez-harur",
+        "mand-hararat"
       ],
       "bdb": [
         "h.gg.ac"
@@ -158,7 +166,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-free"
+            "ar-free",
+            "gez-hara",
+            "sab-hr",
+            "mand-haria"
           ]
         },
         {
@@ -176,7 +187,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-hole"
+            "arc-hole",
+            "akk-hurru",
+            "ar-khurr",
+            "syc-hura"
           ]
         }
       ]
@@ -187,7 +201,9 @@
       "pos": "noun",
       "gloss": "den, hole",
       "cognate_ids": [
-        "arc-hole"
+        "arc-hole",
+        "akk-hurru",
+        "syc-hura"
       ],
       "bdb": [
         "h.gi.ac"
@@ -253,6 +269,217 @@
         {
           "source": "jastrow-1903",
           "locator": "H00450, Targum 2 Kings 12:10"
+        }
+      ]
+    },
+    {
+      "id": "arc-harar",
+      "lang": "arc",
+      "form": "חֲרַר",
+      "translit": "ḥărar",
+      "gloss": "burn, be blackened, charred; (ithpaal) be heated, dried up",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, used by the Targum at Psalm 102:4 and Ezekiel 15:4, where the Hebrew has this verb.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "חֲרַר ³ (H01769), Targum of Psalm 102:4; Ezekiel 15:4"
+        }
+      ]
+    },
+    {
+      "id": "gez-harra",
+      "lang": "gez",
+      "form": "ሐረ",
+      "translit": "ḥarra, ḥarara",
+      "gloss": "be dried up, scorched, burnt by fire or a hot wind",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Used in Ezekiel 17:10 of the vine that withers before the hot wind, and in 24:10.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐረ (TraCES Ld48b688139a646c9ac37a153fb968490)"
+        }
+      ]
+    },
+    {
+      "id": "gez-harur",
+      "lang": "gez",
+      "form": "ሐሩር",
+      "translit": "ḥarur",
+      "gloss": "burning heat, above all of the sun and of a hot wind",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐሩር (TraCES L8fd3d61a0c1646ee8f85a483f0258066)"
+        }
+      ]
+    },
+    {
+      "id": "uga-hrr",
+      "lang": "uga",
+      "form": "𐎚𐎈𐎗𐎗",
+      "translit": "tḥrr",
+      "gloss": "roast",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 186, §93 Glossary, /ḥ-r-r/, KTU 1.23:48 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-hararat",
+      "lang": "arc",
+      "form": "ࡄࡀࡓࡀࡓࡀࡕ",
+      "translit": "hararat",
+      "gloss": "Mandaic: ardour, warmth, heat, inflammation",
+      "relation": "possible",
+      "note": "From the Mandaic root HRR, be hot. It is set beside Arabic ḥarāra and may be borrowed from it.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 126, hararat; p. 153, HRR II"
+        }
+      ]
+    },
+    {
+      "id": "akk-ereru",
+      "lang": "akk",
+      "form": "erēru",
+      "translit": "erēru",
+      "gloss": "be parched (of grain, by another reading, turn mouldy)",
+      "relation": "possible",
+      "note": "The loss of the first consonant is regular in Akkadian for ḥ. The meaning is disputed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000004640, erēru [be(come) parched]"
+        },
+        {
+          "source": "cad",
+          "locator": "E, p. 280, erēru (read from the OCR)",
+          "note": "Renders it “to become moldy”."
+        }
+      ]
+    },
+    {
+      "id": "gez-hara",
+      "lang": "gez",
+      "form": "ሐራ",
+      "translit": "ḥarā",
+      "gloss": "soldiers, army, officers; adjective ሐራዊ (ḥarāwi), free, noble",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "First the free and noble men who went out to war with the king.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐራ (TraCES Lf16f13cde5164eeaa2e16a33f896f275)"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ሐራዊ (TraCES Le96b481a314d44a0b7c387c15cf4dcb1)"
+        }
+      ]
+    },
+    {
+      "id": "sab-hr",
+      "lang": "sem",
+      "form": "𐩢𐩧",
+      "translit": "ḥr",
+      "gloss": "Sabaic: freemen, free-born men",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "note": "Set against slaves in the inscriptions.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "pp. 191–192, ḤRR II (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "mand-haria",
+      "lang": "arc",
+      "form": "ࡄࡀࡓࡉࡀ",
+      "translit": "haria (plural of hara); harta",
+      "gloss": "Mandaic: noblemen, free men; (harta) a freeborn woman, lady",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "pp. 126–127, *hara, haria, harta"
+        }
+      ]
+    },
+    {
+      "id": "akk-hurru",
+      "lang": "akk",
+      "form": "ḫurru",
+      "translit": "ḫurru",
+      "gloss": "hole, crevice; an animal's burrow; mine",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "Used of the holes of snakes, foxes and mice, as the Hebrew is of the asp's. Akkadian keeps ḫ and loses ḥ, so the hole goes back to ḫ, where the noble and the burning go back to ḥ.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "Ḫ, pp. 252–253, ḫurru"
+        },
+        {
+          "source": "oracc",
+          "locator": "cmawro x000024070, ḫurru [hole]"
+        }
+      ]
+    },
+    {
+      "id": "ar-khurr",
+      "lang": "ar",
+      "form": "خُرٌّ",
+      "translit": "ḫurr",
+      "gloss": "the mouth of a mill, the hole into which the wheat is thrown",
+      "relation": "possible",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "note": "An opening, with the same ḫ as the Akkadian word for a hole, but known only of the mill.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 715, خُرٌّ (n10217)"
+        }
+      ]
+    },
+    {
+      "id": "syc-hura",
+      "lang": "syc",
+      "form": "ܚܘܪܐ",
+      "translit": "ḥurrā",
+      "gloss": "hole, aperture",
+      "relation": "cognate",
+      "note": "Syriac says an asp's hole, as Isaiah 11:8 does.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 134, ܚܘܪܐ (read from the page image)"
         }
       ]
     }

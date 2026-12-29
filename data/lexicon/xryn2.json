@@ -3,7 +3,7 @@
   "root": "שרינא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "joint, ligament",
   "summary": "A structure that connects parts of the body. Paul pictures the whole body held together by its joints and members as it grows from the head.",
   "words": [
@@ -29,7 +29,9 @@
         }
       ],
       "cognate_ids": [
-        "sureth-15183"
+        "sureth-15183",
+        "mand-siriana",
+        "akk-seranu"
       ]
     }
   ],
@@ -46,6 +48,61 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 15183, Eastern Syriac, Classical Syriac, Common Aramaic, Oraham, Maclean, Bailis Shamun"
+        }
+      ]
+    },
+    {
+      "id": "mand-siriana",
+      "lang": "arc",
+      "form": "ࡔࡉࡓࡉࡀࡍࡀ",
+      "translit": "širiana",
+      "gloss": "Mandaic: vein, artery, membrane, fibre; channel, flow",
+      "relation": "cognate",
+      "note": "The same word as the Syriac, whose range in Payne Smith (p. 598) runs from joint and articulation to nerve, membrane, artery and vein: the cords that tie a body together.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 463, širiana 1"
+        }
+      ]
+    },
+    {
+      "id": "akk-seranu",
+      "lang": "akk",
+      "form": "šerʾānu",
+      "translit": "šerʾānu",
+      "gloss": "vein, artery, sinew, tendon, muscle",
+      "relation": "possible",
+      "note": "It shares the sinew that binds the limbs. The Akkadian has an aleph where the Aramaic has y, so the Aramaic may have been borrowed from it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "cmawro x000021160, šerʾānu [vein]"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 463, širiana 1",
+          "note": "Compares the Akkadian."
+        }
+      ]
+    },
+    {
+      "id": "ar-shiryan",
+      "lang": "ar",
+      "form": "شِرْيَانٌ",
+      "translit": "širyān",
+      "gloss": "artery, a pulsing vein",
+      "relation": "loan",
+      "note": "Taken from Aramaic. It keeps only the vein, not the joint.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1546, شِرْيَانٌ (n22277)"
+        },
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 463, širiana 1",
+          "note": "Marks the Arabic as a loan-word."
         }
       ]
     }

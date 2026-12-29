@@ -3,7 +3,7 @@
   "root": "צמא",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "thirst, thirsty ground",
   "summary": "The Israelites ask for water when they thirst in the wilderness. The worshipper describes his longing for the living God as thirst. Of land the same family describes a waterless place that can become springs of water.",
@@ -47,7 +47,11 @@
       ],
       "cognate_ids": [
         "ar-thirst",
-        "akk-thirst"
+        "akk-thirst",
+        "uga-gm",
+        "sab-zm",
+        "gez-sama",
+        "akk-sumu"
       ]
     },
     {
@@ -87,7 +91,10 @@
       ],
       "cognate_ids": [
         "ar-thirst",
-        "akk-thirst"
+        "akk-thirst",
+        "uga-gm",
+        "sab-zm",
+        "gez-sama"
       ]
     },
     {
@@ -117,7 +124,10 @@
       ],
       "cognate_ids": [
         "ar-thirst",
-        "akk-thirst"
+        "akk-thirst",
+        "uga-gm",
+        "sab-zm",
+        "gez-sama"
       ]
     },
     {
@@ -144,7 +154,11 @@
       ],
       "cognate_ids": [
         "ar-thirst",
-        "akk-thirst"
+        "akk-thirst",
+        "uga-gm",
+        "sab-zm",
+        "gez-sama",
+        "akk-sumu"
       ]
     },
     {
@@ -228,6 +242,76 @@
         {
           "source": "oracc",
           "locator": "armep/x000031830"
+        }
+      ]
+    },
+    {
+      "id": "uga-gm",
+      "lang": "uga",
+      "form": "𐎙𐎎𐎛𐎚",
+      "translit": "ġmỉt, root ġ-m-ʾ",
+      "gloss": "be thirsty",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "In the Baal cycle El asks Athirat whether she is hungry or thirsty, the same pair as in Isaiah 49:10. Ugaritic writes ġ here for the older ṯ̣ that Arabic keeps as ẓ.",
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 197, §93 Glossary, /ġ-m-ʾ/, KTU 1.4:IV:34 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "sab-zm",
+      "lang": "sem",
+      "form": "𐩼𐩣𐩱",
+      "translit": "ẓmʾ",
+      "gloss": "Sabaic: become thirsty; (ẓmʾn) thirst",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṯ̣"
+      },
+      "note": "One inscription tells of men who died of thirst.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 227, ẒMʾ (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sama",
+      "lang": "gez",
+      "form": "ጸምአ",
+      "translit": "ṣamʾa",
+      "gloss": "be thirsty; noun ጽምእ (ṣəmʾ), thirst",
+      "relation": "cognate",
+      "note": "Used of thirst for water and of thirst for God (Psalm 42:2), as the Hebrew is.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጸምአ (TraCES Ld6ab316b95544277ad00c13f446e045b)"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ጽምእ (TraCES La32491ef301e442584605a395bd4e596)"
+        }
+      ]
+    },
+    {
+      "id": "akk-sumu",
+      "lang": "akk",
+      "form": "ṣūmu",
+      "translit": "ṣūmu",
+      "gloss": "thirst",
+      "relation": "cognate",
+      "note": "The noun beside the verb ṣamû.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000019720, ṣūmu [thirst]"
         }
       ]
     }

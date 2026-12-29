@@ -3,7 +3,7 @@
   "root": "יהוד",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "Jew",
   "summary": "A member of the Jewish people, as in the title “king of the Jews.”",
   "words": [
@@ -43,7 +43,12 @@
         }
       ],
       "cognate_ids": [
-        "ar-yahudi"
+        "ar-yahudi",
+        "arc-yehudaa",
+        "mand-iahutaia",
+        "ar-yahud",
+        "sab-yhd",
+        "gez-ayhud"
       ]
     },
     {
@@ -89,6 +94,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-iahaduta"
       ]
     }
   ],
@@ -105,6 +113,94 @@
         {
           "source": "wiktionary",
           "locator": "Arabic يهودي (yahūdiyy), noun"
+        }
+      ]
+    },
+    {
+      "id": "arc-yehudaa",
+      "lang": "arc",
+      "form": "יְהוּדָאָה",
+      "translit": "yəhūdāʾā",
+      "gloss": "a Jew; (feminine) a Jewess",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, formed on the name Judah as the Syriac word is.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "יְהוּדָאָה, יְהוּדַאי (J00121), Targum of Esther 5:13; 4:16"
+        }
+      ]
+    },
+    {
+      "id": "mand-iahutaia",
+      "lang": "arc",
+      "form": "ࡉࡀࡄࡅࡈࡀࡉࡀ",
+      "translit": "iahuṭaia",
+      "gloss": "Mandaic: Jew, Jewish; the Jews",
+      "relation": "cognate",
+      "note": "The same word, altered on purpose so as to recall the Mandaic words for abortion and for sin.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 184, iahuṭaia"
+        }
+      ]
+    },
+    {
+      "id": "mand-iahaduta",
+      "lang": "arc",
+      "form": "ࡉࡀࡄࡀࡃࡅࡕࡀ",
+      "translit": "iahaduta, iahduta",
+      "gloss": "Mandaic: Judaism",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 184, iahaduta"
+        }
+      ]
+    },
+    {
+      "id": "ar-yahud",
+      "lang": "ar",
+      "form": "يَهُودُ",
+      "translit": "yahūd",
+      "gloss": "the Jews",
+      "relation": "loan",
+      "note": "The name of the people carried into Arabic. Arab scholars also explained it from hāda, he repented.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2906, يَهُودُ (n41407)"
+        }
+      ]
+    },
+    {
+      "id": "sab-yhd",
+      "lang": "sem",
+      "form": "𐩺𐩠𐩵",
+      "translit": "yhd",
+      "gloss": "Sabaic: Jewry, the Jews",
+      "relation": "loan",
+      "note": "In an inscription naming the Merciful, lord of the Jews (rb-yhd).",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 230, YHD, C543/2 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-ayhud",
+      "lang": "gez",
+      "form": "አይሁድ",
+      "translit": "ʾayhud",
+      "gloss": "Jews; a Jew",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. አይሁድ (TraCES Ld17253736a9a42c9b9f30e503f93f322)"
         }
       ]
     }

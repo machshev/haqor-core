@@ -3,7 +3,7 @@
   "root": "נשר",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "eagle, vulture",
   "summary": "The bird’s great wings illustrate how Yahweh carried Israel out of Egypt. Micah compares its bare head to the shaved head of a mourner.",
   "words": [
@@ -30,7 +30,9 @@
           "cognate_ids": [
             "akk-nasru",
             "arc-nesra",
-            "ar-n39740"
+            "ar-n39740",
+            "uga-nshr",
+            "gez-nesr"
           ]
         },
         {
@@ -44,7 +46,9 @@
             }
           ],
           "cognate_ids": [
-            "ar-n39740"
+            "ar-n39740",
+            "uga-nshr",
+            "gez-nesr"
           ]
         }
       ]
@@ -77,7 +81,9 @@
           "cognate_ids": [
             "akk-nasru",
             "arc-nesra",
-            "ar-n39740"
+            "ar-n39740",
+            "uga-nshr",
+            "gez-nesr"
           ]
         }
       ]
@@ -124,6 +130,38 @@
         {
           "source": "lane",
           "locator": "Book I, p. 2789, نَسْرٌ under نسر (n39740)"
+        }
+      ]
+    },
+    {
+      "id": "uga-nshr",
+      "lang": "uga",
+      "form": "𐎐𐎌𐎗",
+      "translit": "nšr",
+      "gloss": "eagle, vulture",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 194, §93 Glossary, nšr (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "gez-nesr",
+      "lang": "gez",
+      "form": "ንስር",
+      "translit": "nəsr",
+      "gloss": "eagle, vulture",
+      "relation": "cognate",
+      "note": "The Ge'ez Bible uses it for both birds, as the Hebrew does.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. ንስር (TraCES Lc08d72807f9c481cb4691bd7f1c59c0d)"
         }
       ]
     }

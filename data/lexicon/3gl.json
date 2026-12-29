@@ -3,7 +3,7 @@
   "root": "עגל",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-19",
+  "updated": "2026-12-28",
   "tags": [
     "movement",
     "animals"
@@ -114,7 +114,13 @@
           ]
         }
       ],
-      "gender": "f"
+      "gender": "f",
+      "cognate_ids": [
+        "ar-ajala",
+        "phn-glt",
+        "arc-agalta",
+        "syc-agalta"
+      ]
     },
     {
       "word_id": 3,
@@ -175,7 +181,10 @@
       "gender": "m",
       "cognate_ids": [
         "arc-calf",
-        "syc-egla"
+        "syc-egla",
+        "ar-ijl",
+        "uga-gl",
+        "phn-gl"
       ]
     },
     {
@@ -208,7 +217,11 @@
       "gender": "f",
       "cognate_ids": [
         "arc-calf",
-        "syc-egla"
+        "syc-egla",
+        "ar-ijl",
+        "uga-gl",
+        "phn-gl",
+        "gez-egwalt"
       ]
     },
     {
@@ -258,7 +271,11 @@
           ]
         }
       ],
-      "lang": "syc"
+      "lang": "syc",
+      "cognate_ids": [
+        "ar-ajila",
+        "arc-agal"
+      ]
     },
     {
       "word_id": 8,
@@ -283,7 +300,11 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-egla"
+        "syc-egla",
+        "arc-calf",
+        "ar-ijl",
+        "uga-gl",
+        "phn-gl"
       ]
     },
     {
@@ -309,7 +330,12 @@
       ],
       "lang": "syc",
       "cognate_ids": [
-        "syc-egla"
+        "syc-egla",
+        "arc-calf",
+        "ar-ijl",
+        "uga-gl",
+        "phn-gl",
+        "gez-egwalt"
       ]
     },
     {
@@ -384,6 +410,173 @@
       "sounds": {
         "ע": "ʿ"
       }
+    },
+    {
+      "id": "ar-ijl",
+      "lang": "ar",
+      "form": "عِجْلٌ",
+      "translit": "ʿiǧl",
+      "gloss": "calf; feminine عِجْلَة (ʿiǧla)",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1964, عِجْلٌ (n28197), عِجْلَةٌ (n28202)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ajala",
+      "lang": "ar",
+      "form": "عَجَلَةٌ",
+      "translit": "ʿaǧala",
+      "gloss": "cart, wheeled carriage drawn by a bull; water-wheel",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "The Hebrew cart is likewise drawn by cattle. One Arab scholar derives the word from the quickness of its going.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1965, عَجَلَةٌ (n28203)"
+        }
+      ]
+    },
+    {
+      "id": "ar-ajila",
+      "lang": "ar",
+      "form": "عَجِلَ",
+      "translit": "ʿaǧila",
+      "gloss": "hasten, be quick",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "It shares its meaning with the Aramaic and Syriac word for quickly.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1963, عَجِلَ (n28192)"
+        }
+      ]
+    },
+    {
+      "id": "uga-gl",
+      "lang": "uga",
+      "form": "𐎓𐎂𐎍",
+      "translit": "ʿgl",
+      "gloss": "calf",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "segert-1984",
+          "locator": "p. 195, §93 Glossary, ʿgl (read from the OCR)"
+        },
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004430, ʿgl [calf]"
+        }
+      ]
+    },
+    {
+      "id": "phn-gl",
+      "lang": "phn",
+      "form": "𐤏𐤂𐤋",
+      "translit": "ʿgl",
+      "gloss": "Punic: calf",
+      "relation": "cognate",
+      "note": "In a tariff of sacrifices, which sets the priests' due for a calf.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 359, ʿGL, KAI 69.5 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "phn-glt",
+      "lang": "phn",
+      "form": "𐤏𐤂𐤋𐤕",
+      "translit": "ʿglt",
+      "gloss": "Punic: cart, wagon",
+      "relation": "cognate",
+      "note": "In the title of a craftsman, the wagon maker.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 359, ʿGLT, CIS i 346.2/3 (read from the OCR)"
+        }
+      ]
+    },
+    {
+      "id": "arc-agalta",
+      "lang": "arc",
+      "form": "עֲגַלְתָּא",
+      "translit": "ʿăḡaltā",
+      "gloss": "wagon",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, in the Targum of Numbers 7:3 and Genesis 45:21 for the Hebrew word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲגַלְתָּא I (P00099), Targum Onkelos of Numbers 7:3; Genesis 45:21"
+        }
+      ]
+    },
+    {
+      "id": "syc-agalta",
+      "lang": "syc",
+      "form": "ܥܓܠܬܐ",
+      "translit": "ʿāḡaltā",
+      "gloss": "cart, wain, wagon; the constellation of the Wain",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 400, ܥܓܠܬܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-agal",
+      "lang": "arc",
+      "form": "עֲגַל",
+      "translit": "ʿăḡal, baʿăḡal",
+      "gloss": "swiftness; very soon, swiftly, suddenly",
+      "relation": "cognate",
+      "note": "Jewish Aramaic, the same adverb as the Syriac. The swiftness may come from rolling.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "עֲגַל III (P00093), Targum of Job 20:5; Proverbs 29:1"
+        }
+      ]
+    },
+    {
+      "id": "gez-egwalt",
+      "lang": "gez",
+      "form": "እጐልት",
+      "translit": "ʾəgʷalt",
+      "gloss": "heifer",
+      "relation": "possible",
+      "note": "Used of the heifer in Numbers 19:2 and Deuteronomy 21:3. It has aleph where the other languages have ʿ, so the match is not regular. Its masculine እጓል (ʾəgʷāl) means the young of any beast.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እጐልት (TraCES Lfb5f0445f55d4afebbfc74bceb09d49a)"
+        },
+        {
+          "source": "dillmann-1865",
+          "locator": "s.v. እጓል (TraCES Lfccd9cc58752486aa980f076edc63765)"
+        }
+      ]
     }
   ],
   "doctrine": [],

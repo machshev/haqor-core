@@ -3,7 +3,7 @@
   "root": "גרה",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "tags": [],
   "gloss": "gerah, one twentieth of a shekel, throat or neck, stir up strife",
   "summary": "The census contribution, valuations and redemption payments all use a shekel of twenty gerahs. Ezekiel specifies the same ratio when calling for honest measures. The noun גָּרוֹן denotes the neck that bears a necklace and the throat from which a voice comes. The verb describes provoking a quarrel or joining battle. In Psalm 39 the sufferer calls the blow of God’s hand an assault.",
@@ -82,6 +82,9 @@
             {
               "ref": "Psa.115.7"
             }
+          ],
+          "cognate_ids": [
+            "arc-grona"
           ]
         },
         {
@@ -157,7 +160,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-provoke"
+        "arc-provoke",
+        "akk-geru",
+        "arc-gare"
       ]
     },
     {
@@ -181,6 +186,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "akk-geru",
+        "arc-tigra"
       ]
     },
     {
@@ -208,6 +217,11 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-provoke",
+        "akk-geru",
+        "arc-gare"
       ]
     }
   ],
@@ -255,6 +269,70 @@
         {
           "source": "jastrow-1903",
           "locator": "גרי, C01320, Sanhedrin 107b"
+        }
+      ]
+    },
+    {
+      "id": "akk-geru",
+      "lang": "akk",
+      "form": "gerû",
+      "translit": "gerû",
+      "gloss": "be hostile, attack, pick a quarrel; start a lawsuit",
+      "relation": "cognate",
+      "note": "The same stirring up of strife, by arms or at law.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "G, p. 61, gerû (read from the OCR)"
+        },
+        {
+          "source": "oracc",
+          "locator": "atae x000010930, gerû [be(come) hostile to]"
+        }
+      ]
+    },
+    {
+      "id": "arc-gare",
+      "lang": "arc",
+      "form": "גְּרִי",
+      "translit": "gərī, garī",
+      "gloss": "(pael) incite, let loose; (ithpaal) attack",
+      "relation": "cognate",
+      "note": "Jewish Aramaic. The Targum of Deuteronomy 2:5 uses it where the Hebrew forbids stirring up strife with Edom.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גְּרִי (C01321), Targum of Numbers 21:6; Deuteronomy 2:5"
+        }
+      ]
+    },
+    {
+      "id": "arc-tigra",
+      "lang": "arc",
+      "form": "תִּגְרָא",
+      "translit": "tiḡrā",
+      "gloss": "strife, contest, quarrel, complaint",
+      "relation": "cognate",
+      "note": "The same noun as Hebrew תִּגְרָה. The Targum has it in Proverbs 15:18, beside the stirring up of contention.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תִּגְרָא (V00092), Targum of Proverbs 15:18; 26:20"
+        }
+      ]
+    },
+    {
+      "id": "arc-grona",
+      "lang": "arc",
+      "form": "גָּרוֹנָא",
+      "translit": "gārōnā",
+      "gloss": "throat, palate",
+      "relation": "cognate",
+      "note": "In the Targum of Isaiah 58:1, where the Hebrew has גָּרוֹן, but also in the Talmud's own Aramaic (Sukkah 49b).",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "גָּרוֹנָא (C01303), Targum of Isaiah 58:1; Sukkah 49b"
         }
       ]
     }
