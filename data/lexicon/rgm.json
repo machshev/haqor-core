@@ -4,8 +4,8 @@
   "status": "draft",
   "created": "2026-11-20",
   "updated": "2026-12-29",
-  "gloss": "pelt with stones; sling; (link not shown) company",
-  "summary": "In scripture the verb is to pelt with stones, and nearly always it is a whole body of people that does it: “all the congregation” (Lev 24:16; Num 15:35), “all Israel” (Jos 7:25). מַרְגֵּמָה is the sling, or perhaps a heap of stones, in which a stone is bound (Pro 26:8). Jewish Aramaic, Mandaic and the Peshitta have the same verb.\n\nThe oldest languages do not speak of stones at all. Akkadian ragāmu is to call out or raise a claim against someone, and Ugaritic rgm is to say. Ge'ez has “curse”, and Arabic has both “curse” and “stone”. Stoning may therefore have grown from crying out against a man, words hurled first and stones after; but that is an inference, and no verse of scripture uses the root of speech.\n\nרִגְמָה, the company of Judah's leaders (Psa 68:28), is used once. It may be a body of people acting together, or a noisy throng. Its tie to stoning is not shown.",
+  "gloss": "hurl, pelt with stones; sling; (link not shown) company",
+  "summary": "To hurl. The verb is only ever used of stones, but the stone is not in the verb: nearly every verse names it as well, and in some it is the thing hurled, “they shall hurl stone upon them” (Ezk 23:47), “all Israel hurled stone at him” (1Ki 12:18). It is nearly always a whole body of people that does it: “all the congregation” (Lev 24:16; Num 15:35), “all Israel” (Jos 7:25). מַרְגֵּמָה is then the thing that hurls, a sling (Pro 26:8), as Arabic mirjama is.\n\nThe cognates hurl words as well as stones. Arabic has the one verb for casting stones, for cursing and reviling, and for throwing out a guess; Ge'ez has “curse”. In the oldest languages only the voice is found: Akkadian ragāmu is to call out or raise a claim against someone, and Ugaritic rgm is to say. Hurling, whether of the voice or of a stone, would join them all. That is an inference: Akkadian and Ugaritic show no throwing, and no verse of scripture uses the root of speech. In scripture the two do meet in the deed, when the man who cursed is himself pelted (Lev 24:14, 23).\n\nרִגְמָה, the company of Judah's leaders (Psa 68:28), is used once. It may be a body of people acting together, or a noisy throng. Its tie to hurling is not shown.",
   "words": [
     {
       "word_id": 0,
@@ -16,7 +16,7 @@
       "pos": "noun",
       "gender": "f",
       "gloss": "company",
-      "summary": "Once, of the leaders of Judah. How it goes with stoning is not shown.",
+      "summary": "Once, of the leaders of Judah. How it goes with hurling is not shown.",
       "senses": [
         {
           "id": "company",
@@ -35,23 +35,46 @@
       "word_id": 1,
       "lemma": "רָגַם",
       "pos": "verb",
-      "gloss": "stone",
+      "gloss": "hurl stones at, stone",
       "bdb": [
         "t.as.aa"
       ],
       "stems": [
         {
           "stem": "qal",
-          "gloss": "stone",
+          "gloss": "hurl stones at, stone",
           "senses": [
             {
               "id": "stone",
-              "gloss": "stone, pelt with stones",
-              "definition": "To throw stones at someone until he dies, as a sentence carried out by the whole congregation.",
+              "gloss": "hurl (stones) at, pelt, stone",
+              "definition": "To hurl stones at someone, nearly always until he dies and by the whole people together: as a sentence, or in revolt, as against Rehoboam's officer. The stone may be the object of the verb, with the person after “upon” or “at”.",
               "evidence": [
                 {
                   "ref": "Lev.24.16",
                   "role": "defining"
+                },
+                {
+                  "ref": "Ezk.23.47",
+                  "role": "defining",
+                  "note": "וְרָגְמוּ עֲלֵיהֶן אֶבֶן, “they shall hurl stone upon them”: the stone is what is hurled."
+                },
+                {
+                  "ref": "1Ki.12.18",
+                  "role": "defining",
+                  "note": "וַיִּרְגְּמוּ … בּוֹ אֶבֶן, “they hurled stone at him”."
+                },
+                {
+                  "ref": "Lev.24.23",
+                  "role": "example",
+                  "note": "The man who cursed is pelted with stone."
+                },
+                {
+                  "ref": "Num.15.35",
+                  "role": "example"
+                },
+                {
+                  "ref": "Jos.7.25",
+                  "role": "example"
                 }
               ],
               "cognate_ids": [
@@ -69,16 +92,16 @@
       "lemma": "מַרְגֵּמָה",
       "pos": "noun",
       "gender": "f",
-      "gloss": "sling, stone heap",
-      "summary": "What a stone is slung from, or a heap of stones. Arabic mirjama is a sling.",
+      "gloss": "sling",
+      "summary": "Once. The thing that hurls: Arabic mirjama, “sling”, is the same formation from the same root.",
       "bdb": [
         "t.as.ac"
       ],
       "senses": [
         {
           "id": "sling",
-          "gloss": "sling (or heap of stones)",
-          "definition": "A sling. To honour a fool is like binding a stone in one, which is as useless as it is unsafe. The word may instead be a heap of stones.",
+          "gloss": "sling",
+          "definition": "A sling. To honour a fool is like binding a stone in one: a stone tied in cannot fly, or what is put in his hand is a weapon. A heap of stones has also been proposed, but binding a stone suits a sling, and in scripture the root is never heaping.",
           "evidence": [
             {
               "ref": "Pro.26.8",
@@ -127,7 +150,7 @@
       ]
     }
   ],
-  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Two groups of cognates: voice (Akkadian, Ugaritic, the oldest) and stones (Aramaic, Mandaic, Arabic), with Ge'ez ‘curse’ between. Weighed: ‘hurl words or stones at’ as one idea; stated only as an inference because the Hebrew has nothing of speech. Fault to fix: Psa 68:28 is cited under the verb ‘stone’ but has only the noun רִגְמָתָם. Lev 24:14, 23; Num 15:35; Jos 7:25 could be added.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 68:28 removed (`stone`).",
+  "note": "Drafted for Psalm 68 coverage.\n\nRoot idea (2026-12-29): Two groups of cognates: voice (Akkadian, Ugaritic, the oldest) and stones (Aramaic, Mandaic, Arabic), with Ge'ez ‘curse’ between. Weighed: ‘hurl words or stones at’ as one idea; stated only as an inference because the Hebrew has nothing of speech. Fault to fix: Psa 68:28 is cited under the verb ‘stone’ but has only the noun רִגְמָתָם. Lev 24:14, 23; Num 15:35; Jos 7:25 could be added.\n\nReferences corrected (2026-12-29), so any remark above on these is settled: Psa 68:28 removed (`stone`).\n\nRe-centred on hurling (2026-12-29, at the user's suggestion): the ground in scripture is the construction in Ezk 23:47, 1Ki 12:18 and 2Ch 10:18, where אבן is the object. Only Lev 24:14 and 24:16 leave the stone unnamed. The direction is open: the oldest witnesses have speech only, so “hurl” as the base of the whole root stays marked as an inference. מַרְגֵּמָה: ‘heap of stones’ taken out of the glosses; the case for it is Arabic rujma (Lane p. 1048), a different formation. Compare ירה, throw and teach.",
   "cognates": [
     {
       "id": "arc-t00212",
@@ -148,14 +171,15 @@
       "lang": "ar",
       "form": "رَجَمَ",
       "translit": "rajama",
-      "gloss": "throw stones at, stone, put to death by stoning; curse",
+      "gloss": "cast stones at, stone; curse, revile; speak by guess",
       "relation": "cognate",
       "evidence": [
         {
           "source": "lane",
           "locator": "p. 1047, رَجْمٌ (n14968)"
         }
-      ]
+      ],
+      "note": "Lane gives casting stones as the primary meaning, and cursing, reviling and speaking conjecturally as figures from it. The same root also has rujma, stones heaped on a grave."
     },
     {
       "id": "ar-mirjama",
@@ -169,7 +193,8 @@
           "source": "lane",
           "locator": "p. 1049, مِرْجَمَةٌ (n14986)"
         }
-      ]
+      ],
+      "note": "Formed with the same prefix as מַרְגֵּמָה."
     },
     {
       "id": "mand-rgm",
@@ -208,7 +233,7 @@
       "translit": "ragāmu",
       "gloss": "call out, shout; raise a claim, sue; prophesy",
       "relation": "cognate",
-      "note": "It has nothing of stones. The meanings may run from speaking out, through accusing and cursing, to stoning. The noun rigmu is voice, noise.",
+      "note": "It has nothing of stones or of throwing. Sending out the voice may be what joins it to the verb of hurling. The noun rigmu is voice, noise.",
       "evidence": [
         {
           "source": "oracc",
