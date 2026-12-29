@@ -3,7 +3,7 @@
   "root": "צהב",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "yellow",
   "summary": "The color of hair growing in a lesion of the scalp or beard. The priest looks for thin yellow hair when he examines the affected area.",
   "words": [
@@ -37,7 +37,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-ashab"
+        "ar-ashab",
+        "jib-sahbob"
       ]
     },
     {
@@ -62,6 +63,9 @@
                   "ref": "Ezr.8.27",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "sab-shbn"
               ]
             }
           ]
@@ -84,6 +88,52 @@
         {
           "source": "wiktionary",
           "locator": "Arabic أصهب, adj (ʔaṣhab)"
+        }
+      ]
+    },
+    {
+      "id": "jib-sahbob",
+      "lang": "sem",
+      "form": "ṣahbɔ́b",
+      "translit": "ṣahbɔ́b",
+      "gloss": "Jibbali: fawn, light brown",
+      "relation": "cognate",
+      "note": "A hue between yellow and brown, as the Arabic is between yellow and red.",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 199, §3.5, *ṣhb, citing Johnstone, Jibbāli Lexicon, p. 237"
+        }
+      ]
+    },
+    {
+      "id": "sab-shbn",
+      "lang": "sem",
+      "form": "𐩮𐩠𐩨𐩬",
+      "translit": "ṣhbn",
+      "gloss": "Sabaic: shining (?), perhaps a title of a god",
+      "relation": "possible",
+      "note": "Found twice in one broken inscription, so the meaning is a guess from the related languages.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 418, ṢHB, C527/3 and 6",
+          "url": "https://archive.org/details/DOOSA"
+        }
+      ]
+    },
+    {
+      "id": "arc-shab",
+      "lang": "arc",
+      "form": "צְהַב",
+      "translit": "ṣəhaḇ",
+      "gloss": "be grieved; in the pael grieve, provoke; in the aphel be angry",
+      "relation": "possible",
+      "note": "The same letters with another meaning, in the Targum of 1 Samuel 1:6. Whether a flushed or shining face became an angry one, or this is a separate root, is not shown. No word names it.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צְהַב (R00131), Targum of 1 Samuel 1:6"
         }
       ]
     }

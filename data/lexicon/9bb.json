@@ -28,7 +28,10 @@
             }
           ],
           "cognate_ids": [
-            "ar-n25428"
+            "ar-n25428",
+            "syc-abba",
+            "mhr-zob",
+            "arc-sabba"
           ]
         },
         {
@@ -40,6 +43,9 @@
               "ref": "Isa.66.20",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "akk-sumbu"
           ]
         }
       ],
@@ -63,6 +69,71 @@
       "sounds": {
         "צ": "ṣ́"
       }
+    },
+    {
+      "id": "syc-abba",
+      "lang": "syc",
+      "form": "ܥܒܐ",
+      "translit": "ʿabbā, also ʿābā",
+      "gloss": "a lizard",
+      "relation": "cognate",
+      "sounds": {
+        "צ": "ṣ́"
+      },
+      "note": "Syriac ʿ answers to Arabic ḍ here, as in the word for earth.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 395, ܥܒܐ, a lizard (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0404.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mhr-zob",
+      "lang": "sem",
+      "form": "ẓ̂ōb",
+      "translit": "ẓ̂ōb",
+      "gloss": "Mehri: monitor lizard",
+      "relation": "possible",
+      "note": "Jibbali has ẓ̂ɔb. Both may be borrowed from Arabic.",
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "Manuscript p. 105, item 15, *ṣ́abb-, citing Johnstone, Mehri Lexicon, p. 472"
+        }
+      ]
+    },
+    {
+      "id": "arc-sabba",
+      "lang": "arc",
+      "form": "צַבָּא",
+      "translit": "ṣabbā",
+      "gloss": "a lizard",
+      "relation": "loan",
+      "note": "An inherited Aramaic word would begin with ʿ, as the Syriac does. This one keeps the Hebrew consonant, in the Targum of the very verse that has the Hebrew word.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "צַבָּא (R00017), Targum Onkelos of Leviticus 11:29"
+        }
+      ]
+    },
+    {
+      "id": "akk-sumbu",
+      "lang": "akk",
+      "form": "ṣumbu",
+      "translit": "ṣumbu, plural also ṣubbānu",
+      "gloss": "wagon, wheel",
+      "relation": "possible",
+      "note": "The mb can come from an older doubled b, as the form ṣubbānu suggests. It is close to the wagons of Numbers 7:3, but the Hebrew word could also be borrowed.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "project armep x000019680, ṣumbu [wheel]",
+          "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000019680.html"
+        }
+      ]
     }
   ],
   "doctrine": [],

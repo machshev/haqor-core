@@ -3,7 +3,7 @@
   "root": "אגנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "bowl",
   "summary": "A vessel in which Moses collects half the blood at the making of the covenant.",
   "words": [
@@ -30,7 +30,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-ijjana"
+        "ar-ijjana",
+        "phn-agn",
+        "arc-aggana",
+        "mand-agania",
+        "akk-agannu"
       ]
     },
     {
@@ -58,7 +62,11 @@
         }
       ],
       "cognate_ids": [
-        "ar-ijjana"
+        "ar-ijjana",
+        "phn-agn",
+        "arc-aggana",
+        "mand-agania",
+        "akk-agannu"
       ]
     }
   ],
@@ -75,6 +83,66 @@
         {
           "source": "wiktionary",
           "locator": "Arabic إجانة (ʔijjāna), noun"
+        }
+      ]
+    },
+    {
+      "id": "phn-agn",
+      "lang": "phn",
+      "form": "𐤀𐤂𐤍",
+      "translit": "ʾgn",
+      "gloss": "Phoenician: bowl",
+      "relation": "cognate",
+      "note": "In a dedication: this bowl is what someone presented.",
+      "evidence": [
+        {
+          "source": "krahmalkov-2000",
+          "locator": "p. 31, ʾGN I"
+        }
+      ]
+    },
+    {
+      "id": "arc-aggana",
+      "lang": "arc",
+      "form": "אַגָּנָא",
+      "translit": "ʾaggānā",
+      "gloss": "basin, kettle, kneading trough, tub",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אַגָּנָא (A00318), Targum of Isaiah 65:11"
+        }
+      ]
+    },
+    {
+      "id": "mand-agania",
+      "lang": "arc",
+      "form": "ࡀࡂࡀࡍࡉࡀ",
+      "translit": "agania",
+      "gloss": "Mandaic: bowls, wine-pots, vessels",
+      "relation": "cognate",
+      "note": "Recorded in the plural only.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 5, agania (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-agannu",
+      "lang": "akk",
+      "form": "agannu",
+      "translit": "agannu",
+      "gloss": "a large bowl, cauldron, usually of metal, at times of stone or clay",
+      "relation": "loan",
+      "note": "The same vessel name, used in Assyria, at Nuzi and at Qatna in Syria. Which side borrowed it from the other is not settled.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. A/1, pp. 142–143, agannu (read from the text layer)",
+          "url": "https://isac.uchicago.edu/publications/chicago-assyrian-dictionary"
         }
       ]
     }

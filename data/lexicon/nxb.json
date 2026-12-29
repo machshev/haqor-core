@@ -13,6 +13,35 @@
           "locator": "215-10-380-2 (blow)"
         }
       ]
+    },
+    {
+      "id": "arc-nshab",
+      "lang": "arc",
+      "form": "נְשַׁב",
+      "translit": "nəšaḇ",
+      "gloss": "blow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "נְשַׁב (N01287), Targum of Isaiah 40:7"
+        }
+      ]
+    },
+    {
+      "id": "ar-ansaba",
+      "lang": "ar",
+      "form": "أَنْسَبَتِ الرِّيحُ",
+      "translit": "ʾansabat ar-rīḥ",
+      "gloss": "of the wind: be violent and drive along the dust and pebbles",
+      "relation": "possible",
+      "note": "It joins the blowing of the Aramaic to the driving off of the Hebrew. But it stands alone among Arabic words of kinship, and is also written with š (ʾanšabat), which would not answer to the Hebrew and Aramaic š.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2787, انسبتِ الرِّيحُ (n39693)"
+        }
+      ]
     }
   ],
   "created": "2026-11-21",
@@ -26,7 +55,7 @@
   "tags": [
     "movement"
   ],
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "words": [
     {
       "word_id": 0,
@@ -48,7 +77,10 @@
                 }
               ],
               "gloss": "drive away",
-              "id": "drive-away"
+              "id": "drive-away",
+              "cognate_ids": [
+                "ar-ansaba"
+              ]
             }
           ],
           "stem": "hiphil"
@@ -86,7 +118,9 @@
                 }
               ],
               "cognate_ids": [
-                "arc-nsab"
+                "arc-nsab",
+                "arc-nshab",
+                "ar-ansaba"
               ]
             }
           ]
@@ -109,6 +143,9 @@
               "ref": "Act.27.14",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-nshab"
           ]
         }
       ]

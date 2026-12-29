@@ -3,7 +3,7 @@
   "root": "שבק",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "leave alone",
   "summary": "To allow an activity to continue without interference, as Darius commands concerning the temple work.",
   "words": [
@@ -32,7 +32,8 @@
                 }
               ],
               "cognate_ids": [
-                "mand-shbq"
+                "mand-shbq",
+                "arc-shbaq"
               ]
             }
           ]
@@ -86,7 +87,8 @@
               ],
               "cognate_ids": [
                 "arc-sbaq",
-                "mand-shbq"
+                "mand-shbq",
+                "arc-shbaq"
               ]
             },
             {
@@ -192,7 +194,8 @@
                 }
               ],
               "cognate_ids": [
-                "mand-shbq"
+                "mand-shbq",
+                "arc-shbaq"
               ]
             },
             {
@@ -243,7 +246,8 @@
               ],
               "cognate_ids": [
                 "arc-sbaq",
-                "mand-shbq"
+                "mand-shbq",
+                "arc-shbaq"
               ]
             }
           ]
@@ -265,6 +269,9 @@
                   "ref": "Mat.12.32",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shbaq"
               ]
             },
             {
@@ -288,6 +295,9 @@
                   "ref": "Mat.24.41",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "arc-shbaq"
               ]
             }
           ]
@@ -310,6 +320,9 @@
               "ref": "Mat.19.7",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shbaq"
           ]
         },
         {
@@ -321,6 +334,9 @@
               "ref": "Mat.26.28",
               "role": "defining"
             }
+          ],
+          "cognate_ids": [
+            "arc-shbaq"
           ]
         }
       ]
@@ -345,6 +361,9 @@
               "ref": "Mat.19.9",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "arc-shbaq"
           ]
         }
       ]
@@ -381,6 +400,35 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. ŠBQ"
+        }
+      ]
+    },
+    {
+      "id": "arc-shbaq",
+      "lang": "arc",
+      "form": "שְׁבַק",
+      "translit": "šəḇaq",
+      "gloss": "leave, let go; forsake, abandon; leave behind; remit, forgive; send away, divorce",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "שְׁבַק (U00169), Targum of Jeremiah 51:9, Numbers 14:19 (forgive), Genesis Rabbah 17 (divorce)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sabaqa",
+      "lang": "ar",
+      "form": "سَبَقَ",
+      "translit": "sabaqa",
+      "gloss": "go before, precede; outstrip, get ahead of",
+      "relation": "possible",
+      "note": "The consonants agree, Arabic s standing for Hebrew and Aramaic š. To outstrip is to leave another behind, but Lane records no sense of leaving or letting go, so the link is not sure and no word names it.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1299, سَبَقَهُ (n18784)"
         }
       ]
     }

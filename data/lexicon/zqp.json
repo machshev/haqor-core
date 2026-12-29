@@ -3,7 +3,7 @@
   "root": "זקפ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "raise up",
   "summary": "To lift a person onto a timber for execution under the penalty specified in the decree.",
   "words": [
@@ -30,6 +30,11 @@
                   "ref": "Ezr.6.11",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaqapu",
+                "arc-zqap",
+                "mand-zqp"
               ]
             }
           ]
@@ -64,7 +69,9 @@
                 }
               ],
               "cognate_ids": [
-                "akk-zaqapu"
+                "akk-zaqapu",
+                "arc-zqap",
+                "mand-zqp"
               ]
             }
           ]
@@ -103,6 +110,11 @@
               "ref": "Mat.27.42",
               "role": "example"
             }
+          ],
+          "cognate_ids": [
+            "akk-zaqipu",
+            "arc-zqipa",
+            "mand-ziqpa"
           ]
         }
       ]
@@ -135,6 +147,10 @@
                   "ref": "Mat.27.35",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaqapu",
+                "arc-zqap"
               ]
             }
           ]
@@ -180,6 +196,10 @@
                   "ref": "Mat.28.5",
                   "role": "example"
                 }
+              ],
+              "cognate_ids": [
+                "akk-zaqapu",
+                "arc-zqap"
               ]
             }
           ]
@@ -200,6 +220,79 @@
           "source": "oracc",
           "locator": "armep, zaqāpu [fix upright], x000017580",
           "url": "https://oracc.museum.upenn.edu/armep/cbd/akk/x000017580.html"
+        }
+      ]
+    },
+    {
+      "id": "arc-zqap",
+      "lang": "arc",
+      "form": "זְקַף",
+      "translit": "zəqap̄",
+      "gloss": "put up, erect, raise the head or arms; hang up",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְקַף (G00650), Targum of Genesis 31:45 and 1 Chronicles 10:10"
+        }
+      ]
+    },
+    {
+      "id": "mand-zqp",
+      "lang": "arc",
+      "form": "ࡆࡒࡐ",
+      "translit": "ZQP",
+      "gloss": "Mandaic: raise, set up, erect",
+      "relation": "cognate",
+      "note": "Raise thy knee; raise yourselves upwards.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 169, ZQP (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-zqipa",
+      "lang": "arc",
+      "form": "זְקִיפָא",
+      "translit": "zəqīp̄ā",
+      "gloss": "pole, gallows",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "זְקִיפָא II (G00634), Second Targum of Esther 2:7, Megillah 16b"
+        }
+      ]
+    },
+    {
+      "id": "mand-ziqpa",
+      "lang": "arc",
+      "form": "ࡆࡉࡒࡐࡀ",
+      "translit": "ziqpa",
+      "gloss": "Mandaic: post, pillory, gallows",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 167, ziqpa 2 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-zaqipu",
+      "lang": "akk",
+      "form": "zaqīpu",
+      "translit": "zaqīpu",
+      "gloss": "stake; palm shoot",
+      "relation": "cognate",
+      "note": "The verb zaqāpu, set upright, is used of impaling on it.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "project tsae x000032390, zaqīpu [stake]",
+          "url": "https://oracc.museum.upenn.edu/tsae/cbd/akk/x000032390.html"
         }
       ]
     }

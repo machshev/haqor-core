@@ -3,7 +3,7 @@
   "root": "גרס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "crushed grain, groats",
   "summary": "Grain broken into coarse pieces. The firstfruits offering uses crushed fresh grain roasted over the fire.",
   "words": [
@@ -34,7 +34,8 @@
         }
       ],
       "cognate_ids": [
-        "ar-jarasha"
+        "ar-jarasha",
+        "mand-grs"
       ]
     },
     {
@@ -59,6 +60,10 @@
                   "ref": "Psa.119.20",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-gras",
+                "mand-grs"
               ]
             }
           ]
@@ -76,6 +81,10 @@
                   "ref": "Lam.3.16",
                   "role": "defining"
                 }
+              ],
+              "cognate_ids": [
+                "syc-gras",
+                "mand-grs"
               ]
             }
           ]
@@ -96,6 +105,37 @@
         {
           "source": "lane",
           "locator": "p. 410, root جرش, جَرَشَهُ (n5538)"
+        }
+      ]
+    },
+    {
+      "id": "syc-gras",
+      "lang": "syc",
+      "form": "ܓܪܣ",
+      "translit": "gras",
+      "gloss": "be broken to pieces, shattered, crumbled; in the pael break in pieces, devour",
+      "relation": "cognate",
+      "note": "Used of broken salt; the passive participle is also a noun, a morsel.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 78, ܓܪܣ (read from the page image)",
+          "url": "https://www.dukhrana.com/lexicon/PayneSmith/pages/0087.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mand-grs",
+      "lang": "arc",
+      "form": "ࡂࡓࡎ",
+      "translit": "GRS",
+      "gloss": "Mandaic: grind flour, break to pieces, crush",
+      "relation": "cognate",
+      "note": "Its noun grisata is ground wheat, or cakes of it.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 97, GRS and grisata (read from the page image)"
         }
       ]
     }
