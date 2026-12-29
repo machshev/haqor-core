@@ -3,7 +3,7 @@
   "root": "אסתירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "stater",
   "summary": "The coin found in a fish’s mouth, sufficient to pay for Peter and Jesus.",
   "words": [
@@ -27,7 +27,11 @@
         }
       ],
       "cognate_ids": [
-        "gez-l9f77938c25b8461f8cda11aab20b8e55"
+        "gez-l9f77938c25b8461f8cda11aab20b8e55",
+        "ar-istar",
+        "gez-astar",
+        "mand-astira",
+        "akk-istatirru"
       ]
     }
   ],
@@ -45,6 +49,68 @@
           "source": "dillmann-1865",
           "locator": "ሰጥጢራ, Matthew 17:27 (TraCES L9f77938c25b8461f8cda11aab20b8e55)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L9f77938c25b8461f8cda11aab20b8e55"
+        }
+      ]
+    },
+    {
+      "id": "ar-istar",
+      "lang": "ar",
+      "form": "إِسْتَارٌ",
+      "translit": "ʾistār",
+      "gloss": "a weight of four and a half mithqals; also four, or the fourth of a party",
+      "relation": "loan",
+      "note": "The dictionary holds the weight-name to be a foreign word made Arabic, and compares the Greek στατήρ.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1305, art. ستر, إِسْتَارٌ (n18865)"
+        }
+      ]
+    },
+    {
+      "id": "gez-astar",
+      "lang": "gez",
+      "form": "አስታር",
+      "translit": "ʾastār",
+      "gloss": "stater",
+      "relation": "loan",
+      "note": "A second Ethiopic form of the coin name, compared there with the Arabic ʾistār.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "አስታር (TraCES Le19d8920f7684c4e88b463f8e5947699)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Le19d8920f7684c4e88b463f8e5947699"
+        }
+      ]
+    },
+    {
+      "id": "mand-astira",
+      "lang": "arc",
+      "form": "ࡀࡎࡕࡉࡓࡀ",
+      "translit": "astira",
+      "gloss": "Mandaic: a gold coin",
+      "relation": "loan",
+      "note": "From the Greek στατήρ, like the Syriac word.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 30, astira, ʿstira 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "akk-istatirru",
+      "lang": "akk",
+      "form": "istatirru",
+      "translit": "istatirru",
+      "gloss": "stater (Neo-Babylonian)",
+      "relation": "loan",
+      "note": "A Greek loan in late Babylonian.",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "istatirru I",
+          "url": "https://www.ebl.lmu.de/api/words/istatirru%20I"
         }
       ]
     }

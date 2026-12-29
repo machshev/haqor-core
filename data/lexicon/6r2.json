@@ -3,7 +3,7 @@
   "root": "טרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "beat against",
   "summary": "To strike something repeatedly, as the winds strike a house.",
   "words": [
@@ -37,7 +37,9 @@
         }
       ],
       "cognate_ids": [
-        "sem-sureth-tare"
+        "sem-sureth-tare",
+        "mand-tra",
+        "akk-teru"
       ]
     }
   ],
@@ -54,6 +56,65 @@
         {
           "source": "sureth-dictionary",
           "locator": "Entry 22674, Al Qosh and Eastern Syriac."
+        }
+      ]
+    },
+    {
+      "id": "mand-tra",
+      "lang": "arc",
+      "form": "ࡈࡓࡀ",
+      "translit": "ṭra",
+      "gloss": "Mandaic: push, drive, strike against, hit, beat, throw",
+      "relation": "cognate",
+      "note": "Used of “the black waters” that “dashed against the walls”.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 182, ṬRA (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-tri",
+      "lang": "arc",
+      "form": "טְרִי",
+      "translit": "ṭǝrî",
+      "gloss": "shake; throw, cast; squirt, drip",
+      "relation": "cognate",
+      "note": "One reading of Hullin 45b is explained as “he bumped his head”.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "טְרִי (I00765), Hullin 45b and Taanit 24a"
+        }
+      ]
+    },
+    {
+      "id": "akk-teru",
+      "lang": "akk",
+      "form": "ṭerû",
+      "translit": "ṭerû",
+      "gloss": "strike, beat",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. Ṭ, p. 103, ṭerû B"
+        }
+      ]
+    },
+    {
+      "id": "ar-taraa",
+      "lang": "ar",
+      "form": "طَرَأَ",
+      "translit": "ṭaraʾa",
+      "gloss": "come upon someone unexpectedly from a distant place",
+      "relation": "possible",
+      "note": "The consonants agree, but the meaning is coming suddenly, not striking.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1835, art. طرء, طَرَأَ عَلَيْهِمْ (n26493)"
         }
       ]
     }

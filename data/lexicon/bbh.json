@@ -3,7 +3,7 @@
   "root": "בבה",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pupil of the eye",
   "summary": "The pupil is the part of the eye invoked in a warning to those who plunder Yahweh’s people. The noun supplies the provisional root spelling.",
   "words": [
@@ -30,7 +30,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-pupil"
+        "arc-pupil",
+        "syc-babta",
+        "ar-bubu"
       ]
     }
   ],
@@ -47,6 +49,35 @@
         {
           "source": "jastrow-1903",
           "locator": "בָּבִיתָא I (B00058), Targum Onkelos Deuteronomy 32.10"
+        }
+      ]
+    },
+    {
+      "id": "syc-babta",
+      "lang": "syc",
+      "form": "ܒܒܬܐ",
+      "translit": "bāḇtā",
+      "gloss": "pupil of the eye",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 34, ܒܒܬܐ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-bubu",
+      "lang": "ar",
+      "form": "بُؤْبُؤٌ",
+      "translit": "buʾbuʾ",
+      "gloss": "pupil of the eye; also origin, middle of a thing",
+      "relation": "possible",
+      "note": "The meaning is the same, but the Arabic word doubles b with a glottal stop, which the Hebrew does not show.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 144, art. بأ, بُؤْبُؤٌ (n1649)"
         }
       ]
     }

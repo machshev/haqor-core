@@ -3,7 +3,7 @@
   "root": "חוס",
   "status": "draft",
   "created": "2026-11-19",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "spare",
   "summary": "חוס expresses sparing or having compassion for someone in distress.",
   "words": [
@@ -47,7 +47,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-spare"
+        "arc-spare",
+        "mand-hus"
       ]
     },
     {
@@ -75,6 +76,10 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "mand-hus",
+        "arc-spare"
       ]
     },
     {
@@ -112,6 +117,39 @@
         {
           "source": "jastrow-1903",
           "locator": "s.v. חוּס, Targum Exodus 12:27 and 2 Chronicles 36:15"
+        }
+      ]
+    },
+    {
+      "id": "mand-hus",
+      "lang": "arc",
+      "form": "ࡄࡅࡎ",
+      "translit": "HUS",
+      "gloss": "Mandaic: have compassion, take pity on, spare, protect; grieve",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 136, HUS (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "gez-hasa",
+      "lang": "gez",
+      "form": "ሐሰ",
+      "translit": "ḥasa",
+      "gloss": "far be it!",
+      "relation": "possible",
+      "note": "Only this cry of refusal is recorded. It answers to Aramaic ḥas l-, “far be it from”, which belongs to the verb “spare”, and may have been taken from Aramaic.",
+      "sounds": {
+        "ח": "ḥ"
+      },
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሓሰ, more often ሐሰ, Romans 3:4 and 1 Samuel 20:9 (TraCES Lbfe840160798415b9f7a5acc2685bbc5)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/Lbfe840160798415b9f7a5acc2685bbc5"
         }
       ]
     }

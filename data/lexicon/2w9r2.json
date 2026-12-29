@@ -3,7 +3,7 @@
   "root": "אוצרא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "storehouse",
   "summary": "A building into which the harvested crop is gathered.",
   "words": [
@@ -35,7 +35,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-a00826"
+        "arc-a00826",
+        "arc-atsar",
+        "akk-ussaru"
       ]
     }
   ],
@@ -51,6 +53,36 @@
         {
           "source": "jastrow-1903",
           "locator": "אוֹצָרָא (A00826), Targums to Jeremiah 38:11 and Genesis 41:56"
+        }
+      ]
+    },
+    {
+      "id": "arc-atsar",
+      "lang": "arc",
+      "form": "אֲצַר",
+      "translit": "ʾăṣar",
+      "gloss": "store up (Ithpe. be stored up)",
+      "relation": "cognate",
+      "note": "The verb from which the storehouse is named.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "אֲצַר I (A02889), Bava Batra 90b and Targum Isaiah 23:18"
+        }
+      ]
+    },
+    {
+      "id": "akk-ussaru",
+      "lang": "akk",
+      "form": "uṣṣāru",
+      "translit": "uṣṣāru",
+      "gloss": "storehouse",
+      "relation": "possible",
+      "note": "The meaning agrees, but whether the Akkadian word is native or was taken from Aramaic is not settled.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000063470, uṣṣāru [storehouse] N"
         }
       ]
     }

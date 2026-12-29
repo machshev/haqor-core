@@ -3,7 +3,7 @@
   "root": "חרובא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "carob pod",
   "summary": "The pod used as food for the pigs. The hungry son wishes he could eat his fill of them.",
   "words": [
@@ -25,7 +25,10 @@
             }
           ],
           "cognate_ids": [
-            "arc-h01613"
+            "arc-h01613",
+            "ar-kharrub",
+            "akk-harubu",
+            "mand-hurba"
           ]
         }
       ]
@@ -43,6 +46,56 @@
         {
           "source": "jastrow-1903",
           "locator": "חֲרוּבָא (H01613)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kharrub",
+      "lang": "ar",
+      "form": "خَرُّوبٌ",
+      "translit": "ḫarrūb",
+      "gloss": "carob tree and its fruit",
+      "relation": "cognate",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 716, art. خرب, خَرُّوبٌ (n10251)"
+        }
+      ]
+    },
+    {
+      "id": "akk-harubu",
+      "lang": "akk",
+      "form": "ḫarūbu",
+      "translit": "ḫarūbu",
+      "gloss": "carob",
+      "relation": "cognate",
+      "note": "In Mesopotamia the name was used of the pod of the camel-thorn, since the true carob does not grow there.",
+      "sounds": {
+        "ח": "ḫ"
+      },
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "vol. Ḫ, p. 120, ḫarūbu"
+        }
+      ]
+    },
+    {
+      "id": "mand-hurba",
+      "lang": "arc",
+      "form": "ࡄࡅࡓࡁࡀ",
+      "translit": "hurba",
+      "gloss": "Mandaic: carob tree",
+      "relation": "cognate",
+      "note": "Found only in the plural, hurbia.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 137, hurba 3 (read from the page image)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "טירא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "sheepfold; birds",
   "summary": "An enclosure for a flock, entered through a door. Jesus also speaks of bringing sheep from outside this fold. The Syriac טַירָא of the same spelling is the birds, which gorge on the flesh of the slain (Rev 19:21).",
   "words": [
@@ -30,6 +30,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "sab-mtwr"
       ]
     },
     {
@@ -80,6 +83,36 @@
         {
           "source": "wiktionary",
           "locator": "Classical Syriac ܛܝܪܐ, name"
+        }
+      ]
+    },
+    {
+      "id": "sab-mtwr",
+      "lang": "sem",
+      "form": "𐩣𐩷𐩥𐩧",
+      "translit": "mṭwr",
+      "gloss": "Sabaic: enclosure for livestock",
+      "relation": "cognate",
+      "note": "A noun with the prefix m-, from the root with w in the middle. The text is an offering at the enclosure for the well-being of the livestock.",
+      "evidence": [
+        {
+          "source": "biella-1982",
+          "locator": "p. 217, ṬWR, mṭwr, C3/6 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-tur",
+      "lang": "ar",
+      "form": "طُورٌ",
+      "translit": "ṭūr",
+      "gloss": "yard of a house; also a mountain",
+      "relation": "possible",
+      "note": "The yard may be an enclosed place like the fold, but the dictionary explains it by what runs along beside the house.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1890, art. طور, طُورٌ (n27275)"
         }
       ]
     }
