@@ -3,7 +3,7 @@
   "root": "ארגמנ",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "purple yarn",
   "summary": "Purple material offered with blue and scarlet for weaving the curtains and garments.",
   "words": [
@@ -40,7 +40,8 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000009180"
+            "akk-x000009180",
+            "arc-argewan"
           ]
         }
       ]
@@ -70,7 +71,9 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000009180"
+            "akk-x000009180",
+            "arc-argewan",
+            "ar-urjuwan"
           ]
         }
       ]
@@ -105,7 +108,9 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000009180"
+            "akk-x000009180",
+            "arc-argewan",
+            "ar-urjuwan"
           ]
         }
       ]
@@ -133,7 +138,9 @@
             }
           ],
           "cognate_ids": [
-            "akk-x000009180"
+            "akk-x000009180",
+            "arc-argewan",
+            "ar-urjuwan"
           ]
         }
       ]
@@ -155,6 +162,51 @@
         }
       ],
       "note": "The Akkadian term for dyed wool may be the source of the Hebrew word."
+    },
+    {
+      "id": "arc-argewan",
+      "lang": "arc",
+      "form": "אַרְגְּוָון",
+      "translit": "ʾargəwān",
+      "gloss": "purple; purple garment",
+      "relation": "cognate",
+      "note": "The Aramaic w stands where the Hebrew has m.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "A02981, אַרְגְּוָון, Targum to Exodus 25:4"
+        }
+      ]
+    },
+    {
+      "id": "ar-urjuwan",
+      "lang": "ar",
+      "form": "أُرْجُوَانٌ",
+      "translit": "ʾurǧuwān",
+      "gloss": "a deep red dye; red; red garments",
+      "relation": "loan",
+      "note": "The Arabic lexicographers held it to be a foreign word, taken from Persian.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1050, أُرْجُوَانٌ (n15004)"
+        }
+      ]
+    },
+    {
+      "id": "uga-argmn",
+      "lang": "uga",
+      "form": "𐎀𐎗𐎂𐎎𐎐",
+      "translit": "ʾargmn",
+      "gloss": "tribute paid to the Hittite court",
+      "relation": "possible",
+      "note": "The Ugaritic word means the payment, not the colour, so it is named on no word. Whether it is the same word as the purple is unsettled.",
+      "evidence": [
+        {
+          "source": "oracc-ugarit",
+          "locator": "x000004000, ʾa/ʾirgmn [payment of tribute to the Hittite court]"
+        }
+      ]
     }
   ],
   "doctrine": []

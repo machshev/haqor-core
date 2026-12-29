@@ -3,7 +3,7 @@
   "root": "כמה",
   "status": "draft",
   "created": "2026-11-20",
-  "updated": "2026-11-20",
+  "updated": "2026-12-28",
   "gloss": "long for",
   "summary": "כמה expresses longing or yearning.",
   "words": [
@@ -37,5 +37,37 @@
     }
   ],
   "doctrine": [],
-  "note": "Drafted for Psalm 63 coverage."
+  "note": "Drafted for Psalm 63 coverage.",
+  "cognates": [
+    {
+      "id": "syc-kmah",
+      "lang": "syc",
+      "form": "ܟܡܗ",
+      "translit": "kmah",
+      "gloss": "be blinded, befogged, confused; in the doubled stem, make blind",
+      "relation": "possible",
+      "note": "The consonants match, but the meaning is dimness of sight or mind. No text ties this to longing, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 217, ܟܡܗ (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kamiha",
+      "lang": "ar",
+      "form": "كَمِهَ",
+      "translit": "kamiha",
+      "gloss": "be blind from birth",
+      "relation": "possible",
+      "note": "The same consonants and the same sense as the Syriac. How blindness would bear on longing is not shown, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "mukhtar-al-sihah",
+          "locator": "root كمه, الأَكْمَهُ الذي يولد أعمى وقد كَمِهَ (read from the page image)"
+        }
+      ]
+    }
+  ]
 }
