@@ -3,7 +3,7 @@
   "root": "שטה",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "acacia",
   "summary": "The tree supplying timber for the ark, its carrying poles and the dwelling's frames.",
   "words": [
@@ -42,7 +42,10 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00880"
+        "arc-u00880",
+        "ar-sant",
+        "akk-shamtu",
+        "egy-shndt"
       ]
     }
   ],
@@ -58,6 +61,55 @@
         {
           "source": "jastrow-1903",
           "locator": "שִׁיטָּא (U00880), Palestinian Targum to Exodus 25:10 and Bava Batra 80b"
+        }
+      ]
+    },
+    {
+      "id": "ar-sant",
+      "lang": "ar",
+      "form": "سَنْطٌ",
+      "translit": "sanṭ",
+      "gloss": "the Nile acacia",
+      "relation": "loan",
+      "note": "Lane’s sources call the word foreign and place the tree in Egypt. Its n is the letter doubled into the ט of the Hebrew.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1445, root سنط, سَنْطٌ (n20954)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shamtu",
+      "lang": "akk",
+      "form": "šamṭu, samṭu",
+      "translit": "šamṭu, samṭu",
+      "gloss": "a foreign name for the acacia, in a plant list",
+      "relation": "loan",
+      "evidence": [
+        {
+          "source": "ebl",
+          "locator": "šamṭu II",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1am%E1%B9%ADu%20II"
+        }
+      ]
+    },
+    {
+      "id": "egy-shndt",
+      "lang": "egy",
+      "form": "šnḏ.t",
+      "translit": "šnḏ.t",
+      "gloss": "acacia",
+      "relation": "loan",
+      "note": "The tree was native to Egypt, and its Egyptian name is the likely source of the Semitic ones. Coptic keeps it as ϣⲟⲛⲧⲉ.",
+      "evidence": [
+        {
+          "source": "tla",
+          "locator": "tla156510, šnḏ.t, Wb 4, 521.1–15"
+        },
+        {
+          "source": "coptic-lexicon",
+          "locator": "C5957, ϣⲟⲛⲧⲉ, CD 573a–b"
         }
       ]
     }

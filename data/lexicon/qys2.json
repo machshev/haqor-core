@@ -3,7 +3,7 @@
   "root": "קיסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "wood, tree",
   "summary": "Wood spoken of as green or dry. Jesus contrasts the treatment of green wood with what will happen to the dry.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-s01056"
+        "arc-s01056",
+        "akk-qishtu"
       ]
     }
   ],
@@ -43,6 +44,31 @@
         {
           "source": "jastrow-1903",
           "locator": "קֵיסָא (S01056), Palestinian Targums to Leviticus 14:4 and Numbers 35:18"
+        }
+      ]
+    },
+    {
+      "id": "akk-qishtu",
+      "lang": "akk",
+      "form": "qištu, qīšu",
+      "translit": "qištu, qīšu",
+      "gloss": "forest, wood",
+      "relation": "possible",
+      "note": "Akkadian š and Aramaic s can both go back to an older ś, so the sounds allow the link, and wood and forest are close in meaning. No third language is found that shows the older sound.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000033060, qištu [forest]"
+        },
+        {
+          "source": "ebl",
+          "locator": "qištu I",
+          "url": "https://www.ebl.lmu.de/api/words/qi%C5%A1tu%20I"
+        },
+        {
+          "source": "ebl",
+          "locator": "qīšu II",
+          "url": "https://www.ebl.lmu.de/api/words/q%C4%AB%C5%A1u%20II"
         }
       ]
     }

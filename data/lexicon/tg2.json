@@ -3,7 +3,7 @@
   "root": "תגא",
   "status": "draft",
   "created": "2026-12-01",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "diadem, crown",
   "summary": "A Syriac noun for a diadem, the band of a king’s head-dress. The dragon wears seven diadems on his seven heads and the beast ten on its ten horns; the one called Faithful and True has many diadems on his head.",
   "words": [
@@ -41,7 +41,9 @@
         }
       ],
       "cognate_ids": [
-        "arc-v00080"
+        "arc-v00080",
+        "mand-taga",
+        "ar-taj"
       ]
     }
   ],
@@ -57,6 +59,36 @@
         {
           "source": "jastrow-1903",
           "locator": "תָּגָא (V00080), Targum to Song of Songs 3:11 and Second Targum to Esther 2:17, shared Iranian word"
+        }
+      ]
+    },
+    {
+      "id": "mand-taga",
+      "lang": "arc",
+      "form": "ࡕࡀࡂࡀ",
+      "translit": "taga",
+      "gloss": "Mandaic: crown; silk fillet worn as the badge of priesthood",
+      "relation": "loan",
+      "note": "The same Iranian word. The fillet of the priests is a band worn on the head, as the diadem is.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 477, taga (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-taj",
+      "lang": "ar",
+      "form": "تَاجٌ",
+      "translit": "tāj",
+      "gloss": "crown, made for kings, of gold and jewels; also a turban, as likened to a crown",
+      "relation": "loan",
+      "note": "The Arab scholars tie it to the Persians and other foreigners.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 322, root توج, تَاجٌ (n4183)"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "root": "שדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "throw, cast",
   "summary": "To send someone or something away or down by a forceful motion.",
   "words": [
@@ -78,7 +78,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-u00267"
+        "arc-u00267",
+        "mand-shda"
       ]
     }
   ],
@@ -94,6 +95,41 @@
         {
           "source": "jastrow-1903",
           "locator": "שְׁדֵי (U00267), Targum to Job 38:6"
+        }
+      ]
+    },
+    {
+      "id": "mand-shda",
+      "lang": "arc",
+      "form": "ࡔࡃࡀ",
+      "translit": "ŠDA",
+      "gloss": "Mandaic: cast, throw, drop, put, pour, shed",
+      "relation": "cognate",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 449, ŠDA I (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sada",
+      "lang": "ar",
+      "form": "سَدَا",
+      "translit": "sadā",
+      "gloss": "stretch out the arm or hand towards a thing; of a camel, stretch out the fore legs in going",
+      "relation": "possible",
+      "note": "Arabic s answers to Aramaic š. Flinging out the arm is near to throwing, but the Arabic verb does not mean throw, so it is named on no word.",
+      "sounds": {
+        "ש": "š"
+      },
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1335, root سدو, سَدَا بِيَدَيْهِ (n19390)"
         }
       ]
     }

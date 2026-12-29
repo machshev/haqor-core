@@ -3,7 +3,7 @@
   "root": "רהבונא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "pledge, guarantee",
   "summary": "Something given in advance as assurance of what is to come. Paul twice speaks of God giving the Spirit as a pledge.",
   "words": [
@@ -32,7 +32,9 @@
         }
       ],
       "cognate_ids": [
-        "gez-l680e913aa3dc403c9da1beb871ca751a"
+        "gez-l680e913aa3dc403c9da1beb871ca751a",
+        "arc-rahabona",
+        "ar-arabun"
       ]
     }
   ],
@@ -50,6 +52,36 @@
           "source": "dillmann-1865",
           "locator": "አረቦን, 2 Corinthians 1:22, Ephesians 1:14 and Fetha Nagast 33 (TraCES L680e913aa3dc403c9da1beb871ca751a)",
           "url": "https://betamasaheft.eu/Dillmann/lemma/L680e913aa3dc403c9da1beb871ca751a"
+        }
+      ]
+    },
+    {
+      "id": "arc-rahabona",
+      "lang": "arc",
+      "form": "רַהֲבוֹנָא",
+      "translit": "rahăḇōnā",
+      "gloss": "earnest money",
+      "relation": "loan",
+      "note": "The same reshaped form as the Syriac, taken back from Greek arrabōn, itself a Semitic word (Hebrew עֵרָבוֹן). Another edition of this Targum reads דַּהֲבוֹנָא here.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "רַהֲבוֹנָא (T00274), Second Targum to Esther 3:11"
+        }
+      ]
+    },
+    {
+      "id": "ar-arabun",
+      "lang": "ar",
+      "form": "عَرَبُونٌ",
+      "translit": "ʿarabūn",
+      "gloss": "earnest money, part of the price paid to ratify a bargain",
+      "relation": "loan",
+      "note": "The Arab scholars called it a foreign word made Arabic. The payment counts towards the price if the sale goes through and is otherwise forfeited.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1994, root عرب, عَرَبُونٌ (n28548)"
         }
       ]
     }

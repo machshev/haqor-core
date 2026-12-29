@@ -3,7 +3,7 @@
   "root": "תרמלא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "travel bag",
   "summary": "A bag for provisions taken on a journey.",
   "words": [
@@ -28,7 +28,8 @@
         }
       ],
       "cognate_ids": [
-        "sem-v01015"
+        "sem-v01015",
+        "arc-tarmila"
       ]
     }
   ],
@@ -45,6 +46,21 @@
         {
           "source": "jastrow-1903",
           "locator": "תַּרְמִיל (V01015), Babylonian Talmud Shabbat 31a"
+        }
+      ]
+    },
+    {
+      "id": "arc-tarmila",
+      "lang": "arc",
+      "form": "תַּרְמִילָא",
+      "translit": "tarmīlā",
+      "gloss": "traveling bag",
+      "relation": "cognate",
+      "note": "In the Targum it is the bag David carried.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תַּרְמִילָא (V01016), Targum of 1 Samuel 17:40 and Ruth 2:18"
         }
       ]
     }

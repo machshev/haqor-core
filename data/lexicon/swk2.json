@@ -3,7 +3,7 @@
   "root": "סוכא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "branch",
   "summary": "A limb of a tree that bears leaves or provides a perch for birds.",
   "words": [
@@ -33,7 +33,8 @@
             }
           ],
           "cognate_ids": [
-            "arc-sawka"
+            "arc-sawka",
+            "arc-sokha"
           ]
         }
       ]
@@ -51,6 +52,51 @@
         {
           "source": "ids-aramaic",
           "locator": "215-8-550-2 (branch)"
+        }
+      ]
+    },
+    {
+      "id": "arc-sokha",
+      "lang": "arc",
+      "form": "סוֹכָא",
+      "translit": "sōḵā",
+      "gloss": "bough, branch",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סוֹכָא (O00297), Targum of Judges 9:49 and Isaiah 17:6"
+        }
+      ]
+    },
+    {
+      "id": "ar-shawk",
+      "lang": "ar",
+      "form": "شَوْكٌ",
+      "translit": "šawk",
+      "gloss": "thorns, prickles, spines",
+      "relation": "cognate",
+      "note": "Arabic š answers to Aramaic s, from an older ś. The word is the thorn of a tree or plant and not its branch, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1621, شَوْكٌ (n23357)"
+        }
+      ]
+    },
+    {
+      "id": "gez-sok",
+      "lang": "gez",
+      "form": "ሦክ",
+      "translit": "śok",
+      "gloss": "thorn, thorns; thornbush, briers",
+      "relation": "cognate",
+      "note": "Ge’ez agrees with Arabic in the meaning thorn, so it too is named on no word.",
+      "evidence": [
+        {
+          "source": "dillmann-1865",
+          "locator": "ሦክ, Genesis 3:18 and Proverbs 15:19 (TraCES L35aa936076da42559d0e6aaf64e17271)",
+          "url": "https://betamasaheft.eu/Dillmann/lemma/L35aa936076da42559d0e6aaf64e17271"
         }
       ]
     }

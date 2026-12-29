@@ -3,7 +3,7 @@
   "root": "תלגא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "snow",
   "summary": "Frozen precipitation used as a comparison for dazzling whiteness.",
   "words": [
@@ -25,7 +25,12 @@
             }
           ],
           "cognate_ids": [
-            "arc-talga"
+            "arc-talga",
+            "arc-telag",
+            "mand-talga",
+            "ar-thalj",
+            "akk-shalgu",
+            "jib-thalg"
           ]
         }
       ]
@@ -43,6 +48,82 @@
         {
           "source": "ids-aramaic",
           "locator": "215-1-760-1 (snow (noun))"
+        }
+      ]
+    },
+    {
+      "id": "arc-telag",
+      "lang": "arc",
+      "form": "תַּלְגָּא",
+      "translit": "talgā",
+      "gloss": "snow; cold, chill",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "תְּלַג, תַּלְגָּא (V00574), Targum of Psalm 51:9"
+        }
+      ]
+    },
+    {
+      "id": "mand-talga",
+      "lang": "arc",
+      "form": "ࡕࡀࡋࡂࡀ",
+      "translit": "talga",
+      "gloss": "Mandaic: snow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 478, talga 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-thalj",
+      "lang": "ar",
+      "form": "ثَلْجٌ",
+      "translit": "ṯalj",
+      "gloss": "snow",
+      "relation": "cognate",
+      "note": "Arabic ṯ answers to Aramaic t and to Hebrew ש in שֶׁלֶג.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 350, root ثلج, ثَلْجٌ (n4648)"
+        }
+      ]
+    },
+    {
+      "id": "akk-shalgu",
+      "lang": "akk",
+      "form": "šalgu",
+      "translit": "šalgu",
+      "gloss": "snow, sleet",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000123360, šalgu [snow]"
+        },
+        {
+          "source": "ebl",
+          "locator": "šalgu I",
+          "url": "https://www.ebl.lmu.de/api/words/%C5%A1algu%20I"
+        }
+      ]
+    },
+    {
+      "id": "jib-thalg",
+      "lang": "sem",
+      "form": "ṯalg",
+      "translit": "ṯalg",
+      "gloss": "Jibbali: snow",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "kogan-2011-lexicon",
+          "locator": "p. 194, §2.3.8 Snow, hail, citing Johnstone, Jibbāli Lexicon, p. 284 (read from the text layer)"
         }
       ]
     }

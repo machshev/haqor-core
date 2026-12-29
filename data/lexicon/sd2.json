@@ -3,7 +3,7 @@
   "root": "סדא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "stocks",
   "summary": "A restraint that holds the feet of a prisoner. The jailer fastens Paul and Silas in the stocks.",
   "words": [
@@ -27,7 +27,8 @@
         }
       ],
       "cognate_ids": [
-        "arc-o00175"
+        "arc-o00175",
+        "mand-sada"
       ]
     }
   ],
@@ -43,6 +44,36 @@
         {
           "source": "jastrow-1903",
           "locator": "סַדָּא (O00175), Pesahim 28a, Munich manuscript reading in the proverb about the maker of stocks"
+        }
+      ]
+    },
+    {
+      "id": "mand-sada",
+      "lang": "arc",
+      "form": "ࡎࡀࡃࡀ",
+      "translit": "sada",
+      "gloss": "Mandaic: stocks, block chained to the feet",
+      "relation": "cognate",
+      "note": "In the Left Ginza 88:11 they sit in the stocks.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 309, sada 1 (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-sadda",
+      "lang": "ar",
+      "form": "سَدَّ",
+      "translit": "sadda",
+      "gloss": "close up, stop up, block a gap",
+      "relation": "possible",
+      "note": "The Arabic verb is about blocking an opening. A link with stocks that hold the feet is possible but not shown, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 1328, root سد, سَدَّ (n19280)"
         }
       ]
     }

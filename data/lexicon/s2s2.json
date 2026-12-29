@@ -3,7 +3,7 @@
   "root": "סאסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-11-30",
+  "updated": "2026-12-28",
   "gloss": "deal out by measure",
   "summary": "Possibly to mete out discipline in measured portions. Sending away and driving off in the wind describe the action, though this rare expression is uncertain.",
   "words": [
@@ -33,10 +33,66 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "arc-sata",
+        "akk-sutu"
       ]
     }
   ],
-  "cognates": [],
+  "cognates": [
+    {
+      "id": "arc-sata",
+      "lang": "arc",
+      "form": "סָאתָא",
+      "translit": "sāṯā",
+      "gloss": "seah, a dry measure; measure",
+      "relation": "possible",
+      "note": "The Targum uses this word in the verse where the Hebrew verb stands. It is kin only if the verb is formed from the seah, which is not certain.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "סָאתָא I (O00023), Targum of Isaiah 27:8"
+        }
+      ]
+    },
+    {
+      "id": "akk-sutu",
+      "lang": "akk",
+      "form": "sūtu",
+      "translit": "sūtu",
+      "gloss": "seah, a measure of capacity; a measuring vessel",
+      "relation": "possible",
+      "note": "The Akkadian name of the seah. It is kin only if the Hebrew verb is formed from that measure.",
+      "evidence": [
+        {
+          "source": "oracc",
+          "locator": "armep x000016170, sūtu [(a capacity measure)]"
+        },
+        {
+          "source": "ebl",
+          "locator": "sūtu I",
+          "url": "https://www.ebl.lmu.de/api/words/s%C5%ABtu%20I"
+        }
+      ]
+    },
+    {
+      "id": "ar-sasaa",
+      "lang": "ar",
+      "form": "سَأْسَأَ",
+      "translit": "saʾsaʾa",
+      "gloss": "call an ass to drink by saying saʾsaʾ; shout at it to make it go on or stop",
+      "relation": "possible",
+      "note": "A verb made from a driver’s cry. It would suit a Hebrew verb of driving away, not one of measuring, so it is named on no word.",
+      "evidence": [
+        {
+          "source": "cairo-arabic-academy",
+          "locator": "al-Muʿjam al-Wasīṭ, root سأسأ, سَأْسَأَ بالحمار, دعاه ليشرب and زَجَره ليمضي أَو ليقف",
+          "url": "https://www.arabicacademy.gov.eg/ar/search_engine/roots/%D8%B3%D8%A3%D8%B3%D8%A3"
+        }
+      ]
+    }
+  ],
   "doctrine": [],
   "note": "The consonants of the attested word supply the filing key. Its historical root is uncertain."
 }
