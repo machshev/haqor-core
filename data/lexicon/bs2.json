@@ -3,7 +3,7 @@
   "root": "בסא",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "disregard",
   "summary": "To treat a person or an invitation as of little account.",
   "words": [
@@ -37,7 +37,9 @@
         }
       ],
       "cognate_ids": [
-        "mand-bsa"
+        "mand-bsa",
+        "ar-basaa",
+        "arc-basse"
       ]
     }
   ],
@@ -54,6 +56,36 @@
         {
           "source": "drower-macuch-1963",
           "locator": "s.v. BSA, Right Ginza 43:15 and DC 22.182"
+        }
+      ]
+    },
+    {
+      "id": "ar-basaa",
+      "lang": "ar",
+      "form": "بَسَأَ بِهِ",
+      "translit": "basaʾa bihi",
+      "gloss": "be familiar with a person; grow used to a thing; and so despise, make light of",
+      "relation": "cognate",
+      "note": "The three letters agree, and the last sense is that of the Syriac. In Arabic the contempt grows out of familiarity.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 201, بَسَأَ بِهِ (n2504), “He despised, or made light of, him, or it”"
+        }
+      ]
+    },
+    {
+      "id": "arc-basse",
+      "lang": "arc",
+      "form": "בַּסֵּי",
+      "translit": "bassē",
+      "gloss": "despise",
+      "relation": "cognate",
+      "note": "The Palestinian Talmud warns against despising a Roman of low standing.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "בסי (B00981), Palestinian Talmud Terumot 8, 46c"
         }
       ]
     }

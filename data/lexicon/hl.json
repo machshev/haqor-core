@@ -3,7 +3,7 @@
   "root": "הל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "at a distance",
   "summary": "Some way from the place or persons just mentioned.",
   "words": [
@@ -28,7 +28,9 @@
         }
       ],
       "cognate_ids": [
-        "sureth-6651"
+        "sureth-6651",
+        "mand-lhil",
+        "arc-hala"
       ]
     }
   ],
@@ -45,6 +47,36 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 6651, Eastern Syriac, Oraham"
+        }
+      ]
+    },
+    {
+      "id": "mand-lhil",
+      "lang": "arc",
+      "form": "ࡋࡄࡉࡋ",
+      "translit": "lhil",
+      "gloss": "Mandaic: yonder; mn lhil, from beyond",
+      "relation": "cognate",
+      "note": "Always used with the prefixed l-, as in Syriac.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 144, hil (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "arc-hala",
+      "lang": "arc",
+      "form": "הָלָא",
+      "translit": "hālā",
+      "gloss": "further on, onward, used with the prefix l-",
+      "relation": "cognate",
+      "note": "Said of time and order in the passages cited: from now and onward.",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "הָלָא (E00532), Leviticus Rabbah 30 and Palestinian Talmud Rosh Hashanah 2, 58b"
         }
       ]
     }

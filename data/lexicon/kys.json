@@ -3,7 +3,7 @@
   "root": "כיס",
   "status": "draft",
   "created": "2026-11-29",
-  "updated": "2026-12-03",
+  "updated": "2026-12-28",
   "gloss": "bag",
   "summary": "A pouch in which a trader carries weights. The law forbids keeping unequal weights in the same bag.",
   "words": [
@@ -29,7 +29,10 @@
           ],
           "cognate_ids": [
             "akk-x000026430",
-            "gez-kis"
+            "gez-kis",
+            "arc-kisa",
+            "mand-kisa",
+            "ar-kis"
           ]
         }
       ]
@@ -53,7 +56,10 @@
           ],
           "cognate_ids": [
             "akk-x000026430",
-            "gez-kis"
+            "gez-kis",
+            "arc-kisa",
+            "mand-kisa",
+            "ar-kis"
           ]
         }
       ]
@@ -90,6 +96,49 @@
         }
       ],
       "note": "The terms agree in form and use. Borrowing between the languages is also possible."
+    },
+    {
+      "id": "arc-kisa",
+      "lang": "arc",
+      "form": "כִּיס",
+      "translit": "kīs",
+      "gloss": "purse, bag, pocket",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "jastrow-1903",
+          "locator": "כִּיס ² (K00577), Targum of Proverbs 1:14 and Babylonian Talmud Pesahim 113a"
+        }
+      ]
+    },
+    {
+      "id": "mand-kisa",
+      "lang": "arc",
+      "form": "ࡊࡉࡎࡀ",
+      "translit": "kisa",
+      "gloss": "Mandaic: small bag, purse; a muzzle on the mouth",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 215, kisa (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-kis",
+      "lang": "ar",
+      "form": "كِيسٌ",
+      "translit": "kīs",
+      "gloss": "purse, a sewn bag for money or pearls",
+      "relation": "loan",
+      "note": "Not native in Arabic: the dictionary thinks it came by way of Persian.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 2640, كِيسٌ (n37402)"
+        }
+      ]
     }
   ],
   "doctrine": [],

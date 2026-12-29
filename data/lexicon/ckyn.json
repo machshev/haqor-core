@@ -3,7 +3,7 @@
   "root": "שׂכינ",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "knife",
   "summary": "A cutting implement held against the throat in a warning to restrain one's appetite at a ruler's table.",
   "words": [
@@ -35,7 +35,9 @@
       ],
       "cognate_ids": [
         "arc-o00899",
-        "ar-sikkin"
+        "ar-sikkin",
+        "mand-sikina",
+        "syc-sakkina"
       ]
     }
   ],
@@ -67,6 +69,36 @@
         {
           "source": "lane",
           "locator": "p. 1394, root سكن, سِكِّينٌ (n20270)"
+        }
+      ]
+    },
+    {
+      "id": "mand-sikina",
+      "lang": "arc",
+      "form": "ࡎࡉࡊࡉࡍࡀ",
+      "translit": "sikina, sakina",
+      "gloss": "Mandaic: knife",
+      "relation": "possible",
+      "note": "The same tool name in another Aramaic dialect. Which language had it first is not settled.",
+      "evidence": [
+        {
+          "source": "drower-macuch-1963",
+          "locator": "p. 326, sikina (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "syc-sakkina",
+      "lang": "syc",
+      "form": "ܣܟܝܢܐ",
+      "translit": "sakkīnā",
+      "gloss": "knife, dagger",
+      "relation": "possible",
+      "note": "The Syriac word is feminine. It is the same tool name as in the other Aramaic dialects.",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 377, ܣܟܝܢܐ (read from the page image)"
         }
       ]
     }

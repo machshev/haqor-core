@@ -3,7 +3,7 @@
   "root": "דל",
   "status": "draft",
   "created": "2026-11-30",
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "gloss": "divorce, easy",
   "summary": "One word occurs in the expression for a certificate of divorce. The adjective describes something as easier to do. Their connection is unclear.",
   "words": [
@@ -50,6 +50,9 @@
             }
           ]
         }
+      ],
+      "cognate_ids": [
+        "ar-dhalul"
       ]
     }
   ],
@@ -66,6 +69,36 @@
         {
           "source": "sureth-dictionary",
           "locator": "entry 2817, Urmiah"
+        }
+      ]
+    },
+    {
+      "id": "ar-dhalul",
+      "lang": "ar",
+      "form": "ذَلُولٌ",
+      "translit": "ḏalūl",
+      "gloss": "easy, tractable, manageable, said of a beast or a man",
+      "relation": "possible",
+      "note": "Arabic ḏ regularly answers to Syriac d, and the sense is close. But the Syriac adjective also means thin or few, which points instead to the root of Akkadian dallu, small.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "p. 973, ذَلُولٌ (n13974)"
+        }
+      ]
+    },
+    {
+      "id": "akk-dallu",
+      "lang": "akk",
+      "form": "dallu",
+      "translit": "dallu",
+      "gloss": "small, inferior",
+      "relation": "cognate",
+      "note": "It answers to the Syriac adjective in its other sense, thin or few, and not to easy, so no word here names it.",
+      "evidence": [
+        {
+          "source": "cad",
+          "locator": "D p. 52, dallu adj. (read from the page image)"
         }
       ]
     }
