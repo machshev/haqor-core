@@ -1,6 +1,6 @@
 # Root ideas: what to check
 
-Every one of the 2,367 draft entries was read for one idea that its words
+Every one of the 2,366 draft entries was read for one idea that its words
 share, on 29 December 2026, and its glosses, summaries and definitions were
 reworded to it where the evidence allowed. Akkadian, Ugaritic, Phoenician, old
 Aramaic and Sabaic counted for more than Arabic. All of them are still drafts.
@@ -14,7 +14,7 @@ evidence, the idea and what it rests on.
 | partial | 353 | one idea covers most of them; the rest is said to stand apart |
 | two-roots | 126 | two or more ideas, kept apart |
 | open | 178 | no shared idea could be shown, and none is claimed |
-| plain | 833 | one meaning, a name or a loan: nothing to join |
+| plain | 832 | one meaning, a name or a loan: nothing to join |
 
 Of the entries marked one-idea, 80 rest on weak evidence. The lists below come
 from the review and, apart from the corrected references, have not each been
