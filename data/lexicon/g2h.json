@@ -304,16 +304,22 @@
     {
       "word_id": 5,
       "lemma": "גֵּוָה",
+      "lang": [
+        "he",
+        "arc"
+      ],
       "bdb": [
-        "c.ab.ak"
+        "c.ab.ak",
+        "xc.aa.ab"
       ],
       "pos": "noun",
-      "gloss": "pride",
+      "gloss": "pride; lifting up",
+      "summary": "Three times in Hebrew and once in Daniel’s Aramaic: one word in both. It is probably גַּאֲוָה with its silent א dropped, for Jewish Aramaic writes “proud” both with the א and without it. As spelled it looks like גוה “body”, but its sense is of height: in Daniel, as with גַּאֲוָה, it is set against being brought low.",
       "senses": [
         {
           "id": "pride-4",
           "gloss": "pride",
-          "definition": "Jeremiah weeps over the people’s pride, and Elihu says that God turns a person from pride.",
+          "definition": "The height a person gives himself. Jeremiah weeps over the people’s pride, Elihu says that God turns a person from it, and Nebuchadnezzar has learned that the King of heaven is able to bring low those who walk in it.",
           "evidence": [
             {
               "ref": "Jer.13.17",
@@ -321,10 +327,24 @@
             },
             {
               "ref": "Job.33.17"
+            },
+            {
+              "ref": "Dan.4.34"
             }
           ],
           "kin": [
             "pride"
+          ]
+        },
+        {
+          "id": "lifting-up",
+          "gloss": "lifting up",
+          "definition": "A raising of those who have been brought low, called out in a single word: “Lifting up!” The verse is brief, and some take the word as “pride” here too.",
+          "evidence": [
+            {
+              "ref": "Job.22.29",
+              "role": "defining"
+            }
           ]
         }
       ],
@@ -523,5 +543,5 @@
     }
   ],
   "doctrine": [],
-  "note": "Geuel combines a form associated with majesty and El. Numbers identifies the man without interpreting his name. The Jordan expression can denote the dense vegetation along its banks.\n\nRoot idea (2026-12-29): Rests on the physical uses (Ezk 47:5; Job 8:11; Psa 89:10; Isa 9:17) and on the pairs with רום, נשא and the opposite שפל. Psa 46:4 and Job 38:11 are named from the text and could be cited as evidence. Exo 15:1 can be read “has risen high” or “has triumphed”; both are kept."
+  "note": "Geuel combines a form associated with majesty and El. Numbers identifies the man without interpreting his name. The Jordan expression can denote the dense vegetation along its banks.\n\nRoot idea (2026-12-29): Rests on the physical uses (Ezk 47:5; Job 8:11; Psa 89:10; Isa 9:17) and on the pairs with רום, נשא and the opposite שפל. Psa 46:4 and Job 38:11 are named from the text and could be cited as evidence. Exo 15:1 can be read “has risen high” or “has triumphed”; both are kept.\n\nMoved 2026-12-29: Aramaic גֵּוָה “pride” (Dan 4:34) came from gwh (word 7) into word 5, as BDB files it (xc.aa.ab, under Aramaic גאה). The lost א is inferred: Jastrow gives גֵּיוְתָן “proud” also as גֵּאוְ׳ and גֵּוְ׳, and refers גֵּיוָה to גַּאֲוָה."
 }
