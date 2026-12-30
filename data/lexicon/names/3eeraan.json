@@ -6,7 +6,7 @@
   "entry": "3wr",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-30",
   "bdb": [
     "p.bp.af",
     "p.bp.ag"
@@ -15,15 +15,26 @@
     "3eeraan@Num.26.36"
   ],
   "gloss": "possibly wakeful",
-  "summary": "Eran is a son of Shuthelah of Ephraim. The census derives the Eranite clan name from his name; the comparison with “awake” is less certain.",
+  "summary": "Eran is a son of Shuthelah son of Ephraim, and the clan of the Eranites is named from him (Num 26:36). He is named only there; the line of Shuthelah in Chronicles does not list him (1Ch 7:20–21). The name looks like עֵר “awake” with the ending ‑ān; scripture does not explain it.",
   "evidence": [
     {
-      "ref": "Num.26.36"
+      "ref": "Num.26.36",
+      "role": "defining",
+      "note": "לְעֵרָן מִשְׁפַּחַת הָעֵרָנִי: “of Eran, the clan of the Eranites”."
+    },
+    {
+      "ref": "1Ch.7.20",
+      "to": "1Ch.7.21",
+      "note": "Shuthelah’s line, without Eran."
     },
     {
       "ref": "Sng.5.2",
-      "note": "עֵר describes the heart as awake, giving the lexical comparison."
+      "note": "עֵר “awake”, the form without the ending."
     }
   ],
-  "note": "The proposed sense follows the form of the name. The naming passage gives no explanation."
+  "note": "The sense rests on the form alone.",
+  "cognate_ids": [
+    "akk-awake",
+    "arc-ur"
+  ]
 }
