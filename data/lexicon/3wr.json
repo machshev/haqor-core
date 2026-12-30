@@ -9,16 +9,21 @@
     "sight",
     "clothing"
   ],
-  "gloss": "skin, covering and uncovering: skin; bare; blind; awake, rouse; (another root) cave",
-  "summary": "The idea is skin, and what it covers when it is over a thing or shows when it is bared. The four meanings are gathered from the verses; no verse states the whole idea.\n\nעוֹר is the skin of the body and the hide of an animal. Bared to the skin, a person is עָרוֹם or עֵירֹם, “naked”: Adam and Eve’s eyes are opened and they know that they are naked (Gen 3:7), and Yahweh clothes them with garments of skin (Gen 3:21). The verb itself has this sense once, of the bow laid bare (Hab 3:9). The words for bare stand close to ערה “strip bare”, which Ezekiel pairs with them, עֵרֹם וְעֶרְיָה “naked and bare” (Ezk 16:7).\n\nעִוֵּר is blind, as though a skin lay over the eyes. Scripture speaks of blind eyes being opened (Isa 35:5; 42:7), of something like scales falling from Saul’s eyes when he saw again (Act 9:18), and of blinded minds with a veil lying over them, which is taken away (2Co 3:14–16). A bribe blinds a judge in the same way (Exo 23:8). Arabic has blind and bare in one root, and uses it too of a well stopped up.\n\nעוּר is to awake and to rouse, perhaps first the uncovering of the eyes from sleep: the man is “roused from his sleep” and then asked what he sees (Zec 4:1–2). So hatred stirs up, or lays open, disputes, where love covers over all offences (Pro 10:12). From it Yahweh stirs up a spirit or a nation; Daniel’s Aramaic עִיר is a wakeful “watcher” from heaven, and the Peshitta New Testament uses the root for waking and keeping watch (Mat 26:41). This is the least certain link of the four. Waking also stands beside rising (Jdg 5:12; Psa 7:7; Isa 51:17), and so has been compared with the height behind עִיר “city”; that is not confirmed either.\n\nDaniel’s Aramaic עוּר “chaff”, later also “husk”, may be the skin of the grain.\n\nמְעָרָה “cave” is another root. Arabic ġār shows an older ġ behind its ע, and its idea is going down deep.",
+  "gloss": "covered or uncovered, of the eye and the body: blind, chaff, bare, awake; (other roots) skin; cave",
+  "summary": "Three older roots seem to share this spelling.\n\nThe first is of what is covered or uncovered, of the eye above all. עִוֵּר is blind, the eye shut by something in it or over it. Daniel’s Aramaic עוּר “chaff” shows how: in Syriac the same word is any small particle that hurts the eye, chaff or fine dust, and Arabic has a word for a mote in the eye from its root for “blind”. Scripture speaks of blind eyes being opened (Isa 35:5; 42:7), of something like scales falling from Saul’s eyes (Act 9:18), and of blinded minds with a veil over them (2Co 3:14–16). A bribe blinds a judge in the same way (Exo 23:8).\n\nעָרוֹם and עֵירֹם are naked, the body uncovered, and the verb is once used of a bow laid bare (Hab 3:9). Arabic has bare and blind in one root. Ezekiel pairs these words with ערה “strip bare”: עֵרֹם וְעֶרְיָה, “naked and bare” (Ezk 16:7).\n\nעוּר is to awake and to rouse, perhaps first the uncovering of the eyes from sleep: the man is “roused from his sleep” and then asked what he sees (Zec 4:1–2). Hatred stirs up disputes, where love covers over all offences (Pro 10:12). From it Yahweh stirs up a spirit or a nation; Daniel’s Aramaic עִיר is a wakeful “watcher” from heaven, and the Peshitta New Testament uses the root for waking and keeping watch (Mat 26:41). This link is the least certain; no verse states it. Waking also stands beside rising (Jdg 5:12; Psa 7:7; Isa 51:17), and so has been compared with the height behind עִיר “city”; that is not confirmed either.\n\nעוֹר is the skin of the body and the hide of an animal. It is probably another root, with an older ġ, as Ugaritic ġr “skin” suggests, though the evidence is divided. Whatever its origin, Genesis sets it beside nakedness: the eyes of Adam and Eve are opened and they know that they are naked (עֵירֻמִּם, Gen 3:7), and Yahweh clothes them with garments of skin (עוֹר, Gen 3:21).\n\nמְעָרָה “cave” is a third root. Arabic ġār shows an older ġ behind its ע, and its idea is going down deep.",
   "origins": [
     {
-      "id": "skin",
-      "gloss": "skin; bare; blind; awake",
+      "id": "covered",
+      "gloss": "covered or uncovered: blind, chaff; bare; awake",
       "sounds": {
         "ע": "ʿ"
       },
-      "note": "Arabic ʿawira “lose the sight of one eye” and ʿawra “private parts; a gap”, and Ugaritic ʿ-w-r “arouse” and ʿwrt “blindness”, show ʿ for bare, blind and awake. For skin Ugaritic is divided: its alphabetic texts write ġr, but a word list spells the word [ú]-ru, which does not fit ġ. So the sound does not clearly set skin apart. Chaff rests on Aramaic alone, which does not show the sound."
+      "note": "Arabic ʿawira “lose the sight of one eye”, ʿuwwār “a mote in the eye” and ʿawra “private parts; a gap”, Ugaritic ʿwrt “blindness” and ʿ-w-r “arouse”, and the South Arabian words for “blind” and “be awake”, all show ʿ. Syriac ʿūrā is chaff or dust that hurts the eye, which joins chaff to blind. That awake belongs here is an inference from the verses."
+    },
+    {
+      "id": "skin",
+      "gloss": "skin, hide",
+      "note": "Probably an older ġ, but not settled. Ugaritic alphabetic texts write ġr “skin”, and Arabic ġarr “a crease in skin” may be kin; a Ugaritic word list has [ú]-ru, which does not fit ġ. Punic ʿrt “hide” does not show the sound."
     },
     {
       "id": "cave",
@@ -33,7 +38,7 @@
     {
       "word_id": 0,
       "lemma": "עוּר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "verb",
       "bdb": [
         "p.bp.aa",
@@ -70,10 +75,12 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
-                "ug-arouse",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake",
+                "ug-arouse"
               ]
             }
           ]
@@ -101,9 +108,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake"
               ]
             }
           ]
@@ -132,9 +141,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "ug-arouse",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "ug-arouse"
               ]
             }
           ]
@@ -160,9 +171,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake"
               ]
             },
             {
@@ -202,9 +215,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake"
               ]
             }
           ]
@@ -236,7 +251,8 @@
             }
           ],
           "cognate_ids": [
-            "ug-skin"
+            "ug-skin",
+            "ar-crease"
           ]
         },
         {
@@ -261,12 +277,13 @@
           ]
         }
       ],
-      "gender": "m"
+      "gender": "m",
+      "summary": "The skin of a person or the hide of an animal. It is probably of another root than “bare” and “blind”, though Genesis 3 sets skin beside nakedness."
     },
     {
       "word_id": 2,
       "lemma": "עִוֵּר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "adjective",
       "bdb": [
         "p.bo.ab"
@@ -289,10 +306,11 @@
           ],
           "cognate_ids": [
             "ar-blind",
-            "ug-blind",
+            "arc-avir",
             "gez-blind",
             "mand-auira",
-            "arc-avir"
+            "msa-blind",
+            "ug-blind"
           ]
         },
         {
@@ -330,12 +348,12 @@
           ]
         }
       ],
-      "summary": "Without sight, in the eyes or in the understanding. It is read here as the eye covered over, since scripture speaks of blind eyes being opened (Isa 35:5; 42:7)."
+      "summary": "Without sight, in the eyes or in the understanding: the eye shut by something in it or over it, as Syriac and Arabic use the root of a mote in the eye. Scripture speaks of blind eyes being opened (Isa 35:5; 42:7)."
     },
     {
       "word_id": 3,
       "lemma": "עָוַר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "verb",
       "bdb": [
         "p.bo.aa"
@@ -359,8 +377,9 @@
               ],
               "cognate_ids": [
                 "ar-blind",
-                "ug-blind",
-                "mand-auira"
+                "mand-auira",
+                "msa-blind",
+                "ug-blind"
               ]
             },
             {
@@ -385,7 +404,7 @@
     {
       "word_id": 4,
       "lemma": "עָרוֹם",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "adjective",
       "bdb": [
         "p.bq.ad"
@@ -418,7 +437,7 @@
     {
       "word_id": 5,
       "lemma": "עֵירֹם",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "adjective",
       "bdb": [
         "p.bq.ac"
@@ -455,7 +474,7 @@
     {
       "word_id": 6,
       "lemma": "עִוָּרוֹן",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "bdb": [
         "p.bo.ac"
@@ -478,6 +497,7 @@
           ],
           "cognate_ids": [
             "ar-blind",
+            "msa-blind",
             "ug-blind"
           ]
         }
@@ -487,7 +507,7 @@
     {
       "word_id": 7,
       "lemma": "עַוֶּרֶת",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "gloss": "blindness in an animal",
       "senses": [
@@ -504,6 +524,7 @@
           ],
           "cognate_ids": [
             "ar-blind",
+            "msa-blind",
             "ug-blind"
           ]
         }
@@ -513,7 +534,7 @@
     {
       "word_id": 9,
       "lemma": "מָעוֹר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "bdb": [
         "p.bq.ab"
@@ -542,7 +563,7 @@
     {
       "word_id": 10,
       "lemma": "מַעֲרֹם",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "bdb": [
         "p.bq.ae"
@@ -570,7 +591,7 @@
     {
       "word_id": 11,
       "lemma": "עִיר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "gloss": "alarm, agitation",
       "senses": [
@@ -593,7 +614,7 @@
     {
       "word_id": 12,
       "lemma": "עִיר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "bdb": [
         "xp.ad.ak"
@@ -627,7 +648,7 @@
     {
       "word_id": 13,
       "lemma": "עוּר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "bdb": [
         "xp.ad.ad"
@@ -646,18 +667,20 @@
             }
           ],
           "cognate_ids": [
-            "arc-chaff"
+            "arc-chaff",
+            "syc-ura",
+            "ar-mote"
           ]
         }
       ],
       "lang": "arc",
       "gender": "m",
-      "summary": "Daniel’s Aramaic word for chaff. Later Aramaic uses it for the husk too, so it may be the skin of the grain; no verse shows the link."
+      "summary": "Daniel’s Aramaic word for chaff, which the wind carries away. In Syriac the same word is used of any small particle that hurts the eye, so it goes with עִוֵּר “blind”."
     },
     {
       "word_id": 14,
       "lemma": "עָר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "verb",
       "gloss": "keep awake; awaken",
       "stems": [
@@ -681,9 +704,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake"
               ]
             }
           ]
@@ -708,9 +733,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake"
               ]
             }
           ]
@@ -738,9 +765,11 @@
               ],
               "cognate_ids": [
                 "akk-awake",
-                "pun-awake",
+                "ar-taarra",
+                "arc-ur",
+                "jib-awake",
                 "mand-aur",
-                "arc-ur"
+                "pun-awake"
               ]
             }
           ]
@@ -752,7 +781,7 @@
     {
       "word_id": 15,
       "lemma": "עוִירָא",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "adjective",
       "gloss": "blind",
       "senses": [
@@ -775,10 +804,11 @@
           ],
           "cognate_ids": [
             "ar-blind",
-            "ug-blind",
+            "arc-avir",
             "gez-blind",
             "mand-auira",
-            "arc-avir"
+            "msa-blind",
+            "ug-blind"
           ]
         }
       ],
@@ -787,7 +817,7 @@
     {
       "word_id": 16,
       "lemma": "עוִירֻותָֿא",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "noun",
       "gloss": "blindness of understanding",
       "senses": [
@@ -813,7 +843,7 @@
     {
       "word_id": 17,
       "lemma": "עַוַר",
-      "origin": "skin",
+      "origin": "covered",
       "pos": "verb",
       "gloss": "blind",
       "stems": [
@@ -906,7 +936,7 @@
   "cognates": [
     {
       "id": "akk-awake",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "akk",
       "form": "êru",
       "translit": "êru",
@@ -921,7 +951,7 @@
     },
     {
       "id": "pun-awake",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "phn",
       "form": "𐤏𐤓",
       "translit": "ʿr",
@@ -951,7 +981,7 @@
     },
     {
       "id": "ug-blind",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "uga",
       "form": "𐎓𐎆𐎗𐎚",
       "translit": "ʿwrt",
@@ -969,7 +999,7 @@
     },
     {
       "id": "ar-blind",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "ar",
       "form": "عَوِرَ",
       "translit": "ʿawira",
@@ -987,7 +1017,7 @@
     },
     {
       "id": "ar-naked",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "ar",
       "form": "عَوْرَة، عَوَار",
       "translit": "ʿawra, ʿawār",
@@ -1024,7 +1054,7 @@
     },
     {
       "id": "akk-pudenda",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "akk",
       "form": "ūru",
       "translit": "ūru",
@@ -1039,7 +1069,7 @@
     },
     {
       "id": "arc-chaff",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "arc",
       "form": "עוּר",
       "translit": "ʿūr",
@@ -1054,7 +1084,7 @@
     },
     {
       "id": "gez-blind",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "gez",
       "form": "ዕዉር",
       "translit": "ʿəwwur",
@@ -1070,7 +1100,7 @@
     },
     {
       "id": "ug-arouse",
-      "origin": "skin",
+      "origin": "covered",
       "lang": "uga",
       "form": "𐎓𐎆𐎗",
       "translit": "ʿ-w-r",
@@ -1108,7 +1138,10 @@
           "locator": "p. 341, ġr “skin”, with the syllabic [ú]-ru (read from the text layer)"
         }
       ],
-      "note": "Alphabetic texts write ġr; the syllabic word list has [ú]-ru beside Akkadian mašku “skin”, which does not fit ġ. The older sound is therefore not settled."
+      "note": "Alphabetic texts write ġr; the syllabic word list has [ú]-ru beside Akkadian mašku “skin”, which does not fit ġ. The older sound is therefore probable, not settled.",
+      "sounds": {
+        "ע": "ġ"
+      }
     },
     {
       "id": "ar-cave",
@@ -1130,6 +1163,10 @@
           "source": "lane",
           "locator": "Book I, p. 2306, n32605, غَارَ",
           "note": "go down deep, sink"
+        },
+        {
+          "source": "kogan-isoglosses",
+          "locator": "pp. 158–159, *maġārat- “cave”, from *ġwr “sink down”; p. 158 note 555, the Egyptian spelling ma-ga-ra-ta of the early Canaanite word"
         }
       ]
     },
@@ -1141,7 +1178,7 @@
       "gloss": "Mandaic: stir up, arouse, awaken; wake",
       "relation": "cognate",
       "note": "In Mandaic it has become confused with a verb “shine”.",
-      "origin": "skin",
+      "origin": "covered",
       "evidence": [
         {
           "source": "drower-macuch-1963",
@@ -1156,7 +1193,7 @@
       "translit": "ʿūr",
       "gloss": "stir up, awaken, awake",
       "relation": "cognate",
-      "origin": "skin",
+      "origin": "covered",
       "evidence": [
         {
           "source": "jastrow-1903",
@@ -1171,7 +1208,7 @@
       "translit": "auira, verb AWR",
       "gloss": "Mandaic: blind; (verb) be blind, make blind",
       "relation": "cognate",
-      "origin": "skin",
+      "origin": "covered",
       "evidence": [
         {
           "source": "drower-macuch-1963",
@@ -1186,7 +1223,7 @@
       "translit": "ʿăwīr",
       "gloss": "blind",
       "relation": "cognate",
-      "origin": "skin",
+      "origin": "covered",
       "evidence": [
         {
           "source": "jastrow-1903",
@@ -1208,6 +1245,118 @@
           "locator": "מְעַרְתָּא (M02185), Targum of Genesis 19:30"
         }
       ]
+    },
+    {
+      "id": "syc-ura",
+      "origin": "covered",
+      "lang": "syc",
+      "form": "ܥܘܪܐ",
+      "translit": "ʿūrā",
+      "gloss": "any small particle that hurts the eye: chaff, fine dust, down, smoke; husk",
+      "relation": "cognate",
+      "evidence": [
+        {
+          "source": "payne-smith-1903",
+          "locator": "p. 407, ܥܘܪܐ, under the root of “to blind”: “the husk of pulse”, “chaff which the wind scattereth” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-mote",
+      "origin": "covered",
+      "lang": "ar",
+      "form": "عُوَّار، عَائِر",
+      "translit": "ʿuwwār, ʿāʾir",
+      "gloss": "a mote in the eye; whatever makes the eye sore",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "Lane gives the reason for the name: “because the eye becomes closed on account of it”.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2195, n30992, عَائِرٌ"
+        }
+      ]
+    },
+    {
+      "id": "msa-blind",
+      "origin": "covered",
+      "lang": "sem",
+      "form": "ʿáywər, ʿēr, ʿóuhɛr",
+      "translit": "ʿáywər, ʿēr, ʿóuhɛr",
+      "gloss": "Mehri, Jibbali and Soqotri: blind, be blind",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "kogan-isoglosses",
+          "locator": "p. 62, no. 8, *ʿwr “to be blind” (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "jib-awake",
+      "origin": "covered",
+      "lang": "sem",
+      "form": "ʿur",
+      "translit": "ʿur",
+      "gloss": "Jibbali (Shḥeri): be awake",
+      "relation": "cognate",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "evidence": [
+        {
+          "source": "leslau-1958",
+          "locator": "p. 38, under עור III, Šḥ. ʿur, root ʿwr (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-taarra",
+      "origin": "covered",
+      "lang": "ar",
+      "form": "تَعَارَّ",
+      "translit": "taʿārra",
+      "gloss": "awake from sleep in the night; be sleepless and turn over on the bed",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ʿ"
+      },
+      "note": "From the doubled root ʿrr, which Leslau compares.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 1990, n28510, تعارّ"
+        },
+        {
+          "source": "leslau-1958",
+          "locator": "p. 38, under עור III, Ar. ʿarra (read from the page image)"
+        }
+      ]
+    },
+    {
+      "id": "ar-crease",
+      "origin": "skin",
+      "lang": "ar",
+      "form": "غَرّ",
+      "translit": "ġarr",
+      "gloss": "a crease or fold in skin",
+      "relation": "possible",
+      "sounds": {
+        "ע": "ġ"
+      },
+      "note": "From the doubled root ġrr.",
+      "evidence": [
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2238, n31585, غَرٌّ"
+        }
+      ]
     }
   ],
   "doctrine": [
@@ -1227,5 +1376,5 @@
       ]
     }
   ],
-  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates. 2026-12-17: unconfirmed link to עיר “city” (3yr.json) recorded in the summary. The city is at root a stronghold on a height (Sabaean ʿr “rock, hill, hill fortress”; Arabic ʿayr “ridge, anything prominent in an even thing, mountain”), and waking stands beside קוּם and הִנָּשֵׂא, so “rising, standing up” would join the two; the awake origin and the city's cognates all show ʿ. Against it: the root shapes differ (ע־ו־ר here, ער/ערר and ʿ-y-r there), no source states the tie, and no verse joins the city to waking. The two entries are not to be merged on this.\n\nRoot idea (2026-12-29): No single idea is claimed; the entry's origins stand. Rousing is well shown (Akkadian, Punic, Ugaritic; Zec 4:1). Weighed and rejected: skin from bare (skin has ġ in Ugaritic, bare has ʿ in Arabic). Blind and bare as one older root rests on Arabic alone (ʿawira, ʿawra), so it is only mentioned. Cave from “go down deep” is also Arabic alone. Open: chaff; 1Sa 28:16.\n\nMerged 2026-12-29: the verb עוּר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 8.\n\nCombined 2026-12-30, with the user: blind and bare are one origin, “lacking, left open”, on Lane’s عور (ʿawira; ʿawra, both “pudenda” and “gap, breach”; ʿawār “defect, hole, rent”); this replaces the rejection of 2026-12-29. Chaff is placed under skin as the husk of the grain, on Jastrow’s “husk, chaff”; its older sound is not known. Skin’s ġ rests on Segert alone, and Oracc has a Ugaritic ʿr for it. The adversary (1Sa 28:16; Psa 139:20) moved to עָר in 3rr.json, one word with Daniel’s Aramaic. Retired: word 19.\n\nRegrouped 2026-12-30, with the user: two origins only, since only cave has clear evidence of a different older sound. Skin, bare, blind and awake (and chaff) are one, on the idea of a skin that covers or is uncovered. This replaces the four origins of earlier the same day, and the statement above that skin cannot go with bare. The ġ of skin rests on alphabetic Ugaritic ġr (KTU 1.5 VI 17; 1.6 I 2; 1.19 IV 11, 22, by Watson’s list); against it stands syllabic [ú]-ru (Huehnergard, in Kogan p. 214). If ġ proves right, skin has to be set apart again. Weakest link: awake, by inference from Zec 4:1–2, Pro 10:12 and Hab 3:9; no source states it. Ge’ez writes one letter for ʿ and ġ, so its “blind” does not decide the sound."
+  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates. 2026-12-17: unconfirmed link to עיר “city” (3yr.json) recorded in the summary. The city is at root a stronghold on a height (Sabaean ʿr “rock, hill, hill fortress”; Arabic ʿayr “ridge, anything prominent in an even thing, mountain”), and waking stands beside קוּם and הִנָּשֵׂא, so “rising, standing up” would join the two; the awake origin and the city's cognates all show ʿ. Against it: the root shapes differ (ע־ו־ר here, ער/ערר and ʿ-y-r there), no source states the tie, and no verse joins the city to waking. The two entries are not to be merged on this.\n\nRoot idea (2026-12-29): No single idea is claimed; the entry's origins stand. Rousing is well shown (Akkadian, Punic, Ugaritic; Zec 4:1). Weighed and rejected: skin from bare (skin has ġ in Ugaritic, bare has ʿ in Arabic). Blind and bare as one older root rests on Arabic alone (ʿawira, ʿawra), so it is only mentioned. Cave from “go down deep” is also Arabic alone. Open: chaff; 1Sa 28:16.\n\nMerged 2026-12-29: the verb עוּר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 8.\n\nCombined 2026-12-30, with the user: blind and bare are one origin, “lacking, left open”, on Lane’s عور (ʿawira; ʿawra, both “pudenda” and “gap, breach”; ʿawār “defect, hole, rent”); this replaces the rejection of 2026-12-29. Chaff is placed under skin as the husk of the grain, on Jastrow’s “husk, chaff”; its older sound is not known. Skin’s ġ rests on Segert alone, and Oracc has a Ugaritic ʿr for it. The adversary (1Sa 28:16; Psa 139:20) moved to עָר in 3rr.json, one word with Daniel’s Aramaic. Retired: word 19.\n\nRegrouped 2026-12-30, with the user: two origins only, since only cave has clear evidence of a different older sound. Skin, bare, blind and awake (and chaff) are one, on the idea of a skin that covers or is uncovered. This replaces the four origins of earlier the same day, and the statement above that skin cannot go with bare. The ġ of skin rests on alphabetic Ugaritic ġr (KTU 1.5 VI 17; 1.6 I 2; 1.19 IV 11, 22, by Watson’s list); against it stands syllabic [ú]-ru (Huehnergard, in Kogan p. 214). If ġ proves right, skin has to be set apart again. Weakest link: awake, by inference from Zec 4:1–2, Pro 10:12 and Hab 3:9; no source states it. Ge’ez writes one letter for ʿ and ġ, so its “blind” does not decide the sound.\n\nRegrouped again 2026-12-30, with the user, after a wider search of cognates: three origins, covered (ʿ), skin (probably ġ) and cave (ġ). This supersedes the two origins and the placing of chaff as the skin of the grain. Chaff goes with blind on Payne Smith p. 407 and Lane’s ʿuwwār. For skin, also seen but not cited: Watson 2015, p. 341, compares Chadic *γar- “skin”, and StarLing’s Semitic database sets it under *ġa/ur- with Arabic ġarr. Awake still rests on inference; Jibbali ʿur confirms its ʿ, not its tie to the eye."
 }

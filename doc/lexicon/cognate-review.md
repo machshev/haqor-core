@@ -54,7 +54,7 @@ Where the languages that keep the older sounds apart point to two sounds, that i
 - עתמ (`3tm`): rival Arabic matches ġ (heat) and ʿ (dark)
 - עוב (`3wb`): thicket maybe ġ
 - עוק (`3wq`): Aramaic ʿ answers Arabic ḍ and Hebrew צוק (9wq), or else Arabic ʿwq "hinder"
-- עור (`3wr`): "skin": alphabetic Ugaritic ġr against the syllabic [ú]-ru, which does not fit ġ (Kogan p. 214); treated as unsettled, and kept with bare and blind (ʿ)
+- עור (`3wr`): "skin": alphabetic Ugaritic ġr against the syllabic [ú]-ru, which does not fit ġ (Kogan p. 214); kept apart from bare and blind (ʿ) as probably ġ
 - עשנ (`3xn`): smoke ṯ / strength š
 - עזק (`3zq`): dig ʿ z / ring, no evidence, may be separate
 - טענ (`63n`): load ẓ / pierce ṭ (clear; Hebrew "load" has the Aramaic form, regular form is צענ, 93n)
