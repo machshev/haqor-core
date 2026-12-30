@@ -11,8 +11,8 @@ evidence, the idea and what it rests on.
 | Outcome | Entries | Meaning |
 | --- | ---: | --- |
 | one-idea | 877 | the words are worded from one idea |
-| partial | 352 | one idea covers most of them; the rest is said to stand apart |
-| two-roots | 127 | two or more ideas, kept apart |
+| partial | 353 | one idea covers most of them; the rest is said to stand apart |
+| two-roots | 126 | two or more ideas, kept apart |
 | open | 178 | no shared idea could be shown, and none is claimed |
 | plain | 833 | one meaning, a name or a loan: nothing to join |
 
