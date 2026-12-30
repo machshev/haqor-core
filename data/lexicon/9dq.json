@@ -3,7 +3,7 @@
   "root": "צדק",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "tags": [
     "righteousness",
     "justice",
@@ -13,8 +13,8 @@
     "messiah",
     "kingdom-of-god"
   ],
-  "gloss": "be right, true to what is due: righteous, in the right; righteousness; justify",
-  "summary": "The root is being right, true to what is due: in the right before a judge, right by the standard (a just weight, a just measure), and right in conduct toward God and man. The oldest kindred words have the same mark: in Ugaritic a king’s lawful wife is the wife “of his right”, in Phoenician the rightful heir is a ṣdq scion, and in Sabaic the noun is a man’s due.\n\nצֶדֶק and צְדָקָה are the rightness itself, done (“to do righteousness and justice”), spoken, judged and ruled by; צַדִּיק is the man who is in the right and does right, set again and again against the רָשָׁע, the wicked; the verb is to be in the right, and in the hiphil to declare or make another so, to justify. Yahweh is righteous, and his righteousness is what he does to keep his word and save his people; he reckons righteousness to Abraham's faith (Gen 15:6), and promises a righteous branch of David named “Yahweh our righteousness” (Jer 23:5–6) and a righteous servant who will justify many and bear their iniquities (Isa 53:11).\n\nDaniel's Aramaic צִדְקָה is right dealing shown in mercy to the poor (Dan 4:24), and the Peshitta, which spells the root זדק, uses it for the righteous and righteousness, for God's justifying and man's being justified, for what is fitting, and for alms.",
+  "gloss": "measure up to what is right and due: righteous, in the right; righteousness; justify",
+  "summary": "The root is measuring up to the standard, being true to what is right and due: a just weight and a just measure, a man in the right before a judge, right conduct toward God and man. It is the opposite of חָטָא, to miss or fall short: “there is not a man צַדִּיק on the earth who does good and does not sin” (Ecc 7:20).\n\nThe oldest kindred words have the same mark: in Ugaritic a king’s lawful wife is the wife “of his right”, in Phoenician the rightful heir is a ṣdq scion, and in Sabaic the noun is a man’s due.\n\nצֶדֶק and צְדָקָה are the rightness itself, done (“to do righteousness and justice”), spoken, judged and ruled by; צַדִּיק is the man who is in the right and does right, set again and again against the רָשָׁע, the wicked; the verb is to be in the right, and in the hiphil to declare or make another so, to justify. Yahweh is righteous, true to his own word (Neh 9:8), and his righteousness is what he does to keep it and save his people; he reckons righteousness to Abraham's faith (Gen 15:6), and promises a righteous branch of David named “Yahweh our righteousness” (Jer 23:5–6) and a righteous servant who will justify many and bear their iniquities (Isa 53:11).\n\nDaniel's Aramaic צִדְקָה is right dealing shown in mercy to the poor (Dan 4:24), and the Peshitta, which spells the root זדק, uses it for the righteous and righteousness, for God's justifying and man's being justified, for what is fitting, and for alms.",
   "words": [
     {
       "word_id": 0,
@@ -154,7 +154,7 @@
             },
             {
               "ref": "Psa.11.7",
-              "note": "“For יַהְוֶה צַדִּיק; he loves righteousness.”"
+              "note": "“For צַדִּיק יַהְוֶה; he loves righteousness.”"
             },
             {
               "ref": "Psa.145.17",
@@ -229,9 +229,6 @@
               "ref": "1Pe.3.18",
               "note": "“Christ suffered once for sins, righteous for unrighteous (δίκαιος ὑπὲρ ἀδίκων).”"
             }
-          ],
-          "kin": [
-            "justify-many"
           ]
         }
       ],
@@ -307,6 +304,26 @@
               {
                 "ref": "Psa.1.5",
                 "note": "“Sinners in the congregation of צַדִּיקִים.”"
+              },
+              {
+                "ref": "Pro.13.21",
+                "note": "“Evil pursues חַטָּאִים, but good repays צַדִּיקִים.”"
+              }
+            ]
+          },
+          {
+            "lemma": "חָטָא",
+            "note": "“Miss, fall short, sin”: what the righteous man does not do.",
+            "evidence": [
+              {
+                "ref": "Ecc.7.20",
+                "role": "defining",
+                "note": "“There is not a man צַדִּיק on the earth who does good וְלֹא יֶחֱטָא.”"
+              },
+              {
+                "ref": "Ezk.3.21",
+                "role": "defining",
+                "note": "“If you warn the righteous לְבִלְתִּי חֲטֹא, and he לֹא חָטָא, living he will live.”"
               }
             ]
           }
@@ -698,10 +715,6 @@
             "note": "“Salvation”: Yahweh's righteousness set beside his salvation.",
             "evidence": [
               {
-                "ref": "Isa.46.13",
-                "role": "defining"
-              },
-              {
                 "ref": "Isa.56.1",
                 "role": "defining"
               },
@@ -710,6 +723,17 @@
               },
               {
                 "ref": "Isa.59.17"
+              }
+            ]
+          },
+          {
+            "lemma": "תְּשׁוּעָה",
+            "note": "“Salvation”, from the same root as יְשׁוּעָה.",
+            "evidence": [
+              {
+                "ref": "Isa.46.13",
+                "role": "defining",
+                "note": "“I bring near צִדְקָתִי … וּתְשׁוּעָתִי will not linger.”"
               }
             ]
           },
@@ -748,6 +772,30 @@
               },
               {
                 "ref": "Pro.11.5"
+              }
+            ]
+          },
+          {
+            "lemma": "חַטָּאת",
+            "note": "“Sin”, the falling short: what a nation, a way or a man has in place of צְדָקָה.",
+            "evidence": [
+              {
+                "ref": "Pro.14.34",
+                "role": "defining",
+                "note": "“צְדָקָה lifts up a nation, but the reproach of peoples is חַטָּאת.”"
+              },
+              {
+                "ref": "Pro.13.6",
+                "role": "defining",
+                "note": "“צְדָקָה guards one whole of way, but wickedness overturns חַטָּאת.”"
+              },
+              {
+                "ref": "Ezk.18.21",
+                "note": "The wicked turns from all חַטֹּאתָיו and does justice וּצְדָקָה."
+              },
+              {
+                "ref": "Ezk.18.24",
+                "note": "The righteous turns מִצִּדְקָתוֹ, and dies in חַטָּאתוֹ."
               }
             ]
           }
@@ -1006,10 +1054,6 @@
               "note": "“Hear, Yahweh, צֶדֶק; attend to my cry.”"
             },
             {
-              "ref": "Psa.35.24",
-              "note": "“Judge me כְצִדְקְךָ, Yahweh my God”: here Yahweh's own righteousness, the measure by which the psalmist asks to be vindicated."
-            },
-            {
               "ref": "Psa.37.6",
               "role": "defining",
               "note": "“He will bring out צִדְקֶךָ like the light, and your justice like the noonday.”"
@@ -1071,6 +1115,10 @@
             {
               "ref": "Hos.10.12",
               "note": "“Until he comes and rains צֶדֶק upon you.”"
+            },
+            {
+              "ref": "Psa.35.24",
+              "note": "“Judge me כְצִדְקְךָ, Yahweh my God”: Yahweh's own righteousness, the measure by which the psalmist asks to be judged."
             }
           ],
           "kin": [
@@ -1240,6 +1288,21 @@
               },
               {
                 "ref": "Pro.12.17"
+              }
+            ]
+          },
+          {
+            "lemma": "חַטָּאת",
+            "note": "“Sin”: brought to its end as everlasting צֶדֶק is brought in.",
+            "evidence": [
+              {
+                "ref": "Dan.9.24",
+                "role": "defining",
+                "note": "“וּלְהָתֵם חַטָּאת … וּלְהָבִיא צֶדֶק עֹלָמִים.”"
+              },
+              {
+                "ref": "Ezk.3.20",
+                "note": "The righteous turns מִצִּדְקוֹ and dies בְּחַטָּאתוֹ."
               }
             ]
           }
@@ -1673,7 +1736,22 @@
             "syc-alms"
           ]
         }
-      ]
+      ],
+      "usage": {
+        "opposites": [
+          {
+            "lemma": "חֲטָי",
+            "note": "“Sin”: broken off by righteousness.",
+            "evidence": [
+              {
+                "ref": "Dan.4.24",
+                "role": "defining",
+                "note": "“וַחֲטָאָךְ בְּצִדְקָה פְרֻק.”"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "word_id": 5,
@@ -2529,5 +2607,5 @@
       ]
     }
   ],
-  "note": "Drafted 2026-11-18. Root key צדק, as the corpus and BDB key it; no other entry had it. BDB keys: r.ar.ae צַדִּיק, r.ar.ac צְדָקָה, r.ar.ab צֶדֶק, r.ar.ad צָדֵק, and xr.ac.ae Aramaic צִדְקָה (Dan 4:24). r.ar.aa is the bare root heading and is not assigned. The brief counts צֶדֶק by spelling, so r.ar.ab also takes the names מַלְכִּי־צֶדֶק (Gen 14:18; Psa 110:4) and אֲדֹנִי־צֶדֶק (Jos 10:1, 3), and other names' keys (a.be.ag, m.cd.aq) count צֶדֶק's tokens. Names: Zadok r.ar.af, Zedekiah r.ar.ag, Jehozadak/Jozadak e.az.av and Aramaic xj.ad.ae, Melchizedek m.cd.aq, each in names/; Adoni-zedek already has names/adoni-zedek.json under אדנ (adon), whose note says no צדק entry existed to link to: it can now. Stems: the brief lists Ezk 16:52 under both the qal (תִּצְדַּקְנָה) and the piel (בְּצַדֶּקְתֵּךְ); both are cited, under piel only. The Peshitta spells the root זדק (SEDRA root זדק; lexemes 845 זדיקא, 846 זדיקאית, 847 זדיקותא, 848 זדק, 850 זדקא, 851 זדקתא), with ז for the expected צ before ד; the brief's Peshitta section found nothing because it looked for צדק. Syriac lemmas are pointed from SEDRA's vocalised forms in the database, normalised (ֻו written וּ, rafe dropped). Peshitta form numbers: 1 peal (זָדֵק “it is right”), 3 pael, 4 ethpaal. זֵדְקָא (1Co 7:31) is uncertain; its sense is taken from SEDRA's gloss “propriety”. Greek: the brief offers δίκαιος as a loan from צַדִּיק on Thayer's “prop. the Hebr. צַדִּיק”; that is a remark on meaning, not an etymology, and δίκαιος is a native Greek word from δίκη, so it is recorded only as a rendering. Ugaritic: Segert's ṣdqh (p. 115) is read from OCR (“sdgh”); check the PDF, and DULAT s.v. ṣdq (not consulted) for the noun “legitimacy, rightness” and the personal name ṣdqn (KTU 4.286:2, Segert glossary p. 198). Ugaritic ṣ does not tell ṣ from ṣ́, so no sounds are recorded for it. Leads not followed: Dillmann's Lexicon col. for ጸደቀ (not local); CAL for Old and Imperial Aramaic ṣdq and ṣdqh (Nerab, Panamuwa); Payne Smith for ܙܕܩ; Akkadian has no ṣdq root (Oracc none). The Arabic صَدَقَة “alms” is recorded as possible because it may be a loan from Aramaic; if it is native Arabic it is a cognate of זֵדְקְתָא and Dan 4:24. Doctrine to review: all six statements are reasoned conclusions from the cited verses; ‘righteous-branch-and-kingdom’ reads Jer 33:16's naming of Jerusalem as showing that יַהְוֶה צִדְקֵנוּ is a sentence about Yahweh, not an identification; ‘everlasting-righteousness’ joins Dan 9:24 to Heb 9:26 and Rom 3:21–26.\n\nRoot idea (2026-12-29): The entry already had its idea; the summary now names the oldest witnesses to it (Ugaritic, Phoenician, Sabaic). A more physical start (“straight”, “hard”), for which only the Arabic spear offers support, was rejected as resting on Arabic alone."
+  "note": "Drafted 2026-11-18. Root key צדק, as the corpus and BDB key it; no other entry had it. BDB keys: r.ar.ae צַדִּיק, r.ar.ac צְדָקָה, r.ar.ab צֶדֶק, r.ar.ad צָדֵק, and xr.ac.ae Aramaic צִדְקָה (Dan 4:24). r.ar.aa is the bare root heading and is not assigned. The brief counts צֶדֶק by spelling, so r.ar.ab also takes the names מַלְכִּי־צֶדֶק (Gen 14:18; Psa 110:4) and אֲדֹנִי־צֶדֶק (Jos 10:1, 3), and other names' keys (a.be.ag, m.cd.aq) count צֶדֶק's tokens. Names: Zadok r.ar.af, Zedekiah r.ar.ag, Jehozadak/Jozadak e.az.av and Aramaic xj.ad.ae, Melchizedek m.cd.aq, each in names/; Adoni-zedek is names/2eadoniy--9aedaeq.json, filed under אדנ. Stems: the brief lists Ezk 16:52 under both the qal (תִּצְדַּקְנָה) and the piel (בְּצַדֶּקְתֵּךְ); both are cited, under piel only. The Peshitta spells the root זדק (SEDRA root זדק; lexemes 845 זדיקא, 846 זדיקאית, 847 זדיקותא, 848 זדק, 850 זדקא, 851 זדקתא), with ז for the expected צ before ד; the brief's Peshitta section found nothing because it looked for צדק. Syriac lemmas are pointed from SEDRA's vocalised forms in the database, normalised (ֻו written וּ, rafe dropped). Peshitta form numbers: 1 peal (זָדֵק “it is right”), 3 pael, 4 ethpaal. זֵדְקָא (1Co 7:31) is uncertain; its sense is taken from SEDRA's gloss “propriety”. Greek: the brief offers δίκαιος as a loan from צַדִּיק on Thayer's “prop. the Hebr. צַדִּיק”; that is a remark on meaning, not an etymology, and δίκαιος is a native Greek word from δίκη, so it is recorded only as a rendering. Ugaritic: Segert's ṣdqh (p. 115) is read from OCR (“sdgh”); check the PDF, and DULAT s.v. ṣdq (not consulted) for the noun “legitimacy, rightness” and the personal name ṣdqn (KTU 4.286:2, Segert glossary p. 198). Ugaritic ṣ does not tell ṣ from ṣ́, so no sounds are recorded for it. Leads not followed: Dillmann's Lexicon for ጸደቀ and Payne Smith for ܙܕܩ (both now in src_texts as OCR, so check the page images); CAL for Old and Imperial Aramaic ṣdq and ṣdqh (Nerab, Panamuwa). Akkadian has no root of its own: Oracc has none, and the Amarna ṣaduq is recorded as a West Semitic loan. The Arabic صَدَقَة “alms” is recorded as possible because it may be a loan from Aramaic; if it is native Arabic it is a cognate of זֵדְקְתָא and Dan 4:24. Doctrine to review: all six statements are reasoned conclusions from the cited verses; ‘righteous-branch-and-kingdom’ reads Jer 33:16's naming of Jerusalem as showing that יַהְוֶה צִדְקֵנוּ is a sentence about Yahweh, not an identification; ‘everlasting-righteousness’ joins Dan 9:24 to Heb 9:26 and Rom 3:21–26.\n\nRoot idea (2026-12-29): The entry already had its idea; the summary now names the oldest witnesses to it (Ugaritic, Phoenician, Sabaic). A more physical start (“straight”, “hard”), for which only the Arabic spear offers support, was rejected as resting on Arabic alone.\n\nReview (2026-12-30): the idea is now worded as measuring up to the standard, the opposite of חטא “miss, fall short”. The contrast rests on scripture's use (Ecc 7:20; Pro 14:34; Dan 9:24), not on etymology: no cognate found means “hit the mark”. רָשָׁע remains the commonest opposite."
 }
