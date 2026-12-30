@@ -3,14 +3,14 @@
   "root": "עור",
   "status": "draft",
   "created": "2026-11-18",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "tags": [
     "sleep",
     "sight",
     "clothing"
   ],
-  "gloss": "awake, rouse; blind; bare; skin; cave",
-  "summary": "Several older roots share this spelling, and no one idea covers them.\n\nעוּר is to rouse: to bring out of sleep or stillness into action. Zechariah shows the plain sense, the angel rousing him “like a man who is roused from his sleep” (Zec 4:1), and Akkadian, Punic and Ugaritic have the same verb. From it Yahweh stirs up a spirit or a nation, and hatred stirs up strife; Daniel’s Aramaic עִיר is a wakeful “watcher” from heaven, and the Peshitta New Testament uses the root for waking and keeping watch (Mat 26:41).\n\nעִוֵּר is blind, in the eyes or in a judgment a bribe has blinded, as the Peshitta speaks of blindness of heart (Rom 11:25). Ugaritic has the noun for blindness. Another group is of being bared and naked, as Akkadian erû is “be naked”. Arabic holds blind and bare in one root, but no verse joins them, so they are kept apart here.\n\nעוֹר “skin, hide” and מְעָרָה “cave” go back to an older ġ, as Ugaritic ġr “skin” and Arabic ġār “cave” show, apart from the ʿ behind waking and blindness. Skin therefore does not come from being bare, though the two sound alike in Hebrew. Daniel’s Aramaic עוּר “chaff” is not yet tied to any of them.\n\nWaking stands beside rising and being lifted up (Jdg 5:12; Psa 7:7; Isa 51:17), and so may be one with the height behind עִיר “city”, the stronghold that stands up from the land; that link is not confirmed.",
+  "gloss": "awake, rouse; lacking, left open: blind, bare; skin, husk; cave",
+  "summary": "Several older roots share this spelling, and no one idea covers them.\n\nעוּר is to rouse: to bring out of sleep or stillness into action. Zechariah shows the plain sense, the angel rousing him “like a man who is roused from his sleep” (Zec 4:1), and Akkadian, Punic and Ugaritic have the same verb. From it Yahweh stirs up a spirit or a nation, and hatred stirs up strife; Daniel’s Aramaic עִיר is a wakeful “watcher” from heaven, and the Peshitta New Testament uses the root for waking and keeping watch (Mat 26:41).\n\nA second group is of lacking what should be there, and so being left open. עִוֵּר is blind, the eye without its sight, or a judgment a bribe has blinded, as the Peshitta speaks of blindness of heart (Rom 11:25). עָרוֹם and עֵירֹם are naked, the body without its covering. Arabic has both in one root, with a hole or defect, and a gap that leaves a place exposed. The link rests on Arabic; no verse joins blind to bare. The words for bare also stand close to ערה “strip bare”: Ezekiel pairs the two, עֵרֹם וְעֶרְיָה “naked and bare” (Ezk 16:7).\n\nעוֹר is skin or hide, the covering of the body; Ugaritic ġr “skin” shows an older ġ, so it does not come from being bare, though the two sound alike in Hebrew. Daniel’s Aramaic עוּר “chaff”, in later Aramaic also “husk”, is placed with it as the skin of the grain; that is a reading of the word, which no verse shows. מְעָרָה “cave” also has an older ġ, as Arabic ġār shows, but comes from going down deep.\n\nWaking stands beside rising and being lifted up (Jdg 5:12; Psa 7:7; Isa 51:17), and so may be one with the height behind עִיר “city”, the stronghold that stands up from the land; that link is not confirmed.",
   "origins": [
     {
       "id": "awake",
@@ -21,28 +21,20 @@
       "note": "Ugaritic ʿ-w-r “arouse”; Akkadian êru “become awake” and Punic ʿr “awake” do not show which sound stands behind the letter."
     },
     {
-      "id": "blind",
-      "gloss": "blind",
+      "id": "lacking",
+      "gloss": "lacking, left open: blind; bare",
       "sounds": {
         "ע": "ʿ"
       },
-      "note": "Arabic ʿawira “lose the sight of one eye”, Ugaritic ʿwrt “blindness”, Ge’ez ʿəwwur “blind”."
-    },
-    {
-      "id": "bare",
-      "gloss": "bare, naked",
-      "sounds": {
-        "ע": "ʿ"
-      },
-      "note": "Arabic ʿawra “the private parts”, in the same Arabic root as ʿawira “one-eyed”; Akkadian erû “be naked” and ūru “private parts”."
+      "note": "Arabic has both in one root: ʿawira “lose the sight of one eye”, ʿawra “the private parts” and also “a gap, a breach”, ʿawār “a defect, a hole, a rent”. The eye lacks its sight, the body its covering. Ugaritic ʿwrt “blindness” and Ge’ez ʿəwwur “blind” show the same ʿ; Akkadian has erû “be naked” and ūru “private parts”. The link of the two meanings rests on Arabic."
     },
     {
       "id": "skin",
-      "gloss": "skin, hide",
+      "gloss": "skin, hide; husk, chaff",
       "sounds": {
         "ע": "ġ"
       },
-      "note": "Ugaritic ġr “skin”; Punic ʿrt “hide” does not show the sound."
+      "note": "Ugaritic ġr “skin”; Punic ʿrt “hide” does not show the sound. Aramaic ʿūr “husk, chaff” is placed here as the skin of the grain; it does not show the sound either, and no verse makes the link."
     },
     {
       "id": "cave",
@@ -51,16 +43,6 @@
         "ע": "ġ"
       },
       "note": "Arabic ġār and maġāra “cave”, from ġāra “go down deep”."
-    },
-    {
-      "id": "chaff",
-      "gloss": "chaff",
-      "note": "Daniel’s Aramaic only, with later Aramaic ʿūr “husk, chaff”; no cognate shows the older sound."
-    },
-    {
-      "id": "adversary",
-      "gloss": "adversary",
-      "note": "Only 1Sa 28:16. Its tie to the other words of this spelling is unclear; it may be an Aramaic-type spelling of צַר “adversary”."
     }
   ],
   "words": [
@@ -300,7 +282,7 @@
     {
       "word_id": 2,
       "lemma": "עִוֵּר",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "adjective",
       "bdb": [
         "p.bo.ab"
@@ -368,7 +350,7 @@
     {
       "word_id": 3,
       "lemma": "עָוַר",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "verb",
       "bdb": [
         "p.bo.aa"
@@ -418,7 +400,7 @@
     {
       "word_id": 4,
       "lemma": "עָרוֹם",
-      "origin": "bare",
+      "origin": "lacking",
       "pos": "adjective",
       "bdb": [
         "p.bq.ad"
@@ -451,7 +433,7 @@
     {
       "word_id": 5,
       "lemma": "עֵירֹם",
-      "origin": "bare",
+      "origin": "lacking",
       "pos": "adjective",
       "bdb": [
         "p.bq.ac"
@@ -473,6 +455,10 @@
             },
             {
               "ref": "Ezk.16.39"
+            },
+            {
+              "ref": "Ezk.16.7",
+              "note": "עֵרֹם וְעֶרְיָה: “naked and bare”, beside the noun of ערה “strip bare”."
             }
           ],
           "cognate_ids": [
@@ -484,7 +470,7 @@
     {
       "word_id": 6,
       "lemma": "עִוָּרוֹן",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "noun",
       "bdb": [
         "p.bo.ac"
@@ -516,7 +502,7 @@
     {
       "word_id": 7,
       "lemma": "עַוֶּרֶת",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "noun",
       "gloss": "blindness in an animal",
       "senses": [
@@ -542,7 +528,7 @@
     {
       "word_id": 9,
       "lemma": "מָעוֹר",
-      "origin": "bare",
+      "origin": "lacking",
       "pos": "noun",
       "bdb": [
         "p.bq.ab"
@@ -571,7 +557,7 @@
     {
       "word_id": 10,
       "lemma": "מַעֲרֹם",
-      "origin": "bare",
+      "origin": "lacking",
       "pos": "noun",
       "bdb": [
         "p.bq.ae"
@@ -656,7 +642,7 @@
     {
       "word_id": 13,
       "lemma": "עוּר",
-      "origin": "chaff",
+      "origin": "skin",
       "pos": "noun",
       "bdb": [
         "xp.ad.ad"
@@ -681,7 +667,7 @@
       ],
       "lang": "arc",
       "gender": "m",
-      "summary": "Daniel’s Aramaic word for chaff. Nothing yet ties it to the other words of this spelling."
+      "summary": "Daniel’s Aramaic word for chaff. Later Aramaic uses it for the husk too, so it is placed with עוֹר “skin”, as the skin of the grain; no verse shows the link."
     },
     {
       "word_id": 14,
@@ -781,7 +767,7 @@
     {
       "word_id": 15,
       "lemma": "עוִירָא",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "adjective",
       "gloss": "blind",
       "senses": [
@@ -816,7 +802,7 @@
     {
       "word_id": 16,
       "lemma": "עוִירֻותָֿא",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "noun",
       "gloss": "blindness of understanding",
       "senses": [
@@ -842,7 +828,7 @@
     {
       "word_id": 17,
       "lemma": "עַוַר",
-      "origin": "blind",
+      "origin": "lacking",
       "pos": "verb",
       "gloss": "blind",
       "stems": [
@@ -930,31 +916,6 @@
         }
       ],
       "summary": "A cave. Arabic ġār and maġāra “cave”, from ġāra “go down deep”, show an older ġ behind its ע, so it comes from a root apart from waking and blindness."
-    },
-    {
-      "word_id": 19,
-      "lemma": "עָר",
-      "origin": "adversary",
-      "pos": "noun",
-      "gloss": "adversary",
-      "gender": "m",
-      "bdb": [
-        "p.fa.ag"
-      ],
-      "senses": [
-        {
-          "id": "adversary",
-          "gloss": "adversary",
-          "definition": "Someone who has taken a stand against another. Samuel tells Saul that Yahweh has turned away from him and become his adversary.",
-          "evidence": [
-            {
-              "ref": "1Sa.28.16",
-              "role": "defining"
-            }
-          ]
-        }
-      ],
-      "summary": "The noun for an adversary, only where Samuel speaks of Yahweh having become Saul’s adversary. Its tie to the other words of this spelling is unclear; it may be an Aramaic-type spelling of צַר “adversary”."
     }
   ],
   "cognates": [
@@ -1005,7 +966,7 @@
     },
     {
       "id": "ug-blind",
-      "origin": "blind",
+      "origin": "lacking",
       "lang": "uga",
       "form": "𐎓𐎆𐎗𐎚",
       "translit": "ʿwrt",
@@ -1023,7 +984,7 @@
     },
     {
       "id": "ar-blind",
-      "origin": "blind",
+      "origin": "lacking",
       "lang": "ar",
       "form": "عَوِرَ",
       "translit": "ʿawira",
@@ -1041,11 +1002,11 @@
     },
     {
       "id": "ar-naked",
-      "origin": "bare",
+      "origin": "lacking",
       "lang": "ar",
-      "form": "عَوْرَة",
-      "translit": "ʿawra",
-      "gloss": "private parts",
+      "form": "عَوْرَة، عَوَار",
+      "translit": "ʿawra, ʿawār",
+      "gloss": "private parts; a gap, a breach; (ʿawār) a defect, a hole, a rent",
       "relation": "cognate",
       "sounds": {
         "ע": "ʿ"
@@ -1053,7 +1014,12 @@
       "evidence": [
         {
           "source": "lane",
-          "locator": "Book I, p. 2194, n30982"
+          "locator": "Book I, p. 2194, n30982",
+          "note": "also a gap or breach in a frontier, and of houses, open and exposed"
+        },
+        {
+          "source": "lane",
+          "locator": "Book I, p. 2195, n30986, عَوَارٌ"
         }
       ]
     },
@@ -1073,7 +1039,7 @@
     },
     {
       "id": "akk-pudenda",
-      "origin": "bare",
+      "origin": "lacking",
       "lang": "akk",
       "form": "ūru",
       "translit": "ūru",
@@ -1088,7 +1054,7 @@
     },
     {
       "id": "arc-chaff",
-      "origin": "chaff",
+      "origin": "skin",
       "lang": "arc",
       "form": "עוּר",
       "translit": "ʿūr",
@@ -1103,7 +1069,7 @@
     },
     {
       "id": "gez-blind",
-      "origin": "blind",
+      "origin": "lacking",
       "lang": "gez",
       "form": "ዕዉር",
       "translit": "ʿəwwur",
@@ -1217,7 +1183,7 @@
       "translit": "auira, verb AWR",
       "gloss": "Mandaic: blind; (verb) be blind, make blind",
       "relation": "cognate",
-      "origin": "blind",
+      "origin": "lacking",
       "evidence": [
         {
           "source": "drower-macuch-1963",
@@ -1232,7 +1198,7 @@
       "translit": "ʿăwīr",
       "gloss": "blind",
       "relation": "cognate",
-      "origin": "blind",
+      "origin": "lacking",
       "evidence": [
         {
           "source": "jastrow-1903",
@@ -1273,5 +1239,5 @@
       ]
     }
   ],
-  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates. 2026-12-17: unconfirmed link to עיר “city” (3yr.json) recorded in the summary. The city is at root a stronghold on a height (Sabaean ʿr “rock, hill, hill fortress”; Arabic ʿayr “ridge, anything prominent in an even thing, mountain”), and waking stands beside קוּם and הִנָּשֵׂא, so “rising, standing up” would join the two; the awake origin and the city's cognates all show ʿ. Against it: the root shapes differ (ע־ו־ר here, ער/ערר and ʿ-y-r there), no source states the tie, and no verse joins the city to waking. The two entries are not to be merged on this.\n\nRoot idea (2026-12-29): No single idea is claimed; the entry's origins stand. Rousing is well shown (Akkadian, Punic, Ugaritic; Zec 4:1). Weighed and rejected: skin from bare (skin has ġ in Ugaritic, bare has ʿ in Arabic). Blind and bare as one older root rests on Arabic alone (ʿawira, ʿawra), so it is only mentioned. Cave from “go down deep” is also Arabic alone. Open: chaff; 1Sa 28:16.\n\nMerged 2026-12-29: the verb עוּר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 8."
+  "note": "City is already in ir, which left the watcher and proposed noun of agitation here. No token key for agitation: p.bp.ab would assign it hundreds of cities. The skin count includes Beor by spelling. Both blindness nouns draw on the same three tokens: p.bo.ad is omitted. Hab 3:9 is disputed. The connection between chaff, hide, and nakedness is unclear; the cognates support individual meanings. Syriac lexeme 2285 and the wakeful adjective 2311 lack NT occurrences in SEDRA. Syriac verbal and adjectival uses are anchored to lexemes 2282–2284 and 2310. The Er, Eri, Eran and Jaur names are compared by form; none has an explicit naming explanation.\n\nAdded 2026-11-21: מְעָרָה, from its former one-word entry. Filed under the hollow root עור with the ma- prefix: Arabic مَغَارَةٌ and غَارٌ 'cave' (Lane p. 2307) come from غَارَ 'go down deep, sink' (Lane p. 2306), so the ע goes back to ġ, unlike עור 'awake' and עור 'skin' in the same entry.\n\nIts former note: Root corrected to מער. The earlier עֶרֶר assignment was a surface-key error.\n\nAdded 2026-12-01: origins. Segert's glossary (local OCR, pages counted from the running heads; page images not viewed) gives Ugaritic /ʿ-w-r/ “to arouse” (p. 195) and ʿwrt “blindness” with ʿ, but ġr “skin” (p. 197) with ġ; Lane's غور gives the cave words with ġ; Lane's عور holds both ʿawira “one-eyed” and ʿawra “pudenda”, so blind and bare show the same ʿ and might be one older root (kept apart here by meaning). The awake origin's ʿ rests on Ugaritic alone. עָרוֹם and עֵירֹם may belong rather with ערם/ערה; kept here as before. 1Sa 28:16 עָרֶךָ as an Aramaic-type spelling of צָרֶךָ is a lead, not checked against cognates. 2026-12-17: unconfirmed link to עיר “city” (3yr.json) recorded in the summary. The city is at root a stronghold on a height (Sabaean ʿr “rock, hill, hill fortress”; Arabic ʿayr “ridge, anything prominent in an even thing, mountain”), and waking stands beside קוּם and הִנָּשֵׂא, so “rising, standing up” would join the two; the awake origin and the city's cognates all show ʿ. Against it: the root shapes differ (ע־ו־ר here, ער/ערר and ʿ-y-r there), no source states the tie, and no verse joins the city to waking. The two entries are not to be merged on this.\n\nRoot idea (2026-12-29): No single idea is claimed; the entry's origins stand. Rousing is well shown (Akkadian, Punic, Ugaritic; Zec 4:1). Weighed and rejected: skin from bare (skin has ġ in Ugaritic, bare has ʿ in Arabic). Blind and bare as one older root rests on Arabic alone (ʿawira, ʿawra), so it is only mentioned. Cave from “go down deep” is also Arabic alone. Open: chaff; 1Sa 28:16.\n\nMerged 2026-12-29: the verb עוּר is one word (0), its meanings its senses; no cognate shows them clearly different older sounds. Retired: word 8.\n\nCombined 2026-12-30, with the user: blind and bare are one origin, “lacking, left open”, on Lane’s عور (ʿawira; ʿawra, both “pudenda” and “gap, breach”; ʿawār “defect, hole, rent”); this replaces the rejection of 2026-12-29. Chaff is placed under skin as the husk of the grain, on Jastrow’s “husk, chaff”; its older sound is not known. Skin’s ġ rests on Segert alone, and Oracc has a Ugaritic ʿr for it. The adversary (1Sa 28:16; Psa 139:20) moved to עָר in 3rr.json, one word with Daniel’s Aramaic. Retired: word 19."
 }

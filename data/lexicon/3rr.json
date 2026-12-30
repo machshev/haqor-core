@@ -98,17 +98,17 @@
   ],
   "created": "2026-11-21",
   "doctrine": [],
-  "gloss": "strip bare: childless, destitute; a lone desert shrub; (Aramaic) adversary",
+  "gloss": "strip bare: childless, destitute; a lone desert shrub; adversary",
   "id": "3rr",
-  "note": "The passage establishes the adjective's sense. Its semantic relationship to the verb ערר is uncertain.\n\nRoot (2026-11-21): Kept under the geminate ערר: scripture's verb עֹרְרוּ, עֹרָה \"strip bare\" (Isa 23:13; 32:11; Jer 51:58) gives \"stripped, bereft (of children)\".\n\nCognates (2026-12-28): the Aramaic “adversary” has an ʿayin that stands for an older ṣ́ (Ge’ez ḍ, Hebrew צ). It is not kin to “strip bare”. No cognate was found for “childless” beyond those of stripping.\n\nRoot idea (2026-12-29): Strip bare covers the verb, and by inference childless and destitute. The shrub is a separate plant name (Ugaritic), brought near only by the shared form of Jer 17:6 and Psa 102:18. The adversary is another root by sound (Ge'ez ḍ, Ugaritic ṣ), as the entry’s note already says; it might be better in an entry of its own.",
+  "note": "The passage establishes the adjective's sense. Its semantic relationship to the verb ערר is uncertain.\n\nRoot (2026-11-21): Kept under the geminate ערר: scripture's verb עֹרְרוּ, עֹרָה \"strip bare\" (Isa 23:13; 32:11; Jer 51:58) gives \"stripped, bereft (of children)\".\n\nCognates (2026-12-28): the Aramaic “adversary” has an ʿayin that stands for an older ṣ́ (Ge’ez ḍ, Hebrew צ). It is not kin to “strip bare”. No cognate was found for “childless” beyond those of stripping.\n\nRoot idea (2026-12-29): Strip bare covers the verb, and by inference childless and destitute. The shrub is a separate plant name (Ugaritic), brought near only by the shared form of Jer 17:6 and Psa 102:18. The adversary is another root by sound (Ge'ez ḍ, Ugaritic ṣ), as the entry’s note already says; it might be better in an entry of its own.\n\nAdded 2026-12-30: the Hebrew עָר of 1Sa 28:16 and Psa 139:20, from 3wr.json (its word 19), as one word with Daniel’s.",
   "root": "ערר",
   "status": "draft",
-  "summary": "The idea is stripping bare. The women at ease are told to strip and make themselves bare (Isa 32:11), palaces are stripped (Isa 23:13), and Babylon’s broad walls are to be stripped to nothing (Jer 51:58). Aramaic has the verb as “strip, make lonely”.\n\nA person can be left bare too. עַרְעָר is the destitute man whose prayer Yahweh does not despise (Psa 102:18), and עֲרִירִי is one without children, as Abram calls himself (Gen 15:2). That childlessness is a being stripped bare is a reading of the word; no verse says it.\n\nThe desert shrub is an old tree name, as Ugaritic ʿrʿr “tamarisk” shows, and it need not come from stripping. But scripture gives it the same form as the destitute man: the one who turns from Yahweh is “like an ʿarʿar in the desert”, alone in a parched land (Jer 17:5–6). Daniel’s Aramaic עָר, adversary (Dan 4:16), is another root, kin to Hebrew צַר, “foe”.",
+  "summary": "The idea is stripping bare. The women at ease are told to strip and make themselves bare (Isa 32:11), palaces are stripped (Isa 23:13), and Babylon’s broad walls are to be stripped to nothing (Jer 51:58). Aramaic has the verb as “strip, make lonely”.\n\nA person can be left bare too. עַרְעָר is the destitute man whose prayer Yahweh does not despise (Psa 102:18), and עֲרִירִי is one without children, as Abram calls himself (Gen 15:2). That childlessness is a being stripped bare is a reading of the word; no verse says it.\n\nThe desert shrub is an old tree name, as Ugaritic ʿrʿr “tamarisk” shows, and it need not come from stripping. But scripture gives it the same form as the destitute man: the one who turns from Yahweh is “like an ʿarʿar in the desert”, alone in a parched land (Jer 17:5–6). עָר, adversary, is another root, kin to צַר, “foe”. It is the Aramaic form of that word, in Daniel (Dan 4:16) and twice in the Hebrew (1Sa 28:16; Psa 139:20).",
   "tags": [
     "family",
     "inheritance"
   ],
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "words": [
     {
       "word_id": 0,
@@ -243,9 +243,13 @@
       "lemma": "עָר",
       "pos": "noun",
       "gloss": "adversary",
-      "summary": "Another root in the same letters: Aramaic ʿ here answers the צ of Hebrew צַר, “foe”. It has nothing to do with stripping.",
-      "lang": "arc",
+      "summary": "Another root in the same letters: the ע here is Aramaic’s answer to the צ of Hebrew צַר, “foe”. It has nothing to do with stripping. The Hebrew has this Aramaic form at 1Sa 28:16, and at Psa 139:20, where the same letters could also be read “your cities”.",
+      "lang": [
+        "he",
+        "arc"
+      ],
       "bdb": [
+        "p.fa.ag",
         "xp.ap.ab"
       ],
       "gender": "m",
@@ -253,11 +257,20 @@
         {
           "id": "adversary",
           "gloss": "adversary",
-          "definition": "Someone opposed to another. Daniel wishes that the threatening dream applied to the king's enemies.",
+          "definition": "Someone opposed to another. Daniel wishes that the threatening dream applied to the king’s enemies; Samuel tells Saul that Yahweh has turned away and become his adversary.",
           "evidence": [
             {
               "ref": "Dan.4.16",
               "role": "defining"
+            },
+            {
+              "ref": "1Sa.28.16",
+              "role": "defining",
+              "note": "וַיְהִי עָרֶךָ: Yahweh “has become your adversary”."
+            },
+            {
+              "ref": "Psa.139.20",
+              "note": "עָרֶיךָ, “your enemies”; the next verse goes on to those who hate Yahweh and rise against him."
             }
           ],
           "cognate_ids": [
