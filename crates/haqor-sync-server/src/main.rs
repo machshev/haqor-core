@@ -70,6 +70,29 @@ enum Command {
         #[arg(long)]
         no_qr: bool,
     },
+    /// Create an ecclesia, or change who shares its programme of meetings.
+    /// Its editors import and correct the programme; its readers see it.
+    /// Prints who belongs to it.
+    Ecclesia {
+        /// Short name, for example `bedford`.
+        id: String,
+        /// Directory holding the learners, as passed to the server. The
+        /// ecclesias are kept beside it.
+        #[arg(long)]
+        users_dir: PathBuf,
+        /// Name shown in the app, for example "Bedford".
+        #[arg(long)]
+        name: Option<String>,
+        /// A learner who may change the programme. Repeat for more.
+        #[arg(long = "editor")]
+        editors: Vec<String>,
+        /// A learner who may only read the programme. Repeat for more.
+        #[arg(long = "reader")]
+        readers: Vec<String>,
+        /// A learner who no longer belongs. Repeat for more.
+        #[arg(long = "remove")]
+        removed: Vec<String>,
+    },
 }
 
 fn main() -> Result<()> {
@@ -82,6 +105,28 @@ fn main() -> Result<()> {
             servers,
             no_qr,
         }) => join(&user, &users_dir, tls_dir, &servers, no_qr),
+        Some(Command::Ecclesia {
+            id,
+            users_dir,
+            name,
+            editors,
+            readers,
+            removed,
+        }) => {
+            let ecclesia = haqor_sync_server::ecclesia::update(
+                &users_dir,
+                &id,
+                name.as_deref(),
+                &editors,
+                &readers,
+                &removed,
+            )?;
+            println!("{} ({id})", ecclesia.name);
+            for (member, role) in &ecclesia.members {
+                println!("  {member}: {}", role.as_str());
+            }
+            Ok(())
+        }
         None => {
             let args = cli.serve;
             let accounts = match (args.users_dir, args.token) {

@@ -9,6 +9,7 @@ use anyhow::{Context, Result, bail};
 use rustls::pki_types::{CertificateDer, PrivateKeyDer, PrivatePkcs8KeyDer};
 
 pub mod client;
+pub mod ecclesia;
 
 const MAX_SNAPSHOT_BYTES: usize = 64 * 1024 * 1024;
 const MIN_TOKEN_LEN: usize = 16;
@@ -27,6 +28,26 @@ pub enum Accounts {
     /// person's progress stays separate. The directory is read on every request,
     /// so learners added with `join` need no restart.
     Directory(PathBuf),
+}
+
+impl Accounts {
+    /// Where the ecclesias these learners belong to are kept: beside the
+    /// users directory, so one state directory holds both. A single learner
+    /// has nobody to share a programme with.
+    fn ecclesias_dir(&self) -> Option<PathBuf> {
+        match self {
+            Accounts::Single { .. } => None,
+            Accounts::Directory(dir) => Some(ecclesia::dir_beside(dir)),
+        }
+    }
+}
+
+/// The learner a bearer token belongs to.
+#[derive(Debug, PartialEq, Eq)]
+struct Learner {
+    /// `None` for the unnamed learner of single-learner mode.
+    name: Option<String>,
+    progress: PathBuf,
 }
 
 /// How the server listens.
@@ -214,7 +235,7 @@ fn accept(mut stream: TcpStream, options: &ServeOptions) -> Result<()> {
     }
 }
 
-/// A learner name is used as a directory name and shown in the app, so keep it
+/// A learner's or an ecclesia's name is used as a directory name and shown in the app, so keep it
 /// to a short, unambiguous set of characters.
 pub fn validate_user_name(name: &str) -> Result<()> {
     let valid = !name.is_empty()
@@ -299,16 +320,17 @@ fn tokens_match(given: &str, expected: &str) -> bool {
             == 0
 }
 
-/// The progress database a bearer token unlocks, if any.
-fn resolve_progress(accounts: &Accounts, authorization: Option<&str>) -> Result<Option<PathBuf>> {
+/// The learner a bearer token belongs to, if any.
+fn resolve_learner(accounts: &Accounts, authorization: Option<&str>) -> Result<Option<Learner>> {
     let Some(given) = authorization.and_then(|value| value.strip_prefix("Bearer ")) else {
         return Ok(None);
     };
     let given = given.trim();
     match accounts {
-        Accounts::Single { progress, token } => {
-            Ok(tokens_match(given, token).then(|| progress.clone()))
-        }
+        Accounts::Single { progress, token } => Ok(tokens_match(given, token).then(|| Learner {
+            name: None,
+            progress: progress.clone(),
+        })),
         Accounts::Directory(dir) => {
             let mut found = None;
             // Check every learner rather than returning early, for the same
@@ -318,7 +340,10 @@ fn resolve_progress(accounts: &Accounts, authorization: Option<&str>) -> Result<
                 if let Some(token) = read_token(&user_dir.join("token"))?
                     && tokens_match(given, &token)
                 {
-                    found = Some(user_dir.join("progress.db"));
+                    found = Some(Learner {
+                        name: Some(user),
+                        progress: user_dir.join("progress.db"),
+                    });
                 }
             }
             Ok(found)
@@ -349,9 +374,10 @@ fn handle<S: Read + Write>(stream: &mut S, accounts: &Accounts) -> Result<()> {
             _ => {}
         }
     }
-    let Some(progress) = resolve_progress(accounts, authorization.as_deref())? else {
+    let Some(learner) = resolve_learner(accounts, authorization.as_deref())? else {
         return respond(reader.get_mut(), "401 Unauthorized", b"unauthorized");
     };
+    let progress = &learner.progress;
     let request = request_line.trim_end();
     if request == "GET /health HTTP/1.1" || request == "GET /health HTTP/1.0" {
         return respond(reader.get_mut(), "200 OK", b"ok");
@@ -361,8 +387,11 @@ fn handle<S: Read + Write>(stream: &mut S, accounts: &Accounts) -> Result<()> {
             return respond(reader.get_mut(), "404 Not Found", b"no progress synced yet");
         }
         let snapshot =
-            fs::read(&progress).with_context(|| format!("reading {}", progress.display()))?;
+            fs::read(progress).with_context(|| format!("reading {}", progress.display()))?;
         return respond_with_snapshot(reader.get_mut(), &snapshot);
+    }
+    if request == "POST /v1/ecclesias HTTP/1.1" || request == "POST /v1/ecclesias HTTP/1.0" {
+        return handle_ecclesias(&mut reader, accounts, &learner, content_length);
     }
     if request != "POST /v1/progress HTTP/1.1" && request != "POST /v1/progress HTTP/1.0" {
         return respond(reader.get_mut(), "404 Not Found", b"not found");
@@ -398,33 +427,80 @@ fn handle<S: Read + Write>(stream: &mut S, accounts: &Accounts) -> Result<()> {
     let incoming =
         std::env::temp_dir().join(format!("haqor-sync-{}-{nonce}.db", std::process::id()));
     fs::write(&incoming, body)?;
-    let result = haqor_core::progress_sync::merge_progress_files(&progress, &incoming)
+    let result = haqor_core::progress_sync::merge_progress_files(progress, &incoming)
         .context("merging received progress snapshot");
     let _ = fs::remove_file(&incoming);
     result?;
-    let snapshot =
-        fs::read(&progress).with_context(|| format!("reading {}", progress.display()))?;
+    let snapshot = fs::read(progress).with_context(|| format!("reading {}", progress.display()))?;
     respond_with_snapshot(reader.get_mut(), &snapshot)
 }
 
+/// Merge the programme changes sent and answer with every programme the
+/// learner may read.
+fn handle_ecclesias<S: Read + Write>(
+    reader: &mut BufReader<&mut S>,
+    accounts: &Accounts,
+    learner: &Learner,
+    content_length: Option<usize>,
+) -> Result<()> {
+    let Some(length) = content_length else {
+        return respond(
+            reader.get_mut(),
+            "411 Length Required",
+            b"content-length required",
+        );
+    };
+    if length > ecclesia::MAX_REQUEST_BYTES {
+        return respond(
+            reader.get_mut(),
+            "413 Payload Too Large",
+            b"programmes too large",
+        );
+    }
+    let mut body = vec![0; length];
+    reader.read_exact(&mut body)?;
+    let changes = match ecclesia::parse_changes(&body) {
+        Ok(changes) => changes,
+        Err(error) => {
+            return respond(
+                reader.get_mut(),
+                "400 Bad Request",
+                error.to_string().as_bytes(),
+            );
+        }
+    };
+    let answer = match (accounts.ecclesias_dir(), &learner.name) {
+        (Some(dir), Some(name)) => ecclesia::exchange(&dir, name, &changes)?,
+        _ => "{}".to_string(),
+    };
+    respond_with(
+        reader.get_mut(),
+        "200 OK",
+        "application/json",
+        answer.as_bytes(),
+    )
+}
+
 fn respond(stream: &mut impl Write, status: &str, body: &[u8]) -> Result<()> {
-    write!(
-        stream,
-        "HTTP/1.1 {status}\r\nContent-Type: text/plain; charset=utf-8\r\nContent-Length: {}\r\nConnection: close\r\n\r\n",
-        body.len()
-    )?;
-    stream.write_all(body)?;
-    stream.flush()?;
-    Ok(())
+    respond_with(stream, status, "text/plain; charset=utf-8", body)
 }
 
 fn respond_with_snapshot(stream: &mut impl Write, snapshot: &[u8]) -> Result<()> {
+    respond_with(stream, "200 OK", "application/vnd.sqlite3", snapshot)
+}
+
+fn respond_with(
+    stream: &mut impl Write,
+    status: &str,
+    content_type: &str,
+    body: &[u8],
+) -> Result<()> {
     write!(
         stream,
-        "HTTP/1.1 200 OK\r\nContent-Type: application/vnd.sqlite3\r\nContent-Length: {}\r\nConnection: close\r\n\r\n",
-        snapshot.len()
+        "HTTP/1.1 {status}\r\nContent-Type: {content_type}\r\nContent-Length: {}\r\nConnection: close\r\n\r\n",
+        body.len()
     )?;
-    stream.write_all(snapshot)?;
+    stream.write_all(body)?;
     stream.flush()?;
     Ok(())
 }
@@ -535,18 +611,24 @@ mod tests {
         let accounts = Accounts::Directory(dir.clone());
         let bearer = |t: &str| format!("Bearer {t}");
         assert_eq!(
-            resolve_progress(&accounts, Some(&bearer(&alice))).unwrap(),
-            Some(dir.join("alice/progress.db"))
+            resolve_learner(&accounts, Some(&bearer(&alice))).unwrap(),
+            Some(Learner {
+                name: Some("alice".to_string()),
+                progress: dir.join("alice/progress.db")
+            })
         );
         assert_eq!(
-            resolve_progress(&accounts, Some(&bearer(&other))).unwrap(),
-            Some(dir.join("other/progress.db"))
+            resolve_learner(&accounts, Some(&bearer(&other))).unwrap(),
+            Some(Learner {
+                name: Some("other".to_string()),
+                progress: dir.join("other/progress.db")
+            })
         );
         assert_eq!(
-            resolve_progress(&accounts, Some(&bearer("not-a-real-token-at-all"))).unwrap(),
+            resolve_learner(&accounts, Some(&bearer("not-a-real-token-at-all"))).unwrap(),
             None
         );
-        assert_eq!(resolve_progress(&accounts, None).unwrap(), None);
+        assert_eq!(resolve_learner(&accounts, None).unwrap(), None);
         assert_eq!(list_users(&dir).unwrap(), ["alice", "other"]);
         let _ = fs::remove_dir_all(&dir);
     }

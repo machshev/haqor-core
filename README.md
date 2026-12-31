@@ -462,6 +462,25 @@ fingerprint. The app trusts that one certificate, and nothing else, for
 server answering on the same address is refused before the token is sent.
 Each learner's token only reaches their own progress.
 
+#### Sharing an ecclesia's programme
+
+The app's **Meetings** page keeps a programme of who is speaking and presiding.
+To share one between several learners of the same server, create the ecclesia
+and say who belongs to it:
+
+```sh
+cargo run -p haqor-sync-server --release -- ecclesia bedford \
+  --users-dir /var/lib/haqor-sync/users \
+  --name "Bedford" --editor alice --reader bob
+```
+
+Editors import and correct the programme; readers see it. `--remove carol`
+takes a learner out again, and running it with no changes prints who belongs.
+Members need no new join link: the programme arrives with their next sync, and
+no restart is needed. Programmes are kept in `ecclesias` beside the users
+directory. Each learner's own duties and notes on talks stay in their own
+progress and are never shared with the ecclesia.
+
 `--allow-plain-http` also answers plain HTTP on the same port, so apps joined
 before HTTPS keep syncing until they rejoin. The older single-learner form
 (`--progress … --token …`, without `--users-dir`) still works and serves plain

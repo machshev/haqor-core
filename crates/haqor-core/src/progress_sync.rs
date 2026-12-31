@@ -243,16 +243,22 @@ fn ensure_commentary_notes(db: &Connection, schema: &str) -> rusqlite::Result<()
     ))
 }
 
+/// Tables of documents the app owns, each merged by its revision alone.
+const REVISION_TABLES: [&str; 2] = ["presiding_services", "diary_records"];
+
 fn merge_attached_snapshot(db: &Connection) -> rusqlite::Result<()> {
     // Presiding stores a whole template or dated meeting per id. Revisions
     // sort by fixed-width UTC microseconds then a per-edit random suffix.
     // An empty document is a retained deletion, not an absent record.
+    // The diary (own duties, talk notes) keeps its records the same way.
     for schema in ["progress", "sync"] {
-        db.execute_batch(&format!(
-            "CREATE TABLE IF NOT EXISTS {schema}.presiding_services(
-                id TEXT PRIMARY KEY, revision TEXT NOT NULL, document TEXT NOT NULL
-            )"
-        ))?;
+        for table in REVISION_TABLES {
+            db.execute_batch(&format!(
+                "CREATE TABLE IF NOT EXISTS {schema}.{table}(
+                    id TEXT PRIMARY KEY, revision TEXT NOT NULL, document TEXT NOT NULL
+                )"
+            ))?;
+        }
     }
     ensure_updated_epochs(db, "progress")?;
     ensure_updated_epochs(db, "sync")?;
@@ -449,13 +455,15 @@ fn merge_attached_snapshot(db: &Connection) -> rusqlite::Result<()> {
                 OR (excluded.updated_epoch = progress.commentary_notes.updated_epoch
                     AND excluded.deleted > progress.commentary_notes.deleted);",
         )?;
-        db.execute_batch(
-            "INSERT INTO progress.presiding_services(id, revision, document)
-             SELECT id, revision, document FROM sync.presiding_services WHERE true
-             ON CONFLICT(id) DO UPDATE SET
-                revision=excluded.revision, document=excluded.document
-             WHERE excluded.revision > progress.presiding_services.revision;",
-        )?;
+        for table in REVISION_TABLES {
+            db.execute_batch(&format!(
+                "INSERT INTO progress.{table}(id, revision, document)
+                 SELECT id, revision, document FROM sync.{table} WHERE true
+                 ON CONFLICT(id) DO UPDATE SET
+                    revision=excluded.revision, document=excluded.document
+                 WHERE excluded.revision > progress.{table}.revision;"
+            ))?;
+        }
         crate::memorise::merge_memory(db)?;
         crate::reading_plans::merge_reading_plans(db)?;
         Ok(())
@@ -1097,6 +1105,37 @@ mod tests {
             .collect::<Result<Vec<_>, _>>()?;
         assert_eq!(docs, ["new", "", "assigned"]);
         for path in [&server, &phone, &laptop] {
+            fs::remove_file(path)?;
+        }
+        Ok(())
+    }
+
+    #[test]
+    fn diary_records_merge_by_revision_and_retain_deletions() -> anyhow::Result<()> {
+        let server = temp_path("diary-server.db");
+        let phone = temp_path("diary-phone.db");
+        let db = Connection::open_in_memory()?;
+        db.execute(
+            "ATTACH DATABASE ?1 AS progress",
+            [phone.to_string_lossy().as_ref()],
+        )?;
+        init_progress_schema(&db)?;
+        // A snapshot from before the diary still merges and gains the table.
+        merge_progress_files(&server, &phone)?;
+        let canonical = Connection::open(&server)?;
+        canonical.execute_batch(
+            "INSERT INTO diary_records VALUES ('a','100-a','kept'), ('b','100-a','old');",
+        )?;
+        db.execute_batch(
+            "INSERT INTO progress.diary_records VALUES ('a','099-z','stale'), ('b','101-a','');",
+        )?;
+        merge_progress_files(&server, &phone)?;
+        let mut stmt = canonical.prepare("SELECT document FROM diary_records ORDER BY id")?;
+        let docs = stmt
+            .query_map([], |r| r.get::<_, String>(0))?
+            .collect::<Result<Vec<_>, _>>()?;
+        assert_eq!(docs, ["kept", ""]);
+        for path in [&server, &phone] {
             fs::remove_file(path)?;
         }
         Ok(())
